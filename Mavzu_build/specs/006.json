@@ -1,0 +1,103 @@
+{
+ "number": 6,
+ "title": "6. Polarografik usulning asosiy jihatlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Polarografiya tomuvchi simob elektrodida tokning qo'yilgan potensialga bog'liqligini o'rganishga asoslangan voltamperometriyaning birinchi va klassik turidir. U iz miqdordagi metall ionlari va ayrim organik moddalarni suv, oziq-ovqat va biologik namunalarda aniqlashga imkon beradi [2, 4, 5].",
+    "Ushbu mavzuda polarografiyaning nazariy asoslari, jihozi, polarogramma ko'rsatkichlari, sifat va miqdoriy tahlil, tahlilga ta'sir qiluvchi omillar, sanitariya amaliyotidagi qo'llanishi hamda afzallik va cheklovlari ketma-ket ko'rib chiqiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Usulning mohiyati",
+   "content": [
+    "Usulda tomuvchi simob elektrodi ishchi elektrod, to'yingan kalomel yoki kumush xlorid elektrodi esa taqqoslash elektrodi bo'lib xizmat qiladi. Potensial sekin o'zgartirilganda aniqlanadigan ion elektrodda qaytariladi va tok oshadi. Tok ma'lum qiymatga yetgach, u diffuziya tezligi bilan cheklanadi [4, 5].",
+    "Tokning bu chegaraviy qiymati diffuzion tok deb ataladi va konsentratsiyaga mutanosib. Simob tomchisi doim yangilanib turgani uchun elektrod yuzasi har safar toza bo'ladi, bu natijalarning yaxshi takrorlanishini ta'minlaydi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Polarogramma va uning ko'rsatkichlari",
+   "content": [
+    "Tok va potensial bog'lanishi polarogramma deb ataladi va zinapoyasimon to'lqin shaklida bo'ladi. To'lqinning balandligi diffuzion tokni beradi va konsentratsiyani aniqlaydi. To'lqin balandligining yarmiga mos keluvchi potensial yarim to'lqin potensiali deyiladi va moddaning sifat belgisi hisoblanadi [4, 5].",
+    "Yarim to'lqin potensiali konsentratsiyaga bog'liq emas, lekin fon eritmasi, pH va kompleks hosil qiluvchi moddalar mavjudligiga bog'liq. Shu sababli identifikatsiya aniq fon sharoitida, taqqoslash moddasi bilan solishtirib o'tkaziladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Ilkovich tenglamasi",
+   "content": [
+    "Diffuzion tok kuchi Ilkovich tenglamasi bilan ifodalanadi: u elektrodda qatnashadigan elektronlar soniga, diffuziya koeffitsientiga, konsentratsiyaga, simob oqish tezligi va tomchi hosil bo'lish vaqtiga bog'liq. Tenglama tok va konsentratsiya orasidagi mutanosiblikni asoslaydi [4, 5].",
+    "Amalda bu qonuniyat kalibrlash grafigini tuzishga asos bo'ladi. Simob ustuni balandligi va kapillyar parametrlari doimiy bo'lsa, tok faqat konsentratsiyaga bog'liq bo'lib qoladi. Shu bois asbob o'lchash vaqtida bu parametrlarni barqaror ushlab turishi kerak [4]."
+   ]
+  },
+  {
+   "heading": "Qo'shimcha tok turlari",
+   "content": [
+    "Polarogrammadagi umumiy tok faqat diffuzion emas. Unga zaryadlanish toki, migratsion tok va ba'zan maksimumlar kiradi. Zaryadlanish toki simob tomchisining sirtini zaryadlashga sarflanadi va past konsentratsiyalarda aniqlash chegarasini cheklaydi [4, 5].",
+    "Migratsion tok elektr maydon ta'sirida ionlarning harakatidan kelib chiqadi va yuqori konsentratsiyali fon elektrolitini qo'shish bilan bartaraf etiladi. Maksimumlar sirt faol moddalar, masalan jelatin qo'shib so'ndiriladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Fon elektrolit va kislorodni chiqarish",
+   "content": [
+    "Fon elektrolit inert tuz bo'lib, eritma o'tkazuvchanligini oshiradi va migratsiyani bostiradi. Tanlangan fon aniqlanadigan metall to'lqin potensialiga, shuningdek xalaqit beruvchi ionlarni ajratishga ta'sir qiladi. Kompleks hosil qiluvchi fon yaqin to'lqinlarni bir-biridan uzoqlashtiradi [4, 5].",
+    "Erigan kislorod ikki bosqichda qaytarilib, polarogrammada kuchli to'lqinlar beradi va aniqlashga xalaqit qiladi. Shuning uchun eritma tahlildan oldin inert gaz (azot yoki argon) bilan purkab, kislorod chiqarib yuboriladi. Bu bosqich o'tkazib yuborilmasligi shart [4, 5]."
+   ]
+  },
+  {
+   "heading": "Miqdoriy tahlil usullari",
+   "content": [
+    "Miqdoriy tahlilda kalibrlash grafigi usuli, qo'shimcha kiritish usuli va taqqoslash eritmasi usullari qo'llanadi. Kalibrlash usulida bir necha taqqoslash eritmasida to'lqin balandligi o'lchanib, grafik tuziladi, so'ng namuna balandligi bo'yicha konsentratsiya topiladi [4, 5].",
+    "Qo'shimcha kiritish usuli murakkab matritsali namunalarda qulay: namunaga ma'lum miqdor aniqlanuvchi qo'shilib, to'lqin balandligi o'zgarishi o'lchanadi. Bu fon ta'sirini hisobga oladi va tizimli xatoni kamaytiradi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Polarografiya turlari",
+   "content": [
+    "Klassik doimiy tokli polarografiya sezgirligi cheklangan, shu sababli zamonaviy asboblarda o'zgaruvchan tokli, impulsli va kvadrat to'lqinli variantlar qo'llanadi. Ular zaryadlanish tokini kamaytirib, aniqlash chegarasini pasaytiradi va yaqin to'lqinlarni yaxshiroq ajratadi [4, 5].",
+    "Differensial impulsli polarografiyada kichik impuls potensial zinapoyasiga qo'shiladi va tok impulsdan oldin va keyin o'lchanib, farqi yoziladi. Natijada to'lqin cho'qqi shaklini oladi, bu aniqlashni osonlashtiradi va tahlil sezgirligini oshiradi [4]."
+   ]
+  },
+  {
+   "heading": "Sanitariya amaliyotidagi qo'llanishi",
+   "content": [
+    "Polarografik tarzda qo'rg'oshin, kadmiy, mis va ruxni bir vaqtda aniqlash laboratoriya tahlil turi sifatida mavjud. Unga shifokorga 65 daqiqa, laboratoriya xodimiga 40 daqiqa, jami 105 daqiqa ajratilgan. Bu bir namunada to'rt metallni birgalikda aniqlash mumkinligidan dalolat beradi [1].",
+    "Ichimlik suvida qo'rg'oshin va ruxni polarografik aniqlash uchun namuna hajmi kamida 200 sm3 bo'ladi va 1 dm3 namunaga 5 sm3 xlorid kislotasi qo'shib konservatsiya qilinadi. Shu tarzda metall ionlarining idish devoriga yopishishi oldi olinadi [2]."
+   ]
+  },
+  {
+   "heading": "Afzalliklari",
+   "content": [
+    "Polarografiyaning afzalligi yangilanib turuvchi elektrod sirti tufayli takrorlanuvchanlikning yuqoriligi, bir necha metallni bir vaqtda aniqlash imkoni va jihozning arzonligidir. Namuna hajmi kichik, tahlil oddiy va yetarlicha tezkor [4, 5].",
+    "Usul tanlovchan: har bir metallning yarim to'lqin potensiali alohida, fonni to'g'ri tanlash orqali yaqin to'lqinlarni ham ajratish mumkin. Bundan tashqari, usul ko'pgina organik birikmalarni ham aniqlay oladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Cheklovlari va xavfsizlik",
+   "content": [
+    "Asosiy cheklov simobning zaharliligi va uni ishlatish, saqlash hamda utilizatsiya qilishdagi qiyinchiliklar. Shuning uchun simob elektrodlari o'rnini asta-sekin bismut plyonkali va qattiq elektrodlar egallamoqda. Klassik usul sezgirligi bo'yicha voltamperometrik variantlardan past [4, 5].",
+    "Simob bilan ishlashda to'kilishning oldi olinadi, xona shamollatiladi, simob chiqindilari alohida yig'iladi. Kislorod va begona moddalar xalaqit berishi mumkin. Natijalar sifatini tekshirish nazorat namunalari va validatsiya bilan ta'minlanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash",
+   "content": [
+    "Polarografik tahlilda suvli namunalar odatda bevosita yoki oddiy konservatsiyadan keyin tahlil qilinadi, oziq-ovqat va biologik namunalar esa oldindan minerallashtiriladi. Minerallashtirishdan keyin qoldiq kislota va tuzlar ta'siri bartaraf etilishi, fon eritmasi esa kerakli pH ga keltirilishi lozim [1, 2].",
+    "Idishlar va reaktivlar iz miqdordagi metallarga nisbatan toza bo'lishi shart. Namuna olish idishlari kislota bilan yuviladi, bo'sh tajriba o'tkaziladi va uning signali natijadan ayiriladi. Aks holda ifloslanish soxta natija beradi, ayniqsa kadmiy va qo'rg'oshin kabi toksik metallarda [2, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Polarografiya tomuvchi simob elektrodida diffuzion tokni o'lchashga asoslangan, takrorlanuvchan va tanlovchan usul bo'lib, sanitariya laboratoriyalarida suv va oziq-ovqat tarkibidagi og'ir metallar (qo'rg'oshin, kadmiy, mis, rux) ni bir vaqtda aniqlashga imkon beradi. Uning cheklovi simob zaharliligi va nisbatan past sezgirlik bo'lib, zamonaviy impulsli va inversion variantlar bu kamchiliklarni qisman bartaraf etadi [1, 2, 4, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "GOST 18293-72. Voda pit'yevaya. Metody opredeleniya soderzhaniya svintsa, tsinka, serebra. xayrullokomilov.uz/kutubxona, material ID 987, 1972.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Bard A.J., Faulkner L.R. Electrochemical Methods: Fundamentals and Applications. 2nd ed. Wiley, New York, 2001. ISBN 978-0-471-04372-0.",
+  "Wang J. Analytical Electrochemistry. 3rd ed. Wiley-VCH, 2006. ISBN 978-0-471-67879-3."
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "number": 8,
+ "title": "8. Kimyoviy tahlil natijalarini statistik qayta ishlash va sinov sifatini baholash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kimyoviy tahlil natijasi har doim tasodifiy va tizimli xatolar ta'siri ostida bo'ladi, shu sababli bitta o'lchash natijasi haqiqiy qiymatni to'liq ifodalamaydi. Statistik qayta ishlash takroriy o'lchash natijalaridan eng ishonchli qiymatni topish va uning ishonchlilik chegaralarini baholashga imkon beradi [4, 5].",
+    "Ushbu mavzuda xatolar turlari, asosiy statistik ko'rsatkichlar, ishonchlilik oralig'i, natijalarni solishtirish mezonlari, chetga chiqqan qiymatlarni aniqlash hamda sinov sifatini ichki va tashqi nazorat orqali baholash masalalari ketma-ket ko'rib chiqiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xatolar turlari",
+   "content": [
+    "Tahlil xatolari tasodifiy va tizimli turlarga bo'linadi. Tasodifiy xato takroriy o'lchashlarda natijalarning tarqalishiga olib keladi va takrorlanuvchanlikni belgilaydi. Tizimli xato esa natijani bir yo'nalishda siljitadi va yaqinlikni, ya'ni haqiqiy qiymatga yaqinlikni buzadi [4, 5].",
+    "Qo'pol xato yoki yanglishish alohida toifa bo'lib, u noto'g'ri o'lchash yoki yozish tufayli yuzaga keladi. Tasodifiy xatoni takroriy o'lchash va statistika kamaytiradi, tizimli xatoni esa kalibrlash, taqqoslash namunalari va usullarni solishtirish orqali topiladi va bartaraf etiladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Asosiy statistik ko'rsatkichlar",
+   "content": [
+    "Takroriy o'lchashlar to'plamining markaziy qiymati o'rtacha arifmetik bilan, tarqalishi esa tanlanma standart og'ish va dispersiya bilan ifodalanadi. Nisbiy standart og'ish, ya'ni variatsiya koeffitsienti, tarqalishni foizda ko'rsatadi va turli konsentratsiyalarda taqqoslashga qulay [4, 5].",
+    "O'rtacha qiymatning standart xatosi standart og'ishning o'lchashlar sonining kvadrat ildiziga nisbatiga teng. Shu sababli o'lchashlar soni to'rt barobar oshganda, o'rtachaning aniqligi faqat ikki barobar yaxshilanadi. Bu qonuniyat takroriy o'lchashlar sonini asoslashga yordam beradi [4]."
+   ]
+  },
+  {
+   "heading": "Normal taqsimot",
+   "content": [
+    "Ko'pgina tahlil natijalari tasodifiy xato ta'sirida normal taqsimotga yaqin bo'ladi. Normal taqsimotda qiymatlarning taxminan 68 foizi o'rtachadan bir standart og'ish, 95 foizi esa taxminan ikki standart og'ish ichida joylashadi. Bu xususiyat ishonchlilik chegaralarini hisoblashga asos bo'ladi [4, 5].",
+    "Kichik tanlanmalarda normal taqsimot o'rniga Student taqsimoti qo'llanadi, chunki standart og'ish tanlanmadan baholanadi. Erkinlik darajasi soni oshgani sari Student taqsimoti normal taqsimotga yaqinlashadi. Shuning uchun kam sonli o'lchashlarda ishonchlilik oralig'i kengroq bo'ladi [4]."
+   ]
+  },
+  {
+   "heading": "Ishonchlilik oralig'i",
+   "content": [
+    "Ishonchlilik oralig'i o'rtacha qiymat atrofidagi shunday sohaki, haqiqiy qiymat unda berilgan ehtimollik, odatda 95 foiz bilan joylashadi. U o'rtacha qiymat, Student koeffitsienti va standart xatodan hisoblanadi. Natija shu oraliq bilan birga beriladi [4, 5].",
+    "Oraliq qanchalik tor bo'lsa, natija shunchalik ishonchli. Uni toraytirish uchun takroriy o'lchashlar soni oshiriladi yoki usulning takrorlanuvchanligi yaxshilanadi. Sanitariya laboratoriyalarida natijani me'yor bilan solishtirishda bu oraliqni hisobga olish muhim [4]."
+   ]
+  },
+  {
+   "heading": "Chetga chiqqan qiymatlar",
+   "content": [
+    "Takroriy o'lchashlar orasida boshqalardan keskin farq qiladigan qiymat paydo bo'lishi mumkin. Uni tashlab yuborish yoki qoldirish haqidagi qaror statistik mezonlar, masalan Dixon yoki Grubbs mezoni bilan asoslanadi. Qiymatni faqat jihozdagi nosozlik yoki xatoga shubha bo'lsa ham tashlab yuborish noto'g'ri [4].",
+    "Mezon bo'yicha qiymat chetga chiqqan deb topilsa, sababi tekshiriladi va natija qayd etiladi. Kichik tanlanmalarda mezon kuchsiz bo'lgani uchun o'lchashni takrorlash eng ishonchli yo'l. Chetga chiqqan natijalarni jim yo'qotish tahlil tarixini buzadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Natijalarni solishtirish",
+   "content": [
+    "Ikki usul yoki ikki laboratoriya natijalarini solishtirishda avval dispersiyalar F mezoni bilan, so'ng o'rtacha qiymatlar Student mezoni bilan taqqoslanadi. Agar farq statistik ahamiyatli bo'lmasa, natijalar o'zaro mos hisoblanadi. Bu yangi usulni qo'llashdan oldin uni tasdiqlangan usul bilan solishtirishda ishlatiladi [4, 5].",
+    "Taqqoslash namunasi bilan solishtirishda aniqlangan o'rtacha qiymat sertifikatlangan qiymatdan statistik ahamiyatli farq qilmasa, usul tizimli xatosiz hisoblanadi. Aks holda tizimli xato manbai izlanadi va tuzatish kiritiladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Ichki sifat nazorati",
+   "content": [
+    "Laboratoriya natijalar ishonchliligini kuzatish tartibiga ega bo'lishi, ma'lumotlarni tendensiyalarni aniqlash uchun qayd etishi va imkon qadar statistik usullardan foydalanishi lozim. Kuzatuv nazorat namunalari, takroriy tahlillar, saqlangan namunalarni qayta tekshirish, ichki laboratoriya taqqoslashlari va shifrlangan namunalar tahlilini o'z ichiga oladi [1, 2].",
+    "Nazorat kartalari ichki nazoratning asosiy vositasi: unda nazorat namunasi natijasi vaqt bo'yicha chiziladi va o'rtacha hamda chegara chiziqlari bilan solishtiriladi. Natijaning chegaradan chiqishi yoki ketma-ket bir tomonga siljishi jarayon nazoratdan chiqayotganini bildiradi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Tashqi sifat nazorati",
+   "content": [
+    "Laboratoriya o'z natijalarini boshqa laboratoriyalar bilan solishtirib ham kuzatadi: malaka sinovlarida yoki laboratoriyalararo taqqoslashlarda qatnashadi. Bunday nazorat tizimli xatoni ichki nazoratdan ko'ra yaxshiroq ko'rsatadi, chunki natijani mustaqil baholaydi [1, 2].",
+    "Malaka sinovi natijasi odatda z-ko'rsatkich bilan baholanadi: u laboratoriya natijasining maqsadli qiymatdan chetlanishini tarqalish o'lchovi birliklarida ifodalaydi. Qiymat ikkidan oshmasa, natija qoniqarli hisoblanadi. Qoniqarsiz natija sababini tahlil qilish va tuzatish choralari ko'rish lozim [1, 4]."
+   ]
+  },
+  {
+   "heading": "Usulni validatsiya qilish",
+   "content": [
+    "Standartlashtirilmagan, laboratoriya ishlab chiqqan yoki o'z qo'llanish doirasidan tashqarida ishlatiladigan usul validatsiyadan o'tkaziladi. Validatsiya taqqoslash namunalari bilan kalibrlash, yaqinlik va aniqlikni baholash, ta'sir etuvchi omillarni tizimli baholash va usul barqarorligini tekshirishni o'z ichiga oladi [1, 2].",
+    "Validatsiya natijalari statistik ko'rsatkichlar, masalan takrorlanuvchanlik, aniqlash chegarasi va noaniqlik bilan hujjatlashtiriladi. Usul ma'lum maqsad uchun yaroqli deb topilgan taqdirdagina amaliyotga joriy etiladi [1, 5]."
+   ]
+  },
+  {
+   "heading": "O'lchash noaniqligi",
+   "content": [
+    "Sinov laboratoriyasi o'lchash noaniqligini baholashi shart: bunda namuna olish bilan bog'liq hissalar ham, tegishli tahlil usullaridan foydalangan holda, hisobga olinadi. Noaniqlik natijaga qo'shilib beriladi va uning qaror qabul qilishdagi ishonchliligini ko'rsatadi [1, 2].",
+    "Noaniqlik manbalari: namuna olish, namuna tayyorlash, kalibrlash eritmalari, asbob ko'rsatkichi va tasodifiy tarqalish. Har bir hissa standart noaniqlik shaklida ifodalanib, qo'shiladi va kengaytirilgan noaniqlik hosil qilinadi. Natija me'yor chegarasiga yaqin bo'lganda noaniqlik hal qiluvchi ahamiyat kasb etadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Statistik qayta ishlash tahlil natijasining tasodifiy va tizimli xatolarini baholash, ishonchlilik oralig'ini hisoblash, chetga chiqqan qiymatlarni aniqlash va natijalarni solishtirish imkonini beradi. Sinov sifati ichki nazorat kartalari, tashqi laboratoriyalararo taqqoslash va usul validatsiyasi orqali kuzatiladi; bu natijaning ishonchli va taqqoslanadigan bo'lishini ta'minlaydi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Ukazatel' mezhgosudarstvennykh standartov, deystvuyushchikh na territorii Uzbekistana po sostoyaniyu na 01.02.2021, ch. 5 (GOST ISO 5725-1...6). xayrullokomilov.uz/kutubxona, material ID 1024, 2021.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

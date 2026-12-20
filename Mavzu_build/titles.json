@@ -1,0 +1,594 @@
+{
+ "1": {
+  "asl": "Yupqa qatlamli xromatografiya (TLC). TLC usulining afzalliklari va kamchiliklari.",
+  "yangi": "Yupqa qatlamli xromatografiya (TLC). TLC usulining afzalliklari va kamchiliklari."
+ },
+ "2": {
+  "asl": "Gaz xromatografiyasi.",
+  "yangi": "Gaz xromatografiyasi."
+ },
+ "3": {
+  "asl": "Yuqori samarali suyuqlik xromatografiyasi. Usulning afzalliklari va kamchiliklari.",
+  "yangi": "Yuqori samarali suyuqlik xromatografiyasi. Usulning afzalliklari va kamchiliklari."
+ },
+ "4": {
+  "asl": "Sanitariya-gigiyena tadqiqotlarida elektrokimyoviy usullar.",
+  "yangi": "Sanitariya-gigiyena tadqiqotlarida elektrokimyoviy usullar."
+ },
+ "5": {
+  "asl": "Elektrokimyoviy tahlil usullari. Xususiyatlari, afzalliklari.",
+  "yangi": "Elektrokimyoviy tahlil usullari. Xususiyatlari, afzalliklari."
+ },
+ "6": {
+  "asl": "Polarografik usulning asosiy jihatlari.",
+  "yangi": "Polarografik usulning asosiy jihatlari."
+ },
+ "7": {
+  "asl": "Voltampermetrik usulni (SVA) qo'llash xususiyatlari.",
+  "yangi": "Inversion voltamperometrik usulni (SVA) qo'llash xususiyatlari."
+ },
+ "8": {
+  "asl": "Kimyoviy tahlil natijalarini statistik qayta ishlash va sinov sifatini baholash.",
+  "yangi": "Kimyoviy tahlil natijalarini statistik qayta ishlash va sinov sifatini baholash."
+ },
+ "9": {
+  "asl": "Kimyoviy analiz natijalarini matematik qayta ishlash.",
+  "yangi": "Kimyoviy analiz natijalarini matematik qayta ishlash."
+ },
+ "10": {
+  "asl": "Tahlil usullarining metrologik xususiyatlari.",
+  "yangi": "Tahlil usullarining metrologik xususiyatlari."
+ },
+ "11": {
+  "asl": "Asosiy atamalar va ta'riflar o'lchov natijasi, yaqinlik, o'lchov natijasining takrorlanishi va aniqligi.",
+  "yangi": "Asosiy atamalar va ta'riflar: o'lchov natijasi, yaqinlik, o'lchov natijasining takrorlanishi va aniqligi."
+ },
+ "12": {
+  "asl": "Tahlil natijalarini statistik qayta ishlash. Metrologik tavsiflarni hisoblash. O'lchov natijasi va uning tarkibiy qismlarining xatosi.",
+  "yangi": "Tahlil natijalarini statistik qayta ishlash. Metrologik tavsiflarni hisoblash. O'lchov natijasi va uning tarkibiy qismlarining xatosi."
+ },
+ "13": {
+  "asl": "Miqdoriy kimyoviy tahlil natijalari sifatini nazorat qilish.",
+  "yangi": "Miqdoriy kimyoviy tahlil natijalari sifatini nazorat qilish."
+ },
+ "14": {
+  "asl": "Miqdoriy kimyoviy tahlil natijalarini ichki va tashqi sifat nazorati.",
+  "yangi": "Miqdoriy kimyoviy tahlil natijalarini ichki va tashqi sifat nazorati."
+ },
+ "15": {
+  "asl": "Sinov, analitik algoritmlar va nazorat standartlari sifatini ichki laboratoriya nazorati.",
+  "yangi": "Sinov, analitik algoritmlar va nazorat standartlari sifatini ichki laboratoriya nazorati."
+ },
+ "16": {
+  "asl": "Laboratoriya ichidagi nazorat turlari.",
+  "yangi": "Laboratoriya ichidagi nazorat turlari."
+ },
+ "17": {
+  "asl": "Laboratoriya ichidagi nazoratni o'tkazishda ma'lumotnoma materiallarining roli.",
+  "yangi": "Laboratoriya ichidagi nazoratni o'tkazishda ma'lumotnoma materiallarining roli."
+ },
+ "18": {
+  "asl": "Sertifikatlangan eritmalar va sertifikatlangan aralashmalarni tayyorlashda xatolikni hisoblash",
+  "yangi": "Sertifikatlangan eritmalar va sertifikatlangan aralashmalarni tayyorlashda xatolikni hisoblash."
+ },
+ "19": {
+  "asl": "Laboratoriyalararo qiyosiy testlarni o'tkazish metodikasi.",
+  "yangi": "Laboratoriyalararo qiyosiy testlarni o'tkazish metodikasi."
+ },
+ "20": {
+  "asl": "Fizikaviy-kimyoviy tadqiqotlarning dolzarb muammolari.",
+  "yangi": "Fizikaviy-kimyoviy tadqiqotlarning dolzarb muammolari."
+ },
+ "21": {
+  "asl": "Suv, havo, tuproq, oziq-ovqat mahsulotlarini sinashda fizik-kimyoviy tadqiqot usullari.",
+  "yangi": "Suv, havo, tuproq, oziq-ovqat mahsulotlarini sinashda fizik-kimyoviy tadqiqot usullari."
+ },
+ "22": {
+  "asl": "Fizikaviy-kimyoviy usullarning tasnifi.",
+  "yangi": "Fizikaviy-kimyoviy usullarning tasnifi."
+ },
+ "23": {
+  "asl": "Fizik-kimyoviy usullarning afzalliklari",
+  "yangi": "Fizik-kimyoviy usullarning afzalliklari."
+ },
+ "24": {
+  "asl": "Spektral tahlil usullari. Spektral tahlil usullarining umumiy xarakteristikasi.",
+  "yangi": "Spektral tahlil usullari. Spektral tahlil usullarining umumiy xarakteristikasi."
+ },
+ "25": {
+  "asl": "Sanitariya-gigiyena tadqiqotlarida titrimetrik usullar.",
+  "yangi": "Sanitariya-gigiyena tadqiqotlarida titrimetrik usullar."
+ },
+ "26": {
+  "asl": "Fotometrik analiz nazariyasining asosiy qoidalari. Fotometrik spektral tahlil usullarining tasnifi.",
+  "yangi": "Fotometrik analiz nazariyasining asosiy qoidalari. Fotometrik spektral tahlil usullarining tasnifi."
+ },
+ "27": {
+  "asl": "Atom yutilish spektrometriyasi (AAS) Atom emissiya spektrometriyasi (AES). Usulning jismoniy asoslari. Afzalliklar va kamchiliklar",
+  "yangi": "Atom yutilish spektrometriyasi (AAS). Atom emissiya spektrometriyasi (AES). Usulning jismoniy asoslari. Afzalliklar va kamchiliklar."
+ },
+ "28": {
+  "asl": "Tadqiqot usullarining dolzarb masalalari.",
+  "yangi": "Tadqiqot usullarining dolzarb masalalari."
+ },
+ "29": {
+  "asl": "Toksikologik tadqiqotning dolzarb muammolari.",
+  "yangi": "Toksikologik tadqiqotning dolzarb muammolari."
+ },
+ "30": {
+  "asl": "Toksikologik tadqiqotlar o'tkazish metodologiyasi.",
+  "yangi": "Toksikologik tadqiqotlar o'tkazish metodologiyasi."
+ },
+ "31": {
+  "asl": "Atrof-muhitning ustuvor kimyoviy ifloslantiruvchisi.",
+  "yangi": "Atrof-muhitning ustuvor kimyoviy ifloslantiruvchisi."
+ },
+ "32": {
+  "asl": "Toksikologik tadqiqotlar turlari. Kimyoviy moddalarning organizmga o'ziga xos ta'sirini o'rganish.",
+  "yangi": "Toksikologik tadqiqotlar turlari. Kimyoviy moddalarning organizmga o'ziga xos ta'sirini o'rganish."
+ },
+ "33": {
+  "asl": "Gigienik standartlarga muvofiqligini aniqlash uchun har xil turdagi mahsulotlarni toksikologik va gigienik baholash.",
+  "yangi": "Gigienik standartlarga muvofiqligini aniqlash uchun har xil turdagi mahsulotlarni toksikologik va gigienik baholash."
+ },
+ "34": {
+  "asl": "Atrof-muhitning fizik omillarini o'rganish metodikasi.",
+  "yangi": "Atrof-muhitning fizik omillarini o'rganish metodikasi."
+ },
+ "35": {
+  "asl": "Atrof-muhitning fizik omillarini tadqiq etishning dolzarb muammolari.",
+  "yangi": "Atrof-muhitning fizik omillarini tadqiq etishning dolzarb muammolari."
+ },
+ "36": {
+  "asl": "Noionlashtiruvchi tabiatning fizik omillari turlarining tasnifi, omillarning asosiy xarakteristikalari, ruxsat etilgan darajadagi sanitariya me'yorlari.",
+  "yangi": "Noionlashtiruvchi tabiatning fizik omillari turlarining tasnifi, omillarning asosiy xarakteristikalari, ruxsat etilgan darajadagi sanitariya me'yorlari."
+ },
+ "37": {
+  "asl": "Atrof-muhitning fizik omillarini o`rganishni o`lchash usullari va vositalari.",
+  "yangi": "Atrof-muhitning fizik omillarini o'rganishni o'lchash usullari va vositalari."
+ },
+ "38": {
+  "asl": "Sanitariya-epidemiologiya ekspertizasi va mahsulotlarni gigienik baholashning umumiy qoidalari.",
+  "yangi": "Sanitariya-epidemiologiya ekspertizasi va mahsulotlarni gigienik baholashning umumiy qoidalari."
+ },
+ "39": {
+  "asl": "Sanitariya-gigiyena tadqiqotlari, sinovlari va toksikologik tekshiruvlarini o'tkazish tartibi. Huquqiy asos.",
+  "yangi": "Sanitariya-gigiyena tadqiqotlari, sinovlari va toksikologik tekshiruvlarini o'tkazish tartibi. Huquqiy asos."
+ },
+ "40": {
+  "asl": "Sanitariya-epidemiologik ekspertiza va mahsulotlarni gigienik baholash uchun fizik-kimyoviy tadqiqotlarning dolzarb muammolari.",
+  "yangi": "Sanitariya-epidemiologik ekspertiza va mahsulotlarni gigienik baholash uchun fizik-kimyoviy tadqiqotlarning dolzarb muammolari."
+ },
+ "41": {
+  "asl": "Aholining sanitariya-epidemiologik osoyishtaligini ta'minlashda ijtimoiy-gigiyenik monitoringning o'rni.",
+  "yangi": "Aholining sanitariya-epidemiologik osoyishtaligini ta'minlashda ijtimoiy-gigiyenik monitoringning o'rni."
+ },
+ "42": {
+  "asl": "Laboratoriya bo'linmalarining malakasini ta'minlash va baholash.",
+  "yangi": "Laboratoriya bo'linmalarining malakasini ta'minlash va baholash."
+ },
+ "43": {
+  "asl": "Laboratoriyaning akkreditatsiya mezonlariga muvofiqligi.",
+  "yangi": "Laboratoriyaning akkreditatsiya mezonlariga muvofiqligi."
+ },
+ "44": {
+  "asl": "Tadqiqot uchun namuna olish metodologiyasi (namunalar).",
+  "yangi": "Tadqiqot uchun namuna olish metodologiyasi (namunalar)."
+ },
+ "45": {
+  "asl": "Laboratoriya xizmatining tashkiliy tuzilmalari.",
+  "yangi": "Laboratoriya xizmatining tashkiliy tuzilmalari."
+ },
+ "46": {
+  "asl": "Materiallar, moddalar, mahsulotlar (oziq-ovqat xom ashyosi, oziq-ovqat mahsulotlari, bolalar mahsulotlari sanitariya qoidalari va standartlariga muvofiqligini baholash tamoyillari assortiment, boshqa tovarlar va xizmatlar, shuningdek ularni ishlab chiqarishning texnologik jarayonlari).",
+  "yangi": "Materiallar, moddalar, mahsulotlar (oziq-ovqat xom ashyosi, oziq-ovqat mahsulotlari, bolalar mahsulotlari sanitariya qoidalari va standartlariga muvofiqligini baholash tamoyillari assortiment, boshqa tovarlar va xizmatlar, shuningdek ularni ishlab chiqarishning texnologik jarayonlari)."
+ },
+ "47": {
+  "asl": "Xromatografik usullarning mohiyati.",
+  "yangi": "Xromatografik usullarning mohiyati."
+ },
+ "48": {
+  "asl": "Ionomerlar, fotometrlar, spektrofotometrlarning ishlash tamoyillari.",
+  "yangi": "Ionomerlar, fotometrlar, spektrofotometrlarning ishlash tamoyillari."
+ },
+ "49": {
+  "asl": "Lyuminesans, floresans tushunchalari.",
+  "yangi": "Lyuminesans, floresans tushunchalari."
+ },
+ "50": {
+  "asl": "Miqdoriy aniqlash natijalarini statistik qayta ishlash usullari.",
+  "yangi": "Miqdoriy aniqlash natijalarini statistik qayta ishlash usullari."
+ },
+ "51": {
+  "asl": "Aroqning organoleptik ko'rsatkichlari necha guruhga bo'linadi?",
+  "yangi": "Aroqning organoleptik ko'rsatkichlari necha guruhga bo'linadi?"
+ },
+ "52": {
+  "asl": "Suv ta'minoti manbalari necha sinfga bo'linadi?",
+  "yangi": "Suv ta'minoti manbalari necha sinfga bo'linadi?"
+ },
+ "53": {
+  "asl": "Ichimlik suvini xlorlash uchun qanday moddalar ishlatiladi?",
+  "yangi": "Ichimlik suvini xlorlash uchun qanday moddalar ishlatiladi?"
+ },
+ "54": {
+  "asl": "Suvni zararsizlantirish samaradorligini nazorat qilish uchun suvning qanday ko'rsatkichlari qo'llaniladi?",
+  "yangi": "Suvni zararsizlantirish samaradorligini nazorat qilish uchun suvning qanday ko'rsatkichlari qo'llaniladi?"
+ },
+ "55": {
+  "asl": "1 ml natriy tiosulfatni qancha faol xlor bog'laydi?",
+  "yangi": "1 ml natriy tiosulfatni qancha faol xlor bog'laydi?"
+ },
+ "56": {
+  "asl": "Xlor qoldiqni qanday usullar bilan aniqlash mumkin?",
+  "yangi": "Xlor qoldig'ini qanday usullar bilan aniqlash mumkin?"
+ },
+ "57": {
+  "asl": "Suvning qaysi xossasi temirning ortib borishini yomonlashtiradi?",
+  "yangi": "Suvning qaysi xossasi temirning ortib borishini yomonlashtiradi?"
+ },
+ "58": {
+  "asl": "Suvning qanday ko'rsatkichlari kimyoviy ko'rsatkichlarga bog'liq?",
+  "yangi": "Suvning qanday ko'rsatkichlari kimyoviy ko'rsatkichlarga bog'liq?"
+ },
+ "59": {
+  "asl": "Suvning loyqaligiga qanday moddalar ta'sir qiladi?",
+  "yangi": "Suvning loyqaligiga qanday moddalar ta'sir qiladi?"
+ },
+ "60": {
+  "asl": "Suvning qattiqligi qanday turlarga bo'linadi?",
+  "yangi": "Suvning qattiqligi qanday turlarga bo'linadi?"
+ },
+ "61": {
+  "asl": "Juda qattiq suv tanadagi qanday kasalliklarning rivojlanishiga yordam beradi?",
+  "yangi": "Juda qattiq suv tanadagi qanday kasalliklarning rivojlanishiga yordam beradi?"
+ },
+ "62": {
+  "asl": "Xloridlarning normadan yuqori bo'lishi organizmda qanday patologik o'zgarishlarni keltirib chiqaradi?",
+  "yangi": "Xloridlarning normadan yuqori bo'lishi organizmda qanday patologik o'zgarishlarni keltirib chiqaradi?"
+ },
+ "63": {
+  "asl": "Ammoniy azotining ko'p bo'lishi nimadan dalolat beradi?",
+  "yangi": "Ammoniy azotining ko'p bo'lishi nimadan dalolat beradi?"
+ },
+ "64": {
+  "asl": "Suv ta'minotining qanday turlari O'zDSt 950-2011 talablariga bo'ysunadi?",
+  "yangi": "Suv ta'minotining qanday turlari O'zDSt 950-2011 talablariga bo'ysunadi?"
+ },
+ "65": {
+  "asl": "Suv omborlaridagi suv sifatining organoleptik ko'rsatkichlarini sanab o'ting.",
+  "yangi": "Suv omborlaridagi suv sifatining organoleptik ko'rsatkichlarini sanab o'ting."
+ },
+ "66": {
+  "asl": "Ichimlik suvi xavfsizligining bilvosita ko'rsatkichlari.",
+  "yangi": "Ichimlik suvi xavfsizligining bilvosita ko'rsatkichlari."
+ },
+ "67": {
+  "asl": "Suvni tiniqlash deganda nimani tushunasiz?",
+  "yangi": "Suvni tiniqlash deganda nimani tushunasiz?"
+ },
+ "68": {
+  "asl": "To‘liq kimyoviy tahlil uchun qancha suv yetarli?",
+  "yangi": "To'liq kimyoviy tahlil uchun qancha suv yetarli?"
+ },
+ "69": {
+  "asl": "Asosiy qonun hujjatlariga quyidagilar kiradi.",
+  "yangi": "Asosiy qonun hujjatlariga quyidagilar kiradi."
+ },
+ "70": {
+  "asl": "Normativ-huquqiy hujjatlarga quyidagilar kiradi.",
+  "yangi": "Normativ-huquqiy hujjatlarga quyidagilar kiradi."
+ },
+ "71": {
+  "asl": "Qaysi qonun hujjatlari asosiy hisoblanadi.",
+  "yangi": "Qaysi qonun hujjatlari asosiy hisoblanadi."
+ },
+ "72": {
+  "asl": "Mehnatni muhofaza qilish to‘g‘risidagi asosiy va me’yoriy-huquqiy hujjatlar.",
+  "yangi": "Mehnatni muhofaza qilish to'g'risidagi asosiy va me'yoriy-huquqiy hujjatlar."
+ },
+ "73": {
+  "asl": "Mehnatni muhofaza qilishning asosiy usullari.",
+  "yangi": "Mehnatni muhofaza qilishning asosiy usullari."
+ },
+ "74": {
+  "asl": "Qanday ish turlari tashkiliy-uslubiy hisoblanadi?",
+  "yangi": "Qanday ish turlari tashkiliy-uslubiy hisoblanadi?"
+ },
+ "75": {
+  "asl": "Qanday bezovta qilish xususiyatini beruvchi gazlar bir zumda o'limga olib kelishi mumkin?",
+  "yangi": "Qanday bezovta qilish xususiyatini beruvchi gazlar bir zumda o'limga olib kelishi mumkin?"
+ },
+ "76": {
+  "asl": "Ishlab chiqarish mikroiqlimi nima bilan tavsiflanadi?",
+  "yangi": "Ishlab chiqarish mikroiqlimi nima bilan tavsiflanadi?"
+ },
+ "77": {
+  "asl": "Qaysi hujjatlar ishlab chiqarish mikroiqlimini baholashda qo‘llaniladi?",
+  "yangi": "Qaysi hujjatlar ishlab chiqarish mikroiqlimini baholashda qo'llaniladi?"
+ },
+ "78": {
+  "asl": "Labaratoriyalarda havo balansi qanday ta`minlanadi? (Ventilyatsiya)",
+  "yangi": "Laboratoriyalarda havo balansi qanday ta'minlanadi? (Ventilyatsiya)"
+ },
+ "79": {
+  "asl": "\"Verifikatsiya\" tushunchasi » validatsiya.",
+  "yangi": "«Verifikatsiya», «validatsiya» tushunchasi nimani anglatadi?"
+ },
+ "80": {
+  "asl": "Sanoat yoritgichlarining turlari.",
+  "yangi": "Sanoat yoritgichlarining turlari."
+ },
+ "81": {
+  "asl": "Qaysi ko'rsatkichlarda kombinatsiyalangan yoritish normallashtiriladi?",
+  "yangi": "Qaysi ko'rsatkichlarda kombinatsiyalangan yoritish normallashtiriladi?"
+ },
+ "82": {
+  "asl": "Mahalliy yoritish nima?",
+  "yangi": "Mahalliy yoritish nima?"
+ },
+ "83": {
+  "asl": "Kombinatsiyalangan yoritish nima?",
+  "yangi": "Kombinatsiyalangan yoritish nima?"
+ },
+ "84": {
+  "asl": "Qaysi hujjatda yoritish standartlari belgilangan?",
+  "yangi": "Qaysi hujjatda yoritish standartlari belgilangan?"
+ },
+ "85": {
+  "asl": "Sanoat binolarida kun davomida nisbiy namlikni qayd qilish uchun qanday asbobdan foydalaniladi?",
+  "yangi": "Sanoat binolarida kun davomida nisbiy namlikni qayd qilish uchun qanday asbobdan foydalaniladi?"
+ },
+ "86": {
+  "asl": "Havoning harorati qanday birliklarda o'lchanadi?",
+  "yangi": "Havoning harorati qanday birliklarda o'lchanadi?"
+ },
+ "87": {
+  "asl": "Past havo tezligi qanday asbobda o‘lchanadi?",
+  "yangi": "Past havo tezligi qanday asbobda o'lchanadi?"
+ },
+ "88": {
+  "asl": "Havo harakati tezligini qanday asbobda o'lchanadi?",
+  "yangi": "Havo harakati tezligini qanday asbobda o'lchanadi?"
+ },
+ "89": {
+  "asl": "Chang kelib chiqishiga ko‘ra qanday tasniflanadi?",
+  "yangi": "Chang kelib chiqishiga ko'ra qanday tasniflanadi?"
+ },
+ "90": {
+  "asl": "Havo tarkibidagi chang miqdorini aniqlash uchun amalda qanday usuldan foydalaniladi?",
+  "yangi": "Havo tarkibidagi chang miqdorini aniqlash uchun amalda qanday usuldan foydalaniladi?"
+ },
+ "91": {
+  "asl": "Markazlashtirilgan va markazlashmagan suv ta'minoti manbalarining turlarini ayting.",
+  "yangi": "Markazlashtirilgan va markazlashmagan suv ta'minoti manbalarining turlarini ayting."
+ },
+ "92": {
+  "asl": "Laboratoriya faoliyatida chiqindilarni boshqarish.",
+  "yangi": "Laboratoriya faoliyatida chiqindilarni boshqarish."
+ },
+ "93": {
+  "asl": "Suv obyektlarini sanitariya muhofazasi uchun qo`yiladigan talablar.",
+  "yangi": "Suv obyektlarini sanitariya muhofazasi uchun qo'yiladigan talablar."
+ },
+ "94": {
+  "asl": "Sanoat oqava suvlarining turlari. Suv ob'ektlari toifasi va suv ob'ektlarida suvning tarkibi va xususiyatlariga qo'yiladigan umumiy talablar.",
+  "yangi": "Sanoat oqava suvlarining turlari. Suv ob'ektlari toifasi va suv ob'ektlarida suvning tarkibi va xususiyatlariga qo'yiladigan umumiy talablar."
+ },
+ "95": {
+  "asl": "Tuproqni sanitariya muhofazasi. Ularning gigienik qiymatini tavsiflovchi ko'rsatkichlar.",
+  "yangi": "Tuproqni sanitariya muhofazasi. Ularning gigienik qiymatini tavsiflovchi ko'rsatkichlar."
+ },
+ "96": {
+  "asl": "Tuproqning tarkibi va tuproqning gigienik qiymati. Tuproqning ifloslanish manbaalari.",
+  "yangi": "Tuproqning tarkibi va tuproqning gigienik qiymati. Tuproqning ifloslanish manbalari."
+ },
+ "97": {
+  "asl": "Atmosfera havosi gigiyenasi. Atmosfera havosi ifloslanishining umumiy xususiyatlari. Atmosfera havosini ifloslantiruvchi manbaalar.",
+  "yangi": "Atmosfera havosi gigiyenasi. Atmosfera havosi ifloslanishining umumiy xususiyatlari. Atmosfera havosini ifloslantiruvchi manbalar."
+ },
+ "98": {
+  "asl": "Atmosfera havosi ifloslanishining aholi salomatligiga ta'siri. Atmosfera ifloslanishini gigienik jihatdan tartibga solish.",
+  "yangi": "Atmosfera havosi ifloslanishining aholi salomatligiga ta'siri. Atmosfera ifloslanishini gigienik jihatdan tartibga solish."
+ },
+ "99": {
+  "asl": "Turar-joy va jamoat binolarining gigienasi. Atrof muhit omillarini standartlashtirishning gigienik asoslari.",
+  "yangi": "Turar-joy va jamoat binolarining gigienasi. Atrof muhit omillarini standartlashtirishning gigienik asoslari."
+ },
+ "100": {
+  "asl": "251.Mikroiqlim omillari. Havoning ionlanishi.",
+  "yangi": "Mikroiqlim omillari. Havoning ionlanishi."
+ },
+ "101": {
+  "asl": "Yoritish va insolyatsiya.",
+  "yangi": "Yoritish va insolyatsiya."
+ },
+ "102": {
+  "asl": "Ichimlik suvida ftor qanday to'lqin uzunligida aniqlanadi.",
+  "yangi": "Ichimlik suvida ftor qanday to'lqin uzunligida aniqlanadi?"
+ },
+ "103": {
+  "asl": "Simobni aniqlash uchun havo qanday tezlikda tortiladi?",
+  "yangi": "Simobni aniqlash uchun havo qanday tezlikda tortiladi?"
+ },
+ "104": {
+  "asl": "Kosmetik kremlarda umumiy ishqorni aniqlashda titrlashda qanday o'zgarishlar yuz beradi?",
+  "yangi": "Kosmetik kremlarda umumiy ishqorni aniqlashda titrlashda qanday o'zgarishlar yuz beradi?"
+ },
+ "105": {
+  "asl": "Kimyoviy moddalar tarkibidagi havo namunalarini tahlil qilishda ko'pincha qanday usullardan foydalaniladi?",
+  "yangi": "Kimyoviy moddalar tarkibidagi havo namunalarini tahlil qilishda ko'pincha qanday usullardan foydalaniladi?"
+ },
+ "106": {
+  "asl": "Atmosfera havosida qancha kislorod bo'lishi kerak?",
+  "yangi": "Atmosfera havosida qancha kislorod bo'lishi kerak?"
+ },
+ "107": {
+  "asl": "Ichimlik suvining pH qiymatini qaysi asbob aniqlaydi?",
+  "yangi": "Ichimlik suvining pH qiymatini qaysi asbob aniqlaydi?"
+ },
+ "108": {
+  "asl": "Ichimlik suvida Zn, Cd, Pb, Cu ni qanday asbob yordamida aniqlanadi?",
+  "yangi": "Ichimlik suvida Zn, Cd, Pb, Cu ni qanday asbob yordamida aniqlanadi?"
+ },
+ "109": {
+  "asl": "Alyuminiyni aniqlash uchun kyuveta qaysi qatlam qalinligi bilan ishlatiladi?",
+  "yangi": "Alyuminiyni aniqlash uchun kyuveta qaysi qatlam qalinligi bilan ishlatiladi?"
+ },
+ "110": {
+  "asl": "Ichimlik suvidagi xloridni aniqlashda titrlash uchun qaysi eritmadan foydalaniladi?",
+  "yangi": "Ichimlik suvidagi xloridni aniqlashda titrlash uchun qaysi eritmadan foydalaniladi?"
+ },
+ "111": {
+  "asl": "Asboblar va o'lchov vositalari yiliga necha marta tekshiriladi?",
+  "yangi": "Asboblar va o'lchov vositalari yiliga necha marta tekshiriladi?"
+ },
+ "112": {
+  "asl": "Normativ hujjatlarni yangilash davriyligi?",
+  "yangi": "Normativ hujjatlarni yangilash davriyligi qanday?"
+ },
+ "113": {
+  "asl": "Sanitariya gigiyena laboratoriyalarida texnika xavfsizligi bo'yicha brifinglar davriyligi.",
+  "yangi": "Sanitariya-gigiyena laboratoriyalarida texnika xavfsizligi bo'yicha brifinglar davriyligi qanday?"
+ },
+ "114": {
+  "asl": "Zaxar bu---…",
+  "yangi": "Zaharli modda nima?"
+ },
+ "115": {
+  "asl": "Zaxarlanish nima?",
+  "yangi": "Zaharlanish nima?"
+ },
+ "116": {
+  "asl": "Laboratoriyalarni akkreditatsiya qilish davriyligi?",
+  "yangi": "Laboratoriyalarni akkreditatsiya qilish davriyligi qanday?"
+ },
+ "117": {
+  "asl": "Akkreditatsiya qilingan laboratoriyalarni tekshirish davriyligi.",
+  "yangi": "Akkreditatsiya qilingan laboratoriyalarni tekshirish davriyligi qanday?"
+ },
+ "118": {
+  "asl": "O'quv va turar-joy binolari uchun optimal havo namligini ko'rsating.",
+  "yangi": "O'quv va turar-joy binolari uchun optimal havo namligini ko'rsating."
+ },
+ "119": {
+  "asl": "Suv rangini o'lchash uchun qanday birliklar mavjud?",
+  "yangi": "Suv rangini o'lchash uchun qanday birliklar mavjud?"
+ },
+ "120": {
+  "asl": "Yashash joylari uchun optimal havo tezligini sanab o'ting.",
+  "yangi": "Yashash joylari uchun optimal havo tezligini sanab o'ting."
+ },
+ "121": {
+  "asl": "Kimyoviy moddalarni aniqlash uchun atmosfera havosidan namuna olish usulini ko'rsating.",
+  "yangi": "Kimyoviy moddalarni aniqlash uchun atmosfera havosidan namuna olish usulini ko'rsating."
+ },
+ "122": {
+  "asl": "Polimer va plastmassa laboratoriyasida qanday asboblar va tadqiqot usullari qo'llaniladi?",
+  "yangi": "Polimer va plastmassa laboratoriyasida qanday asboblar va tadqiqot usullari qo'llaniladi?"
+ },
+ "123": {
+  "asl": "Tarozi va tahlil xonalarida qanday harorat bo'lishi kerak?",
+  "yangi": "Tarozi va tahlil xonalarida qanday harorat bo'lishi kerak?"
+ },
+ "124": {
+  "asl": "Formaldegidni aniqlashda qanday normativ hujjat ishlatiladi?",
+  "yangi": "Formaldegidni aniqlashda qanday normativ hujjat ishlatiladi?"
+ },
+ "125": {
+  "asl": "Qanday normativ hujjat o'yinchoqlar xavfsizligini tartibga soladi?",
+  "yangi": "Qanday normativ hujjat o'yinchoqlar xavfsizligini tartibga soladi?"
+ },
+ "126": {
+  "asl": "Laboratoriyalararo qiyosiy sinovlar nima uchun o'tkaziladi?",
+  "yangi": "Laboratoriyalararo qiyosiy sinovlar nima uchun o'tkaziladi?"
+ },
+ "127": {
+  "asl": "Sinovning yakuniy natijasi qanday?",
+  "yangi": "Sinovning yakuniy natijasi qanday?"
+ },
+ "128": {
+  "asl": "279 Vodoprovod ichimlik suvini o'rganishda ftorid miqdori kamligi aniqlandi, bu holatda qaysi kasallik kuzatilishi mumkin?",
+  "yangi": "Vodoprovod ichimlik suvini o'rganishda ftorid miqdori kamligi aniqlandi, bu holatda qaysi kasallik kuzatilishi mumkin?"
+ },
+ "129": {
+  "asl": "O‘zbekiston Respublikasi SEO va JSQ muassasalari laboratoriya bo‘limlarining inson hayotidagi roli va o‘rni.",
+  "yangi": "O'zbekiston Respublikasi SEO va JSQ muassasalari laboratoriya bo'limlarining inson hayotidagi roli va o'rni."
+ },
+ "130": {
+  "asl": "Tadqiqot natijalariga qanday talablar qo'yiladi?",
+  "yangi": "Tadqiqot natijalariga qanday talablar qo'yiladi?"
+ },
+ "131": {
+  "asl": "Labaratoriya hujjatlari birlamchi ishlab chiqarish hisobot va shakllari.",
+  "yangi": "Laboratoriya hujjatlari: birlamchi, ishlab chiqarish, hisobot va shakllari."
+ },
+ "132": {
+  "asl": "Laboratoriya tadqiqotlarini standartlashtirish va metrologik ta'minlash asoslari.",
+  "yangi": "Laboratoriya tadqiqotlarini standartlashtirish va metrologik ta'minlash asoslari."
+ },
+ "133": {
+  "asl": "Toksikologik atamalarni sanab o`ting.",
+  "yangi": "Toksikologik atamalarni sanab o'ting."
+ },
+ "134": {
+  "asl": "Qaysi SanQvaM bolalar o'yinchoqlarida ruxsat etilgan ovoz darajasini ko'rsatadi?",
+  "yangi": "Qaysi SanQvaM bolalar o'yinchoqlarida ruxsat etilgan ovoz darajasini ko'rsatadi?"
+ },
+ "135": {
+  "asl": "Atom emissiya spektrometrida miqdoriy yoki sifat tahlil o'tkaziladi?",
+  "yangi": "Atom emissiya spektrometrida miqdoriy yoki sifat tahlil o'tkaziladi?"
+ },
+ "136": {
+  "asl": "Fizikaviy-kimyoviy tadqiqotlar tasnifi.",
+  "yangi": "Fizikaviy-kimyoviy tadqiqotlar tasnifi."
+ },
+ "137": {
+  "asl": "Laboratoriyada baxtsiz hodisalarda birinchi yordam.",
+  "yangi": "Laboratoriyada baxtsiz hodisalarda birinchi yordam."
+ },
+ "138": {
+  "asl": "Kimyoviy tadqiqot uchun namunalar tayyorlash usullarini sanab bering.",
+  "yangi": "Kimyoviy tadqiqot uchun namunalar tayyorlash usullarini sanab bering."
+ },
+ "139": {
+  "asl": "Kimyo sanoatida zaharlarning organizmga tushishining asosiy usullarini ayting.",
+  "yangi": "Kimyo sanoatida zaharlarning organizmga tushishining asosiy usullarini ayting."
+ },
+ "140": {
+  "asl": "Tebranish kasalligida birinchi navbatda qaysi organlar zararlanadi (mahalliy tebranish tufayli)?",
+  "yangi": "Tebranish kasalligida birinchi navbatda qaysi organlar zararlanadi (mahalliy tebranish tufayli)?"
+ },
+ "141": {
+  "asl": "Shovqin va tebranishlarni o'lchash asboblarini ayting.",
+  "yangi": "Shovqin va tebranishlarni o'lchash asboblarini ayting."
+ },
+ "142": {
+  "asl": "Sanoat shovqini qaysi organlarga salbiy ta'sir qiladi?",
+  "yangi": "Sanoat shovqini qaysi organlarga salbiy ta'sir qiladi?"
+ },
+ "143": {
+  "asl": "Qaysi bolalar ta'lim muassasalari uchun ish joylarining yuqori darajada yoritilishi tavsiya etiladi?",
+  "yangi": "Qaysi bolalar ta'lim muassasalari uchun ish joylarining yuqori darajada yoritilishi tavsiya etiladi?"
+ },
+ "144": {
+  "asl": "Ko'zi ojiz va zaif ko'rgan bolalar uchun yorug'lik normalari.",
+  "yangi": "Ko'zi ojiz va zaif ko'rgan bolalar uchun yorug'lik normalari."
+ },
+ "145": {
+  "asl": "300 MGts dan 300 GGts gacha bo'lgan radiochastota diapazoni uchun elektromagnit nurlanishning (EMR) masofadan boshqarish pultini ayting.",
+  "yangi": "300 MGts dan 300 GGts gacha bo'lgan radiochastota diapazoni uchun elektromagnit nurlanishning (EMR) ruxsat etilgan maksimal darajasini ayting."
+ },
+ "146": {
+  "asl": "Elektromagnit nurlanishni gigienik jihatdan tartibga solish.",
+  "yangi": "Elektromagnit nurlanishni gigienik jihatdan tartibga solish."
+ },
+ "147": {
+  "asl": "Ish joyida 50 Gts chastotali elektr va magnit maydonlarining asosiy manbalari nimalardan iborat?",
+  "yangi": "Ish joyida 50 Gts chastotali elektr va magnit maydonlarining asosiy manbalari nimalardan iborat?"
+ },
+ "148": {
+  "asl": "Radiochastota diapazonining elektromagnit nurlanishi ta'siridan shaxsiy himoya vositalarini ayting.",
+  "yangi": "Radiochastota diapazonining elektromagnit nurlanishi ta'siridan shaxsiy himoya vositalarini ayting."
+ }
+}

@@ -1,0 +1,48 @@
+{"number":2,"title":"2. Gaz xromatografiyasi.",
+"sections":[
+{"heading":"Kirish","content":[
+"Gaz xromatografiyasi bug'lanadigan va qizdirilganda parchalanmaydigan moddalarni gaz holatidagi harakatchan faza yordamida ajratib aniqlaydigan instrumental usuldir. Sanitariya-gigiyena laboratoriyalarida u ichimlik suvi, havo, oziq-ovqat va tuproqdagi xlororganik pestitsidlar, uchuvchan organik birikmalar va boshqa toksikantlarni miqdoriy aniqlashda qo'llanadi [1, 3, 4].",
+"Ushbu mavzuda usulning ishlash tamoyili, asbobning tuzilishi, kolonkalar va detektorlar, namuna tayyorlash, sifat va miqdoriy tahlil, sanitariya amaliyotidagi qo'llanishi hamda cheklovlari ketma-ket ko'rib chiqiladi. Alohida e'tibor natijaning ishonchliligini ta'minlash masalasiga qaratiladi [2, 5]."]},
+{"heading":"Usulning mohiyati","content":[
+"Namuna bug'latgichda gaz holatiga o'tkaziladi va inert tashuvchi gaz oqimi bilan kolonkaga olib kirilib, qo'zg'almas faza bo'ylab harakatlanadi. Har bir modda qo'zg'almas fazaga turlicha moyil bo'lgani uchun kolonkadan har xil vaqtda chiqadi va detektorda alohida cho'qqi hosil qiladi [4, 5].",
+"Moddaning kolonkada ushlanib qolish vaqti berilgan sharoitda uning sifat belgisi bo'lib xizmat qiladi, cho'qqi yuzasi yoki balandligi esa konsentratsiyaga mutanosib bo'ladi. Xromatografiya shunday usulki, bunda ajraladigan komponentlar ikki fazaning biri qo'zg'almas bo'lgan tizimda taqsimlanadi [4, 6]."]},
+{"heading":"Asbobning asosiy qismlari","content":[
+"Gaz xromatografi tashuvchi gaz ta'minoti, namuna kiritgich, termostat, kolonka, detektor va ma'lumotlarni qayd etish tizimidan iborat. Tashuvchi gaz sifatida geliy, azot yoki vodorod ishlatiladi. Gaz tozaligi va oqim tezligining barqarorligi asosiy chiziq va cho'qqi shakliga bevosita ta'sir qiladi [4, 5].",
+"Namuna kiritgichda namuna tez va to'liq bug'lanishi kerak. Oqim bo'linadigan va bo'linmaydigan rejimlar mavjud: ikkinchisi iz miqdordagi moddalarni aniqlashda qo'llanadi. Termostat harorati doimiy yoki dasturlangan bo'lishi mumkin, dasturlash keng qaynash haroratli aralashmalarni bir yurishda ajratadi [4]."]},
+{"heading":"Kolonkalar","content":[
+"Kolonkalar to'ldirilgan va kapillyar turlarga bo'linadi. To'ldirilgan kolonkalarda sorbent metall yoki shisha naychaga joylanadi, kapillyar kolonkalarda esa qo'zg'almas faza ingichka kvarts naychaning ichki devoriga surtiladi. Kapillyar kolonkalar ajratish samaradorligi ancha yuqori bo'lgani uchun zamonaviy tahlilda ustun turadi [4, 5].",
+"Qo'zg'almas fazani tanlash aniqlanadigan moddalarning qutbliligiga bog'liq: qutbsiz fazalarda moddalar asosan qaynash haroratiga ko'ra ajraladi, qutbli fazalarda esa qutbli o'zaro ta'sir ham ishtirok etadi. Kolonka uzunligi, diametri va faza qatlami qalinligi ajralish va tahlil vaqtini belgilaydi [4]."]},
+{"heading":"Detektorlar","content":[
+"Detektor tanlovi tahlil maqsadiga bog'liq. Alanga-ionlash detektori deyarli barcha organik moddalarga javob beradi va keng chiziqli diapazonga ega. Elektron tutish detektori galogen saqlovchi birikmalarga, shu jumladan xlororganik pestitsidlarga juda sezgir. Azot-fosfor va alangali fotometrik detektorlar esa fosfor yoki azot saqlovchi pestitsidlar uchun qo'llanadi [4, 5].",
+"Issiqlik o'tkazuvchanlik detektori universal, ammo sezgirligi past. Xromato-mass-spektrometr esa nafaqat ajratadi, balki moddani mass-spektri bo'yicha ishonchli aniqlaydi, shu sababli tasdiqlovchi tahlilda keng qo'llanadi. Detektor tanlash aniqlash chegarasini va tanlovchanlikni belgilaydi [4, 5]."]},
+{"heading":"Namuna tayyorlash","content":[
+"Tahlilga yaroqli namuna olish uchun suv yoki oziq-ovqatdan aniqlanadigan moddalar ekstraksiya qilinadi, so'ng ekstrakt tozalanadi va quyultiriladi. Suv uchun suyuqlik-suyuqlik ekstraksiyasi, havo uchun sorbentga yutdirish keng tarqalgan. Ekstraktdagi begona moddalar kolonkani ifloslantirishi va natijani buzishi mumkin [1, 3].",
+"Qutbli va uchmaydigan moddalar tahlilidan oldin hosilalash orqali uchuvchan holatga o'tkaziladi. Namuna olish, saqlash va tayyorlash bosqichlarida yo'qotish yoki ifloslanish bo'lmasligi uchun toza idish va tozalangan erituvchilar ishlatiladi. Bu bosqichlar umumiy xatoning katta qismini beradi [2, 4]."]},
+{"heading":"Sifat va miqdoriy tahlil","content":[
+"Sifat tahlilida namuna cho'qqisining ushlanib qolish vaqti taqqoslash eritmasi bilan solishtiriladi. Mos kelish yetarli emas hisoblanadi, chunki turli moddalar bir xil vaqtda chiqishi mumkin; shuning uchun ikkinchi kolonka yoki mass-spektrometrik tasdiq qo'shimcha qo'llanadi [4, 5].",
+"Miqdoriy tahlil uchun tashqi taqqoslash, ichki taqqoslash moddasi yoki qo'shimcha kiritish usullari ishlatiladi. Ichki taqqoslash moddasi kiritish hajmidagi tebranishlarni bartaraf etadi. Kalibrlash grafigi chiziqli diapazonda tuziladi va uning to'g'riligi muntazam tekshiriladi [4, 5]."]},
+{"heading":"Sanitariya amaliyotidagi qo'llanishi","content":[
+"Suv sifatini baholashda xlororganik insektitsidlar, polixlorbifenillar va xlorbenzollar suyuqlik-suyuqlik ekstraksiyasidan keyin gaz xromatografiyasi bilan aniqlanadi (ISO 6468:1996); azot va fosfor saqlovchi organik birikmalar ham shu usul bilan aniqlanadi (ISO 10695:2000) [3].",
+"Laboratoriya amaliyotida xlororganik, fosfororganik pestitsidlar va piretroidlarni aniqlash alohida tahlil turlari bo'lib, ularga mutaxassislar vaqti ajratilgan: xlororganik uchun shifokorga 65, laboratoriya xodimiga 60 daqiqa, jami 125 daqiqa. Bu usulning oziq-ovqat xavfsizligi nazoratidagi muntazam ishlatilishini ko'rsatadi [1, 3]."]},
+{"heading":"Afzalliklari","content":[
+"Usul yuqori ajratish samaradorligi, sezgirligi va tezkorligi bilan ajralib turadi. Kapillyar kolonkada murakkab aralashmaning o'nlab komponenti bir yurishda ajraladi, sezgir detektorlar esa mikrogramm ulushidagi miqdorlarni aniqlashga imkon beradi [4, 5].",
+"Shuningdek, usul avtomatlashtirishga qulay: avtonamunakiritgich bir necha o'nlab namunani navbat bilan tahlil qiladi. Mass-spektrometr bilan birlashtirilganda moddani ishonchli aniqlash imkoni paydo bo'ladi, bu sud-gigiyena va toksikologik ekspertizada muhim [4]."]},
+{"heading":"Kamchiliklari va cheklovlari","content":[
+"Usul faqat bug'lanadigan va haroratga chidamli moddalar uchun yaroqli. Yuqori molekulyar massali, qutbli yoki termolabil birikmalar to'g'ridan-to'g'ri tahlil qilinmaydi va hosilalashni talab qiladi; hosilalash qo'shimcha xato manbaiga aylanadi [4, 5].",
+"Jihoz va sarflanadigan materiallar qimmat, tashuvchi gaz ta'minoti va xavfsizligi qo'shimcha talab qo'yadi. Kolonka va detektor holati doimiy kuzatilishi lozim, aks holda cho'qqi shakli va sezgirlik pasayadi. Mutaxassis malakasi ham yuqori bo'lishi kerak [4, 5]."]},
+{"heading":"Sifat nazorati","content":[
+"Natijalar ishonchliligini ta'minlash uchun nazorat namunalari, bo'sh tajribalar, takroriy tahlillar va laboratoriyalararo taqqoslashlar muntazam o'tkaziladi. Natijalar kuzatiladi va yo'nalishlarni aniqlash uchun statistik usullar qo'llanadi [2].",
+"Usulni validatsiya qilish aniqlash chegarasi, chiziqlilik, yaqinlik va takrorlanuvchanlikni baholashni o'z ichiga oladi. O'lchash vositalari metrologik izchillikka ega bo'lishi, kalibrlash esa hujjatlashtirilgan bo'lishi kerak. Shundagina natija laboratoriyalar o'rtasida taqqoslanadigan bo'ladi [2, 4]."]},
+{"heading":"Xavfsizlik","content":[
+"Gaz ballonlari mustahkamlanib, alohida xonada saqlanadi, vodorod ishlatilganda sizib chiqishni nazorat qiluvchi datchiklar o'rnatiladi. Erituvchilar va taqqoslash moddalari zaharli, shu sababli ular bilan ishlash mo'rili shkafda va shaxsiy himoya vositalarida olib boriladi [4, 5].",
+"Chiqindi erituvchilar maxsus idishlarda to'planib, utilizatsiya qilinadi. Qizigan termostat va bug'latgich kuyish xavfini tug'diradi. Asbobni ishga tushirish va o'chirish ketma-ketligiga rioya qilish jihoz va xodim xavfsizligini ta'minlaydi [4]."]},
+{"heading":"Xulosa","content":[
+"Gaz xromatografiyasi bug'lanuvchan moddalarni yuqori sezgirlik va tanlovchanlik bilan aniqlaydigan asosiy instrumental usul bo'lib, sanitariya laboratoriyalarida pestitsidlar va organik ifloslantiruvchilarni nazorat qilishda keng qo'llanadi. Uning cheklovlari hosilalash va qimmat jihoz bilan bog'liq; natija validatsiya va nazorat bilan ta'minlanadi [1, 2, 4, 5]."]}
+],
+"references":[
+"Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+"O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+"Perechen' mezhdunarodnykh standartov, deystvuyushchikh na territorii Respubliki Uzbekistan (ISO 6468:1996; ISO 10695:2000). xayrullokomilov.uz/kutubxona, material ID 1021 [yili faylda ko'rsatilmagan].",
+"McNair H.M., Miller J.M. Basic Gas Chromatography. 2nd ed. Wiley, 2009. ISBN 978-0-470-43954-8.",
+"Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+"IUPAC. Compendium of Chemical Terminology (Gold Book): chromatography. DOI 10.1351/goldbook.C01075, 1993."]}

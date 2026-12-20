@@ -1,0 +1,47 @@
+{"number":1,"title":"1. Yupqa qatlamli xromatografiya (TLC). TLC usulining afzalliklari va kamchiliklari.",
+"sections":[
+{"heading":"Kirish","content":[
+"Yupqa qatlamli xromatografiya (TLC) murakkab aralashma tarkibiy qismlarini sorbent qatlamida ikki faza orasidagi taqsimlanish farqiga asoslanib ajratadigan fizik-kimyoviy usuldir. Sanitariya-gigiyena laboratoriyalarida u mikotoksinlar, pestitsidlar va boshqa organik ifloslantiruvchilarni oziq-ovqat hamda atrof-muhit namunalarida aniqlash uchun keng qo'llanadi [1, 3, 5].",
+"Ushbu mavzuda usulning ishlash tamoyili, jihozlari, ajratish jarayoni, sifat va miqdoriy baholash imkoniyatlari, sanitariya tahlilidagi o'rni hamda afzallik va kamchiliklari ketma-ket ko'rib chiqiladi. Mavzu oxirida usulni boshqa xromatografik yo'nalishlar bilan solishtirish va natija ishonchliligini ta'minlash masalalari yoritiladi [2, 4]."]},
+{"heading":"Usulning mohiyati va tamoyili","content":[
+"Usulda tahlil qilinadigan aralashma qattiq sorbentning yupqa qatlami ustiga tomchi yoki chiziq shaklida surtiladi, so'ng harakatchan faza kapillyar kuchlar ta'sirida sorbent bo'ylab ko'tariladi. Moddalar sorbentga moyilligi va eritmada erishi bo'yicha turlicha tezlikda siljiydi va alohida dog'lar hosil qiladi [3, 4].",
+"Ajralish mexanizmi sorbent turiga bog'liq: silikagelda adsorbsion, kimyoviy bog'langan fazalarda taqsimlanish, ion almashinuvchi qatlamlarda ion almashinuvi asosiy rol o'ynaydi. Xromatografiyaning umumiy ma'nosi shundan iboratki, ajraladigan komponentlar ikki fazaning biri qo'zg'almas bo'lgan tizimda taqsimlanadi [3, 5]."]},
+{"heading":"Sorbentlar va plastinkalar","content":[
+"Eng ko'p ishlatiladigan sorbent silikagel bo'lib, u shisha, alyuminiy folga yoki polimer asosga bir tekis yupqa qatlam qilib surtiladi. Aluminiy oksidi, selluloza va kimyoviy bog'langan fazali plastinkalar ham qo'llanadi. Qatlam qalinligi va zarracha o'lchamining bir xilligi ajratish sifatiga bevosita ta'sir qiladi [3, 4].",
+"Yuqori samarali variant HPTLC deb ataladi: unda zarrachalar mayda, qatlam yupqa va bir jinsli bo'ladi. Natijada dog'lar ixcham, ajralish yaxshi, tahlil vaqti qisqa bo'ladi. Oddiy plastinkalarga nisbatan ular qimmatroq, lekin miqdoriy tahlilda takrorlanuvchanlik yuqori bo'ladi [3]."]},
+{"heading":"Harakatchan faza va xromatografik kamera","content":[
+"Harakatchan faza sifatida ko'pincha ikki-uch komponentli organik erituvchilar aralashmasi tanlanadi. Uning qutbliligi aniqlanadigan moddalarning qutbliligiga moslashtiriladi: qutbli moddalar uchun qutbliligi yuqori, kam qutbli moddalar uchun past aralashmalar ishlatiladi. Erituvchilar toza va yangi tayyorlangan bo'lishi shart [3, 4].",
+"Ajratish yopiq kamerada olib boriladi. Kamera bug' bilan oldindan to'yintirilsa, erituvchi old chizig'i tekis ko'tariladi va dog'larning shakli buzilmaydi. To'yinmagan kamerada chekka effekti paydo bo'lib, bir xil moddaning ko'chish masofasi plastinkaning turli joylarida farq qilishi mumkin [3]."]},
+{"heading":"Tahlil bosqichlari","content":[
+"Tahlil namuna tayyorlashdan boshlanadi: mikotoksin yoki pestitsid tahlilida namuna organik erituvchi bilan ekstraksiya qilinadi, ekstrakt tozalanib quyultiriladi. Keyin namuna va taqqoslash eritmalari plastinkaning boshlang'ich chizig'iga mikrokapillyar yoki avtomatik dozator yordamida surtiladi [1, 3].",
+"So'ngra plastinka kameraga joylashtirilib, erituvchi belgilangan masofaga ko'tarilgach olinadi va quritiladi. Ko'rinmas dog'lar ultrabinafsha nuri ostida yoki kimyoviy reagent purkab aniqlanadi. Mikotoksinlarning ko'pchiligi ultrabinafsha nurida lyuminesensiya beradi, shu sababli ularni aniqlash qulay [1, 3]."]},
+{"heading":"Sifat tahlili: Rf ko'rsatkichi","content":[
+"Modda dog'ining ko'chish masofasini erituvchi old chizig'ining ko'chish masofasiga bo'lish bilan Rf ko'rsatkichi hisoblanadi. U nol bilan bir orasida bo'ladi va berilgan sharoitda moddaga xos qiymat hisoblanadi. Namuna dog'ining Rf qiymati taqqoslash moddasi bilan mos kelsa, modda bor deb taxmin qilinadi [3, 4].",
+"Rf qiymatlari harorat, namlik, qatlam faolligi va fazaning tarkibiga sezgir. Shu sababli identifikatsiya faqat bir plastinkada namuna bilan birga yurgizilgan taqqoslash moddasi orqali amalga oshiriladi. Ishonchli tasdiqlash uchun ikkinchi harakatchan faza yoki boshqa usul qo'shimcha qo'llanadi [3, 5]."]},
+{"heading":"Miqdoriy baholash","content":[
+"Miqdoriy baholash dog'ning o'lchami yoki intensivligini ma'lum konsentratsiyali taqqoslash eritmalari bilan solishtirish orqali bajariladi. Vizual usul yarim miqdoriy natija beradi. Densitometr yordamida esa dog' yutilishi yoki lyuminesensiyasi o'lchanib, kalibrlash grafigi asosida konsentratsiya hisoblanadi [3, 4].",
+"Sanitariya laboratoriyalarida aflatoksin B1, M1, ohratoksin, patulin, zearalenon va dezoksinivalenol aniqlash TLC bilan bajariladigan tahlillar qatoriga kiradi. Bunday tahlilga mutaxassis vaqti sarfi alohida hisoblanadi: masalan aflatoksin B1 uchun shifokor 95 daqiqa, laborant 60 daqiqa, jami 155 daqiqa sarflanadi [1]."]},
+{"heading":"Sanitariya-gigiyena tadqiqotlaridagi o'rni","content":[
+"Xlororganik va fosfororganik pestitsidlar, mikotoksinlar hamda boshqa organik toksikantlarni oziq-ovqatda aniqlashda TLC skrining usuli sifatida qimmatlidir. Bir plastinkada o'nlab namunani parallel tahlil qilish mumkin, shu sababli ommaviy nazorat va monitoring tadqiqotlarida samarali bo'ladi [1, 3].",
+"Shubhali natija olingan taqdirda tasdiqlash uchun yuqori samarali suyuqlik yoki gaz xromatografiyasi qo'llanadi. Shuning uchun TLC ko'pincha birlamchi saralash vositasi sifatida ishlatiladi, aniq miqdoriy qaror esa instrumental usullar natijasiga tayanadi [1, 4]."]},
+{"heading":"Usulning afzalliklari","content":[
+"Usulning asosiy afzalligi arzonligi va soddaligidir: jihoz oddiy, reagent sarfi kam, bir plastinkada ko'p namunani bir vaqtda tahlil qilish mumkin. Bu parallellik tahlil vaqtini va bir namunaga ketadigan xarajatni sezilarli kamaytiradi [3, 4].",
+"Boshqa afzalliklari: ajratilgan dog'larni ko'z bilan kuzatish mumkinligi, tozalanmagan murakkab ekstraktlarni ham tahlil qilish imkoni, turli xil aniqlash reagentlarini qo'llash va plastinkani keyinchalik qayta tekshirish qulayligi. Jihozning ko'chma variantlari dala sharoitida tezkor tekshiruv uchun ham yaroqli [3]."]},
+{"heading":"Usulning kamchiliklari","content":[
+"Kamchiliklar qatoriga ajratish samaradorligining yuqori samarali suyuqlik va gaz xromatografiyasidan pastligi, miqdoriy aniqlikning cheklanganligi va aniqlash chegarasining yuqoriroq bo'lishi kiradi. Vizual baholashda natija operatorning tajribasiga bog'liq bo'lib qoladi [3, 4].",
+"Yana bir kamchilik tashqi sharoitga sezgirlikdir: havo namligi, kameraning to'yinganligi va qatlam faolligi Rf qiymatlarini o'zgartiradi. Erituvchilarning zaharliligi va yonuvchanligi ham xavfsizlik talablarini oshiradi. Avtomatlashtirish darajasi instrumental usullarga qaraganda past [3, 4]."]},
+{"heading":"Natija sifatini ta'minlash","content":[
+"Laboratoriya natijaning ishonchliligini doimiy kuzatishi kerak: ma'lum tarkibli nazorat namunalari, takroriy tahlillar va laboratoriyalararo taqqoslashlar shu maqsadga xizmat qiladi. Standartlashtirilmagan yoki o'zgartirilgan usul qo'llanishdan oldin validatsiyadan o'tkaziladi [2].",
+"Validatsiyada aniqlash chegarasi, takrorlanuvchanlik, yaqinlik va tanlovchanlik baholanadi. Shuningdek o'lchash vositalarining metrologik izchilligi va natija noaniqligi ham hisobga olinadi. TLC uchun bu ayniqsa muhim, chunki vizual baholash noaniqlikning katta qismini beradi [2, 3]."]},
+{"heading":"Xavfsizlik va chiqindilar","content":[
+"Usulda ishlatiladigan xloroform, atseton, toluol, metanol kabi erituvchilar bug'lari zaharli va yonuvchan. Shuning uchun ishlar mo'rili shkafda olib boriladi, kameralar yopiq saqlanadi, erituvchilar maxsus idishda to'planadi. Mikotoksin kabi toksik taqqoslash moddalari bilan ishlashda ayniqsa ehtiyotkorlik talab qilinadi [1, 3].",
+"Sarflangan erituvchi va plastinkalar laboratoriya chiqindisi sifatida alohida yig'ilib, belgilangan tartibda utilizatsiya qilinadi. Bu atrof-muhitni ifloslantirishning oldini oladi va xodimlarning zaharlanish xavfini kamaytiradi [3]."]},
+{"heading":"Xulosa","content":[
+"Yupqa qatlamli xromatografiya oddiy, arzon va parallel tahlilga qulay usul bo'lib, sanitariya laboratoriyalarida mikotoksin va pestitsidlarni saralashda keng qo'llanadi. Uning ajratish kuchi va miqdoriy aniqligi yuqori samarali usullardan past, shu sababli natija validatsiya, nazorat namunalari va kerak bo'lganda instrumental usul bilan tasdiqlanadi [1, 2, 3, 4]."]}
+],
+"references":[
+"Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+"O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+"Sherma J., Fried B. (eds.). Handbook of Thin-Layer Chromatography. 3rd ed. Marcel Dekker, New York, 2003. ISBN 978-0-8247-0895-5.",
+"Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+"IUPAC. Compendium of Chemical Terminology (Gold Book): chromatography. DOI 10.1351/goldbook.C01075, 1993."]}

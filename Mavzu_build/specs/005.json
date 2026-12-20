@@ -1,0 +1,104 @@
+{
+ "number": 5,
+ "title": "5. Elektrokimyoviy tahlil usullari. Xususiyatlari, afzalliklari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Elektrokimyoviy tahlil usullari modda konsentratsiyasini elektrod-eritma chegarasidagi jarayonlar natijasida paydo bo'ladigan elektr signali orqali aniqlaydi. Bu signal potensial, tok, zaryad yoki o'tkazuvchanlik bo'lishi mumkin. Usullar tezkor, sezgir va arzon bo'lgani uchun sanitariya laboratoriyalarida suv, oziq-ovqat va havo tahlilida keng qo'llanadi [3, 4, 5].",
+    "Ushbu mavzuda elektrokimyoviy tahlil usullarining asosiy xususiyatlari, elektrod turlari, o'lchash sxemalari, sezgirlik va tanlovchanlik masalalari hamda afzalliklari ketma-ket ko'rib chiqiladi. Shuningdek, sanitariya amaliyotidagi misol tahlil turlari va natija sifatini ta'minlash masalalari yoritiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Elektrokimyoviy yacheyka",
+   "content": [
+    "Elektrokimyoviy o'lchash yacheykada amalga oshiriladi: u ikki yoki uch elektroddan va elektrolit eritmasidan iborat. Ishchi yoki indikator elektrod tahlil qilinadigan modda bilan o'zaro ta'sirlashadi, taqqoslash elektrodi esa barqaror potensialni ta'minlaydi, uchinchi yordamchi elektrod tokni o'tkazish uchun xizmat qiladi [3, 4].",
+    "Yacheyka uch elektrodli bo'lganda ishchi elektrod potensiali taqqoslash elektrodiga nisbatan aniq boshqariladi, tok esa yordamchi elektrod orqali o'tadi. Bu eritma qarshiligi tufayli yuzaga keladigan xatolarni kamaytiradi va voltamperometrik usullarda standart sxema hisoblanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Elektrodlar",
+   "content": [
+    "Indikator elektrodlar ikki turga bo'linadi: inert (platina, oltin, shishasimon uglerod) va faol (simob, kumush, shisha membranali, ion-selektiv). Inert elektrod faqat elektron o'tkazadi, faol elektrod esa moddaga javob beruvchi sirtga ega. Taqqoslash elektrodi sifatida kumush xlorid va kalomel elektrodlari ishlatiladi [3, 4].",
+    "Elektrod materialini tanlash potensial oynasini belgilaydi: simob katod sohada keng oynaga ega, uglerod va platina esa anod sohada qulay. Elektrod yuzasining holati natijaga bevosita ta'sir qiladi, shu sababli uni muntazam tozalash va yangilash zarur [3, 5]."
+   ]
+  },
+  {
+   "heading": "Tahlil signali va kalibrlash",
+   "content": [
+    "Potensiometriyada signal konsentratsiyaning logarifmiga, voltamperometriyada tok konsentratsiyaga to'g'ridan-to'g'ri mutanosib. Shu sababli birinchi holatda kalibrlash grafigi yarim logarifmik, ikkinchisida chiziqli bo'ladi. Konduktometriyada o'tkazuvchanlik ionlar jamiga bog'liq [3, 4].",
+    "Miqdoriy tahlil taqqoslash eritmalari bilan kalibrlash grafigi, qo'shimcha kiritish yoki titrlash yordamida bajariladi. Qo'shimcha kiritish usuli matritsa ta'sirini kamaytiradi va murakkab namunalar uchun qulay. Taqqoslash eritmalari sertifikatlangan moddalardan tayyorlanadi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Sezgirlik va aniqlash chegarasi",
+   "content": [
+    "Elektrokimyoviy usullarning sezgirligi turlicha: potensiometriya va konduktometriya nisbatan yuqori konsentratsiyalar uchun mos, voltamperometrik usullar va ayniqsa inversion variant iz miqdorlarni ham aniqlay oladi. Shu sababli og'ir metallarni nazorat qilishda voltamperometriya afzal ko'riladi [3, 4].",
+    "Aniqlash chegarasi elektrod turi, fon eritmasi va signal shaklini boshqarish usuliga bog'liq. Pulsli usullar zaryad toki hissasini kamaytirib, signalning shovqinga nisbatini yaxshilaydi. Fon eritmasi tozaligi iz tahlilda hal qiluvchi ahamiyatga ega [3, 4]."
+   ]
+  },
+  {
+   "heading": "Tanlovchanlik",
+   "content": [
+    "Tanlovchanlik elektrod turiga va potensialga bog'liq. Ion-selektiv elektrodlar ma'lum ionga tanlab javob beradi, lekin boshqa ionlar xalaqit berishi mumkin. Voltamperometriyada har bir metallning to'lqin potensiali alohida, shu sababli bir necha metallni bir yurishda ajratish mumkin [3, 4].",
+    "Xalaqit beruvchi moddalar kompleks hosil qiluvchi reagentlar, pH sozlash va niqoblash orqali bartaraf etiladi. Erigan kislorod voltamperometriyada qo'shimcha signal beradi, shuning uchun eritma inert gaz bilan chiqarib yuboriladi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Titrlashda elektrokimyoviy aniqlash",
+   "content": [
+    "Potensiometrik, konduktometrik va amperometrik titrlashlarda ekvivalent nuqta indikatorsiz, o'lchangan signalning keskin o'zgarishi bo'yicha topiladi. Bu rangli yoki loyqa eritmalarda vizual indikator ishlamaydigan holatlarda juda qulay [3, 4].",
+    "Kulonometrik titrlashda titrant elektrolizda hosil qilinadi, shu bois uni tayyorlash va standartlashtirish talab qilinmaydi. Bu aniqlikni oshiradi, ayniqsa kichik miqdorlar uchun. Karl Fisher bo'yicha namlikni aniqlash kulonometriyaning keng qo'llanilishidan biri [3, 4]."
+   ]
+  },
+  {
+   "heading": "Sanitariya amaliyotidagi misol tahlillar",
+   "content": [
+    "Laboratoriya tahlil turlari qatorida qo'rg'oshin, kadmiy, mis, ruxni polarografik tarzda bir vaqtda aniqlash, shuningdek simob, mishyak, qalay va temirni aniqlash mavjud. Birinchisiga shifokorga 65 va laboratoriya xodimiga 40 daqiqa, jami 105 daqiqa ajratilgan [1].",
+    "Ichimlik suvidagi qo'rg'oshin va ruxni polarografik aniqlashda namuna hajmi kamida 200 sm3 bo'lishi, namuna esa 1 dm3 ga 5 sm3 xlorid kislotasi qo'shib konservatsiya qilinishi kerak. Bunday talablar o'lchash aniqligini ta'minlaydigan boshlang'ich shartdir [2]."
+   ]
+  },
+  {
+   "heading": "Afzalliklari",
+   "content": [
+    "Usullarning afzalliklari: yuqori sezgirlik, aniqlik va keng chiziqli diapazon, jihozning nisbatan arzonligi va soddaligi, kichik namuna hajmi, tezkorlik. Ko'pgina o'lchashlar bir necha daqiqada bajariladi, ba'zi datchiklar esa uzluksiz kuzatuvga imkon beradi [3, 4, 5].",
+    "Qo'shimcha afzallik: bir necha moddani bir vaqtda aniqlash, ranglangan va loyqa namunalarda ishlash imkoni, erituvchi sarfining kamligi, ekologik toza usul. Elektr signalini raqamlashtirish tufayli natijalarni avtomatik qayta ishlash va uzoq masofaga uzatish oson [4, 5]."
+   ]
+  },
+  {
+   "heading": "Cheklovlari",
+   "content": [
+    "Elektrod yuzasining ifloslanishi, ayniqsa oqsil va yog' saqlovchi namunalarda, sezgirlikni pasaytiradi. Ion-selektiv elektrodlar umri cheklangan va muntazam kalibrlashni talab qiladi. Harorat potensialga va o'tkazuvchanlikka kuchli ta'sir ko'rsatadi [3, 4].",
+    "Murakkab matritsali namunalar oldindan minerallashtirishni talab qiladi, bu tahlilning eng uzoq bosqichi. Usullar vakolatli xodimning tajribasiga bog'liq va natijani ko'pincha mustaqil usul bilan tasdiqlash lozim bo'ladi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Natija sifatini ta'minlash",
+   "content": [
+    "Laboratoriya natija ishonchliligini kuzatish tartibiga ega bo'lishi, nazorat namunalari, takroriy tahlil va laboratoriyalararo taqqoslashlardan foydalanishi lozim. Standartlashtirilmagan usul validatsiyadan o'tkaziladi, natija noaniqligi baholanadi [1, 6].",
+    "Asboblar va elektrodlar belgilangan muddatlarda tekshiriladi, kalibrlash metrologik izchillikka ega bo'ladi. Natijalar tendensiyalarni aniqlash maqsadida qayd etib boriladi va nazorat kartalari yordamida tahlil qilinadi [6]."
+   ]
+  },
+  {
+   "heading": "Usulni tanlash mezonlari",
+   "content": [
+    "Usulni tanlashda aniqlanadigan modda turi, kutilayotgan konsentratsiya, matritsa murakkabligi va tahlil tezligi hisobga olinadi. Ionlarning yuqori konsentratsiyasi uchun potensiometriya va titrlash, iz miqdordagi metallar uchun voltamperometriya, umumiy minerallanish uchun konduktometriya mos keladi [3, 4].",
+    "Shuningdek, laboratoriyaning jihozlari, xodimlar malakasi va namunalar soni ham ahamiyatli. Ommaviy nazoratda tez va arzon usullar, tasdiqlovchi tahlilda esa sezgirroq va tanlovchanroq usullar afzal. Tanlov natijalarning rasmiy qarorlar uchun yaroqliligini ham hisobga olishi kerak [3, 5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Elektrokimyoviy tahlil usullari sezgirlik, tezkorlik, arzonlik va avtomatlashtirish imkoniga ega bo'lib, sanitariya laboratoriyalarida suv va oziq-ovqat tarkibidagi ionlar va metallarni aniqlashda keng qo'llanadi. Elektrod ifloslanishi va matritsa ta'siri cheklov hisoblanadi, shu sababli natija sifat nazorati va validatsiya bilan ta'minlanishi shart [1, 4, 5, 6]."
+   ]
+  }
+ ],
+ "references": [
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "GOST 18293-72. Voda pit'yevaya. Metody opredeleniya soderzhaniya svintsa, tsinka, serebra. xayrullokomilov.uz/kutubxona, material ID 987, 1972.",
+  "Wang J. Analytical Electrochemistry. 3rd ed. Wiley-VCH, 2006. ISBN 978-0-471-67879-3.",
+  "Bard A.J., Faulkner L.R. Electrochemical Methods: Fundamentals and Applications. 2nd ed. Wiley, New York, 2001. ISBN 978-0-471-04372-0.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

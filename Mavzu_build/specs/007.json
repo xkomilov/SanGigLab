@@ -1,0 +1,48 @@
+{"number":7,"title":"7. Inversion voltamperometrik usulni (SVA) qo'llash xususiyatlari.",
+"sections":[
+{"heading":"Kirish","content":[
+"Inversion voltamperometriya (SVA, ingl. stripping voltammetry analysis) elektrokimyoviy usullar ichida eng sezgiri bo'lib, aniqlanadigan moddani avval elektrod yuzasida to'planib, so'ngra uni eritmaga qaytarib, hosil bo'lgan tokni o'lchashga asoslanadi. Usul qo'rg'oshin, kadmiy, mis va rux kabi og'ir metallarni suv, oziq-ovqat va boshqa namunalarda iz miqdorda aniqlashga imkon beradi [1, 4, 5].",
+"Ushbu mavzuda inversion voltamperometriyaning tamoyili, bosqichlari, elektrodlar va ish rejimlari, tahlilga ta'sir qiluvchi omillar, namuna tayyorlash, sanitariya amaliyotidagi qo'llanishi, afzallik va cheklovlari ketma-ket ko'rib chiqiladi [2, 3]."]},
+{"heading":"Usulning mohiyati","content":[
+"Inversion usul ikki bosqichdan iborat. Birinchisi elektrokimyoviy to'plash bo'lib, unda ishchi elektrod potensiali metall qaytariladigan qiymatga qo'yiladi va eritma aralashtirilgan holda metall elektrod yuzasida (yoki simob tomchisida amalgama shaklida) to'planadi [4, 5].",
+"Ikkinchi bosqichda potensial teskari yo'nalishda o'zgartiriladi va to'plangan metall oksidlanib eritmaga qaytadi, bunda tok cho'qqisi hosil bo'ladi. Cho'qqi potensiali metallning turini, cho'qqi balandligi yoki yuzasi esa konsentratsiyasini ko'rsatadi. To'plash tufayli sezgirlik odatdagi voltamperometriyadan ancha oshadi [4, 5, 6]."]},
+{"heading":"Usul turlari","content":[
+"Eng keng tarqalgani anod inversion voltamperometriya bo'lib, unda metall katodda to'planib, anod yo'nalishida eritiladi. Katod inversion variantda esa anionlar yoki oksidlanadigan moddalar anodda yomon eruvchan birikma shaklida to'planib, katod yo'nalishida qaytariladi [4, 5].",
+"Adsorbsion inversion voltamperometriyada aniqlanadigan modda reagent bilan kompleks hosil qilib elektrod yuzasiga adsorbsiyalanadi. Bu usul qaytarilishi qiyin yoki amalgama hosil qilmaydigan metallarni aniqlashga imkon beradi. Shu bilan usulning qo'llanish doirasi kengayadi [4, 5]."]},
+{"heading":"Elektrodlar","content":[
+"Ishchi elektrod sifatida osilgan simob tomchisi, simob plyonkali elektrod, shishasimon uglerod, oltin yoki kumush elektrodlar ishlatiladi. Simob elektrodi keng katod oynasi va amalgama hosil bo'lishi tufayli yuqori takrorlanuvchanlikka ega, lekin zaharli bo'lgani uchun uning o'rniga bismut plyonkali va qattiq elektrodlar qo'llanmoqda [4, 5].",
+"Elektrod yuzasi har tahlildan oldin tozalanadi yoki yangilanadi, chunki oldingi o'lchashdan qolgan qoldiqlar signalni buzadi. Taqqoslash elektrodi kumush xlorid, yordamchi elektrod esa platinali bo'ladi. Uch elektrodli yacheyka potensialni aniq boshqarish imkonini beradi [4, 5]."]},
+{"heading":"To'plash rejimi","content":[
+"To'plash potensiali aniqlanadigan metallning qaytarilish potensialidan manfiyroq tanlanadi, to'plash vaqti esa kutilayotgan konsentratsiyaga bog'liq: konsentratsiya past bo'lsa, vaqt uzaytiriladi. Vaqt oshgani sari sezgirlik oshadi, lekin elektrod yuzasi to'yinib, chiziqlilik buziladi [4, 5].",
+"To'plash vaqtida eritma bir tekis aralashtiriladi yoki elektrod aylantiriladi, shunda metall ionlari elektrod yuzasiga doimiy ravishda yetkaziladi. Aralashtirish tezligi, harorat va to'plash vaqti barcha tahlillarda bir xil ushlanishi takrorlanuvchanlik uchun zarur [4, 5]."]},
+{"heading":"Eritish rejimi","content":[
+"Eritish bosqichida potensial chiziqli yoki impulsli ko'rinishda o'zgartiriladi. Impulsli usullar zaryadlanish tokini kamaytirib, cho'qqi shaklini yaxshilaydi va aniqlash chegarasini pasaytiradi. To'plash va eritish oralig'ida qisqa tinch davr bo'lib, bu davrda aralashtirish to'xtatiladi [4, 5].",
+"Bir cho'qqi tokning maksimumi bilan, yana bir ko'rsatkich cho'qqi yuzasi bilan baholanadi. Metallarning cho'qqilari bir-biridan potensial bo'yicha ajralgani uchun rux, kadmiy, qo'rg'oshin va mis bir yurishda aniqlanadi [4, 6]."]},
+{"heading":"Tahlilga ta'sir qiluvchi omillar","content":[
+"Eritmadagi organik sirt faol moddalar elektrod yuzasiga adsorbsiyalanib, signalni pasaytiradi. Metallararo birikmalar, masalan mis va rux orasida, cho'qqilarni buzishi mumkin. Kislorod ham xalaqit beradi, shu sababli eritma inert gaz bilan purkaladi [4, 5].",
+"Bunday ta'sirlar namunani minerallashtirish, fon eritmasini to'g'ri tanlash va qo'shimcha kiritish usulidan foydalanish orqali kamaytiriladi. Iz tahlilda reaktivlar va idishlar toza bo'lishi kerak, aks holda bo'sh tajribada ham signal paydo bo'ladi [2, 4]."]},
+{"heading":"Miqdoriy hisoblash","content":[
+"Miqdoriy tahlil qo'shimcha kiritish usuli bilan bajariladi: namunaga aniqlanadigan metallning ma'lum miqdori qo'shilib, cho'qqi balandligining ortishi o'lchanadi. Bu usul matritsa ta'sirini hisobga oladi va murakkab namunalar uchun eng ishonchli hisoblanadi [4, 5].",
+"Kamida ikki qo'shimcha kiritiladi, natijalar bo'yicha chiziqli bog'lanish tuziladi va konsentratsiya topiladi. Natijaning to'g'riligi sertifikatlangan taqqoslash namunalari bilan tekshiriladi. Shuningdek takroriy o'lchashlar o'rtacha qiymati va tarqalishi hisoblanadi [3, 6]."]},
+{"heading":"Namuna tayyorlash","content":[
+"Ichimlik suvida qo'rg'oshinni aniqlash uchun namuna hajmi kamida 1 dm3 bo'lib, uni 1 dm3 ga 3 sm3 konsentrlangan azot kislotasi qo'shib konservatsiya qilinadi. Ruxni aniqlash uchun hajm kamida 300 sm3, konservatsiya esa 1 dm3 ga 3 sm3 tozalangan xlorid kislotasi bilan bajariladi [2].",
+"Oziq-ovqat va biologik namunalar kislotalar aralashmasi bilan minerallashtiriladi yoki quruq kuydiriladi. So'ngra qoldiq fon eritmasida eritiladi. Bu bosqich organik moddalarni to'liq parchalashi lozim, chunki ularning qoldig'i elektrodni ifloslantiradi [1, 2]."]},
+{"heading":"Sanitariya amaliyotidagi qo'llanishi","content":[
+"Usul ichimlik suvi, oziq-ovqat xomashyosi, mahsulotlar, kosmetika va o'yinchoqlardagi qo'rg'oshin, kadmiy, mis va ruxni nazorat qilishda ishlatiladi. Laboratoriya tahlil turlari ro'yxatida bu metallarni polarografik tarzda bir vaqtda aniqlashga shifokorga 65, laboratoriya xodimiga 40 daqiqa, jami 105 daqiqa ajratilgan [1].",
+"Shuningdek simob, mishyak, qalay va temirni aniqlash ham alohida tahlil turlari sifatida mavjud va ularga ham mutaxassislar vaqti ajratilgan. Bu og'ir metallar toksikologik jihatdan muhim bo'lgani uchun sezgir usul sanitariya nazoratida asosiy o'rin tutadi [1, 5]."]},
+{"heading":"Afzalliklari","content":[
+"Inversion voltamperometriyaning asosiy afzalligi juda past aniqlash chegarasi: to'plash tufayli signal ko'p marta kuchayadi. Bir yurishda bir necha metall aniqlanadi, jihoz atom-absorbsion yoki mass-spektrometrik asboblarga qaraganda ancha arzon, namuna hajmi kichik [4, 5, 6].",
+"Usul ko'chma asboblar bilan dala sharoitida ham bajarilishi mumkin, aniqlash tezkor va keng chiziqli diapazonga ega. Elektrod sirtini yangilash orqali takrorlanuvchan natija olinadi, tahlil jarayoni avtomatlashtirishga qulay [4, 5]."]},
+{"heading":"Cheklovlari","content":[
+"Cheklovlar qatoriga sirt faol moddalar va metallararo birikmalar ta'siri, namunani minerallashtirish zarurligi, simob elektrodi zaharliligi kiradi. Tanlovchanlik elektrod tanlash va fon tarkibiga bog'liq. Natijaga yuqori toza reaktivlar va toza sharoit talab qilinadi [4, 5].",
+"Har bir yangi matritsa uchun usulni validatsiya qilish lozim. Natijaga ishonch hosil qilish uchun nazorat namunalari, takroriy tahlillar va laboratoriyalararo taqqoslashlardan foydalaniladi. Metrologik izchillik kalibrlash zanjiri orqali ta'minlanadi [3, 6]."]},
+{"heading":"Xulosa","content":[
+"Inversion voltamperometriya elektrokimyoviy to'plash va keyingi eritish bosqichlariga asoslangan, og'ir metallarni iz miqdorda aniqlash imkonini beruvchi eng sezgir elektrokimyoviy usuldir. Sanitariya laboratoriyalarida suv, oziq-ovqat va boshqa namunalarda qo'rg'oshin, kadmiy, mis va ruxni nazorat qilishda qo'llanadi; matritsa ta'siri validatsiya va sifat nazorati orqali bartaraf etiladi [1, 3, 4, 5]."]}
+],
+"references":[
+"Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+"GOST 18293-72. Voda pit'yevaya. Metody opredeleniya soderzhaniya svintsa, tsinka, serebra. xayrullokomilov.uz/kutubxona, material ID 987, 1972.",
+"O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+"Wang J. Analytical Electrochemistry. 3rd ed. Wiley-VCH, 2006. ISBN 978-0-471-67879-3.",
+"Bard A.J., Faulkner L.R. Electrochemical Methods: Fundamentals and Applications. 2nd ed. Wiley, New York, 2001. ISBN 978-0-471-04372-0.",
+"Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."]}

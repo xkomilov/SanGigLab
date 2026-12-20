@@ -1,0 +1,95 @@
+{
+ "number": 9,
+ "title": "9. Kimyoviy analiz natijalarini matematik qayta ishlash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kimyoviy analizda asbob bergan signalni konsentratsiyaga aylantirish, xatolarni baholash va natijani to'g'ri yaxlitlash matematik qayta ishlash orqali bajariladi. Bu jarayon kalibrlash grafigini tuzish, regressiya hisoblari, aniqlash chegarasini topish va xatolar tarqalishini hisobga olishni o'z ichiga oladi [3, 4].",
+    "Ushbu mavzuda o'lchash natijalarini hisoblash tartibi, kalibrlash va eng kichik kvadratlar usuli, korrelyatsiya, xatolar tarqalishi, aniqlash va miqdoriy aniqlash chegaralari, ishonchli raqamlar hamda natijani rasmiylashtirish masalalari ketma-ket ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Signalni konsentratsiyaga aylantirish",
+   "content": [
+    "Instrumental tahlilda asbob signal, ya'ni tok, optik zichlik, cho'qqi yuzasi yoki potensial beradi. Moddaning konsentratsiyasi signalning kalibrlash bog'lanishi orqali topiladi. Bog'lanish ma'lum konsentratsiyali taqqoslash eritmalari yordamida tuziladi va tahlil sharoitida o'zgarmas bo'lishi shart [3, 4].",
+    "Bo'sh tajribaning signali namuna signalidan ayriladi, chunki reaktivlar va idishlardagi iz miqdorlar ham signal beradi. Namunani suyultirish yoki quyultirish bo'lgan bo'lsa, hisoblashda tegishli koeffitsient hisobga olinadi. Hisoblash tartibi tahlil usulida oldindan aniq yoziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash grafigi",
+   "content": [
+    "Kalibrlash grafigi signal bilan konsentratsiya orasidagi bog'lanishni ko'rsatadi. Ko'pchilik usullarda ma'lum diapazonda bu bog'lanish chiziqli, y = a + bx ko'rinishida, bunda a kesishma, b esa og'ish, ya'ni sezgirlik. Kamida beshta konsentratsiya nuqtasi olinishi tavsiya etiladi [3, 4].",
+    "Grafik namuna konsentratsiyasi kutilayotgan diapazonni qamrab olishi lozim. Diapazondan tashqarida interpolyatsiya emas, ekstrapolyatsiya qilinadi va bu xatolikni oshiradi. Chiziqlilik buzilgan joyda namuna suyultirilib qayta tahlil qilinadi yoki chiziqli bo'lmagan model qo'llanadi [3]."
+   ]
+  },
+  {
+   "heading": "Eng kichik kvadratlar usuli",
+   "content": [
+    "Chiziqli bog'lanish parametrlari eng kichik kvadratlar usuli bilan topiladi: to'g'ri chiziq nuqtalardan vertikal og'ishlar kvadratlari yig'indisi minimal bo'ladigan qilib o'tkaziladi. Natijada og'ish va kesishmaning eng yaxshi baholari hamda ularning standart xatolari hisoblanadi [3, 4].",
+    "Usul signal xatosi konsentratsiyaga bog'liq emas deb faraz qiladi. Agar xato konsentratsiya bilan ortsa, og'irlikli regressiya qo'llanadi. Qoldiqlar grafigi tahlil qilinib, modelning mosligi tekshiriladi: qoldiqlar tartibsiz taqsimlansa, chiziqli model qoniqarli hisoblanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Korrelyatsiya koeffitsienti",
+   "content": [
+    "Korrelyatsiya koeffitsienti signal bilan konsentratsiya orasidagi chiziqli bog'lanish yaqinligini ko'rsatadi. Qiymat birga yaqin bo'lsa, nuqtalar to'g'ri chiziq atrofida joylashgan. Biroq yuqori koeffitsient chiziqlilikni to'liq tasdiqlamaydi, chunki egri bog'lanish ham yuqori qiymat berishi mumkin [3, 4].",
+    "Shu sababli chiziqlilik qoldiqlar tahlili va regressiyaning ahamiyatlilik mezonlari bilan tekshiriladi. Kalibrlash grafigi bo'yicha topilgan konsentratsiyaning noaniqligi grafik markazida eng kichik, chekkalarda esa eng katta bo'ladi. Shuning uchun namuna signali markazga yaqin bo'lgani ma'qul [3]."
+   ]
+  },
+  {
+   "heading": "Xatolar tarqalishi",
+   "content": [
+    "Natija bir necha o'lchanadigan kattalikdan hisoblansa, har bir kattalikning xatosi umumiy xatoga hissa qo'shadi. Qo'shish va ayirishda mutlaq xatolarning kvadratlari yig'indisining ildizi, ko'paytirish va bo'lishda nisbiy xatolarning kvadratlari yig'indisining ildizi olinadi [3, 4].",
+    "Bu qoida massa, hajm, suyultirish va kalibrlash xatolarini birlashtirib, natijaning umumiy noaniqligini hisoblash imkonini beradi. Umumiy noaniqlikka eng katta hissa qo'shgan omil aniqlanib, shu bosqichni yaxshilash natija sifatini eng samarali oshiradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlash va miqdoriy aniqlash chegaralari",
+   "content": [
+    "Aniqlash chegarasi signalni bo'sh tajriba shovqinidan ishonchli ajratish mumkin bo'lgan eng kichik konsentratsiya. U odatda bo'sh tajriba signalining standart og'ishini uch baravar oshirib, kalibrlash og'ishiga bo'lish yo'li bilan baholanadi. Miqdoriy aniqlash chegarasi uchun ko'paytma o'n qabul qilinadi [3, 4].",
+    "Bu qiymatlar usulning amaliy imkoniyatini belgilaydi. Namunadagi modda konsentratsiyasi bu chegaralarga yaqin bo'lsa, natija katta noaniqlik bilan beriladi. Chegaralar tajriba yo'li bilan tasdiqlanadi va validatsiya yozuvlarida saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ishonchli raqamlar va yaxlitlash",
+   "content": [
+    "Natijadagi raqamlar soni o'lchash aniqligiga mos bo'lishi kerak. Ortiqcha raqam yozish soxta aniqlik taassurotini beradi, kam raqam esa ma'lumotni yo'qotadi. Natija odatda noaniqlik birinchi muhim raqamgacha yoki ikkinchigacha yaxlitlanadi, shundan so'ng qiymat shu darajada yoziladi [3, 4].",
+    "Yaxlitlash faqat yakuniy natijada bajariladi, oraliq hisoblashlarda esa bir-ikkita qo'shimcha raqam saqlanadi. Aks holda yaxlitlash xatolari yig'ilib ketadi. Hisob-kitoblar kompyuter dasturida bajarilganda ham natijani chiqarish formati noaniqlikka mos sozlanishi kerak [3]."
+   ]
+  },
+  {
+   "heading": "Qo'shimcha kiritish usuli hisobi",
+   "content": [
+    "Qo'shimcha kiritish usulida namunaga aniqlanadigan moddaning ma'lum miqdori ketma-ket qo'shilib, signal o'lchanadi. Signalning qo'shilgan konsentratsiyaga bog'lanishi to'g'ri chiziq beradi, uning abssissa o'qi bilan kesishish nuqtasi namunadagi dastlabki konsentratsiyani ko'rsatadi [3, 4].",
+    "Usul matritsa ta'siri kuchli bo'lgan namunalarda, masalan oziq-ovqat va biologik materiallarda, kalibrlash grafigiga qaraganda aniqroq natija beradi. Lekin hisoblash ekstrapolyatsiyaga asoslanadi, shu sababli kamida to'rt nuqta olinadi va kesishma noaniqligi baholanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya hisob-kitoblari tartibi",
+   "content": [
+    "Hisoblash dasturlari yoki jadvallar foydalanishdan oldin tekshiriladi va o'zgarishlari nazorat qilinadi. Laboratoriya ma'lumotlarni to'g'ri nusxalash, hisoblashlarni qayta tekshirish va natijalarni hujjatlashtirishni ta'minlashi shart. Hisoblash xatolari ham natija ishonchliligiga ta'sir qiluvchi omil hisoblanadi [1, 2].",
+    "Dastlabki ma'lumotlar, ya'ni signal qiymatlari, kalibrlash eritmalari va hisoblash bosqichlari kuzatilishi mumkin bo'lishi uchun saqlanadi. Natija hisobotida konsentratsiya, birlik, noaniqlik va usul ko'rsatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijani ruxsat etilgan daraja bilan solishtirish",
+   "content": [
+    "Sanitariya nazoratida hisoblangan konsentratsiya ruxsat etilgan daraja bilan solishtiriladi. Natija noaniqligi bilan birga hisobga olinganda, qiymat chegaradan noaniqlikdan ko'proq farq qilsagina muvofiqlik yoki nomuvofiqlik haqida ishonchli xulosa chiqariladi. Chegara yaqinida takroriy tahlil o'tkaziladi [1, 3].",
+    "Birliklar yagona tizimga keltirilishi shart: mg/dm3, mg/kg yoki mkg/m3. Birliklarni noto'g'ri o'zgartirish eng ko'p uchraydigan hisoblash xatosi. Shuning uchun hisobotdan oldin qiymat, o'lchov birligi va suyultirish koeffitsienti qayta tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Matematik qayta ishlash signalni konsentratsiyaga aylantirish, kalibrlash grafigi va regressiya parametrlarini aniqlash, xatolar tarqalishini hisoblash, aniqlash chegarasini baholash va natijani to'g'ri yaxlitlashni o'z ichiga oladi. To'g'ri hisob-kitob natijaning ishonchliligi va taqqoslanishini ta'minlaydi, shuning uchun u validatsiya va hujjatlashtirish bilan birga olib boriladi [1, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

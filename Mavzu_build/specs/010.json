@@ -1,0 +1,103 @@
+{
+ "number": 10,
+ "title": "10. Tahlil usullarining metrologik xususiyatlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Tahlil usulining metrologik xususiyatlari uning o'lchash natijasini qanchalik ishonchli, aniq va taqqoslanadigan berishini ifodalaydigan ko'rsatkichlardir. Ular usulni tanlash, validatsiya qilish va natijalarni sanitariya nazorati qarorlarida qo'llash uchun asos bo'ladi [1, 2, 4].",
+    "Ushbu mavzuda to'g'rilik, aniqlik, takrorlanuvchanlik, tanlovchanlik, sezgirlik, aniqlash chegarasi, chiziqlilik, ishlash diapazoni, barqarorlik, noaniqlik va metrologik izchillik kabi xususiyatlar ketma-ket ko'rib chiqiladi. Har bir xususiyatning baholash usuli ham yoritiladi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Yaqinlik va to'g'rilik",
+   "content": [
+    "To'g'rilik o'lchash natijalarining o'rtachasi haqiqiy yoki qabul qilingan qiymatga qanchalik yaqinligini bildiradi. U tizimli xato bilan belgilanadi va odatda og'ish yoki qaytarilish foizi bilan ifodalanadi. Yaqinlik sertifikatlangan taqqoslash namunasi tahlil qilinib, natija sertifikatdagi qiymat bilan solishtirilib baholanadi [1, 3, 5].",
+    "Taqqoslash namunasi bo'lmasa, namunaga ma'lum miqdor qo'shib, qaytarilish aniqlanadi. Qaytarilish foizi yuz foizdan keskin farq qilsa, tizimli xato mavjud: yo'qotish, matritsa ta'siri yoki kalibrlash xatosi. Sababni aniqlab, usul tuzatiladi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Takrorlanuvchanlik va qayta ishlab chiqarilish",
+   "content": [
+    "Aniqlik natijalarning o'zaro yaqinligini ifodalaydi. Takrorlanuvchanlik bir xil sharoitda, ya'ni bir laboratoriyada, bir operator, bir asbob bilan qisqa vaqt ichida olingan natijalarning yaqinligi. Qayta ishlab chiqarilish esa laboratoriya, operator, asbob yoki vaqt o'zgarganda natijalarning yaqinligi [2, 3, 5].",
+    "Ikkala ko'rsatkich standart og'ish yoki nisbiy standart og'ish bilan ifodalanadi. Qayta ishlab chiqarilishdagi tarqalish takrorlanuvchanlikdagidan odatda katta bo'ladi. Laboratoriyalararo tajribalarni rejalashtirish va statistik tahlil qilish tartibi xalqaro standartlar seriyasida ishlab chiqilgan [2, 3, 5]."
+   ]
+  },
+  {
+   "heading": "To'g'rilik va aniqlik farqi",
+   "content": [
+    "O'lchash natijasi yuqori aniqlikka ega bo'lib, lekin to'g'ri bo'lmasligi mumkin: bunda natijalar bir-biriga yaqin, lekin haqiqiy qiymatdan bir yo'nalishda uzoqda. Teskarisi ham mumkin: o'rtacha to'g'ri, lekin tarqalish katta. Ikkala sifat bir vaqtda yaxshi bo'lganda usul ishonchli hisoblanadi [3, 5].",
+    "Shu sababli metrologik baholashda ikkalasi alohida tekshiriladi va ular yig'indisi umumiy noaniqlikka kiritiladi. Sanitariya laboratoriyasida bu muhim, chunki natija me'yor chegarasi bilan solishtirilib, huquqiy ahamiyatli qaror asosi bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Sezgirlik",
+   "content": [
+    "Sezgirlik signal o'zgarishining konsentratsiya o'zgarishiga nisbati, ya'ni kalibrlash grafigining og'ishi. U qanchalik katta bo'lsa, konsentratsiyaning kichik o'zgarishi ham signalda aniq seziladi. Sezgirlik jihoz, reagent va usul sharoitiga bog'liq bo'lib, kalibrlashda aniqlanadi [3, 4, 5].",
+    "Sezgirlik aniqlash chegarasidan farq qiladi: birinchisi signal kuchini, ikkinchisi signalning shovqindan ajralishini bildiradi. Yuqori sezgirlik past aniqlash chegarasini kafolatlamaydi, agar shovqin ham yuqori bo'lsa. Shu sababli ikkala ko'rsatkich birga baholanadi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Aniqlash va miqdoriy aniqlash chegaralari",
+   "content": [
+    "Aniqlash chegarasi moddaning mavjudligini bo'sh tajribadan ishonchli ajratish mumkin bo'lgan eng kichik miqdor. Miqdoriy aniqlash chegarasi esa qabul qilinadigan aniqlik va to'g'rilik bilan miqdoriy aniqlash mumkin bo'lgan eng kichik miqdor. Ikkinchisi doim birinchisidan yuqori [3, 5].",
+    "Ular bo'sh tajriba signalining tarqalishi yoki kalibrlash grafigi parametrlari asosida hisoblanadi va past konsentratsiyali namunalarda tajribada tekshiriladi. Sanitariya nazoratida usulning miqdoriy aniqlash chegarasi nazorat qilinadigan ruxsat etilgan darajadan past bo'lishi shart [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tanlovchanlik",
+   "content": [
+    "Tanlovchanlik usulning aniqlanadigan moddani boshqa tarkibiy qismlar ishtirokida ajratib aniqlash qobiliyati. Xromatografiyada u cho'qqilarning ajralishi, elektrokimyoda to'lqin potensiallari farqi, spektral usullarda to'lqin uzunligi tanlovi orqali ta'minlanadi [3, 5].",
+    "Tanlovchanlik xalaqit beruvchi moddalar qo'shilgan namunalar tahlil qilinib baholanadi. Natija xalaqit bermasa, usul tanlovchan hisoblanadi. Yetarli bo'lmasa, namunani tozalash, niqoblash yoki boshqa usul qo'llash lozim [3, 5]."
+   ]
+  },
+  {
+   "heading": "Chiziqlilik va ishlash diapazoni",
+   "content": [
+    "Chiziqlilik signalning konsentratsiyaga mutanosibligini ifodalaydi va kalibrlash grafigining qoldiqlari tahlili bilan tekshiriladi. Ishlash diapazoni usul qabul qilinadigan aniqlik, to'g'rilik va chiziqlilikni saqlaydigan pastki va yuqori konsentratsiyalar oralig'i [3, 5].",
+    "Diapazondan yuqori konsentratsiyali namuna suyultirilib qayta tahlil qilinadi. Pastki chegara miqdoriy aniqlash chegarasi bilan belgilanadi. Diapazon kutilayotgan namuna konsentratsiyalari va nazorat qilinadigan ruxsat etilgan daraja atrofini qamrashi kerak [1, 3]."
+   ]
+  },
+  {
+   "heading": "Usul barqarorligi",
+   "content": [
+    "Usulning barqarorligi tahlil sharoitidagi kichik o'zgarishlarga, masalan harorat, pH, reaktiv hajmi yoki vaqtga, natijaning sezgirligini ko'rsatadi. Laboratoriya usul validatsiyasida boshqariladigan parametrlarni o'zgartirib, usulning barqarorligini tekshiradi [1, 2].",
+    "Barqaror usul turli xodimlar va jihozlarda bir xil natija beradi, shu sababli u kundalik amaliyot uchun qulay. Barqarorlik past bo'lsa, usul sharoitini qat'iy nazorat qilish va tavsif hujjatida har bir bosqichni aniq yozish talab etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash noaniqligi",
+   "content": [
+    "Noaniqlik o'lchash natijasiga tegishli bo'lib, qiymatning tarqalishini xarakterlaydigan parametr. Sinov laboratoriyasi noaniqlikni baholashi shart, bunda namuna olishdagi hissalar ham tegishli usullardan foydalanib hisobga olinadi. Baholash uchun xalqaro uslubiy hujjatlar va laboratoriyalararo ma'lumotlar qo'llanadi [1, 2].",
+    "Noaniqlik qaror qabul qilishda hal qiluvchi: natija me'yor chegarasi yaqinida bo'lsa, noaniqlikni hisobga olmasdan muvofiqlik haqida xulosa chiqarib bo'lmaydi. Natija hisobotida noaniqlik qiymati va uning ishonchlilik darajasi ko'rsatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Metrologik izchillik",
+   "content": [
+    "Laboratoriya natijalarini hujjatlashtirilgan uzluksiz kalibrlash zanjiri orqali tegishli taqqoslash asosiga bog'lab, metrologik izchillikni ta'minlashi kerak. Zanjirning har bir bo'g'ini o'lchash noaniqligiga hissa qo'shadi. Taqqoslash asosi ko'pincha xalqaro o'lchov birliklari tizimi bo'ladi [1, 2].",
+    "Amalda bu asbob va o'lchov vositalarini muntazam kalibrlash, sertifikatlangan taqqoslash moddalaridan foydalanish va ularning hujjatlarini saqlashni anglatadi. Shu orqali turli laboratoriyalarning natijalari bir-biri bilan taqqoslanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xususiyatlarni baholash tartibi",
+   "content": [
+    "Metrologik xususiyatlar validatsiya rejasi asosida baholanadi: avval tanlovchanlik va chiziqlilik, so'ng aniqlash chegarasi, yaqinlik va aniqlik tekshiriladi. Har bir ko'rsatkich uchun qabul mezoni oldindan belgilanadi va tajriba natijasi shu mezon bilan solishtiriladi [1, 2, 3].",
+    "Natijalar hujjatlashtirilib, usul ma'lum maqsad uchun yaroqli yoki yaroqsiz deb baholanadi. Usul yoki sharoit o'zgarsa, validatsiya qisman yoki to'liq takrorlanadi. Shu tariqa metrologik xususiyatlar doimiy nazorat ostida bo'ladi va natijalar ishonchliligi saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tahlil usulining metrologik xususiyatlari to'g'rilik, aniqlik, sezgirlik, aniqlash chegarasi, tanlovchanlik, chiziqlilik, barqarorlik va noaniqlikni o'z ichiga oladi. Ular validatsiyada baholanib, natijalarning ishonchli va taqqoslanadigan bo'lishini ta'minlaydi; sanitariya nazoratida bu ruxsat etilgan darajaga muvofiqlik haqidagi qarorlarning asosidir [1, 2, 3, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Ukazatel' mezhgosudarstvennykh standartov, deystvuyushchikh na territorii Uzbekistana po sostoyaniyu na 01.02.2021, ch. 5 (GOST ISO 5725-1...6). xayrullokomilov.uz/kutubxona, material ID 1024, 2021.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2."
+ ]
+}
