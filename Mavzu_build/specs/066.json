@@ -1,0 +1,116 @@
+{
+ "number": 66,
+ "title": "66. Ichimlik suvi xavfsizligining bilvosita ko'rsatkichlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ichimlik suvining xavfsizligini baholashda to'g'ridan-to'g'ri xavf tug'diruvchi omillar bilan birga bilvosita ko'rsatkichlar ham qo'llanadi. Bilvosita ko'rsatkichlar suvdagi qo'zg'atuvchilarni emas, balki ifloslanish ehtimolini bildiruvchi umumlashgan belgilarni o'lchaydi [1, 2].",
+    "Ushbu mavzuda sanitariya-ko'rsatkich mikroorganizmlar, azot birikmalari, oksidlanuvchanlik, xloridlar, qoldiq xlor, umumiy mikrob soni va organoleptik belgilar, ularning ahamiyati hamda nazorat tartibi ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Bilvosita ko'rsatkich tushunchasi",
+   "content": [
+    "Har bir kasallik qo'zg'atuvchisini suvda alohida aniqlash qiyin va qimmat, shu sababli ifloslanishni ko'rsatuvchi umumiy belgilar tanlanadi. Agar bunday ko'rsatkich me'yordan oshsa, suv yaqinda yoki hozir ifloslangan deb qaraladi va qo'shimcha tekshirishlar o'tkaziladi [2, 3].",
+    "Bilvosita ko'rsatkichlar tez, arzon va massiv nazorat uchun qulay. Ular bevosita xavfni o'lchamaydi, shuning uchun natijalar boshqa ma'lumotlar va epidemiologik vaziyat bilan birga talqin qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sanitariya-ko'rsatkich bakteriyalar",
+   "content": [
+    "Umumiy koliform bakteriyalar (BGKP) ichimlik suvining 1 dm3 hajmida 3 tadan ko'p bo'lmasligi kerak, Escherichia coli esa 300 sm3 suvda aniqlanmasligi lozim. Bu bakteriyalar fekal ifloslanishning asosiy bilvosita belgisi hisoblanadi [1].",
+    "Kolifaglar 200 sm3 suvda aniqlanmasligi kerak, ular suvdagi viruslar mavjudligi uchun ko'rsatkich vazifasini o'taydi, chunki ular zararsizlantirishga chidamlilik jihatidan viruslarga yaqin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Umumiy mikrob soni",
+   "content": [
+    "Umumiy mikrob soni 1 sm3 suvda 100 dan oshmasligi kerak. Bu ko'rsatkich suvdagi mikroorganizmlarning umumiy miqdorini ko'rsatadi, uning oshishi suvning tozalash, zararsizlantirish yoki tarmoqda saqlanish sharoitlarining buzilganini bildiradi [1].",
+    "Umumiy mikrob soni tarmoqda ikkilamchi ifloslanishni va biologik qatlam rivojlanishini aniqlash uchun qulay. U mikroorganizmlar turini aniqlamaydi, shu sababli sanitariya-ko'rsatkich bakteriyalar bilan birga ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Azot birikmalari",
+   "content": [
+    "Ammoniy (2,0), nitritlar (3,0) va nitratlar (45 mg/dm3) organik moddalarning chirishi va ifloslanish muddatini bilvosita ko'rsatadi. Ammoniy va nitritlarning ko'pligi yangi ifloslanishdan, nitratlarning ko'pligi esa eski yoki o'g'itlar bilan bog'liq ifloslanishdan darak beradi [1, 3].",
+    "Azot birikmalari suv xlorlash jarayoniga ham ta'sir qiladi: ammoniy xloraminlar hosil qilib, zararsizlantirish samaradorligini pasaytiradi. Shu sababli bu ko'rsatkichlar nazorat dasturiga kiritiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Oksidlanuvchanlik",
+   "content": [
+    "Permanganat oksidlanuvchanligi suvdagi oson oksidlanuvchi organik moddalar miqdorini bilvosita bildiradi va ichimlik suvida 5,0 mg/dm3 dan oshmasligi kerak. Yuqori qiymat organik ifloslanish va oqova suvlar ta'sirini ko'rsatadi [1].",
+    "Oksidlanuvchanlik oshganda xlor sarfi ko'payadi va galoformlar hosil bo'lishi mumkin. Manbalar sinfi bo'yicha oksidlanuvchanlikning ruxsat etilgan qiymatlari 2, 5 va 10 (yer osti) hamda 7, 15 va 20 mg/dm3 (yer usti) dir [2]."
+   ]
+  },
+  {
+   "heading": "Xloridlar va sulfatlar",
+   "content": [
+    "Xloridlar (250/350) va sulfatlar (400/500 mg/dm3) tabiiy tarkibdan tashqari oqova suv ta'siri belgisi bo'lishi mumkin. Xloridlarning to'satdan oshishi siydik va oqova suvlar aralashganini bildirishi mumkin [1, 3].",
+    "Shu bilan birga minerallashuv va quruq qoldiq (1000/1500 mg/dm3) umumiy tuz yuklamasini ko'rsatadi. Bu belgilar yagona dalil emas, shu sababli boshqa ko'rsatkichlar bilan birga talqin qilinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Qoldiq xlor",
+   "content": [
+    "Qoldiq xlor miqdori zararsizlantirishning etarliligini bilvosita ko'rsatadi: erkin xlor 0,2–0,5 mg/dm3 (30 daqiqa aloqada), bog'langan xlor 0,8–1,2 mg/dm3 (60 daqiqa). Ozon qo'llanganda qoldiq ozon 0,1–0,3 mg/dm3 (12 daqiqa) bo'lishi kerak [1].",
+    "Tarmoq oxirida qoldiq xlor yo'qligi suv ikkilamchi ifloslanishi yoki xlor sarfi yuqori ekanini ko'rsatadi. Qoldiq xlor soatiga kamida bir marta nazorat qilinadi, shu sababli u eng tezkor bilvosita ko'rsatkich hisoblanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Organoleptik belgilar",
+   "content": [
+    "Ta'm, hid (2 ball), rang (20/25 gradus) va loyqalik (1,5/2,0 mg/dm3) suv sifatining oddiy lekin sezgir ko'rsatkichlari. Ularning o'zgarishi ko'pincha kimyoviy yoki biologik ifloslanishdan birinchi darak beradi [1].",
+    "Aholi suv sifatini aynan organoleptik belgilar orqali baholaydi, shu sababli ular suvga ishonch va undan foydalanish xohishini belgilaydi. Organoleptik shikoyatlar ko'pincha sanitariya tekshiruvi uchun asos bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Parazitologik va virusologik belgilar",
+   "content": [
+    "Ichimlik suvida parazit kistalari va gelmint tuxumlari 25 dm3 da bo'lmasligi kerak. Bu ko'rsatkich suvning parazitar xavfsizligini bilvosita tasdiqlaydi, ayniqsa yer usti manbalaridan olingan suv uchun [1].",
+    "Virusologik tekshirish katta hajmli namunalarni (5000–10000 sm3) talab qiladi va tashish 6 soatdan ko'p bo'lmasligi kerak. Shu sababli virus xavfi ko'pincha kolifaglar va zararsizlantirish rejimi bilan bilvosita baholanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Natijalarni majmuaviy talqin qilish",
+   "content": [
+    "Bilvosita ko'rsatkichlar alohida emas, majmua sifatida baholanadi. Masalan, ammoniy va BGKP birga ko'p bo'lsa, fekal ifloslanish ehtimoli yuqori, oksidlanuvchanlik ko'p bo'lib, xlor yo'q bo'lsa zararsizlantirish yetarli emas deb xulosa qilinadi [1, 2].",
+    "Chetlanish aniqlanganda takroriy namuna olinadi, manba va tarmoq tekshiriladi, suv xlorlash dozasi oshiriladi va zarur bo'lsa aholiga ogohlantirish beriladi. Natijalar jurnalda saqlanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Nazorat chastotasi",
+   "content": [
+    "Nazorat chastotasi aholi soniga bog'liq: tarmoqdan oyiga 2 dan 200 gacha namuna olinadi. Bilvosita ko'rsatkichlar har namunada o'lchanadi, qoldiq xlor esa tez-tez, soatiga kamida bir marta [1].",
+    "Yer usti manbalarida nazorat kuchaytiriladi, chunki ularning sifati tez o'zgaradi. Epidemik xavf yoki avariya holatlarida qo'shimcha namunalar olinadi va tahlil tezlashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tarmoqdagi ikkilamchi ifloslanish belgilari",
+   "content": [
+    "Tarmoqda suv sifati yomonlashishi quvurlar eskirishi, bosim pasayishi, teskari oqim va avariyalar sabab bo'lishi mumkin. Bunday holat qoldiq xlor kamayishi, loyqalik va mikrob soni ortishi bilan bilvosita seziladi [1, 4].",
+    "Quvurlar yuvilishi, tarmoq zararsizlantirilishi va nuqsonlarni tuzatish ikkilamchi ifloslanishni bartaraf etadi. Shu sababli tarmoq chekka nuqtalarida bilvosita ko'rsatkichlarni muntazam o'lchash zarur [1, 4]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya sifat nazorati",
+   "content": [
+    "Bilvosita ko'rsatkichlarni aniqlashda laboratoriya usullar sinovdan o'tgan, jihozlar kalibrovka qilingan va reaktivlar yaroqli bo'lishini ta'minlaydi. Parallel tahlillar va nazorat namunalari natijalar ishonchliligini tasdiqlaydi [1, 4].",
+    "Natijalar jurnalga to'liq yoziladi, chetlanishlar tahlil qilinadi va takroriy sinovlar o'tkaziladi. Sifat nazorati bo'yicha statistik ma'lumotlar vaqt davomida tendensiyani ko'rsatib, jarayon barqarorligini baholashga imkon beradi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ichimlik suvi xavfsizligining bilvosita ko'rsatkichlariga BGKP, kolifaglar, umumiy mikrob soni, ammoniy, nitrit va nitratlar, oksidlanuvchanlik, xloridlar, qoldiq xlor va organoleptik belgilar kiradi. Ular ifloslanish ehtimolini tez bildiradi va boshqa tadqiqotlar bilan birga baholanadi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "O'zMSt 134:2024. Markazlashtirilgan xo'jalik-ichimlik suvi bilan ta'minlash manbalari. Gigienik, texnik talablar va tanlash qoidalari. xayrullokomilov.uz/kutubxona, material ID 1036, 2024.",
+  "GOST 2874-82. Ichimlik suvi. xayrullokomilov.uz/kutubxona, material ID 1057, 1982.",
+  "GOST 31862-2012. Ichimlik suvi. Namuna olish. xayrullokomilov.uz/kutubxona, material ID 1013, 2012."
+ ]
+}

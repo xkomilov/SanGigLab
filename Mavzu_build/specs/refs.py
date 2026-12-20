@@ -105,3 +105,5 @@ R.update({
 R.update({'18164':"GOST 18164-72. Voda pit'yevaya. Metod opredeleniya sukhogo ostatka. xayrullokomilov.uz/kutubxona, material ID 984, 1972.",
 '4974':"GOST 4974-72. Voda pit'yevaya. Metody opredeleniya soderzhaniya margantsa. xayrullokomilov.uz/kutubxona, material ID 949, 1972.",
 '4389':"GOST 4389-72. Voda pit'yevaya. Metody opredeleniya soderzhaniya sul'fatov. xayrullokomilov.uz/kutubxona, material ID 948, 1972."})
+R.update({'1284':"Abdurahmonov Q.X., Irmatova A.B. Mehnat muhofazasi. O'quv qo'llanma. Toshkent: TDIU, 2015. xayrullokomilov.uz/kutubxona, material ID 1284.",
+'1280':"Mehnat muhofazasining umumiy talablari (yo'riqnoma). xayrullokomilov.uz/kutubxona, material ID 1280."})

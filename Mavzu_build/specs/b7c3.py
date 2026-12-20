@@ -1,0 +1,5 @@
+from mk import add
+add(66,"Tarmoqdagi ikkilamchi ifloslanish belgilari",["Tarmoqda suv sifati yomonlashishi quvurlar eskirishi, bosim pasayishi, teskari oqim va avariyalar sabab bo'lishi mumkin. Bunday holat qoldiq xlor kamayishi, loyqalik va mikrob soni ortishi bilan bilvosita seziladi [1, 4].",
+"Quvurlar yuvilishi, tarmoq zararsizlantirilishi va nuqsonlarni tuzatish ikkilamchi ifloslanishni bartaraf etadi. Shu sababli tarmoq chekka nuqtalarida bilvosita ko'rsatkichlarni muntazam o'lchash zarur [1, 4]."])
+add(66,"Laboratoriya sifat nazorati",["Bilvosita ko'rsatkichlarni aniqlashda laboratoriya usullar sinovdan o'tgan, jihozlar kalibrovka qilingan va reaktivlar yaroqli bo'lishini ta'minlaydi. Parallel tahlillar va nazorat namunalari natijalar ishonchliligini tasdiqlaydi [1, 4].",
+"Natijalar jurnalga to'liq yoziladi, chetlanishlar tahlil qilinadi va takroriy sinovlar o'tkaziladi. Sifat nazorati bo'yicha statistik ma'lumotlar vaqt davomida tendensiyani ko'rsatib, jarayon barqarorligini baholashga imkon beradi [1, 4]."])

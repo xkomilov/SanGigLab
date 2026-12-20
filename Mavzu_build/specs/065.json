@@ -1,0 +1,109 @@
+{
+ "number": 65,
+ "title": "65. Suv omborlaridagi suv sifatining organoleptik ko'rsatkichlarini sanab o'ting.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Suv omborlari va boshqa yer usti suv havzalari aholini ichimlik suvi bilan ta'minlash, dam olish va xo'jalik maqsadlarida ishlatiladi. Havzadagi suv sifatini baholashda organoleptik ko'rsatkichlar asosiy o'rin tutadi, chunki ular suvning ifloslanishini tez va oddiy usulda aniqlashga imkon beradi [1, 2].",
+    "Ushbu mavzuda suv omborlari suvining muallaq moddalar, suzuvchi qo'shimchalar, rang, hid, harorat, pH, minerallashuv va kislorod rejimi bo'yicha talablari, ularning gigienik ahamiyati hamda nazorat usullari ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Suv havzalari uchun talablar",
+   "content": [
+    "Yer usti suvlarini muhofaza qilish bo'yicha sanitariya qoidalari suv havzalarining tarkibi va xossalariga umumiy talablarni o'rnatadi. Talablar ikki toifaga bo'linadi: birinchi toifa ichimlik va xo'jalik maqsadlarida foydalaniladigan, ikkinchi toifa esa madaniy-maishiy va dam olish maqsadlarida foydalaniladigan suv havzalari [1].",
+    "Talablar nazorat kesimida, ya'ni oqova suv tushadigan joydan keyin yoki suv olish joyida baholanadi. Organoleptik ko'rsatkichlar kimyoviy va mikrobiologik ko'rsatkichlar bilan birga tahlil qilinadi, shu sababli natija majmuaviy talqin qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Muallaq moddalar",
+   "content": [
+    "Oqova suv tushishi yoki suvda ish olib borilishi natijasida kontrol kesimda muallaq moddalar miqdori tabiiy sharoitga nisbatan birinchi toifa uchun 0,25 mg/dm3 dan, ikkinchi toifa uchun 0,75 mg/dm3 dan ko'p oshmasligi kerak [1].",
+    "Past oqimli davrda muallaq moddalari 30 mg/dm3 dan ko'p bo'lgan havzalarda ularning ko'payishi 5 % chegarasida ruxsat etiladi. Cho'kish tezligi 0,4 mm/s (oqar havzalar) va 0,2 mm/s (suv omborlari) dan oshgan muallaq moddalar tashlanmasligi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Suzuvchi qo'shimchalar",
+   "content": [
+    "Suv yuzasida neft mahsulotlari, moylar, yog'lar pardasi va boshqa qo'shimchalar to'plamlari aniqlanmasligi kerak. Bunday pardalar suvga havo kirishini kamaytiradi, kislorod rejimini buzadi va suv yuzasi ko'rinishini yomonlashtiradi [1].",
+    "Suzuvchi qo'shimchalar vizual kuzatuv bilan aniqlanadi, shu sababli ular tezkor nazorat vositasi hisoblanadi. Neft mahsulotlari yo'qligi suv havzasi muhofazasining muhim ko'rsatkichi bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Rang",
+   "content": [
+    "Suv rangi ustun balandligi orqali baholanadi: birinchi toifada rang 20 sm li ustunda, ikkinchi toifada 10 sm li ustunda aniqlanmasligi kerak. Rang gumus moddalari, suvo'tlar, temir birikmalari va oqova suvlar ta'siridan paydo bo'ladi [1].",
+    "Rang suvning estetik ko'rinishini va zararsizlantirish jarayonini yomonlashtiradi. Rangli suvda xlor sarfi oshadi, galoformlar hosil bo'lish xavfi ortadi va aholida suvga nisbatan ishonchsizlik uyg'onadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hid va ta'm",
+   "content": [
+    "Suv hidi 2 balldan ortiq intensivlikda bo'lmasligi kerak: birinchi toifada to'g'ridan-to'g'ri va keyingi xlorlashdan so'ng, ikkinchi toifada to'g'ridan-to'g'ri aniqlanadigan hid hisobga olinadi. Ball shkalasi 0 dan 5 gacha [1].",
+    "Hid suvdagi organik moddalar chirishi, suvo'tlar, fenollar va nefit mahsulotlari bilan bog'liq. Hid sezgir ko'rsatkich bo'lib, ifloslanish boshlanganini erta ko'rsatadi, shu sababli u nazoratda doimo hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Harorat",
+   "content": [
+    "Oqova suv tashlangani sababli suvning yozgi harorati so'nggi 10 yildagi eng issiq oyning o'rtacha oylik haroratidan 3 °C dan ortiq oshmasligi kerak. Harorat o'zgarishi suv muhiti, kislorod eruvchanligi va hayot jarayonlariga ta'sir qiladi [1].",
+    "Yuqori harorat suvo'tlar ko'payishiga (gullash) va kislorod kamayishiga sabab bo'ladi. Shu sababli issiq oqovalar tashlanishi cheklanadi va havza harorati muntazam o'lchanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "pH va minerallashuv",
+   "content": [
+    "Suvning pH qiymati 6,5–8,5 oralig'idan chiqmasligi kerak. Minerallashuv 1000 mg/dm3 dan oshmasligi kerak, shu jumladan xloridlar 350, sulfatlar 500 mg/dm3 dan ko'p bo'lmasligi kerak. Bu ko'rsatkichlar suv ta'mi va umumiy tarkibini baholaydi [1].",
+    "pH o'zgarishi metallar eruvchanligiga va hayot jarayonlariga ta'sir qiladi. Yuqori minerallashuv suvning ta'mini yomonlashtiradi va uni ichimlik uchun tayyorlashni murakkablashtiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kislorod rejimi",
+   "content": [
+    "Erigan kislorod yilning istalgan davrida, soat 12 gacha olingan namunada, kamida 4 mg/dm3 bo'lishi kerak. Bu qiymat suv havzasining o'zini o'zi tozalash qobiliyatini va organik ifloslanish darajasini ko'rsatadi [1].",
+    "BPK va KPK ko'rsatkichlari ham nazorat qilinadi: BPK 20 °C da birinchi toifada 3, ikkinchi toifada 6 mgO2/dm3 dan oshmasligi, KPK birinchi toifada 15, ikkinchi toifada 30 mgO2/dm3 dan oshmasligi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Mikrobiologik va kimyoviy ko'rsatkichlar",
+   "content": [
+    "Organoleptik ko'rsatkichlar mikrobiologik va kimyoviy ko'rsatkichlar bilan birga baholanadi. Suvda ichak infeksiyalari qo'zg'atuvchilari bo'lmasligi kerak, kimyoviy moddalar esa ruxsat etilgan konsentratsiyadan oshmasligi lozim [1].",
+    "Termotolerant koliform bakteriyalar birinchi toifada 100 KOE/100 ml dan, umumiy koliform bakteriyalar 1000 KOE/100 ml dan, ikkinchi toifada 500 KOE/100 ml dan oshmasligi kerak. Kolifaglar 10 BOE/100 ml gacha ruxsat etiladi [1]."
+   ]
+  },
+  {
+   "heading": "Nazorat va namuna olish",
+   "content": [
+    "Suv omborlarida namuna olish joylari, ifloslantiruvchi moddalar ro'yxati va tadqiqotlar chastotasi hududiy sanitariya markazi bilan kelishiladi. Namuna olish va saqlash talablariga rioya qilinadi, ayniqsa organoleptik ko'rsatkichlar uchun namuna tezda tahlil qilinadi [1, 3].",
+    "Natijalar jurnalga yoziladi va havzaning holati dinamikada baholanadi. Chetlanish aniqlansa, ifloslantiruvchi manba qidiriladi va tuzatish choralari ko'riladi, suv olish to'xtatilishi ham mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Gigienik ahamiyat",
+   "content": [
+    "Organoleptik ko'rsatkichlar aholining suvdan foydalanish sharoitiga bevosita ta'sir qiladi: yoqimsiz hid, rang va suzuvchi pardalar suvdan foydalanishni cheklaydi va kasallanish xavfini oshiradi. Shu sababli ular sanitariya nazoratining birinchi bosqichi hisoblanadi [1, 2].",
+    "Suv omborlari ichimlik suvi manbai bo'lganda ushbu ko'rsatkichlar suv tozalash jarayonining murakkabligini belgilaydi: sifat yomon bo'lsa, ko'p reagent, ko'p xlor va qo'shimcha bosqichlar talab qilinadi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Namuna olish joylari va tahlil muddati",
+   "content": [
+    "Organoleptik ko'rsatkichlar uchun namunalar suv olish joyidan, oqova suv tushadigan joydan yuqorida va pastda olinadi. Suv yuzasi va chuqurlikdagi qatlamlardan alohida namunalar olish suv sifatining vertikal o'zgarishini baholashga yordam beradi [1, 3].",
+    "Hid, rang va loyqalik uchun tahlil iloji boricha namuna olingan kuni bajariladi, chunki saqlash davomida suvo'tlar va organik moddalar o'zgaradi. Sovuq joyda tashish va to'ldirilgan idishdan foydalanish natijaning to'g'riligini oshiradi [3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Suv omborlari suvining organoleptik ko'rsatkichlariga muallaq moddalar, suzuvchi qo'shimchalar, rang, hid, harorat, pH va minerallashuv kiradi. Hid 2 balldan, pH 6,5–8,5 oralig'idan, minerallashuv 1000 mg/dm3 dan oshmasligi kerak, suv yuzasida neft mahsulotlari pardasi bo'lmasligi lozim [1]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0172-06. O'zbekiston Respublikasi hududidagi yer usti suvlarini muhofaza qilishga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 934, 2006.",
+  "O'zMSt 134:2024. Markazlashtirilgan xo'jalik-ichimlik suvi bilan ta'minlash manbalari. Gigienik, texnik talablar va tanlash qoidalari. xayrullokomilov.uz/kutubxona, material ID 1036, 2024.",
+  "GOST 31862-2012. Ichimlik suvi. Namuna olish. xayrullokomilov.uz/kutubxona, material ID 1013, 2012.",
+  "SanPiN 0256-08. Markazlashtirilgan xo'jalik-ichimlik suv ta'minoti tizimlarida suv tayyorlash jarayonlariga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 821, 2008."
+ ]
+}

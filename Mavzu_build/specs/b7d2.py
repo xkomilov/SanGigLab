@@ -1,0 +1,5 @@
+from mk import add
+add(67,"Tiniqlash qurilmalari va ishlash tartibi",["Tiniqlash qurilmalari aralashtirgichlar, flokulyatsiya kameralari, cho'ktirgichlar va tez filtrlardan iborat. Suv ketma-ket shu bosqichlardan o'tadi va har bir bosqichda zarrachalar yo'q qilinadi. Qurilmalar suv sarfi va sifatiga mos hisoblanadi [3, 4].",
+"Ishlash tartibi suvning bosimi, oqim tezligi, reagent dozasi va filtrlash davomiyligini nazorat qilishni o'z ichiga oladi. Filtr yuvilgandan keyin dastlabki suv tashlab yuboriladi, shundan keyingina tarmoqqa beriladi [3, 4]."])
+add(67,"Tiniqlash samaradorligini baholash",["Samaradorlik tozalash oldidan va keyingi loyqalik hamda rang ko'rsatkichlarining farqi bilan baholanadi. Tozalangan suvda loyqalik 1,5 (2,0) mg/dm3, rang 20 (25) gradusdan oshmasligi kerak. Natijalar jurnalda saqlanadi va jarayon dinamikasi kuzatiladi [1, 2].",
+"Agar samaradorlik pasaysa, sabab qidiriladi: koagulyant dozasi, pH, harorat, filtrlash tezligi yoki filtrning holati tekshiriladi. Zarur bo'lsa, jarayon parametrlari tuzatiladi va suv qayta tahlil qilinadi [1, 3]."])

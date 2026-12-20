@@ -1,0 +1,118 @@
+{
+ "number": 63,
+ "title": "63. Ammoniy azotining ko'p bo'lishi nimadan dalolat beradi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ammoniy azoti suvdagi ammiak va ammoniy ionlarining azot miqdori bo'lib, suv ifloslanishining muhim sanitariya ko'rsatkichidir. Ichimlik suvida ammoniy 2,0 mg/dm3 dan oshmasligi kerak, uning ko'payishi suvda yaqinda organik moddalar chirishi va ifloslanish bo'lganini bildiradi [1, 2].",
+    "Ushbu mavzuda ammoniy azotining kelib chiqishi, azot almashinuvidagi o'rni, uning ko'payishi nimadan dalolat berishi, nitrit va nitratlar bilan bog'liqlik, aniqlash, baholash va nazorat choralari ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Azot birikmalari davri",
+   "content": [
+    "Suvdagi organik azot chirish jarayonida avval ammiak va ammoniy ioniga, so'ng nitritlarga va oxirida nitratlarga aylanadi. Bu jarayon nitrifikatsiya deyiladi va kislorod ishtirokida bakteriyalar yordamida amalga oshadi [2, 3].",
+    "Azot birikmalarining nisbati ifloslanish muddatini baholashga imkon beradi: ammoniy ko'p, nitrit va nitrat kam bo'lsa, ifloslanish yangi; nitratlar ko'p bo'lsa, ifloslanish eski, jarayon tugagan deb baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ammoniy azotining kelib chiqishi",
+   "content": [
+    "Ammoniy suvga fekal va maishiy oqovalar, hayvon chiqindilari, o'g'itlar va sanoat chiqindilari bilan tushadi. Shuningdek, tuproqdagi organik moddalar chirishi va yer osti suvlarida qaytarilish jarayonlari ham ammoniy hosil qiladi [2, 3].",
+    "Yer osti suvlarida ammoniy tabiiy ham bo'lishi mumkin, masalan kislorod yetishmaydigan chuqur qatlamlarda. Shu sababli natija geologik sharoit va boshqa ko'rsatkichlar bilan birga talqin qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ammoniy ko'pligi nimadan dalolat beradi",
+   "content": [
+    "Suvda ammoniy azoti miqdorining yuqori bo'lishi yaqinda sodir bo'lgan fekal yoki organik ifloslanishdan, ya'ni oqova suv, kanalizatsiya yoki hayvonlar chiqindisi suvga tushganidan darak beradi. Bunday suvda mikroblar va yuqumli kasallik qo'zg'atuvchilari bo'lishi ehtimoli yuqori [1, 2].",
+    "Shu sababli ammoniy ichimlik suvi ifloslanishining bevosita bo'lmasa-da, muhim bilvosita ko'rsatkichi hisoblanadi. U bakteriologik tahlil bilan birga baholanadi va ifloslanish manbaini topishga yo'naltiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nitritlar va nitratlar bilan bog'liqlik",
+   "content": [
+    "Ammoniy bilan birga nitritlarning yuqori bo'lishi jarayon davom etayotganini bildiradi. Nitritlar 3,0 mg/dm3 dan oshmasligi kerak va ular nitrifikatsiyaning oraliq mahsuloti. Nitritlar yuqori bo'lsa, suvda ifloslanish yaqin deb baholanadi [1, 3].",
+    "Nitratlar 45 mg/dm3 dan oshmasligi kerak. Ammoniy yo'q, nitrit yo'q, nitratlar ko'p bo'lsa, ifloslanish eski va suv o'zini tozalagan deb tushuniladi, biroq o'g'itlar ta'siri ham ehtimol [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan miqdor",
+   "content": [
+    "Ichimlik suvi talablarida ammoniy 2,0 mg/dm3 gacha ruxsat etiladi. Bu qiymat toksikologik ko'rsatkichlar guruhiga kiradi, ya'ni ammoniy sog'liq uchun ham, ham suv xlorlash jarayoni uchun ahamiyatli [1].",
+    "Yer usti suvlarida ammoniy tabiiy fon qiymatidan oshsa, suv havzasining ifloslanishi to'g'risida xulosa qilinadi. Suv havzalari uchun ammoniy tuzli azot bo'yicha alohida me'yorlar ham mavjud va ular ifloslantiruvchi moddalar ro'yxatiga kiritilgan [3]."
+   ]
+  },
+  {
+   "heading": "Xlorlashga ta'siri",
+   "content": [
+    "Ammoniy xlor bilan reaksiyaga kirishib, xloraminlar hosil qiladi. Xloraminlar bog'langan xlorni tashkil etadi, ular sekin ta'sir qiladi va kuchsiz zararsizlantiruvchi. Shu sababli ammoniy ko'p suvda erkin xlor ko'p sarflanadi [1, 4].",
+    "Bog'langan xlor miqdori 0,8–1,2 mg/dm3 oralig'ida bo'lishi kerak. Ammoniy miqdori yuqori suvda xlor dozasini oshirish talab qilinadi va zararsizlantirish jarayoni murakkablashadi, shu sababli xlorlashdan oldin ammoniy aniqlanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Sog'liq uchun ahamiyati",
+   "content": [
+    "Ammoniy o'zi past toksik, biroq uning ko'pligi fekal ifloslanish va yuqumli kasalliklar xavfini bildiradi. Ichak infeksiyalari, gepatit A va parazit kasalliklari bunday suv orqali tarqalishi mumkin [2, 3].",
+    "Ammoniy yuqori konsentratsiyada ta'm va hidni yomonlashtiradi, suvda bakteriyalar ko'payishiga sharoit yaratadi va tarmoqda biologik qatlam hosil bo'lishiga olib keladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlash usuli",
+   "content": [
+    "Ammoniy azoti fotometrik usulda, ya'ni Nessler reaktivi bilan aniqlanadi: ammoniy ioni reaktiv bilan sariq-jigarrang birikma hosil qiladi va uning intensivligi o'lchanadi. Aralashmalarni ajratish uchun namuna oldindan tozalanadi [5].",
+    "Kalsiy va magniy tuzlari reaktiv bilan cho'kma beradi, shuning uchun segnet tuzi qo'shiladi. Temir, sulfidlar va xlor ham natijani buzadi, ular oldindan chiqarib tashlanadi, kalibrovka esa ammoniy xloridning standart eritmalari bilan bajariladi [5]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va saqlash",
+   "content": [
+    "Ammoniyni aniqlash uchun namuna olingan kunning o'zida tahlil qilinishi kerak, chunki ammoniy tez o'zgaradi. Saqlash zarur bo'lsa, namuna sulfat kislota bilan konservatsiya qilinadi va 4 °C haroratda saqlanadi [6].",
+    "Namuna olish idishi toza bo'lishi va namunaning laboratoriyaga tezda yetkazilishi kerak. Namunada qoldiq xlor bo'lsa, u natriy tiosulfat bilan bog'lanadi, aks holda ammoniy xloraminga aylanadi [6]."
+   ]
+  },
+  {
+   "heading": "Natijalarni talqin qilish",
+   "content": [
+    "Ammoniy natijalari tahlil qilinganda boshqa ko'rsatkichlar ham hisobga olinadi: nitritlar, nitratlar, xloridlar, oksidlanuvchanlik va mikrobiologik natijalar. Ammoniy va xloridlar birga yuqori bo'lsa, fekal ifloslanish ehtimoli kuchayadi [2, 3].",
+    "Yer osti suvlarida tabiiy ammoniy bilan ifloslanishni ajratish uchun bakteriologik ko'rsatkichlar va suv qatlamining holati tekshiriladi. Takroriy namunalar olinib, tendensiya baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Choralar",
+   "content": [
+    "Ammoniy yuqori bo'lsa, ifloslanish manbai aniqlanadi va bartaraf etiladi: kanalizatsiya, hojatxona va chiqindi joylarining suv manbaiga yaqinligi tekshiriladi, quduq va quvurlar sanitariya holatida bo'lishi ta'minlanadi [3, 6].",
+    "Suvni tozalash uchun aeratsiya, biologik nitrifikatsiya, ion almashinuvi va xlorlash qo'llanadi. Tozalangan suv takroriy tahlildan o'tkaziladi va natijalar talabga mos bo'lgandan keyingina aholiga beriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Hududiy nazorat va monitoring",
+   "content": [
+    "Ammoniy azoti manbada, tozalash inshootidan keyin va tarmoqda kuzatiladi. Tarmoq nuqtalaridan namunalar aholi soniga mos miqdorda olinadi, natijalar mikrobiologik ko'rsatkichlar bilan solishtiriladi va chetlanishlar jurnalga yoziladi [1, 6].",
+    "Ammoniy to'satdan oshganda manba, quvurlar va rezervuarlar tekshiriladi, ichki va tashqi ifloslanish yo'llari aniqlanadi. Takroriy namunalar olinadi va tozalash jarayoniga o'zgarish kiritiladi, tiklangan suv sifati yana tahlil qilinadi [1, 6]."
+   ]
+  },
+  {
+   "heading": "Quduq va markazlashmagan ta'minot",
+   "content": [
+    "Markazlashmagan ta'minotda, ya'ni quduq va buloqlarda, ammoniy ko'pincha hojatxona, go'ng va chiqindi joylariga yaqinlik tufayli oshadi. Quduq atrofi muhofaza zonasi bilan o'ralishi va suv sifati davriy tekshirilishi kerak [3, 4].",
+    "Aholiga ammoniy yuqori suvni ichimlik uchun ishlatmaslik, qaynatish va xlorlash tushuntiriladi. Quduq tozalanadi, zararsizlantiriladi va tahlil takrorlanadi; natija talabga mos bo'lmasa, boshqa manba tanlanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ammoniy azotining ko'p bo'lishi suvda yaqinda sodir bo'lgan fekal yoki organik ifloslanishdan dalolat beradi, shuning uchun u ichimlik suvi xavfsizligining bilvosita ko'rsatkichi hisoblanadi. Ichimlik suvida ammoniy 2,0 mg/dm3 dan oshmasligi kerak, uni nitritlar, nitratlar va mikrobiologik natijalar bilan birga baholash lozim [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "GOST 2874-82. Ichimlik suvi. xayrullokomilov.uz/kutubxona, material ID 1057, 1982.",
+  "SanPiN 0172-06. O'zbekiston Respublikasi hududidagi yer usti suvlarini muhofaza qilishga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 934, 2006.",
+  "SanPiN 0256-08. Markazlashtirilgan xo'jalik-ichimlik suv ta'minoti tizimlarida suv tayyorlash jarayonlariga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 821, 2008.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "GOST 31862-2012. Ichimlik suvi. Namuna olish. xayrullokomilov.uz/kutubxona, material ID 1013, 2012."
+ ]
+}
