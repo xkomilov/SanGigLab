@@ -1,0 +1,121 @@
+{
+ "number": 36,
+ "title": "36. Ichimlik suvida ftorni aniqlash uchun qanday reaktivlar ishlatiladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ftor ichimlik suvida eng muhim mikroelementlardan biri: uning kam bo'lishi tish kariyesini ko'paytiradi, ortiqcha bo'lishi esa tish va suyak fluorozini keltirib chiqaradi. Shu sababli ftor miqdori ichimlik suvini muntazam tekshirishning majburiy ko'rsatkichlari qatoriga kiradi.",
+    "Ushbu mavzuda ftorni aniqlashning asosiy usullari (ion-selektiv elektrod va fotometrik usul), ularda ishlatiladigan reaktivlar, standart eritmalar, namunani tayyorlash, xalaqit beruvchi omillar, kalibrlash va xavfsizlik choralari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Ftor ionini aniqlashda ikki usul keng qo'llanadi. Ion-selektiv elektrod usulida lantan ftorid elektrodi, ionli kuchni va pH ni bir xillashtiruvchi bufer eritma (TISAB: atsetat yoki sitrat buferi, NaCl) va natriy ftorid standart eritmasi ishlatiladi. Fotometrik usulda alizarin-kompleksonat yoki sirkoniy-alizarin reaktivlari qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ion-selektiv elektrod usuli",
+   "content": [
+    "Ftorli elektrod potensiali eritmadagi ftor ioni faolligining logarifmiga chiziqli bog'liq. Elektrod va solishtirish elektrodi ionomerga ulanib, standart va tekshiriladigan eritmalarda potensial o'lchanadi. Usul tezkor, rang va loyqalikka sezgir emas, shuning uchun suv tahlilida keng tarqalgan [1, 3]."
+   ]
+  },
+  {
+   "heading": "TISAB buferi",
+   "content": [
+    "Umumiy ionli kuchni sozlovchi bufer (TISAB) ftor tahlilida muhim: u barcha eritmalarda ionli kuch va pH ni bir xil ushlaydi (pH 5–5,5), ftorning H+ bilan birikib HF hosil qilishini va alyuminiy, temir kabi ionlar bilan komplekslarini bartaraf qiladi. Tarkibi: sirka kislota, natriy xlorid, natriy sitrat va natriy gidroksid [1, 2]."
+   ]
+  },
+  {
+   "heading": "Fotometrik usul",
+   "content": [
+    "Alizarin-kompleksonat usulida alizarin kompleksoni va lantan (III) tuzi hosil qilgan qizil kompleks ftor ishtirokida ko'k rangli uch komponentli kompleksga aylanadi. Rang o'zgarishi ftor konsentratsiyasiga mutanosib bo'lib, 620 nm atrofida optik zichlik o'lchanadi. Sirkoniy-alizarin usulida esa ftor rangni kamaytiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Fotometrik usul reaktivlari",
+   "content": [
+    "Alizarin-kompleksonat usuli uchun alizarin kompleksoni eritmasi, lantan nitrat yoki xlorid eritmasi, atsetat buferi, atseton yoki dimetilformamid (rang barqarorligi uchun) hamda ftor standart eritmasi kerak bo'ladi. Reaktivlar analitik toza bo'lishi va suv distillangan, ftordan xoli bo'lishi lozim [1, 2]."
+   ]
+  },
+  {
+   "heading": "Standart eritma tayyorlash",
+   "content": [
+    "Asosiy ftor standart eritmasi 120 °C da quritilgan natriy ftoriddan tayyorlanadi: 2,21 g NaF distillangan suvda eritilib, 1 dm3 gacha suyultirilsa, 1 mg/cm3 ftor saqlaydi. Ishchi eritmalar uni ketma-ket suyultirish bilan olinadi. Eritmalar polietilen idishda saqlanadi, chunki ftor shishaga ta'sir qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namunani tayyorlash",
+   "content": [
+    "Suv namunasi polietilen idishga olinadi. Loyqa suv filtrlanadi. Elektrod usulida namuna va TISAB teng nisbatda (masalan, 1:1) aralashtiriladi. Fotometrik usulda esa rangli va loyqa namunalar distillash yoki ion almashinuvi bilan tayyorlanadi. Temperatura standart va namunada bir xil bo'lishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash",
+   "content": [
+    "Kalibrlash uchun ftorning bir necha ma'lum konsentratsiyali eritmalari (masalan, 0,1; 1; 10 mg/dm3) tayyorlanib, potensial yoki optik zichlik o'lchanadi. Elektrod usulida potensialning logarifmik konsentratsiyaga bog'liqlik grafigi tuziladi; elektrod og'ishi 10 barobar o'zgarishga taxminan 55–59 mV bo'lishi lozim [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlash tartibi",
+   "content": [
+    "Namuna stakanda magnit aralashtirgich ustida aralashtiriladi, elektrod tushirilib, ko'rsatkich barqarorlashgach potensial o'qiladi va grafik bo'yicha konsentratsiya topiladi. Har namunadan keyin elektrod distillangan suv bilan chayilib, qog'oz bilan ehtiyotkor quritiladi. Parallel aniqlashlar bajarilib, o'rtacha qiymat olinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xalaqit beruvchi omillar",
+   "content": [
+    "Ftor aniqlashga alyuminiy, temir (III), kremniy va fosfat ionlari kompleks hosil qilib xalaqit beradi, yuqori pH esa gidroksid ioni ta'sirida elektrodni buzadi. TISAB bu ionlarni bog'laydi. Fotometrik usulda xlor, alyuminiy, temir, fosfat va sulfatning katta miqdori xalaqit beradi, shuning uchun distillash qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan miqdor",
+   "content": [
+    "Ichimlik suvida ftor miqdori me'yor chegarasida bo'lishi kerak: kam bo'lsa, kariyesdan himoya yetarli bo'lmaydi, ortiq bo'lsa, fluoroz xavfi oshadi. Natija ichimlik suvi sifatiga oid qonuniy ko'rsatkichlar bilan solishtiriladi va iqlim sharoitiga qarab baholanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Elektrodni parvarishlash",
+   "content": [
+    "Ftorli elektrod ishlatilgandan so'ng distillangan suv bilan yuviladi, uzoq saqlashda quruq holda ushlanadi. Uning sezgirligi pasaysa, kristall yuzasi yumshoq mato yoki maxsus pasta bilan ehtiyotkorlik bilan tozalanadi. Elektrodni qattiq narsalar bilan tirnash, kuchli kislotada ushlab qo'yish mumkin emas [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Har bir tahlil seriyasida bo'sh tajriba, nazorat eritmasi va parallel namunalar bajariladi. Kalibrlash har kuni yoki namunalar partiyasi boshlanishida qayta tekshiriladi. Qo'shimcha qo'shish usuli bilan tiklanish aniqlanib, usulning aniqligi baholanadi. Natijalar jurnalda saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik choralari",
+   "content": [
+    "Natriy ftorid zaharli modda, shuning uchun u bilan ishlaganda qo'lqop, xalat va ko'zoynak ishlatiladi, chang qoplamaydigan ehtiyot choralariga amal qilinadi. Ftorid kislotasi yoki uning bug'lari bilan ishlash alohida ehtiyotkorlikni talab qiladi. Chiqindi eritmalar alohida idishga yig'iladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijani rasmiylashtirish",
+   "content": [
+    "Bayonnomada namuna olish joyi va sanasi, usul nomi, asbob, kalibrlash ma'lumotlari, topilgan konsentratsiya (mg/dm3), ruxsat etilgan oraliq bilan taqqoslash va xulosa yoziladi. Elektron o'lchashda elektrod og'ishi va bufer tarkibi ham qayd etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ftorning gigiyenik ahamiyati",
+   "content": [
+    "Ichimlik suvidagi ftor miqdori aholining tish sog'lig'iga bevosita ta'sir qiladi. Ftor yetarli bo'lmagan hududlarda kariyes ko'p uchraydi, ortiqcha bo'lgan joylarda esa tishlarda dog'lar va suyak o'zgarishlari kuzatiladi. Shu sababli ftor monitoringi umumiy suv sifatini baholashning bir qismi sifatida muntazam o'tkaziladi [1, 2].",
+    "Iqlim ham ftor iste'moliga ta'sir qiladi: issiq hududlarda aholi ko'proq suv ichadi, shuning uchun suv bilan tushadigan ftor ko'payadi. Shu bois suvda ruxsat etilgan ftor miqdori hududning iqlim sharoitiga qarab farqlanishi mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ichimlik suvida ftorni aniqlash uchun ion-selektiv elektrod usulida ftorli elektrod, TISAB buferi va natriy ftorid standart eritmalari, fotometrik usulda esa alizarin-kompleksonat, lantan tuzi, atsetat buferi va ftor standart eritmalari ishlatiladi. Natija kalibrlash grafigi bo'yicha topiladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zDSt 950-2011. Ichimlik suvi. Gigienik talablar va sifat nazorati. xayrullokomilov.uz/kutubxona, material ID 1045, 2011.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "GOST 31862-2012. Ichimlik suvi. Namuna olish. xayrullokomilov.uz/kutubxona, material ID 1013, 2012."
+ ]
+}

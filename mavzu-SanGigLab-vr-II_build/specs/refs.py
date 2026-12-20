@@ -193,3 +193,7 @@ R.update({
 'rd186':"RD 52.04.186-89. Atmosfera ifloslanishini nazorat qilish bo'yicha qo'llanma. meganorm.ru/Index1/44/44486.htm (veb-manba, bo'limlari tekshirilmagan).",
 'g17231':"GOST 17.2.3.01-86. Tabiatni muhofaza qilish. Atmosfera. Aholi punktlari havosi sifatini nazorat qilish qoidalari. meganorm.ru (veb-manba, matni tekshirilmagan).",
 })
+R.update({
+'rd824':"RD 52.04.824-2015. Atmosfera havosidagi formaldegid massa konsentratsiyasi (fenilgidrazin, fotometrik usul). meganorm.ru/mega_doc/norm/metodika/2/rd_52_04_824-2015_rukovodyashchiy_dokument_massovaya.html (veb-manba, to'liq matni tekshirilmagan).",
+'rd823':"RD 52.04.823-2015. Atmosfera havosidagi formaldegid massa konsentratsiyasi (atsetilatseton, fotometrik usul). meganorm.ru (veb-manba, to'liq matni tekshirilmagan).",
+})

@@ -1,0 +1,127 @@
+{
+ "number": 37,
+ "title": "37. Simobni aniqlash uchun qanday yutuvchan eritma ishlatiladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Simob eng zaharli og'ir metallardan biri bo'lib, uning bug'lari havoda, laboratoriya xonalarida va ishlab chiqarishda to'planishi mumkin. Havodagi simobni aniqlash uchun namuna olishda bug'ni yutuvchi eritma yoki sorbentda ushlab qolish talab qilinadi, shu sababli yutuvchi eritma tanlash usulning asosiy qismidir.",
+    "Ushbu mavzuda simob bug'ini yutuvchi eritmalar, ularning ishlash prinsipi, tayyorlash, namuna olish tartibi, aniqlash usullari va xavfsizlik choralari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Havodagi simob bug'ini yutish uchun odatda sulfat kislotali kaliy permanganat eritmasi (kuchli oksidlovchi), shuningdek yodli yoki yod monoxloridli eritma qo'llanadi. Oksidlovchi simobni ionli shaklga o'tkazib, eritmada ushlab qoladi. Keyin simob sovuq bug' atom-absorbsion usul yoki fotometrik usul bilan aniqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Simobning havodagi shakli",
+   "content": [
+    "Metall simob xona haroratida ham bug'lanadi, bug'i hidsiz va ko'rinmaydi, shu sababli uni sezgi bilan aniqlab bo'lmaydi. Bug' nafas orqali organizmga o'tib, asab, buyrak va ichak tizimini zararlaydi. Havoda simob atom holatida bo'lgani uchun ushlab qolish uchun uni oksidlash yoki amalgama hosil qilish kerak [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yutuvchi eritma prinsipi",
+   "content": [
+    "Yutuvchi eritma simob bug'ini ikki yo'l bilan ushlaydi: oksidlovchi (permanganat, yod) Hg0 ni Hg2+ ga aylantiradi yoki kompleks hosil qiladi, ioni esa eritmada barqaror qoladi. Eritma kislotali bo'lganda simobning bug'lanib ketishi kamayadi. Havo yutgichdan mayda pufakchalar bilan o'tadi, bu aloqa yuzasini oshiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Permanganatli eritma",
+   "content": [
+    "Sulfat kislotali kaliy permanganat yutuvchi eritmasi odatda 0,01–0,05 mol/dm3 KMnO4 va 1–10 % H2SO4 aralashmasidan tayyorlanadi. Simob bug'i permanganat bilan oksidlanib, eritmada Hg2+ shaklida qoladi. Namuna olingach, ortiqcha permanganat gidroksilamin yoki oksalat kislota bilan qaytariladi va simob aniqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yodli va yod monoxloridli eritma",
+   "content": [
+    "Yod monoxlorid (ICl) eritmasi simob bug'ini yaxshi yutadi, chunki kuchli oksidlovchi va simob bilan barqaror kompleks hosil qiladi. Kaliy yodid va yod aralashmasi ham ishlatilishi mumkin. Bunday eritmalar permanganatga nisbatan barqaror, yorug'likdan himoyalangan idishda saqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sorbentli usullar",
+   "content": [
+    "Eritma o'rniga sorbentlar, masalan, oltin yoki kumush qoplamali sorbent, yodlangan ko'mir yoki mis yodidli naychalar ishlatiladi: simob ularda amalgama yoki birikma shaklida ushlanib qoladi. Ushlangan simob qizdirib, atom-absorbsion analizatorga yuboriladi. Bu usul qulay va tezkor [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Havo aspirator yordamida bir yoki ikki ketma-ket yutgichdan o'tkaziladi. Havo tezligi o'rtacha 0,5–1 dm3/min, hajm esa kutilayotgan konsentratsiyaga qarab tanlanadi. Ikkinchi yutgich birinchisi yutib ulgurmagan simobni nazorat qiladi. Havo harorati, bosimi va hajmi yoziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Eritmani tayyorlash",
+   "content": [
+    "Yutuvchi eritma analitik toza reaktivlar va simobdan xoli suvda tayyorlanadi, chunki reaktivlar tarkibidagi simob izlari bo'sh tajriba ko'rsatkichini oshiradi. Eritma ishlatishdan oldin tayyorlanadi yoki qisqa muddat saqlanadi, chunki permanganat yorug'likda va organik moddalar ta'sirida parchalanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Sovuq bug' usuli",
+   "content": [
+    "Sovuq bug' atom-absorbsion usulida eritmadagi Hg2+ qalay (II) xlorid yoki natriy borgidrid bilan Hg0 ga qaytariladi, inert gaz (havo yoki argon) uni kyuvetaga o'tkazadi va 253,7 nm da yutilish o'lchanadi. Usul juda sezgir, nanogramm darajadagi simobni aniqlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Fotometrik usul",
+   "content": [
+    "Fotometrik usulda simob ditizon bilan to'q sariq rangli kompleks hosil qiladi, kompleks xloroformda ajratilib, optik zichlik o'lchanadi. Bu usul kamroq sezgir va xalaqitlarga moyil, shu sababli hozir sovuq bug' usuli afzal ko'riladi. Ditizon va xloroform bilan ishlash ehtiyotkorlik talab qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash",
+   "content": [
+    "Kalibrlash simobning standart eritmasi bilan bajariladi: simob (II) xlorid yoki nitratdan asosiy eritma tayyorlanib, ishchi eritmalar kislotali muhitda suyultiriladi. Yutuvchi eritma bilan bir xil matritsada kalibrlash grafigi qurilib, analitik signal bilan konsentratsiya bog'lanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Hisoblash",
+   "content": [
+    "Havodagi simob konsentratsiyasi C = m / V0 formulasi bilan hisoblanadi: m — aniqlangan simob massasi (mkg), V0 — normal sharoitga qayta hisoblangan havo hajmi (m3). Natija mkg/m3 yoki mg/m3 birligida yoziladi va havo uchun ruxsat etilgan konsentratsiya bilan solishtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xalaqit beruvchi omillar",
+   "content": [
+    "Aniqlashga namuna olishda havodagi namlik, kimyoviy moddalar (xlor, vodorod sulfid, organik bug'lar) va yutuvchi eritma bilan reaksiyaga kiruvchi aralashmalar xalaqit beradi. Bo'sh tajriba, qo'shimcha qo'shish va ikkinchi yutgich bilan nazorat bu xalaqitlarni baholashga yordam beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Simob bilan ishlash xavfsizligi",
+   "content": [
+    "Simob va uning birikmalari bilan ishlash tortma shkafda, qo'lqop va himoya vositalarida bajariladi. Simob to'kilgan joy zudlik bilan demerkurizatsiya qilinadi: tomchilar yig'ilib, yopiq idishga solinadi, yuza maxsus eritma yoki oltingugurt kukuni bilan ishlanadi. Simob changyutgich yoki supurgi bilan yig'ilmaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Chiqindilarni yo'q qilish",
+   "content": [
+    "Simob saqlovchi yutuvchi eritmalar va reaktivlar umumiy kanalizatsiyaga tashlanmaydi, ular alohida yopiq idishlarda yig'iladi va xavfli chiqindi sifatida mutaxassis tashkilotga topshiriladi. Idish yorlig'iga tarkibi va xavf belgisi yoziladi. Chiqindilar hisobi jurnalda yuritiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijalarni rasmiylashtirish",
+   "content": [
+    "Bayonnomada namuna olish joyi, vaqti, havo hajmi, yutuvchi eritma tarkibi, usul nomi, kalibrlash, topilgan konsentratsiya va ruxsat etilgan qiymat bilan taqqoslash yoziladi. Chetlanishlar aniqlansa, simob manbai qidiriladi va demerkurizatsiya chora-tadbirlari rejalashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Simobli termometr va uskunalar manbai",
+   "content": [
+    "Laboratoriya va tibbiyot muassasalarida simob manbai ko'pincha sinib ketgan termometrlar, manometrlar va simobli lampalar hisoblanadi. Hatto oz miqdor simob ham yopiq xonada havoni ruxsat etilgan darajadan ortiq ifloslantirishi mumkin, shuning uchun darhol demerkurizatsiya o'tkaziladi [1, 3].",
+    "Demerkurizatsiyadan so'ng havo namunasi olinib, simob bug'ining qoldiq konsentratsiyasi aniqlanadi. Xona ruxsat etilgan darajaga erishmaguncha foydalanishga topshirilmaydi va shamollatish davom ettiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Simob bug'ini aniqlash uchun odatda sulfat kislotali kaliy permanganat yoki yod monoxlorid yutuvchi eritmalari ishlatiladi; ular simobni ionli shaklga o'tkazib ushlab qoladi, keyin u sovuq bug' atom-absorbsion yoki fotometrik usulda aniqlanadi. Namuna olishda ikki yutgich, bo'sh tajriba va xavfsizlik choralari talab qilinadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Demerkurizatsiya pomeshcheniy. xayrullokomilov.uz/kutubxona, material ID 1884.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "SanPiN 0053-23. O'zbekiston hududidagi aholi yashash punktlarining atmosfera havosidagi zararli moddalar, produtsent mikroorganizmlar va ularning komponentlarining ruxsat etilgan konsentratsiyalari. xayrullokomilov.uz/kutubxona, material ID 628, 2023."
+ ]
+}

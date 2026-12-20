@@ -1,0 +1,121 @@
+{
+ "number": 38,
+ "title": "38. Atmosfera havosidagi formaldegidni aniqlash uchun havo necha daqiqa tortiladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Formaldegid atmosfera havosining muhim ifloslantiruvchisi bo'lib, u yog'ochga ishlov berish, polimer, mebel va kimyo sanoati, shuningdek avtotransport chiqindilaridan tushadi. Uning ta'siri ko'z va nafas yo'llarini bezovta qiladi, shuning uchun havodagi konsentratsiya muntazam nazorat qilinadi.",
+    "Ushbu mavzuda formaldegid uchun havo namunasini olish vaqti, bu vaqtni belgilovchi omillar (hajm, tezlik, aniqlash chegarasi, ruxsat etilgan konsentratsiya turi), namuna olish tartibi va natijalarni hisoblash yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Havo tortish vaqti usulga va kerakli hajmga bog'liq: odatda bir martalik namuna uchun 20–30 daqiqa tortiladi. Misol uchun fenilgidrazin usulida 20 dm3, atsetilatseton usulida 60 dm3 havo o'tkaziladi; ularni 1–3 dm3/min tezlikda o'tkazish 20–30 daqiqa vaqtni beradi. Aniq vaqt tanlangan usul bayoniga qarab olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Vaqt, hajm va tezlik bog'liqligi",
+   "content": [
+    "Tortish vaqti t = V / v formulasi bilan topiladi: V — kerakli havo hajmi (dm3), v — aspiratsiya tezligi (dm3/min). Masalan, 20 dm3 havoni 1 dm3/min tezlikda o'tkazish uchun 20 daqiqa, 60 dm3 ni 2 dm3/min tezlikda o'tkazish uchun 30 daqiqa kerak. Vaqt hajm va tezlikning natijasi hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna olish rejimi turlari",
+   "content": [
+    "Atmosfera havosi uchun bir martalik (maksimal) va o'rtacha sutkalik ruxsat etilgan konsentratsiyalar mavjud. Bir martalik konsentratsiyani baholash uchun namuna 20–30 daqiqa davomida olinadi, o'rtacha sutkalik konsentratsiya uchun esa uzoqroq (bir necha soat yoki sutka) davomida, ko'pincha bir necha qisqa namunalarni birlashtirib olinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlash chegarasiga ta'siri",
+   "content": [
+    "Formaldegid atmosfera havosida ruxsat etilgan konsentratsiyaning ulushlarida (taxminan 0,01 mg/m3 atrofida) uchraydi. Aniqlash chegarasiga yetish uchun yetarli hajm o'tkazilishi lozim: vaqt qisqa bo'lsa, eritmada modda kam to'planadi va usul sezgirligi yetmaydi. Shuning uchun hajm oldindan hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yutuvchi eritma",
+   "content": [
+    "Formaldegid bug'i havo oqimi bilan yutgichdagi eritmaga o'tadi. Yutuvchi eritma sifatida usulga qarab distillangan suv, fenilgidrazin yoki atsetilatseton reagentli eritma ishlatiladi. Yutgich sifati yutish samaradorligini belgilaydi: samaradorlik past bo'lsa, formaldegid o'tib ketadi va natija kam chiqadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ikki yutgich sxemasi",
+   "content": [
+    "Yutilish to'liqligini tekshirish uchun ikki yutgich ketma-ket ulanadi: birinchi yutgich asosiy miqdorni, ikkinchisi o'tib ketgan qismini ushlaydi. Ikkinchi yutgichdagi formaldegid miqdori birinchidagiga nisbatan kam bo'lishi kerak. Samaradorlik past bo'lsa, tortish tezligi kamaytiriladi yoki yutgich o'zgartiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish joyi",
+   "content": [
+    "Atmosfera havosi namunasi nafas olish zonasi balandligida (1,5–2 m) olinadi, sanoat manbaidan turli masofalarda va shamol yo'nalishiga qarab tanlanadi. Namuna olish joyi imoratlar va yo'llardan ta'sirlanmagan bo'lishi kerak. Har namunada shamol, harorat va havo bosimi qayd etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tortish tezligini nazorat qilish",
+   "content": [
+    "Aspirator tezligi rotametr yoki reometr bilan o'lchanadi va namuna olish davomida doimiy ushlab turiladi. Tezlik oshib ketsa, yutgichda aloqa vaqti kamayadi va yutilish pasayadi. Tezlik namuna olishdan oldin va keyin tekshiriladi, o'rtacha qiymat hisobga olinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Havo hajmini normal sharoitga keltirish",
+   "content": [
+    "Tortilgan havo hajmi harorat va bosim ta'sirida o'zgaradi, shu sababli u normal sharoit (0 °C, 101,3 kPa) uchun qayta hisoblanadi: V0 = V · 273 · P / ((273 + t) · 101,3), bu yerda t — harorat (°C), P — bosim (kPa). Formaldegid konsentratsiyasi shu hajm asosida topiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna saqlash",
+   "content": [
+    "Formaldegid o'z-o'zidan o'zgarishi mumkin, shuning uchun reagent bilan to'plangan namuna tez laboratoriyaga yetkaziladi va ko'rsatilgan muddatda tahlil qilinadi. Sorbent yoki eritma namunasi yorug'lik va issiqlikdan himoyalanadi, idish zich yopiladi, yorliqda namuna olish vaqti va hajmi yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tahlil usullari",
+   "content": [
+    "Formaldegid fotometrik usullar bilan aniqlanadi: xromotrop kislota, fenilgidrazin, atsetilatseton (Nash reaktivi) yoki MBTH reaktivi. Xromotrop kislota usulida konsentrlangan sulfat kislotada binafsha rangli birikma hosil bo'ladi va optik zichlik o'lchanadi. Usul tanlanishiga qarab namuna olish vaqti va hajmi ham o'zgaradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xalaqit beruvchi omillar",
+   "content": [
+    "Atmosfera havosida boshqa aldegidlar, fenollar va azot oksidlari ham bo'lishi mumkin; ular reaktivlar bilan rang hosil qilib, xalaqit beradi. Shuning uchun tanlovchan usul tanlanadi, bo'sh tajriba va maydon nazorat namunasi qo'shiladi. Namlik va harorat ham yutilish samaradorligiga ta'sir qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Namuna olishda maydon bo'sh namuna (yutgich tashilib, havo o'tkazilmaydi), parallel namuna va ikkinchi yutgich ishlatiladi. Laboratoriyada kalibrlash grafigi, bo'sh tajriba va nazorat eritmasi bilan tekshiriladi. Natijaning takrorlanuvchanligi baholanib, chetlanishlar hujjatlashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik choralari",
+   "content": [
+    "Formaldegid zaharli va allergen modda, bug'i bilan ishlash tortma shkafda, qo'lqop, ko'zoynak va xalatda bajariladi. Konsentrlangan kislotalar bilan ehtiyotkorlik bilan ishlanadi. Maydonda reaktivli yutgichlar yopiq holda tashiladi va to'kilishdan himoya qilinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni rasmiylashtirish",
+   "content": [
+    "Dalolatnomaga namuna olish vaqti, davomiyligi, tezligi, hajmi, harorat, bosim va shamol ma'lumotlari, bayonnomaga esa tahlil usuli, konsentratsiya va ruxsat etilgan qiymat bilan taqqoslash yoziladi. Davomiylik qisqa bo'lsa, natija bir martalik konsentratsiya bilan baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qisqa va uzoq namuna olish farqi",
+   "content": [
+    "Qisqa muddatli namuna (20–30 daqiqa) manba yaqinidagi eng yuqori konsentratsiyani tutib olish uchun qulay. Uzoq muddatli (soatlar) namuna esa o'rtacha ta'sirni aks ettiradi va aholi uchun surunkali xavfni baholashda ishlatiladi. Har ikki holatda ham vaqt hisobot hujjatida yoziladi [1, 3].",
+    "Namuna olish davomiyligi uzaygan sari konsentratsiyaning tebranishi tekislanadi, shuning uchun qisqa va uzoq namunalar natijalari bir-biriga to'g'ridan-to'g'ri o'xshamaydi. Taqqoslashda har doim davomiylikka mos ruxsat etilgan qiymat tanlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Atmosfera havosidagi formaldegidni aniqlashda bir martalik namuna uchun havo odatda 20–30 daqiqa tortiladi; bu vaqt usulga bog'liq kerakli hajm (20–60 dm3) va tezlikdan (1–3 dm3/min) kelib chiqadi. Vaqt t = V / v formulasi bilan topiladi va aniq qiymat tanlangan usul bayonida tekshiriladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "RD 52.04.824-2015. Atmosfera havosidagi formaldegid massa konsentratsiyasi (fenilgidrazin, fotometrik usul). meganorm.ru/mega_doc/norm/metodika/2/rd_52_04_824-2015_rukovodyashchiy_dokument_massovaya.html (veb-manba, to'liq matni tekshirilmagan).",
+  "RD 52.04.823-2015. Atmosfera havosidagi formaldegid massa konsentratsiyasi (atsetilatseton, fotometrik usul). meganorm.ru (veb-manba, to'liq matni tekshirilmagan).",
+  "RD 52.04.186-89. Atmosfera ifloslanishini nazorat qilish bo'yicha qo'llanma. meganorm.ru/Index1/44/44486.htm (veb-manba, bo'limlari tekshirilmagan)."
+ ]
+}

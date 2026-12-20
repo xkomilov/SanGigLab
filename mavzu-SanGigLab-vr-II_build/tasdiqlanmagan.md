@@ -28,3 +28,14 @@
 - 028: namuna olish tomoni (shamol ostida) — RD 52.04.186-89 va GOST 17.2.3.01-86 veb-katalog; bo'limlari ko'rilmadi; 1,5–2 m balandlik tasdiqlanmagan.
 - 029: nitrat 45,0 mg/dm3 — O'zDSt 950:2011 (ID 1045) va O'zMSt 133:2024 (ID 1035); nazorat davriyligi jadvali OCR dan (aniqligi cheklangan).
 - 030: MRK turlari va qo'llanishi umumiy gigiyena bilimiga asoslangan.
+
+## 031–040
+- 031: usul tanlash bo'yicha umumiy ma'lumot; GOST/RD matnlari o'qilmagan (veb-manba).
+- 032: shisha/elektron termometr turlari va ±0,5 °C aniqlik — umumiy bilim, normativ hujjat bilan tasdiqlanmagan.
+- 033: hisob (40 g/dm3) — kimyoviy hisob; K koeffitsient oralig'i (0,95–1,05) umumiy amaliyot.
+- 034: 18 °C (kutubxona, SHNQ 2.08.05-23 5-ilova, ID 2756) tasdiqlangan; 18–25 °C va tarozi xonasi 20±2 °C, namlik 40–60 % — umumiy amaliyot, tasdiqlanmagan.
+- 035: temir uchun 0,3 mg/dm3 chegara umumiy ma'lumot; to'lqin uzunliklari va standart eritma tarkibi umumiy usul bayoni, aniq GOST matni o'qilmagan.
+- 036: TISAB tarkibi, NaF 2,21 g/dm3, 55–59 mV og'ish — umumiy analitik amaliyot; GOST matni o'qilmagan.
+- 037: yutuvchi eritma (KMnO4+H2SO4, ICl), tezlik 0,5–1 dm3/min — veb-qidiruvda aniq MU topilmadi; umumiy amaliyot.
+- 038/039: formaldegid namuna olish vaqti (20–30 min) va tezligi (0,5–3 dm3/min): faqat RD 52.04.824-2015 (20 dm3) va RD 52.04.823-2015 (60 dm3) hajmlari veb-manbadan; xromotrop kislota MU topilmadi — tasdiqlanmagan.
+- 040: melamin DKM «ruxsat etilmaydi» (SanPiN 0214-06 qo'shimcha 1, kutubxona ID 802) tasdiqlangan; model muhitlar va sinov sharoitlari umumiy bilim, tasdiqlanmagan.
