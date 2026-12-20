@@ -1,0 +1,127 @@
+{
+ "number": 71,
+ "title": "71. Simobni aniqlash uchun qanday eritma ishlatiladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Simobni suv, oziq-ovqat, biologik muhit (siydik, qon) va ish zonasi havosida aniqlash uchun umumiy uslubiy yondashuv bir xil: simob avval ionli shaklga o'tkaziladi, eritmaga olinadi va keyin sovuq bug' usulida yoki fotometrik usulda o'lchanadi. Bu ketma-ketlikda har bir bosqich o'z eritmasini talab qiladi.",
+    "Ushbu mavzuda simobni aniqlashda qo'llanadigan eritmalar: namunani parchalovchi (oksidlovchi) aralashma, ortiqcha oksidlovchini bartaraf etuvchi eritma, qaytaruvchi eritma, kalibrlash va nazorat eritmalari, shuningdek ularning tayyorlanishi, saqlanishi va xavfsizlik choralari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Simobni aniqlashda to'rt guruh eritma ishlatiladi: namunani minerallashtiruvchi aralashma (nitrat va sulfat kislota, kaliy permanganat yoki persulfat), ortiqcha permanganatni qaytaruvchi eritma (gidroksilamin gidroxlorid), simobni Hg0 ga qaytaruvchi eritma (qalay (II) xlorid xlorid kislotada yoki natriy borgidrid) va simobning standart eritmalari (nitrat kislotali muhitda simob (II) tuzlari) [1, 2]."
+   ]
+  },
+  {
+   "heading": "Simob shakllari",
+   "content": [
+    "Simob suvda va oziq-ovqatda noorganik (Hg2+) va organik (metilsimob) shaklda uchraydi. Umumiy simobni aniqlash uchun barcha shakllar kuchli oksidlovchi bilan Hg2+ ga o'tkaziladi. Metilsimob alohida aniqlanishi kerak bo'lsa, xromatografik usul qo'llanadi, chunki u oksidlanishdan oldin ajratiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namunani parchalovchi aralashma",
+   "content": [
+    "Namuna konsentrlangan nitrat va sulfat kislotalar aralashmasi bilan, kaliy permanganat yoki kaliy persulfat qo'shib, sovuq yoki sekin qizdirib parchalanadi. Natijada organik moddalar oksidlanib, simob Hg2+ ga aylanadi va eritmada qoladi. Qizdirish simob yo'qotilishining oldini olish uchun reflyuks yoki yopiq sistemada olib boriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kaliy permanganat eritmasi",
+   "content": [
+    "Kaliy permanganat (5 % li suvli eritma) kuchli oksidlovchi: simobning barcha shakllarini Hg2+ ga o'tkazadi va organik moddalarni parchalaydi. Eritma yangi tayyorlanadi, chunki yorug'likda parchalanadi. Ortiqcha permanganat keyingi bosqichda gidroksilamin bilan qaytariladi, aks holda qaytaruvchi ishlamaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ortiqcha oksidlovchini bartaraf etish",
+   "content": [
+    "Parchalashdan so'ng eritma rangi (binafsha yoki jigarrang) permanganat qoldig'ini ko'rsatadi. Uni yo'qotish uchun 10–20 % li gidroksilamin gidroxlorid (yoki natriy xlorid-gidroksilamin sulfat) eritmasi rangsizlanguncha qo'shiladi. Eritma rangsiz bo'lgach, simobni qaytarishga o'tiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qaytaruvchi eritma",
+   "content": [
+    "Sovuq bug' usulida Hg2+ metall simobgacha qaytariladi: 10 % li qalay (II) xlorid eritmasi xlorid kislotada yoki natriy borgidrid eritmasi (ishqoriy muhitda) qo'llanadi. Qaytarilgan simob atomlari havo yoki argon oqimi bilan o'lchash kyuvetasiga olib boriladi va 253,7 nm da yutilishi o'lchanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Standart eritmalar",
+   "content": [
+    "Asosiy standart eritma simob (II) xlorid yoki nitratdan tayyorlanadi: aniq tortim nitrat kislotali suvda kaliy dixromat (stabilizator) bilan eritiladi va 1 mg/cm3 gacha yetkaziladi. Ishchi eritmalar uni suyultirish bilan olinadi. Past konsentratsiyali eritmalar tez beqaror bo'ladi, shu sababli kunda yangi tayyorlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Stabilizatsiya",
+   "content": [
+    "Simob eritmalari idish devoriga adsorbsiya bo'lishi va uchib ketishi mumkin. Shu sababli standart eritmalar kislotali muhitda (1 mol/dm3 HNO3) va oksidlovchi stabilizator (K2Cr2O7 yoki KMnO4) bilan, shisha yoki politetraftoretilen idishda saqlanadi. Suv namunalari ham olingan zahoti kislotalanib saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Suv namunalari uchun",
+   "content": [
+    "Suvda simob uchun namuna shisha yoki polietilen idishga olinib, nitrat kislota va kaliy dixromat bilan konservatsiya qilinadi, so'ngra permanganat-persulfat bilan oksidlanadi. Ichimlik suvida simob miqdori juda kichik bo'ladi (mkg/dm3 ning ulushlari), shuning uchun sovuq bug' usulining yuqori sezgirligi zarur [1, 3]."
+   ]
+  },
+  {
+   "heading": "Oziq-ovqat va biologik namunalar",
+   "content": [
+    "Oziq-ovqat (baliq, go'sht, don) va biologik namunalar (siydik, qon, soch) nitrat kislota bilan mikroto'lqinli yoki issiq plitada parchalanadi. Natijada hosil bo'lgan eritma yuqoridagi tartibda qaytarilib o'lchanadi. Baliqda simob metilsimob shaklida ko'p, shu sababli umumiy simob nazorati baliq mahsulotlari uchun muhim [2, 3]."
+   ]
+  },
+  {
+   "heading": "Havo va yuzalar uchun",
+   "content": [
+    "Havoda simob bug'i yutuvchi eritma (sulfat kislotali permanganat yoki yod monoxlorid) yoki oltin sorbentda ushlanadi; yuzalardan simob changi namlangan filtr yoki sorbent bilan olinadi. Demerkurizatsiyadan keyin yuzani tekshirish uchun maxsus suvlar va havo namunalari ishlatiladi. Havo namunalarini olish tartibi alohida mavzuda yoritilgan [1, 2]."
+   ]
+  },
+  {
+   "heading": "Demerkurizatsiya eritmalari",
+   "content": [
+    "Simob to'kilganda yuzani zararsizlantirish uchun temir (III) xlorid, kaliy permanganat (kislotali), natriy tiosulfat, polisulfid, xlorli ohak, natriy gipoxlorit kabi eritmalar ishlatilishi mumkin. Ularning har birining kamchiligi bor: noto'liq aylantirish, korroziya yoki toksiklik. Bu eritmalar simobni aniqlash uchun emas, balki uni zararsizlantirish uchun [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash",
+   "content": [
+    "Kalibrlash grafigi 0; 0,1; 0,2; 0,5; 1,0 mkg simobni saqlovchi standartlar bilan tuziladi. Ular namuna bilan bir xil sharoitda parchalanib, qaytarilib o'lchanadi. Optik signal va simob massasi o'rtasidagi bog'lanish chiziqli bo'lishi kerak. Bo'sh tajriba reaktivlar tarkibidagi simob izlarini hisobga oladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Reaktivlarning tozaligi",
+   "content": [
+    "Simob juda kam miqdorda aniqlanadi, shu sababli kislotalar, suv va boshqa reaktivlar simobdan xoli (yuqori tozalikdagi) bo'lishi shart. Idishlar nitrat kislotada ivitib yuviladi. Laboratoriya havosidagi simob bug'lari ham namunalarni ifloslantirishi mumkin, shuning uchun toza xonada ishlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Natija mg/kg (oziq-ovqat), mg/dm3 (suv) yoki mkg/m3 (havo) birligida hisoblanadi va ruxsat etilgan darajalar bilan taqqoslanadi. Masalan, tabiiy mineral suv uchun 0,001 mg/dm3, oziq-ovqat tuzi uchun 0,1 mg/kg daraja amal qiladi. Natija o'lchash noaniqligi bilan baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik choralari",
+   "content": [
+    "Simob va uning tuzlari juda zaharli: ishda tortma shkaf, qo'lqop, ko'zoynak va xalat ishlatiladi. Kuchli kislotalar va permanganat bilan ehtiyotkorlik talab etiladi. Simob saqlovchi chiqindilar alohida idishlarga yig'iladi, kanalizatsiyaga tashlanmaydi. Simob to'kilsa, demerkurizatsiya darhol bajariladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Sovuq bug' analizatori va eritmalar",
+   "content": [
+    "Zamonaviy simob analizatorida eritmalar avtomatik dozalanadi: nasos namuna va qaytaruvchi eritmani aralashtirib, gaz-suyuqlik ajratgichga uzatadi, simob bug'i detektorga o'tadi. Eritma konsentratsiyalari (masalan, SnCl2 yoki NaBH4 foizi) asbob bayonida beriladi va ularga rioya qilish kerak [1, 2].",
+    "Qaytaruvchi eritma har kuni yangi tayyorlanadi, chunki qalay (II) xlorid havoda oksidlanadi, natriy borgidrid esa suvda sekin parchalanadi. Eritma tarkibida simob izlari bo'lmasligi uchun toza reaktivlar ishlatiladi va nazorat bo'sh tajriba o'tkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Simobni aniqlashda nitrat-sulfat kislotali oksidlovchi aralashma (permanganat yoki persulfat bilan), ortiqcha oksidlovchini yo'qotuvchi gidroksilamin eritmasi, qaytaruvchi eritma (qalay (II) xlorid yoki natriy borgidrid) hamda kislotali muhitda barqarorlashtirilgan simob standart eritmalari ishlatiladi. Havo uchun esa sulfat kislotali permanganat yoki yod monoxlorid yutuvchi eritmalar qo'llanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Demerkurizatsiya pomeshcheniy. xayrullokomilov.uz/kutubxona, material ID 1884.",
+  "Codex Alimentarius. Oziq-ovqat va ozuqalardagi ifloslantiruvchilar va toksinlar bo'yicha umumiy standart. xayrullokomilov.uz/kutubxona, material ID 1337.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}

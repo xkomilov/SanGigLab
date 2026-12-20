@@ -1,0 +1,127 @@
+{
+ "number": 80,
+ "title": "80. Havodan namuna olish bir vaqtning o'zida nechta nuqtada amalga oshiriladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Atmosfera havosidan namuna olishda nuqtalar soni natijaning vakilligiga bevosita ta'sir qiladi: bir nuqtada olingan namuna butun hududni ifodalamaydi. Shu sababli namuna olish bir necha nuqtada bir vaqtning o'zida o'tkaziladi, shunda ifloslanish tarqalishi va manba ta'siri baholanadi.",
+    "Ushbu mavzuda bir vaqtda namuna olish nuqtalari soni, ularni tanlash mezonlari, fon va ta'sir nuqtalari, masofa bo'yicha joylashuv, sinxron namuna olishning ahamiyati va kuzatuv postlari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Bir vaqtda namuna olinadigan nuqtalar soni yagona raqam bilan belgilanmaydi: u tekshiruv maqsadiga, manba turiga, hudud kattaligiga va shamol sharoitiga bog'liq. Odatda kamida ikki nuqta (fon va ta'sir zonasi) tanlanadi, manba atrofida esa shleyf o'qi bo'ylab 2–4 va undan ko'p nuqta qo'shiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nega bir nechta nuqta kerak",
+   "content": [
+    "Bir nuqtadagi natija faqat shu joydagi konsentratsiyani ko'rsatadi. Ifloslanish manbadan masofa va shamol yo'nalishiga qarab o'zgaradi, shuning uchun bir nechta nuqtada olingan natijalar tarqalishni, eng yuqori konsentratsiya joyini va manba hissasini baholashga imkon beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Fon va ta'sir nuqtalari",
+   "content": [
+    "Eng kam nuqtalar to'plami: fon nuqtasi (manbadan shamol esayotgan tomonda) va ta'sir nuqtasi (shamol ostida). Ularni bir vaqtda o'lchash manba hissasini aniqlashga imkon beradi, chunki meteorologik sharoit ikkala nuqtada ham bir xil bo'ladi. Vaqt farqi bo'lsa, taqqoslash noto'g'ri bo'lishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shleyf o'qi bo'ylab nuqtalar",
+   "content": [
+    "Manbadan turli masofalarda (masalan, 2–3 yoki undan ko'p) nuqta tanlanadi, shunda konsentratsiyaning masofa bo'yicha o'zgarishi, eng yuqori qiymat va aholi yashash joyidagi daraja aniqlanadi. Nuqtalar soni manba balandligi va ta'sir zonasi uzunligiga bog'liq, baland quvur uchun ko'proq [2, 3]."
+   ]
+  },
+  {
+   "heading": "Shleyf kengligi bo'yicha nuqtalar",
+   "content": [
+    "Shamol yo'nalishi o'zgarishi mumkinligi sababli o'q bo'ylab nuqtalardan tashqari, uning ikki yon tomonida ham qo'shimcha nuqtalar qo'yiladi. Bu shleyf kengligini va uning siljishini aniqlash imkonini beradi, shuningdek bir nuqtadagi o'lchash shamol o'zgarishi tufayli yo'qolib ketishidan himoya qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Shahar kuzatuv postlari",
+   "content": [
+    "Shahar bo'ylab doimiy postlar soni aholi soniga va ifloslanish darajasiga qarab belgilanadi: katta shaharlarda ko'proq post bo'ladi. Postlar shahar turli xususiyatli hududlarida (sanoat, transport, turar-joy, fon) joylashtiriladi. Aniq me'yoriy sonlarni tegishli meteorologik yo'riqnomadan olish kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sinxron namuna olish",
+   "content": [
+    "Bir necha nuqtada bir vaqtning o'zida namuna olish uchun har bir nuqtada alohida namuna olish asbobi (aspirator) yoki bir xil tuzilgan asboblar to'plami ishlatiladi. Namuna olish boshlanishi va tugashi vaqti va davomiyligi barcha nuqtalarda bir xil bo'ladi. Shu usul solishtirma natija beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Qancha asbob kerak",
+   "content": [
+    "Nuqtalar soni mavjud asboblar va xodimlar soniga ham bog'liq. Ko'chma laboratoriya yoki bir nechta aspirator va namuna olish guruhlari bo'lsa, ko'proq nuqtada sinxron namuna olinadi. Resurslar yetarli bo'lmasa, avvalo fon va ta'sir nuqtalari, so'ng qo'shimcha nuqtalar tanlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Meteorologik sharoit",
+   "content": [
+    "Namuna olish davomida shamol tezligi va yo'nalishi, harorat, bosim va namlik barcha nuqtalarda yoki namuna olishga yaqin joyda qayd etiladi. Bir vaqtda o'lchangan natijalar meteorologik sharoit bilan birga baholanadi. Sharoit o'zgarsa, nuqtalar siljitiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna olish vaqti va davomiyligi",
+   "content": [
+    "Namuna olish bir vaqtda boshlanadi va bir xil davom etadi: qisqa muddatli (20–30 daqiqa) yoki o'rtacha sutkalik (bir sutka mobaynida). Qisqa muddatli natijalar eng yuqori bir martalik konsentratsiya bilan, sutkalik natijalar esa o'rtacha sutkalik ruxsat etilgan konsentratsiya bilan solishtiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aholi joylashgan hududlar",
+   "content": [
+    "Sanitariya nazorati uchun aholi yashash hududida, sanitariya himoya zonasi chegarasida va eng yaqin turar-joyda albatta namuna nuqtasi tanlanadi. Maktab, bog'cha va shifoxona yaqinida qo'shimcha nuqtalar bo'lishi mumkin. Bu nuqtalar aholi ta'sirini to'g'ridan-to'g'ri baholaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nuqtalarni tanlash mezonlari",
+   "content": [
+    "Mezonlar: manba turi (nuqtaviy, chiziqli, maydon), shamol atirguli, rel'ef, binolar, aholi joylashuvi, ifloslantiruvchining turi va tekshiruv maqsadi. Nuqtalar ochiq, vakillik qiladigan joyda, to'siqlardan uzoqda va doimiy kirish imkoni bo'lgan joyda tanlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni solishtirish",
+   "content": [
+    "Bir vaqtda olingan natijalar xaritada nuqtalar bo'yicha ko'rsatiladi, shu orqali ifloslanish tarqalishi ko'rinadi. Ta'sir nuqtalari natijasidan fon qiymati ayiriladi va manba hissasi aniqlanadi. Natija ruxsat etilgan konsentratsiya bilan taqqoslanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xatolar manbalari",
+   "content": [
+    "Xatolar: nuqtalar sonining yetarli bo'lmasligi, namuna olishning bir vaqtda o'tkazilmasligi, shamol yo'nalishini hisobga olmaslik, fon nuqtasining noto'g'ri tanlanishi, asboblar farqi (kalibrlanmagan aspiratorlar) va meteorologik ma'lumotlarning yozilmasligi. Bu natijalarning vakilligini pasaytiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Aspiratorlarni kalibrlash",
+   "content": [
+    "Barcha nuqtalarda bir xil sarf bilan namuna olish uchun aspiratorlar oldindan kalibrlanadi va sarf tezligi namuna olishdan oldin va keyin tekshiriladi. Sarfdagi farq natijalarni solishtirib bo'lmaydigan qiladi. Kalibrlash natijalari jurnalga yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik va tashkiliy jihatlar",
+   "content": [
+    "Namuna olish guruhlari aloqa vositalari orqali kelishiladi, boshlanish va tugash vaqti yagona belgilanadi. Xodimlar ishlash joyiga mos himoya vositalaridan foydalanadi. Hududga kirish ruxsati va ish xavfsizligi qoidalari oldindan kelishiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Nuqtalar sonini rejalashtirish",
+   "content": [
+    "Nuqtalar soni reja bosqichida belgilanadi va sanitariya xizmati bilan kelishiladi. Reja xaritada nuqtalar, ularning koordinatalari, namuna olish vaqti va asboblarni ko'rsatadi. Dastlabki tanlov keyin natijalarga qarab aniqlashtiriladi [1, 2].",
+    "Agar tekshiruv natijalari ifloslanish tarqalishining kutilganidan farq qilishini ko'rsatsa, qo'shimcha nuqtalar qo'shiladi. Reja o'zgarishlari yozib boriladi va keyingi o'lchashlarda hisobga olinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Havodan bir vaqtda namuna olinadigan nuqtalar soni qat'iy yagona emas: kamida fon va ta'sir nuqtalari, manba atrofida esa shleyf o'qi va uning yon tomonlarida bir nechta qo'shimcha nuqta tanlanadi. Nuqtalar soni maqsad, manba turi va meteorologik sharoitga bog'liq, namuna olish sinxron va bir xil usulda o'tkaziladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0350-17. O'zbekiston Respublikasi aholi punktlari atmosfera havosini muhofaza qilish bo'yicha sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 748, 2017.",
+  "SanPiN 0293-11. O'zbekiston Respublikasi hududida aholi punktlari atmosfera havosidagi ifloslantiruvchi moddalarning ruxsat etilgan konsentratsiyalari ro'yxati. xayrullokomilov.uz/kutubxona, material ID 696, 2011.",
+  "RD 52.04.186-89. Atmosfera ifloslanishini nazorat qilish bo'yicha qo'llanma. meganorm.ru/Index1/44/44486.htm (veb-manba, bo'limlari tekshirilmagan)."
+ ]
+}

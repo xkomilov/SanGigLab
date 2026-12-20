@@ -1,0 +1,133 @@
+{
+ "number": 76,
+ "title": "76. Havodan namuna olishda shamol tezligi va yo'nalishini aniqlash uchun nima ishlatiladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Atmosfera havosidan namuna olishda shamol tezligi va yo'nalishi eng muhim meteorologik ko'rsatkichlardan hisoblanadi: ifloslantiruvchi moddalarning tarqalishi, konsentratsiyaning joylashuvi va namuna olish nuqtalarini to'g'ri tanlash aynan shu ko'rsatkichlarga bog'liq.",
+    "Ushbu mavzuda shamol tezligi va yo'nalishini o'lchaydigan asboblar (anemometrlar, flyuger, shamol o'lchagichlar, meteostansiyalar), ularning ishlash prinsipi, o'lchash tartibi, namuna olishda yozib borish va xatolar manbalari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Shamol tezligini o'lchash uchun anemometrlar (kosachali, qanotli yoki issiqlik anemometri, shuningdek ultratovushli shamol o'lchagichlar), shamol yo'nalishini aniqlash uchun esa flyuger (shamol ko'rsatkichi, Vild flyugeri) va kompas ishlatiladi. Zamonaviy portativ meteostansiyalar tezlik, yo'nalish, harorat va namlikni birdaniga o'lchaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shamolning ahamiyati",
+   "content": [
+    "Shamol tezligi qancha katta bo'lsa, ifloslantiruvchi moddalar shuncha ko'proq suyultiriladi va uzoqqa tarqaladi, past tezlikda (shtil) esa manba yaqinida to'planadi. Yo'nalish ifloslanish tarqalish o'qi (quyidagi) tomonini ko'rsatadi. Shu sababli namuna olish nuqtalari shamol yo'nalishiga qarab tanlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kosachali anemometr",
+   "content": [
+    "Kosachali (Robinson) anemometri vertikal o'qda aylanuvchi to'rtta yarim sharsimon kosachalardan iborat: shamol ularni aylantiradi, aylanish tezligi shamol tezligiga mutanosib. Aylanishlar sanagich yoki elektron datchik bilan o'lchanadi. Bu asbob doimiy ochiq maydonda va meteostansiyalarda keng qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qanotli (pervanka) anemometr",
+   "content": [
+    "Qanotli anemometr (krilchatka) shamol yo'nalishiga yo'naltiriladi, qanotlar aylanishi tezlikni ko'rsatadi. Ular qo'lda ishlatiladigan va ixcham, namuna olish nuqtasida shamol tezligini tezkor o'lchash uchun qulay. Ular 0,3–20 m/s oralig'ida ishlaydi, past tezliklarda aniqligi kamayadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Issiqlik (termoanemometr) va ultratovushli asboblar",
+   "content": [
+    "Termoanemometrda isitilgan sim yoki plyonka shamol bilan soviydi, sovish darajasi tezlikka bog'liq. Ultratovushli anemometr ovoz tezligining shamol ta'sirida o'zgarishini o'lchaydi va harakatlanuvchi qismsiz tezlik hamda yo'nalishni beradi. Ular aniq, ammo qimmatroq, o'ta past tezliklarni o'lchashga qulay [2, 3]."
+   ]
+  },
+  {
+   "heading": "Flyuger va shamol yo'nalishi",
+   "content": [
+    "Flyuger — dumli va og'irlik tarozisi bo'lgan harakatlanuvchi ko'rsatkich: shamol uni burib, yo'nalishni ko'rsatadi (shamol qayerdan esayotgani). Yo'nalish 16 rumbda (shimol, shimoli-sharq va h.k.) yoki gradusda (0–360°) ifodalanadi. Flyugerning yo'nalishi kompas bilan tekshiriladi va doimiy o'rnatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Gradus va rumblar",
+   "content": [
+    "Shamol yo'nalishi u esayotgan tomon bilan ifodalanadi: shimoliy shamol shimoldan janubga esadi. Gradusda shimol 0° (360°), sharq 90°, janub 180°, g'arb 270°. Namuna olishda shamol yo'nalishi gradusda yoki rumbda yoziladi va xaritada ifloslanish manbasiga nisbatan ko'rsatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "O'lchash balandligi",
+   "content": [
+    "Meteorologik standartda shamol yer sathidan 10 m balandlikda o'lchanadi. Namuna olish sharoitida esa asbob nafas olish zonasi (1,5–2 m) balandligida va namuna olish nuqtasi yaqinida o'rnatiladi. Binolar, daraxtlar va to'siqlardan uzoqda, ochiq joyda joylashtirilishi shamol oqimi buzilishini kamaytiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash tartibi",
+   "content": [
+    "Asbob namuna olish nuqtasiga yaqin, to'siqlardan kamida 2–3 baravar to'siq balandligi masofada o'rnatiladi. Tezlik namuna olish davomida bir necha marta yoki doimiy qayd etiladi, o'rtacha va maksimal qiymatlar hisoblanadi. Yo'nalish ham xuddi shunday yozib boriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish jurnali",
+   "content": [
+    "Namuna olish jurnaliga shamol tezligi (m/s), yo'nalishi (rumb yoki gradus), havo harorati, bosimi, namligi, bulutlilik va yog'in ma'lumotlari yoziladi. Bu ma'lumotlar konsentratsiyani baholashda va natijalarni solishtirishda zarur. Ma'lumotlarsiz natija sifat jihatidan to'liq emas [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shamol tezligi tasnifi",
+   "content": [
+    "Amaliyotda shamol zaif (0–2 m/s), o'rtacha (3–5), kuchli (6–9) va juda kuchli (10 dan yuqori) bo'ladi. Shtil (0–0,5 m/s) holatida chiqindilar manba atrofida to'planadi, shu sababli konsentratsiya eng yuqori bo'ladi. Katta tezlikda esa tarqalish tezlashadi va konsentratsiya kamayadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ifloslanish tarqalishiga ta'siri",
+   "content": [
+    "Shamol yo'nalishi bo'yicha ifloslanish «gulchambari» (shleyf) hosil bo'ladi: manbadan shamol ketayotgan tomonga cho'ziladi. Eng yuqori konsentratsiya manbadan ma'lum masofada (balandlikka bog'liq) kuzatiladi. Shuning uchun namuna nuqtalari shu o'qda va unga yaqin joylarda tanlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Shamol atirgul",
+   "content": [
+    "Uzoq muddatli kuzatuvlardan «shamol atirguli» tuziladi: har bir yo'nalishdagi shamollarning takrorlanish foizi. U ustun shamol yo'nalishini aniqlash, sanitariya himoya zonasini, ifloslantiruvchi korxona joyini va nazorat postlarini rejalashtirishda ishlatiladi. Takrorlanishi 12,5 % dan yuqori yo'nalishlar ustun hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Asbobni tekshirish",
+   "content": [
+    "Anemometr va flyuger metrologik tekshiruvdan o'tishi kerak. Qo'l anemometri uchun tekshiruv guvohnomasi bo'lishi, kosachalar va qanotlar shikastlanmagan, o'q erkin aylanishi lozim. Muzlash, chang va namlik asbobni buzadi, shu sababli qishda va yog'inda ehtiyotkorlik bilan foydalaniladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xatolar manbalari",
+   "content": [
+    "Xatolar: asbobning noto'g'ri balandlikda o'rnatilishi, binolar ta'siri (shamol qaytishi), kalibrlanmagan asbob, turg'unmas shamol (shamolning bo'ronlari), kompas bilan yo'nalishni noto'g'ri belgilash va past tezliklarda asbob sezgirligining yetishmasligi. Ular namuna olish nuqtalarini noto'g'ri tanlashga olib kelishi mumkin [2, 3]."
+   ]
+  },
+  {
+   "heading": "Meteostansiyalar ma'lumoti",
+   "content": [
+    "Namuna olish joyida asbob bo'lmasa, yaqin meteostansiya (Gidrometeorologiya xizmati) ma'lumotlaridan foydalanish mumkin, ammo mahalliy rel'ef va binolar shamolni o'zgartirishi sababli ular taxminiy hisoblanadi. Sanitariya laboratoriyasi uchun o'zining portativ meteo-asbobi bo'lishi ma'qul [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik choralari",
+   "content": [
+    "Asbobni baland ustunga o'rnatishda xavfsizlik qoidalariga amal qilinadi, kuchli shamol va chaqmoq paytida ochiq joyda ishlash tavsiya etilmaydi. Elektron asboblar namlik va chang ta'siridan himoyalanadi. Tashqi ishlar uchun maxsus kiyim ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shamol ma'lumotlarining namuna olishdagi roli",
+   "content": [
+    "Shamol yo'nalishiga qarab namuna olish nuqtalari manbaga nisbatan ravshan joylashtiriladi: shamol esayotgan tomonda (fon) va shamol ketayotgan tomonda (ta'sir zonasi). Tezlik namuna olish natijalarini taqqoslashda zarur: tezlik farqi konsentratsiya farqini keltirib chiqaradi [1, 2].",
+    "Shtil yoki juda past tezlik kuzatilganda namuna olish natijalari yuqori chiqadi va ular mahalliy ifloslanishni ko'rsatadi, ammo katta masofadagi ta'sirni emas. Bunday sharoit namuna olish jadvalida alohida belgilanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Shamol tezligi anemometrlar (kosachali, qanotli, termoanemometr, ultratovushli), yo'nalishi esa flyuger va kompas yordamida, ko'pincha portativ meteostansiya bilan aniqlanadi. O'lchash namuna olish nuqtasida, ochiq joyda, to'g'ri balandlikda o'tkaziladi va jurnalga yoziladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "RD 52.04.186-89. Atmosfera ifloslanishini nazorat qilish bo'yicha qo'llanma. meganorm.ru/Index1/44/44486.htm (veb-manba, bo'limlari tekshirilmagan).",
+  "SanPiN 0350-17. O'zbekiston Respublikasi aholi punktlari atmosfera havosini muhofaza qilish bo'yicha sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 748, 2017.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}

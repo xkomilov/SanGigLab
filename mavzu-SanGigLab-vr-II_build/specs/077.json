@@ -1,0 +1,127 @@
+{
+ "number": 77,
+ "title": "77. Atmosfera havosidan ifloslanish uchun namunalar qaysi tomondan olinadi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Atmosfera havosining ifloslanishini baholashda namuna olish joyi hal qiluvchi ahamiyatga ega: noto'g'ri joydan olingan namuna ifloslanish manbasining ta'sirini ko'rsatmaydi. Namuna olish tomoni shamol yo'nalishi va manba joylashuviga qarab tanlanadi.",
+    "Ushbu mavzuda ifloslanishni aniqlash uchun namuna olish tomoni (shamol ketayotgan tomon), fon namunalari, manbadan masofa, balandlik, nuqtalar joylashuvi va kuzatuv postlarining turlari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Ifloslanishni aniqlash uchun namunalar ifloslanish manbasidan shamol ketayotgan (shamol ostidagi, «shamol ostida» yoki subvetrennaya) tomonidan, ya'ni emissiya shleyfi o'qida olinadi. Taqqoslash uchun fon (ifloslanmagan) namuna esa shamol esayotgan tomonda, manbadan oldin olinadi. Shu ikki natija farqi manbaning hissasini beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shamol ostidagi tomon",
+   "content": [
+    "Shamol manbadan chiqqan ifloslantiruvchilarni o'zi bilan olib ketadi va ular shamol ketayotgan tomonda to'planadi. Bu zonada konsentratsiya eng yuqori bo'ladi, shu sababli namuna olish shu tomonda, shleyf o'qi bo'ylab va uning chekkalarida o'tkaziladi. Tomonni shamol yo'nalishini o'lchab aniqlash zarur [1, 3]."
+   ]
+  },
+  {
+   "heading": "Fon namunasi",
+   "content": [
+    "Fon namuna manbadan shamol esayotgan tomonda (tashqarida) olinadi, ya'ni ifloslantiruvchi ta'sir etmagan hududda. U umumiy tabiiy yoki shahar fon konsentratsiyasini ko'rsatadi. Manba hissasi esa ta'sir zonasidagi konsentratsiyadan fonni ayirish yo'li bilan topiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Masofa bo'yicha nuqtalar",
+   "content": [
+    "Ta'sir zonasida namuna olish nuqtalari manbadan turli masofalarda (masalan, 50, 100, 200, 300, 500, 1000 m va undan uzoqda) shleyf o'qida tanlanadi, chunki eng yuqori konsentratsiya manbadan balandligi va chiqish sharoitiga bog'liq masofada kuzatiladi. Aholi yashash joylari chegarasida va sanitariya himoya zonasi chegarasida albatta namuna olinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aholi yashash joylari",
+   "content": [
+    "Sanitariya nazorati uchun namunalar eng avvalo aholi yashash hududida, uy-joylar, maktab va bog'chalar oldidagi nuqtalarda olinadi, ayniqsa ifloslanish manbasidan shamol ostidagi tomonda joylashganlarida. Bu aholi ta'sirini baholashga imkon beradi va sanitariya himoya zonasining yetarliligini ko'rsatadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna olish balandligi",
+   "content": [
+    "Namuna odatda nafas olish zonasi balandligida (1,5–2 m) olinadi, chunki aholi shu qatlam havosidan nafas oladi. Katta balandlikdan chiqadigan manbalar uchun ifloslanish yer sathiga uzoqroq masofada tushadi, shuning uchun nuqtalar shunga mos tanlanadi. Namuna olish asbobi to'siqlardan uzoqda o'rnatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish vaqti",
+   "content": [
+    "Namuna olish ifloslanishning eng yuqori ehtimoli bo'lgan sharoitda ham o'tkaziladi: korxona to'liq quvvatda ishlayotganda, noqulay meteorologik sharoitda (shtil, inversiya). Shamol yo'nalishi o'zgargan hollarda nuqtalar o'zgartiriladi, shuning uchun har namunada shamol yo'nalishi yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Shamol yo'nalishi o'zgarganda",
+   "content": [
+    "Shamol yo'nalishi o'zgarsa, shleyf o'qi ham siljiydi va oldingi nuqtadagi namuna endi ta'sir zonasidan chiqib ketadi. Shuning uchun o'lchash davomida shamol kuzatiladi, kerak bo'lsa, namuna olish nuqtalari ko'chiriladi yoki qo'shimcha nuqtalar qo'yiladi. Yo'nalish o'zgarishi jurnalda qayd etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kuzatuv postlari",
+   "content": [
+    "Davlat kuzatuv tarmog'ida postlar doimiy (statsionar), marshrutli va ko'chma (mobil) turlarga bo'linadi. Statsionar postlar shahar turli hududlarida muntazam kuzatuv o'tkazadi, marshrutli postlar ma'lum nuqtalarda belgilangan jadval bo'yicha namuna oladi, ko'chma postlar esa manba ta'siri o'rganilganda ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Manbaning turi",
+   "content": [
+    "Nuqtaviy manbalar (quvur) uchun namuna shleyf o'qi bo'ylab, chiziqli manbalar (avtomagistral) uchun yo'lga perpendikulyar ravishda (shamol ostida va oldida) olinadi. Maydon manbalari (poligon, kanal) uchun esa maydon chegaralarida va shamol ostidagi yo'nalishda bir nechta nuqtada namuna olinadi. Manba turi nuqtalar joylashuvini belgilaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Binolar va to'siqlar ta'siri",
+   "content": [
+    "Binolar, daraxtlar va qiyaliklar shamol oqimini o'zgartiradi, shu sababli ularning orqasida turbulent zonalar hosil bo'ladi va konsentratsiya ko'tarilishi yoki kamayishi mumkin. Namuna nuqtalari bunday zonalardan tashqarida, ochiq joyda tanlanadi yoki ularning ta'siri maxsus baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna olish asboblari",
+   "content": [
+    "Namuna olish aspirator (nasos), yutuvchi eritma, sorbent yoki filtr yordamida o'tkaziladi. Asbob shamoldan va yog'indan himoyalangan holda o'rnatiladi. Shamolga qarab yo'naltirilgan kirish nayi namuna olishni yaxshilaydi, ammo zarralar uchun izokinetik namuna olish talab qilinishi mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Ta'sir zonasida topilgan konsentratsiya fonga qo'shimcha ruxsat etilgan konsentratsiya bilan taqqoslanadi. Agar konsentratsiya ruxsat etilgan darajadan yuqori bo'lsa, ifloslanish manbasi chiqindilarini kamaytirish yoki sanitariya himoya zonasini kengaytirish choralari ko'riladi. Natija meteorologik ma'lumotlar bilan birga baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sanitariya himoya zonasi",
+   "content": [
+    "Sanitariya himoya zonasi — ifloslanish manbasi va aholi yashash joyi o'rtasidagi masofa. Uning o'lchamlari ustun shamol yo'nalishlari (shamol atirguli) va manba xavf sinfiga qarab belgilanadi. Zona chegarasida namuna olish ifloslanish ruxsat etilgan darajaga yetmasligini tasdiqlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xatolar manbalari",
+   "content": [
+    "Eng ko'p xatolar: namuna olishni shamol esayotgan tomonda (manbadan oldin) o'tkazish, shamol yo'nalishini hisobga olmaslik, juda yaqin yoki juda uzoq nuqtalarni tanlash, noto'g'ri balandlikda namuna olish va meteorologik ma'lumotlarni qayd etmaslik. Ular manba ta'sirini kam yoki ortiqcha ko'rsatishi mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Namuna olishda ifloslangan hududda ishlovchi xodimlar himoya vositalarida (respirator, qo'lqop) ishlaydi, zaharli yoki yonuvchan gazlar mavjudligida qo'shimcha ehtiyot choralariga amal qilinadi. Yo'l bo'ylab namuna olishda transport xavfsizligi saqlanadi. Elektr asboblari namlikdan himoyalanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olishni rejalashtirish",
+   "content": [
+    "Namuna olish rejasida manba joylashuvi, atrofdagi aholi yashash joylari, shamol atirguli, meteorologik sharoit, kuzatuv nuqtalari soni va davriyligi ko'rsatiladi. Reja sanitariya xizmati bilan kelishiladi. Rejaga qat'iy rioya qilish natijalarning solishtirilishini ta'minlaydi [1, 2].",
+    "Rejada fon nuqtasi alohida belgilanadi va unga doimiy ravishda qaytiladi, shunda fon konsentratsiyaning vaqt bo'yicha o'zgarishi kuzatiladi. Nuqtalarning geografik koordinatalari yoziladi, shunda keyingi tekshiruvlar bir joydan o'tkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Atmosfera havosining ifloslanishini aniqlash uchun namunalar manbadan shamol ketayotgan (shamol ostidagi) tomonda, shleyf o'qi bo'ylab va aholi yashash joylarida, taqqoslash uchun esa shamol esayotgan tomonda (fon) olinadi. Nafas olish zonasi balandligi, shamol yo'nalishini hisobga olish va qayd etish natija ishonchliligini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0350-17. O'zbekiston Respublikasi aholi punktlari atmosfera havosini muhofaza qilish bo'yicha sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 748, 2017.",
+  "SanPiN 0293-11. O'zbekiston Respublikasi hududida aholi punktlari atmosfera havosidagi ifloslantiruvchi moddalarning ruxsat etilgan konsentratsiyalari ro'yxati. xayrullokomilov.uz/kutubxona, material ID 696, 2011.",
+  "RD 52.04.186-89. Atmosfera ifloslanishini nazorat qilish bo'yicha qo'llanma. meganorm.ru/Index1/44/44486.htm (veb-manba, bo'limlari tekshirilmagan)."
+ ]
+}

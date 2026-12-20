@@ -74,3 +74,13 @@
 - 069: umumiy qattiqlik 7 (10) mg-ekv/dm3 — O'zMSt 133:2024 (ID 1035) bo'yicha tasdiqlangan; gradus o'tkazishi (1 mg-ekv ≈ 2,8 °dH) umumiy bilim.
 - 070: 0,5 % kraxmal (2,5 g + to'yingan NaCl), 10 % KI (10 g/90 ml), 0,005 mol/dm3 tiosulfat, 20 g tuz, formula (0,00017835) — O'zDSt 1091:2017 (ID 1048) bo'yicha tasdiqlangan.
 - Eslatma: 035-mavzudagi temir 0,3 mg/dm3 chegarasi O'zMSt 133:2024 (ID 1035, GOST 4011) bilan tasdiqlandi.
+
+## 071–080
+- 071: eritma va qaytarish usullari umumiy analitik bilim; Codex (ID 1337) dan simob qiymatlari olingan.
+- 072: kuydirish harorati 450–600 °C va Hg/As uchuvchanligi umumiy bilim.
+- 073: zichlik jadvali qiymatlari va 18 mol/dm3 — umumiy ma'lumotnoma qiymatlari.
+- 074: GOST 21094-75 (ID 995) dan tasdiqlangan.
+- 075: O'zDSt 950:2011 (ID 1045) Ilova B; ustunlar xaritasi OCR asosida taxmin qilingan.
+- 076–077: shamol o'lchash balandligi (10 m), tezlik tasnifi va «shamol atirguli» 12,5 % chegarasi umumiy meteorologik bilim; RD 52.04.186-89 tekshirilmagan.
+- 078–079: foiz hisoblari va BaCl2 molyar massalari umumiy kimyo ma'lumoti (hisoblab tekshirilgan).
+- 080: bir vaqtdagi nuqtalar soni uchun aniq me'yoriy raqam topilmadi; matnda ehtiyotkor ifoda ishlatilgan (RD 52.04.186-89 tekshirilmagan).

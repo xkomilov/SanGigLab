@@ -205,3 +205,6 @@ R.update({
 'o1091':"O'zDSt 1091:2017. Yodlangan oziq-ovqat tuzi. Texnik shartlar. xayrullokomilov.uz/kutubxona, material ID 1048, 2017.",
 's0290':"SanPiN 0290-11. Yodlangan oziq-ovqat tuzini ishlab chiqarish, saqlash, tashish va sotishga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 690, 2011.",
 })
+R.update({
+'g21094':"GOST 21094-75. Non va non mahsulotlari. Namlikni aniqlash usuli. xayrullokomilov.uz/kutubxona, material ID 995.",
+})

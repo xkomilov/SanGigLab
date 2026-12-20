@@ -1,0 +1,127 @@
+{
+ "number": 72,
+ "title": "72. Mufel pechini vazifalari?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Mufel pechi (muffle furnace) — laboratoriyada yuqori haroratda (300–1100 °C va undan yuqori) namunalarni qizdirish, kuydirish va issiqlik bilan ishlov berish uchun mo'ljallangan elektr pech. Uning ishchi kamerasi (mufel) isitish elementlaridan ajratilgan bo'lib, namuna olov va yoqilg'i mahsulotlari bilan ifloslanmaydi.",
+    "Ushbu mavzuda mufel pechining tuzilishi, asosiy vazifalari (kuydirish, kul miqdorini aniqlash, kalsinatsiya, quruq minerallashtirish, tigellarni tayyorlash, termik ishlov), ishlash rejimlari, xavfsizlik va parvarish qoidalari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Mufel pechi namunalarni yuqori haroratda kuydirish va kulga aylantirish (quruq minerallashtirish), kul miqdorini aniqlash, tigellarni doimiy massagacha qizdirish (kalsinatsiya), qoldiqni yoqish, metallar va tuzlarni termik ishlash hamda og'ir metallarni aniqlashga namunani tayyorlash uchun ishlatiladi. Odatda oziq-ovqat va biologik namunalar 450–600 °C da kuydiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mufel pechining tuzilishi",
+   "content": [
+    "Mufel pechi issiqqa chidamli (shamot yoki keramika) kamera, uni o'rab turuvchi isitish elementlari (nixrom sim yoki karbid-kremniy), issiqlik izolyatsiyasi, harorat datchigi (termopara), harorat boshqaruvchi va eshikdan iborat. Boshqaruvchi harorat va ushlab turish vaqtini dasturlash imkonini beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kuydirish va kul miqdorini aniqlash",
+   "content": [
+    "Oziq-ovqat mahsulotlarining kul miqdori namunani doimiy massagacha kuydirib aniqlanadi. Namuna tigelda dastlab kuydirgichda yoki plitada ko'mirlanadi, so'ngra mufel pechida 500–600 °C da oqish kul hosil bo'lguncha kuydiriladi. Kul massasining namuna massasiga nisbati kul foizini beradi. Kul mineral moddalar miqdorini ko'rsatadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Quruq minerallashtirish",
+   "content": [
+    "Og'ir metallar (qo'rg'oshin, kadmiy, mis, rux, temir) ni aniqlashdan oldin organik matritsa kuydirib yo'qotiladi: namuna 450–550 °C da kuydirilib, kul kislotada (nitrat kislota) eritiladi. Bu usul ko'p miqdorda namuna bilan ishlashga imkon beradi, ammo uchuvchan elementlar (simob, mishyak, selen) yo'qolishi mumkin [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kalsinatsiya",
+   "content": [
+    "Kalsinatsiya — moddani yuqori haroratda qizdirib, uchuvchan komponentlarni (suv, CO2) chiqarib, doimiy massaga keltirish. Gravimetrik tahlilda cho'kmani va tigelni doimiy massagacha qizdirish uchun ishlatiladi. Tigel mufelda qizdirilib, eksikatorda sovitiladi va tortiladi; massa o'zgarmaguncha takrorlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tigellar va idishlarni tayyorlash",
+   "content": [
+    "Tahlildan oldin chinni, kvarts yoki platina tigellar mufelda 500–800 °C da qizdirilib, namlikni va uchuvchi ifloslanishni yo'qotish uchun tayyorlanadi, so'ngra eksikatorda sovitiladi va tortiladi. Bu tigelning doimiy massasini ta'minlaydi, ya'ni tortishdagi xatolikni kamaytiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Boshqa vazifalar",
+   "content": [
+    "Mufel pechida shishani va keramikani tavlash (bo'shatish), metallarni toblash, eritma qoldiqlarini kuydirish, katalizatorlarni faollashtirish, qum, tuproq va boshqa materiallarning kuyish yo'qotishini aniqlash, tarkibiy tahlillar uchun namunani tayyorlash ham bajariladi. Ba'zi mikrobiologik asboblarni sterilizatsiya qilish uchun ham qo'llanishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Harorat diapazoni",
+   "content": [
+    "Laboratoriya mufel pechlari odatda 1100–1200 °C gacha, ba'zilari 1500–1800 °C gacha qizdiradi. Kul aniqlash uchun 500–600 °C, qum va tuproqning kuyish yo'qotishi uchun 450–1000 °C, keramika tavlash uchun yuqoriroq harorat qo'llanadi. Harorat termopara orqali nazorat qilinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Dasturlash va rejimlar",
+   "content": [
+    "Zamonaviy pechlar dasturlanadi: qizdirish tezligi, ushlab turish harorati va vaqti, sovitish tezligi kiritiladi. Kuydirishda harorat bosqichma-bosqich ko'tariladi (masalan, 200 °C da ko'mirlash, so'ngra 550 °C da kuydirish), aks holda namuna alangalanib yoki sachrab ketadi. Dastur namuna turiga mos tanlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Shamollatish",
+   "content": [
+    "Kuydirish davomida yonish gazlari va tutun hosil bo'ladi, shu sababli pech tortma shkafda yoki shamollatish tizimiga ulangan joyda o'rnatiladi. Organik namunalarni kuydirishda kislorod yetarli bo'lishi, to'liq yonish uchun eshik vaqti-vaqti bilan biroz ochilishi kerak. Zaharli gazlar chiqsa, filtr ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namunani tayyorlash",
+   "content": [
+    "Kuydirishdan oldin namuna quritiladi va ko'mirlanadi, aks holda ho'l namuna sachrab ketadi. Namuna tigelga solinadi, tigel tutqich (pinset) bilan pechga qo'yiladi. Namuna massasi tigel hajmining yarmidan oshmasligi kerak. Sovitish eksikatorda o'tkaziladi, chunki issiq tigelda kul namlikni yutadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik choralari",
+   "content": [
+    "Mufel pechi bilan ishlaganda issiqlikdan himoyalovchi qo'lqop, uzun uchli pinset va ko'zoynak ishlatiladi. Pechning tashqi sirti ham qiziydi, shu sababli yonuvchi materiallar yaqinida saqlanmaydi. Pech ishlayotganda uni nazoratsiz qoldirish yoki ho'l narsalar kiritish mumkin emas [1, 3]."
+   ]
+  },
+  {
+   "heading": "Elektr xavfsizligi",
+   "content": [
+    "Pech yerga ulangan, tarmoqqa mos quvvatli kabel va avtomat bilan jihozlanadi. Eshik ochilganda isitish o'chiriladigan blokirovka bo'lishi ma'qul. Shikastlangan kabel yoki izolyatsiya pechni ishlatishga to'sqinlik qiladi. Ishdan keyin pech sovigach tarmoqdan uziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Parvarishlash",
+   "content": [
+    "Mufel kamerasi tozalanadi: to'kilgan namuna qoldiqlari sovigandan keyin olib tashlanadi, aks holda ular kameraga yopishib, keyingi tahlillarni ifloslantiradi. Isitish elementlari va termopara davriy tekshiriladi. Birinchi ishga tushirishda va uzoq to'xtashdan so'ng pech asta-sekin quritilib isitiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Metrologik nazorat",
+   "content": [
+    "Pech harorati davriy tekshiruv va kalibrlashdan o'tadi: mustaqil termopara yordamida haqiqiy harorat displey ko'rsatkichi bilan solishtiriladi. Tekshiruv natijalari jurnalda saqlanadi. Harorat chetlanishi kul miqdori va boshqa o'lchovlar aniqligiga ta'sir qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Laboratoriyada joylashtirish",
+   "content": [
+    "Mufel pechi alohida xonada yoki yong'inga chidamli stolda, devordan uzoqda, yaxshi shamollatilgan joyda o'rnatiladi. Sanitariya laboratoriyasida uni tortma shkafli xonada, boshqa asboblardan alohida saqlash kerak. Yonuvchi reaktivlar va erituvchilar pechdan uzoqda saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kuydirishda uchuvchan elementlar yo'qotilishi",
+   "content": [
+    "Quruq kuydirishda yuqori harorat tufayli simob, mishyak, selen, qo'rg'oshin va kadmiyning bir qismi uchib ketishi mumkin. Shu sababli bu elementlar uchun harorat past (450 °C dan oshmaydigan) tanlanadi, kul yordamchi qo'shimchalar (magniy nitrat, sulfat kislota) bilan ishlanadi yoki ho'l minerallashtirish qo'llanadi [1, 2].",
+    "Yo'qotishlarni baholash uchun tiklanish sinovi o'tkaziladi: namunaga ma'lum miqdor element qo'shilib, butun jarayon o'tgach, qancha qismi topilgani aniqlanadi. Tiklanish 80–120 % bo'lsa, usul qabul qilinadi, aks holda boshqa minerallashtirish tanlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Mufel pechi namunalarni yuqori haroratda kuydirish va kulga aylantirish, kul miqdorini aniqlash, quruq minerallashtirish, kalsinatsiya va tigellarni doimiy massagacha tayyorlash, shuningdek materiallarga termik ishlov berish uchun xizmat qiladi. Xavfsiz ishlash, shamollatish va harorat nazorati majburiy [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Laboratoriya xonalarini joylashtirish va jihozlashga doir sanitariya talablari. xayrullokomilov.uz/kutubxona, material ID 2756.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2."
+ ]
+}
