@@ -113,3 +113,20 @@ R.update({'1308m':"Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, materi
 '1884d':"Demerkurizatsiya pomeshcheniy. xayrullokomilov.uz/kutubxona, material ID 1884.",
 's0203':"SanPiN 0203-06. Ishlab chiqarish xonalari mikroiqlimining sanitariya-gigiyena normalari. xayrullokomilov.uz/kutubxona, material ID 792, 2006."})
 R.update({'1032':"GOST 12.1.005-88. Sistema standartov bezopasnosti truda. Obshchie sanitarno-gigienicheskie trebovaniya k vozdukhu rabochey zony. Moskva: Standartinform, 2005. xayrullokomilov.uz/kutubxona, material ID 1032."})
+R.update({'721':"SanPiN 0317-15. Respublika davolash-profilaktika muassasalarida chiqindilarni yig'ish, saqlash va utilizatsiya qilish bo'yicha sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 721, 2015.",
+'0083':"SanQvaN 0083-24. Yer osti va yer usti suv obyektlarini muhofaza qilish bo'yicha sanitariya qoidalari, normalari va gigiyena normativlari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 22-noyabrdagi 26-son qarori, 1-ilova. xayrullokomilov.uz/kutubxona, material ID 656.",
+'0082':"SanQvaN 0082-24. Aholi punktlarini qattiq maishiy chiqindilardan tozalash bo'yicha sanitariya qoidalari. xayrullokomilov.uz/kutubxona, material ID 655, 2024.",
+'0183':"SanPiN 0183-05. Aholi yashash joylari tuprog'i sifatiga gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 779, 2005.",
+'0191':"SanPiN 0191-05. Tuproqdagi ekzogen zararli moddalarning REK va TRED. xayrullokomilov.uz/kutubxona, material ID 611, 2005.",
+'0112':"SanQvaM 0112-26. Tuproqning sanitariya-gigiyenik holatini baholash. xayrullokomilov.uz/kutubxona, material ID 2702, 2026.",
+'s1106':"SanPiN 11-06. Gigienik baholash, zararlilik sinflarini aniqlash bo'yicha sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 883, 2006."})
+R.update({'s0181':"SanPiN 0181-05. Sug'orish va o'g'itlash uchun ishlatiladigan oqava suvlar va ularning cho'kmalari sifatiga gigienik talablar (O'zbekistonning tabiiy-iqlim sharoitlari uchun). xayrullokomilov.uz/kutubxona, material ID 941, 2005.",
+'s0180':"SanPiN 0180-05. Oqava suvlar va ularning cho'kmalarini sug'orishning dehqonchilik maydonlarida ishlatishga gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 940, 2005.",
+'0053':"SanQvaN 0053-23. Aholi yashash punktlari atmosfera havosidagi zararli va zaharli moddalar, produtsent mikroorganizmlar, bakterial preparatlar va aeroionlarning ruxsat etilgan gigienik normalari. Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2023-yil 7-iyuldagi 18-son qarori, 1-ilova. xayrullokomilov.uz/kutubxona, material ID 628.",
+'s0350':"SanPiN 0350-17. O'zbekiston Respublikasi aholi punktlari atmosfera havosini muhofaza qilish bo'yicha sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 748, 2017.",
+'s0293':"SanPiN 0293-11. O'zbekiston Respublikasi hududida aholi punktlari atmosfera havosidagi ifloslantiruvchi moddalarning ruxsat etilgan konsentratsiyalari ro'yxati. xayrullokomilov.uz/kutubxona, material ID 696, 2011.",
+'s0124':"SanPiN 0124-01. Yashash, jamoat va ishlab chiqarish binolari havosining ionlanishi bo'yicha ruxsat etilgan darajalar sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 905, 2001."})
+R.update({'1885':"Rabota s rtutyu. Okhrana truda (simob bilan ishlash qoidalari). xayrullokomilov.uz/kutubxona, material ID 1885."})
+R.update({'g17442':"GOST 17.4.4.02-2017. Tabiatni muhofaza qilish. Tuproqlar. Kimyoviy, bakteriologik va gelmintologik tahlil uchun namuna olish va tayyorlash usullari. xayrullokomilov.uz/kutubxona, material ID 1053, 2017.",
+'s0331':"SanPiN 0331-16. O'zbekiston iqlim sharoitlarida turar-joy uylarini loyihalash, jihozlash va saqlash sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 732, 2016.",
+'s0266':"SanPiN 0266-09. Turar-joy va jamoat binolari hamda turar-joy tuzilmalarini loyihalash va qurish sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 830, 2009."})

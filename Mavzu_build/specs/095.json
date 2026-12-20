@@ -1,0 +1,101 @@
+{
+ "number": 95,
+ "title": "95. Tuproqni sanitariya muhofazasi. Ularning gigienik qiymatini tavsiflovchi ko'rsatkichlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Tuproq inson yashaydigan muhitning asosiy tarkibiy qismi bo'lib, havo va suv bilan o'zaro bog'liq holda ishlaydi. U ifloslantiruvchi moddalarni to'plab, ularni yer osti suvlari, atmosfera havosi va o'simliklarga o'tkazadi, shu sababli tuproqning sanitariya muhofazasi aholi salomatligini asrashning zaruriy bo'g'inidir [1, 2].",
+    "Ushbu mavzuda tuproqni muhofaza qilishning sanitariya tamoyillari, ifloslanish xavfini baholash, sanitariya-kimyoviy, bakteriologik, gelmintologik va entomologik ko'rsatkichlar, namuna olish qoidalari hamda zararli moddalarning ruxsat etilgan konsentratsiyalari ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Tuproqning sanitariya muhofazasi maqsadi",
+   "content": [
+    "Sanitariya muhofazasi tuproqni kimyoviy, biologik va radioaktiv moddalar bilan ifloslanishdan saqlash, uning o'zini tozalash qobiliyatini yo'qotmaslik va aholi salomatligiga zarar yetishining oldini olishga qaratilgan. Aholi punktlari, bolalar o'yin maydonchalari va qishloq xo'jaligi yerlari alohida e'tibor oladi [1].",
+    "Aholi punktlari tuprog'i qo'rg'oshin va boshqa zararli moddalar bilan ifloslanishiga yo'l qo'yilmaydi. Tuproqdagi qo'rg'oshin 250 mg/kg va undan yuqori, mis esa 1500 mg/kg va undan yuqori bo'lsa, atmosfera havosining ikkilamchi ifloslanish xavfi baholanib, ruxsat etilgan konsentratsiyadan oshishiga yo'l qo'yilmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Ifloslanish xavfini baholash",
+   "content": [
+    "Aholi punktlari tuprog'ining xavfini baholashda yuqumli va parazitar kasalliklar qo'zg'atuvchilarining mavjudligi, zararli moddalarning bevosita aloqa orqali yoki changni nafas olish yo'li bilan organizmga tushishi, tuproqdan chang va gazlar ajralishi hamda moddalarning atmosferadan tuproqqa tushishi hisobga olinadi [1].",
+    "Baholashda bolalarning tuproq bilan bevosita aloqasi, ifloslangan qo'l va buyumlarni og'izga olib borishi, tuproq zarrachalarini tasodifan yutishi hamda geofagiya holatlari alohida e'tiborga olinadi, chunki bolalar kattalarga nisbatan ko'proq tuproq bilan to'qnashadi [1]."
+   ]
+  },
+  {
+   "heading": "Sanitariya-kimyoviy ko'rsatkichlar",
+   "content": [
+    "Tuproqning kimyoviy ifloslanishini tavsiflovchi ko'rsatkichlarga sanitariya soni (oqsil azotining umumiy organik azotga nisbati), ammoniy azoti, nitrat azoti, xloridlar, pH, pestitsidlar, og'ir metallar, neft uglevodorodlari, uchuvchan fenollar, oltingugurtli birikmalar, kanserogen moddalar va radionuklidlar kiradi [1].",
+    "Sanitariya soni Xlebnikov usuli bilan baholanadi: 0,98 va undan yuqori bo'lsa tuproq deyarli toza, 0,85–0,98 kuchsiz ifloslangan, 0,70–0,85 ifloslangan, 0,70 dan past bo'lsa kuchli ifloslangan hisoblanadi. Bu ko'rsatkich organik ifloslanish darajasini aks ettiradi [2]."
+   ]
+  },
+  {
+   "heading": "Sanitariya-bakteriologik ko'rsatkichlar",
+   "content": [
+    "Tuproqning bakteriologik holati ichak tayoqchasi guruhi bakteriyalari titri, Clostridium perfringens titri, termofil bakteriyalar indeksi va patogen mikroorganizmlar, shu jumladan salmonellalar mavjudligi bo'yicha baholanadi. Patogen mikroorganizmlar tekshirilgan namunada aniqlanmasligi kerak [1].",
+    "Kolifaglar miqdori virusli fekal ifloslanish ko'rsatkichi bo'lib xizmat qiladi; enteroviruslar to'g'ridan-to'g'ri aniqlash usullari yordamida topiladi. Toza tuproqda koli-indeks yuqori xavf zonalarida 1–9, sanitariya-muhofaza zonalarida 1–99 oralig'ida bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Gelmintologik va entomologik ko'rsatkichlar",
+   "content": [
+    "Gelmint tuxumlari va lichinkalari (hayotiy qobiliyatli) 1 kg tuproqdagi donalar soni bilan ifodalanadi. Ekstensiv ifloslanish ko'rsatkichi parazitar kasallik qo'zg'atuvchilari aniqlangan namunalar sonining tekshirilgan namunalar umumiy soniga nisbati, foizlarda hisoblanadi [1].",
+    "Entomologik holat 20 × 20 cm maydonda sinantrop pashshalarning lichinkalari va g'umbaklari mavjudligi bo'yicha baholanadi. Aholi punktlari tuprog'ida, shu jumladan bolalar o'yin maydonchalarida lichinka yoki g'umbak topilsa, holat qoniqarsiz deb hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Biologik faollik ko'rsatkichlari",
+   "content": [
+    "Tuproqning biologik faolligi mikroorganizmlarning umumiy soni va asosiy guruhlari, mikrobiologik biomassa, tuproq nafas olishi, azot va uglerod birikmalarining aylanishi, fermentlar faolligi va oksidlanish-qaytarilish potensiali bilan baholanadi [1, 2].",
+    "Mikrobiologik ko'rsatkichlar fon yoki nazorat ko'rsatkichlariga nisbatan 50 foizdan, biokimyoviy ko'rsatkichlar 25 foizdan ko'p o'zgarmasa, tuproq biologik faollik bo'yicha ifloslanmagan hisoblanadi. Taqqoslash bir xil namuna olish va tahlil sharoitida bajariladi [1]."
+   ]
+  },
+  {
+   "heading": "Namuna olish qoidalari",
+   "content": [
+    "Tuproq namunasi ifloslanish manbasidan shamol yo'nalishi bo'ylab turli masofalarda, odatda 100 dan 5000 m gacha, shuningdek ifloslanmagan hududlardan nazorat sifatida olinadi. Har 15 gektargacha maydonga kamida bitta uchastka to'g'ri keladi, uchastkada 5 × 5 m maydondan konvert usulida namuna olinadi [1, 3].",
+    "Uchastkadan teng hajmda 5–10 ta nuqtaviy namuna olinib, bitta aralash namuna tayyorlanadi. Aholi punktlarida namuna 0–10 cm qatlamdan, qishloq xo'jaligi yerlarida haydalma 0–25 cm qatlamdan olinadi; mikrobiologik tahlil uchun steril idish ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan konsentratsiyalar",
+   "content": [
+    "Tuproqdagi ekzogen moddalar uchun ruxsat etilgan maksimal konsentratsiya (REMK) va taxminiy ruxsat etilgan konsentratsiya (TREK) o'rnatilgan. Masalan, benz(a)piren 0,02, simob 2,1, mishyak 2,0, qo'rg'oshin yalpi miqdori 32,0 mg/kg, rux 100–220 mg/kg oralig'ida normalanadi [1].",
+    "Kimyoviy moddalar xavflilik darajasi bo'yicha uch guruhga bo'linadi: birinchisiga mishyak, kadmiy, simob, qo'rg'oshin, selen, rux, ftor va benz(a)piren, ikkinchisiga bor, kobalt, nikel, molibden, mis, surma va xrom, uchinchisiga bariy, vanadiy, volfram, marganes, stronsiy kiradi [1]."
+   ]
+  },
+  {
+   "heading": "Tekshiruv muddatlari va ustuvor obyektlar",
+   "content": [
+    "Tuproq tekshiruvi birinchi navbatda maktabgacha va umumta'lim tashkilotlari, tibbiyot muassasalari, turar joy va dam olish hududlari, ichimlik suvi manbalarining muhofaza zonalari hamda qishloq xo'jaligi yerlarida o'tkaziladi. Tekshiruv yiliga ikki marta, bahor va kuzda bajariladi [1].",
+    "Qishloq xo'jaligi yerlari ifloslanish darajasiga qarab to'rt guruhga bo'linadi: ruxsat etilgan, o'rtacha xavfli, yuqori xavfli va o'ta xavfli. Oxirgi guruhdagi tuproqdan faqat texnik ekinlar uchun foydalanish mumkin, ya'ni oziq-ovqat ekinlari ekilmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Muhofaza choralari",
+   "content": [
+    "Tuproqni muhofaza qilish tadbirlariga maishiy va sanoat chiqindilarini o'z vaqtida yig'ish va olib chiqish, tuproqqa tushuvchi emissiyalarni kamaytirish, pestitsidlar va o'g'itlardan me'yorida foydalanish, hududni obodonlashtirish va ko'kalamzorlashtirish kiradi [1, 3].",
+    "Ifloslangan hududlarda agrotexnik, meliorativ va sanitariya-gigiyenik tadbirlar o'tkaziladi. Tuproqdagi suyuq va xavfli maishiy chiqindilarni yig'ish, saqlash va tashish sanitariya tozalash obyektlarini joylashtirish qoidalariga muvofiq bajariladi [1]."
+   ]
+  },
+  {
+   "heading": "Yerdan foydalanish turiga qarab talablar",
+   "content": [
+    "Tuproq ko'rsatkichlarini qo'llash yerdan foydalanish turiga bog'liq: turar joy hududi, bolalar muassasalari, rekreatsiya zonalari, sanoat hududlari va qishloq xo'jaligi yerlari uchun talablar qat'iyligi turlicha. Bolalar muassasalari va o'yin maydonchalari uchun talab eng qattiq hisoblanadi [1].",
+    "Sanitariya-muhofaza zonalarida tuproqning mikrobiologik ifloslanishi yuqori xavf zonalariga nisbatan kamroq qat'iy baholanadi: ifloslangan hisoblanishi uchun koli-indeks 100 va undan yuqori bo'lishi kerak, yuqori xavf zonalarida esa 10 yetarli [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tuproqni sanitariya jihatidan muhofaza qilish ifloslanish xavfini baholash, sanitariya-kimyoviy, bakteriologik, gelmintologik, entomologik va biologik faollik ko'rsatkichlarini kuzatish, REMK va TREK bilan solishtirish hamda muntazam, yiliga ikki marta o'tkaziladigan nazoratga asoslanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaM 0112-26. Tuproqning sanitariya-gigiyenik holatini baholash. xayrullokomilov.uz/kutubxona, material ID 2702, 2026.",
+  "SanPiN 0183-05. Aholi yashash joylari tuprog'i sifatiga gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 779, 2005.",
+  "GOST 17.4.4.02-2017. Tabiatni muhofaza qilish. Tuproqlar. Kimyoviy, bakteriologik va gelmintologik tahlil uchun namuna olish va tayyorlash usullari. xayrullokomilov.uz/kutubxona, material ID 1053, 2017."
+ ]
+}

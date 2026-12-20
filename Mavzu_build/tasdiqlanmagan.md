@@ -48,3 +48,11 @@
 - 088: anemometr turlari va diapazonlari, o'lchash tartibi 1309 dan; elektron anemometr turlari umumiy bilim.
 - 089: chang tasnifi «organik/anorganik/aralash» umumiy gigiena bilimi (1309 nazorat savolida javobsiz), dezintegratsiya/kondensatsiya aerozoli va PDK qiymatlari GOST 12.1.005-88 (ID 1032) OCR jadvalidan (qatorlar aralashgan bo'lishi mumkin).
 - 090: tortish usuli 1309 dan (AFA filtr, 10 l/min, X formulasi); namuna davomiyligi (30/15 min, ≥3 namuna) GOST 12.1.005-88 4.2.2–4.2.3; K koeffitsienti formulasi va optik usullar umumiy bilim.
+
+## 091–100
+- 091: shaxta va quvurli quduq tuzilishi, buloq kaptaji tavsifi SanPiN 0182-05 asosida umumlashtirilgan; qatlamlararo bosimli → grunt → yer usti ustuvorlik tartibi umumiy sanitariya amaliyotiga tayanadi, kutubxonadagi matnda so'zma-so'z tekshirilmagan.
+- 092: simob chiqindilari bo'yicha ID 1885 hujjatining nomigina ishlatildi (batafsil matn to'liq o'qilmagan); laboratoriya kimyoviy chiqindilarini kanalizatsiyaga neytrallab tashlash haqidagi umumiy tamoyil alohida normativda tasdiqlanmagan.
+- 093–094: SanQvaN 0083-24 (ID 656) asosiy manba; SanPiN 0172-06 ning kuchda ekani (2024-yil 22-noyabr 26-son qaror ilovasi 2) tekshirilmagan. 094 dagi oqava suv turlari tasnifi (maishiy, sanoat, atmosfera; shartli toza/ifloslangan) umumiy gigiyena bilimiga tayanadi.
+- 095–096: SanQvaN 0112-26 (ID 2702) asosiy; sanitariya soni jadvali (Xlebnikov) SanPiN 0183-05 dan olingan, bu hujjat 0112-26 qarori 2-ilovasi bilan o'z kuchini yo'qotgan bo'lishi mumkin (tekshirilmagan). Tuproq tarkibi, o'zini tozalash, epidemiologik ahamiyat bo'limlari umumiy gigiyena ma'lumoti. SanPiN 0191-05 matni to'liq o'qilmagan, 096 dagi [3] havolasi zaif.
+- 097–098: SanPiN 0350-17 (rus tilidagi OCR) dan SMZ o'lchamlari (1000/500/300/100/50 m); SanQvaN 0053-23 (kirill yozuvidagi OCR) dan REM qiymatlari; atmosfera tarkibi, ifloslanish turlari va salomatlikka ta'sir mexanizmlari umumiy gigiyena ma'lumotlari, jadval raqamlari OCR sifatiga bog'liq.
+- 099–100: SanPiN 0331-16 (ID 732) dan yashash xonasi mikroiqlimi, TYoK 0,5 %, insolyatsiya 2,5 soat, havo almashinuvi; ishlab chiqarish mikroiqlimi uchun raqamlar keltirilmadi. Ionlanish darajalari SanPiN 0124-01 jadvalidan (OCR sifati past, qiymatlar qayta tekshirilishi kerak). 100 da mik324 havolasi umumiy.

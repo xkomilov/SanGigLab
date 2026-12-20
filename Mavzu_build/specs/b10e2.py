@@ -1,0 +1,3 @@
+from mk import add
+add(98,"Ifloslanish monitoringi va baholash",["Atmosfera havosi holatini kuzatish doimiy va davriy postlarda o'tkaziladi: namuna olish nuqtalari turar joy hududlarida, sanoat obyektlari yaqinida va nazorat (fon) hududlarida joylashtiriladi. Natijalar ruxsat etilgan normalar bilan solishtirilib, ifloslanish indeksi hisoblanadi [1, 2].",
+"Ifloslanish ortganda aholini ogohlantirish, manbalar ishini cheklash va sanitariya-gigienik tadbirlarni kuchaytirish choralari ko'riladi. Salomatlik ko'rsatkichlarini ifloslanish darajasi bilan taqqoslash gigienik xulosa uchun asos bo'ladi [1, 3]."])

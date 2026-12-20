@@ -1,0 +1,101 @@
+{
+ "number": 100,
+ "title": "100. Mikroiqlim omillari. Havoning ionlanishi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Mikroiqlim bino ichidagi muhitning fizik holatini belgilaydigan omillar majmuasidir: havo harorati, nisbiy namlik, havo harakati tezligi va issiqlik nurlanishi. U organizmning issiqlik almashinuviga, ish qobiliyatiga va salomatligiga bevosita ta'sir qiladi [1, 2].",
+    "Ushbu mavzuda mikroiqlim omillari, ularning organizmga ta'siri, turar joy va ishlab chiqarish xonalari uchun normalar, havoning ionlanishi, aeroionlarning turlari, ionlanishning gigienik ahamiyati va nazorat usullari ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim omillari",
+   "content": [
+    "Mikroiqlimning asosiy tashkil etuvchilari havo harorati, nisbiy namlik, havo harakati tezligi, atrofdagi sirtlar harorati va issiqlik nurlanishi intensivligidir. Bu omillarning bir vaqtdagi ta'siri organizmning issiqlik sezgisini hosil qiladi [1].",
+    "Havo harorati sezgi uchun asosiy omil, namlik terining bug'lanish orqali sovishini belgilaydi, havo harakati konvektiv issiqlik yo'qotishini oshiradi, issiq sirtlar nurlanish orqali qizdiradi. Ular o'zaro bog'liq bo'lgani uchun faqat birgalikda baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Issiqlik almashinuvi va termoregulyatsiya",
+   "content": [
+    "Inson organizmi issiqlik ishlab chiqaradi va uni konveksiya, nurlanish, bug'lanish va o'tkazuvchanlik orqali yo'qotadi. Termoregulyatsiya tana haroratini doimiy saqlaydi: sovuqda issiqlik hosil bo'lishi ko'payadi, issiqda esa ter ajralishi kuchayadi [1, 2].",
+    "Mikroiqlim noqulay bo'lsa termoregulyatsiya zo'riqadi: yuqori harorat va namlikda gipertermiya, sovuqda gipotermiya rivojlanishi mumkin. Optimal sharoitda organizm eng kam energiya sarflaydi va ish qobiliyati yuqori bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Havo harorati va namligining ta'siri",
+   "content": [
+    "Yuqori harorat ter ajralishini oshiradi, suv-tuz balansini buzadi, yurak urishi tezlashadi va charchoq tez rivojlanadi. Past harorat esa shamollash kasalliklari, mushak og'riqlari va periferik qon aylanishi buzilishiga sabab bo'ladi [1, 2].",
+    "Nisbiy namlik past (30 % dan kam) bo'lsa shilliq pardalar quriydi, yuqori bo'lsa terining bug'lanishi qiyinlashadi. Turar joyda namlik sovuq davrda 30–45 %, issiq davrda 30–65 % bo'lishi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Havo harakati va issiqlik nurlanishi",
+   "content": [
+    "Havo harakati tezligi turar joyda sovuq davrda 0,1–0,15 m/s, issiq davrda 0,2–0,25 m/s bo'lishi lozim. Tezlik oshsa shamol sezgisi (protyajka) paydo bo'lib, shamollash xavfi ortadi, tezlik pastligida esa havo turg'unlashadi [1].",
+    "Ishlab chiqarishda issiqlik nurlanishi inson tanasiga bevosita ta'sir qiladi va uning intensivligi W/m2 bilan o'lchanadi. Nurlanish yuqori bo'lganda ish vaqti qisqartiriladi, himoya ekranlari va dam olish xonalari qo'llaniladi [2]."
+   ]
+  },
+  {
+   "heading": "Turar joy va ishlab chiqarish xonalarida normalar",
+   "content": [
+    "Turar joyda yashash xonasida harorat sovuq davrda 20–23 °C, issiq davrda 26–28 °C. Oshxona uchun 18 °C, vannaxona uchun 25 °C, zinapoya katagi uchun 12 °C hisobiy qiymatlar olinadi [1].",
+    "Ishlab chiqarish xonalari uchun mikroiqlim normalari ish og'irligi kategoriyalari (Ia–III) va yil davri (sovuq, issiq) bo'yicha farqlanadi. Og'irroq ish uchun harorat past, tezlik katta bo'lishi talab etiladi, chunki ish paytida issiqlik ko'proq ajraladi [2]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlimni o'lchash",
+   "content": [
+    "Harorat va namlik psixrometr, gigrometr va termometr bilan, havo tezligi anemometr bilan, issiqlik nurlanishi aktinometr bilan, past tezliklar katatermometr bilan o'lchanadi. O'lchash joylari ish zonasi balandligida va bir necha nuqtada tanlanadi [2].",
+    "O'lchash ish joyining turli balandliklarida bajarilib, natijalar o'rtacha qiymat bilan baholanadi. Asboblar davriy qiyoslanadi, o'lchash natijalari protokolga yoziladi va normativ qiymatlar bilan solishtiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Havoning ionlanishi tushunchasi",
+   "content": [
+    "Havo ionlanishi atmosfera havosidagi molekulalarning ionlashuvi natijasida elektr zaryadli zarrachalar, ya'ni aeroionlar hosil bo'lishidir. Ionlanish kosmik nurlar, radioaktiv nurlanish, ultrabinafsha nurlar, momaqaldiroq va sharsharalar ta'sirida sodir bo'ladi [3].",
+    "Aeroionlar yengil (kichik) va og'ir turlarga bo'linadi. Yengil ionlar harakatchan va biologik faol, og'ir ionlar changlar, aerozollar bilan birikib hosil bo'ladi va havoning ifloslanishini bildiradi [3]."
+   ]
+  },
+  {
+   "heading": "Aeroionlar ko'rsatkichlari",
+   "content": [
+    "Havo ionlanishi 1 sm3 havodagi yengil ionlar soni bilan, unipolyarlik koeffitsiyenti (musbat va manfiy ionlar konsentratsiyalari nisbati) bilan va og'ir va yengil ionlar nisbatini ifodalovchi ifloslanish ko'rsatkichi bilan tavsiflanadi. Bu koeffitsiyent qancha yuqori bo'lsa, havo shuncha yomon baholanadi [3].",
+    "Binolar havosining ionlanish darajalari: kamida zarur darajada musbat ionlar 400, manfiy ionlar 600 ion/sm3, optimal darajada 1500–3000 va 3000–5000 ion/sm3, eng ko'p ruxsat etilgan daraja ikkala qutb uchun 50000 ion/sm3. Qutblilik ko'rsatkichi optimalda −0,5 dan 0 gacha bo'ladi [3]."
+   ]
+  },
+  {
+   "heading": "Ionlanishning gigienik ahamiyati",
+   "content": [
+    "Yengil manfiy ionlar organizmga yaxshi ta'sir qiladi: ular nafas olish, qon aylanishi va asab tizimini yaxshilaydi, ish qobiliyatini oshiradi. Havoda ionlar kam bo'lganda bosh og'rig'i, charchoq va holsizlik kuzatilishi mumkin [3].",
+    "Markaziy konditsionerlash tizimlarida havo kanallardan o'tib kompleks ishlov ko'rganda yengil manfiy ionlar faolligi kamayadi. Shu sababli ionlar yetishmasligini sun'iy ionizatorlar bilan to'ldirish zarur bo'ladi [3]."
+   ]
+  },
+  {
+   "heading": "Ionlar rejimini normallashtirish",
+   "content": [
+    "Binolar havosining ionlanishini normallashtirish uchun tabiiy shamollatish (fortochka, deraza), ta'minot-chiqarish ventilyatsiyasi, guruhli va yakka ionizatorlar hamda ish joyini qulay ionlar rejimi zonasida tashkil etish qo'llaniladi [3].",
+    "Ionizatorlar ishlatilganda ozon, azot oksidlari va elektrostatik maydon kuchlanishi nazorat qilinadi. Ionizator metall buyumlardan kamida 1 m masofada joylashtiriladi, xonada harorat va namlik optimal darajaga yaqin saqlanadi [3]."
+   ]
+  },
+  {
+   "heading": "Nazorat va gigienik tadbirlar",
+   "content": [
+    "Mikroiqlim va ionlanish nazorati muntazam o'lchashlar, ish va turar joy xonalarida ventilyatsiya, isitish va konditsionerlash tizimlarini ishlatish bilan ta'minlanadi. O'lchashlar yil davrlari (sovuq va issiq) bo'yicha takrorlanadi, chunki me'yor qiymatlari mavsumga bog'liq [1, 2].",
+    "Noqulay mikroiqlim aniqlanganda ventilyatsiya quvvatini oshirish, issiqlik izolyatsiyasi, nurlanish manbalarini ekranlash, ish-dam rejimini o'zgartirish va ionizatorlarni o'rnatish kabi tadbirlar qo'llanadi. Natijalar tahlil qilinib, tadbirlar samaradorligi qayta o'lchanadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Mikroiqlim harorat, namlik, havo tezligi va issiqlik nurlanishidan iborat bo'lib, termoregulyatsiya va ish qobiliyatiga ta'sir qiladi. Havoning ionlanishi yengil ionlar soni va unipolyarlik koeffitsiyenti bilan baholanadi; bu omillar normativ chegaralarga muvofiq nazorat qilinadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0331-16. O'zbekiston iqlim sharoitlarida turar-joy uylarini loyihalash, jihozlash va saqlash sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 732, 2016.",
+  "SanPiN 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitar-gigiyenik normativlari. xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+  "SanPiN 0124-01. Turar, jamoat va ishlab chiqarish xonalari havosining ionlanishining ruxsat etilgan darajalari sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 905, 2001."
+ ]
+}
