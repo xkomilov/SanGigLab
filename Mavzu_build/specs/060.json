@@ -1,0 +1,111 @@
+{
+ "number": 60,
+ "title": "60. Suv qattiqligining qanday turlari mavjud?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Suvning qattiqligi undagi kalsiy va magniy ionlari yig'indisiga bog'liq xossa bo'lib, ichimlik va texnik suv sifatining muhim ko'rsatkichidir. Ichimlik suvida umumiy qattiqlik 7 (10) mEkv/dm3 dan oshmasligi kerak [1, 2].",
+    "Ushbu mavzuda qattiqlikning turlari: umumiy, karbonat (vaqtinchalik), nokarbonat (doimiy), kalsiyli va magniyli qattiqlik, shuningdek, ularning kelib chiqishi, aniqlash usullari, sanitariya ahamiyati va kamaytirish choralari ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Umumiy qattiqlik",
+   "content": [
+    "Umumiy qattiqlik suvdagi barcha kalsiy va magniy ionlari miqdorining yig'indisi bo'lib, mEkv/dm3 birligida ifodalanadi. Bu ko'rsatkich ichimlik suvi talablarida organoleptik guruhga kiradi va suvning iste'mol xususiyatlarini baholashda ishlatiladi [1, 3].",
+    "Umumiy qattiqlik kompleksonometrik titrlash, ya'ni Trilon B bilan pH 10 sharoitida aniqlanadi. Bu usul tez, aniq va keng tarqalgan bo'lib, indikator sifatida xromogen qora ishlatiladi, titrlash oxirida ranglar qizildan ko'kka o'tadi [3]."
+   ]
+  },
+  {
+   "heading": "Karbonat (vaqtinchalik) qattiqlik",
+   "content": [
+    "Karbonat qattiqlik kalsiy va magniyning bikarbonatlari miqdori bilan belgilanadi. Suv qaynatilganda bikarbonatlar parchalanib, karbonatlarning erimaydigan cho'kmasi hosil bo'ladi, shu sababli bu qattiqlik vaqtinchalik deb ataladi [3, 4].",
+    "Vaqtinchalik qattiqlik isitish jihozlarida, choynak va qozonlarda qatlam hosil bo'lishiga sabab bo'ladi. Uni qaynatish, ohak bilan yumshatish yoki kislota bilan titrlash usullari bilan kamaytirish yoki aniqlash mumkin [3, 4]."
+   ]
+  },
+  {
+   "heading": "Nokarbonat (doimiy) qattiqlik",
+   "content": [
+    "Nokarbonat qattiqlik kalsiy va magniyning sulfatlari, xloridlari va nitratlari bilan bog'liq. Bu tuzlar qaynatilganda cho'kmaga tushmaydi, shu sababli qattiqlikning bu qismi doimiy deb ataladi va faqat kimyoviy yoki ion almashinuvi usullari bilan kamaytiriladi [3, 4].",
+    "Umumiy qattiqlik karbonat va nokarbonat qismlar yig'indisiga teng. Nokarbonat qattiqlik miqdori aniqlansa, tozalash usulini to'g'ri tanlash va suvning sifatiga baho berish mumkin bo'ladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Kalsiyli va magniyli qattiqlik",
+   "content": [
+    "Kalsiyli qattiqlik suvdagi kalsiy ionlari bilan, magniyli qattiqlik esa magniy ionlari bilan bog'liq. Ularni alohida aniqlash uchun avval kalsiy murexid indikatori bilan pH 12 da titrlanadi, magniy esa umumiy va kalsiyli qattiqlik farqidan hisoblanadi [3].",
+    "Kalsiy va magniy nisbati suvning ta'mi va fiziologik ta'siriga ta'sir qiladi. Magniy sulfat yuqori miqdorda ichakka bo'shashtiruvchi ta'sir ko'rsatadi, kalsiy esa suv quvurlarida qatlam hosil qilishga ko'proq moyil [3, 4]."
+   ]
+  },
+  {
+   "heading": "Qattiqlik darajalari bo'yicha suv tasnifi",
+   "content": [
+    "Suvlar qattiqligi bo'yicha yumshoq, o'rtacha qattiq, qattiq va juda qattiq guruhlarga bo'linadi. Ichimlik suvida 7 mEkv/dm3 gacha bo'lgan qattiqlik talab qilinadi, markazlashtirilgan tizimda texnik asoslangan hollarda 10 mEkv/dm3 gacha ruxsat etiladi [1, 2].",
+    "Yumshoq suvlar odatda yomg'ir va qor suvi, tog' daryolari, qattiq suvlar esa yer osti va ohaktosh hududlaridagi manbalar uchun xos. Qattiqlik hududga qarab katta farq qiladi, shu sababli har bir manba alohida baholanadi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Qattiqlikning kelib chiqishi",
+   "content": [
+    "Qattiqlik suvning tog' jinslari bilan, ayniqsa ohaktosh, dolomit va gips bilan aloqasi natijasida hosil bo'ladi. Karbonat angidridga boy suv ohaktoshni eritib, kalsiy bikarbonat hosil qiladi va qattiqlikni oshiradi [3, 4].",
+    "Texnogen omillar ham qattiqlikka ta'sir qiladi: sanoat oqovalari, o'g'itlar va yo'l tuzlari suv tarkibiga qo'shimcha kalsiy va magniy kiritadi. Qattiqlik tarkibini o'rganish suv manbasining kelib chiqishini baholashga yordam beradi [4]."
+   ]
+  },
+  {
+   "heading": "Aniqlash tartibi",
+   "content": [
+    "Umumiy qattiqlikni aniqlashda namuna hajmi 100 sm3, ammiakli bufer eritma va xromogen qora indikator qo'shiladi, titrlash 0,05 n Trilon B bilan qizil rangdan ko'k ranggacha davom ettiriladi. Natija mEkv/dm3 da hisoblanadi [3].",
+    "Aralashmalar, masalan temir, marganets va mis, indikatorni bloklashi mumkin, shu sababli maxsus niqoblovchi moddalar qo'shiladi. Titrlash aniqligi namuna va reaktivlarning sifatiga, bufer pH ga bog'liq bo'ladi [3]."
+   ]
+  },
+  {
+   "heading": "Sanitariya-gigiyenik ahamiyati",
+   "content": [
+    "Qattiq suv sovunni yomon ko'pirtiradi, kir yuvish va kiyim yuvishda sarfni oshiradi, oziq-ovqat tayyorlashda ta'mni o'zgartiradi. Sabzavotlar va go'sht qattiq suvda yomon pishadi, choy esa xira ko'rinishga ega bo'ladi [1, 4].",
+    "Qattiq suv isitish tizimlari va bug' qozonlarida qatlam hosil qiladi, issiqlik uzatishni pasaytiradi va energiya sarfini oshiradi. Texnologik jarayonlarda ham yumshatilgan suv talab qilinadi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Yumshatish usullari",
+   "content": [
+    "Suvni yumshatishning asosiy usullari: termik (qaynatish), reagentli (ohak, soda, fosfatlar) va ion almashinuvi (natriy-kationit). Ion almashinuvi eng samarali bo'lib, qattiqlikni to'liq kamaytirishga imkon beradi [4, 5].",
+    "Teskari osmos va elektrodializ kabi membranali usullar ham qo'llanadi. Usul tanlashda suvning tarkibi, hajmi va yumshatish zarurati hisobga olinadi, tozalangan suv takroriy tahlil qilinadi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Nazorat va monitoring",
+   "content": [
+    "Qattiqlik manba suvida, tozalash inshootida va tarmoqda muntazam nazorat qilinadi. Natijalar jurnalga yoziladi va me'yorlar bilan solishtiriladi; oshishi aniqlansa, manbaning holati tekshiriladi va tozalash usuli tuzatiladi [1, 2].",
+    "Qattiqlik qiymatining mavsumiy o'zgarishi yer osti suv sathining o'zgarishi bilan bog'liq bo'lishi mumkin. Shu sababli kuzatuvlar yil davomida ketma-ket olib boriladi va tendensiya baholanadi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Qattiqlikni aniqlash uchun namuna toza shisha yoki polietilen idishga olinadi va u suv bilan chayiladi. Namuna konservatsiya qilinmaydi, tahlil tezkor bajariladi; saqlash zarur bo'lsa, muddat kam va sovuq joyda bo'ladi [3, 6].",
+    "Idishga namuna olingan joy, sana va vaqt yoziladi. Tahlil namuna olingan kuni bajarilsa, ishonchliroq natija olinadi, chunki qattiqlik ayrim tuzlarning cho'kishi tufayli o'zgarishi mumkin [3, 6]."
+   ]
+  },
+  {
+   "heading": "Qattiqlik va sog'liq masalalari",
+   "content": [
+    "Qattiqlik darajasi bilan aholi salomatligi o'rtasidagi bog'liqlik o'rganiladi: juda qattiq suvni uzoq muddat ichish buyrak va siydik yo'llarida tosh hosil bo'lish xavfini oshirishi mumkin, juda yumshoq suv esa mineral almashinuviga salbiy ta'sir qilishi tahlil qilinadi [1, 4].",
+    "Shu sababli ichimlik suvida qattiqlik optimal oraliqda bo'lishi maqsadga muvofiq. Natijalar epidemiologik kuzatuvlar bilan birga baholanadi va tavsif manba tanlashda e'tiborga olinadi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Suv qattiqligi umumiy, karbonat (vaqtinchalik), nokarbonat (doimiy), kalsiyli va magniyli turlarga bo'linadi. Ichimlik suvida umumiy qattiqlik 7 (10) mEkv/dm3 dan oshmasligi kerak va u kompleksonometrik titrlash bilan aniqlanadi. Qattiqlikni kamaytirish uchun termik, reagentli va ion almashinuvi usullari qo'llanadi [1, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "GOST 2874-82. Ichimlik suvi. xayrullokomilov.uz/kutubxona, material ID 1057, 1982.",
+  "GOST 4151-72. Ichimlik suvi. Umumiy qattiqlikni aniqlash usuli. xayrullokomilov.uz/kutubxona, material ID 944, 1972.",
+  "O'zMSt 134:2024. Markazlashtirilgan xo'jalik-ichimlik suvi bilan ta'minlash manbalari. Gigienik, texnik talablar va tanlash qoidalari. xayrullokomilov.uz/kutubxona, material ID 1036, 2024.",
+  "SanPiN 0256-08. Markazlashtirilgan xo'jalik-ichimlik suv ta'minoti tizimlarida suv tayyorlash jarayonlariga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 821, 2008.",
+  "GOST 31862-2012. Ichimlik suvi. Namuna olish. xayrullokomilov.uz/kutubxona, material ID 1013, 2012."
+ ]
+}

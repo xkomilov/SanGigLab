@@ -102,3 +102,6 @@ R.update({
 'bleach':"GOST R 54562-2011. Xlorli ohak. Texnik shartlar. xayrullokomilov.uz/kutubxona, material ID 1050, 2011.",
 '1031':"GOST 32035-2013. Aroq va maxsus aroqlar. Qabul qilish qoidalari va tahlil usullari. xayrullokomilov.uz/kutubxona, material ID 1031, 2013.",
 })
+R.update({'18164':"GOST 18164-72. Voda pit'yevaya. Metod opredeleniya sukhogo ostatka. xayrullokomilov.uz/kutubxona, material ID 984, 1972.",
+'4974':"GOST 4974-72. Voda pit'yevaya. Metody opredeleniya soderzhaniya margantsa. xayrullokomilov.uz/kutubxona, material ID 949, 1972.",
+'4389':"GOST 4389-72. Voda pit'yevaya. Metody opredeleniya soderzhaniya sul'fatov. xayrullokomilov.uz/kutubxona, material ID 948, 1972."})

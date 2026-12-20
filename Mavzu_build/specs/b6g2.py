@@ -1,0 +1,3 @@
+from mk import add
+add(58,"Namuna olish va ma'lumotlarni talqin qilish",["Ko'rsatkichlar o'zaro bog'liqligi sababli natijalar alohida emas, majmua sifatida talqin qilinadi: rang va loyqalikning oshishi temir yoki marganets bilan tekshiriladi, ammiak va nitritlar esa mikrobiologik natijalar bilan solishtiriladi. Namuna tahlilga qadar sovuq joyda saqlanadi va vaqtida topshiriladi [1, 6].",
+"Natijalarni baholashda ruxsat etilgan chegaralar bilan birga ularning mavsumiy o'zgarishi ham hisobga olinadi. Takroriy chetlanishlar manba yoki tarmoq holatidagi muammoni bildiradi, shu sababli sababni aniqlash va tuzatish choralari ko'rish talab qilinadi [1, 2]."])

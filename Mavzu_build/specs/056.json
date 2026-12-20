@@ -1,0 +1,102 @@
+{
+ "number": 56,
+ "title": "56. Qoldiq xlorni aniqlash usullari qaysilar?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Qoldiq xlor ichimlik suvini zararsizlantirishdan keyin suvda qolgan faol xlor miqdori bo'lib, uning mavjudligi tarmoqdagi suvning mikrobiologik xavfsizligini ta'minlaydi. Aniqlash usulini tanlash xlorning shakli, kutilayotgan konsentratsiya va laboratoriya imkoniyatlariga bog'liq bo'ladi [1, 2].",
+    "Ushbu mavzuda qoldiq xlorning shakllari, yodometrik, metil zarg'aldog'i bilan, Peylin (DPD) usullari, namuna olish va saqlash talablari, usullarni tanlash mezonlari hamda natijalarni baholash tartibi ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qoldiq xlorning shakllari",
+   "content": [
+    "Suvda xlor erkin va bog'langan shaklda uchraydi. Erkin xlorga xlorid kislota va gipoxlorit ioni kiradi, bog'langan xlorga esa monoxloramin, dixloramin va azot trixlorid kabi xloraminlar kiradi. Erkin xlor tez ta'sir qiladi, bog'langan xlor esa sekin, lekin barqarorroq zararsizlantiradi [1, 2].",
+    "Umumiy faol xlor erkin va bog'langan xlorlar yig'indisiga teng. Ichimlik suvi talablarida erkin xlor 0,2–0,5 mg/dm3 va bog'langan xlor 0,8–1,2 mg/dm3 oralig'ida bo'lishi kerak, shu sababli usul shaklni ajrata olishi muhim ahamiyatga ega [2]."
+   ]
+  },
+  {
+   "heading": "Yodometrik usul",
+   "content": [
+    "Yodometrik usul kaliy yodidning xlor bilan oksidlanishiga va ajralgan yodni natriy tiosulfat bilan titrlashga asoslangan. Usul 0,3 mg/dm3 dan yuqori konsentratsiyalarda qo'llanadi va namuna hajmi odatda 250 sm3 bo'ladi, pH 4,5 bufer yordamida muhit sozlanadi [1].",
+    "Yodometrik usul umumiy faol xlorni bildiradi, erkin va bog'langan shakllarni ajratmaydi. Uning afzalligi arzonligi va oddiy jihozlar bilan bajarilishi, kamchiligi esa kichik konsentratsiyalarda sezgirligining pastligi va boshqa oksidlovchilar ta'sirida natija oshib ketishi hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Metil zarg'aldog'i usuli",
+   "content": [
+    "Metil zarg'aldog'i bilan aniqlash usulida indikator erkin xlor ta'sirida rangsizlanadi. Bu usul erkin xlorni aniqlashda qo'llanadi va rang o'zgarishi bo'yicha fotometrik yoki vizual aniqlanadi. Usul tez bajariladi va dala sharoitida qulay [1].",
+    "Metil zarg'aldog'i usulida xloraminlar indikatorga sekin ta'sir qiladi, shu sababli erkin xlorni bog'langan xlordan ajratish imkoni paydo bo'ladi. Natijani ishonchli olish uchun indikator eritmasi toza va yangi bo'lishi, titrlash tez bajarilishi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Peylin (DPD) usuli",
+   "content": [
+    "Peylin usulida N,N-dietil-p-fenilendiamin (DPD) reagenti xlor bilan reaksiyaga kirishib, qizil rangli birikma hosil qiladi. Rang intensivligi xlor konsentratsiyasiga mutanosib bo'lib, vizual taqqoslash yoki fotometrda o'lchanadi. Usul kam konsentratsiyalarda ham sezgir [1].",
+    "Peylin usuli bilan ketma-ket reaktivlar qo'shilganda erkin xlor, monoxloramin va dixloramin alohida aniqlanadi. Shu xususiyati bilan DPD usuli zararsizlantirish jarayonini nazorat qilishda eng ko'p ishlatiladi, ayniqsa tarmoq nuqtalarida qoldiq xlorni tekshirishda [1]."
+   ]
+  },
+  {
+   "heading": "Namuna olish talablari",
+   "content": [
+    "Qoldiq xlorni aniqlash uchun namuna hajmi kamida 500 sm3 bo'ladi va namuna konservatsiya qilinmaydi, chunki xlor tez parchalanadi. Shisha idish suv bilan chayiladi, to'ldirilganda havo pufakchalari qolmaydi va namuna yorug'likdan himoyalanadi [1, 3].",
+    "Tahlil iloji boricha namuna olingan joyda yoki darhol bajariladi. Tarmoq kranidan namuna olishdan oldin suv kamida 10 daqiqa oqiziladi, shunda quvurda turgan suv chiqib ketadi va haqiqiy holat aks etadi [3]."
+   ]
+  },
+  {
+   "heading": "Aralashtiruvchi omillar",
+   "content": [
+    "Nitritlar, ozon, oksidlangan marganets va temir birikmalari yodometrik va DPD usullarida natijani soxtalashtiradi. Yuqori rangli yoki loyqa suvlar vizual taqqoslashni qiyinlashtiradi, shuning uchun bunday namunalar uchun fotometr yoki bo'sh tajriba ishlatiladi [1].",
+    "Yodometrik usulda kislotali muhit tanlangani sababli yod ajralish tezligi nazorat qilinadi. Reaktiv va idishlarning toza bo'lishi, shuningdek ularning organik moddalardan xoli bo'lishi natijaning to'g'riligi uchun zarur shartdir [1]."
+   ]
+  },
+  {
+   "heading": "Usulni tanlash mezonlari",
+   "content": [
+    "Usul tanlashda xlorning kutilayotgan miqdori, shaklni ajratish zarurati, aniqlik talabi va jihozlar hisobga olinadi. Tahlil qilinayotgan suvda xlor 0,3 mg/dm3 dan ko'p bo'lsa yodometrik usul, kam bo'lsa DPD usuli afzalroq tanlanadi [1].",
+    "Doimiy monitoring uchun ixcham fotometrlar yoki test-to'plamlar qulay bo'ladi, rasmiy nazorat tekshiruvlarida esa usulning tasdiqlangan bo'lishi talab qilinadi. Laboratoriya sinov usullarini tanlaganda ularning maqsadga muvofiqligini tekshiradi [4]."
+   ]
+  },
+  {
+   "heading": "Natijalarni hisoblash",
+   "content": [
+    "Yodometrik usulda natija sarflangan tiosulfat hajmi, uning normalligi va suv hajmidan hisoblanadi: 1 sm3 0,005 n eritma 0,177 mg faol xlorga mos keladi. Natija mg/dm3 da yoziladi va ikki parallel tahlilning o'rtachasi sifatida ifodalanadi [1].",
+    "Fotometrik usullarda natija kalibrovka grafigi bo'yicha topiladi va kalibrovka muntazam yangilanadi. Parallel natijalar o'rtasidagi farq usul uchun mumkin bo'lgan chegaradan oshmasligi kerak, aks holda tahlil qaytadan bajariladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Tarmoqdagi suvda erkin qoldiq xlor 0,2–0,5 mg/dm3 (aloqa vaqti 30 daqiqa) va bog'langan xlor 0,8–1,2 mg/dm3 (aloqa vaqti 60 daqiqa) bo'lishi kerak. Ozon bilan zararsizlantirilganda qoldiq ozon 0,1–0,3 mg/dm3 oralig'ida (12 daqiqa) bo'ladi [2].",
+    "Natija talabdan past bo'lsa, zararsizlantirish yetarli emasligi va mikrobiologik xavf ortishi mumkin; talabdan yuqori bo'lsa, suvning ta'mi va hidi yomonlashadi hamda xlororganik birikmalar ko'payadi. Shu sababli doza muntazam sozlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Nazorat chastotasi",
+   "content": [
+    "Xlorlangan suvda qoldiq xlorni nazorat qilish soatiga kamida bir marta o'tkaziladi. Tarmoq bo'ylab namunalar aholi soniga mos miqdorda olinadi va natijalar jurnalga yoziladi, shunda xlorlash rejimidagi o'zgarishlar tezda aniqlanadi [2].",
+    "Tarmoqning chekka nuqtalarida qoldiq xlor eng kam bo'ladi, shu sababli namunalar ayniqsa tarmoqning so'nggi qismidan olinadi. Natijalar tanlangan nuqtalar bo'yicha tahlil qilinib, xlorlash dozasi tuzatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik va sifat nazorati",
+   "content": [
+    "Reaktivlar bilan ishlaganda qo'lqop, ko'zoynak va himoya xalatidan foydalaniladi. Yod, sulfat kislota va indikatorlar ajratilgan idishlarda saqlanadi, chiqindilar yig'ib olinadi. Titrlash chiqindilari kanalizatsiyaga to'kilmaydi [1, 4].",
+    "Laboratoriya natijalarning ishonchliligini ichki nazorat, parallel tahlillar va guruhlararo solishtirishlar orqali ta'minlaydi. Reaktivlar va eritmalar titri muntazam tekshiriladi, jihozlar kalibrovkadan o'tkaziladi, natijalar esa kuzatuv tizimida saqlanadi [4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Qoldiq xlorni aniqlashning asosiy usullari yodometrik titrlash, metil zarg'aldog'i va Peylin (DPD) usullaridir. Yodometrik usul umumiy xlorni 0,3 mg/dm3 dan yuqori konsentratsiyada aniqlaydi, metil zarg'aldog'i erkin xlorni, DPD esa erkin va bog'langan shakllarni alohida topadi. Usulni to'g'ri tanlash va namunani darhol tahlil qilish suv xavfsizligini ishonchli nazorat qiladi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 18190-72. Ichimlik suvi. Qoldiq faol xlorni aniqlash usullari. xayrullokomilov.uz/kutubxona, material ID 986, 1972.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "GOST 31862-2012. Ichimlik suvi. Namuna olish. xayrullokomilov.uz/kutubxona, material ID 1013, 2012.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}
