@@ -1,0 +1,117 @@
+{
+ "number": 42,
+ "title": "42. Laboratoriya bo'linmalarining malakasini ta'minlash va baholash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya bo'linmasining malakasi, ya'ni vakolatliligi uning belgilangan sinovlarni ishonchli natija bilan bajara olish qobiliyatini bildiradi. U xodimlar bilimi va ko'nikmasi, jihozlar holati, usullar sifati va boshqaruv tizimining birgalikdagi samarasi sifatida shakllanadi [1, 2].",
+    "Ushbu mavzuda malakani ta'minlash omillari, xodimlar tayyorgarligi, jihozlar va muhit sharoitlari, usullarni tanlash va tasdiqlash, ichki va tashqi baholash, laboratoriyalararo qiyosiy sinovlar hamda tuzatish choralari ketma-ket ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Malaka tushunchasi va mezonlari",
+   "content": [
+    "Laboratoriya malakasi xolislik, maxfiylik, tashkiliy tuzilma, resurslar, jarayonlar va boshqaruv tizimi bo'yicha umumiy talablarga muvofiqlik bilan ifodalanadi. Bu talablar sinov va kalibrlash laboratoriyalari uchun xalqaro standartning milliy tahrirlarida bayon qilingan [1, 2].",
+    "Malakani isbotlash natijalarning ishonchliligi bilan o'lchanadi: takrorlanuvchanlik, to'g'rilik va qayta ishlab chiqarilishi. Laboratoriya o'z imkoniyatlari doirasidagi sinovlarni belgilab, ular uchun malakasini hujjatlashtirishi lozim [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xodimlar malakasi",
+   "content": [
+    "Xodimlar uchun vakolat talablari ish lavozimiga qarab belgilanadi: ma'lumot, tajriba va tayyorgarlik. Laboratoriya har bir xodimning vazifasini aniqlaydi, ularni o'qitadi, ko'nikmasini baholaydi va alohida sinovlarni mustaqil bajarishga ruxsat beradi. Ruxsat yozma shaklda rasmiylashtiriladi [1, 2].",
+    "Malaka oshirish rejalashtiriladi: kurslar, amaliy mashg'ulotlar, usullarning yangi tahrirlarini o'rganish. Xodim ishining sifati ichki nazorat natijalari va kuzatuv orqali tekshiriladi; tafovut aniqlansa, qo'shimcha o'qitish o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Jihozlar va muhit sharoitlari",
+   "content": [
+    "Laboratoriya jihozlari sinov talablariga mos bo'lishi, ishga tushirishdan oldin tekshirilishi va muntazam kalibrlanishi kerak. Har bir asbob uchun pasport, texnik xizmat yozuvlari va tekshiruv muddatlari yuritiladi. Noto'g'ri ishlayotgan jihoz ishdan olinadi va belgilanadi [1, 2, 4].",
+    "Muhit sharoitlari ham malaka bilan bog'liq: harorat, namlik, yoritilganlik va titrash sinov sifatiga ta'sir qiladi. Masalan, tarozi va tahlil xonalarida ko'rsatkichlar barqaror bo'lishi va ularni qayd etish tizimi mavjud bo'lishi kerak. Xonalar bir-biridan ajratiladi, ifloslanish xavfi kamaytiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Usullarni tanlash va tasdiqlash",
+   "content": [
+    "Laboratoriya me'yoriy hujjatlarda tasdiqlangan usullarni tanlaydi. Standartlashtirilgan usul ishlatilganda laboratoriya uni o'z sharoitida to'g'ri bajara olishini tekshiradi (verifikatsiya). Laboratoriya ishlab chiqqan yoki o'zgartirilgan usullar esa to'liq validatsiyadan o'tkaziladi [1, 2].",
+    "Validatsiya aniqlash chegarasi, to'g'rilik, takrorlanuvchanlik, tanlovchanlik va chiziqlilik ko'rsatkichlarini o'z ichiga oladi. Natijalar hujjatlashtiriladi va usul qo'llanilishining chegaralari aniqlanadi. Usulga o'zgartirish kiritilganda qayta tasdiqlash o'tkaziladi [1, 2, 5]."
+   ]
+  },
+  {
+   "heading": "Metrologik izlanuvchanlik",
+   "content": [
+    "Natijalar o'lchash birliklari tizimiga bog'lanishi, ya'ni izlanuvchan bo'lishi kerak. Buning uchun sertifikatlangan standart namunalar va kalibrlangan asboblar ishlatiladi. Kalibrlash natijalari asosida tuzatmalar kiritiladi va noaniqlik baholanadi [1, 2].",
+    "Izlanuvchanlikni ta'minlamasdan laboratoriya natijalarini boshqa laboratoriya natijalari bilan taqqoslab bo'lmaydi. Shu sababli kalibrlash dasturi va tekshiruv muddatlari rejalashtiriladi, ularning bajarilishi esa nazorat qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ichki sifat nazorati",
+   "content": [
+    "Natijalarning haqiqiyligini ta'minlash uchun ichki sifat nazorati tizimi mavjud: nazorat namunalarini tahlil qilish, takroriy o'lchash, bo'sh namunalar va boshqa usul bilan solishtirish. Nazorat kartalari natijalarning vaqt bo'yicha barqarorligini ko'rsatadi [1, 2, 5].",
+    "Nazorat natijalari belgilangan chegaradan chiqsa, tahlil to'xtatiladi, sabab aniqlanadi va tuzatish chorasi ko'riladi. Ilgari chiqarilgan natijalarga ta'siri baholanadi va kerak bo'lsa, qayta tahlil o'tkaziladi. Bu jarayon yozuvlarda aks etadi [1, 2, 5]."
+   ]
+  },
+  {
+   "heading": "Tashqi baholash va laboratoriyalararo sinovlar",
+   "content": [
+    "Tashqi baholash laboratoriyalararo qiyosiy sinovlarda ishtirok etish yoki malakani tekshirish dasturlari orqali amalga oshiriladi. Laboratoriya noma'lum namunani tahlil qilib, natijasini umumiy qiymat bilan taqqoslaydi, bu uning boshqa laboratoriyalar orasidagi o'rnini ko'rsatadi [1, 5].",
+    "Baholash ko'pincha z-ko'rsatkich bilan o'tkaziladi: qiymat ikki birlikdan oshmasa, natija qoniqarli hisoblanadi. Qoniqarsiz natija chiqsa, sababni tahlil qilish va tuzatish choralarini o'tkazish zarur. Ishtirok natijalari laboratoriya arxivida saqlanadi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Akkreditatsiya orqali baholash",
+   "content": [
+    "Laboratoriya malakasining rasmiy tasdig'i akkreditatsiya hisoblanadi: mustaqil organ laboratoriyaning talablarga muvofiqligini ekspertlar yordamida baholaydi. Baholash hujjatlarni ko'rib chiqish, joyida tekshirish, sinovlarni kuzatish va xodimlar bilan suhbatni o'z ichiga oladi [1, 2].",
+    "Akkreditatsiya sohasi (qaysi sinovlar tan olingani) aniq belgilanadi. Laboratoriya sohadan tashqarida natijalarni akkreditatsiyalangan sifatida taqdim etishi mumkin emas. Akkreditatsiya davrida davriy nazorat o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ichki audit va rahbariyat tahlili",
+   "content": [
+    "Ichki audit laboratoriya faoliyati talablar va ichki hujjatlarga mosligini tekshirish uchun rejalashtirilgan davrlarda o'tkaziladi. Auditor audit qilinadigan faoliyatga bog'liq bo'lmasligi kerak, aniqlangan nomuvofiqliklar yozib boriladi va ular uchun tuzatish choralari belgilanadi [1, 2].",
+    "Rahbariyat tahlili davomida audit natijalari, mijozlar fikri, tashqi baholash va resurslar yetarliligi ko'rib chiqiladi. Qarorlar laboratoriyani yaxshilash dasturiga kiritiladi. Bu jarayon malakani doimiy saqlash va oshirishga xizmat qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tuzatish va oldini olish choralari",
+   "content": [
+    "Nomuvofiqlik aniqlanganda sabab tahlil qilinadi, tuzatish chorasi belgilanadi va uning samaradorligi tekshiriladi. Xavflar va imkoniyatlar oldindan baholanib, nomuvofiqlik yuzaga kelmasligi uchun oldini olish choralari ko'riladi [1, 2].",
+    "Mijoz e'tirozlari ham tahlil uchun manba hisoblanadi: ular ko'rib chiqiladi, javob beriladi va kerak bo'lsa, jarayon yaxshilanadi. Hamma tadbirlar hujjatlashtiriladi va keyingi baholashlarda foydalaniladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namunalar bilan ishlash",
+   "content": [
+    "Laboratoriya malakasi namunalar bilan ishlash tartibiga ham bog'liq: namunalar qabul qilinganda holati tekshiriladi, noyob identifikatsiya raqami beriladi, saqlash sharoitlari kuzatiladi va tahlil tugagandan keyin saqlash muddati belgilanadi. Namunalar aralashib ketmasligi uchun ularning joylashuvi belgilanadi [1, 2].",
+    "Namuna talablarga mos kelmasa, masalan, noto'g'ri idishda yoki muddati o'tgan holda kelgan bo'lsa, laboratoriya buyurtmachini xabardor qiladi va natija sharoitlarini hujjatda ko'rsatadi. Bu qoida natijalar to'g'riligini va laboratoriyaning mas'uliyatini ta'minlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hujjatlar va yozuvlarni boshqarish",
+   "content": [
+    "Malaka isboti hujjatlar va yozuvlar asosida beriladi: usullar, yo'riqnomalar, ish jurnallari, kalibrlash sertifikatlari va nazorat kartalari. Har bir hujjat versiyasi va amal qilish muddati belgilanib, faqat amaldagi nusxalar ish joyida saqlanadi [1, 2].",
+    "Yozuvlarni tuzatish tartibi aniq bo'lishi kerak: eski yozuv o'chirilmaydi, o'zgartirishlar sana va imzo bilan kiritiladi. Elektron yozuvlar uchun zaxira nusxa va kirish huquqlari belgilanadi. Bunday tizim har bir natijani asl ma'lumotlargacha kuzatish imkonini beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tashkiliy va moliyaviy ta'minot",
+   "content": [
+    "Malakani saqlash uchun laboratoriya yetarli resurs bilan ta'minlanadi: reaktivlar, standart namunalar, ehtiyot qismlar va xodimlar soni. Yetishmovchilik muddati o'tgan reaktivlardan foydalanish yoki tekshiruvni qoldirishga olib keladi, natija sifati pasayadi [1, 4].",
+    "Rahbariyat laboratoriya ish hajmini rejalashtirib, xodimlar bandligini baholaydi. Haddan tashqari yuklama xatolar xavfini oshiradi, shu sababli sinovlar uchun mutaxassislar vaqti me'yorlari hisobga olinadi va ish rejasi shunga mos tuziladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya bo'linmalari malakasini ta'minlash xodimlar tayyorgarligi, jihozlar, usullar validatsiyasi, metrologik izlanuvchanlik va sifat nazoratini birlashtirishni talab qiladi. Baholash ichki audit, laboratoriyalararo sinovlar va akkreditatsiya orqali amalga oshiriladi va doimiy yaxshilashga yo'naltiriladi [1, 2, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886, 2022.",
+  "Ukazatel' mezhgosudarstvennykh standartov, deystvuyushchikh na territorii Uzbekistana po sostoyaniyu na 01.02.2021, ch. 5 (GOST ISO 5725-1...6). xayrullokomilov.uz/kutubxona, material ID 1024, 2021."
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "number": 47,
+ "title": "47. Xromatografik usullarning mohiyati.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Xromatografiya aralashmadagi komponentlarni ikki faza o'rtasida turlicha taqsimlanish xususiyatiga ko'ra ajratishga asoslangan fizik-kimyoviy usullar guruhi hisoblanadi. Faza harakatsiz (statsionar) va harakatlanuvchi (mobil) bo'ladi, komponentlar esa ularga turli darajada moyil bo'lgani sababli turli tezlikda ko'chadi [1, 2].",
+    "Ushbu mavzuda xromatografiyaning ajratish mohiyati, tasniflari, asosiy tushunchalari va ko'rsatkichlari, qog'oz va yupqa qatlamli, gaz hamda suyuqlik xromatografiyasining xususiyatlari, aniqlash usullari va sanitariya-gigiyena laboratoriyalaridagi qo'llanishi ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Ajratish mohiyati",
+   "content": [
+    "Xromatografik ajratishda namuna mobil faza oqimi bilan statsionar faza orqali o'tkaziladi. Statsionar faza bilan kuchliroq ta'sirlashadigan komponent sekinroq, kuchsizroq ta'sirlashadigan komponent esa tezroq harakatlanadi, natijada aralashma alohida zonalarga ajraladi [1, 2].",
+    "Ajralish komponentlarning sorbsiya, taqsimlanish, ion almashinish yoki o'lcham bo'yicha farqlariga bog'liq. Ajralgan komponentlar detektor yordamida qayd etiladi, vaqt yoki masofa bo'yicha olingan signal xromatogramma deyiladi va sifat hamda miqdoriy tahlilga asos bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xromatografiya tasnifi",
+   "content": [
+    "Xromatografik usullar mobil faza turiga ko'ra gaz va suyuqlik xromatografiyasiga bo'linadi. Ajratish mexanizmi bo'yicha adsorbsion, taqsimlovchi, ion almashinuvchi, o'lcham bo'yicha ajratuvchi (gel-filtratsiya) va affin xromatografiya farqlanadi. Bajarilish shakli bo'yicha esa kolonkali va yassi (qog'oz, yupqa qatlamli) xromatografiya mavjud [1, 2, 6].",
+    "Tahlil maqsadiga qarab analitik xromatografiya (aniqlash) va preparativ xromatografiya (ajratib olish) ham ajratiladi. Sanitariya-gigiyena laboratoriyalarida asosan analitik variantlar qo'llanadi: yupqa qatlamli xromatografiya, gaz xromatografiyasi va yuqori samarali suyuqlik xromatografiyasi [3, 6]."
+   ]
+  },
+  {
+   "heading": "Asosiy tushunchalar va ko'rsatkichlar",
+   "content": [
+    "Moddaning xromatografik tavsifi uning ushlanish vaqti (kolonkada o'tkazgan vaqt) yoki qatlamli xromatografiyada Rf (modda va erituvchi bosib o'tgan masofalar nisbati) bilan ifodalanadi. Sifat aniqlash noma'lum modda ushlanish ko'rsatkichini standart modda ko'rsatkichi bilan solishtirishga asoslanadi [1, 2, 6].",
+    "Ajralish sifati selektivlik, ajralish darajasi va kolonka samaradorligi (nazariy tarelkalar soni) bilan baholanadi. Cho'qqining balandligi yoki yuzasi moddaning miqdoriga mutanosib bo'lgani sababli miqdoriy aniqlash kalibrlash grafigi, ichki standart yoki qo'shimcha usullar bilan amalga oshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yupqa qatlamli va qog'oz xromatografiyasi",
+   "content": [
+    "Yupqa qatlamli xromatografiyada ajratish plastinkadagi sorbent qatlamida bajariladi, namuna start chizig'iga tomiziladi va plastinka erituvchi aralashmali kameraga botiriladi. Dog'lar ultrabinafsha nur ostida yoki bo'yovchi reagent bilan ko'rinadigan qilinadi va Rf qiymati hisoblanadi [3].",
+    "Usul oddiy, tez va arzon, bir vaqtda ko'p namunani tekshirish imkonini beradi. Sanitariya amaliyotida aflatoksinlar, pestitsidlar, vitaminlar va qo'shimchalarni skrining qilishda qo'llanadi. Miqdoriy baholash denzitometriya yordamida yoki dog' yuzasini solishtirish orqali o'tkaziladi [3]."
+   ]
+  },
+  {
+   "heading": "Gaz xromatografiyasi",
+   "content": [
+    "Gaz xromatografiyasida mobil faza inert gaz (geliy, azot, vodorod) bo'lib, uchuvchan yoki uchuvchan holatga o'tadigan moddalar isitiladigan kolonkada ajratiladi. Namuna isitiladigan kiritgichda bug'lanadi va tashuvchi gaz oqimi bilan kolonkaga o'tadi [4].",
+    "Detektor turi aniqlanadigan moddaga mos tanlanadi: olovli-ionlashtiruvchi detektor organik birikmalar uchun, elektron tutuvchi detektor galogenli birikmalar (xlororganik pestitsidlar) uchun, mass-spektrometr esa identifikatsiya uchun. Suv tahlilida xlororganik pestitsidlarni aniqlash bo'yicha xalqaro standart mavjud [4, 5]."
+   ]
+  },
+  {
+   "heading": "Suyuqlik xromatografiyasi",
+   "content": [
+    "Yuqori samarali suyuqlik xromatografiyasida mobil faza yuqori bosim ostida nasos bilan zich to'ldirilgan kolonkadan o'tkaziladi. Bu usul uchuvchan bo'lmagan, termik beqaror va qutbli moddalar (vitaminlar, mikotoksinlar, qo'shimchalar, ayrim pestitsidlar) uchun mos keladi [2, 6].",
+    "Teskari fazali variantda qutbsiz statsionar faza va qutbli mobil faza ishlatiladi; ko'pchilik organik moddalar shu usulda ajratiladi. Detektorlar: ultrabinafsha-ko'rinadigan, diodli matritsa, fluoressent va mass-spektrometrik. Gradient elyuatsiya murakkab aralashmalarni ajratishni yaxshilaydi [2, 6]."
+   ]
+  },
+  {
+   "heading": "Ion xromatografiyasi",
+   "content": [
+    "Ion xromatografiyasi anionlar va kationlarni (xloridlar, sulfatlar, nitratlar, ftoridlar, ammoniy) ion almashinuvchi sorbentda ajratib, o'tkazuvchanlik detektori bilan aniqlaydi. Suv tahlilida u titrimetrik va fotometrik usullarni almashtirib, bir namunada bir nechta ionni o'lchash imkonini beradi [2, 6].",
+    "Usul yuqori sezgirlikka ega, namunani minimal tayyorlashni talab qiladi, biroq qimmat jihoz va toza reagentlar kerak. Ichimlik suvidagi anion tarkibini nazorat qilishda me'yoriy ko'rsatkichlar (xlorid, sulfat, nitrat) shu usul bilan baholanishi mumkin [2, 6]."
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash",
+   "content": [
+    "Xromatografik tahlilda namuna tayyorlash ajratish va aniqlashga to'sqinlik qiladigan moddalarni olib tashlash, aniqlanadigan moddani konsentrlash va uni usulga mos shaklga keltirishni nazarda tutadi. Ekstraksiya, qattiq fazali ekstraksiya, filtrlash va hosilalar hosil qilish keng qo'llanadi [2, 3, 6].",
+    "Namunani tayyorlashdagi yo'qotishlar va ifloslanish natijaga ta'sir qiladi, shuning uchun ichki standart qo'shiladi, tiklanish darajasi aniqlanadi va bo'sh namuna tahlil qilinadi. Bu qadamlar usul validatsiyasining bir qismi hisoblanadi [2, 7]."
+   ]
+  },
+  {
+   "heading": "Sifat va miqdoriy tahlil",
+   "content": [
+    "Sifat tahlil ushlanish vaqti yoki Rf qiymatini standart bilan solishtirish, mass-spektr yoki spektral ma'lumotlarni taqqoslashga asoslanadi. Ishonchli identifikatsiya uchun kamida ikkita mustaqil belgi (masalan, ushlanish vaqti va spektr) bo'lishi tavsiya etiladi [2, 6].",
+    "Miqdoriy tahlilda cho'qqi yuzasi kalibrlash grafigi, ya'ni ma'lum konsentratsiyali eritmalar qatori bo'yicha aniqlanadi. Natijaning to'g'riligi sertifikatlangan standart namunalar bilan tekshiriladi; takrorlanuvchanlik nisbiy standart og'ish orqali baholanadi [2, 7]."
+   ]
+  },
+  {
+   "heading": "Usulning afzalliklari va cheklovlari",
+   "content": [
+    "Xromatografiyaning afzalligi - murakkab aralashmalarni ajratish, yuqori sezgirlik va ko'p moddani bir vaqtda aniqlash imkoni. Shu sababli u pestitsid qoldiqlari, mikotoksinlar, polisiklik uglevodorodlar va qo'shimchalarni nazorat qilishda asosiy usul hisoblanadi [2, 6].",
+    "Cheklovlari: jihozning yuqori narxi, malakali xodim talabi, namuna tayyorlashning murakkabligi va tahlilning ancha vaqt olishi. Ma'lumotnomadagi vaqt me'yorlari xromatografik tahlil uchun bir namunaga bir necha soat sarflanishini ko'rsatadi, masalan, vitaminlarni suyuqlik xromatografiyasida aniqlash uchun 185 daqiqa [6, 8]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik va sifat nazorati",
+   "content": [
+    "Xromatografik laboratoriyada yonuvchi va zaharli erituvchilar, siqilgan gazlar va yuqori bosim bilan ishlanadi. Mo'rili shkaf, gaz ballonlarini mustahkamlash, qochishni tekshirish va erituvchilar chiqindisini yig'ish xavfsizlikning asosiy talablaridir [2, 8].",
+    "Sifat nazorati jihoz tizim yaroqliligini tekshirish (ajralish, assimetriya, takrorlanuvchanlik), nazorat namunalarini kuzatish va kalibrlash natijalarining barqarorligini baholashni o'z ichiga oladi. Laboratoriyalararo sinovlarda ishtirok etish usul ishonchliligini tasdiqlaydi [7, 8]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Xromatografik usullar aralashma komponentlarini harakatlanuvchi va harakatsiz fazalar o'rtasida turlicha taqsimlanishiga asoslanib ajratadi va detektor yordamida aniqlaydi. Yupqa qatlamli, gaz, suyuqlik va ion xromatografiyasi sanitariya-gigiyena laboratoriyalarida suv, oziq-ovqat va muhit namunalarini tahlil qilishning asosiy vositalari hisoblanadi [1, 2, 6]."
+   ]
+  }
+ ],
+ "references": [
+  "IUPAC. Compendium of Chemical Terminology (Gold Book): chromatography. DOI 10.1351/goldbook.C01075, 1993.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Sherma J., Fried B. (eds.). Handbook of Thin-Layer Chromatography. 3rd ed. Marcel Dekker, New York, 2003. ISBN 978-0-8247-0895-5.",
+  "McNair H.M., Miller J.M. Basic Gas Chromatography. 2nd ed. Wiley, Hoboken, 2009. ISBN 978-0-470-43954-8.",
+  "Perechen' mezhdunarodnykh standartov, deystvuyushchikh na territorii Respubliki Uzbekistan (ISO 6468:1996; ISO 6878:2004; ISO 10523:2008; ISO 10695:2000; ISO 15586:2003). xayrullokomilov.uz/kutubxona, material ID 1021 [yili faylda ko'rsatilmagan].",
+  "Snyder L.R., Kirkland J.J., Dolan J.W. Introduction to Modern Liquid Chromatography. 3rd ed. Wiley, Hoboken, 2010. ISBN 978-0-470-16754-0.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}

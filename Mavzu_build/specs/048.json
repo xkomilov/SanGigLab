@@ -1,0 +1,105 @@
+{
+ "number": 48,
+ "title": "48. Ionomerlar, fotometrlar, spektrofotometrlarning ishlash tamoyillari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ionomerlar (ionometrlar), fotometrlar va spektrofotometrlar sanitariya-gigiyena laboratoriyalarida eng ko'p ishlatiladigan o'lchash asboblari guruhiga kiradi. Ionometr eritmadagi ionlar faolligini elektrod potensiali bo'yicha, fotometr va spektrofotometr esa moddaning yorug'likni yutishi bo'yicha aniqlaydi [1, 2].",
+    "Ushbu mavzuda ionometrik o'lchashning fizik asosi, ion-selektiv elektrodlar, pH-metr, fotometriya qonunlari, fotometr va spektrofotometrning tuzilishi, ularni qo'llash, kalibrlash va o'lchash sifatini ta'minlash masalalari ketma-ket ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Potensiometriyaning fizik asosi",
+   "content": [
+    "Ionometrlarda o'lchash ionni tanlab sezuvchi indikator elektrod va doimiy potensialli solishtirma elektrod orasidagi elektr yurituvchi kuchni aniqlashga asoslangan. Elektrod potensiali ion faolligining logarifmiga chiziqli bog'liq bo'lib, bu bog'liqlik Nernst tenglamasi bilan ifodalanadi [1, 3].",
+    "25 °C da bir zaryadli ion uchun faollikning o'n barobar o'zgarishi potensialni taxminan 59 mV ga o'zgartiradi. Shu sababli o'lchash natijasi haroratga bog'liq, asbob esa harorat kompensatsiyasi bilan jihozlanadi. Faollik va konsentratsiya o'rtasidagi farq ion kuchi bilan sozlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ion-selektiv elektrodlar",
+   "content": [
+    "Ion-selektiv elektrod selektiv membranadan iborat: shisha membrana vodorod ioni uchun, kristalli membrana ftorid ioni uchun, polimer membrana kaliy, nitrat va boshqa ionlar uchun ishlatiladi. Membrana bir ionga yuqori sezgirlik va boshqa ionlarga past sezgirlik beradi [1, 3].",
+    "Tanlovchanlik tanlovchanlik koeffitsienti bilan baholanadi, elektrod esa muddati davomida tozalanadi va kalibrlash eritmalari bilan tekshiriladi. Ichimlik suvida ftorid, nitrat va ammoniy kabi ionlarni aniqlashda ion-selektiv elektrodlar tezkor va oddiy usul hisoblanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "pH-metr tuzilishi va ishlashi",
+   "content": [
+    "pH-metr shisha elektrod, solishtirma elektrod va yuqori kirish qarshiligiga ega kuchaytirgichdan iborat. Shisha membrana ikki tomonidagi vodorod ioni faolligining farqi potensial hosil qiladi, asbob esa bu signalni pH birliklarida ko'rsatadi. Ichimlik suvida pH 6–9 oralig'ida bo'lishi talab etiladi [4, 5].",
+    "Kalibrlash kamida ikki buferli eritmada (masalan, pH 4, 7 va 10) bajariladi, harorat kompensatsiyasi yoqiladi. Suv namunasida pH o'lchash xalqaro standartga muvofiq o'tkaziladi, elektrod har o'lchashdan keyin distillangan suv bilan yuviladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Fotometriya asoslari",
+   "content": [
+    "Fotometriya moddaning yorug'likni yutish xususiyatidan foydalanadi. Bugerning, Lambertning va Berning qonuni bo'yicha optik zichlik moddaning konsentratsiyasiga, yutuvchi qatlam qalinligiga va molyar yutilish koeffitsientiga to'g'ri proporsional: A = ε·l·c [1, 2].",
+    "Qonun suyultirilgan eritmalarda va monoxromatik nur uchun bajariladi, yuqori konsentratsiyada va polixromatik nurda chiziqlilikdan chetlanadi. Shu sababli aniqlash kalibrlash grafigi yordamida, optik zichlik 0,1–1,0 oralig'ida bo'ladigan qilib o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Fotometr tuzilishi",
+   "content": [
+    "Fotoelektrokolorimetr (fotometr) yorug'lik manbai, nur o'tkazadigan kyuvetalar bo'limi, yorug'lik filtrlari va fotopriyomnikdan iborat. Yorug'lik filtri kerakli to'lqin uzunligidagi spektr qismini ajratadi, fotopriyomnik esa o'tgan nurni elektr signaliga aylantiradi [2, 6].",
+    "Analiz uchun rangli birikma hosil qilinadi: masalan, alyuminiy aluminon bilan reaksiyaga kirishib, 525–540 nm da yutiladigan kompleks beradi. Natija kyuveta qatlam qalinligiga bog'liq, shuning uchun o'lchash eritmaning konsentratsiyasi va kyuveta tanlashga moslab bajariladi [2, 6]."
+   ]
+  },
+  {
+   "heading": "Spektrofotometr tuzilishi",
+   "content": [
+    "Spektrofotometrda yorug'lik manbai (volfram lampasi ko'rinadigan, deyteriy lampasi ultrabinafsha sohada), monoxromator (prizma yoki difraksion panjara), kyuveta bo'limi va detektor mavjud. Monoxromator tor spektral sohani ajratib, to'lqin uzunligini uzluksiz o'zgartirishga imkon beradi [2].",
+    "Bir nurli va ikki nurli sxemalar mavjud: ikki nurli asbobda yorug'lik oqimi namuna va solishtirish kanallariga bo'linib, manba beqarorligi hisobga olinadi. Asbob yutilish spektrini yozib olib, maksimum to'lqin uzunligini aniqlash va aralashmadagi komponentlarni baholash imkonini beradi [2]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash va miqdoriy aniqlash",
+   "content": [
+    "Miqdoriy aniqlash uchun ma'lum konsentratsiyali bir qator standart eritmalar tayyorlanadi, ularning optik zichligi o'lchanib, kalibrlash grafigi tuziladi. Noma'lum namunaning konsentratsiyasi grafik yoki regressiya tenglamasi bo'yicha hisoblanadi. Nol eritma sifatida reaktivlar aralashmasi ishlatiladi [2, 6].",
+    "Ichimlik suvidagi alyuminiyni aniqlashda ishchi diapazon 0,04–0,56 mg/dm3 va 25 sm3 hajmda aniqlash chegarasi 0,02 mg/dm3 bo'lgan usul qo'llanadi, bunda pH 4,50–4,65 ushlab turiladi. Bunday talablar usulga rioya qilishni majburiy qiladi [6]."
+   ]
+  },
+  {
+   "heading": "Xatolar manbalari",
+   "content": [
+    "Fotometrik aniqlash xatolari reaktivlar sifati, rangli birikmaning barqarorligi, haroratning o'zgarishi, kyuveta ifloslanishi, tarqoq yorug'lik va rang rivojlanishi vaqtiga bog'liq. Yutilish juda yuqori yoki past bo'lganda nisbiy xato ortadi, shu sababli eritma suyultiriladi yoki kyuveta almashtiriladi [2, 6].",
+    "Ionometrik o'lchashlarda xatolar elektrod holati, ion kuchi, haroratning farqi va aralashtiruvchi ionlar tufayli yuzaga keladi. Elektrodning javob tezligi sekinlashsa, uni tozalash yoki almashtirish kerak. Muntazam nazorat va qayta kalibrlash bu xatolarni kamaytiradi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Qo'llash sohalari",
+   "content": [
+    "Ionometrlar ichimlik suvi, oqava suv va oziq-ovqat mahsulotlarida pH, ftorid, nitrat, ammoniy va boshqa ionlarni aniqlash uchun ishlatiladi. Fotometr va spektrofotometrlar temir, marganets, mis, alyuminiy, nitrit, fosfat, ammoniy, silikat va boshqa ko'plab ko'rsatkichlarni rangli reaksiya bilan aniqlashda qo'llanadi [2, 6].",
+    "Spektrofotometriya organik moddalar (fenollar, sirt faol moddalar, vitaminlar) tahlilida ham keng qo'llanadi. Usullar oddiy, tez va nisbatan arzon, shu sababli sanitariya laboratoriyalarining kundalik tahlil ishlarida asosiy o'rinni egallaydi [2, 6]."
+   ]
+  },
+  {
+   "heading": "Asboblarni parvarish qilish va sifat nazorati",
+   "content": [
+    "Asboblar chang, namlik va tebranishdan himoyalanadi. Fotometr kyuvetalari ishdan keyin yuviladi, spektrofotometr lampalari muddatida almashtiriladi, ionometr elektrodlari saqlash eritmasida turadi. Asbobning ishlashi nazorat eritmalari yordamida muntazam tekshiriladi [7].",
+    "Asboblar belgilangan davriylikda tekshiruvdan o'tadi, ularning to'lqin uzunligi aniqligi, fotometrik aniqlik va shovqin ko'rsatkichlari baholanadi. Natijalar jurnalga yoziladi va muddati o'tgan asbobdan foydalanish taqiqlanadi [7]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Fotometrik analizda ko'pincha zaharli va korroziv reaktivlar ishlatiladi, shuning uchun mo'ril shkafda ishlash, qo'lqop va ko'zoynak taqish, chiqindini ajratib yig'ish talab etiladi. Ultrabinafsha lampalar bilan ishlaganda ko'zni himoya qilish zarur [7].",
+    "Ionometrik o'lchashda ishlatiladigan standart bufer va saqlash eritmalari odatda xavfsiz, lekin ayrim ion-selektiv elektrodlar zaharli komponentlar (masalan, simob yoki kadmiy tuzlari) saqlashi mumkin, ular utilizatsiya qilinganda alohida ehtiyot choralari ko'riladi [7]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ionometrlar elektrod potensialining ion faolligiga logarifmik bog'liqligidan, fotometr va spektrofotometrlar esa yorug'lik yutilishining konsentratsiyaga proporsionalligidan foydalanadi. Ularning to'g'ri kalibrlanishi, parvarishi va sifat nazorati sanitariya-gigiyena laboratoriyalarida ishonchli natijalar olishning asosiy shartidir [1, 2, 6]."
+   ]
+  }
+ ],
+ "references": [
+  "Skoog D.A., West D.M., Holler F.J., Crouch S.R. Fundamentals of Analytical Chemistry. 9th ed. Cengage Learning, 2014. ISBN 978-0-495-55828-6.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Wang J. Analytical Electrochemistry. 3rd ed. Wiley-VCH, Hoboken, 2006. ISBN 978-0-471-67879-3.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "Perechen' mezhdunarodnykh standartov, deystvuyushchikh na territorii Respubliki Uzbekistan (ISO 6468:1996; ISO 6878:2004; ISO 10523:2008; ISO 10695:2000; ISO 15586:2003). xayrullokomilov.uz/kutubxona, material ID 1021 [yili faylda ko'rsatilmagan].",
+  "GOST 18165-89. Voda pit'yevaya. Metod opredeleniya massovoy kontsentratsii alyuminiya. xayrullokomilov.uz/kutubxona, material ID 985, 1989.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

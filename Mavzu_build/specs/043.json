@@ -1,0 +1,110 @@
+{
+ "number": 43,
+ "title": "43. Laboratoriyaning akkreditatsiya mezonlariga muvofiqligi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriyaning akkreditatsiya mezonlariga muvofiqligi uning sinov va kalibrlash faoliyatini xalqaro tan olingan talablar asosida tashkil etganligini bildiradi. Muvofiqlik bo'lmasa, laboratoriya natijalari rasmiy ekspertiza va sertifikatlashda ishonchli hisoblanmaydi [1, 2].",
+    "Ushbu mavzuda umumiy talablarning tuzilishi, xolislik va maxfiylik, tashkiliy talablar, resurslar, jarayonlar, boshqaruv tizimi, akkreditatsiyaga tayyorgarlik va muvofiqlikni saqlash masalalari yoritiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Talablar tuzilishi",
+   "content": [
+    "Sinov va kalibrlash laboratoriyalari vakolatliligining umumiy talablari besh asosiy bo'limga bo'lingan: umumiy talablar, tuzilmaviy talablar, resurslarga talablar, jarayonlarga talablar va boshqaruv tizimiga talablar. Ular barcha turdagi laboratoriyalarga qo'llanadi [1, 2].",
+    "Standart milliy darajada qabul qilingan: O'zSt (ISO) 17025-2017 va GOST ISO/IEC 17025-2019 tahrirlari mavjud. Laboratoriya akkreditatsiya sohasiga mos tahrirni qo'llashi va uning amaldagi holatini kuzatib borishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xolislik va maxfiylik",
+   "content": [
+    "Laboratoriya xolisligini ta'minlash va manfaatlar to'qnashuvini boshqarishi kerak. Natijalar tijoriy, moliyaviy yoki boshqa bosimlardan mustaqil bo'lishi lozim, xavflar muntazam baholanadi. Rahbariyat xolislik uchun majburiyat oladi [1, 2].",
+    "Maxfiylik mijoz haqidagi ma'lumotlar va natijalarni himoya qilishni nazarda tutadi. Ma'lumot qonun asosida yoki mijoz roziligi bilan e'lon qilinishi mumkin. Xodimlar maxfiylik bo'yicha majburiyat beradi va bu hujjatlashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tuzilmaviy talablar",
+   "content": [
+    "Laboratoriya yuridik shaxs yoki uning aniq ajratilgan qismi bo'lishi, faoliyat doirasini aniqlashi va rahbariyat hamda xodimlarning vakolat va javobgarligini hujjatlashtirishi lozim. Laboratoriya boshqa faoliyat turlaridan ajratilgan holda ishlaydi [1, 2].",
+    "Tashkiliy tuzilma sxemasi, lavozim yo'riqnomalari va o'rinbosarlik tartibi belgilanadi. Sifat bo'yicha mas'ul shaxs rahbariyatga to'g'ridan-to'g'ri hisobot beradi. Bu tuzilma jarayonlarning izchil boshqarilishini ta'minlaydi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Resurslarga talablar",
+   "content": [
+    "Resurslarga xodimlar, binolar va muhit sharoitlari, jihozlar, metrologik izlanuvchanlik hamda tashqi mahsulot va xizmatlar kiradi. Har bir resurs sinov talablariga mos kelishi va muntazam nazorat qilinishi kerak [1, 2].",
+    "Sanitariya xizmati sinov laboratoriyalarini jihozlash uchun alohida ro'yxat qabul qilingan: unda asboblar, o'lchov vositalari, mebel va kompyuter texnikasi ko'zda tutiladi. Bu ro'yxat akkreditatsiyaga tayyorlanishda hisobga olinadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Jarayonlarga talablar",
+   "content": [
+    "Jarayonlar namuna olish, namunalarni qabul qilish va saqlash, usullarni tanlash va tasdiqlash, texnik yozuvlar, o'lchash noaniqligini baholash, natijalar haqiqiyligini ta'minlash, hisobot berish, e'tirozlar bilan ishlash va nomuvofiq ishni boshqarishni qamrab oladi [1, 2].",
+    "Ma'lumotlarni boshqarish va axborot tizimlari ham jarayonlar tarkibida. Hisobotlar aniq, to'g'ri va tushunarli bo'lib, o'zgartirishlar kuzatiladi. Natijalar haqiqiyligini nazorat qilish uchun ichki nazorat va laboratoriyalararo sinovlar qo'llanadi [1, 2, 5]."
+   ]
+  },
+  {
+   "heading": "Boshqaruv tizimi",
+   "content": [
+    "Boshqaruv tizimi hujjatlashtirilgan siyosat va maqsadlarni, hujjatlar va yozuvlarni nazorat qilishni, xavf va imkoniyatlarni boshqarishni, yaxshilashni, tuzatish choralarini, ichki auditni va rahbariyat tahlilini o'z ichiga oladi. Tizim variantlari mavjud: laboratoriya shu talablarni to'g'ridan-to'g'ri yoki sifat menejmenti tizimi orqali bajarishi mumkin [1, 2].",
+    "Hujjatlar versiyalari nazorat qilinadi, eskirgan nusxalar ish joylaridan olinadi. Yozuvlar aniq, o'qiladigan va saqlash muddati belgilangan bo'lishi kerak. Bu talablar natijalarning izlanuvchanligi va auditga tayyorgarlikni ta'minlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Akkreditatsiyaga tayyorgarlik",
+   "content": [
+    "Tayyorgarlik dastlabki tahlildan (qaysi talablar bajarilgan va qaysilari yo'q) boshlanadi. Keyin kamchiliklarni bartaraf etish rejasi tuziladi, hujjatlar ishlab chiqiladi, xodimlar o'qitiladi, usullar tasdiqlanadi va ichki audit o'tkaziladi [1, 2].",
+    "Akkreditatsiya sohasini aniqlash muhim: faqat laboratoriya haqiqatan bajara oladigan sinovlar kiritiladi. Ariza, hujjatlar to'plami va baholash tartibi akkreditatsiya organi talablariga muvofiq tayyorlanadi, baholash natijalari esa kamchiliklarni tuzatishga yo'naltiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Baholash va muvofiqlikni saqlash",
+   "content": [
+    "Akkreditatsiya baholashi hujjatlarni ko'rib chiqish va joyida tekshirishdan iborat. Ekspertlar xodimlarning ish bajarishini kuzatadi, yozuvlarni tekshiradi va nomuvofiqliklarni qayd etadi. Laboratoriya belgilangan muddatda tuzatish choralarini taqdim etadi [1, 2].",
+    "Akkreditatsiyadan keyin muvofiqlikni saqlash uchun davriy nazorat va qayta baholash o'tkaziladi. Laboratoriya faoliyati sohasi, rahbariyati yoki jihozlarida muhim o'zgarish bo'lsa, akkreditatsiya organiga xabar beradi. Muntazam ichki audit muvofiqlikni ta'minlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Muvofiqlikni isbotlovchi hujjatlar",
+   "content": [
+    "Muvofiqlik hujjatlar to'plami bilan isbotlanadi: sifat bo'yicha qo'llanma, tartib-qoidalar, usullar, xodimlar vakolati yozuvlari, kalibrlash sertifikatlari, validatsiya hisobotlari, nazorat kartalari, audit va rahbariyat tahlili yozuvlari [1, 2].",
+    "Yozuvlar izlanuvchanlikni ta'minlaydi: har bir natija uchun namuna, usul, asbob, xodim va sharoit aniqlanishi mumkin bo'lishi kerak. Hujjatlar to'liq va o'z vaqtida yuritilsa, baholash jarayoni soddalashadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna bilan ishlash va natijalarni taqdim etish",
+   "content": [
+    "Muvofiqlik uchun namunalarni qabul qilish, identifikatsiya qilish, saqlash va yo'q qilish tartiblari hujjatlashtirilishi shart. Namuna olish rejasi va usuli statistik asosga ega bo'lishi, olish joyi va sharoitlari yozib borilishi kerak, chunki ular natijaga ta'sir qiladi [1, 2].",
+    "Hisobotda sinov obyekti, usul, natijalar, o'lchash birliklari, noaniqlik va kerak bo'lsa mosligi haqidagi xulosa ko'rsatiladi. Muvofiqlik bayonoti berilganda qaror qabul qilish qoidasi oldindan mijoz bilan kelishiladi va hujjatlashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavf va imkoniyatlarni boshqarish",
+   "content": [
+    "Laboratoriya faoliyati bilan bog'liq xavflar (noto'g'ri natija, xodimlar yetishmasligi, jihoz buzilishi) va imkoniyatlar (yangi usullar, mijozlar) aniqlanadi, baholanadi va ularga javob choralari rejalashtiriladi. Bu yondashuv sifat tizimining oldini olish yo'nalishini tashkil etadi [1, 2].",
+    "Xavflarni boshqarish murakkab rasmiyatchilik emas: har bir xavf egasi, ehtimoli, oqibati va boshqarish chorasi aniq belgilanadi va muntazam qayta ko'riladi. Amaliyotda xavf reyestri sifat qo'llanmasiga ilova sifatida yuritiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Jihoz va metrologik izlanuvchanlik talablari",
+   "content": [
+    "Jihoz talablariga muvofiqlik uchun har bir asbobning ro'yxati, pasporti, texnik xizmat jadvali va tekshiruv sertifikatlari bo'lishi kerak. Asbob tekshiruvdan chiqqan yoki aniqlik sinfi yetarli bo'lmasa, uni natija berish uchun ishlatish mumkin emas [1, 2, 4].",
+    "Metrologik izlanuvchanlik sertifikatlangan standart namunalar va kalibrlangan vositalar orqali ta'minlanadi. Laboratoriya kalibrlash dasturini tuzadi, uning bajarilishini nazorat qiladi va natijada olingan tuzatmalarni hisob-kitoblarga kiritadi. Bu muvofiqlikning muhim isboti hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriyaning akkreditatsiya mezonlariga muvofiqligi xolislik, tuzilma, resurslar, jarayonlar va boshqaruv tizimi bo'yicha umumiy talablarni bajarishni anglatadi. U tayyorgarlik, baholash va davriy nazorat orqali isbotlanadi va saqlanadi, bu natijalar ishonchliligining asosiy kafolati hisoblanadi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Sanitariya-gigiyena laboratoriyasi mudiri lavozim yo'riqnomasi. xayrullokomilov.uz/kutubxona, material ID 1208.",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886, 2022.",
+  "Ukazatel' mezhgosudarstvennykh standartov, deystvuyushchikh na territorii Uzbekistana po sostoyaniyu na 01.02.2021, ch. 5 (GOST ISO 5725-1...6). xayrullokomilov.uz/kutubxona, material ID 1024, 2021."
+ ]
+}

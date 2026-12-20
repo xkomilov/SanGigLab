@@ -61,3 +61,33 @@ R.update({
 R.update({
 '1886':"SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886, 2022.",
 })
+R.update({
+'26668':"GOST 26668-85. Oziq-ovqat va ta'm beruvchi mahsulotlar. Mikrobiologik tahlil uchun namuna olish usullari. xayrullokomilov.uz/kutubxona, material ID 999, 1985.",
+'g1744':"GOST 17.4.4.02-2017. Tabiatni muhofaza qilish. Tuproqlar. Kimyoviy, bakteriologik, gelmintologik tahlil uchun namuna olish va tayyorlash usullari. xayrullokomilov.uz/kutubxona, material ID 1053, 2017.",
+'31942':"GOST 31942-2012. Suv. Mikrobiologik tahlil uchun namuna olish. xayrullokomilov.uz/kutubxona, material ID 1014, 2012.",
+})
+
+R.update({
+'1208':"Sanitariya-gigiyena laboratoriyasi mudiri lavozim yo'riqnomasi. xayrullokomilov.uz/kutubxona, material ID 1208.",
+})
+R.update({
+'snyder':"Snyder L.R., Kirkland J.J., Dolan J.W. Introduction to Modern Liquid Chromatography. 3rd ed. Wiley, Hoboken, 2010. ISBN 978-0-470-16754-0.",
+'mcnair':"McNair H.M., Miller J.M. Basic Gas Chromatography. 2nd ed. Wiley, Hoboken, 2009. ISBN 978-0-470-43954-8.",
+'gold':"IUPAC. Compendium of Chemical Terminology (Gold Book): chromatography. DOI 10.1351/goldbook.C01075, 1993.",
+'sherma':"Sherma J., Fried B. (eds.). Handbook of Thin-Layer Chromatography. 3rd ed. Marcel Dekker, New York, 2003. ISBN 978-0-8247-0895-5.",
+'wang':"Wang J. Analytical Electrochemistry. 3rd ed. Wiley-VCH, Hoboken, 2006. ISBN 978-0-471-67879-3.",
+})
+
+R.update({
+'1204':"Sanitariya-gigiyena laboratoriyasi laboranti lavozim yo'riqnomasi. xayrullokomilov.uz/kutubxona, material ID 1204.",
+})
+R.update({
+'lakowicz':"Lakowicz J.R. Principles of Fluorescence Spectroscopy. 3rd ed. Springer, New York, 2006. ISBN 978-0-387-31278-1.",
+'rad902':"SanPiN 0093-99. Gigienik normativlar. Oziq-ovqat mahsulotlaridagi sun'iy radionuklidlarning ruxsat etilgan darajalari. xayrullokomilov.uz/kutubxona, material ID 902, 1999.",
+})
+R.update({
+'18190':"GOST 18190-72. Ichimlik suvi. Qoldiq faol xlorni aniqlash usullari. xayrullokomilov.uz/kutubxona, material ID 986, 1972.",
+'4245':"GOST 4245-72. Ichimlik suvi. Xloridlar miqdorini aniqlash usullari. xayrullokomilov.uz/kutubxona, material ID 945, 1972.",
+'4151':"GOST 4151-72. Ichimlik suvi. Umumiy qattiqlikni aniqlash usuli. xayrullokomilov.uz/kutubxona, material ID 944, 1972.",
+'2874':"GOST 2874-82. Ichimlik suvi. xayrullokomilov.uz/kutubxona, material ID 1057, 1982.",
+})
