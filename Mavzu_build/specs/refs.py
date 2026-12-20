@@ -136,3 +136,8 @@ R.update({'g4386':"GOST 4386-89. Ichimlik suvi. Ftoridlarning massa konsentratsi
 '1130b':"QMQ 2.08.06-97. Sanitariya-epidemiologiya stansiyalari. xayrullokomilov.uz/kutubxona, material ID 1130, 1997.",
 's2756':"Laboratoriya xonalarini joylashtirish va jihozlashga doir sanitariya talablari. xayrullokomilov.uz/kutubxona, material ID 2756."})
 R.update({'hgweb':"Simob bug'larini ish zonasi havosida fotometrik aniqlash uslubiy ko'rsatmalari (yutish eritmasi, havo oqimi 2 l/min, jami xato ±25 %). meganorm.ru, uslubiy ko'rsatmalar bo'limi [internet; to'liq matn tekshirilmagan]."})
+R.update({'ind1022':"O'zbekiston amaldagi davlat standartlari ko'rsatkichi (jumladan O'zDSt 3444:2020 qiyoslash o'tkazuvchi metrologiya xizmatlarining vakolatliligiga umumiy talablar). xayrullokomilov.uz/kutubxona, material ID 1022.",
+'p0067':"SanQvaN 0067-24. Pestitsidlarni zaharliligi va xavfliligiga ko'ra tasniflarga ajratishga doir sanitariya qoidalari, normalari va gigiyena normativlari. xayrullokomilov.uz/kutubxona, material ID 642, 2024.",
+'akred349':"O'zbekiston Respublikasi Vazirlar Mahkamasining 2019-yildagi 349-son qarori (muvofiqlikni baholash organlarini akkreditatsiya qilish tartibi to'g'risidagi nizom; akkreditatsiya O'zbekiston akkreditatsiya markazi tomonidan amalga oshiriladi). lex.uz [internet; qaror matni tekshirilmagan]."})
+R.update({'metlaw':"O'zbekiston Respublikasining «Metrologiya to'g'risida»gi Qonuni (yangi tahrir; 2023-yil 26-oktyabrdagi O'RQ-872-son qonun bilan o'zgartirishlar kiritilgan). lex.uz [internet; matn to'liq tekshirilmagan]."})
+R.update({'2777':"Mahmudova Sh. Kasb kasalliklari. O'quv adabiyoti. xayrullokomilov.uz/kutubxona, material ID 2777 [yili va nashriyoti faylda tekshirilmadi]."})

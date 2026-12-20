@@ -1,0 +1,110 @@
+{
+ "number": 111,
+ "title": "111. Asboblar va o'lchov vositalari yiliga necha marta tekshiriladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriyada ishlatiladigan o'lchov vositalari natija aniqligining asosi hisoblanadi, shu sababli ularning metrologik holati muntazam tekshirilib turiladi. Tekshirish davriyligi har bir o'lchov vositasi turi uchun alohida o'rnatiladi va bir raqam bilan hamma asbob uchun belgilanmaydi [1, 2].",
+    "Ushbu mavzuda qiyoslash, kalibrlash va attestatsiya tushunchalari, tekshirish davriyligini aniqlash tamoyillari, laboratoriya kalibrlash dasturi, asboblar hisobi, belgilash va tekshirishdan keyingi qoidalar ko'rib chiqiladi. Davriylikning aniq qiymati asbob turiga qarab o'zgaradi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Qiyoslash va kalibrlash tushunchalari",
+   "content": [
+    "Qiyoslash (poverka) o'lchov vositasining belgilangan metrologik talablarga muvofiqligini aniqlash va tasdiqlash bo'lib, davlat tomonidan tan olingan metrologiya xizmati tomonidan o'tkaziladi. Kalibrlash esa o'lchov vositasi ko'rsatkichlari bilan etalon qiymati orasidagi bog'liqlikni aniqlash operatsiyalari majmuasidir [3].",
+    "Qiyoslash qonuniy metrologiyaga tegishli bo'lib, uning natijasi asbobning yaroqli yoki yaroqsizligini belgilaydi, kalibrlash esa asbobning haqiqiy xatosini topadi va tuzatish kiritish imkonini beradi. Laboratoriyada ikkala jarayondan ham foydalaniladi [3]."
+   ]
+  },
+  {
+   "heading": "Tekshirish davriyligi qanday aniqlanadi",
+   "content": [
+    "Tekshirish davriyligi o'lchov vositasi turi tasdiqlanganda va uni qiyoslash usuli o'rnatilganda aniqlanadi; u asbobning barqarorligi, ishlatilish intensivligi, sharoit va xato chegarasiga bog'liq. Natijada turli asboblar uchun muddat turlicha: ba'zilari uchun bir yil, boshqalari uchun kamroq yoki ko'proq [3].",
+    "Shuning uchun bitta «yiliga necha marta» degan javob barcha asboblarga mos kelmaydi. Asbobning pasportida, qiyoslash guvohnomasida va tasdiqlangan usulda uning qiyoslashlararo intervali ko'rsatiladi, laboratoriya shu muddatga amal qiladi [3]."
+   ]
+  },
+  {
+   "heading": "Odatdagi muddatlar",
+   "content": [
+    "Amaliyotda ko'plab laboratoriya o'lchov vositalari (tarozilar, pH-metrlar, spektrofotometrlar, termometrlar, anemometrlar) yiliga bir marta qiyoslanadi yoki kalibrlanadi. Ayrim asboblar uchun muddat ikki yil bo'lishi, ba'zilari uchun esa har ishlatishdan oldin tekshirish zarur bo'lishi mumkin [3].",
+    "Termometr, shisha o'lchov idishlari va ba'zi mexanik asboblar uchun muddat uzoq bo'lishi mumkin, elektron asboblar uchun esa tez-tez tekshirish talab etiladi. Aniq muddat har bir asbob turining qiyoslash yoki kalibrlash usulida beriladi [3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash dasturi",
+   "content": [
+    "Laboratoriya kalibrlash dasturini ishlab chiqishi shart: unda qaysi asboblar, qanday usulda va qancha davriylikda kalibrlanishi belgilanadi. Dastur kalibrlash holatiga ishonchni saqlash uchun zarur bo'lganda qayta ko'rib chiqiladi va tuzatiladi [1].",
+    "Kalibrlashni talab qiladigan yoki yaroqlilik muddati bo'lgan barcha jihozlar belgilanadi: yorliqda keyingi kalibrlash sanasi ko'rsatiladi. Shu tufayli xodim asbobning tekshiruv holatini darrov ko'ra oladi va muddati o'tgan asbobdan foydalanmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Asboblar hisobi",
+   "content": [
+    "Har bir jihoz uchun yozuvlar yuritiladi: nomi, seriya raqami, ishlab chiqaruvchi, joylashuvi, kalibrlash va tuzatish sanalari va natijalari, qabul mezonlari, keyingi kalibrlash sanasi yoki kalibrlararo interval. Texnik xizmat ko'rsatish rejasi ham yuritiladi [1].",
+    "Bunday hisob laboratoriyaga asboblar muddatini kuzatish, kechikishni oldini olish va tekshiruvchi organlarga ma'lumot berish imkonini beradi. Sertifikat va guvohnomalar nusxalari asbob bilan birga saqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "O'lchov vositalarining toifalari",
+   "content": [
+    "Sanitariya-gigiyena laboratoriyalari ishlatadigan o'lchov vositalarini jihozlash me'yorlari ro'yxatida tarozilar, ionometr (pH-metr), spektrofotometr, psixrometr, areometr, anemometr va boshqalar sanab o'tilgan. Ularning har birining qiyoslanishi yoki kalibrlanishi zarur [4].",
+    "Shovqin va tebranish o'lchagichlari, lyuksmetrlar, elektromagnit maydon o'lchagichlari kabi gigienik asboblar uchun qiyoslash yanada qat'iy talab etiladi, chunki ularning natijalari normativ qiymatlar bilan solishtiriladi. Qiyoslanmagan asbob natijasi huquqiy ahamiyatga ega emas [3, 4]."
+   ]
+  },
+  {
+   "heading": "Tekshiruvdan keyingi tartib",
+   "content": [
+    "Asbob qiyoslashdan yoki kalibrlashdan o'tgach guvohnoma yoki yorliq oladi; tekshiruvdan o'tmagan asbob ishdan olinadi, ta'mirlanadi yoki yaroqsiz deb topiladi. Ta'mir yoki sozlashdan keyin qayta tekshirish o'tkaziladi [1, 3].",
+    "Kalibrlash sertifikatida kalibrlararo intervalni tanlash bo'yicha tavsiya bo'lmasligi lozim, agar buyurtmachi bilan kelishilmagan bo'lsa. Interval tanlash laboratoriyaning mas'uliyati bo'lib, asbob tarixiga asoslanadi [1]."
+   ]
+  },
+  {
+   "heading": "Oraliq tekshiruvlar",
+   "content": [
+    "Qiyoslash orasidagi davrda asbob ishonchliligini saqlash uchun oraliq tekshiruvlar o'tkaziladi: nazorat tarozi toshlari bilan tarozi, standart bufer bilan pH-metr, standart eritma bilan spektrofotometr tekshiriladi. Bunday tekshiruvlar kundalik yoki har ishdan oldin amalga oshirilishi mumkin [1].",
+    "Oraliq tekshiruv natijasi ruxsat etilgan chegaradan chiqsa, asbob darhol tekshiruvga yuboriladi va oldingi natijalar qayta ko'rib chiqiladi. Bu laboratoriyaning sifat tizimi talabidir [1]."
+   ]
+  },
+  {
+   "heading": "Qiyoslashni tashkil etish",
+   "content": [
+    "Qiyoslash qiyoslash o'tkazish huquqiga ega bo'lgan metrologiya xizmati yoki vakolatli tashkilotda bajariladi. O'zbekistonda qiyoslash o'tkazuvchi metrologiya xizmatlarining vakolatliligiga umumiy talablar standartlashtirilgan [2, 3].",
+    "So'nggi yillarda qiyoslash sohasiga xususiy sektorni jalb qilish nazarda tutilgan, shu sababli laboratoriya qiyoslash xizmatini vakolatli tashkilotlar orasidan tanlashi mumkin. Tanlovda tashkilotning akkreditatsiyasi va ruxsati tekshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Muddati o'tgan asboblar",
+   "content": [
+    "Qiyoslash yoki kalibrlash muddati o'tgan asbob o'lchashlarda ishlatilmaydi, uning ko'rsatkichlariga tayanib olingan natija ishonchsiz hisoblanadi. Agar bunday asbobdan foydalanilgan bo'lsa, natijalar qayta tekshiriladi va kerak bo'lsa bekor qilinadi [1].",
+    "Rahbariyat muddatlarni kuzatish uchun mas'ul shaxsni tayinlaydi va rejali grafikni tuzadi. Grafikda har bir asbobning muddati, tekshirish joyi va javobgar xodimi ko'rsatiladi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Tekshirish natijalarini baholash",
+   "content": [
+    "Qiyoslash yoki kalibrlash natijasida aniqlangan xato asbob uchun ruxsat etilgan chegara bilan solishtiriladi. Xato chegaradan oshmasa, asbob ishlatishga yaroqli hisoblanadi, oshsa tuzatish kiritiladi yoki asbob almashtiriladi [1, 3].",
+    "Laboratoriya o'lchash natijalarining kalibrlash natijalariga izlanuvchanligini ta'minlaydi, ya'ni asbob xatosi etalonlar orqali milliy yoki xalqaro birliklarga bog'lanadi. Bu o'lchash noaniqligini baholashda ham asos bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yangi asboblarni ishga tushirish",
+   "content": [
+    "Yangi sotib olingan asbob ishlatilishidan oldin qabul qilinadi: pasport, qiyoslash guvohnomasi yoki kalibrlash sertifikati tekshiriladi, ishlab chiqaruvchi ko'rsatmasiga muvofiq sinab ko'riladi. Asbob hisobga olinib, unga inventar raqam va yorliq beriladi [1].",
+    "Laboratoriyaga jihozlar o'rnatilgandan keyin ularni dastlabki qiyoslash yoki kalibrlash o'tkaziladi va ish xonasi sharoiti (harorat, namlik, tebranish) asbob talabiga mosligi tekshiriladi. Shundan so'ng asbob ish grafigiga kiritiladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Asboblar va o'lchov vositalari tekshirish davriyligi har bir turi uchun alohida o'rnatiladi; odatda ko'p laboratoriya asboblari yiliga bir marta qiyoslanadi yoki kalibrlanadi, aniq muddat esa pasport va qiyoslash usulida beriladi. Laboratoriya kalibrlash dasturini yuritadi va muddati o'tgan asbobdan foydalanmaydi [1, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "O'zbekiston amaldagi davlat standartlari ko'rsatkichi (jumladan O'zDSt 3444:2020 qiyoslash o'tkazuvchi metrologiya xizmatlarining vakolatliligiga umumiy talablar). xayrullokomilov.uz/kutubxona, material ID 1022.",
+  "O'zbekiston Respublikasining «Metrologiya to'g'risida»gi Qonuni (yangi tahrir; 2023-yil 26-oktyabrdagi O'RQ-872-son qonun bilan o'zgartirishlar kiritilgan). lex.uz [internet; matn to'liq tekshirilmagan].",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886, 2022.",
+  "Akkreditatsiya tizimi: sinov laboratoriyalarini akkreditatsiya qilish bo'yicha uslubiy tavsiyalar (Rospotrebnadzor tizimi). xayrullokomilov.uz/kutubxona, material ID 2043 [Rossiya hujjati, O'zbekiston talablari bilan solishtirilmagan]."
+ ]
+}

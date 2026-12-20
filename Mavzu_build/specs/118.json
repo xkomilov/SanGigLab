@@ -1,0 +1,101 @@
+{
+ "number": 118,
+ "title": "118. O'quv va turar-joy binolari uchun optimal havo namligini ko'rsating.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havoning nisbiy namligi bino mikroiqlimining asosiy ko'rsatkichlaridan biri bo'lib, odamning issiqlik almashinuviga, nafas yo'llari shilliq qavatining holatiga, kasalliklar xavfiga va ta'lim yoki dam olish sharoitiga bevosita ta'sir qiladi. Shu sababli sanitariya qoidalarida har bir bino turi uchun alohida namlik oraliqlari mavjud [1, 2].",
+    "Ushbu mavzuda nisbiy namlik tushunchasi, turar-joy va umumta'lim maktablari binolari uchun optimal oraliqlar, mavsumiy farqlar, ortiqcha va kam namlikning ta'siri, o'lchash vositalari hamda namlikni boshqarish usullari ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nisbiy namlik tushunchasi",
+   "content": [
+    "Nisbiy namlik – havodagi suv bug'i miqdorining berilgan haroratda to'yinish holatidagi miqdoriga nisbati bo'lib, foizda ifodalanadi. Harorat oshganda to'yinish miqdori ham oshadi, shu sababli bir xil mutlaq namlikda isitilgan xonada nisbiy namlik pasayadi [1].",
+    "Nisbiy namlik mikroiqlimning boshqa ko'rsatkichlari – harorat, havo harakati tezligi va nurlanish harorati bilan birgalikda baholanadi. Alohida olingan namlik odam holatini to'liq tavsiflamaydi, chunki issiqlik almashinuvi ko'rsatkichlarning umumiy ta'siriga bog'liq [1, 2]."
+   ]
+  },
+  {
+   "heading": "Turar-joy binolari uchun oraliqlar",
+   "content": [
+    "O'zbekiston iqlim sharoitlarida turar-joy uylarini loyihalash va saqlash sanitariya qoidalari yashash xonalarida sovuq davrda nisbiy namlik 30–45 % oralig'ida bo'lishini talab qiladi. Bu oraliq qishda isitiladigan xonalarda quruq havoning ham, ortiqcha namlikning ham oldini oladi [1].",
+    "Iliq davrda yashash xonalarida nisbiy namlik 30–65 % oralig'ida bo'lishi mumkin. Keng oraliq yoz oylarida tashqi havoning yuqori namligi va o'rtacha sutkalik tebranishlarini hisobga oladi, shu bois me'yoriy daraja sovuq davrdagiga nisbatan kengroq [1]."
+   ]
+  },
+  {
+   "heading": "Umumta'lim maktablari uchun oraliqlar",
+   "content": [
+    "Umumta'lim maktablarining o'quv xonalarida optimal nisbiy namlik 40–60 % oralig'ida bo'lishi talab qilinadi. Bu daraja o'quvchilarning uzoq vaqt bir xonada qolishi, nafas yo'llari va ko'z shilliq qavatining qurishi xavfi hamda diqqatni jamlash sharoitlarini hisobga oladi [2].",
+    "Maktab sinfxonalarida odamlar zichligi yuqori, shu bois namlik tez ko'tariladi: har bir o'quvchi nafas va teri orqali suv bug'i ajratadi. Shamollatish va havo almashinuvi mikroiqlimni bir me'yorda saqlash uchun hal qiluvchi ahamiyatga ega [2]."
+   ]
+  },
+  {
+   "heading": "Havo tezligi bilan bog'liqlik",
+   "content": [
+    "Namlik havo harakati tezligi bilan birga baholanadi. Turar-joy xonalarida sovuq davrda havo tezligi 0,1–0,15 m/s, iliq davrda 0,2–0,25 m/s oralig'ida bo'lishi lozim, maktab xonalarida esa havo tezligi 0,1 m/s dan oshmasligi talab qilinadi [1, 2].",
+    "Havo tezligi oshganda terning bug'lanishi kuchayadi va issiqlik yo'qotilishi ko'payadi, shu bois bir xil harorat va namlikda odam o'zini sovuqroq his qiladi. Namlik va havo tezligining mutanosibligi qulay hissiyotni ta'minlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mavsumiy farqlar",
+   "content": [
+    "Sovuq davrda isitish tizimlari havoni quritadi, nisbiy namlik ko'pincha 20–25 % gacha pasayishi mumkin. Bunday holatda namlagichlar, suv idishlari yoki xonadagi o'simliklar yordamida namlikni optimal darajaga ko'tarish maqsadga muvofiq [1].",
+    "Yoz oylarida, ayniqsa suv havzalari yaqinida, namlik yuqori bo'ladi; xonani ertalab va kechqurun shamollatish, konditsionerlar va quritgichlardan foydalanish orqali namlik kamaytiriladi. Mavsumga qarab choralar o'zgartiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kam namlikning ta'siri",
+   "content": [
+    "Havo juda quruq bo'lganda burun va og'iz shilliq qavatlari qurib, himoya xususiyati pasayadi, nafas yo'llari infeksiyalariga moyillik ortadi. Teri qurishi, ko'z qichishi, statik elektr to'planishi va chang ko'tarilishi ham kuzatiladi [1, 2].",
+    "Maktabda quruq havo o'quvchilarning charchashiga, diqqat susayishiga va bosh og'rig'iga olib keladi. Kam namlik chang miqdorini oshirib, allergik reaksiyalar xavfini kuchaytiradi, shu bois nazorat qilinadi [2]."
+   ]
+  },
+  {
+   "heading": "Yuqori namlikning ta'siri",
+   "content": [
+    "Yuqori nisbiy namlik issiqlik chiqarishni qiyinlashtirib, issiq muhitda ortiqcha qizish xavfini oshiradi, sovuq muhitda esa sovuqni kuchaytiradi. Devor va burchaklarda kondensat paydo bo'ladi, mog'or va zamburug'lar ko'payadi [1].",
+    "Mog'or sporalari allergiya va nafas yo'llari kasalliklarini keltirib chiqaradi, qurilish konstruksiyalarini buzadi va xonaning sanitariya holatini yomonlashtiradi. Shu bois turar-joyda namlik chegaradan oshmasligi nazorat qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash vositalari",
+   "content": [
+    "Havo namligi psixrometrlar (aspiratsion Assman psixrometri, oddiy August psixrometri), gigrometrlar va elektron datchiklar yordamida o'lchanadi. O'lchovlar xonaning o'rtasida, ish joyi balandligida, devor va isitish asboblaridan uzoqda olinadi [3].",
+    "Asboblar muntazam tekshiruvdan o'tkazilishi kerak; psixrometrda suv sifati va fitil holati nazorat qilinadi. Natijalar vaqt, joy va tashqi sharoit ko'rsatilgan holda jurnalga yoziladi, bir necha nuqtada o'lchovlar o'rtacha qiymatga keltiriladi [3]."
+   ]
+  },
+  {
+   "heading": "Namlikni boshqarish usullari",
+   "content": [
+    "Namlikni boshqarish uchun shamollatish, havo almashinuvi, namlagich va quritgichlar, konditsioner va isitish tizimini to'g'ri sozlash qo'llanadi. Turar-joyda ham, maktabda ham xonani muntazam shamollatish asosiy oddiy usul hisoblanadi [1, 2].",
+    "Sanitariya-texnik tizimlar: oshxona va hammomda mahalliy so'rish, yuvish va quritish jarayonlarini tashqarida o'tkazish namlikni nazorat qilishga yordam beradi. Maktabda tanaffuslarda sinflar shamollatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Amaliy nazorat",
+   "content": [
+    "Sanitariya-epidemiologiya xizmati mutaxassislari mikroiqlim ko'rsatkichlarini binolarda o'lchaydi va natijalarni qoidalar bilan solishtiradi. Chetga chiqish aniqlansa, sabablar tahlil qilinib, tuzatish choralari taklif qilinadi [1, 2].",
+    "O'lchovlar bir necha marta, turli soatlarda va mavsumlarda o'tkaziladi, chunki namlik sutka davomida va tashqi ob-havoga qarab o'zgaradi. Natijalar bayonnomaga tushiriladi va tahlil qilinadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Kasalliklar bilan bog'liqlik",
+   "content": [
+    "Optimal namlik nafas yo'llari kasalliklari, bronxial astma va allergik kasalliklar xavfini kamaytiradi. Kam namlikda grippga va o'tkir respirator infeksiyalarga moyillik ortadi, chunki shilliq qavat himoya qobiliyati pasayadi [1, 2].",
+    "Bolalar va qariyalar mikroiqlim o'zgarishlariga sezgir, shu bois bolalar xonalarida, uyquxonalar va sinflarda namlikni optimal saqlashga alohida e'tibor qaratiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Turar-joy xonalarida nisbiy namlik sovuq davrda 30–45 %, iliq davrda 30–65 % oralig'ida, umumta'lim maktablarida 40–60 % oralig'ida bo'lishi optimal hisoblanadi. Namlik harorat, havo tezligi bilan birga baholanadi, o'lchovlar psixrometr va gigrometrlar bilan olinadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0331-16. O'zbekiston iqlim sharoitlarida turar-joy uylarini loyihalash, jihozlash va saqlash sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 732, 2016.",
+  "SanPiN 0341-16. Umumta'lim maktablarida o'qitishning sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar. xayrullokomilov.uz/kutubxona, material ID 742, 2016.",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886, 2022."
+ ]
+}

@@ -1,0 +1,3 @@
+from mk import add
+add(115,"Zaharlanishni aniqlash va laboratoriya tasdig'i",["Zaharlanish tashxisi bemor shikoyatlari, ish sharoiti ma'lumotlari, tibbiy ko'rik va laboratoriya tahlillari asosida qo'yiladi. Qon, siydik va boshqa biologik muhitlarda zahar yoki uning metabolitlari miqdori aniqlanadi, bu zaharlanish sababini ishonchli tasdiqlaydi [1, 3].",
+"Gigienik laboratoriya ish joyi havosi, suv va ovqatdagi zaharli modda konsentratsiyasini ruxsat etilgan qiymatlar bilan solishtiradi. Birgalikda bu ma'lumotlar zaharlanish manbasini aniqlash va takrorlanishining oldini olish choralarini belgilash imkonini beradi [1, 2]."])

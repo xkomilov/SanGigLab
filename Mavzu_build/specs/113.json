@@ -1,0 +1,101 @@
+{
+ "number": 113,
+ "title": "113. Sanitariya-gigiyena laboratoriyalarida texnika xavfsizligi bo'yicha brifinglar davriyligi qanday?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sanitariya-gigiyena laboratoriyalarida xodimlar kimyoviy, biologik va fizik xavf omillari bilan ishlaydi, shu sababli texnika xavfsizligi bo'yicha instruktajlar (brifinglar) muntazam o'tkaziladi. Brifing davriyligi uning turiga qarab farqlanadi: kirish, ish joyidagi, takroriy va rejadan tashqari instruktajlar bor [1, 2].",
+    "Ushbu mavzuda instruktaj turlari, ularning o'tkazilish muddatlari, rejadan tashqari va maqsadli instruktajlar, bilimni tekshirish davriyligi, tibbiy ko'rik, hujjatlashtirish va laboratoriya xavf omillariga xos mazmun ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Instruktaj turlari",
+   "content": [
+    "Mehnatni muhofaza qilish tizimida instruktajlar to'rt guruhga bo'linadi: kirish instruktaji, ish joyidagi (birlamchi) instruktaj, davriy (takroriy) instruktaj va rejadan tashqari instruktaj. Bundan tashqari bir martalik ishlar uchun maqsadli ko'rsatma beriladi [2].",
+    "Kirish instruktaji ishga yangi kirgan barcha xodimlarga o'tkaziladi va uning maqsadi mehnatni muhofaza qilish, texnika xavfsizligi va sanitariya bo'yicha umumiy ma'lumot berishdir. Ish joyidagi instruktajdan o'tmagan xodim mustaqil ishga qo'yilmaydi [2]."
+   ]
+  },
+  {
+   "heading": "Davriy instruktaj va bilimni tekshirish muddati",
+   "content": [
+    "Ish joyidagi instruktaj dasturiga muvofiq xodim kamida olti oyda bir marta qayta topshirishi talab etiladi. Bilimlar sinovidan o'tmagan shaxslarga mustaqil ishlashga yo'l qo'yilmaydi, shu tufayli olti oylik muddat takroriy instruktajning asosiy davriyligi hisoblanadi [1].",
+    "Bundan tashqari xodim kamida yilda bir marta davriy tibbiy ko'rikdan o'tadi va mehnatni muhofaza qilish talablari bo'yicha bilimini muntazam tekshiradi. Shu ikki davriylik birgalikda xodim salomatligi va tayyorgarligini nazorat qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Rejadan tashqari instruktaj",
+   "content": [
+    "Rejadan tashqari instruktaj xodim mehnatni muhofaza qilish talablarini buzganda, agar bu buzilish jiddiy oqibatga olib kelishi mumkin bo'lsa (sanoat hodisasi, baxtsiz hodisa), shuningdek texnologik jarayon o'zgarganda, uskunalar yoki asboblar almashtirilganda yoki yangilanganda o'tkaziladi [1].",
+    "Ishda 2 oydan ortiq tanaffus bo'lganda yoki yo'riqnomaga o'zgartirishlar kiritilganda ham xodim rejadan tashqari instruktajdan o'tadi. Laboratoriyada yangi reagent, yangi asbob yoki yangi usul joriy etilsa, shu bo'yicha qo'shimcha ko'rsatma beriladi [1]."
+   ]
+  },
+  {
+   "heading": "Maqsadli instruktaj",
+   "content": [
+    "Xodim o'z vazifalariga kirmaydigan bir martalik ishni bajarishga jalb qilinganda, masalan, to'kilgan simobni yig'ish, avtoklavni ta'mirlash yoki yangi xonada namuna olishda, u ushbu ish turi bo'yicha maqsadli ko'rsatmadan o'tishi shart [1].",
+    "Maqsadli instruktaj ishning xavfini, xavfsiz usullarini, himoya vositalarini va avariya holatidagi harakatni qamrab oladi. U ishni boshlashdan oldin o'tkaziladi va ish yakunlanguncha amal qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Instruktajlarni o'tkazuvchi shaxslar",
+   "content": [
+    "Kirish instruktajini odatda mehnatni muhofaza qilish bo'yicha mutaxassis (xavfsizlik texnikasi muhandisi) o'tkazadi, ish joyidagi va takroriy instruktajlarni esa bevosita rahbar yoki buyruq bilan tayinlangan mas'ul shaxs o'tkazadi. Instruktaj xodimning imzosi bilan jurnalda tasdiqlanadi [2].",
+    "Mehnatni muhofaza qilish xizmati xodimlari o'zlari ham malakasini muntazam, kamida uch yilda bir marta, oshirib borishi kerak. Bu instruktajlar sifatini va mazmunini yangilab turishga yordam beradi [2]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya xavf omillariga xos mazmun",
+   "content": [
+    "Sanitariya-gigiyena laboratoriyasida instruktaj kimyoviy reagentlar (kislota, ishqor, organik erituvchilar), simob, mikrobiologik material, shisha idish, elektr jihozlari va avtoklavlar bilan xavfsiz ishlash qoidalarini qamrab oladi. Alohida e'tibor shaxsiy himoya vositalariga qaratiladi [2, 3].",
+    "Xodimlar birinchi yordam ko'rsatish, yong'in xavfsizligi, evakuatsiya va avariya vaziyatlarida harakat qilish bo'yicha ham o'qitiladi. Kimyoviy va biologik chiqindilar bilan ishlash tartibi instruktajning alohida qismi hisoblanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ish vaqti va mehnat sharoiti",
+   "content": [
+    "Mehnat muhofazasining umumiy talablarida xodimning ish vaqti haftasiga 40 soatdan oshmasligi, smenada ovqatlanish uchun tanaffus 30 daqiqadan kam va 2 soatdan ko'p bo'lmasligi belgilangan. Bu talablar charchoq tufayli yuzaga keladigan baxtsiz hodisalarning oldini oladi [1].",
+    "Ish joyida chekish, spirtli ichimlik ichish va nojoiz holatda bo'lish taqiqlanadi, bunday xodim zudlik bilan olib tashlanadi. Xodim o'zi va boshqalar xavfsizligi uchun mehnat intizomi va ichki tartib qoidalariga rioya qilishga majbur [1]."
+   ]
+  },
+  {
+   "heading": "Ish joylarini attestatsiya qilish",
+   "content": [
+    "Ish joylarini mehnat sharoitlari bo'yicha attestatsiya qilish davriyligini korxonaning o'zi belgilaydi, lekin u kamida besh yilda bir marta o'tkaziladi. Attestatsiya materiallari qat'iy hisobot materiallari hisoblanadi va 50 yil saqlanadi [2].",
+    "Attestatsiya laboratoriya ish joylaridagi zararli va xavfli omillarni (kimyoviy, mikroiqlim, shovqin, yoritilish) baholaydi va tadbirlarni belgilaydi. Natijalar instruktaj mazmunini yangilash uchun ham ishlatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish",
+   "content": [
+    "Barcha instruktajlar maxsus jurnallarga yoziladi: sana, instruktaj turi, o'tkazuvchi va xodim imzolari, xodimning bilim baholanishi. Bu jurnallar nazorat organlari tekshiruvi uchun asosiy hujjatlar hisoblanadi [1, 2].",
+    "Instruktaj dasturlari va yo'riqnomalar rahbariyat tomonidan tasdiqlanadi, ularga o'zgartirishlar kiritilsa, xodimlar rejadan tashqari instruktajdan o'tadi. Jurnaldagi yozuvlar yo'q bo'lsa, instruktaj o'tkazilmagan deb hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Instruktajning mazmuni va shakli",
+   "content": [
+    "Instruktaj og'zaki tushuntirish, amaliy ko'rsatish va bilimni tekshirishdan iborat bo'ladi. Xodim ish joyidagi xavflarni, ularning oqibatlarini, xavfsiz ish usullarini va noto'g'ri harakat oqibatlarini tushunishi shart; faqat yo'riqnomani imzolash yetarli hisoblanmaydi [2].",
+    "Dastur laboratoriya turiga qarab tuziladi: kimyoviy, mikrobiologik, fizik omillar laboratoriyalari uchun mazmun turlicha. Instruktaj tugagach xodimning bilimi savol-javob yoki test yordamida baholanadi va natija jurnalga kiritiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Birinchi yordam va avariya vaziyatlari",
+   "content": [
+    "Instruktajning ajralmas qismi kimyoviy kuyish, zaharlanish, jarohat, elektr toki urishi va yong'in holatlarida birinchi yordam ko'rsatishdir. Xodimlar birinchi yordam to'plamlarining joylashuvini, yuvish dushlari va ko'z yuvgichlarni bilishi, ularni ishlatishga o'rgatilgan bo'lishi kerak [2, 3].",
+    "Avariya sodir bo'lganda harakat ketma-ketligi: xavfli zonani tark etish, rahbarga xabar berish, zarur bo'lsa tez yordam chaqirish va hodisani qayd etish. Mashqlar (evakuatsiya, to'kilgan simobni yig'ish) davriy o'tkazilib, xodimlarning tayyorgarligi tekshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Sanitariya-gigiyena laboratoriyalarida takroriy texnika xavfsizligi bo'yicha instruktaj va bilimni tekshirish kamida olti oyda bir marta o'tkaziladi, davriy tibbiy ko'rik esa yilda bir marta. Kirish, ish joyidagi, rejadan tashqari va maqsadli instruktajlar zarurat bo'yicha o'tkaziladi va jurnalga yoziladi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat muhofazasining umumiy talablari (yo'riqnoma). xayrullokomilov.uz/kutubxona, material ID 1280.",
+  "Abdurahmonov Q.X., Irmatova A.B. Mehnat muhofazasi. O'quv qo'llanma. Toshkent: TDIU, 2015. xayrullokomilov.uz/kutubxona, material ID 1284.",
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009."
+ ]
+}

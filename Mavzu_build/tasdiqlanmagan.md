@@ -68,3 +68,14 @@
 - 108: Cd 0,001, Pb 0,03, Cu 1,0, Zn 3,0 mg/dm3 — O'zMSt 133:2024; PU-1/AVS-1.1 va vaqt me'yori (105 daq.) — ID 1626; konservatsiya 5 sm3 kislota/dm3 va 200 sm3, ±25 % — GOST 18293-72 (polyarografik, o'zgaruvchan tok); inversion voltamperometriya nazariyasi umumiy ma'lumot (Wang); modern analizatorlar tavsifi umumiy.
 - 109: 525–540 nm, kyuveta 30 mm, pH 4,50–4,65, diapazon 0,04–0,56, chegara 0,02 mg/dm3 — GOST 18165-89 matnidan tekshirildi; Al ≤0,2 (0,5) — O'zMSt 133:2024; «asab tizimiga ta'siri» va koagulyant dozasi bo'limlari umumiy bilim.
 - 110: kumush nitrat/kaliy xromat, ≥10 mg/dm3, rang o'zgarishi, 1–3 mg/dm3 aniqlik — GOST 4245-72 matnidan; 0,05 n AgNO3 = 1,773 mg Cl- hisobi umumiy stexiometriya (GOST dagi titrant konsentratsiyasi tekshirilmagan); pH 6,5–10 oralig'i umumiy bilim.
+
+## 111–120
+- 111: Hech bir manbada aniq sonli qiyoslash davri topilmadi; «ko'p asboblar yiliga bir marta» umumiy fikr tasdiqlanmagan; metrologiya qonuni matni to'liq o'qilmagan.
+- 112: Normativ hujjatlarni yangilash davriyligi manbalarda belgilanmagan; voqeaga asoslangan + ichki reja sifatida berilgan.
+- 113: «olti oy» (ID 1280, kirill-o'zbek matni; takroriy instruktaj = bilim tekshiruvi talqini), 3 va 5 yillik muddatlar (ID 1284).
+- 114: Zaharli modda ta'rifi umumiy toksikologiya; LD50 guruhlari pestitsidlar uchun (1309).
+- 115: Belgilar va birinchi yordam umumiy tibbiy bilim; simob havo namuna tezligi tasdiqlanmagan.
+- 116–117: «5 yilgacha» akkreditatsiya muddati va «yiliga kamida bir marta» inspeksion nazorat — Rospotrebnadzor uslubiy tavsiyalaridan (ID 2043); O'zbekistonga xos muddatlar tasdiqlanmagan. Ichki audit, jurnal, olti oy oldin tayyorgarlik — amaliy tavsiya.
+- 118: Namlik oraliqlari SanPiN 0331-16 va 0341-16; psixrometr/gigrometr tavsifi umumiy bilim.
+- 119: Pt-Co/Hazen va dixromat-kobalt shkalalari, 1 mg Pt = 1 gradus, 24 soat saqlash — umumiy bilim (manbada tasdiqlanmagan); 20(25) gradus va loyqalik O'zMSt 133:2024.
+- 120: Tezlik oraliqlari SanPiN 0331-16 va 0341-16; anemometr turlari umumiy bilim.

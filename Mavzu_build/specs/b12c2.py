@@ -1,0 +1,3 @@
+from mk import add
+add(114,"Zaharli va zararli moddalar farqi",["Gigiyenada zararli modda keng tushuncha bo'lib, u organizmga ta'sir etib, kasallik yoki salomatlikdagi og'ishlarni keltirib chiqarishi mumkin bo'lgan har qanday moddani bildiradi. Zaharli modda esa kichik miqdorda ham jiddiy buzilishlarga olib keladigan, ya'ni yuqori biologik faollikka ega zararli moddadir [1, 2].",
+"Shu sababli zaharli moddalar uchun REMK juda past belgilanadi, ular bilan ishlash esa qat'iy cheklovlar ostida o'tkaziladi. Zaharlilik sinflari moddadan foydalanish, saqlash va tashish talablarini aniqlaydi [1, 3]."])

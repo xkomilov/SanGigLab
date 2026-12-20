@@ -1,0 +1,102 @@
+{
+ "number": 114,
+ "title": "114. Zaharli modda nima?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Zaharli modda (zahar) organizmga ma'lum miqdorda kirganda uning hayot faoliyatini buzadigan, kasallik yoki o'limga olib keladigan kimyoviy, o'simlik, hayvon yoki mineral kelib chiqishli moddadir. Toksikologiya fani zaharli moddalarning ta'sir mexanizmini, xavfini va oldini olish yo'llarini o'rganadi [1, 2].",
+    "Ushbu mavzuda zaharli moddaning ta'rifi, zaharlilik ko'rsatkichlari (LD50, LC50), zaharlilik bo'yicha tasniflash, kumulyativ xossalar, organizmga kirish yo'llari, ta'sir turlari va gigienik nazorat ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Zaharli modda tushunchasi",
+   "content": [
+    "Har qanday modda yetarli miqdorda zaharli bo'lishi mumkin, shuning uchun zaharlilikni belgilovchi omil dozadir. Gigiyenada modda zaharli deb hisoblanadi, agar uning kam miqdori ham organizm uchun xavfli bo'lsa va ish joyi yoki atrof muhitda ruxsat etilgan chegaradan oshganda salomatlikka zarar yetkazsa [1, 2].",
+    "Zaharli moddalar sanoat (erituvchilar, og'ir metallar, gazlar), qishloq xo'jaligi (pestitsidlar), maishiy, dori-darmon, o'simlik va hayvon zaharlari kabi manbalardan kelib chiqadi. Ularning ko'pi organizmga nafas yo'llari, teri va ovqat hazm qilish tizimi orqali kiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Zaharlilik ko'rsatkichlari",
+   "content": [
+    "Zaharlilik tajribada hayvonlarga yuborilgan modda miqdori bilan baholanadi. LD50 – o'rtacha o'ldiruvchi doza, ya'ni tajriba hayvonlarining yarmini o'ldiradigan modda miqdori (mg/kg tana vazniga); LC50 – havo yoki suvdagi o'rtacha o'ldiruvchi konsentratsiya [1].",
+    "Bu ko'rsatkichlar qanchalik kichik bo'lsa, modda shunchalik zaharli hisoblanadi. Shuningdek, ruxsat etilgan maksimal konsentratsiya (REMK), ruxsat etilgan daraja va taxminiy xavfsiz ta'sir darajasi gigienik normalash uchun ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "LD50 bo'yicha tasniflash",
+   "content": [
+    "Pestitsidlar zaharlilik darajasiga qarab to'rt guruhga bo'linadi (oshqozonga yuborilgan LD50 bo'yicha): juda kuchli zaharli moddalar uchun LD50 50 mg/kg gacha, o'ta zaharli moddalar uchun 50–200 mg/kg, o'rtacha zaharli uchun 200–1000 mg/kg, kam zaharli moddalar uchun 1000 mg/kg dan ortiq [1].",
+    "Modda qancha kam zaharli bo'lsa, u bilan ishlashda xavf shuncha kam bo'ladi; birinchi guruhga mansub yangi pestitsidlar qishloq xo'jaligida ishlatilmaydi yoki juda cheklanadi. Pestitsidlarni zaharlilik va xavflilik bo'yicha tasniflash maxsus sanitariya qoidalarida o'rnatilgan [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavflilik sinflari",
+   "content": [
+    "Havodagi zaharli moddalar xavflilik darajasi bo'yicha to'rt sinfga ajratiladi: 1-sinf o'ta xavfli (masalan, qo'rg'oshin va uning birikmalari), 2-sinf yuqori xavfli (azot dioksidi), 3-sinf o'rtacha xavfli (oltingugurt dioksidi), 4-sinf kam xavfli moddalar (uglerod oksidi, ammiak) [3].",
+    "Xavflilik sinfi nafaqat zaharlilikka, balki ruxsat etilgan konsentratsiyaga, ta'sir turiga, uchuvchanlikka va kumulyatsiyaga bog'liq. Sinf nazorat davriyligini ham belgilaydi: birinchi sinf moddalar tez-tez tekshiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kumulyativ xossalar",
+   "content": [
+    "Kumulyatsiya – zaharli moddaning organizmda yig'ilishi (moddiy kumulyatsiya) yoki ta'sirning qo'shilib borishi (funksional kumulyatsiya). Surunkali zaharlanishlar shu xossaga bog'liq bo'lib, uni baholash muhim [1].",
+    "Kumulyatsiya koeffitsiyenti surunkali va o'tkir tajribalarda o'rtacha o'ldiruvchi dozalar nisbatidan hisoblanadi: 1 dan kam bo'lsa juda kuchli, 1–3 sezilarli, 3–5 o'rtacha, 5 dan ortiq bo'lsa kam kumulyatsiyalanadigan moddalar hisoblanadi. Kumulyatsiya kuchli bo'lsa, xavf yuqori [1]."
+   ]
+  },
+  {
+   "heading": "Organizmga kirish yo'llari",
+   "content": [
+    "Zaharli moddalar organizmga nafas yo'llari (gaz, bug', aerozol, chang), ovqat hazm qilish tizimi (ovqat, suv, iflos qo'llar) va teri hamda shilliq pardalar orqali kiradi. Ish joylarida asosiy yo'l nafas yo'li bo'lib, teri orqali kirish pestitsidlar va ba'zi erituvchilar uchun muhim [1, 2].",
+    "Teri orqali o'tish xavfi ishlovchilar terisi bilan ish paytida tegib turadigan moddalar uchun gigienik jihatdan muhim, chunki teri organizmni himoya qiluvchi to'siq. Shu sababli tegishli moddalar uchun teri-rezorbtiv ta'sir bo'yicha tasniflash qo'llanadi [1]."
+   ]
+  },
+  {
+   "heading": "Ta'sir turlari",
+   "content": [
+    "Zaharli moddalarning ta'siri yaqin va uzoq oqibatlarga bo'linadi. Yaqin oqibatlarga o'tkir va surunkali zaharlanishlar kiradi; uzoq oqibatlarga jinsiy hujayralarga (gonadotrop), homila rivojlanishiga (embriotrop), xromosomalarga (mutagen) ta'sir, o'smalar paydo bo'lishi (blastomogen), allergik va yurak-qon tomir ta'sirlari kiradi [1].",
+    "Havo uchun ta'sir tabiatiga qarab reflektor, rezorbtiv va reflektor-rezorbtiv moddalar ajratiladi; birinchisi hid va ta'm orqali sezgini ta'sirlaydi, ikkinchisi qonga so'rilib umumiy ta'sir ko'rsatadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Zaharlilikka ta'sir etuvchi omillar",
+   "content": [
+    "Zaharlilik darajasi modda tabiati va tuzilishiga, dozasiga, ta'sir davomiyligiga, kirish yo'liga, fizik holatiga (gaz, bug', aerozol, eritma) va organizmning individual sezgirligiga (yoshi, jinsi, salomatligi) bog'liq. Ayollar va o'smirlar ba'zi zaharlarga sezgir [1, 2].",
+    "Tashqi omillar ham ta'sir ko'rsatadi: yuqori harorat, namlik va jismoniy zo'riqish zaharlanish xavfini oshiradi. Bir necha zahar birga ta'sir qilganda ta'sir qo'shilishi, kuchayishi yoki kamayishi mumkin, shuning uchun birgalikdagi ta'sir hisobga olinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Gigienik normalash",
+   "content": [
+    "Zaharli moddalarning ruxsat etilgan konsentratsiyalari havo, suv, tuproq va oziq-ovqat uchun alohida o'rnatiladi. Ular tajribada olingan bo'sag'a ta'sir qiymatlariga zaxira koeffitsiyenti qo'llab belgilanadi va faqat salomatlik ustuvorligiga tayanadi [3].",
+    "Bir necha modda birga bo'lganda nisbatlar yig'indisi 1 dan oshmasligi kerak. Tuproqda moddalar xavflilik darajasi bo'yicha birinchi, ikkinchi va uchinchi guruhga ajratiladi: birinchi guruhga mishyak, kadmiy, simob, qo'rg'oshin, selen, rux, ftor va benz(a)piren kiradi [4]."
+   ]
+  },
+  {
+   "heading": "Zaharli moddalardan himoya",
+   "content": [
+    "Zaharli moddalardan himoya texnologik tadbirlar (jarayonni berk qilish, kam zaharli moddalar bilan almashtirish), sanitariya-texnik tadbirlar (ventilyatsiya, mahalliy so'rish), shaxsiy himoya vositalari va tibbiy tadbirlar (dastlabki va davriy tibbiy ko'rik) bilan ta'minlanadi [2].",
+    "Laboratoriyada zaharli moddalar qulflanadigan shkaflarda saqlanadi, ular bilan mahalliy so'rish shkafida ishlanadi, hisob jurnali yuritiladi. Zaharli chiqindilar ajratib yig'iladi va maxsus tartibda zararsizlantiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Zaharli va zararli moddalar farqi",
+   "content": [
+    "Gigiyenada zararli modda keng tushuncha bo'lib, u organizmga ta'sir etib, kasallik yoki salomatlikdagi og'ishlarni keltirib chiqarishi mumkin bo'lgan har qanday moddani bildiradi. Zaharli modda esa kichik miqdorda ham jiddiy buzilishlarga olib keladigan, ya'ni yuqori biologik faollikka ega zararli moddadir [1, 2].",
+    "Shu sababli zaharli moddalar uchun REMK juda past belgilanadi, ular bilan ishlash esa qat'iy cheklovlar ostida o'tkaziladi. Zaharlilik sinflari moddadan foydalanish, saqlash va tashish talablarini aniqlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Zaharli modda organizmga kichik miqdorda kirib ham hayot faoliyatini buzadigan moddadir. U LD50 va LC50 bilan baholanadi, LD50 bo'yicha to'rt guruhga, xavflilik bo'yicha to'rt sinfga ajratiladi, kumulyatsiya koeffitsiyenti va kirish yo'llari bo'yicha tavsiflanadi, gigienik normalash bilan nazorat qilinadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
+  "SanPiN 0053-23. O'zbekiston hududidagi aholi yashash punktlarining atmosfera havosidagi zararli moddalar, produtsent mikroorganizmlar va ularning komponentlarining ruxsat etilgan konsentratsiyalari. xayrullokomilov.uz/kutubxona, material ID 628, 2023.",
+  "SanQvaM 0112-26. Tuproqning sanitariya-gigiyenik holatini baholash. xayrullokomilov.uz/kutubxona, material ID 2702, 2026."
+ ]
+}

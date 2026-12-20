@@ -1,0 +1,5 @@
+from mk import add
+add(111,"Tekshirish natijalarini baholash",["Qiyoslash yoki kalibrlash natijasida aniqlangan xato asbob uchun ruxsat etilgan chegara bilan solishtiriladi. Xato chegaradan oshmasa, asbob ishlatishga yaroqli hisoblanadi, oshsa tuzatish kiritiladi yoki asbob almashtiriladi [1, 3].",
+"Laboratoriya o'lchash natijalarining kalibrlash natijalariga izlanuvchanligini ta'minlaydi, ya'ni asbob xatosi etalonlar orqali milliy yoki xalqaro birliklarga bog'lanadi. Bu o'lchash noaniqligini baholashda ham asos bo'ladi [1, 3]."])
+add(111,"Yangi asboblarni ishga tushirish",["Yangi sotib olingan asbob ishlatilishidan oldin qabul qilinadi: pasport, qiyoslash guvohnomasi yoki kalibrlash sertifikati tekshiriladi, ishlab chiqaruvchi ko'rsatmasiga muvofiq sinab ko'riladi. Asbob hisobga olinib, unga inventar raqam va yorliq beriladi [1].",
+"Laboratoriyaga jihozlar o'rnatilgandan keyin ularni dastlabki qiyoslash yoki kalibrlash o'tkaziladi va ish xonasi sharoiti (harorat, namlik, tebranish) asbob talabiga mosligi tekshiriladi. Shundan so'ng asbob ish grafigiga kiritiladi [1, 4]."])

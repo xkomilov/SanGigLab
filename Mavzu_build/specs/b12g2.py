@@ -1,0 +1,5 @@
+from mk import add
+add(120,"Binoning joylashuvi va qurilish omillari",["Havo tezligi binoning joylashuviga, derazalar yo'nalishiga, yoriqlar va shamollatish teshiklariga bog'liq. Shamol yo'nalishiga ochiq xonalarda yoz oylarida oqim kuchli bo'ladi, shu sababli loyihalashda tabiiy shamollatish imkoniyatlari hisobga olinadi [1].",
+"Ko'p qavatli uylarda yuqori qavatlarda tortish kuchliroq, birinchi qavatlarda esa havo turib qolishi mumkin. Shuning uchun yashash xonalarida tezlik o'lchovi turli qavatlarda alohida olinadi va natijalar tahlil qilinadi [1, 3]."])
+add(120,"Odamlarning sezgirligi",["Havo oqimini sezish individual: yosh, jins, kiyim va faollik darajasiga bog'liq. Bolalar, qariyalar va kasal odamlar past tezlikdagi sovuq oqimlarga ham sezgir bo'ladi, shu bois yotoq xonalarida va bolalar xonalarida oqimlardan saqlanadi [1, 2].",
+"Ish joyida qulay tezlik faollikka qarab o'zgaradi, turar-joyda esa dam olish va uyqu sharoitlari uchun past tezlik afzal. Optimal qiymatlar o'rtacha odam uchun hisoblangan, shaxsiy qulaylik oraliqda tanlanadi [1, 2]."])
