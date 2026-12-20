@@ -1,0 +1,103 @@
+{
+ "number": 25,
+ "title": "25. Sanitariya-gigiyena tadqiqotlarida titrimetrik usullar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Titrimetrik usullar aniqlanadigan moddaning miqdorini unga ekvivalent miqdorda sarflangan, konsentratsiyasi aniq ma'lum reagent eritmasi hajmi bo'yicha topishga asoslanadi. Usul sodda, arzon va aniq bo'lgani uchun sanitariya-gigiyena laboratoriyalarida suv, oziq-ovqat va ish zonasi namunalarini tahlil qilishda keng qo'llanadi [1, 2, 5].",
+    "Ushbu mavzuda titrimetriyaning tamoyili, titrlash turlari, indikatorlar va titrlash oxirini aniqlash usullari, sanitariya amaliyotidagi qo'llanishi, xatolar manbalari, aniqlikni oshirish yo'llari va xavfsizlik masalalari ketma-ket ko'rib chiqiladi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Usulning mohiyati",
+   "content": [
+    "Titrlashda titrant bo'lgan eritma byuretkadan aniqlanadigan modda eritmasiga asta-sekin qo'shiladi. Reaksiya ekvivalent nuqtada tugaydi: bunda reagent va aniqlanadigan modda stexiometrik nisbatda sarflanadi. Natija sarflangan titrant hajmi va uning konsentratsiyasidan hisoblanadi [5].",
+    "Titrlash tugagan nuqta indikator rangi o'zgarishi yoki instrumental usul bilan aniqlanadi. Ekvivalent nuqta bilan titrlash oxiri nuqtasi o'rtasidagi farq titrlash xatosini beradi, shu sababli indikator va usul to'g'ri tanlanishi zarur [5]."
+   ]
+  },
+  {
+   "heading": "Titrlash turlari",
+   "content": [
+    "Kislota-asos titrlash neytrallanish reaksiyasiga, oksidlanish-qaytarilish titrlash elektron o'tishiga, kompleksonometrik titrlash kompleks hosil bo'lishiga, cho'ktirish titrlash esa yomon eruvchan birikma hosil bo'lishiga asoslanadi. Har bir tur aniq ko'rsatkichlarni aniqlash uchun mos [5].",
+    "Qoldiq titrlashda reagent ortiqcha qo'shilib, uning ortiqcha miqdori boshqa titrant bilan titrlanadi. Bilvosita titrlashda aniqlanadigan modda reagent bilan reaksiyaga kirishib, hosil bo'lgan mahsulot titrlanadi. Bunday usullar sekin yoki to'liq bormaydigan reaksiyalar uchun qulay [5]."
+   ]
+  },
+  {
+   "heading": "Indikatorlar va oxirni aniqlash",
+   "content": [
+    "Vizual indikatorlar titrlash oxirida rangi o'zgaradigan moddalar bo'lib, ular kislota-asos, oksidlanish-qaytarilish, metall-indikator turlariga bo'linadi. Qandolat mahsulotlarining titrlanadigan kislotaliligi fenolftalein ishtirokida pushti rang paydo bo'lguncha natriy gidroksid bilan titrlab aniqlanadi [2, 5].",
+    "Rangli yoki loyqa namunalarda vizual indikator ishlamaydi. Bunday hollarda potensiometrik, konduktometrik yoki fotometrik indikatsiya qo'llanadi. Sut kislotaliligini aniqlashda nizoli holatda potensiometrik usul ishlatiladi: natriy gidroksid bilan pH 8,9 gacha titrlanadi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Titrantlar va standartlash",
+   "content": [
+    "Titrant konsentratsiyasi aniq bo'lishi kerak, shu sababli u asosiy standart moddadan tayyorlanadi yoki unga nisbatan standartlanadi. Natriy gidroksid kabi karbonat gazini yutuvchi eritmalar konsentratsiyasi vaqt o'tishi bilan o'zgaradi, shuning uchun davriy tekshiriladi [4, 5].",
+    "Titrantning yaroqlilik muddati, saqlash sharoiti va tayyorlash sanasi yoziladi. Konsentratsiya xatosi barcha natijalarga tizimli ta'sir qiladi, shuning uchun titrantlar sertifikatlangan moddalardan tayyorlanib, noaniqligi baholanadi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Suv tahlilida qo'llanishi",
+   "content": [
+    "Suvning umumiy qattiqligi kompleksonometrik titrlash bilan, xloridlar kumush nitrat bilan cho'ktirish usulida, ishqoriylik va kislotalilik kislota-asos titrlash bilan, oksidlanuvchanlik kaliy permanganat bilan aniqlanadi. Qoldiq xlor yodometrik titrlash bilan aniqlanishi mumkin [5].",
+    "Titrimetrik usullar suv tahlilida arzonligi va tezkorligi bilan ajralib turadi. Biroq past konsentratsiyalar uchun ular sezgirligi yetarli bo'lmasa, instrumental usullar qo'llanadi. Natijaning aniqligi namuna olish va konservatsiya sifatiga ham bog'liq [1, 5]."
+   ]
+  },
+  {
+   "heading": "Oziq-ovqat tahlilida qo'llanishi",
+   "content": [
+    "Sut va sut mahsulotlari kislotaliligi, qandolat mahsulotlarining titrlanadigan kislotaliligi va ishqoriyligi, o'simlik moylarining kislota soni titrimetrik usulda aniqlanadi. Kislotalilik mahsulot yangiligi va saqlash sharoitini baholashda muhim ko'rsatkich [1, 2, 3].",
+    "Kislota soni moydagi erkin yog' kislotalarini neytrallash uchun sarflangan ishqor miqdori bilan o'lchanadi va moy sifati hamda yaroqlilik muddatini ko'rsatadi. Titrlanadigan kislotalik qandolatda 100 g mahsulotdagi kislotalarni neytrallash uchun sarflangan 1 mol/dm3 ishqor hajmi bilan ifodalanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Havo va boshqa namunalar tahlili",
+   "content": [
+    "Havo namunalaridagi kislotali va ishqoriy gazlar yutuvchi eritmaga to'planib, titrlash bilan aniqlanishi mumkin. Ish zonasi havosida bunday usullar nisbatan yuqori konsentratsiyalar uchun yaroqli, past ruxsat etilgan darajalar uchun esa sezgirroq usullar zarur [5].",
+    "Kosmetika va maishiy mahsulotlarda umumiy ishqorni aniqlash titrlash bilan bajariladi. Bunda titrlash oxiri indikator rangi o'zgarishidan aniqlanadi. Usul oddiyligi tufayli sifat nazoratida keng qo'llanadi [5]."
+   ]
+  },
+  {
+   "heading": "Xatolar manbalari",
+   "content": [
+    "Titrimetrik tahlil xatolari titrlash oxirini noto'g'ri aniqlash, byuretka va pipetkaning noaniqligi, titrant konsentratsiyasi xatosi, namuna tortish xatosi va reaksiyaning to'liq bormasligidan kelib chiqadi. Vizual indikator bilan rang o'zgarishini baholash operator tajribasiga bog'liq [4, 5].",
+    "Xatolarni kamaytirish uchun kalibrlangan idishlar, bir xil tartib, parallel titrlashlar va bo'sh tajriba qo'llanadi. Parallel natijalar farqi takrorlanuvchanlik chegarasidan oshsa, titrlash takrorlanadi. Natija noaniqligi tarkibiy qismlar bo'yicha baholanadi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Aniqlikni oshirish yo'llari",
+   "content": [
+    "Aniqlikni oshirish uchun avtomatik titratorlar ishlatiladi: ular titrantni aniq dozalaydi va ekvivalent nuqtani potensiometrik aniqlaydi. Natijada operator xatosi kamayadi, takrorlanuvchanlik oshadi, natijalar avtomatik hisoblanadi [1, 5].",
+    "Titrant konsentratsiyasini muntazam tekshirish, yuqori toza reagentlar, termostatlangan sharoit va ishlab chiqarish nazorati namunalari ham aniqlikni yaxshilaydi. Sertifikatlangan taqqoslash namunalari bilan to'g'rilik nazorat qilinadi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Afzalliklari va cheklovlari",
+   "content": [
+    "Titrimetrik usullarning afzalliklari oddiy jihoz, arzonlik, yuqori aniqlik (yuqori konsentratsiyalarda), mutlaq standartlash imkoni va tezkorlikdir. Ular uchun qimmat jihoz va maxsus tayyorgarlik talab qilinmaydi, shuning uchun oddiy laboratoriyalarda ham qo'llanadi [4, 5].",
+    "Cheklovlari: past sezgirlik, ko'p vaqt va reagent sarfi, vizual oxirni aniqlashda sub'ektivlik, murakkab matritsalarda xalaqitlar. Iz miqdorlar uchun instrumental usullar kerak, titrimetriya esa asosiy komponentlar va yuqori konsentratsiyalarda ustun [4, 5]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik va chiqindilar",
+   "content": [
+    "Titrlashda kislotalar, ishqorlar va oksidlovchilar ishlatiladi. Ular bilan ishlashda himoya ko'zoynagi va qo'lqop kiyiladi, kuchli kislota va ishqor to'kilganda zudlik bilan zararsizlantiriladi. Uchuvchan va zaharli reagentlar mo'rili shkafda ishlatiladi [1, 5].",
+    "Tahlildan keyingi eritmalar, ayniqsa og'ir metall, kumush va xrom saqlovchi eritmalar maxsus idishda yig'ilib, utilizatsiya qilinadi. Byuretkalar va idishlar ishdan keyin yuviladi, reagentlar belgilangan joyda saqlanadi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Titrimetrik usullar sanitariya-gigiyena tadqiqotlarida suv qattiqligi, xloridlar, kislotalilik, ishqoriylik, oksidlanuvchanlik va oziq-ovqat kislotaliligini aniqlashda sodda va aniq vosita. To'g'ri indikator tanlash, titrantni nazorat qilish, xatolarni baholash va xavfsizlik qoidalariga rioya qilish natijalarning ishonchliligini ta'minlaydi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 3624-92. Moloko i molochnye produkty. Titrimetricheskie metody opredeleniya kislotnosti. xayrullokomilov.uz/kutubxona, material ID 1060, 1992.",
+  "GOST 5898-87. Izdeliya konditerskie. Metody opredeleniya kislotnosti i shchelochnosti. xayrullokomilov.uz/kutubxona, material ID 954, 1987.",
+  "O'zDSt 1203:2009 (O'zgartirish №1, 2013). Rastitel'nye masla. Metod opredeleniya kislotnogo chisla. xayrullokomilov.uz/kutubxona, material ID 1054.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Skoog D.A., West D.M., Holler F.J., Crouch S.R. Fundamentals of Analytical Chemistry. 9th ed. Cengage Learning, 2014. ISBN 978-0-495-55828-6."
+ ]
+}

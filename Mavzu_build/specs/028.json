@@ -1,0 +1,110 @@
+{
+ "number": 28,
+ "title": "28. Tadqiqot usullarining dolzarb masalalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sanitariya-gigiyena laboratoriyalarida qo'llanadigan tadqiqot usullari tez rivojlanmoqda, ammo amaliyotda ularni tanlash, joriy etish, validatsiya qilish va natijalarni izohlash bilan bog'liq dolzarb masalalar saqlanib qolmoqda. Bu masalalar natija ishonchliligi va nazorat samaradorligiga to'g'ridan-to'g'ri ta'sir qiladi [1, 2, 3].",
+    "Ushbu mavzuda usullarni tanlash va unifikatsiya qilish, validatsiya va verifikatsiya, noaniqlikni baholash, tezkor skrining usullari, namuna tayyorlashni soddalashtirish, jihozlarni yangilash, ma'lumotlarni boshqarish va xodimlarni tayyorlash masalalari ketma-ket ko'rib chiqiladi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Usullarni tanlash va unifikatsiya",
+   "content": [
+    "Bir ko'rsatkichni aniqlash uchun bir nechta usul mavjud bo'lgani sababli laboratoriyalar turli usullardan foydalanadi; natijalarni taqqoslash qiyinlashadi. Unifikatsiya, ya'ni bir xil rasmiy usulni qo'llash laboratoriyalar natijalarini solishtirish va nazoratni yagona asosga keltirish uchun zarur [2, 3].",
+    "Usullar ro'yxati keng va ularning bir qismi eskirgan: masalan, suv tahlilida o'nlab yillar avval qabul qilingan usullar (qo'rg'oshin, rux va kumushni aniqlash usuli 1972 yilda joriy etilgan) hamon qo'llanadi. Ularni yangilash va zamonaviy usullar bilan almashtirish dolzarb vazifa [3, 4]."
+   ]
+  },
+  {
+   "heading": "Validatsiya va verifikatsiya",
+   "content": [
+    "Standartlashtirilgan usullardan foydalanilganda ham laboratoriya ularni o'z sharoitida to'g'ri qo'llay olishini tasdiqlashi kerak, bu verifikatsiya deyiladi. Standartlashtirilmagan, laboratoriya ishlab chiqqan yoki qo'llanish doirasidan tashqarida ishlatiladigan usullar esa to'liq validatsiyadan o'tkaziladi [2, 5].",
+    "Amaliyotda ikkalasi ko'pincha aralashtiriladi yoki rasmiy bajariladi: verifikatsiya natijalari yozilmaydi, validatsiya esa noto'liq o'tkaziladi. Bu usul ishonchliligiga shubha tug'diradi. Xodimlar ikki tushunchaning farqini bilishi va ularni hujjatlashtirishi zarur [2, 5]."
+   ]
+  },
+  {
+   "heading": "Noaniqlikni baholash",
+   "content": [
+    "Natija ishonchliligini sonli ifodalash uchun noaniqlik baholanadi, bunda namuna olishdagi hissalar ham hisobga olinadi. Amaliyotda noaniqlik ko'pincha baholanmaydi yoki faqat takrorlanuvchanlik bilan almashtiriladi. Natija ruxsat etilgan darajaga yaqin bo'lsa, bu noto'g'ri xulosaga olib keladi [2, 5].",
+    "Muammoni hal qilish uchun noaniqlikni baholash uslublari laboratoriya xodimlariga o'rgatiladi, validatsiya ma'lumotlari va nazorat natijalari noaniqlikni hisoblashda ishlatiladi. Natija hisobotida noaniqlik ko'rsatilishi oddiy amaliyotga aylanishi lozim [2, 5]."
+   ]
+  },
+  {
+   "heading": "Tezkor skrining usullari",
+   "content": [
+    "Ommaviy nazoratda tezkor, arzon va sodda usullarga ehtiyoj bor: test-tizimlar, immunoferment usuli, ko'chma asboblar va indikator qog'ozlar. Ular shubhali namunalarni tezda ajratib, murakkab usullarni faqat tasdiqlash uchun qoldirish imkonini beradi [1, 4].",
+    "Biroq tezkor usullarning aniqligi pastroq bo'lishi mumkin va ularning natijasi rasmiy qaror uchun yetarli emas. Shu sababli skrining va tasdiqlovchi usullar o'rtasidagi bog'liqlik, ya'ni qaysi natijani qanday tasdiqlash tartibi aniq belgilanishi kerak [1, 5]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va tayyorlash",
+   "content": [
+    "Namuna olish va tayyorlash natija xatosining katta qismini tashkil etadi, ammo ularga e'tibor ko'pincha o'lchash bosqichidan kam beriladi. Namuna vakilligi, konservatsiya, saqlash muddati va transport sharoitlari tahlil sifatiga bevosita ta'sir qiladi [1, 2].",
+    "Dolzarb yo'nalish namuna tayyorlashni soddalashtirish va avtomatlashtirish: kam erituvchi bilan ekstraksiya, qattiq fazali ajratish, mikroto'lqinli minerallashtirish. Bu vaqt va xarajatni kamaytiradi, ifloslanish xavfini pasaytiradi va takrorlanuvchanlikni oshiradi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Jihozlarni yangilash va xizmat ko'rsatish",
+   "content": [
+    "Laboratoriya jihozlari eskirgan va zamonaviy talablarga javob bermaydi. Yangi asboblar sezgir, lekin qimmat, ularga xizmat ko'rsatish va sarflanuvchi materiallar uchun barqaror ta'minot talab qilinadi. Jihoz ro'yxati sinov turlari va xodimlar vaqt sarfiga mos shakllanishi kerak [1, 2].",
+    "Asboblar kalibrlanishi, oraliq tekshiruvdan o'tishi va xizmat ko'rsatilishi shart. Aks holda natija sifati pasayadi. Eskirgan jihozni almashtirish rejasi va moliyalashtirish manbasi oldindan belgilanishi lozim [2, 4]."
+   ]
+  },
+  {
+   "heading": "Taqqoslash materiallari va standartlashtirilgan eritmalar",
+   "content": [
+    "Sertifikatlangan taqqoslash materiallarining yetishmasligi usullarning to'g'riligini tekshirishni qiyinlashtiradi. Ayniqsa mahalliy matritsalar (oziq-ovqat, tuproq) uchun materiallar kam. Laboratoriyalar ikkilamchi materiallarga tayanadi, ularning qiymati esa har doim ishonchli tasdiqlanmaydi [2, 5].",
+    "Yechim: ishonchli ishlab chiqaruvchilardan sertifikatlangan materiallar sotib olish, ikkilamchi materiallar qiymatini laboratoriyalararo tajribada tasdiqlash va milliy darajada taqqoslash materiallarini ishlab chiqish. Bu metrologik izchillikni mustahkamlaydi [2, 5]."
+   ]
+  },
+  {
+   "heading": "Ma'lumotlarni boshqarish",
+   "content": [
+    "Raqamli tizimlar natijalarni tez qayta ishlashga imkon beradi, lekin ma'lumotlar yaxlitligi, dasturlar validatsiyasi, nusxalash va ruxsatsiz o'zgarishlardan himoya masalalarini ham keltirib chiqaradi. Hisoblash dasturlari qo'llanishdan oldin tekshirilishi, o'zgarishlar nazorat qilinishi lozim [2, 4].",
+    "Dastlabki ma'lumotlar va hisoblash bosqichlari kuzatilishi mumkin bo'lishi uchun saqlanadi. Natijalar bir laboratoriyadan boshqasiga yoki nazorat organlariga o'tkazilganda xatolar bo'lmasligi ta'minlanadi. Bu laboratoriya natijalariga ishonchning zaruriy sharti [2, 4]."
+   ]
+  },
+  {
+   "heading": "Xodimlar tayyorgarligi",
+   "content": [
+    "Zamonaviy usullar xodimlarning kimyo, statistika, metrologiya va xavfsizlik bo'yicha bilimini talab qiladi. Amaliyotda esa malaka yetishmasligi, xodimlar almashinuvi va mavjud bilimning yangi usullarga mos kelmasligi uchraydi. Kompetentlik yozuvlari va baholash laboratoriya faoliyatining ajralmas qismi [2, 4].",
+    "Malaka oshirish, nazorat namunalari bilan ishlashni o'rgatish, tashqi sinovlarda qatnashish va tajriba almashish xodimlar kompetentligini oshiradi. Ayniqsa yangi jihoz va usul joriy etilganda amaliy o'qitish natija sifatini bevosita yaxshilaydi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Mutaxassislar vaqti va ish hajmi",
+   "content": [
+    "Tahlillar murakkabligi turlicha: oddiy titrlash va murakkab xromatografik tahlil mutaxassis vaqtiga farqli talab qo'yadi. Masalan, polarografik tahlilga jami 105 daqiqa, xromatografik mikotoksin tahliliga esa 155 daqiqagacha ajratilgan [1].",
+    "Bu me'yorlar ish hajmini rejalashtirish va xodimlar sonini asoslashda ishlatiladi. Usul murakkablashgani sari vaqt sarfi ham oshadi, shu sababli yangi usul joriy etishda xodim va jihoz resurslari oldindan baholanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik va ekologik talablar",
+   "content": [
+    "Tadqiqot usullarida zaharli erituvchilar, kuchli kislotalar va og'ir metall tuzlari ishlatiladi. Xodimlar xavfsizligi va chiqindilarni boshqarish dolzarb masala bo'lib qoladi. Erituvchi sarfini kamaytirish va zaharli reagentlarni almashtirish tendensiyasi kuchaymoqda [1, 4].",
+    "Masalan, simob elektrodlari bismut va qattiq elektrodlar bilan almashtirilmoqda, suyuqlik xromatografiyasida erituvchi sarfi kam kolonkalar qo'llanmoqda. Laboratoriya chiqindilarini yig'ish va utilizatsiya qilish tartibi ham yangilanishi kerak [4, 5]."
+   ]
+  },
+  {
+   "heading": "Natijalarni izohlash va huquqiy ahamiyati",
+   "content": [
+    "Sanitariya laboratoriyasi natijalari ruxsat etilgan darajalar bilan solishtirilib, rasmiy xulosa asosi bo'ladi. Shu sababli natijani to'g'ri izohlash, noaniqlikni hisobga olish va qaror qabul qilish qoidasini oldindan kelishish muhim. Noto'g'ri izoh nizolarga olib kelishi mumkin [1, 2].",
+    "Nizoli holatda hakamlik tahlili o'tkaziladi, uning uchun qayta ishlab chiqarilish ko'rsatkichlari va akkreditatsiyalangan laboratoriya natijalari ahamiyatli. Natijalar to'liq hujjatlashtirilishi va kuzatiladigan bo'lishi nazorat organi talablariga javob beradi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tadqiqot usullarining dolzarb masalalari usullarni tanlash va unifikatsiya, validatsiya, noaniqlikni baholash, tezkor skrining, namuna tayyorlash, jihozlar, taqqoslash materiallari, ma'lumotlarni boshqarish va xodimlar kompetentligini o'z ichiga oladi. Ularni izchil hal qilish laboratoriya natijalarining ishonchliligini va sanitariya nazorati samaradorligini oshiradi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST 18293-72. Voda pit'yevaya. Metody opredeleniya soderzhaniya svintsa, tsinka, serebra. xayrullokomilov.uz/kutubxona, material ID 987, 1972.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Skoog D.A., West D.M., Holler F.J., Crouch S.R. Fundamentals of Analytical Chemistry. 9th ed. Cengage Learning, 2014. ISBN 978-0-495-55828-6."
+ ]
+}

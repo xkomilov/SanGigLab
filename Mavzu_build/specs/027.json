@@ -1,0 +1,102 @@
+{
+ "number": 27,
+ "title": "27. Atom yutilish spektrometriyasi (AAS). Atom emissiya spektrometriyasi (AES). Usulning jismoniy asoslari. Afzalliklar va kamchiliklar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Atom yutilish spektrometriyasi (AAS) va atom emissiya spektrometriyasi (AES) elementlar tarkibini aniqlashning eng ko'p qo'llanadigan instrumental usullaridir. Ikkala usul erkin atomlarning energiya o'tishlari bilan bog'liq spektrlarga asoslanadi: AAS atomlar yutgan nur, AES esa qo'zg'atilgan atomlar chiqargan nur o'lchanadi [3, 4].",
+    "Ushbu mavzuda atom spektrlarining fizik asoslari, AAS va AES tamoyillari, asbob tuzilishi, atomizatsiya va qo'zg'atish usullari, xalaqitlar, miqdoriy tahlil, sanitariya amaliyotidagi qo'llanishi hamda afzallik va kamchiliklari ketma-ket ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Atom spektrlarining fizik asoslari",
+   "content": [
+    "Atom elektronlari diskret energetik sathlarda joylashgan. Elektron yuqori sathga o'tganda ma'lum energiya yutiladi, pastki sathga qaytganda esa xuddi shu energiya nur ko'rinishida chiqariladi. Bu o'tishlar ingichka chiziqli spektr beradi va har bir element uchun o'ziga xos bo'ladi [3, 4].",
+    "Spektral chiziq to'lqin uzunligi o'tishning energiyasiga mos. Shu sababli to'lqin uzunligi elementni aniqlaydi, intensivlik esa miqdorini ko'rsatadi. Chiziqli spektr tufayli bir elementning signali boshqasinikidan kam xalaqit oladi, bu atom usullarining yuqori tanlovchanligini ta'minlaydi [3, 4]."
+   ]
+  },
+  {
+   "heading": "AAS tamoyili",
+   "content": [
+    "AASda namuna atomizatsiya qilinib, erkin atomlar bulutiga aynan shu element uchun mo'ljallangan yorug'lik manbaidan nur yuboriladi. Erkin atomlar rezonans to'lqin uzunligidagi nurni yutadi va yutilish atomlar konsentratsiyasiga mutanosib bo'ladi. Yutilish Buger-Lambert-Ber qonuniga yaqin bog'lanishga amal qiladi [3, 4].",
+    "Nur manbai sifatida odatda ichi bo'sh katodli lampa ishlatiladi: uning katodi aniqlanadigan elementdan tayyorlangan, shu sababli u aynan shu element chiziqlarini chiqaradi. Har bir element uchun alohida lampa kerak, bu bir yurishda bir necha elementni aniqlashni qiyinlashtiradi [3, 4]."
+   ]
+  },
+  {
+   "heading": "AAS da atomizatsiya usullari",
+   "content": [
+    "Alangali atomizatsiyada eritma alangaga purkaladi, atomlar alanga issiqligida hosil bo'ladi. Usul oddiy va tez, ammo namunaning faqat kichik qismi atomizatsiyaga yetadi, shu sababli sezgirlik cheklangan. Alanga turi (havo-atsetilen, azot oksidi-atsetilen) elementga qarab tanlanadi [3, 4].",
+    "Elektrotermik atomizatsiyada namuna grafit nayda isitib atomizatsiya qilinadi. Bunda kichik hajm (mikrolitrlar) kerak, atomlar bulutda uzoq tutiladi, shu sababli sezgirlik alangaga nisbatan ancha yuqori. Iz elementlarni grafit pechli usulda aniqlash xalqaro usullarda mavjud (ISO 15586:2003) [2, 3]."
+   ]
+  },
+  {
+   "heading": "AES tamoyili",
+   "content": [
+    "AESda namuna yuqori haroratda qo'zg'atiladi: atomlar yuqori energetik sathlarga o'tadi va qaytishda o'ziga xos to'lqin uzunligida nur chiqaradi. Nur intensivligi atomlar soniga, demak, konsentratsiyaga mutanosib. Tashqi nur manbai talab qilinmaydi, qo'zg'atish manbaining o'zi nurlanishni hosil qiladi [3, 4].",
+    "Qo'zg'atish manbalariga alanga, elektr yoy va uchqun, induktiv bog'langan plazma kiradi. Plazma harorati juda yuqori, shu sababli ko'p elementlar samarali qo'zg'aladi va matritsa ta'siri kam bo'ladi. Alangali fotometriya ishqoriy va ishqoriy-yer metallari uchun oddiy AES varianti [3, 4]."
+   ]
+  },
+  {
+   "heading": "Asbob tuzilishi",
+   "content": [
+    "AAS asbobi nur manbai, atomizator (alanga yoki grafit pech), monoxromator, detektor va qayd qilish tizimidan iborat. Namuna eritma holida kiritiladi. Fon tuzatish tizimi nospetsifik yutilishni chiqarib tashlaydi va natijaning to'g'riligini oshiradi [3, 4].",
+    "AES asbobida atomizator va nur manbai qo'zg'atish manbaida birlashgan, ajratish esa monoxromator yoki polixromator orqali amalga oshadi. Polixromator bir necha elementni bir vaqtda o'lchaydi. Har ikki asbob muntazam kalibrlanadi va tekshiriladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Xalaqitlar",
+   "content": [
+    "Spektral xalaqitlar boshqa element yoki molekulaning yutilishi yoki nurlanishi bilan bog'liq. Kimyoviy xalaqitlar atomizatsiyani to'sadigan barqaror birikmalar hosil bo'lishidan kelib chiqadi. Ionlanish xalaqitlari esa yuqori haroratda atomlarning ionga aylanishidan [3, 4].",
+    "Xalaqitlar fon tuzatish, chiqaruvchi reagentlar qo'shish, ionlanishni bostiruvchi qo'shimcha kiritish, matritsani moslashtirish va qo'shimcha kiritish usuli bilan kamaytiriladi. Har bir yangi matritsa uchun xalaqitlar ta'siri baholanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash",
+   "content": [
+    "AAS va AES uchun namuna odatda eritma holida bo'lishi kerak. Suv namunalari kislotalanib, filtrlanadi, qattiq va biologik namunalar esa kislotalar aralashmasi bilan minerallashtiriladi yoki kuydiriladi. Konservatsiya va ifloslanishdan saqlanish iz tahlilda hal qiluvchi [3, 4].",
+    "Namuna olish va tayyorlash aniqlash chegarasi va aniqlikka bevosita ta'sir qiladi. Bo'sh tajriba, sertifikatlangan taqqoslash materiallari va qaytarilish nazorati natijani ishonchli qiladi. Toza idish va yuqori toza reaktivlar ishlatilishi shart [1, 3]."
+   ]
+  },
+  {
+   "heading": "Miqdoriy tahlil",
+   "content": [
+    "Miqdoriy tahlil kalibrlash grafigi, qo'shimcha kiritish usuli yoki ichki taqqoslash elementidan foydalanadi. AASda grafik chiziqli diapazonda tuziladi, yuqori konsentratsiyalarda yutilish chiziqlilikdan chiqadi. AESda ichki taqqoslash tebranishlar ta'sirini kamaytiradi [3, 4].",
+    "Natija bo'sh tajriba signalini ayirib, suyultirishni hisobga olib hisoblanadi. Aniqlash chegarasi bo'sh tajriba tarqalishidan baholanadi. Natija noaniqligi kalibrlash, namuna tayyorlash va o'lchash hissalaridan tashkil topadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Sanitariya amaliyotidagi qo'llanishi",
+   "content": [
+    "AAS va AES suv, oziq-ovqat, tuproq va havo namunalarida qo'rg'oshin, kadmiy, mis, rux, temir, simob, mishyak kabi toksik va muhim elementlarni aniqlash uchun qo'llanadi. Oziq-ovqat xomashyosi va tayyor mahsulotlarda zaharli elementlarni atom-absorbsion usul bilan aniqlash standartlashtirilgan usullar ro'yxatida mavjud [1, 2].",
+    "Ichimlik suvida iz elementlarni grafit pechli atom-absorbsion usul bilan aniqlash xalqaro usul sifatida qayd etilgan. Bu usullar ruxsat etilgan darajalarga muvofiqlikni baholash uchun yetarli sezgirlikka ega [1, 2]."
+   ]
+  },
+  {
+   "heading": "Afzalliklari",
+   "content": [
+    "Atom usullarining afzalliklari yuqori sezgirlik va tanlovchanlik, nisbatan tezkorlik, ko'p elementni aniqlash imkoni (ayniqsa AES), avtomatlashtirish va juda keng qo'llanish doirasi. Chiziqli spektr tufayli xalaqitlar boshqa usullarga qaraganda kamroq [3, 4].",
+    "Plazmali AES bir necha o'nlab elementni bir yurishda aniqlaydi va keng chiziqli diapazonga ega. Grafit pechli AAS esa iz miqdorlarni kichik namunada aniqlaydi. Natijalar raqamli saqlanadi, bu nazorat va hujjatlashtirishni osonlashtiradi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Kamchiliklari",
+   "content": [
+    "Kamchiliklar jihozning qimmatligi, gaz va sarflanuvchi materiallarga bog'liqligi, AAS da har bir element uchun alohida lampa kerakligi va faqat elementlarni, ya'ni molekulyar shaklni emas, jami miqdorni aniqlashidir. Namuna odatda eritilishi kerak, bu tayyorlash vaqtini oshiradi [3, 4].",
+    "Matritsa va spektral xalaqitlar, atomizatorning ifloslanishi va xavfsizlik talablari (yonuvchan gazlar, yuqori harorat) qo'shimcha nazoratni talab qiladi. Xodim malakasi yuqori bo'lishi kerak. Natija sifati nazorat namunalari va validatsiya bilan ta'minlanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "AAS atomlar yutgan nurni, AES qo'zg'atilgan atomlar chiqargan nurni o'lchaydi; ikkalasi ham atomning diskret energetik o'tishlariga asoslangan. Usullar elementlarni yuqori sezgirlik va tanlovchanlik bilan aniqlaydi, sanitariya laboratoriyalarida og'ir metallarni nazorat qilishda asosiy vosita, cheklovlari esa jihoz narxi va xalaqitlar bilan bog'liq [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 18165-89. Voda pit'yevaya. Metod opredeleniya massovoy kontsentratsii alyuminiya. xayrullokomilov.uz/kutubxona, material ID 985, 1989.",
+  "Perechen' mezhdunarodnykh standartov, deystvuyushchikh na territorii Respubliki Uzbekistan (ISO 6468:1996; ISO 6878:2004; ISO 10523:2008; ISO 10695:2000; ISO 15586:2003). xayrullokomilov.uz/kutubxona, material ID 1021 [yili faylda ko'rsatilmagan].",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Skoog D.A., West D.M., Holler F.J., Crouch S.R. Fundamentals of Analytical Chemistry. 9th ed. Cengage Learning, 2014. ISBN 978-0-495-55828-6."
+ ]
+}

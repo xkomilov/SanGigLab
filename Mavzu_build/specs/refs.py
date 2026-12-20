@@ -15,4 +15,6 @@ R.update({
 '1203':"O'zDSt 1203:2009 (O'zgartirish №1, 2013). Rastitel'nye masla. Metod opredeleniya kislotnogo chisla. xayrullokomilov.uz/kutubxona, material ID 1054.",
 '32035':"GOST 32035-2013. Vodki i vodki osobye. Pravila priemki i metody analiza. xayrullokomilov.uz/kutubxona, material ID 1031, 2013.",
 'fac':"Skoog D.A., West D.M., Holler F.J., Crouch S.R. Fundamentals of Analytical Chemistry. 9th ed. Cengage Learning, 2014. ISBN 978-0-495-55828-6.",
+'1309':"Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+'1308':"Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
 })

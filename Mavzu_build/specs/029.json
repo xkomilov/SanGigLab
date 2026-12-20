@@ -1,0 +1,102 @@
+{
+ "number": 29,
+ "title": "29. Toksikologik tadqiqotning dolzarb muammolari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Toksikologik tadqiqot kimyoviy moddalarning organizmga zararli ta'sirini o'rganib, ularning xavfliligini baholash va ruxsat etilgan darajalarni belgilash uchun asos beradi. Sanitariya-gigiyena amaliyotida u ishlab chiqarish muhiti, atrof-muhit, oziq-ovqat va maishiy mahsulotlar xavfsizligini ta'minlashda muhim [1, 2, 4].",
+    "Ushbu mavzuda toksikologik tadqiqotning dolzarb muammolari ketma-ket ko'rib chiqiladi: yangi kimyoviy moddalar oqimi, past dozalar ta'siri, aralashma va birgalikdagi ta'sir, uzoq muddatli oqibatlar, hayvon tajribalaridan inson uchun xulosa chiqarish, alternativ usullar, me'yorlash va ma'lumot yetishmovchiligi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yangi kimyoviy moddalar oqimi",
+   "content": [
+    "Sanoat va kundalik hayotga yangi kimyoviy moddalar, pestitsidlar, polimer materiallar va kosmetik komponentlar doimiy kirib kelmoqda. Ularning ko'pchiligi uchun toksikologik ma'lumot yetarli emas, shu sababli xavfni oldindan baholash va ruxsat etilgan darajalarni belgilash kechikadi [2, 3].",
+    "Ishlab chiqarishda yangi modda qo'llanishidan oldin uning zaharlilik ko'rsatkichlari o'rganilishi va xavf sinfi aniqlanishi lozim. Bunday tartib oldindan sanitariya nazorati bilan bog'liq: yangi texnologik jarayonlar va moddalar sanitariya ekspertizasidan o'tkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Past dozalarning uzoq muddatli ta'siri",
+   "content": [
+    "Aholi odatda o'tkir zaharlanish chegarasidan ancha past konsentratsiyalarga uzoq vaqt duchor bo'ladi. Bunday surunkali ta'sir kumulyatsiya, ya'ni moddaning yoki uning oqibatlarining organizmda to'planishiga olib keladi. Kumulyatsiya moddiy va funksional turlarga bo'linadi [2, 3].",
+    "Moddiy kumulyatsiya og'ir metallar va xlororganik pestitsidlarga xos, funksional kumulyatsiya esa organik erituvchilar va fosfororganik birikmalarga. Past dozalar ta'sirini aniqlash uzoq muddatli tajribalarni, sezgir ko'rsatkichlarni va ko'plab hayvonlarni talab qiladi; muammo shu bilan murakkablashadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aralashma va birgalikdagi ta'sir",
+   "content": [
+    "Amalda organizmga bir moddaning o'zi kamdan-kam ta'sir qiladi: suv, havo va oziq-ovqatda ko'p modda birga uchraydi. Moddalar o'zaro ta'sirlashib, ta'sirni kuchaytirishi (sinergizm), jamlashi yoki susaytirishi (antagonizm) mumkin. Har bir modda uchun alohida ruxsat etilgan daraja bunday ta'sirni to'liq hisobga olmaydi [2, 3].",
+    "Shu sababli birgalikdagi ta'sirni baholash, jamlanish koeffitsientlari va aralashmalar uchun maxsus tadqiqotlar dolzarb. Metodologiya hali to'liq standartlashtirilmagan va ko'p hollarda tajriba o'tkazish qiyin, chunki mumkin bo'lgan birikmalar soni juda ko'p [3, 4]."
+   ]
+  },
+  {
+   "heading": "Alohida xossalarni baholash",
+   "content": [
+    "Moddaning toksikologik va gigienik bahosi umumiy zaharlilikdan tashqari maxsus ta'sirlarni, ya'ni nasl berish funksiyasiga, embriotrop, gonadotrop, teratogen, mutagen, fibrogen, yurak-qon tomir, asab tizimiga va allergik ta'sirini o'z ichiga oladi [2].",
+    "Bu ta'sirlarni o'rganish murakkab, uzoq davom etadi va yuqori malakali ixtisoslashgan laboratoriyalarni talab qiladi. Ular ko'pincha oddiy sanitariya laboratoriyalarida o'tkazilmaydi, shu sababli ma'lumot yetishmovchiligi saqlanadi va xulosa chiqarishda ehtiyotkorlik talab etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hayvon tajribalaridan insonga xulosa",
+   "content": [
+    "Toksikologik tajribalar laboratoriya hayvonlarida o'tkaziladi, natijalar esa inson uchun ekstrapolyatsiya qilinadi. Turlar o'rtasida metabolizm va sezgirlik farqli bo'lgani sababli, bunday o'tkazish noaniqlik bilan bog'liq. Shu maqsadda kamida uch turdagi hayvon va har bir tajribada kamida oltita hayvon qo'llanadi [2].",
+    "Noaniqlikni hisobga olish uchun ruxsat etilgan darajalar zaxira koeffitsienti bilan belgilanadi. Shunga qaramay, turlararo farq, sezgir odamlar guruhlari (bolalar, homilador ayollar, kasallar) va individual sezgirlik hamon dolzarb muammo [2, 3]."
+   ]
+  },
+  {
+   "heading": "Alternativ usullar va hayvonlar farovonligi",
+   "content": [
+    "Hayvonlardan foydalanishni kamaytirish, almashtirish va tajriba sharoitini yaxshilash tamoyili toksikologiyada tobora muhim bo'lib bormoqda. Hujayra madaniyati, kompyuter modellashtirish va tuzilmaviy bog'liqlik hisoblari hayvon tajribalarini to'liq almashtirmasa-da, dastlabki saralash uchun foydali [3, 4].",
+    "Bunday usullar tezkor va arzon, lekin organizm darajasidagi murakkab jarayonlarni to'liq aks ettirmaydi. Shu sababli ular hayvon tajribalarini to'ldiruvchi vosita sifatida qo'llanadi, ularning natijalari esa validatsiya va xalqaro tan olinishni talab qiladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Xavf sinfini aniqlash va me'yorlash",
+   "content": [
+    "Zaharlilik ko'rsatkichlari, ya'ni havodagi ruxsat etilgan konsentratsiya, o'rtacha o'ldiruvchi doza va konsentratsiya, zaharlanish ehtimoli koeffitsienti asosida modda to'rt xavf sinfidan biriga kiritiladi. Eng yuqori xavfli sinfga hech bo'lmaganda bitta ko'rsatkich mos kelsa, modda shu sinfga kiradi [2].",
+    "Me'yorlash vazifasi tajriba ma'lumotlari va fizik-kimyoviy xossalar asosida dastlab tahminiy xavfsiz daraja hisoblab, so'ng uni mehnat sharoitida va epidemiologik kuzatuvlarda tekshirishdan iborat. Hisoblash formulalari modda guruhiga bog'liq va aniq tajribaviy tasdiqlashni talab qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ma'lumotlar yetishmovchiligi va sifati",
+   "content": [
+    "Ko'plab moddalar uchun ishonchli, takrorlanadigan toksikologik ma'lumot yetarli emas yoki turli manbalarda bir-biriga mos kelmaydi. Tajriba sharoitlari, hayvon turi va ta'sir yo'li farqlari natijalarni taqqoslashni qiyinlashtiradi. Ma'lumotlar bazalarini yagonalashtirish dolzarb vazifa [2, 3].",
+    "Sifatli tadqiqot uchun tajriba protokoli, hayvonlarni saqlash sharoiti, dozalash aniqligi va natijalarni statistik qayta ishlash nazorat qilinadi. Yozuvlar tajribani kuzatiladigan va takrorlanadigan qiladi, bu xulosalarga ishonchning asosi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Analitik ta'minot",
+   "content": [
+    "Toksikologik tajribalarda ta'sir etuvchi modda konsentratsiyasi kamerada yoki ozuqada analitik usul bilan nazorat qilinadi, biologik muhitdan (qon, siydik, to'qima) moddaning o'zi yoki metabolitlari aniqlanadi. Bu sezgir va tanlovchan usullarni, jumladan xromatografik va atom-absorbsion usullarni talab qiladi [2, 4].",
+    "Biologik matritsalar murakkab bo'lgani uchun namuna tayyorlash va usul validatsiyasi alohida e'tiborni talab qiladi. Analitik xato toksikologik natijani buzishi mumkin, shu sababli nazorat namunalari va sertifikatlangan materiallardan foydalanish zarur [1, 4]."
+   ]
+  },
+  {
+   "heading": "Kasbiy va ekologik ta'sirni baholash",
+   "content": [
+    "Ish joyida zaharli moddalar nafas yo'llari, teri va oshqozon-ichak orqali ta'sir qiladi. Kasbiy zaharlanishlarni oldini olish uchun ishlab chiqarish havosidagi konsentratsiyalar nazorat qilinadi va biologik monitoring o'tkaziladi. Atrof-muhitda esa ifloslanish suv, havo va tuproq orqali aholiga ta'sir etadi [2, 3].",
+    "Muammo shundaki, laboratoriya o'lchovlari, epidemiologik ma'lumot va klinik kuzatuvlarni bog'lash qiyin. Ta'sir va salomatlik o'rtasidagi sababiy bog'liqlikni isbotlash uzoq muddatli, yaxshi hujjatlashtirilgan kuzatuv talab qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Mutaxassislar tayyorgarligi",
+   "content": [
+    "Toksikologik tadqiqot toksikologiya, gigiyena, kimyo, statistika va hayvonlar bilan ishlash bo'yicha malakani talab qiladi. Bunday mutaxassislar yetishmaydi, ixtisoslashgan laboratoriyalar esa kam. Shu sababli amaliy tayyorlash va tajriba almashish dolzarb [2, 4].",
+    "Xodimlar kompetentligi yozuvlar bilan tasdiqlanadi, tajribalar sifati ichki va tashqi nazorat bilan kuzatiladi. Xavfsizlik, hayvonlar farovonligi va ma'lumotlarni to'g'ri yuritish bo'yicha o'qitish muntazam o'tkaziladi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Toksikologik tadqiqotning dolzarb muammolari yangi moddalar oqimi, past dozalarning uzoq muddatli ta'siri, aralashmalar, maxsus ta'sirlarni baholash, hayvonlardan inson uchun xulosa, alternativ usullar, me'yorlash, ma'lumot yetishmovchiligi va mutaxassislar tayyorgarligi bilan bog'liq. Ularni hal qilish moddalar xavfini ishonchli baholash va aholi salomatligini himoya qilish uchun zarur [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

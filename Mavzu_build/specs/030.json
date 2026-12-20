@@ -1,0 +1,109 @@
+{
+ "number": 30,
+ "title": "30. Toksikologik tadqiqotlar o'tkazish metodologiyasi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Toksikologik tadqiqotlar metodologiyasi kimyoviy moddaning zaharliligini aniqlash uchun tajriba rejalashtirish, hayvonlarni tanlash, moddani kiritish yo'llari, kuzatish ko'rsatkichlari va natijalarni baholash tartibidan iborat. Metodologiyaning to'g'riligi xavf sinfini aniqlash va ruxsat etilgan darajalarni asoslash uchun hal qiluvchi [1, 2].",
+    "Ushbu mavzuda tajriba tamoyillari, o'tkir, surunkali va subxronik tajribalar, zaharlilik ko'rsatkichlari, kumulyatsiya, maxsus ta'sirlar, xavf sinfini aniqlash, analitik ta'minot, ma'lumotlarni qayta ishlash va hujjatlashtirish ketma-ket ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tajriba tamoyillari",
+   "content": [
+    "Har bir tajriba uchun kamida oltita laboratoriya hayvoni olinadi, hayvonlarning kamida uch turi sinaladi: oq sichqon, kalamush, dengiz cho'chqasi va boshqalar. Modda dastlab bir marta ta'sir etib o'rganiladi: hayvonlarga turli miqdorda modda kiritiladi va ikki hafta kuzatiladi [1].",
+    "Tajribada dozalash aniq, hayvonlar bir xil sharoitda saqlanadi va nazorat guruhi bilan taqqoslanadi. Natijalar protokolga yoziladi: ta'sir vaqti, organ va tizimlardagi o'zgarishlar, simptomlar. Bu tajribani takrorlash va natijalarni to'g'ri baholash imkonini beradi [1]."
+   ]
+  },
+  {
+   "heading": "Moddani kiritish yo'llari",
+   "content": [
+    "Kimyoviy moddalar hayvon organizmiga nafas yo'llari orqali (dinamik va statik usullarda), traxeya ichiga, oshqozon ichiga (shpris yoki zond bilan) va teri ustiga kiritiladi. Yo'l inson organizmiga kirish ehtimoliga mos tanlanadi: ish joyida asosan nafas va teri orqali [1].",
+    "Nafas yo'li orqali ta'sirda modda konsentratsiyasi havoning bir kub metridagi miqdori (mg/m3) bilan, boshqa yo'llarda esa tana vazni birligiga to'g'ri keluvchi doza (mg/kg) bilan ifodalanadi. Kamerada konsentratsiya analitik usul bilan nazorat qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "O'tkir zaharlilik ko'rsatkichlari",
+   "content": [
+    "Zaharlanishning yuqori ko'rsatkichlari mutlaq o'ldiruvchi doza (LD100, LK100), o'rtacha o'ldiruvchi doza (LD50, LK50), minimal o'ldiruvchi doza va ko'tarish mumkin bo'lgan maksimal doza. LD50 hayvonlarning yarmi o'limiga olib keluvchi miqdor bo'lib, eng ko'p qo'llanadi [1, 2].",
+    "Ko'rsatkichlar maxsus hisoblash usullari bilan topiladi. Ular modda zaharliligini taqqoslashga va xavf sinfini aniqlashga imkon beradi. O'ldiruvchi va bo'sag'a ta'sirli dozalar bir-biriga yaqin bo'lsa, o'tkir zaharlanish xavfi yuqori hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Teri va mahalliy ta'sirni o'rganish",
+   "content": [
+    "Moddaning teri orqali so'rilishi va mahalliy ta'siri ishlab chiqarishda tez-tez kuzatiladi, shu sababli alohida o'rganiladi. Kichik hayvonlarning dumi eritmaga botiriladi yoki kattaroq hayvon terisining junidan tozalangan joyiga modda surtilib, maxsus bog'lam bilan mahkamlanadi [1].",
+    "Tajriba vaqti tugagach (ish kuni uzunligiga teng, taxminan 4 soat) teri shishi, yara, qon quyilishi yoki nekroz izlanadi. Bunday belgilar bo'lmasa, modda mahalliy ta'sirga ega emas deb xulosa qilinadi. Singish belgilariga hayvon o'limi, zaharlanish simptomlari va biokimyoviy o'zgarishlar kiradi [1]."
+   ]
+  },
+  {
+   "heading": "Kumulyatsiyani o'rganish",
+   "content": [
+    "Kumulyatsiya moddaning ko'p marta ta'sirida organizmda to'planish xususiyati bo'lib, uni o'rganish uchun modda hayvonlarga to'rt oy davomida haftasiga besh marta oshqozon orqali kiritiladi. Har bir doza guruhi uchun alohida hayvonlar qo'llanadi [1, 2].",
+    "Doza bir martalik LD50 ning ulushi sifatida tanlanadi, natijada kumulyatsiya darajasi baholanadi. Moddiy kumulyatsiya moddaning o'zi yoki metabolitlari to'planishi, funksional kumulyatsiya esa ta'sir oqibatlarining yig'ilishi hisoblanadi. Shu bo'yicha modda kumulyatsiya darajasiga ko'ra baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Surunkali ta'sirni o'rganish",
+   "content": [
+    "Surunkali tajribada hayvonlarga dinamik zaharlanish kameralarida to'rt oy davomida haftasiga besh marta, kuniga to'rt soatdan modda ma'lum konsentratsiyada ta'sir ettiriladi. Kameradagi konsentratsiya analitik usul bilan nazorat qilinadi [1].",
+    "Maqsad ko'p marta ta'sirning bo'sag'a ko'rsatkichini aniqlash: kamida uchta, bir-biridan o'n marta farq qiluvchi konsentratsiya (masalan 100, 10, 1) sinaladi. Tajriba davomida hayvonlarning biokimyoviy, fiziologik va morfologik ko'rsatkichlari o'rganiladi [1]."
+   ]
+  },
+  {
+   "heading": "Maxsus ta'sirlarni baholash",
+   "content": [
+    "Toksikologik va gigienik baholashda umumiy zaharlilikdan tashqari modda nasl berish funksiyasiga, embriotrop, gonadotrop, teratogen, mutagen, fibrogen, yurak-qon tomir va asab tizimiga hamda allergik ta'sirlari o'rganiladi [1].",
+    "Har bir ta'sir uchun maxsus tajriba va ko'rsatkichlar qo'llanadi, masalan homila rivojlanishi, xromosoma o'zgarishlari, o'pka to'qimasi fibrozi, immun reaksiyalar. Natijalar moddaning umumiy xavfi haqida to'liq tasavvur beradi va ruxsat etilgan darajani asoslashda hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavf sinfini aniqlash",
+   "content": [
+    "Zaharlilik ko'rsatkichlari asosida modda organizmga ta'sir xavfi bo'yicha to'rt sinfdan biriga kiritiladi: o'ta xavfli, yuqori xavfli, o'rtacha xavfli va kam xavfli. Sinf havodagi ruxsat etilgan konsentratsiya, oshqozon va teri orqali LD50, nafas LK50, zaharlanish ehtimoli koeffitsienti kabi ko'rsatkichlar bilan belgilanadi [1].",
+    "Ko'rsatkichlarning qaysi biri eng yuqori xavf sinfiga mos kelsa, modda shu sinfga kiritiladi. Masalan, oshqozon LD50 ning uchinchi sinfga, nafas LK50 ning ikkinchi sinfga mos kelishi moddani ikkinchi sinfga kiritadi. Bu ehtiyotkorlik tamoyilini aks ettiradi [1]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan darajani asoslash",
+   "content": [
+    "Ishlab chiqarish toksikologiyasining asosiy vazifalaridan biri moddaning ruxsat etilgan darajasini asoslashdir. Tajribadagi LD50, LK50 va fizik-kimyoviy xossalar asosida modda uchun nafas havosida taxminiy xavfsiz daraja hisoblanadi, formulalar modda guruhiga qarab farq qiladi [1].",
+    "Taxminiy daraja vaqtincha qo'llanadi va keyinchalik surunkali tajriba hamda epidemiologik kuzatuv natijalari bilan aniqlashtiriladi. Surunkali tajribada topilgan bo'sag'a ta'siri doimiy ruxsat etilgan darajani belgilashda asosiy ko'rsatkich bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Analitik ta'minot",
+   "content": [
+    "Toksikologik tajribada ta'sir etuvchi muhitdagi konsentratsiya, ozuqa va suvdagi modda miqdori, shuningdek biologik namunalar tahlili analitik usullar bilan nazorat qilinadi. Xromatografik, spektral va elektrokimyoviy usullar bu maqsadda ishlatiladi [2, 3].",
+    "Analitik usullar tajriba oldidan validatsiya qilinadi, nazorat namunalari bilan tekshiriladi. Analitik xato dozalash aniqligiga ta'sir qiladi, shuning uchun kalibrlash va metrologik izchillik ta'minlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ma'lumotlarni qayta ishlash va hujjatlashtirish",
+   "content": [
+    "Tajriba natijalari statistik usullar bilan qayta ishlanadi: o'rtacha qiymat, tarqalish va guruhlar o'rtasidagi farqning ishonchliligi baholanadi. O'rtacha o'ldiruvchi doza va uning ishonchlilik chegaralari maxsus hisoblash usullari bilan topiladi [1, 4].",
+    "Tajriba protokoli, hayvonlar ro'yxati, dozalash, kuzatuv va natijalar yozib boriladi. Hisobotda ishlatilgan usul, sharoit va xulosalar aniq ko'rsatiladi. Bu natijani takrorlash va tekshirish imkonini beradi va xulosalarning ishonchliligini oshiradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik va etika",
+   "content": [
+    "Toksik moddalar bilan ishlashda xodimlar mo'rili shkaf, himoya vositalari va xavfsizlik qoidalariga amal qiladi. Tajriba hayvonlariga insoniy munosabat, og'riqni kamaytirish va hayvonlar sonini minimal saqlash tamoyillari qo'llanadi [1, 3].",
+    "Zaharli moddalar, hayvon chiqindilari va ifloslangan materiallar alohida yig'ilib, zararsizlantiriladi. Xodimlar xavfsizlik bo'yicha o'qitiladi va tibbiy ko'rikdan o'tadi. Tajriba ruxsatnomalari va yozuvlari saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Toksikologik tadqiqotlar metodologiyasi hayvonlarni tanlash, moddani kiritish yo'llari, o'tkir va surunkali tajribalar, zaharlilik ko'rsatkichlari, kumulyatsiya, maxsus ta'sirlar, xavf sinfini aniqlash, ruxsat etilgan darajani asoslash va analitik nazoratdan iborat. To'g'ri metodologiya moddaning xavfini ishonchli baholash va aholi salomatligini himoya qilishni ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2."
+ ]
+}

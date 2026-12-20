@@ -1,0 +1,109 @@
+{
+ "number": 26,
+ "title": "26. Fotometrik analiz nazariyasining asosiy qoidalari. Fotometrik spektral tahlil usullarining tasnifi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Fotometrik tahlil moddaning yorug'likni tanlab yutishiga asoslangan bo'lib, o'tgan yoki yutilgan nur intensivligini o'lchab, moddaning konsentratsiyasini aniqlaydi. Usul oddiyligi, sezgirligi va arzonligi tufayli sanitariya laboratoriyalarida suv, oziq-ovqat va havo namunalarini tahlil qilishda eng ko'p qo'llanadigan usullardan biri [1, 3, 4].",
+    "Ushbu mavzuda yorug'lik yutilishining asosiy qonunlari, yutilish ko'rsatkichlari, qonundan chetga chiqish sabablari, fotometrik reaksiyalarga qo'yiladigan talablar, usullar tasnifi, asbob tuzilishi va aniqlikni ta'minlash masalalari ketma-ket ko'rib chiqiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yorug'lik yutilishining asosiy qonunlari",
+   "content": [
+    "Bugger-Lambert qonuniga ko'ra, bir xil muhitdan o'tgan nur intensivligi qatlam qalinligi oshishi bilan eksponentsial kamayadi. Ber qonuni yutilishning modda konsentratsiyasiga mutanosibligini bildiradi. Ikkalasi birlashtirilib, Buger-Lambert-Ber qonunini beradi [3, 4].",
+    "Qonun yutilishni konsentratsiya, qatlam qalinligi va molyar yutilish koeffitsientiga mutanosib deb ifodalaydi. Molyar yutilish koeffitsienti moddaning o'ziga xos xususiyati bo'lib, uning qiymati qanchalik katta bo'lsa, usul shunchalik sezgir bo'ladi. Qonun monoxromatik nur uchun to'g'ri [3, 4]."
+   ]
+  },
+  {
+   "heading": "Optik zichlik va o'tkazuvchanlik",
+   "content": [
+    "O'tkazuvchanlik kyuvetadan o'tgan nur intensivligining tushgan nur intensivligiga nisbati. Optik zichlik, ya'ni yutilish, o'tkazuvchanlikning teskari qiymatining o'nli logarifmiga teng. Optik zichlik konsentratsiyaga to'g'ri mutanosib, shu sababli hisoblashda qulay [3, 4].",
+    "Optik zichlikning ishonchli o'lchash diapazoni cheklangan: juda kichik qiymatlarda signal shovqinga yaqin, juda katta qiymatlarda o'tgan nur kam bo'lib, xato oshadi. Eng yaxshi aniqlik o'rtacha qiymatlarda olinadi, shu sababli konsentratsiya shunga moslab suyultiriladi yoki qatlam qalinligi o'zgartiriladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Qonundan chetga chiqish sabablari",
+   "content": [
+    "Real sharoitda Ber qonuni yuqori konsentratsiyalarda buziladi: molekulalar o'zaro ta'sirlashadi, assotsiatsiya yoki dissotsiatsiya yuz beradi. Kimyoviy sabablarga muvozanat siljishi, pH o'zgarishi, kompleks tarkibining o'zgarishi kiradi. Bular kalibrlash grafigini egri qiladi [3, 4].",
+    "Asbobga bog'liq sabablar nurning monoxromatik emasligi, tarqoq nur va detektor chiziqli emasligi. Namuna loyqa bo'lsa, nur sochilishi qo'shimcha yutilishdek ko'rinadi. Shu sababli kalibrlash grafigi chiziqli sohada ishlatiladi, loyqa namunalar filtrlanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Fotometrik reaksiyalarga talablar",
+   "content": [
+    "Fotometrik reaksiya tanlovchan, rangli birikma hosil qilishi va yutilish koeffitsienti yuqori bo'lishi kerak. Rangli birikma barqaror, tarkibi doimiy va reaksiya sharoiti takrorlanuvchan bo'lishi shart. Reagent ortiqcha yutilishi bo'lsa, taqqoslash eritmasi sifatida bo'sh tajriba ishlatiladi [1, 3].",
+    "Misol uchun, ichimlik suvida alyuminiy aluminon bilan pH 4,50–4,65 da ammoniy sulfat ishtirokida to'q sariq-qizil lak hosil qiladi. Ammoniy sulfat rang barqarorligini ta'minlaydi, o'lchash esa 525–540 nm da bajariladi. Usul diapazoni 0,04–0,56 mg/dm3 [1]."
+   ]
+  },
+  {
+   "heading": "Fotometrik usullar tasnifi: nurlanish soha bo'yicha",
+   "content": [
+    "Ishlatiladigan nur sohasiga qarab fotometrik usullar ultrabinafsha, ko'rinadigan va yaqin infraqizil sohada o'tkaziladi. Ko'rinadigan sohadagi usullar rangli birikmalar uchun, ultrabinafsha sohadagi usullar esa rangsiz, lekin ultrabinafsha nurni yutuvchi birikmalar uchun (masalan, ayrim organik moddalar, nitratlar) [2, 3].",
+    "Sanitariya tahlilida eng ko'p ko'rinadigan sohadagi usul qo'llanadi, chunki jihoz oddiy va reagentlar keng tanlangan. Ultrabinafsha usuli esa rang hosil qiluvchi reagentsiz tahlilga imkon beradi, bu tezkorlikni oshiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tasnif: asbob turi bo'yicha",
+   "content": [
+    "Fotokolorimetriyada keng polosali yorug'lik filtrlari bilan ishlovchi asboblar (fotokolorimetrlar) qo'llanadi. Ular oddiy, arzon va ko'p tahlil uchun yetarli. Spektrofotometriyada esa monoxromator to'lqin uzunligini aniq tanlaydi va to'liq yutilish spektrini yozish mumkin [2, 3].",
+    "Spektrofotometr ancha aniq va universal, bir necha reaksiyani bitta asbobda bajarishga imkon beradi. Fotokolorimetr esa muntazam bir xil tahlil uchun qulay. Ikkala asbob tekshiruv va kalibrlashni, ayniqsa to'lqin uzunligi va fotometrik shkala bo'yicha, talab qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tasnif: o'lchash usuli bo'yicha",
+   "content": [
+    "To'g'ridan-to'g'ri fotometriyada namuna yutilishi bevosita o'lchanib, kalibrlash grafigi bilan konsentratsiya topiladi. Differensial fotometriyada namuna yutilishi konsentratsiyasi yaqin taqqoslash eritmasiga nisbatan o'lchanadi, bu aniqlikni yuqori konsentratsiyalarda oshiradi [3, 4].",
+    "Fotometrik titrlashda titrlash oxiri yutilish o'zgarishi bo'yicha aniqlanadi. Hosilaviy spektrofotometriya spektrning hosilasini o'lchab, yaqin cho'qqilarni ajratadi va fon ta'sirini kamaytiradi. Ko'p to'lqin uzunligida o'lchash esa ko'p komponentli aralashmalarni hisoblash uchun ishlatiladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash va miqdoriy hisoblash",
+   "content": [
+    "Kalibrlash grafigi usulida ma'lum konsentratsiyali taqqoslash eritmalari tayyorlanib, optik zichligi o'lchanadi va grafik tuziladi. Namuna optik zichligi grafikka qo'yilib, konsentratsiya topiladi. Grafik chiziqli diapazonni qamrab olishi shart [3, 4].",
+    "Molyar yutilish koeffitsienti usuli faqat qonun qat'iy bajarilgan sharoitda ishlatiladi. Qo'shimcha kiritish usuli esa matritsa ta'sirini kamaytiradi. Natijalar bo'sh tajriba signali ayrilib, suyultirish hisobga olingan holda hisoblanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash va namuna olish",
+   "content": [
+    "Fotometrik tahlil namunani oldindan tayyorlashni talab qiladi: konservatsiya, filtrlash, minerallashtirish, ekstraksiya yoki niqoblash. Alyuminiy aniqlash uchun suv namunasi 1000 sm3 ga 3 sm3 xlorid kislotasi qo'shib konservatsiya qilinadi va 3 sutkadan ortiq saqlanmaydi, hajm esa ikkita parallel aniqlash uchun kamida 100 sm3 bo'ladi [1].",
+    "Fotometrik tahlilda toza idish va reaktivlar zarur. Iz miqdorlarda hatto kichik ifloslanish natijani buzadi. Reaksiya vaqti, harorat va pH aniq nazorat qilinadi, chunki rang rivojlanishi va barqarorligi shunga bog'liq [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlikni ta'minlash",
+   "content": [
+    "Fotometrik natija aniqligi asbobning to'lqin uzunligi va fotometrik shkala bo'yicha kalibrlanganligiga, kyuvetalar holatiga, reaktivlar sifatiga va kalibrlash eritmalariga bog'liq. Nazorat namunalari, bo'sh tajriba, parallel aniqlashlar va takroriy kalibrlash natija ishonchliligini kuzatadi [2, 3].",
+    "Usulning aniqlash chegarasi bo'sh tajriba signalining tarqalishidan baholanadi. Masalan, alyuminiy usulida u 25 sm3 namunada 0,02 mg/dm3, ishonchlilik ehtimoli 0,95 bilan. Validatsiya aniqlik, chiziqlilik va xalaqitlarni tekshirishni o'z ichiga oladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sanitariya amaliyotidagi qo'llanishi",
+   "content": [
+    "Fotometrik usullar ichimlik suvidagi alyuminiy, temir, mis, ammoniy, nitrit, nitrat, fosfat kabi ko'rsatkichlarni, oziq-ovqatdagi vitaminlar va qo'shimchalarni, havodagi zaharli gazlarni aniqlashda ishlatiladi. Ular tezkorligi va arzonligi tufayli ommaviy tahlilda ustun [1, 3].",
+    "Fosfor miqdori spektrometrik usul bilan, ammoniy molibdat reaksiyasi asosida aniqlanishi xalqaro usullar ro'yxatida mavjud. Bunday usullar standartlashtirilgan bo'lgani uchun turli laboratoriyalar natijalarini taqqoslash imkonini beradi [2]."
+   ]
+  },
+  {
+   "heading": "Afzalliklari va cheklovlari",
+   "content": [
+    "Fotometriyaning afzalliklari: sodda jihoz, arzonlik, yaxshi takrorlanuvchanlik, yetarli sezgirlik, keng qo'llanish va oson avtomatlashtirish. Usul rangli reaksiya mavjud bo'lgan ko'plab moddalar uchun yaroqli va oddiy xodimlar uchun ham o'zlashtiriladi [3, 4].",
+    "Cheklovlari: reaksiya tanlovchanligining yetarli emasligi, xalaqit beruvchi ionlar, rang barqaror emasligi, iz miqdorlar uchun sezgirlik yetarli bo'lmasligi va reaktivlarning zaharliligi. Shuning uchun natija mustaqil usul bilan tasdiqlanishi mumkin [3, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Fotometrik analiz Buger-Lambert-Ber qonuniga asoslangan bo'lib, optik zichlik konsentratsiyaga mutanosib. Usullar nurlanish sohasi, asbob turi va o'lchash usuli bo'yicha tasniflanadi. To'g'ri reaksiya tanlash, kalibrlash, namuna tayyorlash va nazorat sanitariya laboratoriyalarida ishonchli natija beradi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 18165-89. Voda pit'yevaya. Metod opredeleniya massovoy kontsentratsii alyuminiya. xayrullokomilov.uz/kutubxona, material ID 985, 1989.",
+  "Perechen' mezhdunarodnykh standartov, deystvuyushchikh na territorii Respubliki Uzbekistan (ISO 6468:1996; ISO 6878:2004; ISO 10523:2008; ISO 10695:2000; ISO 15586:2003). xayrullokomilov.uz/kutubxona, material ID 1021 [yili faylda ko'rsatilmagan].",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Skoog D.A., West D.M., Holler F.J., Crouch S.R. Fundamentals of Analytical Chemistry. 9th ed. Cengage Learning, 2014. ISBN 978-0-495-55828-6."
+ ]
+}
