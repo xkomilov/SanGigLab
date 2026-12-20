@@ -1,0 +1,562 @@
+{
+  "036": [
+    {
+      "q": "Noionlashtiruvchi fizik omillar qanday ta'sirlar hisoblanadi?",
+      "c": "Modda atomlarini ionlashtirish uchun yetarli energiyaga ega bo'lmagan ta'sirlar",
+      "w": [
+        "Modda atomlarini ionlashtiradigan yuqori energiyali ta'sirlar",
+        "Ish joyidagi havo ionlari sonini ifodalovchi mikroiqlim ta'sirlari",
+        "Elektromagnit maydonlardan iborat ta'sirlar"
+      ],
+      "x": "«Noionlashtiruvchi fizik omillar modda atomlarini ionlashtirish uchun yetarli energiyaga ega bo'lmagan ta'sirlardir»"
+    },
+    {
+      "q": "Radiochastotali maydonlar qaysi diapazonni qamrab oladi?",
+      "c": "30 kHz dan 300 GHz gacha diapazonni",
+      "w": [
+        "300 MHz dan 300 GHz gacha diapazonni",
+        "30 kHz dan 300 MHz gacha diapazonni",
+        "20 kGts dan yuqori diapazonni"
+      ],
+      "x": "«Radiochastotali maydonlar 30 kHz dan 300 GHz gacha diapazonni qamrab oladi»"
+    },
+    {
+      "q": "300 MHz–300 GHz oralig'ida radiochastotali maydon nima bilan baholanadi?",
+      "c": "Energiya oqimi zichligi (mkVt/sm2) orqali",
+      "w": [
+        "Elektr va magnit maydon kuchlanganligi orqali",
+        "Yoritilganlik va yorqinlik orqali",
+        "Tebranma tezlanish va logarifmik daraja orqali"
+      ],
+      "x": "«300 MHz–300 GHz oralig'ida esa energiya oqimi zichligi (mkVt/sm2) bilan baholanadi»"
+    },
+    {
+      "q": "Kuchli nurlanishning to'rt soat ta'sirida UF-B uchun ruxsat etilgan daraja qancha?",
+      "c": "UF-B uchun 0,01 Vt/m2",
+      "w": [
+        "UF-A uchun 10 Vt/m2",
+        "Elektr maydon uchun 5 kV/m",
+        "Energiya oqimi uchun 1000 mkVt/sm2"
+      ],
+      "x": "«UF-A uchun 10 Vt/m2, UF-B uchun 0,01 Vt/m2 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Qaysi tovush bosimi bo'lgan joylarda ishlash taqiqlanadi?",
+      "c": "135 dB va undan yuqori tovush bosimi",
+      "w": [
+        "110 dBA va undan yuqori tovush bosimi",
+        "Oktava polosasida 125 dBA tovush bosimi",
+        "125 dB va undan past tovush bosimi"
+      ],
+      "x": "«Har qanday oktava polosasida 135 dB va undan yuqori tovush bosimi bo'lgan joylarda ishlash taqiqlanadi»"
+    },
+    {
+      "q": "Vibratsion kasallik asosan qaysi tebranish ta'sirida rivojlanadi?",
+      "c": "Qo'l tebranishi ta'sirida",
+      "w": [
+        "Butun tanaga uzatiladigan umumiy tebranish ta'sirida",
+        "Infratovush tebranishlari ta'sirida",
+        "Ultratovush tebranishlari ta'sirida"
+      ],
+      "x": "«Vibratsion kasallik asosan qo'l tebranishi ta'sirida rivojlanadi»"
+    },
+    {
+      "q": "Infratovush nima?",
+      "c": "20 Gts dan past chastotadagi tovush tebranishlari",
+      "w": [
+        "20 kGts dan yuqori chastotadagi to'lqinlar",
+        "Tartibsiz tovush tebranishlari majmuasi",
+        "50 Gts chastotali elektr maydon tebranishlari"
+      ],
+      "x": "«Infratovush 20 Gts dan past chastotadagi tovush tebranishlari»"
+    },
+    {
+      "q": "Mikroiqlim qaysi parametrlardan iborat?",
+      "c": "Havo harorati, nisbiy namlik, havo harakati tezligi va sirtlar harorati",
+      "w": [
+        "Yoritilganlik, shovqin darajasi, tebranish tezlanishi va ionlar soni",
+        "Shovqin, tebranish, ultratovush va infratovush darajalari",
+        "Nisbiy namlik, qutblanish ko'rsatkichi, yorqinlik va energiya oqimi zichligi"
+      ],
+      "x": "«Mikroiqlim havo harorati, nisbiy namlik, havo harakati tezligi va atrofdagi sirtlar haroratidan iborat»"
+    },
+    {
+      "q": "Havo ionlanishining minimal zarur darajasi qancha?",
+      "c": "Musbat ionlar uchun 400, manfiy ionlar uchun 600 ion/sm3",
+      "w": [
+        "Musbat ionlar uchun 600, manfiy ionlar uchun 400 ion/sm3",
+        "Yengil ionlar uchun 400, og'ir ionlar uchun 600 ion/sm3",
+        "Manfiy ionlar uchun 400, o'rta ionlar uchun 600 ion/sm3"
+      ],
+      "x": "«Minimal zarur daraja musbat ionlar uchun 400, manfiy ionlar uchun 600 ion/sm3»"
+    },
+    {
+      "q": "Texnik chizma va rasm xonalarida qancha yoritilganlik talab etiladi?",
+      "c": "500 lk",
+      "w": [
+        "300 lk",
+        "200 lk",
+        "300–500 lk"
+      ],
+      "x": "«texnik chizma va rasm xonalarida 500 lk»"
+    },
+    {
+      "q": "Ruxsat etilgan daraja nima?",
+      "c": "Ishlayotgan kishining butun ish staji davomida kasallikka olib kelmaydigan darajasi",
+      "w": [
+        "Ishchining issiqlik muvozanatini barqaror ushlaydigan sharoit darajasi",
+        "Ish kunining 480 daqiqasiga keltirilgan tovush darajasi",
+        "Havoning 1 sm3 hajmidagi ionlar sonini ifodalovchi daraja"
+      ],
+      "x": "«Ruxsat etilgan daraja ishlayotgan kishining butun ish staji davomida kasallikka olib kelmaydigan darajasidir»"
+    }
+  ],
+  "037": [
+    {
+      "q": "Harorat 50 °C gacha bo'lganda qaysi psixrometrlar ishlatiladi?",
+      "c": "August va Assman psixrometrlari",
+      "w": [
+        "Qanotli va kosachali anemometrlar",
+        "Aktinometr va spektroradiometr",
+        "Katatermometr va termograf"
+      ],
+      "x": "«bunda harorat 50 °C gacha bo'lganda August va Assman psixrometrlari ishlatiladi»"
+    },
+    {
+      "q": "Infraqizil nurlanish bo'lgan ish joyida qaysi psixrometr mos keladi?",
+      "c": "Assman psixrometri, chunki termometrlari uchi maxsus qoplama bilan himoyalangan",
+      "w": [
+        "August psixrometri, chunki termometrlari uchi nam mato bilan o'ralgan",
+        "Gigrograf, chunki u nisbiy namlikni maxsus jadvallar yordamida aniqlaydi",
+        "Termograf, chunki u haroratni nurlanishdan saqlanmasdan o'lchaydi"
+      ],
+      "x": "«Bu maqsadda Assman psixrometri mos keladi, chunki uning termometrlari uchi maxsus qoplama bilan himoyalangan»"
+    },
+    {
+      "q": "Psixrometr nimadan iborat?",
+      "c": "Ikkita yonma-yon termometrdan, birining uchi nam mato bilan o'ralgan",
+      "w": [
+        "Fotoelement va ko'rsatuvchi qurilmadan iborat asbobdan",
+        "Kumush va qora rangli bo'lakchalardan iborat asbobdan",
+        "Tebranma tezlanish datchigi va vibrometrdan iborat asbobdan"
+      ],
+      "x": "«Psixrometr ikkita yonma-yon termometrdan iborat bo'lib, birining uchi nam mato bilan o'ralgan»"
+    },
+    {
+      "q": "Kosachali anemometr qanday tezlikni o'lchaydi?",
+      "c": "1 dan 30 m/s gacha",
+      "w": [
+        "1 dan 10 m/s gacha",
+        "1 m/s dan past",
+        "10 dan 30 m/s gacha"
+      ],
+      "x": "«kosachali anemometr 1 dan 30 m/s gacha, qanotli anemometr 1 dan 10 m/s gacha tezlikni o'lchaydi»"
+    },
+    {
+      "q": "1 m/s dan past havo harakati nima bilan aniqlanadi?",
+      "c": "Katatermometr yordamida",
+      "w": [
+        "Qanotli anemometr yordamida",
+        "Kosachali anemometr yordamida",
+        "Aktinometr yordamida"
+      ],
+      "x": "«1 m/s dan past havo harakati katatermometr bilan aniqlanadi»"
+    },
+    {
+      "q": "Aktinometrning qabul qiluvchi qismi nimadan iborat?",
+      "c": "Kumush va qora rangli bo'lakchalardan",
+      "w": [
+        "Fotoelement va ko'rsatuvchi qurilmadan",
+        "Ikkita yonma-yon termometrdan",
+        "Arrasimon sanagich va parrakdan"
+      ],
+      "x": "«Aktinometrning qabul qiluvchi qismi kumush va qora rangli bo'lakchalardan iborat»"
+    },
+    {
+      "q": "Issiqlik nurlanishi qanday balandliklarda o'lchanadi?",
+      "c": "Poldan yoki ish maydonidan 0,5, 1,0 va 1,5 m balandliklarda",
+      "w": [
+        "Poldan yoki ish maydonidan 0,5, 1,0 va 1,8 m balandliklarda",
+        "Poldan yoki ish maydonidan 1 dan 10 m balandliklarda",
+        "Zonddan 0,5 va 1,8 m balandliklarda"
+      ],
+      "x": "«poldan yoki ish maydonidan 0,5, 1,0 va 1,5 m balandliklarda o'lchanadi»"
+    },
+    {
+      "q": "Havodagi changni o'lchashning asosiy usuli qanday?",
+      "c": "Tortish usuli, filtr massasining o'zgarishi bo'yicha hisoblash",
+      "w": [
+        "Sanash usuli, 1 sm3 havodagi zarrachalar sonini aniqlash",
+        "Mikroskop usuli, preparatdagi zarrachalar o'lchamini baholash",
+        "Kalibrlash usuli, akustik kalibrator bilan tekshirish"
+      ],
+      "x": "«Asosiy usul tortish usuli bo'lib, chang bosilgan havo maxsus filtr (AFA) orqali aspirator yordamida o'tkaziladi va filtr massasining o'zgarishi bo'yicha konsentratsiya hisoblanadi»"
+    },
+    {
+      "q": "Changni sanash usuli nima sababdan kam qo'llanadi?",
+      "c": "Natijani baholash uchun tasdiqlangan me'yor mavjud emas",
+      "w": [
+        "Zarrachalar o'lchami mikroskopda baholanadi",
+        "Filtr massasining o'zgarishini hisoblab bo'lmaydi",
+        "Chang miqdori mg/m3 birligida aniqlanadi"
+      ],
+      "x": "«lekin natijani baholash uchun tasdiqlangan me'yor mavjud emasligi sababli u kam qo'llanadi»"
+    },
+    {
+      "q": "Tebranish datchigi qayerga o'rnatiladi?",
+      "c": "Tebranish manbai bilan aloqada bo'lgan joyga, qo'l uchun asbob dastasiga",
+      "w": [
+        "Ish sathiga gorizontal yoki vertikal holatda",
+        "Nurlanish yo'nalishiga perpendikulyar qilib, ish o'rniga",
+        "Sanoat chastotali maydonda, 0,5, 1,0 va 1,8 m balandlikka"
+      ],
+      "x": "«Datchik tebranish manbai bilan aloqada bo'lgan joyga, masalan stul yoki platforma yuzasiga, qo'l uchun esa asbob dastasiga o'rnatiladi»"
+    },
+    {
+      "q": "O'lchashdan oldin shovqinolchagich nima bilan tekshiriladi?",
+      "c": "Akustik kalibrator yordamida",
+      "w": [
+        "Oktava filtrlari yordamida",
+        "Izotrop datchik yordamida",
+        "Fotoelement yordamida"
+      ],
+      "x": "«O'lchashdan oldin asbob akustik kalibrator bilan tekshiriladi»"
+    }
+  ],
+  "038": [
+    {
+      "q": "Ekspertizaning maqsadi nima?",
+      "c": "Mahsulot, material yoki jarayonning sanitariya-gigiyena talablariga mos kelishini aniqlash",
+      "w": [
+        "Laboratoriya xodimlarini tayyorlash va ularning malakasini baholash",
+        "Namuna olish dalolatnomasini tuzish va uni hujjatlar bilan saqlash",
+        "Ishlab chiqaruvchining iqtisodiy yo'qotishlarini hisoblash va ularni kamaytirish"
+      ],
+      "x": "«Ekspertizaning maqsadi mahsulot, material yoki jarayonning sanitariya-gigiyena talablariga mos kelishini aniqlash»"
+    },
+    {
+      "q": "Yig'indi tamoyili qaysi muhit va mahsulotlarni baholashda keng qo'llanadi?",
+      "c": "Suv, havo va mahsulotlarni baholashda",
+      "w": [
+        "Qurilish materiallari va turar-joy binolarini baholashda",
+        "Bolalar mahsulotlari va o'yinchoqlarni baholashda",
+        "Ish joylari va ishlab chiqarish jarayonlarini baholashda"
+      ],
+      "x": "«Bu tamoyil suv, havo va mahsulotlarni baholashda keng qo'llanadi»"
+    },
+    {
+      "q": "Ekspertiza qanday boshlanadi?",
+      "c": "Murojaat qabul qilish orqali boshlanadi",
+      "w": [
+        "Namuna olish orqali boshlanadi",
+        "Laboratoriya tadqiqotlari orqali boshlanadi",
+        "Xulosa rasmiylashtirish orqali boshlanadi"
+      ],
+      "x": "«Ekspertiza murojaat qabul qilish bilan boshlanadi»"
+    },
+    {
+      "q": "Oziq-ovqat sohasida texnik hujjatlar qachon ekspertizadan o'tkaziladi?",
+      "c": "Ishlab chiqarishdan oldin",
+      "w": [
+        "Namuna olingandan keyin",
+        "Xulosa rasmiylashtirilgach",
+        "Qayta ekspertiza vaqtida"
+      ],
+      "x": "«ishlab chiqarishdan oldin ham ekspertizadan o'tkaziladi»"
+    },
+    {
+      "q": "Suv uchun namuna nima sababdan sterillangan yoki kimyoviy toza idishlarda olinadi?",
+      "c": "Tashqi ifloslanish natijani buzadi",
+      "w": [
+        "Namuna partiyani to'liq ifodalashi kerak",
+        "Natija noaniqligi baholanishi kerak",
+        "Namuna olish dalolatnomasi hujjatlarning bir qismi"
+      ],
+      "x": "«chunki tashqi ifloslanish natijani buzadi»"
+    },
+    {
+      "q": "Ekspertiza xulosasi kim tomonidan imzolanadi?",
+      "c": "Mas'ul shaxs tomonidan",
+      "w": [
+        "Buyurtmachi tomonidan",
+        "Ishlab chiqaruvchi tomonidan",
+        "Sanitariya xizmati tomonidan"
+      ],
+      "x": "«Xulosa mas'ul shaxs tomonidan imzolanadi»"
+    },
+    {
+      "q": "Ekspertiza o'tkazuvchi laboratoriya qanday bo'lishi kerak?",
+      "c": "Mustaqil, xolis va vakolatli",
+      "w": [
+        "Ishlab chiqaruvchi bilan bog'liq va vakolatli",
+        "Xolis va ishlab chiqaruvchi bilan bog'liq",
+        "Buyurtmachi manfaatlari bilan to'qnashadigan"
+      ],
+      "x": "«Ekspertiza o'tkazuvchi laboratoriya mustaqil, xolis va vakolatli bo'lishi kerak»"
+    },
+    {
+      "q": "Xavfni baholashning birinchi bosqichi nima?",
+      "c": "Xavfli omilni aniqlash",
+      "w": [
+        "Ta'sir miqdorini baholash",
+        "Doza va javob bog'liqligini o'rganish",
+        "Xavf darajasini tavsiflash"
+      ],
+      "x": "«xavfli omilni aniqlash, ta'sir miqdorini baholash, doza va javob bog'liqligini o'rganish va xavf darajasini tavsiflash»"
+    },
+    {
+      "q": "Xavf yo'l qo'yiladigan darajadan yuqori bo'lsa, qanday choralar ko'riladi?",
+      "c": "Texnologiyani o'zgartirish, tarkibni tuzatish yoki mahsulotni muomaladan olish",
+      "w": [
+        "Namuna olish sharoitini va saqlash muddatlarini o'zgartirish",
+        "Takroriy ogohlantirishlar ulushini hududda baholash",
+        "Qayta ekspertiza uchun asoslarni va muddatlarni belgilash"
+      ],
+      "x": "«texnologiyani o'zgartirish, tarkibni tuzatish, qo'llanish sharoitini cheklash yoki mahsulotni muomaladan olish»"
+    },
+    {
+      "q": "Xavfni bevosita o'lchash imkoni bo'lmagan moddalar uchun qaysi sinov qo'llanadi?",
+      "c": "Infuzoriyalar yoki dafniyalar bo'yicha zaharlilik indeksi",
+      "w": [
+        "Ichki nazorat va o'lchash vositalarini kalibrlash",
+        "Namunani sterillangan idishlarda tashish va saqlash",
+        "Takroriy o'lchash va qayta ekspertiza uchun asoslar"
+      ],
+      "x": "«biologik sinovlar (masalan, infuzoriyalar yoki dafniyalar bo'yicha zaharlilik indeksi) qo'llanadi»"
+    },
+    {
+      "q": "Natija chegara qiymatiga yaqin bo'lsa, nima qilinadi?",
+      "c": "Takroriy o'lchash bilan tasdiqlanadi",
+      "w": [
+        "Mahsulot ishlab chiqarishga ruxsat etiladi",
+        "Namuna qayta olinib, ro'yxatga olinadi",
+        "Qayta ekspertiza uchun asoslar belgilanadi"
+      ],
+      "x": "«chegara qiymatiga yaqin natijalar takroriy o'lchash bilan tasdiqlanadi»"
+    }
+  ],
+  "039": [
+    {
+      "q": "Sanitariya qoidalari, normalari va gigiena normativlarini kim tasdiqlaydi?",
+      "c": "Vakolatli organ",
+      "w": [
+        "Sanitariya xizmati",
+        "Vakolatli laboratoriya",
+        "Laboratoriya rahbari"
+      ],
+      "x": "«unga muvofiq vakolatli organ sanitariya qoidalari, normalari va gigiena normativlarini tasdiqlaydi»"
+    },
+    {
+      "q": "Sanitariya qoidalari va normalari qarorlari qayerda ro'yxatdan o'tkaziladi?",
+      "c": "Adliya vazirligida",
+      "w": [
+        "Sanitariya xizmatida",
+        "Vakolatli laboratoriyada",
+        "Akkreditatsiya organida"
+      ],
+      "x": "«Bunday qarorlar Adliya vazirligida ro'yxatdan o'tkaziladi»"
+    },
+    {
+      "q": "Eskirgan hujjat bo'yicha o'tkazilgan baholash qanday oqibatga olib kelishi mumkin?",
+      "c": "Huquqiy jihatdan e'tiroz uyg'otishi mumkin",
+      "w": [
+        "Sanitariya xizmati qarori bilan taqiqlanadi",
+        "Ilgarigi normalar o'rniga qabul qilinadi",
+        "Qayta tahlil uchun saqlanadi"
+      ],
+      "x": "«Eskirgan hujjat bo'yicha o'tkazilgan baholash huquqiy jihatdan e'tiroz uyg'otishi mumkin»"
+    },
+    {
+      "q": "Parallel aniqlashlar orasidagi tafovut usulda belgilangan chegaradan oshsa, nima qilinadi?",
+      "c": "Sinov takrorlanadi va sabab aniqlanadi",
+      "w": [
+        "Natijalar asosiy ma'lumotlar bilan birga saqlanadi",
+        "Namuna qayta olinib, ro'yxatga olinadi",
+        "Tadqiqot dasturi o'zgartirilib, ishchi guruhga topshiriladi"
+      ],
+      "x": "«Tafovut oshsa, sinov takrorlanadi va sabab aniqlanadi»"
+    },
+    {
+      "q": "Toksikologik tekshiruv nimadan boshlanadi?",
+      "c": "Moddaning fizik-kimyoviy xossalari va toksikologik ma'lumotlarini o'rganishdan",
+      "w": [
+        "O'tkir tajriba (LD50) va teri hamda shilliq qavatga ta'sirni baholashdan",
+        "Takroriy ta'sir va maxsus ta'sirlar bo'yicha bosqichma-bosqich sinovlardan",
+        "Hayvonlarda dozalar, kuzatish muddati va baholanadigan ko'rsatkichlarni aniqlashdan"
+      ],
+      "x": "«Toksikologik tekshiruv dastlab moddaning fizik-kimyoviy xossalari va ma'lum toksikologik ma'lumotlarini o'rganishdan boshlanadi»"
+    },
+    {
+      "q": "Akkreditatsiya nimani tasdiqlaydi?",
+      "c": "Laboratoriya vakolatliligini tashqi baholash orqali",
+      "w": [
+        "Laboratoriyaning ichki nazorat natijalarini",
+        "Hayvonlarda tajriba dasturini",
+        "Namunaning tadqiqotgacha o'zgarmaganligini"
+      ],
+      "x": "«Akkreditatsiya laboratoriya vakolatliligini tashqi baholash orqali tasdiqlaydi»"
+    },
+    {
+      "q": "Toksikologik tadqiqot dasturi nimalarni o'z ichiga oladi?",
+      "c": "Dozalar, kuzatish muddati va baholanadigan ko'rsatkichlarni",
+      "w": [
+        "Etik qoidalar, xavfsizlik talablari va instruktajni",
+        "Buyurtma talablari, usullar va laboratoriya imkoniyatlarini",
+        "Sinov obyekti, usul, sharoit va noaniqlikni"
+      ],
+      "x": "«Dastur dozalar, kuzatish muddati va baholanadigan ko'rsatkichlarni o'z ichiga oladi»"
+    },
+    {
+      "q": "Toksik, yonuvchan va korroziv moddalar bilan ishlashda nimalar ishlatiladi?",
+      "c": "Mo'rili shkaf, shaxsiy himoya vositalari va ventilyatsiya",
+      "w": [
+        "Ish jurnali, sinov bayonnomasi va namuna ro'yxati",
+        "Nazorat namunalari, takroriy o'lchash va kalibrlangan asboblar",
+        "Hisobot, maxfiy ma'lumotlar himoyasi va ruxsatsiz kirish"
+      ],
+      "x": "«Toksik, yonuvchan va korroziv moddalar bilan ishlashda mo'rili shkaf, shaxsiy himoya vositalari va ventilyatsiya ishlatiladi»"
+    },
+    {
+      "q": "Vakolatli laboratoriya bayonnomasi nimalarning asosi hisoblanadi?",
+      "c": "Sanitariya-epidemiologik xulosa, ruxsatnoma, sertifikat va ma'muriy qarorlarning",
+      "w": [
+        "Tadqiqot dasturi, ish jurnali, sinov bayonnomasi va namuna ro'yxatining",
+        "Akkreditatsiya, tashqi baholash va laboratoriya vakolatliligi talablarining",
+        "Namuna olish dalolatnomasi, shartnoma va tadqiqot hujjatlari ro'yxatining"
+      ],
+      "x": "«Vakolatli laboratoriya bayonnomasi sanitariya-epidemiologik xulosa, ruxsatnoma, sertifikat va ma'muriy qarorlarning asosi hisoblanadi»"
+    },
+    {
+      "q": "Natija ruxsat etilgan darajadan oshsa, sanitariya xizmati nima qilishi mumkin?",
+      "c": "Ko'rsatma berishi, mahsulotni taqiqlashi yoki jarayonni to'xtatishi",
+      "w": [
+        "Namunani qayta tahlil uchun saqlashi va hujjatlarni to'ldirishi",
+        "Laboratoriyani akkreditatsiyadan o'tkazishi va xodimlarni tayyorlashi",
+        "Usulni validatsiyadan o'tkazishi va asboblarni kalibrlashi"
+      ],
+      "x": "«sanitariya xizmati ishlab chiqaruvchiga ko'rsatma berishi, mahsulotni taqiqlashi yoki jarayonni to'xtatishi mumkin»"
+    },
+    {
+      "q": "Murakkab tadqiqotlar dasturi qanday bosqichlarga bo'linadi?",
+      "c": "Dastlabki skrining, aniqlashtiruvchi tahlillar va tasdiqlovchi sinovlar",
+      "w": [
+        "Buyurtma qabul qilish, shartnoma tuzish va namuna olish",
+        "O'tkir tajriba, takroriy ta'sir va maxsus ta'sirlar sinovlari",
+        "Hujjatlashtirish, saqlash va ruxsatsiz kirishdan himoya"
+      ],
+      "x": "«dastlabki skrining, aniqlashtiruvchi tahlillar va tasdiqlovchi sinovlar»"
+    }
+  ],
+  "040": [
+    {
+      "q": "Ichimlik suvida metallarni aniqlash usullari qaysi yillarda joriy etilgan?",
+      "c": "Qo'rg'oshin, rux, kumush 1972 yilda, alyuminiy 1989 yilda",
+      "w": [
+        "Qo'rg'oshin, rux, kumush 1989 yilda, alyuminiy 1972 yilda",
+        "Qo'rg'oshin, rux, kumush va alyuminiy 1972 yilda",
+        "Qo'rg'oshin, rux, kumush va alyuminiy 1989 yilda"
+      ],
+      "x": "«Ichimlik suvida qo'rg'oshin, rux va kumushni aniqlash usuli 1972 yilda, alyuminiyni aniqlash usuli 1989 yilda joriy etilgan»"
+    },
+    {
+      "q": "Zamonaviy usullarni joriy etish uchun nima kerak?",
+      "c": "Qimmat jihoz, malakali xodim va usul validatsiyasi",
+      "w": [
+        "Sertifikatlangan namunalar, kalibrlash eritmalari va kalibrlash grafiklari",
+        "Elektron yozuvlar, kirish huquqlari va zaxira nusxa",
+        "Mo'rili shkaf, shaxsiy himoya vositalari va xavfli chiqindilar"
+      ],
+      "x": "«ularni joriy etish uchun qimmat jihoz, malakali xodim va usul validatsiyasi kerak»"
+    },
+    {
+      "q": "Usulning aniqlash chegarasi qanday bo'lishi kerak?",
+      "c": "Ruxsat etilgan darajadan past bo'lishi kerak",
+      "w": [
+        "Ruxsat etilgan darajadan yuqori bo'lishi kerak",
+        "Namuna tayyorlash xatosiga teng bo'lishi kerak",
+        "Kalibrlash grafigining o'zgarishiga teng bo'lishi kerak"
+      ],
+      "x": "«Usulning aniqlash chegarasi ruxsat etilgan darajadan past bo'lishi kerak»"
+    },
+    {
+      "q": "Juda past me'yorlarga ega moddalarga qaysilar misol bo'ladi?",
+      "c": "Simob va berilliy",
+      "w": [
+        "Rux va kumush",
+        "Qo'rg'oshin va alyuminiy",
+        "Qo'rg'oshin va kadmiy"
+      ],
+      "x": "«masalan, simob 0,0005 mg/dm3, berilliy 0,0002 mg/dm3»"
+    },
+    {
+      "q": "Tahlil xatosining asosiy qismi qaysi bosqichda yuzaga keladi?",
+      "c": "Namuna tayyorlash bosqichida",
+      "w": [
+        "Natijani hujjatlashtirish bosqichida",
+        "Asbobni kalibrlash bosqichida",
+        "Xulosani rasmiylashtirish bosqichida"
+      ],
+      "x": "«Ko'p hollarda tahlil xatosining asosiy qismi namuna tayyorlash bosqichida yuzaga keladi»"
+    },
+    {
+      "q": "Namuna tayyorlashni takomillashtirish uchun qaysi usullarni joriy etish dolzarb?",
+      "c": "Mikroto'lqinli parchalash va qattiq fazali ekstraksiya",
+      "w": [
+        "Kichik hajmli tahlil va yashil kimyo",
+        "Induktiv bog'langan plazma va ion xromatografiyasi",
+        "Polyarografik usul va aflatoksinlarni aniqlash"
+      ],
+      "x": "«avtomatlashtirilgan tayyorlash tizimlari, mikroto'lqinli parchalash va qattiq fazali ekstraksiya kabi usullarni joriy etish dolzarb vazifa hisoblanadi»"
+    },
+    {
+      "q": "Polyarografik usulda qo'rg'oshin, kadmiy, mis va ruxni aniqlash uchun qancha vaqt sarflanadi?",
+      "c": "105 daqiqa",
+      "w": [
+        "155 daqiqa",
+        "125 daqiqa",
+        "100 daqiqa"
+      ],
+      "x": "«polyarografik usulda qo'rg'oshin, kadmiy, mis va ruxni aniqlash uchun 105 daqiqa»"
+    },
+    {
+      "q": "Noaniqlikning baholanmasligi qanday oqibatga olib keladi?",
+      "c": "Mahsulotni asossiz rad etishga yoki xavfli mahsulotni o'tkazib yuborishga",
+      "w": [
+        "Namuna tayyorlash vaqti va reaktiv sarfining oshishiga",
+        "Kalibrlash grafiklarining o'zgarmasligiga va sinovlarga",
+        "Asbob tekshiruv muddatining o'tishiga va natija ishonchsizligiga"
+      ],
+      "x": "«Bu mahsulotni asossiz rad etish yoki xavfli mahsulotni o'tkazib yuborishga olib keladi»"
+    },
+    {
+      "q": "Noaniqlik nimalar asosida baholanadi?",
+      "c": "Validatsiya ma'lumotlari, ichki nazorat natijalari va laboratoriyalararo sinovlar",
+      "w": [
+        "Jihozlash normalari, ehtiyot qismlar va sarflanadigan materiallar",
+        "Kimyogar-analitik, metrolog va muhandislar malakasi",
+        "Mo'rili shkaf, shaxsiy himoya vositalari va instruktaj natijalari"
+      ],
+      "x": "«Noaniqlik validatsiya ma'lumotlari, ichki nazorat natijalari va laboratoriyalararo sinovlar asosida baholanadi»"
+    },
+    {
+      "q": "Asbobning tekshiruv muddati o'tgan bo'lsa, undan olingan natija qanday hisoblanadi?",
+      "c": "Ishonchli hisoblanmaydi",
+      "w": [
+        "Qaror qabul qilish qoidalari bilan solishtiriladi",
+        "Elektron yozuvda o'zgartirilmasdan saqlanadi",
+        "Sertifikatlangan namuna bilan almashtiriladi"
+      ],
+      "x": "«Asbobning tekshiruv muddati o'tgan bo'lsa, undan olingan natija ishonchli hisoblanmaydi»"
+    },
+    {
+      "q": "Laboratoriya axborot tizimlari nimalarga imkon beradi?",
+      "c": "Namunalarni kuzatish, hisob-kitoblarni avtomatlashtirish va hisobotlarni shakllantirish",
+      "w": [
+        "Qog'oz jurnalda ma'lumotlarni yuritish, zaxira nusxasiz saqlash va yo'qotishlarni oshirish",
+        "Reaktiv miqdorini kamaytirish, kichik hajmli tahlil va chiqindilarni ajratib yig'ish",
+        "Kalibrlash grafiklarini o'zgartirish, kirish huquqlarini kengaytirish va natijalarni rad etish"
+      ],
+      "x": "«Zamonaviy laboratoriya axborot tizimlari namunalarni kuzatish, hisob-kitoblarni avtomatlashtirish va hisobotlarni shakllantirishga imkon beradi»"
+    }
+  ]
+}

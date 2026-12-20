@@ -1,0 +1,562 @@
+{
+ "046": [
+  {
+   "q": "Mahsulot iste'molchi salomatligiga zarar yetkazmasligi kerakligi baholashning qaysi tamoyiliga kiradi?",
+   "c": "xavfsizlik ustuvorligi",
+   "w": [
+    "to'liqlik",
+    "izlanuvchanlik",
+    "xavfga yo'naltirilganlik"
+   ],
+   "x": "«Birinchi tamoyil xavfsizlik ustuvorligi: mahsulot iste'molchi salomatligiga zarar yetkazmasligi kerak»"
+  },
+  {
+   "q": "To'liqlik tamoyiliga ko'ra qaysi ko'rsatkichlar birgalikda ko'rib chiqiladi?",
+   "c": "organoleptik, fizik-kimyoviy, toksikologik, mikrobiologik va radiologik",
+   "w": [
+    "organoleptik, fizik-kimyoviy, sanitariya-kimyoviy, toksikologik va mikrobiologik",
+    "fizik-kimyoviy, toksikologik, mikrobiologik, radiologik va yorliq",
+    "organoleptik, sanitariya-kimyoviy, mikrobiologik, radiologik va qadoqlash"
+   ],
+   "x": "«Uchinchi tamoyil to'liqlik: organoleptik, fizik-kimyoviy, toksikologik, mikrobiologik va radiologik ko'rsatkichlar birgalikda ko'rib chiqiladi»"
+  },
+  {
+   "q": "Xavfga yo'naltirilgan yondashuvda qaysi mahsulotlar qattiqroq nazorat qilinadi?",
+   "c": "ta'sir ehtimoli yuqori bo'lgan, masalan, bolalar uchun mo'ljallanganlar",
+   "w": [
+    "ishlab chiqaruvchisi takroriy nomuvofiqlik aniqlanmagan mahsulotlar",
+    "yaxshi natijalar bo'yicha nazorat dasturi yengillashgan mahsulotlar",
+    "assortimenti kengaymagan va yorlig'i unifikatsiya qilingan mahsulotlar"
+   ],
+   "x": "«ta'sir ehtimoli yuqori bo'lgan mahsulotlar, masalan, bolalar uchun mo'ljallanganlar, qattiqroq nazorat qilinadi»"
+  },
+  {
+   "q": "Tovush chiqaruvchi o'yinchoqlar uchun ekvivalent tovush darajasi uch yoshgacha qancha dan oshmasligi kerak?",
+   "c": "uch yoshgacha 60 dBA",
+   "w": [
+    "uch yoshdan oltigacha 65 dBA",
+    "undan kattalar uchun 70 dBA",
+    "uch yoshgacha 65 dBA"
+   ],
+   "x": "«Tovush chiqaruvchi o'yinchoqlarning ekvivalent tovush darajasi uch yoshgacha 60 dBA, uch yoshdan oltigacha 65 dBA, undan kattalar uchun 70 dBA dan oshmasligi kerak»"
+  },
+  {
+   "q": "Atmosfera havosida formaldegid uchun bir martalik daraja qancha?",
+   "c": "bir martalik 0,035 mg/m3",
+   "w": [
+    "o'rtacha sutkalik 0,01 mg/m3",
+    "bir martalik 0,01 mg/m3",
+    "o'rtacha sutkalik 0,035 mg/m3"
+   ],
+   "x": "«atmosfera havosida formaldegid uchun bir martalik daraja 0,035 mg/m3, o'rtacha sutkalik 0,01 mg/m3»"
+  },
+  {
+   "q": "Bitta ko'rsatkich bo'yicha mos kelmaslik aniqlansa, mahsulot haqida qanday xulosa chiqariladi?",
+   "c": "mahsulot mos kelmaydigan hisoblanadi",
+   "w": [
+    "mahsulot mos hisoblanib, nazorat dasturi yengillashadi",
+    "mahsulot mos hisoblanadi, ishchi zonasi havosi tahlil qilinadi",
+    "natija chegara qiymatiga yaqin deb baholanadi"
+   ],
+   "x": "«Bitta ko'rsatkich bo'yicha mos kelmaslik umumiy xulosani o'zgartiradi: mahsulot mos kelmaydigan hisoblanadi va keyingi tadqiqotlar to'xtatilishi mumkin»"
+  },
+  {
+   "q": "Natija chegara qiymatiga yaqin bo'lsa, laboratoriyada nima o'tkaziladi?",
+   "c": "qayta o'lchash yoki parallel nazorat",
+   "w": [
+    "mahsulot muomaladan olinadi",
+    "ishlab chiqaruvchiga ko'rsatma beriladi",
+    "nazorat dasturi yengillashtiriladi"
+   ],
+   "x": "«Natija chegara qiymatiga yaqin bo'lsa, qayta o'lchash yoki parallel nazorat o'tkaziladi»"
+  },
+  {
+   "q": "Muomaladagi mahsulotda nomuvofiqlik aniqlansa, nima qilinadi?",
+   "c": "mahsulot muomaladan olinadi va ishlab chiqaruvchiga ko'rsatma beriladi",
+   "w": [
+    "qayta namuna tayyorlanadi va nazorat dasturi yengillashtiriladi",
+    "xulosa imzolanadi va keyingi tadqiqotlar to'xtatiladi",
+    "ishlab chiqaruvchi tekshiruvi yengillashtirilib, yorliq o'zgartiriladi"
+   ],
+   "x": "«Nomuvofiqlik aniqlansa, mahsulot muomaladan olinadi va ishlab chiqaruvchiga ko'rsatma beriladi»"
+  },
+  {
+   "q": "Yangi yoki noma'lum tarkibli mahsulotlar uchun nima amalga oshiriladi?",
+   "c": "ko'rsatkichlar ro'yxati kengaytiriladi va qo'shimcha toksikologik tekshiruv o'tkaziladi",
+   "w": [
+    "ko'rsatkichlar ro'yxati unifikatsiya qilinadi va bir xil tahlil dasturi qo'llanadi",
+    "ko'rsatkichlar ro'yxati qisqartiriladi va qo'shimcha mikrobiologik tekshiruv o'tkaziladi",
+    "tekshiruv kuchaytiriladi va nazorat dasturi yengillashtiriladi"
+   ],
+   "x": "«Yangi yoki noma'lum tarkibli mahsulotlar uchun ko'rsatkichlar ro'yxati kengaytiriladi va qo'shimcha toksikologik tekshiruv o'tkaziladi»"
+  },
+  {
+   "q": "Parfyumeriya-kosmetika mahsulotlarida qaysi ta'sirlar baholanadi?",
+   "c": "terini yallig'lantirish, sensibilizatsiya va toksik ta'sir",
+   "w": [
+    "tovush darajasi, elektrostatik maydon va migratsiya",
+    "formaldegid, stirol va fenol miqdori",
+    "sirt faol moddalar va erituvchilar miqdori"
+   ],
+   "x": "«Parfyumeriya-kosmetika mahsulotlarida terini yallig'lantirish, sensibilizatsiya va toksik ta'sir, mikrobiologik ifloslanish va xavfli komponentlar miqdori baholanadi»"
+  },
+  {
+   "q": "Qurilish va pardozlash materiallaridan havo muhitiga ajralib chiqadigan qaysi uchuvchan moddalar baholanadi?",
+   "c": "formaldegid, stirol, fenol",
+   "w": [
+    "pestitsidlar, mikotoksinlar, nitratlar",
+    "og'ir metallar, pestitsidlar, nitratlar",
+    "sirt faol moddalar, erituvchilar, hidli komponentlar"
+   ],
+   "x": "«havo muhitiga ajralib chiqadigan uchuvchan moddalar (formaldegid, stirol, fenol), radioaktivlik va namlik talablari baholanadi»"
+  }
+ ],
+ "047": [
+  {
+   "q": "Xromatografiya qanday xususiyatga asoslangan usullar guruhi hisoblanadi?",
+   "c": "komponentlarni ikki faza o'rtasida turlicha taqsimlanishiga ko'ra ajratishga",
+   "w": [
+    "komponentlarni detektor yordamida kalibrlash grafigi bo'yicha aniqlashga",
+    "komponentlarni uchuvchanlik va qutbsizlik bo'yicha yagona fazada aniqlashga",
+    "namunani yuqori bosim ostida nasos bilan o'tkazib hisoblashga"
+   ],
+   "x": "«Xromatografiya aralashmadagi komponentlarni ikki faza o'rtasida turlicha taqsimlanish xususiyatiga ko'ra ajratishga asoslangan fizik-kimyoviy usullar guruhi hisoblanadi»"
+  },
+  {
+   "q": "Statsionar faza bilan kuchliroq ta'sirlashadigan komponent qanday harakatlanadi?",
+   "c": "sekinroq harakatlanadi",
+   "w": [
+    "tezroq harakatlanadi",
+    "mobil faza bilan birga zonalarga ajraladi",
+    "detektor yordamida qayd etilmaydi"
+   ],
+   "x": "«Statsionar faza bilan kuchliroq ta'sirlashadigan komponent sekinroq, kuchsizroq ta'sirlashadigan komponent esa tezroq harakatlanadi»"
+  },
+  {
+   "q": "Xromatogramma nima?",
+   "c": "vaqt yoki masofa bo'yicha olingan signal",
+   "w": [
+    "namuna start chizig'iga tomizilgan dog'",
+    "modda va erituvchi bosib o'tgan masofalar nisbati",
+    "kolonkada moddaning o'tkazgan vaqti"
+   ],
+   "x": "«vaqt yoki masofa bo'yicha olingan signal xromatogramma deyiladi va sifat hamda miqdoriy tahlilga asos bo'ladi»"
+  },
+  {
+   "q": "Qatlamli xromatografiyada Rf qiymati nimani ifodalaydi?",
+   "c": "modda va erituvchi bosib o'tgan masofalar nisbatini",
+   "w": [
+    "moddaning kolonkada o'tkazgan vaqti va ushlanish ko'rsatkichini",
+    "cho'qqining balandligi yoki yuzasi va kalibrlash grafigini",
+    "kolonka samaradorligi va nazariy tarelkalar sonini"
+   ],
+   "x": "«yoki qatlamli xromatografiyada Rf (modda va erituvchi bosib o'tgan masofalar nisbati) bilan ifodalanadi»"
+  },
+  {
+   "q": "Xromatogrammada cho'qqining balandligi yoki yuzasi nimaga mutanosib?",
+   "c": "moddaning miqdoriga",
+   "w": [
+    "moddaning ushlanish vaqtiga",
+    "kolonka samaradorligiga",
+    "ajralish darajasiga"
+   ],
+   "x": "«Cho'qqining balandligi yoki yuzasi moddaning miqdoriga mutanosib bo'lgani sababli miqdoriy aniqlash kalibrlash grafigi, ichki standart yoki qo'shimcha usullar bilan amalga oshiriladi»"
+  },
+  {
+   "q": "Yupqa qatlamli xromatografiyada dog'larni ko'rinadigan qilish uchun nima qo'llanadi?",
+   "c": "ultrabinafsha nur yoki bo'yovchi reagent",
+   "w": [
+    "gaz oqimi yoki o'tkazuvchanlik detektori",
+    "olovli-ionlashtiruvchi detektor yoki mass-spektrometr",
+    "denzitometriya yoki ichki standart"
+   ],
+   "x": "«Dog'lar ultrabinafsha nur ostida yoki bo'yovchi reagent bilan ko'rinadigan qilinadi va Rf qiymati hisoblanadi»"
+  },
+  {
+   "q": "Gaz xromatografiyasida mobil faza nima bo'ladi?",
+   "c": "inert gaz (geliy, azot, vodorod)",
+   "w": [
+    "yuqori bosim ostidagi suyuqlik oqimi",
+    "qutbli erituvchi aralashmasi",
+    "zich to'ldirilgan sorbent qatlami"
+   ],
+   "x": "«Gaz xromatografiyasida mobil faza inert gaz (geliy, azot, vodorod) bo'lib»"
+  },
+  {
+   "q": "Elektron tutuvchi detektor qaysi moddalarni aniqlash uchun tanlanadi?",
+   "c": "galogenli birikmalar",
+   "w": [
+    "organik birikmalar",
+    "anionlar va kationlar",
+    "uchuvchan bo'lmagan moddalar"
+   ],
+   "x": "«elektron tutuvchi detektor galogenli birikmalar (xlororganik pestitsidlar) uchun»"
+  },
+  {
+   "q": "Ion xromatografiyasida anionlar va kationlar qaysi detektor bilan aniqlanadi?",
+   "c": "o'tkazuvchanlik detektori",
+   "w": [
+    "olovli-ionlashtiruvchi detektor",
+    "diodli matritsa detektori",
+    "fluoressent detektor"
+   ],
+   "x": "«ion almashinuvchi sorbentda ajratib, o'tkazuvchanlik detektori bilan aniqlaydi»"
+  },
+  {
+   "q": "Yuqori samarali suyuqlik xromatografiyasi qaysi moddalar uchun mos keladi?",
+   "c": "uchuvchan bo'lmagan, termik beqaror va qutbli moddalar",
+   "w": [
+    "uchuvchan va termik barqaror qutbsiz moddalar",
+    "galogenli uchuvchan birikmalar",
+    "xloridlar, sulfatlar va ftoridlar"
+   ],
+   "x": "«Bu usul uchuvchan bo'lmagan, termik beqaror va qutbli moddalar (vitaminlar, mikotoksinlar, qo'shimchalar, ayrim pestitsidlar) uchun mos keladi»"
+  },
+  {
+   "q": "Xromatografiyaning cheklovlari qaysilar?",
+   "c": "jihozning yuqori narxi va malakali xodim talabi",
+   "w": [
+    "murakkab aralashmalarni ajratish imkoni",
+    "ko'p moddani bir vaqtda aniqlash imkoni",
+    "pestitsid qoldiqlarini nazorat qilishdagi asosiy usul"
+   ],
+   "x": "«Cheklovlari: jihozning yuqori narxi, malakali xodim talabi, namuna tayyorlashning murakkabligi va tahlilning ancha vaqt olishi»"
+  }
+ ],
+ "048": [
+  {
+   "q": "Ionometr nimani aniqlaydi?",
+   "c": "eritmadagi ionlar faolligini elektrod potensiali bo'yicha",
+   "w": [
+    "moddaning yorug'likni yutishi bo'yicha optik zichlikni",
+    "kyuvetadagi eritma konsentratsiyasini yorug'lik filtri bo'yicha",
+    "ion kuchi va harorat farqini kalibrlash eritmalari bo'yicha"
+   ],
+   "x": "«Ionometr eritmadagi ionlar faolligini elektrod potensiali bo'yicha, fotometr va spektrofotometr esa moddaning yorug'likni yutishi bo'yicha aniqlaydi»"
+  },
+  {
+   "q": "Nernst tenglamasi nimani ifodalaydi?",
+   "c": "elektrod potensiali ion faolligining logarifmiga chiziqli bog'liqligini",
+   "w": [
+    "optik zichlik konsentratsiyaga to'g'ri proporsionalligini",
+    "yorug'lik yutilishi qatlam qalinligiga bog'liqligini",
+    "ion faolligi harorat kompensatsiyasiga bog'liqligini"
+   ],
+   "x": "«Elektrod potensiali ion faolligining logarifmiga chiziqli bog'liq bo'lib, bu bog'liqlik Nernst tenglamasi bilan ifodalanadi»"
+  },
+  {
+   "q": "25 °C da bir zaryadli ion faolligi o'n barobar o'zgarsa, potensial qanchaga o'zgaradi?",
+   "c": "taxminan 59 mV",
+   "w": [
+    "taxminan 25 mV",
+    "taxminan 10 mV",
+    "taxminan 7 mV"
+   ],
+   "x": "«25 °C da bir zaryadli ion uchun faollikning o'n barobar o'zgarishi potensialni taxminan 59 mV ga o'zgartiradi»"
+  },
+  {
+   "q": "Ion-selektiv elektrodda shisha membrana qaysi ion uchun ishlatiladi?",
+   "c": "vodorod ioni",
+   "w": [
+    "ftorid ioni",
+    "kaliy ioni",
+    "nitrat ioni"
+   ],
+   "x": "«shisha membrana vodorod ioni uchun, kristalli membrana ftorid ioni uchun, polimer membrana kaliy, nitrat va boshqa ionlar uchun ishlatiladi»"
+  },
+  {
+   "q": "Ichimlik suvida pH qaysi oraliqda bo'lishi talab etiladi?",
+   "c": "6–9 oralig'ida",
+   "w": [
+    "4–7 oralig'ida",
+    "7–10 oralig'ida",
+    "4,50–4,65 oralig'ida"
+   ],
+   "x": "«Ichimlik suvida pH 6–9 oralig'ida bo'lishi talab etiladi»"
+  },
+  {
+   "q": "pH-metr kalibrlashi qanday bajariladi?",
+   "c": "kamida ikki buferli eritmada",
+   "w": [
+    "distillangan suvda har o'lchashdan keyin",
+    "nol eritma sifatida reaktivlar aralashmasi",
+    "nazorat eritmalarida muddati o'tgach"
+   ],
+   "x": "«Kalibrlash kamida ikki buferli eritmada (masalan, pH 4, 7 va 10) bajariladi»"
+  },
+  {
+   "q": "Optik zichlik nimaga to'g'ri proporsional?",
+   "c": "moddaning konsentratsiyasiga, yutuvchi qatlam qalinligiga va molyar yutilish koeffitsientiga",
+   "w": [
+    "ion faolligiga, harorat kompensatsiyasiga va elektrod potensialiga",
+    "kyuveta ifloslanishiga, tarqoq yorug'likka va rang rivojlanishi vaqtiga",
+    "yorug'lik manbasiga, monoxromatorga va detektor shovqiniga"
+   ],
+   "x": "«optik zichlik moddaning konsentratsiyasiga, yutuvchi qatlam qalinligiga va molyar yutilish koeffitsientiga to'g'ri proporsional»"
+  },
+  {
+   "q": "Fotometrik aniqlashda optik zichlik qaysi oraliqda bo'lishi kerak?",
+   "c": "0,1–1,0 oralig'ida",
+   "w": [
+    "0,04–0,56 oralig'ida",
+    "4,50–4,65 oralig'ida",
+    "525–540 oralig'ida"
+   ],
+   "x": "«optik zichlik 0,1–1,0 oralig'ida bo'ladigan qilib o'tkaziladi»"
+  },
+  {
+   "q": "Spektrofotometrda ultrabinafsha sohada qaysi lampa ishlatiladi?",
+   "c": "deyteriy lampasi",
+   "w": [
+    "volfram lampasi",
+    "yorug'lik filtri lampasi",
+    "ikki nurli lampa"
+   ],
+   "x": "«volfram lampasi ko'rinadigan, deyteriy lampasi ultrabinafsha sohada»"
+  },
+  {
+   "q": "Ikki nurli spektrofotometrda yorug'lik oqimi bo'linishi nimaga imkon beradi?",
+   "c": "manba beqarorligi hisobga olinadi",
+   "w": [
+    "kyuveta ifloslanishi hisobga olinadi",
+    "elektrod javob tezligi hisobga olinadi",
+    "harorat kompensatsiyasi yoqiladi"
+   ],
+   "x": "«ikki nurli asbobda yorug'lik oqimi namuna va solishtirish kanallariga bo'linib, manba beqarorligi hisobga olinadi»"
+  },
+  {
+   "q": "Yutilish juda yuqori yoki past bo'lganda nisbiy xato ortsa, nima qilinadi?",
+   "c": "eritma suyultiriladi yoki kyuveta almashtiriladi",
+   "w": [
+    "elektrod tozalanadi yoki almashtiriladi",
+    "lampa muddatida almashtiriladi va jurnalga yoziladi",
+    "qayta kalibrlash o'tkazilib, bufer eritmasi yuviladi"
+   ],
+   "x": "«Yutilish juda yuqori yoki past bo'lganda nisbiy xato ortadi, shu sababli eritma suyultiriladi yoki kyuveta almashtiriladi»"
+  }
+ ],
+ "049": [
+  {
+   "q": "Lyuminessensiya nima?",
+   "c": "qo'zg'algan holatdan asosiy holatga o'tishda yorug'lik chiqarishi",
+   "w": [
+    "issiqlik nurlanishi tufayli yorug'lik chiqarishi",
+    "asosiy holatdan qo'zg'algan holatga o'tishda yorug'lik yutishi",
+    "kimyoviy reaksiya tufayli issiqlik chiqarishi"
+   ],
+   "x": "«Lyuminessensiya moddaning issiqlik nurlanishidan tashqari, qo'zg'algan holatdan asosiy holatga o'tishida yorug'lik chiqarishidir»"
+  },
+  {
+   "q": "Lyuminessensiya nima uchun sovuq nurlanish deb ataladi?",
+   "c": "moddaning haroratiga emas, qo'zg'alish usuliga bog'liq",
+   "w": [
+    "moddaning haroratiga bog'liq, qo'zg'alish usuliga emas",
+    "nurlanish davomiyligi soniyalar yoki daqiqalar davom etadi",
+    "past haroratda muzlatilgan eritmalarda o'lchanadi"
+   ],
+   "x": "«Lyuminessensiya sovuq nurlanish deb ham ataladi, chunki u moddaning haroratiga emas, qo'zg'alish usuliga bog'liq»"
+  },
+  {
+   "q": "Analitik kimyoda asosan qaysi lyuminessensiya turi ishlatiladi?",
+   "c": "fotolyuminessensiya",
+   "w": [
+    "xemilyuminessensiya",
+    "bioluminessensiya",
+    "elektrolyuminessensiya"
+   ],
+   "x": "«Analitik kimyoda asosan fotolyuminessensiya ishlatiladi»"
+  },
+  {
+   "q": "Floressensiya nurlanishi qancha davom etadi?",
+   "c": "juda qisqa (10^-9–10^-6 s)",
+   "w": [
+    "soniyalar yoki daqiqalar",
+    "qo'zg'alish to'xtagach ham uzoq",
+    "qo'zg'atuvchi nur o'chirilgandan keyin soniyalar"
+   ],
+   "x": "«nurlanish juda qisqa (10^-9–10^-6 s) davom etadi»"
+  },
+  {
+   "q": "Fosforessensiya qaysi holatdan o'tishda yuzaga keladi?",
+   "c": "triplet holatdan o'tishda",
+   "w": [
+    "singlet qo'zg'algan holatdan o'tishda",
+    "eng past qo'zg'algan singlet holatdan o'tishda",
+    "vibratsion relaksatsiya holatidan o'tishda"
+   ],
+   "x": "«Fosforessensiya triplet holatdan o'tishda yuzaga keladi va qo'zg'alish to'xtagandan keyin ham soniyalar yoki daqiqalar davom etishi mumkin»"
+  },
+  {
+   "q": "Stoks siljishi nima?",
+   "c": "nurlanish maksimumining yutilish maksimumiga nisbatan uzunroq to'lqin tomonga siljishi",
+   "w": [
+    "nurlanish maksimumining yutilish maksimumiga nisbatan qisqaroq to'lqin tomonga siljishi",
+    "qo'zg'alish spektrining nurlanish spektriga ko'zgudagidek o'xshashligi",
+    "nurlanish intensivligining so'ndiruvchi tufayli pasayishi"
+   ],
+   "x": "«Stoks siljishi deb nurlanish maksimumining yutilish maksimumiga nisbatan uzunroq to'lqin tomonga siljishiga aytiladi»"
+  },
+  {
+   "q": "Kvant chiqishi nimani bildiradi?",
+   "c": "chiqarilgan fotonlar sonining yutilgan fotonlar soniga nisbatini",
+   "w": [
+    "yutilgan fotonlar sonining chiqarilgan fotonlar soniga nisbatini",
+    "molekulaning qo'zg'algan holatda yashash vaqtini",
+    "nurlanish va yutilish maksimumlari orasidagi farqni"
+   ],
+   "x": "«Kvant chiqishi chiqarilgan fotonlar sonining yutilgan fotonlar soniga nisbati bo'lib, noldan birgacha qiymat qabul qiladi»"
+  },
+  {
+   "q": "Qanday molekulalar kuchli floressensiyalanadi?",
+   "c": "halqali, tekis, qattiq molekulalar",
+   "w": [
+    "moslashuvchan, energiyani issiqlik shaklida yo'qotadigan molekulalar",
+    "so'ndiruvchi bilan to'qnashgan molekulalar",
+    "tozalanmagan matritsadagi molekulalar"
+   ],
+   "x": "«halqali, tekis, qattiq molekulalar (aromatik tizimlar, ba'zi vitaminlar, polisiklik uglevodorodlar) kuchli floressensiyalanadi»"
+  },
+  {
+   "q": "Floressensiyani kuchli so'ndiradigan moddalar qaysilar?",
+   "c": "kislorod, og'ir atomli ionlar va yodidlar",
+   "w": [
+    "halqali, tekis aromatik tizimlar",
+    "ksenon lampa va lazer nurlanishi",
+    "ba'zi vitaminlar va uglevodorodlar"
+   ],
+   "x": "«Kislorod, og'ir atomli ionlar va yodidlar kuchli so'ndiruvchilardir»"
+  },
+  {
+   "q": "Ichki filtr effektini kamaytirish uchun floressensiya tahlili qanday eritmalarda o'tkaziladi?",
+   "c": "optik zichligi 0,05 dan past suyultirilgan eritmalarda",
+   "w": [
+    "yuqori konsentratsiyali va qo'zg'atuvchi nurni yutuvchi eritmalarda",
+    "past haroratda muzlatilgan eritmalarda",
+    "bo'sh namuna va standart bilan to'ldirilgan eritmalarda"
+   ],
+   "x": "«Shu sababli floressensiya tahlili suyultirilgan eritmalarda, optik zichlik 0,05 dan past bo'lganda o'tkaziladi»"
+  },
+  {
+   "q": "Fluorimetrda detektor qo'zg'atuvchi nurga nisbatan qanday o'rnatiladi?",
+   "c": "to'g'ri burchak ostida",
+   "w": [
+    "to'g'ri chiziqda, monoxromator orqasida",
+    "kyuveta ichida, lampa tomonida",
+    "nurlanish monoxromatori yonida, lazer tomonida"
+   ],
+   "x": "«Detektor qo'zg'atuvchi nurga nisbatan to'g'ri burchak ostida o'rnatiladi, bu tarqalgan nur ta'sirini kamaytiradi»"
+  }
+ ],
+ "050": [
+  {
+   "q": "Muntazam xato natijalarga qanday ta'sir qiladi?",
+   "c": "natijalarni bir tomonga siljitadi",
+   "w": [
+    "oldindan aytib bo'lmaydigan tarqalish hosil qiladi",
+    "boshqa natijalardan keskin farq qiladi",
+    "takroriy o'lchashlarda tarqalishni ko'paytiradi"
+   ],
+   "x": "«Muntazam xato natijalarni bir tomonga siljitadi va uning sababi asbob, reaktiv yoki usulda bo'lishi mumkin»"
+  },
+  {
+   "q": "Qo'pol xato qanday sabablar tufayli yuzaga keladi?",
+   "c": "noto'g'ri yozish, eritmani to'kib yuborish yoki asbob nosozligi",
+   "w": [
+    "asbob, reaktiv yoki usulda yuzaga keladigan muntazam siljish",
+    "takroriy o'lchashlarda ko'rinadigan oldindan aytib bo'lmaydigan tarqalish",
+    "Styudent koeffitsienti kattalashib, ishonch oralig'i kengayishi"
+   ],
+   "x": "«qo'pol xato bo'lib, u noto'g'ri yozish, eritmani to'kib yuborish yoki asbob nosozligi tufayli yuzaga keladi»"
+  },
+  {
+   "q": "Takrorlanuvchanlik nimani bildiradi?",
+   "c": "bir xil sharoitda olingan natijalarning bir-biriga yaqinligini",
+   "w": [
+    "natijalarning haqiqiy yoki qabul qilingan qiymatga yaqinligini",
+    "turli laboratoriyalar va asboblardagi natijalarning yaqinligini",
+    "to'g'rilik va aniqlikni birga qamrab oluvchi xususiyatni"
+   ],
+   "x": "«Takrorlanuvchanlik esa bir xil sharoitda olingan natijalarning bir-biriga yaqinligini bildiradi va tasodifiy xatoga bog'liq»"
+  },
+  {
+   "q": "To'g'rilik qaysi xato bilan bog'liq?",
+   "c": "muntazam xato",
+   "w": [
+    "tasodifiy xato",
+    "qo'pol xato",
+    "laboratoriyalararo xato"
+   ],
+   "x": "«To'g'rilik natijalarning haqiqiy yoki qabul qilingan qiymatga yaqinligini ifodalaydi va muntazam xato bilan bog'liq»"
+  },
+  {
+   "q": "Nisbiy standart og'ish nima?",
+   "c": "standart og'ishning o'rtachaga nisbati",
+   "w": [
+    "o'rtachaning standart og'ishga nisbati",
+    "dispersiyaning o'rtacha qiymatga nisbati",
+    "standart og'ishning ishonch oralig'iga nisbati"
+   ],
+   "x": "«Nisbiy standart og'ish esa standart og'ishning o'rtachaga nisbati bo'lib, turli konsentratsiyalardagi natijalar aniqligini solishtirishga imkon beradi»"
+  },
+  {
+   "q": "Parallel aniqlashlar soni kamayganda ishonch oralig'i qanday o'zgaradi?",
+   "c": "t koeffitsienti kattalashadi va ishonch oralig'i kengayadi",
+   "w": [
+    "t koeffitsienti kamayadi va ishonch oralig'i kengayadi",
+    "dispersiya kamayadi va natija noaniqligi pasayadi",
+    "ishonchlilik ehtimoli oshadi va qoldiqlar kamayadi"
+   ],
+   "x": "«Parallel aniqlashlar soni kamayganda t koeffitsienti kattalashadi va ishonch oralig'i kengayadi»"
+  },
+  {
+   "q": "Chetlashgan natijalarni aniqlash uchun qaysi mezonlar ishlatiladi?",
+   "c": "Dixon (Q) mezoni, Grabbs mezoni yoki Koxren mezoni",
+   "w": [
+    "F-mezon va Styudent t-mezoni",
+    "eng kichik kvadratlar usuli va korrelyatsiya koeffitsienti",
+    "nazorat kartalari va ±3s chegarasi"
+   ],
+   "x": "«Dixon (Q) mezoni, Grabbs mezoni yoki Koxren mezoni kabi sinovlar ishlatiladi»"
+  },
+  {
+   "q": "Ikki usul natijalarini taqqoslashda avval qaysi mezon qo'llanadi?",
+   "c": "dispersiyalar bir jinsliligi F-mezon bilan tekshiriladi",
+   "w": [
+    "o'rtacha qiymatlar Styudent t-mezoni bilan taqqoslanadi",
+    "chiziqlilik korrelyatsiya koeffitsienti bilan baholanadi",
+    "chetlashgan natija Grabbs mezoni bilan aniqlanadi"
+   ],
+   "x": "«avval dispersiyalar bir jinsliligi F-mezon bilan tekshiriladi»"
+  },
+  {
+   "q": "Eng kichik kvadratlar usuli bilan kalibrlash chizig'ida qaysi koeffitsientlar topiladi?",
+   "c": "a (kesishma) va b (og'ish) koeffitsientlari",
+   "w": [
+    "t (Styudent) va s (og'ish) koeffitsientlari",
+    "korrelyatsiya koeffitsienti va qoldiqlar",
+    "ishonch oralig'i va aniqlash chegarasi"
+   ],
+   "x": "«Eng kichik kvadratlar usuli bilan a (kesishma) va b (og'ish) koeffitsientlari topiladi»"
+  },
+  {
+   "q": "Aniqlash chegarasi qanday hisoblanadi?",
+   "c": "bo'sh namuna og'ishining uch barobariga teng konsentratsiya",
+   "w": [
+    "bo'sh namuna og'ishining o'nga ko'paytirilgan konsentratsiyasi",
+    "ruxsat etilgan konsentratsiyaning 0,3 qismiga teng konsentratsiya",
+    "kalibrlash oralig'ining o'rtasidagi konsentratsiya"
+   ],
+   "x": "«odatda bo'sh namuna signali standart og'ishining uch barobariga to'g'ri keladigan konsentratsiya sifatida hisoblanadi»"
+  },
+  {
+   "q": "Nazorat kartasida nuqta ±3s dan chiqsa, jarayon qanday hisoblanadi?",
+   "c": "boshqarilmaydigan hisoblanadi",
+   "w": [
+    "natija chetlashgan deb topilib hisobdan chiqariladi",
+    "dispersiyalar bir jinsli hisoblanadi",
+    "aniqlash chegarasi ortgan hisoblanadi"
+   ],
+   "x": "«Nuqta ±3s dan chiqsa yoki bir tomonda ketma-ket bir necha nuqta joylashsa, jarayon boshqarilmaydigan hisoblanadi»"
+  }
+ ]
+}

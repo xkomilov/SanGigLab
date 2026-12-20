@@ -1,0 +1,562 @@
+{
+ "016": [
+  {
+   "q": "Operativ nazorat qachon o'tkaziladi?",
+   "c": "Har bir tahlil seriyasida",
+   "w": [
+    "Jihoz almashtirilganda",
+    "Yangi xodim ishga kirganda",
+    "Kalibrlash oralig'ida"
+   ],
+   "x": "«Operativ nazorat har bir tahlil seriyasida o'tkaziladi va natijani darhol baholashga imkon beradi.»"
+  },
+  {
+   "q": "Statistik nazorat natijalarni qayerda tahlil qiladi?",
+   "c": "Nazorat kartalarida",
+   "w": [
+    "Shifrlangan namunalarda",
+    "Sertifikatlangan namunalarda",
+    "Ichki taqqoslashlarda"
+   ],
+   "x": "«Statistik nazorat natijalarni vaqt bo'yicha yig'ish va nazorat kartalarida tahlil qilishga asoslanadi.»"
+  },
+  {
+   "q": "Nazorat namunalari bilan tekshirish nega eng ishonchli hisoblanadi?",
+   "c": "To'g'rilikni ham, aniqlikni ham baholay oladi",
+   "w": [
+    "Qo'shimcha reaktiv yoki vaqt talab qilmaydi",
+    "Muammoni tahlil tugamasdan oldin topadi",
+    "Uzoq muddatli tendensiyalarni ko'rsatadi"
+   ],
+   "x": "«Bunday nazorat to'g'rilikni ham, aniqlikni ham baholay oladigan yagona usul bo'lgani uchun eng ishonchli hisoblanadi.»"
+  },
+  {
+   "q": "Parallel sinovlar farqi nima bilan baholanadi?",
+   "c": "Takrorlanuvchanlik chegarasi bilan baholanadi",
+   "w": [
+    "Kalibrlash o'rta nuqtasi bilan baholanadi",
+    "Nazorat kartasi chegarasi bilan baholanadi",
+    "Oldindan o'rnatilgan farq bilan baholanadi"
+   ],
+   "x": "«Parallel sinovlar farqi takrorlanuvchanlik chegarasi bilan baholanadi.»"
+  },
+  {
+   "q": "Turli usul bilan takrorlash nimani topishga yordam beradi?",
+   "c": "Usulga bog'liq tizimli xatoni",
+   "w": [
+    "Namuna o'zgarishidan kelib chiqqan farqni",
+    "Jihozdagi shovqin darajasini",
+    "Reaktiv sifatining yomonlashuvini"
+   ],
+   "x": "«Turli usul bilan takrorlash esa usulga bog'liq tizimli xatoni topishga yordam beradi»"
+  },
+  {
+   "q": "Shifrlangan namunalar tahlilchiga qanday beriladi?",
+   "c": "Qiymati ma'lum emasligi bildirilmagan holda",
+   "w": [
+    "Nazorat borligi oldindan aytilgan holda",
+    "Haqiqiy qiymati yozilgan holda",
+    "Oddiy namunalardan ajratilgan holda"
+   ],
+   "x": "«Shifrlangan namunalar tahlilchiga qiymati ma'lum emasligi bildirilmagan holda beriladi va oddiy namunalar qatoriga qo'shiladi.»"
+  },
+  {
+   "q": "Shifrlangan namunalarni kim tayyorlaydi?",
+   "c": "Sifat bo'yicha mas'ul xodim",
+   "w": [
+    "Tahlilni bajaruvchi xodim",
+    "Jihozga xizmat ko'rsatuvchi xodim",
+    "Laboratoriya rahbariyati"
+   ],
+   "x": "«Shifrlangan namunalar nazorat dasturining mustaqil qismi bo'lib, uni sifat bo'yicha mas'ul xodim tayyorlaydi.»"
+  },
+  {
+   "q": "Suvda qaysi ko'rsatkichlar o'zaro mos bo'lishi kerak?",
+   "c": "Umumiy minerallanish, o'tkazuvchanlik va ionlar yig'indisi",
+   "w": [
+    "Umumiy minerallanish, sezgirlik va shovqin darajasi",
+    "Ionlar yig'indisi, bo'sh tajriba signali va takrorlanuvchanlik",
+    "O'tkazuvchanlik, kalibrlash o'rta nuqtasi va qaytarilish"
+   ],
+   "x": "«Masalan suvda umumiy minerallanish, o'tkazuvchanlik va ionlar yig'indisi o'zaro mos bo'lishi kerak.»"
+  },
+  {
+   "q": "Bo'sh tajriba signali yuqori bo'lsa nima qilinadi?",
+   "c": "Ifloslanish manbai topilguncha tahlil davom ettirilmaydi",
+   "w": [
+    "Signal natijaga qo'shilib, seriya hisobotga chiqariladi",
+    "Seriya natijalari ichki taqqoslashga o'tkazilib yoziladi",
+    "Kalibrlash o'rta nuqtasi qayta tekshirilmaydi va yoziladi"
+   ],
+   "x": "«Signal yuqori bo'lsa, ifloslanish manbai topilguncha tahlil davom ettirilmaydi»"
+  },
+  {
+   "q": "Ichki taqqoslash qachon ayniqsa foydali?",
+   "c": "Yangi xodim ishga kirganda yoki jihoz almashtirilganda",
+   "w": [
+    "Seriya natijalari chegaradan chiqqanda yoki namuna o'zgarganda",
+    "Saqlangan namuna qayta sinalganda yoki bo'sh tajriba o'tkazilganda",
+    "Nazorat kartasida siljish paydo bo'lganda yoki reaktiv almashganda"
+   ],
+   "x": "«Ichki taqqoslash yangi xodim ishga kirganda yoki jihoz almashtirilganda ayniqsa foydali.»"
+  },
+  {
+   "q": "Sifat tahlilida qaysi nazorat qo'llanadi?",
+   "c": "Musbat va manfiy nazorat",
+   "w": [
+    "Nazorat namunasi, bo'sh tajriba va qaytarilish",
+    "Parallel va takroriy sinovlar",
+    "Shifrlangan namunalar va ichki taqqoslash"
+   ],
+   "x": "«sifat tahlilida esa musbat va manfiy nazorat.»"
+  }
+ ],
+ "017": [
+  {
+   "q": "Sertifikatlangan material oddiy materialdan nimasi bilan farq qiladi?",
+   "c": "Qiymati metrologik izchillik va noaniqlik bilan tasdiqlangan",
+   "w": [
+    "Qiymati kamroq mustahkam asoslangan, ammo barqaror bo'ladi",
+    "Qiymati kalibrlash va nazorat kartasi bilan aniqlanadi",
+    "Qiymati namuna tayyorlash va matritsa ta'siri bilan tasdiqlangan"
+   ],
+   "x": "«Sertifikatlangan material qiymati hujjatlashtirilgan metrologik izchillik va noaniqlik bilan tasdiqlangan, kompetent ishlab chiqaruvchi tomonidan beriladi.»"
+  },
+  {
+   "q": "Qaysi material eng muhim nazorat vositasi hisoblanadi?",
+   "c": "Matritsali sertifikatlangan material",
+   "w": [
+    "Toza moddalardan tayyorlangan eritma",
+    "Ikkilamchi nazorat materiali",
+    "Oddiy bir jinsli material"
+   ],
+   "x": "«Eng muhim nazorat vositasi matritsali sertifikatlangan material bo'lib, u haqiqiy namuna kabi tayyorlash bosqichlaridan o'tadi va butun jarayon to'g'riligini baholaydi»"
+  },
+  {
+   "q": "Ishlab chiqaruvchining kompetentligi qaysi talabga muvofiqligi bilan tasdiqlanadi?",
+   "c": "ISO 17034 talablariga muvofiqligi",
+   "w": [
+    "Sertifikat sifatiga muvofiqligi",
+    "Saqlash shartlariga muvofiqligi",
+    "Metrologik izchillikka muvofiqligi"
+   ],
+   "x": "«Ma'lumotnoma materiallari ishlab chiqaruvchilarining kompetentligi ISO 17034 talablariga muvofiqligi bilan tasdiqlanadi»"
+  },
+  {
+   "q": "Farq statistik ahamiyatli bo'lmasa, usul haqida nima deyiladi?",
+   "c": "Usul tizimli xatosiz hisoblanadi",
+   "w": [
+    "Material yaroqlilik muddati o'tgan hisoblanadi",
+    "Tizimli xato manbai matritsada hisoblanadi",
+    "Usul qayta kalibrlanishi kerak hisoblanadi"
+   ],
+   "x": "«Farq statistik ahamiyatli bo'lmasa, usul tizimli xatosiz hisoblanadi.»"
+  },
+  {
+   "q": "Laboratoriya ikkilamchi nazorat materialini qachon tayyorlaydi?",
+   "c": "Sertifikatlangan material qimmat bo'lsa",
+   "w": [
+    "Material yaroqlilik muddati o'tgan bo'lsa",
+    "Kalibrlash natijasi yangilanmagan bo'lsa",
+    "Ishlab chiqaruvchi vakolatli hisoblanmasa"
+   ],
+   "x": "«Sertifikatlangan material qimmat yoki yetishmaydigan bo'lsa, laboratoriya o'zi ikkilamchi nazorat materiali tayyorlaydi»"
+  },
+  {
+   "q": "Yaroqlilik muddati o'tgan material nima sababdan to'g'rilik nazoratiga ishlatilmaydi?",
+   "c": "Qiymati o'zgargan bo'lishi mumkin",
+   "w": [
+    "Matritsasi noto'g'ri tanlangan bo'lishi mumkin",
+    "Noaniqligi sertifikatda yozilmagan bo'lishi mumkin",
+    "Ochilgan idishi qayta yopilmagan bo'lishi mumkin"
+   ],
+   "x": "«Yaroqlilik muddati o'tgan material to'g'rilik nazoratiga ishlatilmaydi, chunki qiymat o'zgargan bo'lishi mumkin»"
+  },
+  {
+   "q": "Nazorat kartasida o'rtacha qiymat nimaga asoslanadi?",
+   "c": "Sertifikat qiymatiga",
+   "w": [
+    "Usul tarqalishiga",
+    "Material partiyasiga",
+    "Kalibrlash eritmasiga"
+   ],
+   "x": "«o'rtacha qiymat sertifikat qiymatiga, chegaralar esa usul tarqalishiga asoslanadi.»"
+  },
+  {
+   "q": "Material konsentratsiyasi qayerda bo'lgani ma'qul?",
+   "c": "Ish diapazonining o'rta qismida",
+   "w": [
+    "Sertifikat qiymatidan yuqori qismida",
+    "Aniqlanadigan modda chegarasidan past qismida",
+    "Matritsa ta'siri kuchli qismida"
+   ],
+   "x": "«Konsentratsiya ish diapazonining o'rta qismida yoki ruxsat etilgan daraja atrofida bo'lgani ma'qul.»"
+  },
+  {
+   "q": "Ma'lumotnoma materiallaridan foydalanishdagi eng ko'p uchraydigan xato qaysi?",
+   "c": "Materialni oddiy namuna kabi tahlil qilmaslik",
+   "w": [
+    "Sertifikat qiymatini nazorat kartasiga qo'ymaslik",
+    "Yaroqlilik muddati va saqlash shartlarini yozish",
+    "Material partiyasiga yangi karta tuzish"
+   ],
+   "x": "«Eng ko'p uchraydigan xato materialni oddiy namuna kabi tahlil qilmaslik»"
+  },
+  {
+   "q": "Material kalibrlash va nazoratda bir vaqtda bir manbadan ishlatilsa, nima yashirin qoladi?",
+   "c": "Tizimli xato",
+   "w": [
+    "Yaroqlilik muddati",
+    "Matritsa ta'siri",
+    "Saqlash harorati"
+   ],
+   "x": "«Material kalibrlash va nazoratda bir vaqtda bir manbadan ishlatilsa, tizimli xato yashirin qoladi»"
+  },
+  {
+   "q": "Partiyalar almashganda natija keskin o'zgarishining sababi qanday aniqlanadi?",
+   "c": "Ikki partiya bir vaqtda tahlil qilinadi",
+   "w": [
+    "Yangi sertifikat noaniqligi hisobga olinmaydi",
+    "Oldingi karta chegaralari o'zgartirilmaydi",
+    "Material ochilgan sanasi qayta yoziladi"
+   ],
+   "x": "«ikki partiya bir vaqtda tahlil qilinadi»"
+  }
+ ],
+ "018": [
+  {
+   "q": "Eritma konsentratsiyasi qaysi kattaliklardan topiladi?",
+   "c": "Massa, tozalik, molyar massa va hajmdan",
+   "w": [
+    "Massa, harorat, noaniqlik va suyultirish koeffitsientidan",
+    "Tozalik, sezgirlik, hajm va qoplash koeffitsientidan",
+    "Molyar massa, tarozi sezgirligi va idish sinfidan"
+   ],
+   "x": "«Eritma konsentratsiyasi aniqlanadigan moddaning massasi, uning tozaligi, molyar massasi va eritma hajmidan topiladi»"
+  },
+  {
+   "q": "Ko'paytma va nisbatda nisbiy xatolar qanday birlashtiriladi?",
+   "c": "Kvadratlari yig'indisining ildizi olinadi",
+   "w": [
+    "Mutlaq xatolar oddiy yig'indisi olinadi",
+    "Eng kichik nisbiy xato olinadi",
+    "Nisbiy xatolar o'rtacha qiymati olinadi"
+   ],
+   "x": "«Ko'paytma va nisbatda nisbiy xatolar kvadratlari yig'indisining ildizi olinadi.»"
+  },
+  {
+   "q": "Namuna massasi kichik bo'lsa nima ro'y beradi?",
+   "c": "Tarozining mutlaq xatosi nisbiy xatoga katta hissa qo'shadi",
+   "w": [
+    "Hajm xatosi tasodifiy xatoga olib keladi",
+    "Tozalik noaniqligi massa xatosidan kichik bo'ladi",
+    "Molyar massa noaniqligi nisbiy xatoga katta hissa qo'shadi"
+   ],
+   "x": "«Namuna massasi kichik bo'lsa, tarozining mutlaq xatosi nisbiy xatoga katta hissa qo'shadi»"
+  },
+  {
+   "q": "Meniskni noto'g'ri o'qish qanday xatoga olib keladi?",
+   "c": "Tasodifiy xatoga",
+   "w": [
+    "Tizimli xatoga",
+    "Molyar massa xatosiga",
+    "Tozalik xatosiga"
+   ],
+   "x": "«Meniskni noto'g'ri o'qish tasodifiy xatoga olib keladi»"
+  },
+  {
+   "q": "Tozalik yuz foizdan past bo'lsa, tortilgan massa qanday tuzatiladi?",
+   "c": "Tozalik ko'paytmasi bilan tuzatiladi",
+   "w": [
+    "Molyar massa ko'paytmasi bilan tuzatiladi",
+    "Hajm ko'paytmasi bilan tuzatiladi",
+    "Qoplash koeffitsienti bilan tuzatiladi"
+   ],
+   "x": "«Modda tozaligi yuz foizdan past bo'lsa, tortilgan massa tozalik ko'paytmasi bilan tuzatiladi.»"
+  },
+  {
+   "q": "Qaysi modda sertifikatlangan eritma tayyorlashga yaramaydi?",
+   "c": "Tozaligi noma'lum modda",
+   "w": [
+    "Kristallanish suvi hisobga olingan modda",
+    "Sertifikatlangan toza modda",
+    "Molyar massasi aniq modda"
+   ],
+   "x": "«Tozaligi noma'lum modda sertifikatlangan eritma tayyorlashga yaramaydi.»"
+  },
+  {
+   "q": "Suyultirishda xatoni kamaytirish uchun nima qilinadi?",
+   "c": "Bosqichlar soni minimal saqlanadi",
+   "w": [
+    "Har bir bosqichda juda katta suyultirish koeffitsienti qo'llanadi",
+    "Katta hajmli idishlar o'rniga pipetkalar ishlatiladi",
+    "Eritma tayyorlash sxemasi oldindan hisoblanmaydi"
+   ],
+   "x": "«Xatoni kamaytirish uchun bosqichlar soni minimal saqlanadi, katta hajmli idishlar ishlatiladi va bir bosqichda juda katta suyultirish koeffitsientidan qochiladi.»"
+  },
+  {
+   "q": "Kengaytirilgan noaniqlik qanday topiladi?",
+   "c": "Birlashtirilgan noaniqlikni qoplash koeffitsientiga ko'paytirish orqali",
+   "w": [
+    "Birlashtirilgan noaniqlikni massa xatosiga bo'lish orqali topiladi",
+    "Standart noaniqliklarni nisbiy ko'rinishda oddiy qo'shish orqali",
+    "Tozalik noaniqligini hajm xatosiga qo'shish orqali topiladi"
+   ],
+   "x": "«Kengaytirilgan noaniqlik birlashtirilgan noaniqlikni qoplash koeffitsientiga, odatda ikkiga ko'paytirish orqali topiladi va 95 foiz ishonchlilik darajasini beradi.»"
+  },
+  {
+   "q": "Iz miqdordagi metallar eritmalari qanday saqlanadi?",
+   "c": "Kislotalangan holda plastik idishda",
+   "w": [
+    "Kislotalanmagan holda qorong'i idishda",
+    "Yorug'likka sezgir holda plastik idishda",
+    "Quruq holda sertifikatlangan idishda"
+   ],
+   "x": "«Iz miqdordagi metallar eritmalari kislotalangan holda plastik idishda saqlanadi, yorug'likka sezgir moddalar qorong'i idishda.»"
+  },
+  {
+   "q": "Sanitariya laboratoriyasida kalibrlash eritmasi xatosi natijaga qanday ta'sir qiladi?",
+   "c": "Natijani me'yor chegarasi tomon siljitadi",
+   "w": [
+    "Natijani qoplash koeffitsienti tomon siljitadi",
+    "Natijani tarozi sezgirligiga bog'liq qiladi",
+    "Natijani yaroqlilik muddatiga moslashtiradi"
+   ],
+   "x": "«kalibrlash eritmasi xatosi natijani me'yor chegarasi tomon siljitib, noto'g'ri xulosaga olib kelishi mumkin»"
+  },
+  {
+   "q": "Yangi tayyorlangan eritma nima bilan tekshiriladi?",
+   "c": "Oldingi eritma yoki sertifikatlangan namuna bilan tekshiriladi",
+   "w": [
+    "Tarozi va idish raqamlari bilan solishtirib tekshiriladi",
+    "Hisoblash jadvali yoki dasturlar bilan tekshiriladi va yoziladi",
+    "Birlashtirilgan noaniqlik jadvali bilan tekshiriladi"
+   ],
+   "x": "«Yangi tayyorlangan eritma oldingi eritma yoki sertifikatlangan namuna bilan tekshiriladi»"
+  }
+ ],
+ "019": [
+  {
+   "q": "Malaka sinovida laboratoriyalar faoliyatini kim baholaydi?",
+   "c": "Maxsus tashkilot, ya'ni provayder",
+   "w": [
+    "Laboratoriyalarning o'zaro kelishuvi",
+    "Akkreditatsiya baholovchisi",
+    "Sifat bo'yicha mas'ul xodim"
+   ],
+   "x": "«Birinchisi malaka sinovi bo'lib, unda laboratoriyalar faoliyati maxsus tashkilot, ya'ni provayder tomonidan baholanadi.»"
+  },
+  {
+   "q": "Provayder qaysi talablarga javob bersa, kompetentli deb tan olinadi?",
+   "c": "ISO/IEC 17043 talablariga",
+   "w": [
+    "ISO/IEC 17025 talablariga",
+    "GOST ISO 5725 talablariga",
+    "ISO/IEC 17034 talablariga"
+   ],
+   "x": "«Provayder ISO/IEC 17043 talablariga javob bersa, kompetentli deb tan olinadi.»"
+  },
+  {
+   "q": "Usulni baholash tajribasi nimani aniqlash uchun o'tkaziladi?",
+   "c": "Usulning takrorlanuvchanligi va qayta ishlab chiqarilishini",
+   "w": [
+    "Provayder kompetentligi va natijalar maxfiyligini",
+    "Namuna bir jinsliligi va barqarorligini tekshirishni",
+    "Qatnashuvchi xodimlar malakasi va natijalarini"
+   ],
+   "x": "«usulning takrorlanuvchanligi va qayta ishlab chiqarilishini aniqlash uchun o'tkaziladi»"
+  },
+  {
+   "q": "Namuna matritsasi qanday tanlanadi?",
+   "c": "Haqiqiy tahlil qilinadigan namunalarga yaqin",
+   "w": [
+    "Qatnashuvchi laboratoriya namunalariga yaqin",
+    "Tashkilotchi qabul qiladigan namunalarga yaqin",
+    "Maqsadli qiymatga yaqin"
+   ],
+   "x": "«Namuna matritsasi haqiqiy tahlil qilinadigan namunalarga yaqin tanlanadi»"
+  },
+  {
+   "q": "Bir jinslilik qanday tekshiriladi?",
+   "c": "Tasodifiy tanlangan bir nechta namunani parallel tahlil qilib",
+   "w": [
+    "Test muddati boshida va oxirida namunalarni tahlil qilib",
+    "Qatnashuvchilar natijalarining mustahkam o'rtachasini hisoblab",
+    "Maqsadli qiymatni qatnashuvchilar natijasi bilan solishtirib"
+   ],
+   "x": "«namunalarning tasodifiy tanlangan bir nechtasini parallel tahlil qilib»"
+  },
+  {
+   "q": "Barqarorlik qanday baholanadi?",
+   "c": "Test muddati boshida va oxirida namunalarni tahlil qilib",
+   "w": [
+    "Tasodifiy tanlangan namunalarni parallel tahlil qilib",
+    "Qatnashuvchilar natijalarini maqsadli qiymatga bo'lib",
+    "Tashish va saqlash sharoitlarini namunadan ajratib"
+   ],
+   "x": "«Barqarorlik test muddati boshida va oxirida namunalarni tahlil qilib baholanadi.»"
+  },
+  {
+   "q": "Z-ko'rsatkich qanday bo'lsa, natija qoniqarsiz deb topiladi?",
+   "c": "Uchdan oshsa",
+   "w": [
+    "Ikkidan oshmasa",
+    "Ikki bilan uch oralig'ida",
+    "Maqsadli qiymatga teng bo'lsa"
+   ],
+   "x": "«Qiymat ikkidan oshmasa qoniqarli, ikki bilan uch oralig'ida shubhali, uchdan oshsa qoniqarsiz deb topiladi.»"
+  },
+  {
+   "q": "Qatnashuvchi test namunasini qanday tahlil qilishi lozim?",
+   "c": "Oddiy namunalar kabi tahlil qilishi lozim",
+   "w": [
+    "Qo'shimcha takrorlash bilan tahlil qilishi lozim",
+    "Boshqa laboratoriya bilan kelishib tahlil qilishi lozim",
+    "Maxsus jihoz bilan tahlil qilishi lozim"
+   ],
+   "x": "«Qatnashuvchi test namunasini oddiy namunalar kabi, odatiy usul, jihoz va xodim bilan tahlil qilishi lozim.»"
+  },
+  {
+   "q": "Natija qoniqarsiz bo'lsa, laboratoriya nimani tekshiradi?",
+   "c": "Kalibrlash, reaktivlar, namuna tayyorlash, hisoblash yoki xodim ishi",
+   "w": [
+    "Maqsad, qatnashuvchilar, ko'rsatkichlar, usullar yoki muddatlar",
+    "Provayder, namunalar sifati, maxfiylik yoki baholash xolisligi",
+    "Matritsa, konsentratsiya, tashish yoki saqlash sharoiti"
+   ],
+   "x": "«laboratoriya sababni tekshiradi: kalibrlash, reaktivlar, namuna tayyorlash, hisoblash yoki xodim ishi.»"
+  },
+  {
+   "q": "Takroriy qoniqarsiz natijalar nimani bildiradi?",
+   "c": "Usulni qayta validatsiya qilish zarurligini",
+   "w": [
+    "Kalibrlash va reaktivlarni qayta tekshirish zarurligini",
+    "Baholash mezonini qayta e'lon qilish zarurligini",
+    "Natijalarni qayta ko'rib chiqish zarurligini"
+   ],
+   "x": "«Takroriy qoniqarsiz natijalar sinovni yoki usulni qayta validatsiya qilish zarurligini bildiradi»"
+  },
+  {
+   "q": "Tashqi test ichki nazoratda nimani ko'rsatishi mumkin?",
+   "c": "Ichki nazoratda ko'rinmagan siljishni",
+   "w": [
+    "Namuna bir jinsliligidagi farqni",
+    "Qatnashuvchi natijalarining mustahkam o'rtachasini",
+    "Tashish va saqlash sharoitlari farqini"
+   ],
+   "x": "«tashqi test ichki nazoratda ko'rinmagan siljishni ko'rsatishi mumkin.»"
+  }
+ ],
+ "020": [
+  {
+   "q": "Ruxsat etilgan darajalar pasaygani sari usullarga qanday talab oshadi?",
+   "c": "Sezgirligi va aniqlash chegarasiga talab oshadi",
+   "w": [
+    "Namuna olish va tayyorlashga talab oshadi",
+    "Usullarni yangilash va validatsiyaga talab oshadi",
+    "Xodimlar almashinuvi va malakaga talab oshadi"
+   ],
+   "x": "«Ruxsat etilgan darajalar pasaygani sari usullarning sezgirligi va aniqlash chegarasiga talab oshadi.»"
+  },
+  {
+   "q": "Murakkab matritsalarda tahlilning eng uzoq va xato manbai bo'lgan qismi qaysi?",
+   "c": "Namunani tozalash va ajratish bosqichi",
+   "w": [
+    "Namuna olish va tashish bosqichi",
+    "Kalibrlash va nazorat bosqichi",
+    "Natijalarni hisoblash va hisobotlash bosqichi"
+   ],
+   "x": "«Namunani tozalash va ajratish bosqichi tahlilning eng uzoq va xato manbai bo'lgan qismi»"
+  },
+  {
+   "q": "Vakillik qilmaydigan namuna nimaga olib keladi?",
+   "c": "Eng aniq tahlilni ham ma'nosiz qiladi",
+   "w": [
+    "Eng sezgir usulni ham eskirgan qiladi",
+    "Eng toza reaktivni ham ma'nosiz qiladi",
+    "Eng yangi jihozni ham yetishmaydigan qiladi"
+   ],
+   "x": "«vakillik qilmaydigan namuna eng aniq tahlilni ham ma'nosiz qiladi.»"
+  },
+  {
+   "q": "Noaniqlikni hisobga olmaslik qachon noto'g'ri xulosaga olib kelishi mumkin?",
+   "c": "Natija ruxsat etilgan darajaga yaqin bo'lganda",
+   "w": [
+    "Natija sertifikatlangan materialga mos kelganda",
+    "Natija bo'sh tajriba signaliga yaqin bo'lganda",
+    "Natija laboratoriyalar o'rtasida taqqoslanganda"
+   ],
+   "x": "«Natija ruxsat etilgan darajaga yaqin bo'lganda noaniqlikni hisobga olmaslik noto'g'ri xulosaga olib kelishi mumkin.»"
+  },
+  {
+   "q": "Qaysi usullar instrumental usullarga kiradi?",
+   "c": "Xromatografiya, atom-absorbsion va mass-spektrometriya",
+   "w": [
+    "Xromatografiya, simob elektrodlari va miniatyuralash",
+    "Mass-spektrometriya, yashil kimyo va avtomatlashtirish",
+    "Atom-absorbsion, kristallogidratlar va mikroplastik"
+   ],
+   "x": "«Zamonaviy instrumental usullar, ya'ni xromatografiya, atom-absorbsion va mass-spektrometriya qimmat jihozni»"
+  },
+  {
+   "q": "Ikkilamchi materiallar qiymatini qanday tasdiqlash mumkin?",
+   "c": "Laboratoriyalararo qiyosiy testlar orqali",
+   "w": [
+    "Milliy darajada nazorat kartalari orqali",
+    "Xodimlar kompetentligini baholash orqali",
+    "Ishonchli ishlab chiqaruvchilarning oddiy materiallari orqali"
+   ],
+   "x": "«laboratoriyalararo qiyosiy testlar orqali ikkilamchi materiallar qiymatini tasdiqlashdir»"
+  },
+  {
+   "q": "Kompetentlik yozuvlari nimaning qismi hisoblanadi?",
+   "c": "Akkreditatsiya talablarining ajralmas qismi",
+   "w": [
+    "Laboratoriya jihozlari ro'yxatining ajralmas qismi",
+    "Ekologik xavfsizlik talablarining ajralmas qismi",
+    "Natijalar qonuniy kuchining ajralmas qismi"
+   ],
+   "x": "«Kompetentlik yozuvlari akkreditatsiya talablarining ajralmas qismi»"
+  },
+  {
+   "q": "Yangi ifloslantiruvchilarga qaysi moddalar kiradi?",
+   "c": "Dori vositalari qoldiqlari, mikroplastik, perftorli birikmalar va yangi pestitsidlar",
+   "w": [
+    "Og'ir metallar, pestitsidlar, mikotoksinlar va organik ifloslantiruvchilar",
+    "Erituvchilar, kislotalar va og'ir metall tuzlari, chiqindilar",
+    "Simob, bismut va qattiq elektrodlar qoldiqlari, mikroplastik"
+   ],
+   "x": "«dori vositalari qoldiqlari, mikroplastik, perftorli birikmalar va yangi pestitsidlar»"
+  },
+  {
+   "q": "Yashil kimyo yo'nalishi nimani ilgari suradi?",
+   "c": "Erituvchi sarfini kamaytirish, zaharli reaktivlarni almashtirish va miniatyuralashni",
+   "w": [
+    "Erituvchi sarfini oshirish, zaharli reaktivlarni saqlash va avtomatlashtirishni",
+    "Jihoz narxini kamaytirish, sezgirlikni oshirish va miniatyuralashni",
+    "Xodimlar sonini kamaytirish, toza gazlarni almashtirish va usullarni yangilashni"
+   ],
+   "x": "«Yashil kimyo yo'nalishi erituvchi sarfini kamaytirish, zaharli reaktivlarni almashtirish va miniatyuralashni ilgari suradi.»"
+  },
+  {
+   "q": "Avtomatlashtirish qanday yangi xavflarni yuzaga keltiradi?",
+   "c": "Ma'lumotlar yaxlitligi, dasturlar validatsiyasi va zaxira nusxalash",
+   "w": [
+    "Matritsa ta'siri, bo'sh tajribalar nazorati va namuna olish",
+    "Chiqindilarni zararsizlantirish, utilizatsiya va xodimlar xavfsizligi",
+    "Ifloslanish, yo'qotish va matritsa ta'siri"
+   ],
+   "x": "«yangi xavflarni ham yuzaga keltiradi: ma'lumotlar yaxlitligi, dasturlar validatsiyasi va zaxira nusxalash.»"
+  },
+  {
+   "q": "Namuna tayyorlashni soddalashtirish va miniatyuralash nimani kamaytiradi?",
+   "c": "Tayyorlash vaqtini, erituvchi sarfini va operator ta'sirini",
+   "w": [
+    "Matritsa ta'sirini, ifloslanishni va noaniqlikni",
+    "Jihoz eskirishini, xodimlar almashinuvini va chiqindilarni",
+    "Namuna olish noaniqligini, yo'qotishni va ifloslanishni"
+   ],
+   "x": "«Bu tayyorlash vaqtini, erituvchi sarfini va operator ta'sirini kamaytiradi»"
+  }
+ ]
+}

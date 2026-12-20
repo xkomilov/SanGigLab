@@ -1,0 +1,542 @@
+{
+  "086": [
+    {
+      "q": "Gigiyena va mehnat muhofazasida havo harorati odatda qaysi birlikda o'lchanadi?",
+      "c": "Selsiy darajasida (°C)",
+      "w": [
+        "Kelvin shkalasida (K)",
+        "Farengeyt shkalasida (°F)",
+        "Nurlanish intensivligi (Vt/m2)"
+      ],
+      "x": "«Gigiena va mehnat muhofazasida havo harorati odatda Selsiy darajasida (°C) o'lchanadi»"
+    },
+    {
+      "q": "Selsiy shkalasida suvning muzlash va qaynash nuqtalari qanday qabul qilingan?",
+      "c": "Muzlash 0 °C, qaynash 100 °C",
+      "w": [
+        "Muzlash 32 °C, qaynash 212 °C",
+        "Muzlash 4 °C, qaynash 10 °C",
+        "Muzlash 22 °C, qaynash 24 °C"
+      ],
+      "x": "«Shkalada suvning muzlash nuqtasi 0 °C va qaynash nuqtasi (normal bosimda) 100 °C deb qabul qilingan, oraliq 100 teng qismga bo'lingan»"
+    },
+    {
+      "q": "Kelvin shkalasi nimaga asoslanadi?",
+      "c": "Absolyut nolga asoslanadi",
+      "w": [
+        "Suvning muzlash nuqtasiga asoslanadi",
+        "Suvning qaynash nuqtasiga asoslanadi",
+        "Farengeyt shkalasiga asoslanadi"
+      ],
+      "x": "«Kelvin shkalasi absolyut nolga asoslanadi»"
+    },
+    {
+      "q": "Farengeyt shkalasi (°F) qayerda ishlatiladi?",
+      "c": "Ayrim mamlakatlarda, jumladan AQSHda",
+      "w": [
+        "O'zbekistonda me'yoriy hujjatlarda",
+        "Laboratoriya amaliyotida natijalarni yozishda",
+        "Mikroiqlim normalarida harorat qiymatlarini berishda"
+      ],
+      "x": "«Farengeyt shkalasi (°F) ayrim mamlakatlarda, jumladan AQSHda ishlatiladi»"
+    },
+    {
+      "q": "Havo harorati o'tirib ishlaydigan joylarda qanday balandlikda o'lchanadi?",
+      "c": "Polidan 1,0 m",
+      "w": [
+        "Polidan 1,5 m",
+        "Polidan 1,7 m",
+        "Polidan 0,1 m"
+      ],
+      "x": "«Havo harorati o'tirib ishlaydigan joylarda polidan 1,0 m, tik turib ishlaydigan joylarda 1,5 m balandlikda o'lchanadi»"
+    },
+    {
+      "q": "Nurlanish issiqligi qaysi ko'rsatkich bilan baholanadi?",
+      "c": "Issiqlik nurlanishi intensivligi (Vt/m2)",
+      "w": [
+        "Molekulalarning o'rtacha kinetik energiyasi",
+        "Havoning konveksion issiqligi",
+        "Havo harorati ko'rsatkichi"
+      ],
+      "x": "«Nurlanish issiqligi esa boshqa ko'rsatkich bilan, ya'ni issiqlik nurlanishi intensivligi bilan Vt/m2 da o'lchanadi»"
+    },
+    {
+      "q": "Sovuq davrda Ia toifa uchun optimal harorat qancha?",
+      "c": "Optimal harorat 22–24 °C",
+      "w": [
+        "Optimal harorat 16–18 °C",
+        "Optimal harorat 25–27 °C",
+        "Optimal harorat 21–23 °C"
+      ],
+      "x": "«Sovuq davrda Ia toifa uchun optimal 22–24 °C, III toifa uchun 16–18 °C»"
+    },
+    {
+      "q": "Issiqlik jarohatlarining oldini olish uchun to'siq sirtlar harorati qancha qiymatdan oshmasligi lozim?",
+      "c": "Sirt harorati 45 °C",
+      "w": [
+        "Sirt harorati 31 °C",
+        "Sirt harorati 32 °C",
+        "Sirt harorati 50 °C"
+      ],
+      "x": "«Issiqlik jarohatlarining oldini olish uchun to'siq sirtlar harorati 45 °C dan oshmasligi lozim»"
+    },
+    {
+      "q": "Infraqizil nurlanish bo'lgan joylarda haroratni o'lchash uchun qaysi asbob mos?",
+      "c": "Assman psixrometri",
+      "w": [
+        "Avgust psixrometri",
+        "Simobli termometr",
+        "Infraqizil pirometr"
+      ],
+      "x": "«Assman psixrometri bu maqsadga mos, chunki uning termometrlari uchi maxsus qoplama bilan yopilgan»"
+    },
+    {
+      "q": "Mikrobiologik namunalar qanday haroratda tashiladi?",
+      "c": "Namuna harorati 4–10 °C",
+      "w": [
+        "Namuna harorati 16–18 °C",
+        "Namuna harorati 22–24 °C",
+        "Namuna harorati 25–27 °C"
+      ],
+      "x": "«Ichimlik suvini saqlash va tashishda namuna harorati ham o'lchanadi: mikrobiologik namunalar 4–10 °C da tashiladi»"
+    },
+    {
+      "q": "22 °C Kelvin va Farengeyt shkalalarida taxminan qanchaga teng?",
+      "c": "295,15 K va 71,6 °F",
+      "w": [
+        "273,15 K va 212 °F",
+        "295,15 K va 212 °F",
+        "273,15 K va 71,6 °F"
+      ],
+      "x": "«Masalan, 22 °C taxminan 295,15 K va 71,6 °F ga teng»"
+    }
+  ],
+  "087": [
+    {
+      "q": "Past havo tezligi qaysi asbob yordamida o'lchanadi?",
+      "c": "Spirtli katatermometr",
+      "w": [
+        "Oddiy qanotli anemometr",
+        "Kosachali anemometr",
+        "Qanotli anemometr"
+      ],
+      "x": "«Bunday kichik tezliklarni oddiy anemometrlar o'lchay olmaydi, shu sababli ular kataterometr (katatermometr) bilan o'lchanadi»"
+    },
+    {
+      "q": "Katatermometr qaysi asbob turiga kiradi?",
+      "c": "Spirtli termometr",
+      "w": [
+        "Elektr termoanemometr",
+        "Kosachali anemometr",
+        "Qanotli anemometr"
+      ],
+      "x": "«Katatermometr spirtli termometr bo'lib, uning pastki rezervuari katta, yuqori qismi shkalali kapillyar naycha»"
+    },
+    {
+      "q": "Katatermometr shkalasida odatda qaysi harorat belgilari bor?",
+      "c": "35 °C va 38 °C belgilari",
+      "w": [
+        "36,5 °C va 38 °C belgilari",
+        "33 °C va 40 °C belgilari",
+        "35 °C va 40 °C belgilari"
+      ],
+      "x": "«Shkalada odatda 35 °C va 38 °C belgilari bor»"
+    },
+    {
+      "q": "Katatermometr bilan o'lchashda spirtning qaysi oraliqda sovish vaqti o'lchanadi?",
+      "c": "38 dan 35 °C gacha",
+      "w": [
+        "35 dan 33 °C gacha",
+        "40 dan 38 °C gacha",
+        "36,5 dan 35 °C gacha"
+      ],
+      "x": "«rezervuar qizdirilib, spirtning 38 dan 35 °C gacha sovish vaqti o'lchanadi»"
+    },
+    {
+      "q": "Hisoblash formulasida Q havo haroratining nimasini bildiradi?",
+      "c": "36,5 °C dan farqini",
+      "w": [
+        "Sovitish kuchining farqini",
+        "Asbob omilining farqini",
+        "Sovish vaqtining farqini"
+      ],
+      "x": "«bunda Q havo haroratining 36,5 °C dan farqi»"
+    },
+    {
+      "q": "Anemometr qaysi tezliklarni o'lchaydi?",
+      "c": "1 m/s dan yuqori tezliklarni",
+      "w": [
+        "1 m/s dan kam tezliklarni",
+        "0,1 m/s dan past tezliklarni",
+        "36,5 °C dan past tezliklarni"
+      ],
+      "x": "«Anemometr (qanotli yoki kosachali) 1 m/s dan yuqori tezliklarni o'lchaydi»"
+    },
+    {
+      "q": "Elektr termoanemometrning ish prinsipi nimaga asoslangan?",
+      "c": "Qizdirilgan sezgir elementning sovishiga",
+      "w": [
+        "Spirtning kapillyar naychada sovishiga",
+        "Qanotlarning aylanish tezligiga",
+        "Rezervuardagi spirt sovish vaqtiga"
+      ],
+      "x": "«Uning prinsipi qizdirilgan sezgir elementning havo oqimi ta'sirida sovishiga asoslangan»"
+    },
+    {
+      "q": "Katatermometr rezervuari qanday qizdiriladi?",
+      "c": "Rezervuar qaynoq suvga solinadi",
+      "w": [
+        "Rezervuar issiq sirtlarga osiladi",
+        "Rezervuar nurlanish oqimiga osiladi",
+        "Rezervuar yonuvchan spirtga solinadi"
+      ],
+      "x": "«Katatermometr rezervuari qaynoq suvga solinadi, spirt kapillyarning yuqori kengaygan qismigacha ko'tariladi»"
+    },
+    {
+      "q": "Havo harakati 0,1 m/s dan past bo'lsa, tana atrofida nima hosil bo'ladi?",
+      "c": "Tana atrofida issiq va nam havo qatlami",
+      "w": [
+        "Tana atrofida sovuq va quruq havo oqimi",
+        "Xonada konveksiya va bug'lanish kuchayishi",
+        "Xonada havo almashinuvi yetarli bo'ladi"
+      ],
+      "x": "«Havo harakati 0,1 m/s dan past bo'lsa, tana atrofida issiq va nam havo qatlami hosil bo'ladi»"
+    },
+    {
+      "q": "Katatermometrlar rezervuar shakliga ko'ra qanday turlarga bo'linadi?",
+      "c": "Sferik va silindrsimon turlarga",
+      "w": [
+        "Qanotli va kosachali turlarga",
+        "Kichik va katta rezervuarli turlarga",
+        "Optimal va ruxsat etilgan turlarga"
+      ],
+      "x": "«Katatermometrlar sferik rezervuarli va silindrsimon rezervuarli turlarga bo'linadi»"
+    },
+    {
+      "q": "Katatermometr natijalariga qaysi omillar ta'sir qiladi?",
+      "c": "Nurlanish va atrofdagi sirt harorati",
+      "w": [
+        "Katatermometr omili va asbob pasporti",
+        "Ventilyatsiya ishi va xonadagi havo oqimlari",
+        "Sovitish kuchi va havo tezligi hisobi"
+      ],
+      "x": "«Katatermometr natijalariga nurlanish, atrofdagi sirt harorati, asbobning noto'g'ri joylashishi, spirt hajmining o'zgarishi va qo'l orqali tegish ta'sir qiladi»"
+    }
+  ],
+  "088": [
+    {
+      "q": "Havo harakati tezligini o'lchash uchun asosan qaysi asboblar qo'llanadi?",
+      "c": "Anemometr asboblari",
+      "w": [
+        "Katatermometr asboblari",
+        "Elektr termoanemometr asboblari",
+        "Kalibrovka asboblari"
+      ],
+      "x": "«Havo harakati tezligini o'lchash uchun asosan anemometr asboblari qo'llanadi»"
+    },
+    {
+      "q": "Havo harakati tezligi qaysi birlikda o'lchanadi?",
+      "c": "Metr/sekundda (m/s)",
+      "w": [
+        "Sekundga aylanishlar soni",
+        "Ko'rsatkichlar farqi sekundda",
+        "O'lchash vaqti sekundlarda"
+      ],
+      "x": "«Havo harakati tezligi metr/sekundda (m/s) o'lchanadi»"
+    },
+    {
+      "q": "Kosachali anemometr qaysi tezlik oralig'ini o'lchaydi?",
+      "c": "1 m/s dan 30 m/s gacha",
+      "w": [
+        "1 m/s dan 10 m/s gacha",
+        "0,1 m/s dan 0,3 m/s gacha",
+        "0,1 m/s dan 0,5 m/s gacha"
+      ],
+      "x": "«Kosachali anemometr 1 m/s dan 30 m/s gacha, qanotli anemometr esa 1 m/s dan 10 m/s gacha tezlikni o'lchaydi»"
+    },
+    {
+      "q": "Anemometrda havo tezligi qanday topiladi?",
+      "c": "Aylanish soni va grafik yordamida",
+      "w": [
+        "Spirtning sovish vaqti orqali",
+        "Etalon asbob ko'rsatkichi yordamida",
+        "Sezgir elementning sovishi orqali"
+      ],
+      "x": "«Asbobda qanotlar yoki kosachalarning ma'lum vaqt ichida aylanish soni haqida ma'lumot olinadi, so'ngra har bir asbob uchun avvaldan tayyorlangan grafik yordamida tezlik topiladi»"
+    },
+    {
+      "q": "B = A / T formulasida A nimani bildiradi?",
+      "c": "Ko'rsatkichlar farqi",
+      "w": [
+        "Aylanishlar soni sekundga",
+        "Havo tezligi metr/sekundda",
+        "O'lchash vaqti sekundlarda"
+      ],
+      "x": "«boshlang'ich va oxirgi ko'rsatkichlar farqi (A) hisoblanadi»"
+    },
+    {
+      "q": "Aylanish bir tekis bo'lmasa, anemometr natijasi qanday bo'ladi?",
+      "c": "Ko'rsatkich noto'g'ri bo'ladi",
+      "w": [
+        "Grafik yaroqsiz bo'ladi",
+        "Ko'rsatkichlar o'rtachalanadi",
+        "Asbob tekshiruvdan o'tkaziladi"
+      ],
+      "x": "«Aylanish bir tekis bo'lmasa, ko'rsatkich noto'g'ri bo'ladi»"
+    },
+    {
+      "q": "Tik turib ishlaydigan joylarda havo tezligi qanday balandlikda o'lchanadi?",
+      "c": "1,5 m balandlikda",
+      "w": [
+        "1,0 m balandlikda",
+        "1,7 m balandlikda",
+        "0,1 m balandlikda"
+      ],
+      "x": "«Havo tezligi o'tirib ishlaydigan joylarda polidan 1,0 m, tik turib ishlaydigan joylarda 1,5 m balandlikda o'lchanadi»"
+    },
+    {
+      "q": "Elektron anemometrlar tezlikni qanday ko'rsatadi?",
+      "c": "To'g'ridan-to'g'ri metr/sekundda",
+      "w": [
+        "Aylanishlar soni bo'yicha grafikdan",
+        "Sovish vaqti orqali sekundlarda",
+        "Qanotlar soni bo'yicha grafikdan"
+      ],
+      "x": "«Ular tezlikni to'g'ridan-to'g'ri m/s da ko'rsatadi, o'rtacha, eng katta va eng kichik qiymatlarni xotirada saqlaydi»"
+    },
+    {
+      "q": "Aylanish soni va tezlik o'rtasidagi bog'liqlik grafigi nima yordamida tasdiqlanadi?",
+      "c": "Etalon asbob yordamida",
+      "w": [
+        "Asbob pasporti yordamida",
+        "Tekshiruv guvohnomasi yordamida",
+        "Mexanik elementlar yordamida"
+      ],
+      "x": "«aylanish soni va tezlik o'rtasidagi bog'liqlik grafigi etalon asbob bilan tasdiqlanadi»"
+    },
+    {
+      "q": "Anemometr natijalariga qaysi omillar ta'sir qiladi?",
+      "c": "Ishqalanish, chang va oqimning notekisligi",
+      "w": [
+        "Ish toifasi, yil davri va ob'ekt nomi",
+        "Asbob raqami, sana, nuqta raqami va balandligi",
+        "Jurnal, sana va tekshiruv guvohnomasi"
+      ],
+      "x": "«Anemometr natijalariga ishqalanish, chang, yog'ning qotishi, noto'g'ri yo'nalish va oqimning notekisligi ta'sir qiladi»"
+    }
+  ],
+  "089": [
+    {
+      "q": "Chang kelib chiqishi bo'yicha qaysi guruhlarga bo'linadi?",
+      "c": "Organik, anorganik va aralash",
+      "w": [
+        "Dezintegratsiya, kondensatsiya va aralash",
+        "Fibrogen, allergen va aralash",
+        "Mineral, metall va sun'iy"
+      ],
+      "x": "«Kelib chiqishi bo'yicha chang uch asosiy guruhga bo'linadi: organik, anorganik va aralash changlar»"
+    },
+    {
+      "q": "Qaysi changlar organik changga kiradi?",
+      "c": "O'simlik, hayvon va sun'iy organik changlar",
+      "w": [
+        "Kvars, tsement, ohak, ko'mir va azbest",
+        "Temir, alyuminiy, marganets va qo'rg'oshin",
+        "Dezintegratsiya va kondensatsiya aerozollari"
+      ],
+      "x": "«Organik changga o'simlik (un, don, yog'och, paxta, zig'ir), hayvon (jun, tuk, suyak) va sun'iy organik (plastmassa, rezina, bo'yoqlar) changlar kiradi»"
+    },
+    {
+      "q": "Anorganik changlar orasida eng xavflisi qaysi modda tutgan changlar?",
+      "c": "Kremniy ikki oksidi (SiO2)",
+      "w": [
+        "Qo'rg'oshin va marganets",
+        "Ko'mir, azbest va tsement",
+        "Temir va alyuminiy changi"
+      ],
+      "x": "«Anorganik changlar orasida eng xavflisi kremniy ikki oksidi (SiO2) bo'lgan changlar»"
+    },
+    {
+      "q": "SiO2 miqdori 70 foizdan yuqori bo'lgan changning ruxsat etilgan miqdori qancha?",
+      "c": "1 mg/m3 miqdorida",
+      "w": [
+        "2 mg/m3 miqdorida",
+        "4 mg/m3 miqdorida",
+        "6 mg/m3 miqdorida"
+      ],
+      "x": "«SiO2 tarkibiga qarab ruxsat etilgan miqdorlar: 70 foizdan yuqori bo'lsa 1 mg/m3, 10–70 foiz bo'lsa 2 mg/m3, 2–10 foiz bo'lsa 4 mg/m3, 2 foizdan kam bo'lsa 6 mg/m3»"
+    },
+    {
+      "q": "Organik changlar qanday xavf belgilariga ega?",
+      "c": "Allergen (A) va fibrogen (F) ta'sir",
+      "w": [
+        "Portlash xavfi va elektr zaryadlanganlik",
+        "Radioaktivlik va eruvchanlik",
+        "Metallokoniozlar va silikatozlar"
+      ],
+      "x": "«Bu changlar tegishli xavf belgilariga ega: allergen (A) va fibrogen (F) ta'sir»"
+    },
+    {
+      "q": "Qaysi chang eng agressiv fibrogen chang hisoblanadi?",
+      "c": "Erkin kristall kremniy oksidi (kvars)",
+      "w": [
+        "Un va yog'och changi, tuk va jun",
+        "Metall changi: temir, alyuminiy va marganets",
+        "Tsement va ohak changlari"
+      ],
+      "x": "«Erkin kristall kremniy oksidi (kvars) eng agressiv fibrogen chang hisoblanadi»"
+    },
+    {
+      "q": "Dezintegratsiya aerozoli qanday hosil bo'ladi?",
+      "c": "Qattiq moddani maydalash, silliqlash va yo'nish natijasida",
+      "w": [
+        "Bug'larning sovishi va kondensatsiyasi (payvandlash, eritish) natijasida",
+        "Payvandlash va eritish natijasida",
+        "Kimyoviy tarkib va eruvchanlik o'zgarishi natijasida"
+      ],
+      "x": "«Dezintegratsiya aerozoli qattiq moddani maydalash, silliqlash va yo'nish natijasida»"
+    },
+    {
+      "q": "Kondensatsiya aerozoli nima uchun xavfli hisoblanadi?",
+      "c": "Juda mayda bo'lib, o'pkaning chuqur qismigacha yetadi",
+      "w": [
+        "Yirik zarrachalar yuqori nafas yo'llarida ushlanadi",
+        "Qattiq moddani maydalash natijasida hosil bo'ladi",
+        "Erkin kristall kremniy oksidi tutadi"
+      ],
+      "x": "«Kondensatsiya aerozoli juda mayda bo'lib, o'pkaning chuqur qismigacha yetadi»"
+    },
+    {
+      "q": "Qaysi o'lchamdagi zarrachalar o'pka alveolalarigacha yetib boradi?",
+      "c": "Eng xavfli mayda zarrachalar",
+      "w": [
+        "Yirik zarrachalar",
+        "10 mikrondan ortiq zarrachalar",
+        "Metall changi zarrachalari"
+      ],
+      "x": "«Eng xavfli mayda zarrachalar o'pka alveolalarigacha yetib boradi, yirik zarrachalar esa yuqori nafas yo'llarida ushlanadi»"
+    },
+    {
+      "q": "Chang ta'sirida nafas a'zolarining qaysi xos kasalliklari paydo bo'ladi?",
+      "c": "Bronxit, traxeit, faringit va pnevmokoniozlar",
+      "w": [
+        "Sug'al, follikulit, konyunktivit va pnevmoniya",
+        "Pnevmoniya, sil, saraton va shox parda yallig'lanishi",
+        "Sug'al, konyunktivit, pnevmoniya va sil"
+      ],
+      "x": "«bronxit, traxeit, faringit, burun shilliq qavatining gipertrofik yallig'lanishi va pnevmokoniozlar»"
+    },
+    {
+      "q": "II xavf sinfidagi moddalar uchun nazorat qanday o'tkaziladi?",
+      "c": "Oyda bir marta",
+      "w": [
+        "Kamida 10 kunda bir marta",
+        "Choraklikda bir marta",
+        "Xodim tibbiy ko'rikdan o'tganda bir marta"
+      ],
+      "x": "«I sinfda nazorat kamida 10 kunda bir marta, II sinfda oyda bir marta, III va IV sinflarda choraklikda bir marta o'tkaziladi»"
+    }
+  ],
+  "090": [
+    {
+      "q": "Havo tarkibidagi chang miqdorini aniqlashda amalda qaysi usul qo'llanadi?",
+      "c": "Tortish (gravimetrik) usuli",
+      "w": [
+        "Sanash usuli (A3-5 asbobi)",
+        "Lazer zarracha hisoblagichlari",
+        "Mikroskopik usul (okulyar chizg'ich)"
+      ],
+      "x": "«Amalda eng ko'p qo'llanadigan usul tortish (gravimetrik) usuli hisoblanadi»"
+    },
+    {
+      "q": "Ish joylari havosidagi chang miqdori qaysi birlikda aniqlanadi?",
+      "c": "mg/m3 birligida",
+      "w": [
+        "l/min birligida",
+        "mikron birligida",
+        "sm3 birligida"
+      ],
+      "x": "«Ish joylari havosidagi chang miqdori gigiyena tadqiqotlarida asosan mg/m3 birligida aniqlanadi»"
+    },
+    {
+      "q": "Sathida chang ushlab qolish uchun qaysi filtrlar ishlatiladi?",
+      "c": "AFA filtrlari",
+      "w": [
+        "Nazorat filtri",
+        "Allonj filtrlari",
+        "Aspirator filtri"
+      ],
+      "x": "«sanoat ishlab chiqargan elektr zaryadlangan matodan tayyorlangan AFA filtrlari»"
+    },
+    {
+      "q": "Changning miqdori qaysi formula bilan topiladi?",
+      "c": "X = (m2 − m1) · 1000 / V20",
+      "w": [
+        "V20 = V · K",
+        "X = (m2 + m1) · 1000 / V20",
+        "X = (m2 − m1) · V20 / 1000"
+      ],
+      "x": "«Changning miqdori X = (m2 − m1) · 1000 / V20 formulasi bilan topiladi»"
+    },
+    {
+      "q": "Hisoblash formulasida m1 nimani bildiradi?",
+      "c": "Namuna olinishidan oldingi filtr massasini",
+      "w": [
+        "Namuna olingandan keyingi massani",
+        "Filtrdan o'tkazilgan havo hajmini",
+        "Haroratga bog'liq tuzatish koeffitsientini"
+      ],
+      "x": "«bunda m1 namuna olinishidan oldingi filtr massasi (mg)»"
+    },
+    {
+      "q": "Havo hajmini normal sharoitga keltirish nima uchun zarur?",
+      "c": "Havo zichligi harorat va bosim bilan o'zgaradi",
+      "w": [
+        "Filtrning namlik tortishi va massasi o'zgarishi",
+        "Tizimdagi sizish va allonj qismida chang cho'kishi",
+        "Tarozi xatosi va namuna olish vaqtining qisqaligi"
+      ],
+      "x": "«chunki havo zichligi harorat va bosim bilan o'zgaradi»"
+    },
+    {
+      "q": "Fibrogen ta'sirli moddalar uchun bir nuqtada namuna olishning umumiy vaqti qancha?",
+      "c": "30 daqiqa",
+      "w": [
+        "15 daqiqa",
+        "3–5 daqiqa",
+        "5–10 daqiqa"
+      ],
+      "x": "«Fibrogen ta'sirli moddalar uchun bir nuqtada namuna olishning umumiy vaqti 30 daqiqa»"
+    },
+    {
+      "q": "Sanash usuli nimani aniqlaydi?",
+      "c": "1 sm3 havodagi chang zarrachalari sonini",
+      "w": [
+        "Zarrachalar o'lchamini okulyar chizg'ich bilan aniqlaydi",
+        "Filtrda ushlangan chang massasini analitik tarozida aniqlaydi",
+        "Havo hajmini reometr yordamida normal sharoitga keltiradi"
+      ],
+      "x": "«u 1 sm3 havodagi chang zarrachalari sonini maxsus kameralarda yoki A3-5 asbobi yordamida aniqlaydi»"
+    },
+    {
+      "q": "Sanash usuli nima sababdan amalda juda kam qo'llanadi?",
+      "c": "Natijani baholash uchun me'yor yo'q",
+      "w": [
+        "Havo hajmi normal sharoitga keltirilmaydi",
+        "Namuna faqat nafas olish zonasidan olinadi",
+        "Chang zarrachalari filtrda ushlanib qoladi"
+      ],
+      "x": "«Sababi olingan natijani baholash uchun tasdiqlangan me'yor yo'q»"
+    },
+    {
+      "q": "Zamonaviy optik asboblar qaysi usul natijalariga ko'ra kalibrovka qilinadi?",
+      "c": "Gravimetrik (tortish) usuli",
+      "w": [
+        "Sanash usuli (maxsus kameralar)",
+        "Nefelometrik va optik usul",
+        "Aseton bug'i usuli"
+      ],
+      "x": "«ammo gravimetrik usul bilan kalibrovka qilinishi shart, chunki me'yor tortish usuli natijalariga asoslangan»"
+    }
+  ]
+}

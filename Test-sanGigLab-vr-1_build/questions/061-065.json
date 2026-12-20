@@ -1,0 +1,542 @@
+{
+  "061": [
+    {
+      "q": "Qattiq suv deganda qanday suv tushuniladi?",
+      "c": "Kalsiy va magniy tuzlariga boy suv",
+      "w": [
+        "Sulfatlar va xloridlarga boy suv",
+        "Quruq qoldig'i juda kam suv",
+        "Oqsil va sabzavotlar qattiqlashgan suv"
+      ],
+      "x": "«Qattiq suv deganda kalsiy va magniy tuzlariga boy suv tushuniladi.»"
+    },
+    {
+      "q": "Suv qattiqligi qaysi usulda aniqlanadi?",
+      "c": "Kompleksonometrik titrlash usulida",
+      "w": [
+        "Ion almashinuvchi qurilma usulida",
+        "Teskari osmos qurilmasi usulida",
+        "Reagentli yumshatish usulida"
+      ],
+      "x": "«Qattiqlik mEkv/dm3 da ifodalanadi va kompleksonometrik titrlash bilan aniqlanadi.»"
+    },
+    {
+      "q": "Ichimlik suvida umumiy qattiqlik chegarasi qancha?",
+      "c": "7 (10) mEkv/dm3",
+      "w": [
+        "1000 (1500) mg/dm3",
+        "500 (400) mg/dm3",
+        "1500 (1000) mg/dm3"
+      ],
+      "x": "«Ichimlik suvida umumiy qattiqlik 7 (10) mEkv/dm3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Kalsiy va magniy tuzlarining ortiqcha miqdori siydik tarkibiga o'tib, nimaga sharoit yaratadi?",
+      "c": "Kristallar va toshlar hosil bo'lishiga",
+      "w": [
+        "Sovunning yaxshi ko'pirishiga",
+        "Chanqoqni yaxshi qondirishga",
+        "Oqsil va sabzavotlarning yaxshi pishishiga"
+      ],
+      "x": "«Kalsiy va magniy tuzlarining ortiqcha miqdori siydik tarkibiga o'tadi va kristallar, keyinchalik toshlar hosil bo'lishiga sharoit yaratadi»"
+    },
+    {
+      "q": "Sulfatlar qancha miqdordan yuqori bo'lsa, suvning ta'mi achchiq bo'ladi?",
+      "c": "400 (500) mg/dm3",
+      "w": [
+        "400 (1000) mg/dm3",
+        "500 (1500) mg/dm3",
+        "1000 (400) mg/dm3"
+      ],
+      "x": "«Sulfatlar 400 (500) mg/dm3 dan yuqori bo'lsa, suvning ta'mi achchiq bo'ladi»"
+    },
+    {
+      "q": "Quruq qoldiq 1000 (1500) mg/dm3 dan oshganda suv qanday xususiyatga ega bo'ladi?",
+      "c": "Chanqoqni qondirmaydi va tuz muvozanatiga ta'sir qiladi",
+      "w": [
+        "Ta'mi achchiq bo'lib, hazm qilish yomonlashadi",
+        "Sovunni yomon ko'pirtiradi va dermatitni kuchaytiradi",
+        "Qatlam hosil qilib, issiqlik uzatishni kamaytiradi"
+      ],
+      "x": "«Quruq qoldiq 1000 (1500) mg/dm3 dan oshganda suv chanqoqni qondirmaydi va tuz muvozanatiga ta'sir qiladi»"
+    },
+    {
+      "q": "Qattiq suv teri yuzasida nimani qoldiradi?",
+      "c": "Erimaydigan kalsiy sovunlarini",
+      "w": [
+        "Kristallar va toshlarni",
+        "Qatlam ichidagi bakteriyalarni",
+        "Magniy sulfat va xloridlarni"
+      ],
+      "x": "«Qattiq suv sovunni yomon ko'pirtiradi va teri yuzasida erimaydigan kalsiy sovunlari qoldiradi.»"
+    },
+    {
+      "q": "Isitish jihozlarida hosil bo'ladigan qatlam qanday oqibatlarga olib keladi?",
+      "c": "Issiqlik uzatishni kamaytiradi, ish muddatini qisqartiradi va energiya sarfini oshiradi",
+      "w": [
+        "Issiqlik uzatishni oshiradi, ish muddatini uzaytiradi va energiya sarfini kamaytiradi",
+        "Suvning ta'mini yaxshilaydi, bakteriyalarni yo'qotadi va cho'kmalarni kamaytiradi",
+        "Suvni yumshatadi, jihozni toza saqlaydi va issiqlik uzatishni tezlashtiradi"
+      ],
+      "x": "«Qatlam issiqlik uzatishni kamaytiradi, jihozning ish muddatini qisqartiradi va energiya sarfini oshiradi.»"
+    },
+    {
+      "q": "Qattiqlikni kamaytirishning qaysi usullari qo'llanadi?",
+      "c": "Reagentli yumshatish, ion almashinuvi, membranali va termik usullar",
+      "w": [
+        "Qaynatish, tindirish, filtrlash va ko'p suyuqlik ichish usullari",
+        "Titrlash, parallel tahlillar, nazorat namunalari va kalibrlash usullari",
+        "Reaktivlar sifatini, indikator tozaligini va jihozlarni tekshirish usullari"
+      ],
+      "x": "«Qattiqlik kamaytirish usullari: reagentli yumshatish (ohak, soda), ion almashinuvi, membranali usullar (teskari osmos) va termik usul.»"
+    },
+    {
+      "q": "Yumshatilgan suv tarkibi nima sababdan qayta tahlil qilinadi?",
+      "c": "Juda yumshoq suv ham mineral tarkibi kamligi sababli noqulay",
+      "w": [
+        "Qattiq suv ohaktosh va gips qatlamlarida hosil bo'lgani sababli",
+        "Quduq va buloq suvlari tozalanmasdan ishlatilgani sababli",
+        "Qattiqlik 7 mEkv/dm3 dan oshib ketgani sababli"
+      ],
+      "x": "«chunki juda yumshoq suv ham mineral tarkibi kamligi sababli noqulay»"
+    }
+  ],
+  "062": [
+    {
+      "q": "Ichimlik suvida xloridlar qancha bo'lishi kerak?",
+      "c": "250 (350) mg/dm3",
+      "w": [
+        "1000 (350) mg/dm3",
+        "200–300 mg/dm3",
+        "350 (250) mg/dm3"
+      ],
+      "x": "«ularning miqdori ichimlik suvida 250 (350) mg/dm3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Xloridlar suvga qaysi yo'llar bilan tushadi?",
+      "c": "Tog' jinslari erishi, dengiz suvlari va sanoat oqovalari orqali",
+      "w": [
+        "Teskari osmos, elektrodializ va distillyatsiya jarayonlari orqali",
+        "Koagulyatsiya, filtrlash va titrlash usullari orqali",
+        "Korroziya, quvurlar shikastlanishi va nasoslar ishlashi orqali"
+      ],
+      "x": "«Xloridlar suvga tog' jinslarining erishi, dengiz va sho'r ko'llar suvlarining aralashuvi, sanoat va maishiy oqovalar»"
+    },
+    {
+      "q": "Xlorid ioni organizmda qanday vazifani bajaradi?",
+      "c": "Suv-tuz muvozanatini, osmotik bosimni va xlorid kislotani ta'minlaydi",
+      "w": [
+        "Qon bosimini ko'taradi, shishlarni kuchaytiradi va yurakni zo'riqtiradi",
+        "Buyraklarga yuklamani oshirib, tuzni siydik orqali chiqaradi",
+        "Ishtahani pasaytirib, chanqoqni qondirmaydi va ichakni bezovta qiladi"
+      ],
+      "x": "«Xlorid ioni organizmda suv-tuz muvozanatini, osmotik bosimni va oshqozon shirasi tarkibidagi xlorid kislotani ta'minlaydi»"
+    },
+    {
+      "q": "Xloridlar va natriy ko'p bo'lgan suvni uzoq vaqt ichish nimaga yordam berishi mumkin?",
+      "c": "Qon bosimi ko'tarilishiga, shishlarga va yurak faoliyati og'irlashishiga",
+      "w": [
+        "Siydik tarkibining o'zgarishiga va tosh hosil bo'lishining kamayishiga",
+        "Ishtahaning oshishiga, hazm qilishning yaxshilanishiga va ichak faoliyatining kuchayishiga",
+        "Tuproq sho'rlanishining kamayishiga va hosildorlikning oshishiga"
+      ],
+      "x": "«Xloridlar va natriy ko'p bo'lgan suvni uzoq vaqt ichish qon bosimining ko'tarilishiga, shishlarga va yurak faoliyatining og'irlashishiga yordam berishi mumkin»"
+    },
+    {
+      "q": "Buyrak kasalligi bor odamlarda xloridli suv qanday oqibatga olib keladi?",
+      "c": "Tuz va suvni ushlab qolish ko'payib, shishlar va qon bosimi ortadi",
+      "w": [
+        "Tuz va suv siydik bilan chiqib ketib, qon bosimi pasayadi",
+        "Siydik tarkibi o'zgarmay, siydik-tosh kasalligi xavfi yo'qoladi",
+        "Ishtaha pasayib, ichak faoliyati buziladi va shishlar kamayadi"
+      ],
+      "x": "«Buyrak kasalligi bor odamlarda tuz va suvni ushlab qolish ko'proq bo'lib, shishlar va qon bosimi ortishiga olib keladi»"
+    },
+    {
+      "q": "Natriy xloridda ta'm sezilishi chegarasi qancha atrofida bo'ladi?",
+      "c": "Taxminan 200–300 mg/dm3",
+      "w": [
+        "Taxminan 1000 mg/dm3 atrofida",
+        "Taxminan 10 mg/dm3 atrofida",
+        "Taxminan 350 mg/dm3 gacha"
+      ],
+      "x": "«Ta'm sezilishi chegarasi natriy xloridda taxminan 200–300 mg/dm3 atrofida bo'lgani sababli»"
+    },
+    {
+      "q": "Xloridlar suv ta'minoti tizimiga qanday ta'sir qiladi?",
+      "c": "Korroziyani tezlashtiradi, quvurlar va nasoslarni shikastlaydi",
+      "w": [
+        "Metallarning suvga o'tishini kamaytiradi va quvurlarni saqlaydi",
+        "Ikkilamchi ifloslanish xavfini kamaytirib, xizmat muddatini uzaytiradi",
+        "Isitish jihozlarida qatlam hosil bo'lishini to'xtatadi"
+      ],
+      "x": "«Xloridlar korroziyani tezlashtiradi: quvurlar, nasoslar va isitish jihozlari shikastlanadi»"
+    },
+    {
+      "q": "Xloridlar 10 mg/dm3 dan ko'p bo'lganda qanday aniqlanadi?",
+      "c": "Kumush nitrat bilan, kaliy xromat indikatorida titrlanadi",
+      "w": [
+        "Simob nitrat va difenilkarbazon indikatori bilan titrlanadi",
+        "Aluminiy gidroksidi bilan filtrlab, bo'sh tajriba bajariladi",
+        "Teskari osmos va elektrodializ yordamida hisoblanadi"
+      ],
+      "x": "«Xloridlar 10 mg/dm3 dan ko'p bo'lganda kumush nitrat bilan, kaliy xromat indikatori ishtirokida titrlanadi»"
+    },
+    {
+      "q": "Mor usulida titrlash oxirida nima paydo bo'ladi?",
+      "c": "Kumush xromatning g'isht-qizil cho'kmasi",
+      "w": [
+        "Kumush gidroksidining oq cho'kmasi",
+        "Aluminiy gidroksidining rangsiz cho'kmasi",
+        "Bromid va yodidlarning cho'kmasi"
+      ],
+      "x": "«Titrlash oxirida kumush xromatning g'isht-qizil cho'kmasi paydo bo'ladi.»"
+    },
+    {
+      "q": "Kuchli ishqoriy muhitda xloridlarni aniqlashda nima sodir bo'ladi?",
+      "c": "Kumush gidroksidi cho'kadi",
+      "w": [
+        "Kumush xromat parchalanadi",
+        "Bromidlar kumush bilan cho'kma beradi",
+        "Indikator rangi bilib bo'lmaydigan bo'ladi"
+      ],
+      "x": "«kislotali muhitda xromat parchalanadi, kuchli ishqoriy muhitda esa kumush gidroksidi cho'kadi»"
+    },
+    {
+      "q": "Xloridlarni kamaytirish uchun qaysi usullar qo'llanadi?",
+      "c": "Teskari osmos va elektrodializ",
+      "w": [
+        "Oddiy koagulyatsiya va filtrlash",
+        "Titrlash va bo'sh tajriba bajarish",
+        "Konservant qo'shish va idish chayish"
+      ],
+      "x": "«Buning uchun teskari osmos, elektrodializ, distillyatsiya yoki kam sho'r suv bilan aralashtirish usullari qo'llanadi.»"
+    }
+  ],
+  "063": [
+    {
+      "q": "Ammoniy azotining ko'p bo'lishi nimadan dalolat beradi?",
+      "c": "Yaqinda bo'lgan fekal yoki organik ifloslanishdan",
+      "w": [
+        "Eski ifloslanish va suvning o'zini tozalaganidan",
+        "Chuqur qatlamlarda kislorod yetishmasligidan",
+        "Nitratlar ko'pligi va jarayon tugaganidan"
+      ],
+      "x": "«Suvda ammoniy azoti miqdorining yuqori bo'lishi yaqinda sodir bo'lgan fekal yoki organik ifloslanishdan»"
+    },
+    {
+      "q": "Ichimlik suvida ammoniy qanchagacha ruxsat etiladi?",
+      "c": "2,0 mg/dm3",
+      "w": [
+        "3,0 mg/dm3",
+        "45 mg/dm3",
+        "0,8–1,2 mg/dm3"
+      ],
+      "x": "«Ichimlik suvida ammoniy 2,0 mg/dm3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Suvdagi organik azot chirish jarayonida qanday ketma-ketlikda aylanadi?",
+      "c": "Ammiak va ammoniyga, so'ng nitritlarga, oxirida nitratlarga",
+      "w": [
+        "Nitratlarga, so'ng nitritlarga, oxirida ammiak va ammoniyga",
+        "Nitritlarga, so'ng ammiak va ammoniyga, oxirida nitratlarga",
+        "Ammoniyga, so'ng nitratlarga, oxirida nitritlarga"
+      ],
+      "x": "«Suvdagi organik azot chirish jarayonida avval ammiak va ammoniy ioniga, so'ng nitritlarga va oxirida nitratlarga aylanadi»"
+    },
+    {
+      "q": "Ammoniy ko'p, nitrit va nitrat kam bo'lsa, ifloslanish qanday baholanadi?",
+      "c": "Ifloslanish yangi deb baholanadi",
+      "w": [
+        "Ifloslanish eski deb baholanadi",
+        "Jarayon tugagan deb baholanadi",
+        "Suv o'zini tozalagan deb baholanadi"
+      ],
+      "x": "«ammoniy ko'p, nitrit va nitrat kam bo'lsa, ifloslanish yangi»"
+    },
+    {
+      "q": "Ammoniy xlor bilan reaksiyaga kirishib, nima hosil qiladi?",
+      "c": "Sekin ta'sir qiluvchi xloraminlar",
+      "w": [
+        "Kuchsiz ta'sir qiluvchi nitritlar",
+        "Erkin xlorni oshiruvchi nitratlar",
+        "Aralashmalarni ajratuvchi segnet tuzlari"
+      ],
+      "x": "«Xloraminlar bog'langan xlorni tashkil etadi, ular sekin ta'sir qiladi va kuchsiz zararsizlantiruvchi»"
+    },
+    {
+      "q": "Bog'langan xlor miqdori qancha bo'lishi kerak?",
+      "c": "0,8–1,2 mg/dm3",
+      "w": [
+        "0,8–3,0 mg/dm3",
+        "1,2–2,0 mg/dm3",
+        "1,2–45 mg/dm3"
+      ],
+      "x": "«Bog'langan xlor miqdori 0,8–1,2 mg/dm3 oralig'ida bo'lishi kerak»"
+    },
+    {
+      "q": "Ammoniy azoti qaysi usulda aniqlanadi?",
+      "c": "Nessler reaktivi bilan fotometrik usulda",
+      "w": [
+        "Segnet tuzi bilan cho'ktirish usulida",
+        "Sulfat kislota bilan konservatsiya usulida",
+        "Ammoniy xlorid bilan kalibrovka usulida"
+      ],
+      "x": "«Ammoniy azoti fotometrik usulda, ya'ni Nessler reaktivi bilan aniqlanadi»"
+    },
+    {
+      "q": "Kalsiy va magniy tuzlari ammoniyni aniqlashga xalaqit bermasligi uchun nima qo'shiladi?",
+      "c": "Segnet tuzi eritmasi",
+      "w": [
+        "Sulfat kislota eritmasi",
+        "Natriy tiosulfat eritmasi",
+        "Ammoniy xlorid eritmasi"
+      ],
+      "x": "«Kalsiy va magniy tuzlari reaktiv bilan cho'kma beradi, shuning uchun segnet tuzi qo'shiladi.»"
+    },
+    {
+      "q": "Ammoniyni aniqlash uchun namuna qachon tahlil qilinishi kerak?",
+      "c": "Namuna olingan kunning o'zida",
+      "w": [
+        "Xlorlashdan oldin va takroriy tahlildan keyin",
+        "Parallel tahlillar o'tkazilgandan so'ng",
+        "Tozalangan suv aholiga berilgandan keyin"
+      ],
+      "x": "«Ammoniyni aniqlash uchun namuna olingan kunning o'zida tahlil qilinishi kerak»"
+    },
+    {
+      "q": "Saqlash zarur bo'lsa, ammoniy namunasi qaysi modda bilan konservatsiya qilinadi?",
+      "c": "Sulfat kislota bilan, 4 °C haroratda saqlanadi",
+      "w": [
+        "Natriy tiosulfat bilan, 4 °C haroratda saqlanadi",
+        "Segnet tuzi bilan, 4 °C haroratda saqlanadi",
+        "Nessler reaktivi bilan, 4 °C haroratda saqlanadi"
+      ],
+      "x": "«Saqlash zarur bo'lsa, namuna sulfat kislota bilan konservatsiya qilinadi va 4 °C haroratda saqlanadi»"
+    },
+    {
+      "q": "Markazlashmagan ta'minotda ammoniy ko'pincha nima tufayli oshadi?",
+      "c": "Hojatxona, go'ng va chiqindi joylariga yaqinlik tufayli",
+      "w": [
+        "Quduq atrofi muhofaza zonasi bilan o'ralgani tufayli",
+        "Suv sifati davriy tekshirilgani tufayli",
+        "Quduq tozalanib, zararsizlantirilgani tufayli"
+      ],
+      "x": "«ammoniy ko'pincha hojatxona, go'ng va chiqindi joylariga yaqinlik tufayli oshadi»"
+    }
+  ],
+  "064": [
+    {
+      "q": "O'zDSt 950-2011 amal qilish doirasi qaysi tizimlar bilan chegaralangan?",
+      "c": "Markazlashtirilgan xo'jalik-ichimlik suv ta'minoti tizimlari",
+      "w": [
+        "Idishda sotiladigan suv va mineral suvlar tizimlari",
+        "Quduq, buloq va suv olish joylari tizimlari",
+        "Sanitariya muhofazasi zonalari va suv tayyorlash tizimlari"
+      ],
+      "x": "«uning amal qilish doirasi markazlashtirilgan xo'jalik-ichimlik suv ta'minoti tizimlari bilan chegaralangan»"
+    },
+    {
+      "q": "O'zDSt 950-2011 doirasiga qanday aralash tizimlar kiradi?",
+      "c": "Ichimlik va texnik suv beradigan markazlashtirilgan tizimlar",
+      "w": [
+        "Quduq va buloq suvini tanlaydigan markazlashmagan tizimlar",
+        "Idishda sotiladigan suv va mineral suv beradigan tizimlar",
+        "Suv manbalarini sinflaydigan sanitariya muhofazasi tizimlari"
+      ],
+      "x": "«ichimlik va texnik maqsadlar uchun suv beradigan markazlashtirilgan tizimlar ham kiradi»"
+    },
+    {
+      "q": "Markazlashmagan ta'minot, ya'ni quduq va buloq uchun qanday qoidalar amal qiladi?",
+      "c": "Alohida sanitariya qoidalari",
+      "w": [
+        "Markazlashtirilgan tizim qoidalari",
+        "Texnik suv bo'yicha qoidalar",
+        "Namuna olish bo'yicha umumiy qoidalar"
+      ],
+      "x": "«Bunday ta'minot uchun alohida sanitariya qoidalari amal qiladi»"
+    },
+    {
+      "q": "Ichimlik suvi nazorati qaysi joylarda olib boriladi?",
+      "c": "Tozalash inshootidan keyin va tarmoqda",
+      "w": [
+        "Quduqda, buloqda va idishda sotiladigan suvda",
+        "Laboratoriyada, sanitariya xizmatida va jurnalda",
+        "Tashkilotda, jurnalda va bayonnomada"
+      ],
+      "x": "«tozalash inshootidan keyin va tarmoqda olib boriladi»"
+    },
+    {
+      "q": "O'zDSt 950-2011 qachon o'z kuchini yo'qotgan deb e'lon qilingan?",
+      "c": "2021-yil 18-fevralda",
+      "w": [
+        "2011-yil 18-fevralda",
+        "2024-yil 18-fevralda",
+        "2006-yil 18-fevralda"
+      ],
+      "x": "«O'zDSt 950-2011 2021-yil 18-fevralda o'z kuchini yo'qotgan deb e'lon qilingan»"
+    },
+    {
+      "q": "Joriy amaliyotda ichimlik suvi uchun qaysi hujjat qo'llanadi?",
+      "c": "O'zMSt 133:2024",
+      "w": [
+        "O'zMSt 134:2024",
+        "SanQvaN 0200-06",
+        "GOST 31862-2012"
+      ],
+      "x": "«Joriy amaliyotda ichimlik suvi uchun O'zMSt 133:2024 qo'llanadi»"
+    },
+    {
+      "q": "Suv manbalari qaysi hujjat bo'yicha sinflanadi?",
+      "c": "O'zMSt 134:2024",
+      "w": [
+        "O'zMSt 133:2024",
+        "SanQvaN 0211-06",
+        "SanPiN 0182-05"
+      ],
+      "x": "«suv manbalari esa O'zMSt 134:2024 bo'yicha sinflanadi»"
+    },
+    {
+      "q": "O'zMSt 133:2024 bo'yicha qoldiq xlor qancha bo'lishi kerak?",
+      "c": "0,2–0,5 mg/dm3",
+      "w": [
+        "0,3–0,5 mg/dm3",
+        "0,2–3 mg/dm3",
+        "0,5–100 mg/dm3"
+      ],
+      "x": "«qoldiq xlor 0,2–0,5 mg/dm3 bo'lishi kerak»"
+    },
+    {
+      "q": "Mikrobiologik tahlil uchun namuna olishda kamida qancha hajm talab qilinadi?",
+      "c": "Kamida 500 sm3 hajm",
+      "w": [
+        "Kamida 100 sm3 hajm",
+        "Kamida 200 sm3 hajm",
+        "Kamida 10 sm3 hajm"
+      ],
+      "x": "«mikrobiologik tahlil uchun kamida 500 sm3 hajm»"
+    },
+    {
+      "q": "Qoldiq xlor qanchalik tez-tez o'lchanadi?",
+      "c": "Soatiga kamida bir marta",
+      "w": [
+        "Oyiga kamida ikki marta",
+        "Oyiga kamida bir marta",
+        "Reja bo'yicha bir marta"
+      ],
+      "x": "«Qoldiq xlor soatiga kamida bir marta o'lchanadi»"
+    }
+  ],
+  "065": [
+    {
+      "q": "Suv omborlari suvining organoleptik ko'rsatkichlariga nimalar kiradi?",
+      "c": "Muallaq moddalar, suzuvchi qo'shimchalar, rang, hid, harorat, pH va minerallashuv",
+      "w": [
+        "Muallaq moddalar, kislorod rejimi, BPK, KPK, termotolerant koliform bakteriyalar",
+        "Suzuvchi qo'shimchalar, rang, hid, kolifaglar, umumiy koliform bakteriyalar, BPK",
+        "Rang, hid, harorat, kislorod, BPK, KPK, kolifaglar va koliform bakteriyalar"
+      ],
+      "x": "«Suv omborlari suvining organoleptik ko'rsatkichlariga muallaq moddalar, suzuvchi qo'shimchalar, rang, hid, harorat, pH va minerallashuv kiradi»"
+    },
+    {
+      "q": "Birinchi toifa suv havzalari qaysi maqsadlarda foydalaniladi?",
+      "c": "Ichimlik va xo'jalik maqsadlarida",
+      "w": [
+        "Madaniy-maishiy va dam olish maqsadlarida",
+        "Oqova suv tashlash va ish olib borish maqsadlarida",
+        "Neft mahsulotlari va yog'lar tashish maqsadlarida"
+      ],
+      "x": "«birinchi toifa ichimlik va xo'jalik maqsadlarida foydalaniladigan»"
+    },
+    {
+      "q": "Kontrol kesimda muallaq moddalar birinchi toifa uchun qanchadan ko'p oshmasligi kerak?",
+      "c": "0,25 mg/dm3",
+      "w": [
+        "0,75 mg/dm3",
+        "30 mg/dm3",
+        "0,2 mg/dm3"
+      ],
+      "x": "«birinchi toifa uchun 0,25 mg/dm3 dan»"
+    },
+    {
+      "q": "Suv yuzasida nimalar aniqlanmasligi kerak?",
+      "c": "Neft mahsulotlari, moylar va yog'lar pardasi",
+      "w": [
+        "Kolifaglar, koliform bakteriyalar va ichak infeksiyalari",
+        "Xloridlar, sulfatlar va minerallashuv qatlamlari",
+        "Muallaq moddalar, kislorod va suvo'tlar to'plamlari"
+      ],
+      "x": "«Suv yuzasida neft mahsulotlari, moylar, yog'lar pardasi va boshqa qo'shimchalar to'plamlari aniqlanmasligi kerak»"
+    },
+    {
+      "q": "Birinchi toifada rang qancha balandlikdagi ustunda aniqlanmasligi kerak?",
+      "c": "20 sm li ustunda",
+      "w": [
+        "10 sm li ustunda",
+        "30 sm li ustunda",
+        "5 sm li ustunda"
+      ],
+      "x": "«birinchi toifada rang 20 sm li ustunda»"
+    },
+    {
+      "q": "Suv rangi qaysi omillar ta'siridan paydo bo'ladi?",
+      "c": "Gumus moddalari, suvo'tlar, temir birikmalari va oqova suvlar",
+      "w": [
+        "Neft mahsulotlari, fenollar va organik moddalar chirishi",
+        "Oqova suv tashlanishi, issiq oqovalar va harorat o'zgarishi",
+        "Erigan kislorod, BPK va KPK ko'rsatkichlari"
+      ],
+      "x": "«Rang gumus moddalari, suvo'tlar, temir birikmalari va oqova suvlar ta'siridan paydo bo'ladi»"
+    },
+    {
+      "q": "Suv hidi qanday intensivlikdan ortiq bo'lmasligi kerak?",
+      "c": "2 balldan",
+      "w": [
+        "5 balldan",
+        "3 balldan",
+        "4 balldan"
+      ],
+      "x": "«Suv hidi 2 balldan ortiq intensivlikda bo'lmasligi kerak»"
+    },
+    {
+      "q": "Yozgi harorat so'nggi 10 yildagi eng issiq oyning o'rtacha oylik haroratidan qanchadan ortiq oshmasligi kerak?",
+      "c": "3 °C dan ortiq",
+      "w": [
+        "10 °C dan ortiq",
+        "4 °C dan ortiq",
+        "20 °C dan ortiq"
+      ],
+      "x": "«suvning yozgi harorati so'nggi 10 yildagi eng issiq oyning o'rtacha oylik haroratidan 3 °C dan ortiq oshmasligi kerak»"
+    },
+    {
+      "q": "Yuqori harorat suv havzasiga qanday ta'sir qiladi?",
+      "c": "Suvo'tlar ko'payishiga va kislorod kamayishiga sabab bo'ladi",
+      "w": [
+        "Suvo'tlar kamayishiga va kislorod ko'payishiga sabab bo'ladi",
+        "Muallaq moddalar ko'payishiga va pH kamayishiga sabab bo'ladi",
+        "Minerallashuv ko'payishiga va hid kamayishiga sabab bo'ladi"
+      ],
+      "x": "«Yuqori harorat suvo'tlar ko'payishiga (gullash) va kislorod kamayishiga sabab bo'ladi.»"
+    },
+    {
+      "q": "Suvning pH qiymati qaysi oraliqdan chiqmasligi kerak?",
+      "c": "6,5–8,5 oralig'idan",
+      "w": [
+        "0,25–0,75 oralig'idan",
+        "3–6 oralig'idan",
+        "15–30 oralig'idan"
+      ],
+      "x": "«Suvning pH qiymati 6,5–8,5 oralig'idan chiqmasligi kerak»"
+    },
+    {
+      "q": "Erigan kislorod kamida qancha bo'lishi kerak?",
+      "c": "4 mg/dm3",
+      "w": [
+        "3 mg/dm3",
+        "6 mg/dm3",
+        "15 mg/dm3"
+      ],
+      "x": "«Erigan kislorod yilning istalgan davrida, soat 12 gacha olingan namunada, kamida 4 mg/dm3 bo'lishi kerak»"
+    }
+  ]
+}

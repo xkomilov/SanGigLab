@@ -1,0 +1,542 @@
+{
+  "116": [
+    {
+      "q": "Akkreditatsiya nima?",
+      "c": "mustaqil organ tomonidan laboratoriya muayyan sinovlar sohasida vakolatli ekanligini tasdiqlash",
+      "w": [
+        "laboratoriya jihozlarini kalibrlash va qiyoslash guvohnomalarini rasmiylashtirish",
+        "sinov natijalari sifatini shifrlangan namunalar yordamida laboratoriyada eksperimental tekshirish",
+        "laboratoriya xodimlarining malaka oshirish va attestatsiya yozuvlarini yuritish"
+      ],
+      "x": "«mustaqil organ tomonidan laboratoriya muayyan sinovlar sohasida vakolatli ekanligini tasdiqlash»"
+    },
+    {
+      "q": "Sinov laboratoriyasi qancha muddatga akkreditatsiya qilinishi mumkin?",
+      "c": "besh yildan oshmaydigan muddatga",
+      "w": [
+        "bir yildan oshmaydigan muddatga",
+        "olti oydan oshmaydigan muddatga",
+        "bir necha oydan oshmaydigan muddatga"
+      ],
+      "x": "«besh yildan oshmaydigan muddatga akkreditatsiya qilinishi mumkin»"
+    },
+    {
+      "q": "O'zbekistonda sinov laboratoriyalarini akkreditatsiya qilish qaysi organ tomonidan amalga oshiriladi?",
+      "c": "O'zbekiston akkreditatsiya markazi",
+      "w": [
+        "Markaziy akkreditatsiya organi",
+        "sanitariya-epidemiologiya xizmati markazi",
+        "Vazirlar Mahkamasi qarori"
+      ],
+      "x": "«O'zbekiston akkreditatsiya markazi tomonidan amalga oshiriladi»"
+    },
+    {
+      "q": "Laboratoriya vakolatliligining asosiy me'zoni nima?",
+      "c": "sinov va kalibrlash laboratoriyalari kompetentligiga qo'yiladigan umumiy talablar",
+      "w": [
+        "akkreditatsiya sohasini kengaytirish bo'yicha uslubiy tavsiyalar va hujjatlar",
+        "muvofiqlikni baholash organlarini akkreditatsiya qilish nizomi",
+        "laboratoriya pasportida berilgan sana va ro'yxat raqami"
+      ],
+      "x": "«sinov va kalibrlash laboratoriyalari kompetentligiga qo'yiladigan umumiy talablar»"
+    },
+    {
+      "q": "Akkreditatsiya attestatida qaysi ma'lumotlar yoziladi?",
+      "c": "berilgan sana, ro'yxat raqami va amal qilish muddati",
+      "w": [
+        "xodimlarning malaka oshirish va attestatsiya yozuvlari",
+        "jihozlarning kalibrlash guvohnomalari va davriyligi",
+        "binolar va o'lchov vositalari haqidagi ma'lumotlar"
+      ],
+      "x": "«Attestatda berilgan sana, ro'yxat raqami va amal qilish muddati»"
+    },
+    {
+      "q": "Attestat muddati tugagach laboratoriya nima qiladi?",
+      "c": "qayta akkreditatsiya uchun ariza topshiradi",
+      "w": [
+        "akkreditatsiya sohasini kengaytirishga kirishadi",
+        "ichki audit natijalarini rahbariyatga yuboradi",
+        "yangi sinov turini attestatga qo'shadi"
+      ],
+      "x": "«Muddat tugagach laboratoriya qayta akkreditatsiya uchun ariza topshiradi»"
+    },
+    {
+      "q": "Qayta akkreditatsiya muddatidan kechiksa, laboratoriya nimadan mahrum bo'lishi mumkin?",
+      "c": "o'z sohasi bo'yicha rasmiy natijalar berish huquqidan",
+      "w": [
+        "attestat muddatini akkreditatsiya organi o'zi aniqlash huquqidan",
+        "yangi usullarni validatsiyalash imkoniyatidan",
+        "reyestrga kiritilgan ro'yxat raqamidan"
+      ],
+      "x": "«laboratoriya o'z sohasi bo'yicha rasmiy natijalar berish huquqini yo'qotishi mumkin»"
+    },
+    {
+      "q": "Yangi sinov turini qo'shish uchun nima talab qilinadi?",
+      "c": "sohani kengaytirish",
+      "w": [
+        "qayta akkreditatsiya",
+        "ichki auditni o'tkazish",
+        "jihozlarni kalibrlash"
+      ],
+      "x": "«Yangi sinov turi qo'shish uchun sohani kengaytirish talab qilinadi»"
+    },
+    {
+      "q": "Laboratoriyada akkreditatsiya muddatini kuzatish uchun nima yuritiladi?",
+      "c": "maxsus jurnal",
+      "w": [
+        "laboratoriya pasporti",
+        "ichki audit dalolatnomasi",
+        "jihozlar kalibrlash guvohnomasi"
+      ],
+      "x": "«Laboratoriyada akkreditatsiya muddatini kuzatish uchun maxsus jurnal yuritiladi»"
+    },
+    {
+      "q": "Muddatni kuzatish jurnali qanday davriylikda ko'rib chiqiladi?",
+      "c": "har chorakda",
+      "w": [
+        "besh yildan keyin",
+        "bir necha oy oldin",
+        "attestat tugagach"
+      ],
+      "x": "«Jurnal sifat bo'yicha mas'ul shaxs tomonidan har chorakda ko'rib chiqiladi»"
+    },
+    {
+      "q": "Qayta akkreditatsiya tayyorgarligi muddat tugashiga qancha qolganda ish rejasiga kiritiladi?",
+      "c": "olti oy qolganda",
+      "w": [
+        "besh yil qolganda",
+        "bir yil qolganda",
+        "bir oy qolganda"
+      ],
+      "x": "«Muddat tugashiga olti oy qolganda qayta akkreditatsiya tayyorgarligi ish rejasiga kiritiladi»"
+    }
+  ],
+  "117": [
+    {
+      "q": "Akkreditatsiyalangan laboratoriya ustidan inspeksion nazorat nima?",
+      "c": "akkreditatsiya organi tomonidan o'tkaziladigan tekshiruv",
+      "w": [
+        "laboratoriyaning o'zi tomonidan o'tkaziladigan rejali audit",
+        "laboratoriyalararo taqqoslash sinovlarida muntazam qatnashish",
+        "nomuvofiqliklarni bartaraf etish bo'yicha tuzatish choralari"
+      ],
+      "x": "«inspeksion nazorat – akkreditatsiya organi tomonidan o'tkaziladigan tekshiruv»"
+    },
+    {
+      "q": "Inspeksion nazoratning asosiy turlari qaysilar?",
+      "c": "davriy (rejali) nazorat va rejadan tashqari nazorat",
+      "w": [
+        "ichki audit va tashqi sifat nazorati",
+        "dastlabki akkreditatsiya va qayta akkreditatsiya",
+        "masofaviy tekshiruv va dalolatnoma tuzish"
+      ],
+      "x": "«davriy (rejali) nazorat va rejadan tashqari nazorat»"
+    },
+    {
+      "q": "Davriy nazorat attestat amal qilishi davomida kamida qanday davriylikda o'tkaziladi?",
+      "c": "kamida yilda bir marta",
+      "w": [
+        "kamida besh yilda bir marta",
+        "har chorakda bir marta",
+        "ikki yilda bir marta"
+      ],
+      "x": "«davriy (rejali) nazorat attestat amal qilishining butun muddati davomida kamida yilda bir marta o'tkaziladi»"
+    },
+    {
+      "q": "Rejadan tashqari nazorat qachon o'tkaziladi?",
+      "c": "laboratoriya faoliyatidagi buzilishlar haqida ma'lumot kelganda yoki shikoyat tushganda",
+      "w": [
+        "akkreditatsiya reyestrida laboratoriya ma'lumotlari o'zgarganda yoki yangilanganda",
+        "laboratoriya ichki auditni o'tkazib, nomuvofiqliklarni bartaraf etganda",
+        "xodimlar malakasi oshirilib, jihozlar muntazam qiyoslanganda"
+      ],
+      "x": "«tekshiruvlar oralig'ida laboratoriya faoliyatidagi buzilishlar haqida ma'lumot kelganda yoki shikoyat tushganda o'tkaziladi»"
+    },
+    {
+      "q": "Inspeksion nazoratni kimlar olib boradi?",
+      "c": "akkreditatsiya markazining ekspertlari va baholovchilari",
+      "w": [
+        "laboratoriyaning sifat bo'yicha mas'ul shaxsi va rahbariyati",
+        "laboratoriya rahbariyati tahlil yig'ilishi",
+        "boshqa laboratoriyalar xodimlari"
+      ],
+      "x": "«akkreditatsiya markazining ekspertlari va baholovchilari laboratoriyaga boradi»"
+    },
+    {
+      "q": "Jiddiy buzilishlar va tuzatish choralari bajarilmaganda laboratoriya akkreditatsiyasi nima bo'ladi?",
+      "c": "akkreditatsiya bekor qilinadi",
+      "w": [
+        "akkreditatsiya reyestrda saqlanadi",
+        "sohaning bir qismi qisqartiriladi",
+        "nazorat jadvali yangilanadi"
+      ],
+      "x": "«Jiddiy buzilishlar va tuzatish choralari bajarilmaganda akkreditatsiya bekor qilinadi»"
+    },
+    {
+      "q": "Ichki audit laboratoriyaga nimaga imkon beradi?",
+      "c": "kamchiliklarni nazorat organlari aniqlamasdan oldin aniqlash va tuzatish",
+      "w": [
+        "natijalarni boshqa laboratoriyalar natijalari bilan muntazam solishtirish",
+        "attestat muddatini organdan kutmasdan uzaytirish",
+        "rejadan tashqari nazoratni o'tkazish huquqini olish"
+      ],
+      "x": "«kamchiliklarni nazorat organlari aniqlamasdan oldin aniqlash va tuzatish imkonini beradi»"
+    },
+    {
+      "q": "Laboratoriyalararo taqqoslash sinovlari qanday o'tkaziladi?",
+      "c": "bir xil namuna bir necha laboratoriyaga yuboriladi va natijalar solishtiriladi",
+      "w": [
+        "bir laboratoriya namunasi bir necha marta qayta sinab ko'riladi",
+        "saqlangan namunalar laboratoriyaning ichki auditida qayta sinab ko'riladi",
+        "xodimlar malakasi bir necha laboratoriya o'rtasida taqqoslanadi"
+      ],
+      "x": "«bir xil namuna bir necha laboratoriyaga yuboriladi va natijalar solishtiriladi»"
+    },
+    {
+      "q": "Nazorat uchun laboratoriya qanday hujjatlarni taqdim etadi?",
+      "c": "yangilangan pasport, akkreditatsiya sohasi, jihozlar va xodimlar ma'lumotlari",
+      "w": [
+        "nazorat jadvali, ichki audit dalolatnomasi va tuzatish choralari muddatlari",
+        "xodimlarning malaka oshirish yozuvlari va attestatsiya guvohnomasi",
+        "ichki audit natijalari va rahbariyat tahlil yig'ilishi bayoni"
+      ],
+      "x": "«laboratoriya yangilangan pasportini, akkreditatsiya sohasini, jihozlar va o'lchov vositalari ro'yxatini, xodimlar ma'lumotlarini va oxirgi davrdagi sinov natijalarini taqdim etadi»"
+    },
+    {
+      "q": "Ichki auditni qanday shaxs o'tkazadi?",
+      "c": "tekshiriladigan faoliyatga bevosita aloqador bo'lmagan mustaqil xodim",
+      "w": [
+        "akkreditatsiya markazining tashqi ekspertlari va baholovchilari",
+        "tekshiriladigan jihozlarni bevosita kalibrlovchi xodim",
+        "nazorat jadvalini yuritadigan laboratoriya rahbari"
+      ],
+      "x": "«u tekshiriladigan faoliyatga bevosita aloqador bo'lmasligi lozim»"
+    }
+  ],
+  "118": [
+    {
+      "q": "Nisbiy namlik nima?",
+      "c": "havodagi suv bug'i miqdorining to'yinish holatidagi miqdoriga nisbati",
+      "w": [
+        "havo haroratining to'yinish holatidagi miqdoriga nisbati",
+        "suv bug'ining mutlaq namlikdagi odam issiqlik almashinuviga nisbati",
+        "havo harakati tezligining nurlanish haroratiga nisbati"
+      ],
+      "x": "«havodagi suv bug'i miqdorining berilgan haroratda to'yinish holatidagi miqdoriga nisbati»"
+    },
+    {
+      "q": "Yashash xonalarida sovuq davrda nisbiy namlik qaysi oraliqda bo'lishi talab qilinadi?",
+      "c": "30–45 % oralig'ida",
+      "w": [
+        "40–60 % oralig'ida",
+        "30–65 % oralig'ida",
+        "20–25 % oralig'ida"
+      ],
+      "x": "«yashash xonalarida sovuq davrda nisbiy namlik 30–45 % oralig'ida bo'lishini talab qiladi»"
+    },
+    {
+      "q": "Umumta'lim maktablarining o'quv xonalarida optimal nisbiy namlik qaysi oraliqda bo'ladi?",
+      "c": "40–60 % oralig'ida",
+      "w": [
+        "30–45 % oralig'ida",
+        "30–65 % oralig'ida",
+        "20–25 % oralig'ida"
+      ],
+      "x": "«optimal nisbiy namlik 40–60 % oralig'ida bo'lishi talab qilinadi»"
+    },
+    {
+      "q": "Iliq davrda namlik oralig'i sovuq davrdagiga nisbatan nega kengroq?",
+      "c": "yoz oylarida tashqi havoning yuqori namligi hisobga olinadi",
+      "w": [
+        "sovuq davrda isitish tizimlari havoni quritadi",
+        "o'quvchilar nafas va teri orqali suv bug'i ajratadi",
+        "qishda isitiladigan xonalarda quruq havo hosil bo'ladi"
+      ],
+      "x": "«Keng oraliq yoz oylarida tashqi havoning yuqori namligi va o'rtacha sutkalik tebranishlarini hisobga oladi»"
+    },
+    {
+      "q": "Sovuq davrda namlikni ko'tarish uchun nimalardan foydalaniladi?",
+      "c": "namlagichlar, suv idishlari yoki o'simliklar",
+      "w": [
+        "konditsionerlar, quritgichlar va shamollatish",
+        "psixrometrlar, gigrometrlar va elektron datchiklar",
+        "oshxona va hammomdagi mahalliy so'rish"
+      ],
+      "x": "«namlagichlar, suv idishlari yoki xonadagi o'simliklar yordamida namlikni optimal darajaga ko'tarish maqsadga muvofiq»"
+    },
+    {
+      "q": "Havo juda quruq bo'lganda nafas yo'llariga qanday ta'sir qiladi?",
+      "c": "burun va og'iz shilliq qavatlari qurib, himoya xususiyati pasayadi",
+      "w": [
+        "devor va burchaklarda kondensat paydo bo'ladi",
+        "mog'or sporalari allergiya va nafas yo'llari kasalliklarini keltirib chiqaradi",
+        "issiq muhitda ortiqcha qizish xavfi oshadi"
+      ],
+      "x": "«burun va og'iz shilliq qavatlari qurib, himoya xususiyati pasayadi»"
+    },
+    {
+      "q": "Yuqori nisbiy namlikda devor va burchaklarda nimalar kuzatiladi?",
+      "c": "kondensat paydo bo'ladi, mog'or va zamburug'lar ko'payadi",
+      "w": [
+        "teri qurishi va ko'z qichishi kuzatiladi",
+        "statik elektr to'planishi va chang ko'tarilishi kuzatiladi",
+        "diqqat susayishi va bosh og'rig'i paydo bo'ladi"
+      ],
+      "x": "«Devor va burchaklarda kondensat paydo bo'ladi, mog'or va zamburug'lar ko'payadi»"
+    },
+    {
+      "q": "Havo namligini o'lchash xonaning qayerida olinadi?",
+      "c": "xonaning o'rtasida, ish joyi balandligida, devor va isitish asboblaridan uzoqda",
+      "w": [
+        "devor va burchaklarda, isitish asboblari yaqinida, ish joyidan past balandlikda",
+        "isitish asboblari va devorlar oralig'ida, ish joyi balandligida, xona burchagida",
+        "xonaning o'rtasida, ish joyidan past balandlikda, devor va burchaklarda"
+      ],
+      "x": "«O'lchovlar xonaning o'rtasida, ish joyi balandligida, devor va isitish asboblaridan uzoqda olinadi»"
+    },
+    {
+      "q": "Kam namlikda grippga va o'tkir respirator infeksiyalarga moyillik nega ortadi?",
+      "c": "shilliq qavat himoya qobiliyati pasayadi",
+      "w": [
+        "isitish tizimlari havoni quritadi",
+        "mog'or sporalari qurilish konstruksiyalarini buzadi",
+        "havo harakati tezligi oshadi"
+      ],
+      "x": "«Kam namlikda grippga va o'tkir respirator infeksiyalarga moyillik ortadi, chunki shilliq qavat himoya qobiliyati pasayadi»"
+    },
+    {
+      "q": "Havo tezligi oshganda odam o'zini qanday his qiladi?",
+      "c": "bir xil harorat va namlikda o'zini sovuqroq his qiladi",
+      "w": [
+        "bir xil harorat va namlikda o'zini issiqroq his qiladi",
+        "terning bug'lanishi susayib, issiqlik yo'qotilishi kamayadi",
+        "nafas yo'llari shilliq qavatining qurishi kuchayadi"
+      ],
+      "x": "«shu bois bir xil harorat va namlikda odam o'zini sovuqroq his qiladi»"
+    },
+    {
+      "q": "Maktab xonalarida havo tezligi qancha qiymatdan oshmasligi talab qilinadi?",
+      "c": "0,1 m/s dan oshmasligi",
+      "w": [
+        "0,15 m/s dan oshmasligi",
+        "0,25 m/s dan oshmasligi",
+        "0,2 m/s dan oshmasligi"
+      ],
+      "x": "«maktab xonalarida esa havo tezligi 0,1 m/s dan oshmasligi talab qilinadi»"
+    }
+  ],
+  "119": [
+    {
+      "q": "Suv rangi nima?",
+      "c": "suvning yorug'likni tanlab yutish va sochish natijasida paydo bo'ladigan ko'rinishi",
+      "w": [
+        "suvdagi erigan va muallaq zarrachalar ta'sirida hosil bo'ladigan ko'rinadigan loyqalik",
+        "suvdagi temir birikmalarining optik zichligi va sochilishi",
+        "suv o'tlari mahsulotlari ta'sirida paydo bo'ladigan hid"
+      ],
+      "x": "«suvning yorug'likni tanlab yutish va sochish natijasida paydo bo'ladigan ko'rinishi»"
+    },
+    {
+      "q": "Ichimlik suvi tahlilida rang qaysi birlikda ifodalanadi?",
+      "c": "gradus",
+      "w": [
+        "santimetr",
+        "mg/dm3",
+        "litr"
+      ],
+      "x": "«Suv rangi gradus birligida ifodalanadi»"
+    },
+    {
+      "q": "Ichimlik suvi rangi 20 gradusdan oshmasligi kerak; qanday holatda 25 gradusgacha yo'l qo'yiladi?",
+      "c": "sanitariya-epidemiologiya xizmati bilan kelishilgan holda",
+      "w": [
+        "laboratoriya natijalari takroriy sinovda tasdiqlangan holda",
+        "namuna filtrlangan yoki sentrifugalangan holda",
+        "iste'molchi shikoyati tushgan holda"
+      ],
+      "x": "«ayrim hollarda sanitariya-epidemiologiya xizmati bilan kelishilgan holda 25 gradusgacha yo'l qo'yiladi»"
+    },
+    {
+      "q": "Bir gradus rangga 1 litr eritmada qancha platina to'g'ri keladi?",
+      "c": "1 mg platina",
+      "w": [
+        "1 mg kobalt xlorid",
+        "1 mg kaliy dixromat",
+        "1 mg kobalt sulfat"
+      ],
+      "x": "«Bir gradus rangga 1 litr eritmada 1 mg platina to'g'ri keladi»"
+    },
+    {
+      "q": "Platina-kobalt shkalasi xalqaro amaliyotda qanday nom bilan ham ma'lum?",
+      "c": "Hazen birligi yoki Pt-Co birligi",
+      "w": [
+        "kalibrlash grafigi asosidagi birlik",
+        "optik zichlik asosidagi birlik",
+        "santimetr ustun balandligi birligi"
+      ],
+      "x": "«Xalqaro amaliyotda bu shkala Hazen birligi (Hazen units) yoki Pt-Co birligi nomi bilan ham ma'lum»"
+    },
+    {
+      "q": "Dixromat-kobalt shkalasi qaysi eritmalar aralashmasidan tayyorlanadi?",
+      "c": "kaliy dixromat va kobalt sulfat eritmalari",
+      "w": [
+        "xlorplatinat kaliy va kobalt xlorid eritmalari",
+        "kaliy dixromat va kobalt xlorid eritmalari",
+        "kobalt sulfat va xlorplatinat kaliy eritmalari"
+      ],
+      "x": "«kaliy dixromat va kobalt sulfat eritmalari aralashmasidan tayyorlanadigan qatorlar»"
+    },
+    {
+      "q": "Haqiqiy rang qanday hosil bo'ladi?",
+      "c": "erigan moddalar tufayli",
+      "w": [
+        "erigan moddalar bilan birga muallaq zarrachalar ta'sirida",
+        "namunadagi loyqalik va kyuvetalar iflosligi tufayli",
+        "optik zichlik o'zgarishi tufayli"
+      ],
+      "x": "«Haqiqiy rang erigan moddalar tufayli»"
+    },
+    {
+      "q": "Haqiqiy rangni aniqlash uchun namuna qanday tayyorlanadi?",
+      "c": "filtrlanadi yoki sentrifugalanadi",
+      "w": [
+        "loyqa holida to'g'ridan-to'g'ri o'lchanadi",
+        "rangsiz suv bilan aralashtirilib saqlanadi",
+        "shkala eritmalari qatori bilan aralashtiriladi"
+      ],
+      "x": "«namuna muallaq zarrachalardan tozalanadi: filtrlanadi yoki sentrifugalanadi»"
+    },
+    {
+      "q": "Instrumental usulda rang qanday aniqlanadi?",
+      "c": "fotometr yoki spektrofotometrda optik zichlik o'lchanadi",
+      "w": [
+        "silindrga solingan namuna oq fonda yuqoridan qaraladi",
+        "namuna rangsiz suvga yoki shkala eritmalariga solishtiriladi",
+        "kyuvetalar iflosligi va yoritish sharoiti hisobga olinadi"
+      ],
+      "x": "«Instrumental usulda fotometr yoki spektrofotometrda optik zichlik o'lchanadi»"
+    },
+    {
+      "q": "Rangni vizual usulda baholashda qaysi omil ta'sir qiladi?",
+      "c": "baholovchining ko'z sezgirligi",
+      "w": [
+        "fotometrda optik zichlikni o'lchash",
+        "kalibrlash grafigidan hisoblash",
+        "namuna olingan joy va sana"
+      ],
+      "x": "«Vizual usulda baholovchining ko'z sezgirligi ham ta'sir qiladi»"
+    },
+    {
+      "q": "Yer usti suvlariga qo'yiladigan talablarda rang gradusdan tashqari qanday ifodalanishi mumkin?",
+      "c": "santimetrda ifodalangan ustun balandligida",
+      "w": [
+        "mg/dm3 da ifodalangan loyqalikda",
+        "soatda ifodalangan namuna saqlash muddatida",
+        "litrda ifodalangan platina miqdorida"
+      ],
+      "x": "«rang santimetrda ifodalangan ustun balandligida ham ko'rsatilishi mumkin»"
+    }
+  ],
+  "120": [
+    {
+      "q": "Havo harakati tezligi nima?",
+      "c": "havo zarrachalarining vaqt birligida bosib o'tgan masofasi",
+      "w": [
+        "havo almashinuvi bilan so'rilishi lozim bo'lgan tashqi toza havo",
+        "karbonat angidrid va namlik bilan to'yinish darajasi",
+        "havo oqimining odam tanasiga issiqlik hissi berishi"
+      ],
+      "x": "«havo zarrachalarining vaqt birligida bosib o'tgan masofasi»"
+    },
+    {
+      "q": "Yashash xonalarida sovuq davrda optimal havo tezligi qancha?",
+      "c": "0,1–0,15 m/s oralig'ida",
+      "w": [
+        "0,2–0,25 m/s oralig'ida",
+        "0,1 m/s dan oshmaydigan darajada",
+        "80–100 m3/soat oralig'ida"
+      ],
+      "x": "«yashash xonalarida sovuq davrda havo tezligini 0,1–0,15 m/s oralig'ida bo'lishini optimal deb hisoblaydi»"
+    },
+    {
+      "q": "Yashash xonalarida iliq davrda optimal havo tezligi qancha?",
+      "c": "0,2–0,25 m/s oralig'ida",
+      "w": [
+        "0,1–0,15 m/s oralig'ida",
+        "0,1 m/s dan oshmaydigan darajada",
+        "taxminan 80 m3/soat oralig'ida"
+      ],
+      "x": "«Iliq davrda yashash xonalarida optimal havo tezligi 0,2–0,25 m/s oralig'ida bo'lishi lozim»"
+    },
+    {
+      "q": "Maktab o'quv xonalarida havo tezligi qanchadan oshmasligi kerak?",
+      "c": "0,1 m/s dan oshmasligi kerak",
+      "w": [
+        "0,15 m/s dan oshmasligi kerak",
+        "0,25 m/s dan oshmasligi kerak",
+        "0,2 m/s dan oshmasligi kerak"
+      ],
+      "x": "«Maktab o'quv xonalarida havo tezligi 0,1 m/s dan oshmasligi talab qilinadi»"
+    },
+    {
+      "q": "Maktab xonalarida havo tezligi nega past saqlanadi?",
+      "c": "o'quvchilar uzoq vaqt qimirlamay o'tiradi",
+      "w": [
+        "o'quvchilar xonada doimo harakatlanadi",
+        "iliq davrda ventilyatordan foydalaniladi",
+        "ko'p qavatli uylarda tortish kuchliroq bo'ladi"
+      ],
+      "x": "«uzoq vaqt qimirlamay o'tirgani uchun tezlik past saqlanadi»"
+    },
+    {
+      "q": "Havo almashinuvi yetarli bo'lmasa, xonada nimalar to'planadi?",
+      "c": "karbonat angidrid, namlik va hidlar",
+      "w": [
+        "tortish, oqimlar va shamol hissi",
+        "terning bug'lanishi, konveksiya va issiqlik",
+        "katatermometr, anemometr va termoanemometr"
+      ],
+      "x": "«Havo almashinuvi yetarli bo'lmasa, karbonat angidrid, namlik va hidlar to'planadi»"
+    },
+    {
+      "q": "Havo tezligi o'lchovi xonaning qayerida olinadi?",
+      "c": "xonaning o'rtasida, derazalar va isitish asboblaridan uzoqroqda",
+      "w": [
+        "derazalar va isitish asboblari yaqinida, ish joyi balandligida",
+        "eshik yoriqlari yaqinida, ish joyidan balandroqda",
+        "xonaning o'rtasida, derazalar va isitish asboblari yaqinida"
+      ],
+      "x": "«O'lchov xonaning o'rtasida, ish joyi balandligida, derazalar va isitish asboblaridan uzoqroqda bir necha marta olinadi»"
+    },
+    {
+      "q": "Konditsioner o'rnatilganda havo oqimi qanday yo'naltiriladi?",
+      "c": "yuqoriga yoki devor tomon",
+      "w": [
+        "odam tomon to'g'ridan-to'g'ri",
+        "derazalar va eshiklar tomon",
+        "isitish asboblari tomon"
+      ],
+      "x": "«oqim yuqoriga yoki devor tomon yo'naltiriladi»"
+    },
+    {
+      "q": "Yuqori havo tezligi, ayniqsa sovuq davrda, nimaga olib keladi?",
+      "c": "shamollash va mushak og'rig'iga",
+      "w": [
+        "havoning turib qolishiga",
+        "hidlar va karbonat angidrid to'planishiga",
+        "konveksiya va terning bug'lanishi susayishiga"
+      ],
+      "x": "«yuqori tezlik, ayniqsa sovuq davrda, shamollash va mushak og'rig'ini keltirib chiqaradi»"
+    },
+    {
+      "q": "Havo oqimini sezish nimalarga bog'liq?",
+      "c": "yosh, jins, kiyim va faollik darajasiga",
+      "w": [
+        "binoning joylashuvi, derazalar yo'nalishi va yoriqlarga",
+        "xona harorati, nisbiy namlik va havo almashinuviga",
+        "anemometr turi va o'lchov balandligiga"
+      ],
+      "x": "«Havo oqimini sezish individual: yosh, jins, kiyim va faollik darajasiga bog'liq»"
+    }
+  ]
+}

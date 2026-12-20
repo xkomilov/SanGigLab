@@ -1,0 +1,562 @@
+{
+ "051": [
+  {
+   "q": "Aroqning organoleptik ko'rsatkichlari qaysi ikki guruhga bo'linadi?",
+   "c": "Rang va shaffoflik hamda ta'm va aroma",
+   "w": [
+    "Spirt miqdori, ishqoriylik hamda aldegidlar",
+    "Sivush moylari hamda metil spirti miqdori",
+    "Efirlar hamda metil spirti miqdori"
+   ],
+   "x": "«Aroqning organoleptik ko'rsatkichlari ikki asosiy guruhga bo'linadi: birinchisi rang va shaffoflik, ikkinchisi ta'm va aroma»"
+  },
+  {
+   "q": "Organoleptik ko'rsatkichlar aroqda nima yordamida aniqlanadi?",
+   "c": "Sezgi a'zolari yordamida",
+   "w": [
+    "Fotoelektrokolorimetrik usul yordamida",
+    "Fizik-kimyoviy tahlil yordamida",
+    "Namuna tayyorlash qoidalari yordamida"
+   ],
+   "x": "«Organoleptik ko'rsatkichlar sezgi a'zolari yordamida aniqlanadi»"
+  },
+  {
+   "q": "Aroqning tiniqligi qanday baholanadi?",
+   "c": "Shisha idishdagi mahsulotni yorug'likka qarab tekshirish orqali",
+   "w": [
+    "Namunani ko'mir bilan filtrlash va ishlov berish orqali",
+    "Namunani me'yorlashtirilgan haroratgacha olib kelish orqali",
+    "Idish butunligi va yorlig'ini tekshirib ko'rish orqali"
+   ],
+   "x": "«Tiniqlik shisha idishdagi mahsulotni yorug'likka qarab tekshirish orqali baholanadi»"
+  },
+  {
+   "q": "Aroq rangi qanday bo'lishi kerak?",
+   "c": "Rangsiz yoki juda kuchsiz sarg'ish tusli va tiniq",
+   "w": [
+    "Loyqa, pag'ali yoki suzib yuruvchi zarrachali",
+    "Yog'li tomchilar yoki cho'kma paydo bo'lgan",
+    "Rang tarkibdagi qo'shimchalar bilan bog'liq"
+   ],
+   "x": "«Aroq rangsiz yoki juda kuchsiz sarg'ish tusli, tiniq, begona qo'shimcha va cho'kmasiz bo'lishi kerak»"
+  },
+  {
+   "q": "Loyqalik, parda, pag'a yoki suzib yuruvchi zarrachalar nimadan dalolat beradi?",
+   "c": "Saqlash yoki ishlab chiqarish nuqsonidan",
+   "w": [
+    "Metil spirti miqdori ortganidan",
+    "Namunaning talablarga muvofiqligidan",
+    "Yuqori tozalangan spirt ishlatilganidan"
+   ],
+   "x": "«Loyqalik, parda, pag'a yoki suzib yuruvchi zarrachalar saqlash yoki ishlab chiqarish nuqsonidan dalolat beradi»"
+  },
+  {
+   "q": "Ta'm va aromani baholash nimaga bog'liq?",
+   "c": "Sivush moylari, aldegidlar va efirlar miqdoriga",
+   "w": [
+    "Namuna idishining butunligi va yorlig'idagi ma'lumotlarga",
+    "Spirt rektifikatsiyasi darajasi va suvni tayyorlashga",
+    "Namunani saqlash muddati va tiqin holatiga"
+   ],
+   "x": "«Ta'm va aromani baholash tarkibdagi sivush moylari, aldegidlar, efirlar va boshqa qo'shimchalarning miqdoriga bog'liq»"
+  },
+  {
+   "q": "Aldegidlar va sivush moylari miqdorini aniqlash usuli qanday nomlanadi?",
+   "c": "Fotoelektrokolorimetrik usul",
+   "w": [
+    "Organoleptik baholash usuli",
+    "Tatib ko'rish usuli",
+    "Yorug'likka qarab tekshirish usuli"
+   ],
+   "x": "«aldegidlar va sivush moylari miqdori fotoelektrokolorimetrik usul bilan aniqlanadi»"
+  },
+  {
+   "q": "Qoniqarsiz natija olinsa, qayta tekshiruv uchun namuna qancha olinadi?",
+   "c": "Ikki barobar ko'p namuna olinadi",
+   "w": [
+    "Uch barobar ko'p namuna olinadi",
+    "Bir xil miqdorda namuna olinadi",
+    "Namuna olinmaydi, partiya qabul qilinadi"
+   ],
+   "x": "«partiyadan ikki barobar ko'p namuna olinib, qayta tekshiruv o'tkaziladi»"
+  },
+  {
+   "q": "Qayta tekshiruvda ham qoniqarsiz natija chiqsa, partiya bilan nima qilinadi?",
+   "c": "Butun partiya qabul qilinmaydi",
+   "w": [
+    "Partiya yana ikki barobar ko'p namuna bilan tekshiriladi",
+    "Natijalar bayonnomaga kiritilib, partiya qabul qilinadi",
+    "Ishlab chiqaruvchiga xabar qilinmaydi va partiya qabul qilinadi"
+   ],
+   "x": "«Qayta tekshiruvda ham qoniqarsiz natija chiqsa, butun partiya qabul qilinmaydi»"
+  },
+  {
+   "q": "Gumon qilinadigan zaharli ichimlik uchun avval nima o'tkaziladi?",
+   "c": "Avval kimyoviy tahlil o'tkaziladi",
+   "w": [
+    "Organoleptik tatib ko'rish o'tkaziladi",
+    "Faqat rang va shaffoflik baholanadi",
+    "Namuna tupurib tashlanib, og'iz chayiladi"
+   ],
+   "x": "«Gumon qilinadigan zaharli ichimlik uchun organoleptik tatib ko'rish o'tkazilmaydi, balki avval kimyoviy tahlil o'tkaziladi»"
+  },
+  {
+   "q": "Organoleptik baholashda ta'm tatib ko'rilgandan keyin nima qilinadi?",
+   "c": "Og'iz suv bilan chayiladi va namuna tupurib tashlanadi",
+   "w": [
+    "Natijalar bayonnomaga kiritiladi va xabar qilinadi",
+    "Namuna ko'mir bilan filtrlanib, qayta tekshiriladi",
+    "Namuna toza stakanlarga quyilib, tartibsiz taqdim etiladi"
+   ],
+   "x": "«ta'm tatib ko'rilib, so'ngra og'iz suv bilan chayiladi va namuna tupurib tashlanadi»"
+  }
+ ],
+ "052": [
+  {
+   "q": "Suv ta'minoti manbalari necha sinfga bo'linadi?",
+   "c": "Uch sinfga bo'linadi",
+   "w": [
+    "Bir sinfga bo'linadi",
+    "Birinchi sinfga bo'linadi",
+    "Ikkinchi sinfga bo'linadi"
+   ],
+   "x": "«suv sifati va uni ichimlik suvi talablariga yetkazish uchun zarur ishlov darajasiga qarab uch sinfga bo'linadi»"
+  },
+  {
+   "q": "Birinchi sinf suvlari ichimlik suvi talablariga qanday ishlov bilan yetkaziladi?",
+   "c": "Oddiy ishlov va zararsizlantirish",
+   "w": [
+    "Murakkab, ko'p bosqichli ishlov",
+    "Sorbsiya, temirsizlantirish yoki boshqa maxsus ishlov",
+    "Koagulyatsiya va tindirish"
+   ],
+   "x": "«Birinchi sinf eng toza suvga ega bo'lib, oddiy ishlov va zararsizlantirish bilan ichimlik suvi talablariga yetkaziladi»"
+  },
+  {
+   "q": "Ikkinchi sinf suvlari qanday qo'shimcha tozalashni talab qiladi?",
+   "c": "Koagulyatsiya, tindirish va filtrlashni",
+   "w": [
+    "Oddiy ishlov va zararsizlantirishni",
+    "Murakkab va ko'p bosqichli ishlov berishni",
+    "Sorbsiya va temirsizlantirishni"
+   ],
+   "x": "«Ikkinchi sinf suvlari qo'shimcha tozalashni (koagulyatsiya, tindirish, filtrlash)»"
+  },
+  {
+   "q": "Er osti suvlarida 3-sinf uchun loyqalik qancha mg/dm3 dan oshmasligi kerak?",
+   "c": "10,0 mg/dm3 dan oshmasligi kerak",
+   "w": [
+    "1,5 mg/dm3 dan oshmasligi kerak",
+    "20 mg/dm3 dan oshmasligi kerak",
+    "1500 mg/dm3 dan oshmasligi kerak"
+   ],
+   "x": "«loyqalik 1-sinfda va 2-sinfda 1,5 mg/dm3 dan, 3-sinfda 10,0 mg/dm3 dan oshmasligi kerak»"
+  },
+  {
+   "q": "Ftor barcha sinflarda qanday miqdordan oshmaydi?",
+   "c": "0,7 mg/dm3",
+   "w": [
+    "0,3 mg/dm3",
+    "0,1 mg/dm3",
+    "3,0 mg/dm3"
+   ],
+   "x": "«Ftor barcha sinflarda 0,7 mg/dm3 dan oshmaydi»"
+  },
+  {
+   "q": "Er usti suv havzalarida 1-sinf uchun loyqalik qancha mg/dm3 gacha bo'lishi kerak?",
+   "c": "20 mg/dm3 gacha",
+   "w": [
+    "1500 mg/dm3 gacha",
+    "10000 mg/dm3 gacha",
+    "1,5 mg/dm3 gacha"
+   ],
+   "x": "«Loyqalik 1-sinfda 20, 2-sinfda 1500, 3-sinfda 10000 mg/dm3 gacha»"
+  },
+  {
+   "q": "Er usti manbalari uchun pH qaysi oraliqda bo'lishi kerak?",
+   "c": "6,5–8,5 oralig'ida",
+   "w": [
+    "6–9 oralig'ida",
+    "2, 3 va 4 ball oralig'ida",
+    "30, 50 va 100 gradus oralig'ida"
+   ],
+   "x": "«pH 6,5–8,5 oralig'ida»"
+  },
+  {
+   "q": "Ochiq havzalar yuzasida bir hujayrali fitoplankton 1 sm3 da nechta hujayradan oshmasligi kerak?",
+   "c": "5 hujayradan",
+   "w": [
+    "3 hujayradan",
+    "100 hujayradan",
+    "20 hujayradan"
+   ],
+   "x": "«Ochiq havzalar yuzasida bir hujayrali fitoplankton 1 sm3 da 5 hujayradan oshmasligi»"
+  },
+  {
+   "q": "Markazlashtirilgan suv ta'minoti manbalarini tanlashda birinchi o'rinda qaysi suvlar turadi?",
+   "c": "Qatlamlararo bosimli suvlar",
+   "w": [
+    "Qatlamlararo bosimsiz suvlar",
+    "Grunt suvlari va o'zan osti suvlari",
+    "Daryo, suv ombori, ko'l va kanal"
+   ],
+   "x": "«quyidagi tartibda tanlanadi: qatlamlararo bosimli suvlar»"
+  },
+  {
+   "q": "Sanitariya himoyasini ta'minlab bo'lmaydigan manba bilan nima qilinadi?",
+   "c": "Bunday manba tanlanmaydi",
+   "w": [
+    "U sun'iy to'ldiriladigan manba sifatida tanlanadi",
+    "Unga sorbsiya bilan ishlov beriladi",
+    "Zaxira yetishmasa, u asosiy manba bo'ladi"
+   ],
+   "x": "«Sanitariya himoyasini ta'minlab bo'lmaydigan manba tanlanmaydi»"
+  },
+  {
+   "q": "Tekshiruvlar davriyligi nimaga bog'liq?",
+   "c": "Suv olinadigan aholi soniga",
+   "w": [
+    "Suv olish joyining sanitariya tavsifiga",
+    "Gidrogeologik tavsif va ifloslanish manbalariga",
+    "Manbaning sinfi va tozalash sxemasiga"
+   ],
+   "x": "«Tekshiruvlar davriyligi suv olinadigan aholi soniga bog'liq»"
+  }
+ ],
+ "053": [
+  {
+   "q": "Gazsimon xlor qaysi stansiyalarda ishlatiladi?",
+   "c": "Katta suv tozalash stansiyalarida",
+   "w": [
+    "Kichik suv ta'minoti inshootlarida",
+    "O'rtacha va kichik tizimlarda",
+    "Quduqlarni va idishlarni zararsizlantirishda"
+   ],
+   "x": "«Gazsimon xlor katta suv tozalash stansiyalarida ishlatiladi»"
+  },
+  {
+   "q": "Xlorli ohak qaysi moddalar aralashmasidan iborat?",
+   "c": "Kalsiy gipoxlorit, kalsiy xlorid va kalsiy gidroksid aralashmasidan",
+   "w": [
+    "Natriy gipoxlorit, natriy tiosulfat va kalsiy gidroksid aralashmasidan",
+    "Gipoxlorit kislotasi, gipoxlorit ioni va xlor suvi aralashmasidan",
+    "Xloramin, ammiak va xlor dioksidi aralashmasidan"
+   ],
+   "x": "«Xlorli ohak kalsiy gipoxlorit, kalsiy xlorid va kalsiy gidroksid aralashmasidan iborat kukun»"
+  },
+  {
+   "q": "Xlorli ohak qanday joyda saqlanadi?",
+   "c": "Quruq, qorong'i va salqin joyda",
+   "w": [
+    "Yopiq va shamollatiladigan joyda",
+    "Gaz sizishini aniqlash tizimi bor joyda",
+    "Yorug'lik va issiqlik ta'sir qiladigan joyda"
+   ],
+   "x": "«Xlorli ohakni saqlash quruq, qorong'i va salqin joyda amalga oshiriladi»"
+  },
+  {
+   "q": "Natriy gipoxlorit qanday ko'rinishda ishlab chiqariladi?",
+   "c": "Suyuq eritma ko'rinishida",
+   "w": [
+    "Kukun ko'rinishida",
+    "Qadoqlangan holda",
+    "Ballonlarda suyultirilgan holda"
+   ],
+   "x": "«Natriy gipoxlorit esa suyuq eritma ko'rinishida ishlab chiqariladi»"
+  },
+  {
+   "q": "Xloraminlar suvga nima qo'shib xlorlash natijasida hosil bo'ladi?",
+   "c": "Ammiak yoki uning tuzlarini",
+   "w": [
+    "Kalsiy gidroksid va ohak sutini",
+    "Ozon va ultrabinafsha nurlarini",
+    "Fenollar va gumus kislotalarini"
+   ],
+   "x": "«Xloraminlar suvga ammiak yoki uning tuzlari qo'shib xlorlash natijasida hosil bo'ladi»"
+  },
+  {
+   "q": "Toza suv rezervuaridan keyin erkin qoldiq xlor miqdori qancha bo'lishi nazarda tutiladi?",
+   "c": "0,2–0,5 mg/dm3 oralig'ida",
+   "w": [
+    "0,8–1,2 mg/dm3 oralig'ida",
+    "0,005 mg/dm3 oralig'ida",
+    "0,177 mg/dm3 oralig'ida"
+   ],
+   "x": "«Toza suv rezervuaridan keyin erkin qoldiq xlor miqdori 0,2–0,5 mg/dm3»"
+  },
+  {
+   "q": "Peylin usulida nimalar ajratib o'lchanadi?",
+   "c": "Erkin xlor, monoxloramin va dixloramin",
+   "w": [
+    "Xlorit, xlorat va trigalometan",
+    "Gipoxlorit kislotasi, gipoxlorit ioni va ammiak",
+    "Kalsiy gipoxlorit, kalsiy xlorid va ohak sutini"
+   ],
+   "x": "«Peylin usulida erkin xlor, monoxloramin va dixloraminni ajratib o'lchash»"
+  },
+  {
+   "q": "1 sm3 0,005 n natriy tiosulfat eritmasi necha mg faol xlorga to'g'ri keladi?",
+   "c": "0,177 mg faol xlorga",
+   "w": [
+    "0,005 mg faol xlorga",
+    "0,8 mg faol xlorga",
+    "0,3 mg faol xlorga"
+   ],
+   "x": "«1 sm3 0,005 n natriy tiosulfat eritmasi 0,177 mg faol xlorga to'g'ri keladi»"
+  },
+  {
+   "q": "Xlorlangan suvdan bakteriologik namuna olishda idishga qancha natriy tiosulfat solinadi?",
+   "c": "500 sm3 ga 10 mg",
+   "w": [
+    "500 sm3 ga 30 mg",
+    "1 sm3 ga 10 mg",
+    "1 sm3 ga 0,177 mg"
+   ],
+   "x": "«neytrallovchi natriy tiosulfat 500 sm3 ga 10 mg hisobida solinadi»"
+  },
+  {
+   "q": "Xlor organik moddalar bilan reaksiyaga kirishib nimalar hosil qiladi?",
+   "c": "Trigalometanlar va xlorli organik birikmalar",
+   "w": [
+    "Xlorit va xlorat kabi qo'shimcha mahsulotlar",
+    "Gipoxlorit kislotasi va gipoxlorit ioni",
+    "Kalsiy gipoxlorit va kalsiy xlorid"
+   ],
+   "x": "«trigalometanlar va boshqa xlorli organik birikmalar hosil qiladi»"
+  },
+  {
+   "q": "Suvga solingan xlorning organik va noorganik moddalarni oksidlashga sarflangan qismi nima deyiladi?",
+   "c": "Xlor yutilishi",
+   "w": [
+    "Qoldiq xlor",
+    "Bog'langan xlor",
+    "Faol xlor"
+   ],
+   "x": "«Suvga solingan xlorning bir qismi organik va noorganik moddalarni oksidlashga sarflanadi, bu xlor yutilishi deyiladi»"
+  }
+ ],
+ "054": [
+  {
+   "q": "Zararsizlantirish samaradorligini baholashda ko'rsatkichlar qaysi ikki guruhga bo'linadi?",
+   "c": "Mikrobiologik natijalar va reagent bilan bog'liq texnologik ko'rsatkichlar",
+   "w": [
+    "Fizik-kimyoviy ko'rsatkichlar va parazitologik, virusologik natijalar",
+    "Qoldiq ozon ko'rsatkichlari va yon mahsulotlar nazorati natijalari",
+    "Namuna olish xususiyatlari va tarmoq holati ko'rsatkichlari"
+   ],
+   "x": "«mikrobiologik natijalar va reagent bilan bog'liq texnologik ko'rsatkichlar»"
+  },
+  {
+   "q": "Toza suv rezervuaridan keyin erkin qoldiq xlor qancha talab etiladi?",
+   "c": "0,2–0,5 mg/dm3 oralig'ida",
+   "w": [
+    "0,8–1,2 mg/dm3 oralig'ida",
+    "1,5–2,0 mg/dm3 oralig'ida",
+    "0,1–0,3 mg/dm3 oralig'ida"
+   ],
+   "x": "«Toza suv rezervuaridan keyin erkin qoldiq xlor 0,2–0,5 mg/dm3»"
+  },
+  {
+   "q": "Qoldiq ozon kamida necha daqiqa ta'sirlashish vaqtidan keyin aniqlanadi?",
+   "c": "Kamida 12 daqiqa",
+   "w": [
+    "Kamida 30 daqiqa",
+    "Kamida 60 daqiqa",
+    "Kamida 25 daqiqa"
+   ],
+   "x": "«kamida 12 daqiqa ta'sirlashish vaqtidan keyin aniqlanadi»"
+  },
+  {
+   "q": "Ichimlik suvida umumiy mikrob soni 1 sm3 da nechtadan oshmasligi kerak?",
+   "c": "1 sm3 da 100 dan oshmasligi kerak",
+   "w": [
+    "1 sm3 da 3 dan oshmasligi kerak",
+    "1 sm3 da 20 dan oshmasligi kerak",
+    "1 sm3 da 200 dan oshmasligi kerak"
+   ],
+   "x": "«Ichimlik suvi umumiy mikrob soni 1 sm3 da 100 dan»"
+  },
+  {
+   "q": "Koli-indeks 3 dan oshganda nima tekshiriladi?",
+   "c": "Esherixiyalar ham tekshiriladi",
+   "w": [
+    "Enteroviruslar bo'yicha tekshiriladi",
+    "Patogen enterobakteriyalar bo'yicha tekshiriladi",
+    "Kolifaglar va gelmint tuxumlari tekshiriladi"
+   ],
+   "x": "«Koli-indeks 3 dan oshganda esherixiyalar ham tekshiriladi»"
+  },
+  {
+   "q": "Lyambliya sistalari, dizenteriya amyobalari va gelmint tuxumlari qancha suvda bo'lmasligi talab qilinadi?",
+   "c": "25 dm3 suvda",
+   "w": [
+    "1 dm3 suvda",
+    "300 sm3 suvda",
+    "200 sm3 suvda"
+   ],
+   "x": "«lyambliya sistalari, dizenteriya amyobalari va gelmint tuxumlari 25 dm3 suvda bo'lmasligi talab qilinadi»"
+  },
+  {
+   "q": "Zararsizlantirish samaradorligi uchun suvning loyqaligi qancha bo'lishi talab qilinadi?",
+   "c": "1,5 mg/dm3 dan oshmasligi",
+   "w": [
+    "5,0 mg/dm3 dan oshmasligi",
+    "25 mg/dm3 dan oshmasligi",
+    "100 mg/dm3 dan oshmasligi"
+   ],
+   "x": "«loyqalik 1,5 mg/dm3 dan (zararsizlantirish ishonchli bo'lganda 2,0 gacha) oshmasligi talab qilinadi»"
+  },
+  {
+   "q": "Trigalometanlar majburiy nazorat qilinadigan rangdorligi yuqori suvlarda rangdorlik qanchagacha ruxsat etiladi?",
+   "c": "25 gradusgacha",
+   "w": [
+    "20 gradusgacha",
+    "30 gradusgacha",
+    "50 gradusgacha"
+   ],
+   "x": "«bu holda rangdorlik 25 gradusgacha ruxsat etiladi»"
+  },
+  {
+   "q": "Bakteriologik namuna qaysi haroratda tashiladi?",
+   "c": "4–10 °C da tashiladi",
+   "w": [
+    "10–20 °C da tashiladi",
+    "20–50 °C da tashiladi",
+    "50–100 °C da tashiladi"
+   ],
+   "x": "«va 4–10 °C da tashiladi»"
+  },
+  {
+   "q": "Sovutib tashilgan namunada tahlil boshlanguncha vaqt qancha bo'lishi kerak?",
+   "c": "6 soatdan oshmasligi kerak",
+   "w": [
+    "2 soatdan oshmasligi kerak",
+    "12 soatdan oshmasligi kerak",
+    "25 soatdan oshmasligi kerak"
+   ],
+   "x": "«Tahlil boshlanguncha vaqt 6 soatdan oshmasligi»"
+  },
+  {
+   "q": "Bakteriologik namuna idishiga solingan natriy tiosulfat qanday vazifani bajaradi?",
+   "c": "Xlorning ta'sirini to'xtatadi",
+   "w": [
+    "Qoldiq xlor miqdorini oshiradi",
+    "Esherixiyalar va kolifaglarni yo'q qiladi",
+    "Qoldiq ozonni barqaror saqlaydi"
+   ],
+   "x": "«bu namuna olingandan keyin xlorning ta'sirini to'xtatadi»"
+  }
+ ],
+ "055": [
+  {
+   "q": "1 sm3 0,005 n natriy tiosulfat qancha mg faol xlorni bog'laydi?",
+   "c": "0,177 mg faol xlorni",
+   "w": [
+    "0,355 mg faol xlorni",
+    "35,45 mg faol xlorni",
+    "0,005 mg faol xlorni"
+   ],
+   "x": "«1 sm3 0,005 n natriy tiosulfat eritmasi 0,177 mg faol xlorni bog'laydi»"
+  },
+  {
+   "q": "0,01 n tiosulfat eritmasining 1 sm3 hajmi taxminan qancha xlorga mos keladi?",
+   "c": "0,355 mg xlorga",
+   "w": [
+    "0,177 mg xlorga",
+    "35,45 mg xlorga",
+    "1,77 mg xlorga"
+   ],
+   "x": "«0,01 n eritmaning 1 sm3 hajmi esa taxminan 0,355 mg xlorga mos keladi»"
+  },
+  {
+   "q": "Faol xlorning ekvivalent massasi taxminan qancha?",
+   "c": "35,45 g/mol ekv",
+   "w": [
+    "0,177 g/mol ekv",
+    "0,355 g/mol ekv",
+    "1,77 g/mol ekv"
+   ],
+   "x": "«Faol xlorning ekvivalent massasi taxminan 35,45 g/mol ekv»"
+  },
+  {
+   "q": "Yodometrik usul qanday jarayonga asoslangan?",
+   "c": "Faol xlor yodidni elementar yodga oksidlashiga",
+   "w": [
+    "Ajralgan yod tiosulfat bilan titrlanishiga",
+    "Tiosulfat kaliy bixromatni qaytarishiga",
+    "Yod miqdori kamayganda ko'k rang yo'qolishiga"
+   ],
+   "x": "«Usul faol xlor yodidni elementar yodga oksidlashiga asoslangan»"
+  },
+  {
+   "q": "Titrlash oxirida ko'k rangning yo'qolishi qaysi indikator orqali kuzatiladi?",
+   "c": "Kraxmal indikatori",
+   "w": [
+    "Metil zarg'aldog'i indikatori",
+    "Bufer eritma indikatori",
+    "Kaliy bixromat indikatori"
+   ],
+   "x": "«Titrlash oxirida ko'k rangning yo'qolishi kraxmal indikatori orqali kuzatiladi»"
+  },
+  {
+   "q": "Umumiy qoldiq xlor formulasida 0,177 qaysi qiymatni bildiradi?",
+   "c": "1 sm3 0,005 n eritmaga mos faol xlor miqdorini (mg)",
+   "w": [
+    "Titrlashga sarflangan 0,005 n tiosulfat hajmini (sm3)",
+    "Tiosulfat normalligining tuzatish koeffitsientini (K)",
+    "Tahlil uchun olingan suv hajmini (v, sm3)"
+   ],
+   "x": "«0,177 – 1 sm3 0,005 n eritmaga mos faol xlor (mg)»"
+  },
+  {
+   "q": "K = 1,00 bo'lganda 250 sm3 suvni titrlashga 2,5 sm3 tiosulfat sarflansa, qoldiq xlor necha mg/dm3 bo'ladi?",
+   "c": "1,77 mg/dm3",
+   "w": [
+    "0,177 mg/dm3",
+    "2,5 mg/dm3",
+    "0,355 mg/dm3"
+   ],
+   "x": "«X = 2,5 · 1 · 0,177 · 1000 / 250 = 1,77 mg/dm3 bo'ladi»"
+  },
+  {
+   "q": "Asosiy 0,1 n tiosulfat eritmasi qanday suvda tayyorlanadi?",
+   "c": "Yangi qaynatilgan distillangan suvda",
+   "w": [
+    "Sulfat kislota qo'shilgan distillangan suvda",
+    "Bufer eritma bilan sozlangan suvda",
+    "Namuna olingan suv ishqoriyligidagi suvda"
+   ],
+   "x": "«natriy tiosulfat kristallogidratini yangi qaynatilgan distillangan suvda eritib tayyorlanadi»"
+  },
+  {
+   "q": "Tiosulfat eritmasining titri qaysi modda eritmasi bilan aniqlanadi?",
+   "c": "Kaliy bixromat eritmasi",
+   "w": [
+    "Kaliy yodid eritmasi",
+    "Sulfat kislota eritmasi",
+    "Kraxmal eritmasi"
+   ],
+   "x": "«Tiosulfat eritmasining titri kaliy bixromat»"
+  },
+  {
+   "q": "Tuzatish koeffitsienti K qanday nisbat sifatida topiladi?",
+   "c": "Bixromat hajmining tiosulfat hajmiga nisbati",
+   "w": [
+    "Sarflangan tiosulfat hajmining olingan suv hajmiga nisbati",
+    "Tiosulfat normalligining kaliy yodid massasiga nisbati",
+    "Olingan suv hajmining sarflangan bixromat hajmiga nisbati"
+   ],
+   "x": "«K ishlatilgan bixromat hajmining sarflangan tiosulfat hajmiga nisbati bilan topiladi»"
+  },
+  {
+   "q": "Yodometrik usul faol xlor miqdori qancha bo'lgan suv uchun mo'ljallangan?",
+   "c": "0,3 mg/dm3 dan ko'p",
+   "w": [
+    "0,177 mg/dm3 dan ko'p",
+    "1,77 mg/dm3 dan kam",
+    "0,355 mg/dm3 dan ko'p"
+   ],
+   "x": "«Yodometrik usul faol xlor miqdori 0,3 mg/dm3 dan ko'p bo'lgan suv uchun»"
+  }
+ ]
+}

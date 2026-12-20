@@ -1,0 +1,562 @@
+{
+  "066": [
+    {
+      "q": "Bilvosita ko'rsatkichlar nimani o'lchaydi?",
+      "c": "Ifloslanish ehtimolini bildiruvchi umumlashgan belgilarni",
+      "w": [
+        "Suvdagi qo'zg'atuvchilarni alohida aniqlovchi belgilarni",
+        "Suvdagi kasallik qo'zg'atuvchilarning umumiy miqdorini",
+        "Zararsizlantirish samaradorligini bevosita o'lchovchi belgilarni"
+      ],
+      "x": "«Bilvosita ko'rsatkichlar suvdagi qo'zg'atuvchilarni emas, balki ifloslanish ehtimolini bildiruvchi umumlashgan belgilarni o'lchaydi»"
+    },
+    {
+      "q": "Umumiy koliform bakteriyalar (BGKP) ichimlik suvining 1 dm3 hajmida qancha bo'lishi mumkin?",
+      "c": "1 dm3 hajmida 3 tadan ko'p bo'lmasligi kerak",
+      "w": [
+        "1 dm3 hajmida 100 tadan ko'p bo'lmasligi kerak",
+        "1 dm3 hajmida 25 tadan ko'p bo'lmasligi kerak",
+        "1 dm3 hajmida 10 tadan ko'p bo'lmasligi kerak"
+      ],
+      "x": "«Umumiy koliform bakteriyalar (BGKP) ichimlik suvining 1 dm3 hajmida 3 tadan ko'p bo'lmasligi kerak»"
+    },
+    {
+      "q": "Kolifaglar suvdagi qaysi mikroorganizmlar uchun ko'rsatkich vazifasini o'taydi?",
+      "c": "Suvdagi viruslar mavjudligi uchun ko'rsatkich",
+      "w": [
+        "Suvdagi parazit kistalari mavjudligi uchun ko'rsatkich",
+        "Suvdagi gelmint tuxumlari mavjudligi uchun ko'rsatkich",
+        "Suvdagi organik moddalar chirishi uchun ko'rsatkich"
+      ],
+      "x": "«ular suvdagi viruslar mavjudligi uchun ko'rsatkich vazifasini o'taydi»"
+    },
+    {
+      "q": "Ichimlik suvida umumiy mikrob soni 1 sm3 da qancha bo'lishi kerak?",
+      "c": "1 sm3 suvda 100 dan oshmasligi kerak",
+      "w": [
+        "1 sm3 suvda 300 dan oshmasligi kerak",
+        "1 sm3 suvda 200 dan oshmasligi kerak",
+        "1 sm3 suvda 3 tadan oshmasligi kerak"
+      ],
+      "x": "«Umumiy mikrob soni 1 sm3 suvda 100 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Ammoniy va nitritlarning ko'pligi nimadan darak beradi?",
+      "c": "Yangi ifloslanishdan darak beradi",
+      "w": [
+        "Eski ifloslanishdan darak beradi",
+        "O'g'itlar bilan bog'liq ifloslanishdan darak beradi",
+        "Oqova suv aralashganidan darak beradi"
+      ],
+      "x": "«Ammoniy va nitritlarning ko'pligi yangi ifloslanishdan, nitratlarning ko'pligi esa eski yoki o'g'itlar bilan bog'liq ifloslanishdan darak beradi»"
+    },
+    {
+      "q": "Permanganat oksidlanuvchanligi ichimlik suvida qancha bo'lishi kerak?",
+      "c": "5,0 mg/dm3 dan oshmasligi kerak",
+      "w": [
+        "10 mg/dm3 dan oshmasligi kerak",
+        "15 mg/dm3 dan oshmasligi kerak",
+        "2 mg/dm3 dan oshmasligi kerak"
+      ],
+      "x": "«Permanganat oksidlanuvchanligi suvdagi oson oksidlanuvchi organik moddalar miqdorini bilvosita bildiradi va ichimlik suvida 5,0 mg/dm3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Xloridlarning to'satdan oshishi nimani bildirishi mumkin?",
+      "c": "Siydik va oqova suvlar aralashganini",
+      "w": [
+        "Qoldiq xlor miqdori ortganini",
+        "Parazit kistalari aralashganini",
+        "Zararsizlantirish rejimi buzilganini"
+      ],
+      "x": "«Xloridlarning to'satdan oshishi siydik va oqova suvlar aralashganini bildirishi mumkin»"
+    },
+    {
+      "q": "Erkin xlorning qoldiq miqdori qancha bo'lishi kerak?",
+      "c": "0,2–0,5 mg/dm3 (30 daqiqa aloqada)",
+      "w": [
+        "0,8–1,2 mg/dm3 (30 daqiqa aloqada)",
+        "0,1–0,3 mg/dm3 (30 daqiqa aloqada)",
+        "0,2–0,5 mg/dm3 (60 daqiqa aloqada)"
+      ],
+      "x": "«erkin xlor 0,2–0,5 mg/dm3 (30 daqiqa aloqada), bog'langan xlor 0,8–1,2 mg/dm3 (60 daqiqa)»"
+    },
+    {
+      "q": "Qoldiq xlor qanday chastotada nazorat qilinadi?",
+      "c": "Soatiga kamida bir marta",
+      "w": [
+        "Oyiga kamida bir marta",
+        "Har namunada bir marta",
+        "Epidemik xavf holatida bir marta"
+      ],
+      "x": "«Qoldiq xlor soatiga kamida bir marta nazorat qilinadi»"
+    },
+    {
+      "q": "Ichimlik suvida parazit kistalari va gelmint tuxumlari qancha suvda bo'lmasligi kerak?",
+      "c": "25 dm3 suvda",
+      "w": [
+        "300 sm3 suvda",
+        "200 sm3 suvda",
+        "1 dm3 suvda"
+      ],
+      "x": "«Ichimlik suvida parazit kistalari va gelmint tuxumlari 25 dm3 da bo'lmasligi kerak»"
+    },
+    {
+      "q": "Organoleptik belgilarning o'zgarishi ko'pincha nimadan birinchi darak beradi?",
+      "c": "Kimyoviy yoki biologik ifloslanishdan",
+      "w": [
+        "Tarmoqdagi quvurlar eskirishidan",
+        "Tarmoqda bosim pasayishidan",
+        "Tarmoqdagi qoldiq xlor kamayishidan"
+      ],
+      "x": "«Ularning o'zgarishi ko'pincha kimyoviy yoki biologik ifloslanishdan birinchi darak beradi»"
+    }
+  ],
+  "067": [
+    {
+      "q": "Suvni tiniqlash qanday jarayon?",
+      "c": "Muallaq va kolloid zarrachalarni chiqarib tashlab, loyqaligi va rangini kamaytirish jarayoni",
+      "w": [
+        "Suvga xlor qo'shib, mikroorganizmlar va parazit tuxumlarini yo'qotish jarayoni",
+        "Filtrlovchi materiallarni teskari oqimda yuvib, ularning ishlash davrini kuzatish jarayoni",
+        "Tindirgichlardagi cho'kmani muntazam chiqarib, maxsus tartibda utilizatsiya qilish jarayoni"
+      ],
+      "x": "«Suvni tiniqlash suv tarkibidagi muallaq va kolloid zarrachalarni chiqarib tashlab, uning loyqaligi va rangini kamaytirish jarayonidir»"
+    },
+    {
+      "q": "Ichimlik suvida loyqalik qancha bo'lishi kerak?",
+      "c": "1,5 (2,0) mg/dm3 dan oshmasligi kerak",
+      "w": [
+        "20 (25) mg/dm3 dan oshmasligi kerak",
+        "10 mg/dm3 dan oshmasligi kerak",
+        "30 mg/dm3 dan oshmasligi kerak"
+      ],
+      "x": "«Ichimlik suvida loyqalik 1,5 (2,0) mg/dm3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Mexanik tindirishda tortishish kuchi ta'sirida qaysi zarrachalar cho'kadi?",
+      "c": "Yirik va og'ir zarrachalar",
+      "w": [
+        "Mayda va kolloid zarrachalar",
+        "Rang beruvchi gumus moddalari",
+        "Sorbsiyalangan zaharli moddalar"
+      ],
+      "x": "«suv sekin oqadigan tindirgichlarda tortishish kuchi ta'sirida yirik zarrachalar cho'kadi»"
+    },
+    {
+      "q": "Koagulyatsiyada koagulyant sifatida qaysi reagentlar qo'shiladi?",
+      "c": "Alyuminiy sulfat, temir xlorid, temir sulfat",
+      "w": [
+        "Poliakrilamid, qum va antrasit materiallari",
+        "Aeratsiya, cho'ktirish va qum filtrlar",
+        "Qum, antrasit va boshqa filtrlovchi materiallar"
+      ],
+      "x": "«Koagulyatsiya mayda va kolloid zarrachalarni yiriklashtirish uchun suvga koagulyant (alyuminiy sulfat, temir xlorid, temir sulfat) qo'shishdir»"
+    },
+    {
+      "q": "Koagulyant dozasi nimaga bog'liq?",
+      "c": "Suvning loyqaligi, rangi, pH va ishqoriyligiga",
+      "w": [
+        "Tindirgichning oqim tezligi va cho'kma hajmiga",
+        "Filtrlovchi material turi va ishlash davriga",
+        "Reagentlar saqlanadigan ombor sharoitiga"
+      ],
+      "x": "«Koagulyant dozasi suvning loyqaligi, rangi, pH va ishqoriyligiga bog'liq va laboratoriyada sinov koagulyatsiyasi yordamida tanlanadi»"
+    },
+    {
+      "q": "Suvda qoldiq alyuminiy miqdori qancha bo'lishi kerak?",
+      "c": "0,2 (0,5) mg/dm3 dan oshmasligi kerak",
+      "w": [
+        "1,5 (2,0) mg/dm3 dan oshmasligi kerak",
+        "0,3 mg/dm3 dan oshmasligi kerak",
+        "0,1 mg/dm3 dan oshmasligi kerak"
+      ],
+      "x": "«alyuminiy esa 0,2 (0,5) mg/dm3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Flokulyatsiyaning vazifasi nima?",
+      "c": "Mayda pag'alarni yiriklashtirib, ularning cho'kishini tezlashtirish",
+      "w": [
+        "Mayda zarrachalar zaryadini neytrallab, ularni pag'alarga birlashtirish",
+        "Qolgan zarrachalarni qum qatlamida ushlab qolib, loyqalikni kamaytirish",
+        "Muallaq cho'kma qatlami orqali zarrachalarni ushlab, cho'kmani chiqarish"
+      ],
+      "x": "«Flokulyatsiya koagulyatsiyadan keyin hosil bo'lgan mayda pag'alarni yiriklashtirib, ularning cho'kishini tezlashtirish jarayoni»"
+    },
+    {
+      "q": "Filtr samaradorligi qaysi ko'rsatkich bo'yicha baholanadi?",
+      "c": "Chiqishdagi loyqalik",
+      "w": [
+        "Kirishdagi suv harorati",
+        "Qum qatlamining ishlash davri",
+        "Koagulyant dozasining miqdori"
+      ],
+      "x": "«Filtr samaradorligi chiqishdagi loyqalik bilan baholanadi»"
+    },
+    {
+      "q": "Yer osti suvlari qanday holatda havoda oksidlanib loyqalanadi?",
+      "c": "Temir va marganets ko'p bo'lsa",
+      "w": [
+        "Plankton va gumus moddalari ko'p bo'lsa",
+        "Alyuminiy va xlorid ko'p bo'lsa",
+        "Poliakrilamid va koagulyant ko'p bo'lsa"
+      ],
+      "x": "«Yer osti suvlari odatda tiniq, biroq temir va marganets ko'p bo'lsa, havoda oksidlanib loyqalanadi»"
+    },
+    {
+      "q": "Loyqalikni kamaytirish nimani kuchaytiradi?",
+      "c": "Xlor va ultrabinafsha nurlarining ta'sirini",
+      "w": [
+        "Koagulyant va flokulyantlarning ta'sirini",
+        "Filtr va tindirgichlarning ta'sirini",
+        "Aeratsiya va cho'ktirishning ta'sirini"
+      ],
+      "x": "«Loyqalikni kamaytirish xlor va ultrabinafsha nurlarining ta'sirini kuchaytiradi»"
+    },
+    {
+      "q": "Yuvilmagan filtr nimaga aylanib qoladi?",
+      "c": "O'zi ifloslanish manbai",
+      "w": [
+        "Reagentlarni saqlash ombori",
+        "Cho'kmani utilizatsiya qilish joyi",
+        "Koagulyant dozalash qurilmasi"
+      ],
+      "x": "«yuvilmagan filtr o'zi ifloslanish manbai bo'ladi»"
+    }
+  ],
+  "068": [
+    {
+      "q": "To'liq kimyoviy tahlil uchun namuna hajmi nimaga bog'liq?",
+      "c": "Tahlil qilinadigan ko'rsatkichlar soniga va ishlatiladigan usullarga",
+      "w": [
+        "Namuna olish vaqti, joyi, sharoiti va namuna olgan shaxsning ismiga",
+        "Konservant turi va idish raqamiga",
+        "Qabul qilingan namunalar jurnaliga va raqamiga"
+      ],
+      "x": "«Namuna hajmi tahlil qilinadigan ko'rsatkichlar soniga va ishlatiladigan usullarga bog'liq»"
+    },
+    {
+      "q": "Mikrobiologik tahlil uchun suv qanday idishga va qancha hajmda olinadi?",
+      "c": "Steril shisha idishga, kamida 500 sm3",
+      "w": [
+        "Alohida polietilen idishga, kamida 500 sm3",
+        "Steril shisha idishga, kamida 50 dm3",
+        "Toza polietilen idishga, 5000–10000 sm3"
+      ],
+      "x": "«Mikrobiologik tahlil uchun suv kimyoviy tahlil namunasidan alohida, steril shisha idishga, kamida 500 sm3 hajmda olinadi»"
+    },
+    {
+      "q": "Xlorlangan suvda xlorni bog'lash uchun idishga nima qo'shiladi?",
+      "c": "500 sm3 ga 10 mg natriy tiosulfat",
+      "w": [
+        "500 sm3 ga 10 mg sulfat kislota",
+        "500 sm3 ga 50 mg natriy tiosulfat",
+        "500 sm3 ga 10 mg kalsiy xlorid"
+      ],
+      "x": "«Xlorlangan suvda xlorni bog'lash uchun idishga 500 sm3 ga 10 mg natriy tiosulfat qo'shiladi»"
+    },
+    {
+      "q": "Parazitologik tahlil uchun suv qancha olinadi?",
+      "c": "Kamida 50 dm3 suv",
+      "w": [
+        "Kamida 500 sm3 suv",
+        "5000–10000 sm3 suv",
+        "Kamida 10 dm3 suv"
+      ],
+      "x": "«Parazitologik tahlil uchun kamida 50 dm3, virusologik tahlil uchun 5000–10000 sm3 suv olinadi»"
+    },
+    {
+      "q": "Kimyoviy tahlil uchun namuna qanday idishlarga olinadi?",
+      "c": "Toza shisha yoki polietilen idishlarga",
+      "w": [
+        "Steril shisha idishlarga",
+        "Konservant qo'shilgan polietilen idishlarga",
+        "Havo pufakchalari qoladigan idishlarga"
+      ],
+      "x": "«Kimyoviy tahlil uchun namuna toza shisha yoki polietilen idishlarga olinadi»"
+    },
+    {
+      "q": "Azot birikmalarini saqlash uchun namunaga qaysi konservant qo'shiladi?",
+      "c": "Sulfat kislota",
+      "w": [
+        "Natriy tiosulfat",
+        "Kalsiy xlorid",
+        "Magniy sulfat"
+      ],
+      "x": "«ko'rsatkichga mos konservant qo'shiladi: metallar uchun kislota, azot birikmalari uchun sulfat kislota va hokazo»"
+    },
+    {
+      "q": "Mikrobiologik namunalar qanday haroratda saqlanadi va qancha vaqtda tahlil qilinadi?",
+      "c": "4–10 °C da saqlanadi va 6 soat ichida tahlil qilinadi",
+      "w": [
+        "4–10 °C da saqlanadi va 10 soat ichida tahlil qilinadi",
+        "2–4 °C da saqlanadi va 6 soat ichida tahlil qilinadi",
+        "4–6 °C da saqlanadi va 10 soat ichida tahlil qilinadi"
+      ],
+      "x": "«Mikrobiologik namunalar 4–10 °C da saqlanadi va 6 soat ichida tahlil qilinadi, sovutilmagan bo'lsa 2 soat ichida»"
+    },
+    {
+      "q": "Tarmoq kranidan namuna olishdan oldin suv qancha oqiziladi?",
+      "c": "Kamida 10 daqiqa",
+      "w": [
+        "Kamida 6 daqiqa",
+        "Kamida 2 daqiqa",
+        "Kamida 4 daqiqa"
+      ],
+      "x": "«Tarmoq kranidan namuna olishdan oldin suv kamida 10 daqiqa oqiziladi»"
+    },
+    {
+      "q": "Nima uchun har bir ko'rsatkich uchun zaxira hajm qoldiriladi?",
+      "c": "Takroriy tahlil zarur bo'lishi mumkin",
+      "w": [
+        "Namuna olish joyi vakilli bo'lishi kerak",
+        "Idish butunligi tekshirilishi kerak",
+        "Konservant boshqa ko'rsatkichga ta'sir qilishi mumkin"
+      ],
+      "x": "«Takroriy tahlil zarur bo'lishi mumkin, shu sababli har bir ko'rsatkich uchun zaxira hajm qoldiriladi»"
+    },
+    {
+      "q": "Talabga javob bermagan namuna laboratoriyada nima qilinadi?",
+      "c": "Rad etiladi yoki tahlil natijalari bilan birga izoh yoziladi",
+      "w": [
+        "Konservant qo'shilib, sovutilgan holda zaxira sifatida saqlanadi",
+        "Parallel tahlil uchun boshqa idishga quyilib, qayta tekshiriladi",
+        "Yorug'likdan himoyalangan holda laboratoriyaga tezroq yetkaziladi"
+      ],
+      "x": "«Talabga javob bermagan namuna rad etiladi yoki tahlil natijalari bilan birga izoh yoziladi»"
+    },
+    {
+      "q": "Hajmni rejalashtirishda eng keng tarqalgan xatolar qatoriga qaysi biri kiradi?",
+      "c": "Konservantni unutish va namunani uzoq saqlash",
+      "w": [
+        "Namuna olish ro'yxatini (cheklist) tuzish va ishlatish",
+        "Parallel tahlillar va nazorat namunalarini o'tkazish",
+        "Namunani sovuq sharoitda tashish va belgilash"
+      ],
+      "x": "«Eng keng tarqalgan xatolar: hajmning yetarli emasligi, noto'g'ri idish tanlash, konservantni unutish, namunani uzoq saqlash va belgilashni noto'g'ri bajarish»"
+    }
+  ],
+  "069": [
+    {
+      "q": "Mehnat muhofazasi nima?",
+      "c": "Xavfsizlik, salomatlik va ish qobiliyatining saqlanishiga qaratilgan tadbirlar tizimi",
+      "w": [
+        "Mehnat sharoiti normal sharoitdan farq qiladigan ishlar ro'yxatini tuzish tizimi",
+        "Baxtsiz hodisalarni hisobga olish va tekshirishga qaratilgan tadbirlar tizimi",
+        "Mehnatda yetkazilgan zararni qoplashga qaratilgan tadbirlar tizimi"
+      ],
+      "x": "«Mehnat muhofazasi insonning mehnat jarayonidagi xavfsizligi, salomatligi va ish qobiliyatining saqlanishiga qaratilgan tadbirlar tizimidir»"
+    },
+    {
+      "q": "Mehnatni muhofaza qilish sohasida asosiy hujjat qaysi?",
+      "c": "O'zbekiston Respublikasining Konstitutsiyasi",
+      "w": [
+        "Mehnat kodeksi, Prezident farmonlari va qarorlari",
+        "Vazirlar Mahkamasining qarorlari",
+        "Qonunosti hujjatlari"
+      ],
+      "x": "«O'zbekiston Respublikasining Konstitutsiyasi mehnatni muhofaza qilish sohasida asosiy hujjat hisoblanadi»"
+    },
+    {
+      "q": "Mehnat kodeksi qachon qabul qilingan?",
+      "c": "1995-yil 21-dekabrda",
+      "w": [
+        "1993-yil 21-dekabrda",
+        "1995-yil 30-dekabrda",
+        "1995-yil 21-mayda"
+      ],
+      "x": "«1995-yil 21-dekabrda qabul qilingan Mehnat kodeksi eng muhim qonun hisoblanadi»"
+    },
+    {
+      "q": "Mehnatni muhofaza qilish haqidagi qonun qachon qabul qilingan?",
+      "c": "1993-yil 6-mayda",
+      "w": [
+        "1995-yil 6-mayda",
+        "1993-yil 21-mayda",
+        "1993-yil 6-dekabrda"
+      ],
+      "x": "«1993-yil 6-mayda qabul qilingan»"
+    },
+    {
+      "q": "Xodim himoya vositalari bilan ta'minlanmagan bo'lsa, ish beruvchi nima qilishi shart?",
+      "c": "Vujudga kelgan ish vaqti uchun to'lov to'lashi",
+      "w": [
+        "Xodimning tibbiy ko'rik muddatini uzaytirishi",
+        "Qisqartirilgan ish kuni va ta'til berishi",
+        "Baxtsiz hodisani tekshirib, jurnalga yozishi"
+      ],
+      "x": "«ish beruvchi undan ish bajarishni talab qilishga haqli emas va vujudga kelgan ish vaqti uchun to'lov to'lashi shart»"
+    },
+    {
+      "q": "Davriy tibbiy ko'rik kamida qanchalik tez-tez o'tkaziladi?",
+      "c": "Kamida yilda bir marta",
+      "w": [
+        "Kamida 2 oyda bir marta",
+        "Kamida haftasiga bir marta",
+        "Kamida 18 oyda bir marta"
+      ],
+      "x": "«davriy ko'rik kamida yilda bir marta o'tkaziladi»"
+    },
+    {
+      "q": "Xodimning ish vaqti davomiyligi qancha bo'lishi kerak?",
+      "c": "Haftasiga 40 soatdan oshmasligi kerak",
+      "w": [
+        "Haftasiga 18 soatdan oshmasligi kerak",
+        "Haftasiga 30 soatdan oshmasligi kerak",
+        "Haftasiga 2 soatdan oshmasligi kerak"
+      ],
+      "x": "«Xodimning ish vaqti davomiyligi haftasiga 40 soatdan oshmasligi kerak»"
+    },
+    {
+      "q": "Smena davomida ovqatlanish uchun tanaffus qancha bo'lishi kerak?",
+      "c": "2 soatdan oshmasligi va 30 daqiqadan kam bo'lmasligi kerak",
+      "w": [
+        "30 daqiqadan oshmasligi va 2 soatdan kam bo'lmasligi kerak",
+        "6 soatdan oshmasligi va 30 daqiqadan kam bo'lmasligi kerak",
+        "2 soatdan oshmasligi va 2 daqiqadan kam bo'lmasligi kerak"
+      ],
+      "x": "«u 2 soatdan oshmasligi va 30 daqiqadan kam bo'lmasligi kerak»"
+    },
+    {
+      "q": "Ishga qabul qilishda va ish davomida qanday ko'rikdan o'tish talab qilinadi?",
+      "c": "Dastlabki va davriy tibbiy ko'rikdan",
+      "w": [
+        "Dastlabki va davriy bilimlar sinovidan",
+        "Boshlang'ich va takroriy amaliyotdan",
+        "Davriy va rejadan tashqari ko'rikdan"
+      ],
+      "x": "«Ishga qabul qilishda dastlabki va ish davomida davriy tibbiy ko'rikdan o'tish talab qilinadi»"
+    },
+    {
+      "q": "Xodim hayoti va sog'lig'iga xavf soladigan vaziyatda nima qilishi shart?",
+      "c": "Darhol rahbariga xabar berishi",
+      "w": [
+        "Ish beruvchidan to'lov talab qilishi",
+        "Mustaqil ravishda tibbiy ko'rikdan o'tishi",
+        "Qisqartirilgan ish kuni talab qilishi"
+      ],
+      "x": "«Xodim o'z hayoti va sog'lig'iga xavf soladigan har qanday vaziyat, baxtsiz hodisa va zaharlanish belgilari haqida darhol rahbariga xabar beradi»"
+    },
+    {
+      "q": "Qonunning amaldagi tahriri qayerda tekshiriladi?",
+      "c": "Rasmiy huquqiy axborot bazasida",
+      "w": [
+        "Ichki mehnat qoidalarida",
+        "Xodimlarning maxsus jurnallarida",
+        "Prezident farmonlarida"
+      ],
+      "x": "«amaliy ishda qonunning amaldagi tahriri rasmiy huquqiy axborot bazasida tekshiriladi»"
+    }
+  ],
+  "070": [
+    {
+      "q": "Normativ-huquqiy hujjatlar nimaning mexanizmi bo'lib xizmat qiladi?",
+      "c": "Qonunlarni amalga oshirish",
+      "w": [
+        "Xodimlarni tibbiy ko'rikdan o'tkazish",
+        "Hududiy hujjatlarni tasdiqlash",
+        "Mehnat inspeksiyasini tashkil etish"
+      ],
+      "x": "«Ular qonunlarni amalga oshirish mexanizmi bo'lib xizmat qiladi»"
+    },
+    {
+      "q": "Prezidentning farmonlari, qarorlari va farmoyishlari nimani o'rnatadi?",
+      "c": "Davlat siyosatining asosiy yo'nalishlarini",
+      "w": [
+        "Korxonadagi xavfsiz usullarni",
+        "Mahalliy sharoitga mos qoidalarni",
+        "Ishlab chiqarish omillarining ruxsat etilgan darajalarini"
+      ],
+      "x": "«Prezidentning farmonlari, qarorlari va farmoyishlari davlat siyosatining asosiy yo'nalishlarini o'rnatadi»"
+    },
+    {
+      "q": "Vazirlar Mahkamasi qarorlari mehnat muhofazasi bo'yicha qaysi qoidalarni tasdiqlaydi?",
+      "c": "Baxtsiz hodisalarni tekshirish va hisobga olish qoidalarini",
+      "w": [
+        "Ishlab chiqarish omillarining ruxsat etilgan darajalarini",
+        "Korxona ichidagi har bir ish turi uchun xavfsiz usullarni",
+        "Qoraqalpog'iston Respublikasi organlarining mahalliy qoidalarini"
+      ],
+      "x": "«Vazirlar Mahkamasi qarorlari mehnat muhofazasi bo'yicha umumiy tartiblarni, masalan baxtsiz hodisalarni tekshirish va hisobga olish, yo'riqnoma va ta'limni tashkil etish, imtiyozlar berish qoidalarini tasdiqlaydi»"
+    },
+    {
+      "q": "Mehnat muhofazasiga doir me'yoriy hujjatlar qaysi tizimning tarkibiy qismiga aylantirildi?",
+      "c": "Davlat standartlashtirish tizimining",
+      "w": [
+        "Davlat nazorat tizimining",
+        "Hududiy hujjatlar tizimining",
+        "Sanitariya-epidemiologiya tizimining"
+      ],
+      "x": "«Mehnat muhofazasiga doir me'yoriy hujjatlarni tartibga solish zarurati ularni davlat standartlashtirish tizimining tarkibiy qismiga aylantirdi»"
+    },
+    {
+      "q": "Korxonada mehnat muhofazasi bo'yicha ichki hujjatlar kim tomonidan tasdiqlanadi?",
+      "c": "Ish beruvchi tomonidan",
+      "w": [
+        "Prezident tomonidan",
+        "Mehnat inspeksiyasi tomonidan",
+        "Vazirlar Mahkamasi tomonidan"
+      ],
+      "x": "«ichki yo'riqnomalar ish beruvchi tomonidan tasdiqlanadi»"
+    },
+    {
+      "q": "Hujjatlar o'rtasida zid holat vujudga kelsa, qaysi hujjat qo'llanadi?",
+      "c": "Yuqori yuridik kuchga ega hujjat",
+      "w": [
+        "Mahalliy sharoitga mos hujjat",
+        "Tarmoq vazirligining hujjati",
+        "Korxona ish beruvchisining hujjati"
+      ],
+      "x": "«Zid holat vujudga kelsa, yuqori yuridik kuchga ega hujjat qo'llanadi»"
+    },
+    {
+      "q": "Yuridik kuch ierarxiyasida eng yuqorida qaysi hujjatlar turadi?",
+      "c": "Konstitutsiya va qonunlar",
+      "w": [
+        "Prezident hujjatlari va farmonlari",
+        "Vazirlar Mahkamasi qarorlari",
+        "Vazirlik va idoralar hujjatlari"
+      ],
+      "x": "«yuqorida Konstitutsiya va qonunlar, undan keyin Prezident hujjatlari»"
+    },
+    {
+      "q": "Sanitariya qoidalari va normalari qaysi omillar bo'yicha talablarni aniqlaydi?",
+      "c": "Mikroiqlim, shovqin, tebranish va elektromagnit maydon",
+      "w": [
+        "Mulkchilik shakli, faoliyat yo'nalishi va xodimlar soni",
+        "Sirt harorati yuqori uskunalar va elektr toki",
+        "Rejali va rejadan tashqari tekshiruvlar va dalolatnomalar"
+      ],
+      "x": "«sanitariya qoidalari va normalari, masalan mikroiqlim, shovqin, tebranish va elektromagnit maydon darajalari, mehnat gigiyenasi talablarini aniqlaydi»"
+    },
+    {
+      "q": "Laboratoriyada yuritiladigan hujjatlar reestriga nimalar yoziladi?",
+      "c": "Hujjatning nomi, raqami, sanasi va qo'llash sohasi",
+      "w": [
+        "Xavfli omillar, ularning manbai va profilaktika choralari",
+        "Nazorat tekshiruvlari natijalari va ko'rsatmalar",
+        "Hujjat qabul qilgan organ, imzo va jazo turi"
+      ],
+      "x": "«Laboratoriyada mehnat muhofazasi hujjatlari reestri yuritiladi: har bir hujjatning nomi, raqami, sanasi va qo'llash sohasi yoziladi»"
+    },
+    {
+      "q": "Normativ talablarni buzish qanday javobgarlikka olib kelishi mumkin?",
+      "c": "Intizomiy, ma'muriy yoki jinoiy javobgarlikka",
+      "w": [
+        "Rejali va rejadan tashqari tekshiruvga",
+        "Hududiy va ichki hujjatlarni qayta ko'rib chiqishga",
+        "Nazorat organlarining takroriy ko'rsatmalariga"
+      ],
+      "x": "«Normativ talablarni buzish intizomiy, ma'muriy yoki jinoiy javobgarlikka olib kelishi mumkin»"
+    },
+    {
+      "q": "Nazorat tekshiruvlari natijalari qayerda yoziladi?",
+      "c": "Dalolatnomalarda yoziladi",
+      "w": [
+        "Ichki hujjatlar reestrida yoziladi",
+        "Prezident farmonida yoziladi",
+        "Sanitariya qoidalarida yoziladi"
+      ],
+      "x": "«Nazorat tekshiruvlari rejali va rejadan tashqari o'tkaziladi, natijalari dalolatnomalarda yoziladi»"
+    }
+  ]
+}

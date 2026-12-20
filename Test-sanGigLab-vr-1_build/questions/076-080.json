@@ -1,0 +1,562 @@
+{
+ "076": [
+  {
+   "q": "Ishlab chiqarish mikroiqlimini qaysi ko'rsatkichlar tavsiflaydi?",
+   "c": "Havo harorati, nisbiy namlik, havo harakati tezligi va issiqlik nurlanishi intensivligi",
+   "w": [
+    "Havo harorati, nisbiy namlik, ish toifasi, yil davri va o'lchash balandligi ko'rsatkichlari",
+    "Sirt harorati, o'lchash balandligi, ish toifasi va havo tezligi darajasi",
+    "Havo harorati, terlash, suv va tuz yo'qotish hamda issiqlik urishi darajasi"
+   ],
+   "x": "«to'rtta ko'rsatkich tavsiflaydi: havo harorati, havoning nisbiy namligi, havo harakati tezligi va issiqlik nurlanishi intensivligi»"
+  },
+  {
+   "q": "Og'irroq ish uchun havo harorati qanday bo'lishi talab qilinadi?",
+   "c": "Past, chunki og'irroq ish ko'proq issiqlik ishlab chiqaradi",
+   "w": [
+    "Yuqori, chunki og'irroq ish kamroq issiqlik ishlab chiqaradi",
+    "Yuqori, chunki kiyim va tashqi harorat o'zgarishi issiqlik sezgisiga ta'sir qiladi",
+    "O'zgarmaydi, chunki ish toifasi issiqlik sezgisiga ta'sir qilmaydi"
+   ],
+   "x": "«Og'irroq ish ko'proq issiqlik ishlab chiqaradi, shu sababli uning uchun havo harorati past bo'lishi talab qilinadi»"
+  },
+  {
+   "q": "Sovuq davrda Ia toifa ish uchun optimal harorat qancha?",
+   "c": "Optimal harorat 22–24 °C",
+   "w": [
+    "Optimal harorat 25–27 °C",
+    "Optimal harorat 16–18 °C",
+    "Optimal harorat 21–25 °C"
+   ],
+   "x": "«sovuq davrda Ia toifa ish uchun optimal harorat 22–24 °C»"
+  },
+  {
+   "q": "Optimal mikroiqlim qayerda qo'llanadi?",
+   "c": "Butun ish zonasi uchun, doimiy va doimiy bo'lmagan ish joylari ajratilmagan holda",
+   "w": [
+    "Faqat doimiy ish joylarida, texnologik sabablar optimalni ta'minlashga imkon bermaganda",
+    "Doimiy va doimiy bo'lmagan ish joylarida, iqtisodiy sabablar bo'lgan hollarda",
+    "Ochiq manbalardan nurlanish bo'lgan joylarda va shaxsiy himoya vositalari majburiy bo'lganda"
+   ],
+   "x": "«Optimal mikroiqlim butun ish zonasi uchun, doimiy va doimiy bo'lmagan ish joylari ajratilmagan holda qo'llanadi»"
+  },
+  {
+   "q": "Iliq davrda 32 °C haroratda nisbiy namlik qancha bo'lishi kerak?",
+   "c": "30 % gacha",
+   "w": [
+    "35 % gacha",
+    "40 % gacha",
+    "45 % gacha"
+   ],
+   "x": "«32 °C da 30 %, 31 °C da 35 %, 30 °C da 40 %, 29 °C da 45 % gacha»"
+  },
+  {
+   "q": "Havo harakati tezligining ruxsat etilgan qiymati sovuq davrda qancha?",
+   "c": "0,1 dan 0,5 m/s gacha",
+   "w": [
+    "0,3 dan 0,7 m/s gacha",
+    "0,1 dan 0,3 m/s gacha",
+    "0,1 dan 0,4 m/s gacha"
+   ],
+   "x": "«ruxsat etilgan qiymati esa sovuq davrda 0,1 dan 0,5 m/s gacha»"
+  },
+  {
+   "q": "Tana yuzasining 50 % va undan ko'pi nurlanganda issiqlik nurlanishi intensivligi qanchadan oshmasligi kerak?",
+   "c": "35 Vt/m2 dan oshmasligi kerak",
+   "w": [
+    "70 Vt/m2 dan oshmasligi kerak",
+    "100 Vt/m2 dan oshmasligi kerak",
+    "140 Vt/m2 dan oshmasligi kerak"
+   ],
+   "x": "«issiqlik nurlanishi intensivligi tana yuzasining 50 % va undan ko'pi nurlanganda 35 Vt/m2, 25–50 % bo'lganda 70 Vt/m2, 25 % gacha bo'lganda 100 Vt/m2 dan oshmasligi kerak»"
+  },
+  {
+   "q": "Past havo tezliklari qaysi asbob bilan o'lchanadi?",
+   "c": "Katatermometr bilan o'lchanadi",
+   "w": [
+    "Aktinometr bilan o'lchanadi",
+    "Qanotli anemometr bilan o'lchanadi",
+    "Aspiratsion psixrometr bilan o'lchanadi"
+   ],
+   "x": "«Past tezliklar katatermometr bilan o'lchanadi»"
+  },
+  {
+   "q": "Optimal mikroiqlimda uskunalarning tashqi sirt harorati havo haroratining optimal qiymatidan qancha farq qilishi mumkin?",
+   "c": "2 °C dan ko'p farq qilmaydi",
+   "w": [
+    "3 °C dan ko'p farq qilmaydi",
+    "4 °C dan ko'p farq qilmaydi",
+    "6 °C dan ko'p farq qilmaydi"
+   ],
+   "x": "«tashqi sirt harorati havo haroratining optimal qiymatidan 2 °C dan ko'p farq qilmasligi kerak»"
+  },
+  {
+   "q": "O'tirib bajariladigan ishda harorat, namlik va havo tezligi qaysi balandlikda o'lchanadi?",
+   "c": "Polidan 1,0 m balandlikda",
+   "w": [
+    "Polidan 1,5 m balandlikda",
+    "Polidan 1,7 m balandlikda",
+    "Polidan 0,1 m balandlikda"
+   ],
+   "x": "«o'tirib bajariladigan ishda polidan 1,0 m, tik turib bajariladiganda 1,5 m balandlikda o'lchanadi»"
+  },
+  {
+   "q": "Yuqori harorat va namlik organizmga qanday ta'sir qiladi?",
+   "c": "Qizib ketishiga, terlashga va issiqlik urishiga olib keladi",
+   "w": [
+    "Sovuqotish va shamollash kasalliklari xavfini oshiradi",
+    "Shilliq pardalarning qurishiga va ish qobiliyati pasayishiga olib keladi",
+    "Organizmning moslashish imkoniyatini oshiradi va baxtsiz hodisalarni kamaytiradi"
+   ],
+   "x": "«Yuqori harorat va namlik organizmning qizib ketishiga, terlashga, suv va tuz yo'qotishga, ish qobiliyati pasayishiga va issiqlik urishiga olib kelishi mumkin»"
+  }
+ ],
+ "077": [
+  {
+   "q": "Ishlab chiqarish mikroiqlimini baholashda asosiy hujjat qaysi?",
+   "c": "SanQvaN 0324-16",
+   "w": [
+    "SanPiN 0203-06",
+    "QMQ 2.04.05-97",
+    "O'zSt (ISO) 17025-2017"
+   ],
+   "x": "«Ishlab chiqarish mikroiqlimini baholashda asosiy hujjat SanQvaN 0324-16 bo'lib»"
+  },
+  {
+   "q": "SanQvaN 0324-16 qachon tasdiqlangan?",
+   "c": "2016-yil 1-fevralda",
+   "w": [
+    "2006-yil 1-fevralda",
+    "2017-yil 1-fevralda",
+    "2009-yil 1-fevralda"
+   ],
+   "x": "«2016-yil 1-fevralda tasdiqlangan SanQvaN (SanPiN) 0324-16»"
+  },
+  {
+   "q": "Mikroiqlim normalari qaysi ob'ektlarga tatbiq etilmaydi?",
+   "c": "Yer osti va tog' ishlari, chorvachilik va parrandachilik binolariga",
+   "w": [
+    "Laboratoriya, sex va ustaxona kabi yopiq ishlab chiqarish xonalarining ish zonalariga",
+    "Korxonalar ishlab chiqarish xonalarining ish zonasiga",
+    "Doimiy va doimiy bo'lmagan ish joylariga"
+   ],
+   "x": "«Normalar yer osti va tog' ishlari, harakatlanuvchi transport vositalari, chorvachilik va parrandachilik binolari, qishloq xo'jaligi mahsulotlari saqlanadigan xonalar, sovutgichlar va omborlarning mikroiqlimiga tatbiq etilmaydi»"
+  },
+  {
+   "q": "SanPiN 0203-06 hujjati qanday o'rin tutadi?",
+   "c": "Avvalgi tahrir bo'lib, tarixiy ma'lumot sifatida solishtirishda foydalaniladi",
+   "w": [
+    "Amaldagi tahrir bo'lib, amaliy baholashda asosiy hujjat hisoblanadi",
+    "Binolarda mikroiqlimni ta'minlovchi tizimlarni loyihalash talablarini o'rnatadi",
+    "Sinov laboratoriyalari uchun umumiy talablarni o'rnatadigan hujjat hisoblanadi"
+   ],
+   "x": "«U mikroiqlim bo'yicha avvalgi tahrir hisoblanadi va tarixiy ma'lumot sifatida solishtirishda foydalaniladi»"
+  },
+  {
+   "q": "QMQ 2.04.05-97 hujjati nimani o'rnatadi?",
+   "c": "Binolarda mikroiqlimni ta'minlovchi tizimlarni loyihalash talablarini",
+   "w": [
+    "Mikroiqlim ko'rsatkichlarining optimal va ruxsat etilgan qiymatlarini",
+    "Sinov laboratoriyalari uchun umumiy talablarni xalqaro darajada",
+    "Mikroiqlimni o'lchash usullari va asboblar bilan ishlash qoidalarini"
+   ],
+   "x": "«QMQ 2.04.05-97 binolarda mikroiqlimni ta'minlovchi tizimlarni loyihalash talablarini o'rnatadi»"
+  },
+  {
+   "q": "Mehnat gigiyenasi o'quv adabiyotlarining baholashdagi o'rni qanday?",
+   "c": "Normativ hujjat emas, usullarni to'g'ri qo'llash uchun uslubiy asos bo'ladi",
+   "w": [
+    "Normativ hujjat bo'lib, ruxsat etilgan chegaralarni ish toifasiga qarab o'rnatadi",
+    "Asosiy ishchi hujjat bo'lib, o'lchash nuqtalari sonini o'rnatadi",
+    "Normativ hujjat bo'lib, optimal qiymatlarni yil davriga qarab o'rnatadi"
+   ],
+   "x": "«Bu adabiyotlar normativ hujjat emas, biroq usullarni to'g'ri qo'llash uchun uslubiy asos bo'ladi»"
+  },
+  {
+   "q": "Mikroiqlim o'lchovlari qachon o'tkaziladi?",
+   "c": "Sovuq va iliq davrda, smenaning boshi, o'rtasi va oxirida",
+   "w": [
+    "Faqat sovuq davrda, smenaning boshi va oxirida",
+    "Iliq davrda, termik yuklama eng kichik bo'lgan paytda",
+    "Sovuq davrda, smenaning o'rtasida va ish joyi yaqinida"
+   ],
+   "x": "«O'lchovlar sovuq va iliq davrda, smenaning boshi, o'rtasi va oxirida o'tkaziladi»"
+  },
+  {
+   "q": "Termograf va gigrograflar qachon ishlatiladi?",
+   "c": "Issiqlik nurlanishi bo'lmasa va psixrometr bilan solishtirilsa",
+   "w": [
+    "Issiqlik nurlanishi bo'lsa va anemometr bilan solishtirilsa",
+    "Harorat va namlik katatermometr bilan o'lchanganda",
+    "Doimiy bo'lmagan ish joylarida aktinometr bilan solishtirilsa"
+   ],
+   "x": "«Termograf va gigrograflar faqat issiqlik nurlanishi bo'lmasa va psixrometr bilan solishtirilsa ishlatiladi»"
+  },
+  {
+   "q": "Mikroiqlim talabga mos kelmagan hollarda takliflar berilgandan keyin nima qilinadi?",
+   "c": "Takroriy o'lchov o'tkazilib, tadbirlar samaradorligi baholanadi",
+   "w": [
+    "Mikroiqlim talabga javob beradi deb xulosa qilinadi",
+    "O'lchov nuqtalari xonaning maydoniga qarab qayta tanlanadi",
+    "Eski hujjatga havola qilingan hisobotlar yangilanishi kerak bo'ladi"
+   ],
+   "x": "«Takroriy o'lchov o'tkazilib, tadbirlar samaradorligi baholanadi»"
+  },
+  {
+   "q": "Hujjatlar yangilanishini kuzatishda laboratoriya nima qiladi?",
+   "c": "Amaldagi tahrirni tekshiradi va qabul qilingan o'zgarishlarni ichki ko'rsatmalarga kiritadi",
+   "w": [
+    "Eski hujjatga havola qilingan hisobotlarni amaldagi tahrir deb hisoblaydi va yangilamaydi",
+    "Bekor qilingan hujjatlarni ro'yxatda saqlaydi, chiqarib tashlamaydi va xodimlarni xabardor qilmaydi",
+    "Qo'shni davlatlar hujjatlarini amaldagi milliy norma o'rniga ichki ko'rsatmalarga kiritadi"
+   ],
+   "x": "«Laboratoriya amaldagi tahrirni tekshiradi, qabul qilingan o'zgarishlarni ichki ko'rsatmalarga kiritadi va xodimlarni xabardor qiladi»"
+  },
+  {
+   "q": "Chegara qiymatlar nomuvofiq bo'lsa, qaysi hujjat asosida baho beriladi?",
+   "c": "Milliy norma asosida baho beriladi",
+   "w": [
+    "Qo'shni davlatlar hujjatlari asosida baho beriladi",
+    "Uslubiy adabiyotlardagi ma'lumot asosida baho beriladi",
+    "Asboblar hujjatlaridagi usullar asosida baho beriladi"
+   ],
+   "x": "«Qiymatlar nomuvofiq bo'lsa, milliy norma asosida baho beriladi»"
+  }
+ ],
+ "078": [
+  {
+   "q": "Dis-balans nima?",
+   "c": "Uzatiladigan va chiqariladigan havo hajmlari farqi",
+   "w": [
+    "Xonaga uzatiladigan toza havo hajmining tengligi",
+    "Uzatiladigan va chiqariladigan havo harorati farqi",
+    "Ishchi zona uchun talab qilinadigan havo almashinuvi miqdori"
+   ],
+   "x": "«Uzatiladigan va chiqariladigan havo hajmlari farqi dis-balans deyiladi»"
+  },
+  {
+   "q": "Manfiy dis-balans qaysi xonalarda ko'zda tutiladi?",
+   "c": "Zararli moddalar yoki kuchli yoqimsiz hid ajraladigan ishlab chiqarish xonalarida",
+   "w": [
+    "Steril ish uchun toza xonalarda va nozik asboblar xonasida",
+    "Konditsionerlanadigan xonalarda, ortiqcha havo bosimi ushlab turiladigan joylarda",
+    "Zararli gaz va bug' ajralmaydigan ozoda xonalarda, tarozi xonasida"
+   ],
+   "x": "«Zararli moddalar yoki kuchli yoqimsiz hid ajraladigan ishlab chiqarish xonalarida»"
+  },
+  {
+   "q": "Manfiy dis-balansda xonalar orasida havo qanday harakatlanadi?",
+   "c": "Qo'shni toza xonalardan havo laboratoriyaga oqib kiradi",
+   "w": [
+    "Laboratoriyadan havo qo'shni toza xonalarga oqib chiqadi",
+    "Toza havo laboratoriyadan tashqariga uzatiladi",
+    "Chang va zararli moddalar xonaga kirishi mumkin bo'ladi"
+   ],
+   "x": "«Natijada qo'shni toza xonalardan havo laboratoriyaga oqib kiradi»"
+  },
+  {
+   "q": "Laboratoriyada musbat dis-balans qo'llanadigan xonalar qaysilar?",
+   "c": "Steril ish uchun toza xonalar, tarozi xonasi, nozik asboblar xonasi",
+   "w": [
+    "Konsentrlangan kislota, ammiak va formalin bilan ishlanadigan xonalar",
+    "Kimyoviy va mikrobiologik laboratoriya xonalari, mo'rili shkaflar",
+    "Zararli moddalar ajraladigan A va B toifali xonalar"
+   ],
+   "x": "«Laboratoriyada bunday xonalarga steril ish uchun toza xonalar, tarozi xonasi, nozik asboblar xonasi kiradi»"
+  },
+  {
+   "q": "Tamburli shlyuzsiz xonada himoyalanadigan xonaga nisbatan bosim farqi kamida qancha bo'lishi kerak?",
+   "c": "Bosim farqi kamida 10 Pa bo'lishi kerak",
+   "w": [
+    "Bosim farqi kamida 6 Pa bo'lishi kerak",
+    "Bosim farqi kamida 100 Pa bo'lishi kerak",
+    "Bosim farqi kamida 0,5 Pa bo'lishi kerak"
+   ],
+   "x": "«himoyalanadigan xonaga nisbatan bosim farqi kamida 10 Pa (eshiklar yopiq) bo'lishi»"
+  },
+  {
+   "q": "Nima uchun tabiiy ventilyatsiya qo'shimcha hisoblanadi?",
+   "c": "Uning samaradorligi ob-havoga bog'liq",
+   "w": [
+    "U zararli moddalarni hosil bo'lish joyida ushlab qoladi",
+    "Uzatiladigan havo sovuq davrda isitilmaydi",
+    "U havo almashinuvini mexanik tizim orqali bajaradi"
+   ],
+   "x": "«Tabiiy ventilyatsiya (fortochka, derazalar) qo'shimcha hisoblanadi, chunki uning samaradorligi ob-havoga bog'liq»"
+  },
+  {
+   "q": "Mo'rili shkafda qanday ishlar bajariladi?",
+   "c": "Kislota, ammiak, formalin va uchuvchan erituvchilar bilan ishlash",
+   "w": [
+    "Steril ish uchun toza xonada tarozi va nozik asboblar bilan ishlash",
+    "Nozik tarozi va gaz plitalar ishiga halaqit beradigan ishlar",
+    "Ishchi zona havosi namunalarini olish va tahlil qilish ishlari"
+   ],
+   "x": "«Kimyoviy laboratoriyada konsentrlangan kislota, ammiak, formalin va uchuvchan erituvchilar bilan ishlash mo'rili shkafda bajariladi»"
+  },
+  {
+   "q": "Ventilyatsiya ishlamayotgan bo'lsa nima qilinadi?",
+   "c": "Zararli moddalar bilan ishlash to'xtatiladi",
+   "w": [
+    "Xodimlar tizimni o'chirib, xonadagi shamollatish yo'llarini to'sadi",
+    "Shkafning so'rish tezligi oshirilib, shkaf eshigi ochiladi",
+    "Filtrlar holati o'lchanib, ish ventilyatorsiz bajariladi"
+   ],
+   "x": "«Ventilyatsiya ishlamayotgan bo'lsa, zararli moddalar bilan ishlash to'xtatiladi»"
+  },
+  {
+   "q": "Ventilyatsiya tizimlarini tekshirishda nimalar o'lchanadi?",
+   "c": "Havo sarfi, so'rish tezligi, filtrlar holati, ventilyator ishlashi va dis-balans yo'nalishi",
+   "w": [
+    "Havo sarfi, filtrlar holati, atmosfera bosimi, chiqarish quvurlari balandligi va havo almashinuvi",
+    "So'rish tezligi, formaldegid miqdori, ventilyator quvvati, tarmoq kuchlanishi va shkaf eshigi holati",
+    "Havo harorati, namlik, shkaf eshigi holati, havo tezligi va dis-balans balandligi"
+   ],
+   "x": "«havo sarfi, so'rish tezligi, filtrlar holati, ventilyator ishlashi va dis-balans yo'nalishi o'lchanadi»"
+  },
+  {
+   "q": "Havo muhitida qayta o'lchov qachon o'tkaziladi?",
+   "c": "Ventilyatsiya tizimi o'zgartirilgandan keyin yoki jihoz almashtirilganda",
+   "w": [
+    "Sovuq davrda uzatiladigan havo isitilganda yoki iliq davrda sovitilganda",
+    "Texnik xizmat jadvali tasdiqlanganda yoki hujjatlar yuritilgandan keyin",
+    "Havo sarfi o'lchanganda yoki xodimlar xabardor qilinganda"
+   ],
+   "x": "«Ventilyatsiya tizimi o'zgartirilgandan keyin, jihoz almashtirilganda yoki yangi texnologiya joriy etilganda qayta o'lchov o'tkaziladi»"
+  },
+  {
+   "q": "Atmosfera havosida formaldegidning bir martalik ruxsat etilgan miqdori qancha?",
+   "c": "Bir martalik miqdor 0,035 mg/m3 bo'ladi",
+   "w": [
+    "Bir martalik miqdor 0,01 mg/m3 bo'ladi",
+    "Bir martalik miqdor 0,003 mg/m3 bo'ladi",
+    "Bir martalik miqdor 0,5 mg/m3 bo'ladi"
+   ],
+   "x": "«formaldegid uchun bir martalik 0,035, sutkalik 0,01 va yillik 0,003 mg/m3»"
+  }
+ ],
+ "079": [
+  {
+   "q": "Verifikatsiya nimani tasdiqlaydi?",
+   "c": "Talablarga muvofiqlikni tasdiqlaydi",
+   "w": [
+    "Asbob ko'rsatishi va etalon qiymat orasidagi bog'liqlikni o'rnatadi",
+    "Laboratoriyalararo solishtirish natijalarini taqqoslaydi",
+    "Usulning nazariy asoslari bo'yicha noaniqlikni baholaydi"
+   ],
+   "x": "«verifikatsiya talablarga muvofiqlikni tasdiqlaydi, validatsiya esa usul maqsadli foydalanishga yaroqliligini isbotlaydi»"
+  },
+  {
+   "q": "Validatsiya nimani isbotlaydi?",
+   "c": "Usul maqsadli foydalanishga yaroqliligini isbotlaydi",
+   "w": [
+    "Qonuniy metrologiyada tekshirish va tamg'alash jarayonini isbotlaydi",
+    "Usul talablarga muvofiqligini tor doirada tekshiradi",
+    "Usul faqat joriy qilingan paytda yozuvlar saqlanishini ta'minlaydi"
+   ],
+   "x": "«verifikatsiya talablarga muvofiqlikni tasdiqlaydi, validatsiya esa usul maqsadli foydalanishga yaroqliligini isbotlaydi»"
+  },
+  {
+   "q": "Standart usulni laboratoriya birinchi marta joriy qilganda nima o'tkaziladi?",
+   "c": "Verifikatsiya o'tkaziladi",
+   "w": [
+    "Validatsiya o'tkaziladi",
+    "Kalibrovka o'tkaziladi",
+    "Tekshirish va tamg'alash o'tkaziladi"
+   ],
+   "x": "«Amaliyotda standart usulni laboratoriya birinchi marta joriy qilganda verifikatsiya o'tkaziladi»"
+  },
+  {
+   "q": "Laboratoriya qaysi usullar uchun validatsiya o'tkazishi shart?",
+   "c": "Nostandart usullar, o'zi ishlab chiqqan usullar va o'zgartirilgan usullar",
+   "w": [
+    "Standart usullar, kalibrovkadan o'tgan asboblar va nazorat namunalari",
+    "Ichimlik suvidagi metallar, qon zardobidagi azot va nazorat namunalari",
+    "Faqat yangi jihoz bilan ishlaydigan va namuna olish usullari"
+   ],
+   "x": "«Laboratoriya nostandart usullarni, o'zi ishlab chiqqan usullarni va standart usullarni qo'llanish sohasidan tashqarida yoki o'zgartirilgan holda ishlatganda validatsiya o'tkazishi shart»"
+  },
+  {
+   "q": "Validatsiyalangan usulning qaysi xususiyatlari baholanadi?",
+   "c": "O'lchash diapazoni, o'lchash noaniqligi, aniqlash chegarasi, tanlovchanlik va chiziqlilik",
+   "w": [
+    "Standart og'ish, variatsiya koeffitsienti, ishonch oralig'i va parallel o'lchovlar soni",
+    "Kalibrovka grafigi, nazorat namunalari natijasi, asbob sozlanganligi va jurnal yozuvlari",
+    "Namuna olish, tashish, ob'ektlar bilan muomala va yozuvlarni saqlash tartibi"
+   ],
+   "x": "«o'lchash diapazoni, aniqlik (to'g'rilik va aniqlik), o'lchash noaniqligi, aniqlash chegarasi, miqdoriy aniqlash chegarasi, tanlovchanlik, chiziqlilik»"
+  },
+  {
+   "q": "Ichimlik suvidagi metallarni aniqlashda usulning aniqlash chegarasiga qanday talab qo'yiladi?",
+   "c": "Ruxsat etilgan konsentratsiyaning 0,3 qismidan oshmasligi talab qilinadi",
+   "w": [
+    "Ruxsat etilgan konsentratsiya chegarasiga yaqin bo'lsa, qaror qoidasi qo'llanadi",
+    "Miqdoriy aniqlash chegarasidan oshmasligi va tanlovchanlik talabiga mos bo'lishi kerak",
+    "Namuna matritsasiga chidamlilik chegarasining 0,3 qismiga teng bo'lishi talab qilinadi"
+   ],
+   "x": "«usulning aniqlash chegarasi ruxsat etilgan konsentratsiyaning 0,3 qismidan oshmasligi talab qilinadi»"
+  },
+  {
+   "q": "Kalibrovka nimani o'rnatadi?",
+   "c": "Asbob ko'rsatishi va etalon qiymat orasidagi bog'liqlikni o'rnatadi",
+   "w": [
+    "Ob'ektning talabga mos kelishini ob'ektiv dalillar bilan tasdiqlaydi",
+    "Usulning mo'ljallangan foydalanishga yaroqliligini kengroq doirada isbotlaydi",
+    "Natijani talab bilan solishtirishda qaror qoidasini qo'llaydi"
+   ],
+   "x": "«Kalibrovka asbob ko'rsatishi va etalon qiymat orasidagi bog'liqlikni o'rnatadi»"
+  },
+  {
+   "q": "Qayta ishlab chiqarilish nimani bildiradi?",
+   "c": "Turli sharoitlarda olingan natijalar yaqinligini",
+   "w": [
+    "Bir sharoitda olingan natijalar yaqinligini",
+    "Standart og'ish va ishonch oralig'i yaqinligini",
+    "Parallel o'lchovlar sonining yetarliligini"
+   ],
+   "x": "«qayta ishlab chiqarilish esa turli sharoitlarda olingan natijalar yaqinligini bildiradi»"
+  },
+  {
+   "q": "Laboratoriya validatsiya bo'yicha qaysi yozuvlarni saqlaydi?",
+   "c": "Qo'llangan validatsiya jarayoni, talablar ro'yxati, olingan natijalar va usul yaroqliligi haqidagi xulosa",
+   "w": [
+    "Kalibrovka grafigi, nazorat namunalari natijasi, asbob sozlanganligi va aniqlash chegarasi hisobi",
+    "Usulni tanlash sababi, mijoz bilan kelishuv, noaniqlik va qaror qoidasi",
+    "Namuna olish, tashish, o'lchash diapazoni va ichimlik suvidagi metallar miqdori"
+   ],
+   "x": "«qo'llangan validatsiya jarayoni, talablar ro'yxati, usul xususiyatlarining aniqlanishi, olingan natijalar va usul yaroqliligi haqidagi xulosa»"
+  },
+  {
+   "q": "Usuldan chetlanish qanday holatda mumkin?",
+   "c": "Hujjatlashtirilgan, texnik jihatdan asoslangan, tasdiqlangan va mijoz qabul qilgan holda",
+   "w": [
+    "Hujjatlashtirilmagan, ammo texnik jihatdan asoslangan va laboratoriya tanlagan holda",
+    "Mijoz usulni belgilamasa va laboratoriya mos usulni o'zi tanlagan holda",
+    "Jihoz almashtirilgan yoki yangi turdagi namuna keltirilgan holda"
+   ],
+   "x": "«Usuldan chetlanish faqat hujjatlashtirilgan, texnik jihatdan asoslangan, tasdiqlangan va mijoz qabul qilgan holda mumkin»"
+  },
+  {
+   "q": "Natija chegaraga yaqin bo'lsa, muvofiqlik haqidagi xulosa qanday chiqariladi?",
+   "c": "Noaniqlik hisobiga qarab chiqariladi",
+   "w": [
+    "Usul qaytadan validatsiyadan o'tkazilib chiqariladi",
+    "Natija talabga mos deb hisoblanib chiqariladi",
+    "Mijoz bilan kelishmasdan, aniqlash chegarasi hisobiga qarab chiqariladi"
+   ],
+   "x": "«natija chegaraga yaqin bo'lsa, muvofiqlik haqidagi xulosa noaniqlik hisobiga qarab chiqariladi»"
+  }
+ ],
+ "080": [
+  {
+   "q": "Yoritish manbai bo'yicha qanday turlarga bo'linadi?",
+   "c": "Tabiiy, sun'iy va aralash",
+   "w": [
+    "Ishchi, avariya va navbatchi",
+    "Umumiy, kombinatsiyalashgan va mahalliy",
+    "Ochiq, yopiq va changdan himoyalangan"
+   ],
+   "x": "«Yoritish manbai bo'yicha uch turga bo'linadi: tabiiy, sun'iy va aralash»"
+  },
+  {
+   "q": "Sun'iy yorug'lik manbalari qaysi ikki asosiy guruhga bo'linadi?",
+   "c": "Cho'g'lanma lampalar va gazorazryad lampalar",
+   "w": [
+    "Ko'zguli lampalar va tarqoq nurli lampalar",
+    "Ishchi yoritish va avariya yoritish lampalari",
+    "Changdan himoyalangan va portlashdan himoyalangan lampalar"
+   ],
+   "x": "«Sun'iy yorug'lik manbalari ikki asosiy guruhga bo'linadi: cho'g'lanma lampalar va gazorazryad lampalar»"
+  },
+  {
+   "q": "Cho'g'lanma lampalar qanday ishlaydi?",
+   "c": "Elektr energiyasini issiqlik energiyasiga, so'ng yorug'likka aylantiradi",
+   "w": [
+    "Gazda elektr razryadi tufayli yorug'lik beradi va simob bug'lari havoga tarqaladi",
+    "Parabolik kolbaning ichki ko'zguli qatlamidan yorug'likni yo'naltirib qaytaradi",
+    "Yorug'lik oqimini ish yuzasi bo'yicha to'g'ri taqsimlab, ko'zni himoyalaydi"
+   ],
+   "x": "«Cho'g'lanma lampalar elektr energiyasini issiqlik energiyasiga, so'ng yorug'likka aylantiradi»"
+  },
+  {
+   "q": "Lyuminessent lampalarning kamchiliklaridan biri qaysi?",
+   "c": "Tarmoqda kuchlanish 10–15 % kamayganda lampa o'chib qolishi",
+   "w": [
+    "Tarmoqda kuchlanish 10–15 % oshganda lampa portlashi",
+    "Yorug'lik oqimining 80 foizi shiftga yo'nalishi",
+    "Ochiq turdagi lampa sifatida himoya burchagining kichikligi"
+   ],
+   "x": "«tarmoqda kuchlanish 10–15 % kamayganda lampa o'chib qolishi»"
+  },
+  {
+   "q": "Stroboskopik effekt nimani bildiradi?",
+   "c": "Yorug'lik oqimi vaqt bo'yicha tebranadi",
+   "w": [
+    "Yorug'lik oqimi shiftdan qaytib ish joyiga tushadi",
+    "Yorug'lik oqimi fazoda bir xil taqsimlanadi",
+    "Yorug'lik oqimi ko'zguli qatlamdan yo'naltirilgan holda tushadi"
+   ],
+   "x": "«ya'ni yorug'lik oqimi vaqt bo'yicha tebranadi va ko'rish a'zosining funksional holatiga salbiy ta'sir qiladi»"
+  },
+  {
+   "q": "To'g'ri nurli yoritgichlarda yorug'lik oqimi qanday yo'naladi?",
+   "c": "Taxminan 80 foizi ish joyiga yo'naladi",
+   "w": [
+    "Taxminan 80 foizi shiftga yo'naltiriladi",
+    "40–60 foizi pastga yo'nalgan bo'ladi",
+    "Taxminan 5 foizi ish joyiga yo'naladi"
+   ],
+   "x": "«To'g'ri nurli yoritgichlarda yorug'lik oqimining taxminan 80 foizi ish joyiga yo'naladi»"
+  },
+  {
+   "q": "Qaytarilgan nurli yoritgichlar qanday xonalarda qo'llanadi?",
+   "c": "Ifloslanmagan, shiftlari oq bo'yalgan xonalarda",
+   "w": [
+    "Changli va nam xonalarda, germetik konstruksiyada",
+    "Chang va tutun ko'p bo'lgan yuqori xonalarda",
+    "Portlash xavfi bor xonalarda, ikki qavatli oyna orqali"
+   ],
+   "x": "«Ular ifloslanmagan, shiftlari oq bo'yalgan xonalarda qo'llanadi»"
+  },
+  {
+   "q": "Tarqoq nurli yoritgichlar qanday xonalarda qo'llanadi?",
+   "c": "Devor va shiftlari och rangli, chang va gaz ajralmaydigan xonalarda",
+   "w": [
+    "Chang va tutun bo'lsa ham ishlatiladigan yuqori ishlab chiqarish xonalarida",
+    "Chang va gaz ajraladigan, devor va shiftlari ifloslangan xonalarda qo'llanadi",
+    "Portlashdan himoyalangan, ikki qavatli oynali devor va shiftli xonalarda"
+   ],
+   "x": "«Ular devor va shiftlari och rangli, chang va gaz ajralmaydigan xonalarda qo'llanadi»"
+  },
+  {
+   "q": "Evakuatsiya yoritishi xonalarda qancha lyuksni ta'minlashi kerak?",
+   "c": "0,5 lyuks",
+   "w": [
+    "0,2 lyuks",
+    "5 lyuks",
+    "400 lyuks"
+   ],
+   "x": "«evakuatsiya yoritishi xonalarda 0,5 lyuks va ochiq hududlarda 0,2 lyuksni ta'minlashi kerak»"
+  },
+  {
+   "q": "Changli va nam xonalarda qanday yoritgichlar tanlanadi?",
+   "c": "Yopiq yoki germetik yoritgichlar tanlanadi",
+   "w": [
+    "Ochiq turdagi yoritgichlar tanlanadi",
+    "Ko'zgusimon lampali yoritgichlar tanlanadi",
+    "Himoyalanmagan lampali yoritgichlar tanlanadi"
+   ],
+   "x": "«Changli va nam xonalarda yopiq yoki germetik yoritgichlar tanlanadi»"
+  },
+  {
+   "q": "Nima uchun himoyalanmagan, ochiq turdagi lampalarni qo'llash taqiqlanadi?",
+   "c": "Ular ko'rlikka olib kelishi mumkin",
+   "w": [
+    "Ularning simob bug'lari havoga tarqalishi mumkin",
+    "Ular chang tufayli yorug'lik oqimini kamaytiradi",
+    "Ularda tarmoq kuchlanishi 10–15 % kamayadi"
+   ],
+   "x": "«Himoyalanmagan, ya'ni ochiq turdagi lampalarni qo'llash taqiqlanadi, chunki ular ko'rlikka olib kelishi mumkin»"
+  }
+ ]
+}

@@ -1,0 +1,562 @@
+{
+ "126": [
+  {
+   "q": "Laboratoriyalararo qiyosiy sinov nima?",
+   "c": "Bir xil namunalarni oldindan kelishilgan shartlarda o'lchash va natijalarni baholash",
+   "w": [
+    "Bir laboratoriya ichida takroriy o'lchovlar va kontrol kartalar yuritish",
+    "Ishtirokchilarga shifrlangan namunalarni tayyorlab yuborish va statistik qayta ishlash",
+    "Tayinlangan qiymatdan chetlanishni z-ball yordamida baholash va solishtirish"
+   ],
+   "x": "«bir xil namunalarni oldindan kelishilgan shartlarda o'lchash va natijalarni baholash»"
+  },
+  {
+   "q": "Qiyosiy sinov dasturini kim ishlab chiqadi?",
+   "c": "Tashkilotchi (koordinator)",
+   "w": [
+    "Sifat bo'yicha mas'ul shaxs",
+    "Nazorat organlari xodimi",
+    "Ishtirokchi laboratoriya rahbari"
+   ],
+   "x": "«Sinov dasturini tashkilotchi (koordinator) ishlab chiqadi»"
+  },
+  {
+   "q": "Ishtirokchilarga qiyosiy sinov namunalari qanday holatda beriladi?",
+   "c": "Shifrlangan holda",
+   "w": [
+    "Tayinlangan qiymat bilan birga",
+    "Ichki nazorat namunasi sifatida",
+    "Natijalar hisoboti bilan birga"
+   ],
+   "x": "«Ishtirokchilarga namunalar shifrlangan holda beriladi»"
+  },
+  {
+   "q": "Ishtirokchi natijasi z-ball bo'yicha qaysi qiymatda qoniqarsiz hisoblanadi?",
+   "c": "3 dan katta",
+   "w": [
+    "2 dan kichik yoki teng",
+    "2 dan 3 gacha",
+    "3 dan kichik"
+   ],
+   "x": "«Odatda |z| ≤ 2 qoniqarli, 2 dan 3 gacha shubhali, 3 dan katta qoniqarsiz hisoblanadi»"
+  },
+  {
+   "q": "Ichki nazorat va qiyosiy sinov o'zaro qanday farqlanadi?",
+   "c": "Ichki nazorat doimiy, qiyosiy sinov davriy",
+   "w": [
+    "Ichki nazorat davriy, qiyosiy sinov doimiy",
+    "Ikkalasi ham bir martalik tadqiqot bo'ladi",
+    "Qiyosiy sinov ichki nazoratni to'liq o'rnini bosadi"
+   ],
+   "x": "«ichki nazorat doimiy, qiyosiy sinov davriy»"
+  },
+  {
+   "q": "Nima uchun ishtirokchi natijani ataylab sozlamasligi kerak?",
+   "c": "Bu qiyosiy sinov maqsadiga zid",
+   "w": [
+    "Bu namunalarning bir xilligini buzadi",
+    "Bu laboratoriya akkreditatsiyasini to'xtatadi",
+    "Bu usulning aniqligini tashqaridan baholaydi"
+   ],
+   "x": "«Natijani ataylab sozlash qiyosiy sinov maqsadiga zid»"
+  },
+  {
+   "q": "Usulning qayta takrorlanuvchanligi qaysi sharoitda baholanadi?",
+   "c": "Laboratoriyalar o'rtasida",
+   "w": [
+    "Bir laboratoriya ichida",
+    "Ikki tomonlama taqqoslashda",
+    "Ichki sifat nazorati ichida"
+   ],
+   "x": "«usulning takrorlanuvchanligi (bir laboratoriya ichida) va qayta takrorlanuvchanligi (laboratoriyalar o'rtasida) baholanadi»"
+  },
+  {
+   "q": "Qoniqarsiz natija olinsa, laboratoriya dastlab nima qiladi?",
+   "c": "Sababni aniqlaydi",
+   "w": [
+    "Akkreditatsiyani to'xtatadi",
+    "Namunalarni shifrlaydi",
+    "Sohani qisqartiradi"
+   ],
+   "x": "«Qoniqarsiz natija olinsa, laboratoriya sababni aniqlaydi»"
+  },
+  {
+   "q": "Takroriy qoniqarsiz natijalar nimaga asos bo'lishi mumkin?",
+   "c": "Akkreditatsiyani to'xtatish yoki sohani qisqartirish",
+   "w": [
+    "Usulni joriy etish va xodimlar malakasini baholash",
+    "Namunani sertifikatlash yoki shifrlangan namunalarni yuborish",
+    "Ichki nazoratni to'xtatish yoki hisobotni saqlash"
+   ],
+   "x": "«Takroriy qoniqarsiz natijalar akkreditatsiyani to'xtatish yoki sohani qisqartirish asosi bo'lishi mumkin»"
+  },
+  {
+   "q": "Markaziy laboratoriyalar viloyat laboratoriyalari uchun nima qiladi?",
+   "c": "Namunalar tayyorlaydi",
+   "w": [
+    "Natijalarni statistik qayta ishlaydi",
+    "Akkreditatsiya sohasini qisqartiradi",
+    "Sifat tizimi rejasini belgilaydi"
+   ],
+   "x": "«Markaziy laboratoriyalar viloyat laboratoriyalari uchun namunalar tayyorlab, natijalarni bir xil darajada saqlashga yordam beradi»"
+  },
+  {
+   "q": "Qiyosiy sinov turlaridan biri qaysi?",
+   "c": "Malakani tekshirish sinovlari",
+   "w": [
+    "Kontrol kartalar va nazorat namunalari",
+    "Standart namunani sertifikatlash",
+    "Ichki sifat nazorati"
+   ],
+   "x": "«Qiyosiy sinovlar bir necha shaklda bo'ladi: malakani tekshirish sinovlari»"
+  }
+ ],
+ "127": [
+  {
+   "q": "Sinovning yakuniy natijasi nima?",
+   "c": "Mijozga yoki nazorat organiga taqdim etiladigan ishonchli yagona qiymat yoki xulosa",
+   "w": [
+    "Kalibrlash grafigidan olingan xom o'lchash ma'lumotlarining yig'indisi yoki xulosasi",
+    "Takroriy o'lchovlar orasidagi farqning eng katta qiymati yoki chegarasi",
+    "Sinov bayonnomasiga yoziladigan namuna identifikatsiyasi va olish sanasi"
+   ],
+   "x": "«laboratoriya mijozga yoki nazorat organiga taqdim etadigan, ishonchli hisoblangan yagona qiymat yoki xulosa»"
+  },
+  {
+   "q": "Yakuniy natija sifatida nima olinadi?",
+   "c": "Takroriy o'lchovlarning o'rtacha arifmetik qiymati",
+   "w": [
+    "Takroriy o'lchovlarning eng katta chetki qiymati",
+    "Takroriy o'lchovlardan birinchi o'lchash natijasi",
+    "Takroriy o'lchovlarning bo'sh namuna qiymati"
+   ],
+   "x": "«Yakuniy natija sifatida takroriy o'lchovlarning o'rtacha arifmetik qiymati olinadi»"
+  },
+  {
+   "q": "Takroriy o'lchovlar orasidagi farq takrorlanuvchanlik chegarasidan oshsa, nima qilinadi?",
+   "c": "O'lchovlar takrorlanadi",
+   "w": [
+    "Farq o'rtacha qiymatga qo'shiladi",
+    "Chetki qiymat sababsiz chetlanadi",
+    "Natija noaniqlik bilan yaxlitlanadi"
+   ],
+   "x": "«aks holda o'lchovlar takrorlanadi»"
+  },
+  {
+   "q": "Chetki qiymatni sababsiz chetlash qanday hisoblanadi?",
+   "c": "Nojoiz hisoblanadi",
+   "w": [
+    "Sifat nazorati hisoblanadi",
+    "Statistik mezon hisoblanadi",
+    "Yaxlitlash qoidasi hisoblanadi"
+   ],
+   "x": "«sababsiz chetlash nojoiz hisoblanadi»"
+  },
+  {
+   "q": "Hisoblash bosqichida bo'sh namuna natijasi bilan nima qilinadi?",
+   "c": "Ayriladi",
+   "w": [
+    "Natijaga qo'shiladi",
+    "Suyultirish koeffitsiyenti hisobga olinadi",
+    "Noaniqlik bilan yaxlitlanadi"
+   ],
+   "x": "«Bo'sh namuna natijasi ayriladi»"
+  },
+  {
+   "q": "Natija qaysi o'rinda yaxlitlanadi?",
+   "c": "Noaniqlik oxirgi raqami bilan bir xil o'rinda",
+   "w": [
+    "Chegara qiymat oxirgi raqami bilan bir xil o'rinda",
+    "Birlik oxirgi raqami bilan bir xil o'rinda",
+    "Namuna hajmi oxirgi raqami bilan bir xil o'rinda"
+   ],
+   "x": "«natija esa noaniqlik oxirgi raqami bilan bir xil o'rinda yaxlitlanadi»"
+  },
+  {
+   "q": "Noaniqlik odatda nechta ma'noli raqamda ifodalanadi?",
+   "c": "Bitta yoki ikkita",
+   "w": [
+    "Ikki yoki uch raqam",
+    "Bitta yoki uch raqam",
+    "Uch yoki ikki raqam"
+   ],
+   "x": "«Odatda noaniqlik bitta yoki ikkita ma'noli raqamda ifodalanadi»"
+  },
+  {
+   "q": "Chegaraga yaqin natijalarda muvofiqlik xulosasi chiqarishda nima hisobga olinadi?",
+   "c": "Natijaning noaniqligi",
+   "w": [
+    "Namunaning suyultirish koeffitsiyenti",
+    "Bayonnoma raqami va noaniqlik",
+    "Asbobning kalibrlash holati"
+   ],
+   "x": "«Chegaraga yaqin natijalarda noaniqlik hisobga olinadi»"
+  },
+  {
+   "q": "Sinov bayonnomasiga o'zgartirish kiritish kerak bo'lsa, nima qilinadi?",
+   "c": "Yangi tahrir alohida belgilanadi, avvalgisi bekor qilinadi",
+   "w": [
+    "Avvalgi tahrir alohida saqlanadi, yangisi bekor qilinadi",
+    "Yangi tahrir imzolanadi, avvalgisi alohida yashirinadi",
+    "Natija qayta hisoblanadi, bayonnoma alohida raqamlanadi"
+   ],
+   "x": "«yangi tahrir alohida belgilanadi, avvalgisi bekor qilinadi»"
+  },
+  {
+   "q": "Natijaning izlanuvchanligi uchun har bir yakuniy qiymat nimaga bog'lanadi?",
+   "c": "Boshlang'ich yozuvlarga",
+   "w": [
+    "Namuna hajmiga",
+    "Muvofiqlik xulosasiga",
+    "Nazorat namunasiga"
+   ],
+   "x": "«har bir yakuniy qiymat boshlang'ich yozuvlarga – o'lchash sanasi, asbob, kalibrlash, xodim, reaktivlar partiyasi – bog'lanadi»"
+  },
+  {
+   "q": "Natijalarni kim tekshirib tasdiqlaydi?",
+   "c": "Rahbar yoki sifat bo'yicha mas'ul shaxs",
+   "w": [
+    "Buyurtmachi yoki nazorat organi mas'ul shaxsi",
+    "Mijoz yoki sifat bo'yicha nazorat organi",
+    "Ikkinchi xodim yoki buyurtmachi mas'ul shaxs"
+   ],
+   "x": "«Rahbar yoki sifat bo'yicha mas'ul shaxs natijalarni tekshirib, tasdiqlaydi»"
+  }
+ ],
+ "128": [
+  {
+   "q": "Vodoprovod suvida ftorid miqdori kam bo'lsa, qaysi kasallik kuzatiladi?",
+   "c": "Tish kariesi",
+   "w": [
+    "Tish fluorozi",
+    "Suyak fluorozi",
+    "Emal mo'rtligi"
+   ],
+   "x": "«Vodoprovod suvida ftorid miqdori kam bo'lsa, aholida, ayniqsa bolalarda, tish kariesi kuzatiladi»"
+  },
+  {
+   "q": "Ftorid tish emalida gidroksiapatitni nimaga aylantiradi?",
+   "c": "Ftorapatitga",
+   "w": [
+    "Tish blyashkasiga",
+    "Organik kislotaga",
+    "Suyak to'qimasiga"
+   ],
+   "x": "«U tish emalida gidroksiapatitni ftorapatitga aylantirib, emalning kislotaga chidamliligini oshiradi»"
+  },
+  {
+   "q": "O'zbekiston ichimlik suvi talablarida ftorid uchun chegaraviy daraja nechaga teng?",
+   "c": "0,7 mg/dm3",
+   "w": [
+    "0,5 mg/dm3",
+    "1,0 mg/dm3",
+    "2–3 mg/dm3"
+   ],
+   "x": "«O'zbekiston ichimlik suvi talablarida ftorid uchun chegaraviy daraja 0,7 mg/dm3»"
+  },
+  {
+   "q": "Suvni ftorlash maqsadida ftorid konsentratsiyasi qancha gacha ko'tarilishi nazarda tutilgan?",
+   "c": "0,5–0,6 mg/l gacha",
+   "w": [
+    "0,7–1,0 mg/dm3 gacha",
+    "1,0 mg/l gacha",
+    "2–3 mg/l gacha"
+   ],
+   "x": "«Suvni ftorlash maqsadida ftorid konsentratsiyasi 0,5–0,6 mg/l gacha ko'tarilishi nazarda tutilgan»"
+  },
+  {
+   "q": "Ftorid yetishmovchiligi sharoitida kariesning tarqalishi aholida qancha gacha yetishi mumkin?",
+   "c": "97 % gacha",
+   "w": [
+    "0,7 % gacha",
+    "1,0 % gacha",
+    "0,5 % gacha"
+   ],
+   "x": "«kariesning tarqalishi aholida 97 % gacha yetishi mumkinligini»"
+  },
+  {
+   "q": "Karies tish emalining nima ta'sirida demineralizatsiyalanishi natijasida rivojlanadi?",
+   "c": "Organik kislotalar",
+   "w": [
+    "Ftorid ortiqchaligi",
+    "Emal remineralizatsiyasi",
+    "Uglevodlar yetishmovchiligi"
+   ],
+   "x": "«Karies tish emalining organik kislotalar ta'sirida demineralizatsiyalanishi natijasida rivojlanadi»"
+  },
+  {
+   "q": "Ftorid yetishmaganda kislotali sharoitni nima yaratadi?",
+   "c": "Tish blyashkasi",
+   "w": [
+    "Suyak qoplamasi",
+    "Gidroksiapatit qoplamasi",
+    "Polietilen qoplama"
+   ],
+   "x": "«tish blyashkasi (karies hosil qiluvchi bakteriyalar qoplamasi) esa kislotali sharoit yaratadi»"
+  },
+  {
+   "q": "Nima uchun bolalarda karies tarqalishi ayniqsa yuqori?",
+   "c": "Tishlari rivojlanish davrida ftoridga muhtoj",
+   "w": [
+    "Tishlari kislotaga chidamli bo'ladi",
+    "Ftorid ichakda umuman so'rilmaydi",
+    "Ftorid asosan oziq-ovqat orqali organizmga tushadi"
+   ],
+   "x": "«chunki ularning tishlari rivojlanish davrida ftoridga muhtoj»"
+  },
+  {
+   "q": "Ftorid uchun namuna nima uchun polietilen idishga olinadi?",
+   "c": "Shisha idish ftoridni yutishi mumkin",
+   "w": [
+    "Polietilen idish ftoridni ftorapatitga aylantiradi",
+    "Shisha idishda namuna tezroq tahlil qilinadi",
+    "Polietilen idish ftorid miqdorini oshiradi"
+   ],
+   "x": "«Ftorid uchun namuna polietilen idishga olinadi, chunki shisha idish ftoridni yutishi mumkin»"
+  },
+  {
+   "q": "Suvda ftorid natijasi kam bo'lsa, nima qilinadi?",
+   "c": "Qayta namuna olinib, tasdiqlanadi",
+   "w": [
+    "Kran bir necha daqiqa oqiziladi va yorliq bilan jo'natiladi",
+    "Namuna shisha idishga olinib, sovuq joyda saqlanadi",
+    "Ftorid miqdori mg/dm3 birligida qayta hisoblanadi"
+   ],
+   "x": "«Natija kam bo'lsa, qayta namuna olinib, tasdiqlanadi va sanitariya xizmatiga xabar beriladi»"
+  },
+  {
+   "q": "Ftorlash qurilmalarida ortiqcha ftorid qo'shilsa, qanday xavf tug'iladi?",
+   "c": "Fluoroz xavfi",
+   "w": [
+    "Karies xavfi",
+    "Remineralizatsiya xavfi",
+    "Gidroksiapatit xavfi"
+   ],
+   "x": "«ortiqcha qo'shilsa, fluoroz xavfi tug'iladi»"
+  }
+ ],
+ "129": [
+  {
+   "q": "SEO va JSQ laboratoriya bo'limlari qaysi omillarni o'lchaydi?",
+   "c": "Suv, havo, oziq-ovqat, tuproq, ish joyi va maishiy muhit omillarini",
+   "w": [
+    "Ichimlik suvi, o'yinchoq, kosmetika, dezinfeksiya vositalari va reaktivlarni",
+    "Sanitariya vrachlari, laborantlar va laboratoriya mutaxassislarining malakasini",
+    "Tarozixona, kimyoviy tahlil xonasi va reaktivlar omborining holatini"
+   ],
+   "x": "«ular suv, havo, oziq-ovqat, tuproq, ish joyi va maishiy muhit omillarini o'lchaydi va xavfni baholaydi»"
+  },
+  {
+   "q": "Laboratoriya faoliyati qaysi yo'nalishlarni o'z ichiga oladi?",
+   "c": "Sanitariya-gigienik, mikrobiologik, parazitologik, virusologik, toksikologik, radiologik",
+   "w": [
+    "Kimyoviy tahlil, instrumental, mikrobiologik bo'lim, yuvish va sterilizatsiya xonalari",
+    "Ionometr, psixrometr, areometr, spektrofotometr, xromatograflar, gaz tahlilchilari",
+    "Elektron hujjat aylanishi, raqamlashtirish, malaka oshirish, attestatsiya, audit"
+   ],
+   "x": "«Laboratoriya faoliyati sanitariya-gigienik (kimyoviy, fizik), mikrobiologik, parazitologik va virusologik, toksikologik, radiologik yo'nalishlarni o'z ichiga oladi»"
+  },
+  {
+   "q": "Epidemiologik tekshiruvlarda laboratoriya nimani aniqlaydi?",
+   "c": "Kasallik qo'zg'atuvchisini",
+   "w": [
+    "Ish yuki vaqtini hisoblashni",
+    "Sifat tizimi akkreditatsiyasini",
+    "Reaktivlar omborining holatini"
+   ],
+   "x": "«Epidemiologik tekshiruvlarda laboratoriya kasallik qo'zg'atuvchisini aniqlaydi»"
+  },
+  {
+   "q": "Laboratoriya sinovlari davlat sanitariya nazoratining nimasi hisoblanadi?",
+   "c": "Asosiy vositasi",
+   "w": [
+    "Moliyalashtirish tizimi",
+    "Xodimlar attestatsiyasi",
+    "Sifat tizimi hujjati"
+   ],
+   "x": "«Laboratoriya sinovlari davlat sanitariya nazoratining asosiy vositasi»"
+  },
+  {
+   "q": "Ish joylarida zararli omillarni o'lchash nimaning oldini oladi?",
+   "c": "Kasb kasalliklarining",
+   "w": [
+    "Ovqatdan zaharlanishning",
+    "Yuqumli kasalliklar o'chog'ining",
+    "Mikroplastik ifloslanishining"
+   ],
+   "x": "«Ish joylarida zararli omillarni o'lchash kasb kasalliklarining oldini oladi»"
+  },
+  {
+   "q": "SEO va JSQ sinov laboratoriyalari jihozlariga qaysilar kiradi?",
+   "c": "Ionometr, psixrometr, areometr, spektrofotometr, xromatograflar",
+   "w": [
+    "Tarozixona, yuvish xonasi, sterilizatsiya xonasi, reaktivlar ombori",
+    "Sanitariya vrachlari, laboratoriya mutaxassislari va laborantlar",
+    "Mikroplastik, pestitsidlar va yangi kimyoviy birikmalar"
+   ],
+   "x": "«ularga ionometr, psixrometr, areometr, spektrofotometr, xromatograflar, gaz tahlilchilari, aspiratorlar va boshqa o'lchov vositalari kiradi»"
+  },
+  {
+   "q": "Laboratoriya xodimlari nimadan o'tadi?",
+   "c": "Malaka oshirish va attestatsiyadan",
+   "w": [
+    "Sterilizatsiya va dezinfeksiyadan",
+    "Kalibrlash va qiyoslashdan",
+    "Akkreditatsiya va auditdan"
+   ],
+   "x": "«ular malaka oshirish va attestatsiyadan o'tadi»"
+  },
+  {
+   "q": "Akkreditatsiya laboratoriyaga nimani ta'minlaydi?",
+   "c": "Texnik layoqatini tasdiqlaydi",
+   "w": [
+    "Reaktivlarning yaroqlilik muddatini nazorat qiladi",
+    "Xodimlarning ish yukini hisoblab beradi",
+    "Jihozlarni xarid qilishni moliyalashtiradi"
+   ],
+   "x": "«Akkreditatsiya laboratoriyaning texnik layoqatini tasdiqlaydi va natijalarning rasmiy tan olinishini ta'minlaydi»"
+  },
+  {
+   "q": "Laboratoriya xizmatining rivojlanishi nimalar bilan bog'liq?",
+   "c": "Elektron hujjat aylanishi va ma'lumotlarni raqamlashtirish",
+   "w": [
+    "Reaktivlar ombori va yaroqlilik muddati nazorati",
+    "Ish yuki vaqti va sarf me'yorlari asosida byudjetni hisoblash",
+    "Mikroplastik va pestitsidlar tarqalishini kuzatish"
+   ],
+   "x": "«elektron hujjat aylanishi va laboratoriya ma'lumotlarini raqamlashtirish bilan bog'liq»"
+  },
+  {
+   "q": "Laboratoriya chiqindilari muhitga zarar yetkazmasligi uchun qanday yig'iladi?",
+   "c": "Maxsus yig'iladi va topshiriladi",
+   "w": [
+    "Dezinfeksiya rejimida yig'iladi va saqlanadi",
+    "Reaktivlar omborida yig'iladi va saqlanadi",
+    "Biologik materiallar bilan yig'iladi va tahlil qilinadi"
+   ],
+   "x": "«muhitga zarar yetkazmasligi uchun maxsus yig'iladi va topshiriladi»"
+  },
+  {
+   "q": "Reaktivlar ta'minotidagi uzilishlar nimaga olib kelishi mumkin?",
+   "c": "Tahlillarning to'xtashi va sanitariya nazorati samaradorligining pasayishi",
+   "w": [
+    "Jihozlar kalibrlanishining kamayishi va xodimlar malakasining oshishi",
+    "Akkreditatsiya talablarining bajarilishi va natijalar tezligining oshishi",
+    "Ish yuki vaqti hisoblanishi va byudjetning asoslanishi"
+   ],
+   "x": "«Ta'minotdagi uzilishlar tahlillarni to'xtatishi, sanitariya nazorati samaradorligini pasaytirishi mumkin»"
+  }
+ ],
+ "130": [
+  {
+   "q": "Laboratoriya tadqiqot natijasi qanday bo'lishi kerak?",
+   "c": "Ishonchli, aniq, izlanuvchan, o'z vaqtida olingan va hujjatlashtirilgan",
+   "w": [
+    "Maxfiy, tezkor, xolis, kalibrlangan va noaniqlikka mos yaxlitlangan",
+    "Validatsiyalangan, vakolatli, izlanuvchan, birlikka mos va imzolangan",
+    "Tekshirilgan, shifrlangan, qiyoslangan, xolis va saqlangan"
+   ],
+   "x": "«Natija ishonchli, aniq, izlanuvchan, o'z vaqtida olingan va hujjatlashtirilgan bo'lishi kerak»"
+  },
+  {
+   "q": "Tizimli xato nima bilan kamaytiriladi?",
+   "c": "Kalibrlash va usulni tuzatish",
+   "w": [
+    "Takroriy o'lchovlarni baholash",
+    "Namunani ikkinchi marta tekshirish",
+    "Birliklarni noaniqlikka yaxlitlash"
+   ],
+   "x": "«tizimli xato kalibrlash va usulni tuzatish bilan kamaytiriladi»"
+  },
+  {
+   "q": "Tasodifiy xato qanday baholanadi?",
+   "c": "Takroriy o'lchovlar bilan baholanadi",
+   "w": [
+    "Kalibrlash bilan kamaytiriladi",
+    "Usulni tuzatish bilan kamaytiriladi",
+    "Birliklarni yaxlitlash bilan baholanadi"
+   ],
+   "x": "«tasodifiy xato esa takroriy o'lchovlar bilan baholanadi»"
+  },
+  {
+   "q": "Noto'g'ri olingan namuna tahlil natijasiga qanday ta'sir qiladi?",
+   "c": "Tahlil aniqligidan qat'i nazar xato natija beradi",
+   "w": [
+    "Tahlil aniqligini oshiradi va natijani tasdiqlaydi",
+    "Kalibrlashni talab qilmasdan to'g'ri natija beradi",
+    "Natijani rasmiy xulosa uchun qabul qilishga imkon beradi"
+   ],
+   "x": "«Noto'g'ri olingan namuna tahlil aniqligidan qat'i nazar xato natija beradi»"
+  },
+  {
+   "q": "Nosoz yoki muddati o'tgan asbobda olingan natijalar bilan nima qilinadi?",
+   "c": "Yaroqsiz deb topiladi va qayta tahlil qilinadi",
+   "w": [
+    "Aniqlik bilan rasmiy xulosaga kiritiladi",
+    "Noaniqlik bilan birga mijozga topshiriladi",
+    "Ikkinchi xodim tomonidan tasdiqlanadi"
+   ],
+   "x": "«Nosoz yoki muddati o'tgan asbobda olingan natijalar yaroqsiz deb topiladi va qayta tahlil qilinadi»"
+  },
+  {
+   "q": "Izlanuvchanlikni ta'minlash uchun yozuvlar bilan qanday ish tutiladi?",
+   "c": "Yozuvlar o'chirilmaydi, tuzatish alohida belgi bilan kiritiladi",
+   "w": [
+    "Yozuvlar yangilanadi, tuzatish nusxa ko'chirish bilan kiritiladi",
+    "Yozuvlar saqlanmaydi, tuzatish rahbar belgisi bilan kiritiladi",
+    "Yozuvlar o'chiriladi, tuzatish alohida jurnalda yuritiladi"
+   ],
+   "x": "«Yozuvlar o'chirilmaydi, tuzatish alohida belgi bilan kiritiladi va saqlanadi»"
+  },
+  {
+   "q": "Birliklar chegara qiymat birliklariga mos kelmasa, nima yuz beradi?",
+   "c": "Taqqoslashda xato yuz beradi",
+   "w": [
+    "Natija xalqaro birliklarga yaxlitlanadi",
+    "Noaniqlik chegara qiymatdan oshadi",
+    "Natija ruxsatsiz o'zgartiriladi"
+   ],
+   "x": "«aks holda taqqoslashda xato yuz beradi»"
+  },
+  {
+   "q": "Mijoz ma'lumotlari va natijalar kimga beriladi?",
+   "c": "Faqat vakolatli shaxslarga yoki qonunda nazarda tutilgan hollarda",
+   "w": [
+    "Nazorat organlariga yoki rahbariyatning ko'rib chiqishida qatnashgan shaxslarga",
+    "Mijoz xodimlariga yoki akkreditatsiya talablari bo'yicha ishtirokchilarga",
+    "Tekshiruvchi xodimga yoki natijani tasdiqlagan shaxslarga"
+   ],
+   "x": "«faqat vakolatli shaxslarga yoki qonunda nazarda tutilgan hollarda uchinchi tomonga beriladi»"
+  },
+  {
+   "q": "Tahlil muddati nimaga bog'liq?",
+   "c": "Usulga",
+   "w": [
+    "Xodimlarga",
+    "Mijozga",
+    "Natijalarga"
+   ],
+   "x": "«Muddat usulga bog'liq: ayrim tahlillar bir necha daqiqada, mikrobiologik tahlillar bir necha kunda bajariladi»"
+  },
+  {
+   "q": "Tekshiruv natijasi qanday rasmiylashtiriladi?",
+   "c": "Imzo va sana qo'yiladi",
+   "w": [
+    "Zaxira nusxa saqlanadi",
+    "Birlik va noaniqlik yoziladi",
+    "Nazorat namunasi tekshiriladi"
+   ],
+   "x": "«Tekshiruv natijasi imzo va sana bilan rasmiylashtiriladi»"
+  },
+  {
+   "q": "Qo'lda kiritilgan ma'lumotlar bilan nima qilinadi?",
+   "c": "Ikkinchi marta tekshiriladi",
+   "w": [
+    "Zaxira nusxasi bilan saqlanadi",
+    "Ruxsatsiz o'zgartirishdan himoyalanadi",
+    "Xodim tomonidan qayta kiritiladi"
+   ],
+   "x": "«Qo'lda kiritilgan ma'lumotlar ikkinchi marta tekshiriladi»"
+  }
+ ]
+}

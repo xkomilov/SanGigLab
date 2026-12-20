@@ -1,0 +1,542 @@
+{
+ "106": [
+  {
+   "q": "Toza quruq atmosfera havosida kislorod hajm bo'yicha taxminan qancha bo'ladi?",
+   "c": "20,9 % (taxminan 21 %)",
+   "w": [
+    "78 % (taxminan 21 %)",
+    "0,9 % (taxminan 21 %)",
+    "0,03–0,04 % (taxminan 21 %)"
+   ],
+   "x": "«Toza quruq atmosfera havosi hajm bo'yicha taxminan 78 % azot, 20,9 % (taxminan 21 %) kislorod, 0,9 % argon va 0,03–0,04 % karbonat angidriddan iborat.»"
+  },
+  {
+   "q": "Tog'li hududlarda kislorod yetishmasligi belgilari nima sababdan paydo bo'lishi mumkin?",
+   "c": "atmosfera bosimi pasayishi bilan kislorodning qisman bosimi kamayadi",
+   "w": [
+    "balandlik bo'yicha kislorodning foiz tarkibi sezilarli kamayadi",
+    "atmosfera bosimi pasayishi bilan karbonat angidrid ortib ketadi",
+    "balandlik oshishi bilan azotning qisman bosimi kamayadi"
+   ],
+   "x": "«Kislorod miqdori balandlik bo'yicha foizda deyarli o'zgarmaydi, lekin atmosfera bosimi pasayishi bilan uning qisman bosimi kamayadi.»"
+  },
+  {
+   "q": "Miya to'qimasi kislorod yetishmasligiga eng sezgir bo'lsa, gipoksiya dastlab qanday namoyon bo'ladi?",
+   "c": "bosh aylanishi, bosh og'rig'i, e'tiborning pasayishi va charchoq",
+   "w": [
+    "ko'ngil aynishi, bosh og'rig'i, uyqusizlik va charchoq",
+    "ish qobiliyati pasayishi, bosh og'rig'i va uyquchanlik paydo bo'lishi",
+    "hushdan ketish va hayot uchun xavf yuzaga kelishi"
+   ],
+   "x": "«gipoksiya dastlab bosh aylanishi, bosh og'rig'i, e'tiborning pasayishi va charchoq bilan namoyon bo'ladi»"
+  },
+  {
+   "q": "Yopiq xonalarda kislorod yetishmasligi qaysi holatda kuzatiladi?",
+   "c": "yetarli ventilyatsiya qilinmagan xonalarda odamlar ko'p bo'lganda",
+   "w": [
+    "havo almashinuvi doimiy ta'minlangan xonalarda odamlar kam bo'lganda",
+    "tabiiy shamollatish deraza va fortochka orqali amalga oshirilganda",
+    "ta'minot-chiqarish ventilyatsiyasi va havo sifati nazorati qo'llanganda"
+   ],
+   "x": "«Kislorod yetishmasligi yopiq va yetarli ventilyatsiya qilinmagan xonalarda odamlar ko'p bo'lganda»"
+  },
+  {
+   "q": "Yashash xonasi uchun kirish havosi qancha hajmda bo'lishi talab qilinadi?",
+   "c": "80 m3/soat",
+   "w": [
+    "80–100 m3/soat",
+    "100 m3/soat",
+    "20 m3/soat"
+   ],
+   "x": "«yashash xonasi uchun kirish havosi 80 m3/soat, chiqish havosi 80–100 m3/soat hajmida bo'lishi talab qilinadi»"
+  },
+  {
+   "q": "Yopiq xonada havo toza yoki iflos ekanini ko'rsatuvchi gigienik indikator qaysi gaz?",
+   "c": "karbonat angidrid",
+   "w": [
+    "uglerod oksidi miqdori",
+    "ozon va azot oksidlari",
+    "inert gazlar va argon"
+   ],
+   "x": "«Karbonat angidrid miqdori xona havosi toza yoki iflos ekanini ko'rsatuvchi gigienik indikator sifatida qo'llanadi»"
+  },
+  {
+   "q": "Uglerod oksidi organizmda kislorod yetishmasligini qanday keltirib chiqaradi?",
+   "c": "gemoglobin bilan mustahkam birikib karboksigemoglobin hosil qiladi",
+   "w": [
+    "gemoglobin bilan birikib, to'qimalarga kislorod yetkazadi",
+    "eritrotsitlar sonining ortishiga va moslashishga olib keladi",
+    "hujayra nafasi va energiya hosil bo'lishini tezlashtiradi"
+   ],
+   "x": "«Uglerod oksidi gemoglobin bilan kislorodga qaraganda mustahkam birikadi va karboksigemoglobin hosil qiladi»"
+  },
+  {
+   "q": "Zinapoya, quduq, tank kabi yopiq hajmlarda ishlashdan oldin nima qilinadi?",
+   "c": "kislorod miqdori tekshiriladi va ventilyatsiya qilinadi",
+   "w": [
+    "xodimlar yolg'iz ishlashga yuboriladi va ogohlantiriladi",
+    "namuna olish nuqtalari nafas olish balandligida tanlanadi",
+    "karbonat angidrid miqdori indikator sifatida qo'llanadi"
+   ],
+   "x": "«Zinapoya, quduq, tank kabi yopiq hajmlarda ishlashdan oldin kislorod miqdori tekshiriladi va ventilyatsiya qilinadi.»"
+  },
+  {
+   "q": "Havoda kislorod miqdori qanday usullar yordamida aniqlanadi?",
+   "c": "gaz analizatorlari, elektrokimyoviy datchiklar va kimyoviy yutish usullari",
+   "w": [
+    "tabiiy shamollatish, fortochka va ta'minot-chiqarish ventilyatsiyasi",
+    "suv bug'i, ozon va inert gazlar yordamida",
+    "gemoglobin, eritrotsitlar va karboksigemoglobin yordamida"
+   ],
+   "x": "«Havoda kislorod miqdori gaz analizatorlari, elektrokimyoviy datchiklar va kimyoviy yutish usullari yordamida aniqlanadi.»"
+  },
+  {
+   "q": "Ish joylarida kislorod yetishmasligi qaysi omillar natijasida paydo bo'lishi mumkin?",
+   "c": "payvandlash, yonish, fermentatsiya jarayonlari va inert gazlar to'planishi",
+   "w": [
+    "tor idish va quduqlarda zanglash va chirish jarayonlari kuzatiladi",
+    "fotokimyoviy reaksiyalar va yonish mahsulotlari ozon hosil qilishi",
+    "odamlar ko'p bo'lganda karbonat angidrid, namlik va harorat ortishi"
+   ],
+   "x": "«Ish joylarida kislorod yetishmasligi texnologik jarayonlar (payvandlash, yonish, fermentatsiya) va inert gazlar (azot, argon) to'planishi natijasida paydo bo'lishi mumkin.»"
+  }
+ ],
+ "107": [
+  {
+   "q": "Ichimlik suvining pH qiymati laboratoriyada qaysi asbob bilan aniqlanadi?",
+   "c": "pH-metr (ionomer)",
+   "w": [
+    "harorat datchigi",
+    "kombinatsiyalangan elektrod",
+    "indikator qog'ozi"
+   ],
+   "x": "«Uni aniqlash uchun laboratoriyalarda pH-metr (ionomer) ishlatiladi»"
+  },
+  {
+   "q": "Ichimlik suvi uchun pH qiymati qaysi oralig'da bo'lishi kerak?",
+   "c": "pH 6–9 oralig'ida",
+   "w": [
+    "pH 6,5–8,5 oralig'ida",
+    "pH 4,01–7,00 oralig'ida",
+    "pH 7,00–9,18 oralig'ida"
+   ],
+   "x": "«O'zMSt 133:2024 ichimlik suvining pH qiymati 6–9 oralig'ida bo'lishi kerakligini o'rnatadi.»"
+  },
+  {
+   "q": "Kislotali suv quvurlar va armaturaga qanday ta'sir qiladi?",
+   "c": "quvurlarni yemiradi, og'ir metallarning suvga o'tishini oshiradi",
+   "w": [
+    "xlor bilan dezinfeksiya samarasini pasaytiradi",
+    "gipoxlorit-ion ulushini ko'paytirib, bakteritsid faollikni pasaytiradi",
+    "shisha membrana sirtida potensial hosil qiladi"
+   ],
+   "x": "«Kislotali suv quvurlar va armaturani yemiradi va og'ir metallarning suvga o'tishini oshiradi»"
+  },
+  {
+   "q": "pH-metr qanday qismlardan iborat?",
+   "c": "o'lchash elektrodi, taqqoslash elektrodi va elektron o'lchash bloki",
+   "w": [
+    "shisha membrana, kaliy xlorid saqlash eritmasi va filtr qog'oz",
+    "bufer eritmasi, harorat datchigi, jurnal va distillangan suv",
+    "indikator qog'ozi, saqlash eritmasi, qo'lqop va ko'zoynak"
+   ],
+   "x": "«pH-metr o'lchash elektrodi (shisha elektrod), taqqoslash (xlorsilver) elektrodi va elektron o'lchash blokidan iborat.»"
+  },
+  {
+   "q": "Zamonaviy asboblar nima uchun haroratni avtomatik hisobga oladi?",
+   "c": "harorat o'zgarishi bog'liqlikka ta'sir qiladi",
+   "w": [
+    "harorat shisha membranani quritib qo'yadi",
+    "taqqoslash elektrodining potensiali haroratga qarab o'zgaradi",
+    "harorat bufer eritmalarining yaroqlilik muddatini o'zgartiradi"
+   ],
+   "x": "«Harorat o'zgarishi bu bog'liqlikka ta'sir qiladi, shu sababli zamonaviy asboblar haroratni avtomatik hisobga oladi»"
+  },
+  {
+   "q": "Bufer eritmalari pH-metrni sozlashda qanday vazifa bajaradi?",
+   "c": "pH qiymatini barqaror saqlaydi va kalibrlash uchun asos bo'ladi",
+   "w": [
+    "elektrod sirtini yog'dan maxsus eritma bilan tozalaydi",
+    "shisha membranani qurib qolishdan saqlaydi va sezgirlikni oshiradi",
+    "namunadagi erigan gazlarni karbonat angidrid bilan almashtiradi"
+   ],
+   "x": "«Bufer eritmalari pH qiymatini barqaror saqlaydi va asbobni kalibrlash uchun asos bo'ladi.»"
+  },
+  {
+   "q": "pH uchun suv namunasi imkon qadar tezroq tahlil qilinishining sababi nima?",
+   "c": "erigan gazlar (karbonat angidrid) pH ni o'zgartiradi",
+   "w": [
+    "bufer eritmalari bakteriyalar bilan ifloslanishi mumkin",
+    "elektrod shishasi tirnalib, sezgirlikni yo'qotadi",
+    "xlor bilan dezinfeksiya samarasi pasayib ketadi"
+   ],
+   "x": "«erigan gazlar (karbonat angidrid) pH ni o'zgartiradi»"
+  },
+  {
+   "q": "pH-metr elektrodi qanday muhitda saqlanadi?",
+   "c": "kaliy xlorid saqlash eritmasida",
+   "w": [
+    "distillangan suv solingan idishda",
+    "bufer eritmasi solingan idishda",
+    "quruq holatda filtr qog'ozda"
+   ],
+   "x": "«pH-metr elektrodi quruq saqlanmaydi: u kaliy xlorid saqlash eritmasida turishi lozim»"
+  },
+  {
+   "q": "Xlor bilan dezinfeksiyada pH past bo'lganda xlor qanday shaklda ko'proq bo'ladi?",
+   "c": "gipoxlorit kislota shaklida",
+   "w": [
+    "gipoxlorit-ion shaklida",
+    "xlorsilver elektrod shaklida",
+    "karbonat gidrokarbonat shaklida"
+   ],
+   "x": "«xlor pH past bo'lganda yuqori bakteritsid faollikka ega gipoxlorit kislota shaklida ko'proq bo'ladi»"
+  },
+  {
+   "q": "Indikator qog'ozlar yoki eritmalar bilan pH ni aniqlash usulining kamchiligi nima?",
+   "c": "pH-metrga nisbatan kam aniq",
+   "w": [
+    "elektrod shishasini tirnab qo'yadi",
+    "bufer eritmalarini ifloslantiradi",
+    "kalibrlash qiyaligini noto'g'ri aniqlaydi"
+   ],
+   "x": "«Bu usul tez, lekin pH-metrga nisbatan kam aniq va faqat taxminiy baholash uchun yaroqli»"
+  }
+ ],
+ "108": [
+  {
+   "q": "Ichimlik suvida rux, kadmiy, qo'rg'oshin va misni birgalikda aniqlash uchun qaysi usul qo'llanadi?",
+   "c": "inversion voltamperometrik usul",
+   "w": [
+    "atom-absorbsion spektrometriya usuli",
+    "fotometrik ranglash usuli",
+    "kislota bilan konservatsiya usuli"
+   ],
+   "x": "«Bu to'rt elementni birgalikda aniqlash uchun inversion voltamperometrik usul qo'llanadi»"
+  },
+  {
+   "q": "Ichimlik suvida kadmiy miqdori qanchadan oshmasligi kerak?",
+   "c": "0,001 mg/dm3",
+   "w": [
+    "0,03 mg/dm3",
+    "1,0 mg/dm3",
+    "3,0 mg/dm3"
+   ],
+   "x": "«O'zMSt 133:2024 ichimlik suvida kadmiy 0,001 mg/dm3, qo'rg'oshin 0,03 mg/dm3, mis 1,0 mg/dm3, rux 3,0 mg/dm3 dan oshmasligini o'rnatadi.»"
+  },
+  {
+   "q": "Qaysi metallar tirik organizm uchun zarur mikroelementlar hisoblanadi?",
+   "c": "mis va rux",
+   "w": [
+    "kadmiy va mis",
+    "qo'rg'oshin va kadmiy",
+    "qo'rg'oshin va rux"
+   ],
+   "x": "«Mis va rux esa tirik organizm uchun zarur mikroelementlar, biroq ortiqcha miqdorda suv ta'mini yomonlashtiradi va zaharlanish keltirib chiqaradi»"
+  },
+  {
+   "q": "Inversion voltamperometriya qanday ikki bosqichdan iborat?",
+   "c": "metallar elektrod sirtiga to'planadi, so'ng teskari yo'nalishda elektroddan eritiladi",
+   "w": [
+    "namuna kislotalanadi, so'ng inert gaz bilan to'yintiriladi",
+    "fon elektrolit qo'shiladi, so'ng namuna mineralizatsiya qilinadi",
+    "metallar elektrod sirtida eritiladi, so'ng kislota bilan konservatsiya qilinadi"
+   ],
+   "x": "«dastlab aniqlanadigan metallar ishchi elektrod sirtiga ma'lum potensialda elektrolizlanib, to'planadi, so'ng potensial teskari yo'nalishda o'zgartirilib, metallar elektroddan eritiladi»"
+  },
+  {
+   "q": "Inversion voltamperometriyada metallarning sifat tahlili qanday amalga oshiriladi?",
+   "c": "har bir metallning eritilish cho'qqisi o'ziga xos potensialda paydo bo'ladi",
+   "w": [
+    "cho'qqi balandligi yoki yuzasi konsentratsiyaga mutanosib bo'lib, miqdoriy tahlilni beradi",
+    "metallar ishchi elektrod sirtiga ma'lum potensialda elektrolizlanib to'planadi",
+    "kislorod tok cho'qqilariga xalaqit beradi, eritma azot bilan to'yintiriladi"
+   ],
+   "x": "«Har bir metallning eritilish cho'qqisi o'ziga xos potensialda paydo bo'ladi (sifat tahlili)»"
+  },
+  {
+   "q": "Voltamperometrik asbobda ishchi elektrod sifatida nimalar ishlatiladi?",
+   "c": "simob tomchisi, simob plyonka yoki grafit elektrodlar",
+   "w": [
+    "yordamchi va taqqoslash elektrodlari",
+    "potensiostat, kuchlanish generatori yoki yozish qismi",
+    "polietilen yoki shisha idishlar"
+   ],
+   "x": "«Ishchi elektrod sifatida simob tomchisi, simob plyonka yoki grafit (uglerod) elektrodlar ishlatiladi»"
+  },
+  {
+   "q": "Kislorod tok cho'qqilariga xalaqit bersa, nima qilinadi?",
+   "c": "eritma inert gaz (azot) bilan to'yintirib, kislorod chiqarib yuboriladi",
+   "w": [
+    "namuna kislota bilan mineralizatsiya qilib, organik moddalar parchalanadi",
+    "elektrod muntazam tozalanib, sirt faol moddalar yuviladi",
+    "namunaga ma'lum miqdorda metall qo'shib, cho'qqi o'sishi o'lchanadi"
+   ],
+   "x": "«eritma inert gaz (azot) bilan to'yintirib, kislorod chiqarib yuboriladi»"
+  },
+  {
+   "q": "Metallar idish devoriga yopishib qolmasligi uchun 1 dm3 namunaga nima qo'shiladi?",
+   "c": "5 sm3 nitrat kislotasi yoki xlorid kislotasi",
+   "w": [
+    "5 sm3 simob nitrati yoki fon elektrolit",
+    "200 sm3 distillangan suv yoki fon elektrolit",
+    "25 sm3 polietilen yoki shisha eritma"
+   ],
+   "x": "«1 dm3 namunaga 5 sm3 nitrat kislotasi yoki xlorid kislotasi qo'shiladi»"
+  },
+  {
+   "q": "GOST 18293 bo'yicha qo'rg'oshin va rux uchun takroriy aniqlashlar orasidagi ruxsat etilgan farq qancha?",
+   "c": "25 nisbiy foizni tashkil etadi",
+   "w": [
+    "65 nisbiy foizni tashkil etadi",
+    "40 nisbiy foizni tashkil etadi",
+    "105 nisbiy foizni tashkil etadi"
+   ],
+   "x": "«GOST 18293 bo'yicha qo'rg'oshin va rux uchun takroriy aniqlashlar orasidagi ruxsat etilgan farq 25 nisbiy foizni tashkil etadi»"
+  },
+  {
+   "q": "Qo'rg'oshin, kadmiy, mis va ruxni bir vaqtda polyarografik aniqlash uchun jami tahlil vaqti qancha?",
+   "c": "jami 105 daqiqa",
+   "w": [
+    "vrach uchun 65 daqiqa",
+    "laborant uchun 40 daqiqa",
+    "namuna uchun 200 daqiqa"
+   ],
+   "x": "«vrach 65, laborant 40 daqiqa, jami 105 daqiqani tashkil etishi»"
+  },
+  {
+   "q": "Misning ko'pligi qaysi metallarning cho'qqilarini siljitishi mumkin?",
+   "c": "kadmiy va qo'rg'oshin cho'qqilarini",
+   "w": [
+    "rux va qo'rg'oshin cho'qqilarini",
+    "kadmiy va rux cho'qqilarini",
+    "mis va rux cho'qqilarini"
+   ],
+   "x": "«Misning ko'pligi kadmiy va qo'rg'oshin cho'qqilarini siljitishi mumkin»"
+  }
+ ],
+ "109": [
+  {
+   "q": "Alyuminiyni aniqlashda ish yuzalari orasidagi masofasi necha mm bo'lgan kyuveta ishlatiladi?",
+   "c": "masofasi 30 mm bo'lgan kyuveta",
+   "w": [
+    "masofasi 25 mm bo'lgan kyuveta",
+    "masofasi 50 mm bo'lgan kyuveta",
+    "masofasi 3 mm bo'lgan kyuveta"
+   ],
+   "x": "«masofasi 30 mm bo'lgan kyuvetada»"
+  },
+  {
+   "q": "Alyuminiyni aniqlashda optik zichlik qaysi to'lqin uzunligida o'lchanadi?",
+   "c": "525–540 nm to'lqin uzunligi",
+   "w": [
+    "4,50–4,65 nm to'lqin uzunligi",
+    "0,04–0,56 nm to'lqin uzunligi",
+    "25–30 nm to'lqin uzunligi"
+   ],
+   "x": "«Optik zichlik fotoelektrokolorimetr yoki spektrofotometrda 525–540 nm to'lqin uzunligida o'lchanadi.»"
+  },
+  {
+   "q": "Alyuminiyni aniqlash usuli qaysi reaktiv bilan rangli lak hosil bo'lishiga asoslangan?",
+   "c": "aluminon reaktivi",
+   "w": [
+    "ammoniy sulfat reaktivi",
+    "xlorid kislota reaktivi",
+    "buferli eritma reaktivi"
+   ],
+   "x": "«Usul alyuminiyning aluminon reaktivi bilan kompleks birikma (rangli lak) hosil qilishiga asoslangan.»"
+  },
+  {
+   "q": "Aluminon bilan reaksiya qanday muhitda olib boriladi?",
+   "c": "sust kislotali muhitda",
+   "w": [
+    "sust ishqoriy muhitda",
+    "organik moddalar ishtirokida",
+    "ftor ishtirokida"
+   ],
+   "x": "«Reaksiya sust kislotali muhitda»"
+  },
+  {
+   "q": "Kyuveta qalinligi 30 mm bo'lganda alyuminiyning qanday konsentratsiyalari aniqlanadi?",
+   "c": "0,04 dan 0,56 mg/dm3 gacha",
+   "w": [
+    "0,2 dan 0,5 mg/dm3 gacha",
+    "0,02 dan 0,56 mg/dm3 gacha",
+    "0,04 dan 0,95 mg/dm3 gacha"
+   ],
+   "x": "«Aynan shu qatlam qalinligi bilan alyuminiyning 0,04 dan 0,56 mg/dm3 gacha bo'lgan konsentratsiyalari aniqlanadi»"
+  },
+  {
+   "q": "Ichimlik suvida alyuminiy miqdori qancha gacha o'rnatiladi?",
+   "c": "0,2 (0,5) mg/dm3",
+   "w": [
+    "0,04 (0,56) mg/dm3",
+    "0,02 (0,95) mg/dm3",
+    "0,56 (4,65) mg/dm3"
+   ],
+   "x": "«O'zMSt 133:2024 ichimlik suvida alyuminiy miqdorini 0,2 (0,5) mg/dm3 gacha o'rnatadi»"
+  },
+  {
+   "q": "Alyuminiyni aniqlash chegarasi P = 0,95 da qancha bo'ladi?",
+   "c": "0,02 mg/dm3",
+   "w": [
+    "0,04 mg/dm3",
+    "0,56 mg/dm3",
+    "0,2 mg/dm3"
+   ],
+   "x": "«Alyuminiyni aniqlash chegarasi ishonchlilik ehtimoli P = 0,95 da 25 sm3 namunada 0,02 mg/dm3 ni tashkil etadi.»"
+  },
+  {
+   "q": "Namuna nega ftorlovchi reagent kiritilguncha olinishi shart?",
+   "c": "ftor alyuminiyni bog'laydi",
+   "w": [
+    "idishlar sifati alyuminiyni bog'laydi",
+    "reaktivlarning ifloslanishi alyuminiyni bog'laydi",
+    "kyuveta qalinligi alyuminiyni bog'laydi"
+   ],
+   "x": "«Namuna ftorlovchi reagent kiritilguncha olinishi shart, chunki ftor alyuminiyni bog'laydi»"
+  },
+  {
+   "q": "Reaksiya aralashmasi qo'shilgandan keyin optik zichlik qancha vaqtdan so'ng o'lchanadi?",
+   "c": "25–30 daqiqadan keyin",
+   "w": [
+    "4,50–4,65 daqiqadan keyin",
+    "525–540 daqiqadan keyin",
+    "0,04–0,56 daqiqadan keyin"
+   ],
+   "x": "«25–30 daqiqadan keyin optik zichlik 540 nm da, kyuveta qalinligi 30 mm bo'lgan sharoitda, nolinchi eritmaga nisbatan o'lchanadi»"
+  },
+  {
+   "q": "Alyuminiy sulfat suv tayyorlash korxonalarida qanday maqsadda ishlatiladi?",
+   "c": "loyqalikni va rangni kamaytiruvchi koagulyant sifatida",
+   "w": [
+    "alyuminiyni ftor bilan bog'lovchi reagent sifatida",
+    "rang laki barqarorligini ta'minlovchi buferli eritma sifatida",
+    "optik zichlikni o'lchovchi spektrofotometr sifatida"
+   ],
+   "x": "«alyuminiy sulfat loyqalikni va rangni kamaytiruvchi koagulyant sifatida ishlatiladi»"
+  },
+  {
+   "q": "Optik shisha kyuvetalarning ish yuzalari qanday parvarishlanadi?",
+   "c": "yumshoq mato bilan artiladi",
+   "w": [
+    "xlorid kislota bilan tirnaladi",
+    "qum bilan tozalanadi",
+    "distillangan suv bilan qaynatiladi"
+   ],
+   "x": "«Optik shisha kyuvetalar barmoq izlari bilan ifloslantirilmaydi, ish yuzalari yumshoq mato bilan artiladi»"
+  }
+ ],
+ "110": [
+  {
+   "q": "Xlorid ionlari neytral yoki kuchsiz ishqoriy muhitda qaysi eritma bilan cho'ktiriladi?",
+   "c": "kumush nitrat eritmasi",
+   "w": [
+    "natriy xlorid eritmasi",
+    "kaliy xromat eritmasi",
+    "vodorod peroksid eritmasi"
+   ],
+   "x": "«Xlorid ionlari neytral yoki kuchsiz ishqoriy muhitda kumush nitrat eritmasi bilan cho'ktiriladi»"
+  },
+  {
+   "q": "Xlorid ionlari 10 mg/dm3 va undan yuqori bo'lganda indikator sifatida nima qo'llanadi?",
+   "c": "kaliy xromat",
+   "w": [
+    "difenilkarbazon",
+    "vodorod peroksid",
+    "natriy xlorid"
+   ],
+   "x": "«Xlorid ionlari 10 mg/dm3 va undan yuqori bo'lganda indikator sifatida kaliy xromat qo'llanadi (Mor usuli)»"
+  },
+  {
+   "q": "Ichimlik suvida xloridlar qanchadan oshmasligi kerak?",
+   "c": "250 (350) mg/dm3",
+   "w": [
+    "10 (100) mg/dm3",
+    "1,773 (0,05) mg/dm3",
+    "6,5 (10) mg/dm3"
+   ],
+   "x": "«Ichimlik suvida xloridlar 250 (350) mg/dm3 dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Titrlash tugaganini qaysi rang o'zgarishi bildiradi?",
+   "c": "kumush xromat hosil bo'lishi",
+   "w": [
+    "limon-sariq loyqa eritma paydo bo'lishi",
+    "eritmaning sariq rangi butunlay yo'qolishi",
+    "byuretka hajmi aniq o'qilishi"
+   ],
+   "x": "«ortiqcha bir tomchi kumush nitrat kaliy xromat bilan reaksiyaga kirishib, qizg'ish-g'isht rangli kumush xromat hosil qiladi.»"
+  },
+  {
+   "q": "Xlorid miqdori 10 mg/dm3 gacha bo'lsa, qaysi modda va indikator bilan titrlash qo'llanadi?",
+   "c": "simob nitrati va difenilkarbazon indikatori",
+   "w": [
+    "kumush nitrat va kaliy xromat indikatori",
+    "natriy xlorid va difenilkarbazon cho'kmasi",
+    "vodorod peroksid va kaliy xromat indikatori"
+   ],
+   "x": "«Past konsentratsiyalarda (10 mg/dm3 gacha) kumush nitrat o'rniga simob nitrati bilan difenilkarbazon indikatorli titrlash qo'llanadi.»"
+  },
+  {
+   "q": "Kumush nitrat eritmasi nega to'q rangli idishda saqlanadi?",
+   "c": "yorug'likda parchalanishi mumkin",
+   "w": [
+    "teriga tegsa dog' qoldiradi",
+    "kaliy xromat bilan reaksiyaga kirishadi",
+    "ortiqcha tomchi cho'kma hosil qiladi"
+   ],
+   "x": "«Kumush nitrat eritmasi yorug'likda parchalanishi mumkin, shuning uchun u to'q rangli idishda saqlanadi.»"
+  },
+  {
+   "q": "1 sm3 0,05 n kumush nitrat eritmasi necha mg xlor ionlariga to'g'ri keladi?",
+   "c": "1,773 mg xlor ionlariga",
+   "w": [
+    "0,05 mg xlor ionlariga",
+    "10 mg xlor ionlariga",
+    "20 mg xlor ionlariga"
+   ],
+   "x": "«1 sm3 0,05 n kumush nitrat eritmasi 1,773 mg xlor ionlariga to'g'ri keladi»"
+  },
+  {
+   "q": "Titrlash natijasi qanday qilib beriladi?",
+   "c": "ikki parallel titrlashning o'rtachasi sifatida",
+   "w": [
+    "bo'sh tajriba natijasi sifatida",
+    "dastlabki taxminiy titrlash natijasi sifatida",
+    "tuzatish koeffitsiyenti K sifatida"
+   ],
+   "x": "«Natija ikki parallel titrlashning o'rtachasi sifatida beriladi.»"
+  },
+  {
+   "q": "Xloridlarni aniqlashga qaysi moddalar xalaqit beradi?",
+   "c": "bromidlar, yodidlar, sulfidlar va tiosulfatlar",
+   "w": [
+    "ammiak, nitrit, nitrat va boshqa azotli birikmalar",
+    "mineralizatsiya, quruq qoldiq, qattiqlik va tuz tarkibi",
+    "natriy xlorid, kaliy xromat, distillangan suv va kislota"
+   ],
+   "x": "«Aniqlashga bromidlar, yodidlar, sulfidlar, tiosulfatlar va organik moddalar xalaqit beradi»"
+  },
+  {
+   "q": "Xloridlarning ko'pligi suvga qanday ta'sir qiladi?",
+   "c": "suvga sho'r ta'm beradi, korroziya faolligini oshiradi",
+   "w": [
+    "suvga limon-sariq rang beradi, loyqalikni kamaytiradi",
+    "suvdagi kumush nitrat va xromat miqdorini oshiradi",
+    "suvga sho'r ta'm bermaydi, korroziya faolligini pasaytiradi"
+   ],
+   "x": "«ularning ko'pligi suvga sho'r ta'm beradi, korroziya faolligini oshiradi va ichimlik uchun yaroqliligini pasaytiradi»"
+  },
+  {
+   "q": "Xlorid va azotli birikmalar (ammiak, nitrit, nitrat) birga ko'payganda qanday xulosa chiqariladi?",
+   "c": "maishiy oqava ta'siri ehtimoli yuqori bo'ladi",
+   "w": [
+    "sho'rlangan yer osti suvlari ta'siri bo'lmaydi",
+    "kumush nitrat titri butunlay o'zgaradi",
+    "tuzatish koeffitsiyenti birdan farq qiladi"
+   ],
+   "x": "«xlorid va azotli birikmalar (ammiak, nitrit, nitrat) birga ko'payganda maishiy oqava ta'siri ehtimoli yuqori bo'ladi»"
+  }
+ ]
+}

@@ -1,0 +1,562 @@
+{
+  "101": [
+    {
+      "q": "Tabiiy yoritilish koeffitsiyenti (TYoK) nimani ifodalaydi?",
+      "c": "Xona ichidagi nuqtaning yoritilganligini ochiq osmon yoritilganligining foizi sifatida",
+      "w": [
+        "Tashqarida ochiq osmon yoritilganligining xona ichidagi yoritilganlikka nisbatini",
+        "Deraza yorug'lik o'tkazuvchi qismi maydonining xona poli maydoniga nisbatini",
+        "Yoritilganlikning minimal qiymati xonaning eng yomon nuqtalarida ta'minlanishini"
+      ],
+      "x": "«Tabiiy yoritilish koeffitsiyenti (TYoK) xona ichidagi nuqtaning yoritilganligini tashqarida ochiq osmon yoritilganligining foizi sifatida ifodalaydi.»"
+    },
+    {
+      "q": "Yon tomondan yoritishda TYoK qayerda o'lchanadi?",
+      "c": "Xonaning eng yomon yoritilgan devoridan 1 m masofadagi nuqtada",
+      "w": [
+        "Pol sathidan 0,8 m balandlikdagi deraza oldidagi nuqtada",
+        "Xonaning eng yaxshi yoritilgan devoridan 10 m masofadagi nuqtada",
+        "Deraza yonidagi lodjiya maydoni hisoblanadigan nuqtada"
+      ],
+      "x": "«Yon tomondan yoritishda u xonaning eng yomon yoritilgan devoridan 1 m masofadagi nuqtada o'lchanadi»"
+    },
+    {
+      "q": "Yashash xonalari va oshxonada TYoK pol sathidan 0,8 m balandlikda kamida qancha bo'lishi lozim?",
+      "c": "0,5 % dan kam bo'lmasligi",
+      "w": [
+        "0,3 % dan kam bo'lmasligi",
+        "0,1 % dan kam bo'lmasligi",
+        "0,8 % dan kam bo'lmasligi"
+      ],
+      "x": "«Turar joyda yashash xonalari va oshxonada TYoK pol sathidan 0,8 m balandlikda 0,5 % dan kam bo'lmasligi lozim.»"
+    },
+    {
+      "q": "Yashash xonalari va oshxonada deraza maydonining pol maydoniga nisbati qancha bo'lishi kerak?",
+      "c": "1:4,5 dan 1:8 gacha",
+      "w": [
+        "0,5 % dan 0,3 % gacha",
+        "22 martdan 22 sentyabrgacha",
+        "0,8 m dan 1 m gacha"
+      ],
+      "x": "«Yashash xonalari va oshxonada deraza maydonining pol maydoniga nisbati 1:4,5 dan 1:8 gacha bo'lishi kerak.»"
+    },
+    {
+      "q": "Insolyatsiya nima?",
+      "c": "Bino ichiga to'g'ridan-to'g'ri quyosh nurlarining kirishi va ularning xona sirtlarini yoritishi",
+      "w": [
+        "Deraza yonidagi lodjiyalar maydonining hisoblanadigan xona maydoniga nisbati va quyosh nurlari",
+        "Yoritgich yorug'lik oqimining pastga tarqalishi va xona sirtlarini yoritishi hamda qizdirishi",
+        "Quyosh nurlarining xona issiqlik rejimiga ta'sir qilishi va havoni mikroblardan tozalashi"
+      ],
+      "x": "«Insolyatsiya – bino ichiga to'g'ridan-to'g'ri quyosh nurlarining kirishi va ularning xona sirtlarini yoritishi.»"
+    },
+    {
+      "q": "O'zbekiston geografik zonasi uchun insolyatsiyaning optimal samaradorligi qachon erishiladi?",
+      "c": "22 martdan 22 sentyabrgacha xonada uzluksiz 2,5 soat quyosh nuri tushganda",
+      "w": [
+        "22 sentyabrdan 22 martgacha xonada uzluksiz 2,5 soat quyosh nuri tushganda",
+        "22 martdan 22 sentyabrgacha xonada uzluksiz 0,5–1 soat quyosh nuri tushganda",
+        "22 martdan 22 sentyabrgacha uy oldi hududida uzluksiz 2,5 soat quyosh nuri tushganda"
+      ],
+      "x": "«O'zbekiston geografik zonasi uchun insolyatsiyaning optimal samaradorligi 22 martdan 22 sentyabrgacha xonada uzluksiz 2,5 soat quyosh nuri tushganda»"
+    },
+    {
+      "q": "Baland shoxli daraxtlar binodan kamida qancha masofada o'tqaziladi?",
+      "c": "Kamida 10 m masofada",
+      "w": [
+        "Kamida 1 m masofada",
+        "Kamida 0,8 m masofada",
+        "Kamida 0,5 m masofada"
+      ],
+      "x": "«Baland shoxli daraxtlar tabiiy yoritilishni sezilarli kamaytirmasligi uchun binodan kamida 10 m masofada o'tqaziladi.»"
+    },
+    {
+      "q": "Favqulodda yoritish umumiy yoritishning qancha qismini tashkil etadi?",
+      "c": "5 foizini",
+      "w": [
+        "80 foizini",
+        "40 foizini",
+        "60 foizini"
+      ],
+      "x": "«favqulodda yoritish esa umumiy yoritishning 5 foizini tashkil etadi»"
+    },
+    {
+      "q": "Tabiiy yoritilish koeffitsiyenti uchun qaysi qiymat bir vaqtning o'zida o'lchanishi talab etiladi?",
+      "c": "Ochiq osmon yoritilganligi",
+      "w": [
+        "Deraza yorug'lik o'tkazuvchi qismi maydoni",
+        "Xona poli maydoni",
+        "Yoritgichlar soni va quvvati"
+      ],
+      "x": "«tabiiy yoritilish koeffitsiyenti uchun ochiq osmon yoritilganligi bir vaqtning o'zida o'lchanishi talab etiladi»"
+    },
+    {
+      "q": "Bolalarda yoritilish yetishmasa qanday xavf ortadi?",
+      "c": "Yaqinni ko'rmaslik rivojlanish xavfi",
+      "w": [
+        "Quyosh nurlari ta'sirida xonaning haddan tashqari qizishi",
+        "Soyada qolgan xonalarda nam va mog'or paydo bo'lishi",
+        "Lampalarning tebranishi sababli ko'rishning charchashi"
+      ],
+      "x": "«Yoritilish yetishmasa, bolalarda yaqinni ko'rmaslik rivojlanish xavfi ortadi»"
+    },
+    {
+      "q": "Yozish va o'qish ish joylari derazadan chap tomonda joylashtirilishi nimaga xizmat qiladi?",
+      "c": "Qo'lning soyasi yozuvga tushmasligiga",
+      "w": [
+        "Xonaning issiqlik rejimi yaxshilanishiga",
+        "Tarqoq yorug'lik ko'zni qamashtirmasligiga",
+        "Yoritilish yetishmasligiga"
+      ],
+      "x": "«Yozish va o'qish ish joylari derazadan chap tomonda joylashtirilishi, qo'lning soyasi yozuvga tushmasligi uchun xizmat qiladi»"
+    }
+  ],
+  "102": [
+    {
+      "q": "Ftorni aniqlashda qaysi kompleksning rang intensivligi o'lchanadi?",
+      "c": "Ftorid-ionning lantan va alizarinkompleksonli kompleksi",
+      "w": [
+        "Ftorning alyuminiy va temir bilan hosil qilgan kompleksi",
+        "Lantan nitratining aseton va bufer muhitidagi kompleksi",
+        "Alizarinkomplekson va distillangan suvning polietilen idishdagi kompleksi"
+      ],
+      "x": "«bunda ftorid-ionning lantan va alizarinkompleksonli kompleksi hosil qilgan rang intensivligi o'lchanadi»"
+    },
+    {
+      "q": "O'zMSt 133:2024 ichimlik suvidagi ftor miqdorini qancha gacha normalaydi?",
+      "c": "0,7 mg/dm3 gacha",
+      "w": [
+        "0,04 mg/dm3 gacha",
+        "0,6 mg/dm3 gacha",
+        "0,5 mg/dm3 gacha"
+      ],
+      "x": "«O'zMSt 133:2024 ichimlik suvidagi ftor miqdorini 0,7 mg/dm3 gacha normalaydi»"
+    },
+    {
+      "q": "A varianti uchun ftor bo'yicha o'lchanadigan konsentratsiyalar diapazoni qanday?",
+      "c": "0,05 dan 1,0 mg/dm3 gacha",
+      "w": [
+        "0,04 dan 0,60 mg/dm3 gacha",
+        "0,05 dan 0,7 mg/dm3 gacha",
+        "0,2 dan 1,0 mg/dm3 gacha"
+      ],
+      "x": "«A varianti uchun o'lchanadigan konsentratsiyalar diapazoni ftor bo'yicha 0,05 dan 1,0 mg/dm3 gacha»"
+    },
+    {
+      "q": "Ftorni aniqlashga qaysi moddalar xalaqit beradi?",
+      "c": "Alyuminiy va temir",
+      "w": [
+        "Mishyak va nitratlar",
+        "Qo'rg'oshin va lantan",
+        "Aseton va bufer"
+      ],
+      "x": "«Aniqlashga alyuminiy va temir xalaqit beradi»"
+    },
+    {
+      "q": "Alyuminiyning qancha konsentratsiyasigacha usul xalaqitsiz natija beradi?",
+      "c": "0,2 mg/dm3 gacha",
+      "w": [
+        "0,05 mg/dm3 gacha",
+        "1,0 mg/dm3 gacha",
+        "0,60 mg/dm3 gacha"
+      ],
+      "x": "«usul alyuminiy 0,2 mg/dm3 gacha va temir 0,7 mg/dm3 gacha bo'lganda xalaqitsiz natija beradi»"
+    },
+    {
+      "q": "Ftor uchun namuna qanday idishga olinadi?",
+      "c": "Polietilen yoki tegishli idishga",
+      "w": [
+        "Shisha yoki o'lchov kolbalariga",
+        "Fotometr kyuvetalari yoki pipetkalarga",
+        "Analitik tarozi yoki pipetkalarga"
+      ],
+      "x": "«Ftor uchun namuna polietilen yoki tegishli idishga olinadi»"
+    },
+    {
+      "q": "Noma'lum namunadagi ftor konsentratsiyasi qanday topiladi?",
+      "c": "Namunaning optik zichligi bo'yicha kalibrlash grafigidan",
+      "w": [
+        "Namuna hajmini suyultirish koeffitsiyentiga bo'lish orqali",
+        "Ruxsat etilgan miqdorni takroriy o'lchashlar o'rtachasiga ko'paytirib",
+        "Kalibrlash grafigini nazorat eritmasi bilan almashtirib"
+      ],
+      "x": "«Noma'lum namunaning optik zichligi bo'yicha konsentratsiya topiladi»"
+    },
+    {
+      "q": "Namunadagi ftor miqdori diapazondan yuqori bo'lsa, nima qilinadi?",
+      "c": "Namuna distillangan suv bilan suyultiriladi va natija suyultirish koeffitsiyentiga ko'paytiriladi",
+      "w": [
+        "Namuna hajmi oshiriladi yoki sezgirroq usul ishlatiladi va natija suyultirish koeffitsiyentiga bo'linadi",
+        "Ftor suv bug'i bilan haydab olinadi va natija kalibrlash grafigidan qayta topiladi",
+        "Kalibrlash grafigi qayta tuziladi va reaktivlar yangi partiyasi bilan almashtiriladi"
+      ],
+      "x": "«namuna distillangan suv bilan suyultiriladi va natija suyultirish koeffitsiyentiga ko'paytiriladi»"
+    },
+    {
+      "q": "Suvda ftor yetishmasa, qaysi kasallik ko'payadi?",
+      "c": "Tish kariesi",
+      "w": [
+        "Tish fluorozi",
+        "Suyak fluorozi",
+        "Ichak infeksiyalari"
+      ],
+      "x": "«Suvda ftor yetishmasa, tish kariesi ko'payadi»"
+    },
+    {
+      "q": "Organizmga ftor kuniga qancha talab etiladi?",
+      "c": "Kuniga 2,0–3,0 mg",
+      "w": [
+        "Kuniga 1,0 mg",
+        "Kuniga 0,5–0,6 mg",
+        "Kuniga 0,05–1,0 mg"
+      ],
+      "x": "«ba'zi mintaqalarda organizmga kuniga 1,0 mg dan kam tushadi, vaholanki 2,0–3,0 mg talab etiladi»"
+    },
+    {
+      "q": "Asbob qaysi to'lqin uzunligi oralig'ida o'lchash imkoniyatiga ega bo'lishi kerak?",
+      "c": "590–610 nm oralig'ida",
+      "w": [
+        "0,04–0,60 nm oralig'ida",
+        "2,0–3,0 nm oralig'ida",
+        "0,5–0,6 nm oralig'ida"
+      ],
+      "x": "«Asbob 590–610 nm oralig'ida o'lchash imkoniyatiga ega bo'lishi kerak»"
+    }
+  ],
+  "103": [
+    {
+      "q": "Yutish muhiti orqali o'tayotgan havo tezligi nima yordamida o'rnatiladi?",
+      "c": "Maxsus reometrlar yordamida",
+      "w": [
+        "Yutish idishlari yordamida",
+        "Qattiq sorbentli naychalar yordamida",
+        "Indikator naychalar yordamida"
+      ],
+      "x": "«havo tezligi maxsus reometrlar yordamida o'rnatiladi»"
+    },
+    {
+      "q": "Namuna olishda havo tezligi qaysi birlikda ifodalanadi?",
+      "c": "l/min hisobida",
+      "w": [
+        "m/s hisobida",
+        "°C hisobida",
+        "sinf hisobida"
+      ],
+      "x": "«havo tezligi maxsus reometrlar yordamida o'rnatiladi va l/min hisobida ifodalanadi»"
+    },
+    {
+      "q": "Yutish eritmasi bilan fotometrik usullardan biri uchun havo qanday tezlikda tortiladi?",
+      "c": "Tezlik 2 l/min",
+      "w": [
+        "Tezlik 1,5 m/s",
+        "Harorat 18 °C",
+        "Xato 25 %"
+      ],
+      "x": "«yutish eritmasi bilan fotometrik usullardan biri uchun 2 l/min tezlik qo'llanishi ma'lum»"
+    },
+    {
+      "q": "Aspiratsion usulda nima amalga oshiriladi?",
+      "c": "Ma'lum hajmdagi havo yutish muhiti orqali o'tkazilib, aniqlanayotgan modda ajratib olinadi",
+      "w": [
+        "Ma'lum hajmli idish tahlil qilinadigan havo bilan to'ldirilib, aniqlanayotgan modda o'lchanadi",
+        "Namuna olish nuqtalari xona eskizida belgilanib, natijalar jurnalga kiritiladi",
+        "Simob to'kilgan joy tozalanib, havo shamollatiladi va chiqindilar saqlanadi"
+      ],
+      "x": "«aspiratsion usulda ma'lum hajmdagi havo yutish muhiti orqali o'tkazilib, aniqlanayotgan modda ajratib olinadi»"
+    },
+    {
+      "q": "Ish joyi havosi deb yer sathidan qancha balandlikkacha bo'lgan hajmdagi havo hisoblanadi?",
+      "c": "Yer sathidan 2 m balandlikkacha",
+      "w": [
+        "Yer sathidan 18 m balandlikkacha",
+        "Ish joyi havosidan 1,5 m gacha",
+        "Nafas olish balandligidan 1,5 m gacha"
+      ],
+      "x": "«Ish joyi havosi deb yer sathidan 2 m balandlikkacha bo'lgan, doimiy yoki vaqtinchalik ish joylari joylashgan hajmdagi havo hisoblanadi.»"
+    },
+    {
+      "q": "Simob uchun davriy nazorat qancha vaqtda bir marta o'tkaziladi?",
+      "c": "10 kunda bir marta",
+      "w": [
+        "Oyda bir marta",
+        "Chorakda bir marta",
+        "20 kunda bir marta"
+      ],
+      "x": "«I sinf moddalar uchun 10 kunda bir marta»"
+    },
+    {
+      "q": "Simob qaysi xavflilik sinfiga kiradi?",
+      "c": "I sinfga",
+      "w": [
+        "II sinfga",
+        "III sinfga",
+        "IV sinfga"
+      ],
+      "x": "«Simob I sinfga kiradi»"
+    },
+    {
+      "q": "Ochiq simob bilan ishlaydigan xonalarda so'rish shkafidagi havo harakati tezligi qancha bo'lishi lozim?",
+      "c": "1,5 m/s dan kam bo'lmasligi",
+      "w": [
+        "2 l/min dan kam bo'lmasligi",
+        "18 °C dan oshmasligi",
+        "25 % dan oshmasligi"
+      ],
+      "x": "«undagi havo harakati tezligi 1,5 m/s dan kam bo'lmasligi»"
+    },
+    {
+      "q": "Havo namunalaridagi simobni aniqlashning umumiy xatosi qancha dan oshmasligi lozim?",
+      "c": "Xato 25 % dan oshmasligi",
+      "w": [
+        "Umumiy xato 10 % dan oshmasligi",
+        "Aniqlash xatosi 20 % dan oshmasligi",
+        "Jami xato 18 % dan oshmasligi"
+      ],
+      "x": "«Aniqlashning umumiy xatosi 25 % dan oshmasligi lozim.»"
+    },
+    {
+      "q": "To'kilgan simob qanday demerkurizatsiya qilinadi?",
+      "c": "Kaliy permanganat va xlorid kislota aralashmasi yoki temir(III) xlorid eritmasi",
+      "w": [
+        "Yutish eritmasi yoki qattiq sorbent orqali havo o'tkazilib, simob ajratib olinadi",
+        "Simobli chiqindilar maxsus yopiq idishlarda saqlanib, xona muntazam shamollatiladi",
+        "Namuna olish va tahlil mahalliy so'rish shkafida bajarilib, xona shamollatiladi"
+      ],
+      "x": "«Simob to'kilgan joy darhol tozalanib, kaliy permanganat va xlorid kislota aralashmasi yoki temir(III) xlorid eritmasi bilan demerkurizatsiya qilinadi.»"
+    },
+    {
+      "q": "Havo hajmi qanday topiladi?",
+      "c": "O'tgan havo tezligi va namuna olish vaqtining ko'paytmasi",
+      "w": [
+        "Topilgan modda massasini normal sharoitga o'tkazilgan hajmga bo'lishi",
+        "Reometr ko'rsatkichini harorat va bosimga bo'lishi",
+        "Namuna olish nuqtalari sonining ko'paytmasi"
+      ],
+      "x": "«Havo hajmi o'tgan havo tezligi va namuna olish vaqtining ko'paytmasi bilan topiladi»"
+    }
+  ],
+  "104": [
+    {
+      "q": "Titrlashda eritmaning pH qiymati qanday o'zgaradi?",
+      "c": "Ishqoriy sohadan neytral sohaga qarab kamayib boradi",
+      "w": [
+        "Neytral sohadan kislotali sohaga qarab oshib boradi",
+        "Ekvivalent nuqtagacha o'zgarmay, so'ngra keskin ortadi",
+        "Kislota qo'shilgani sayin ishqoriy sohada barqaror qoladi"
+      ],
+      "x": "«eritmaning pH qiymati ishqoriy sohadan neytral sohaga qarab kamayib boradi»"
+    },
+    {
+      "q": "Ekvivalent nuqtadan so'ng eritma pH ni keskin pasaytiradigan modda qaysi?",
+      "c": "Ortiqcha kislota",
+      "w": [
+        "Ortiqcha ishqor",
+        "Ortiqcha indikator",
+        "Karbonat angidrid"
+      ],
+      "x": "«shundan so'ng ortiqcha kislota eritma pH ni keskin pasaytiradi»"
+    },
+    {
+      "q": "Metiloranj bilan titrlashda eritma rangi qanday o'zgaradi?",
+      "c": "Sariq rangdan pushti-to'q sariq rangga",
+      "w": [
+        "Pushti rangdan rangsiz holatga",
+        "Rangsiz holatdan sariq rangga",
+        "Pushti-to'q sariq rangdan sariq rangga"
+      ],
+      "x": "«Metiloranj bilan titrlashda eritma sariq rangdan pushti-to'q sariq rangga»"
+    },
+    {
+      "q": "Ishqoriy eritmaga byuretkadan asta-sekin nima qo'shiladi?",
+      "c": "Xlorid kislota eritmasi",
+      "w": [
+        "Natriy gidroksid eritmasi",
+        "Trietanolamin eritmasi",
+        "Boraks eritmasi"
+      ],
+      "x": "«Titrlashda ishqoriy eritmaga standart kislota (odatda xlorid kislota, 0,1 mol/dm3) byuretkadan asta-sekin qo'shiladi.»"
+    },
+    {
+      "q": "Umumiy ishqor nima?",
+      "c": "Asosli komponentlarning kislota bilan neytrallanadigan umumiy miqdori",
+      "w": [
+        "Sarflangan kislota hajmining o'rtacha qiymati",
+        "Krem pH ko'rsatkichining teriga yaqin kuchsiz kislotali qiymati",
+        "Kremning moyli va suvli fazalaridagi ishqoriy komponentlar nisbati"
+      ],
+      "x": "«asosli komponentlarning kislota bilan neytrallanadigan umumiy miqdoridir»"
+    },
+    {
+      "q": "Titrlash uchun krem namunasi qanday tayyorlanadi?",
+      "c": "Analitik tarozida tortilib, suv-spirt aralashmasida isitib eritiladi",
+      "w": [
+        "Byuretkadan kislota bilan aralashtirilib, indikator qo'shib isitiladi",
+        "Konussimon kolbada xlorid kislotada eritilib, filtrlanmaydi",
+        "Pipetkada o'lchanib, neytral erituvchida sovitilib saqlanadi"
+      ],
+      "x": "«Namuna analitik tarozida tortiladi, suv-spirt aralashmasida isitib eritiladi, kerak bo'lsa filtrlanadi.»"
+    },
+    {
+      "q": "Havodagi karbonat angidrid titrlash natijasiga qanday ta'sir qiladi?",
+      "c": "Ishqorni neytrallab, natijani pasaytiradi",
+      "w": [
+        "Kislotani neytrallab, natijani oshiradi",
+        "Indikatorni yashirib, natijani oshiradi",
+        "Byuretka hajmini o'zgartirib, natijani oshiradi"
+      ],
+      "x": "«Karbonat angidrid ishqorni neytrallab, natijani pasaytiradi»"
+    },
+    {
+      "q": "Potensiometrik titrlash qachon qo'llanadi?",
+      "c": "Kremning rangi indikator rangini yashirsa",
+      "w": [
+        "Kislota eritmasining titri aniqlanganda",
+        "Namuna analitik tarozida tortilganda",
+        "Natija natriy oksidga hisoblanganda"
+      ],
+      "x": "«Kremning rangi indikator rangini yashirsa, potentsiometrik titrlash qo'llanadi»"
+    },
+    {
+      "q": "Potensiometrik titrlashda ekvivalent nuqta qayerdan topiladi?",
+      "c": "pH egri chizig'ining keskin o'zgarish joyidan",
+      "w": [
+        "Indikator rangining pushti-to'q sariqqa o'tish joyidan",
+        "Byuretkadagi kislota hajmining o'rtacha qiymatidan",
+        "Parallel nazorat tajribasi natijasidan"
+      ],
+      "x": "«Ekvivalent nuqta pH egri chizig'ining keskin o'zgarish joyidan topiladi»"
+    },
+    {
+      "q": "Umumiy ishqorda zaif asoslar mavjud bo'lsa, ekvivalent nuqta qanday siljiydi?",
+      "c": "Kislotaliroq sohaga siljiydi",
+      "w": [
+        "Ishqoriyroq sohaga siljiydi",
+        "Neytral sohada o'zgarmay qoladi",
+        "Rangsiz holatga siljiydi"
+      ],
+      "x": "«ekvivalent nuqta kislotaliroq sohaga siljiydi»"
+    },
+    {
+      "q": "Natija ko'pincha qaysi modda hisobiga foizda ifodalanadi?",
+      "c": "Natriy gidroksid yoki natriy oksidga hisoblab",
+      "w": [
+        "Trietanolamin yoki boraks miqdoriga hisoblab",
+        "Karbonat angidrid yoki sovun miqdoriga hisoblab",
+        "Metiloranj yoki fenolftalein miqdoriga hisoblab"
+      ],
+      "x": "«Natija ko'pincha natriy gidroksid yoki natriy oksidga hisoblab, foizda ifodalanadi»"
+    }
+  ],
+  "105": [
+    {
+      "q": "Optik usullarga qaysilar kiradi?",
+      "c": "Kolorimetriya, nefelometriya, spektrometriya, fotometriya va lyuminessent usullar",
+      "w": [
+        "Tortish (gravimetrik) usuli, mikroskopik usullar va gaz analizatorlari yordamidagi usullar",
+        "Gaz analizatorlari, indikator naychalari va reaktiv qog'ozlar yordamidagi usullar",
+        "Polyarografiya, potensiometriya va titrlash kabi elektrokimyoviy usullar"
+      ],
+      "x": "«Optik usullarga kolorimetriya (rang zichligini aniqlash), nefelometriya (loyqalanish zichligini aniqlash), spektrometriya, fotometriya va lyuminessent usullar kiradi.»"
+    },
+    {
+      "q": "Elektrokimyoviy usullar nimani o'lchashga asoslangan?",
+      "c": "Eritmadan o'tgan elektr tokining yoki potensialning reaksiya natijasida o'zgarishini",
+      "w": [
+        "Yorug'lik yutilishining modda miqdoriga mutanosib bo'lishi va rangli birikma hosil bo'lishini",
+        "Havo oqimi tezligining reometr yordamida o'lchanishi va yutish muhiti orqali o'tishini",
+        "Filtr massasining aspirator yordamida o'zgarishi va havo hajmiga bo'linishini"
+      ],
+      "x": "«Bu usullar eritmadan o'tgan elektr tokining yoki potensialning reaksiya natijasida o'zgarishini o'lchashga asoslanadi»"
+    },
+    {
+      "q": "PU-1 va AVS-1.1 polyarograflari qaysi maqsadda qo'llanadi?",
+      "c": "Og'ir metallar aerozollarini aniqlashda",
+      "w": [
+        "Uchuvchan organik birikmalarni ajratishda",
+        "Chang massasini tortishda",
+        "Moddaning borligini aniqlashda"
+      ],
+      "x": "«Polyarografik usul og'ir metallar (qo'rg'oshin, kadmiy, mis, rux) aerozollarini aniqlashda keng ishlatiladi»"
+    },
+    {
+      "q": "Gaz xromatografiyasi qaysi moddalarni aniqlashda qo'llanadi?",
+      "c": "Uchuvchan organik birikmalar (erituvchilar, uglevodorodlar)",
+      "w": [
+        "Uchuvchan bo'lmagan moddalar va suyuqlik xromatografiyasi",
+        "Og'ir metallar (qo'rg'oshin, kadmiy, mis, rux) aerozollari",
+        "Mayda aerozollar va tuman, filtrdagi chang tarkibi"
+      ],
+      "x": "«Gaz xromatografiyasi uchuvchan organik birikmalar (erituvchilar, uglevodorodlar) uchun»"
+    },
+    {
+      "q": "Tezkor usullar qaysi hollarda ishlatiladi?",
+      "c": "Moddaning borligini aniqlash, o'tkir kasbiy zaharlanish sabablarini topish va shoshilinch holatlarda",
+      "w": [
+        "Chang massasini aniqlash, filtrni qayta tortish, konsentratsiyani hisoblash va boshqa holatlarda",
+        "Uchuvchan bo'lmagan moddalarni ajratish va miqdorini aniqlash holatlarida",
+        "Sezgirlikni oshirish, ekstraksiya qilish va namunani konsentrlash holatlarida"
+      ],
+      "x": "«faqat moddaning borligini tezda aniqlash, o'tkir kasbiy zaharlanish sabablarini topish va boshqa shoshilinch holatlarda ishlatiladi»"
+    },
+    {
+      "q": "Tezkor usulning uchinchi guruhida nima kuzatiladi?",
+      "c": "Indikator naychalaridagi qatlamning havo ta'sirida o'zgarishi",
+      "w": [
+        "Eritma rangining oldindan tayyorlangan shkala bilan solishtirilishi",
+        "Filtr massasining aspirator yordamida o'zgarishi",
+        "Reaktiv qog'ozning yutish eritmasida erishi"
+      ],
+      "x": "«uchinchisida indikator naychalaridagi qatlamning havo ta'sirida o'zgarishi kuzatiladi»"
+    },
+    {
+      "q": "Havo tahlilida aniqlashning umumiy xatosi qancha dan oshmasligi kerak?",
+      "c": "Xato 25 % dan oshmasligi",
+      "w": [
+        "Umumiy xato 20 % dan oshmasligi",
+        "Jami xato 30 % dan oshmasligi",
+        "Xato 10 % dan oshmasligi"
+      ],
+      "x": "«Aniqlashning umumiy xatosi 25 % dan oshmasligi kerak»"
+    },
+    {
+      "q": "Havodagi chang va aerozollar qaysi usulda aniqlanadi?",
+      "c": "Tortish (gravimetrik) usulida",
+      "w": [
+        "Qog'oz xromatografiyasi usulida",
+        "Lyuminessent usulda",
+        "Potensiometrik usulda"
+      ],
+      "x": "«Havodagi chang va aerozollar tortish (gravimetrik) usulida aniqlanadi»"
+    },
+    {
+      "q": "Chang uchun havo tezligi odatda qancha bo'ladi?",
+      "c": "Kamida 10 l/min",
+      "w": [
+        "Kamida 20 l/min",
+        "Kamida 25 l/min",
+        "Kamida 30 l/min"
+      ],
+      "x": "«Havo tezligi chang uchun odatda kamida 10 l/min bo'ladi.»"
+    },
+    {
+      "q": "Bir necha modda birga bo'lsa, nima talab etiladi?",
+      "c": "Ularning nisbatlari yig'indisi birdan oshmasligi",
+      "w": [
+        "Ularning umumiy xatosi 25 % dan oshmasligi",
+        "Nisbatlar yig'indisi 25 % dan oshmasligi",
+        "Konsentratsiya ruxsat etilgan miqdorning yarmidan oshmasligi"
+      ],
+      "x": "«Bir necha modda birga bo'lsa, ularning nisbatlari yig'indisi birdan oshmasligi talab etiladi»"
+    },
+    {
+      "q": "Atom-absorbsion usulda namunalar qanday tayyorlanadi?",
+      "c": "Filtrda yig'ilib, eritilgandan so'ng aniqlanadi",
+      "w": [
+        "Gaz analizatorida uzluksiz o'lchanadi",
+        "Reaktiv qog'ozda rang o'zgarguncha saqlanadi",
+        "Aspirator bilan sorbent qatlamidan o'tkaziladi"
+      ],
+      "x": "«namunalar odatda filtrda yig'ilib, eritilgandan so'ng aniqlanadi»"
+    }
+  ]
+}

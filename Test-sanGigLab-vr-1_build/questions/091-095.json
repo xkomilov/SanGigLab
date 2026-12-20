@@ -1,0 +1,532 @@
+{
+  "091": [
+    {
+      "q": "Markazlashtirilgan ta'minotda yer osti suvlari qanday manba ko'rinishlarida ishlatiladi?",
+      "c": "Qatlamlararo bosimli, bosimsiz, grunt va sun'iy to'ldiriladigan",
+      "w": [
+        "Daryo, kanal, ko'l va suv ombori suvlari",
+        "Shaxta quduqlari, quvurli quduqlar va buloqlar kaptaji",
+        "Sayoz (Habash) va chuqur (artezian) quduqlar, buloqlar kaptaji"
+      ],
+      "x": "«Markazlashtirilgan ta'minotda yer osti suvlari qatlamlararo bosimli, bosimsiz, grunt va sun'iy to'ldiriladigan (infiltratsion) manbalar ko'rinishida ishlatiladi»"
+    },
+    {
+      "q": "Markazlashtirilgan xo'jalik-ichimlik suv ta'minoti tizimi qaysi qismlardan iborat?",
+      "c": "Suv olish inshooti, tozalash inshooti, nasos stansiyalari va tarmoq",
+      "w": [
+        "Shaxta, quvurli quduqlar, buloqlar kaptaji va nasos stansiyasi",
+        "Og'iz qismi, stvol va suv qabul qiluvchi qism",
+        "Suv olish inshooti, shaxta quduqlari, kaptaj va filtrlar"
+      ],
+      "x": "«Tizim suv olish inshooti, tozalash inshooti, nasos stansiyalari va tarmoqdan iborat»"
+    },
+    {
+      "q": "Markazlashtirilgan ta'minot manbasini tanlashda birinchi o'rinda qaysi suv turi turadi?",
+      "c": "Qatlamlararo bosimli yer osti suvlari",
+      "w": [
+        "Bosimsiz yer osti suvlari",
+        "Grunt va sun'iy to'ldiriladigan yer osti suvlari",
+        "Daryo, kanal va ko'l suvlari"
+      ],
+      "x": "«Markazlashtirilgan ta'minot manbasini tanlashda ustuvorlik quyidagi tartibda beriladi: qatlamlararo bosimli yer osti suvlari, bosimsiz yer osti suvlari, grunt va sun'iy to'ldiriladigan suvlar, so'ngra yer usti suvlari»"
+    },
+    {
+      "q": "Gigienik jihatdan eng yaxshi manba qanday manba hisoblanadi?",
+      "c": "Tozalashga kam xarajat talab qiladigan va epidemik xavfi past manba",
+      "w": [
+        "Suv miqdori eng ko'p va iqtisodiy ko'rsatkichi past manba",
+        "Ifloslanishga ko'proq moyil va mavsumga qarab keskin o'zgaradi",
+        "Tozalash sxemasi murakkab va xarajati yuqori bo'lgan manba"
+      ],
+      "x": "«Gigienik jihatdan eng yaxshi manba tozalashga kam xarajat talab qiladigan va epidemik xavfi past manbadir»"
+    },
+    {
+      "q": "Markazlashmagan suv ta'minoti nimani nazarda tutadi?",
+      "c": "Suvni suv oluvchi inshootlar yordamida to'g'ridan-to'g'ri manbadan olishni",
+      "w": [
+        "Suvni tozalash inshootida tayyorlab, quvurlar tarmog'i orqali yetkazishni",
+        "Suvni nasos stansiyalari orqali aholi punktiga quvurlarda yetkazishni",
+        "Suvni yer usti manbalaridan olib, to'liq tozalash sxemasida tayyorlashni"
+      ],
+      "x": "«Markazlashmagan ta'minot maxsus uskuna va suv oluvchi inshootlar yordamida suvni to'g'ridan-to'g'ri manbadan olishni nazarda tutadi»"
+    },
+    {
+      "q": "Shaxta quduqlari qaysi suvli qatlamdan suv olish uchun mo'ljallangan?",
+      "c": "Yer yuzasidan birinchi bosimsiz suvli qatlamdan",
+      "w": [
+        "Qatlamlararo bosimli suvli qatlamdan",
+        "Turli suvli qatlamlardan, ya'ni sayoz va chuqur qatlamdan",
+        "Sun'iy to'ldiriladigan grunt suvli qatlamidan"
+      ],
+      "x": "«Shaxta quduqlari yer yuzasidan birinchi bosimsiz suvli qatlamdan yer osti suvini olish uchun mo'ljallangan»"
+    },
+    {
+      "q": "Shaxta quduqlari qanday qismlardan iborat?",
+      "c": "Og'iz qismi, stvol va suv qabul qiluvchi qism",
+      "w": [
+        "Filtrlar, himoya to'rlari va nasos qismlari",
+        "Kamera devori, pavilyon va cho'ktirish uchun to'siq devor",
+        "Suv olish inshooti, nasos stansiyasi va tarmoq"
+      ],
+      "x": "«Ular aylana yoki to'rtburchak shaxta shaklida bo'lib, og'iz qismi (yer usti qismi), stvol va suv qabul qiluvchi qismdan iborat»"
+    },
+    {
+      "q": "Quvurli quduqlar qanday turlarga bo'linadi?",
+      "c": "Sayoz (Habash) quduqlar hamda chuqur (artezian) quduqlar",
+      "w": [
+        "Aylana va to'rtburchak shaklidagi shaxta quduqlari",
+        "Ko'tariluvchi va tushuvchi buloqlar kaptajidagi quduqlar",
+        "Umumiy va yakka foydalanishdagi shaxta quduqlari"
+      ],
+      "x": "«Ular yakka va jamoat foydalanishidagi sayoz (Habash) quduqlar hamda chuqur (artezian) quduqlarga bo'linadi»"
+    },
+    {
+      "q": "Markazlashmagan ta'minot suvida nitratlar necha mg/dm3 dan oshmasligi kerak?",
+      "c": "45 mg/dm3",
+      "w": [
+        "350 mg/dm3",
+        "500 mg/dm3",
+        "1000 mg/dm3"
+      ],
+      "x": "«nitratlar 45 mg/dm3, quruq qoldiq 1000–1500, sulfatlar 500, xloridlar 350 mg/dm3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Markazlashmagan ta'minot suvida umumiy mikrob soni 1 ml da nechadan oshmasligi kerak?",
+      "c": "100 dan oshmasligi kerak",
+      "w": [
+        "45 dan oshmasligi kerak",
+        "350 dan oshmasligi kerak",
+        "500 dan oshmasligi kerak"
+      ],
+      "x": "«umumiy mikrob soni 1 ml da 100 dan oshmasligi, koliform bakteriyalar, termotolerant koliformlar va kolifaglar 100 ml da bo'lmasligi lozim»"
+    },
+    {
+      "q": "Quduq (kaptaj) atrofida 20 m radiusda qaysi faoliyat taqiqlanadi?",
+      "c": "Avtomobil yuvish, chorvani sug'orish va kir yuvish",
+      "w": [
+        "Qurilish, portlatish, kon qazish va kommunikatsiyalarni yotqizish",
+        "Quduqlarni tozalash va sanitariya nazorati o'tkazish",
+        "Namuna olish va ariza asosida tahlil o'tkazish"
+      ],
+      "x": "«Quduq (kaptaj) atrofida 20 m radiusda avtomobil yuvish, chorvani sug'orish, kir yuvish va suvni ifloslantiruvchi boshqa faoliyat taqiqlanadi»"
+    }
+  ],
+  "092": [
+    {
+      "q": "Chiqindilarning D sinfi qaysi chiqindilarni o'z ichiga oladi?",
+      "c": "Radioaktiv chiqindilarni",
+      "w": [
+        "Kimyoviy va farmatsevtik chiqindilarni",
+        "O'ta xavfli chiqindilarni",
+        "Xavfsiz chiqindilarni"
+      ],
+      "x": "«G sinf kimyoviy va farmatsevtik chiqindilar hamda D sinf radioaktiv chiqindilar»"
+    },
+    {
+      "q": "Chiqindilarni xavflilik sinflariga ajratishda B sinf nimani bildiradi?",
+      "c": "Xavfli (epidemiologik jihatdan xavfli) chiqindilar",
+      "w": [
+        "O'ta xavfli chiqindilar (1–2 guruh mikroorganizmlar)",
+        "Kimyoviy va farmatsevtik xavfli chiqindilar",
+        "Radioaktiv chiqindilar va simobli asboblar"
+      ],
+      "x": "«A sinf xavfsiz chiqindilar, B sinf xavfli (epidemiologik jihatdan xavfli) chiqindilar, V sinf o'ta xavfli chiqindilar»"
+    },
+    {
+      "q": "Simobli asboblar va lyuminessent lampalar chiqindilari qaysi sinfga kiritiladi?",
+      "c": "G sinfga",
+      "w": [
+        "A sinfga",
+        "B sinfga",
+        "D sinfga"
+      ],
+      "x": "«Simobli asboblar va lyuminessent lampalar G sinfga kiritiladi»"
+    },
+    {
+      "q": "Patogenlik guruhi 3–4 bo'lgan mikroorganizmlar bilan ishlashdan hosil bo'lgan chiqindilar qaysi sinfga kiradi?",
+      "c": "B sinfga kiradi",
+      "w": [
+        "V sinfga kiradi",
+        "A sinfga kiradi",
+        "G sinfga kiradi"
+      ],
+      "x": "«patogenlik guruhi 3–4 bo'lgan mikroorganizmlar bilan ishlashdan hosil bo'lgan chiqindilar B sinfga»"
+    },
+    {
+      "q": "V sinf mikrobiologik chiqindilarni zararsizlantirishda qaysi usul talab etiladi?",
+      "c": "Fizik usul, ya'ni avtoklavlash yoki bug' bilan ishlov berish",
+      "w": [
+        "Kimyoviy usul, ya'ni kislotali yoki ishqoriy eritma bilan ishlov berish",
+        "Neytrallashtirib kanalizatsiyaga tashlash",
+        "Demerkurizatsiya qoidalariga muvofiq yig'ish"
+      ],
+      "x": "«V sinf chiqindilarni fizik usul, ya'ni avtoklavlash yoki bug' bilan ishlov berish yo'li bilan zararsizlantirish talab etiladi»"
+    },
+    {
+      "q": "Simobli asboblar kiradigan G sinf chiqindilari qanday rangli idishga yig'iladi?",
+      "c": "Qo'ng'ir rangli idish",
+      "w": [
+        "Sariq rangli idish",
+        "Oq yoki qora rangli idish",
+        "Qizil yoki to'q sariq rangli idish"
+      ],
+      "x": "«G sinf uchun qo'ng'ir rangli idishlar ishlatiladi»"
+    },
+    {
+      "q": "Chiqindi yig'ilgan idish qachon yopilib, olib chiqiladi?",
+      "c": "Uchdan to'rt qismigacha to'lganda",
+      "w": [
+        "To'rt qismigacha to'lganda",
+        "Uchdan bir qismigacha to'lganda",
+        "Haftada kamida bir marta to'lganda"
+      ],
+      "x": "«Idish uchdan to'rt qismigacha to'lganda yopilib, olib chiqiladi»"
+    },
+    {
+      "q": "O'tkir va kesuvchi chiqindilarni yig'ish uchun qanday idishlar ishlatiladi?",
+      "c": "Teshilishga chidamli qattiq idishlar",
+      "w": [
+        "Polivinilxlorid qoplardan tayyorlangan idishlar",
+        "Oq yoki qora rangli yopiq idishlar",
+        "Qo'ng'ir rangli yopiq idishlar"
+      ],
+      "x": "«Ularni yig'ish uchun teshilishga chidamli qattiq idishlar ishlatiladi»"
+    },
+    {
+      "q": "Ignalar bilan ishlashda qaysi harakat mumkin emas?",
+      "c": "Ignalarni qayta qopqoqlash, egish yoki qo'lda ajratish",
+      "w": [
+        "Ignalarni teshilishga chidamli qattiq idishga solish",
+        "O'tkir chiqindi idishini ish joyi yaqinida saqlash",
+        "Jarohat yetganda birinchi yordam ko'rsatish va xabar berish"
+      ],
+      "x": "«ignalarni qayta qopqoqlash, egish yoki qo'lda ajratish mumkin emas»"
+    },
+    {
+      "q": "Chiqindi konteynerlari qanday muddatda tozalanib zararsizlantiriladi?",
+      "c": "Kamida haftada bir marta",
+      "w": [
+        "Kamida haftada ikki marta",
+        "Oyda kamida bir marta",
+        "Har yili bir marta"
+      ],
+      "x": "«Konteynerlar muntazam, kamida haftada bir marta, tozalanib zararsizlantiriladi»"
+    },
+    {
+      "q": "Chiqindilar bilan ishlaydigan xodimlar uchun takroriy instruktaj qanday muddatda o'tkaziladi?",
+      "c": "Olti oyda kamida bir marta",
+      "w": [
+        "Ishga qabul qilinganda bir marta",
+        "Har yili tibbiy ko'rik bilan birga",
+        "Uch oyda kamida bir marta"
+      ],
+      "x": "«Takroriy instruktaj olti oyda kamida bir marta o'tkaziladi va jurnalga yoziladi»"
+    }
+  ],
+  "093": [
+    {
+      "q": "Suv obyektlarini sanitariya muhofazasi nima?",
+      "c": "Ifloslanishni oldini olishga qaratilgan chora-tadbirlar tizimi",
+      "w": [
+        "Oqava suvlarni tozalashga qaratilgan inshootlar tizimi",
+        "Suv resurslarini xo'jalik maqsadlarida ishlatish tartibi",
+        "Sanoat korxonalarini joylashtirishni taqiqlash chora-tadbirlari"
+      ],
+      "x": "«Suv obyektlarini sanitariya muhofazasi aholi salomatligini ta'minlash va suv resurslarining ifloslanishini oldini olishga qaratilgan chora-tadbirlar tizimidir»"
+    },
+    {
+      "q": "Yer usti suv obyektlarining birinchi toifasi qaysi maqsadlar uchun ishlatiladi?",
+      "c": "Xo'jalik-ichimlik suv ta'minoti manbalari va oziq-ovqat sanoati",
+      "w": [
+        "Aholi dam olishi va suzishi uchun ishlatiladigan suv obyektlari",
+        "Chiqindi poligonlari hududidagi kuzatuv quduqlari",
+        "Oqava suvlar bilan sug'oriladigan maydonlar"
+      ],
+      "x": "«birinchi toifa xo'jalik-ichimlik suv ta'minoti manbalari va oziq-ovqat sanoati uchun»"
+    },
+    {
+      "q": "Birinchi toifada suspenziyalangan moddalar miqdori ortishi necha mg/dm3 dan oshmasligi kerak?",
+      "c": "0,25 mg/dm3",
+      "w": [
+        "0,75 mg/dm3",
+        "4 mg/dm3",
+        "1000 mg/dm3"
+      ],
+      "x": "«Birinchi toifada suspenziyalangan moddalar miqdori ortishi 0,25 mg/dm3 dan, ikkinchi toifada 0,75 mg/dm3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Ichimlik suvi manbalari atrofida qanday sanitariya-muhofaza zonasi tashkil etiladi?",
+      "c": "Uch kamarli sanitariya-muhofaza zonasi",
+      "w": [
+        "Ikki kamarli sanitariya-muhofaza zonasi",
+        "Bir kamarli sanitariya-muhofaza zonasi",
+        "Sug'orish maydonlari sanitariya-muhofaza zonasi"
+      ],
+      "x": "«Ichimlik suvi manbalari atrofida uch kamarli sanitariya-muhofaza zonasi tashkil etiladi»"
+    },
+    {
+      "q": "Sanitariya-muhofaza zonasining birinchi kamari nimani qamrab oladi?",
+      "c": "Suv olish inshootining o'zi va uning atrofini",
+      "w": [
+        "Ifloslanish xavfi bo'lgan yaqin hududni",
+        "Chiqindi poligonlari hududidagi yer osti suvlarini",
+        "Oqava suvlar bilan sug'oriladigan maydonlarni"
+      ],
+      "x": "«Birinchi kamar suv olish inshootining o'zi va uning atrofini, ikkinchi kamar ifloslanish xavfi bo'lgan yaqin hududni qamrab oladi»"
+    },
+    {
+      "q": "Suv obyektlariga tashlanadigan oqava suvlarning pH ko'rsatkichi qaysi oraliqda bo'lishi talab etiladi?",
+      "c": "6,0–8,5 oralig'ida",
+      "w": [
+        "6,5–8,5 oralig'ida",
+        "0,7–0,8 oralig'ida",
+        "1–2 oralig'ida"
+      ],
+      "x": "«oqava suvlarning pH ko'rsatkichi 6,0–8,5 oralig'ida bo'lishi talab etiladi»"
+    },
+    {
+      "q": "Yer usti suvlarida namuna olish suv foydalanish joyidan necha metr masofadan boshlanadi?",
+      "c": "500 m masofadan",
+      "w": [
+        "100 m masofadan",
+        "150 m masofadan",
+        "300 m masofadan"
+      ],
+      "x": "«Yer usti suvlarida namuna olish yaqinidagi suv foydalanish joyidan 500 m masofadan boshlab oqim bo'ylab amalga oshiriladi»"
+    },
+    {
+      "q": "Oqava suvlar bilan sug'oriladigan maydonlar uchun yuqori bosimli yomg'irlatishda turar joydan sanitariya-muhofaza zonasi qancha bo'ladi?",
+      "c": "500 m",
+      "w": [
+        "100 m",
+        "150 m",
+        "300 m"
+      ],
+      "x": "«yer osti sug'orishda 100 m, yer usti sug'orishda 150 m, o'rta bosimli yomg'irlatib sug'orishda 300 m, yuqori bosimli yomg'irlatishda 500 m»"
+    },
+    {
+      "q": "Sanoat oqava suvlari cho'kmalarini o'g'it sifatida ishlatish qachon taqiqlanadi?",
+      "c": "Og'ir metallar yuki 0,7–0,8 qismidan oshganda",
+      "w": [
+        "Oqava suv pH ko'rsatkichi 6,0–8,5 oralig'idan chiqqanda",
+        "Tuzlar miqdori tuproq turiga qarab 1, 2 yoki 3 g/dm3 dan oshganda",
+        "Magniy va kalsiy nisbati birdan yuqori bo'lganda"
+      ],
+      "x": "«Sanoat oqava suvlari cho'kmalarini o'g'it sifatida ishlatish og'ir metallar yuki ruxsat etilgan konsentratsiyaning 0,7–0,8 qismidan oshganda taqiqlanadi»"
+    },
+    {
+      "q": "Texnik suv oqavalarida qoldiq xlor qanday muddatda nazorat qilinadi?",
+      "c": "Har soatda",
+      "w": [
+        "Kuniga bir marta",
+        "Haftada bir marta",
+        "Yiliga ikki marta"
+      ],
+      "x": "«qoldiq xlor har soatda, qattiq zarrachalar kuniga bir marta, koli-indeks kuniga bir marta, BIK5 va KIK haftada bir marta nazorat qilinadi»"
+    }
+  ],
+  "094": [
+    {
+      "q": "Oqava suvlar kelib chiqishiga qarab qanday turlarga ajratiladi?",
+      "c": "Maishiy-xo'jalik, sanoat va atmosfera oqavalari",
+      "w": [
+        "Mineral, organik va bakterial ifloslangan oqavalar",
+        "Shartli toza va ifloslangan oqavalar",
+        "Kislotali, ishqoriy va neytral oqavalar"
+      ],
+      "x": "«Oqava suvlar kelib chiqishiga qarab uch turga ajratiladi: maishiy-xo'jalik oqavalari, sanoat (ishlab chiqarish) oqavalari va atmosfera (yomg'ir, qor erishi) oqavalari»"
+    },
+    {
+      "q": "Sanoat oqavalari ifloslanish darajasiga ko'ra qanday turlarga bo'linadi?",
+      "c": "Shartli toza va ifloslangan oqavalarga",
+      "w": [
+        "Mineral, organik va bakterial oqavalarga",
+        "Kislotali, ishqoriy va neytral oqavalarga",
+        "Maishiy-xo'jalik va atmosfera oqavalariga"
+      ],
+      "x": "«Sanoat oqavalari ifloslanish darajasiga ko'ra shartli toza (sovitish tizimlari suvi) va ifloslangan (texnologik jarayon suvlari) turlarga bo'linadi»"
+    },
+    {
+      "q": "Mineral oqavalar tarkibiga qaysi moddalar kiradi?",
+      "c": "Tuzlar, kislotalar, ishqorlar va og'ir metallar",
+      "w": [
+        "Neft mahsulotlari, fenollar, yog'lar va bo'yoqlar",
+        "Salmonellalar, gelmint tuxumlari va patogen mikroorganizmlar",
+        "Suzuvchi qo'shimchalar, neft plyonkasi va yog' dog'lari"
+      ],
+      "x": "«mineral (tuzlar, kislotalar, ishqorlar, og'ir metallar), organik (neft mahsulotlari, fenollar, yog'lar, bo'yoqlar) va bakterial ifloslangan oqavalarga bo'linadi»"
+    },
+    {
+      "q": "Rang birinchi toifada necha sm ustunda aniqlanmasligi kerak?",
+      "c": "20 sm ustunda",
+      "w": [
+        "10 sm ustunda",
+        "15 sm ustunda",
+        "30 sm ustunda"
+      ],
+      "x": "«rang birinchi toifada 20 sm, ikkinchi toifada 10 sm ustunda aniqlanmasligi kerak»"
+    },
+    {
+      "q": "Birinchi toifada BIK5 necha mg O2/dm3 dan oshmasligi kerak?",
+      "c": "3 mg O2/dm3",
+      "w": [
+        "6 mg O2/dm3",
+        "15 mg O2/dm3",
+        "30 mg O2/dm3"
+      ],
+      "x": "«BIK5 birinchi toifada 3, ikkinchisida 6 mg O2/dm3, KIK esa 15 va 30 mg O2/dm3 dan oshmaydi»"
+    },
+    {
+      "q": "KIK ko'rsatkichi nimani bildiradi?",
+      "c": "Kimyoviy usulda oksidlash uchun kerak bo'lgan kislorod miqdorini",
+      "w": [
+        "Mikroorganizmlar organik moddani oksidlash uchun sarflagan kislorod miqdorini",
+        "Suvdagi erigan kislorodning eng kam miqdorini",
+        "Oqava suvdagi suspenziyalangan moddalar miqdorini"
+      ],
+      "x": "«KIK esa kimyoviy usulda oksidlash uchun kerak bo'lgan kislorod miqdorini bildiradi»"
+    },
+    {
+      "q": "Suvdagi erigan kislorod miqdori kamida qancha saqlanishi talab etiladi?",
+      "c": "4 mg/dm3",
+      "w": [
+        "6 mg/dm3",
+        "10 mg/dm3",
+        "15 mg/dm3"
+      ],
+      "x": "«Suvdagi erigan kislorod miqdori yilning har qanday vaqtida, ayniqsa yozda va qishda, kamida 4 mg/dm3 saqlanishi talab etiladi»"
+    },
+    {
+      "q": "Termotolerant koliform bakteriyalar 100 ml suvda necha KHB dan oshmasligi kerak?",
+      "c": "100 KHB",
+      "w": [
+        "10 KHB",
+        "500 KHB",
+        "1000 KHB"
+      ],
+      "x": "«termotolerant koliform bakteriyalar 100 ml da 100 KHB (koloniya hosil qiluvchi birlik) dan, umumiy koliform bakteriyalar esa birinchi toifada 1000, ikkinchisida 500 KHB/100 ml dan oshmasligi kerak»"
+    },
+    {
+      "q": "Oqava suvlar tashlanganidan keyin yozgi harorat o'rtacha haroratga nisbatan necha °C dan ko'p oshmasligi lozim?",
+      "c": "3 °C oshmasligi lozim",
+      "w": [
+        "2 °C oshmasligi lozim",
+        "20 °C oshmasligi lozim",
+        "60 °C oshmasligi lozim"
+      ],
+      "x": "«yozgi harorat so'nggi o'n yillik o'rtacha eng issiq oyning o'rtacha haroratiga nisbatan 3 °C dan ko'proq oshmasligi lozim»"
+    },
+    {
+      "q": "Zararlilik sinfi 1–2 bo'lgan bir necha moddaning birgalikdagi ta'sirida qaysi shart talab etiladi?",
+      "c": "Konsentratsiyalar nisbatlari yig'indisi birdan oshmasligi",
+      "w": [
+        "Konsentratsiyalar nisbatlari yig'indisi 0,25 mg/dm3 dan oshmasligi",
+        "Moddalar konsentratsiyasi 1000 mg/dm3 dan oshmasligi",
+        "Har bir modda eng kichik zararsiz konsentratsiyadan oshmasligi"
+      ],
+      "x": "«Zararlilik sinfi 1–2 bo'lgan bir necha moddaning birgalikdagi ta'sirida ularning konsentratsiyalari nisbatlari yig'indisi birdan oshmasligi talab etiladi»"
+    }
+  ],
+  "095": [
+    {
+      "q": "Tuproqning sanitariya soni nimani ifodalaydi?",
+      "c": "Oqsil azotining umumiy organik azotga nisbati",
+      "w": [
+        "Ammoniy azotining nitrat azotiga nisbati",
+        "Gelmint tuxumlari va lichinkalari donalar soni",
+        "Pestitsidlar va og'ir metallar umumiy miqdori"
+      ],
+      "x": "«sanitariya soni (oqsil azotining umumiy organik azotga nisbati)»"
+    },
+    {
+      "q": "Sanitariya soni qanday qiymatda tuproq deyarli toza hisoblanadi?",
+      "c": "0,98 va undan yuqori",
+      "w": [
+        "0,85–0,98 bo'lsa",
+        "0,70–0,85 bo'lsa",
+        "0,70 dan past bo'lsa"
+      ],
+      "x": "«0,98 va undan yuqori bo'lsa tuproq deyarli toza, 0,85–0,98 kuchsiz ifloslangan, 0,70–0,85 ifloslangan, 0,70 dan past bo'lsa kuchli ifloslangan hisoblanadi»"
+    },
+    {
+      "q": "Aholi punktlari tuprog'ida qo'rg'oshin necha mg/kg va undan yuqori bo'lsa, atmosfera havosining ikkilamchi ifloslanish xavfi baholanadi?",
+      "c": "250 mg/kg",
+      "w": [
+        "1500 mg/kg",
+        "220 mg/kg",
+        "100 mg/kg"
+      ],
+      "x": "«Tuproqdagi qo'rg'oshin 250 mg/kg va undan yuqori, mis esa 1500 mg/kg va undan yuqori bo'lsa»"
+    },
+    {
+      "q": "Tuproqning bakteriologik holati qaysi ko'rsatkichlar bo'yicha baholanadi?",
+      "c": "Ichak tayoqchasi guruhi titri va patogen mikroorganizmlar",
+      "w": [
+        "Sanitariya soni, ammoniy azoti va nitrat azoti miqdori",
+        "Gelmint tuxumlari va lichinkalari soni bo'yicha",
+        "Sinantrop pashshalar lichinkalari va g'umbaklari mavjudligi"
+      ],
+      "x": "«Tuproqning bakteriologik holati ichak tayoqchasi guruhi bakteriyalari titri, Clostridium perfringens titri, termofil bakteriyalar indeksi va patogen mikroorganizmlar, shu jumladan salmonellalar mavjudligi bo'yicha baholanadi»"
+    },
+    {
+      "q": "Gelmint tuxumlari va lichinkalari tuproqda qanday ifodalanadi?",
+      "c": "1 kg tuproqdagi donalar soni",
+      "w": [
+        "Aniqlangan namunalar sonining foizlardagi nisbati",
+        "Tekshirilgan namunalar umumiy soni",
+        "20 × 20 cm maydondagi donalar soni"
+      ],
+      "x": "«Gelmint tuxumlari va lichinkalari (hayotiy qobiliyatli) 1 kg tuproqdagi donalar soni bilan ifodalanadi»"
+    },
+    {
+      "q": "Mikrobiologik ko'rsatkichlar fon ko'rsatkichlariga nisbatan necha foizdan ko'p o'zgarmasa, tuproq ifloslanmagan hisoblanadi?",
+      "c": "50 foizdan",
+      "w": [
+        "25 foizdan",
+        "10 foizdan",
+        "15 foizdan"
+      ],
+      "x": "«Mikrobiologik ko'rsatkichlar fon yoki nazorat ko'rsatkichlariga nisbatan 50 foizdan, biokimyoviy ko'rsatkichlar 25 foizdan ko'p o'zgarmasa, tuproq biologik faollik bo'yicha ifloslanmagan hisoblanadi»"
+    },
+    {
+      "q": "Aholi punktlarida tuproq namunasi qaysi qatlamdan olinadi?",
+      "c": "0–10 cm qatlamdan",
+      "w": [
+        "0–25 cm qatlamdan",
+        "5–10 cm qatlamdan",
+        "10–25 cm qatlamdan"
+      ],
+      "x": "«Aholi punktlarida namuna 0–10 cm qatlamdan, qishloq xo'jaligi yerlarida haydalma 0–25 cm qatlamdan olinadi»"
+    },
+    {
+      "q": "Uchastkadan konvert usulida namuna qaysi maydondan olinadi?",
+      "c": "5 × 5 m maydondan",
+      "w": [
+        "20 × 20 cm maydondan",
+        "15 gektargacha maydondan",
+        "5000 m gacha maydondan"
+      ],
+      "x": "«uchastkada 5 × 5 m maydondan konvert usulida namuna olinadi»"
+    },
+    {
+      "q": "Tuproqdagi kimyoviy moddalar xavflilik darajasi bo'yicha nechta guruhga bo'linadi?",
+      "c": "Uch guruhga",
+      "w": [
+        "To'rt guruhga",
+        "Ikki guruhga",
+        "Bir guruhga"
+      ],
+      "x": "«Kimyoviy moddalar xavflilik darajasi bo'yicha uch guruhga bo'linadi»"
+    },
+    {
+      "q": "O'ta xavfli guruhdagi qishloq xo'jaligi tuprog'idan qaysi maqsadda foydalanish mumkin?",
+      "c": "Faqat texnik ekinlar",
+      "w": [
+        "Oziq-ovqat ekinlari",
+        "Bolalar o'yin maydonchalari",
+        "Turar joy va dam olish hududlari"
+      ],
+      "x": "«Oxirgi guruhdagi tuproqdan faqat texnik ekinlar uchun foydalanish mumkin»"
+    }
+  ]
+}

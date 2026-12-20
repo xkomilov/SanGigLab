@@ -1,0 +1,512 @@
+{
+  "011": [
+    {
+      "q": "To'g'rilik nimani bildiradi?",
+      "c": "O'lchash natijalari o'rtachasining haqiqiy qiymatga yaqinligini",
+      "w": [
+        "Bir xil sharoitda olingan natijalarning o'zaro yaqinligini",
+        "Natija atrofidagi ishonchlilik sohasi qiymatini",
+        "Laboratoriyalar natijalarining umumiy tarqalishi qiymatini"
+      ],
+      "x": "«To'g'rilik o'lchash natijalari o'rtachasining haqiqiy yoki qabul qilingan qiymatga yaqinligini bildiradi»"
+    },
+    {
+      "q": "Takrorlanuvchanlik qaysi sharoitda aniqlanadi?",
+      "c": "Bir laboratoriyada, bir operator tomonidan, bir asbobda",
+      "w": [
+        "Boshqa laboratoriyada, boshqa operator va asbobda",
+        "Turli vaqtda, laboratoriyalararo tajriba doirasida",
+        "Sertifikatlangan taqqoslash namunasi qo'shilgan qaytarilishda"
+      ],
+      "x": "«bir xil sharoitda, ya'ni bir laboratoriyada, bir operator tomonidan, bir asbobda va qisqa vaqt ichida bir xil namunadan olingan natijalarning o'zaro yaqinligini ifodalaydi»"
+    },
+    {
+      "q": "Qayta ishlab chiqarilish takrorlanuvchanlikdan nega doim yomonroq?",
+      "c": "Unga laboratoriyalar o'rtasidagi tizimli farqlar ham qo'shiladi",
+      "w": [
+        "Unga tasodifiy xatoning eng kichik darajasi ham qo'shiladi",
+        "U bir laboratoriyada qisqa vaqt ichida bir asbobda aniqlanadi",
+        "Unda sertifikatlangan taqqoslash namunasi ham ishlatilmaydi"
+      ],
+      "x": "«U takrorlanuvchanlikdan doim yomonroq, chunki unga laboratoriyalar o'rtasidagi tizimli farqlar ham qo'shiladi»"
+    },
+    {
+      "q": "Aniqlik atamasi qaysi ko'rsatkichlarni birga o'z ichiga oladi?",
+      "c": "To'g'rilik hamda takrorlanuvchanlikni",
+      "w": [
+        "Noaniqlik hamda qo'pol xatoni",
+        "Tasodifiy xato hamda qaytarilishni",
+        "Qabul qilingan qiymat hamda og'ishni"
+      ],
+      "x": "«u to'g'rilik hamda takrorlanuvchanlik (aniqlik darajasi) ni birga o'z ichiga oladi»"
+    },
+    {
+      "q": "Tasodifiy va tizimli xato qaysi ko'rsatkichlarni belgilaydi?",
+      "c": "Tasodifiy xato aniqlikni, tizimli xato to'g'rilikni belgilaydi",
+      "w": [
+        "Aniqlikni tizimli, to'g'rilikni tasodifiy xato belgilaydi",
+        "Noaniqlikni tasodifiy, qaytarilishni tizimli xato belgilaydi",
+        "Ikkala xato ham qayta ishlab chiqarilishni belgilaydi"
+      ],
+      "x": "«Tasodifiy xato aniqlikni, tizimli xato to'g'rilikni belgilaydi»"
+    },
+    {
+      "q": "Noaniqlik xatodan nimasi bilan farq qiladi?",
+      "c": "Noaniqlik natija atrofidagi ishonchlilik sohasi hisoblanadi",
+      "w": [
+        "Noaniqlik bitta natijaning haqiqiy qiymatdan chetlanishidir",
+        "Noaniqlik laboratoriyalararo tajribada aniqlanadigan ko'rsatkichdir",
+        "Noaniqlik sertifikatlangan taqqoslash namunasining qiymatidir"
+      ],
+      "x": "«noaniqlik esa natija atrofidagi ishonchlilik sohasi hisoblanadi»"
+    },
+    {
+      "q": "Takrorlanuvchanlik chegarasi nima?",
+      "c": "Ikki parallel natija farqining ishonchli eng katta qiymati",
+      "w": [
+        "Tasodifiy xatoning eng kichik darajasi qiymati",
+        "Ikki laboratoriya natijalari o'rtachasining og'ishi",
+        "Qabul qilingan qiymatning ishonchli noaniqligi"
+      ],
+      "x": "«Takrorlanuvchanlik chegarasi ikki parallel natija farqining ishonchli eng katta qiymati bo'lib»"
+    },
+    {
+      "q": "Haqiqiy qiymat amalda qaysi qiymat bilan almashtiriladi?",
+      "c": "Sertifikatlangan taqqoslash namunasi yoki nazariy hisoblangan qiymat",
+      "w": [
+        "Takroriy o'lchashlar natijasining o'rtacha qiymati",
+        "Laboratoriyalararo tajribada olingan eng katta qiymat",
+        "Parallel aniqlashlar farqining chegara qiymati"
+      ],
+      "x": "«amalda qabul qilingan, ya'ni sertifikatlangan taqqoslash namunasi qiymati yoki nazariy hisoblangan qiymat ishlatiladi»"
+    },
+    {
+      "q": "Parallel natijalar farqi takrorlanuvchanlik chegarasidan oshsa nima qilinadi?",
+      "c": "Natijalar qabul qilinmaydi va tahlil takrorlanadi",
+      "w": [
+        "Natijalarning o'rtachasi olinib hisobotga kiritiladi",
+        "Qo'pol xato deb statistik mezonlar bilan chetlatiladi",
+        "Tizimli xato tuzatish koeffitsienti bilan kiritiladi"
+      ],
+      "x": "«Parallel aniqlashlar farqi shu chegaradan oshsa, natijalar qabul qilinmaydi va tahlil takrorlanadi»"
+    },
+    {
+      "q": "Tizimli xato sanitariya amaliyotida qanday xavf tug'diradi?",
+      "c": "Ruxsat etilgan darajadan oshgan mahsulotni o'tkazib yuborishi mumkin",
+      "w": [
+        "Takroriy o'lchashlar natijasini haqiqiy qiymatga yaqinlashtirishi mumkin",
+        "Parallel aniqlashlar farqini chegaradan kichik qilishi mumkin",
+        "Laboratoriya natijalarini hakamlik tahlilidan chiqarishi mumkin"
+      ],
+      "x": "«tizimli xato ruxsat etilgan darajadan oshgan mahsulotni o'tkazib yuborishi yoki xavfsiz mahsulotni rad etishiga olib kelishi mumkin»"
+    }
+  ],
+  "012": [
+    {
+      "q": "Parallel natijalar farqi takrorlanuvchanlik chegarasidan kichik bo'lsa nima qilinadi?",
+      "c": "Natijalarning o'rtachasi olinadi",
+      "w": [
+        "Qo'shimcha aniqlash o'tkaziladi va sabab izlanadi",
+        "Qiymat chetlatilib, qaror hujjatlashtiriladi",
+        "Namunalar soniga bo'linib, ildiz chiqariladi"
+      ],
+      "x": "«farq chegaradan kichik bo'lsa, natijalarning o'rtachasi olinadi»"
+    },
+    {
+      "q": "Takrorlanuvchanlik standart og'ishi qanday hisoblanadi?",
+      "c": "Farqlar kvadratlari yig'indisi ikki marta namunalar soniga bo'linib, ildiz chiqariladi",
+      "w": [
+        "Mustaqil hissalar kvadratlari yig'indisining ildizi olinadi",
+        "Student koeffitsienti o'rtachaning standart xatosiga ko'paytiriladi",
+        "Parallel natijalar farqi ishonchlilik oralig'iga bo'linadi"
+      ],
+      "x": "«farqlar kvadratlari yig'indisi ikki marta namunalar soniga bo'linadi va ildiz chiqariladi»"
+    },
+    {
+      "q": "Erkinlik darajasi soni kichik bo'lsa, ishonchlilik oralig'i qanday o'zgaradi?",
+      "c": "Koeffitsient katta bo'ladi va oraliq kengayadi",
+      "w": [
+        "Koeffitsient kichik bo'ladi va oraliq o'zgarmaydi",
+        "Koeffitsient o'zgarmaydi va oraliq torroq qilinadi",
+        "Parallel aniqlashlar soni ikkitaga kamayadi"
+      ],
+      "x": "«Erkinlik darajasi soni kichik bo'lsa, koeffitsient katta bo'ladi va oraliq kengayadi»"
+    },
+    {
+      "q": "Tizimli xatoning sabablari qaysilar?",
+      "c": "Noto'g'ri kalibrlangan asbob va matritsa ta'siri",
+      "w": [
+        "Harorat tebranishi va o'qish xatosi",
+        "Bo'lakchalar tarqalishi va nazoratsiz omillar",
+        "Kalibrlash grafigining kesishma va og'ish xatosi"
+      ],
+      "x": "«noto'g'ri kalibrlangan asbob, sifatsiz taqqoslash eritmasi, tahlil paytida moddaning yo'qolishi yoki matritsa ta'siri uning sabablari bo'lishi mumkin»"
+    },
+    {
+      "q": "Tasodifiy xato qanday kamayadi?",
+      "c": "O'lchashlar soni oshirilishi bilan o'rtachada kamayadi",
+      "w": [
+        "Tuzatish koeffitsienti kiritilishi bilan butunlay yo'qoladi",
+        "Sertifikatlangan taqqoslash namunasi tahlil qilinganda kamayadi",
+        "Laboratoriyalararo taqqoslashlar yordamida o'rtachada kamayadi"
+      ],
+      "x": "«va o'lchashlar soni oshirilishi bilan o'rtachada kamayadi»"
+    },
+    {
+      "q": "Xato tarkibiy qismlari hissalari qanday birlashtiriladi?",
+      "c": "Mustaqil hissalar kvadratlari yig'indisining ildizi olinadi",
+      "w": [
+        "Hissalar farqlari kvadratlari yig'indisi ikki marta bo'linadi",
+        "Barcha hissalar o'rtacha qiymatga qo'shib yoziladi",
+        "Tizimli hissa tasodifiy hissadan ayriladi"
+      ],
+      "x": "«mustaqil hissalar kvadratlari yig'indisining ildizi olinadi»"
+    },
+    {
+      "q": "Natija qanday rasmiylashtiriladi?",
+      "c": "O'rtacha qiymat, kengaytirilgan noaniqlik va ishonchlilik darajasi yoziladi",
+      "w": [
+        "Namuna olish, tayyorlash va kalibrlash xatolari yig'indisi yoziladi",
+        "Takrorlanuvchanlik chegarasi, qaytarilish va tuzatish koeffitsienti yoziladi",
+        "Parallel natijalar, ularning farqi va Student koeffitsienti yoziladi"
+      ],
+      "x": "«Natija o'rtacha qiymat, o'lchov birligi, kengaytirilgan noaniqlik va ishonchlilik darajasi bilan yoziladi»"
+    },
+    {
+      "q": "Kalibrlash grafigida konsentratsiya xatosi qayerda eng kichik bo'ladi?",
+      "c": "Grafikning o'rtasida, chekkalarga yaqinlashgan sari ortadi",
+      "w": [
+        "Grafikning chekkalarida, o'rtasiga yaqinlashgan sari ortadi",
+        "Kesishma nuqtasida, chekkalarga yaqinlashgan sari kamayadi",
+        "Grafikning barcha qismida, bir xil qiymat saqlanadi"
+      ],
+      "x": "«U grafikning o'rtasida eng kichik bo'lib, chekkalarga yaqinlashgan sari ortadi»"
+    },
+    {
+      "q": "Qaytarilish yuz foizdan keskin farq qilsa, nima afzal?",
+      "c": "Tuzatish o'rniga usul sharoitini takomillashtirish",
+      "w": [
+        "Natijani qaytarilish koeffitsientiga ko'paytirish",
+        "Namuna olish tartibini alohida nazorat qilish",
+        "Tuzatish koeffitsientini hisoblashga o'tish"
+      ],
+      "x": "«Qaytarilish yuz foizdan keskin farq qilsa, tuzatish o'rniga usul sharoitini takomillashtirish afzal»"
+    },
+    {
+      "q": "Namuna olish xatosi nega noaniqlikni baholashda hisobga olinadi?",
+      "c": "U tahlil xatosidan ko'p marta katta bo'lishi mumkin",
+      "w": [
+        "U takroriy o'lchash bilan butunlay yo'qoladi",
+        "U tahlil xatosidan doim kichik bo'ladi",
+        "U faqat bir jinsli namunalarda paydo bo'ladi"
+      ],
+      "x": "«Namuna olish xatosi tahlil xatosidan ko'p marta katta bo'lishi mumkin»"
+    }
+  ],
+  "013": [
+    {
+      "q": "Nazoratning asosiy maqsadi nima?",
+      "c": "Natija ishonchli ekanini isbotlash va chetga chiqishlarni o'z vaqtida aniqlash",
+      "w": [
+        "Reaktivlar tozaligini aniqlash va idishlarni yuvish tartibini belgilash",
+        "Namuna natijasidan bo'sh tajriba signalini ayirish va tasdiqlash",
+        "Qaytarilishni yuz foizga yetkazish va matritsa ta'sirini yo'qotish"
+      ],
+      "x": "«Nazoratning asosiy maqsadi natija ishonchli ekanini isbotlash va chetga chiqishlarni o'z vaqtida aniqlashdir»"
+    },
+    {
+      "q": "Ichki nazorat nima?",
+      "c": "Laboratoriya o'zi o'tkazadigan tekshiruvlar majmuasi",
+      "w": [
+        "Boshqa laboratoriyalar bilan taqqoslashga asoslangan tekshiruv",
+        "Sertifikatlangan namunalar bilan o'tkaziladigan yagona tahlil",
+        "Malaka sinovlari provayderi o'tkazadigan tekshiruvlar majmuasi"
+      ],
+      "x": "«Ichki nazorat laboratoriya o'zi o'tkazadigan tekshiruvlar majmuasi»"
+    },
+    {
+      "q": "Bo'sh tajriba qanday o'tkaziladi?",
+      "c": "Namunasiz, lekin barcha reaktivlar va bosqichlar qo'llanadi",
+      "w": [
+        "Qo'shilgan miqdori ma'lum namuna va barcha reaktivlar qo'llanadi",
+        "Oddiy namunalar bilan bir xil tartibda, ruxsat etilgan daraja atrofida",
+        "Saqlangan namuna ma'lum vaqtdan keyin qayta aniqlanadi"
+      ],
+      "x": "«Bo'sh tajriba namunasiz, lekin barcha reaktivlar va bosqichlar bilan o'tkaziladigan tahlil»"
+    },
+    {
+      "q": "Qaytarilish qanday aniqlanadi?",
+      "c": "Topilgan miqdorning qo'shilgan miqdorga nisbati",
+      "w": [
+        "Qo'shilgan miqdorning o'rtacha qiymatga nisbati",
+        "Parallel natijalar farqining chegaraga nisbati",
+        "Bo'sh tajriba signalining namuna natijasiga nisbati"
+      ],
+      "x": "«topilgan miqdorning qo'shilgan miqdorga nisbati qaytarilishni beradi»"
+    },
+    {
+      "q": "Nazorat kartasi nima?",
+      "c": "Nazorat namunasi natijalarini vaqt bo'yicha chizadigan grafik",
+      "w": [
+        "Bo'sh tajriba signalini namunalar bo'yicha chizadigan grafik",
+        "Qaytarilish foizini asboblar bo'yicha chizadigan grafik",
+        "Parallel aniqlashlar farqini xodimlar bo'yicha chizadigan grafik"
+      ],
+      "x": "«Nazorat kartasi nazorat namunasi natijalarini vaqt bo'yicha chizadigan grafik bo'lib»"
+    },
+    {
+      "q": "Natija harakat chegarasidan chiqsa nima qilinadi?",
+      "c": "Tahlil to'xtatilib, sabab izlanadi",
+      "w": [
+        "Natijalarning o'rtachasi olinib, hisobotga kiritiladi",
+        "Nazorat namunasi qayta tahlil qilinib, tahlil davom ettiriladi",
+        "Nazorat namunasi tashlanib, keyingi namuna aniqlanadi"
+      ],
+      "x": "«Natija harakat chegarasidan chiqsa yoki ketma-ket bir necha nuqta bir tomonda bo'lsa, tahlil to'xtatilib, sabab izlanadi»"
+    },
+    {
+      "q": "Bo'sh tajriba signali oshib ketsa nimalar tekshiriladi?",
+      "c": "Reaktivlar tozaligi, distillangan suv, idish yuvilishi va laboratoriya havosi",
+      "w": [
+        "Tarozi, pH-metr, spektrofotometr va xromatograf kalibrlash holati",
+        "Kalibrlash grafigi, namuna vakilligi, idish turi va saqlash muddati",
+        "Nazorat kartasi, ogohlantirish chegarasi va harakat chegarasi tendensiyasi"
+      ],
+      "x": "«Bo'sh tajriba signali oshib ketsa, reaktivlar tozaligi, distillangan suv, idish yuvilishi yoki laboratoriya havosi tekshiriladi»"
+    },
+    {
+      "q": "Chetga chiqish holatida birinchi navbatda nima qilinadi?",
+      "c": "Tahlil to'xtatiladi, sabab aniqlanadi, nazorat namunasi qayta tahlil qilinadi",
+      "w": [
+        "Mijoz xabardor qilinadi, natijalar hisobotga kiritiladi, tahlil davom ettiriladi",
+        "Qaytarilish hisoblanadi, nazorat kartasi yangilanadi, chegaralar kengaytiriladi",
+        "Jihoz ishdan chiqariladi, reaktivlar almashtiriladi, namuna qayta olinadi"
+      ],
+      "x": "«Avvalo tahlil to'xtatiladi, sabab aniqlanadi, nazorat namunasi qayta tahlil qilinadi»"
+    },
+    {
+      "q": "Nazorat namunasi qanday tahlil qilinishi kerak?",
+      "c": "Oddiy namunalar bilan bir xil tartibda",
+      "w": [
+        "Ish diapazonining o'rtasida, boshqa namunalardan alohida",
+        "Namuna tayyorlashsiz, faqat asbob signali bo'yicha",
+        "Laboratoriya havosi va idish yuvilishi tekshirilgandan keyin"
+      ],
+      "x": "«Nazorat namunasi oddiy namunalar bilan bir xil tartibda tahlil qilinishi kerak»"
+    },
+    {
+      "q": "Namuna olish nazoratiga qo'shimcha nimalar kiradi?",
+      "c": "Dala sharoitida bo'sh namuna, parallel namuna va nazorat idishi",
+      "w": [
+        "Nazorat kartasi, ogohlantirish chegarasi va tendensiya hisobi",
+        "Sertifikatlangan namuna, laboratoriya aralashmasi va saqlangan namuna",
+        "Taqqoslash eritmalari, sertifikatlangan namunalar va davriy tekshiruv"
+      ],
+      "x": "«Qo'shimcha nazoratga dala sharoitida bo'sh namuna, parallel namuna va transport vaqtida saqlanadigan nazorat idishi kiradi»"
+    }
+  ],
+  "014": [
+    {
+      "q": "Ichki nazoratga nimalar kiradi?",
+      "c": "Nazorat kartalari yuritish va oraliq tekshiruvlar o'tkazish",
+      "w": [
+        "Malaka sinovlarida qatnashish va laboratoriyalararo taqqoslashlarda ishtirok etish",
+        "Provayder yuborgan namunalarni statistik qayta ishlash va baholash",
+        "Boshqa laboratoriyalar natijalari bilan taqqoslab kuzatish"
+      ],
+      "x": "«nazorat kartalari yuritish va oraliq tekshiruvlar o'tkazish kiradi»"
+    },
+    {
+      "q": "Ichki nazoratning zaif tomoni nima?",
+      "c": "Laboratoriya o'zi bilan o'zini taqqoslaydi",
+      "w": [
+        "Laboratoriya natijalarni boshqa laboratoriyalar bilan taqqoslaydi",
+        "Har bir tahlil seriyasida kuzatuv o'tkazib bo'lmaydi",
+        "Nazorat kartalari yuritilishi mumkin emas"
+      ],
+      "x": "«Zaif tomoni shundaki, laboratoriya o'zi bilan o'zini taqqoslaydi»"
+    },
+    {
+      "q": "Malaka sinovlari qanday provayderlar tomonidan o'tkaziladi?",
+      "c": "ISO/IEC 17043 talablariga javob beruvchi provayderlar",
+      "w": [
+        "ISO/IEC 17025 talablariga javob beruvchi laboratoriyalar",
+        "Malaka sinovi bo'lmagan laboratoriyalararo taqqoslashlar",
+        "Laboratoriyalar kelishuv asosida bir xil namunani tahlil qilishi"
+      ],
+      "x": "«Malaka sinovlari ISO/IEC 17043 talablariga javob beruvchi provayderlar tomonidan o'tkaziladi»"
+    },
+    {
+      "q": "z-ko'rsatkich qanday qiymatda natija qoniqarli deb baholanadi?",
+      "c": "Qiymat ikkidan oshmasa",
+      "w": [
+        "Qiymat ikki bilan uch orasida bo'lsa",
+        "Qiymat uchdan yuqori bo'lsa",
+        "Qiymat ketma-ket bir tomonga siljisa"
+      ],
+      "x": "«Qiymat ikkidan oshmasa natija qoniqarli, ikki bilan uch orasida shubhali, uchdan yuqori bo'lsa qoniqarsiz deb baholanadi»"
+    },
+    {
+      "q": "Natijani ataylab yaxshilash yoki boshqa laboratoriya bilan kelishish nimaga olib keladi?",
+      "c": "Sinov maqsadini yo'qqa chiqaradi va sifat tasvirini buzadi",
+      "w": [
+        "Provayder baholash ko'rsatkichini qayta hisoblaydi",
+        "Ichki nazorat namunalari qiymatlarini tuzatadi",
+        "Laboratoriya akkreditatsiyasini saqlashga yordam beradi"
+      ],
+      "x": "«Natijani ataylab yaxshilash yoki boshqa laboratoriya bilan kelishish sinov maqsadini yo'qqa chiqaradi va haqiqiy sifat tasvirini buzadi»"
+    },
+    {
+      "q": "Laboratoriyalararo taqqoslash qachon foydali?",
+      "c": "Yangi usulni joriy etishda yoki nizoli natijalarni hal qilishda",
+      "w": [
+        "Malaka sinovi provayderi natijalarni baholaganda",
+        "Ichki nazorat namunalari qiymatlari tuzatilganda",
+        "Kam ishlatiladigan usul har seriyada tekshirilganda"
+      ],
+      "x": "«Bunday taqqoslash yangi usulni joriy etishda yoki nizoli natijalarni hal qilishda foydali»"
+    },
+    {
+      "q": "Alohida natijalar qoniqarli bo'lsa ham, ketma-ket bir tomonga siljigan natijalar nimaga ishora qiladi?",
+      "c": "Tizimli xatoga ishora qiladi",
+      "w": [
+        "Natijalar qoniqarli ekaniga ishora qiladi",
+        "Qayta ishlab chiqarilish yaxshilanganiga ishora qiladi",
+        "Namunalar bir jinsli ekaniga ishora qiladi"
+      ],
+      "x": "«Ketma-ket bir tomonga siljigan natijalar tizimli xatoga ishora qiladi»"
+    },
+    {
+      "q": "Tashqi nazorat natijalari mezonlardan chiqsa qanday chora qo'llanadi?",
+      "c": "Sabab tahlili, jihozni qayta kalibrlash va xodimni qayta o'qitish",
+      "w": [
+        "Ichki nazorat namunalarini tekshirish, shifrlangan namunalarni sinash va kartalar yuritish",
+        "Shifrlangan namunalarni sinash, saqlangan namunalarni qayta sinash va kartani yuritish",
+        "Provayder baholash ko'rsatkichini hisoblash, natijalarni statistik qayta ishlash va yuborish"
+      ],
+      "x": "«Chora sifatida sabab tahlili, jihozni qayta kalibrlash, xodimni qayta o'qitish, usulni tuzatish va oldingi natijalarni qayta ko'rib chiqish qo'llanadi»"
+    },
+    {
+      "q": "Nazorat davriyligi nimalarga bog'liq?",
+      "c": "Usulning muhimligi, tahlillar soni, jihozning barqarorligi va oldingi nazorat natijalariga",
+      "w": [
+        "Provayder tanlovi, malaka sinovi dasturi, ishtirok tarixi va hisobot yozuvlariga",
+        "Ichki nazorat vositalari, saqlangan namunalar, shifrlangan namunalar va kartalar yuritilishiga",
+        "Laboratoriya faoliyat sohasi, aylanma tartib, yil boshi va javobgar xodimga"
+      ],
+      "x": "«Nazorat davriyligi usulning muhimligi, tahlillar soni, jihozning barqarorligi va oldingi nazorat natijalariga bog'liq»"
+    },
+    {
+      "q": "Sanitariya laboratoriyalarida tashqi nazorat nega ayniqsa muhim?",
+      "c": "Natijalar huquqiy qarorlar uchun asos bo'ladi",
+      "w": [
+        "Ichki nazorat har kuni natija barqarorligini kuzatadi",
+        "Kam ishlatiladigan usul har seriyada tekshiriladi",
+        "Namunalar bir jinsli va barqaror bo'ladi"
+      ],
+      "x": "«natijalar huquqiy qarorlar, jumladan mahsulotni sotuvdan olish yoki ishlab chiqarishni to'xtatish uchun asos bo'lgani sababli tashqi nazorat ayniqsa muhim»"
+    }
+  ],
+  "015": [
+    {
+      "q": "Analitik algoritm nima?",
+      "c": "Namuna tayyorlashdan natijani hisoblashgacha bo'lgan ketma-ketlik",
+      "w": [
+        "Nazorat namunalari va taqqoslash eritmalari tayyorlash tartibi",
+        "Natijani rasmiylashtirishdan keyin hisobotni tasdiqlash tartibi",
+        "Ogohlantirish va harakat chegaralarini hisoblash ketma-ketligi"
+      ],
+      "x": "«namuna tayyorlashdan natijani hisoblashgacha bo'lgan ketma-ketlik»"
+    },
+    {
+      "q": "Nazorat materiali qanday bo'lishi kerak?",
+      "c": "Matritsasi bo'yicha yaqin, bir jinsli va barqaror",
+      "w": [
+        "Ish diapazonining chetida, bir jinsli va qiymati aniqlanmagan",
+        "Tozaligi ma'lum, idishida sanasi yozilgan va yaroqli",
+        "Qiymati o'rnatilgan, ogohlantirish chegarasiga yaqin va tor"
+      ],
+      "x": "«Material tahlil qilinadigan namunalarga matritsasi bo'yicha yaqin bo'lishi, bir jinsli va barqaror bo'lishi kerak»"
+    },
+    {
+      "q": "Yangi tayyorlangan taqqoslash eritmasi qanday tekshiriladi?",
+      "c": "Oldingisi bilan solishtirib, signallari chegarada mos kelishi kerak",
+      "w": [
+        "Bo'sh tajriba signaliga bo'linib, qaytarilish hisoblanadi",
+        "Ikkinchi xodim yoki dastur orqali qayta hisoblanadi",
+        "Sertifikatlangan namuna bilan parallel aniqlanib, o'rtachasi olinadi"
+      ],
+      "x": "«Yangi tayyorlangan eritma oldingisi bilan solishtirib tekshiriladi: ularning signallari o'rnatilgan chegarada mos kelishi kerak»"
+    },
+    {
+      "q": "Qabul mezoni vaqt o'tishi bilan qanday yangilanadi?",
+      "c": "Yig'ilgan ma'lumotlar asosida, sababi hujjatlashtiriladi",
+      "w": [
+        "Reaktivlar tozaligi tekshirilgach, sababi hujjatlashtiriladi",
+        "Jihoz oraliq tekshiruvlari natijasida, sababi hisobotga yoziladi",
+        "Nazorat materiali qiymati sertifikatlangan material bilan tasdiqlanadi"
+      ],
+      "x": "«mezon vaqt o'tishi bilan yig'ilgan ma'lumotlar asosida yangilanadi, o'zgartirish sababi esa hujjatlashtiriladi»"
+    },
+    {
+      "q": "O'rtacha qiymat kartasi va diapazon kartasi nimani nazorat qiladi?",
+      "c": "O'rtacha qiymat kartasi tizimli siljishni, diapazon kartasi tarqalishni nazorat qiladi",
+      "w": [
+        "O'rtacha qiymat kartasi tarqalishni, diapazon kartasi tizimli siljishni nazorat qiladi",
+        "Ikkala karta ham qaytarilishni va namuna tayyorlashni nazorat qiladi",
+        "Jihoz kalibrlashini ikkala karta ham alohida nazorat qiladi"
+      ],
+      "x": "«o'rtacha qiymat kartasi tizimli siljishni, diapazon kartasi esa parallel aniqlashlar orasidagi tarqalishni nazorat qiladi»"
+    },
+    {
+      "q": "Tarozi, pH-metr va spektrofotometr oraliq tekshiruvda nima bilan tekshiriladi?",
+      "c": "pH-metr bufer eritmalari, tarozi nazorat toshlari, spektrofotometr nazorat eritmalari",
+      "w": [
+        "Tarozi bufer eritmalari, pH-metr nazorat toshlari, spektrofotometr nazorat eritmalari",
+        "Spektrofotometr bufer eritmalari, tarozi nazorat eritmalari, pH-metr nazorat toshlari",
+        "Xromatograf nazorat toshlari, tarozi bufer eritmalari, pH-metr nazorat eritmalari"
+      ],
+      "x": "«tarozi nazorat toshlari bilan, pH-metr bufer eritmalari bilan, spektrofotometr nazorat eritmalari bilan tekshiriladi»"
+    },
+    {
+      "q": "Tekshiruv natijasi chegaradan chiqsa, jihoz bilan nima qilinadi?",
+      "c": "Ishdan chiqariladi, oxirgi muvaffaqiyatli tekshiruvdan keyingi natijalar qayta ko'rib chiqiladi",
+      "w": [
+        "Ishlatilishi davom ettiriladi, oxirgi tekshiruvdan keyingi natijalar o'zgartirilmaydi",
+        "Tekshiruv takrorlanmaydi, jihoz ishlatiladi va tuzatish koeffitsientlari yangilanmaydi",
+        "Tuzatish koeffitsientlari o'chiriladi, nazorat kartasi yangilanadi, tekshiruv takrorlanmaydi"
+      ],
+      "x": "«Tekshiruv natijasi chegaradan chiqsa, jihoz ishdan chiqariladi va oxirgi muvaffaqiyatli tekshiruvdan keyingi natijalar qayta ko'rib chiqiladi»"
+    },
+    {
+      "q": "Nazorat ma'lumotlarida o'rtacha qiymat siljishi nimani bildiradi?",
+      "c": "Tizimli xato paydo bo'lganini bildiradi",
+      "w": [
+        "Takrorlanuvchanlik yomonlashganini bildiradi",
+        "Nazorat materiali yaroqlilik muddati o'tganini bildiradi",
+        "Nazorat materiali barqarorligini bildiradi"
+      ],
+      "x": "«o'rtacha qiymat siljishi esa tizimli xato paydo bo'lganini bildiradi»"
+    },
+    {
+      "q": "Ichki nazoratda hisoblash bosqichi qanday tekshiriladi?",
+      "c": "Ikkinchi xodim yoki dastur orqali tekshiriladi",
+      "w": [
+        "Nazorat eritmasi bilan qayta o'lchanib tekshiriladi",
+        "Qaytarilish bilan namuna tayyorlashda tekshiriladi",
+        "O'rta nuqtani qayta o'lchash bilan tekshiriladi"
+      ],
+      "x": "«Hisoblash bosqichi ikkinchi xodim yoki dastur orqali tekshiriladi»"
+    },
+    {
+      "q": "Nazorat rejasi sinovning qaysi jihatlariga qarab farqlanadi?",
+      "c": "Muhimligi, xavf darajasi va ishlatilish chastotasiga qarab",
+      "w": [
+        "Reaktivlar tozaligi, idish yuvilishi va laboratoriya havosiga qarab",
+        "Kalibrlash oralig'i, bufer eritmalari va nazorat toshlariga qarab",
+        "Taqqoslash eritmalari, saqlash muddati va yaroqlilik muddatiga qarab"
+      ],
+      "x": "«Reja sinovning muhimligi, xavf darajasi va ishlatilish chastotasiga qarab farqlanadi»"
+    }
+  ]
+}

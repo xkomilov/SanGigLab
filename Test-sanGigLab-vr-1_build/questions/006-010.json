@@ -1,0 +1,562 @@
+{
+  "006": [
+    {
+      "q": "Polarografiyada ishchi elektrod vazifasini nima bajaradi?",
+      "c": "Tomuvchi simob elektrodi",
+      "w": [
+        "To'yingan kalomel elektrodi",
+        "Kumush xlorid elektrodi",
+        "Bismut plyonkali elektrod"
+      ],
+      "x": "«Usulda tomuvchi simob elektrodi ishchi elektrod»"
+    },
+    {
+      "q": "Polarografiyada diffuzion tok nima?",
+      "c": "Tokning chegaraviy qiymati",
+      "w": [
+        "Zaryadlanish toki qiymati",
+        "Ionlarning elektr maydondagi harakat toki",
+        "Simob tomchisining yangilanish tezligi"
+      ],
+      "x": "«Tokning bu chegaraviy qiymati diffuzion tok deb ataladi va konsentratsiyaga mutanosib»"
+    },
+    {
+      "q": "Yarim to'lqin potensiali nimaning belgisi hisoblanadi?",
+      "c": "Moddaning sifat belgisi",
+      "w": [
+        "Moddaning miqdoriy belgisi",
+        "Elektrod yuzasining tozalik belgisi",
+        "Fon eritmasining kislotalilik belgisi"
+      ],
+      "x": "«yarim to'lqin potensiali deyiladi va moddaning sifat belgisi hisoblanadi»"
+    },
+    {
+      "q": "Yarim to'lqin potensiali nimalarga bog'liq bo'ladi?",
+      "c": "Fon eritmasi, pH va kompleks hosil qiluvchi moddalarga",
+      "w": [
+        "Konsentratsiya va simob oqish tezligiga",
+        "Elektronlar soni va diffuziya koeffitsientiga",
+        "Simob ustuni balandligi va kapillyar parametrlariga"
+      ],
+      "x": "«lekin fon eritmasi, pH va kompleks hosil qiluvchi moddalar mavjudligiga bog'liq»"
+    },
+    {
+      "q": "Erigan kislorodning xalaqitini yo'qotish uchun tahlildan oldin nima qilinadi?",
+      "c": "Eritmani inert gaz bilan purkash",
+      "w": [
+        "Eritmaga jelatin qo'shish",
+        "Eritma tarkibiga fon elektrolit qo'shish",
+        "Simob chiqindilarini alohida yig'ish"
+      ],
+      "x": "«eritma tahlildan oldin inert gaz (azot yoki argon) bilan purkab, kislorod chiqarib yuboriladi»"
+    },
+    {
+      "q": "Migratsion tok qanday bartaraf etiladi?",
+      "c": "Yuqori konsentratsiyali fon elektrolitini qo'shish",
+      "w": [
+        "Jelatin kabi sirt faol modda qo'shish",
+        "Eritmani inert gaz bilan purkash",
+        "Simob tomchisini doimiy yangilab turish"
+      ],
+      "x": "«yuqori konsentratsiyali fon elektrolitini qo'shish bilan bartaraf etiladi»"
+    },
+    {
+      "q": "Polarogrammadagi maksimumlar qanday so'ndiriladi?",
+      "c": "Sirt faol moddalar, masalan jelatin qo'shib",
+      "w": [
+        "Yuqori konsentratsiyali fon elektrolitini qo'shib",
+        "Eritmani inert gaz bilan purkab",
+        "Bo'sh tajriba signalini ayirib"
+      ],
+      "x": "«Maksimumlar sirt faol moddalar, masalan jelatin qo'shib so'ndiriladi»"
+    },
+    {
+      "q": "Qo'shimcha kiritish usuli qanday namunalarda qulay hisoblanadi?",
+      "c": "Murakkab matritsali namunalarda",
+      "w": [
+        "Kichik hajmli suv namunalarida",
+        "Fon elektrolit qo'shilmagan eritmalarda",
+        "Zaryadlanish toki yuqori namunalarda"
+      ],
+      "x": "«Qo'shimcha kiritish usuli murakkab matritsali namunalarda qulay»"
+    },
+    {
+      "q": "Differensial impulsli polarografiyada to'lqin qanday shaklni oladi?",
+      "c": "Cho'qqi shaklini oladi",
+      "w": [
+        "Zinapoyasimon shaklni oladi",
+        "Chiziqli grafik shaklini oladi",
+        "Yarim to'lqin shaklini oladi"
+      ],
+      "x": "«Natijada to'lqin cho'qqi shaklini oladi»"
+    },
+    {
+      "q": "Polarografiyaning asosiy cheklovi nima?",
+      "c": "Simobning zaharliligi",
+      "w": [
+        "Jihozning arzonligi",
+        "Namuna hajmining kichikligi",
+        "Tahlilning oddiyligi"
+      ],
+      "x": "«Asosiy cheklov simobning zaharliligi va uni ishlatish, saqlash hamda utilizatsiya qilishdagi qiyinchiliklar»"
+    },
+    {
+      "q": "Ilkovich tenglamasi nimani asoslaydi?",
+      "c": "Tok va konsentratsiya orasidagi mutanosiblikni",
+      "w": [
+        "Potensial va pH orasidagi mutanosiblikni",
+        "Simob va fon eritmasi orasidagi bog'lanishni",
+        "Kalibrlash va tahlil vaqti orasidagi bog'lanishni"
+      ],
+      "x": "«Tenglama tok va konsentratsiya orasidagi mutanosiblikni asoslaydi»"
+    }
+  ],
+  "007": [
+    {
+      "q": "Inversion voltamperometriyaning birinchi bosqichi nima?",
+      "c": "Elektrokimyoviy to'plash",
+      "w": [
+        "Metallni eritmaga qaytarish",
+        "Eritmani inert gaz bilan purkash",
+        "Elektrod yuzasini tozalash"
+      ],
+      "x": "«Birinchisi elektrokimyoviy to'plash bo'lib»"
+    },
+    {
+      "q": "Inversion usulning ikkinchi bosqichida nima sodir bo'ladi?",
+      "c": "Potensial teskari yo'nalishda o'zgartiriladi",
+      "w": [
+        "Potensial metall qaytariladigan qiymatga qo'yiladi",
+        "Eritma aralashtirilgan holda metall to'planadi",
+        "Elektrod yuzasi har safar yangilanadi"
+      ],
+      "x": "«Ikkinchi bosqichda potensial teskari yo'nalishda o'zgartiriladi va to'plangan metall oksidlanib eritmaga qaytadi»"
+    },
+    {
+      "q": "Eritish bosqichidagi cho'qqi potensiali nimani bildiradi?",
+      "c": "Metallning turini",
+      "w": [
+        "Metallning konsentratsiyasini",
+        "To'plash vaqti va harorat",
+        "Elektrod yuzasi va aralashtirish tezligini"
+      ],
+      "x": "«Cho'qqi potensiali metallning turini, cho'qqi balandligi yoki yuzasi esa konsentratsiyasini ko'rsatadi»"
+    },
+    {
+      "q": "Anod inversion voltamperometriyada metall qanday to'planadi va eritiladi?",
+      "c": "Katodda to'planib, anod yo'nalishida eritiladi",
+      "w": [
+        "Anodda to'planib, katod yo'nalishida eritiladi",
+        "Simob tomchisida kompleks hosil qilib adsorbsiyalanadi",
+        "Anodda yomon eruvchan birikma shaklida to'planadi"
+      ],
+      "x": "«unda metall katodda to'planib, anod yo'nalishida eritiladi»"
+    },
+    {
+      "q": "Adsorbsion inversion voltamperometriyada aniqlanadigan modda qanday to'planadi?",
+      "c": "Reagent bilan kompleks hosil qilib adsorbsiyalanadi",
+      "w": [
+        "Amalgama shaklida simob tomchisida to'planadi",
+        "Yomon eruvchan birikma shaklida anodda to'planadi",
+        "Elektrod aylantirilib uning yuzasida eritiladi"
+      ],
+      "x": "«aniqlanadigan modda reagent bilan kompleks hosil qilib elektrod yuzasiga adsorbsiyalanadi»"
+    },
+    {
+      "q": "To'plash potensiali qanday tanlanadi?",
+      "c": "Metallning qaytarilish potensialidan manfiyroq",
+      "w": [
+        "Metallning qaytarilish potensialidan musbatroq",
+        "Cho'qqi potensialiga teng bo'lgan qiymat",
+        "Taqqoslash elektrodi potensialiga teng qiymat"
+      ],
+      "x": "«To'plash potensiali aniqlanadigan metallning qaytarilish potensialidan manfiyroq tanlanadi»"
+    },
+    {
+      "q": "Kutilayotgan konsentratsiya past bo'lsa, to'plash vaqti qanday o'zgartiriladi?",
+      "c": "Vaqt uzaytiriladi",
+      "w": [
+        "Aralashtirish tezligi o'zgartiriladi",
+        "Elektrod yuzasi yangilanadi",
+        "Eritma inert gaz bilan purkaladi"
+      ],
+      "x": "«konsentratsiya past bo'lsa, vaqt uzaytiriladi»"
+    },
+    {
+      "q": "Eritmadagi organik sirt faol moddalar signalga qanday ta'sir qiladi?",
+      "c": "Elektrod yuzasiga adsorbsiyalanib, signalni pasaytiradi",
+      "w": [
+        "Kislorod bilan xalaqit beradi",
+        "Inert gaz bilan purkalib, signalni oshiradi",
+        "Eritmani aralashtirib, sezgirlikni oshiradi"
+      ],
+      "x": "«Eritmadagi organik sirt faol moddalar elektrod yuzasiga adsorbsiyalanib, signalni pasaytiradi»"
+    },
+    {
+      "q": "Inversion voltamperometriyada miqdoriy tahlil qaysi usul bilan bajariladi?",
+      "c": "Qo'shimcha kiritish usuli",
+      "w": [
+        "Bo'sh tajriba usuli",
+        "Taqqoslash elektrodi usuli",
+        "Aralashtirish tezligi usuli"
+      ],
+      "x": "«Miqdoriy tahlil qo'shimcha kiritish usuli bilan bajariladi»"
+    },
+    {
+      "q": "Ichimlik suvida ruxni aniqlash uchun namuna hajmi kamida qancha bo'ladi?",
+      "c": "Kamida 300 sm3",
+      "w": [
+        "Kamida 1 dm3",
+        "Kamida 3 sm3",
+        "Kamida 65 sm3"
+      ],
+      "x": "«Ruxni aniqlash uchun hajm kamida 300 sm3»"
+    },
+    {
+      "q": "Inversion voltamperometriyaning asosiy afzalligi nima?",
+      "c": "Juda past aniqlash chegarasi",
+      "w": [
+        "Namunani minerallashtirish zarurligi",
+        "Metallararo birikmalar ta'siri",
+        "Simob elektrodining zaharliligi"
+      ],
+      "x": "«asosiy afzalligi juda past aniqlash chegarasi»"
+    }
+  ],
+  "008": [
+    {
+      "q": "Tasodifiy xato takroriy o'lchashlarda nimaga olib keladi?",
+      "c": "Natijalarning tarqalishiga",
+      "w": [
+        "Natijani bir yo'nalishda siljitishga",
+        "Haqiqiy qiymatga yaqinlikning buzilishiga",
+        "Noto'g'ri yozish tufayli yanglishishga"
+      ],
+      "x": "«Tasodifiy xato takroriy o'lchashlarda natijalarning tarqalishiga olib keladi»"
+    },
+    {
+      "q": "Tizimli xato natijaga qanday ta'sir qiladi?",
+      "c": "Natijani bir yo'nalishda siljitadi",
+      "w": [
+        "Natijalarning tarqalishiga olib keladi",
+        "Takrorlanuvchanlikni belgilaydi",
+        "Noto'g'ri yozish tufayli yuzaga keladi"
+      ],
+      "x": "«Tizimli xato esa natijani bir yo'nalishda siljitadi»"
+    },
+    {
+      "q": "O'lchashlar soni to'rt barobar oshganda o'rtachaning aniqligi qanday o'zgaradi?",
+      "c": "Ikki barobar yaxshilanadi",
+      "w": [
+        "To'rt barobar yaxshilanadi",
+        "Ikki barobar kengayadi",
+        "Kvadrat ildizga teng bo'ladi"
+      ],
+      "x": "«o'lchashlar soni to'rt barobar oshganda, o'rtachaning aniqligi faqat ikki barobar yaxshilanadi»"
+    },
+    {
+      "q": "Kichik tanlanmalarda normal taqsimot o'rniga qaysi taqsimot qo'llanadi?",
+      "c": "Student taqsimoti",
+      "w": [
+        "Normal taqsimot",
+        "Grubbs mezoni",
+        "Dixon mezoni"
+      ],
+      "x": "«Kichik tanlanmalarda normal taqsimot o'rniga Student taqsimoti qo'llanadi»"
+    },
+    {
+      "q": "Ishonchlilik oralig'ini toraytirish uchun nima qilinadi?",
+      "c": "Takroriy o'lchashlar sonini oshirish",
+      "w": [
+        "Qiymatni tashlab yuborish",
+        "Dispersiyalarni F mezoni bilan taqqoslash",
+        "Taqqoslash namunasi bilan solishtirish"
+      ],
+      "x": "«Uni toraytirish uchun takroriy o'lchashlar soni oshiriladi»"
+    },
+    {
+      "q": "Chetga chiqqan qiymatni tashlash yoki qoldirish qaysi mezonlar bilan asoslanadi?",
+      "c": "Dixon yoki Grubbs mezoni",
+      "w": [
+        "F yoki Student mezoni",
+        "Z-ko'rsatkich yoki F mezoni",
+        "Nazorat kartasi yoki z-ko'rsatkich"
+      ],
+      "x": "«statistik mezonlar, masalan Dixon yoki Grubbs mezoni bilan asoslanadi»"
+    },
+    {
+      "q": "Ikki usul natijalarini solishtirishda dispersiyalar qaysi mezon bilan taqqoslanadi?",
+      "c": "F mezoni",
+      "w": [
+        "Student mezoni",
+        "Dixon mezoni",
+        "Grubbs mezoni"
+      ],
+      "x": "«avval dispersiyalar F mezoni bilan, so'ng o'rtacha qiymatlar Student mezoni bilan taqqoslanadi»"
+    },
+    {
+      "q": "Nazorat kartasida nima chiziladi?",
+      "c": "Nazorat namunasi natijasi vaqt bo'yicha chiziladi",
+      "w": [
+        "Takroriy o'lchash natijalari yig'indisi hisoblanadi",
+        "Boshqa laboratoriyalar bilan solishtiriladi",
+        "Chetga chiqqan qiymatlar jim yo'qotiladi"
+      ],
+      "x": "«unda nazorat namunasi natijasi vaqt bo'yicha chiziladi va o'rtacha hamda chegara chiziqlari bilan solishtiriladi»"
+    },
+    {
+      "q": "Malaka sinovida z-ko'rsatkich qachon natijani qoniqarli deb hisoblash mumkin?",
+      "c": "Qiymat ikkidan oshmasa",
+      "w": [
+        "Qiymat ikkidan oshganda",
+        "Qiymat chegara chiziqlaridan chiqsa",
+        "Qiymat o'rtacha qiymatga teng bo'lsa"
+      ],
+      "x": "«Qiymat ikkidan oshmasa, natija qoniqarli hisoblanadi»"
+    },
+    {
+      "q": "Qaysi javobda noaniqlik manbalari to'g'ri sanalgan?",
+      "c": "Namuna tayyorlash va asbob ko'rsatkichi",
+      "w": [
+        "Dispersiya va variatsiya koeffitsienti",
+        "Nazorat kartasi va chegara chiziqlari",
+        "Qo'pol xato va yozishdagi yanglishish"
+      ],
+      "x": "«Noaniqlik manbalari: namuna olish, namuna tayyorlash, kalibrlash eritmalari, asbob ko'rsatkichi va tasodifiy tarqalish»"
+    },
+    {
+      "q": "Noaniqlik qachon hal qiluvchi ahamiyat kasb etadi?",
+      "c": "Natija me'yor chegarasiga yaqin bo'lganda",
+      "w": [
+        "Natija nazorat kartasida bo'lganda",
+        "Tasodifiy xato takrorlanganda",
+        "Tasodifiy tarqalish bo'lganda"
+      ],
+      "x": "«Natija me'yor chegarasiga yaqin bo'lganda noaniqlik hal qiluvchi ahamiyat kasb etadi»"
+    }
+  ],
+  "009": [
+    {
+      "q": "Chiziqli kalibrlash bog'lanishi y = a + bx ko'rinishida b nimani bildiradi?",
+      "c": "Og'ish, ya'ni sezgirlik",
+      "w": [
+        "Bo'sh tajriba signalining qiymati",
+        "Kalibrlash nuqtalari soni",
+        "Qoldiqlar kvadratlari yig'indisi"
+      ],
+      "x": "«bunda a kesishma, b esa og'ish, ya'ni sezgirlik»"
+    },
+    {
+      "q": "Qo'shimcha kiritish usulida kamida nechta nuqta olinadi?",
+      "c": "Kamida to'rt nuqta",
+      "w": [
+        "Kamida beshta nuqta",
+        "Kamida ikkita nuqta",
+        "Kamida o'n nuqta"
+      ],
+      "x": "«shu sababli kamida to'rt nuqta olinadi va kesishma noaniqligi baholanadi»"
+    },
+    {
+      "q": "Eng kichik kvadratlar usulida to'g'ri chiziq qanday o'tkaziladi?",
+      "c": "Og'ishlar kvadratlari yig'indisi minimal bo'ladigan qilib",
+      "w": [
+        "Nuqtalar sonining kvadrat ildizi minimal bo'ladigan qilib",
+        "Qoldiqlar grafigi tartibsiz taqsimlanadigan qilib",
+        "Kesishma noaniqligi eng kichik bo'ladigan qilib"
+      ],
+      "x": "«to'g'ri chiziq nuqtalardan vertikal og'ishlar kvadratlari yig'indisi minimal bo'ladigan qilib o'tkaziladi»"
+    },
+    {
+      "q": "Yuqori korrelyatsiya koeffitsienti chiziqlilikni nima uchun to'liq tasdiqlamaydi?",
+      "c": "Egri bog'lanish ham yuqori qiymat berishi mumkin",
+      "w": [
+        "Qoldiqlar grafigi doim tartibsiz bo'ladi",
+        "Signal xatosi konsentratsiya bilan ortadi",
+        "Nuqtalar soni kalibrlash diapazonidan kam bo'ladi"
+      ],
+      "x": "«chunki egri bog'lanish ham yuqori qiymat berishi mumkin»"
+    },
+    {
+      "q": "Miqdoriy aniqlash chegarasi uchun ko'paytma qanday qabul qilinadi?",
+      "c": "O'n qabul qilinadi",
+      "w": [
+        "Uch qabul qilinadi",
+        "Bir qabul qilinadi",
+        "To'rt qabul qilinadi"
+      ],
+      "x": "«Miqdoriy aniqlash chegarasi uchun ko'paytma o'n qabul qilinadi»"
+    },
+    {
+      "q": "Yaxlitlash qaysi bosqichda bajariladi?",
+      "c": "Yakuniy natijada",
+      "w": [
+        "Oraliq hisoblashlarda",
+        "Kalibrlash grafigi tuzilganda",
+        "Bo'sh tajribada"
+      ],
+      "x": "«Yaxlitlash faqat yakuniy natijada bajariladi»"
+    },
+    {
+      "q": "Qo'shimcha kiritish usulida to'g'ri chiziqning qaysi nuqtasi namunadagi dastlabki konsentratsiyani ko'rsatadi?",
+      "c": "Abssissa o'qi bilan kesishish nuqtasi",
+      "w": [
+        "Ordinata o'qi bilan kesishish nuqtasi",
+        "Qoldiqlar grafigining markaziy nuqtasi",
+        "Kalibrlash grafigining chekka nuqtasi"
+      ],
+      "x": "«uning abssissa o'qi bilan kesishish nuqtasi namunadagi dastlabki konsentratsiyani ko'rsatadi»"
+    },
+    {
+      "q": "Kalibrlash grafigi bo'yicha topilgan konsentratsiya noaniqligi qayerda eng kichik bo'ladi?",
+      "c": "Grafik markazida",
+      "w": [
+        "Grafik chekkalarida",
+        "Diapazondan tashqarida",
+        "Bo'sh tajriba nuqtasida"
+      ],
+      "x": "«noaniqligi grafik markazida eng kichik, chekkalarda esa eng katta bo'ladi»"
+    },
+    {
+      "q": "Ko'paytirish va bo'lishda xatolar tarqalishi qanday hisoblanadi?",
+      "c": "Nisbiy xatolarning kvadratlari yig'indisining ildizi",
+      "w": [
+        "Mutlaq xatolarning kvadratlari yig'indisining ildizi",
+        "Nisbiy xatolarning oddiy yig'indisi",
+        "Mutlaq xatolarning o'rtacha qiymati"
+      ],
+      "x": "«ko'paytirish va bo'lishda nisbiy xatolarning kvadratlari yig'indisining ildizi olinadi»"
+    },
+    {
+      "q": "Hisoblangan konsentratsiya ruxsat etilgan daraja bilan solishtirilganda ishonchli xulosa qachon chiqariladi?",
+      "c": "Qiymat chegaradan noaniqlikdan ko'proq farq qilsagina",
+      "w": [
+        "Qiymat chegaraga teng bo'lganda",
+        "Qiymat noaniqlik bilan birga yaxlitlanganda",
+        "Natija bo'sh tajriba signaliga teng bo'lganda"
+      ],
+      "x": "«qiymat chegaradan noaniqlikdan ko'proq farq qilsagina muvofiqlik yoki nomuvofiqlik haqida ishonchli xulosa chiqariladi»"
+    },
+    {
+      "q": "Eng ko'p uchraydigan hisoblash xatosi nima?",
+      "c": "Birliklarni noto'g'ri o'zgartirish",
+      "w": [
+        "Oraliq hisoblashda yaxlitlash",
+        "Bo'sh tajriba signalini ayirmaslik",
+        "Kalibrlash nuqtalarini kam olish"
+      ],
+      "x": "«Birliklarni noto'g'ri o'zgartirish eng ko'p uchraydigan hisoblash xatosi»"
+    }
+  ],
+  "010": [
+    {
+      "q": "To'g'rilik nimani bildiradi?",
+      "c": "Haqiqiy qiymatga yaqinlikni",
+      "w": [
+        "Natijalarning o'zaro yaqinligini",
+        "Signal o'zgarishining konsentratsiyaga nisbatini",
+        "Eng kichik miqdorni ajratib aniqlashni"
+      ],
+      "x": "«To'g'rilik o'lchash natijalarining o'rtachasi haqiqiy yoki qabul qilingan qiymatga qanchalik yaqinligini bildiradi»"
+    },
+    {
+      "q": "Takrorlanuvchanlik nima?",
+      "c": "Bir xil sharoitda olingan natijalarning yaqinligi",
+      "w": [
+        "Laboratoriya, operator, asbob yoki vaqt o'zgarganda natijalarning yaqinligi",
+        "Sertifikatlangan taqqoslash namunasi natijasiga yaqinligi",
+        "Kalibrlash grafigi qoldiqlarining tarqalishi"
+      ],
+      "x": "«Takrorlanuvchanlik bir xil sharoitda, ya'ni bir laboratoriyada, bir operator, bir asbob bilan qisqa vaqt ichida olingan natijalarning yaqinligi»"
+    },
+    {
+      "q": "Usul qachon ishonchli hisoblanadi?",
+      "c": "Ikkala sifat bir vaqtda yaxshi bo'lganda",
+      "w": [
+        "Natijalar haqiqiy qiymatdan bir yo'nalishda uzoq bo'lganda",
+        "O'rtacha to'g'ri, lekin tarqalish katta bo'lganda",
+        "Faqat takrorlanuvchanlik yuqori bo'lganda"
+      ],
+      "x": "«Ikkala sifat bir vaqtda yaxshi bo'lganda usul ishonchli hisoblanadi»"
+    },
+    {
+      "q": "Sezgirlik nima?",
+      "c": "Signal o'zgarishining konsentratsiya o'zgarishiga nisbati",
+      "w": [
+        "Bo'sh tajriba signalining shovqindan ajralishi",
+        "Qaytarilish foizining yuz foizdan farqi",
+        "Usul qabul qiladigan pastki va yuqori konsentratsiyalar oralig'i"
+      ],
+      "x": "«Sezgirlik signal o'zgarishining konsentratsiya o'zgarishiga nisbati, ya'ni kalibrlash grafigining og'ishi»"
+    },
+    {
+      "q": "Miqdoriy aniqlash chegarasi nima?",
+      "c": "Aniqlik va to'g'rilik bilan aniqlash mumkin bo'lgan eng kichik miqdor",
+      "w": [
+        "Moddaning mavjudligini bo'sh tajribadan ishonchli ajratish mumkin bo'lgan eng kichik miqdor",
+        "Bo'sh tajriba signalining tarqalishidan hisoblanadigan eng kichik miqdor",
+        "Natijalarning tarqalishini xarakterlaydigan eng kichik miqdor"
+      ],
+      "x": "«Miqdoriy aniqlash chegarasi esa qabul qilinadigan aniqlik va to'g'rilik bilan miqdoriy aniqlash mumkin bo'lgan eng kichik miqdor»"
+    },
+    {
+      "q": "Elektrokimyoda tanlovchanlik nima orqali ta'minlanadi?",
+      "c": "To'lqin potensiallari farqi orqali",
+      "w": [
+        "Cho'qqilarning ajralishi orqali",
+        "To'lqin uzunligi tanlovi orqali",
+        "Kalibrlash grafigi og'ishi orqali"
+      ],
+      "x": "«elektrokimyoda to'lqin potensiallari farqi, spektral usullarda to'lqin uzunligi tanlovi orqali ta'minlanadi»"
+    },
+    {
+      "q": "Ishlash diapazonining pastki chegarasi nima bilan belgilanadi?",
+      "c": "Miqdoriy aniqlash chegarasi",
+      "w": [
+        "Kalibrlash grafigi og'ishi",
+        "Ruxsat etilgan daraja",
+        "Bo'sh tajriba signali"
+      ],
+      "x": "«Pastki chegara miqdoriy aniqlash chegarasi bilan belgilanadi»"
+    },
+    {
+      "q": "Diapazondan yuqori konsentratsiyali namuna bilan nima qilinadi?",
+      "c": "Suyultirilib qayta tahlil qilinadi",
+      "w": [
+        "Niqoblanib qayta tahlil qilinadi",
+        "Tozalanib qayta tahlil qilinadi",
+        "Qo'shimcha kiritilib qayta tahlil qilinadi"
+      ],
+      "x": "«Diapazondan yuqori konsentratsiyali namuna suyultirilib qayta tahlil qilinadi»"
+    },
+    {
+      "q": "Usulning barqarorligi nimani ko'rsatadi?",
+      "c": "Tahlil sharoitidagi kichik o'zgarishlarga natijaning sezgirligini",
+      "w": [
+        "Natijalarning laboratoriyalar o'rtasida yaqinligini",
+        "Signalning konsentratsiyaga mutanosibligini",
+        "Moddaning mavjudligini ajratish qobiliyatini"
+      ],
+      "x": "«tahlil sharoitidagi kichik o'zgarishlarga, masalan harorat, pH, reaktiv hajmi yoki vaqtga, natijaning sezgirligini ko'rsatadi»"
+    },
+    {
+      "q": "Metrologik izchillik qanday ta'minlanadi?",
+      "c": "Hujjatlashtirilgan uzluksiz kalibrlash zanjiri orqali",
+      "w": [
+        "Takroriy o'lchashlar o'rtacha qiymati orqali",
+        "Tanlovchanlik va chiziqlilikni baholash orqali",
+        "Kalibrlash grafigi qoldiqlari tahlili orqali"
+      ],
+      "x": "«Laboratoriya natijalarini hujjatlashtirilgan uzluksiz kalibrlash zanjiri orqali tegishli taqqoslash asosiga bog'lab, metrologik izchillikni ta'minlashi kerak»"
+    },
+    {
+      "q": "Validatsiya rejasida avval qaysi xususiyatlar baholanadi?",
+      "c": "Tanlovchanlik va chiziqlilik",
+      "w": [
+        "Aniqlash chegarasi va yaqinlik",
+        "Yaqinlik va aniqlik",
+        "Barqarorlik va noaniqlik"
+      ],
+      "x": "«avval tanlovchanlik va chiziqlilik, so'ng aniqlash chegarasi, yaqinlik va aniqlik tekshiriladi»"
+    }
+  ]
+}

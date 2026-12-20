@@ -1,0 +1,512 @@
+{
+  "071": [
+    {
+      "q": "Mehnatni muhofaza qilish huquqiy tizimida qaysi uch hujjat asosiy qonun hujjatlari qatoriga kiradi?",
+      "c": "Konstitutsiya, Mehnat kodeksi va mehnatni muhofaza qilish to'g'risidagi qonun",
+      "w": [
+        "Konstitutsiya, Prezident farmonlari va vazirliklar hujjatlari hamda qonun",
+        "Mehnat kodeksi, hukumat qarorlari va Prezident farmonlari hamda qonun",
+        "Prezident farmonlari, hukumat qarorlari va vazirliklar hujjatlari qatori"
+      ],
+      "x": "«Asosiy qonun hujjatlari qatoriga Konstitutsiya, Mehnat kodeksi va mehnatni muhofaza qilish to'g'risidagi qonun kiradi»"
+    },
+    {
+      "q": "Mehnatni muhofaza qilish sohasida eng yuqori yuridik kuchga ega bo'lgan hujjat qaysi?",
+      "c": "Konstitutsiya hisoblanadi",
+      "w": [
+        "Mehnat kodeksi hisoblanadi",
+        "Prezident farmonlari hisoblanadi",
+        "Hukumat qarorlari hisoblanadi"
+      ],
+      "x": "«Konstitutsiya mehnatni muhofaza qilish sohasidagi asosiy hujjat hisoblanadi va eng yuqori yuridik kuchga ega»"
+    },
+    {
+      "q": "Mehnat kodeksida bevosita mehnat muhofazasiga bag'ishlangan nechta moddadan ortiq modda mavjud?",
+      "c": "30 dan ortiq modda",
+      "w": [
+        "18 dan ortiq modda",
+        "40 dan ortiq modda",
+        "2 dan ortiq modda"
+      ],
+      "x": "«Unda bevosita mehnat muhofazasiga bag'ishlangan 30 dan ortiq modda mavjud»"
+    },
+    {
+      "q": "Mehnat kodeksida tartibga solinadigan masalalarga qaysi biri kiradi?",
+      "c": "Baxtsiz hodisalarni hisobga olish va tekshirish",
+      "w": [
+        "Laboratoriyada ichki hujjatlarni yangilash tartibi",
+        "Xodimlarning reaktivlar bilan ishlash qoidalari",
+        "Ish joylarini attestatsiya qilish natijalari"
+      ],
+      "x": "«baxtsiz hodisalarni hisobga olish va tekshirish, mehnat muhofazasi holati ustidan nazorat olib borish kabi masalalar ham shu hujjatda yoritiladi»"
+    },
+    {
+      "q": "Qonunning xavfsizlik tamoyiliga ko'ra mehnat sharoitlari nimaga xavf solmasligi kerak?",
+      "c": "Xodimning hayoti va sog'lig'iga",
+      "w": [
+        "Xodimning ish joyi va xavfsiz sharoitiga",
+        "Xodimlarning ish vaqti va tanaffusiga",
+        "Ish beruvchining ichki hujjatlariga"
+      ],
+      "x": "«mehnat sharoitlari xodimning hayoti va sog'lig'iga xavf solmasligi kerak»"
+    },
+    {
+      "q": "Quyi hujjatlar asosiy qonun hujjatiga nisbatan qanday bo'lishi kerak?",
+      "c": "Zid bo'lishi mumkin emas",
+      "w": [
+        "Yuqori yuridik kuchga ega bo'ladi",
+        "Konstitutsiya tamoyillarini o'rnatadi",
+        "Rahbar qarori bilan o'zgartiriladi"
+      ],
+      "x": "«Quyi hujjat asosiy qonun hujjatiga zid bo'lishi mumkin emas»"
+    },
+    {
+      "q": "Ish vaqti haftasiga necha soatdan oshmasligi kerak?",
+      "c": "Haftasiga 40 soatdan",
+      "w": [
+        "Haftasiga 30 soatdan",
+        "Haftasiga 18 soatdan",
+        "Haftasiga 2 soatdan"
+      ],
+      "x": "«Ish vaqti haftasiga 40 soatdan oshmasligi»"
+    },
+    {
+      "q": "Xodim ish joyida takroriy bilimlarni tekshirishdan qanday muddatda o'tadi?",
+      "c": "Kamida olti oyda bir marta",
+      "w": [
+        "Kamida yilda bir marta ish joyida",
+        "Smenada bir marta",
+        "Haftasiga bir marta"
+      ],
+      "x": "«Xodim kamida olti oyda bir marta»"
+    },
+    {
+      "q": "Xodim davriy tibbiy ko'rikdan qanday muddatda o'tadi?",
+      "c": "Yilda kamida bir marta",
+      "w": [
+        "Olti oyda kamida bir marta",
+        "Smenada kamida bir marta",
+        "Haftasiga kamida bir marta"
+      ],
+      "x": "«yilda kamida bir marta davriy tibbiy ko'rikdan o'tadi»"
+    },
+    {
+      "q": "Himoya vositasi berilmagan xodim haqida qaysi gap to'g'ri?",
+      "c": "Ishni bajarishga majbur emas",
+      "w": [
+        "Ishni bajarishga ish beruvchi oldida majbur",
+        "Reaktivlar bilan ishlashni to'xtatishi shart",
+        "Tibbiy ko'rikdan keyin ishni bajarishi shart"
+      ],
+      "x": "«Himoya vositasi berilmagan xodim ishni bajarishga majbur emas»"
+    }
+  ],
+  "072": [
+    {
+      "q": "Mehnatni muhofaza qilish to'g'risidagi hujjatlar qaysi ikki guruhga bo'linadi?",
+      "c": "Asosiy qonun hujjatlari va ularni amalga oshiruvchi me'yoriy-huquqiy hujjatlar",
+      "w": [
+        "Sanitariya qoidalari va normalari hamda ichki intizom qoidalari hujjatlari",
+        "Davlat nazorati hujjatlari va ijtimoiy nazoratni amalga oshiruvchi hujjatlar",
+        "Xalqaro hujjatlar hamda tarmoq va hududiy hujjatlar majmuasi tizimi"
+      ],
+      "x": "«Mehnatni muhofaza qilish to'g'risidagi hujjatlar ikki guruhga bo'linadi: asosiy qonun hujjatlari va ularni amalga oshiruvchi me'yoriy-huquqiy hujjatlar»"
+    },
+    {
+      "q": "Mehnat kodeksi qaysi yilda qabul qilingan?",
+      "c": "1995-yilda qabul qilingan",
+      "w": [
+        "1993-yilda qabul qilingan",
+        "2006-yilda qabul qilingan",
+        "2009-yilda qabul qilingan"
+      ],
+      "x": "«1995-yilda qabul qilingan Mehnat kodeksi»"
+    },
+    {
+      "q": "Ishlab chiqarish omillarining ruxsat etilgan darajalari qaysi hujjatlar orqali o'rnatiladi?",
+      "c": "Sanitariya qoidalari va normalari orqali",
+      "w": [
+        "Mehnat kodeksi moddalari va qonun orqali",
+        "Ichki intizom qoidalari orqali",
+        "Prezident farmonlari orqali"
+      ],
+      "x": "«Ishlab chiqarish omillarining ruxsat etilgan darajalari sanitariya qoidalari va normalari orqali o'rnatiladi»"
+    },
+    {
+      "q": "Quyi hujjatlar yuqori hujjatlarga nisbatan qanday bo'lishi kerak?",
+      "c": "Yuqori hujjatlarga zid kelmasligi kerak",
+      "w": [
+        "Yuqori hujjatlarni to'ldirib o'zgartirishi kerak",
+        "Yuridik kuchi bo'yicha ularga teng bo'lishi kerak",
+        "Laboratoriya talabiga qarab tanlanishi kerak"
+      ],
+      "x": "«Quyi hujjatlar yuqori hujjatlarga zid kelmasligi kerak»"
+    },
+    {
+      "q": "Ishlab chiqarish xonalari mikroiqlimining sanitariya normalari nimalarni beradi?",
+      "c": "Optimal va ruxsat etilgan haroratni, nisbiy namlikni va havo harakati tezligini",
+      "w": [
+        "Shovqin, tebranish va elektromagnit maydonlarning ruxsat etilgan darajasini",
+        "Ish joylarining yoritilganligi va kontrast darajasini hamda yoritilganlik tizimini",
+        "Avariya va evakuatsiya yoritilishining ruxsat etilgan darajasini hamda lyuks miqdorini"
+      ],
+      "x": "«optimal va ruxsat etilgan haroratni, nisbiy namlikni va havo harakati tezligini ish toifasi hamda yil davriga qarab beradi»"
+    },
+    {
+      "q": "Rejadan tashqari bilim berish qaysi holatda o'tkaziladi?",
+      "c": "Jarayon yoki uskuna o'zgarganda",
+      "w": [
+        "Xodim ishga qabul qilinganda",
+        "Kamida olti oyda bir marta",
+        "Bir martalik ishlarni bajarishda"
+      ],
+      "x": "«jarayon yoki uskuna o'zgarganda o'tkaziladi»"
+    },
+    {
+      "q": "Ish joylarini attestatsiya qilishning birinchi bosqichida nima bajariladi?",
+      "c": "Ish joylari ro'yxati tuziladi, xavfli va zararli omillar aniqlanadi",
+      "w": [
+        "Mehnat sharoitlari sinflarga ajratiladi, imtiyozlar belgilanadi",
+        "Ishlab chiqarish muhiti omillari o'lchanadi va baholanadi",
+        "Natijalar jurnalda saqlanadi, chetlanishlar bartaraf etiladi"
+      ],
+      "x": "«Birinchi bosqichda ish joylari ro'yxati tuziladi, xavfli va zararli omillar aniqlanadi»"
+    },
+    {
+      "q": "Avariya sharoitida xavfsizlik yoritilishi ishchi yoritilganlikning necha foizini ta'minlashi kerak?",
+      "c": "Ishchi yoritilganlikning 5 foizini",
+      "w": [
+        "Ishchi yoritilganlikning 0,5 foizini",
+        "Ishchi yoritilganlikning 0,2 foizini",
+        "Ishchi yoritilganlikning 30 foizini"
+      ],
+      "x": "«xavfsizlik yoritilishi ishchi yoritilganlikning 5 foizini»"
+    },
+    {
+      "q": "Evakuatsiya yoritilishi xonalarda qancha lyuksni ta'minlashi kerak?",
+      "c": "0,5 lyuks",
+      "w": [
+        "0,2 lyuks",
+        "5 lyuks",
+        "40 lyuks"
+      ],
+      "x": "«evakuatsiya yoritilishi esa xonalarda 0,5 lyuks, ochiq hududlarda 0,2 lyuksni ta'minlashi kerak»"
+    },
+    {
+      "q": "Yoritilganlik tizimi (umumiy yoki kombinatsiyalashgan) tanlanganda nimalar hisobga olinadi?",
+      "c": "Aniqlik razryadi, fon rangi va ob'ekt bilan fon o'rtasidagi kontrast",
+      "w": [
+        "Mikroiqlim harorati, namlik va havo harakati tezligi hamda ish toifasi",
+        "Ish joylari ro'yxati, komissiya tarkibi va dastlabki materiallar yig'ilishi",
+        "Xavfli omil manbasi, uning ta'siri va profilaktika choralari tizimi"
+      ],
+      "x": "«Ish bajarilishining aniqlik razryadi, fon rangi va ob'ekt bilan fon o'rtasidagi kontrast hisobga olinib»"
+    }
+  ],
+  "073": [
+    {
+      "q": "Mehnatni muhofaza qilish tizimi qaysi o'zaro bog'liq usullarga tayanadi?",
+      "c": "Tashkiliy, texnik, sanitariya-gigiyena, huquqiy, iqtisodiy va ijtimoiy",
+      "w": [
+        "Tashkiliy, texnik, shaxsiy himoya, huquqiy, nazorat va ijtimoiy",
+        "Texnik, sanitariya-gigiyena, davolash-profilaktika, nazorat, iqtisodiy va ijtimoiy",
+        "Tashkiliy, huquqiy, iqtisodiy, ijtimoiy, shaxsiy himoya va nazorat"
+      ],
+      "x": "«Bu tizim bir necha o'zaro bog'liq usullarga tayanadi: tashkiliy, texnik, sanitariya-gigiyena, huquqiy, iqtisodiy va ijtimoiy»"
+    },
+    {
+      "q": "Laboratoriyada texnik usullar nimalarda namoyon bo'ladi?",
+      "c": "Mo'rili shkaflar, mahalliy so'rg'ichlar va elektr jihozlarini yerga ulash",
+      "w": [
+        "Plakatlar, ogohlantiruvchi belgilar va mehnat muhofazasi burchaklari tashkil qilish",
+        "Qisqartirilgan ish kuni, qo'shimcha ish haqi va ta'tillar berish",
+        "Dastlabki va davriy tibbiy ko'riklar hamda sanatoriy davolanishi"
+      ],
+      "x": "«Laboratoriyada texnik usullar mo'rili shkaflar, mahalliy so'rg'ichlar, elektr jihozlarini yerga ulash, issiq sirtlarni izolyatsiyalash va xavfli jihozlarga to'siq o'rnatishda namoyon bo'ladi»"
+    },
+    {
+      "q": "Qaysi chora-tadbirlar tashkiliy usullarga kiradi?",
+      "c": "Texnika xavfsizligi bo'yicha plakatlar tayyorlash va xavf haqida ogohlantiruvchi belgilar o'rnatish",
+      "w": [
+        "To'siqlar, qo'riqlovchi moslamalar va signalizatsiya o'rnatish hamda masofadan boshqarish",
+        "Zararli sharoitda ishlaganlik uchun kompensatsiya to'lovlariga pul mablag'lari sarflash",
+        "Ventilyatsiya, isitish va yoritish hamda sanitariya-maishiy xonalar bilan ta'minlash va shaxsiy gigiena"
+      ],
+      "x": "«texnika xavfsizligi bo'yicha plakatlar tayyorlash, xavf haqida ogohlantiruvchi belgilar o'rnatish»"
+    },
+    {
+      "q": "Sanitariya-gigiyena usullari qanday vositalar bilan ta'minlanadi?",
+      "c": "Ventilyatsiya, isitish, yoritish, shaxsiy gigiena va sanitariya-maishiy xonalar",
+      "w": [
+        "Qisqartirilgan ish kuni, qo'shimcha ish haqi, ta'tillar va erta nafaqaga chiqish",
+        "Kompensatsiya to'lovlari, sanatoriy-kurort davolanishi, sut va oziq-ovqat",
+        "Xalat, rezina fartuk, qo'lqop va boshqa shaxsiy himoya vositalari"
+      ],
+      "x": "«Ular ventilyatsiya, isitish, yoritish, shaxsiy gigiena va sanitariya-maishiy xonalar bilan ta'minlanadi»"
+    },
+    {
+      "q": "Mehnat sharoiti normal sharoitdan farq qiluvchi ro'yxatga kiritilganlarga qanday imtiyozlar beriladi?",
+      "c": "Qisqartirilgan ish kuni, qo'shimcha ish haqi va ta'tillar",
+      "w": [
+        "Xalat, rezina fartuk va qo'lqop muddat bilan berilishi",
+        "Plakatlar, ogohlantiruvchi belgilar va xavfsizlik burchaklari",
+        "Ventilyatsiya, isitish va yoritish tizimlari bilan ta'minlash"
+      ],
+      "x": "«qisqartirilgan ish kuni, qo'shimcha ish haqi va ta'tillar, erta nafaqaga chiqish, sanatoriylarda bepul davolanish huquqi kabi imtiyozlar beriladi»"
+    },
+    {
+      "q": "Mehnat muhofazasining iqtisodiy usullari nimani nazarda tutadi?",
+      "c": "Zararli va og'ir sharoitda ishlaganlik uchun kompensatsiya to'lovlariga pul mablag'lari sarflash",
+      "w": [
+        "Sanatoriy-kurort davolanishi va sut bilan ta'minlash xarajatlariga pul mablag'lari sarflash",
+        "Qisqartirilgan ish kuni va qo'shimcha ta'tillar uchun huquqiy asoslarni ishlab chiqish",
+        "Xavfli zonalarda ishlashni taqiqlovchi yozuvlar yozish va plakatlar tayyorlash tadbirlari"
+      ],
+      "x": "«zararli va og'ir sharoitda ishlaganlik uchun kompensatsiya to'lovlariga pul mablag'lari sarflanishini nazarda tutadi»"
+    },
+    {
+      "q": "Xavfsizlikni ta'minlashda birinchi navbatda nima qilinadi?",
+      "c": "Xavf manbaini yo'q qilishga yoki almashtirishga harakat qilinadi",
+      "w": [
+        "Texnik himoya vositalari o'rnatilib, so'ng tashkiliy tadbirlar o'tkaziladi",
+        "Shaxsiy himoya vositalari berilib, so'ng xavf manbasi tekshiriladi",
+        "Tashkiliy tadbirlar o'tkazilib, so'ng davlat nazorati yo'lga qo'yiladi"
+      ],
+      "x": "«birinchi navbatda xavf manbaini yo'q qilishga yoki almashtirishga harakat qilinadi»"
+    },
+    {
+      "q": "Usullar ketma-ketligida qaysi vositalar oxirgi bosqichda qo'llanadi?",
+      "c": "Shaxsiy himoya vositalari",
+      "w": [
+        "Texnik himoya vositalari",
+        "Tashkiliy tadbirlar vositalari",
+        "Xavf manbasini almashtirish vositalari"
+      ],
+      "x": "«oxirgi bosqichda shaxsiy himoya vositalari qo'llanadi»"
+    },
+    {
+      "q": "Xalqaro tajriba tamoyillaridan biri qaysi?",
+      "c": "Xodimlar xavfsizlik tadbirlarini ishlab chiqish va nazorat qilishda ishtirok etadi",
+      "w": [
+        "Ish beruvchilar xavfsizlik tadbirlarini qonunchilikdan tashqarida ishlab chiqadi",
+        "Xodimlar baxtsiz hodisalarni hisobga olish va tekshirishda ishtirok etmaydi",
+        "Inson xavfli ta'sirdan himoya qilinadigan ob'ekt sifatida ajratilmaydi"
+      ],
+      "x": "«xodimlar xavfsizlik tadbirlarini ishlab chiqish va nazorat qilishda ishtirok etadi»"
+    },
+    {
+      "q": "Mehnat muhofazasi usullarining samaradorligi nimalar bo'yicha baholanadi?",
+      "c": "Baxtsiz hodisalar va kasbiy kasalliklar soni, o'lchov natijalari va tekshiruvlar bo'yicha",
+      "w": [
+        "Himoya vositalari soni, plakatlar, ogohlantiruvchi belgilar va xavfsizlik burchaklari bo'yicha",
+        "Ish vaqti, tanaffuslar va ta'tillar soni hamda imtiyozlar bo'yicha",
+        "Reaktivlar saqlanishi, ventilyatsiya va mikroiqlim parametrlari bo'yicha"
+      ],
+      "x": "«Mehnat muhofazasi usullarining samaradorligi baxtsiz hodisalar va kasbiy kasalliklar soni, o'lchov natijalari va tekshiruvlar bo'yicha baholanadi»"
+    }
+  ],
+  "074": [
+    {
+      "q": "Korxonada mehnat muhofazasi kabineti qanday markaz bo'lib xizmat qiladi?",
+      "c": "O'quv-uslubiy markaz",
+      "w": [
+        "Davlat nazorati markazi",
+        "Tibbiy ko'rik markazi",
+        "Attestatsiya komissiyasi markazi"
+      ],
+      "x": "«o'quv-uslubiy markazi bo'lib xizmat qiladi»"
+    },
+    {
+      "q": "Mehnat muhofazasi kabinetiga kim bevosita rahbarlik qiladi?",
+      "c": "Mehnat muhofazasi bo'yicha bosh muhandis",
+      "w": [
+        "Mehnat muhofazasi xizmati mutaxassisi",
+        "Komissiya tarkibidagi rahbar xodim",
+        "Tayinlangan mas'ul shaxs"
+      ],
+      "x": "«Kabinetga mehnat muhofazasi bo'yicha bosh muhandis bevosita rahbarlik qiladi»"
+    },
+    {
+      "q": "Takroriy bilim berish qanday muddatda o'tkaziladi?",
+      "c": "Kamida olti oyda bir marta",
+      "w": [
+        "Kamida yilda bir marta o'tkaziladi",
+        "Ishga qabul qilinganda",
+        "Kamida 2 oyda bir marta"
+      ],
+      "x": "«kamida olti oyda bir marta»"
+    },
+    {
+      "q": "Rejadan tashqari bilim berish qaysi holatlarda o'tkaziladi?",
+      "c": "Jarayon yoki uskuna o'zgarganda, jiddiy buzilishdan keyin yoki 2 oydan ortiq tanaffusdan so'ng",
+      "w": [
+        "Xodim ishga qabul qilinganda, kamida yilda bir marta yoki tibbiy ko'rikdan keyin",
+        "Bir martalik, o'z vazifasiga kirmaydigan ishlarni bajarishda yoki attestatsiyadan keyin",
+        "Rahbar xodim almashganda, komissiya tuzilganda yoki hisobot taqdim etilganda"
+      ],
+      "x": "«jarayon yoki uskuna o'zgarganda, jiddiy buzilishdan keyin yoki 2 oydan ortiq tanaffusdan so'ng o'tkaziladi»"
+    },
+    {
+      "q": "Bilimlar sinovidan o'tmagan shaxsga nima qilinadi?",
+      "c": "Mustaqil ishlashga yo'l qo'yilmaydi",
+      "w": [
+        "Ish joyida amaliyot taqiqlanadi",
+        "Davriy tibbiy ko'rikdan o'tkaziladi",
+        "Tekshiruv natijalari jurnalda yoziladi"
+      ],
+      "x": "«Bilimlar sinovidan o'tmagan shaxsga mustaqil ishlashga yo'l qo'yilmaydi»"
+    },
+    {
+      "q": "Ish joylarini attestatsiya qilishning ikkinchi bosqichida nima bajariladi?",
+      "c": "Ishlab chiqarish muhitining omillari o'lchanadi va baholanadi",
+      "w": [
+        "Barcha ish joylari ro'yxati tuziladi va komissiya shakllantiriladi",
+        "Xodimlar tibbiy ko'rikdan o'tkaziladi va natijalar ro'yxatga olinadi",
+        "Plakatlar tayyorlanadi va xavfsizlik burchaklari tashkil etiladi"
+      ],
+      "x": "«Ikkinchi bosqichda ishlab chiqarish muhitining omillari o'lchanadi va baholanadi»"
+    },
+    {
+      "q": "Reja bajarilishi bo'yicha hisobotda nimalar tahlil qilinadi?",
+      "c": "Baxtsiz hodisalar soni, kasbiy kasalliklar, o'tkazilgan tadbirlar va aniqlangan kamchiliklar",
+      "w": [
+        "Himoya vositalari narxi, ventilyatsiya ishi, jihozlar soni, o'quv dasturlari hamda ishchi o'rinlar soni",
+        "Komissiya tarkibi, ish joylari ro'yxati, imtiyozlar va tibbiy xulosalar tahlili",
+        "Reja muddatlari, mas'ul shaxslar, ajratilgan mablag' va tayinlash buyruqlari"
+      ],
+      "x": "«unda baxtsiz hodisalar soni, kasbiy kasalliklar, o'tkazilgan tadbirlar va aniqlangan kamchiliklar tahlil qilinadi»"
+    },
+    {
+      "q": "Yillik rejada qaysi tadbirlarning muddatlari rejalashtiriladi?",
+      "c": "Tibbiy ko'riklar, attestatsiya, jihozlarni tekshirish va xodimlarni o'qitish",
+      "w": [
+        "Hisobotlar, dalolatnomalar, komissiya qarorlari va jurnallarni saqlash",
+        "Plakatlar, belgilar, ko'rgazmali vositalar va xavfsizlik burchaklarini yangilash",
+        "Reaktivlar saqlash, ventilyatsiya va mo'rili shkaflar ishini tekshirish"
+      ],
+      "x": "«tibbiy ko'riklar, ish joylarini attestatsiya qilish, jihozlarni tekshirish va xodimlarni o'qitish muddatlari»"
+    },
+    {
+      "q": "Bilimlarni sinash uchun tuziladigan komissiya tarkibiga kimlar kiritiladi?",
+      "c": "Rahbar, mutaxassislar va xodimlar vakillari",
+      "w": [
+        "Rahbar, bosh muhandis va davlat nazorati organlari",
+        "Mas'ul shaxs, ish beruvchi va mehnat inspeksiyasi",
+        "Bosh muhandis, mutaxassislar va ijtimoiy nazorat vakillari"
+      ],
+      "x": "«Komissiya tarkibiga rahbar, mutaxassislar va xodimlar vakillari kiritiladi»"
+    },
+    {
+      "q": "Uslubiy materiallar qayerda saqlanadi?",
+      "c": "Mehnat muhofazasi kabinetida saqlanadi",
+      "w": [
+        "Rahbariyat hisobotida saqlanadi",
+        "Tibbiy ko'riklar ro'yxatida saqlanadi",
+        "Komissiya jurnalida saqlanadi"
+      ],
+      "x": "«Uslubiy materiallar mehnat muhofazasi kabinetida saqlanadi»"
+    }
+  ],
+  "075": [
+    {
+      "q": "Irritant gazlar qanday moddalar hisoblanadi?",
+      "c": "Shilliq pardalarga ta'sir qilib, yallig'lanish, kuyish va shish hosil qiladigan moddalar",
+      "w": [
+        "Hid sezgisini falaj qilib, markaziy nerv tizimiga ta'sir qiladigan va nafas to'xtatadigan moddalar",
+        "Teri orqali to'planib, chuqur o'pka to'qimasini falaj qiladigan moddalar",
+        "Suvda eruvchan bo'lib, ichimlik suvini zararsizlantiradigan moddalar"
+      ],
+      "x": "«Irritant gazlar organizm shilliq pardalariga ta'sir qilib, yallig'lanish, kuyish va shish hosil qiladigan moddalar»"
+    },
+    {
+      "q": "Suvda yaxshi eruvchan gazlar asosan qaysi qismni zararlaydi?",
+      "c": "Asosan yuqori nafas yo'llarini",
+      "w": [
+        "O'pkaning chuqur qismlarini",
+        "Alveolalar va chuqur o'pka to'qimasini",
+        "Markaziy nerv tizimini"
+      ],
+      "x": "«Suvda yaxshi eruvchan gazlar (ammiak, vodorod xlorid) asosan yuqori nafas yo'llarini»"
+    },
+    {
+      "q": "Qaysi gazlar kam eruvchan bo'lib, o'pkaning chuqur qismlarini shikastlaydi?",
+      "c": "Fosgen va azot oksidlari",
+      "w": [
+        "Ammiak va vodorod xlorid",
+        "Xlor va ammiak",
+        "Vodorod sulfid va formaldegid"
+      ],
+      "x": "«kam eruvchan gazlar (fosgen, azot oksidlari) esa o'pkaning chuqur qismlarini shikastlaydi»"
+    },
+    {
+      "q": "Juda yuqori konsentratsiyada bir zumda o'limga qanday holatlar olib kelishi mumkin?",
+      "c": "Tovush paychalarining reflektor spazmi, bronxospazm va nafasning refleks to'xtashi",
+      "w": [
+        "O'pka shishi, ko'karish va ko'ngil aynishining kechikib rivojlanishi",
+        "Ko'z achishishi, yoshlanish, yo'tal, ko'krakda og'irlik va nafas qisishi paydo bo'lishi",
+        "Hid sezgisining falaji, yallig'lanish va shish hosil bo'lishi"
+      ],
+      "x": "«tovush paychalarining reflektor spazmi (laringospazm), bronxospazm va nafasning refleks to'xtashi yuz beradi»"
+    },
+    {
+      "q": "Xlor qanday gaz?",
+      "c": "O'tkir hidli, sarg'ish-yashil gaz",
+      "w": [
+        "Chirigan tuxum hidli zaharli gaz",
+        "Suvda yaxshi eruvchan, o'tkir hidli gaz",
+        "Kam eruvchan, chuqur o'pka shikastlanishiga olib keladigan gaz"
+      ],
+      "x": "«Xlor o'tkir hidli, sarg'ish-yashil gaz bo'lib, shilliq pardalarni kuchli bezovta qiladi»"
+    },
+    {
+      "q": "Qaysi gaz chirigan tuxum hidli bo'lib, yuqori konsentratsiyada hid sezgisini falaj qiladi?",
+      "c": "Vodorod sulfid",
+      "w": [
+        "Vodorod xlorid",
+        "Oltingugurt dioksidi",
+        "Azot oksidlari"
+      ],
+      "x": "«Vodorod sulfid chirigan tuxum hidli, zaharli gaz bo'lib, yuqori konsentratsiyada hid sezgisini falaj qiladi»"
+    },
+    {
+      "q": "Formaldegidning atmosfera havosida bir martalik ruxsat etilgan miqdori qancha?",
+      "c": "Bir martalik miqdor 0,035 mg/m3",
+      "w": [
+        "Bir martalik miqdor 0,01 mg/m3",
+        "Bir martalik miqdor 0,003 mg/m3",
+        "Bir martalik miqdor 0,5 mg/m3"
+      ],
+      "x": "«atmosfera havosida uning bir martalik ruxsat etilgan miqdori 0,035 mg/m3, sutkalik 0,01, yillik 0,003 mg/m3 bo'lib»"
+    },
+    {
+      "q": "Vodorod xlorid va oltingugurt dioksidi shilliq pardalarda qanday modda hosil qilib kuyishga olib keladi?",
+      "c": "Kislota hosil qiladi",
+      "w": [
+        "Ishqor hosil qiladi",
+        "Spirt hosil qiladi",
+        "Formalin hosil qiladi"
+      ],
+      "x": "«Vodorod xlorid va oltingugurt dioksidi nam shilliq pardalarda kislota hosil qilib, kuyishga olib keladi»"
+    },
+    {
+      "q": "Fosgen va azot oksidlari bilan zaharlanishda o'pka shishi qachon rivojlanadi?",
+      "c": "Bir necha soatdan keyin",
+      "w": [
+        "Bir necha daqiqadan keyin",
+        "Bir necha soniyadan keyin",
+        "Bir necha nafasdan keyin"
+      ],
+      "x": "«o'pka shishi esa bir necha soatdan keyin rivojlanadi»"
+    },
+    {
+      "q": "Bezovta qiluvchi gazdan zaharlangan kishiga birinchi navbatda nima qilinadi?",
+      "c": "Zaharlangan kishi darhol toza havoga olib chiqiladi",
+      "w": [
+        "Zaharlangan kishi darhol mo'rili shkaf yoniga olib kelinadi",
+        "Zaharlangan kishi darhol yopiq xonada tinch holatda saqlanadi",
+        "Zaharlangan kishi darhol tibbiy kuzatuvdan chiqariladi"
+      ],
+      "x": "«Zaharlangan kishi darhol toza havoga olib chiqiladi»"
+    }
+  ]
+}

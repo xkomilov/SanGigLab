@@ -1,0 +1,552 @@
+{
+  "136": [
+    {
+      "q": "Fizik-kimyoviy usullar klassik kimyoviy usullardan qaysi xususiyatlari bilan farq qiladi?",
+      "c": "sezgirligi, tezligi va namunani kam sarflashi",
+      "w": [
+        "mutlaq hisoblanishi va kalibrlashsiz ishlatilishi",
+        "namunani ko'p sarflashi va past tezligi",
+        "gravimetrik va titrimetrik usullarga asoslanishi"
+      ],
+      "x": "«Ular klassik kimyoviy (gravimetrik, titrimetrik) usullardan sezgirligi, tezligi va namunani kam sarflashi bilan farq qiladi»"
+    },
+    {
+      "q": "Amaliyotda fizik-kimyoviy usullar ko'proq qaysi tasnif bo'yicha guruhlanadi?",
+      "c": "o'lchanadigan xossa turi bo'yicha",
+      "w": [
+        "aniqlash maqsadiga qarab sifat va miqdoriy",
+        "ob'ektga qarab yalpi va elementli",
+        "sezgirlikka ko'ra makro, mikro va iz tahlil"
+      ],
+      "x": "«Amaliyotda birinchi tasnif (xossa turi bo'yicha) ko'proq ishlatiladi»"
+    },
+    {
+      "q": "Sanitariya laboratoriyalarida qaysi usullar eng keng tarqalgan?",
+      "c": "fotometrik usullar",
+      "w": [
+        "xromatografik usullar",
+        "termik usullar",
+        "radiometrik usullar"
+      ],
+      "x": "«Sanitariya laboratoriyalarida fotometrik usullar eng keng tarqalgan»"
+    },
+    {
+      "q": "Inversion voltamperometriya qaysi metallarni bir vaqtda aniqlaydi?",
+      "c": "qo'rg'oshin, kadmiy, mis va ruxni",
+      "w": [
+        "alyuminiy, nitratlar, ftorid va ammiakni",
+        "xloridlar, kumush nitrat va formaldegidni",
+        "pestitsidlar, polimerlar va organik birikmalarni"
+      ],
+      "x": "«Inversion voltamperometriya qo'rg'oshin, kadmiy, mis va ruxni bir vaqtda aniqlaydi»"
+    },
+    {
+      "q": "Xromatografiya qanday usul hisoblanadi?",
+      "c": "aralashma komponentlarini taqsimlanish farqi bo'yicha ajratish usuli",
+      "w": [
+        "nurlanishning moddadan o'tishi, yutilishi yoki sochilishini o'lchash usuli",
+        "eritmaning elektr xossalarini o'lchash usuli",
+        "qizdirilganda massa va issiqlik o'zgarishlarini o'rganish usuli"
+      ],
+      "x": "«Xromatografiya – aralashma komponentlarini harakatchan va harakatsiz faza o'rtasida taqsimlanish farqi bo'yicha ajratish usuli»"
+    },
+    {
+      "q": "Massa-spektrometriya moddani qaysi ko'rsatkich bo'yicha aniqlaydi?",
+      "c": "massa-zaryad nisbati bo'yicha",
+      "w": [
+        "signal balandligi yoki maydoni bo'yicha",
+        "chiziq yoki cho'qqi joylashuvi bo'yicha",
+        "aniqlash chegarasi va tezligi bo'yicha"
+      ],
+      "x": "«Massa-spektrometriya moddani massa-zaryad nisbati bo'yicha aniqlaydi»"
+    },
+    {
+      "q": "Birlashtirilgan (gibrid) usullar nimani beradi?",
+      "c": "eng yuqori sezgirlik va tanlovchanlikni",
+      "w": [
+        "kristall tuzilishini va nurlanish faolligini",
+        "namunani ko'p sarflash va past tezlikni",
+        "kalibrlashsiz mutlaq natijani va yuqori chegarani"
+      ],
+      "x": "«Birlashtirilgan (gibrid) usullar – GC-MS, LC-MS/MS, ICP-MS – eng yuqori sezgirlik va tanlovchanlikni beradi»"
+    },
+    {
+      "q": "Rentgen difraksiyasi nimani aniqlaydi?",
+      "c": "kristall tuzilishini",
+      "w": [
+        "nurlanish faolligini",
+        "moddaning massa o'zgarishini",
+        "ionlar konsentratsiyasini"
+      ],
+      "x": "«Rentgen difraksiyasi kristall tuzilishini aniqlaydi»"
+    },
+    {
+      "q": "Fizik-kimyoviy usullardan farqli ravishda klassik usullar qanday hisoblanadi?",
+      "c": "mutlaq (kalibrlashsiz) usullar",
+      "w": [
+        "nisbiy, standart eritmalarni talab qiladigan usullar",
+        "avtomatlashtirishga qulay va sezgirroq usullar",
+        "signal-konsentratsiya grafigi quriladigan usullar"
+      ],
+      "x": "«klassik usullar esa mutlaq (kalibrlashsiz) hisoblanadi»"
+    },
+    {
+      "q": "Usulning aniqlash chegarasi qanday bo'lishi kerak?",
+      "c": "ruxsat etilgan konsentratsiyadan past",
+      "w": [
+        "ruxsat etilgan konsentratsiyadan yuqori",
+        "signal balandligidan yuqori",
+        "nazorat namunalaridan past"
+      ],
+      "x": "«Usulning aniqlash chegarasi ruxsat etilgan konsentratsiyadan past bo'lishi kerak»"
+    },
+    {
+      "q": "Xatolarni kamaytirish uchun nimalar ishlatiladi?",
+      "c": "bo'sh sinovlar, takroriy o'lchovlar va nazorat namunalari",
+      "w": [
+        "standart eritmalar qatori, signal-konsentratsiya grafigi va jihozlar",
+        "ionometrlar, spektrofotometrlar va xromatograflar",
+        "titrimetrik usullar, gravimetriya va qiyoslash vositalari"
+      ],
+      "x": "«Xatolarni kamaytirish uchun bo'sh sinovlar, takroriy o'lchovlar va nazorat namunalari ishlatiladi»"
+    }
+  ],
+  "137": [
+    {
+      "q": "Baxtsiz hodisada birinchi qadam nima?",
+      "c": "zarar yetkazuvchi omil ta'sirini to'xtatish va jabrlanuvchini xavfli joydan olib chiqish",
+      "w": [
+        "jabrlanuvchining ongi, nafasi va yurak urishini baholash",
+        "hodisa haqida yozma dalolatnoma tuzish va sababni aniqlash hamda xabar berish",
+        "zararlangan kiyimni yechib, steril bog'lam qo'yish va jabrlanuvchini shifokorga yuborish"
+      ],
+      "x": "«Baxtsiz hodisada birinchi qadam – zarar yetkazuvchi omil ta'sirini to'xtatish va jabrlanuvchini xavfli joydan olib chiqish»"
+    },
+    {
+      "q": "Teriga kislota yoki ishqor tushganda dastlabki asosiy chora nima?",
+      "c": "zararlangan joyni oqar suv bilan yuvish",
+      "w": [
+        "kislotani kuchsiz ishqor bilan zararsizlantirish",
+        "zararlangan joyga steril bog'lam qo'yish",
+        "jabrlanuvchini darhol shifokorga yuborish"
+      ],
+      "x": "«Teriga kislota yoki ishqor tushganda zudlik bilan zararlangan joy oqar suv bilan kamida 15–20 daqiqa yuviladi»"
+    },
+    {
+      "q": "Ko'zga kimyoviy modda tushganda qaysi harakat vaqtni yo'qotadi va zararni oshiradi?",
+      "c": "ko'zni ishqalash yoki neytrallovchi eritma qidirish",
+      "w": [
+        "ko'zni oqar suv yoki ko'z yuvish moslamasi bilan yuvish",
+        "kontakt linzalari bo'lsa, yuvish vaqtida chiqariladi",
+        "qovoqlarni ochiq ushlab, kamida 15 daqiqa yuvish"
+      ],
+      "x": "«Ko'zni ishqalash yoki neytrallovchi eritma qidirish vaqtni yo'qotadi va zararni oshiradi»"
+    },
+    {
+      "q": "Formaldegid teriga tushganda teriga qaysi eritma bilan ishlov beriladi?",
+      "c": "5 % li nashatir spirti eritmasi",
+      "w": [
+        "kuchsiz limon kislotasi eritmasi",
+        "kuchsiz soda eritmasi",
+        "borat kislota eritmasi"
+      ],
+      "x": "«teriga tushganda joy darhol suv bilan yuviladi, formaldegid tushganda esa teriga 5 % li nashatir spirti eritmasi bilan ishlov berilishi»"
+    },
+    {
+      "q": "Nafas yo'llari orqali zaharlanishda jabrlanuvchi dastlab nima qilinadi?",
+      "c": "darhol toza havoga olib chiqiladi",
+      "w": [
+        "ko'p miqdorda suv berilib, qusish chaqiriladi",
+        "kuygan joy sovuq oqar suv bilan sovitiladi",
+        "elektr manbai o'chiriladi"
+      ],
+      "x": "«Gaz, bug' yoki changdan zaharlanishda jabrlanuvchi darhol toza havoga olib chiqiladi»"
+    },
+    {
+      "q": "Qaysi moddalar yutilganda qusdirilmaydi?",
+      "c": "kislota, ishqor va neft mahsulotlari",
+      "w": [
+        "simob, kislotali bug'lar va uchuvchi erituvchilar",
+        "yog', moy va krem",
+        "faol ko'mir, soda va nashatir spirti"
+      ],
+      "x": "«kislota, ishqor va neft mahsulotlari yutilganda qusdirilmaydi»"
+    },
+    {
+      "q": "Termik kuyishda kuygan joyga nima surtilmaydi?",
+      "c": "moy, krem yoki yog'",
+      "w": [
+        "steril quruq bog'lam",
+        "sovuq oqar suv",
+        "antiseptik eritma"
+      ],
+      "x": "«Kuygan joyga moy, krem yoki yog' surtilmaydi»"
+    },
+    {
+      "q": "Elektr toki urganda birinchi bo'lib nima qilinadi?",
+      "c": "elektr manbai o'chiriladi",
+      "w": [
+        "jabrlanuvchining nafasi va yurak urishi tekshiriladi",
+        "sun'iy nafas va yurak massaji boshlanadi",
+        "jabrlanuvchiga quruq izolyatsiyalovchi buyum bilan yaqinlashiladi"
+      ],
+      "x": "«Elektr toki urganda birinchi bo'lib elektr manbai o'chiriladi»"
+    },
+    {
+      "q": "Birinchi yordam qutisida zaharsizlantiruvchi eritmalar sifatida nimalar bo'ladi?",
+      "c": "borat kislota, soda, nashatir spirti",
+      "w": [
+        "steril bog'lamlar, jgut va antiseptiklar",
+        "limon kislotasi, sirka va faol ko'mir",
+        "ko'z yuvish eritmasi, jgut va kuyish uchun vositalar"
+      ],
+      "x": "«zaharsizlantiruvchi eritmalar (borat kislota, soda, nashatir spirti)»"
+    },
+    {
+      "q": "Infeksion material teriga tushganda joy qanday yuviladi?",
+      "c": "sovun va oqar suv yordamida",
+      "w": [
+        "5 % li nashatir spirti eritmasi yordamida",
+        "limon kislotasi yoki sirka yordamida",
+        "kuchsiz soda eritmasi yordamida"
+      ],
+      "x": "«Infeksion material teriga tushganda joy sovun va oqar suv bilan yuviladi»"
+    }
+  ],
+  "138": [
+    {
+      "q": "Namuna tayyorlash tahlil jarayonining qanday bosqichi hisoblanadi?",
+      "c": "eng muhim va ko'p vaqt oladigan bosqichi",
+      "w": [
+        "namuna olishdan boshlanadigan bosqichi",
+        "hisobot tayyorlashdan keyingi yakuniy bosqichi",
+        "o'lchash asbobini kalibrlash bosqichi"
+      ],
+      "x": "«Namuna tayyorlash tahlil jarayonining eng muhim va ko'p vaqt oladigan bosqichi hisoblanadi»"
+    },
+    {
+      "q": "Bir jinsli bo'lmagan namunalar kerakli hajmgacha qaysi usul bilan kamaytiriladi?",
+      "c": "to'rtlash usuli",
+      "w": [
+        "suyuqlik-suyuqlik ekstraksiyasi usuli",
+        "aylanma bug'latgichda bug'latish usuli",
+        "0,45 mkm membranada filtrlash usuli"
+      ],
+      "x": "«Bir jinsli bo'lmagan namunalar (tuproq, oziq-ovqat, chang) bir necha nuqtadan olib aralashtiriladi, so'ng to'rtlash usuli bilan tahlil uchun kerakli hajmgacha kamaytiriladi»"
+    },
+    {
+      "q": "Uchuvchan moddalar uchun qaysi quritish usuli qo'llanadi?",
+      "c": "past harorat yoki liofil quritish",
+      "w": [
+        "105 °C haroratda quritish",
+        "muffel pechida quruq kuydirish",
+        "azot oqimida bug'latish"
+      ],
+      "x": "«uchuvchan moddalar uchun past harorat yoki liofil quritish qo'llanadi»"
+    },
+    {
+      "q": "Mikroto'lqinli parchalashning afzalligi nimada?",
+      "c": "uchuvchan elementlar (simob, mishyak) yo'qolmaydi",
+      "w": [
+        "ba'zi elementlar yo'qolishi mumkin",
+        "ifloslanish xavfi yuqori bo'ladi",
+        "konsentrlangan kislotalar bilan qizdirish talab etiladi"
+      ],
+      "x": "«uchuvchan elementlar (simob, mishyak) yo'qolmaydi»"
+    },
+    {
+      "q": "Qattiq fazali ekstraksiya qanday afzallik beradi?",
+      "c": "erituvchini tejaydi va toza ekstrakt beradi",
+      "w": [
+        "namunani maydalab, bir jinsli qiladi",
+        "ekstraktdagi yog', pigmentlar va oqsillarni yo'qotadi",
+        "namuna sezgirligini bir necha barobar oshiradi"
+      ],
+      "x": "«Qattiq fazali ekstraksiya erituvchini tejaydi va toza ekstrakt beradi»"
+    },
+    {
+      "q": "Derivatizatsiya nima?",
+      "c": "moddani tahlil uchun qulayroq birikmaga aylantirish",
+      "w": [
+        "aniqlanadigan moddani namunadan erituvchiga o'tkazish",
+        "organik moddalarni yo'q qilib, metallarni eritmaga o'tkazish",
+        "past konsentratsiyali moddalarni bug'latib, sezgirlikni oshirish"
+      ],
+      "x": "«Derivatizatsiya – moddani tahlil uchun qulayroq birikmaga aylantirish»"
+    },
+    {
+      "q": "Metallar uchun namunalar qanday barqarorlashtiriladi?",
+      "c": "kislotalash (pH < 2)",
+      "w": [
+        "sovutish va qorong'ida saqlash",
+        "yopiq idishda saqlash",
+        "polietilen idishda saqlash"
+      ],
+      "x": "«metallar uchun kislotalash (pH < 2)»"
+    },
+    {
+      "q": "Ftorid uchun namuna idishi qanday materialdan tanlanadi?",
+      "c": "polietilen",
+      "w": [
+        "shisha",
+        "alyuminiy oksidi",
+        "silikagel"
+      ],
+      "x": "«masalan, ftorid uchun polietilen»"
+    },
+    {
+      "q": "Nazorat natijalari qabul qilingan oraliqdan chiqsa nima qilinadi?",
+      "c": "tayyorlash qaytadan o'tkaziladi va sabab aniqlanadi",
+      "w": [
+        "namuna suyultiriladi va 0,45 mkm membranada filtrlanadi",
+        "namuna idishi materiali almashtirilib, kislotalanadi",
+        "natija quruq massaga nisbatan qayta hisoblanadi"
+      ],
+      "x": "«Nazorat natijalari qabul qilingan oraliqdan chiqsa, tayyorlash qaytadan o'tkaziladi va sabab aniqlanadi»"
+    },
+    {
+      "q": "Suv namunalari odatda qanday tayyorlanadi?",
+      "c": "to'g'ridan-to'g'ri o'lchanadi yoki filtrlanib, kislotalanadi",
+      "w": [
+        "mineralizatsiya, ekstraksiya yoki kislotali eritishdan o'tkaziladi",
+        "yutuvchi eritma yoki filtrdan desorbsiya qilinadi",
+        "kislotali eritishdan o'tkaziladi"
+      ],
+      "x": "«Suv namunalari odatda to'g'ridan-to'g'ri o'lchanadi yoki filtrlanib, kislotalanadi»"
+    },
+    {
+      "q": "Konsentrlashda qaytarilish nima uchun tekshiriladi?",
+      "c": "uchuvchan moddalar yo'qolishi, idish devoriga yopishishi mumkin",
+      "w": [
+        "filtr materiali moddani yutishi va namunani ifloslantirishi mumkin",
+        "maydalashda mill materialidan ifloslanish bo'lishi mumkin",
+        "quruq kuydirishda ba'zi elementlar yo'qolishi mumkin"
+      ],
+      "x": "«Konsentrlashda uchuvchan moddalar yo'qolishi, idish devoriga yopishishi mumkin»"
+    }
+  ],
+  "139": [
+    {
+      "q": "Ishlab chiqarishda kimyoviy moddalar organizmga asosan qaysi yo'llar bilan kiradi?",
+      "c": "nafas yo'llari, teri va ovqat hazm qilish yo'llari orqali",
+      "w": [
+        "o'pka, buyrak, ichak, teri va sut bezlari orqali",
+        "nafas yo'llari, jigar, buyrak va qon aylanishi orqali",
+        "teri, soch follikulalari, yog' va ter bezlari orqali"
+      ],
+      "x": "«nafas yo'llari orqali, teri va shilliq qavatlar orqali, ovqat hazm qilish yo'llari orqali»"
+    },
+    {
+      "q": "Kirish yo'llari xavfi kamayib borish tartibida qanday joylashadi?",
+      "c": "nafas yo'li, teri, ovqat hazm qilish yo'li",
+      "w": [
+        "teri, nafas yo'li, ovqat hazm qilish yo'li",
+        "ovqat hazm qilish yo'li, teri, nafas yo'li",
+        "teri, ovqat hazm qilish yo'li, nafas yo'li"
+      ],
+      "x": "«eng ko'p va xavfli nafas yo'li, ikkinchi o'rinda teri, uchinchi o'rinda ovqat hazm qilish yo'li turadi»"
+    },
+    {
+      "q": "Kasbiy zaharlanishlarning qancha qismi nafas yo'llari orqali bo'ladi?",
+      "c": "80–90 foizi",
+      "w": [
+        "33 foizi",
+        "90–100 foizi",
+        "uchdan biri"
+      ],
+      "x": "«Kasbiy zaharlanishlarning 80–90 foizi nafas yo'llari orqali bo'lishi»"
+    },
+    {
+      "q": "Katta odam o'pka alveolalarining umumiy yuzasi qancha?",
+      "c": "90–100 m2 atrofida",
+      "w": [
+        "0,001–0,004 mm atrofida",
+        "80–90 m2 atrofida",
+        "33 m2 atrofida"
+      ],
+      "x": "«Katta odam o'pka alveolalarining umumiy yuzasi 90–100 m2 atrofida»"
+    },
+    {
+      "q": "Nafas yo'li orqali kirgan zaharli modda nima uchun xavfliroq?",
+      "c": "jigarda zararsizlantirilmasdan to'g'ridan-to'g'ri qon aylanishiga tushadi",
+      "w": [
+        "me'da va ichakdan so'rilib, qon bilan darvoza venasi orqali jigarga tushadi",
+        "yirik zarrachalar yuqori yo'llarda, mayda zarrachalar alveolalarda to'planadi",
+        "teri qatlamlaridan epidermis va follikulalar orqali qon va limfaga o'tadi"
+      ],
+      "x": "«Zaharli modda jigarda zararsizlantirilmasdan to'g'ridan-to'g'ri qon aylanishiga tushadi»"
+    },
+    {
+      "q": "O'zgarmaydigan gaz va bug'lar qanday xususiyatga ega?",
+      "c": "organizmda deyarli o'zgarishga uchramaydi",
+      "w": [
+        "organizmda eriydi va boshqa o'zgarishlarga uchraydi",
+        "diffuziya qonuniga muvofiq qonga o'tadi",
+        "biotransformatsiyada zaharliroq birikmalar hosil qiladi"
+      ],
+      "x": "«o'zgarmaydigan (ular organizmda deyarli o'zgarishga uchramaydi, masalan, aromatik uglevodorodlar)»"
+    },
+    {
+      "q": "Teri orqali tez so'riladigan moddalar qaysilar?",
+      "c": "anilin, nitrobenzol, fosfororganik pestitsidlar, ba'zi erituvchilar va simob",
+      "w": [
+        "aromatik uglevodorodlar, fibrogen changlar, aerozollar va yirik zarrachalar",
+        "gaz, bug', chang, aerozollar va suyuqliklar hamda o'pka havosi",
+        "yirik va mayda zarrachalar, fibrogen changlar hamda aerozollar"
+      ],
+      "x": "«Teri orqali tez so'riladigan moddalar qatoriga anilin, nitrobenzol, fosfororganik pestitsidlar, ba'zi erituvchilar va simob kiradi»"
+    },
+    {
+      "q": "Teriga tushgan erituvchilar teri himoyasiga qanday ta'sir qiladi?",
+      "c": "uni yog'sizlantirib himoyani kamaytiradi",
+      "w": [
+        "teri qatlamlaridan qon va limfaga o'tadi",
+        "epidermis, soch follikulalari, yog' va ter bezlari yo'llaridan o'tadi",
+        "yog' va suvda eruvchanligini oshiradi"
+      ],
+      "x": "«teriga tushgan erituvchilar esa uni yog'sizlantirib himoyani kamaytiradi»"
+    },
+    {
+      "q": "Ovqat hazm qilish yo'li orqali kirish asosan qachon yuz beradi?",
+      "c": "shaxsiy gigiyena qoidalariga rioya qilinmaganda",
+      "w": [
+        "mahalliy so'rish va shamollatish ishlamaganda",
+        "nafas himoya vositalari tayyor bo'lmaganda",
+        "teri qizigan va terlagan bo'lganda"
+      ],
+      "x": "«asosan shaxsiy gigiyena qoidalariga rioya qilinmaganda»"
+    },
+    {
+      "q": "Ovqat hazm qilish yo'li orqali kirgan zahar nima uchun kamroq xavfli bo'lishi mumkin?",
+      "c": "qon bilan darvoza venasi orqali jigarga tushib, qisman zararsizlantiriladi",
+      "w": [
+        "o'pka alveolalari orqali diffuziya qonuniga muvofiq qonga o'tadi",
+        "teri qatlamlaridan epidermis orqali qon va limfaga o'tib, jigarga tushmaydi",
+        "ko'z, burun va og'iz shilliq qavatlaridan so'riladi"
+      ],
+      "x": "«so'ng qon bilan darvoza venasi orqali jigarga tushib, qisman zararsizlantiriladi»"
+    },
+    {
+      "q": "Ovqat hazm qilish yo'li orqali zaharlanishning oldini olish uchun nima qilinadi?",
+      "c": "ish joyida ovqatlanmaslik va chekmaslik",
+      "w": [
+        "maxsus kiyim, qo'lqop, himoya malhamlari va ish tugagach yuvinish",
+        "mahalliy so'rish va nafas himoya vositalari qo'llash",
+        "himoya ko'zoynaklari, yuz niqoblari va ko'z yuvish moslamalari"
+      ],
+      "x": "«ovqat hazm qilish uchun – ish joyida ovqatlanmaslik va chekmaslik»"
+    }
+  ],
+  "140": [
+    {
+      "q": "Mahalliy tebranishda birinchi navbatda qaysi a'zolar zararlanadi?",
+      "c": "qo'l qon tomirlari, periferik nervlar va tayanch-harakat apparati",
+      "w": [
+        "vestibulyar apparat, ichki a'zolar, umurtqa pog'onasi va ovqat hazm qilish yo'li",
+        "ovqat hazm qilish yo'li va jinsiy a'zolar",
+        "markaziy asab tizimi va vestibulyar apparat"
+      ],
+      "x": "«birinchi navbatda qo'l qon tomirlari, periferik nervlar va tayanch-harakat apparati zararlanadi»"
+    },
+    {
+      "q": "Ta'sir qilish usuliga ko'ra mahalliy tebranish qanday tebranish?",
+      "c": "qo'l orqali, qo'l asboblari bilan ishlaganda ta'sir qiladigan",
+      "w": [
+        "tayanch yuza orqali transport va stanoklardan butun tanaga ta'sir qiladigan",
+        "transport va stanoklar orqali butun tanaga tarqaladigan",
+        "qo'l to'qimalarida so'nadigan yuqori chastotali"
+      ],
+      "x": "«mahalliy (qo'l orqali, qo'l asboblari bilan ishlaganda)»"
+    },
+    {
+      "q": "Qaysi chastota diapazoni eng xavfli hisoblanadi?",
+      "c": "125–250 Gts",
+      "w": [
+        "8–16 Gts",
+        "31,5–125 Gts",
+        "63 Gts dan yuqori"
+      ],
+      "x": "«Eng xavfli diapazon 125–250 Gts chastotali tebranish hisoblanadi»"
+    },
+    {
+      "q": "63 Gts dan yuqori chastotali tebranish qo'l to'qimalarida qanday tarqaladi?",
+      "c": "so'nadi va uzoqqa tarqalmaydi",
+      "w": [
+        "qo'ldan yelkagacha, hatto boshgacha ta'sir qiladi",
+        "tayanch yuza orqali butun tanaga tarqaladi",
+        "umurtqa pog'onasi va ichki a'zolar ko'proq jabrlanadi"
+      ],
+      "x": "«63 Gts dan yuqori chastotali tebranish qo'l to'qimalarida so'nadi va uzoqqa tarqalmaydi»"
+    },
+    {
+      "q": "Mahalliy tebranish kasalligining dastlabki belgisi nima?",
+      "c": "qo'l panja terisi haroratining pasayishi",
+      "w": [
+        "barmoqlarning ko'karishi va uvishishi",
+        "bilak va yelka mushaklarida og'riq",
+        "bosh og'rig'i va uyqu buzilishi"
+      ],
+      "x": "«Dastlabki belgi – qo'l panja terisi haroratining pasayishi»"
+    },
+    {
+      "q": "Tebranish ta'sirida periferik angiodistoniya qanday namoyon bo'ladi?",
+      "c": "barmoqlarning oqarishi",
+      "w": [
+        "barmoqlarda uvishish va og'riq sezgisining pasayishi",
+        "qo'l mushaklarida qattiqlik va kuch pasayishi",
+        "bo'g'imlarda harakat chegaralanishi va shish"
+      ],
+      "x": "«Natijada periferik angiodistoniya – barmoqlarning oqarishi»"
+    },
+    {
+      "q": "Vegeto-sensor polinevropatiya qanday namoyon bo'ladi?",
+      "c": "tinch holatda qo'llarda og'riq va uvishish",
+      "w": [
+        "bilak va yelka mushaklarida qattiqlik",
+        "barmoqlarning oqarishi va ko'karishi",
+        "bosh og'rig'i, uyqu buzilishi va ensefalopolinevropatiya"
+      ],
+      "x": "«tinch holatda qo'llarda og'riq va uvishish»"
+    },
+    {
+      "q": "Uzoq muddatli tebranish ta'sirida bilak va yelka mushaklarida qanday o'zgarishlar rivojlanadi?",
+      "c": "og'riq, qattiqlik, mushak kuchi va tonusining pasayishi",
+      "w": [
+        "bo'g'imlarda periartroz va artroz o'zgarishlari",
+        "ertalab barmoqlarda shish va harakat qiyinlashishi",
+        "kapillyarlarning torayishi va tomir boshqaruvining buzilishi"
+      ],
+      "x": "«bilak va yelka mushaklarida og'riq (mialgiya), qattiqlik (miofibroz), mushak kuchi va tonusining pasayishi»"
+    },
+    {
+      "q": "Kasallikning boshlang'ich (I) darajasida qanday o'zgarishlar kuzatiladi?",
+      "c": "qo'llar periferik angiodistoniyasi va vegeto-sensor polinevropatiya",
+      "w": [
+        "takrorlanuvchi akroangiospazmlar, vegetativ-trofik o'zgarishlar va miofibrodistrofiya",
+        "tarqalgan angiospazmlar va sensomotor polinevropatiya",
+        "ensefalopolinevropatiya va vegetativ-trofik o'zgarishlar"
+      ],
+      "x": "«boshlang'ich (I) – qo'llar periferik angiodistoniyasi va vegeto-sensor polinevropatiya»"
+    },
+    {
+      "q": "Tebranish ta'sirini qaysi omillar kuchaytiradi?",
+      "c": "past harorat, yuqori havo tezligi, statik va og'ir jismoniy zo'riqish",
+      "w": [
+        "yuqori harorat, past havo tezligi, issiq iqlim va ish rejimi",
+        "isituvchi xonalar, issiq ichimliklar, fizioterapiya va ish rejimi",
+        "ish va dam olish rejimi, himoyalovchi qo'lqoplar va ish joyini isitish"
+      ],
+      "x": "«Tebranish ta'sirini past harorat, yuqori havo tezligi, statik va og'ir jismoniy zo'riqish, shovqin, noqulay ish holati kuchaytiradi»"
+    },
+    {
+      "q": "Umumiy tebranishda mahalliy tebranishdan farqli ravishda qaysi tizim holati o'zgaradi?",
+      "c": "ovqat hazm qilish yo'lining holati",
+      "w": [
+        "qo'l qon tomirlari va periferik nervlar",
+        "qo'lning mushak-suyak apparati",
+        "markaziy asab tizimi va qo'l terisi harorati"
+      ],
+      "x": "«Umumiy tebranishda ovqat hazm qilish yo'lining holati o'zgaradi»"
+    }
+  ]
+}

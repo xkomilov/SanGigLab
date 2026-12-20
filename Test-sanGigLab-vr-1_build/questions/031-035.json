@@ -1,0 +1,532 @@
+{
+ "031": [
+  {
+   "q": "Ustuvor kimyoviy ifloslantiruvchi deganda qanday moddalar tushuniladi?",
+   "c": "Havo, suv va tuproqda uchraydigan, inson salomatligi uchun yuqori xavf tug'diradigan moddalar",
+   "w": [
+    "Faqat sanoat korxonalari chiqindilarida uchraydigan, tarkibi barqaror moddalar",
+    "Tuproq tarkibiy qismlariga bog'lanib, uzoq vaqt saqlanadigan moddalar",
+    "Sanitariya normalarida yuzlab nomdan iborat ro'yxatga kiradigan moddalar"
+   ],
+   "x": "«Atrof-muhitning ustuvor kimyoviy ifloslantiruvchisi deganda havo, suv va tuproqda tez-tez uchraydigan, inson salomatligi uchun yuqori xavf tug'diradigan va muntazam nazoratni talab qiladigan moddalar tushuniladi»"
+  },
+  {
+   "q": "Modda ustuvor hisoblanishi uchun qaysi belgilar birgalikda baholanadi?",
+   "c": "Toksiklik darajasi, to'planish qobiliyati, parchalanishga chidamliligi va aholining duch kelish ehtimoli",
+   "w": [
+    "Xavf sinfi, bir martalik ruxsat etilgan konsentratsiya va o'rtacha sutkalik konsentratsiya",
+    "Namuna olish nuqtalari, kuzatuv postlari va namunalarni tashish sharoitlari",
+    "Zona kengligi, korxonaning xavf sinfi va chiqindilarning tarqalish modeli"
+   ],
+   "x": "«Modda ustuvor hisoblanishi uchun bir necha belgi birgalikda baholanadi: toksiklik darajasi, organizmda to'planish qobiliyati, muhitda parchalanishga chidamliligi, tarqalish keng-qamrovi va aholining unga duch kelish ehtimoli»"
+  },
+  {
+   "q": "Ustuvorlik ro'yxati nima asosida muntazam yangilanadi?",
+   "c": "Hududiy kuzatuv natijalari asosida",
+   "w": [
+    "Namuna olish nuqtalari va muddatlari asosida",
+    "Korxonalar soni va xavf sinfi asosida",
+    "Laboratoriyalararo qiyosiy sinovlar natijalari asosida"
+   ],
+   "x": "«Shu sababli ro'yxat hududiy kuzatuv natijalari asosida muntazam yangilanadi»"
+  },
+  {
+   "q": "Aholi yashash joylari havosida eng ko'p uchraydigan moddalar qatoriga qaysilar kiradi?",
+   "c": "Azot dioksidi, oltingugurt dioksidi va uglerod oksidi",
+   "w": [
+    "Nitratlar, nitritlar va ammoniy azoti",
+    "Benzo(a)piren, polixlorlangan birikmalar va pestitsidlar",
+    "Fenollar, yuvuvchi vositalar va neft mahsulotlari"
+   ],
+   "x": "«Aholi yashash joylari havosida eng ko'p uchraydigan moddalar qatoriga chang va ilashgan zarrachalar, azot dioksidi, oltingugurt dioksidi, uglerod oksidi, uchuvchan organik birikmalar, og'ir metallar va polisiklik aromatik uglevodorodlar kiradi»"
+  },
+  {
+   "q": "Suv muhitida ustuvor og'ir metallar qaysilar?",
+   "c": "Qo'rg'oshin, kadmiy, simob va mishyak",
+   "w": [
+    "Nitratlar, nitritlar, ammoniy azoti va fenollar",
+    "Uglerod oksidi, azot dioksidi, oltingugurt dioksidi va chang",
+    "Neft mahsulotlari, pestitsidlar, fenollar va yuvuvchi vositalar"
+   ],
+   "x": "«Suv muhitida ustuvor moddalarga nitratlar, nitritlar, ammoniy azoti, og'ir metallar (qo'rg'oshin, kadmiy, simob, mishyak), neft mahsulotlari, pestitsidlar, fenollar va yuvuvchi vositalar kiradi»"
+  },
+  {
+   "q": "Tuproqning ustuvor ifloslantiruvchilari qatoriga qaysi moddalar kiradi?",
+   "c": "Benzo(a)piren va polixlorlangan birikmalar",
+   "w": [
+    "Uglerod oksidi va uchuvchan organik birikmalar",
+    "Nitritlar va ammoniy azoti",
+    "Oltingugurt dioksidi va ilashgan zarrachalar"
+   ],
+   "x": "«Tuproqning ustuvor ifloslantiruvchilari og'ir metallar, neft mahsulotlari, pestitsidlar va ularning metabolitlari, polixlorlangan birikmalar hamda benzo(a)piren hisoblanadi»"
+  },
+  {
+   "q": "Ifloslanish manbalari tarqalish shakliga ko'ra qanday turlarga ajratiladi?",
+   "c": "Nuqtaviy, chiziqli va maydonli turlarga",
+   "w": [
+    "Tabiiy va antropogen guruhlarga",
+    "Sanoat, transport va maishiy turlarga",
+    "Atmosfera, suv va tuproq turlariga"
+   ],
+   "x": "«Manbalar nuqtaviy, chiziqli va maydonli turlarga ajratiladi»"
+  },
+  {
+   "q": "Qaysi manba chiziqli manba hisoblanadi?",
+   "c": "Tarqalish yo'l bo'ylab kuzatiladigan avtomagistral",
+   "w": [
+    "Tarqalish chegarasi aniq bo'ladigan quvur yoki ariq",
+    "Katta hududni qamrab oladigan sug'orish dalalari",
+    "Katta hududni qamrab oladigan chiqindixona"
+   ],
+   "x": "«chiziqli manbada (avtomagistral) tarqalish yo'l bo'ylab kuzatiladi»"
+  },
+  {
+   "q": "Birgalikda ta'sir qiluvchi moddalar uchun yig'indi effekt qoidasi nimani talab qiladi?",
+   "c": "Bir yo'nalishda ta'sir qiladigan moddalar nisbati yig'indisi birdan oshmasligini",
+   "w": [
+    "Moddalar konsentratsiyalarining o'rtacha qiymati bir martalik me'yordan oshmasligini",
+    "Barcha moddalar konsentratsiyasi ruxsat etilgan daraja chegarasida ellik kun turishini",
+    "Moddalar yig'indisi me'yor nisbatidan bir yo'nalishda kam bo'lishini"
+   ],
+   "x": "«bir yo'nalishda ta'sir qiladigan moddalar konsentratsiyalarining ularning me'yoriga nisbati yig'indisi birdan oshmasligi kerak»"
+  },
+  {
+   "q": "Sanitariya-muhofaza zonasining kengligi nimaga qarab belgilanadi?",
+   "c": "Korxonaning xavf sinfiga qarab",
+   "w": [
+    "Ifloslantiruvchi moddalar soniga qarab",
+    "Namuna olish nuqtalari soniga qarab",
+    "Hududning tuproq tipiga qarab"
+   ],
+   "x": "«Zona kengligi korxonaning xavf sinfiga qarab belgilanadi»"
+  },
+  {
+   "q": "Og'ir metallarni aniqlashda qaysi usullar qo'llanadi?",
+   "c": "Atom-absorbsion spektrometriya va inversion voltamperometriya",
+   "w": [
+    "Gaz va suyuqlik xromatografiyasi usullari hamda fotometriya",
+    "Ion xromatografiyasi va fotometriya usullari hamda ekstraksiya",
+    "Ekstraksiya, mineralizatsiya va konsentrlash bosqichlari"
+   ],
+   "x": "«og'ir metallar uchun atom-absorbsion spektrometriya va inversion voltamperometriya»"
+  }
+ ],
+ "032": [
+  {
+   "q": "Surunkali toksikologik tajriba qancha davom etadi?",
+   "c": "Oylar davomida davom etadi",
+   "w": [
+    "Bir necha hafta davom etadi",
+    "Bir martalik yoki sutka ichida bir necha marta",
+    "Ikki hafta davom ettiriladi"
+   ],
+   "x": "«yarim o'tkir tajriba bir necha hafta, surunkali tajriba esa oylar davomida davom etadi»"
+  },
+  {
+   "q": "O'tkir tajribada qaysi ko'rsatkich aniqlanadi?",
+   "c": "O'rtacha o'ldiruvchi doza LD50",
+   "w": [
+    "Zaharlilik chegarasi, ya'ni ta'sir qilmaydigan doza",
+    "Ishonchlilik koeffitsienti va ishonch oralig'i",
+    "Kuchsiz dozalar ta'siridagi gistologik tuzilish"
+   ],
+   "x": "«Natijada o'rtacha o'ldiruvchi doza (LD50) va kerak bo'lganda LD10 hamda LD100 aniqlanadi»"
+  },
+  {
+   "q": "Yarim o'tkir tajribada nimalar tekshiriladi?",
+   "c": "Qon tarkibi, jigar va buyrak vazifasi, ichki a'zolar vazni",
+   "w": [
+    "Hayvonlarning xulq-atvori, ovqatlanishi va o'lim vaqti",
+    "Antitana hosil bo'lishi va hujayraviy immunitet ko'rsatkichlari",
+    "Tug'ilgan avlodlar soni, vazni va anomaliyalar chastotasi"
+   ],
+   "x": "«Bunda qon tarkibi, jigar va buyrak vazifasi, ichki a'zolar vazni va gistologik tuzilish tekshiriladi»"
+  },
+  {
+   "q": "Teri-rezorbtiv ta'sir nimani ko'rsatadi?",
+   "c": "Modda butun teri orqali so'rilib, umumiy zaharlanish keltirish qobiliyatini",
+   "w": [
+    "Terining va ko'z shilliq qavatining qizarishi, shishishi va yallig'lanishini",
+    "Moddaning organizmda to'planib borishini",
+    "Takroriy duch kelganda kuchaygan immun javobini"
+   ],
+   "x": "«Teri-rezorbtiv ta'sir moddaning butun teri orqali organizmga so'rilib, umumiy zaharlanish keltirib chiqarish qobiliyatini ko'rsatadi»"
+  },
+  {
+   "q": "Kumulyatsiya nimani bildiradi?",
+   "c": "Moddaning yoki uning ta'sirining organizmda to'planib borishini",
+   "w": [
+    "Immunitet tizimining susayishi yoki me'yordan tashqari kuchayishini",
+    "Irsiy materialning o'zgarishiga olib keladigan ta'sirni",
+    "Homila rivojlanishining susayishini va rivojlanish nuqsonlarini"
+   ],
+   "x": "«Kumulyatsiya moddaning yoki uning ta'sirining organizmda to'planib borishini bildiradi»"
+  },
+  {
+   "q": "Allergen ta'sirni aniqlash uchun hayvonlar bilan qanday ish olib boriladi?",
+   "c": "Dastlab sezgirlantiriladi, so'ngra uyg'otuvchi doza qo'llanadi",
+   "w": [
+    "Dastlab teri qismi tayyorlanadi, so'ngra reaksiya ballarda baholanadi",
+    "Modda kichik dozalarda ko'p marta kiritiladi, o'lim kuzatilguncha davom etadi",
+    "Homiladorlikning turli bosqichlarida modda kiritilib, avlodlar o'rganiladi"
+   ],
+   "x": "«Uni aniqlash uchun hayvonlar dastlab sezgirlantiriladi, so'ngra uyg'otuvchi doza qo'llanadi va reaksiya darajasi o'lchanadi»"
+  },
+  {
+   "q": "Gonadotrop ta'sir nima bilan namoyon bo'ladi?",
+   "c": "Erkak va ayol jinsiy a'zolari faoliyati va urug'lanish qobiliyatining buzilishi",
+   "w": [
+    "Homila rivojlanishining susayishi va rivojlanish nuqsonlarining paydo bo'lishi",
+    "Irsiy materialning o'zgarishi va xromosoma o'zgarishlarining paydo bo'lishi",
+    "Immunitet tizimining susayishi yoki kuchayishi va antitana hosil bo'lishi"
+   ],
+   "x": "«Gonadotrop ta'sir erkak va ayol jinsiy a'zolari faoliyati va urug'lanish qobiliyatining buzilishi bilan namoyon bo'ladi»"
+  },
+  {
+   "q": "Mutagen ta'sirni aniqlash uchun nimalar tekshiriladi?",
+   "c": "Xromosoma o'zgarishlari, gen mutatsiyalari va DNK zararlanishi",
+   "w": [
+    "Qon tarkibi, jigar vazifasi va gistologik tuzilish",
+    "Tug'ilgan avlodlar soni, vazni va anomaliyalar chastotasi",
+    "Antitana hosil bo'lishi va hujayraviy immunitet ko'rsatkichlari"
+   ],
+   "x": "«Uni aniqlash uchun bakteriyalar, hujayra kulturalari va hayvonlarda xromosoma o'zgarishlari, gen mutatsiyalari va DNK zararlanishi tekshiriladi»"
+  },
+  {
+   "q": "Kanserogen ta'sirni dastlabki baholashda qaysi sinovlar qo'llanadi?",
+   "c": "Qisqa muddatli mutagenlik sinovlari",
+   "w": [
+    "Uzoq muddatli tajribalar va katta miqdordagi hayvonlar bilan sinovlar",
+    "Teri-rezorbtiv ta'sirni o'rganish sinovlari",
+    "Ikki hafta davom etadigan o'tkir tajriba sinovlari"
+   ],
+   "x": "«dastlabki baholashda qisqa muddatli mutagenlik sinovlari qo'llanadi»"
+  },
+  {
+   "q": "Hayvonlar bilan ishlashda qaysi tamoyilga amal qilinadi?",
+   "c": "Zarur bo'lgan eng kam sonli hayvondan foydalanish",
+   "w": [
+    "Kuzatuv muddatini ikki haftadan ko'proq davom ettirish",
+    "Dozalarni ruxsat etilgan darajadan oshirib kiritish",
+    "Hayvonlarni tajribaga jalb qilishda og'riq darajasini hisobga olmaslik"
+   ],
+   "x": "«zarur bo'lgan eng kam sonli hayvondan foydalanish»"
+  },
+  {
+   "q": "Ish joyi havosi uchun surunkali tajriba qanday o'tkaziladi?",
+   "c": "Kuniga bir necha soatlik ingalyatsion ta'sir ko'rinishida",
+   "w": [
+    "Bir martalik turli dozalar kiritilib, o'lim darajasi kuzatiladi",
+    "Teri qismida ta'sir vaqti va modda miqdori nazorat qilinadi",
+    "Modda kichik dozalarda ko'p marta kiritilib, kumulyatsiya baholanadi"
+   ],
+   "x": "«Ish joyi havosi uchun tajriba ko'pincha kuniga bir necha soatlik ingalyatsion ta'sir ko'rinishida o'tkaziladi»"
+  }
+ ],
+ "033": [
+  {
+   "q": "Mahsulotni gigienik baholash qaysi ko'rsatkichlar majmuasi bo'yicha o'tkaziladi?",
+   "c": "Organoleptik, fizik, sanitariya-kimyoviy, toksikologik va mikrobiologik ko'rsatkichlar",
+   "w": [
+    "Organoleptik, tovush, elektrostatik, yuza harorati va tebranish ko'rsatkichlari",
+    "Mahsulot nomi, partiya raqami, namuna olish sanasi va qo'llanilgan usullar",
+    "Hid, ta'm, tashqi ko'rinish, ishqoriylik va kislotalilik ko'rsatkichlari"
+   ],
+   "x": "«Baholash organoleptik, fizik, sanitariya-kimyoviy, toksikologik va mikrobiologik ko'rsatkichlar majmuasi bo'yicha o'tkaziladi»"
+  },
+  {
+   "q": "Gigienik baholash nimadan boshlanadi?",
+   "c": "Mahsulot haqidagi hujjatlarni o'rganishdan",
+   "w": [
+    "Namunani laboratoriyada sinab ko'rishdan",
+    "Namuna tanlash va sinovlarni rejalashtirishdan",
+    "Mahsulot partiyasidan namuna tanlashdan"
+   ],
+   "x": "«Gigienik baholash mahsulot haqidagi hujjatlarni o'rganishdan boshlanadi»"
+  },
+  {
+   "q": "Mahsulot birorta nazorat qilinadigan ko'rsatkich bo'yicha talabga javob bermasa, nima bo'ladi?",
+   "c": "U mos kelmaydigan deb topiladi va keyingi tadqiqotlar to'xtatiladi",
+   "w": [
+    "Qayta o'lchash va qo'shimcha namuna tekshiruvi o'tkaziladi",
+    "Mahsulot boshqa guruhga o'tkaziladi va talablar kamaytiriladi",
+    "Mahsulot mos kelmaydigan deb topilib, sinovlar davom ettiriladi"
+   ],
+   "x": "«agar mahsulot birorta nazorat qilinadigan ko'rsatkich bo'yicha talabga javob bermasa, u mos kelmaydigan deb topiladi va keyingi tadqiqotlar to'xtatiladi»"
+  },
+  {
+   "q": "Bir yoshgacha bo'lgan bolalar o'yinchoqlarida hid intensivligi necha balldan oshmasligi kerak?",
+   "c": "Bir balldan oshmasligi kerak",
+   "w": [
+    "Ikki balldan oshmasligi kerak",
+    "Uch balldan oshmasligi kerak",
+    "Ikki balldan past bo'lmasligi kerak"
+   ],
+   "x": "«bir yoshgacha bo'lgan bolalar o'yinchoqlarida u bir balldan, undan kattalar uchun ikki balldan oshmasligi kerak»"
+  },
+  {
+   "q": "Tovush chiqaradigan o'yinchoqlarning ekvivalent tovush darajasi uch yoshgacha bolalar uchun qancha bo'lishi kerak?",
+   "c": "60 dBA dan oshmasligi",
+   "w": [
+    "65 dBA dan oshmasligi",
+    "70 dBA dan oshmasligi",
+    "15 kV/m dan oshmasligi"
+   ],
+   "x": "«ekvivalent tovush darajasi uch yoshgacha bolalar uchun 60 dBA, uch yoshdan oltigacha 65 dBA, undan kattalar uchun 70 dBA dan oshmasligi talab qilinadi»"
+  },
+  {
+   "q": "Organoleptik baholashni kamida nechta o'qitilgan baholovchi o'tkazadi?",
+   "c": "Kamida uch nafar o'qitilgan baholovchi",
+   "w": [
+    "Kamida ikki nafar o'qitilgan baholovchi",
+    "Kamida bir nafar o'qitilgan baholovchi",
+    "Kamida uch nafar mas'ul shaxs"
+   ],
+   "x": "«Baholashni kamida uch nafar o'qitilgan baholovchi o'tkazadi»"
+  },
+  {
+   "q": "Sanitariya-kimyoviy tekshiruvda materialdan modda ajralishi qayerda o'rganiladi?",
+   "c": "Model muhitlarda (suv, havo)",
+   "w": [
+    "Tajriba hayvonlari va muqobil hujayra modellarida",
+    "Steril sharoitda tegishli oziq muhitlarida",
+    "Mahsulot ishlab chiqarish texnologiyasi hujjatlarida"
+   ],
+   "x": "«Sanitariya-kimyoviy tekshiruvda materialdan modda ajralishi model muhitlarda (suv, havo) o'rganiladi»"
+  },
+  {
+   "q": "Zaharlilik indeksi qanday hisoblanadi?",
+   "c": "Nazorat va tekshirilayotgan namunalarning biologik javoblarini taqqoslash orqali",
+   "w": [
+    "Ajratma tayyorlash sharoitlarini protokolda aniq yozish orqali",
+    "Namuna olish sanasi va partiya raqamini yozish orqali",
+    "Natijalarni ruxsat etilgan darajalar bilan taqqoslash orqali"
+   ],
+   "x": "«Zaharlilik indeksi nazorat va tekshirilayotgan namunalarning biologik javoblari taqqoslanishi bilan hisoblanadi»"
+  },
+  {
+   "q": "Mikrobiologik baholashda mahsulotda nimalar yo'qligi tekshiriladi?",
+   "c": "Bakteriyalar, shartli patogen mikroblar va patogen mikroorganizmlar",
+   "w": [
+    "Ruxsat etilmagan moddalar va xavfli komponentlar miqdori",
+    "Formaldegid, stirol, fenol va og'ir metallar ajralishi",
+    "Teriga yallig'lantiruvchi va sensibilizatsiyalovchi mahalliy ta'sir"
+   ],
+   "x": "«Mikrobiologik baholash mahsulotda sanitariya ko'rsatkichi bakteriyalar, shartli patogen mikroblar va ba'zan patogen mikroorganizmlar yo'qligini tekshiradi»"
+  },
+  {
+   "q": "Kosmetik va bolalar mahsulotlari uchun mikrobiologik ko'rsatkichlar ro'yxati nima sababdan qat'iyroq?",
+   "c": "Chunki ular teri va shilliq qavatlar bilan bevosita tegadi",
+   "w": [
+    "Chunki ularning tarkibidan formaldegid va stirol havoga chiqadi",
+    "Chunki ularning qadoqlash va saqlash sharoitlari baholanadi",
+    "Chunki ular oziq-ovqat bilan bevosita aloqada bo'ladi"
+   ],
+   "x": "«Kosmetik va bolalar mahsulotlari uchun ko'rsatkichlar ro'yxati qat'iyroq, chunki ular teri va shilliq qavatlar bilan bevosita tegadi»"
+  }
+ ],
+ "034": [
+  {
+   "q": "Fizik omillarni o'rganish qaysi bosqichdan boshlanadi?",
+   "c": "Tayyorgarlikdan: obyekt, ish joylari va ishlash rejimlari haqida ma'lumot yig'ishdan",
+   "w": [
+    "O'lchashlarni bajarish va natijalarni qayta ishlash bosqichidan",
+    "Natijalarni rasmiylashtirish va ish sharoitini yaxshilash choralaridan",
+    "Ruxsat etilgan darajalar bilan solishtirish va xulosa chiqarishdan"
+   ],
+   "x": "«Fizik omillarni o'rganish tayyorgarlikdan boshlanadi: obyekt, ish joylari, manbalar va ishlash rejimlari haqida ma'lumot yig'iladi»"
+  },
+  {
+   "q": "O'tirib ishlaydigan operator uchun elektromagnit maydon poldan qaysi balandliklarda o'lchanadi?",
+   "c": "0,5 m, 1 m va 1,2 m balandliklarda",
+   "w": [
+    "0,5 m, 1 m va 1,7 m balandliklarda",
+    "5–10 m, 10–20 m va 20–50 m balandliklarda",
+    "22–24 m, 40–60 m va 0,1 m balandliklarda"
+   ],
+   "x": "«o'tirib ishlaydigan operator uchun esa 0,5 m, 1 m va 1,2 m balandliklarda o'lchanadi»"
+  },
+  {
+   "q": "Ochiq maydonda manba yaqinida yuz metrgacha o'lchash nuqtalari oralig'i qancha bo'ladi?",
+   "c": "Yuz metrgacha 5–10 m",
+   "w": [
+    "Yuz metrgacha 10–20 m",
+    "Uch yuz metrgacha 20–50 m",
+    "Undan keyin 5–10 m"
+   ],
+   "x": "«nuqtalar oralig'i manbadan uzoqlashgan sari kattalashadi: yuz metrgacha 5–10 m, yuz metrdan uch yuz metrgacha 10–20 m, undan keyin 20–50 m»"
+  },
+  {
+   "q": "Ishlab chiqarish xonalari mikroiqlimi qaysi ko'rsatkichlar bilan baholanadi?",
+   "c": "Havo harorati, nisbiy namlik, havo harakati tezligi va issiqlik nurlanishi",
+   "w": [
+    "Ekvivalent tovush darajasi, maksimal tovush darajalari va oktava polosalaridagi tovush bosimi",
+    "Elektr va magnit maydon kuchlanganligi hamda energiya oqimi zichligi",
+    "Tabiiy yoritish koeffitsienti va sun'iy yoritish darajasi"
+   ],
+   "x": "«Ishlab chiqarish xonalari mikroiqlimi havo harorati, nisbiy namlik, havo harakati tezligi va issiqlik nurlanishi bilan baholanadi»"
+  },
+  {
+   "q": "Ish joylarida shovqinni o'lchash uchun qanday asbob talab etiladi?",
+   "c": "Aniqlik sinfi 1 yoki 2 bo'lgan integrallovchi shovqinolchagich",
+   "w": [
+    "Tabiiy yoritish koeffitsientini aniqlaydigan lyuksmetr",
+    "Qo'l yoki tana bilan aloqa joyiga o'rnatiladigan datchik",
+    "Izotrop yo'nalish xarakteristikasiga ega bo'lgan antenna"
+   ],
+   "x": "«O'lchash integrallovchi shovqinolchagich bilan, uning aniqlik sinfi 1 yoki 2 bo'lishi va oktava hamda uchdan bir oktava filtrlari bilan jihozlanishi talab etiladi»"
+  },
+  {
+   "q": "Umumiy tebranish qaysi chastota diapazonlarida aniqlanadi?",
+   "c": "2, 4, 8, 16, 31,5 va 63 Gts",
+   "w": [
+    "8, 16, 31,5, 63, 125, 250, 500 va 1000 Gts",
+    "30 kHz dan 300 MHz gacha bo'lgan diapazon",
+    "300 MHz dan 300 GHz gacha bo'lgan diapazon"
+   ],
+   "x": "«Umumiy tebranish 2, 4, 8, 16, 31,5 va 63 Gts chastota diapazonlarida»"
+  },
+  {
+   "q": "300 MHz dan 300 GHz gacha bo'lgan radiochastotali elektromagnit maydonlar nima bilan baholanadi?",
+   "c": "Energiya oqimi zichligi bilan baholanadi",
+   "w": [
+    "Elektr va magnit maydon kuchlanganligi bilan baholanadi",
+    "Tuzatilgan tebranma tezlanish bilan baholanadi",
+    "Ekvivalent tovush darajasi bilan baholanadi"
+   ],
+   "x": "«300 MHz dan 300 GHz gacha esa energiya oqimi zichligi bilan baholanadi»"
+  },
+  {
+   "q": "Sanoat chastotasidagi elektr maydon kuchlanganligi qanday birlikda o'lchanadi?",
+   "c": "kV/m birligida",
+   "w": [
+    "m/s birligida",
+    "Gts birligida",
+    "°C birligida"
+   ],
+   "x": "«Sanoat chastotasidagi elektr maydon kuchlanganligi kV/m birligida o'lchanadi»"
+  },
+  {
+   "q": "Yoritilganlik qaysi asbob bilan o'lchanadi?",
+   "c": "Lyuksmetr bilan o'lchanadi",
+   "w": [
+    "Shovqinolchagich bilan o'lchanadi",
+    "Izotrop antenna bilan o'lchanadi",
+    "Tebranish datchigi bilan o'lchanadi"
+   ],
+   "x": "«Yoritilganlik lyuksmetr bilan o'lchanadi»"
+  },
+  {
+   "q": "Bir necha omil bir vaqtda ta'sir qilsa, qaysi shart qo'llanadi?",
+   "c": "Energiya yuki yoki nisbat yig'indisi birdan oshmasligi lozim",
+   "w": [
+    "Ekvivalent daraja smena davomida ta'sir vaqtini hisobga olib topiladi",
+    "Har bir nuqtada uchta mustaqil o'lchashning eng katta qiymati hisobga olinadi",
+    "Natijalar ruxsat etilgan darajadan past bo'lishi va birdan ortishi lozim"
+   ],
+   "x": "«Bir necha omillar bir vaqtda ta'sir qilsa, yig'indi shartlari qo'llanadi: energiya yuki yoki nisbat yig'indisi birdan oshmasligi lozim»"
+  }
+ ],
+ "035": [
+  {
+   "q": "Ko'p omilli ta'sirni baholashda qanday muammo saqlanib qolmoqda?",
+   "c": "Omillarning birgalikdagi ta'sirini baholash uslubi yetarli rivojlanmagan",
+   "w": [
+    "Ish joylarida omillar bir vaqtning o'zida ta'sir qilmaydi",
+    "Normalar asosan omillarning birgalikdagi ta'siri uchun yaratilgan",
+    "Mikroiqlim va elektromagnit maydon ta'siri o'lchash vositalari bilan aniqlanmaydi"
+   ],
+   "x": "«Omillarning birgalikdagi ta'sirini baholash uslubi hali yetarli rivojlanmagan»"
+  },
+  {
+   "q": "Eskirgan hujjatlar bilan ishlash nimaga olib kelishi mumkin?",
+   "c": "Natijalarning noto'g'ri baholanishiga",
+   "w": [
+    "Asboblarning kalibrlash muddati uzayishiga",
+    "Xodimlarni o'qitish dolzarb vazifaga aylanishiga",
+    "Ish joylarini attestatsiyalash tezlashishiga"
+   ],
+   "x": "«Eskirgan hujjatlar bilan ishlash natijalarning noto'g'ri baholanishiga olib kelishi mumkin»"
+  },
+  {
+   "q": "Yangi normalar talablariga ko'ra qanday asbob va filtrlar talab etiladi?",
+   "c": "Integrallovchi shovqinolchagich va oktava filtrlari",
+   "w": [
+    "Izotrop datchikli maydon o'lchagichi",
+    "Lyuminestsent va LED yoritish manbalari",
+    "Ventilyatsiya tizimlari va konditsionerlar"
+   ],
+   "x": "«tasdiqlangan qoidalarda integrallovchi shovqinolchagich va oktava filtrlari talab etiladi»"
+  },
+  {
+   "q": "80 dB dan yuqori shovqinda ishlovchilar uchun nima o'z vaqtida o'tkazilishi kerak?",
+   "c": "Davriy tibbiy ko'rik",
+   "w": [
+    "Ish joylarini attestatsiyalash",
+    "Epidemiologik kuzatuvlar",
+    "Shaxsiy himoya vositalarini baholash"
+   ],
+   "x": "«80 dB dan yuqori shovqinda ishlovchilar uchun davriy tibbiy ko'rik o'z vaqtida o'tkazilishi kerak»"
+  },
+  {
+   "q": "Mobil aloqa bazaviy stansiyalari sonining ko'payishi aholi yashash joylarida nimani oshirmoqda?",
+   "c": "Elektromagnit fonni",
+   "w": [
+    "Zararli moddalar va namlik to'planishini",
+    "Yoritilganlik va miltillash ko'rsatkichlarini",
+    "Shovqin va tebranish bo'yicha shikoyatlar sonini"
+   ],
+   "x": "«aholi yashash joylarida elektromagnit fonni oshirmoqda»"
+  },
+  {
+   "q": "Laboratoriyaning tarozi va tahlil xonalarida harorat va namlikning barqarorligi nimaga ta'sir qiladi?",
+   "c": "O'lchash aniqligiga",
+   "w": [
+    "Ventilyatsiya tizimlarining texnik xizmatiga",
+    "Yoritilganlik va miltillash sifatiga",
+    "Issiq mavsumda konditsionerlarning ishiga"
+   ],
+   "x": "«tarozi va tahlil xonalarida harorat va namlikning barqarorligi o'lchash aniqligiga ta'sir qiladi»"
+  },
+  {
+   "q": "Normalar yengil ionlarning minimal zarur darajasini qanday talab qiladi?",
+   "c": "Musbat ionlar uchun 400, manfiy ionlar uchun 600 ion/sm3",
+   "w": [
+    "Musbat ionlar uchun 600, manfiy ionlar uchun 400 ion/sm3",
+    "Musbat va manfiy ionlar uchun 400 ion/sm3",
+    "Musbat va manfiy ionlar uchun 600 ion/sm3"
+   ],
+   "x": "«musbat ionlar uchun 400, manfiy ionlar uchun 600 ion/sm3»"
+  },
+  {
+   "q": "Natija ruxsat etilgan daraja yaqinida bo'lsa, nimani hisobga olish zarur?",
+   "c": "O'lchash natijasining noaniqligini hisobga olish",
+   "w": [
+    "Shaxsiy himoya vositalarining samaradorligini hisobga olish",
+    "Sutka davomidagi tebranishlarni hisobga olish",
+    "Attestatsiya natijalarini hisobga olish"
+   ],
+   "x": "«Natija ruxsat etilgan daraja yaqinida bo'lsa, noaniqlikni hisobga olish zarur»"
+  },
+  {
+   "q": "Shahar sharoitida asosiy ifloslantiruvchi omillar qaysilar?",
+   "c": "Transport shovqini va tebranishi",
+   "w": [
+    "Mobil aloqa stansiyalari va simsiz tarmoqlar",
+    "Sun'iy yoritish manbalarining miltillashi",
+    "Ishlab chiqarish uskunalari va maishiy asboblar"
+   ],
+   "x": "«Shahar sharoitida transport shovqini va tebranishi asosiy ifloslantiruvchi omillar hisoblanadi»"
+  },
+  {
+   "q": "Fizik omillarni o'rganuvchi xodim qaysi fanlar asoslarini bilishi kerak?",
+   "c": "Fizika, gigiyena va metrologiya asoslarini",
+   "w": [
+    "Ventilyatsiya, ionlanish va yoritish asoslarini",
+    "Fizika, shovqin va tebranish asoslarini",
+    "Epidemiologiya, gigiyena va mikroiqlim asoslarini"
+   ],
+   "x": "«xodim fizika, gigiyena va metrologiya asoslarini bilishi, asbob bilan ishlay olishi kerak»"
+  }
+ ]
+}

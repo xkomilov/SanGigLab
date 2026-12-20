@@ -1,0 +1,562 @@
+{
+  "096": [
+    {
+      "q": "Tuproq nima?",
+      "c": "Yer yuzasining unumdor ustki qatlami",
+      "w": [
+        "Yer yuzasining qattiq mineral zarrachalari",
+        "Yer osti suvlarining ustki qatlami",
+        "Yer yuzasining chirindi qatlami"
+      ],
+      "x": "«Tuproq yer yuzasining unumdor ustki qatlami bo'lib, tarkibi, tuzilishi va xossalari inson salomatligiga bevosita va bilvosita ta'sir qiladi»"
+    },
+    {
+      "q": "Granulometrik tarkib nimani aniqlaydi?",
+      "c": "Tuproqning yengil yoki og'irligini, suv va havo o'tkazuvchanligini",
+      "w": [
+        "Tuproqning kislotaligi va organik modda miqdorini",
+        "Tuproqdagi patogen mikroblar va gelmint tuxumlari miqdorini",
+        "Tuproqdagi ftor, yod, selen, mis va rux elementlari miqdorini"
+      ],
+      "x": "«Zarrachalar nisbati granulometrik tarkibni, ya'ni tuproqning yengil yoki og'irligini, suv va havo o'tkazuvchanligini aniqlaydi»"
+    },
+    {
+      "q": "Qaysi tuproqlar tez qiziydi va yaxshi o'tkazadi?",
+      "c": "Yengil qumoq tuproqlar",
+      "w": [
+        "Og'ir gilli tuproqlar",
+        "Neft mahsulotli tuproqlar",
+        "Sporali bakteriyali tuproqlar"
+      ],
+      "x": "«Yengil qumoq tuproqlar tez qiziydi va yaxshi o'tkazadi»"
+    },
+    {
+      "q": "Gumus va pH past bo'lsa, kimyoviy ifloslanish nega xavfliroq?",
+      "c": "Moddalar harakatchan shaklda saqlanadi",
+      "w": [
+        "Moddalar mikroorganizmlar yordamida mineralizatsiya qilinadi",
+        "Moddalar atmosferadan tuproq yuzasiga cho'kadi",
+        "Moddalar sporali bakteriyalarga aylanadi"
+      ],
+      "x": "«chunki moddalar harakatchan shaklda saqlanadi»"
+    },
+    {
+      "q": "Biogeokimyoviy viloyatlarda endemik kasalliklar nimadan kelib chiqishi mumkin?",
+      "c": "Ayrim elementlarning tabiiy yetishmasligi yoki ortiqchaligidan",
+      "w": [
+        "Pestitsidlarning TREK qiymatidan ortiq to'planishidan",
+        "Sinantrop pashshalar lichinkalarining ko'payishidan",
+        "Tuproq granulometrik tarkibi va bufer sig'imi o'zgarishidan"
+      ],
+      "x": "«Ayrim elementlarning (ftor, yod, selen, mis, rux kabi) tabiiy yetishmasligi yoki ortiqchaligi biogeokimyoviy viloyatlarda endemik kasalliklarni keltirib chiqarishi mumkin»"
+    },
+    {
+      "q": "Tuproqda oqsillar mineralizatsiyasi qanday ketadi?",
+      "c": "Ammoniyga, so'ng nitritlar va nitratlarga aylanadi",
+      "w": [
+        "Nitratlarga, so'ng ammoniy va nitritlarga aylanadi",
+        "Nitritlarga, so'ng nitratlar va ammoniyga aylanadi",
+        "Ammoniyga, so'ng xloridlar va nitratlarga aylanadi"
+      ],
+      "x": "«oqsillar ammoniyga, so'ng nitritlar va nitratlarga aylanadi»"
+    },
+    {
+      "q": "Tuproq orqali tarqalishi mumkin bo'lgan sporali infeksiyalar qaysilar?",
+      "c": "Qoqshol va kuydirgi",
+      "w": [
+        "Askaridoz va trixosefalyoz",
+        "Ichak infeksiyalari va enteroviruslar",
+        "Gelmintlar va sinantrop pashshalar"
+      ],
+      "x": "«U orqali ichak infeksiyalari, geogelmintozlar (askaridoz, trixosefalyoz) va sporali infeksiyalar (qoqshol, kuydirgi) tarqalishi mumkin»"
+    },
+    {
+      "q": "Magistral yo'llar yaqinida tuproqqa qaysi moddalar tushadi?",
+      "c": "Qo'rg'oshin va uglevodorodlar",
+      "w": [
+        "Fenollar va oltingugurt birikmalari",
+        "DDT va geptaxlor",
+        "Ammoniy va nitrat azoti"
+      ],
+      "x": "«Avtotransport emissiyalari, ayniqsa magistral yo'llar yaqinida, qo'rg'oshin, uglevodorodlar va boshqa moddalar manbai hisoblanadi»"
+    },
+    {
+      "q": "Qaysi pestitsid uchun TREK qiymati 0,5 mg/kg?",
+      "c": "DDT pestitsidi",
+      "w": [
+        "Geptaxlor pestitsidi",
+        "Mineral o'g'itlar changi",
+        "Qo'rg'oshin birikmalari"
+      ],
+      "x": "«DDT 0,5, geptaxlor 0,1 mg/kg»"
+    },
+    {
+      "q": "Tuproq ifloslanish darajasi qanday aniqlanadi?",
+      "c": "Haqiqiy miqdorni REMK yoki TREK bilan solishtirib",
+      "w": [
+        "Haqiqiy miqdorni sanitariya soni bilan solishtirib",
+        "Namunani asfalt chetidan olib solishtirib",
+        "Haqiqiy miqdorni zaxira namuna bilan solishtirib"
+      ],
+      "x": "«Ifloslanish darajasi tuproqdagi moddalar haqiqiy miqdorini ularning REMK yoki TREK qiymatlari bilan solishtirish orqali aniqlanadi»"
+    },
+    {
+      "q": "Umumiy xavflilik indeksi 2,0 dan kam bo'lsa, modda qaysi sinfga kiradi?",
+      "c": "O'ta xavfli (I sinf)",
+      "w": [
+        "Yuqori xavfli (II sinf)",
+        "O'rtacha xavfli (III sinf)",
+        "Kam xavfli (IV sinf)"
+      ],
+      "x": "«Umumiy xavflilik indeksi 2,0 dan kam bo'lsa modda o'ta xavfli (I sinf)»"
+    }
+  ],
+  "097": [
+    {
+      "q": "Toza atmosfera havosi nimalardan iborat?",
+      "c": "Azot, kislorod, argon va oz miqdorda karbonat angidrid",
+      "w": [
+        "Azot, oltingugurt dioksidi, argon va uglerod oksidi",
+        "Kislorod, metan, ammiak va karbonat angidrid",
+        "Argon, ozon, azot oksidlari va vodorod sulfid"
+      ],
+      "x": "«Toza atmosfera havosi asosan azot, kislorod, argon va oz miqdorda karbonat angidriddan iborat»"
+    },
+    {
+      "q": "Inversiya paytida zararli moddalar qayerda to'planadi?",
+      "c": "Yer yuzasi yaqinida",
+      "w": [
+        "Manba balandligida",
+        "Sanitariya-muhofaza zonasida",
+        "Poligonlar yaqinida"
+      ],
+      "x": "«Inversiya paytida zararli moddalar yer yuzasi yaqinida to'planib, xavfni oshiradi»"
+    },
+    {
+      "q": "Qaysi moddalar ikkilamchi ifloslantiruvchilar hisoblanadi?",
+      "c": "Ozon, sulfat va nitrat aerozollari",
+      "w": [
+        "Chang, oltingugurt dioksidi, uglerod oksidi",
+        "Qo'rg'oshin, simob va benz(a)piren",
+        "Ammiak, vodorod sulfid va formaldegid"
+      ],
+      "x": "«Ikkilamchi ifloslantiruvchilar esa atmosferada kimyoviy va fotokimyoviy reaksiyalar natijasida hosil bo'ladi: ozon, sulfat va nitrat aerozollari, fotokimyoviy tuman»"
+    },
+    {
+      "q": "Fotokimyoviy tuman nimadan hosil bo'ladi?",
+      "c": "Azot oksidlari va uglevodorodlarning quyosh nuri ta'sirida reaksiyasidan",
+      "w": [
+        "Oltingugurt dioksidi va changning shamol ta'sirida o'zaro reaksiyasidan",
+        "Qo'rg'oshin va simobning quyosh nuri ta'sirida o'zaro reaksiyasidan",
+        "Ammiak va metanning inversiya ta'sirida o'zaro reaksiyasidan"
+      ],
+      "x": "«Fotokimyoviy tuman azot oksidlari va uglevodorodlarning quyosh nuri ta'sirida o'zaro reaksiyaga kirishuvidan hosil bo'ladi»"
+    },
+    {
+      "q": "III sinf sanoat obyektining sanitariya-muhofaza zonasi kengligi qancha?",
+      "c": "300 m",
+      "w": [
+        "1000 m",
+        "500 m",
+        "100 m"
+      ],
+      "x": "«I sinf uchun 1000 m, II uchun 500 m, III uchun 300 m, IV uchun 100 m, V uchun 50 m»"
+    },
+    {
+      "q": "Sanitariya-muhofaza zonasi qachon qisqartirilishi mumkin?",
+      "c": "Tozalash va texnologiya takomillashib, zararli chiqindilar kamayganda",
+      "w": [
+        "Shamol yo'nalishi o'zgarib, ko'kalamzorlashtirish ko'paygan holatda",
+        "Havo sifati ruxsat etilgan normalarga mos bo'lganda",
+        "Poligonlar aholi punktlaridan yetarli masofada bo'lganda"
+      ],
+      "x": "«Zona qisqartirilishi faqat tozalash va texnologiyani takomillashtirish natijasida zararli chiqindilar kamayganda mumkin»"
+    },
+    {
+      "q": "Bir martalik norma qaysi namuna davomiyligiga mos keladi?",
+      "c": "20–30 daqiqalik qiymat",
+      "w": [
+        "Sutkalik o'rtacha qiymat",
+        "Oylik o'rtacha qiymat",
+        "Yillik o'rtacha qiymat"
+      ],
+      "x": "«Normalar bir martalik (20–30 daqiqalik), o'rtacha sutkalik, o'rtacha oylik va o'rtacha yillik qiymatlar ko'rinishida o'rnatilgan»"
+    },
+    {
+      "q": "Qo'rg'oshin va uning birikmalari qaysi xavf sinfiga kiradi?",
+      "c": "Birinchi sinf, o'ta xavfli",
+      "w": [
+        "Ikkinchi sinf, yuqori xavfli",
+        "Uchinchi sinf, o'rtacha xavfli",
+        "To'rtinchi sinf, kam xavfli"
+      ],
+      "x": "«birinchi sinf o'ta xavfli (masalan, qo'rg'oshin va uning birikmalari)»"
+    },
+    {
+      "q": "Qaysi biri tabiiy ifloslanish manbalariga kiradi?",
+      "c": "Vulqonlar otilishi va chang bo'ronlari",
+      "w": [
+        "Axlat poligonlari va chiqindi yoqish",
+        "Pechlar va qozonxonalar",
+        "Avtotransport va issiqlik elektr stansiyalari"
+      ],
+      "x": "«Tabiiy manbalarga vulqonlar otilishi, chang bo'ronlari, o'rmon va dasht yong'inlari, o'simliklar changi va sporalar, tuproq changi va dengiz tuzlari kiradi»"
+    },
+    {
+      "q": "Ko'mir, mazut va gaz yoqilganda qaysi moddalar chiqadi?",
+      "c": "Kul, oltingugurt dioksidi, azot oksidlari va uglerod oksidi",
+      "w": [
+        "Qo'rg'oshin, simob, formaldegid, ammiak va chang",
+        "Pestitsidlar, mineral o'g'itlar changi, ammiak va hid",
+        "Oltingugurt, azot oksidlari, chang, uglevodorodlar va og'ir metallar"
+      ],
+      "x": "«Energetika sohasida ko'mir, mazut va gaz yoqilishi natijasida kul, oltingugurt dioksidi, azot oksidlari va uglerod oksidi chiqadi»"
+    },
+    {
+      "q": "Axlat poligonlaridan qaysi moddalar chiqadi?",
+      "c": "Metan, vodorod sulfid, ammiak va hid",
+      "w": [
+        "Kul, oltingugurt dioksidi va uglerod oksidi",
+        "Qurum, qo'rg'oshin va benz(a)piren",
+        "Pestitsidlar, mineral o'g'itlar va chang"
+      ],
+      "x": "«Poligonlardan metan, vodorod sulfid, ammiak va hid chiqadi»"
+    }
+  ],
+  "098": [
+    {
+      "q": "Ta'sir xususiyatiga qarab zararli moddalar qanday guruhlarga bo'linadi?",
+      "c": "Reflektor, rezorbtiv va reflektor-rezorbtiv",
+      "w": [
+        "O'tkir ta'sir, surunkali ta'sir va bilvosita ta'sir",
+        "Bir martalik, o'rtacha sutkalik va yillik ta'sir",
+        "Kanserogen, mutagen va allergik ta'sir"
+      ],
+      "x": "«moddalar reflektor (hid va ta'm sezgisini ta'sirlash), rezorbtiv (qonga so'rilib umumiy ta'sir) hamda reflektor-rezorbtiv guruhlarga bo'linadi»"
+    },
+    {
+      "q": "Rezorbtiv ta'sir nima?",
+      "c": "Qonga so'rilib umumiy ta'sir qilish",
+      "w": [
+        "Hid va ta'm sezgisini reflektor ta'sirlash",
+        "Teri orqali ovqat zanjiriga va nafas yo'llariga o'tish",
+        "Nafas yo'llari yallig'lanishini keltirish"
+      ],
+      "x": "«rezorbtiv (qonga so'rilib umumiy ta'sir)»"
+    },
+    {
+      "q": "Bir martalik ruxsat etilgan norma qaysi ta'sirning oldini oladi?",
+      "c": "O'tkir reflektor ta'sirni",
+      "w": [
+        "Surunkali kanserogen ta'sirni",
+        "Bilvosita ta'sirni",
+        "Moddalarning yig'ilish ta'sirini"
+      ],
+      "x": "«Bir martalik ruxsat etilgan norma aynan shu o'tkir reflektor ta'sirni oldini olish uchun o'rnatilgan va 20–30 daqiqalik namuna asosida baholanadi»"
+    },
+    {
+      "q": "Yillik norma nega eng past qiymatga ega?",
+      "c": "Uzoq vaqt ta'sirda moddalar to'planadi",
+      "w": [
+        "Bir martalik namuna 20–30 daqiqalik bo'ladi",
+        "Moddalar reflektor ta'sir ko'rsatadi",
+        "Bolalar yer yuzasiga yaqin nafas oladi"
+      ],
+      "x": "«Yillik norma eng past qiymatga ega, chunki uzoq vaqt ta'sirda moddalar to'planib, patologik o'zgarishlarni keltirib chiqaradi»"
+    },
+    {
+      "q": "Bolalarga ifloslanish nega ko'proq ta'sir qiladi?",
+      "c": "Yer yuzasiga yaqin nafas olib, changli tuproq bilan aloqada bo'ladi",
+      "w": [
+        "Sanoat markazlari va magistrallar yaqinida yashab, allergik kasallanadi",
+        "Kanserogen va mutagen moddalarni ovqat zanjiri orqali qabul qiladi",
+        "Kislotali yog'inlar ta'sirida yurak-qon tomir kasalliklari bilan og'riydi"
+      ],
+      "x": "«Bolalar yer yuzasiga yaqin nafas oladi, tez nafas oladi va changli tuproq bilan ko'proq aloqada bo'ladi»"
+    },
+    {
+      "q": "Chang va tutun quyosh nurlanishini kamaytirib, nimaga sharoit yaratadi?",
+      "c": "Rahit rivojlanishiga",
+      "w": [
+        "Astma xurujlari ko'payishiga",
+        "Mutagen ta'sir paydo bo'lishiga",
+        "Allergik kasalliklar ko'payishiga"
+      ],
+      "x": "«Chang va tutun quyosh nurlanishini kamaytirib, rahit rivojlanishiga sharoit yaratadi»"
+    },
+    {
+      "q": "Bir necha modda birga bo'lganda ularning nisbatlar yig'indisi qanchadan oshmasligi kerak?",
+      "c": "Birdan oshmasligi kerak",
+      "w": [
+        "0,5 dan oshmasligi kerak",
+        "0,1 dan oshmasligi kerak",
+        "0,04 dan oshmasligi kerak"
+      ],
+      "x": "«Bu nisbatlar yig'indisi birdan oshmasligi kerak, ya'ni normalar har bir modda uchun alohida emas, balki birgalikda bajarilishi lozim»"
+    },
+    {
+      "q": "Azot dioksidi va oltingugurt dioksidi yig'indisi qanchadan oshmasligi kerak?",
+      "c": "1,6 dan oshmasligi kerak",
+      "w": [
+        "1,8 dan oshmasligi kerak",
+        "0,2 dan oshmasligi kerak",
+        "0,06 dan oshmasligi kerak"
+      ],
+      "x": "«Azot dioksidi va oltingugurt dioksidi qisman yig'ilish ta'siriga ega bo'lgani uchun ularning yig'indisi 1,6 dan, vodorod ftorid va oltingugurt dioksidi uchun esa 1,8 dan oshmasligi talab qilinadi»"
+    },
+    {
+      "q": "Ruxsat etilgan norma hali ishlab chiqilmagan moddalar uchun nima o'rnatiladi?",
+      "c": "Taxminiy xavfsiz ta'sir darajasi (TXTD)",
+      "w": [
+        "Bir martalik ruxsat etilgan norma qiymati",
+        "Unipolyarlik koeffitsiyenti nisbati",
+        "Ifloslanish indeksi qiymati"
+      ],
+      "x": "«Ruxsat etilgan norma hali ishlab chiqilmagan moddalar uchun taxminiy xavfsiz ta'sir darajasi (TXTD) o'rnatiladi»"
+    },
+    {
+      "q": "Unipolyarlik koeffitsiyenti nimani bildiradi?",
+      "c": "Musbat va manfiy ionlar nisbatini",
+      "w": [
+        "Minimal va maksimal normalar nisbatini",
+        "Bir martalik va yillik normalar nisbatini",
+        "Bakterial preparatlar va mikroorganizmlar nisbatini"
+      ],
+      "x": "«unipolyarlik koeffitsiyenti (musbat va manfiy ionlar nisbati)»"
+    },
+    {
+      "q": "Konsentratsiya bir martalik normadan oshsa, nima ko'payadi?",
+      "c": "Aholi shikoyatlari va murojaatlari",
+      "w": [
+        "Surunkali bronxit va emfizema",
+        "Kislotali yog'inlar va rahit",
+        "Unipolyarlik koeffitsiyenti va aeroionlar"
+      ],
+      "x": "«Konsentratsiya shu qiymatdan oshsa, aholi shikoyatlari va murojaatlari ko'payadi»"
+    }
+  ],
+  "099": [
+    {
+      "q": "Turar joy qurilishi qaysi hududlarda taqiqlanadi?",
+      "c": "Ichimlik suvi manbalarining sanitariya muhofaza zonalarida",
+      "w": [
+        "Qishloq xo'jaligiga yaroqsiz va ochiq yoritilgan yerlarda",
+        "Shamoldan himoyalangan va ochiq yoritilgan maydonlarda",
+        "Tuprog'i ifloslanmagan va shovqindan himoyalangan maydonlarda"
+      ],
+      "x": "«Qurilish ichimlik suvi manbalarining birinchi va ikkinchi sanitariya muhofaza zonalarida hamda sanoat korxonalarining sanitariya-muhofaza zonalarida taqiqlanadi»"
+    },
+    {
+      "q": "Balandroq daraxtlar binodan qancha masofada ekiladi?",
+      "c": "Kamida 10 m masofada",
+      "w": [
+        "Kamida 12 m masofada",
+        "Kamida 18 m masofada",
+        "Kamida 25 m masofada"
+      ],
+      "x": "«balandroq daraxtlar binodan kamida 10 m masofada ekiladi»"
+    },
+    {
+      "q": "Yashash xonalari qaysi tomonda joylashtiriladi?",
+      "c": "Quyoshli va shovqinsiz tomonda",
+      "w": [
+        "Oshxona va sanitariya tugunlari yonida",
+        "Hojatxona, vannaxona va yo'laklarda",
+        "Ventilyatsiya kanallari ajratilgan zonada"
+      ],
+      "x": "«yashash xonalari quyoshli, shovqinsiz tomonda, oshxona va sanitariya tugunlari esa yashash xonalaridan ajratilgan holda»"
+    },
+    {
+      "q": "Yashash xonasida havo harorati issiq davrda qanday bo'lishi kerak?",
+      "c": "Issiq davrda 26–28 °C bo'lishi",
+      "w": [
+        "Sovuq davrda 20–23 °C bo'lishi",
+        "Vannaxona uchun 25 °C bo'lishi",
+        "Zinapoya katagida 12 °C bo'lishi"
+      ],
+      "x": "«Yashash xonasida havo harorati sovuq davrda 20–23 °C, issiq davrda 26–28 °C bo'lishi hisoblanadi»"
+    },
+    {
+      "q": "Havo isitishli xonadonlarda berilgan havo harorati qanday bo'lishi kerak?",
+      "c": "40 °C dan yuqori bo'lmasligi kerak",
+      "w": [
+        "25 °C dan yuqori bo'lmasligi kerak",
+        "20 °C dan past bo'lmasligi kerak",
+        "12 °C dan yuqori bo'lmasligi kerak"
+      ],
+      "x": "«Havo isitishli xonadonlarda berilgan havo harorati 40 °C dan yuqori bo'lmasligi, tezligi 2–4,5 m/s bo'lishi talab qilinadi»"
+    },
+    {
+      "q": "Oshxona havo almashinuvi qanday bo'lishi kerak?",
+      "c": "Kamida 60 m3/soat",
+      "w": [
+        "Kamida 80 m3/soat",
+        "Kamida 100 m3/soat",
+        "Kamida 40 m3/soat"
+      ],
+      "x": "«Oshxona havo almashinuvi kamida 60 m3/soat bo'lishi kerak»"
+    },
+    {
+      "q": "Yashash xonalari va oshxonada tabiiy yoritilish koeffitsiyenti kamida qancha bo'lishi kerak?",
+      "c": "Kamida 0,5 %",
+      "w": [
+        "Kamida 0,3 %",
+        "Kamida 2,5 %",
+        "Kamida 4,5 %"
+      ],
+      "x": "«Yashash xonalari va oshxonada tabiiy yoritilish koeffitsiyenti (TYoK) kamida 0,5 %, hojatxona, vannaxona va yo'laklarda 0,3 % bo'lishi kerak»"
+    },
+    {
+      "q": "Xonada uzluksiz insolyatsiya davomiyligi qancha bo'lishi kerak?",
+      "c": "Uzluksiz 2,5 soat",
+      "w": [
+        "Uzluksiz 0,5–1 soat",
+        "Uzluksiz 4,5 soat",
+        "Uzluksiz 8 soat"
+      ],
+      "x": "«22 martdan 22 sentyabrgacha xonada uzluksiz 2,5 soat, hovlida kamida 0,5–1 soat quyosh nuri tushishi bilan ta'minlanadi»"
+    },
+    {
+      "q": "Gigienik standartlashtirish nima?",
+      "c": "Ruxsat etilgan darajani ilmiy asoslab normativ hujjatlarga kiritish",
+      "w": [
+        "Zararli moddalar manbalarini sanitariya zonalariga joylashtirish",
+        "Birgalikdagi ta'sirni hisobga olib kasallanishni baholash",
+        "Qurilish materiallarini sanitariya xulosasi bilan tanlash"
+      ],
+      "x": "«Gigienik standartlashtirish atrof muhit omillarining ruxsat etilgan darajasini ilmiy asoslab, normativ hujjatlarga kiritishdir»"
+    },
+    {
+      "q": "Gigienik tartibga solishda texnik va iqtisodiy imkoniyatlardan nima yuqori turadi?",
+      "c": "Salomatlik ustuvorligi",
+      "w": [
+        "Zaxira koeffitsiyenti",
+        "Bo'sag'a ta'sir tushunchasi",
+        "Birgalikdagi ta'sir"
+      ],
+      "x": "«salomatlik ustuvorligi (texnik va iqtisodiy imkoniyatlardan yuqori)»"
+    },
+    {
+      "q": "Normani asoslashda hayvonlarda sinashdan keyin qaysi bosqich keladi?",
+      "c": "Aholida kuzatuv",
+      "w": [
+        "Eksperimental tadqiqotlar",
+        "Normaning tasdiqlanishi",
+        "Zaxira koeffitsiyentini qo'llash"
+      ],
+      "x": "«eksperimental tadqiqotlar, hayvonlarda sinash, keyin aholida kuzatuv, so'ngra norma tasdiqlanadi»"
+    }
+  ],
+  "100": [
+    {
+      "q": "Mikroiqlimning asosiy tashkil etuvchilari qaysilar?",
+      "c": "Havo harorati, nisbiy namlik, havo harakati tezligi va issiqlik nurlanishi",
+      "w": [
+        "Aeroionlar, unipolyarlik koeffitsiyenti, havo harorati va tezligi",
+        "Havo harorati, ionlanish darajasi, namlik va ifloslanish ko'rsatkichi",
+        "Havo harorati, bufer sig'imi, namlik va ionlar soni"
+      ],
+      "x": "«Mikroiqlim bino ichidagi muhitning fizik holatini belgilaydigan omillar majmuasidir: havo harorati, nisbiy namlik, havo harakati tezligi va issiqlik nurlanishi»"
+    },
+    {
+      "q": "Qaysi omil terining bug'lanish orqali sovishini belgilaydi?",
+      "c": "Nisbiy namlik",
+      "w": [
+        "Havo harorati",
+        "Havo harakati tezligi",
+        "Issiqlik nurlanishi"
+      ],
+      "x": "«namlik terining bug'lanish orqali sovishini belgilaydi»"
+    },
+    {
+      "q": "Havo harakati nimani oshiradi?",
+      "c": "Konvektiv issiqlik yo'qotishini",
+      "w": [
+        "Issiq sirtlarning nurlanishini",
+        "Terining bug'lanish orqali sovishini",
+        "Havo harorati sezgisini"
+      ],
+      "x": "«havo harakati konvektiv issiqlik yo'qotishini oshiradi»"
+    },
+    {
+      "q": "Sovuqda termoregulyatsiya natijasida nima ko'payadi?",
+      "c": "Issiqlik hosil bo'lishi",
+      "w": [
+        "Ter ajralishi",
+        "Suv-tuz balansi buzilishi",
+        "Gipertermiya rivojlanishi"
+      ],
+      "x": "«sovuqda issiqlik hosil bo'lishi ko'payadi, issiqda esa ter ajralishi kuchayadi»"
+    },
+    {
+      "q": "Past harorat nimalarga sabab bo'ladi?",
+      "c": "Shamollash kasalliklari va mushak og'riqlariga",
+      "w": [
+        "Suv-tuz balansi buzilishi va charchoqqa",
+        "Ter ajralishi va yurak urishiga",
+        "Shilliq pardalar qurishi va gipertermiyaga"
+      ],
+      "x": "«Past harorat esa shamollash kasalliklari, mushak og'riqlari va periferik qon aylanishi buzilishiga sabab bo'ladi»"
+    },
+    {
+      "q": "Turar joyda issiq davrda havo harakati tezligi qancha bo'lishi lozim?",
+      "c": "Issiq davrda 0,2–0,25 m/s bo'lishi",
+      "w": [
+        "Sovuq davrda 0,1–0,15 m/s bo'lishi",
+        "Issiq davrda 0,1–0,15 m/s bo'lishi",
+        "Sovuq davrda 0,2–0,25 m/s bo'lishi"
+      ],
+      "x": "«Havo harakati tezligi turar joyda sovuq davrda 0,1–0,15 m/s, issiq davrda 0,2–0,25 m/s bo'lishi lozim»"
+    },
+    {
+      "q": "Havo tezligi qaysi asbob bilan o'lchanadi?",
+      "c": "Anemometr bilan o'lchanadi",
+      "w": [
+        "Psixrometr bilan o'lchanadi",
+        "Aktinometr bilan o'lchanadi",
+        "Gigrometr bilan o'lchanadi"
+      ],
+      "x": "«havo tezligi anemometr bilan, issiqlik nurlanishi aktinometr bilan, past tezliklar katatermometr bilan o'lchanadi»"
+    },
+    {
+      "q": "Havo ionlanishi qaysi ta'sirlarda sodir bo'ladi?",
+      "c": "Kosmik nurlar, radioaktiv nurlanish va momaqaldiroq",
+      "w": [
+        "Issiqlik nurlanishi, konveksiya va bug'lanish",
+        "Ionizatorlar, konditsionerlar va ta'minot-chiqarish ventilyatsiyasi",
+        "Ozon, azot oksidlari va elektrostatik maydon"
+      ],
+      "x": "«Ionlanish kosmik nurlar, radioaktiv nurlanish, ultrabinafsha nurlar, momaqaldiroq va sharsharalar ta'sirida sodir bo'ladi»"
+    },
+    {
+      "q": "Og'ir ionlar qanday hosil bo'ladi?",
+      "c": "Changlar va aerozollar bilan birikib",
+      "w": [
+        "Kosmik nurlar ta'sirida ionlashib",
+        "Ultrabinafsha nurlar ta'sirida ionlashib",
+        "Momaqaldiroq va sharsharalar ta'sirida"
+      ],
+      "x": "«og'ir ionlar changlar, aerozollar bilan birikib hosil bo'ladi va havoning ifloslanishini bildiradi»"
+    },
+    {
+      "q": "Binolar havosida eng ko'p ruxsat etilgan ionlanish darajasi ikkala qutb uchun qancha?",
+      "c": "50000 ion/sm3",
+      "w": [
+        "5000 ion/sm3",
+        "3000 ion/sm3",
+        "1500 ion/sm3"
+      ],
+      "x": "«eng ko'p ruxsat etilgan daraja ikkala qutb uchun 50000 ion/sm3»"
+    },
+    {
+      "q": "Markaziy konditsionerlash tizimlarida yengil manfiy ionlar faolligiga nima bo'ladi?",
+      "c": "Yengil manfiy ionlar faolligi kamayadi",
+      "w": [
+        "Og'ir ionlar soni kamayadi",
+        "Unipolyarlik koeffitsiyenti kamayadi",
+        "Aeroionlar havo kanallarida hosil bo'ladi"
+      ],
+      "x": "«Markaziy konditsionerlash tizimlarida havo kanallardan o'tib kompleks ishlov ko'rganda yengil manfiy ionlar faolligi kamayadi»"
+    }
+  ]
+}

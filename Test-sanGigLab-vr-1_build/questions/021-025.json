@@ -1,0 +1,552 @@
+{
+  "021": [
+    {
+      "q": "Usulning aniqlash chegarasi qanday bo'lishi shart?",
+      "c": "Nazorat qilinadigan ruxsat etilgan darajadan past bo'lishi",
+      "w": [
+        "Nazorat qilinadigan ruxsat etilgan darajadan yuqori bo'lishi",
+        "Tahlil tezligiga teng bo'lishi shart",
+        "Laboratoriya xodimlari malakasiga mos bo'lishi"
+      ],
+      "x": "«Usulning aniqlash chegarasi nazorat qilinadigan ruxsat etilgan darajadan past bo'lishi shart»"
+    },
+    {
+      "q": "Ichimlik suvida pH qaysi usul bilan o'lchanadi?",
+      "c": "Potensiometrik usul bilan o'lchanadi",
+      "w": [
+        "Atom-absorbsion usul bilan o'lchanadi",
+        "Gaz xromatografiyasi bilan o'lchanadi",
+        "Fotometrik usul bilan o'lchanadi"
+      ],
+      "x": "«Ichimlik suvida pH potensiometrik usul bilan o'lchanadi»"
+    },
+    {
+      "q": "Alyuminiy ioni aluminon bilan qanday lak hosil qiladi?",
+      "c": "To'q sariq-qizil lak",
+      "w": [
+        "Pushti rang paydo bo'lgan lak",
+        "Ranglangan loyqa suv lagi",
+        "Qo'rg'oshin bilan hosil bo'lgan lak"
+      ],
+      "x": "«alyuminiy ioni aluminon bilan to'q sariq-qizil lak hosil qiladi»"
+    },
+    {
+      "q": "Rux namunasi konservatsiyasi uchun qaysi kislota qo'shiladi?",
+      "c": "Xlorid kislotasi",
+      "w": [
+        "Azot kislotasi",
+        "Sirka kislotasi",
+        "Fosfor kislotasi"
+      ],
+      "x": "«rux uchun xlorid kislotasi qo'shiladi»"
+    },
+    {
+      "q": "Suvdagi xlororganik insektitsidlar qaysi usul bilan aniqlanadi?",
+      "c": "Ekstraksiyadan keyin gaz xromatografiyasi usuli",
+      "w": [
+        "Ekstraksiyadan keyin inversion voltamperometrik usul",
+        "Kislotali parchalashdan keyin atom-absorbsion usul",
+        "Sorbentga yig'ishdan keyin fotometrik usul"
+      ],
+      "x": "«suyuqlik-suyuqlik ekstraksiyasidan keyin gaz xromatografiyasi bilan aniqlanadi»"
+    },
+    {
+      "q": "Havo ifloslantiruvchilari tahlildan oldin qayerga to'planadi?",
+      "c": "Sorbent yoki yutuvchi eritmaga",
+      "w": [
+        "Namuna idishiga konservatsiya qilib",
+        "Bir jinsli holatga keltirilgan idishga",
+        "Mo'rili shkafdagi alohida idishga"
+      ],
+      "x": "«ifloslantiruvchilar avval sorbent yoki yutuvchi eritmaga to'planadi»"
+    },
+    {
+      "q": "Tuproqdagi og'ir metallar qaysi usullar bilan aniqlanadi?",
+      "c": "Kislotali parchalashdan keyin atom-absorbsion usul",
+      "w": [
+        "Organik erituvchi bilan ekstraksiyadan keyin xromatografik usul",
+        "Ammoniy molibdat reaksiyasi asosida spektrometrik usul",
+        "Potensiometrik titrlashdan keyin gaz xromatografiyasi usuli"
+      ],
+      "x": "«Og'ir metallar kislotali parchalashdan keyin atom-absorbsion yoki inversion voltamperometrik usul bilan»"
+    },
+    {
+      "q": "Sut kislotaliligini aniqlashda nizoli holatda qaysi usul qo'llanadi?",
+      "c": "Potensiometrik usul qo'llanadi",
+      "w": [
+        "Fotometrik usul qo'llanadi",
+        "Gaz xromatografiyasi qo'llanadi",
+        "Atom-absorbsion usul qo'llanadi"
+      ],
+      "x": "«potensiometrik usul nizoli holatlarda qo'llanadi»"
+    },
+    {
+      "q": "Namuna olish xatosi haqida qaysi fikr to'g'ri?",
+      "c": "Tahlil xatosidan katta bo'lishi mumkin",
+      "w": [
+        "Tahlil xatosidan kichik bo'lishi shart",
+        "Noaniqlik hisobida hisobga olinmaydi",
+        "Nazorat namunalari bilan baholanadi"
+      ],
+      "x": "«Namuna olish xatosi tahlil xatosidan katta bo'lishi mumkin»"
+    },
+    {
+      "q": "Tashqi nazorat uchun laboratoriya nimada qatnashadi?",
+      "c": "Malaka sinovlarida qatnashadi",
+      "w": [
+        "Bo'sh tajribalarda qatnashadi",
+        "Takroriy tahlillarda qatnashadi",
+        "Nazorat namunalarida qatnashadi"
+      ],
+      "x": "«Tashqi nazorat uchun malaka sinovlarida qatnashiladi»"
+    },
+    {
+      "q": "Tahlildan keyin qolgan eritmalar va erituvchilar bilan nima qilinadi?",
+      "c": "Alohida idishlarda to'planib, utilizatsiya qilinadi",
+      "w": [
+        "Mo'rili shkafda himoya vositalarida saqlanadi",
+        "Namuna idishiga to'ldirilib konservatsiya qilinadi",
+        "Sorbentga yig'ilib tahlilga yetkaziladi"
+      ],
+      "x": "«Tahlildan keyin qolgan eritmalar va erituvchilar alohida idishlarda to'planib, utilizatsiya qilinadi»"
+    }
+  ],
+  "022": [
+    {
+      "q": "Fizikaviy-kimyoviy usullarning eng keng tarqalgan tasnifi nimaga asoslangan?",
+      "c": "O'lchanadigan xossa yoki signal turiga",
+      "w": [
+        "Aniqlash chegarasi va tayyorlik darajasiga",
+        "Tahlil obyekti va qo'llanish doirasiga",
+        "Moddaning energiya bilan o'zaro ta'siriga"
+      ],
+      "x": "«Eng keng tarqalgani o'lchanadigan xossa yoki signal turiga asoslangan tasnif»"
+    },
+    {
+      "q": "Yorug'likning sinishi va qutblanishi usullariga qaysilar kiradi?",
+      "c": "Refraktometriya va polarimetriya",
+      "w": [
+        "Fotometriya va spektrofotometriya",
+        "Atom-emission va alangali fotometriya",
+        "Nefelometriya va turbidimetriya"
+      ],
+      "x": "«yorug'likning sinishi va qutblanishi (refraktometriya, polarimetriya) usullariga bo'linadi»"
+    },
+    {
+      "q": "Elektrokimyoviy usullardan qaysilari tokni o'lchaydi?",
+      "c": "Voltamperometriya va polarografiya",
+      "w": [
+        "Potensiometriya va konduktometriya",
+        "Kulonometriya va gravimetriya",
+        "Termogravimetriya va refraktometriya"
+      ],
+      "x": "«tok (voltamperometriya, polarografiya)»"
+    },
+    {
+      "q": "Xromatografiyada detektor turi nimani belgilaydi?",
+      "c": "Ajratilgan komponentlarni aniqlash usulini",
+      "w": [
+        "Aralashmani komponentlarga ajratish tamoyilini",
+        "Namuna tayyorlash va kiritish tartibini",
+        "Pestitsidlar va vitaminlar tarkibini"
+      ],
+      "x": "«Detektor turi ajratilgan komponentlarni aniqlash usulini belgilaydi»"
+    },
+    {
+      "q": "Mass-spektrometriya ionlarni qanday ajratadi?",
+      "c": "Massa-zaryad nisbatiga ko'ra",
+      "w": [
+        "To'lqin uzunligi va chastotasiga ko'ra",
+        "Reaksiya tezligi va konsentratsiyasiga ko'ra",
+        "Issiqlik effektlari va massa o'zgarishiga ko'ra"
+      ],
+      "x": "«Mass-spektrometriya ionlarni massa-zaryad nisbatiga ko'ra ajratib»"
+    },
+    {
+      "q": "Termogravimetriya nimani o'lchaydi?",
+      "c": "Massa o'zgarishini",
+      "w": [
+        "Issiqlik effektlarini",
+        "Reaksiya tezligini",
+        "Nur sochilishini"
+      ],
+      "x": "«termogravimetriya massa o'zgarishini, differensial termik tahlil esa issiqlik effektlarini o'lchaydi»"
+    },
+    {
+      "q": "Bilvosita usulda o'lchash nimani topadi?",
+      "c": "Titrlash tugagan nuqtani",
+      "w": [
+        "Tahlil qilinadigan moddaning mutlaq signalini",
+        "Kalibrlash grafigining aniqlash chegarasini",
+        "Taqqoslash moddasi konsentratsiyasini"
+      ],
+      "x": "«Bilvosita usulda o'lchash tahlil qilinadigan moddani aniqlamaydi, balki titrlash tugagan nuqtani topadi»"
+    },
+    {
+      "q": "Absolyut usullar, masalan kulonometriya va gravimetriya, qanday xususiyatga ega?",
+      "c": "Taqqoslash moddasini talab qilmaydi",
+      "w": [
+        "Har doim kalibrlash bilan bog'liq",
+        "Sertifikatlangan taqqoslash moddalarini talab qiladi",
+        "Kalibrlash grafigi asosida hisoblanadi"
+      ],
+      "x": "«Absolyut usullar, masalan kulonometriya va gravimetriya, taqqoslash moddasini talab qilmaydi»"
+    },
+    {
+      "q": "Usulni tanlashning birinchi mezoni sifatida nima qaraladi?",
+      "c": "Aniqlash chegarasi",
+      "w": [
+        "Kalibrlash zanjiri noaniqligi",
+        "Jihoz va xodimlar tayyorgarligi",
+        "Mutaxassislar vaqtining katta qismi"
+      ],
+      "x": "«aniqlash chegarasi usulni tanlashning birinchi mezoni sifatida qaraladi»"
+    },
+    {
+      "q": "Sanitariya laboratoriyalarida mass-spektrometrik usullar yordamida nima tasdiqlanadi?",
+      "c": "Shubhali natijani",
+      "w": [
+        "Titrlash tugagan nuqtani",
+        "Ruxsat etilgan darajani",
+        "Atomizatsiya jarayonini"
+      ],
+      "x": "«ular boshqa usullar bilan olingan shubhali natijani tasdiqlash uchun ishlatiladi»"
+    },
+    {
+      "q": "Kinetik usullar nimadan foydalanadi?",
+      "c": "Reaksiya tezligining modda konsentratsiyasiga bog'liqligidan",
+      "w": [
+        "Moddaning qizdirilganda massa o'zgarishidan",
+        "Elektromagnit nurlanishning modda bilan o'zaro ta'siridan",
+        "Eritmadagi elektrod jarayonlari bilan bog'liq signaldan"
+      ],
+      "x": "«Kinetik usullar reaksiya tezligining aniqlanadigan modda konsentratsiyasiga bog'liqligidan foydalanadi»"
+    }
+  ],
+  "023": [
+    {
+      "q": "Fizik-kimyoviy usullar klassik usullardan qaysi jihatlar bo'yicha ustun?",
+      "c": "Sezgirlik, tanlovchanlik, tezkorlik va avtomatlashtirish",
+      "w": [
+        "Jihoz narxi, matritsa ta'siri va kalibrlash",
+        "Gravimetriya, titrimetriya va mutlaq usullar",
+        "Namuna hajmi, reaktiv sarfi va erituvchi"
+      ],
+      "x": "«sezgirlik, tanlovchanlik, tezkorlik va avtomatlashtirish imkoniyatlari bo'yicha ustun bo'lib»"
+    },
+    {
+      "q": "Titrimetriya va gravimetriya iz miqdorlarni nega aniqlay olmaydi?",
+      "c": "Ularning signali juda kuchsiz bo'ladi",
+      "w": [
+        "Ularning jihozi juda qimmat bo'ladi",
+        "Ularning tanlovchanligi juda yuqori bo'ladi",
+        "Ularning namuna hajmi juda kichik bo'ladi"
+      ],
+      "x": "«chunki ularning signali juda kuchsiz bo'ladi»"
+    },
+    {
+      "q": "Xromatografiyada tanlovchanlik qanday ta'minlanadi?",
+      "c": "Komponentlar ajratiladi",
+      "w": [
+        "Har bir element o'ziga xos to'lqin uzunligiga ega",
+        "Har bir metall alohida potensialda signal beradi",
+        "Modda massa spektri bo'yicha aniqlanadi"
+      ],
+      "x": "«Xromatografiyada komponentlar ajratiladi»"
+    },
+    {
+      "q": "Kichik namuna hajmi nimaga yuqori talab qo'yadi?",
+      "c": "Namunaning bir jinsligiga",
+      "w": [
+        "Reaktiv va erituvchi sarfiga",
+        "Reaktiv sarfini kamaytirishga",
+        "Hisoblash dasturlarini tekshirishga"
+      ],
+      "x": "«Biroq kichik hajm namunaning bir jinsligiga yuqori talab qo'yadi»"
+    },
+    {
+      "q": "Tahlilning umumiy vaqti ko'pincha qaysi bosqich bilan belgilanadi?",
+      "c": "Namuna tayyorlash",
+      "w": [
+        "Asbobni kalibrlash",
+        "Natijani hisoblash",
+        "Potensiometrik o'lchash"
+      ],
+      "x": "«tahlilning umumiy vaqti ko'pincha namuna tayyorlash bilan belgilanadi»"
+    },
+    {
+      "q": "Polarografik usulda qaysi metallar bir vaqtda aniqlanadi?",
+      "c": "Qo'rg'oshin, kadmiy, mis va rux",
+      "w": [
+        "Mis, alyuminiy, rux va kumush",
+        "Kadmiy, alyuminiy, mis va temir",
+        "Rux, alyuminiy, qo'rg'oshin va simob"
+      ],
+      "x": "«Polarografik usulda qo'rg'oshin, kadmiy, mis va rux bir vaqtda»"
+    },
+    {
+      "q": "Avtomatlashtirish qanday ta'sir ko'rsatadi?",
+      "c": "Inson omilini kamaytiradi",
+      "w": [
+        "Namuna hajmini oshiradi",
+        "Inson omilini oshiradi",
+        "Takrorlanuvchanlikni kamaytiradi"
+      ],
+      "x": "«Bu inson omilini kamaytiradi, takrorlanuvchanlikni oshiradi va xodim vaqtini ozod qiladi»"
+    },
+    {
+      "q": "Dala o'lchashlari natijasi qaysi tahlil orqali tekshirib turiladi?",
+      "c": "Laboratoriya tahlili",
+      "w": [
+        "Mass-spektrometrik tahlil",
+        "Gravimetrik tahlil",
+        "Ko'p komponentli tahlil"
+      ],
+      "x": "«Dala o'lchashlari natijasi laboratoriya tahlili bilan tekshirilib turiladi»"
+    },
+    {
+      "q": "Eng qimmat usullar qaysi tahlil turi uchun asoslangan?",
+      "c": "Tasdiqlovchi tahlil",
+      "w": [
+        "Ommaviy tahlil",
+        "Uzluksiz nazorat",
+        "Dala o'lchashlari"
+      ],
+      "x": "«Eng qimmat usullar, masalan mass-spektrometriya, faqat tasdiqlovchi tahlil uchun asoslangan»"
+    },
+    {
+      "q": "Gravimetriya qanday usul sifatida qo'llanadi?",
+      "c": "Mutlaq usul sifatida",
+      "w": [
+        "Nisbiy usul sifatida",
+        "Tasdiqlovchi usul sifatida",
+        "Instrumental usul sifatida"
+      ],
+      "x": "«gravimetriya esa mutlaq usul sifatida qo'llanadi»"
+    },
+    {
+      "q": "Yuqori tanlovchanlik nimani kamaytiradi?",
+      "c": "Oldindan ajratish bosqichlarini",
+      "w": [
+        "Jihoz narxini",
+        "Raqamli ma'lumotlarni saqlashni",
+        "Namuna sarfini"
+      ],
+      "x": "«Yuqori tanlovchanlik oldindan ajratish bosqichlarini kamaytiradi va tahlilni soddalashtiradi»"
+    }
+  ],
+  "024": [
+    {
+      "q": "Spektral tahlil usullari nimani o'rganishga asoslanadi?",
+      "c": "Yutilish, nurlanish yoki sochilish spektrlarini",
+      "w": [
+        "Namuna tayyorlash va kalibrlash grafigini",
+        "Detektor shovqini va lampa stabilligini",
+        "Xalaqit beruvchi moddalar ta'sirini"
+      ],
+      "x": "«yutilish, nurlanish yoki sochilish spektrlarini o'rganishga asoslanadi»"
+    },
+    {
+      "q": "Qaysi nurlanishlar yuqori energiyaga ega?",
+      "c": "Rentgen va ultrabinafsha nurlanish",
+      "w": [
+        "Infraqizil va mikroto'lqin nurlanish",
+        "Ko'rinadigan va infraqizil nurlanish",
+        "Ko'rinadigan va mikroto'lqin nurlanish"
+      ],
+      "x": "«qisqa to'lqinli nurlanish (rentgen, ultrabinafsha) yuqori energiyaga»"
+    },
+    {
+      "q": "Atom usullari qanday spektrlarni beradi?",
+      "c": "Erkin atomlarning chiziqli spektrlarini",
+      "w": [
+        "Keng yutilish polosalarini",
+        "Molekulaning tebranish spektrini",
+        "Funksional guruhlar yutilish polosalarini"
+      ],
+      "x": "«Atom usullari erkin atomlarning chiziqli spektrlarini beradi»"
+    },
+    {
+      "q": "Emission usullarda qo'zg'atish manbai qanday bo'lishi mumkin?",
+      "c": "Alanga, elektr yoy, uchqun yoki induktiv bog'langan plazma",
+      "w": [
+        "Deyteriy lampa, volfram lampa yoki diodlar matritsasi",
+        "Kyuveta, atomizator, monoxromator yoki filtr",
+        "Fotoelement, fotoko'paytirgich yoki volfram lampa"
+      ],
+      "x": "«Qo'zg'atish manbai alanga, elektr yoy, uchqun yoki induktiv bog'langan plazma bo'lishi mumkin»"
+    },
+    {
+      "q": "Ultrabinafsha soha uchun qaysi nur manbai ishlatiladi?",
+      "c": "Deyteriy lampa",
+      "w": [
+        "Volfram lampa",
+        "Elektr yoy",
+        "Induktiv bog'langan plazma"
+      ],
+      "x": "«ultrabinafsha uchun deyteriy lampa, ko'rinadigan soha uchun volfram lampa»"
+    },
+    {
+      "q": "Spektral asbobda detektor qanday vazifani bajaradi?",
+      "c": "Nur intensivligini elektr signaliga aylantiradi",
+      "w": [
+        "To'lqin uzunligini tanlab ajratib beradi",
+        "Namunani eritma holida atomlarga ajratadi",
+        "Elektr signalini nur intensivligiga aylantiradi"
+      ],
+      "x": "«Detektor nur intensivligini elektr signaliga aylantiradi»"
+    },
+    {
+      "q": "Buger-Lambert-Ber qonuniga ko'ra yutilish nimaga mutanosib?",
+      "c": "Konsentratsiya va nur o'tadigan qatlam qalinligiga",
+      "w": [
+        "Chastota va nurlanish energiyasiga",
+        "Xalaqit beruvchi moddalar konsentratsiyasiga",
+        "Detektor shovqini va signal stabilligiga"
+      ],
+      "x": "«yutilish konsentratsiya va nur o'tadigan qatlam qalinligiga mutanosib»"
+    },
+    {
+      "q": "Xalaqitlar qanday turlarga bo'linadi?",
+      "c": "Spektral, kimyoviy va fizik",
+      "w": [
+        "Atom, molekulyar va lyuminessent",
+        "Absorbsion, emission va sochilish",
+        "Rentgen, infraqizil va mikroto'lqin"
+      ],
+      "x": "«xalaqitlar spektral (boshqa moddaning yutilishi yoki nurlanishi), kimyoviy (birikmalar hosil bo'lishi) va fizik (qovushqoqlik, sirt tarangligi) turlarga bo'linadi»"
+    },
+    {
+      "q": "Atom usullarida namuna qanday holatda bo'lishi kerak?",
+      "c": "Odatda eritma holida bo'lishi kerak",
+      "w": [
+        "Suspenziya va loyqalik holida bo'lishi kerak",
+        "Gaz holida kyuvetaga joylanishi kerak",
+        "Qattiq holda bo'lishi kerak"
+      ],
+      "x": "«Atom usullarida namuna odatda eritma holida bo'lishi kerak»"
+    },
+    {
+      "q": "Sanitariya amaliyotida og'ir metallar qaysi usul bilan aniqlanadi?",
+      "c": "Atom-absorbsion usul bilan aniqlanadi",
+      "w": [
+        "Nefelometriya usuli bilan aniqlanadi",
+        "Fotometrik usul bilan aniqlanadi",
+        "Alangali fotometriya bilan aniqlanadi"
+      ],
+      "x": "«og'ir metallar atom-absorbsion usul bilan aniqlanadi»"
+    },
+    {
+      "q": "Fosforessensiya floresensiyadan qanday farq qiladi?",
+      "c": "Uzoq davom etadi",
+      "w": [
+        "Qisqa muddatli bo'ladi",
+        "Juda sezgir bo'ladi",
+        "Nur sochilishiga asoslanadi"
+      ],
+      "x": "«Floresensiya qisqa muddatli, fosforessensiya esa uzoq davom etadi»"
+    }
+  ],
+  "025": [
+    {
+      "q": "Ekvivalent nuqtada nima sodir bo'ladi?",
+      "c": "Reagent va aniqlanadigan modda stexiometrik nisbatda sarflanadi",
+      "w": [
+        "Indikator va aniqlanadigan modda stexiometrik nisbatda sarflanadi",
+        "Aniqlanadigan modda eritmasi byuretkadan qo'shiladi",
+        "Indikator rangi o'zgarishi bilan reaksiya boshlanadi"
+      ],
+      "x": "«bunda reagent va aniqlanadigan modda stexiometrik nisbatda sarflanadi»"
+    },
+    {
+      "q": "Titrlash xatosi nimadan iborat?",
+      "c": "Ekvivalent nuqta bilan titrlash oxiri nuqtasi o'rtasidagi farq",
+      "w": [
+        "Byuretka va pipetka hajmlari o'rtasidagi farq",
+        "Parallel natijalar va takrorlanuvchanlik chegarasi o'rtasidagi farq",
+        "Titrant va aniqlanadigan modda konsentratsiyasi o'rtasidagi farq"
+      ],
+      "x": "«Ekvivalent nuqta bilan titrlash oxiri nuqtasi o'rtasidagi farq titrlash xatosini beradi»"
+    },
+    {
+      "q": "Kompleksonometrik titrlash nimaga asoslanadi?",
+      "c": "Kompleks hosil bo'lishiga",
+      "w": [
+        "Neytrallanish reaksiyasiga",
+        "Elektron o'tishiga",
+        "Yomon eruvchan birikma hosil bo'lishiga"
+      ],
+      "x": "«kompleksonometrik titrlash kompleks hosil bo'lishiga»"
+    },
+    {
+      "q": "Qoldiq titrlash qanday amalga oshiriladi?",
+      "c": "Reagent ortiqcha qo'shilib, uning ortiqcha miqdori boshqa titrant bilan titrlanadi",
+      "w": [
+        "Hosil bo'lgan mahsulot reagent bilan reaksiyaga kirishib titrlanadi",
+        "Aniqlanadigan modda eritmasi byuretkadan asta-sekin titrant bilan qo'shiladi",
+        "Titrlash oxiri indikator rangi o'zgarishi bilan potensiometrik aniqlanadi"
+      ],
+      "x": "«Qoldiq titrlashda reagent ortiqcha qo'shilib, uning ortiqcha miqdori boshqa titrant bilan titrlanadi»"
+    },
+    {
+      "q": "Rangli yoki loyqa namunalarda titrlash oxirini aniqlash uchun qaysi indikatsiya qo'llanadi?",
+      "c": "Potensiometrik, konduktometrik yoki fotometrik indikatsiya",
+      "w": [
+        "Kislota-asos, metall-indikator yoki vizual indikatsiya",
+        "Oksidlanish-qaytarilish, cho'ktirish yoki kompleksonometrik indikatsiya",
+        "Vizual indikator, fenolftalein yoki aluminon indikatsiya"
+      ],
+      "x": "«Bunday hollarda potensiometrik, konduktometrik yoki fotometrik indikatsiya qo'llanadi»"
+    },
+    {
+      "q": "Natriy gidroksid eritmasi konsentratsiyasi nega davriy tekshiriladi?",
+      "c": "Karbonat gazini yutuvchi eritma konsentratsiyasi o'zgaradi",
+      "w": [
+        "Indikator rangi vaqt o'tishi bilan o'zgaradi",
+        "Byuretka hajmi vaqt o'tishi bilan o'zgaradi",
+        "Reagent yaroqlilik muddati vaqt o'tishi bilan tugaydi"
+      ],
+      "x": "«Natriy gidroksid kabi karbonat gazini yutuvchi eritmalar konsentratsiyasi vaqt o'tishi bilan o'zgaradi»"
+    },
+    {
+      "q": "Suvning umumiy qattiqligi qaysi titrlash turi bilan aniqlanadi?",
+      "c": "Kompleksonometrik titrlash",
+      "w": [
+        "Yodometrik titrlash",
+        "Kislota-asos titrlash",
+        "Cho'ktirish titrlash"
+      ],
+      "x": "«Suvning umumiy qattiqligi kompleksonometrik titrlash bilan»"
+    },
+    {
+      "q": "Kislota soni qanday o'lchanadi?",
+      "c": "Erkin yog' kislotalarini neytrallash uchun sarflangan ishqor miqdori",
+      "w": [
+        "Moydagi erkin yog' kislotalarini hosil qilish uchun sarflangan kislota miqdori",
+        "Qandolat mahsulotidagi kislotalarni neytrallash uchun sarflangan reagent hajmi",
+        "Titrant tayyorlash uchun sarflangan asosiy modda miqdori"
+      ],
+      "x": "«Kislota soni moydagi erkin yog' kislotalarini neytrallash uchun sarflangan ishqor miqdori bilan o'lchanadi»"
+    },
+    {
+      "q": "Avtomatik titratorlar aniqlikni qanday oshiradi?",
+      "c": "Titrantni aniq dozalaydi va ekvivalent nuqtani potensiometrik aniqlaydi",
+      "w": [
+        "Titrlash oxirini indikator rangi bo'yicha vizual aniqlaydi",
+        "Byuretkadan reagentni asta-sekin qo'lda qo'shadi",
+        "Parallel titrlashlar farqini operator tajribasiga bog'laydi"
+      ],
+      "x": "«ular titrantni aniq dozalaydi va ekvivalent nuqtani potensiometrik aniqlaydi»"
+    },
+    {
+      "q": "Titrimetrik usullarning cheklovlariga nimalar kiradi?",
+      "c": "Past sezgirlik, ko'p vaqt va reagent sarfi",
+      "w": [
+        "Qimmat jihoz va maxsus tayyorgarlik",
+        "Oddiy jihoz, arzonlik va tezkorlik",
+        "Mutlaq usul va yuqori aniqlik"
+      ],
+      "x": "«past sezgirlik, ko'p vaqt va reagent sarfi»"
+    }
+  ]
+}

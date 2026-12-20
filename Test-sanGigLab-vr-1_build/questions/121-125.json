@@ -1,0 +1,552 @@
+{
+  "121": [
+    {
+      "q": "Aspiratsion usulda havo qanday o'tkaziladi?",
+      "c": "Aspirator yoki nasos yordamida yutuvchi qurilma yoki filtr orqali o'tkaziladi",
+      "w": [
+        "Vakuumlangan idishga bir zumda olinib, yutuvchi eritmasiz saqlanadi",
+        "Reometr yoki rotametr orqali o'tkazilib, namuna hajmi tezlik va vaqtga ko'paytiriladi",
+        "Shisha ballon yoki gaz pipetkasi orqali bir zumda to'ldiriladi"
+      ],
+      "x": "«havo aspirator yoki nasos yordamida yutuvchi qurilma yoki filtr orqali o'tkaziladi»"
+    },
+    {
+      "q": "Nima uchun aspiratsion usul kam konsentratsiyalarni aniqlash imkonini beradi?",
+      "c": "Katta hajmdagi havodan modda to'planadi",
+      "w": [
+        "Namuna hajmi kichik bo'lib, idish bir zumda to'ldiriladi",
+        "Havo oqimi tezligi sutkada bir necha marta o'lchanadi",
+        "Yutuvchi eritma har doim sovutgichda saqlanadi"
+      ],
+      "x": "«chunki katta hajmdagi havodan modda to'planadi»"
+    },
+    {
+      "q": "Bir martalik namuna olishda qaysi idishlar ishlatiladi?",
+      "c": "Shisha ballon, gaz pipetkasi, plastik xalta",
+      "w": [
+        "Petri, Polejayev, Drexsel, Zaytsev absorberlari va yutuvchi eritma",
+        "AFA turidagi filtrlar va konvertlar",
+        "Reometr, rotametr va aspirator"
+      ],
+      "x": "«havo oldindan vakuumlangan yoki to'ldirilgan idishga – shisha ballon, gaz pipetkasi, plastik xaltaga – bir zumda olinadi»"
+    },
+    {
+      "q": "Bir martalik usulning sezgirligi aspiratsion usulga nisbatan nima uchun past?",
+      "c": "Namuna olingan hajm kichik bo'ladi",
+      "w": [
+        "Idish materiali moddani yutib, reaksiyaga kirishadi",
+        "Havo oqimi tezligi juda katta bo'ladi",
+        "Namuna olish vaqti sutkagacha o'zgaradi"
+      ],
+      "x": "«Bunday usulda namuna olingan hajm kichik bo'ladi»"
+    },
+    {
+      "q": "Fon nuqtasi qanday tanlanadi?",
+      "c": "Ifloslanish ta'siridan tashqarida joylashtiriladi",
+      "w": [
+        "Sanitariya-himoya zonasi chegarasida, turar-joy maydonida",
+        "Aholi nafas olish zonasida, yer sathidan 1,5 m balandlikda",
+        "Manbadan shamol yo'nalishi bo'yicha turli masofada"
+      ],
+      "x": "«Fon nuqtasi ifloslanish ta'siridan tashqarida tanlanadi va solishtirish uchun xizmat qiladi»"
+    },
+    {
+      "q": "Namuna olish nuqtasi odatda yer sathidan qanday balandlikda joylashtiriladi?",
+      "c": "Yer sathidan 1,5 m atrofidagi balandlikda",
+      "w": [
+        "Yer sathidan 10 m atrofidagi balandlikda",
+        "Yer sathidan 24 m atrofidagi balandlikda",
+        "Binolar tomida, shamol yo'nalishidan tashqarida"
+      ],
+      "x": "«Nuqta aholi nafas olish zonasida, odatda yer sathidan 1,5 m atrofidagi balandlikda joylashtiriladi»"
+    },
+    {
+      "q": "Chang uchun havo oqimi tezligi odatda qanday bo'ladi?",
+      "c": "10 l/min dan yuqori",
+      "w": [
+        "20 l/min dan past",
+        "25 l/min dan past",
+        "30 l/min dan past bo'ladi"
+      ],
+      "x": "«Chang uchun havo oqimi tezligi kattaroq, odatda 10 l/min dan yuqori bo'ladi»"
+    },
+    {
+      "q": "Azot dioksidi uchun maksimal bir martalik qiymat qancha?",
+      "c": "Qiymat 0,085 mg/m3 bo'ladi",
+      "w": [
+        "Qiymat 0,06 mg/m3 bo'ladi",
+        "Qiymat 0,04 mg/m3 bo'ladi",
+        "Qiymat 1,5 mg/m3 bo'ladi"
+      ],
+      "x": "«azot dioksidi uchun maksimal bir martalik qiymat 0,085 mg/m3»"
+    },
+    {
+      "q": "Bir necha moddaning birgalikdagi ta'siri qanday baholanadi?",
+      "c": "Konsentratsiyalar nisbatlari yig'indisi birdan oshmasligi kerak",
+      "w": [
+        "Eng yuqori konsentratsiya 25 % dan oshmasligi kerak, nisbat hisoblanmaydi",
+        "Nisbatlar ayirmasi namuna hajmiga va vaqtiga teng bo'lishi kerak",
+        "Har bir modda alohida sutkalik qiymatga bo'linadi"
+      ],
+      "x": "«konsentratsiyalar nisbatlari yig'indisi birdan oshmasligi kerak»"
+    },
+    {
+      "q": "Kimyoviy tahlil xatosi odatda qancha dan oshmasligi kerak?",
+      "c": "25 % dan oshmasligi kerak",
+      "w": [
+        "10 % dan oshmasligi kerak",
+        "1,5 % dan oshmasligi kerak",
+        "0,06 % dan oshmasligi kerak"
+      ],
+      "x": "«Kimyoviy tahlil xatosi odatda 25 % dan oshmasligi kerak»"
+    },
+    {
+      "q": "Yutuvchi qurilmada yutish to'liqligi qanday tekshiriladi?",
+      "c": "Ikkinchisida modda aniqlanmasa, yutish yetarli hisoblanadi",
+      "w": [
+        "Birinchisida modda aniqlanmasa, yutish yetarli hisoblanadi",
+        "Ikkinchisida modda aniqlansa, yutish yetarli hisoblanadi",
+        "Eritma kislotali bo'lsa, yutish yetarli hisoblanadi"
+      ],
+      "x": "«ikkinchisida modda aniqlanmasa, yutish yetarli hisoblanadi»"
+    }
+  ],
+  "122": [
+    {
+      "q": "Polimer va plastmassa laboratoriyasining asosiy vazifasi nima?",
+      "c": "Materialdan muhitga ajraladigan zararli moddalarni aniqlash",
+      "w": [
+        "Terga va so'lakka chidamlilik tahlilini ro'yxatga olish",
+        "Ish joyi havosini ishchilarni himoya vositalari bilan ta'minlash",
+        "Ruxsat etilgan migratsiya darajalarini jadvalga kiritish"
+      ],
+      "x": "«Asosiy vazifa materialdan muhitga ajraladigan zararli moddalarni va buyumning organoleptik hamda toksik xususiyatlarini aniqlash»"
+    },
+    {
+      "q": "Bolalar o'yinchoqlari hidi necha balldan oshmasligi talab qilinadi?",
+      "c": "1 yoki 2 balldan oshmasligi",
+      "w": [
+        "3 balldan oshmasligi talab qilinadi",
+        "0,1 balldan oshmasligi",
+        "0,01 balldan oshmasligi"
+      ],
+      "x": "«bolalar o'yinchoqlari uchun 1 yoki 2 balldan oshmasligi talab qilinadi»"
+    },
+    {
+      "q": "Organoleptik tekshiruvning sinovdagi o'rni qanday?",
+      "c": "Nomuvofiq natijada keyingi tadqiqotlar to'xtatiladi",
+      "w": [
+        "Xromatografik usullar sezgirligi yuqori bo'ladi",
+        "Ajratma tayyorlangan kuni tahlil o'tkaziladi",
+        "Natijalar akkreditatsiya talablari bilan ta'minlanadi"
+      ],
+      "x": "«Organoleptik tekshiruv sinovning birinchi bosqichi bo'lib, nomuvofiq natijada keyingi tadqiqotlar to'xtatiladi»"
+    },
+    {
+      "q": "Havo muhitiga migratsiya natijasi qanday aniqlanadi va ifodalanadi?",
+      "c": "Germetik kameralarda aniqlanib, mg/m3 da ifodalanadi",
+      "w": [
+        "Germetik kameralarda aniqlanib, mg/dm3 da ifodalanadi",
+        "Distillangan suvda aniqlanib, mg/m3 da ifodalanadi",
+        "Kislotali eritmada aniqlanib, mg/dm3 da ifodalanadi"
+      ],
+      "x": "«Havo muhitiga ajralish germetik kameralarda aniqlanadi, natija mg/m3 da ifodalanadi»"
+    },
+    {
+      "q": "Formaldegid xromotrop kislota bilan qaysi usulda aniqlanadi?",
+      "c": "Fotometrik usullarda",
+      "w": [
+        "Xromatografik usullarda",
+        "Spektroskopik usullarda",
+        "Voltamperometrik usullarda"
+      ],
+      "x": "«Fotometrik va spektrofotometrik usullar ko'plab zararli moddalarni aniqlash uchun ishlatiladi: formaldegid (xromotrop kislota bilan)»"
+    },
+    {
+      "q": "Gaz xromatografiyasi qaysi moddalarni aniqlash uchun mos?",
+      "c": "Uchuvchi organik moddalar, stirol va ftalatlarni",
+      "w": [
+        "Uchuvchan bo'lmagan, issiqlikka beqaror moddalarni",
+        "Og'ir metallar: qo'rg'oshin, mishyak, simobni",
+        "Polimerning turi va qoldiq monomerlarni"
+      ],
+      "x": "«uchuvchi organik moddalar, stirol va ftalatlarni aniqlash uchun mos»"
+    },
+    {
+      "q": "Infraqizil spektroskopiya (FTIR) nima uchun ishlatiladi?",
+      "c": "Polimerning turini aniqlashda qo'llanadi",
+      "w": [
+        "Og'ir metallarni aniqlashda qo'llanadi",
+        "Uchuvchi organik moddalarni aniqlashda qo'llanadi",
+        "Optik zichlikni o'lchashda qo'llanadi"
+      ],
+      "x": "«Infraqizil spektroskopiya (FTIR) polimerning turini aniqlash, qo'shimchalar va qoldiq monomerlarni identifikatsiyalash uchun ishlatiladi»"
+    },
+    {
+      "q": "Toksiklik indeksi suvli muhitda qanday oraliqda bo'lishi talab qilinadi?",
+      "c": "70–120 % oralig'ida",
+      "w": [
+        "80–120 % oralig'ida",
+        "1 yoki 2 % oralig'ida",
+        "1 balldan oshmasligi kerak"
+      ],
+      "x": "«Indeks suvli muhitda 70–120 %, havoli muhitda 80–120 % oralig'ida bo'lishi talab qilinadi»"
+    },
+    {
+      "q": "Nima uchun tahlil ajratma tayyorlangan kuni o'tkaziladi?",
+      "c": "Beqaror moddalar vaqt o'tishi bilan yo'qoladi",
+      "w": [
+        "Ajratma filtrlanadi yoki sentrifugalanadi",
+        "Natijalar akkreditatsiya talablari bilan ta'minlanadi",
+        "Ruxsat etilgan migratsiya darajalari o'zgaradi"
+      ],
+      "x": "«chunki beqaror moddalar vaqt o'tishi bilan yo'qoladi»"
+    },
+    {
+      "q": "Formaldegid uchun suvli muhitda ruxsat etilgan migratsiya darajasi qancha?",
+      "c": "0,1 mg/dm3",
+      "w": [
+        "0,01 mg/dm3",
+        "0,003 mg/dm3",
+        "0,002 mg/dm3"
+      ],
+      "x": "«formaldegid 0,1 mg/dm3 (suv) va 0,003 mg/m3 (havo)»"
+    },
+    {
+      "q": "Bitta ko'rsatkich bo'yicha chetga chiqish nimaga yetarli?",
+      "c": "Materialni nomuvofiq deb topishga",
+      "w": [
+        "Namunani qayta tayyorlashga",
+        "Ajratmani sentrifugalashga",
+        "Usul validatsiyasini o'tkazishga"
+      ],
+      "x": "«Bitta ko'rsatkich bo'yicha chetga chiqish materialni nomuvofiq deb topishga yetarli»"
+    }
+  ],
+  "123": [
+    {
+      "q": "Analitik tarozi uchun xona harorati odatda qaysi oraliqda tutiladi?",
+      "c": "20–25 °C oraliqda",
+      "w": [
+        "1–2 °C oraliqda",
+        "20 °C atrofida",
+        "±1 °C oraliqda tutiladi"
+      ],
+      "x": "«Analitik tarozi uchun xona harorati odatda 20–25 °C oraliqda tutiladi»"
+    },
+    {
+      "q": "Analitik tarozi xonasida sutka davomida harorat o'zgarishi qancha dan oshmasligi kerak?",
+      "c": "1–2 °C dan oshmasligi",
+      "w": [
+        "0,5 °C dan oshmasligi",
+        "±1 °C dan oshmasligi",
+        "20–25 °C dan oshmasligi"
+      ],
+      "x": "«sutka davomida o'zgarish 1–2 °C dan oshmasligi»"
+    },
+    {
+      "q": "Yuqori aniqlikdagi tarozilar uchun bitta tortish davomida harorat o'zgarishi qancha bo'lishi tavsiya etiladi?",
+      "c": "0,5 °C dan kam bo'lishi",
+      "w": [
+        "1–2 °C dan kam bo'lishi",
+        "±1 °C dan kam bo'lishi",
+        "20 °C dan kam bo'lishi"
+      ],
+      "x": "«bitta tortish davomida 0,5 °C dan kam bo'lishi»"
+    },
+    {
+      "q": "Tarozixonada nisbiy namlik qaysi oraliqda saqlanishi tavsiya etiladi?",
+      "c": "40–60 % oralig'ida",
+      "w": [
+        "80 % dan yuqori",
+        "20–25 % oralig'ida",
+        "1–2 % oralig'ida"
+      ],
+      "x": "«nisbiy namlik 40–60 % oralig'ida saqlanishi»"
+    },
+    {
+      "q": "Namlik 40 % dan pasayganda tarozida nima sodir bo'ladi?",
+      "c": "Statik elektr to'planib, tarozi ko'rsatkichlari beqaror bo'lib qoladi",
+      "w": [
+        "Havo oqimi paydo bo'lib, tarozi pallasiga bosim hosil qiladi va xalaqit beradi",
+        "Tarozi ko'rsatishi million ulushlarda siljiydi",
+        "Hajm xatosi paydo bo'lib, eritma harorati o'zgaradi"
+      ],
+      "x": "«Namlik 40 % dan pasayganda statik elektr to'planib, tarozi ko'rsatkichlari beqaror bo'lib qoladi»"
+    },
+    {
+      "q": "Namlik 80 % dan oshganda nima sodir bo'ladi?",
+      "c": "Namuna namni yutadi, metall qismlar korroziyaga uchraydi",
+      "w": [
+        "Tarozi sezgirligi haroratga bog'liq bo'lib qoladi",
+        "Hajmiy idishlar kalibrlanib, hajm xatosi paydo bo'ladi",
+        "Mikroiqlim barqaror ushlab turilishi talab qilinadi"
+      ],
+      "x": "«Namlik 80 % dan oshganda esa namuna namni yutadi, metall qismlar korroziyaga uchraydi»"
+    },
+    {
+      "q": "Hajmiy idishlar (kolba, pipetka, byuretka) odatda qaysi haroratda kalibrlanadi?",
+      "c": "20 °C da kalibrlanadi",
+      "w": [
+        "40 °C da kalibrlanadi",
+        "0,5 °C da kalibrlanadi",
+        "1–2 °C da kalibrlanadi"
+      ],
+      "x": "«Hajmiy idishlar (kolba, pipetka, byuretka) odatda 20 °C da kalibrlanadi»"
+    },
+    {
+      "q": "Nima uchun tortiladigan namuna xona haroratida bo'lishi shart?",
+      "c": "Sovuq yoki issiq namuna atrofida havo oqimi paydo bo'ladi",
+      "w": [
+        "Namuna eksikatorda quritilib, hajmi o'zgaradi",
+        "Tarozi bino bilan bog'langan stolga qo'yiladi",
+        "Tahlil xonasida mahalliy so'rish shkaflari ishlaydi va shamollatish mavjud"
+      ],
+      "x": "«sovuq yoki issiq namuna atrofida havo oqimi paydo bo'ladi va tarozi pallasiga bosim hosil qilib, ko'rsatishni o'zgartiradi»"
+    },
+    {
+      "q": "Tarozixonada nima uchun reaktiv bilan ishlanmaydi?",
+      "c": "Bug'lar tarozi qismlarini korroziyaga uchratadi",
+      "w": [
+        "Namuna namni yutib, elektronika ishdan chiqadi",
+        "Quyosh nurlari notekis isitishga olib keladi",
+        "Havo oqimi tortishga xalaqit beradi"
+      ],
+      "x": "«chunki bug'lar tarozi qismlarini korroziyaga uchratadi»"
+    },
+    {
+      "q": "Sanitariya laboratoriyalarini loyihalashda har bir tarozi uchun kamida qancha maydon nazarda tutiladi?",
+      "c": "Kamida 4 m2",
+      "w": [
+        "Kamida 6 m2",
+        "Kamida 20 m2",
+        "Kamida 40 m2"
+      ],
+      "x": "«har bir tarozi uchun kamida 4 m2 maydon nazarda tutiladi»"
+    },
+    {
+      "q": "Tarozixonada harorat va namlik qachon o'lchanib, jurnalga yoziladi?",
+      "c": "Har ish kunida tortishdan oldin",
+      "w": [
+        "Tarozi yoqilgandan keyin isish vaqtida",
+        "Har bir tortishdan keyin kalibrlashda",
+        "Mavsum almashishida nazorat toshlari qo'llanadi"
+      ],
+      "x": "«harorat va namlik har ish kunida tortishdan oldin o'lchanib, jurnalga yoziladi»"
+    }
+  ],
+  "124": [
+    {
+      "q": "Formaldegid miqdori uchun normativ hujjatlar qanday qo'llanadi?",
+      "c": "Har bir ob'ekt uchun alohida sanitariya qoidalari va me'yorlari qo'llanadi",
+      "w": [
+        "Aniqlash usullari uchun ruxsat etilgan daraja belgilanadi, ob'ektga bog'liq emas",
+        "Atmosfera havosi uchun yagona uslubiy hujjat qo'llanadi",
+        "Xalqaro standartlar O'zbekistonda ustun bo'ladi"
+      ],
+      "x": "«Formaldegid miqdori uchun yagona hujjat mavjud emas: har bir ob'ekt – atmosfera havosi, ish zonasi havosi, suv, o'yinchoq, qurilish materiallari – uchun alohida sanitariya qoidalari va me'yorlari qo'llanadi»"
+    },
+    {
+      "q": "Formaldegid uchun atmosfera havosidagi ruxsat etilgan gigienik me'yorlar qaysi hujjatda mavjud?",
+      "c": "SanQvaN 0053-23 qarorida",
+      "w": [
+        "SanPiN 0354-18 qoidalarida",
+        "SanPiN 0287-10 qoidalarida",
+        "Uslubiy hujjatda"
+      ],
+      "x": "«aholi yashash joylari havosi uchun SanQvaN 0053-23»"
+    },
+    {
+      "q": "Hozirgi amaldagi talablarga ko'ra, o'yinchoqlardan formaldegid ajralishi qaysi hujjatda nazorat qilinadi?",
+      "c": "SanPiN 0354-18 da nazorat qilinadi",
+      "w": [
+        "SanQvaN 0053-23 da nazorat qilinadi",
+        "SanPiN 0287-10 da nazorat qilinadi",
+        "Uslubiy hujjatda nazorat qilinadi"
+      ],
+      "x": "«Bolalar o'yinchoqlaridan formaldegid ajralishi SanPiN 0354-18 da nazorat qilinadi»"
+    },
+    {
+      "q": "Atmosfera havosi uchun formaldegidning maksimal bir martalik ruxsat etilgan qiymati qancha?",
+      "c": "Maksimal bir martalik 0,035 mg/m3 bo'ladi",
+      "w": [
+        "Maksimal bir martalik 0,01 mg/m3 bo'ladi",
+        "Maksimal bir martalik 0,003 mg/m3 bo'ladi",
+        "Maksimal bir martalik 0,1 mg/dm3 bo'ladi"
+      ],
+      "x": "«Formaldegid uchun maksimal bir martalik 0,035 mg/m3»"
+    },
+    {
+      "q": "Formalin nima?",
+      "c": "Formaldegidning 37–40 % li suvli eritmasi",
+      "w": [
+        "Formaldegidning sulfat kislotadagi binafsha eritmasi",
+        "Formaldegidning fenolformaldegid smolasidagi eritmasi",
+        "Formaldegidning distillangan suvdagi yutuvchi eritmasi"
+      ],
+      "x": "«uning 37–40 % li suvli eritmasi formalin deb ataladi»"
+    },
+    {
+      "q": "Xromotrop kislotali fotometrik usul nimaga asoslangan?",
+      "c": "Sulfat kislota muhitida qizdirilganda binafsha rangli kompleks hosil bo'lishiga",
+      "w": [
+        "Absorberlarda yutuvchi eritma bilan formaldegidni ushlash va aspiratsiyaga",
+        "Boshqa aldegidlar va fenollarning xalaqit berishi va tanlovchanlikka",
+        "Kimyoviy stakan, silindr, pipetkalar va konussimon kolbalar tanlashga"
+      ],
+      "x": "«formaldegid xromotrop kislota bilan sulfat kislota muhitida qizdirilganda binafsha rangli kompleks hosil qiladi»"
+    },
+    {
+      "q": "Havoda formaldegidni aniqlashga qancha vaqt ajratiladi?",
+      "c": "Vrach 10 daqiqa, laborant 5 daqiqa, jami 15 daqiqa",
+      "w": [
+        "Vrach 5 daqiqa, laborant 10 daqiqa, jami 15 daqiqa",
+        "Vrach 10 daqiqa, laborant 10 daqiqa, jami 20 daqiqa",
+        "Vrach 5 daqiqa, laborant 5 daqiqa, jami 10 daqiqa"
+      ],
+      "x": "«havoda formaldegidni aniqlashga vrach 10 daqiqa, laborant 5 daqiqa, jami 15 daqiqa ajratiladi»"
+    },
+    {
+      "q": "Atmosfera havosi uchun bir martalik namuna olish qancha davom etadi?",
+      "c": "20–30 minut davom etadi",
+      "w": [
+        "10 daqiqa davom etadi",
+        "15 daqiqa davom etadi",
+        "5 daqiqa davom etadi"
+      ],
+      "x": "«Atmosfera havosi uchun bir martalik namuna 20–30 minut davom etadi»"
+    },
+    {
+      "q": "Laboratoriya xodimi nima uchun amaldagi tahrirni tekshirishi lozim?",
+      "c": "Ilgari qo'llangan hujjat bekor qilingan bo'lishi mumkin",
+      "w": [
+        "Xalqaro standartlar O'zbekistonda majburiy hisoblanadi",
+        "Formaldegid uchun yagona hujjat mavjud bo'lishi mumkin",
+        "Rang intensivligi fotometrda o'lchanishi mumkin"
+      ],
+      "x": "«chunki ilgari qo'llangan hujjat bekor qilingan bo'lishi mumkin»"
+    },
+    {
+      "q": "O'yinchoq bo'yicha bitta ko'rsatkich nomuvofiq chiqsa, nima qilinadi?",
+      "c": "Keyingi tadqiqotlar to'xtatiladi va mahsulot nomuvofiq deb tan olinadi",
+      "w": [
+        "Sabablar tahlil qilinib, manbaga ta'sir choralari belgilanadi",
+        "Formaldegid xromotrop kislota bilan qayta aniqlanadi",
+        "Natija ruxsat etilgan qiymat bilan solishtirilib, qabul qilinadi"
+      ],
+      "x": "«keyingi tadqiqotlar to'xtatiladi va mahsulot nomuvofiq deb tan olinadi»"
+    }
+  ],
+  "125": [
+    {
+      "q": "O'zbekistonda o'yinchoqlar xavfsizligini sanitariya jihatidan tartibga soluvchi asosiy hujjat qaysi?",
+      "c": "SanPiN 0354-18 hujjati",
+      "w": [
+        "SanPiN 0287-10 hujjati",
+        "Umumiy texnik reglament",
+        "Davlat nazorati qoidalari"
+      ],
+      "x": "«asosiy sanitariya hujjati SanPiN 0354-18 bo'lib, undan oldin SanPiN 0287-10 qo'llangan»"
+    },
+    {
+      "q": "SanPiN 0354-18 dan oldin qo'llangan hujjat qaysi?",
+      "c": "2010-yildagi SanPiN 0287-10",
+      "w": [
+        "2018-yildagi SanPiN 0354-18",
+        "2018-yilda Toshkentda nashr etilgan hujjat",
+        "Umumiy texnik reglament hujjati"
+      ],
+      "x": "«Undan oldin 2010-yildagi SanPiN 0287-10 qo'llangan»"
+    },
+    {
+      "q": "Sanitariya qoidalari qaysi o'yinchoqlarga tatbiq etilmaydi?",
+      "c": "Buyurtma asosida yakka tartibda tayyorlangan o'yinchoqlarga",
+      "w": [
+        "Ishlab chiqarish, olib kirish va sotishga qo'yiladigan o'yinchoqlarga",
+        "Import qilinuvchi o'yinchoqlarga nisbatan",
+        "Mulkchilik shaklidan qat'i nazar yuridik shaxslarga"
+      ],
+      "x": "«buyurtma asosida yakka tartibda tayyorlangan o'yinchoqlarga va ko'rgazma namunalariga tatbiq etilmaydi»"
+    },
+    {
+      "q": "3 yoshgacha bolalar o'yinchoqlarida qaysi materiallar ishlatilishi taqiqlanadi?",
+      "c": "Tabiiy mo'yna, tabiiy teri, shisha va chinni",
+      "w": [
+        "Korxonaning o'z chiqindilaridan olingan xomashyo",
+        "Ichki g'ilofli 3 mm li to'ldiruvchi granulalar",
+        "Tosh, gil va mineral materiallardan tayyorlangan to'plamlar"
+      ],
+      "x": "«tabiiy mo'yna, tabiiy teri, shisha, chinni, tuklangan rezina, karton va qog'oz»"
+    },
+    {
+      "q": "O'yinchoq hidi 1 yoshgacha bolalar uchun necha balldan oshmasligi kerak?",
+      "c": "1 balldan oshmasligi kerak",
+      "w": [
+        "2 balldan oshmasligi kerak",
+        "3 balldan oshmasligi kerak",
+        "5 balldan oshmasligi kerak"
+      ],
+      "x": "«O'yinchoq hidi tabiiy sharoitda va suvli ajratmada 1 yoshgacha bolalar uchun 1 balldan, 1 yoshdan katta bolalar uchun 2 balldan oshmasligi kerak»"
+    },
+    {
+      "q": "Ovozli o'yinchoqlar uchun ekvivalent ovoz darajasi 3 yoshgacha qancha dan oshmasligi kerak?",
+      "c": "60 dBA",
+      "w": [
+        "65 dBA",
+        "70 dBA",
+        "75 dBA"
+      ],
+      "x": "«ekvivalent ovoz darajasi 3 yoshgacha 60 dBA»"
+    },
+    {
+      "q": "Elektrostatik maydon kuchlanganligi o'yinchoq sirtida qancha dan oshmasligi kerak?",
+      "c": "15 kV/m dan oshmasligi kerak",
+      "w": [
+        "0,5 kV/m dan oshmasligi kerak",
+        "100 Vt/m2 dan oshmasligi kerak",
+        "10 mkVt/sm2 dan oshmasligi kerak"
+      ],
+      "x": "«Elektrostatik maydon kuchlanganligi sirtda 15 kV/m dan, 50 Hz elektr maydoni 0,5 kV/m dan, infraqizil nurlanish 100 Vt/m2 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Mikrobiologik xavfsizlik jadvalida qaysi ko'rsatkichlarga talablar berilgan?",
+      "c": "Mezofil aerob bakteriyalar, xamirturush va mog'or zamburug'lariga",
+      "w": [
+        "Mishyak, simob, qo'rg'oshin va xrom migratsiyasiga",
+        "Ovoz darajasi, elektrostatik maydon va tebranishga",
+        "Tabiiy radionuklidlarning solishtirma effektiv faolligiga"
+      ],
+      "x": "«Mikrobiologik xavfsizlik jadvalida mezofil aerob bakteriyalar, xamirturush va mog'or zamburug'lari, ichak tayoqchalari oilasi, patogen stafilokokklar va ko'k yiring tayoqchasi (Pseudomonas aeruginosa) ga talablar berilgan»"
+    },
+    {
+      "q": "Toksiklik indeksi suvli muhitda qanday oraliqda bo'lishi lozim?",
+      "c": "70–120 % oralig'ida bo'lishi lozim",
+      "w": [
+        "63–99 dB oralig'ida bo'lishi lozim",
+        "80–120 % oralig'ida bo'lishi lozim",
+        "10 mkVt/sm2 oralig'ida bo'lishi lozim"
+      ],
+      "x": "«Toksiklik indeksi suvli muhitda 70–120 %, havoli muhitda 80–120 % oralig'ida bo'lishi lozim»"
+    },
+    {
+      "q": "Agar o'yinchoq tekshirilayotgan ko'rsatkichlardan birortasi bo'yicha mos kelmasa, nima bo'ladi?",
+      "c": "Nomuvofiq deb topiladi va keyingi tadqiqotlar to'xtatiladi",
+      "w": [
+        "Import qilinuvchi o'yinchoq sinovdan o'tkaziladi",
+        "Mikrobiologik jadval bo'yicha talablar qayta tekshiriladi",
+        "Elektromagnit maydon darajasi qayta o'lchanib, sinov takrorlanadi"
+      ],
+      "x": "«u nomuvofiq deb topiladi va keyingi tadqiqotlar to'xtatiladi»"
+    },
+    {
+      "q": "Tabiiy radionuklidlarning solishtirma effektiv faolligi qancha dan oshmasligi kerak?",
+      "c": "370 Bk/kg dan oshmasligi kerak",
+      "w": [
+        "5 % dan oshmasligi kerak",
+        "3 mm dan oshmasligi kerak",
+        "0,1 mg/dm3 dan oshmasligi kerak"
+      ],
+      "x": "«tabiiy radionuklidlarning solishtirma effektiv faolligi 370 Bk/kg dan oshmasligi kerak»"
+    }
+  ]
+}

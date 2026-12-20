@@ -1,0 +1,522 @@
+{
+ "026": [
+  {
+   "q": "Ber qonuni yutilishning nimaga mutanosibligini bildiradi?",
+   "c": "modda konsentratsiyasiga",
+   "w": [
+    "qatlam qalinligining kamayishiga",
+    "kyuvetadan o'tgan nur intensivligiga",
+    "molyar yutilish koeffitsientining pasayishiga"
+   ],
+   "x": "«Ber qonuni yutilishning modda konsentratsiyasiga mutanosibligini bildiradi»"
+  },
+  {
+   "q": "O'tkazuvchanlik nimani anglatadi?",
+   "c": "kyuvetadan o'tgan nur intensivligining tushgan nur intensivligiga nisbati",
+   "w": [
+    "tushgan nur intensivligining yutilgan nur intensivligiga nisbati",
+    "kyuvetadan o'tgan nur intensivligining qatlam qalinligiga mutanosib nisbati",
+    "yutilish ko'rsatkichining modda konsentratsiyasiga nisbati"
+   ],
+   "x": "«O'tkazuvchanlik kyuvetadan o'tgan nur intensivligining tushgan nur intensivligiga nisbati»"
+  },
+  {
+   "q": "Optik zichlik nimaga teng?",
+   "c": "o'tkazuvchanlikning teskari qiymatining o'nli logarifmiga",
+   "w": [
+    "kyuvetadan o'tgan nur intensivligining o'nli logarifmiga",
+    "tushgan nur intensivligining teskari qiymatiga",
+    "konsentratsiyaning teskari qiymatining o'nli logarifmiga"
+   ],
+   "x": "«Optik zichlik, ya'ni yutilish, o'tkazuvchanlikning teskari qiymatining o'nli logarifmiga teng»"
+  },
+  {
+   "q": "Ber qonuni qachon buziladi?",
+   "c": "yuqori konsentratsiyalarda",
+   "w": [
+    "monoxromatik nur ishlatilganda",
+    "qatlam qalinligi kamayganda",
+    "pH o'zgarishi kam bo'lsa"
+   ],
+   "x": "«Real sharoitda Ber qonuni yuqori konsentratsiyalarda buziladi»"
+  },
+  {
+   "q": "Namuna loyqa bo'lsa, nur sochilishi qanday ko'rinadi?",
+   "c": "qo'shimcha yutilishdek ko'rinadi",
+   "w": [
+    "kalibrlash grafigi chiziqli bo'ladi",
+    "molyar yutilish koeffitsienti oshadi",
+    "detektor chiziqli bo'lib qoladi"
+   ],
+   "x": "«Namuna loyqa bo'lsa, nur sochilishi qo'shimcha yutilishdek ko'rinadi»"
+  },
+  {
+   "q": "Reagent ortiqcha yutilishi bo'lsa, taqqoslash eritmasi sifatida nima ishlatiladi?",
+   "c": "bo'sh tajriba",
+   "w": [
+    "nazorat namunalari",
+    "ammoniy sulfat eritmasi",
+    "xlorid kislotasi eritmasi"
+   ],
+   "x": "«Reagent ortiqcha yutilishi bo'lsa, taqqoslash eritmasi sifatida bo'sh tajriba ishlatiladi»"
+  },
+  {
+   "q": "Alyuminiyni aniqlash uchun suv namunasi nima qo'shib konservatsiya qilinadi?",
+   "c": "xlorid kislotasi",
+   "w": [
+    "ammoniy sulfat",
+    "aluminon eritmasi",
+    "bo'sh tajriba"
+   ],
+   "x": "«suv namunasi 1000 sm3 ga 3 sm3 xlorid kislotasi qo'shib konservatsiya qilinadi»"
+  },
+  {
+   "q": "Alyuminiyni aniqlashda ammoniy sulfat qanday vazifani bajaradi?",
+   "c": "rang barqarorligini ta'minlaydi",
+   "w": [
+    "o'lchash to'lqin uzunligini belgilaydi",
+    "namunani konservatsiya qiladi",
+    "reaksiya sharoitini takrorlaydi"
+   ],
+   "x": "«Ammoniy sulfat rang barqarorligini ta'minlaydi»"
+  },
+  {
+   "q": "Ultrabinafsha sohadagi usul qanday imkon beradi?",
+   "c": "rang hosil qiluvchi reagentsiz tahlilga",
+   "w": [
+    "to'liq yutilish spektrini yozishga imkon berishga",
+    "titrlash oxirini aniqlashga",
+    "yaqin cho'qqilarni ajratishga"
+   ],
+   "x": "«Ultrabinafsha usuli esa rang hosil qiluvchi reagentsiz tahlilga imkon beradi»"
+  },
+  {
+   "q": "Differensial fotometriyada namuna yutilishi nimaga nisbatan o'lchanadi?",
+   "c": "konsentratsiyasi yaqin taqqoslash eritmasiga",
+   "w": [
+    "bo'sh tajriba signali ayrilgan eritmaga",
+    "kalibrlash grafigi chiziqli diapazonga",
+    "konsentratsiyasi past nazorat namunasiga"
+   ],
+   "x": "«Differensial fotometriyada namuna yutilishi konsentratsiyasi yaqin taqqoslash eritmasiga nisbatan o'lchanadi»"
+  }
+ ],
+ "027": [
+  {
+   "q": "AASda nur manbai sifatida odatda nima ishlatiladi?",
+   "c": "ichi bo'sh katodli lampa",
+   "w": [
+    "induktiv bog'langan plazma",
+    "elektr yoy va uchqun",
+    "monoxromator va detektor"
+   ],
+   "x": "«Nur manbai sifatida odatda ichi bo'sh katodli lampa ishlatiladi»"
+  },
+  {
+   "q": "AESda nurlanishni nima hosil qiladi?",
+   "c": "qo'zg'atish manbaining o'zi",
+   "w": [
+    "ichi bo'sh katodli lampa",
+    "monoxromator va detektor",
+    "alanga va atomizator birlashmasi"
+   ],
+   "x": "«Tashqi nur manbai talab qilinmaydi, qo'zg'atish manbaining o'zi nurlanishni hosil qiladi»"
+  },
+  {
+   "q": "Elektrotermik atomizatsiyada namuna qayerda isitiladi?",
+   "c": "grafit nayda",
+   "w": [
+    "havo-atsetilen alangasida",
+    "induktiv bog'langan plazmada",
+    "elektr yoy va uchqunda"
+   ],
+   "x": "«Elektrotermik atomizatsiyada namuna grafit nayda isitib atomizatsiya qilinadi»"
+  },
+  {
+   "q": "Alangali atomizatsiyada sezgirlik nima sababdan cheklangan?",
+   "c": "namunaning faqat kichik qismi atomizatsiyaga yetadi",
+   "w": [
+    "namunaning katta qismi atomlar bulutda uzoq tutiladi",
+    "alanga turi havo-atsetilen yoki azot oksidi tanlanadi",
+    "grafit nayda kichik hajm mikrolitrlarda kiritiladi"
+   ],
+   "x": "«namunaning faqat kichik qismi atomizatsiyaga yetadi, shu sababli sezgirlik cheklangan»"
+  },
+  {
+   "q": "Induktiv bog'langan plazmada matritsa ta'siri nima sababdan kam bo'ladi?",
+   "c": "plazma harorati juda yuqori",
+   "w": [
+    "polixromator bir necha elementni o'lchaydi",
+    "chiziqli spektr ingichka bo'ladi",
+    "tashqi nur manbai talab qilinmaydi"
+   ],
+   "x": "«Plazma harorati juda yuqori»"
+  },
+  {
+   "q": "Alangali fotometriya qaysi metallar uchun oddiy AES varianti hisoblanadi?",
+   "c": "ishqoriy va ishqoriy-yer metallari",
+   "w": [
+    "qo'rg'oshin, kadmiy, simob va mishyak",
+    "mis, rux, temir va kadmiy",
+    "mishyak, simob, kadmiy va qo'rg'oshin"
+   ],
+   "x": "«Alangali fotometriya ishqoriy va ishqoriy-yer metallari uchun oddiy AES varianti»"
+  },
+  {
+   "q": "Ionlanish xalaqitlari nimadan kelib chiqadi?",
+   "c": "yuqori haroratda atomlarning ionga aylanishidan",
+   "w": [
+    "atomizatsiyani to'sadigan barqaror birikmalar hosil bo'lishidan",
+    "boshqa elementning yutilishi yoki nurlanishidan",
+    "nospetsifik yutilishni chiqarib tashlashdan"
+   ],
+   "x": "«Ionlanish xalaqitlari esa yuqori haroratda atomlarning ionga aylanishidan»"
+  },
+  {
+   "q": "Qattiq va biologik namunalar AAS va AES uchun qanday tayyorlanadi?",
+   "c": "kislotalar aralashmasi bilan minerallashtiriladi yoki kuydiriladi",
+   "w": [
+    "suv namunalari kabi kislotalanib, filtrlanadi va konservatsiya qilinadi",
+    "grafit nayda isitiladi yoki alangaga purkaladi hamda filtrlanadi",
+    "ichki taqqoslash elementi bilan suyultiriladi yoki ayriladi"
+   ],
+   "x": "«qattiq va biologik namunalar esa kislotalar aralashmasi bilan minerallashtiriladi yoki kuydiriladi»"
+  },
+  {
+   "q": "AASning kamchiliklaridan biri nima?",
+   "c": "har bir element uchun alohida lampa kerakligi",
+   "w": [
+    "polixromator bir necha elementni o'lchashi",
+    "chiziqli spektr tufayli xalaqitlarning kamligi",
+    "natijalarning raqamli saqlanishi"
+   ],
+   "x": "«AAS da har bir element uchun alohida lampa kerakligi»"
+  },
+  {
+   "q": "Grafit pechli AAS nimani aniqlaydi?",
+   "c": "iz miqdorlarni kichik namunada",
+   "w": [
+    "bir necha o'nlab elementni bir yurishda",
+    "ishqoriy metallarni oddiy alangada",
+    "molekulyar shaklni emas, jami miqdorni"
+   ],
+   "x": "«Grafit pechli AAS esa iz miqdorlarni kichik namunada aniqlaydi»"
+  },
+  {
+   "q": "AESda nima o'lchanadi?",
+   "c": "qo'zg'atilgan atomlar chiqargan nur",
+   "w": [
+    "erkin atomlar yutgan nur intensivligi",
+    "ichi bo'sh katodli lampa chiqargan nur",
+    "monoxromator ajratgan nur intensivligi"
+   ],
+   "x": "«AES esa qo'zg'atilgan atomlar chiqargan nur o'lchanadi»"
+  }
+ ],
+ "028": [
+  {
+   "q": "Qaysi usullar to'liq validatsiyadan o'tkaziladi?",
+   "c": "standartlashtirilmagan, laboratoriya ishlab chiqqan usullar",
+   "w": [
+    "tezkor skrining va indikator qog'ozlar usullari qo'llanilganda",
+    "rasmiy usullar o'z doirasida ishlatilganda",
+    "sertifikatlangan taqqoslash materiallari qo'llanilgan usullar"
+   ],
+   "x": "«Standartlashtirilmagan, laboratoriya ishlab chiqqan yoki qo'llanish doirasidan tashqarida ishlatiladigan usullar esa to'liq validatsiyadan o'tkaziladi»"
+  },
+  {
+   "q": "Unifikatsiya nima?",
+   "c": "bir xil rasmiy usulni qo'llash",
+   "w": [
+    "natijalarni tezkor usul bilan tasdiqlash",
+    "namunani kam erituvchi bilan ekstraksiya qilish",
+    "jihozlarni oraliq tekshiruvdan o'tkazish"
+   ],
+   "x": "«Unifikatsiya, ya'ni bir xil rasmiy usulni qo'llash laboratoriyalar natijalarini solishtirish va nazoratni yagona asosga keltirish uchun zarur»"
+  },
+  {
+   "q": "Natija ruxsat etilgan darajaga yaqin bo'lib, noaniqlik baholanmasa, nima yuz beradi?",
+   "c": "noto'g'ri xulosaga olib keladi",
+   "w": [
+    "hakamlik tahlili o'tkaziladi",
+    "verifikatsiya natijalari yoziladi",
+    "usul eskirgan deb qabul qilinadi"
+   ],
+   "x": "«Natija ruxsat etilgan darajaga yaqin bo'lsa, bu noto'g'ri xulosaga olib keladi»"
+  },
+  {
+   "q": "Tezkor skrining usullari qanday imkon beradi?",
+   "c": "shubhali namunalarni tezda ajratish",
+   "w": [
+    "sertifikatlangan materiallar qiymatini tasdiqlash",
+    "xodimlar kompetentligini yozuvlar bilan baholash",
+    "namuna tayyorlashni to'liq avtomatlashtirish"
+   ],
+   "x": "«Ular shubhali namunalarni tezda ajratib, murakkab usullarni faqat tasdiqlash uchun qoldirish imkonini beradi»"
+  },
+  {
+   "q": "Natija xatosining katta qismini nima tashkil etadi?",
+   "c": "namuna olish va tayyorlash",
+   "w": [
+    "o'lchash bosqichidagi asbob xatosi",
+    "jihozlarni kalibrlash va xizmat ko'rsatish",
+    "hisoblash dasturlarini validatsiya qilish"
+   ],
+   "x": "«Namuna olish va tayyorlash natija xatosining katta qismini tashkil etadi»"
+  },
+  {
+   "q": "Sertifikatlangan taqqoslash materiallarining yetishmasligi nimaga olib keladi?",
+   "c": "usullarning to'g'riligini tekshirishni qiyinlashtiradi",
+   "w": [
+    "xodimlar sonini asoslashni qiyinlashtiradi",
+    "namunaning vakilligini va saqlash muddatini buzadi",
+    "ma'lumotlar yaxlitligini ruxsatsiz o'zgarishlardan himoyalaydi"
+   ],
+   "x": "«Sertifikatlangan taqqoslash materiallarining yetishmasligi usullarning to'g'riligini tekshirishni qiyinlashtiradi»"
+  },
+  {
+   "q": "Namuna tayyorlashni soddalashtirish va avtomatlashtirish nimani beradi?",
+   "c": "vaqt va xarajatni kamaytiradi",
+   "w": [
+    "ifloslanish xavfini oshiradi",
+    "xodimlar almashinuvini kamaytiradi",
+    "takrorlanuvchanlikni pasaytiradi"
+   ],
+   "x": "«Bu vaqt va xarajatni kamaytiradi, ifloslanish xavfini pasaytiradi va takrorlanuvchanlikni oshiradi»"
+  },
+  {
+   "q": "Simob elektrodlari nima bilan almashtirilmoqda?",
+   "c": "bismut va qattiq elektrodlar",
+   "w": [
+    "kam erituvchi kolonkalar",
+    "ikkilamchi taqqoslash materiallari",
+    "indikator qog'ozlar va test-tizimlar"
+   ],
+   "x": "«simob elektrodlari bismut va qattiq elektrodlar bilan almashtirilmoqda»"
+  },
+  {
+   "q": "Nizoli holatda qanday tahlil o'tkaziladi?",
+   "c": "hakamlik tahlili",
+   "w": [
+    "qayta verifikatsiya o'tkazish",
+    "tezkor skrining tahlili",
+    "nazorat namunalari tahlili"
+   ],
+   "x": "«Nizoli holatda hakamlik tahlili o'tkaziladi»"
+  },
+  {
+   "q": "Hisoblash dasturlari qo'llanishdan oldin nima qilinishi lozim?",
+   "c": "tekshirilishi va o'zgarishlar nazorat qilinishi",
+   "w": [
+    "ruxsatsiz o'zgarishlardan nusxalab saqlanishi",
+    "noaniqlikka almashtirilib hisobotga kiritilishi",
+    "moliyalashtirish manbasi belgilanishi"
+   ],
+   "x": "«Hisoblash dasturlari qo'llanishdan oldin tekshirilishi, o'zgarishlar nazorat qilinishi lozim»"
+  }
+ ],
+ "029": [
+  {
+   "q": "Moddiy kumulyatsiya qaysi moddalarga xos?",
+   "c": "og'ir metallar va xlororganik pestitsidlarga",
+   "w": [
+    "pestitsidlar va kosmetik komponentlarga",
+    "organik erituvchilar va fosfororganik birikmalarga",
+    "polimer materiallar va kosmetik komponentlarga"
+   ],
+   "x": "«Moddiy kumulyatsiya og'ir metallar va xlororganik pestitsidlarga xos»"
+  },
+  {
+   "q": "Toksikologik tajribada kamida nechta turdagi hayvon qo'llanadi?",
+   "c": "kamida uch turdagi hayvon",
+   "w": [
+    "kamida to'rt turdagi hayvon",
+    "kamida ikki turdagi hayvon",
+    "kamida oltita turdagi hayvon"
+   ],
+   "x": "«Shu maqsadda kamida uch turdagi hayvon va har bir tajribada kamida oltita hayvon qo'llanadi»"
+  },
+  {
+   "q": "Modda nechta xavf sinfidan biriga kiritiladi?",
+   "c": "to'rt xavf sinfidan biriga",
+   "w": [
+    "uch xavf sinfidan biriga",
+    "ikki xavf sinfidan biriga",
+    "oltita xavf sinfidan biriga"
+   ],
+   "x": "«modda to'rt xavf sinfidan biriga kiritiladi»"
+  },
+  {
+   "q": "Bitta ko'rsatkich eng yuqori xavfli sinfga mos kelsa, modda qaysi sinfga kiradi?",
+   "c": "eng yuqori xavfli sinfga",
+   "w": [
+    "ko'rsatkichlarning o'rtacha qiymatiga mos sinfga",
+    "eng ko'p ko'rsatkich mos kelgan sinfga",
+    "eng kam xavfli sinfga"
+   ],
+   "x": "«Eng yuqori xavfli sinfga hech bo'lmaganda bitta ko'rsatkich mos kelsa, modda shu sinfga kiradi»"
+  },
+  {
+   "q": "Hayvon tajribasi natijalarini inson uchun o'tkazish nima sababdan noaniqlik bilan bog'liq?",
+   "c": "turlar o'rtasida metabolizm va sezgirlik farqli bo'lgani",
+   "w": [
+    "tajriba sharoitlari, hayvon turi va ta'sir yo'li farqlari",
+    "ruxsat etilgan darajalarning zaxira koeffitsientiga bog'liqligi",
+    "ma'lumot yetishmovchiligi va hisoblash formulalari farqliligi"
+   ],
+   "x": "«Turlar o'rtasida metabolizm va sezgirlik farqli bo'lgani sababli, bunday o'tkazish noaniqlik bilan bog'liq»"
+  },
+  {
+   "q": "Noaniqlikni hisobga olish uchun ruxsat etilgan darajalar qaysi koeffitsient bilan belgilanadi?",
+   "c": "zaxira koeffitsienti",
+   "w": [
+    "jamlanish koeffitsienti",
+    "zaharlanish ehtimoli koeffitsienti",
+    "kumulyatsiya koeffitsienti"
+   ],
+   "x": "«Noaniqlikni hisobga olish uchun ruxsat etilgan darajalar zaxira koeffitsienti bilan belgilanadi»"
+  },
+  {
+   "q": "Alternativ usullar hayvon tajribalariga nisbatan qanday vosita hisoblanadi?",
+   "c": "hayvon tajribalarini to'ldiruvchi vosita",
+   "w": [
+    "hayvon tajribalarini to'liq almashtiruvchi usul",
+    "organizm darajasidagi jarayonlarni to'liq aks ettiruvchi vosita",
+    "validatsiyasiz xalqaro tan olingan usul"
+   ],
+   "x": "«Shu sababli ular hayvon tajribalarini to'ldiruvchi vosita sifatida qo'llanadi»"
+  },
+  {
+   "q": "Biologik muhitdan (qon, siydik, to'qima) nima aniqlanadi?",
+   "c": "moddaning o'zi yoki metabolitlari",
+   "w": [
+    "kamerada konsentratsiya va ozuqa tarkibi",
+    "kumulyatsiya darajasi va xavf sinfi",
+    "hayvonlarning soni va turlari"
+   ],
+   "x": "«biologik muhitdan (qon, siydik, to'qima) moddaning o'zi yoki metabolitlari aniqlanadi»"
+  },
+  {
+   "q": "Ish joyida zaharli moddalar organizmga qaysi yo'llar orqali ta'sir qiladi?",
+   "c": "nafas yo'llari, teri va oshqozon-ichak",
+   "w": [
+    "teri, qon va to'qima hamda siydik orqali",
+    "nafas yo'llari, qon va to'qima orqali",
+    "oshqozon-ichak, siydik va suv orqali"
+   ],
+   "x": "«Ish joyida zaharli moddalar nafas yo'llari, teri va oshqozon-ichak orqali ta'sir qiladi»"
+  },
+  {
+   "q": "Kumulyatsiya qanday turlarga bo'linadi?",
+   "c": "moddiy va funksional",
+   "w": [
+    "o'tkir va surunkali",
+    "moddiy va kasbiy",
+    "funksional va ekologik"
+   ],
+   "x": "«Kumulyatsiya moddiy va funksional turlarga bo'linadi»"
+  }
+ ],
+ "030": [
+  {
+   "q": "O'tkir tajribada hayvonlar modda kiritilgandan keyin qancha vaqt kuzatiladi?",
+   "c": "ikki hafta",
+   "w": [
+    "to'rt oy davomida",
+    "kuniga to'rt soat",
+    "haftasiga besh marta"
+   ],
+   "x": "«hayvonlarga turli miqdorda modda kiritiladi va ikki hafta kuzatiladi»"
+  },
+  {
+   "q": "LD50 qanday miqdorni bildiradi?",
+   "c": "hayvonlarning yarmi o'limiga olib keluvchi miqdor",
+   "w": [
+    "hayvonlarning hammasi o'limiga olib keluvchi miqdor",
+    "ko'tarish mumkin bo'lgan maksimal miqdor",
+    "hayvon o'limiga olib keluvchi minimal miqdor"
+   ],
+   "x": "«LD50 hayvonlarning yarmi o'limiga olib keluvchi miqdor bo'lib, eng ko'p qo'llanadi»"
+  },
+  {
+   "q": "Nafas yo'li orqali ta'sirda modda konsentratsiyasi nima bilan ifodalanadi?",
+   "c": "havoning bir kub metridagi miqdori (mg/m3)",
+   "w": [
+    "tana vazni birligiga to'g'ri keluvchi doza (mg/kg)",
+    "ish kuni uzunligiga teng vaqt (4 soat)",
+    "bir marta kiritilgan doza (LD50)"
+   ],
+   "x": "«Nafas yo'li orqali ta'sirda modda konsentratsiyasi havoning bir kub metridagi miqdori (mg/m3) bilan»"
+  },
+  {
+   "q": "Teri orqali ta'sirni o'rganishda tajriba vaqti qancha bo'ladi?",
+   "c": "ish kuni uzunligiga teng, taxminan 4 soat",
+   "w": [
+    "ikki hafta davomida haftasiga besh marta",
+    "ikki hafta davomida kuniga to'rt soatdan",
+    "to'rt oy davomida kuniga to'rt soatdan"
+   ],
+   "x": "«Tajriba vaqti tugagach (ish kuni uzunligiga teng, taxminan 4 soat) teri shishi, yara, qon quyilishi yoki nekroz izlanadi»"
+  },
+  {
+   "q": "Kumulyatsiyani o'rganishda modda hayvonlarga qaysi yo'l bilan kiritiladi?",
+   "c": "oshqozon orqali",
+   "w": [
+    "nafas yo'llari orqali",
+    "traxeya ichiga kiritilib",
+    "teri ustiga surtilib"
+   ],
+   "x": "«modda hayvonlarga to'rt oy davomida haftasiga besh marta oshqozon orqali kiritiladi»"
+  },
+  {
+   "q": "Surunkali tajribada qanday konsentratsiyalar sinaladi?",
+   "c": "kamida uchta, bir-biridan o'n marta farq qiluvchi",
+   "w": [
+    "kamida oltita, bir-biridan besh marta farq qiluvchi",
+    "kamida ikkita, bir-biridan o'n marta farq qiluvchi",
+    "kamida to'rt, bir-biridan ikki marta farq qiluvchi"
+   ],
+   "x": "«kamida uchta, bir-biridan o'n marta farq qiluvchi konsentratsiya (masalan 100, 10, 1) sinaladi»"
+  },
+  {
+   "q": "Doimiy ruxsat etilgan darajani belgilashda qaysi ko'rsatkich asosiy bo'ladi?",
+   "c": "surunkali tajribada topilgan bo'sag'a ta'siri",
+   "w": [
+    "oshqozon orqali topilgan LD50 qiymati",
+    "o'tkir tajribadagi o'ldiruvchi doza qiymati",
+    "kumulyatsiya darajasi bo'yicha baho"
+   ],
+   "x": "«Surunkali tajribada topilgan bo'sag'a ta'siri doimiy ruxsat etilgan darajani belgilashda asosiy ko'rsatkich bo'ladi»"
+  },
+  {
+   "q": "Oshqozon LD50 uchinchi sinfga, nafas LK50 ikkinchi sinfga mos kelsa, modda qaysi sinfga kiritiladi?",
+   "c": "ikkinchi sinfga",
+   "w": [
+    "uchinchi sinfga",
+    "kam xavfli sinfga",
+    "o'rtacha xavfli sinfga"
+   ],
+   "x": "«oshqozon LD50 ning uchinchi sinfga, nafas LK50 ning ikkinchi sinfga mos kelishi moddani ikkinchi sinfga kiritadi»"
+  },
+  {
+   "q": "Toksik moddalar bilan ishlashda xodimlar qanday vositalardan foydalanadi?",
+   "c": "mo'rili shkaf va himoya vositalari",
+   "w": [
+    "dinamik zaharlanish kameralari va zond",
+    "dinamik va statik kameralar hamda shpris",
+    "maxsus bog'lam va nazorat guruhi"
+   ],
+   "x": "«Toksik moddalar bilan ishlashda xodimlar mo'rili shkaf, himoya vositalari va xavfsizlik qoidalariga amal qiladi»"
+  },
+  {
+   "q": "Tajriba hayvonlariga nisbatan qaysi tamoyil qo'llanadi?",
+   "c": "hayvonlar sonini minimal saqlash",
+   "w": [
+    "hayvonlar sonini dozaga qarab oshirish",
+    "hayvonlarni turli sharoitda saqlash",
+    "hayvonlarni nazorat guruhisiz taqqoslash"
+   ],
+   "x": "«og'riqni kamaytirish va hayvonlar sonini minimal saqlash tamoyillari qo'llanadi»"
+  }
+ ]
+}

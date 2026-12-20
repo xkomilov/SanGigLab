@@ -1,0 +1,522 @@
+{
+  "056": [
+    {
+      "q": "Yodometrik usul qanday xlorni bildiradi?",
+      "c": "Umumiy faol xlorni, shakllarni ajratmasdan",
+      "w": [
+        "Erkin xlorni, bog'langan xlordan ajratib",
+        "Monoxloramin va dixloraminni alohida holda",
+        "Gipoxlorit ionini, xloraminlardan ajratib"
+      ],
+      "x": "«Yodometrik usul umumiy faol xlorni bildiradi, erkin va bog'langan shakllarni ajratmaydi.»"
+    },
+    {
+      "q": "Yodometrik usul qanday konsentratsiyalarda qo'llanadi?",
+      "c": "0,3 mg/dm3 dan yuqori konsentratsiyalarda",
+      "w": [
+        "0,2 mg/dm3 dan yuqori konsentratsiyalarda",
+        "0,5 mg/dm3 dan yuqori konsentratsiyalarda",
+        "1,2 mg/dm3 dan yuqori konsentratsiyalarda"
+      ],
+      "x": "«Usul 0,3 mg/dm3 dan yuqori konsentratsiyalarda qo'llanadi»"
+    },
+    {
+      "q": "Metil zarg'aldog'i usulida indikator qaysi shakl ta'sirida rangsizlanadi?",
+      "c": "Erkin xlor ta'sirida",
+      "w": [
+        "Monoxloramin ta'sirida",
+        "Dixloramin ta'sirida",
+        "Azot trixlorid ta'sirida"
+      ],
+      "x": "«indikator erkin xlor ta'sirida rangsizlanadi»"
+    },
+    {
+      "q": "Peylin usulida DPD reagenti xlor bilan reaksiyaga kirishib qanday birikma hosil qiladi?",
+      "c": "Qizil rangli birikma",
+      "w": [
+        "Rangsiz indikator eritmasi",
+        "Qizil rangli yod eritmasi",
+        "Rangsiz xloramin birikmasi"
+      ],
+      "x": "«reagenti xlor bilan reaksiyaga kirishib, qizil rangli birikma hosil qiladi»"
+    },
+    {
+      "q": "Qaysi usul zararsizlantirish jarayonini nazorat qilishda eng ko'p ishlatiladi?",
+      "c": "Peylin (DPD) usuli",
+      "w": [
+        "Yodometrik usul",
+        "Metil zarg'aldog'i usuli",
+        "Bo'sh tajriba usuli"
+      ],
+      "x": "«DPD usuli zararsizlantirish jarayonini nazorat qilishda eng ko'p ishlatiladi, ayniqsa tarmoq nuqtalarida qoldiq xlorni tekshirishda»"
+    },
+    {
+      "q": "Qoldiq xlorni aniqlash uchun namuna hajmi kamida qancha bo'ladi?",
+      "c": "500 sm3",
+      "w": [
+        "250 sm3",
+        "1 sm3",
+        "0,177 sm3"
+      ],
+      "x": "«Qoldiq xlorni aniqlash uchun namuna hajmi kamida 500 sm3 bo'ladi»"
+    },
+    {
+      "q": "Tarmoq kranidan namuna olishdan oldin suv kamida necha daqiqa oqiziladi?",
+      "c": "10 daqiqa",
+      "w": [
+        "30 daqiqa",
+        "60 daqiqa",
+        "12 daqiqa"
+      ],
+      "x": "«Tarmoq kranidan namuna olishdan oldin suv kamida 10 daqiqa oqiziladi»"
+    },
+    {
+      "q": "Tarmoqdagi suvda erkin qoldiq xlor qancha bo'lishi kerak?",
+      "c": "0,2–0,5 mg/dm3",
+      "w": [
+        "0,8–1,2 mg/dm3",
+        "0,1–0,3 mg/dm3",
+        "0,177 mg/dm3"
+      ],
+      "x": "«Tarmoqdagi suvda erkin qoldiq xlor 0,2–0,5 mg/dm3 (aloqa vaqti 30 daqiqa)»"
+    },
+    {
+      "q": "Tarmoqning qaysi nuqtalarida qoldiq xlor eng kam bo'ladi?",
+      "c": "Tarmoqning chekka nuqtalarida",
+      "w": [
+        "Namuna olingan joyda",
+        "Aholi soniga mos nuqtalarda",
+        "Quvurda turgan suvda"
+      ],
+      "x": "«Tarmoqning chekka nuqtalarida qoldiq xlor eng kam bo'ladi»"
+    },
+    {
+      "q": "Qoldiq xlor natijasi talabdan yuqori bo'lsa nima yuz beradi?",
+      "c": "Suvning ta'mi va hidi yomonlashadi",
+      "w": [
+        "Zararsizlantirish yetarli emasligi",
+        "Mikrobiologik xavf ortishi mumkin",
+        "Kalibrovka grafigi yangilanadi"
+      ],
+      "x": "«talabdan yuqori bo'lsa, suvning ta'mi va hidi yomonlashadi hamda xlororganik birikmalar ko'payadi»"
+    }
+  ],
+  "057": [
+    {
+      "q": "Yer osti suvlarida temir asosan qaysi shaklda bo'ladi?",
+      "c": "Eruvchan Fe(II) shaklida",
+      "w": [
+        "Kolloid zarrachalar shaklida",
+        "Organik kompleks shaklida",
+        "Fe(III) gidroksidi shaklida"
+      ],
+      "x": "«Yer osti suvlarida temir asosan eruvchan Fe(II) shaklida bo'ladi»"
+    },
+    {
+      "q": "Ichimlik suvida umumiy temir miqdori qancha mg/dm3 dan oshmasligi kerak?",
+      "c": "0,3 mg/dm3",
+      "w": [
+        "1,5 mg/dm3",
+        "2,0 mg/dm3",
+        "5 mg/dm3"
+      ],
+      "x": "«Ichimlik suvida umumiy temir miqdori 0,3 mg/dm3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Temir miqdori ortishi suvning qaysi xossasini birinchi bo'lib o'zgartiradi?",
+      "c": "Suvning rangini",
+      "w": [
+        "Loyqalik darajasini",
+        "Ta'm va hid darajasini",
+        "Quvurlarning o'tkazuvchanligini"
+      ],
+      "x": "«Temir miqdori ortishi suvning rangini birinchi bo'lib o'zgartiradi»"
+    },
+    {
+      "q": "Ichimlik suvi uchun rang darajasi necha gradusdan oshmasligi kerak?",
+      "c": "20 (25) gradusdan",
+      "w": [
+        "1,5 (2,0) gradusdan",
+        "2 balldan",
+        "0,3 gradusdan"
+      ],
+      "x": "«ichimlik suvi uchun 20 (25) gradusdan oshmasligi kerak»"
+    },
+    {
+      "q": "Qaynatilganda va choy tayyorlashda temir tanin bilan reaksiyaga kirib suvni qanday o'zgartiradi?",
+      "c": "Suv rangini qoraytiradi",
+      "w": [
+        "Suvni loyqalantiradi",
+        "Suv oqimini kamaytiradi",
+        "Suvni zararsizlantiradi"
+      ],
+      "x": "«temir tanin bilan reaksiyaga kirib suv rangini qoraytiradi»"
+    },
+    {
+      "q": "Eruvchan Fe(II) oksidlanib nimaga aylanadi?",
+      "c": "Fe(III) gidroksidiga",
+      "w": [
+        "Fe(II) bikarbonatiga",
+        "Temir bakteriyalariga",
+        "Tanin kompleksiga"
+      ],
+      "x": "«Eruvchan Fe(II) oksidlanib, Fe(III) gidroksidiga aylanadi va cho'kmaga ajratiladi»"
+    },
+    {
+      "q": "Temir yer usti suvlarida ko'pincha qanday holatda bo'ladi?",
+      "c": "Kompleks va kolloid zarrachalar holida",
+      "w": [
+        "Eruvchan ikki valentli tuz holida",
+        "Tanin bilan reaksiyaga kirgan holda",
+        "Quvur devoridagi cho'kma holida"
+      ],
+      "x": "«Yer usti suvlarida temir ko'pincha organik moddalar bilan kompleks va kolloid zarrachalar holida bo'ladi»"
+    },
+    {
+      "q": "Temirni aniqlash uchun qaysi usullar keng qo'llanadi?",
+      "c": "Fotometrik usullar",
+      "w": [
+        "Aeratsiya usullari",
+        "Filtrlash usullari",
+        "Koagulyatsiya usullari"
+      ],
+      "x": "«Temirni aniqlash uchun fotometrik usullar keng qo'llanadi»"
+    },
+    {
+      "q": "Temir bakteriyalari ko'payishi suvga nimalar beradi?",
+      "c": "Yoqimsiz hid va shilimshiq cho'kmalar",
+      "w": [
+        "Sarg'ish tus va metallsimon ta'm",
+        "Qizg'ish-jigarrang tus va loyqalik",
+        "Kirlarni dog'lash va korroziya"
+      ],
+      "x": "«Temir bakteriyalari ko'payishi esa suvga bog'li yoqimsiz hid va shilimshiq cho'kmalar beradi»"
+    },
+    {
+      "q": "Qozon va suv isitgichlarda temir qatlami issiqlik uzatishga qanday ta'sir qiladi?",
+      "c": "Issiqlik uzatishni pasaytiradi",
+      "w": [
+        "Issiqlik uzatishni tezlashtiradi",
+        "Energiya sarfini kamaytiradi",
+        "Quvurlar o'tkazuvchanligini oshiradi"
+      ],
+      "x": "«Qozonlar va suv isitgichlarda temir qatlami issiqlik uzatishni pasaytiradi, energiya sarfi oshadi»"
+    }
+  ],
+  "058": [
+    {
+      "q": "Suvning rangi qaysi moddalarga bog'liq?",
+      "c": "Gumus moddalari, temir va marganets birikmalariga",
+      "w": [
+        "Sulfatlar, xloridlar va bikarbonatlarga",
+        "Karbonatlar, bikarbonatlar va karbonat angidridga",
+        "Ammiak, nitritlar va nitratlarga"
+      ],
+      "x": "«Suvning rangi gumus moddalari, temir va marganets birikmalari, shuningdek ayrim sanoat oqovalariga bog'liq»"
+    },
+    {
+      "q": "Vodorod sulfid suvga qanday ta'm yoki hid beradi?",
+      "c": "Chirigan tuxum hidi",
+      "w": [
+        "Metallsimon ta'm va hid",
+        "Sho'r ta'm va hid",
+        "Xlorfenol hidi va ta'mi"
+      ],
+      "x": "«vodorod sulfid esa chirigan tuxum hidi beradi»"
+    },
+    {
+      "q": "Ichimlik suvida nitratlar qancha mg/dm3 dan oshmasligi kerak?",
+      "c": "45 mg/dm3",
+      "w": [
+        "2,0 mg/dm3",
+        "3,0 mg/dm3",
+        "1,5 (2,0) mg/dm3"
+      ],
+      "x": "«nitratlar 45 mg/dm3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Umumiy qattiqlik qaysi ionlar yig'indisi bilan belgilanadi?",
+      "c": "Kalsiy va magniy ionlari",
+      "w": [
+        "Natriy va magniy ionlari",
+        "Sulfat va xlorid ionlari",
+        "Karbonat va bikarbonat ionlari"
+      ],
+      "x": "«Suvning umumiy qattiqligi kalsiy va magniy ionlari yig'indisi bilan belgilanadi»"
+    },
+    {
+      "q": "Quruq qoldiq qanday usul bilan aniqlanadi?",
+      "c": "Gravimetrik usul orqali",
+      "w": [
+        "Kompleksonometrik titrlash orqali",
+        "Kumush nitrat bilan titrlash orqali",
+        "Turbidimetrik usul orqali"
+      ],
+      "x": "«Quruq qoldiq gravimetrik usul bilan aniqlanadi»"
+    },
+    {
+      "q": "Permanganat oksidlanuvchanligi suvdagi nimani bilvosita ko'rsatadi?",
+      "c": "Oson oksidlanuvchi organik moddalar miqdorini",
+      "w": [
+        "Kalsiy va magniy ionlari yig'indisi miqdorini",
+        "Erigan mineral va organik moddalar massasini",
+        "Muallaq va kolloid zarrachalar miqdorini"
+      ],
+      "x": "«Permanganat oksidlanuvchanligi suvdagi oson oksidlanuvchi organik moddalar miqdorini bilvosita ko'rsatadi»"
+    },
+    {
+      "q": "Ammiak va nitritlarning ko'payishi nimani bildiradi?",
+      "c": "Yangi fekal ifloslanishni",
+      "w": [
+        "Uzoq muddatli ifloslanishni",
+        "Sho'rlanish manbalarini",
+        "Metall korroziyasini"
+      ],
+      "x": "«Ammiak va nitritlarning ko'payishi yangi fekal ifloslanishni bildiradi»"
+    },
+    {
+      "q": "Nitratlar chaqaloqlarda qaysi xavfni oshiradi?",
+      "c": "Metgemoglobinemiya xavfini",
+      "w": [
+        "Fekal ifloslanish xavfini",
+        "Metall korroziyasi xavfini",
+        "Ichak faoliyati buzilish xavfini"
+      ],
+      "x": "«chaqaloqlarda metgemoglobinemiya xavfini oshiradi»"
+    },
+    {
+      "q": "Yuqori pH da suvda nima kamayadi?",
+      "c": "Xlorlashning samaradorligi",
+      "w": [
+        "Metallar eruvchanligi",
+        "Karbonat angidrid konsentratsiyasi",
+        "Xlor sarfi"
+      ],
+      "x": "«yuqori pH da esa xlorlashning samaradorligi kamayadi»"
+    },
+    {
+      "q": "Yuqori sulfatlar organizmga qanday ta'sir qiladi?",
+      "c": "Ichaklarni bo'shashtiradi",
+      "w": [
+        "Metall korroziyasini tezlashtiradi",
+        "Quvurlarda qatlam hosil qiladi",
+        "Sovun sarfini oshiradi"
+      ],
+      "x": "«Yuqori sulfatlar ichaklarni bo'shashtiradi»"
+    }
+  ],
+  "059": [
+    {
+      "q": "Loyqalik suvdagi mayda zarrachalar qanday jarayon natijasida paydo bo'ladi?",
+      "c": "Yorug'likni sochishi natijasida",
+      "w": [
+        "Zarrachalar cho'kishi natijasida",
+        "Koagulyatsiya jarayoni natijasida",
+        "Biologik o'zgarishlar natijasida"
+      ],
+      "x": "«Loyqalik suvdagi mayda zarrachalar yorug'likni sochishi natijasida paydo bo'ladi»"
+    },
+    {
+      "q": "Loyqalikning asosiy sababi qaysi zarrachalar?",
+      "c": "Mineral zarrachalar",
+      "w": [
+        "Biologik zarrachalar",
+        "Organik zarrachalar",
+        "Kimyoviy cho'kmalar"
+      ],
+      "x": "«Loyqalikning asosiy sababi mineral zarrachalar»"
+    },
+    {
+      "q": "Yer usti suvlarida birinchi sinf manbalarda loyqalik qancha mg/dm3 gacha bo'ladi?",
+      "c": "20 mg/dm3",
+      "w": [
+        "1500 mg/dm3",
+        "10000 mg/dm3",
+        "10 mg/dm3"
+      ],
+      "x": "«birinchi sinf manbalarda 20, ikkinchi sinfda 1500, uchinchi sinfda 10000 mg/dm3 gacha bo'ladi»"
+    },
+    {
+      "q": "Temir va marganets havo bilan aloqa qilganda nima hosil qiladi?",
+      "c": "Gidroksidlar cho'kmasini",
+      "w": [
+        "Karbonatlar cho'kmasini",
+        "Alyuminiy sulfatni",
+        "Nefit emulsiyasini"
+      ],
+      "x": "«havo bilan aloqa qilganda oksidlanib, gidroksidlar cho'kmasini hosil qiladi»"
+    },
+    {
+      "q": "Ichimlik suvida marganets qancha mg/dm3 dan oshmasligi kerak?",
+      "c": "0,1 mg/dm3",
+      "w": [
+        "0,3 mg/dm3",
+        "1,5 mg/dm3",
+        "0,2 mg/dm3"
+      ],
+      "x": "«temir 0,3, marganets 0,1 mg/dm3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Qaysi modda koagulyant ortiqcha dozalanganda suvda qolib, yengil loyqalik beradi?",
+      "c": "Alyuminiy gidroksidi",
+      "w": [
+        "Kalsiy va magniy karbonatlari",
+        "Temir va marganets gidroksidlari",
+        "Magniy karbonati cho'kmasi"
+      ],
+      "x": "«Alyuminiy gidroksidi esa koagulyant ortiqcha dozalanganda suvda qolib, yengil loyqalik beradi»"
+    },
+    {
+      "q": "Nefit mahsulotlari suvni qanday loyqalantiradi?",
+      "c": "Suvda emulsiya hosil qilib",
+      "w": [
+        "Suvda cho'kma hosil qilib",
+        "Suvda gidroksid hosil qilib",
+        "Suvo'tlar ko'payishiga sabab bo'lib"
+      ],
+      "x": "«Nefit mahsulotlari suvda emulsiya hosil qilib, uni loyqalantiradi»"
+    },
+    {
+      "q": "Plankton suvo'tlari bilan birga qaysi biologik zarrachalar suvni loyqalantiradi?",
+      "c": "Bakteriyalar va sodda hayvonlar",
+      "w": [
+        "Viruslar va og'ir metallar",
+        "Gumus kislotalar va o'simlik qoldiqlari",
+        "Loy va tog' jinslari zarralari"
+      ],
+      "x": "«Plankton suvo'tlari, bakteriyalar, sodda hayvonlar va ularning qoldiqlari ham suvni loyqalantiradi»"
+    },
+    {
+      "q": "Loyqalik o'lchashda suv namunasi qaysi standart suspenziya bilan solishtiriladi?",
+      "c": "Formazin yoki kaolin suspenziyasi",
+      "w": [
+        "Gidroksid yoki karbonat suspenziyasi",
+        "Loy yoki qum suspenziyasi",
+        "Nefit yoki moy emulsiyasi"
+      ],
+      "x": "«masalan formazin yoki kaolin suspenziyasi bilan»"
+    },
+    {
+      "q": "Loyqa suvning zararsizlantirilishi nima sababdan kam ishonchli bo'ladi?",
+      "c": "Loyqalik mikroorganizmlarni himoyalaydi",
+      "w": [
+        "Quvur devorlarida qatlam to'planadi",
+        "Suvo'tlar ko'payib filtrlar tiqiladi",
+        "Temir birikmalari ko'payadi"
+      ],
+      "x": "«Loyqalik mikroorganizmlarni himoyalaydi, xlorning ta'sirini kamaytiradi va ultrabinafsha nurlarining o'tishiga to'sqinlik qiladi»"
+    }
+  ],
+  "060": [
+    {
+      "q": "Umumiy qattiqlik nimaning yig'indisi bo'lib hisoblanadi?",
+      "c": "Kalsiy va magniy ionlari miqdorining yig'indisi",
+      "w": [
+        "Kalsiy ionlari bilan bog'liq qattiqlik qismi",
+        "Bikarbonatlar miqdori bilan belgilanadigan qism",
+        "Sulfatlar, xloridlar va nitratlar miqdori yig'indisi"
+      ],
+      "x": "«Umumiy qattiqlik suvdagi barcha kalsiy va magniy ionlari miqdorining yig'indisi bo'lib»"
+    },
+    {
+      "q": "Karbonat qattiqlik qaysi tuzlar miqdori bilan belgilanadi?",
+      "c": "Kalsiy va magniyning bikarbonatlari",
+      "w": [
+        "Magniy va natriyning sulfatlari, nitratlari",
+        "Natriy va kalsiyning xloridlari, sulfatlari",
+        "Kalsiy va natriyning nitratlari, xloridlari"
+      ],
+      "x": "«Karbonat qattiqlik kalsiy va magniyning bikarbonatlari miqdori bilan belgilanadi»"
+    },
+    {
+      "q": "Karbonat qattiqlik nima uchun vaqtinchalik deb ataladi?",
+      "c": "Qaynatilganda bikarbonatlar parchalanib, cho'kma hosil bo'ladi",
+      "w": [
+        "Qaynatilganda sulfatlar, xloridlar va nitratlar cho'kmaga tushadi",
+        "Ohak bilan yumshatilganda karbonatlar cho'kma hosil qilmaydi",
+        "Qaynatilganda kalsiy va magniy ionlari miqdori to'liq kamayadi"
+      ],
+      "x": "«Suv qaynatilganda bikarbonatlar parchalanib, karbonatlarning erimaydigan cho'kmasi hosil bo'ladi»"
+    },
+    {
+      "q": "Nokarbonat qattiqlik qaysi tuzlar bilan bog'liq?",
+      "c": "Kalsiy va magniyning sulfatlari, xloridlari va nitratlari",
+      "w": [
+        "Kalsiy va natriyning karbonatlari, bikarbonatlari va ohaklari",
+        "Kalsiy va magniyning bikarbonatlari va karbonatlari",
+        "Magniy va natriyning bikarbonatlari, xloridlari va ohaklari"
+      ],
+      "x": "«Nokarbonat qattiqlik kalsiy va magniyning sulfatlari, xloridlari va nitratlari bilan bog'liq»"
+    },
+    {
+      "q": "Umumiy qattiqlik qanday usulda aniqlanadi?",
+      "c": "Kompleksonometrik titrlash usuli",
+      "w": [
+        "Kislota bilan titrlash usuli",
+        "Qaynatish va cho'ktirish usuli",
+        "Reagentli yumshatish usuli"
+      ],
+      "x": "«Umumiy qattiqlik kompleksonometrik titrlash, ya'ni Trilon B bilan pH 10 sharoitida aniqlanadi»"
+    },
+    {
+      "q": "Kalsiyli qattiqlikni alohida aniqlash uchun kalsiy pH 12 da qaysi indikator bilan titrlanadi?",
+      "c": "Murexid indikatori",
+      "w": [
+        "Xromogen qora indikatori",
+        "Ammiakli bufer eritma",
+        "Trilon B eritmasi"
+      ],
+      "x": "«avval kalsiy murexid indikatori bilan pH 12 da titrlanadi»"
+    },
+    {
+      "q": "Magniyli qattiqlik qanday hisoblanadi?",
+      "c": "Umumiy va kalsiyli qattiqlik farqidan",
+      "w": [
+        "Umumiy va karbonat qattiqlik yig'indisidan",
+        "Karbonat va nokarbonat qattiqlik farqidan",
+        "Kalsiyli qattiqlik va pH 12 nisbatidan"
+      ],
+      "x": "«magniy esa umumiy va kalsiyli qattiqlik farqidan hisoblanadi»"
+    },
+    {
+      "q": "Qaysi suvlar yumshoq suvlar uchun xos?",
+      "c": "Yomg'ir va qor suvi, tog' daryolari",
+      "w": [
+        "Yer osti suvlari va ohaktosh hududlari",
+        "Sanoat oqovalari va yo'l tuzlari",
+        "Dolomit va gips bilan aloqadagi suvlar"
+      ],
+      "x": "«Yumshoq suvlar odatda yomg'ir va qor suvi, tog' daryolari»"
+    },
+    {
+      "q": "Texnogen omillardan qaysilar qattiqlikka ta'sir qiladi?",
+      "c": "Sanoat oqovalari, o'g'itlar va yo'l tuzlari",
+      "w": [
+        "Ohaktosh, dolomit, gips va karbonat angidrid",
+        "Yomg'ir, qor suvi, tog' daryolari va yer osti suvlari",
+        "Kalsiy, magniy va natriy tuzlari, bikarbonatlar"
+      ],
+      "x": "«sanoat oqovalari, o'g'itlar va yo'l tuzlari suv tarkibiga qo'shimcha kalsiy va magniy kiritadi»"
+    },
+    {
+      "q": "Juda qattiq suvni uzoq muddat ichish qanday xavfni oshirishi mumkin?",
+      "c": "Buyrak va siydik yo'llarida tosh hosil bo'lishi",
+      "w": [
+        "Mineral almashinuviga salbiy ta'sir qilishi",
+        "Ichakka bo'shashtiruvchi ta'sir ko'rsatishi",
+        "Isitish jihozlarida qatlam hosil bo'lishi"
+      ],
+      "x": "«juda qattiq suvni uzoq muddat ichish buyrak va siydik yo'llarida tosh hosil bo'lish xavfini oshirishi mumkin»"
+    },
+    {
+      "q": "Qaysi yumshatish usuli eng samarali hisoblanadi?",
+      "c": "Ion almashinuvi",
+      "w": [
+        "Termik usul (qaynatish)",
+        "Reagentli usul (ohak, soda)",
+        "Teskari osmos usuli"
+      ],
+      "x": "«Ion almashinuvi eng samarali bo'lib, qattiqlikni to'liq kamaytirishga imkon beradi»"
+    }
+  ]
+}

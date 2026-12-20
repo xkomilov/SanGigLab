@@ -1,0 +1,338 @@
+{
+  "146": [
+    {
+      "q": "Gigienik me'yorlash nimalarga asoslanadi?",
+      "c": "Biologik ta'sir bo'sag'asini aniqlashga, unga xavfsizlik zaxirasini qo'shishga",
+      "w": [
+        "Energiya ekspozitsiyasini aniqlashga, unga ekranlash koeffitsientini qo'shishga",
+        "Aylanuvchi antenna xarakterini aniqlashga, unga himoya choralarini qo'shishga",
+        "Chastota diapazonlarini aniqlashga, unga tibbiy ko'rikni qo'shishga"
+      ],
+      "x": "«Gigienik me'yorlash biologik ta'sir bo'sag'asini aniqlashga, unga xavfsizlik zaxirasini qo'shishga va ruxsat etilgan darajani aniqlashga asoslanadi»"
+    },
+    {
+      "q": "Ruxsat etilgan daraja nimalarga bog'liq?",
+      "c": "Chastota diapazoniga, ta'sir vaqtiga va nurlanishning xarakteriga",
+      "w": [
+        "Chastota diapazoniga, o'lchash balandligiga va ekranlash koeffitsientiga",
+        "Aylanuvchi antennaga, ta'sir vaqtiga va yig'ma baholashga",
+        "Ish joyi attestatsiyasiga, o'lchash balandligiga va tibbiy ko'rikka"
+      ],
+      "x": "«Daraja chastota diapazoniga, ta'sir vaqtiga va nurlanishning xarakteriga (doimiy, aylanuvchi antenna, mahalliy) bog'liq»"
+    },
+    {
+      "q": "O'zbekistonda radiochastotali elektromagnit maydonlar manbalari bilan ishlash sanitariya qoidalari qaysi hujjat bilan tartibga solinadi?",
+      "c": "SanQvaN 0060-23",
+      "w": [
+        "SanPiN 0119-01",
+        "SanPiN 0165-04",
+        "Mobil aloqa vositalari uchun SanPiN 0189-05"
+      ],
+      "x": "«O'zbekistonda radiochastotali elektromagnit maydonlar manbalari bilan ishlash sanitariya qoidalari SanQvaN 0060-23 bilan tartibga solinadi»"
+    },
+    {
+      "q": "30 kGts–300 MGts diapazonida ish joylarida me'yorlash qaysi ko'rsatkichlar bo'yicha olib boriladi?",
+      "c": "Elektr va magnit maydon kuchlanganligi bo'yicha",
+      "w": [
+        "Energiya oqimining sirt zichligi bo'yicha",
+        "Aylanuvchi antenna va ta'sir vaqti bo'yicha",
+        "Ish vaqti va masofa bo'yicha"
+      ],
+      "x": "«30 kGts–300 MGts diapazonida ish joylarida me'yorlash elektr (E) va magnit (H) maydon kuchlanganligi bo'yicha olib boriladi»"
+    },
+    {
+      "q": "30–300 MGts diapazonida ish kuni davomida elektr maydon kuchlanganligi qanchadan oshmasligi kerak?",
+      "c": "E kuchlanganligi 10 V/m dan oshmasligi kerak",
+      "w": [
+        "E kuchlanganligi 50 V/m dan oshmasligi kerak",
+        "E kuchlanganligi 30 V/m dan oshmasligi kerak",
+        "H kuchlanganligi 5 A/m dan oshmasligi kerak"
+      ],
+      "x": "«Ish kuni davomida E 50 V/m (0,03–3 MGts), 30 V/m (3–30 MGts) va 10 V/m (30–300 MGts), H esa 5 A/m (past chastotalarda) dan oshmasligi kerak»"
+    },
+    {
+      "q": "300 MGts–300 GGts diapazonida energiya ekspozitsiyasi ish kuni davomida qanchadan oshmasligi kerak?",
+      "c": "200 mkVt/sm2·soat",
+      "w": [
+        "1000 mkVt/sm2",
+        "20000 (V/m)2·soat",
+        "800 (V/m)2·soat"
+      ],
+      "x": "«ekspozitsiya ish kuni davomida 200 mkVt/sm2·soat dan oshmasligi»"
+    },
+    {
+      "q": "Yuqori diapazonda qo'llarga mahalliy nurlanishda energiya oqimining sirt zichligi qanchadan yuqori bo'lmasligi kerak?",
+      "c": "5000 mkVt/sm2",
+      "w": [
+        "10 mkVt/sm2",
+        "7000 (V/m)2·soat",
+        "200 (A/m)2·soat"
+      ],
+      "x": "«EOZ esa 1000 mkVt/sm2 (qo'llarda mahalliy nurlanishda 5000 mkVt/sm2) dan yuqori bo'lmasligi kerak»"
+    },
+    {
+      "q": "Nega yuqori diapazonda energiya oqimining zichligi eng muhim ko'rsatkich hisoblanadi?",
+      "c": "Nurlanish to'lqin zonasida yutiladi",
+      "w": [
+        "Nurlanish aylanuvchi antennada kamayadi",
+        "Nurlanish izotrop datchikda yutiladi",
+        "Nurlanish elektr maydonda yutiladi"
+      ],
+      "x": "«Bu diapazonda nurlanish to'lqin zonasida yutiladi, shu sababli energiya oqimining zichligi eng muhim ko'rsatkich»"
+    },
+    {
+      "q": "Energiya ekspozitsiyasi nimani birlashtiradi?",
+      "c": "Maydon ta'sirini vaqt bilan birlashtiradi",
+      "w": [
+        "Elektr maydonni magnit maydon bilan birlashtiradi",
+        "Ekranlash koeffitsientini ip zichligi bilan birlashtiradi",
+        "Tibbiy ko'rikni ish joyi attestatsiyasi bilan birlashtiradi"
+      ],
+      "x": "«Energiya ekspozitsiyasi (EE) maydon ta'sirini vaqt bilan birlashtiradi»"
+    },
+    {
+      "q": "Ruxsat etilgan daraja oshganda qaysi uch guruh choralar qo'llanadi?",
+      "c": "Tashkiliy, muhandislik-texnik va davolash-profilaktika",
+      "w": [
+        "Tashkiliy, texnologik-texnik va davolash-profilaktika",
+        "Jamoaviy, yakka himoya va davolash-profilaktika",
+        "Muhandislik-texnik, notexnologik va tashkiliy choralar"
+      ],
+      "x": "«tashkiliy (ish rejimi, ta'sir vaqtini cheklash), muhandislik-texnik (manbani yoki ish joyini ekranlash, manbalarni oqilona joylashtirish, yerga ulash) va davolash-profilaktika»"
+    },
+    {
+      "q": "Radiochastotali elektromagnit maydon o'lchovlari bo'yicha nazorat qanday muddatda o'tkaziladi?",
+      "c": "Kamida yilda bir marta",
+      "w": [
+        "Kamida har ikki yilda bir marta",
+        "Kamida 8 soatda bir marta",
+        "Kamida 10 daqiqada bir marta"
+      ],
+      "x": "«nazorat kamida yilda bir marta, shuningdek yangi jihozlar ishga tushirilganda»"
+    }
+  ],
+  "147": [
+    {
+      "q": "50 Gts maydonlarida elektr maydon nima bilan bog'liq?",
+      "c": "Elektr maydon kuchlanish (potensial) bilan bog'liq",
+      "w": [
+        "Elektr maydon tok kuchi va ish toki bilan bog'liq",
+        "Elektr maydon ta'sir vaqti va chastota bilan bog'liq",
+        "Elektr maydon yerga ulash va ekranlash bilan bog'liq"
+      ],
+      "x": "«Elektr maydon kuchlanish (potensial) bilan, magnit maydon esa tok kuchi bilan bog'liq»"
+    },
+    {
+      "q": "Havo elektr uzatish liniyalarida elektr maydon kuchlanganligi qachon katta bo'ladi?",
+      "c": "Kuchlanish qanchalik yuqori bo'lsa",
+      "w": [
+        "Tok qanchalik katta bo'lsa",
+        "Ish vaqti qanchalik qisqa bo'lsa",
+        "Masofa qanchalik katta bo'lsa"
+      ],
+      "x": "«kuchlanish qanchalik yuqori bo'lsa, maydon kuchlanganligi shunchalik katta bo'ladi»"
+    },
+    {
+      "q": "Qaysi kuchlanishli liniyalarda maydon kuchlanganligi bir necha kV/m ga yetadi?",
+      "c": "Yuqori kuchlanishli (330–750 kV) liniyalarda",
+      "w": [
+        "Ochiq taqsimlash qurilmalarida va podstansiyalarda",
+        "Yopiq taqsimlash qurilmalarida va kabellarda",
+        "Generator va transformator zallarida"
+      ],
+      "x": "«Ayniqsa yuqori kuchlanishli (330–750 kV) liniyalarda maydon kuchlanganligi bir necha kV/m ga yetadi»"
+    },
+    {
+      "q": "Yopiq taqsimlash qurilmalarida qaysi maydon yuqori bo'ladi?",
+      "c": "Katta tok o'tuvchi shinalar va kabellar atrofida magnit maydon",
+      "w": [
+        "Ochiq taqsimlash qurilmalari atrofida elektr maydon",
+        "Generator va transformator zallarida elektr maydon",
+        "Induksion pechlar va elektrolizyorlar atrofida elektr maydon"
+      ],
+      "x": "«ammo katta tok o'tuvchi shinalar va kabellar atrofida magnit maydon yuqori bo'ladi»"
+    },
+    {
+      "q": "Magnit maydon (50 Gts) qaysi qurilmalar atrofida hosil bo'ladi?",
+      "c": "Induksion pechlar, payvandlash apparatlari va elektrolizyorlar",
+      "w": [
+        "Ochiq taqsimlash qurilmalari, uzgichlar va ajratgichlar",
+        "Ekranlovchi kiyim, himoya to'siqlari va yerga ulash qurilmalari",
+        "Havo uzatish simlari, kondensatorlar va ajratgichlar"
+      ],
+      "x": "«Magnit maydon (50 Gts) elektr o'tkazgichlar, shinalar, induksion pechlar, payvandlash apparatlari, elektrolizyorlar, kuchli elektr motorlar»"
+    },
+    {
+      "q": "Notexnologik maydon ko'pincha qachon paydo bo'ladi?",
+      "c": "Ekranlar yoki himoya vositalarining germetikligi buzilganda",
+      "w": [
+        "Induksion qizdirish jarayonida ekranlar maxsus ishlatilganda",
+        "Ish joyi attestatsiyasi o'tkazilganda va tekshirilganda",
+        "Xodimlar davriy tibbiy ko'rikdan o'tganda va o'qitilganda"
+      ],
+      "x": "«Notexnologik maydon ko'pincha ekranlar yoki himoya vositalarining germetikligi buzilganda paydo bo'ladi»"
+    },
+    {
+      "q": "Ish joylarida 50 Gts elektr maydon kuchlanganligining ish kuni davomida ruxsat etilgan darajasi qancha?",
+      "c": "Ruxsat etilgan daraja 5 kV/m",
+      "w": [
+        "Ruxsat etilgan daraja 80 A/m",
+        "Ruxsat etilgan daraja 800 A/m",
+        "Ruxsat etilgan daraja 20 kV/m"
+      ],
+      "x": "«Ish joylarida 50 Gts elektr maydon kuchlanganligining ish kuni davomida ruxsat etilgan darajasi 5 kV/m»"
+    },
+    {
+      "q": "20–50 kV/m elektr maydonda ta'sir vaqti qanchadan oshmasligi kerak?",
+      "c": "10 daqiqadan",
+      "w": [
+        "8 soatdan",
+        "1 soatdan",
+        "5 daqiqadan"
+      ],
+      "x": "«20–50 kV/m da ta'sir vaqti 10 daqiqadan oshmasligi kerak»"
+    },
+    {
+      "q": "Magnit maydon ta'siridagi hudud qanday zona hisoblanadi?",
+      "c": "Kuchlanganligi 80 A/m (100 mkTl) dan oshadigan zona",
+      "w": [
+        "Kuchlanganligi 800 A/m (1000 mkTl) dan oshadigan zona",
+        "Kuchlanganligi 1600 A/m (2000 mkTl) dan oshadigan zona",
+        "Kuchlanganligi 6400 A/m (8000 mkTl) dan oshadigan zona"
+      ],
+      "x": "«Magnit maydon ta'siridagi hudud – kuchlanganligi 80 A/m (100 mkTl) dan oshadigan zona»"
+    },
+    {
+      "q": "1 soat ta'sirda magnit maydonning mahalliy ruxsat etilgan darajasi qancha?",
+      "c": "6400 A/m (8000 mkTl)",
+      "w": [
+        "800 A/m (1000 mkTl)",
+        "1600 A/m (2000 mkTl)",
+        "80 A/m (100 mkTl)"
+      ],
+      "x": "«1 soat ta'sirda umumiy 1600 A/m (2000 mkTl), mahalliy 6400 A/m (8000 mkTl)»"
+    },
+    {
+      "q": "Magnit maydon o'lchovlari xatosi qanchadan oshmaydigan asboblar bilan olinadi?",
+      "c": "Xatosi ± 10 % dan oshmaydigan asboblar",
+      "w": [
+        "Xatosi ± 5 % dan oshmaydigan asboblar",
+        "Xatosi ± 20 % dan oshmaydigan asboblar",
+        "Xatosi ± 50 % dan oshmaydigan asboblar"
+      ],
+      "x": "«Magnit maydon o'lchovlari xatosi ± 10 % dan oshmaydigan, davlat qiyoslashidan o'tgan asboblar bilan olinadi»"
+    }
+  ],
+  "148": [
+    {
+      "q": "Shaxsiy himoya vositalari qachon qo'llanadi?",
+      "c": "Muhandislik choralari yetarli bo'lmaganda yoki ruxsat etilgan darajadan oshgan zonalarda",
+      "w": [
+        "Tashkiliy choralar yetarli bo'lganda ruxsat etilgan darajadan past zonalarda ishlash",
+        "Jamoaviy vositalar yetarli bo'lganda ish rejimini oqilona tanlash va ekranlash",
+        "Muhandislik choralari yetarli bo'lganda manbalarni xavfsiz ishlatish qoidalariga rioya qilish"
+      ],
+      "x": "«Shaxsiy himoya vositalari (SHHV) muhandislik choralari yetarli bo'lmaganda yoki ruxsat etilgan darajadan oshgan zonalarda qisqa muddat ishlash uchun qo'llanadi»"
+    },
+    {
+      "q": "Radiochastotali maydondan himoyaning asosiy shaxsiy vositasi qaysi?",
+      "c": "Ekranlovchi (metallashtirilgan to'qimadan tikilgan) kombinezon",
+      "w": [
+        "Metall qoplamali himoya ko'zoynagi va shaffof yuz ekrani",
+        "Yuz uchun shaffof himoya ekrani bilan ekranlovchi qalpoq",
+        "Ekranlovchi qo'lqop va paypoqlar bilan tutashgan to'plam"
+      ],
+      "x": "«Radiochastotali maydondan himoyaning asosiy shaxsiy vositasi – ekranlovchi (metallashtirilgan to'qimadan tikilgan) kombinezon»"
+    },
+    {
+      "q": "Kombinezon materialining samaradorligini nima belgilaydi?",
+      "c": "Ekranlash koeffitsienti",
+      "w": [
+        "Ip zichligi uzluksizligi",
+        "Kiyim o'lchami va ish tartibi",
+        "Issiqlik almashinuvi darajasi"
+      ],
+      "x": "«ekranlash koeffitsienti uning samaradorligini belgilaydi»"
+    },
+    {
+      "q": "Qalpoq orasidan nur yorib o'tmasligi uchun u qanday bo'lishi kerak?",
+      "c": "Kombinezon bilan birga tutashgan, ekran bilan biriktirilgan",
+      "w": [
+        "Qo'lqop bilan birga tutashgan, ko'zoynak bilan biriktirilgan",
+        "Paypoq bilan birga tutashgan, to'qima bilan biriktirilgan",
+        "Yerga ulovchi taglik bilan tutashgan, ekran bilan jihozlangan"
+      ],
+      "x": "«Himoya qalpog'i kombinezon bilan birga tutashgan, ekran bilan biriktirilgan bo'lishi kerak»"
+    },
+    {
+      "q": "Yuqori chastotali nurlanishda ko'zda qanday buzilish yuz berishi mumkin?",
+      "c": "Ko'z gavhari tiniqligi (katarakta) buzilishi",
+      "w": [
+        "Ko'rish maydoni va yoritilganlik yetarli bo'lmasligi",
+        "Ko'zoynak yorug'lik o'tkazuvchanligi pasayishi",
+        "Yuz ekrani yoritilganlik yetarli bo'lmasligi"
+      ],
+      "x": "«yuqori chastotali (SVCh) nurlanishda ko'z gavhari tiniqligi (katarakta) buzilishi mumkin»"
+    },
+    {
+      "q": "Ko'zoynak oynasi qanday qatlam bilan qoplanadi?",
+      "c": "Yarim shaffof metallashtirilgan qatlam",
+      "w": [
+        "Elektr o'tkazuvchan uglerodli qatlam",
+        "Yerga ulovchi metall qatlam",
+        "Ekvivalent fantomli qatlam"
+      ],
+      "x": "«Ko'zoynak oynasi yarim shaffof metallashtirilgan qatlam bilan qoplanadi»"
+    },
+    {
+      "q": "Ekranlovchi to'qimalar qanday iplar bilan to'qiladi yoki bo'yaladi?",
+      "c": "Elektr o'tkazuvchan iplar",
+      "w": [
+        "Issiqlik o'tkazuvchan iplar",
+        "Havo o'tkazuvchan iplar",
+        "Yorug'lik o'tkazuvchan iplar"
+      ],
+      "x": "«Ekranlovchi to'qimalar elektr o'tkazuvchan iplar (metall, metallashtirilgan polimer va uglerodli tolalar) bilan to'qiladi yoki bo'yaladi»"
+    },
+    {
+      "q": "Himoya vositalari nimalarga qarab tanlanadi?",
+      "c": "Nurlanish chastotasi, energiya oqimi zichligi va ekspozitsiya vaqtiga",
+      "w": [
+        "Nurlanish chastotasi, ip zichligi va ish joyi attestatsiyasiga",
+        "Energiya oqimi zichligi, kiyim o'lchami va instruktaj jurnaliga",
+        "Ekranlash koeffitsienti, yoritilganlik va tibbiy ko'rikka"
+      ],
+      "x": "«SHHV nurlanish chastotasi, energiya oqimi zichligi va ekspozitsiya vaqtiga qarab tanlanadi»"
+    },
+    {
+      "q": "Metallashtirilgan kiyim nega issiqlik zo'riqishi xavfini oshiradi?",
+      "c": "Kiyim havo o'tkazmaydi",
+      "w": [
+        "Kiyim nurlanishni yutadi va qaytaradi",
+        "Kiyim yerga ulanishi mumkin bo'ladi",
+        "Kiyim yorug'lik o'tkazuvchanligini pasaytiradi"
+      ],
+      "x": "«metallashtirilgan kiyim havo o'tkazmaydi, shu sababli issiqlik zo'riqishi xavfi ortadi»"
+    },
+    {
+      "q": "Shikastlangan himoya vositasi nega ishlatilmaydi?",
+      "c": "Bir teshik ham himoya samaradorligini keskin kamaytiradi",
+      "w": [
+        "Bir teshik ham ekranlash koeffitsientini keskin oshiradi",
+        "Bir uzilish yorug'lik o'tkazuvchanligini keskin oshiradi",
+        "Bir chok ham issiqlik almashinuvini keskin kamaytiradi"
+      ],
+      "x": "«Shikastlangan vosita ishlatilmaydi, chunki bir teshik ham himoya samaradorligini keskin kamaytiradi»"
+    },
+    {
+      "q": "Himoya vositalarining samaradorligi qanday tekshiriladi?",
+      "c": "Himoya kiyim ichidagi va tashqarisidagi maydon darajalari taqqoslanadi",
+      "w": [
+        "Ekranlash koeffitsienti va yoritilganlik darajalari taqqoslanadi",
+        "Ish kuni va ta'sir vaqti darajalari taqqoslanadi",
+        "Instruktaj natijalari va jurnal yozuvlari taqqoslanadi"
+      ],
+      "x": "«himoya kiyim ichidagi va tashqarisidagi maydon darajalari taqqoslanadi»"
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "001": [
+    {
+      "q": "TLC usuli aralashma tarkibiy qismlarini qanday farqqa asoslanib ajratadi?",
+      "c": "Sorbent qatlamida ikki faza orasidagi taqsimlanish farqiga",
+      "w": [
+        "Modda dog'larining sorbentga moyilligi va erishi orasidagi farqqa",
+        "Erituvchi old chizig'ining ko'tarilish tezligi farqiga",
+        "Moddalarning ultrabinafsha nurida lyuminesensiya berish farqiga"
+      ],
+      "x": "«murakkab aralashma tarkibiy qismlarini sorbent qatlamida ikki faza orasidagi taqsimlanish farqiga asoslanib ajratadigan fizik-kimyoviy usuldir»"
+    },
+    {
+      "q": "Rf ko'rsatkichi qanday hisoblanadi?",
+      "c": "Modda dog'ining ko'chish masofasini erituvchi old chizig'ining ko'chish masofasiga bo'lib",
+      "w": [
+        "Erituvchi old chizig'ining ko'chish masofasini modda dog'ining ko'chish masofasiga ko'paytirib",
+        "Modda dog'ining ko'chish masofasini plastinka qatlamining qalinligiga bo'lib",
+        "Modda dog'ining intensivligini taqqoslash eritmasi konsentratsiyasiga bo'lib"
+      ],
+      "x": "«Modda dog'ining ko'chish masofasini erituvchi old chizig'ining ko'chish masofasiga bo'lish bilan Rf ko'rsatkichi hisoblanadi»"
+    },
+    {
+      "q": "Rf qiymatlari qaysi omillarga sezgir?",
+      "c": "Harorat, namlik, qatlam faolligi va fazaning tarkibiga",
+      "w": [
+        "Namuna miqdori, mikrokapillyar va avtomatik dozator turiga",
+        "Ultrabinafsha nuri, kimyoviy reagent va dog' o'lchamiga",
+        "Silikagel, selluloza va alyuminiy folga qalinligiga"
+      ],
+      "x": "«Rf qiymatlari harorat, namlik, qatlam faolligi va fazaning tarkibiga sezgir»"
+    },
+    {
+      "q": "Qaysi sorbent yupqa qatlamli xromatografiyada eng ko'p ishlatiladi?",
+      "c": "Silikagel sorbent",
+      "w": [
+        "Selluloza sorbent",
+        "Aluminiy oksidi sorbent",
+        "Polimer asosli sorbent"
+      ],
+      "x": "«Eng ko'p ishlatiladigan sorbent silikagel bo'lib, u shisha, alyuminiy folga yoki polimer asosga bir tekis yupqa qatlam qilib surtiladi»"
+    },
+    {
+      "q": "HPTLC plastinkalarida natija qanday bo'ladi?",
+      "c": "Dog'lar ixcham, ajralish yaxshi, tahlil vaqti qisqa",
+      "w": [
+        "Dog'lar ixcham, ajralish yaxshi, tahlil vaqti uzoq",
+        "Dog'lar ixcham, ajralish yomon, tahlil vaqti qisqa",
+        "Dog'lar yoyiq, ajralish yaxshi, tahlil vaqti qisqa"
+      ],
+      "x": "«Natijada dog'lar ixcham, ajralish yaxshi, tahlil vaqti qisqa bo'ladi»"
+    },
+    {
+      "q": "To'yinmagan kamerada nima yuz beradi?",
+      "c": "Chekka effekti paydo bo'ladi",
+      "w": [
+        "Erituvchi old chizig'i tekis ko'tariladi",
+        "Dog'larning shakli buzilmaydi",
+        "Ultrabinafsha nurida lyuminesensiya paydo bo'ladi"
+      ],
+      "x": "«To'yinmagan kamerada chekka effekti paydo bo'lib, bir xil moddaning ko'chish masofasi plastinkaning turli joylarida farq qilishi mumkin»"
+    },
+    {
+      "q": "Mikotoksinlarni ultrabinafsha nuri ostida aniqlash nima uchun qulay?",
+      "c": "Ko'pchiligi ultrabinafsha nurida lyuminesensiya beradi",
+      "w": [
+        "Ko'pchiligi kimyoviy reagent bilan rangsizlanadi",
+        "Ko'pchiligi erituvchi old chizig'ida to'planadi",
+        "Ko'pchiligi silikagelga qaytmas bog'lanadi"
+      ],
+      "x": "«Mikotoksinlarning ko'pchiligi ultrabinafsha nurida lyuminesensiya beradi»"
+    },
+    {
+      "q": "Densitometr yordamida konsentratsiya qanday hisoblanadi?",
+      "c": "Dog' yutilishi yoki lyuminesensiyasi o'lchanib, kalibrlash grafigi asosida",
+      "w": [
+        "Dog' o'lchamini ko'z bilan taqqoslash eritmalari bilan solishtirib",
+        "Ko'chish masofasini erituvchi old chizig'iga bo'lib, Rf asosida",
+        "Namuna ekstraktini quyultirib, ushlanib qolish vaqti asosida"
+      ],
+      "x": "«Densitometr yordamida esa dog' yutilishi yoki lyuminesensiyasi o'lchanib, kalibrlash grafigi asosida konsentratsiya hisoblanadi»"
+    },
+    {
+      "q": "TLC usulining asosiy afzalligi nima?",
+      "c": "Arzonligi va soddaligi",
+      "w": [
+        "Ajratish samaradorligining yuqoriligi",
+        "Aniqlash chegarasining pastligi",
+        "Avtomatlashtirish darajasining yuqoriligi"
+      ],
+      "x": "«Usulning asosiy afzalligi arzonligi va soddaligidir»"
+    },
+    {
+      "q": "Shubhali natija olinganda tasdiqlash uchun qaysi usul qo'llanadi?",
+      "c": "Yuqori samarali suyuqlik yoki gaz xromatografiyasi",
+      "w": [
+        "Vizual baholash va qayta surtish usuli",
+        "Ultrabinafsha nurida qayta ko'rish usuli",
+        "Rf qiymatini taqqoslash moddasi bilan solishtirish"
+      ],
+      "x": "«Shubhali natija olingan taqdirda tasdiqlash uchun yuqori samarali suyuqlik yoki gaz xromatografiyasi qo'llanadi»"
+    }
+  ],
+  "002": [
+    {
+      "q": "Gaz xromatografiyasi qanday moddalarni ajratib aniqlaydi?",
+      "c": "Bug'lanadigan va qizdirilganda parchalanmaydigan moddalarni",
+      "w": [
+        "Uchmaydigan va qizdirilganda parchalanadigan moddalarni",
+        "Yuqori molekulyar massali va termolabil moddalarni",
+        "Bug'lanmaydigan va qutbli birikmalarni"
+      ],
+      "x": "«Gaz xromatografiyasi bug'lanadigan va qizdirilganda parchalanmaydigan moddalarni gaz holatidagi harakatchan faza yordamida ajratib aniqlaydigan instrumental usuldir»"
+    },
+    {
+      "q": "Sifat tahlilida moddaning qaysi xususiyati sifat belgisi bo'lib xizmat qiladi?",
+      "c": "Moddaning kolonkada ushlanib qolish vaqti",
+      "w": [
+        "Detektorda hosil bo'lgan cho'qqining yuzasi",
+        "Detektorda hosil bo'lgan cho'qqining balandligi",
+        "Tashuvchi gaz oqimining tezligi"
+      ],
+      "x": "«Moddaning kolonkada ushlanib qolish vaqti berilgan sharoitda uning sifat belgisi bo'lib xizmat qiladi»"
+    },
+    {
+      "q": "Kapillyar kolonkalarda qo'zg'almas faza qayerga surtiladi?",
+      "c": "Ingichka kvarts naychaning ichki devoriga",
+      "w": [
+        "Metall yoki shisha naychaning ichiga sorbent sifatida",
+        "Namuna kiritgichning ichki devoriga",
+        "Termostatning ichki devoriga"
+      ],
+      "x": "«kapillyar kolonkalarda esa qo'zg'almas faza ingichka kvarts naychaning ichki devoriga surtiladi»"
+    },
+    {
+      "q": "Kapillyar kolonkalar nima sababdan zamonaviy tahlilda ustun turadi?",
+      "c": "Ajratish samaradorligi ancha yuqori",
+      "w": [
+        "Tashuvchi gaz oqimi ancha barqaror",
+        "Namuna kiritish hajmi ancha katta",
+        "Detektor sezgirligi ancha past"
+      ],
+      "x": "«Kapillyar kolonkalar ajratish samaradorligi ancha yuqori bo'lgani uchun zamonaviy tahlilda ustun turadi»"
+    },
+    {
+      "q": "Elektron tutish detektori qaysi moddalarga juda sezgir?",
+      "c": "Galogen saqlovchi birikmalarga, xususan xlororganik pestitsidlarga",
+      "w": [
+        "Fosfor yoki azot saqlovchi pestitsidlarga va birikmalarga",
+        "Deyarli barcha organik moddalarga va birikmalarga",
+        "Mass-spektri bo'yicha aniqlanadigan barcha moddalarga"
+      ],
+      "x": "«Elektron tutish detektori galogen saqlovchi birikmalarga, shu jumladan xlororganik pestitsidlarga juda sezgir»"
+    },
+    {
+      "q": "Issiqlik o'tkazuvchanlik detektorining xususiyati qaysi?",
+      "c": "Universal, ammo sezgirligi past",
+      "w": [
+        "Galogen saqlovchi birikmalarga juda sezgir",
+        "Keng chiziqli diapazonga ega va tanlovchan",
+        "Moddani mass-spektri bo'yicha ishonchli aniqlaydi"
+      ],
+      "x": "«Issiqlik o'tkazuvchanlik detektori universal, ammo sezgirligi past»"
+    },
+    {
+      "q": "Xromato-mass-spektrometr tasdiqlovchi tahlilda nimasi bilan keng qo'llanadi?",
+      "c": "Moddani mass-spektri bo'yicha ishonchli aniqlaydi",
+      "w": [
+        "Barcha organik moddalarga keng chiziqli diapazonda javob beradi",
+        "Namunani bug'latgichda gaz holatiga o'tkazadi",
+        "Kiritish hajmidagi tebranishlarni bartaraf etadi"
+      ],
+      "x": "«Xromato-mass-spektrometr esa nafaqat ajratadi, balki moddani mass-spektri bo'yicha ishonchli aniqlaydi»"
+    },
+    {
+      "q": "Ichki taqqoslash moddasi nimani bartaraf etadi?",
+      "c": "Kiritish hajmidagi tebranishlarni",
+      "w": [
+        "Kolonkadagi ushlanib qolish vaqtini",
+        "Asosiy chiziq va cho'qqi tebranishlarini",
+        "Tashuvchi gaz oqimidagi tebranishlarni"
+      ],
+      "x": "«Ichki taqqoslash moddasi kiritish hajmidagi tebranishlarni bartaraf etadi»"
+    },
+    {
+      "q": "Qaysi birikmalar gaz xromatografiyasida to'g'ridan-to'g'ri tahlil qilinmaydi?",
+      "c": "Yuqori molekulyar massali, qutbli yoki termolabil birikmalar",
+      "w": [
+        "Bug'lanadigan va haroratga chidamli moddalar",
+        "Xlororganik pestitsidlar va uchuvchan organik birikmalar",
+        "Galogen saqlovchi xlororganik pestitsidlar"
+      ],
+      "x": "«Yuqori molekulyar massali, qutbli yoki termolabil birikmalar to'g'ridan-to'g'ri tahlil qilinmaydi va hosilalashni talab qiladi»"
+    },
+    {
+      "q": "Vodorod ishlatilganda xavfsizlik uchun nima o'rnatiladi?",
+      "c": "Sizib chiqishni nazorat qiluvchi datchiklar",
+      "w": [
+        "Gaz ballonlarini mustahkamlovchi alohida xona",
+        "Shaxsiy himoya vositalari va mo'rili shkaf",
+        "Chiqindi erituvchilar uchun maxsus idishlar"
+      ],
+      "x": "«vodorod ishlatilganda sizib chiqishni nazorat qiluvchi datchiklar o'rnatiladi»"
+    }
+  ],
+  "003": [
+    {
+      "q": "YuSSX da namuna komponentlari qanday ajratiladi?",
+      "c": "Yuqori bosim ostida suyuq harakatchan faza yordamida kolonka orqali",
+      "w": [
+        "Gaz holatidagi harakatchan faza yordamida bug'latgich orqali",
+        "Sorbent qatlamida kapillyar kuchlar ta'sirida yuqori bosimsiz",
+        "Harorat farqi yordamida kolonka orqali"
+      ],
+      "x": "«namuna komponentlarini yuqori bosim ostida sorbent bilan to'ldirilgan kolonka orqali suyuq harakatchan faza yordamida ajratadigan instrumental usuldir»"
+    },
+    {
+      "q": "Teskari fazali rejimda qanday sorbent va harakatchan faza ishlatiladi?",
+      "c": "Qutbsiz C18 yoki C8 sorbent va qutbli harakatchan faza",
+      "w": [
+        "Qutbli sorbent va qutbsiz erituvchi harakatchan faza",
+        "Ion almashinuvchi sorbent va qutbli harakatchan faza",
+        "Qutbsiz C18 sorbent va qutbsiz harakatchan faza"
+      ],
+      "x": "«Eng keng tarqalgan rejim teskari fazali xromatografiya bo'lib, unda qutbsiz C18 yoki C8 sorbent va qutbli harakatchan faza»"
+    },
+    {
+      "q": "Gradiyentli rejimda nima o'zgaradi?",
+      "c": "Erituvchi kuchi vaqt davomida oshiriladi",
+      "w": [
+        "Faza tarkibi butun yurish davomida o'zgarmaydi",
+        "Harorat vaqt davomida dasturlab oshiriladi",
+        "Kolonka bosimi vaqt davomida oshiriladi"
+      ],
+      "x": "«Gradiyentli rejimda erituvchi kuchi vaqt davomida oshiriladi»"
+    },
+    {
+      "q": "Lyuminessent detektor qaysi moddalar uchun juda sezgir?",
+      "c": "Aflatoksinlar kabi nurlanuvchi moddalar",
+      "w": [
+        "Sindirish ko'rsatkichi o'zgaradigan universal moddalar",
+        "Gradiyent bilan mos keladigan qutbsiz moddalar",
+        "Mass-spektri bo'yicha aniqlanadigan barcha moddalar"
+      ],
+      "x": "«Lyuminessent detektor aflatoksinlar kabi nurlanuvchi moddalar uchun juda sezgir va tanlovchandir»"
+    },
+    {
+      "q": "Sindirish ko'rsatkichi detektorining xususiyati qaysi?",
+      "c": "Universal, lekin sezgirligi past",
+      "w": [
+        "Eng yuqori tanlovchanlik va ishonchli identifikatsiya",
+        "Nurlanuvchi moddalar uchun juda sezgir va tanlovchan",
+        "Cho'qqining to'liq spektrini yozadi va tasdiqlaydi"
+      ],
+      "x": "«Sindirish ko'rsatkichi detektori universal, lekin sezgirligi past va gradiyent bilan mos kelmaydi»"
+    },
+    {
+      "q": "Kolonka oldidan himoya kolonkasi nima uchun o'rnatiladi?",
+      "c": "Namuna matritsasining qimmat kolonkani buzishining oldini olish",
+      "w": [
+        "Harakatchan faza pufakchalari detektor shovqinini oshirishi",
+        "Nasos oqimidagi pulsatsiya asosiy chiziqni buzishining oldini olish",
+        "Ekstraktning filtrda kolonkani tiqilib qolishining oldini olish"
+      ],
+      "x": "«Kolonka oldidan himoya kolonkasi o'rnatilib, namuna matritsasining qimmat kolonkani buzishining oldi olinadi»"
+    },
+    {
+      "q": "Harakatchan faza nima sababdan gazsizlantiriladi?",
+      "c": "Pufakchalar detektor shovqinini oshiradi",
+      "w": [
+        "Pufakchalar kolonkani tiqilib qolishiga olib keladi",
+        "Pufakchalar ushlanish vaqtini takrorlanuvchan qiladi",
+        "Pufakchalar nasos bosimini chegaradan pasaytiradi"
+      ],
+      "x": "«Harakatchan faza gazsizlantiriladi, chunki pufakchalar detektor shovqinini oshiradi»"
+    },
+    {
+      "q": "Tizim yaroqliligi bo'yicha har yurishda qaysi parametrlar tekshiriladi?",
+      "c": "Ajralish, ushlanish vaqti va nosimmetriklik",
+      "w": [
+        "Tanlovchanlik, chiziqlilik va aniqlash chegarasi",
+        "Aniqlash chegarasi, yaqinlik va takrorlanuvchanlik",
+        "Nasos oqimi, bosim chegarasi va harorat doimiyligi"
+      ],
+      "x": "«ajralish, ushlanish vaqti va nosimmetriklik har yurishda tekshiriladi»"
+    },
+    {
+      "q": "YuSSX tahlilida qaysi bosqich ko'pincha eng ko'p vaqtni oladi?",
+      "c": "Tahlilga tayyorlash bosqichi",
+      "w": [
+        "Kolonkani muvozanatlash bosqichi",
+        "Kalibrlash grafigini tuzish bosqichi",
+        "Taqqoslash eritmalarini kiritish bosqichi"
+      ],
+      "x": "«tahlilga tayyorlash bosqichi esa ko'pincha eng ko'p vaqtni oladi»"
+    },
+    {
+      "q": "Qaysi namunalar YuSSX da aniq miqdoriy baholanadi?",
+      "c": "Immunoferment saralashdan o'tgan shubhali namunalar",
+      "w": [
+        "Gaz xromatografiyasida uchuvchan deb baholangan shubhali namunalar",
+        "Vizual saralashdan o'tgan tozalanmagan murakkab ekstraktlar",
+        "Kolonka oldidan himoya kolonkasi o'tgan barcha namunalar"
+      ],
+      "x": "«immunoferment saralashdan o'tgan shubhali namunalar suyuqlik xromatografiyasida aniq miqdoriy baholanadi»"
+    }
+  ],
+  "004": [
+    {
+      "q": "Potensiometriyada nima o'lchanadi?",
+      "c": "Indikator elektrod va taqqoslash elektrodi orasidagi potensiallar farqi",
+      "w": [
+        "Eritmaning solishtirma elektr o'tkazuvchanligi va ionlar harakatchanligi",
+        "Aniqlanadigan modda uchun sarflangan elektr zaryadi miqdori",
+        "Potensial o'zgarganda hosil bo'ladigan tok balandligi"
+      ],
+      "x": "«Potensiometriyada indikator elektrod va taqqoslash elektrodi orasidagi potensiallar farqi o'lchanadi»"
+    },
+    {
+      "q": "Konduktometriya nimani o'lchaydi?",
+      "c": "Eritmaning solishtirma elektr o'tkazuvchanligini",
+      "w": [
+        "Muvozanat potensialini",
+        "O'tgan zaryad miqdorini",
+        "Potensial o'zgarganda hosil bo'ladigan tokni"
+      ],
+      "x": "«Konduktometriya eritmaning solishtirma elektr o'tkazuvchanligini o'lchaydi»"
+    },
+    {
+      "q": "Nernst tenglamasiga muvofiq bir zaryadli ion uchun 25 darajada har o'n barobar o'zgarishga qancha potensial to'g'ri keladi?",
+      "c": "Taxminan 59 mV",
+      "w": [
+        "Taxminan 65 mV",
+        "Taxminan 105 mV",
+        "Taxminan 200 mV"
+      ],
+      "x": "«bir zaryadli ion uchun 25 darajada har o'n barobar o'zgarishga taxminan 59 mV to'g'ri keladi»"
+    },
+    {
+      "q": "Konduktometrik usul nima sababdan tanlovsiz hisoblanadi?",
+      "c": "U barcha ionlarning jamini beradi",
+      "w": [
+        "U har bir metallning to'lqin potensialini alohida beradi",
+        "U faqat bir zaryadli ionlarni aniqlay oladi",
+        "U aniq ionni ion-selektiv elektrod bilan o'lchaydi"
+      ],
+      "x": "«u barcha ionlarning jamini beradi va aniq ionni aniqlay olmaydi»"
+    },
+    {
+      "q": "Kulonometriya nima sababdan mutlaq usul hisoblanadi?",
+      "c": "Taqqoslash moddasini talab qilmaydi",
+      "w": [
+        "Tokni doimiy potensialda kuzatadi",
+        "Simob elektrodidan foydalanmaydi",
+        "Har bir ion uchun alohida kalibrlanadi"
+      ],
+      "x": "«Usul taqqoslash moddasini talab qilmaydi, shu sababli mutlaq usul hisoblanadi»"
+    },
+    {
+      "q": "Amperometrik datchiklar qaysi moddalar miqdorini aniqlaydi?",
+      "c": "Kislorod yoki xlorning eritmadagi miqdorini",
+      "w": [
+        "Qo'rg'oshin, kadmiy, mis va ruxning miqdorini",
+        "Ftorid, nitrat, xlorid va ammoniy ionlarining miqdorini",
+        "Suvning umumiy minerallanish darajasini"
+      ],
+      "x": "«Kislorod yoki xlorning eritmadagi miqdorini aniqlovchi datchiklar shu tamoyilda ishlaydi»"
+    },
+    {
+      "q": "Qaysi variant polarografiya deb ataladi?",
+      "c": "Tomuvchi simob elektrodli voltamperometriya",
+      "w": [
+        "Shisha membranali elektrodli potensiometriya",
+        "Platina ishchi elektrodli kulonometriya",
+        "Kumush xlorid elektrodli konduktometriya"
+      ],
+      "x": "«Tomuvchi simob elektrodli variant polarografiya deb ataladi»"
+    },
+    {
+      "q": "Suvdagi qo'rg'oshinni aniqlash uchun 1 dm3 namuna qanday konservatsiya qilinadi?",
+      "c": "3 sm3 azot kislotasi yoki 2 sm3 muzli sirka kislotasi qo'shib",
+      "w": [
+        "2 sm3 azot kislotasi yoki 3 sm3 muzli sirka kislotasi qo'shib",
+        "Kislotalar bilan parchalab yoki quruq kuydirib",
+        "Organik matritsa kislotalar bilan parchalanadi yoki quruq kuydiriladi"
+      ],
+      "x": "«1 dm3 namunaga 3 sm3 konsentrlangan azot kislotasi yoki 2 sm3 muzli sirka kislotasi qo'shib konservatsiya qilinadi»"
+    },
+    {
+      "q": "Simob to'kilsa, uni maxsus tarzda yig'ish nima sababdan zarur?",
+      "c": "Simob bug'i markaziy asab tizimini zaharlaydi",
+      "w": [
+        "Simob bug'i ion-selektiv elektrodni ifloslantiradi",
+        "Simob bug'i umumiy kanalizatsiyani zaharlaydi",
+        "Simob bug'i elektrod yuzasining ifloslanishiga olib keladi"
+      ],
+      "x": "«chunki simob bug'i markaziy asab tizimini zaharlaydi»"
+    },
+    {
+      "q": "Konduktometrik o'lchash nima sababdan termostatlangan sharoitda bajariladi?",
+      "c": "Harorat o'tkazuvchanlikka kuchli ta'sir qiladi",
+      "w": [
+        "Elektrod yuzasi ifloslanib sezgirlikni pasaytiradi",
+        "Simob bug'lanishi o'lchash aniqligini buzadi",
+        "Ionlar harakatchanligi eritma hajmiga bog'liq"
+      ],
+      "x": "«Harorat o'tkazuvchanlikka kuchli ta'sir qilgani uchun o'lchash termostatlangan sharoitda bajariladi»"
+    }
+  ],
+  "005": [
+    {
+      "q": "Elektrokimyoviy yacheykada taqqoslash elektrodi qanday vazifani bajaradi?",
+      "c": "Barqaror potensialni ta'minlaydi",
+      "w": [
+        "Tahlil qilinadigan modda bilan o'zaro ta'sirlashadi",
+        "Tokni o'tkazish uchun xizmat qiladi",
+        "Eritma qarshiligi xatolarini oshiradi"
+      ],
+      "x": "«taqqoslash elektrodi esa barqaror potensialni ta'minlaydi»"
+    },
+    {
+      "q": "Uch elektrodli yacheyka qanday xatolarni kamaytiradi?",
+      "c": "Eritma qarshiligi tufayli yuzaga keladigan xatolarni",
+      "w": [
+        "Elektrod yuzasi ifloslanishi tufayli yuzaga keladigan xatolarni",
+        "Erigan kislorod signali tufayli yuzaga keladigan xatolarni",
+        "Harorat o'zgarishi tufayli yuzaga keladigan xatolarni"
+      ],
+      "x": "«Bu eritma qarshiligi tufayli yuzaga keladigan xatolarni kamaytiradi»"
+    },
+    {
+      "q": "Qaysi materiallar inert indikator elektrodlarga kiradi?",
+      "c": "Platina, oltin va shishasimon uglerod",
+      "w": [
+        "Simob, kumush va ion-selektiv membrana",
+        "Kumush xlorid va kalomel elektrodlari",
+        "Shisha membranali va ion-selektiv elektrodlar"
+      ],
+      "x": "«inert (platina, oltin, shishasimon uglerod)»"
+    },
+    {
+      "q": "Potensiometriyada signal konsentratsiyaga qanday bog'liq?",
+      "c": "Konsentratsiyaning logarifmiga mutanosib",
+      "w": [
+        "Konsentratsiyaga to'g'ridan-to'g'ri mutanosib",
+        "O'tkazuvchanlik ionlar jamiga mutanosib",
+        "Zaryad toki hissasiga mutanosib"
+      ],
+      "x": "«Potensiometriyada signal konsentratsiyaning logarifmiga, voltamperometriyada tok konsentratsiyaga to'g'ridan-to'g'ri mutanosib»"
+    },
+    {
+      "q": "Qo'shimcha kiritish usuli nimani kamaytiradi?",
+      "c": "Matritsa ta'sirini kamaytiradi",
+      "w": [
+        "Titrantni tayyorlash zaruratini yo'qotadi",
+        "Shovqinga nisbatan signalni yaxshilaydi",
+        "Elektrod yuzasini muntazam tozalaydi"
+      ],
+      "x": "«Qo'shimcha kiritish usuli matritsa ta'sirini kamaytiradi va murakkab namunalar uchun qulay»"
+    },
+    {
+      "q": "Qaysi usullar iz miqdorlarni ham aniqlay oladi?",
+      "c": "Voltamperometrik usullar va ayniqsa inversion variant",
+      "w": [
+        "Potensiometriya va konduktometriya usullari",
+        "Potensiometrik va konduktometrik titrlash",
+        "Ion-selektiv elektrodlar va kalomel elektrodi"
+      ],
+      "x": "«voltamperometrik usullar va ayniqsa inversion variant iz miqdorlarni ham aniqlay oladi»"
+    },
+    {
+      "q": "Pulsli usullar aniqlash chegarasiga qanday ta'sir qiladi?",
+      "c": "Zaryad toki hissasini kamaytirib, signalning shovqinga nisbatini yaxshilaydi",
+      "w": [
+        "Fon eritmasi tozaligini oshirib, tok balandligini kamaytiradi",
+        "Elektrod yuzasini yangilab, potensial oynasini toraytiradi",
+        "Erigan kislorodni chiqarib yuborib, to'lqin potensialini o'zgartiradi"
+      ],
+      "x": "«Pulsli usullar zaryad toki hissasini kamaytirib, signalning shovqinga nisbatini yaxshilaydi»"
+    },
+    {
+      "q": "Erigan kislorod voltamperometriyada nima sababdan inert gaz bilan chiqarib yuboriladi?",
+      "c": "Qo'shimcha signal beradi",
+      "w": [
+        "Elektrod yuzasini ifloslantiradi",
+        "Taqqoslash elektrodi potensialini o'zgartiradi",
+        "Kalibrlash grafigini yarim logarifmik qiladi"
+      ],
+      "x": "«Erigan kislorod voltamperometriyada qo'shimcha signal beradi, shuning uchun eritma inert gaz bilan chiqarib yuboriladi»"
+    },
+    {
+      "q": "Ichimlik suvidagi qo'rg'oshin va ruxni polarografik aniqlash uchun namuna hajmi kamida qancha bo'lishi kerak?",
+      "c": "Kamida 200 sm3",
+      "w": [
+        "Kamida 105 sm3",
+        "Kamida 65 sm3",
+        "Kamida 40 sm3"
+      ],
+      "x": "«namuna hajmi kamida 200 sm3 bo'lishi»"
+    },
+    {
+      "q": "Elektrokimyoviy titrlashda ekvivalent nuqta qanday topiladi?",
+      "c": "Indikatorsiz, o'lchangan signalning keskin o'zgarishi bo'yicha",
+      "w": [
+        "Vizual indikator rangining o'zgarishi bo'yicha",
+        "Taqqoslash elektrodi potensialining barqaror bo'lishi bo'yicha",
+        "Kalibrlash grafigi egri chizig'ining yarim logarifmik bo'lishi bo'yicha"
+      ],
+      "x": "«ekvivalent nuqta indikatorsiz, o'lchangan signalning keskin o'zgarishi bo'yicha topiladi»"
+    }
+  ]
+}

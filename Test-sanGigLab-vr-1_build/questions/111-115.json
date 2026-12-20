@@ -1,0 +1,512 @@
+{
+ "111": [
+  {
+   "q": "Kalibrlash nima?",
+   "c": "Ko'rsatkichlar bilan etalon qiymati orasidagi bog'liqlikni aniqlash operatsiyalari majmuasi",
+   "w": [
+    "Asbobning yaroqli yoki yaroqsizligini aniqlaydigan qonuniy metrologiya operatsiyalari majmuasi",
+    "Asbobni ta'mirlash va sozlashdan keyin qayta tekshirish operatsiyalari majmuasi",
+    "Asbobni hisobga olish va unga yorliq berish operatsiyalari majmuasi"
+   ],
+   "x": "«Kalibrlash esa o'lchov vositasi ko'rsatkichlari bilan etalon qiymati orasidagi bog'liqlikni aniqlash operatsiyalari majmuasidir»"
+  },
+  {
+   "q": "Qiyoslash natijasi nimani belgilaydi?",
+   "c": "Asbobning yaroqli yoki yaroqsizligini",
+   "w": [
+    "Asbobning haqiqiy xatosini va tuzatishini",
+    "Asbobning keyingi kalibrlash sanasini",
+    "Asbobning inventar raqamini va joylashuvini"
+   ],
+   "x": "«uning natijasi asbobning yaroqli yoki yaroqsizligini belgilaydi»"
+  },
+  {
+   "q": "Tekshirish davriyligi nimalarga bog'liq?",
+   "c": "Asbobning barqarorligi, ishlatilish intensivligi, sharoit va xato chegarasiga",
+   "w": [
+    "Asbobning seriya raqami, ishlab chiqaruvchisi, joylashuvi va nomiga tegishli",
+    "Rahbariyat, mas'ul shaxs, grafik va javobgar xodimning soniga",
+    "Yorliq, guvohnoma, sertifikat nusxalari va inventar raqamining soniga"
+   ],
+   "x": "«u asbobning barqarorligi, ishlatilish intensivligi, sharoit va xato chegarasiga bog'liq»"
+  },
+  {
+   "q": "Ko'plab laboratoriya o'lchov vositalari odatda qanday davriylikda qiyoslanadi yoki kalibrlanadi?",
+   "c": "Yiliga bir marta",
+   "w": [
+    "Har ishlatishdan oldin",
+    "Yiliga ikki marta",
+    "Ikki yilda bir marta"
+   ],
+   "x": "«ko'plab laboratoriya o'lchov vositalari (tarozilar, pH-metrlar, spektrofotometrlar, termometrlar, anemometrlar) yiliga bir marta qiyoslanadi yoki kalibrlanadi»"
+  },
+  {
+   "q": "Kalibrlash dasturida nimalar belgilanadi?",
+   "c": "Qaysi asboblar, qanday usulda va qancha davriylikda kalibrlanishi",
+   "w": [
+    "Qaysi xodimlar, qanday grafikda va qancha muddatda tanishuvdan o'tishi",
+    "Qaysi hujjatlar, qanday jurnalda va qancha muddatda saqlanishi",
+    "Qaysi asboblar, qanday yorliqda va qancha miqdorda sotib olinishi"
+   ],
+   "x": "«unda qaysi asboblar, qanday usulda va qancha davriylikda kalibrlanishi belgilanadi»"
+  },
+  {
+   "q": "Asbob yorlig'ida nima ko'rsatiladi?",
+   "c": "Keyingi kalibrlash sanasi",
+   "w": [
+    "Asbobning seriya raqami",
+    "Ishlab chiqaruvchining nomi",
+    "Qabul mezonlari"
+   ],
+   "x": "«yorliqda keyingi kalibrlash sanasi ko'rsatiladi»"
+  },
+  {
+   "q": "Qiyoslash orasidagi davrda asbob ishonchliligini saqlash uchun nima o'tkaziladi?",
+   "c": "Oraliq tekshiruvlar",
+   "w": [
+    "Dastlabki qiyoslash",
+    "Qayta ko'rib chiqish",
+    "Yorliq bilan belgilash"
+   ],
+   "x": "«Qiyoslash orasidagi davrda asbob ishonchliligini saqlash uchun oraliq tekshiruvlar o'tkaziladi»"
+  },
+  {
+   "q": "Oraliq tekshiruv natijasi ruxsat etilgan chegaradan chiqsa, nima qilinadi?",
+   "c": "Asbob darhol tekshiruvga yuboriladi va oldingi natijalar qayta ko'rib chiqiladi",
+   "w": [
+    "Asbob yorliqlanib, keyingi qiyoslashgacha ishda qoldiriladi va ishlatiladi",
+    "Asbob ta'mirlanmay yaroqsiz deb topiladi va natijalar bekor qilinadi",
+    "Asbob almashtiriladi va oldingi natijalar arxivda saqlanadi"
+   ],
+   "x": "«Oraliq tekshiruv natijasi ruxsat etilgan chegaradan chiqsa, asbob darhol tekshiruvga yuboriladi va oldingi natijalar qayta ko'rib chiqiladi»"
+  },
+  {
+   "q": "Qiyoslash yoki kalibrlash muddati o'tgan asbob haqida qaysi qoida to'g'ri?",
+   "c": "O'lchashlarda ishlatilmaydi",
+   "w": [
+    "Oraliq tekshiruvdan keyin ishlatiladi",
+    "Yorliq bilan ish grafigida qoldiriladi",
+    "Faqat tarozi uchun ishlatiladi"
+   ],
+   "x": "«Qiyoslash yoki kalibrlash muddati o'tgan asbob o'lchashlarda ishlatilmaydi»"
+  },
+  {
+   "q": "Aniqlangan xato asbob uchun ruxsat etilgan chegaradan oshsa, nima qilinadi?",
+   "c": "Tuzatish kiritiladi yoki asbob almashtiriladi",
+   "w": [
+    "Asbob yaroqli hisoblanadi va ishlatiladi",
+    "Davriylik o'zgartirilmay asbob ishga qaytariladi",
+    "Asbob yorlig'i yangilanib ish grafigiga kiritiladi"
+   ],
+   "x": "«oshsa tuzatish kiritiladi yoki asbob almashtiriladi»"
+  }
+ ],
+ "112": [
+  {
+   "q": "Normativ hujjatlarni yangilash davriyligi qanday?",
+   "c": "Yagona muddat bilan belgilanmaydi, hujjat o'zgargan zahoti yangilanadi",
+   "w": [
+    "Yagona muddat bilan yilda bir marta belgilanadi va hujjat yangilanadi",
+    "Yagona muddat bilan chorakda bir marta belgilanadi va fond yangilanadi",
+    "Yagona muddat bilan oyda bir marta belgilanadi va hujjatlar yangilanadi"
+   ],
+   "x": "«Normativ hujjatlarni yangilash davriyligi yagona muddat bilan belgilanmaydi: hujjat o'zgargan zahoti, ya'ni rasmiy e'lon qilingan yoki kuchga kirgan sanadan boshlab laboratoriya fondini yangilash kerak»"
+  },
+  {
+   "q": "Laboratoriya fondining holati qanday davriylikda rejali tekshiriladi?",
+   "c": "Chorakda yoki yilda bir marta",
+   "w": [
+    "Oyda yoki chorakda bir marta",
+    "Har uch yilda bir marta",
+    "Ikki yilda yoki besh yilda bir marta"
+   ],
+   "x": "«Qo'shimcha ravishda fond holati muntazam rejali tekshiriladi, masalan chorakda yoki yilda bir marta»"
+  },
+  {
+   "q": "Laboratoriya usulning qaysi tahririni qo'llashi kerak?",
+   "c": "So'nggi amaldagi tahririni",
+   "w": [
+    "Avvalgi tahririni",
+    "Bekor qilingan tahririni",
+    "Eskirgan nusxadagi tahririni"
+   ],
+   "x": "«Laboratoriya usulning so'nggi amaldagi tahririni qo'llashi kerak»"
+  },
+  {
+   "q": "O'zDSt 950-2011 «Ichimlik suvi» o'z kuchini yo'qotgach, uning o'rniga qaysi hujjat qabul qilindi?",
+   "c": "O'zMSt 133:2024",
+   "w": [
+    "SanQvaN 0083-24",
+    "SanQvaN 0112-26",
+    "O'zDSt 3444:2020"
+   ],
+   "x": "«2021-yil 18-fevraldan o'z kuchini yo'qotdi va uning o'rniga O'zMSt 133:2024 qabul qilindi»"
+  },
+  {
+   "q": "Yer osti va yer usti suvlarini muhofaza qilishga doir yangi SanQvaN 0083-24 qachondan kuchga kirgan?",
+   "c": "2024-yildan boshlab",
+   "w": [
+    "2021-yil 18-fevraldan boshlab",
+    "2026-yildan boshlab",
+    "2011-yildan boshlab"
+   ],
+   "x": "«yangi SanQvaN 0083-24 2024-yildan boshlab kuchga kirgan»"
+  },
+  {
+   "q": "Tuproq holatini baholash bo'yicha SanQvaN 0112-26 qachon kuchga kiradi?",
+   "c": "Rasmiy e'londan uch oy o'tgach",
+   "w": [
+    "Rasmiy e'londan oldin, tasdiqlangan kuni",
+    "Yangi tahrir qabul qilingan zahoti",
+    "2021-yil 18-fevraldan boshlab"
+   ],
+   "x": "«SanQvaN 0112-26 esa 2026-yilda tasdiqlangan va rasmiy e'londan uch oy o'tgach kuchga kiradi»"
+  },
+  {
+   "q": "Laboratoriyada yuritiladigan hujjatlar ro'yxatida (reyestrda) nimalar yoziladi?",
+   "c": "Hujjat nomi, raqami, qabul qilingan va kuchga kirgan sanasi",
+   "w": [
+    "Usul nomi, validatsiya sanasi, jihozlar va xodimlar malakasi",
+    "Protokol shakli, jadvallar va ma'lumotlar bazasi",
+    "Xodim nomi, tanishuv sanasi, jurnal va o'qitish rejasi"
+   ],
+   "x": "«hujjat nomi, raqami, qabul qilingan sana, kuchga kirgan va kuchini yo'qotgan sana, o'rniga qaysi hujjat qabul qilingani»"
+  },
+  {
+   "q": "Ish joylarida qaysi tahrirdagi hujjat bo'lishi shart?",
+   "c": "Amaldagi tahrir",
+   "w": [
+    "Avvalgi tahrir",
+    "Eskirgan nusxa tahriri",
+    "Bekor qilingan tahrir"
+   ],
+   "x": "«Ish joylarida faqat amaldagi tahrir bo'lishi shart»"
+  },
+  {
+   "q": "Eskirgan normativ hujjat asosida baho berish nimalarga olib keladi?",
+   "c": "Noto'g'ri xulosaga, nizoga va nazorat organlarining e'tirozlariga",
+   "w": [
+    "Yangi usul validatsiyasiga, nizoga va xodimlar o'qitilishiga",
+    "Hujjatlar reyestrini yuritishga va rejali tekshiruvlarga",
+    "Ish joylaridagi tanishuv jurnalini yuritishga va xulosalarga"
+   ],
+   "x": "«Eskirgan normativ hujjat asosida baho berish noto'g'ri xulosaga, nizoga va nazorat organlarining e'tirozlariga olib keladi»"
+  },
+  {
+   "q": "Hujjat holatini tekshirishda avvalo nima aniqlanadi?",
+   "c": "Uning amalda ekanligi",
+   "w": [
+    "Oxirgi tahrir sanasi",
+    "Boshqa hujjat bilan bog'liqligi",
+    "Xodimlarning tanishuv jurnali"
+   ],
+   "x": "«Hujjat holatini tekshirishda avvalo uning amalda ekanligi, so'ngra oxirgi tahrir sanasi va o'zgartirishlar tekshiriladi»"
+  }
+ ],
+ "113": [
+  {
+   "q": "Ish joyidagi instruktaj dasturiga muvofiq xodim takroriy instruktajni kamida qanchada bir marta qayta topshirishi kerak?",
+   "c": "Olti oyda bir marta",
+   "w": [
+    "Yilda bir marta",
+    "Uch yilda bir marta",
+    "Ikki yilda bir marta"
+   ],
+   "x": "«Ish joyidagi instruktaj dasturiga muvofiq xodim kamida olti oyda bir marta qayta topshirishi talab etiladi»"
+  },
+  {
+   "q": "Mehnatni muhofaza qilish tizimida instruktajlar qaysi guruhlarga bo'linadi?",
+   "c": "Kirish, ish joyidagi, davriy va rejadan tashqari",
+   "w": [
+    "Tibbiy, yong'in, kimyoviy, biologik va elektr",
+    "Attestatsiya, tibbiy, jurnal va maqsadli, birlamchi",
+    "Avariya, evakuatsiya, simob, elektr va yong'in"
+   ],
+   "x": "«Mehnatni muhofaza qilish tizimida instruktajlar to'rt guruhga bo'linadi: kirish instruktaji, ish joyidagi (birlamchi) instruktaj, davriy (takroriy) instruktaj va rejadan tashqari instruktaj»"
+  },
+  {
+   "q": "Qaysi holatda xodim rejadan tashqari instruktajdan o'tadi?",
+   "c": "Ishda 2 oydan ortiq tanaffus bo'lganda",
+   "w": [
+    "Ishda 30 daqiqadan ortiq tanaffus bo'lganda",
+    "Ishda 40 soatdan ortiq tanaffus bo'lganda",
+    "Ishda 50 yildan ortiq tanaffus bo'lganda"
+   ],
+   "x": "«Ishda 2 oydan ortiq tanaffus bo'lganda yoki yo'riqnomaga o'zgartirishlar kiritilganda ham xodim rejadan tashqari instruktajdan o'tadi»"
+  },
+  {
+   "q": "Maqsadli instruktaj qachon o'tkaziladi?",
+   "c": "Xodim o'z vazifalariga kirmaydigan bir martalik ishga jalb qilinganda",
+   "w": [
+    "Xodim ishga yangi kirib, umumiy ma'lumot olishi kerak bo'lganda",
+    "Xodim mehnatni muhofaza qilish talablarini jiddiy buzganda",
+    "Xodim olti oyda bir marta bilimini qayta topshirishi kerak bo'lganda"
+   ],
+   "x": "«Xodim o'z vazifalariga kirmaydigan bir martalik ishni bajarishga jalb qilinganda, masalan, to'kilgan simobni yig'ish, avtoklavni ta'mirlash yoki yangi xonada namuna olishda, u ushbu ish turi bo'yicha maqsadli ko'rsatmadan o'tishi shart»"
+  },
+  {
+   "q": "Kirish instruktajini odatda kim o'tkazadi?",
+   "c": "Mehnatni muhofaza qilish bo'yicha mutaxassis",
+   "w": [
+    "Bevosita rahbar yoki mas'ul shaxs",
+    "Ish joyidagi xavflarni biladigan har bir xodim",
+    "Laboratoriya akkreditatsiyasi bo'yicha nazorat organi"
+   ],
+   "x": "«Kirish instruktajini odatda mehnatni muhofaza qilish bo'yicha mutaxassis (xavfsizlik texnikasi muhandisi) o'tkazadi»"
+  },
+  {
+   "q": "Mehnat muhofazasining umumiy talablariga ko'ra xodimning ish vaqti haftasiga necha soatdan oshmasligi kerak?",
+   "c": "40 soatdan",
+   "w": [
+    "30 soatdan",
+    "50 soatdan",
+    "2 soatdan"
+   ],
+   "x": "«Mehnat muhofazasining umumiy talablarida xodimning ish vaqti haftasiga 40 soatdan oshmasligi»"
+  },
+  {
+   "q": "Ish joylarini attestatsiya qilish materiallari necha yil saqlanadi?",
+   "c": "50 yil",
+   "w": [
+    "40 yil",
+    "30 yil",
+    "2 yil"
+   ],
+   "x": "«Attestatsiya materiallari qat'iy hisobot materiallari hisoblanadi va 50 yil saqlanadi»"
+  },
+  {
+   "q": "Jurnaldagi yozuvlar bo'lmasa, instruktaj haqida nima deb hisoblanadi?",
+   "c": "Instruktaj o'tkazilmagan deb hisoblanadi",
+   "w": [
+    "Instruktaj rejadan tashqari deb hisoblanadi",
+    "Instruktaj maqsadli deb hisoblanadi",
+    "Instruktaj jurnal imzosi bilan tasdiqlangan deb hisoblanadi"
+   ],
+   "x": "«Jurnaldagi yozuvlar yo'q bo'lsa, instruktaj o'tkazilmagan deb hisoblanadi»"
+  },
+  {
+   "q": "Instruktaj qanday shaklda o'tkaziladi?",
+   "c": "Og'zaki tushuntirish, amaliy ko'rsatish va bilimni tekshirish",
+   "w": [
+    "Og'zaki tushuntirish, attestatsiya va davriy tibbiy ko'rik",
+    "Amaliy ko'rsatish, attestatsiya va davriy tibbiy ko'rik",
+    "Birinchi yordam ko'rsatish, mashqlar va jurnalga yozish"
+   ],
+   "x": "«Instruktaj og'zaki tushuntirish, amaliy ko'rsatish va bilimni tekshirishdan iborat bo'ladi»"
+  },
+  {
+   "q": "Instruktaj tugagach xodimning bilimi qanday baholanadi?",
+   "c": "Savol-javob yoki test yordamida",
+   "w": [
+    "Jurnalga yozuv kiritish orqali",
+    "Attestatsiya materiallari yordamida",
+    "Tibbiy ko'rik natijalari yordamida"
+   ],
+   "x": "«xodimning bilimi savol-javob yoki test yordamida baholanadi»"
+  }
+ ],
+ "114": [
+  {
+   "q": "Zaharli modda nima?",
+   "c": "Organizmga ma'lum miqdorda kirganda uning hayot faoliyatini buzadigan modda",
+   "w": [
+    "Organizmga ta'sir etib, salomatlikdagi og'ishlarni keltirib chiqaradigan har qanday modda",
+    "Havodagi ruxsat etilgan konsentratsiyadan oshmaydigan kam xavfli modda",
+    "Tuproqda to'planib, xavflilik darajasi bo'yicha guruhlanadigan modda"
+   ],
+   "x": "«Zaharli modda (zahar) organizmga ma'lum miqdorda kirganda uning hayot faoliyatini buzadigan, kasallik yoki o'limga olib keladigan kimyoviy, o'simlik, hayvon yoki mineral kelib chiqishli moddadir»"
+  },
+  {
+   "q": "LD50 nima?",
+   "c": "Tajriba hayvonlarining yarmini o'ldiradigan modda miqdori",
+   "w": [
+    "Havo yoki suvdagi o'rtacha o'ldiruvchi konsentratsiya",
+    "Ruxsat etilgan maksimal konsentratsiya darajasi",
+    "Taxminiy xavfsiz ta'sir darajasi miqdori"
+   ],
+   "x": "«LD50 – o'rtacha o'ldiruvchi doza, ya'ni tajriba hayvonlarining yarmini o'ldiradigan modda miqdori»"
+  },
+  {
+   "q": "LD50 va LC50 ko'rsatkichlari qanchalik kichik bo'lsa, modda qanday hisoblanadi?",
+   "c": "Shunchalik zaharli hisoblanadi",
+   "w": [
+    "Shunchalik kam zaharli hisoblanadi",
+    "Shunchalik kam kumulyatsiyalanadi",
+    "Shunchalik kuchli reflektor hisoblanadi"
+   ],
+   "x": "«Bu ko'rsatkichlar qanchalik kichik bo'lsa, modda shunchalik zaharli hisoblanadi»"
+  },
+  {
+   "q": "Juda kuchli zaharli moddalar uchun oshqozonga yuborilgan LD50 qiymati qanday?",
+   "c": "50 mg/kg gacha",
+   "w": [
+    "50–200 mg/kg",
+    "200–1000 mg/kg",
+    "1000 mg/kg dan ortiq"
+   ],
+   "x": "«juda kuchli zaharli moddalar uchun LD50 50 mg/kg gacha»"
+  },
+  {
+   "q": "Havodagi qo'rg'oshin va uning birikmalari qaysi xavflilik sinfiga kiradi?",
+   "c": "1-sinf, o'ta xavfli",
+   "w": [
+    "2-sinf, yuqori xavfli",
+    "3-sinf, o'rtacha xavfli",
+    "4-sinf, kam xavfli"
+   ],
+   "x": "«1-sinf o'ta xavfli (masalan, qo'rg'oshin va uning birikmalari)»"
+  },
+  {
+   "q": "Moddiy kumulyatsiya nima?",
+   "c": "Zaharli moddaning organizmda yig'ilishi",
+   "w": [
+    "Zaharli ta'sirning qo'shilib borishi",
+    "Zaharli moddaning havodagi konsentratsiyasi",
+    "Zaharli moddaning tuproqda to'planishi"
+   ],
+   "x": "«zaharli moddaning organizmda yig'ilishi (moddiy kumulyatsiya)»"
+  },
+  {
+   "q": "Kumulyatsiya koeffitsiyenti 1 dan kam bo'lsa, modda qanday hisoblanadi?",
+   "c": "Juda kuchli kumulyatsiyalanadi",
+   "w": [
+    "Kam kumulyatsiyalanadi",
+    "O'rtacha kumulyatsiyalanadi",
+    "Sezilarli kumulyatsiyalanadi"
+   ],
+   "x": "«1 dan kam bo'lsa juda kuchli, 1–3 sezilarli, 3–5 o'rtacha, 5 dan ortiq bo'lsa kam kumulyatsiyalanadigan moddalar hisoblanadi»"
+  },
+  {
+   "q": "Ish joylarida zaharli moddalar organizmga asosan qaysi yo'l orqali kiradi?",
+   "c": "Nafas yo'li orqali",
+   "w": [
+    "Teri orqali",
+    "Ovqat hazm qilish tizimi orqali",
+    "Shilliq pardalar orqali"
+   ],
+   "x": "«Ish joylarida asosiy yo'l nafas yo'li bo'lib»"
+  },
+  {
+   "q": "Embriotrop ta'sir nimaga ta'sir qilishni bildiradi?",
+   "c": "Homila rivojlanishiga",
+   "w": [
+    "Jinsiy hujayralarga",
+    "Xromosomalarga",
+    "O'smalar paydo bo'lishiga"
+   ],
+   "x": "«homila rivojlanishiga (embriotrop)»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri tuproqdagi birinchi guruh moddalariga kiradi?",
+   "c": "Kadmiy va simob",
+   "w": [
+    "Ammiak va uglerod oksidi",
+    "Azot dioksidi va ammiak",
+    "Oltingugurt dioksidi va uglerod oksidi"
+   ],
+   "x": "«birinchi guruhga mishyak, kadmiy, simob, qo'rg'oshin, selen, rux, ftor va benz(a)piren kiradi»"
+  }
+ ],
+ "115": [
+  {
+   "q": "Zaharlanish nima?",
+   "c": "Zaharli moddaning organizmga ta'siri natijasida yuzaga keladigan patologik jarayon",
+   "w": [
+    "Bir kishidan boshqasiga yuqadigan va guruhli tarqaladigan yuqumli kasallik",
+    "Ishlab chiqarish sharoitida dastlabki tibbiy ko'rik natijasida aniqlanadigan holat",
+    "Qonda karboksigemoglobin hosil bo'lishi bilan kechadigan kislorod yetishmasligi"
+   ],
+   "x": "«zaharli moddaning organizmga ta'siri natijasida yuzaga keladigan patologik jarayon»"
+  },
+  {
+   "q": "Surunkali zaharlanish qanday sharoitda rivojlanadi?",
+   "c": "Uzoq muddat kam miqdorda zahar ta'sirida",
+   "w": [
+    "Qisqa vaqt ichida ko'p miqdordagi zahar ta'sirida",
+    "Ifloslangan suv yoki ovqat orqali bir martalik ta'sirida",
+    "Zahar bilan aloqa tugagach belgilarning kamayishi ta'sirida"
+   ],
+   "x": "«surunkali (uzoq muddat kam miqdorda zahar ta'sirida)»"
+  },
+  {
+   "q": "Organik erituvchilar bilan zaharlanishlar surunkali zaharlanishlar orasida qaysi o'rinda turadi?",
+   "c": "Ikkinchi o'rinda",
+   "w": [
+    "Birinchi o'rinda",
+    "Uchinchi o'rinda",
+    "To'rtinchi o'rinda"
+   ],
+   "x": "«Organik erituvchilar bilan zaharlanishlar surunkali zaharlanishlar orasida ikkinchi o'rinda turadi»"
+  },
+  {
+   "q": "Qo'rg'oshin bilan zaharlanishda siydikda qaysi moddalar miqdori oshadi?",
+   "c": "Delta-aminolevulin kislotasi va koproporfirin",
+   "w": [
+    "Karboksigemoglobin va protoporfirin",
+    "Retikulotsitlar va bazofil donadorlikli eritrotsitlar",
+    "Benzol, toluol va aseton"
+   ],
+   "x": "«siydikda delta-aminolevulin kislotasi va koproporfirin»"
+  },
+  {
+   "q": "Simob bug'lari bilan surunkali zaharlanish (merkurializm) qaysi a'zolarga ta'sir qiladi?",
+   "c": "Asab tizimi, og'iz bo'shlig'i va buyraklarga",
+   "w": [
+    "Jigar, qon yaratuvchi a'zolar va asab tizimiga",
+    "Asab tizimi, jigar va qon o'zgarishlariga",
+    "Qon, siydik va boshqa biologik muhitlarga"
+   ],
+   "x": "«Simob bug'lari bilan surunkali zaharlanish (merkurializm) asab tizimi, og'iz bo'shlig'i va buyraklarga ta'sir qiladi»"
+  },
+  {
+   "q": "Uglerod oksidining zaharli ta'siri asosan qanday mexanizmga asoslanadi?",
+   "c": "Gemoglobin kislorod tashish qobiliyatini yo'qotadi",
+   "w": [
+    "Qonda retikulotsitlar ko'payib, bazofil donadorlik paydo bo'ladi",
+    "Asab, jigar va qon yaratuvchi a'zolar faoliyati buziladi",
+    "Siydikda koproporfirin va protoporfirin miqdori oshadi"
+   ],
+   "x": "«shu sababli gemoglobin kislorod tashish qobiliyatini yo'qotadi»"
+  },
+  {
+   "q": "Birinchi sinf zaharli moddalarning havodagi konsentratsiyasi qanchada bir marta nazorat qilinadi?",
+   "c": "10 kunda bir marta",
+   "w": [
+    "Oyda bir marta",
+    "Chorakda bir marta",
+    "Kunda bir marta"
+   ],
+   "x": "«birinchi sinf moddalar uchun 10 kunda bir marta»"
+  },
+  {
+   "q": "Zaharlanishda birinchi yordam nimadan boshlanadi?",
+   "c": "Zaharning ta'sirini to'xtatishdan",
+   "w": [
+    "Oshqozonni yuvishdan",
+    "Nafas yo'llarini bo'shatishdan",
+    "Nafas va yurak faoliyatini kuzatishdan"
+   ],
+   "x": "«Zaharlanishda birinchi yordam zaharning ta'sirini to'xtatishdan boshlanadi»"
+  },
+  {
+   "q": "Laboratoriyada idishlarni pipetkalash qanday bajariladi?",
+   "c": "Faqat grushalar yordamida",
+   "w": [
+    "Idishlarni og'iz orqali so'rib",
+    "Respirator va ko'zoynak yordamida",
+    "Himoya vositalarisiz og'iz orqali"
+   ],
+   "x": "«pipetkalash faqat grushalar yordamida»"
+  },
+  {
+   "q": "Zaharlanish tashxisi nimalarga asoslanib qo'yiladi?",
+   "c": "Bemor shikoyatlari, ish sharoiti, tibbiy ko'rik va laboratoriya tahlillari",
+   "w": [
+    "Xavflilik sinfi, davriylik va nazorat jadvali",
+    "Ish joyi havosi, suv va ovqatdagi zaharli modda konsentratsiyasi",
+    "Qon, siydik va boshqa biologik muhitlardagi metabolitlar miqdorining o'zgarishi"
+   ],
+   "x": "«Zaharlanish tashxisi bemor shikoyatlari, ish sharoiti ma'lumotlari, tibbiy ko'rik va laboratoriya tahlillari asosida qo'yiladi»"
+  }
+ ]
+}

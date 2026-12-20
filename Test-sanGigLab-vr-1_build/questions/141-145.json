@@ -1,0 +1,542 @@
+{
+  "141": [
+    {
+      "q": "Shovqinni o'lchashning asosiy asbobi qaysi?",
+      "c": "Shovqin o'lchagich (shumomer)",
+      "w": [
+        "Ovoz analizatorlari (spektr)",
+        "Shovqin dozimetri (ekvivalent)",
+        "Tebranish qabul qilgichi"
+      ],
+      "x": "«Shovqinni o'lchashning asosiy asbobi – shovqin o'lchagich (shumomer, ovoz darajasi o'lchagich)»"
+    },
+    {
+      "q": "Mikrofon pol sathidan qanday balandlikda o'rnatiladi?",
+      "c": "1,5 m balandlikda",
+      "w": [
+        "0,5 m balandlikda",
+        "2 m balandlikda",
+        "5 m balandlikda"
+      ],
+      "x": "«Mikrofon pol sathidan 1,5 m balandlikda, ish joyidagi kishidan kamida 0,5 m masofada o'rnatiladi»"
+    },
+    {
+      "q": "Mikrofon ish joyidagi kishidan kamida qanday masofada o'rnatiladi?",
+      "c": "0,5 m masofada",
+      "w": [
+        "1,5 m masofada",
+        "2 m masofada",
+        "5 m masofada"
+      ],
+      "x": "«Mikrofon pol sathidan 1,5 m balandlikda, ish joyidagi kishidan kamida 0,5 m masofada o'rnatiladi»"
+    },
+    {
+      "q": "Havo tezligi qanday qiymatdan oshsa, shamoldan himoya ekrani ishlatiladi?",
+      "c": "0,5 m/s dan oshsa",
+      "w": [
+        "1,5 m/s dan oshsa",
+        "2 m/s dan oshsa",
+        "5 m/s dan oshsa"
+      ],
+      "x": "«Havo tezligi 0,5 m/s dan oshsa, shamoldan himoya ekrani ishlatiladi»"
+    },
+    {
+      "q": "Shovqin dozimetri nimani avtomatik hisoblaydi?",
+      "c": "Ish smenasi davomidagi ekvivalent darajani",
+      "w": [
+        "Tebranish tezlanishi va tezligini",
+        "Oktava polosalaridagi markaziy chastotani",
+        "Kalibrlash natijasini o'lchash jurnaliga"
+      ],
+      "x": "«Shovqin dozimetri xodim tanasida mahkamlanib, ish smenasi davomida shovqin ta'sirining o'rtacha (ekvivalent) darajasini avtomatik hisoblaydi»"
+    },
+    {
+      "q": "Tebranish qabul qilgichi qanday nomlanadi?",
+      "c": "Akselerometr",
+      "w": [
+        "Akustik kalibrator",
+        "Ossillograf",
+        "Mikrofon"
+      ],
+      "x": "«Ular tebranish qabul qilgichi (akselerometr), kuchaytirgich, filtrlar va indikatordan iborat»"
+    },
+    {
+      "q": "Lokal tebranish qayerda o'lchanadi?",
+      "c": "Qo'l bilan ushlanadigan asbob dastasida",
+      "w": [
+        "Ish joyi polida, o'rindiqda yoki platformada",
+        "Mashinalarni boshqarish pultlarida va kabinalarida",
+        "Xizmat ko'rsatish xonalarida, kabina markazida"
+      ],
+      "x": "«Lokal tebranish qo'l bilan ushlanadigan asbob dastasida, umumiy tebranish esa ish joyi polida, o'rindiqda yoki platformada o'lchanadi»"
+    },
+    {
+      "q": "Tebranishni o'lchash qaysi o'qlar bo'yicha olinadi?",
+      "c": "X, Y, Z o'qlari bo'yicha",
+      "w": [
+        "Oktava polosalari bo'yicha",
+        "Chastota tuzatuvchi filtrlar bo'yicha",
+        "Ish zonasining uch nuqtasi bo'yicha"
+      ],
+      "x": "«O'lchash X, Y, Z o'qlari bo'yicha olinadi»"
+    },
+    {
+      "q": "Kalibrlashda chetga chiqish bo'lsa, o'lchovlar qanday hisoblanadi?",
+      "c": "Yaroqsiz hisoblanadi",
+      "w": [
+        "Takroriy o'lchovlar hisoblanadi",
+        "Ekvivalent darajaga keltiriladi",
+        "Ruxsat etilgan qiymatlar bilan solishtiriladi"
+      ],
+      "x": "«Kalibrlash natijasi o'lchash jurnaliga yoziladi, chetga chiqish bo'lsa, o'lchovlar yaroqsiz hisoblanadi»"
+    },
+    {
+      "q": "Qiyoslash muddati o'tgan asbob haqida qaysi gap to'g'ri?",
+      "c": "Rasmiy o'lchashda ishlatilmaydi",
+      "w": [
+        "Kalibrator bilan sozlanib ishlatiladi",
+        "Fon shovqinini hisobga olib ishlatiladi",
+        "Ekvivalent darajani hisoblash uchun ishlatiladi"
+      ],
+      "x": "«Qiyoslash muddati o'tgan asbob rasmiy o'lchashda ishlatilmaydi»"
+    },
+    {
+      "q": "Infratovush o'lchashda qaysi chastotadan boshlanuvchi kuchaytirgichli shovqin o'lchagich qo'llanishi shart?",
+      "c": "2 Gts chastotadan boshlanuvchi",
+      "w": [
+        "63 Gts chastotadan boshlanuvchi",
+        "125 Gts chastotadan boshlanuvchi",
+        "500 Gts chastotadan boshlanuvchi"
+      ],
+      "x": "«Infratovush o'lchashda 2 Gts chastotadan boshlanuvchi kuchaytirgichli I sinf shovqin o'lchagich va oktava filtrlari qo'llanishi shart»"
+    }
+  ],
+  "142": [
+    {
+      "q": "Shovqinning asosiy nishoni qaysi a'zo hisoblanadi?",
+      "c": "Eshitish a'zosi",
+      "w": [
+        "Markaziy asab tizimi",
+        "Yurak-qon tomir tizimi",
+        "Ovqat hazm qilish tizimi"
+      ],
+      "x": "«Shovqinning asosiy nishoni – eshitish a'zosi (ichki quloqdagi Korti a'zosi tukli hujayralari)»"
+    },
+    {
+      "q": "Inson qulog'i qaysi chastotali tovushlarni eshitadi?",
+      "c": "16–20000 Gts",
+      "w": [
+        "500–4000 Gts",
+        "1000 Gts atrofidagi",
+        "120 Gts gacha"
+      ],
+      "x": "«Inson qulog'i 16–20000 Gts chastotali tovushlarni eshitadi»"
+    },
+    {
+      "q": "Eng yaxshi eshitish zonasi qaysi oraliqda?",
+      "c": "500–4000 Gts (nutq diapazoni)",
+      "w": [
+        "16–20000 Gts (eshitish diapazoni)",
+        "90–110 dBA (shtamplashdagi shovqin)",
+        "135 dB va undan yuqori daraja"
+      ],
+      "x": "«eng yaxshi eshitish zonasi 500–4000 Gts (nutq diapazoni) oralig'ida»"
+    },
+    {
+      "q": "Shovqin kasalligining asosiy ko'rinishi qaysi?",
+      "c": "Kasbiy karlik (sensonevral eshitish pasayishi)",
+      "w": [
+        "Arterial gipertenziya va yurak ishemik kasalligi",
+        "Eshitish analizatorining charchoqi",
+        "Akustik travma va quloq pardasi shikastlanishi"
+      ],
+      "x": "«Kasbiy karlik (sensonevral eshitish pasayishi) uning asosiy ko'rinishi hisoblanadi»"
+    },
+    {
+      "q": "Uzoq ta'sirda eshitish o'tkirligi dastlab qaysi chastotalarda pasayadi?",
+      "c": "Yuqori chastotalarda",
+      "w": [
+        "Nutq diapazonida",
+        "Nutq diapazonidan keyin",
+        "Kritik chastotada"
+      ],
+      "x": "«dastlab yuqori chastotalarda, keyin nutq diapazonida»"
+    },
+    {
+      "q": "Eshitish funksiyasi qaysi usul bilan tekshiriladi?",
+      "c": "Audiometriya usuli bilan tekshiriladi",
+      "w": [
+        "Xronorefleksometriya usuli bilan tekshiriladi",
+        "Shovqin o'lchagich bilan tekshiriladi",
+        "Ekvivalent daraja bilan tekshiriladi"
+      ],
+      "x": "«Eshitish funksiyasi audiometriya bilan tekshiriladi»"
+    },
+    {
+      "q": "Markaziy asab tizimi qaysi usullar bilan tekshiriladi?",
+      "c": "Xronorefleksometriya va boshqa fiziologik usullar",
+      "w": [
+        "Audiometriya va boshqa fiziologik usullar",
+        "Shovqin o'lchagichlar bilan o'lchash va solishtirish usuli",
+        "Shovqin ta'sirini baholash va profilaktika usuli"
+      ],
+      "x": "«markaziy asab tizimi xronorefleksometriya va boshqa fiziologik usullar bilan tekshiriladi»"
+    },
+    {
+      "q": "Ovoz bosimining eng yuqori darajasi qanday qiymatdan oshmasligi lozim?",
+      "c": "137 dBC",
+      "w": [
+        "110 dBA",
+        "125 dBA",
+        "135 dB"
+      ],
+      "x": "«ovoz bosimining eng yuqori darajasi 137 dBC dan oshmasligi lozim»"
+    },
+    {
+      "q": "Har qanday oktava polosasida qaysi darajada ishlashga yo'l qo'yilmaydi?",
+      "c": "135 dB va undan yuqori",
+      "w": [
+        "110 dBA va undan yuqori",
+        "125 dBA va undan yuqori",
+        "137 dBC va undan yuqori"
+      ],
+      "x": "«har qanday oktava polosasida 135 dB va undan yuqori bo'lgan joylarda ishlashga yo'l qo'yilmaydi»"
+    },
+    {
+      "q": "Profilaktikada shovqin manbasini kamaytirish nimalarni o'z ichiga oladi?",
+      "c": "Jihozlarni almashtirish va amortizatsiya",
+      "w": [
+        "Quloq tiqinlari va quloqchinlar kabi vositalar",
+        "Masofadan boshqarish kabinalarini qo'llash",
+        "Ish va dam olish rejimi choralari"
+      ],
+      "x": "«shovqin manbasini kamaytirish (jihozlarni almashtirish, amortizatsiya)»"
+    },
+    {
+      "q": "Qaysi shovqin ko'proq zarar yetkazadi?",
+      "c": "Impulsli shovqin",
+      "w": [
+        "Doimiy shovqin",
+        "Tonal shovqin",
+        "Keng polosali shovqin"
+      ],
+      "x": "«Doimiy emas, impulsli shovqin ko'proq zarar yetkazadi»"
+    }
+  ],
+  "143": [
+    {
+      "q": "Qaysi bolalar muassasalarida ish joylarining yuqori yoritilishi talab etiladi?",
+      "c": "Ko'zi ojiz va zaif ko'ruvchi bolalar uchun maxsus maktab-internatlarda",
+      "w": [
+        "Umumta'lim maktablarining o'quv xonalarida va laboratoriyalarida",
+        "Umumta'lim maktablarining zallarida va rekreatsiyalarida",
+        "Texnik chizmachilik va rasm xonalarida"
+      ],
+      "x": "«Ko'zi ojiz va zaif ko'ruvchi bolalar uchun maxsus maktab-internatlar alohida sanitariya qoidalari bilan tartibga solinadi»"
+    },
+    {
+      "q": "Umumta'lim maktablarining o'quv xonalarida ish stollaridagi yoritilganlik qancha bo'lishi lozim?",
+      "c": "300–500 lyuks",
+      "w": [
+        "1000 lyuks",
+        "1000–1500 lyuks",
+        "500 lyuks gacha"
+      ],
+      "x": "«Umumta'lim maktablarining o'quv xonalarida, auditoriyalarda va laboratoriyalarda yoritilganlik ish stollarida 300–500 lyuks»"
+    },
+    {
+      "q": "Zallarda polda yoritilganlik qancha bo'lishi lozim?",
+      "c": "200 lyuks",
+      "w": [
+        "150 lyuks",
+        "300 lyuks",
+        "400 lyuks"
+      ],
+      "x": "«Zallarda polda 200 lyuks, rekreatsiyalarda 150 lyuks»"
+    },
+    {
+      "q": "Yuqori darajali murakkab miopiya va gipermetropiyali o'quvchilar uchun jami yoritilganlik qancha?",
+      "c": "1000 lyuks bo'lishi kerak",
+      "w": [
+        "1500 lyuksgacha bo'lishi kerak",
+        "400 lyuksgacha bo'lishi kerak",
+        "200 lyuksgacha bo'lishi kerak"
+      ],
+      "x": "«yuqori darajali murakkab miopiya va yuqori darajali uzoqni ko'rmaslik (gipermetropiya) bo'lgan o'quvchilar uchun 1000 lyuks»"
+    },
+    {
+      "q": "Yorug'likdan qo'rquvchi (fotofobiya) o'quvchilar uchun yoritilganlik qancha bo'lishi lozim?",
+      "c": "500 lyuksdan oshmasligi lozim",
+      "w": [
+        "1000 lyuksdan kam bo'lmasligi lozim",
+        "1500 lyuksdan oshmasligi lozim",
+        "300 lyuksdan kam bo'lmasligi lozim"
+      ],
+      "x": "«Yorug'likdan qo'rquvchi (fotofobiya) o'quvchilar uchun yoritilganlik 500 lyuksdan oshmasligi lozim»"
+    },
+    {
+      "q": "Maxsus maktablarda umumiy yoritishdan hosil bo'ladigan yoritilganlik qancha bo'lishi kerak?",
+      "c": "400 lyuksdan oshmasligi kerak",
+      "w": [
+        "1000 lyuksdan oshmasligi kerak",
+        "300 lyuksdan oshmasligi kerak",
+        "200 lyuksdan oshmasligi kerak"
+      ],
+      "x": "«Maxsus maktablarda umumiy yoritishdan hosil bo'ladigan yoritilganlik 400 lyuksdan oshmasligi kerak»"
+    },
+    {
+      "q": "Har bir ish joyida qanday mahalliy yoritgich bo'lishi shart?",
+      "c": "40 Vt li cho'g'lanma lampali yoritgich",
+      "w": [
+        "Lyuminessent lampali umumiy yoritgich",
+        "Cho'g'lanma va lyuminessent aralash yoritgich",
+        "Kombinatsiyalangan sun'iy yoritish tizimi"
+      ],
+      "x": "«Har bir ish joyida 40 Vt li cho'g'lanma lampali mahalliy yoritgich bo'lishi shart»"
+    },
+    {
+      "q": "Ko'rish va eshitish buzilgan bolalar maktab-internatlarida TYK nechadan kam bo'lmasligi kerak?",
+      "c": "Kamida 2,5 %",
+      "w": [
+        "Kamida 1,5 %",
+        "Kamida 0,25 %",
+        "Kamida 0,30 %"
+      ],
+      "x": "«ko'rish va eshitish buzilgan bolalar uchun maktab-internatlarda kamida 2,5 % bo'lishi kerak»"
+    },
+    {
+      "q": "Doskadagi quyosh nuri akslarini oldini olish uchun oynalar old devordan qancha masofagacha yetkazilmaydi?",
+      "c": "0,75 m gacha",
+      "w": [
+        "5 m gacha",
+        "10 m gacha",
+        "0,45 m gacha"
+      ],
+      "x": "«oynalar old devordan 0,75 m gacha yetkazilmaydi»"
+    },
+    {
+      "q": "Daraxtlar binodan kamida qanday masofada ekiladi?",
+      "c": "Kamida 10 m masofada",
+      "w": [
+        "Kamida 5 m masofada",
+        "Kamida 0,75 m masofada",
+        "Kamida 1,5 m masofada"
+      ],
+      "x": "«daraxtlar binodan kamida 10 m, butalar 5 m masofada ekiladi»"
+    },
+    {
+      "q": "Oyna qanday muddatda tashqaridan yuviladi?",
+      "c": "Yiliga 3–4 marta",
+      "w": [
+        "Oyiga 3–4 marta",
+        "Oyiga kamida bir marta",
+        "Yiliga kamida bir marta"
+      ],
+      "x": "«oyna esa yiliga 3–4 marta tashqaridan va oyiga kamida bir marta ichkaridan yuviladi»"
+    }
+  ],
+  "144": [
+    {
+      "q": "Ko'zi ojiz va zaif ko'ruvchi bolalar maktablarida o'quv xonalari binoning qaysi tomoniga yo'naltiriladi?",
+      "c": "Binoning janubi-sharq tomoniga",
+      "w": [
+        "Binoning chap tomonlama yoritish tomoniga",
+        "Binoning old devor tomoniga",
+        "Binoning yon tomoniga"
+      ],
+      "x": "«o'quv xonalari binoning bitta optimal tomoniga (janubi-sharq) yo'naltiriladi»"
+    },
+    {
+      "q": "Maxsus ta'lim-tarbiya maktablarini qaysi hujjat tartibga soladi?",
+      "c": "SanPiN 0313-14",
+      "w": [
+        "SanPiN 0341-16",
+        "KMK 2.01.05-98",
+        "Qurilish me'yorlari va qoidalari"
+      ],
+      "x": "«Maxsus ta'lim-tarbiya maktablari (ko'zi ojiz va zaif ko'ruvchi bolalar uchun) qurilmasi, jihozlanishi, saqlanishi va o'qish tartibi SanPiN 0313-14 bilan tartibga solinadi»"
+    },
+    {
+      "q": "To'r parda va ko'rish nervi shikastlanishida jami yoritilganlik qancha bo'lishi kerak?",
+      "c": "Jami 1000–1500 lyuks",
+      "w": [
+        "Jami 1000 lyuks",
+        "Jami 500 lyuksgacha",
+        "Umumiy yoritish 400 lyuksgacha"
+      ],
+      "x": "«to'r parda va ko'rish nervi shikastlanishi (yorug'likdan qo'rqishsiz) uchun 1000–1500 lyuks»"
+    },
+    {
+      "q": "Jami 1000–1500 lyuksga erishish uchun nimadan foydalaniladi?",
+      "c": "Mahalliy yoritgichlardan",
+      "w": [
+        "Lyuminessent lampalardan",
+        "Quyosh to'sqichlaridan",
+        "Ko'zgu yonidagi yoritgichlardan"
+      ],
+      "x": "«shuning uchun jami 1000–1500 lyuksga erishish uchun mahalliy yoritgichlardan foydalaniladi»"
+    },
+    {
+      "q": "Logopedik xonalarda mahalliy yoritgichlar qayerga o'rnatiladi?",
+      "c": "Ko'zgu yonida devorga",
+      "w": [
+        "Stol yuzasiga qattiq mahkamlab",
+        "Doska yonida devorga",
+        "Deraza chizig'iga parallel"
+      ],
+      "x": "«Logopedik xonalarda ko'zgu yonida devorga mahalliy yoritgichlar o'rnatiladi»"
+    },
+    {
+      "q": "Lyuminessent yoritgichlar o'quv xonalarida qanday joylashtiriladi?",
+      "c": "Deraza chizig'iga parallel",
+      "w": [
+        "Old devorga parallel",
+        "Ko'zgu yonida devorga parallel",
+        "Stol yuzasiga parallel"
+      ],
+      "x": "«Lyuminessent yoritgichlar o'quv xonalarida deraza chizig'iga parallel joylashtiriladi»"
+    },
+    {
+      "q": "Pardalar qanday matolardan tikiladi?",
+      "c": "Paxta matolardan",
+      "w": [
+        "Polivinilxlorid plyonkadan",
+        "Yaltiroq matolardan",
+        "Lyuminessent matolardan"
+      ],
+      "x": "«pardalar paxta matolardan tikiladi va deraza oralig'iga joylashtiriladi»"
+    },
+    {
+      "q": "Fotofobiyali bolalar uchun yorug'lik qanday sozlanadi?",
+      "c": "Yorug'lik pasaytiriladi",
+      "w": [
+        "Yorug'lik oshiriladi",
+        "Mahalliy yoritgichlar qo'shiladi",
+        "Lampalar almashtiriladi"
+      ],
+      "x": "«fotofobiyali bolalar uchun yorug'lik pasaytiriladi, yuqori miopiyali bolalar uchun oshiriladi»"
+    },
+    {
+      "q": "Sinf doskasi qanday rangda bo'ladi?",
+      "c": "Mat, to'q yashil yoki jigarrang rangda",
+      "w": [
+        "Yaltiroq, oq yoki sariq rangda",
+        "Mat, och yashil yoki pushti rangda",
+        "Yaltiroq, to'q yashil yoki jigarrang rangda"
+      ],
+      "x": "«Doska mat, to'q yashil yoki jigarrang rangda bo'ladi»"
+    },
+    {
+      "q": "Devor panellarining qaytarish koeffitsienti qancha bo'lishi kerak?",
+      "c": "Qaytarish koeffitsienti 0,25–0,30",
+      "w": [
+        "Qaytarish koeffitsienti 0,11–0,45",
+        "Qaytarish koeffitsienti 0,10–0,30",
+        "Qaytarish koeffitsienti 0,75–1000"
+      ],
+      "x": "«devor panellari qaytarish koeffitsienti 0,25–0,30 bo'lgan ranglarda»"
+    }
+  ],
+  "145": [
+    {
+      "q": "300 MGts–300 GGts diapazonida ish joylari uchun EOZ ning ruxsat etilgan maksimal darajasi qancha?",
+      "c": "1000 mkVt/sm2 ni tashkil etadi",
+      "w": [
+        "25 mkVt/sm2 ni tashkil etadi",
+        "50 V/m ni tashkil etadi",
+        "5 A/m ni tashkil etadi"
+      ],
+      "x": "«EMR ning ruxsat etilgan maksimal darajasi sirt energiya oqimi zichligi (EOZ) bo'yicha 1000 mkVt/sm2 ni tashkil etadi»"
+    },
+    {
+      "q": "Ish kuni davomida energiya ekspozitsiyasi qanday qiymatdan oshmasligi kerak?",
+      "c": "200 mkVt/sm2·soat",
+      "w": [
+        "1000 mkVt/sm2·soat",
+        "25 mkVt/sm2·soat",
+        "5000 mkVt/sm2·soat"
+      ],
+      "x": "«Energiya ekspozitsiyasi ish kuni davomida 200 mkVt/sm2·soat dan oshmasligi kerak»"
+    },
+    {
+      "q": "Qo'llarning mahalliy nurlanishida EOZ qanday qiymatgacha ruxsat etiladi?",
+      "c": "5000 mkVt/sm2 gacha",
+      "w": [
+        "1000 mkVt/sm2 gacha",
+        "200 mkVt/sm2 gacha",
+        "25 mkVt/sm2 gacha"
+      ],
+      "x": "«Elektromagnit maydon faqat qo'llarga ta'sir qilsa (mahalliy nurlanish), EOZ 5000 mkVt/sm2 dan oshmasligi kerak»"
+    },
+    {
+      "q": "8 soatlik smenada ruxsat etilgan EOZ qancha bo'ladi?",
+      "c": "Taxminan 25 mkVt/sm2",
+      "w": [
+        "Taxminan 200 mkVt/sm2",
+        "Taxminan 1000 mkVt/sm2",
+        "Taxminan 5000 mkVt/sm2"
+      ],
+      "x": "«Masalan, 8 soatlik smenada ruxsat etilgan EOZ taxminan 25 mkVt/sm2 ni tashkil etadi (200/8)»"
+    },
+    {
+      "q": "Ish kuni davomida ruxsat etilgan EOZ qaysi formuladan aniqlanadi?",
+      "c": "EOZ(rux) = EE(rux)/T",
+      "w": [
+        "EOZ(rux) = T/EE(rux)",
+        "EOZ(rux) = 200/8",
+        "EE = EOZ + T"
+      ],
+      "x": "«ruxsat etilgan EOZ ekspozitsiya chegarasi va ta'sir vaqti orqali EOZ(rux) = EE(rux)/T formulasidan aniqlanadi»"
+    },
+    {
+      "q": "Aylanuvchi yoki skanerlovchi antennalardan nurlanishda energiya ekspozitsiyasi qanday hisoblanadi?",
+      "c": "EE = 0,1·EOZ·T",
+      "w": [
+        "EE = EOZ·T",
+        "EE = EOZ/T",
+        "EE = 10·EOZ·T"
+      ],
+      "x": "«ularning ekspozitsiyasi koeffitsient (10) bilan kamaytiriladi, ya'ni EE = 0,1·EOZ·T»"
+    },
+    {
+      "q": "30 kGts–300 MGts diapazonida me'yorlash qaysi ko'rsatkichlar bo'yicha olib boriladi?",
+      "c": "Elektr va magnit maydon kuchlanganligi bo'yicha",
+      "w": [
+        "Energiya oqimining sirt zichligi bo'yicha me'yorlanadi",
+        "Energiya ekspozitsiyasi va ta'sir vaqti bo'yicha",
+        "Ta'sir etish vaqti va ekspozitsiya bo'yicha"
+      ],
+      "x": "«30 kGts–300 MGts diapazonida me'yorlash EOZ bo'yicha emas, balki elektr (E, V/m) va magnit (H, A/m) maydon kuchlanganligi bo'yicha olib boriladi»"
+    },
+    {
+      "q": "EOZ o'lchovlari polidan qanday balandliklarda olinadi?",
+      "c": "Polidan 0,5; 1,0 va 1,7 m balandliklarda",
+      "w": [
+        "Polidan 0,5; 1,0 va 1,2 m balandliklarda",
+        "Polidan 1,0; 1,2 va 1,7 m balandliklarda",
+        "Polidan 0,5; 1,2 va 1,7 m balandliklarda"
+      ],
+      "x": "«O'lchovlar polidan 0,5; 1,0 va 1,7 m balandliklarda»"
+    },
+    {
+      "q": "Elektromagnit maydon o'lchovlari qanday davriylikda o'tkaziladi?",
+      "c": "Kamida yiliga bir marta",
+      "w": [
+        "Kamida oyiga bir marta",
+        "Har bir smenada bir marta",
+        "Kamida yiliga ikki marta"
+      ],
+      "x": "«Elektromagnit maydon o'lchovlari kamida yiliga bir marta o'tkaziladi»"
+    },
+    {
+      "q": "Aylanuvchi antennalar uchun aylanish chastotasi qanday qiymatdan oshmasligi kerak?",
+      "c": "1 Gts dan oshmasligi",
+      "w": [
+        "20 Gts dan oshmasligi",
+        "10 Gts dan oshmasligi",
+        "5 Gts dan oshmasligi"
+      ],
+      "x": "«aylanish chastotasi 1 Gts dan oshmaydi»"
+    }
+  ]
+}
