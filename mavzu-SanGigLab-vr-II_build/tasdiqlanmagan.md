@@ -8,3 +8,14 @@
 - 008: SanPiN 0235-07 (ID 614) jadvallari OCR dan; ayrim sonlar OCR sifati sababli tekshirilishi kerak.
 - 009: SanPiN 0354-18 (ID 752) qiymatlari kutubxonadan.
 - 010: spirtli ekstraksiyada etil spirtining foizi (95–96 %) tasdiqlanmagan: GOST 30828-2002 matni yuklanmadi, faqat katalog kartochkasi.
+## 011–020
+- 011: DBF ni aniqlashda sulfat kislota foizi kutubxonada topilmadi (ID 1626 faqat reaktivlar ro'yxatini beradi: sulfat kislota, fenol, trinatriy fosfat, 96 % spirt); 96–98 % — umumiy bilim.
+- 012: standartlashtirish ta'rifi umumiy bilim (ISO/IEC Guide 2 ruhida); «Standartlashtirish to'g'risida» qonun matni yuklanmadi (404).
+- 013: SanQvaN 0009-21 (ID 880, kirill o'zbekcha OCR): jadval ustunlari ko'rildi, aniq qiymatlar kiritilmadi.
+- 014: ohratoksin: GOST 32587-2013, MUK 4.1.2204-07 veb-katalog ma'lumoti; mahsulot ro'yxati va xavf umumiy bilim; aniq chegara kiritilmadi.
+- 015: GOST 32689.1–3-2014 va 30710-2001 veb-katalog; matnlari ko'rilmadi. Tiklanish 70–120 % umumiy amaliyot.
+- 016: solanin bo'yicha MU topilmadi; xavfsizlik chegarasi (100–200 mg/kg) umumiy bilim — tasdiqlanmagan.
+- 017: perhidrol zichligi 1,11 g/sm3 umumiy bilim; hisoblash ikki usulda (16,7 ml taxminiy; 15,0 ml zichlik bilan).
+- 018: mikotoksin turlari umumiy bilim; aflatoksin 15 mkg/kg (yeryong'oq) Codex ID 1337 dan.
+- 019: tortish idishlari (byuks, soat oynasi) umumiy bilim; tarozi xonasi maydoni ID 2756 dan.
+- 020: quritgichlar ro'yxati umumiy kimyo bilimi; kutubxonada mos hujjat topilmadi.

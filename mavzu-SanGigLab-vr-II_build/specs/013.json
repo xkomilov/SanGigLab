@@ -1,0 +1,122 @@
+{
+ "number": 13,
+ "title": "13. Atrof-muhit ob'ektlarida pestitsidlarning tarkibi qaysi SanPiN bo'yicha aniqlanadi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Pestitsidlar qishloq xo'jaligida zararkunanda, kasallik va begona o'tlarga qarshi ishlatiladigan kimyoviy moddalar bo'lib, ular tuproq, suv, havo va oziq-ovqat mahsulotlariga tushib, odam salomatligiga xavf tug'dirishi mumkin. Shu sababli ularning atrof-muhit ob'ektlarida va mahsulotlarda ruxsat etilgan miqdorlari sanitariya normativlari bilan tartibga solinadi.",
+    "Ushbu mavzuda pestitsidlarning atrof-muhit ob'ektlaridagi miqdorini baholash uchun asos bo'lgan asosiy sanitariya hujjati, uning tuzilishi, jadvaldagi ko'rsatkichlar, aniqlash usullari, namuna olish va laboratoriya nazorati masalalari ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy sanitariya hujjati",
+   "content": [
+    "Atrof-muhitda va oziq-ovqat mahsulotlarida pestitsidlarning gigienik normalari SanQvaN 0009-21 (2021-yil 9-mart) bilan o'rnatilgan. U 0343-17-son hujjat o'rniga kuchga kirgan va unga ilova tarzida pestitsidlarning umumiy jadvali berilgan. Aynan shu jadval laboratoriyada pestitsid miqdorini baholash uchun asosiy mezon hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Jadvalning tuzilishi",
+   "content": [
+    "Ilova jadvalida har bir pestitsid uchun nomi, ta'sir qiluvchi moddasi, ruxsat etilgan sutkalik qabul qilish miqdori, suvda va suv havzalarida ruxsat etilgan norma, atmosfera havosidagi bir martalik maksimal norma, ish joyi havosidagi norma, tuproqdagi ruxsat etilgan qoldiq miqdor, mahsulotdagi maksimal ruxsat etilgan daraja, sanitariya himoya zonasi, ishga chiqish vaqti va aniqlash usuli ko'rsatilgan [1]."
+   ]
+  },
+  {
+   "heading": "Atrof-muhit ob'ektlari bo'yicha ko'rsatkichlar",
+   "content": [
+    "Pestitsid miqdori suv (ichimlik va suv havzalari), atmosfera havosi, ish joyi havosi va tuproq uchun alohida baholanadi. Har bir ob'ektda o'z ruxsat etilgan qiymati bo'ladi, chunki ularning ekspozitsiya yo'li va xavfi turlicha: suv ichish orqali, havo nafas orqali, tuproq esa mahsulot va teri orqali ta'sir qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Oziq-ovqat mahsulotlari bo'yicha norma",
+   "content": [
+    "Oziq-ovqat mahsulotlari va ozuqalardagi pestitsid qoldiqlarining miqdori SanQvaN 0094-25 bilan ham tartibga solinadi. Ushbu hujjat mahsulot turlari bo'yicha maksimal qoldiq miqdorlarini beradi va oziq-ovqat xavfsizligini baholashda 0009-21 ga qo'shimcha mezon sifatida ishlatiladi [2]."
+   ]
+  },
+  {
+   "heading": "Pestitsidlarni tasniflash",
+   "content": [
+    "Pestitsidlar zaharliligi va xavfliligi bo'yicha alohida gigienik tasnifga ega: SanQvaN 0067-24 ularni o'tkir zaharlilik, to'planish, terini bezovta qilish va boshqa ko'rsatkichlarga qarab sinflarga ajratadi. Tasnif tegishli ishlatish rejimi, saqlash va himoya choralarini tanlashda ahamiyatli [3]."
+   ]
+  },
+  {
+   "heading": "Ishlatish va saqlash qoidalari",
+   "content": [
+    "Pestitsidlarni ishlatish, saqlash va tashishda sanitariya qoidalari SanQvaM 0150-04 bilan tartibga solinadi. Unda omborxonaga, tashishga, ishchilarni himoya qilishga va ishlov berilgan maydonlarda ishga chiqish muddatlariga qo'yiladigan talablar yoritiladi, shuning uchun u pestitsid nazoratini to'ldiruvchi hujjat hisoblanadi [4]."
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Atrof-muhit ob'ektlaridan namuna olishda ob'ektning turi va ifloslanish ehtimoli hisobga olinadi: suv uchun sterillangan yoki yuvilgan shisha idish, tuproq uchun bir necha nuqtadan olingan aralash namuna, havo uchun aspiratordan o'tkazilgan yutuvchi tizim. Namuna olish joyi, vaqti, ob-havo va ishlov muddati qayd etiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namunani tayyorlash",
+   "content": [
+    "Pestitsid qoldiqlarini ajratish uchun namuna organik erituvchi (masalan, atseton, geksan) bilan ekstraksiya qilinadi, ekstrakt tozalanadi (kolonka, suyuqlik-suyuqlik ajratish) va kerak bo'lsa konsentrlanadi. Tayyorlash bosqichi aniqlash sifatiga eng katta ta'sir qiladi, shu sababli pestitsid guruhiga mos usul tanlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Aniqlash usullari",
+   "content": [
+    "Jadvalning oxirgi ustunida har bir pestitsid uchun aniqlash usuli beriladi: ko'pincha gaz-suyuqlik xromatografiyasi (GSX) yoki yuqori samarali suyuqlik xromatografiyasi (YUSSX). Xromatografiya yuqori sezgirligi va tanlovchanligi tufayli ko'p tarkibli aralashmalarni bir vaqtda tahlil qilish imkonini beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xromatograf detektorlari",
+   "content": [
+    "GSX da pestitsid guruhiga qarab detektor tanlanadi: xlororganik pestitsidlar uchun elektron tutuvchi detektor, fosfororganik uchun alangali-fotometrik yoki azot-fosfor detektori, karbamatlar uchun YUSSX. Aniqlash chegarasi ruxsat etilgan qiymatdan past bo'lishi shart, chunki aks holda me'yoriy baholash mumkin emas [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Aniqlangan konsentratsiya jadvaldagi ruxsat etilgan qiymat bilan solishtiriladi: suv, havo, tuproq va mahsulotlar uchun alohida. Qiymat chegaradan oshsa, ob'ekt nomuvofiq hisoblanadi, ishlov sanasi va miqdori tekshiriladi, ifloslanish manbai aniqlanadi va takroriy tahlil o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Pestitsid tahlilida bo'sh tajriba, ma'lum miqdor qo'shilgan namuna (qaytarilish), kalibrlash eritmalari va parallel aniqlashlar qo'llanadi. Qaytarilish foizi odatda belgilangan oraliqda bo'lishi kerak, aks holda ekstraksiya yoki tozalash jarayoni takomillashtiriladi. Xromatograf muntazam sozlanadi va kalibrlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Himoya zonasi va ishga chiqish vaqti",
+   "content": [
+    "Jadvaldagi sanitariya himoya zonasi pestitsid ishlatiladigan maydon bilan aholi yashash joyi orasidagi minimal masofani, ishga chiqish vaqti esa ishlovdan keyin ishchilar maydonga kirishi mumkin bo'lgan muddatni belgilaydi. Bu ko'rsatkichlar pestitsid xavfsizligini bevosita ta'minlaydi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya xavfsizligi",
+   "content": [
+    "Pestitsid standartlari va erituvchilari zaharli va yonuvchan, shu sababli ular bilan ishlashda shamollatish shkafi, qo'lqop, ko'zoynak va maxsus xalat ishlatiladi. Kalibrlash eritmalari alohida idishlarda saqlanadi, chiqindi erituvchilar va ifloslangan idishlar maxsus yig'iladi va zararsizlantiriladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Natijalarni rasmiylashtirish",
+   "content": [
+    "Sinov bayonnomasi namuna turi, joyi va sanasi, pestitsid nomi, usul, topilgan konsentratsiya, ruxsat etilgan qiymat va xulosani o'z ichiga oladi. Bayonnoma imzolanadi, arxivlanadi va ob'ektni sanitariya jihatdan baholash uchun asos bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Pestitsid ifloslanishining monitoringi",
+   "content": [
+    "Pestitsid qoldiqlari monitoringi suv manbalari, sug'oriladigan maydonlar, mevali va sabzavot mahsulotlarida muntazam o'tkaziladi. Ishlov mavsumida namunalar soni oshiriladi, chunki ifloslanish ehtimoli yuqori; natijalar yillik hisobotga kiritilib, xavfli hududlar aniqlanadi [1, 2].",
+    "Ruxsat etilgan chegaradan oshgan natijalar bo'yicha agrotexnik xizmat bilan hamkorlikda choralar ko'riladi: ishlov rejimi qayta ko'rib chiqiladi, ishga chiqish muddati uzaytiriladi, zarur hollarda mahsulot sotuvdan olinadi. Bunday ma'lumotlar keyingi rejalashtirishda ham hisobga olinadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Atrof-muhit ob'ektlarida pestitsidlarning miqdori SanQvaN 0009-21 jadvali bo'yicha baholanadi; oziq-ovqat mahsulotlari uchun SanQvaN 0094-25, tasnif uchun 0067-24, ishlatish va saqlash uchun SanQvaM 0150-04 qo'llanadi. Aniqlash asosan xromatografik usullar bilan o'tkaziladi va natija ruxsat etilgan qiymatlar bilan solishtiriladi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN 0009-21. Atrof-muhitda va oziq-ovqat mahsulotlarida pestitsidlarning gigienik normalari. xayrullokomilov.uz/kutubxona, material ID 880, 2021.",
+  "SanQvaN 0094-25. Oziq-ovqat mahsulotlari va ozuqalarda pestitsidlarning qoldiq miqdorlari bo'yicha sanitariya qoidalari, normalari va gigiena normativlari. xayrullokomilov.uz/kutubxona, material ID 666, 2025.",
+  "SanQvaN 0067-24. Pestitsidlarni zaharliligi va xavfliligiga ko'ra tasniflarga ajratishga doir gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 642, 2024.",
+  "SanQvaM 0150-04. O'zbekiston xalq xo'jaligida pestitsidlar ishlatilishi, saqlanishi va tashish jarayonidagi sanitariya qoidalari va gigiyena me'yorlari. xayrullokomilov.uz/kutubxona, material ID 635, 2004."
+ ]
+}

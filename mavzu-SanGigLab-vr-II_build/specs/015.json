@@ -1,0 +1,128 @@
+{
+ "number": 15,
+ "title": "15. Pestitsidlarni aniqlash uchun qanday GOSTlar qo'llaniladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Pestitsidlarning qoldiq miqdorini aniqlash sanitariya-gigiyena laboratoriyasining eng murakkab va mas'uliyatli yo'nalishlaridan biridir. Natijaning ishonchliligi tanlangan usulga, namunani tayyorlashga va asboblarga bog'liq, shu sababli laboratoriya faqat davlatlararo va milliy standartlar asosida tasdiqlangan usullardan foydalanadi.",
+    "Ushbu mavzuda pestitsidlarni aniqlashda qo'llanadigan GOST standartlari, ularning qamrovi, namunani tayyorlash va tozalash bosqichlari, xromatografik aniqlash, natijalarning sifatini ta'minlash hamda ularni sanitariya me'yorlari bilan solishtirish tartibi yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Standartlarning umumiy tavsifi",
+   "content": [
+    "Pestitsidlar uchun ko'p usulli (multimetodlar) va individual usullar mavjud. Ko'p usulli tahlil bir namunada bir necha pestitsidni birdaniga aniqlash imkonini beradi, individual usullar esa alohida guruh yoki modda uchun ishlab chiqilgan. Usul tanlash mahsulot turiga va nazorat qilinadigan pestitsid guruhiga bog'liq [1, 2]."
+   ]
+  },
+  {
+   "heading": "GOST 32689 turkumi",
+   "content": [
+    "GOST 32689.1-2014, 32689.2-2014 va 32689.3-2014 pestitsidlarning qoldiq miqdorini gaz-xromatografik multimetodlar bilan aniqlashga bag'ishlangan. Birinchi qism umumiy qoidalarni, ikkinchi qism ekstraksiya va tozalash usullarini, uchinchi qism esa identifikatsiya va natijalarning to'g'riligini ta'minlashni yoritadi; turkum EN 12393 bilan moslashtirilgan [1]."
+   ]
+  },
+  {
+   "heading": "GOST 30710-2001",
+   "content": [
+    "GOST 30710-2001 meva, sabzavot va ularni qayta ishlash mahsulotlarida fosfororganik pestitsidlarning qoldiq miqdorini aniqlash usullarini yoritadi. Usul fosfororganik birikmalarni ekstraksiya qilib, gaz-suyuqlik xromatografiyasida mos detektor bilan aniqlashga asoslangan va mevalar hamda sabzavotlar tahlilida keng qo'llanadi [2]."
+   ]
+  },
+  {
+   "heading": "Milliy sanitariya jadvali",
+   "content": [
+    "Aniqlash usuli O'zbekistonda SanQvaN 0009-21 jadvalining oxirgi ustunida har bir pestitsid uchun ko'rsatiladi: u ko'pincha gaz-suyuqlik xromatografiyasi yoki yuqori samarali suyuqlik xromatografiyasidir. Shu bois standartdagi usul jadvalga mos ravishda tanlanadi va uning aniqlash chegarasi ruxsat etilgan qiymatdan past bo'lishi tekshiriladi [3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Namuna mahsulot turiga mos standartlar bo'yicha olinadi: partiyaning bir necha joyidan nuqtali namunalar tanlanib, jamlama namuna tayyorlanadi, undan laboratoriya namunasi ajratiladi. Namuna parchalanishining oldini olish uchun sovuq holatda yetkaziladi, ishlov o'tkazilgan sana, preparat va dozasi qayd etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ekstraksiya",
+   "content": [
+    "Pestitsidlar namunadan organik erituvchilar (atseton, atsetonitril, geksan, etilatsetat) bilan ajratib olinadi. Erituvchi tanlash pestitsid qutbligiga va mahsulot tarkibiga bog'liq: yog'li mahsulotlarda lipidlarni chiqarib tashlash zarur, suvli mahsulotlarda esa suvni olib tashlash uchun tuz qo'shiladi [1]."
+   ]
+  },
+  {
+   "heading": "Tozalash",
+   "content": [
+    "Ekstraktdagi xalaqit beruvchi moddalar (pigmentlar, yog'lar, shakarlar) kolonka xromatografiyasi, qattiq fazali ekstraksiya yoki gel-o'tkazish xromatografiyasi bilan olib tashlanadi. Tozalash bosqichi natija aniqligiga katta ta'sir qiladi, chunki ifloslangan ekstrakt xromatograf kolonkasini ishdan chiqaradi va noto'g'ri natija beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Gaz-suyuqlik xromatografiyasi",
+   "content": [
+    "Gaz-suyuqlik xromatografiyasida uchuvchan va termik barqaror pestitsidlar kapillyar kolonkada ajratiladi. Xlororganik pestitsidlar uchun elektron tutuvchi detektor, fosfororganik uchun azot-fosfor yoki alangali-fotometrik detektor ishlatiladi. Natija xromatogramma cho'qqilarining ushlanish vaqti va yuzasi bo'yicha aniqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Suyuqlik xromatografiyasi",
+   "content": [
+    "Karbamatlar, fenoksikislotalar va boshqa termolabil pestitsidlar yuqori samarali suyuqlik xromatografiyasida, ultrabinafsha yoki flyuorimetrik detektor bilan, ba'zan massa-spektrometr bilan aniqlanadi. Massa-spektrometrik aniqlash identifikatsiyani yanada ishonchli qiladi va ko'p komponentli tahlilga imkon beradi [3]."
+   ]
+  },
+  {
+   "heading": "Identifikatsiya va tasdiqlash",
+   "content": [
+    "Pestitsid borligi ikki turli kolonkada yoki ikki detektor bilan ushlanish vaqti mosligi orqali tasdiqlanadi; massa-spektrometr bilan esa ion nisbatlari bo'yicha tasdiqlash o'tkaziladi. Bunday qadamsiz noto'g'ri musbat natija chiqish xavfi katta, ayniqsa murakkab matritsali mahsulotlarda [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash va miqdoriy aniqlash",
+   "content": [
+    "Miqdoriy aniqlash standart eritmalar bilan tuzilgan kalibrlash grafigi yoki ichki standart usuli bilan bajariladi. Matritsa ta'sirini kamaytirish uchun kalibrlash toza matritsada ham o'tkazilishi mumkin. Aniqlash chegarasi, miqdoriy aniqlash chegarasi va chiziqlilik oralig'i usul tasdiqlanganda baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Natijaning sifatini ta'minlash uchun bo'sh tajriba, ma'lum miqdor qo'shilgan namunalar (tiklanish 70–120 % atrofida bo'lishi odatiy), parallel aniqlash va nazorat kartalari qo'llanadi. Laboratoriyalararo qiyosiy sinovlarda ishtirok etish ham natijalar to'g'riligini tasdiqlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Topilgan konsentratsiya SanQvaN 0009-21 va 0094-25 jadvallaridagi ruxsat etilgan qoldiq miqdori bilan solishtiriladi. Natijada o'lchov noaniqligi ham hisobga olinadi; ruxsat etilgan darajadan oshgan mahsulot xavfli deb baholanadi va nazorat organlariga xabar beriladi [3]."
+   ]
+  },
+  {
+   "heading": "Usulni tasdiqlash (verifikatsiya)",
+   "content": [
+    "Laboratoriya standart usulni joriy qilishda uning to'g'ri ishlashini tasdiqlaydi: aniqlash chegarasi, tiklanish, takrorlanuvchanlik va qayta ishlab chiqarilish baholanadi. Usul yoki asbob almashganda tasdiqlash takrorlanadi. Bu akkreditatsiya talablaridan biri hisoblanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya xavfsizligi",
+   "content": [
+    "Pestitsid standartlari yuqori zaharli, erituvchilar esa yonuvchan va zaharli, shu sababli barcha bosqichlar shamollatish shkafida, qo'lqop va ko'zoynakda bajariladi. Standart eritmalar alohida joyda saqlanadi, chiqindilar yig'ilib, zararsizlantiriladi. Ishlatilgan idishlar maxsus yuviladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Matritsa ta'siri va namuna turlari",
+   "content": [
+    "Mahsulot tarkibi (yog', shakar, pigment, kislota) xromatografik signalni kuchaytirishi yoki pasaytirishi mumkin, bu matritsa ta'siri deyiladi. Uni baholash uchun toza matritsaga standart qo'shib kalibrlash o'tkaziladi, shuning uchun meva, sabzavot, don, yog' va go'sht kabi mahsulotlar alohida usulda tayyorlanadi [1, 2].",
+    "Suv, tuproq va havo namunalarida pestitsidlar boshqacha tayyorlanadi: suvdan suyuqlik-suyuqlik yoki qattiq fazali ekstraksiya, tuproqdan erituvchi bilan chayqatish, havodan esa sorbent naychalarda yig'ish qo'llanadi. Har bir ob'ekt uchun aniqlash chegarasi sanitariya jadvalidagi qiymatdan past bo'lishi shart [1, 3].",
+    "Shuningdek, ishlov o'tkazilgan maydondan olingan namunalarda pestitsid parchalanish mahsulotlari (metabolitlar) ham aniqlanadi, chunki ular asosiy moddadan zaharliroq bo'lishi mumkin. Shu sababli tahlil rejasi faol modda va metabolitlarni qamrab oladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Hisobot va hujjatlashtirish",
+   "content": [
+    "Pestitsid tahlili bayonnomasida namuna ma'lumotlari, usul standarti, aniqlash chegarasi, topilgan miqdor, ruxsat etilgan qoldiq va xulosa yoziladi. Xromatogrammalar va hisoblash jadvallari laboratoriya arxivida saqlanadi, bu natijani keyinroq qayta tekshirish imkonini beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Pestitsidlarni aniqlashda GOST 32689.1–3-2014 (gaz-xromatografik multimetodlar), GOST 30710-2001 (fosfororganik pestitsidlar) va SanQvaN 0009-21 jadvalidagi usullar qo'llanadi. Tahlil ekstraksiya, tozalash, xromatografik aniqlash va tasdiqlash bosqichlaridan iborat bo'lib, natija ruxsat etilgan qoldiq miqdori bilan solishtiriladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 32689.1-2014, 32689.2-2014, 32689.3-2014. Pestitsid qoldiqlarini gaz-xromatografik aniqlash multiusullari (EN 12393 bilan moslashtirilgan). meganorm.ru (veb-manba, matni tekshirilmagan).",
+  "GOST 30710-2001. Meva, sabzavot va ularni qayta ishlash mahsulotlari. Fosfororganik pestitsidlar qoldiq miqdorini aniqlash usullari. russiangost.com (veb-manba, matni tekshirilmagan).",
+  "SanQvaN 0009-21. Atrof-muhitda va oziq-ovqat mahsulotlarida pestitsidlarning gigienik normalari. xayrullokomilov.uz/kutubxona, material ID 880, 2021."
+ ]
+}

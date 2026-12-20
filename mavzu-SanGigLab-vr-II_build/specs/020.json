@@ -1,0 +1,126 @@
+{
+ "number": 20,
+ "title": "20. Laboratoriya amaliyotida organik erituvchilarni quritish uchun qanday moddadan foydalaniladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Organik erituvchilar tarkibida doim ma'lum miqdor suv bo'ladi: u havo namligidan, ekstraksiyadan yoki ishlab chiqarish jarayonidan kiradi. Ko'p tahlil va sintezlarda suv xalaqit beradi, shu sababli erituvchilar quritiladi, ya'ni suv maxsus quritgich (degidratsiya qiluvchi modda) yordamida chiqarib tashlanadi.",
+    "Ushbu mavzuda erituvchilarni quritish zarurati, quritgichlarning turlari va ularni tanlash mezonlari, ishlatish tartibi, quritish darajasini tekshirish, xavfsizlik va ishlatilgan quritgichlarni yo'q qilish masalalari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Quritish zarurati",
+   "content": [
+    "Namlik erituvchi bilan gidrolizlanadigan reaktivlarni parchalaydi, xromatografiyada kolonka va detektor ishiga ta'sir qiladi, Karl Fisher titrlashida natijani buzadi, ekstraksiyada fazalar ajralishini yomonlashtiradi. Shuning uchun ekstraktlar va reaktsiya aralashmalari tahlildan oldin suvdan tozalanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Laboratoriya amaliyotida organik erituvchilarni quritish uchun suvsiz natriy sulfat (Na2SO4), magniy sulfat (MgSO4), kalsiy xlorid (CaCl2), molekulyar elaklar, shuningdek natriy metall, fosfor(V) oksidi va kalsiy gidrid kabi quritgichlar ishlatiladi. Tanlash erituvchining kimyoviy xossalariga va talab etiladigan quruqlik darajasiga bog'liq [1, 2]."
+   ]
+  },
+  {
+   "heading": "Suvsiz natriy sulfat",
+   "content": [
+    "Natriy sulfat eng ko'p ishlatiladigan neytral quritgichdir: u deyarli barcha organik erituvchi va ekstraktlar bilan reaksiyaga kirishmaydi, arzon va xavfsiz. Uning kamchiligi sekin va kam samarali ishlashi: suvni to'liq olib tashlamaydi va 30 °C dan past haroratda yaxshi ishlaydi. Ekstraktlarni dastlabki quritish uchun qulay [1, 2]."
+   ]
+  },
+  {
+   "heading": "Magniy sulfat",
+   "content": [
+    "Suvsiz magniy sulfat natriy sulfatga qaraganda tezroq va to'liqroq quritadi, mayda kukun bo'lgani uchun yuzasi katta. U neytralga yaqin, ko'pchilik erituvchilar uchun mos, lekin juda nozik kukun filtrlashni qiyinlashtiradi va juda sezgir birikmalar bilan reaksiyaga kirishishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kalsiy xlorid",
+   "content": [
+    "Suvsiz kalsiy xlorid uglevodorodlar, efirlar va galogenli erituvchilarni quritish uchun yaroqli, ammo spirtlar, aminlar, fenollar, aldegid va ketonlar bilan kompleks hosil qilgani sababli ular uchun ishlatilmaydi. Kalsiy xlorid gaz quritish naychalarida ham ishlatiladi, qiymati arzon [1, 2]."
+   ]
+  },
+  {
+   "heading": "Molekulyar elaklar",
+   "content": [
+    "Molekulyar elaklar (seolitlar, odatda 3A va 4A) suvni tanlab adsorbsiyalaydi va juda quruq erituvchi olishga imkon beradi; ular ko'pchilik organik erituvchilar uchun yaroqli, qayta faollashtirilishi mumkin. Elaklarni 200–300 °C da qizdirib faollashtiriladi, erituvchi ustida bir necha soat yoki kecha saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natriy metall va fosfor oksidi",
+   "content": [
+    "Efir, uglevodorod va benzol kabi erituvchilarni chuqur quritish uchun natriy metall (benzofenon indikatori bilan) ishlatiladi: ko'k rang erituvchi quruq ekanini ko'rsatadi. Fosfor(V) oksidi juda kuchli quritgich, ammo uning ishlatilishi cheklangan va ehtiyotkorlikni talab qiladi, chunki aldegid, spirt va aminlar bilan reaksiyaga kirishadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kalsiy gidrid",
+   "content": [
+    "Kalsiy gidrid aminlar, galogenli erituvchilar, atsetonitril va dimetilformamid kabi erituvchilarni quritish uchun mos, u suv bilan reaksiyaga kirib vodorod chiqaradi. Kalsiy gidrid bilan ishlash ochiq olovsiz, shamollatish shkafida va ehtiyotkorlik bilan olib boriladi, qoldiq asta-sekin va muzlatilgan spirt bilan zararsizlantiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Quritgichni tanlash",
+   "content": [
+    "Quritgich erituvchi bilan reaksiyaga kirishmasligi, talab qilinadigan quruqlik darajasini ta'minlashi, tez va arzon bo'lishi kerak. Suvli ekstraktni quritish uchun natriy yoki magniy sulfat yetarli, tahlil uchun mutlaq quruq erituvchi kerak bo'lsa, molekulyar elaklar yoki natriy qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Quritish tartibi",
+   "content": [
+    "Erituvchi quruq kolbaga solinadi, ozgina quritgich qo'shiladi, aralashtiriladi va 15–30 daqiqa qoldiriladi. Quritgich to'planib, suv bilan yopishsa, yangisi qo'shiladi, to'xtamay sochilib turadigan holatgacha. Keyin erituvchi filtr yoki dekantatsiya bilan ajratiladi. Idish quruq va yopiq bo'lishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Quritish darajasini tekshirish",
+   "content": [
+    "Erituvchining quruqligi Karl Fisher titrlashi, yaxshi ko'rinadigan transparentlik (xira bo'lmasligi), kobalt xlorid indikatori yoki natriy–benzofenon rangi orqali tekshiriladi. Eng ishonchli usul Karl Fisher titrlashi bo'lib, ppm darajasidagi suvni o'lchaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Erituvchilarni saqlash",
+   "content": [
+    "Quritilgan erituvchi qopqog'i zich yopiladigan, molekulyar elak solingan shisha idishda, azot yoki argon atmosferasida saqlanadi. Namlik tushmasligi uchun septumli idishlar ishlatiladi. Muddat o'tgach yoki namlik ortib ketsa, erituvchi qayta quritiladi yoki almashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Quritgichni qayta ishlatish",
+   "content": [
+    "Natriy va magniy sulfat qaytadan quritish bilan tiklanishi mumkin: ularni 300–400 °C da qizdirib, eksikatorda sovutiladi. Molekulyar elaklar ham yuqori haroratda faollashtiriladi. Natriy, kalsiy gidrid va fosfor oksidi esa qayta ishlatilmaydi va xavfsiz tarzda zararsizlantiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Organik erituvchilar yonuvchan va zaharli, ayrim quritgichlar (natriy, gidrid, fosfor oksidi) suv bilan kuchli reaksiyaga kirib, yonish va portlash xavfini tug'diradi. Shu sababli bunday ishlar shamollatish shkafida, ochiq olovsiz, ko'zoynak va himoya qo'lqopida o'tkaziladi, yong'inga qarshi vositalar tayyor turishi kerak [2, 3]."
+   ]
+  },
+  {
+   "heading": "Quritgich qoldiqlarini yo'q qilish",
+   "content": [
+    "Natriy qoldig'i izopropanol yoki etanol bilan sekin parchalanadi, kalsiy gidrid esa muzlatilgan spirt bilan zararsizlantiriladi, so'ngra chiqindi idishga yig'iladi. Sulfatlar va elaklar organik moddalar bilan ifloslangan bo'lsa, qattiq chiqindi sifatida yo'q qilinadi. Hech qanday quritgich qoldig'i kanalizatsiyaga to'kilmaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish",
+   "content": [
+    "Quritilgan erituvchi partiyasi, quritgich nomi, quritish vaqti, tekshirish natijasi va saqlash sanasi ish daftarida yoziladi, idish etiketkalanadi. Bu natijalarni takrorlash imkonini beradi va laboratoriya sifat tizimining talablariga mos keladi [3]."
+   ]
+  },
+  {
+   "heading": "Quritish samaradorligiga ta'sir qiluvchi omillar",
+   "content": [
+    "Quritish samaradorligi harorat, aloqa vaqti, quritgich miqdori va uning faolligiga bog'liq. Nam havo ta'sirida quritgich yuzasi tez to'yinadi, shu sababli quritgich saqlash idishida zich yopiq holda turadi va ishlatishdan oldin tekshiriladi. Ortiqcha namlik bo'lsa, erituvchi avval suv ajratgichda yoki ekstraksiya yo'li bilan ajratiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Organik erituvchilarni quritish uchun suvsiz natriy sulfat va magniy sulfat, kalsiy xlorid, molekulyar elaklar, natriy metall, fosfor oksidi va kalsiy gidrid ishlatiladi. Quritgich erituvchining xossalariga va talab etilgan quruqlik darajasiga qarab tanlanadi, quritish darajasi tekshiriladi va xavfsizlik qoidalariga amal qilinadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Skoog D.A., West D.M., Holler F.J., Crouch S.R. Fundamentals of Analytical Chemistry. 9th ed. Cengage Learning, 2014. ISBN 978-0-495-55828-6.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}

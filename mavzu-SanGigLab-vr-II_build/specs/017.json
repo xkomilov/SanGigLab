@@ -1,0 +1,119 @@
+{
+ "number": 17,
+ "title": "17. 5% li eritma tayyorlash uchun qancha ml vodorod peroksid kerak bo'ladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Vodorod peroksid (H2O2) laboratoriyada oksidlovchi, namunani parchalovchi va dezinfeksiya qiluvchi reagent sifatida keng ishlatiladi. Sotuvda u odatda 30 % li konsentrlangan eritma (perhidrol) yoki 3 % li dorixona eritmasi ko'rinishida uchraydi, shu sababli ishchi eritmalar suyultirish yo'li bilan tayyorlanadi.",
+    "Ushbu mavzuda foizli eritma tushunchasi, 5 % li vodorod peroksid eritmasini tayyorlash uchun kerakli hajmni hisoblash, suyultirish formulalari, tayyorlash tartibi, eritma konsentratsiyasini tekshirish va xavfsizlik choralari ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Foizli eritma tushunchasi",
+   "content": [
+    "Foizli konsentratsiya eritmaning 100 qismidagi erigan modda miqdorini bildiradi. Massa foizida u erigan modda massasining eritma massasiga nisbatidan foizda, hajm foizida esa modda hajmining eritma hajmiga nisbatidan topiladi. Vodorod peroksid bilan ishlaganda odatda massa foizi nazarda tutiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Boshlang'ich eritma",
+   "content": [
+    "Boshlang'ich eritma sifatida odatda 30 % li vodorod peroksid (perhidrol) ishlatiladi. Uning zichligi taxminan 1,11 g/sm3, shu sababli 1 ml eritmaning massasi 1,11 g ga teng. Idishdagi etiketkadan haqiqiy konsentratsiya va zichlik tekshiriladi, chunki ular ishlab chiqaruvchi va saqlash muddatiga qarab farqlanishi mumkin [1]."
+   ]
+  },
+  {
+   "heading": "Suyultirish tenglamasi",
+   "content": [
+    "Suyultirishda erigan moddaning miqdori o'zgarmaydi, shu sababli C1·V1 = C2·V2 tenglamasi ishlatiladi, bunda C1 va V1 boshlang'ich eritmaning konsentratsiyasi va hajmi, C2 va V2 esa tayyorlanadigan eritmaning konsentratsiyasi va hajmi. Tenglamadan boshlang'ich eritmaning kerakli hajmi V1 = C2·V2 / C1 ko'rinishida topiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hisoblash: 100 ml 5 % li eritma",
+   "content": [
+    "30 % li eritmadan 100 ml 5 % li eritma tayyorlash uchun V1 = 5·100 / 30 = 16,7 ml perhidrol olinadi va distillangan suv bilan 100 ml gacha to'ldiriladi. Bu hisoblash zichlikni e'tiborga olmagan, ya'ni konsentratsiyalar hajmga nisbatan yaqin deb qabul qilinadigan taxminiy usul bo'lib, odatiy laboratoriya ishlari uchun yetarli [1, 2]."
+   ]
+  },
+  {
+   "heading": "Zichlikni hisobga olgan aniq hisoblash",
+   "content": [
+    "Aniq massa foizi bo'yicha 100 g 5 % li eritmada 5 g H2O2 bo'lishi kerak. 30 % li eritmadan buning uchun 5 / 0,30 = 16,67 g olinadi, bu 16,67 / 1,11 ≈ 15,0 ml ni tashkil etadi. Natijada 15,0 ml perhidrol suv bilan umumiy massasi 100 g bo'lguncha to'ldiriladi. Aniq ish uchun shu usul tavsiya etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Boshqa hajmlar uchun hisoblash",
+   "content": [
+    "Boshqa hajmlar uchun hisoblash proporsional bajariladi: 50 ml 5 % li eritma uchun 8,3 ml, 200 ml uchun 33,3 ml, 500 ml uchun 83,3 ml perhidrol (taxminiy usul bilan). Kerakli miqdor hisoblangandan keyin o'lchov silindri yoki pipetka bilan olinadi va suv bilan umumiy hajmgacha yetkaziladi [1]."
+   ]
+  },
+  {
+   "heading": "3 % li eritmadan foydalanish",
+   "content": [
+    "Agar 30 % li eritma bo'lmasa va 5 % li eritma kerak bo'lsa, 3 % li eritma suyultirish uchun yaroqsiz, chunki u allaqachon talab qilinganidan past konsentratsiyaga ega. Bunday holda 5 % li eritmani tayyorlash uchun konsentrlangan eritma yoki texnik peroksid ishlatiladi, past konsentratsiyali eritma esa bug'latib konsentrlanmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tayyorlash tartibi",
+   "content": [
+    "O'lchov kolbasi yoki silindrga avval taxminan yarim hajm distillangan suv quyiladi, so'ngra perhidrol pipetka bilan ehtiyotkorlik bilan qo'shiladi va aralashtiriladi. Keyin suv belgigacha to'ldiriladi va yaxshilab chayqatiladi. Perhidrolni suvga qo'shish tartibi issiqlik ajralishi va sachrashni kamaytiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Idish va saqlash",
+   "content": [
+    "Eritma toza, yuvilgan va organik qoldiqsiz idishda tayyorlanadi, chunki chang va metall ionlari peroksidning parchalanishini tezlashtiradi. Saqlash uchun qoramtir plastmassa yoki sirli shisha idish ishlatiladi, qopqoq gaz chiqishi uchun to'liq zich yopilmaydi. Eritma salqin va qorong'i joyda saqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Konsentratsiyani tekshirish",
+   "content": [
+    "Tayyorlangan eritmaning haqiqiy konsentratsiyasi kaliy permanganat bilan titrlash orqali tekshiriladi: sulfat kislotali muhitda peroksid permanganat bilan oksidlanadi, titrlash oxiri rang o'zgarishi bilan aniqlanadi. Hisoblash uchun reaksiya stexiometriyasi 2 KMnO4 : 5 H2O2 qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Eritmaning barqarorligi",
+   "content": [
+    "Vodorod peroksid vaqt o'tishi bilan, ayniqsa yorug'lik, issiqlik va metal izlari ta'sirida suv va kislorodga parchalanadi. Shuning uchun ishchi eritma yangi tayyorlanadi yoki konsentratsiyasi vaqti-vaqti bilan tekshiriladi, katta hajmda tayyorlab uzoq saqlash tavsiya etilmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Qo'llanish sohalari",
+   "content": [
+    "5 % li peroksid eritmasi namunani parchalash (organik moddani oksidlash), spektrofotometrik reaksiyalarda oksidlovchi, jarohatni yuvish, sirtni zararsizlantirish va tahlil jihozlarini tozalash uchun ishlatiladi. Qo'llash maqsadiga qarab zarur konsentratsiya va toza reaktiv sinfi tanlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik choralari",
+   "content": [
+    "Konsentrlangan vodorod peroksid kuchli oksidlovchi, teri va ko'zni kuydiradi, organik moddalar bilan aralashganda yonish yoki portlash xavfi tug'diradi. U bilan ishlashda qo'lqop, ko'zoynak, himoya xalati va shamollatish zarur. Teriga tushsa, ko'p miqdorda suv bilan yuviladi [1]."
+   ]
+  },
+  {
+   "heading": "Chiqindilar va sachragan moddani tozalash",
+   "content": [
+    "Qolgan peroksid eritmasi katta miqdordagi suv bilan suyultirib yo'q qilinadi yoki natriy tiosulfat bilan neytrallanadi, uni organik erituvchilar chiqindisi bilan aralashtirish mumkin emas. To'kilgan eritma ko'p suv bilan yuviladi, joy artiladi; yonuvchan material (qog'oz, mato) bilan aloqa qilmasligiga e'tibor beriladi [1]."
+   ]
+  },
+  {
+   "heading": "Aniqlik va xatolar",
+   "content": [
+    "Hisoblashda eng ko'p xatolar konsentratsiyani massa va hajm foizi bilan almashtirib yuborish, zichlikni hisobga olmaslik, eskirgan eritmaning haqiqiy konsentratsiyasini tekshirmaslik va noto'g'ri o'lchov idishi tanlash bilan bog'liq. Ularni oldini olish uchun aniq o'lchov idishlari va yangi reaktivlar ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ish daftarida qayd etish",
+   "content": [
+    "Tayyorlangan eritmaning nomi, konsentratsiyasi, boshlang'ich eritma partiyasi, hisoblash, tayyorlash sanasi, tayyorlovchi va yaroqlilik muddati ish daftarida yoziladi, idish esa etiketka bilan belgilanadi. Bu laboratoriya sifat tizimi va natijalarni kuzatib borish talablariga mos keladi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "30 % li vodorod peroksiddan 5 % li eritma tayyorlash uchun har 100 ml tayyor eritmaga taxminan 16,7 ml perhidrol (zichlikni hisobga olsak 15,0 ml) olinib, suv bilan to'ldiriladi. Eritma ehtiyot choralariga rioya qilib tayyorlanadi, konsentratsiyasi permanganat bilan tekshiriladi va qorong'i joyda saqlanadi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Skoog D.A., West D.M., Holler F.J., Crouch S.R. Fundamentals of Analytical Chemistry. 9th ed. Cengage Learning, 2014. ISBN 978-0-495-55828-6."
+ ]
+}

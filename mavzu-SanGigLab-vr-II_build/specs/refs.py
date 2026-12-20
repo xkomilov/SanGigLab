@@ -176,3 +176,16 @@ R.update({
 'g30828':"GOST 30828-2002. Anionaktiv sirt faol moddalar. Faol modda miqdorini aniqlash usullari. cn.gostinfo.ru/catalog/Details/?id=4117294 (veb-manba, matni tekshirilmagan).",
 'g28954':"GOST 28954-91. Anionaktiv faol modda miqdorini to'g'ridan-to'g'ri ikki fazali titrlash bilan aniqlash. dnaop.com (veb-manba, matni tekshirilmagan).",
 })
+R.update({
+'s0009':"SanQvaN 0009-21. Atrof-muhitda va oziq-ovqat mahsulotlarida pestitsidlarning gigienik normalari. xayrullokomilov.uz/kutubxona, material ID 880, 2021.",
+'s0094':"SanQvaN 0094-25. Oziq-ovqat mahsulotlari va ozuqalarda pestitsidlarning qoldiq miqdorlari bo'yicha sanitariya qoidalari, normalari va gigiena normativlari. xayrullokomilov.uz/kutubxona, material ID 666, 2025.",
+'s0321':"SanPiN 0321-15. Pestitsidlarning zaharliligi va xavfliligi bo'yicha gigienik tasnifi. xayrullokomilov.uz/kutubxona, material ID 724, 2015.",
+'s0067':"SanQvaN 0067-24. Pestitsidlarni zaharliligi va xavfliligiga ko'ra tasniflarga ajratishga doir gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 642, 2024.",
+'s0150':"SanQvaM 0150-04. O'zbekiston xalq xo'jaligida pestitsidlar ishlatilishi, saqlanishi va tashish jarayonidagi sanitariya qoidalari va gigiyena me'yorlari. xayrullokomilov.uz/kutubxona, material ID 635, 2004.",
+'g32689':"GOST 32689.1-2014, 32689.2-2014, 32689.3-2014. Pestitsid qoldiqlarini gaz-xromatografik aniqlash multiusullari (EN 12393 bilan moslashtirilgan). meganorm.ru (veb-manba, matni tekshirilmagan).",
+'g30710':"GOST 30710-2001. Meva, sabzavot va ularni qayta ishlash mahsulotlari. Fosfororganik pestitsidlar qoldiq miqdorini aniqlash usullari. russiangost.com (veb-manba, matni tekshirilmagan).",
+'g32587':"GOST 32587-2013. Don va uni qayta ishlash mahsulotlari, kombikormlar. Ohratoksin A ni YUSSX (VEJX) usulida aniqlash. meganorm.ru (veb-manba, matni tekshirilmagan).",
+'muk2204':"MUK 4.1.2204-07. Oziq-ovqat xomashyosi va mahsulotlarida ohratoksin A ni YUSSX bilan aniqlash (Rospotrebnadzor). veb-manba, matni tekshirilmagan.",
+'solan':"Kartoshka glikoalkaloidlari (α-solanin, α-chakonin) ni YUSSX-MS/MS bilan aniqlash. Farmatsiya va farmakologiya jurnali, 2024 (pharmpharm.ru, veb-manba, matni tekshirilmagan).",
+})
+R.update({'codex1337':"Codex Alimentarius. Oziq-ovqat va ozuqalardagi ifloslantiruvchilar va toksinlar bo'yicha umumiy standart. xayrullokomilov.uz/kutubxona, material ID 1337."})
