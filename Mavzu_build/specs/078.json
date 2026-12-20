@@ -1,0 +1,109 @@
+{
+ "number": 78,
+ "title": "78. Laboratoriyalarda havo balansi qanday ta'minlanadi? (Ventilyatsiya)",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya xonalarida havo balansi xonaga beriladigan va undan chiqariladigan havo hajmlarining nisbatini bildiradi. U zararli bug', gaz va aerozollarning xonalar orasida tarqalishini, xodimlar salomatligini va tahlil natijalarining ishonchliligini belgilaydi, shu sababli ventilyatsiya laboratoriya loyihasining asosiy qismi hisoblanadi [1, 2].",
+    "Ushbu mavzuda havo balansi va dis-balans tushunchasi, manfiy va musbat dis-balans qo'llanadigan xonalar, tabiiy va mexanik ventilyatsiya, mahalliy so'rish va mo'rili shkaflar, ventilyatsiya nazorati hamda laboratoriya xavfsizligi bilan aloqasi ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Havo balansi tushunchasi",
+   "content": [
+    "Havo balansi xonaga uzatiladigan toza havo va chiqariladigan iflos havo miqdorining tengligi yoki farqidir. Uzatiladigan va chiqariladigan havo hajmlari farqi dis-balans deyiladi, u sun'iy havo uzatish va so'rishga ega ventilyatsiya, konditsionerlash va havoli isitish tizimlari bilan hosil qilinadi [1].",
+    "Havo balansi hisobi xonada ajraladigan zararli moddalar, issiqlik va namlik miqdoriga, shuningdek ishchi zona uchun talab qilinadigan havo almashinuviga asoslanadi. To'g'ri hisoblangan balans xonada kerakli mikroiqlim va toza havoni ta'minlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Manfiy dis-balans",
+   "content": [
+    "Zararli moddalar yoki kuchli yoqimsiz hid ajraladigan ishlab chiqarish xonalarida, shuningdek portlash va yong'in xavfi bo'yicha A va B toifali xonalarda manfiy dis-balans ko'zda tutiladi, ya'ni chiqariladigan havo uzatiladiganidan ko'p bo'ladi [1].",
+    "Natijada qo'shni toza xonalardan havo laboratoriyaga oqib kiradi va zararli moddalar tashqariga, ya'ni qo'shni xonalarga tarqalmaydi. Bu yondashuv kimyoviy va mikrobiologik laboratoriyalar uchun asosiy xavfsizlik tamoyilidir [1, 2]."
+   ]
+  },
+  {
+   "heading": "Musbat dis-balans",
+   "content": [
+    "Ozoda (toza) xonalarda, ya'ni ortiqcha havo bosimi ushlab turilishi kerak bo'lgan joylarda hamda konditsionerlanadigan xonalarda zararli yoki portlovchi gaz, bug' va aerozol, kuchli yoqimsiz hid ajralmasa, musbat dis-balans nazarda tutiladi [1].",
+    "Laboratoriyada bunday xonalarga steril ish uchun toza xonalar, tarozi xonasi, nozik asboblar xonasi kiradi. Ularga toza havo uzatiladi va chang yoki zararli moddalar kirishining oldi olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Dis-balansni hisoblash",
+   "content": [
+    "Tamburli shlyuzsiz xonada dis-balans uchun havo sarfi himoyalanadigan xonaga nisbatan bosim farqi kamida 10 Pa (eshiklar yopiq) bo'lishi hamda har bir eshik uchun soatiga kamida 100 m3 dan kam bo'lmasligi sharti bilan hisoblanadi [1].",
+    "Tambur-shlyuz mavjud bo'lsa, dis-balans uchun sarf shlyuzga uzatiladigan havo sarfiga teng qabul qilinadi. Sovuq davrda ishlab chiqarish binolarida asoslangan holda manfiy dis-balans balandligi 6 m gacha bo'lgan xonalarda soatiga bir marta almashinuvdan, 6 m dan baland xonalarda 1 m2 pol uchun soatiga 6 m3 dan oshmasligi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Umumiy almashinuv ventilyatsiyasi",
+   "content": [
+    "Umumiy almashinuv ventilyatsiyasi laboratoriya xonasidagi havoni butun hajm bo'yicha almashtirib, issiqlik, namlik va kam miqdordagi zararli moddalarni chiqaradi. Havo ishchi zonaga shunday uzatiladiki, u zararli ajralmalar bilan to'qnashmasin va ularni nafas olish zonasiga olib kelmasin [1].",
+    "Tabiiy ventilyatsiya (fortochka, derazalar) qo'shimcha hisoblanadi, chunki uning samaradorligi ob-havoga bog'liq. Laboratoriyalarda ishonchli ventilyatsiya uchun mexanik tizim zarur, tabiiy shamollatish esa ikkinchi darajali [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mahalliy so'rish va mo'rili shkaflar",
+   "content": [
+    "Zararli gaz, chang, aerozol va bug'larni hosil bo'lish joyida ushlab qolish uchun mahalliy so'rish (zont, bortli so'rg'ich, mo'rili shkaf, qopqoq) qo'llanadi. Bunday so'rish zararli moddalarni xona havosiga tarqalmasdan chiqarib yuboradi va eng samarali choralardan hisoblanadi [1].",
+    "Kimyoviy laboratoriyada konsentrlangan kislota, ammiak, formalin va uchuvchan erituvchilar bilan ishlash mo'rili shkafda bajariladi. Shkafning so'rish tezligi va ishlashi muntazam tekshiriladi, ish vaqtida shkaf eshigi minimal ochiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Alohida tizimlar va rekirkulyatsiya",
+   "content": [
+    "Havoni qayta ishlatish (rekirkulyatsiya) cheklanadi: u bir yoki bir nechta xonada, ya'ni bir xil zararli moddalar ajraladigan hududlarda amalga oshiriladi, laboratoriya xonalaridan rekirkulyatsiya uchun alohida qoidalar qo'llanadi [1].",
+    "Zararli moddalar ajralib chiqadigan laboratoriyalarda, ayniqsa kimyoviy va mikrobiologik xonalarda, so'rish tizimlari alohida bo'lishi, havo toza xonalarga qayta uzatilmasligi lozim. Tizimlarni qo'shishda xavf sinfi hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Havo almashinuvi va mikroiqlim",
+   "content": [
+    "Ventilyatsiya nafaqat zararli moddalarni chiqaradi, balki ish zonasidagi harorat, namlik va havo tezligini me'yorda saqlaydi. Sovuq davrda uzatiladigan havo isitiladi, iliq davrda sovitiladi yoki ventilyatsiya kuchaytiriladi [1, 3].",
+    "Ishchi zonada havo tezligi optimal sharoitda sovuq davrda 0,1–0,3 m/s, ruxsat etilgan holda 0,5 m/s gacha bo'ladi. Haddan tashqari kuchli oqim nozik tarozi va gaz plitalar ishiga halaqit berishi mumkin, shu sababli tizim sozlanadi [3]."
+   ]
+  },
+  {
+   "heading": "Ventilyatsiya nazorati",
+   "content": [
+    "Ventilyatsiya tizimlarining ishlashi muntazam tekshiriladi: havo sarfi, so'rish tezligi, filtrlar holati, ventilyator ishlashi va dis-balans yo'nalishi o'lchanadi. Natijalar texnik jurnalga yoziladi, nuqsonlar bartaraf etiladi [1, 2].",
+    "Ventilyatsiya ishlamayotgan bo'lsa, zararli moddalar bilan ishlash to'xtatiladi. Xodimlar tizimni o'chirmaydi va xonadagi shamollatish yo'llarini to'smaydi, avariya holatida ish to'xtatilib, rahbarga xabar beriladi [2]."
+   ]
+  },
+  {
+   "heading": "Havo muhitini laboratoriya nazorati",
+   "content": [
+    "Ishchi zona havosidagi zararli moddalar miqdori ruxsat etilgan chegaralar bilan solishtiriladi, buning uchun havo namunalari olinadi va tahlil qilinadi. Natijalar ventilyatsiya samaradorligini baholash va xodimlar salomatligini himoya qilish uchun ishlatiladi [1, 2].",
+    "Ventilyatsiya tizimi o'zgartirilgandan keyin, jihoz almashtirilganda yoki yangi texnologiya joriy etilganda qayta o'lchov o'tkaziladi. Shu bilan havo balansi talabga mosligi tasdiqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Havoning chiqarilishi va atrof-muhit",
+   "content": [
+    "Laboratoriyadan chiqariladigan havo zararli moddalarni o'z ichiga olsa, u atmosferaga chiqarilishidan oldin tozalanadi yoki ruxsat etilgan chegaralarga mos holda tarqatiladi. Chiqarish quvurlari balandligi va joylashuvi qo'shni binolarga ta'sir qilmasligini ta'minlashi kerak [1, 4].",
+    "Atmosfera havosidagi zararli moddalarning ruxsat etilgan miqdorlari sanitariya normalari bilan o'rnatilgan, masalan formaldegid uchun bir martalik 0,035, sutkalik 0,01 va yillik 0,003 mg/m3 [4]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik tadbirlari",
+   "content": [
+    "Havo balansi buzilganda yoki ventilyatsiya ishlamaganda xonada zararli moddalar to'planishi mumkin, shu sababli avariya signalizatsiyasi va ishni to'xtatish tartibi bo'lishi kerak. Xodimlar bunday holat uchun yo'riqnomadan o'tadi va shaxsiy himoya vositalari bilan ta'minlanadi [2].",
+    "Laboratoriya rahbari ventilyatsiya tizimiga mas'ul shaxsni belgilaydi, texnik xizmat jadvalini tasdiqlaydi va hujjatlarni yuritadi. Tizim davriy tekshiriladi va tuzatiladi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriyada havo balansi manfiy dis-balans (zararli moddalar ajraladigan xonalarda), musbat dis-balans (toza xonalarda), mahalliy so'rish, mo'rili shkaflar va umumiy almashinuv ventilyatsiyasi orqali ta'minlanadi. Bosim farqi kamida 10 Pa bo'lishi, tizim muntazam tekshirilishi va nazorat qilinishi zarur [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "QMQ 2.04.05-97. Isitish, ventilyatsiya va konditsiyalash. xayrullokomilov.uz/kutubxona, material ID 1140.",
+  "Mehnat muhofazasining umumiy talablari (yo'riqnoma). xayrullokomilov.uz/kutubxona, material ID 1280.",
+  "SanPiN 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitar-gigiyenik normativlari. xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+  "SanPiN 0053-23. O'zbekiston hududidagi aholi yashash punktlarining atmosfera havosidagi zararli moddalar, produtsent mikroorganizmlar va ularning komponentlarining ruxsat etilgan konsentratsiyalari. xayrullokomilov.uz/kutubxona, material ID 628, 2023."
+ ]
+}

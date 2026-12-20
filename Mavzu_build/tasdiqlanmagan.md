@@ -29,3 +29,13 @@
 - 067: koagulyatsiya/flokulyatsiya reagentlari (alyuminiy sulfat, temir xlorid, poliakrilamid) umumiy bilim.
 - 068: to'liq kimyoviy tahlil uchun aniq suv hajmi kutubxonada topilmadi; matnda «bir necha litr» umumiy ma'lumot sifatida va laboratoriya yo'riqnomasiga havola bilan berilgan; [5] 134:2024 idishlar uchun zaif bog'langan.
 - 069–070: mehnat kodeksi (1995-12-21) va qonun (1993-05-06) sanalari 2015-yilgi o'quv qo'llanmadan; amaldagi yangi tahrirlari (yangi Mehnat kodeksi va mehnat muhofazasi qonuni) veb-tekshiruvdan o'tkazilmagan; 1280 yo'riqnomasi mashina tarjimasi sifatida OCR sifati past.
+
+## 071–080 (qo'shimcha)
+- 071–074: huquqiy hujjatlar ro'yxati va sanalar 2015-yilgi o'quv qo'llanmadan (ID 1284) va 1280 yo'riqnomasidan (mashina tarjimasi, OCR sifati past); amaldagi yangi tahrirlar veb-tekshiruvdan o'tkazilmagan. 071 va 072 mazmunan 069–070 ga yaqin (savol sarlavhalari takrorlangan).
+- 072: ish joyini attestatsiya bosqichlari 1284 dan; yoritilganlik (5 % avariya, 0,5/0,2 lyuks) 1308 (2009) dan; QMQ 2.01.05 kutubxonada yo'q.
+- 073–074: «tashkiliy/texnik/iqtisodiy/ijtimoiy usullar» tasnifi 1284 asosida, ba'zi tavsiflar umumiy bilim (reja, komissiya, uslubiy materiallar).
+- 075: bezovta qiluvchi gazlar toksikologiyasi (laringospazm, fosgen, H2S, NOx ta'siri) umumiy toksikologik bilim; kutubxonada bevosita hujjat topilmadi; [3] 1309 va [4] 133 havolalari zaif; formaldegid va H2S raqamlari SanPiN 0053-23 va O'zMSt 134:2024 dan.
+- 076–077: SanPiN 0324-16 jadvali OCR dan; 0203-06 faqat nomi bo'yicha eslatildi (matni o'qilmagan); doimiy ish joyi ta'rifi (2 soat/50 %) olib tashlandi.
+- 078: QMQ 2.04.05-97 ning 16-ilovasi (laboratoriya ventilyatsiyasi) matni OCR da yo'q; faqat 4.45, 4.49, 4.50 bandlari va atamalar ishlatilgan; mo'rili shkaf so'rish tezligi raqami keltirilmagan.
+- 079: ISO/IEC 17025 (GOST ISO/IEC 17025-2019, O'zDSt nusxasi) 3.8, 3.9, 7.2.1, 7.2.2 bandlaridan; [3] 1626 va [6]–[7] darsliklar zaif bog'langan.
+- 080: yoritgich turlari 1308 (2009) dan; «konstruktiv turlar» (changdan/namdan himoyalangan) umumiy bilim; himoya burchagi qiymatlari OCR da ishonchsiz, keltirilmadi; QMQ 2.01.05-98 matni kutubxonada yo'q.

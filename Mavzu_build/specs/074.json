@@ -1,0 +1,121 @@
+{
+ "number": 74,
+ "title": "74. Qanday ish turlari tashkiliy-uslubiy hisoblanadi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Mehnat muhofazasi sohasida tashkiliy-uslubiy ishlar xodimlarni o'qitish, yo'riqnoma o'tkazish, hujjatlarni tayyorlash va yuritish, nazoratni yo'lga qo'yish hamda xavfsiz mehnat usullarini joriy etishni o'z ichiga oladi. Ular xavfsizlik tizimining ish faoliyatini boshqaruvchi qismidir [1, 2].",
+    "Ushbu mavzuda tashkiliy-uslubiy ishlarning turlari: mehnat muhofazasi kabineti, yo'riqnomalar, ta'lim, attestatsiya, hujjatlashtirish, nazorat, shuningdek ularning laboratoriya amaliyotidagi o'rni ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tashkiliy-uslubiy ishlar tushunchasi",
+   "content": [
+    "Tashkiliy ishlar mehnat xavfsizligini ta'minlash uchun jarayonlarni va mas'uliyatni tashkil qiladi, uslubiy ishlar esa shu jarayonlarni ilmiy va amaliy asoslangan yo'riqnomalar, uslubiy materiallar va o'quv vositalari bilan ta'minlaydi [1].",
+    "Ularning birligi xodimlarning xavfsiz usullarni bilishi, ularga amal qilishi va nazorat qilinishini ta'minlaydi. Shu sababli bu ishlar texnik tadbirlar bilan bir qatorda majburiy hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mehnat muhofazasi kabineti",
+   "content": [
+    "Korxonada mehnat muhofazasi kabineti mehnat muhofazasi sohasida muhandis-texnik xodimlar va ishchi-xizmatchilarning bilimini oshirish, ularni xavfsizlik qoidalari talablarini ongli ravishda bajarish ruhida tarbiyalashning o'quv-uslubiy markazi bo'lib xizmat qiladi [1].",
+    "Kabinetga mehnat muhofazasi bo'yicha bosh muhandis bevosita rahbarlik qiladi. Kabinet normativ hujjatlar, uslubiy adabiyotlar va ko'rgazmali qurollar bilan jihozlanadi, unda o'quv va axborot-uslubiy ishlar olib boriladi [1]."
+   ]
+  },
+  {
+   "heading": "Yo'riqnoma o'tkazish",
+   "content": [
+    "Yo'riqnoma tashkiliy-uslubiy ishlarning asosiy turlaridan biri. Boshlang'ich yo'riqnoma ishga qabul qilinganda, takroriy yo'riqnoma kamida olti oyda bir marta, rejadan tashqari yo'riqnoma esa jarayon yoki uskuna o'zgarganda, jiddiy buzilishdan keyin yoki 2 oydan ortiq tanaffusdan so'ng o'tkaziladi [2].",
+    "Bir martalik, o'z vazifasiga kirmaydigan ishlarni bajarishda maqsadli yo'riqnoma beriladi. Yo'riqnomadan o'tganlik jurnalda qayd qilinadi va ikkala tomon imzo qo'yadi [2]."
+   ]
+  },
+  {
+   "heading": "Ta'lim va bilimlarni tekshirish",
+   "content": [
+    "Xodimlar ish joyida amaliyotdan o'tadi, mehnat muhofazasi bo'yicha o'qitiladi va bilimlari tekshiriladi. Bilimlar sinovidan o'tmagan shaxsga mustaqil ishlashga yo'l qo'yilmaydi. Tekshirish kamida yilda bir marta o'tkaziladi [2].",
+    "Ta'lim dasturlari xodimning kasbiga va ish sharoitiga moslashtiriladi. Rahbar xodimlar va mutaxassislar uchun alohida o'qitish tashkil etiladi, ularning bilimi komissiya tomonidan tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ish joylarini attestatsiya qilish",
+   "content": [
+    "Ish joylarini attestatsiya qilish tayyorgarlik ishlaridan boshlanadi: barcha ish joylari ro'yxati tuziladi, xavfli va zararli omillar aniqlanadi, attestatsiya komissiyasi shakllantiriladi va zarur dastlabki materiallar yig'iladi [1].",
+    "Ikkinchi bosqichda ishlab chiqarish muhitining omillari o'lchanadi va baholanadi. Keyin natijalar rasmiylashtiriladi, ish joylari sinflarga ajratiladi va yaxshilash tadbirlari rejalashtiriladi. Bu tashkiliy-uslubiy ishning muhim turi [1]."
+   ]
+  },
+  {
+   "heading": "Yo'riqnomalar va hujjatlarni ishlab chiqish",
+   "content": [
+    "Har bir kasb va ish turi uchun mehnat muhofazasi yo'riqnomasi tuziladi. Unda xavfli omillar, ularning manbai, ta'siri, profilaktika choralari, himoya vositalari va birinchi yordam tartibi yoziladi [2].",
+    "Yo'riqnomalar muntazam yangilanadi va xodimlar ular bilan tanishtiriladi. Texnologik jarayon, uskuna yoki qonunchilik o'zgarsa, yo'riqnoma qayta ko'rib chiqiladi va qo'shimcha yo'riqnoma o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Plakat, belgilar va ko'rgazmali vositalar",
+   "content": [
+    "Texnika xavfsizligi bo'yicha plakatlar, xavf haqida ogohlantiruvchi belgilar, xavfli zonalarda ishlashni taqiqlovchi yozuvlar va xavfsizlik burchaklari tashkiliy ishlar tarkibiga kiradi. Ular xodimlarga xavfni eslatib turadi [1].",
+    "Laboratoriyada reaktivlar bilan ishlash qoidalari, birinchi yordam va yong'in xavfsizligi bo'yicha axborot lavhalari ko'rinadigan joyga osiladi. Ular muntazam yangilanadi va eskirgan bo'lsa almashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nazorat va tekshiruvlar",
+   "content": [
+    "Davlat va ijtimoiy nazorat mehnat himoyasi qonun va qoidalarining buzilmasligini kuzatadi. Tashkilot ichida mas'ul shaxs muntazam tekshiruvlar o'tkazadi, kamchiliklarni aniqlaydi va ularni bartaraf etish muddatlarini o'rnatadi [1].",
+    "Tekshiruv natijalari dalolatnomalarda qayd qilinadi, bajarilishi esa kuzatiladi. Takroriy buzilishlarda javobgarlik kuchaytiriladi, shu sababli nazorat tizimli yuritilishi lozim [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hisobga olish va hujjatlashtirish",
+   "content": [
+    "Baxtsiz hodisalarni hisobga olish va tekshirish, kasbiy kasalliklarni qayd etish, yo'riqnomalar jurnali, tibbiy ko'riklar ro'yxati va himoya vositalarini berish yozuvlari tashkiliy ishlarning muhim qismi. Ular xavfsizlik holatini baholash uchun ma'lumot beradi [1, 2].",
+    "Hujjatlar muayyan muddat saqlanadi va nazorat organlariga taqdim etiladi. Ma'lumotlar tahlil qilinib, takroriy holatlarning oldini olish chora-tadbirlari rejalashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tibbiy ko'riklarni tashkil etish",
+   "content": [
+    "Dastlabki va davriy tibbiy ko'riklarni tashkil etish ham tashkiliy ish hisoblanadi. Xodim ishga qabul qilinganda va yilda kamida bir marta ko'rikdan o'tadi, natijalar ro'yxatga olinadi [2].",
+    "Tibbiy xulosa asosida xodimga ish shartlari o'zgartiriladi yoki qo'shimcha profilaktika choralari ko'riladi. Ish beruvchi ko'rik jadvalini tuzadi va xodimlarni xabardor qiladi [2]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya amaliyotida",
+   "content": [
+    "Sanitariya-gigiyena laboratoriyasida tashkiliy-uslubiy ishlarga ish joylari bo'yicha yo'riqnomalarni tasdiqlash, reaktivlar va zaharli moddalar bilan ishlash qoidalarini o'rgatish, xodimlarning bilimini tekshirish hamda ish xavfsizligini nazorat qilish kiradi [1, 2].",
+    "Rahbar xodimlarni himoya vositalari bilan ta'minlaydi, ventilyatsiya va mo'rili shkaflar ishini tekshiradi, baxtsiz hodisalar uchun birinchi yordam to'plamini saqlaydi. Natijalar jurnalda yuritiladi [2]."
+   ]
+  },
+  {
+   "heading": "Rejalashtirish va hisobotlar",
+   "content": [
+    "Mehnat muhofazasi bo'yicha yillik reja tuziladi: unda o'tkaziladigan yo'riqnomalar, tibbiy ko'riklar, ish joylarini attestatsiya qilish, jihozlarni tekshirish va xodimlarni o'qitish muddatlari ko'rsatiladi. Rejaning bajarilishi uchun mas'ul shaxslar tayinlanadi va mablag' ajratiladi [1, 2].",
+    "Reja bajarilishi bo'yicha muntazam hisobot tayyorlanadi, unda baxtsiz hodisalar soni, kasbiy kasalliklar, o'tkazilgan tadbirlar va aniqlangan kamchiliklar tahlil qilinadi. Hisobot rahbariyatga taqdim etiladi va keyingi reja shu asosda tuziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mas'ul shaxslar va komissiyalar",
+   "content": [
+    "Korxonada mehnat muhofazasi bo'yicha mas'ul shaxs buyruq bilan tayinlanadi, tekshiruvlar va bilimlarni sinash uchun komissiyalar tuziladi. Komissiya tarkibiga rahbar, mutaxassislar va xodimlar vakillari kiritiladi, ularning ishi hujjatlashtiriladi [1, 2].",
+    "Bu tizim mehnat muhofazasi masalalarini hal qilishda xodimlarning ishtirokini kengaytiradi va mas'uliyatni taqsimlaydi. Komissiya qarorlari bajarilishi nazorat qilinadi va kerak bo'lsa takroriy tekshiruv o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Uslubiy materiallar tayyorlash",
+   "content": [
+    "Uslubiy ish xodimlarga mo'ljallangan qo'llanmalar, eslatmalar, yo'riqnomalar va o'quv materiallarini tayyorlashni o'z ichiga oladi. Materiallar amaldagi me'yoriy talablarga mos bo'lishi, sodda va tushunarli tilda yozilishi hamda xodimning kasbiga moslashtirilishi kerak [1].",
+    "Uslubiy materiallar mehnat muhofazasi kabinetida saqlanadi va xodimlar uchun ochiq bo'ladi. Ularning dolzarbligi muntazam tekshiriladi va o'zgarishlar kiritiladi, shunda o'qitish samaradorligi saqlanib qoladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tashkiliy-uslubiy ishlarga mehnat muhofazasi kabinetini yuritish, yo'riqnoma va ta'lim o'tkazish, bilimlarni tekshirish, ish joylarini attestatsiya qilish, yo'riqnomalarni ishlab chiqish, plakat va belgilar tayyorlash, nazorat va hujjatlashtirish hamda tibbiy ko'riklarni tashkil etish kiradi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "Abdurahmonov Q.X., Irmatova A.B. Mehnat muhofazasi. O'quv qo'llanma. Toshkent: TDIU, 2015. xayrullokomilov.uz/kutubxona, material ID 1284.",
+  "Mehnat muhofazasining umumiy talablari (yo'riqnoma). xayrullokomilov.uz/kutubxona, material ID 1280."
+ ]
+}

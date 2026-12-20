@@ -1,0 +1,3 @@
+from mk import add
+add(77,"Xalqaro va davlatlararo talablar bilan uyg'unlik",["Mikroiqlim bo'yicha milliy sanitariya normalari ishlab chiqarish xonalari uchun mo'ljallangan bo'lib, ular tarkibi va tuzilishi jihatidan qo'shni davlatlarning shunday hujjatlariga yaqin. Shu sababli adabiyotda va asboblar hujjatlarida keltiriladigan usullar milliy normalarga moslab qo'llanishi mumkin [1, 4].",
+"Uyg'unlik laboratoriya uchun qulaylik yaratadi, biroq chegara qiymatlar va davrlar bo'yicha amaldagi milliy hujjat ustuvor bo'ladi. Qiymatlar nomuvofiq bo'lsa, milliy norma asosida baho beriladi va uslubiy qo'llanmalardagi ma'lumot izoh sifatida ishlatiladi [1, 4]."])

@@ -1,0 +1,110 @@
+{
+ "number": 76,
+ "title": "76. Ishlab chiqarish mikroiqlimi nima bilan tavsiflanadi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ishlab chiqarish mikroiqlimi yopiq ishlab chiqarish xonalarining ish zonasidagi meteorologik sharoitlar majmuasidir. U xodimning issiqlik holatiga, ish qobiliyatiga va sog'lig'iga bevosita ta'sir qiladi, shu sababli mehnat gigiyenasida asosiy omillardan biri hisoblanadi [1, 2].",
+    "Ushbu mavzuda mikroiqlimni tavsiflovchi ko'rsatkichlar, ish toifalari, yil davrlari, optimal va ruxsat etilgan qiymatlar, issiqlik nurlanishi, o'lchash tartibi va noqulay mikroiqlim oqibatlari hamda laboratoriyadagi nazorat ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim ko'rsatkichlari",
+   "content": [
+    "Yopiq ishlab chiqarish xonalaridagi meteorologik sharoitlarni, ya'ni mikroiqlimni to'rtta ko'rsatkich tavsiflaydi: havo harorati, havoning nisbiy namligi, havo harakati tezligi va issiqlik nurlanishi intensivligi [1].",
+    "Bu ko'rsatkichlar birgalikda inson tanasining issiqlik almashinuviga ta'sir qiladi. Ularning har biri alohida emas, majmua sifatida baholanadi, chunki bir omilning o'zgarishi boshqasining ta'sirini kuchaytirishi yoki kamaytirishi mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ish toifalari",
+   "content": [
+    "Me'yorlar bajariladigan ish og'irligiga qarab belgilanadi: yengil Ia va Ib, o'rtacha og'irlikdagi IIa va IIb hamda og'ir III toifa. Og'irroq ish ko'proq issiqlik ishlab chiqaradi, shu sababli uning uchun havo harorati past bo'lishi talab qilinadi [1].",
+    "Masalan, sovuq davrda Ia toifa ish uchun optimal harorat 22–24 °C, III toifa uchun esa 16–18 °C. Bu farq ish davomida tanada hosil bo'ladigan issiqlik miqdori bilan bog'liq [1]."
+   ]
+  },
+  {
+   "heading": "Yil davrlari",
+   "content": [
+    "Mikroiqlim me'yorlari yilning sovuq va iliq davri uchun alohida o'rnatiladi, chunki kiyim va tashqi harorat o'zgarishi odamning issiqlik sezgisiga ta'sir qiladi. Iliq davrda ruxsat etilgan harorat yuqoriroq, havo harakati tezligi esa kattaroq bo'lishi mumkin [1].",
+    "Iliq davrda Ia toifa uchun optimal harorat 25–27 °C, havo tezligi 0,1 m/s; sovuq davrda esa nisbiy namlik 40–60 %, havo tezligi 0,1 m/s. Katta tezlik yuqori havo haroratiga, kichik tezlik past haroratga mos keladi [1]."
+   ]
+  },
+  {
+   "heading": "Optimal va ruxsat etilgan qiymatlar",
+   "content": [
+    "Optimal mikroiqlim butun ish zonasi uchun, doimiy va doimiy bo'lmagan ish joylari ajratilmagan holda qo'llanadi. Ruxsat etilgan qiymatlar doimiy va doimiy bo'lmagan ish joylarida qo'llanadi va texnologik, texnik yoki iqtisodiy sabablar optimalni ta'minlashga imkon bermagan hollarda o'rnatiladi [1].",
+    "Ruxsat etilgan qiymatlar yuqori va quyi chegaralar bilan beriladi. Masalan, sovuq davrda Ia toifa uchun doimiy ish joylarida harorat 21–25 °C, nisbiy namlik 75 % dan oshmaydi. Bu chegaralar organizmning moslashish imkoniyatiga asoslangan [1]."
+   ]
+  },
+  {
+   "heading": "Nisbiy namlik",
+   "content": [
+    "Havoning nisbiy namligi sovuq davrda optimal holda 40–60 %, ruxsat etilgan holda 75 % dan oshmasligi kerak. Iliq davrda yuqori haroratda namlik chegaralanadi: masalan, 32 °C da 30 %, 31 °C da 35 %, 30 °C da 40 %, 29 °C da 45 % gacha [1].",
+    "Yuqori namlik issiqlik berishni qiyinlashtiradi, past namlik esa shilliq pardalarning qurishiga olib keladi. Shu sababli namlik haroratga bog'liq tarzda me'yorlanadi va ikkalasi birga baholanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Havo harakati tezligi",
+   "content": [
+    "Havo harakati tezligining optimal qiymati sovuq davrda 0,1–0,3 m/s, iliq davrda 0,1–0,4 m/s, ruxsat etilgan qiymati esa sovuq davrda 0,1 dan 0,5 m/s gacha, iliq davrda 0,3 dan 0,7 m/s gacha. Tezlik og'ir ishda kattaroq bo'ladi [1].",
+    "Havo harakati tanadan issiqlikni ketkazadi, shu sababli sovuq davrda tezlik cheklanadi, iliq davrda esa salqinlik uchun biroz yuqori ruxsat etiladi. Past tezliklar katatermometr bilan o'lchanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Issiqlik nurlanishi",
+   "content": [
+    "Qizigan sirtlar, yoritgichlar va quyosh nurlaridan xodimlarga tushadigan issiqlik nurlanishi intensivligi tana yuzasining 50 % va undan ko'pi nurlanganda 35 Vt/m2, 25–50 % bo'lganda 70 Vt/m2, 25 % gacha bo'lganda 100 Vt/m2 dan oshmasligi kerak [1].",
+    "Ochiq manbalardan (qizigan metall, shisha, ochiq alanga) nurlanish tana yuzasining 25 % gacha qismiga 140 Vt/m2 gacha ruxsat etiladi va shaxsiy himoya vositalari, shu jumladan yuz va ko'z himoyasi majburiy. Ochiq sirt harorati 45 °C dan oshmasligi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Sirt harorati va farqlar",
+   "content": [
+    "Optimal mikroiqlim ta'minlanganda to'siq konstruksiyalar va ekranlar hamda uskunalarning tashqi sirt harorati havo haroratining optimal qiymatidan 2 °C dan ko'p farq qilmasligi kerak. Sirt harorati bundan farq qilsa, ish joyi undan kamida 1 m uzoqda bo'lishi lozim [1].",
+    "Ruxsat etilgan sharoitda balandlik bo'yicha harorat farqi 3 °C gacha, gorizontal bo'yicha va smena davomida o'zgarish yengil ishda 4 °C, o'rtacha ishda 5 °C, og'ir ishda 6 °C gacha ruxsat etiladi [1]."
+   ]
+  },
+  {
+   "heading": "O'lchash tartibi",
+   "content": [
+    "Mikroiqlim o'lchovlari sovuq va iliq davrda smenaning boshida, o'rtasida va oxirida bir kun davomida o'tkaziladi. Harorat, namlik va havo tezligi o'tirib bajariladigan ishda polidan 1,0 m, tik turib bajariladiganda 1,5 m balandlikda o'lchanadi [1].",
+    "Katta xonalarda o'lchov nuqtalari soni maydonga bog'liq: 100 m2 gacha 4 ta, 101–400 m2 uchun 8 ta, 400 m2 dan ortiq bo'lsa nuqtalar orasi 10 m dan oshmasligi kerak. Vertikal farq 0,1; 1,0 va 1,7 m balandliklarda baholanadi [1]."
+   ]
+  },
+  {
+   "heading": "O'lchash asboblari",
+   "content": [
+    "Harorat va nisbiy namlik psixrometrik tamoyilga asoslangan asboblar, masalan aspiratsion psixrometr bilan o'lchanadi. Lokal issiqlik manbai bo'lmasa, kunlik va haftalik termograf va gigrograflar ham ishlatilishi mumkin, ularni psixrometr bilan solishtirish sharti bilan [1, 3].",
+    "Havo tezligi anemometr (qanotli 1–10 m/s, kosachali 1–30 m/s) va katatermometr (1 m/s dan kam) bilan, issiqlik nurlanishi aktinometr bilan o'lchanadi. Barcha asboblar kalibrovkadan o'tgan bo'lishi kerak [3]."
+   ]
+  },
+  {
+   "heading": "Noqulay mikroiqlim oqibatlari",
+   "content": [
+    "Yuqori harorat va namlik organizmning qizib ketishiga, terlashga, suv va tuz yo'qotishga, ish qobiliyati pasayishiga va issiqlik urishiga olib kelishi mumkin. Past harorat esa sovuqotish va shamollash kasalliklari xavfini oshiradi [1, 4].",
+    "Noqulay mikroiqlim baxtsiz hodisalar ehtimolini va kasallanishni oshiradi. Ish va dam olish rejimi, shaxsiy himoya vositalari va mahalliy konditsionerlash bu xavfni kamaytiradi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Himoya choralari",
+   "content": [
+    "Mikroiqlim talablarini ta'minlab bo'lmaydigan hollarda mahalliy konditsionerlash, havo dushi, dam olish va isinish xonalari, maxsus kiyim, ish va dam olish vaqtini tartibga solish kabi tadbirlar nazarda tutiladi. Sovuq davrda derazalardan sovishdan, iliq davrda to'g'ridan-to'g'ri quyoshdan himoya qilinadi [1].",
+    "Ventilyatsiya va isitish tizimlari muntazam nazorat qilinadi, xonaning havo almashinuvi yetarli bo'lishi ta'minlanadi. Laboratoriya sharoitida mikroiqlim analitik jihozlar ish aniqligiga ham ta'sir qiladi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ishlab chiqarish mikroiqlimi havo harorati, nisbiy namlik, havo harakati tezligi va issiqlik nurlanishi intensivligi bilan tavsiflanadi. Qiymatlar ish toifasi va yil davriga bog'liq, o'lchovlar smena davomida bir necha marta, standart balandliklarda va maxsus asboblar bilan bajariladi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitar-gigiyenik normativlari. xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+  "SanPiN 0203-06. Ishlab chiqarish xonalari mikroiqlimining sanitariya-gigiyena normalari. xayrullokomilov.uz/kutubxona, material ID 792, 2006.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308 (bob: ishlab chiqarishda yoritilganlik).",
+  "QMQ 2.04.05-97. Isitish, ventilyatsiya va konditsiyalash. xayrullokomilov.uz/kutubxona, material ID 1140."
+ ]
+}

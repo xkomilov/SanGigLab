@@ -1,0 +1,119 @@
+{
+ "number": 79,
+ "title": "79. «Verifikatsiya», «validatsiya» tushunchasi nimani anglatadi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya sifat tizimida verifikatsiya va validatsiya sinov usullarining ishonchliligini ta'minlovchi asosiy tushunchalardir. Ular yaqin ma'noga ega, biroq bir xil emas: verifikatsiya talablarga muvofiqlikni tasdiqlaydi, validatsiya esa usul maqsadli foydalanishga yaroqliligini isbotlaydi [1, 2].",
+    "Ushbu mavzuda verifikatsiya va validatsiyaning ta'rifi, ular o'rtasidagi farq, qachon qo'llanishi, nimalar baholanishi, usul tavsiflari, yozuvlarni saqlash, noaniqlik va laboratoriya amaliyotidagi misollar ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Verifikatsiya tushunchasi",
+   "content": [
+    "Verifikatsiya bu muayyan ob'ekt belgilangan talablarga javob berishining ob'ektiv dalillarini taqdim etishdir. Ob'ekt jarayon, o'lchash usuli, material, modda yoki o'lchash tizimi bo'lishi mumkin [1].",
+    "Masalan, o'lchash tizimining ishlash xususiyatlari talablarga mos ekani yoki maqsadli o'lchash noaniqligiga erishish mumkinligini tasdiqlash verifikatsiya hisoblanadi. Qonuniy metrologiyada u tekshirish va tamg'alash yoki tekshiruv guvohnomasi berishga ham taalluqli [1]."
+   ]
+  },
+  {
+   "heading": "Validatsiya tushunchasi",
+   "content": [
+    "Validatsiya shunday verifikatsiyaki, unda belgilangan talablar kutilayotgan foydalanishga bog'liq bo'ladi. Boshqacha aytganda, usul faqat talablarga mos kelishi emas, balki aynan mo'ljallangan maqsad uchun yaroqli ekani isbotlanadi [1].",
+    "Masalan, suvda azotning massa konsentratsiyasini o'lchash uchun odatda ishlatiladigan usul inson qon zardobida azotni o'lchash uchun ham validatsiyadan o'tkazilishi mumkin. Maqsad o'zgarsa, validatsiya qaytadan bajariladi [1]."
+   ]
+  },
+  {
+   "heading": "Farqi",
+   "content": [
+    "Har bir verifikatsiya validatsiya emas: verifikatsiya mavjud talablarga muvofiqlikni tekshiradi, validatsiya esa talablarning mo'ljallangan foydalanishga mosligini ham qamrab oladi. Verifikatsiya tor, validatsiya esa kengroq tushuncha [1].",
+    "Amaliyotda standart usulni laboratoriya birinchi marta joriy qilganda verifikatsiya o'tkaziladi, nostandart yoki o'zgartirilgan usulni qo'llashda validatsiya zarur. Bu ikki jarayon kalibrovkadan ham farq qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Usulni verifikatsiya qilish",
+   "content": [
+    "Usul ishga joriy etilishidan oldin laboratoriya uni to'g'ri qo'llay olishini va talab etilgan natijalarga erisha olishini tasdiqlashi kerak. Verifikatsiya yozuvlari saqlanadi, usulga tashkilot-ishlab chiquvchi o'zgartirish kiritsa, verifikatsiya zarur hajmda qayta o'tkaziladi [1].",
+    "Verifikatsiya odatda to'g'rilik, takrorlanuvchanlik va aniqlash chegarasini laboratoriya sharoitida tekshirishni o'z ichiga oladi. Buning uchun standart namunalar, nazorat namunalari yoki ma'lum konsentratsiyali eritmalar ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Usulni validatsiya qilish",
+   "content": [
+    "Laboratoriya nostandart usullarni, o'zi ishlab chiqqan usullarni va standart usullarni qo'llanish sohasidan tashqarida yoki o'zgartirilgan holda ishlatganda validatsiya o'tkazishi shart. Validatsiya mo'ljallangan qo'llanishga mos darajada to'liq bo'lishi kerak [1].",
+    "Validatsiya namuna olish, ob'ektlar bilan muomala qilish va tashishni ham qamrab olishi mumkin. Validatsiyalangan usulga o'zgartirish kiritilganda ularning ta'siri baholanadi, ta'sir aniqlansa, yangi validatsiya bajariladi [1]."
+   ]
+  },
+  {
+   "heading": "Validatsiya usullari",
+   "content": [
+    "Validatsiya quyidagi usullardan biri yoki kombinatsiyasi bilan bajariladi: etalon yoki standart namunalar yordamida kalibrovka, siljish va aniqlikni baholash; natijaga ta'sir qiluvchi omillarni tizimli baholash; boshqaruvchi parametrlar o'zgarganda usulning barqarorligini tekshirish [1].",
+    "Shuningdek boshqa validatsiyalangan usullar natijalari bilan taqqoslash, laboratoriyalararo solishtirish hamda usulning nazariy asoslari va tajribasi asosida o'lchash noaniqligini baholash qo'llanadi. Odatda bir necha usul birga ishlatiladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Baholanadigan xususiyatlar",
+   "content": [
+    "Validatsiyalangan usul xususiyatlari mo'ljallangan foydalanish uchun baholanadi: o'lchash diapazoni, aniqlik (to'g'rilik va aniqlik), o'lchash noaniqligi, aniqlash chegarasi, miqdoriy aniqlash chegarasi, tanlovchanlik, chiziqlilik, takrorlanuvchanlik yoki qayta ishlab chiqarilishi hamda tashqi ta'sirlarga va namuna matritsasiga chidamlilik [1].",
+    "Bu xususiyatlar mijoz ehtiyojlariga va belgilangan talablarga mos kelishi kerak. Masalan, ichimlik suvidagi metallarni aniqlashda usulning aniqlash chegarasi ruxsat etilgan konsentratsiyaning 0,3 qismidan oshmasligi talab qilinadi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Aniqlik va statistik tamoyillar",
+   "content": [
+    "Usul aniqligi to'g'rilik va aniqlik bilan tavsiflanadi. Takrorlanuvchanlik bir sharoitda, qayta ishlab chiqarilish esa turli sharoitlarda olingan natijalar yaqinligini bildiradi. Bu tushunchalar statistik hisob orqali baholanadi [6, 7].",
+    "Standart og'ish, variatsiya koeffitsienti va ishonch oralig'i usul barqarorligini ko'rsatadi. Parallel o'lchovlar sonining yetarli bo'lishi, tashlab yuboriladigan natijalarni statistik mezon bilan aniqlash kabi masalalar ham validatsiya doirasida ko'riladi [6, 7]."
+   ]
+  },
+  {
+   "heading": "Yozuvlar va hujjatlar",
+   "content": [
+    "Laboratoriya validatsiya bo'yicha yozuvlarni saqlaydi: qo'llangan validatsiya jarayoni, talablar ro'yxati, usul xususiyatlarining aniqlanishi, olingan natijalar va usul yaroqliligi haqidagi xulosa (mo'ljallangan foydalanishga muvofiqligi tavsifi bilan) [1].",
+    "Verifikatsiya yozuvlari ham saqlanadi. Bu yozuvlar tashqi baholash, akkreditatsiya va nizoli holatlarda laboratoriya kompetentligini tasdiqlash uchun asosiy dalil bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Usulni tanlash va tahrirni nazorat qilish",
+   "content": [
+    "Laboratoriya usulning so'nggi amaldagi tahririni qo'llashi, usullar va tegishli hujjatlar dolzarb va xodimlar uchun oson topiladigan bo'lishi kerak. Usulni mijoz belgilamasa, laboratoriya mos usulni o'zi tanlaydi va mijozni xabardor qiladi [1].",
+    "Usuldan chetlanish faqat hujjatlashtirilgan, texnik jihatdan asoslangan, tasdiqlangan va mijoz qabul qilgan holda mumkin. Bu qoida sinov natijalarining izchilligini ta'minlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya amaliyotida",
+   "content": [
+    "Sanitariya laboratoriyasida yangi fotometr yoki titrlash usuli joriy etilganda standart eritma yordamida to'g'rilik tekshiriladi, parallel o'lchovlar bilan takrorlanuvchanlik baholanadi va aniqlash chegarasi hisoblanadi. Natijalar jurnalga yoziladi [1, 3].",
+    "Jihoz almashtirilsa, usul o'zgartirilsa yoki yangi turdagi namuna keltirilsa, verifikatsiya yoki validatsiya takrorlanadi. Bu amaliyot kompetentlik talablarining ajralmas qismi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kalibrovka bilan farqi",
+   "content": [
+    "Verifikatsiyani kalibrovka bilan aralashtirmaslik kerak. Kalibrovka asbob ko'rsatishi va etalon qiymat orasidagi bog'liqlikni o'rnatadi, verifikatsiya esa ob'ekt talabga mos kelishini tasdiqlaydi. Har bir tekshirish validatsiya ham emas, shu sababli har bir tushunchaning o'z o'rni bor [1, 2].",
+    "Laboratoriyada asbob kalibrovkadan o'tgan bo'lishi usulni verifikatsiya qilishning shartlaridan biri. Kalibrovka grafigi aniqligi, nazorat namunalari natijasi va asbob sozlanganligi birgalikda usul ishonchliligini ta'minlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Noaniqlik va qaror qoidalari",
+   "content": [
+    "Verifikatsiyada imkon bo'lsa, o'lchash noaniqligi hisobga olinadi. Natijani talab bilan solishtirishda noaniqlikni inobatga oladigan qaror qoidasi qo'llanadi: natija chegaraga yaqin bo'lsa, muvofiqlik haqidagi xulosa noaniqlik hisobiga qarab chiqariladi [1].",
+    "Bu yondashuv ayniqsa ichimlik suvidagi ruxsat etilgan konsentratsiyalar chegarasi yaqinida muhim. Laboratoriya qaror qoidasini oldindan aniqlab, mijoz bilan kelishadi va hisobotda aks ettiradi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Verifikatsiya obyekt belgilangan talablarga javob berishining ob'ektiv dalilini taqdim etadi, validatsiya esa talablar mo'ljallangan foydalanishga bog'liq bo'lgan verifikatsiyadir. Standart usullar joriy qilishda verifikatsiya, nostandart yoki o'zgartirilgan usullar uchun validatsiya o'tkaziladi, yozuvlar saqlanadi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Ukazatel' mezhgosudarstvennykh standartov, deystvuyushchikh na territorii Uzbekistana po sostoyaniyu na 01.02.2021, ch. 5 (GOST ISO 5725-1...6). xayrullokomilov.uz/kutubxona, material ID 1024, 2021.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

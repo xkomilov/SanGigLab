@@ -1,0 +1,5 @@
+from mk import add
+add(79,"Kalibrovka bilan farqi",["Verifikatsiyani kalibrovka bilan aralashtirmaslik kerak. Kalibrovka asbob ko'rsatishi va etalon qiymat orasidagi bog'liqlikni o'rnatadi, verifikatsiya esa ob'ekt talabga mos kelishini tasdiqlaydi. Har bir tekshirish validatsiya ham emas, shu sababli har bir tushunchaning o'z o'rni bor [1, 2].",
+"Laboratoriyada asbob kalibrovkadan o'tgan bo'lishi usulni verifikatsiya qilishning shartlaridan biri. Kalibrovka grafigi aniqligi, nazorat namunalari natijasi va asbob sozlanganligi birgalikda usul ishonchliligini ta'minlaydi [1, 3]."])
+add(79,"Noaniqlik va qaror qoidalari",["Verifikatsiyada imkon bo'lsa, o'lchash noaniqligi hisobga olinadi. Natijani talab bilan solishtirishda noaniqlikni inobatga oladigan qaror qoidasi qo'llanadi: natija chegaraga yaqin bo'lsa, muvofiqlik haqidagi xulosa noaniqlik hisobiga qarab chiqariladi [1].",
+"Bu yondashuv ayniqsa ichimlik suvidagi ruxsat etilgan konsentratsiyalar chegarasi yaqinida muhim. Laboratoriya qaror qoidasini oldindan aniqlab, mijoz bilan kelishadi va hisobotda aks ettiradi [1, 5]."])

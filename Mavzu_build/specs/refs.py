@@ -107,3 +107,8 @@ R.update({'18164':"GOST 18164-72. Voda pit'yevaya. Metod opredeleniya sukhogo os
 '4389':"GOST 4389-72. Voda pit'yevaya. Metody opredeleniya soderzhaniya sul'fatov. xayrullokomilov.uz/kutubxona, material ID 948, 1972."})
 R.update({'1284':"Abdurahmonov Q.X., Irmatova A.B. Mehnat muhofazasi. O'quv qo'llanma. Toshkent: TDIU, 2015. xayrullokomilov.uz/kutubxona, material ID 1284.",
 '1280':"Mehnat muhofazasining umumiy talablari (yo'riqnoma). xayrullokomilov.uz/kutubxona, material ID 1280."})
+R.update({'1308m':"Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308 (bob: ishlab chiqarishda yoritilganlik).",
+'1140':"QMQ 2.04.05-97. Isitish, ventilyatsiya va konditsiyalash. xayrullokomilov.uz/kutubxona, material ID 1140.",
+'1050':"GOST R 54562-2011. Izvest' khlornaya. Tekhnicheskie usloviya. xayrullokomilov.uz/kutubxona, material ID 1050.",
+'1884d':"Demerkurizatsiya pomeshcheniy. xayrullokomilov.uz/kutubxona, material ID 1884.",
+'s0203':"SanPiN 0203-06. Ishlab chiqarish xonalari mikroiqlimining sanitariya-gigiyena normalari. xayrullokomilov.uz/kutubxona, material ID 792, 2006."})
