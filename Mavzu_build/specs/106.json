@@ -1,0 +1,101 @@
+{
+ "number": 106,
+ "title": "106. Atmosfera havosida qancha kislorod bo'lishi kerak?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Atmosfera havosi organizmning nafas olishi uchun zarur kislorod manbaidir. Havodagi kislorod miqdori yer yuzasi bo'ylab deyarli bir xil saqlanadi va gigienik jihatdan havo sifatining asosiy ko'rsatkichlaridan biri hisoblanadi; uning kamayishi organizm uchun xavfli oqibatlarga olib keladi [1, 2].",
+    "Ushbu mavzuda atmosfera havosining tarkibi, undagi kislorodning me'yoriy miqdori, kislorod yetishmasligining organizmga ta'siri, yopiq xonalarda havo tarkibining o'zgarishi, kislorod miqdorini nazorat qilish va ventilyatsiyaning roli ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Atmosfera havosining tarkibi",
+   "content": [
+    "Toza quruq atmosfera havosi hajm bo'yicha taxminan 78 % azot, 20,9 % (taxminan 21 %) kislorod, 0,9 % argon va 0,03–0,04 % karbonat angidriddan iborat. Qolgan qismi inert gazlar, ozon va boshqa komponentlarga to'g'ri keladi, suv bug'i miqdori esa o'zgaruvchan [2].",
+    "Kislorod miqdori balandlik bo'yicha foizda deyarli o'zgarmaydi, lekin atmosfera bosimi pasayishi bilan uning qisman bosimi kamayadi. Shuning uchun tog'li hududlarda kislorod yetishmasligi belgilari paydo bo'lishi mumkin [2]."
+   ]
+  },
+  {
+   "heading": "Gigienik me'yor",
+   "content": [
+    "Atmosfera havosida kislorod miqdori taxminan 20,9 % bo'lishi tabiiy va normal hisoblanadi; uning bu darajadan sezilarli pasayishi ifloslanish yoki havo almashinuvining buzilishidan dalolat beradi. Ochiq atmosferada kislorod miqdorining bunday kamayishi kuzatilmaydi [2].",
+    "Yopiq xonalarda kislorod miqdori 20 % dan biroz past bo'lishi odatda ahamiyatsiz, biroq kislorod yetishmasligi va karbonat angidrid ko'payishi hamroh bo'ladi. Shuning uchun xonalarda havo almashinuvi doimiy ta'minlanishi talab etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kislorodning organizm uchun ahamiyati",
+   "content": [
+    "Kislorod hujayra nafasi va energiya hosil bo'lishi uchun zarur. Nafas olish orqali o'pkaga kirgan kislorod gemoglobin bilan birikib, to'qimalarga yetkaziladi; to'qimalar kislorod bilan yetarli ta'minlanmasa, ularning faoliyati buziladi [2].",
+    "Miya to'qimasi kislorod yetishmasligiga eng sezgir, shu sababli gipoksiya dastlab bosh aylanishi, bosh og'rig'i, e'tiborning pasayishi va charchoq bilan namoyon bo'ladi. Og'ir holatlarda hushdan ketish va hayot uchun xavf yuzaga keladi [2]."
+   ]
+  },
+  {
+   "heading": "Kislorod yetishmasligining sabablari",
+   "content": [
+    "Kislorod yetishmasligi yopiq va yetarli ventilyatsiya qilinmagan xonalarda odamlar ko'p bo'lganda, yonish jarayonlari (pechlar, gaz asboblari) ishlaganda, shuningdek tor idish va quduqlarda zanglash va chirish jarayonlari tufayli kuzatiladi [1, 2].",
+    "Atmosfera havosida kislorod ko'pincha past bo'lmaydi, lekin ifloslanish sezilarli bo'lsa, boshqa gazlar va changlar nafas olishga to'sqinlik qiladi. Shu sababli havo sifati faqat kislorod bilan emas, balki zararli moddalar bilan ham baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yopiq xonalarda havo tarkibining o'zgarishi",
+   "content": [
+    "Odam nafas olganda kislorod sarflanadi, karbonat angidrid ajraladi; shu sababli yopiq xonada kislorod kamayib, karbonat angidrid ortadi. Karbonat angidrid miqdori xona havosi toza yoki iflos ekanini ko'rsatuvchi gigienik indikator sifatida qo'llanadi [2].",
+    "Havo almashinuvini ta'minlash uchun yashash xonasi uchun kirish havosi 80 m3/soat, chiqish havosi 80–100 m3/soat hajmida bo'lishi talab qilinadi. Shamollatish kislorod va karbonat angidrid muvozanatini saqlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Kislorod miqdorini o'lchash",
+   "content": [
+    "Havoda kislorod miqdori gaz analizatorlari, elektrokimyoviy datchiklar va kimyoviy yutish usullari yordamida aniqlanadi. Gaz analizatorlari havodagi zararli moddalar va gazlar miqdorini uzluksiz o'lchash uchun sinov laboratoriyalarida ishlatiladi [3].",
+    "Namuna olish nuqtalari nafas olish balandligida tanlanadi, o'lchashlar bir necha marta takrorlanadi. Natijalar kislorodning tabiiy miqdori bilan solishtirilib, havo almashinuvi yetarli yoki yetarli emasligi baholanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Balandlik va kislorod bosimi",
+   "content": [
+    "Dengiz sathidan ko'tarilgan sari atmosfera bosimi va kislorodning qisman bosimi kamayadi, garchi foiz tarkibi o'zgarmasa ham. Natijada tog'li hududlarda organizm kislorod bilan yetarli ta'minlanmasligi mumkin va moslashish talab qilinadi [2].",
+    "Moslashish nafas olish va qon aylanishi tezlashishi, eritrotsitlar sonining ortishi bilan ro'y beradi. Moslashish yetarli bo'lmasa, tog' kasalligi rivojlanadi, bu bosh og'rig'i, ko'ngil aynishi va uyqusizlik bilan namoyon bo'ladi [2]."
+   ]
+  },
+  {
+   "heading": "Kislorod va atmosfera ifloslanishi",
+   "content": [
+    "Atmosfera ifloslanishi havodagi kislorod foizini sezilarli o'zgartirmaydi, lekin fotokimyoviy reaksiyalar va yonish jarayonlari natijasida ozon, azot oksidlari va boshqa zaharli moddalar hosil bo'ladi. Ular nafas yo'llariga ta'sir qilib, kislorod almashinuvini yomonlashtiradi [1, 2].",
+    "Uglerod oksidi gemoglobin bilan kislorodga qaraganda mustahkam birikadi va karboksigemoglobin hosil qiladi, shu sababli kislorod miqdori normal bo'lsa ham organizm kislorod yetishmasligidan aziyat chekishi mumkin. Atmosfera havosi uchun uglerod oksidi bo'yicha ruxsat etilgan norma belgilangan [2]."
+   ]
+  },
+  {
+   "heading": "Ventilyatsiya va amaliy choralar",
+   "content": [
+    "Havodagi kislorod miqdorini normal saqlash uchun binolarda tabiiy shamollatish (deraza, fortochka), ta'minot-chiqarish ventilyatsiyasi va havo sifatini nazorat qilish qo'llanadi. Gaz asboblari va pechlar o'rnatilgan xonalarda yonish mahsulotlari tashqariga chiqarilishi shart [1].",
+    "Zinapoya, quduq, tank kabi yopiq hajmlarda ishlashdan oldin kislorod miqdori tekshiriladi va ventilyatsiya qilinadi. Bunday joylarga tekshiruvsiz kirish kislorod yetishmasligi tufayli og'ir baxtsiz hodisalarga olib kelishi mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Karbonat angidrid va havo tozaligi ko'rsatkichi",
+   "content": [
+    "Yopiq xonalarda havoning tozaligi karbonat angidrid miqdori bilan baholanadi, chunki uning ko'payishi odamlar nafasi va ventilyatsiya yetishmasligini bildiradi. Karbonat angidrid kam miqdorda zaharli emas, lekin boshqa metabolitlar va chang ko'payishining belgisi hisoblanadi [1, 2].",
+    "Xonada odamlar ko'p, havo almashinuvi esa kam bo'lsa, kislorod pasayadi, karbonat angidrid, namlik va harorat ko'tariladi. Natijada ish qobiliyati pasayadi, bosh og'rig'i va uyquchanlik paydo bo'ladi, shu sababli sinfxona va yig'ilish zallarida muntazam shamollatish zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tashqi havo va ish joylari",
+   "content": [
+    "Ish joylarida kislorod yetishmasligi texnologik jarayonlar (payvandlash, yonish, fermentatsiya) va inert gazlar (azot, argon) to'planishi natijasida paydo bo'lishi mumkin. Bunday joylarda havo tarkibini nazorat qiluvchi gaz analizatorlari ishlatiladi [1, 3].",
+    "Laboratoriyalarda suyuq azot yoki inert gazlar bilan ishlaganda xona havosi kislorod miqdori bo'yicha kuzatiladi, shamollatish kuchaytiriladi. Xodimlar bu xavf haqida ogohlantiriladi va yopiq hajmlarda yolg'iz ishlamaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Atmosfera havosida kislorod taxminan 20,9 % (21 %) bo'ladi, azot esa 78 % atrofida. Bu miqdor tabiiy me'yor hisoblanadi; yopiq xonalarda kislorod kamayishining oldini olish uchun yetarli havo almashinuvi (yashash xonasida 80 m3/soat kirish) ta'minlanadi, kislorod miqdori gaz analizatorlari bilan nazorat qilinadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0331-16. O'zbekiston iqlim sharoitlarida turar-joy uylarini loyihalash, jihozlash va saqlash sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 732, 2016.",
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886, 2022."
+ ]
+}

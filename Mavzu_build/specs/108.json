@@ -1,0 +1,109 @@
+{
+ "number": 108,
+ "title": "108. Ichimlik suvida Zn, Cd, Pb, Cu ni qanday asbob yordamida aniqlanadi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ichimlik suvidagi rux, kadmiy, qo'rg'oshin va mis og'ir metallar guruhiga kiradi va ularning miqdori qat'iy normalanadi. Bu to'rt elementni birgalikda aniqlash uchun inversion voltamperometrik usul qo'llanadi, bunda polyarograf yoki voltamperometrik analizator (PU-1, AVS-1.1 turidagi asboblar) ishlatiladi [1, 2].",
+    "Ushbu mavzuda og'ir metallarning gigienik ahamiyati, ularning ichimlik suvidagi ruxsat etilgan miqdorlari, inversion voltamperometriyaning mohiyati, asbob tuzilishi, namuna tayyorlash, tahlil tartibi, hisoblash va xalaqitlarning oldini olish ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Og'ir metallarning gigienik ahamiyati",
+   "content": [
+    "Qo'rg'oshin va kadmiy kuchli zaharli metallar bo'lib, asab tizimi, buyrak va suyaklarga zarar yetkazadi hamda to'planish xususiyatiga ega. Mis va rux esa tirik organizm uchun zarur mikroelementlar, biroq ortiqcha miqdorda suv ta'mini yomonlashtiradi va zaharlanish keltirib chiqaradi [1, 3].",
+    "Metallar suvga sanoat oqavalari, quvur va armaturalarning korroziyasi, tuproq eroziyasi orqali tushadi. Shu sababli ularning miqdori manbada ham, tarmoqda ham nazorat qilinadi; ayniqsa eski quvurli tizimlarda qo'rg'oshin va mis miqdori oshishi mumkin [1]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan miqdorlar",
+   "content": [
+    "O'zMSt 133:2024 ichimlik suvida kadmiy 0,001 mg/dm3, qo'rg'oshin 0,03 mg/dm3, mis 1,0 mg/dm3, rux 3,0 mg/dm3 dan oshmasligini o'rnatadi. Bu qiymatlar zararlilik ko'rsatkichlariga qarab, toksikologik va organoleptik chegaralar bo'yicha asoslangan [1].",
+    "Kadmiy uchun chegara eng past, ya'ni uni aniqlash usuli juda sezgir bo'lishi kerak. Inversion voltamperometriya bu talabga javob beradi, chunki u mikrogramm va hatto sub-mikrogramm konsentratsiyalarni aniqlashga imkon beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Inversion voltamperometriya mohiyati",
+   "content": [
+    "Inversion voltamperometriya (SVA) elektrokimyoviy usul bo'lib, ikki bosqichdan iborat: dastlab aniqlanadigan metallar ishchi elektrod sirtiga ma'lum potensialda elektrolizlanib, to'planadi, so'ng potensial teskari yo'nalishda o'zgartirilib, metallar elektroddan eritiladi va tok cho'qqilari qayd etiladi [3].",
+    "To'planish bosqichi metallarning konsentrlanishiga olib keladi, shu sababli usul yuqori sezgirlikka ega. Har bir metallning eritilish cho'qqisi o'ziga xos potensialda paydo bo'ladi (sifat tahlili), cho'qqi balandligi yoki yuzasi esa konsentratsiyaga mutanosib (miqdoriy tahlil) bo'ladi [3]."
+   ]
+  },
+  {
+   "heading": "Asbob tuzilishi",
+   "content": [
+    "Voltamperometrik asbob potensiostat, uch elektrodli elektrokimyoviy yacheyka (ishchi, yordamchi va taqqoslash elektrodlari), kuchlanish generatori va tokni o'lchash hamda yozish qismidan iborat. Ishchi elektrod sifatida simob tomchisi, simob plyonka yoki grafit (uglerod) elektrodlar ishlatiladi [3].",
+    "Hozirgi zamon analizatorlari kompyuter bilan ishlaydi, cho'qqilarni avtomatik aniqlaydi va natijani hisoblaydi. Sanitariya laboratoriyalarida qo'rg'oshin, kadmiy, mis va rux ni bir vaqtda polyarografik usulda aniqlash uchun PU-1 va AVS-1.1 jihozlari nazarda tutilgan [2]."
+   ]
+  },
+  {
+   "heading": "Tahlil bosqichlari",
+   "content": [
+    "Tahlil namunani tayyorlash (kislotalash, kerak bo'lsa mineralizatsiya), fon elektrolitni qo'shish, elektrolizlash orqali to'plash, tinch davr va anodli eritish skanerlashidan iborat. Har bir bosqich vaqti va potensiali usul bo'yicha o'rnatiladi [2, 3].",
+    "Kislorod tok cho'qqilariga xalaqit beradi, shu sababli eritma inert gaz (azot) bilan to'yintirib, kislorod chiqarib yuboriladi. Natijani hisoblashda standart qo'shimchalar usuli qo'llanadi: namunaga ma'lum miqdorda metall qo'shilib, cho'qqi o'sishi o'lchanadi [3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va saqlash",
+   "content": [
+    "Og'ir metallarni aniqlash uchun suv namunasi toza polietilen yoki shisha idishga olinadi va saqlash uchun kislota bilan konservatsiya qilinadi: 1 dm3 namunaga 5 sm3 nitrat kislotasi yoki xlorid kislotasi qo'shiladi. Bu metallarning idish devorlariga yopishib qolishini kamaytiradi [4].",
+    "Qo'rg'oshin va rux uchun polyarografik tahlilga olinadigan namuna hajmi 200 sm3 dan kam bo'lmasligi kerak. Idishlar kislota bilan yuviladi, chunki metallar izlari natijaga ta'sir qiladi [4]."
+   ]
+  },
+  {
+   "heading": "Namunani tayyorlash",
+   "content": [
+    "Suv namunasidagi organik moddalar va suspenziyalar metallarni bog'lab, voltamperometrik signalni pasaytiradi, shu sababli namuna kislota bilan mineralizatsiya qilinishi yoki UB nurlari bilan parchalanishi mumkin. Mineralizatsiyadan so'ng namuna fon elektrolitda eritiladi [3].",
+    "Ichimlik suvi odatda tiniq va organik modda kam bo'lgani uchun kislotalash yetarli bo'ladi. Namuna hajmi, fon elektrolit tarkibi va pH usulning aniq talabiga muvofiq tanlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash va hisoblash",
+   "content": [
+    "Aniqlanadigan metallarning standart eritmalari (qo'rg'oshin, kadmiy, mis, rux) tayyorlanib, kalibrlash yoki standart qo'shimchalar usuli bilan konsentratsiya topiladi. Natija suv hajmi va qo'shilgan modda miqdori bo'yicha mg/dm3 ga o'tkaziladi [2, 3].",
+    "Takroriy aniqlashlar orasidagi farq ruxsat etilgan chegarada bo'lishi lozim; GOST 18293 bo'yicha qo'rg'oshin va rux uchun takroriy aniqlashlar orasidagi ruxsat etilgan farq 25 nisbiy foizni tashkil etadi. Natijaning noaniqligi ham hisobga olinadi [4]."
+   ]
+  },
+  {
+   "heading": "Xalaqit beruvchi omillar",
+   "content": [
+    "Aniqlashga ba'zi metallar cho'qqilarining bir-biriga qo'shilishi, sirt faol moddalar, erigan kislorod va elektrod sirtining ifloslanishi xalaqit beradi. Misning ko'pligi kadmiy va qo'rg'oshin cho'qqilarini siljitishi mumkin [3].",
+    "Xalaqitlarni kamaytirish uchun elektrodni muntazam tozalash, fon elektrolitning tozaligi, eritmani deoksigenatsiya qilish, nazorat (bo'sh) tahlil va namuna tarkibiga mos fonni tanlash zarur. Reaktivlar yuqori tozalikda bo'lishi shart [2, 3]."
+   ]
+  },
+  {
+   "heading": "Boshqa aniqlash usullari",
+   "content": [
+    "Og'ir metallarni aniqlash uchun atom-absorbsion spektrometriya (ISO 8288, GOST 31870), fotometrik ranglash usullari va polyarografiya ham qo'llanadi. O'zMSt 133:2024 turli usullarni ko'rsatadi va laboratoriya o'z imkoniyatidan kelib chiqib tanlaydi [1].",
+    "Fotometrik usullar (masalan, dizofen bilan qo'rg'oshin, rux va kumushni aniqlash) ko'p vaqt va reaktivlar talab qiladi, inversion voltamperometriya esa bir namunada bir necha metallni tez aniqlaydi. Shu sababli sanitariya laboratoriyalarida u keng qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Natijalar ishonchliligini ta'minlash uchun nazorat namunalari, qayta tahlil va laboratoriyalararo taqqoslash o'tkaziladi. Asbob davriy qiyoslanadi, elektrodlar holati tekshiriladi va reaktivlar yaroqliligi kuzatiladi [3].",
+    "Tahlil vaqti me'yori sanitariya-gigiyena laboratoriyasida qo'rg'oshin, kadmiy, mis va rux ni bir vaqtda polyarografik aniqlash uchun vrach 65, laborant 40 daqiqa, jami 105 daqiqani tashkil etishi nazarda tutilgan [2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Simob elektrodlar ishlatilganda simob bug'lari xavfi bor, shu sababli polyarografiya xonalari pollari simob o'tkazmaydigan qilib quriladi va mahalliy ventilyatsiya o'rnatiladi. Nitrat va xlorid kislotalar bilan ishlaganda ko'zoynak va qo'lqop kiyiladi [2].",
+    "Simobli chiqindilar va ishlatilgan eritmalar maxsus idishlarda yig'iladi, to'kilgan simob demerkurizatsiya qilinadi. Bu talablar xodimlar salomatligi va muhit tozaligini ta'minlaydi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ichimlik suvida rux, kadmiy, qo'rg'oshin va mis inversion voltamperometrik (polyarografik) usulda, PU-1, AVS-1.1 kabi voltamperometrik analizatorlar yordamida aniqlanadi. O'zMSt 133:2024 bo'yicha chegaralar: Cd 0,001, Pb 0,03, Cu 1,0, Zn 3,0 mg/dm3 [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Wang J. Analytical Electrochemistry. 3rd ed. Wiley-VCH, Hoboken, 2006. ISBN 978-0-471-67879-3.",
+  "GOST 18293-72. Voda pit'yevaya. Metody opredeleniya soderzhaniya svintsa, tsinka, serebra. xayrullokomilov.uz/kutubxona, material ID 987, 1972."
+ ]
+}

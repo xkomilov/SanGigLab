@@ -1,0 +1,157 @@
+{
+ "number": 105,
+ "title": "105. Kimyoviy moddalar tarkibidagi havo namunalarini tahlil qilishda ko'pincha qanday usullardan foydalaniladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havodagi kimyoviy moddalarni sanitariya-kimyoviy tahlil qilish ish joylari va atmosfera havosining sifatini baholashning asosiy usulidir. Tahlil usuli tanlanganda aniqlanadigan moddaning xossalari, kutilayotgan konsentratsiya va ruxsat etilgan miqdor hisobga olinadi [1, 2].",
+    "Ushbu mavzuda havo namunalarini tahlil qilishning asosiy usullari: optik, elektrokimyoviy, xromatografik va tezkor usullar, ularning mohiyati, qo'llanish sohalari, talablari va asboblari ko'rib chiqiladi. Namuna olish bosqichi ham tahlil sifatiga ta'sir qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sanitariya-kimyoviy tahlil bosqichlari",
+   "content": [
+    "Havoning sanitariya-kimyoviy tahlili texnologik jarayonni o'rganishdan boshlanadi: ishlatiladigan xomashyo, oraliq va yakuniy mahsulotlar, kimyoviy reaksiyalar aniqlanadi. So'ngra havo ifloslanish vaqti va sabablari, namuna olish nuqtalari belgilanadi [1].",
+    "Keyingi bosqichlarda havo namunalari olinadi va tahlil qilinadi. Natijalar ish joyi havosi uchun ruxsat etilgan konsentratsiya bilan solishtirilib, gigienik xulosa tayyorlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Usulga qo'yiladigan talablar",
+   "content": [
+    "Havo tahlili uchun qo'llanadigan usul faqat aniqlanayotgan modda uchun maxsus bo'lishi, yetarlicha sezgir bo'lishi va ruxsat etilgan konsentratsiyaning kamida yarmini aniqlay olishi shart. Aniqlashning umumiy xatosi 25 % dan oshmasligi kerak [1].",
+    "Sezgirlik va aniqlik talablari ishchi hududdagi miqdorlar past bo'lgani uchun muhim. Usulning tanlanishi ham tahlil tezligi, asbob mavjudligi va xodimning malakasi bilan bog'liq bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Optik usullar",
+   "content": [
+    "Optik usullarga kolorimetriya (rang zichligini aniqlash), nefelometriya (loyqalanish zichligini aniqlash), spektrometriya, fotometriya va lyuminessent usullar kiradi. Bu usullar fotokolorimetr, fotometr, nefelometr va spektrofotometr yordamida bajariladi [1].",
+    "Fotometrik usulda aniqlanayotgan modda reagent bilan rangli birikma hosil qiladi, uning yorug'lik yutilishi modda miqdoriga mutanosib bo'ladi. Masalan, havodagi anilin indofenol hosil qilish reaksiyasi asosida fotoelektrokolorimetr bilan aniqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Elektrokimyoviy usullar",
+   "content": [
+    "Elektrokimyoviy usullarga polyarografiya, kulonometriya, potensiometriya, amperometriya va titrlash kiradi. Bu usullar eritmadan o'tgan elektr tokining yoki potensialning reaksiya natijasida o'zgarishini o'lchashga asoslanadi [1].",
+    "Polyarografik usul og'ir metallar (qo'rg'oshin, kadmiy, mis, rux) aerozollarini aniqlashda keng ishlatiladi; bu uchun PU-1 va AVS-1.1 kabi polyarograflar qo'llanadi. Potensiometriya esa ion konsentratsiyasini ion-selektiv elektrodlar yordamida o'lchaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xromatografik usullar",
+   "content": [
+    "Xromatografik usullar suyuqlik, gaz, qog'oz va yupqa qatlam xromatografiyasini o'z ichiga oladi. Ular aralashmadagi moddalarni ajratib, ularning miqdorini aniqlaydi; bu usullar organik moddalar bug'larini aniqlashda ayniqsa foydali [1].",
+    "Gaz xromatografiyasi uchuvchan organik birikmalar (erituvchilar, uglevodorodlar) uchun, suyuqlik xromatografiyasi esa uchuvchan bo'lmagan moddalar uchun qo'llanadi. Xromatograf maxsus xona va tajribali mutaxassisni talab qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tezkor (ekspress) usullar",
+   "content": [
+    "Tezkor usullar sezgirligi yetarli bo'lmagani sababli faqat moddaning borligini tezda aniqlash, o'tkir kasbiy zaharlanish sabablarini topish va boshqa shoshilinch holatlarda ishlatiladi. Ular uch guruhga bo'linadi [1].",
+    "Birinchi guruhda maxsus reaktiv qog'ozlar ishlatiladi, ikkinchisida eritma rangi oldindan tayyorlangan standart shkala bilan solishtiriladi, uchinchisida indikator naychalaridagi qatlamning havo ta'sirida o'zgarishi kuzatiladi. Buning uchun UG-1 asbobi yoki AM-5 aspiratorlari qo'llanadi [1]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va tahlilga tayyorlash",
+   "content": [
+    "Tahlildan oldin havo namunasi aspiratsion usul bilan olinadi: havo suyuq yutish muhitlari (Petri, Polejayev, Drexsel idishlari) yoki qattiq sorbentlar (AFA filtr, silikagel, aktivlangan ko'mir) orqali o'tkaziladi. Havo tezligi reometr bilan nazorat qilinadi [1].",
+    "Olingan namuna zarur bo'lsa ekstraksiya, konsentrlash yoki eritish orqali tayyorlanadi. Sezgirlikni oshirish uchun havo hajmi ko'paytiriladi, shu bilan ruxsat etilgan miqdorning kichik qismi ham aniqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Atmosfera havosi uchun usullar",
+   "content": [
+    "Atmosfera havosidagi moddalarni aniqlashda ham xuddi shu usullar qo'llanadi, biroq namuna olish vaqti normalarga mos bo'lishi kerak: bir martalik norma uchun 20–30 daqiqalik namuna. Gaz analizatorlari atmosfera havosidagi moddalarni uzluksiz o'lchaydi [2, 3].",
+    "Sinov laboratoriyalari ish joyi havosidagi zararli moddalarni aniqlash uchun gaz analizatorlari, shuningdek atmosfera havosidagi vodorod ftorid va boshqa moddalarni aniqlash uchun maxsus gaz analizatorlari bilan jihozlanadi [3]."
+   ]
+  },
+  {
+   "heading": "Spektral usullar",
+   "content": [
+    "Spektral usullar atom-absorbsion va atom-emission spektrometriya, infraqizil spektroskopiyani o'z ichiga oladi. Fur'e infraqizil spektrometri laboratoriya jihozlari ro'yxatida bo'lib, organik moddalarni aniqlash va sinfini ajratishda qo'llanadi [3].",
+    "Atom-absorbsion usul og'ir metallar (qo'rg'oshin, simob, kadmiy) uchun yuqori sezgirlikka ega; namunalar odatda filtrda yig'ilib, eritilgandan so'ng aniqlanadi. Spektral usullar moddalarni juda kichik miqdorda ham aniqlashga imkon beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Chang va aerozollarni aniqlash usullari",
+   "content": [
+    "Havodagi chang va aerozollar tortish (gravimetrik) usulida aniqlanadi: AFA filtrlari analitik tarozida tortiladi, aspirator yordamida ma'lum hajmdagi havo o'tkaziladi va filtr qayta tortiladi. Konsentratsiya massa farqini havo hajmiga bo'lish bilan topiladi [1].",
+    "Havo tezligi chang uchun odatda kamida 10 l/min bo'ladi. Optik usullar (fotometrik, nefelometrik) esa mayda aerozollar va tuman uchun, filtrdagi chang tarkibini aniqlash uchun esa kimyoviy yoki mikroskopik usullar ishlatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Usul tanlash mezonlari",
+   "content": [
+    "Usul tanlashda aniqlanadigan modda xossalari (uchuvchanligi, reaksiyaga kirishuvchanligi), kutilayotgan konsentratsiya, ruxsat etilgan miqdor, boshqa moddalarning xalaqit berishi, tahlil vaqti va xarajat hisobga olinadi. Bir moddani bir necha usulda aniqlash mumkin, shuning uchun optimalini tanlash kerak [1].",
+    "Usul ish joyi sharoitida qo'llanishi mumkinligi, asboblar mavjudligi va xodimlar malakasi ham muhim. Usul tanlangandan keyin uni validatsiya qilish va natijalar aniqligini nazorat qilish laboratoriyaning sifat tizimiga kiradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Spektral usullar",
+   "content": [
+    "Spektral usullar atom-absorbsion va atom-emission spektrometriya, infraqizil spektroskopiyani o'z ichiga oladi. Fur'e infraqizil spektrometri laboratoriya jihozlari ro'yxatida bo'lib, organik moddalarni aniqlash va sinfini ajratishda qo'llanadi [3].",
+    "Atom-absorbsion usul og'ir metallar (qo'rg'oshin, simob, kadmiy) uchun yuqori sezgirlikka ega; namunalar odatda filtrda yig'ilib, eritilgandan so'ng aniqlanadi. Spektral usullar moddalarni juda kichik miqdorda ham aniqlashga imkon beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Chang va aerozollarni aniqlash usullari",
+   "content": [
+    "Havodagi chang va aerozollar tortish (gravimetrik) usulida aniqlanadi: AFA filtrlari analitik tarozida tortiladi, aspirator yordamida ma'lum hajmdagi havo o'tkaziladi va filtr qayta tortiladi. Konsentratsiya massa farqini havo hajmiga bo'lish bilan topiladi [1].",
+    "Havo tezligi chang uchun odatda kamida 10 l/min bo'ladi. Optik usullar (fotometrik, nefelometrik) esa mayda aerozollar va tuman uchun, filtrdagi chang tarkibini aniqlash uchun esa kimyoviy yoki mikroskopik usullar ishlatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Usul tanlash mezonlari",
+   "content": [
+    "Usul tanlashda aniqlanadigan modda xossalari (uchuvchanligi, reaksiyaga kirishuvchanligi), kutilayotgan konsentratsiya, ruxsat etilgan miqdor, boshqa moddalarning xalaqit berishi, tahlil vaqti va xarajat hisobga olinadi. Bir moddani bir necha usulda aniqlash mumkin, shuning uchun optimalini tanlash kerak [1].",
+    "Usul ish joyi sharoitida qo'llanishi mumkinligi, asboblar mavjudligi va xodimlar malakasi ham muhim. Usul tanlangandan keyin uni validatsiya qilish va natijalar aniqligini nazorat qilish laboratoriyaning sifat tizimiga kiradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash va sifat nazorati",
+   "content": [
+    "Tahlil natijalari ish joyi yoki atmosfera havosi uchun ruxsat etilgan konsentratsiya bilan solishtiriladi. Bir necha modda birga bo'lsa, ularning nisbatlari yig'indisi birdan oshmasligi talab etiladi va yig'indi hisoblanadi [1, 2].",
+    "Laboratoriyada natijalar sifati qayta tahlil, standart namunalar va nazorat kartalari orqali kuzatiladi. Asboblar davriy qiyoslanadi, reaktivlar yaroqlilik muddati bo'yicha tekshiriladi, shu bilan xato imkon qadar kamaytiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Spektral usullar",
+   "content": [
+    "Spektral usullar atom-absorbsion va atom-emission spektrometriya, infraqizil spektroskopiyani o'z ichiga oladi. Fur'e infraqizil spektrometri laboratoriya jihozlari ro'yxatida bo'lib, organik moddalarni aniqlash va sinfini ajratishda qo'llanadi [3].",
+    "Atom-absorbsion usul og'ir metallar (qo'rg'oshin, simob, kadmiy) uchun yuqori sezgirlikka ega; namunalar odatda filtrda yig'ilib, eritilgandan so'ng aniqlanadi. Spektral usullar moddalarni juda kichik miqdorda ham aniqlashga imkon beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Chang va aerozollarni aniqlash usullari",
+   "content": [
+    "Havodagi chang va aerozollar tortish (gravimetrik) usulida aniqlanadi: AFA filtrlari analitik tarozida tortiladi, aspirator yordamida ma'lum hajmdagi havo o'tkaziladi va filtr qayta tortiladi. Konsentratsiya massa farqini havo hajmiga bo'lish bilan topiladi [1].",
+    "Havo tezligi chang uchun odatda kamida 10 l/min bo'ladi. Optik usullar (fotometrik, nefelometrik) esa mayda aerozollar va tuman uchun, filtrdagi chang tarkibini aniqlash uchun esa kimyoviy yoki mikroskopik usullar ishlatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Usul tanlash mezonlari",
+   "content": [
+    "Usul tanlashda aniqlanadigan modda xossalari (uchuvchanligi, reaksiyaga kirishuvchanligi), kutilayotgan konsentratsiya, ruxsat etilgan miqdor, boshqa moddalarning xalaqit berishi, tahlil vaqti va xarajat hisobga olinadi. Bir moddani bir necha usulda aniqlash mumkin, shuning uchun optimalini tanlash kerak [1].",
+    "Usul ish joyi sharoitida qo'llanishi mumkinligi, asboblar mavjudligi va xodimlar malakasi ham muhim. Usul tanlangandan keyin uni validatsiya qilish va natijalar aniqligini nazorat qilish laboratoriyaning sifat tizimiga kiradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash va sifat nazorati",
+   "content": [
+    "Tahlil natijalari ish joyi yoki atmosfera havosi uchun ruxsat etilgan konsentratsiya bilan solishtiriladi. Bir necha modda birga bo'lsa, ularning nisbatlari yig'indisi birdan oshmasligi talab etiladi va yig'indi hisoblanadi [1, 2].",
+    "Laboratoriyada natijalar sifati qayta tahlil, standart namunalar va nazorat kartalari orqali kuzatiladi. Asboblar davriy qiyoslanadi, reaktivlar yaroqlilik muddati bo'yicha tekshiriladi, shu bilan xato imkon qadar kamaytiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Havo namunalarini tahlil qilishda optik (kolorimetriya, fotometriya, spektrometriya), elektrokimyoviy (polyarografiya, potensiometriya, titrlash), xromatografik (gaz, suyuqlik, qog'oz, yupqa qatlam) va tezkor usullar ishlatiladi. Usul aniqlanayotgan moddaga maxsus, sezgir bo'lishi va xatosi 25 % dan oshmasligi kerak [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "SanPiN 0053-23. O'zbekiston hududidagi aholi yashash punktlarining atmosfera havosidagi zararli moddalar, produtsent mikroorganizmlar va ularning komponentlarining ruxsat etilgan konsentratsiyalari. xayrullokomilov.uz/kutubxona, material ID 628, 2023.",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886, 2022."
+ ]
+}

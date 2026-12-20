@@ -1,0 +1,108 @@
+{
+ "number": 107,
+ "title": "107. Ichimlik suvining pH qiymatini qaysi asbob aniqlaydi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ichimlik suvining pH qiymati suvning kislotaliligi yoki ishqoriyligini ifodalovchi eng muhim organoleptik va fizik-kimyoviy ko'rsatkichdir. Uni aniqlash uchun laboratoriyalarda pH-metr (ionomer) ishlatiladi; asbob shisha elektrod yordamida suvdagi vodorod ionlari faolligini o'lchaydi [1, 2].",
+    "Ushbu mavzuda pH tushunchasi, ichimlik suvi uchun norma, pH-metrning tuzilishi va ishlash prinsipi, kalibrlash, o'lchash tartibi, xatolar va asbobga texnik xizmat ko'rsatish ko'rib chiqiladi. Aniqlash suvning boshqa xususiyatlariga ham ta'sir qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "pH tushunchasi",
+   "content": [
+    "pH – eritmadagi vodorod ionlari faolligining manfiy o'nli logarifmi bo'lib, kislotali yoki ishqoriy muhitni ifodalaydi. pH 7 neytral muhitga, 7 dan kichik qiymatlar kislotali, katta qiymatlar ishqoriy muhitga mos keladi [2].",
+    "Suvning pH qiymati undagi erigan karbonatlar, gidrokarbonatlar va kislotalar miqdoriga bog'liq. Tabiiy suvlarda pH odatda 6,5–8,5 oralig'ida bo'ladi, shu sababli ichimlik suvi uchun ham shu atrofdagi qiymatlar talab qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ichimlik suvi uchun norma",
+   "content": [
+    "O'zMSt 133:2024 ichimlik suvining pH qiymati 6–9 oralig'ida bo'lishi kerakligini o'rnatadi. Bu qiymat organoleptik ko'rsatkichlar qatoriga kiradi va suvning ta'mi, korroziya faolligi va dezinfeksiya samaradorligiga ta'sir qiladi [1].",
+    "pH ni aniqlash uchun xalqaro usul ISO 10523 qo'llaniladi. Kislotali suv quvurlar va armaturani yemiradi va og'ir metallarning suvga o'tishini oshiradi, ishqoriy suv esa xlor bilan dezinfeksiya samarasini pasaytiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "pH-metrning tuzilishi",
+   "content": [
+    "pH-metr o'lchash elektrodi (shisha elektrod), taqqoslash (xlorsilver) elektrodi va elektron o'lchash blokidan iborat. Ko'pincha ikkala elektrod bitta kombinatsiyalangan elektrodga birlashtiriladi, harorat datchigi esa o'lchash natijasini tuzatadi [2].",
+    "Shisha elektrodning ingichka shisha membranasi vodorod ionlariga sezgir bo'lib, eritma bilan tegib turganda potensial hosil qiladi. Bu potensial pH ga mutanosib bo'lib, asbob uni pH birligida ko'rsatadi; shu sababli asbobni ionometr deb ham ataladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ishlash prinsipi",
+   "content": [
+    "Elektrodlar eritmaga tushirilganda shisha membrana sirtida vodorod ionlari faolligiga bog'liq potensial paydo bo'ladi. Taqqoslash elektrodining potensiali o'zgarmas bo'lgani uchun elektrodlar orasidagi kuchlanish farqi eritma pH ini ifodalaydi [2].",
+    "Nernst tenglamasi bo'yicha pH bir birlikka o'zgarganda potensial taxminan 59 mV ga o'zgaradi (25 °C da). Harorat o'zgarishi bu bog'liqlikka ta'sir qiladi, shu sababli zamonaviy asboblar haroratni avtomatik hisobga oladi [2]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash",
+   "content": [
+    "pH-metrni ishlatishdan oldin standart bufer eritmalari (masalan, pH 4,01, 7,00 va 9,18) bilan kalibrlash zarur. Kamida ikki nuqta, o'lchanayotgan sohani qamrab oladigan bufer tanlanadi; kalibrlash asbob qiyaligi va nol nuqtasini aniqlaydi [2, 3].",
+    "Buferlar toza, yaroqlilik muddati o'tmagan bo'lishi, elektrod har kalibrlashdan oldin distillangan suv bilan yuvilishi lozim. Kalibrlash natijasi jurnalga yozilib boriladi, asbob davriy qiyoslanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va o'lchash tartibi",
+   "content": [
+    "pH ni o'lchash uchun suv namunasi toza idishga olinadi va imkon qadar tezroq tahlil qilinadi, chunki erigan gazlar (karbonat angidrid) pH ni o'zgartiradi. Namuna harorati kalibrlash haroratiga yaqin bo'lishi kerak [1, 2].",
+    "Elektrod namunaga tushirilib, ko'rsatkich barqaror bo'lguncha kutiladi, so'ngra qiymat yoziladi. Har namunadan keyin elektrod yuviladi, kerak bo'lsa, filtr qog'oz bilan yengil quritiladi; elektrod shishasi tirnalmasligi lozim [2]."
+   ]
+  },
+  {
+   "heading": "O'lchash xatolari",
+   "content": [
+    "pH o'lchash xatolari eskirgan elektrod, noto'g'ri kalibrlash, bufer eritmalarining ifloslanishi, harorat farqi, namunadagi gazlar yo'qolishi va elektrod sirtidagi qoplamadan kelib chiqadi. Past ionli kuchli (sof) suvlarda o'lchash ayniqsa qiyin, chunki ko'rsatkich barqaror bo'lmaydi [2, 3].",
+    "Xatolarni kamaytirish uchun elektrod parvarishi (saqlash eritmasida), muntazam kalibrlash, namunani aralashtirish va barqaror ko'rsatkichni kutish zarur. Nazorat uchun ma'lum pH li buferni o'lchash tavsiya etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Indikatorli va boshqa usullar",
+   "content": [
+    "pH ni aniqlashning oddiy, taxminiy usuli indikator qog'ozlar yoki indikator eritmalari bilan rangni standart shkalaga solishtirishdir. Bu usul tez, lekin pH-metrga nisbatan kam aniq va faqat taxminiy baholash uchun yaroqli [2].",
+    "Laboratoriya tahlilida pH-metr ustuvor, chunki u aniq, takrorlanuvchan va ISO 10523 talabiga mos. Sinov laboratoriyalari uchun jihozlar ro'yxatida ionometr va pH-metr alohida ko'rsatilgan [1, 3]."
+   ]
+  },
+  {
+   "heading": "Asbobga xizmat ko'rsatish",
+   "content": [
+    "pH-metr elektrodi quruq saqlanmaydi: u kaliy xlorid saqlash eritmasida turishi lozim, aks holda shisha membrana qurib, sezgirligini yo'qotadi. Elektrodning ichki to'ldiruvchi eritmasi davriy almashtiriladi, sirt yog'li bo'lsa, maxsus eritma bilan tozalanadi [2].",
+    "Asbob davriy qiyoslanadi va sinov laboratoriyasi talablariga muvofiq o'lchov vositalari hisobga olinadi. Elektrod xizmat muddati bir necha yil bo'lib, sezgirlik pasayganda almashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "pH ning suv sifati va dezinfeksiyaga ta'siri",
+   "content": [
+    "Suvning pH qiymati xlor bilan dezinfeksiya samaradorligiga bevosita ta'sir qiladi: xlor pH past bo'lganda yuqori bakteritsid faollikka ega gipoxlorit kislota shaklida ko'proq bo'ladi, pH oshganda esa gipoxlorit-ion ulushi ko'payib, faollik pasayadi [1, 2].",
+    "pH ning noto'g'ri qiymati suvni tozalash jarayonlariga (koagulyatsiya, yumshatish) ham xalaqit beradi va quvurlar korroziyasini kuchaytiradi. Shu sababli suv tayyorlash korxonalarida pH uzluksiz yoki tez-tez o'lchanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "pH-metr ishlatilishida xavfsizlik va hisob",
+   "content": [
+    "pH-metr bilan ishlaganda buferlar, kislotali va ishqoriy eritmalar bilan tegish ehtimoli bo'lgani uchun qo'lqop va ko'zoynak kiyiladi. Sinov laboratoriyalari asboblari hisobga olinib, ularning qiyoslash muddati kuzatiladi [1, 3].",
+    "O'lchash natijalari jurnalga namuna raqami, sanasi, harorati va asbob ma'lumotlari bilan kiritiladi. Bu natijalarni keyinchalik tekshirish va nizoli holatlarda isbotlash imkonini beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Bufer eritmalari",
+   "content": [
+    "Bufer eritmalari pH qiymatini barqaror saqlaydi va asbobni kalibrlash uchun asos bo'ladi. Ular tayyor holda yoki standart-titrlardan distillangan suvda tayyorlanadi, tayyorlangan eritmalar yopiq idishlarda va yaroqlilik muddati doirasida saqlanadi [2, 3].",
+    "Bufer eritmalari havo bilan tegib, karbonat angidrid yutishi va bakteriyalar bilan ifloslanishi mumkin, shuning uchun har kalibrlash uchun yangi qism olinadi. Ishlatilgan buferni asosiy idishga qaytarish mumkin emas [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ichimlik suvining pH qiymatini pH-metr (ionometr) aniqlaydi: u shisha va taqqoslash elektrodlari orasidagi potensial farqni pH birligida ko'rsatadi. O'zMSt 133:2024 bo'yicha ichimlik suvi pH 6–9 bo'lishi kerak, aniqlash ISO 10523 bo'yicha, kalibrlangan asbob bilan olib boriladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886, 2022."
+ ]
+}

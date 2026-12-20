@@ -1,0 +1,156 @@
+{
+ "number": 104,
+ "title": "104. Kosmetik kremlarda umumiy ishqorni aniqlashda titrlashda qanday o'zgarishlar yuz beradi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kosmetik kremlarning sifati ularning kislota-ishqor holati bilan chambarchas bog'liq: ortiqcha ishqor teri uchun ta'sirlantiruvchi bo'lib, qurish va qichishishga olib keladi. Umumiy ishqorni aniqlash neytrallanish reaksiyasiga asoslangan titrimetrik usul yordamida amalga oshiriladi [1, 2].",
+    "Ushbu mavzuda umumiy ishqor tushunchasi, titrlash jarayonida yuz beradigan kimyoviy va rang o'zgarishlari, indikatorlar, ekvivalent nuqta, hisoblash va xatolarning oldini olish ko'rib chiqiladi. Titrlash natijasi namunaning ishqoriy xossalari miqdorini ifodalaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Umumiy ishqor tushunchasi",
+   "content": [
+    "Umumiy ishqor krem tarkibidagi erkin ishqoriy moddalar (natriy yoki kaliy gidroksid), karbonatlar, boratlar, sovunlar va boshqa asosli komponentlarning kislota bilan neytrallanadigan umumiy miqdoridir. U shartli ravishda ma'lum asos (masalan, natriy gidroksid) ekvivalenti sifatida ifodalanadi [1].",
+    "Krem emulsiya bo'lgani uchun uning moyli va suvli fazalarida ishqoriy komponentlar bo'ladi. Tahlil uchun namuna avval erituvchi yordamida ekstraksiya qilinadi yoki suv-spirt aralashmasida eritiladi, shunda ishqoriy komponentlar eritmaga o'tadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Titrlash usulining mohiyati",
+   "content": [
+    "Titrlashda ishqoriy eritmaga standart kislota (odatda xlorid kislota, 0,1 mol/dm3) byuretkadan asta-sekin qo'shiladi. Kislota va ishqor neytrallanish reaksiyasiga kirishadi, shu sababli eritmaning pH qiymati ishqoriy sohadan neytral sohaga qarab kamayib boradi [1].",
+    "Ekvivalent nuqtada ishqoriy moddalarning hammasi neytrallanadi, shundan so'ng ortiqcha kislota eritma pH ni keskin pasaytiradi. Bu keskin o'zgarish (titrlash sakrashi) indikatorning rangini o'zgartirib, titrlash tugaganini bildiradi [1]."
+   ]
+  },
+  {
+   "heading": "Titrlashda yuz beradigan o'zgarishlar",
+   "content": [
+    "Titrlash davomida eritmaning ishqorligi pasayadi, pH qiymati kamayadi va eritma tarkibidagi gidroksid-ionlar sarflanadi. Dastlab eritma indikatorning ishqoriy shaklida rangli bo'ladi, kislota qo'shilgani sayin rang asta-sekin o'zgara boshlaydi [1].",
+    "Ekvivalent nuqtaga yaqinlashganda har bir tomchi kislota rangni keskin o'zgartiradi. Metiloranj bilan titrlashda eritma sariq rangdan pushti-to'q sariq rangga, fenolftalein bilan esa pushti rangdan rangsiz holatga o'tadi [1]."
+   ]
+  },
+  {
+   "heading": "Indikatorlar tanlash",
+   "content": [
+    "Indikator o'tish oralig'i ekvivalent nuqtadagi pH qiymatiga mos kelishi kerak. Kuchli kislota bilan kuchli asos titrlanganda pH 7 atrofida keskin o'zgaradi, shuning uchun metil qizili, bromtimol ko'ki yoki fenolftalein ishlatilishi mumkin [1].",
+    "Umumiy ishqorda zaif asoslar (karbonatlar, sovunlar) mavjud bo'lsa, ekvivalent nuqta kislotaliroq sohaga siljiydi va metiloranj kabi indikatorlar qulayroq bo'ladi. Indikator miqdori ham muhim: ortiqcha qo'shilsa, titrlash xatosi oshadi [1]."
+   ]
+  },
+  {
+   "heading": "Tajriba tartibi",
+   "content": [
+    "Namuna analitik tarozida tortiladi, suv-spirt aralashmasida isitib eritiladi, kerak bo'lsa filtrlanadi. Eritma konussimon kolbaga o'tkaziladi, indikator qo'shiladi va xlorid kislota standart eritmasi bilan rang o'zgarguncha titrlanadi [1, 2].",
+    "Titrlash kamida ikki-uch marta takrorlanadi, sarflangan kislota hajmining o'rtacha qiymati olinadi. Parallel nazorat (bo'sh) tajriba ham o'tkazilib, reaktivlar ta'siri hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijani hisoblash",
+   "content": [
+    "Umumiy ishqor sarflangan kislota hajmi, uning konsentratsiyasi va namuna massasi bo'yicha hisoblanadi: ishqor miqdori = (V × C × M ekv) / namuna massasi. Natija ko'pincha natriy gidroksid yoki natriy oksidga hisoblab, foizda ifodalanadi [1].",
+    "Hisoblashda kislota eritmasining aniq konsentratsiyasi (titri) hisobga olinadi; uni standart modda bilan tekshirish zarur. Natija o'lchash noaniqligi bilan birga beriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xatolar va ularning oldini olish",
+   "content": [
+    "Titrlash xatolari asosan indikatorni noto'g'ri tanlash, ekvivalent nuqtani o'tkazib yuborish, byuretka hajmini noto'g'ri o'qish va havodagi karbonat angidridning ishqor bilan reaksiyasidan kelib chiqadi. Karbonat angidrid ishqorni neytrallab, natijani pasaytiradi [1].",
+    "Xatolarni kamaytirish uchun eritmalar yopiq idishlarda saqlanadi, byuretka tozalanadi va ko'z sathida o'qiladi, titrlash sekin olib boriladi. Kremning rangi indikator rangini yashirsa, potentsiometrik titrlash qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati va xavfsizlik",
+   "content": [
+    "Laboratoriyada tahlil sifati namunalarni qayta tekshirish, standart eritmalar bilan nazorat va asboblarni davriy qiyoslash orqali ta'minlanadi. Natijalarni qayd etish va qayta ko'rib chiqish imkoniyati sinov laboratoriyalari uchun umumiy talabdir [2].",
+    "Kislota va ishqor eritmalari bilan ishlaganda ko'zoynak, qo'lqop va xalat kiyiladi, to'kilgan eritmalar darhol neytrallanadi. Chiqindi eritmalar maxsus idishlarda yig'iladi [2]."
+   ]
+  },
+  {
+   "heading": "Titrlash uskunalari va reaktivlar",
+   "content": [
+    "Titrlash uchun byuretka, konussimon kolba, pipetka, analitik tarozi va standart xlorid kislota eritmasi talab qilinadi. Kislota eritmasining aniq konsentratsiyasi (titri) soda yoki boshqa birlamchi standart bilan aniqlanadi [1, 2].",
+    "Indikator eritmasi tayyorlanishi, erituvchi (suv-spirt aralashmasi) neytral bo'lishi va uning o'zida ishqorlik yoki kislotalik bo'lmasligi tekshiriladi. Shisha idishlar yaxshi yuvilgan va bo'sh bo'lishi zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Krem tarkibidagi ishqoriy komponentlar",
+   "content": [
+    "Kosmetik kremlarda ishqoriy reaksiya sovunlar (emulgatorlar), trietanolamin, boraks, karbonatlar va boshqa komponentlardan kelib chiqadi. Ortiqcha ishqor teri himoya qatlamini buzadi, shu sababli krem pH ko'rsatkichi teriga yaqin, kuchsiz kislotali yoki neytral bo'lishi maqsadga muvofiq [1].",
+    "Ishqoriylik xom ashyo sifati va ishlab chiqarish texnologiyasining buzilishi haqida ham ma'lumot beradi. Shuning uchun umumiy ishqorni aniqlash sifat nazoratining muhim ko'rsatkichi hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Potensiometrik titrlash",
+   "content": [
+    "Rangli yoki loyqa eritmalarda indikator rangini ko'rish qiyin bo'lgani uchun potensiometrik titrlash qo'llanadi: shisha elektrodli pH-metr bilan eritma pH i kislota hajmiga bog'liq ravishda o'lchanadi. Ekvivalent nuqta pH egri chizig'ining keskin o'zgarish joyidan topiladi [1].",
+    "Bu usul indikatorsiz ishlaydi, subyektiv xatoni kamaytiradi va natijalarni avtomatik qayd etish imkonini beradi. Shu bois krem kabi murakkab muhitlarda potensiometrik usul ishonchliroq hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Titrlash uskunalari va reaktivlar",
+   "content": [
+    "Titrlash uchun byuretka, konussimon kolba, pipetka, analitik tarozi va standart xlorid kislota eritmasi talab qilinadi. Kislota eritmasining aniq konsentratsiyasi (titri) soda yoki boshqa birlamchi standart bilan aniqlanadi [1, 2].",
+    "Indikator eritmasi tayyorlanishi, erituvchi (suv-spirt aralashmasi) neytral bo'lishi va uning o'zida ishqorlik yoki kislotalik bo'lmasligi tekshiriladi. Shisha idishlar yaxshi yuvilgan va bo'sh bo'lishi zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Krem tarkibidagi ishqoriy komponentlar",
+   "content": [
+    "Kosmetik kremlarda ishqoriy reaksiya sovunlar (emulgatorlar), trietanolamin, boraks, karbonatlar va boshqa komponentlardan kelib chiqadi. Ortiqcha ishqor teri himoya qatlamini buzadi, shu sababli krem pH ko'rsatkichi teriga yaqin, kuchsiz kislotali yoki neytral bo'lishi maqsadga muvofiq [1].",
+    "Ishqoriylik xom ashyo sifati va ishlab chiqarish texnologiyasining buzilishi haqida ham ma'lumot beradi. Shuning uchun umumiy ishqorni aniqlash sifat nazoratining muhim ko'rsatkichi hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Potensiometrik titrlash",
+   "content": [
+    "Rangli yoki loyqa eritmalarda indikator rangini ko'rish qiyin bo'lgani uchun potensiometrik titrlash qo'llanadi: shisha elektrodli pH-metr bilan eritma pH i kislota hajmiga bog'liq ravishda o'lchanadi. Ekvivalent nuqta pH egri chizig'ining keskin o'zgarish joyidan topiladi [1].",
+    "Bu usul indikatorsiz ishlaydi, subyektiv xatoni kamaytiradi va natijalarni avtomatik qayd etish imkonini beradi. Shu bois krem kabi murakkab muhitlarda potensiometrik usul ishonchliroq hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijani izohlash va kremga talablar",
+   "content": [
+    "Umumiy ishqor miqdori kosmetik mahsulotning xavfsizligi bilan bog'liq: katta qiymat teri ta'sirlanishi xavfini bildiradi, shuning uchun natija mahsulot uchun belgilangan texnik talablar bilan solishtiriladi. Talabdan oshgan partiyalar sotuvga chiqarilmaydi va qayta tekshiriladi [1, 2].",
+    "Tahlil natijasi bilan birga namuna raqami, partiya, ishlab chiqarilgan sana, usul va tahlilchi ma'lumotlari saqlanadi. Bu laboratoriya natijalarining kuzatilishini ta'minlaydi va nizoli holatlarda natijani qayta tasdiqlash imkonini beradi [2]."
+   ]
+  },
+  {
+   "heading": "Titrlash uskunalari va reaktivlar",
+   "content": [
+    "Titrlash uchun byuretka, konussimon kolba, pipetka, analitik tarozi va standart xlorid kislota eritmasi talab qilinadi. Kislota eritmasining aniq konsentratsiyasi (titri) soda yoki boshqa birlamchi standart bilan aniqlanadi [1, 2].",
+    "Indikator eritmasi tayyorlanishi, erituvchi (suv-spirt aralashmasi) neytral bo'lishi va uning o'zida ishqorlik yoki kislotalik bo'lmasligi tekshiriladi. Shisha idishlar yaxshi yuvilgan va bo'sh bo'lishi zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Krem tarkibidagi ishqoriy komponentlar",
+   "content": [
+    "Kosmetik kremlarda ishqoriy reaksiya sovunlar (emulgatorlar), trietanolamin, boraks, karbonatlar va boshqa komponentlardan kelib chiqadi. Ortiqcha ishqor teri himoya qatlamini buzadi, shu sababli krem pH ko'rsatkichi teriga yaqin, kuchsiz kislotali yoki neytral bo'lishi maqsadga muvofiq [1].",
+    "Ishqoriylik xom ashyo sifati va ishlab chiqarish texnologiyasining buzilishi haqida ham ma'lumot beradi. Shuning uchun umumiy ishqorni aniqlash sifat nazoratining muhim ko'rsatkichi hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Potensiometrik titrlash",
+   "content": [
+    "Rangli yoki loyqa eritmalarda indikator rangini ko'rish qiyin bo'lgani uchun potensiometrik titrlash qo'llanadi: shisha elektrodli pH-metr bilan eritma pH i kislota hajmiga bog'liq ravishda o'lchanadi. Ekvivalent nuqta pH egri chizig'ining keskin o'zgarish joyidan topiladi [1].",
+    "Bu usul indikatorsiz ishlaydi, subyektiv xatoni kamaytiradi va natijalarni avtomatik qayd etish imkonini beradi. Shu bois krem kabi murakkab muhitlarda potensiometrik usul ishonchliroq hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijani izohlash va kremga talablar",
+   "content": [
+    "Umumiy ishqor miqdori kosmetik mahsulotning xavfsizligi bilan bog'liq: katta qiymat teri ta'sirlanishi xavfini bildiradi, shuning uchun natija mahsulot uchun belgilangan texnik talablar bilan solishtiriladi. Talabdan oshgan partiyalar sotuvga chiqarilmaydi va qayta tekshiriladi [1, 2].",
+    "Tahlil natijasi bilan birga namuna raqami, partiya, ishlab chiqarilgan sana, usul va tahlilchi ma'lumotlari saqlanadi. Bu laboratoriya natijalarining kuzatilishini ta'minlaydi va nizoli holatlarda natijani qayta tasdiqlash imkonini beradi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Kosmetik kremda umumiy ishqorni titrlashda standart kislota qo'shilgani sayin eritmaning ishqorligi pasayadi, pH kamayadi va ekvivalent nuqtada indikator rangi keskin o'zgaradi, masalan metiloranj sariqdan pushti-to'q sariq rangga o'tadi. Sarflangan kislota hajmidan umumiy ishqor miqdori hisoblanadi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

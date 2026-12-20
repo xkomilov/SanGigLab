@@ -1,0 +1,109 @@
+{
+ "number": 103,
+ "title": "103. Simobni aniqlash uchun havo qanday tezlikda tortiladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Simob bug'lari ish joylari havosida eng xavfli zaharli moddalardan biri bo'lib, laboratoriyalarda simobli asboblar bilan ishlaganda havoga tushishi mumkin. Havo namunasini olish tezligi aniqlash usuliga bog'liq bo'lib, uni noto'g'ri tanlash natijaning noto'g'ri bo'lishiga olib keladi [1, 2].",
+    "Ushbu mavzuda havo namunasini olishning aspiratsion usuli, havo oqimi tezligini aniqlash qoidalari, ishlatiladigan asboblar, simob bug'larini aniqlash usullari va namuna olishning umumiy shartlari ko'rib chiqiladi. Aniq tezlik raqami har bir usulning o'zida beriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Simobning gigienik ahamiyati",
+   "content": [
+    "Simob va uning bug'lari asab tizimiga, buyraklarga va nafas yo'llariga ta'sir qiladi; uzoq ta'sirda mercurializm (simob zaharlanishi) rivojlanadi. Simob 20 °C da ham bug'lanadi, shu sababli yopiq xonalarda havo tez ifloslanadi [1].",
+    "Ochiq simob bilan ishlaydigan xonalarda mahalliy so'rish shkafi bo'lishi, undagi havo harakati tezligi 1,5 m/s dan kam bo'lmasligi va ish joyi harorati 18 °C dan oshmasligi lozim. To'kilgan simobni demerkurizatsiya usullari bilan yig'ish zarur [1]."
+   ]
+  },
+  {
+   "heading": "Havo namunasini olish usullari",
+   "content": [
+    "Havo namunalari ikki usul bilan olinadi: aspiratsion usulda ma'lum hajmdagi havo yutish muhiti orqali o'tkazilib, aniqlanayotgan modda ajratib olinadi; bir martalik usulda ma'lum hajmli idish tahlil qilinadigan havo bilan to'ldiriladi [2].",
+    "Simob bug'lari uchun odatda aspiratsion usul qo'llanadi: havo yutish eritmasi yoki qattiq sorbent orqali o'tkaziladi. Bir martalik usul yuqori sezgir tahlil usulida va konsentratsiya yuqori bo'lganda ishlatiladi [2]."
+   ]
+  },
+  {
+   "heading": "Havo oqimi tezligini aniqlash",
+   "content": [
+    "Barcha holatlarda yutish muhiti orqali o'tayotgan havo tezligi maxsus reometrlar yordamida o'rnatiladi va l/min hisobida ifodalanadi. Olinishi kerak bo'lgan havo hajmi va vaqt aniqlash usulining uslubiy ko'rsatmasida beriladi [2].",
+    "Shuning uchun simobni aniqlashda havo qancha tezlikda tortilishi tanlangan usulga qarab aniqlanadi. Masalan, yutish eritmasi bilan fotometrik usullardan biri uchun 2 l/min tezlik qo'llanishi ma'lum, sorbent va amalgamali usullarda esa tezlik boshqacha belgilanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ishlatiladigan asboblar",
+   "content": [
+    "Namuna olish uchun elektr aspiratorlari, reometrlar, yutish idishlari (Petri, Polejayev, Drexsel, Zaytsev) va qattiq sorbentli naychalar ishlatiladi. Aspirator doimiy havo oqimini ta'minlashi, reometr esa shu oqimni aniq ko'rsatishi shart [2].",
+    "Asboblar yig'ilgandan so'ng tizim germetikligi tekshiriladi, reometr ko'rsatkichi qiyoslanadi. Yutish idishi ish zonasida, odam nafas olish balandligida joylashtiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Ish zonasi havosining ta'rifi",
+   "content": [
+    "Ish joyi havosi deb yer sathidan 2 m balandlikkacha bo'lgan, doimiy yoki vaqtinchalik ish joylari joylashgan hajmdagi havo hisoblanadi. Namuna ish joyining shu zonasidan, nafas olish balandligida olinadi [2].",
+    "Havo namunasini olish nuqtalari xona eskizida belgilanadi, ish jarayonida moddaning ajralish manbalari va ishlash vaqtlari hisobga olinadi. Har bir nuqtadan kamida uchta namuna olinishi natijalarning ishonchliligini oshiradi [2]."
+   ]
+  },
+  {
+   "heading": "Aniqlash usullari",
+   "content": [
+    "Havo namunalaridagi simobni aniqlashda optik (kolorimetriya, fotometriya, atom-absorbsion spektrometriya), elektrokimyoviy va xromatografik usullar qo'llanadi. Usul aniqlanayotgan modda uchun maxsus bo'lishi va ruxsat etilgan konsentratsiyaning kamida yarmini aniqlay olishi kerak [2].",
+    "Aniqlashning umumiy xatosi 25 % dan oshmasligi lozim. Tez aniqlash usullari (indikator naychalar, reaktiv qog'ozlar) sezgirligi pastroq bo'lib, asosan simob borligini tezkor tekshirish uchun ishlatiladi [2]."
+   ]
+  },
+  {
+   "heading": "Nazorat davriyligi",
+   "content": [
+    "Havodagi kimyoviy moddalar ustidan davriy nazorat xavflilik sinfiga qarab o'tkaziladi: I sinf moddalar uchun 10 kunda bir marta, II sinf uchun oyda bir marta, III–IV sinf uchun chorakda bir marta. Simob I sinfga kiradi, shu sababli nazorat tez-tez o'tkaziladi [2].",
+    "Texnologik jarayon xususiyatiga qarab muddatlar sanitariya nazorati organlari bilan kelishilgan holda o'zgartirilishi mumkin. Natijalar ish joyi havosi uchun belgilangan ruxsat etilgan konsentratsiya bilan solishtiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik choralari",
+   "content": [
+    "Simob bug'lari bilan ishlaganda shaxsiy himoya vositalari ishlatiladi: «G» markali protivogaz, xalat va qo'lqop. Namuna olish va tahlil mahalliy so'rish shkafida bajariladi, xona muntazam shamollatiladi [1].",
+    "Simob to'kilgan joy darhol tozalanib, kaliy permanganat va xlorid kislota aralashmasi yoki temir(III) xlorid eritmasi bilan demerkurizatsiya qilinadi. Simobli chiqindilar maxsus yopiq idishlarda saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni hisoblash",
+   "content": [
+    "Havodagi simob miqdori topilgan modda massasini normal sharoitga o'tkazilgan havo hajmiga bo'lish orqali hisoblanadi. Havo hajmi o'tgan havo tezligi va namuna olish vaqtining ko'paytmasi bilan topiladi, harorat va bosim hisobga olinadi [2].",
+    "Natijalar jurnalga kiritiladi: namuna olish nuqtasi, vaqti, tezligi, hajmi, aniqlangan miqdor. Shu ma'lumotlar tahlil natijasini keyinchalik qayta tekshirish imkonini beradi [2]."
+   ]
+  },
+  {
+   "heading": "Sorbentli va yutish eritmali usullar",
+   "content": [
+    "Yutish eritmali usulda havo simobni ushlab qoluvchi eritma orqali o'tkaziladi va keyin eritmadagi simob fotometrik yoki boshqa usul bilan aniqlanadi. Havo tezligi yutish samaradorligiga ta'sir qiladi: tezlik haddan tashqari katta bo'lsa, modda to'liq ushlanmasligi mumkin [2, 4].",
+    "Qattiq sorbentli usulda havo simobni ushlab qoluvchi sorbent qatlami orqali o'tkaziladi, keyin sorbent isitilib, bug' atom-absorbsion yoki boshqa asbobda o'lchanadi. Sorbent turi va ishlatilish sharoiti havo tezligining ruxsat etilgan chegarasini belgilaydi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Namuna olish sifatini ta'minlash",
+   "content": [
+    "Namuna olish jarayonida aspirator quvvati, reometr ko'rsatkichi va tizim germetikligi muntazam tekshiriladi. Namuna olish shartlari (harorat, bosim, vaqt, havo tezligi, joyi) jurnalga kiritiladi, shu bilan natijani qayta ko'rib chiqish mumkin bo'ladi [2].",
+    "Havo namunasi olingandan keyin tahlil qilish muddati cheklanadi, chunki simob yutilgan eritmalarda yo'qolishi yoki o'zgarishi mumkin. Namuna idishlari toza va simob bilan ifloslanmagan bo'lishi kerak [2]."
+   ]
+  },
+  {
+   "heading": "Simob uchun gigienik normalar",
+   "content": [
+    "Ish joyi havosidagi simob bug'lari uchun ruxsat etilgan konsentratsiya kichik va birinchi xavf sinfiga mansub, shu sababli aniqlash usuli yuqori sezgirlikka ega bo'lishi kerak. Davriy nazorat bu modda uchun eng tez-tez, 10 kunda bir marta o'tkaziladi [2].",
+    "Laboratoriyalarda simob bilan ishlaydigan xonalar pollari simob o'tkazmaydigan qilib loyihalanadi, polyarografiya xonalari uchun alohida talablar o'rnatilgan. Bu talablar simob bug'larining tarqalishini cheklaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Simobni aniqlash uchun havo aspiratsion usulda reometr bilan o'lchanadigan tezlikda tortiladi; aniq tezlik (l/min) tanlangan usulning ko'rsatmasida beriladi, masalan, yutish eritmali fotometrik usulda 2 l/min. Namuna ish joyi havosining nafas olish balandligidan olinadi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "Rabota s rtutyu. Okhrana truda (simob bilan ishlash qoidalari). xayrullokomilov.uz/kutubxona, material ID 1885.",
+  "Simob bug'larini ish zonasi havosida fotometrik aniqlash uslubiy ko'rsatmalari (yutish eritmasi, havo oqimi 2 l/min, jami xato ±25 %). meganorm.ru, uslubiy ko'rsatmalar bo'limi [internet; to'liq matn tekshirilmagan]."
+ ]
+}

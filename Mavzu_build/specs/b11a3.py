@@ -1,0 +1,5 @@
+from mk import add
+add(104,"Natijani izohlash va kremga talablar",["Umumiy ishqor miqdori kosmetik mahsulotning xavfsizligi bilan bog'liq: katta qiymat teri ta'sirlanishi xavfini bildiradi, shuning uchun natija mahsulot uchun belgilangan texnik talablar bilan solishtiriladi. Talabdan oshgan partiyalar sotuvga chiqarilmaydi va qayta tekshiriladi [1, 2].",
+"Tahlil natijasi bilan birga namuna raqami, partiya, ishlab chiqarilgan sana, usul va tahlilchi ma'lumotlari saqlanadi. Bu laboratoriya natijalarining kuzatilishini ta'minlaydi va nizoli holatlarda natijani qayta tasdiqlash imkonini beradi [2]."])
+add(105,"Natijalarni baholash va sifat nazorati",["Tahlil natijalari ish joyi yoki atmosfera havosi uchun ruxsat etilgan konsentratsiya bilan solishtiriladi. Bir necha modda birga bo'lsa, ularning nisbatlari yig'indisi birdan oshmasligi talab etiladi va yig'indi hisoblanadi [1, 2].",
+"Laboratoriyada natijalar sifati qayta tahlil, standart namunalar va nazorat kartalari orqali kuzatiladi. Asboblar davriy qiyoslanadi, reaktivlar yaroqlilik muddati bo'yicha tekshiriladi, shu bilan xato imkon qadar kamaytiriladi [1, 3]."])

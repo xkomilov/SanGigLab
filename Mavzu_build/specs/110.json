@@ -1,0 +1,114 @@
+{
+ "number": 110,
+ "title": "110. Ichimlik suvidagi xloridni aniqlashda titrlash uchun qaysi eritmadan foydalaniladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ichimlik suvidagi xloridlarni titrimetrik usulda aniqlashda asosiy titrant sifatida kumush nitrat (AgNO3) standart eritmasi ishlatiladi. Xlorid ionlari 10 mg/dm3 va undan yuqori bo'lganda indikator sifatida kaliy xromat qo'llanadi (Mor usuli), 10 mg/dm3 dan past bo'lganda esa simob nitrati ishlatiladi [1, 2].",
+    "Ushbu mavzuda xloridlarning gigienik ahamiyati, ichimlik suvi uchun norma, kumush nitratli titrlash mohiyati, indikator, reaktivlar, tahlil tartibi, hisoblash, xatolar va xavfsizlik ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xloridlarning gigienik ahamiyati",
+   "content": [
+    "Xloridlar tabiiy suvlarda doim uchraydi, ularning ko'pligi suvga sho'r ta'm beradi, korroziya faolligini oshiradi va ichimlik uchun yaroqliligini pasaytiradi. Xloridlar miqdorining keskin oshishi suvning ifloslanishidan, masalan, maishiy oqavalar ta'siridan dalolat berishi mumkin [2].",
+    "Ichimlik suvida xloridlar 250 (350) mg/dm3 dan oshmasligi kerak. Bu qiymat organoleptik ko'rsatkich hisoblanadi, aniqlash uchun GOST 4245 usuli ko'rsatiladi [2]."
+   ]
+  },
+  {
+   "heading": "Argentometrik titrlash mohiyati",
+   "content": [
+    "Usul kumush ionlarining xlorid ionlari bilan cho'kma hosil qilish reaksiyasiga asoslangan: Ag+ + Cl- → AgCl. Xlorid ionlari neytral yoki kuchsiz ishqoriy muhitda kumush nitrat eritmasi bilan cho'ktiriladi [1].",
+    "Xloridlar to'liq cho'kkandan keyin ortiqcha bir tomchi kumush nitrat kaliy xromat bilan reaksiyaga kirishib, qizg'ish-g'isht rangli kumush xromat hosil qiladi. Shu rang o'zgarishi titrlash tugaganini bildiradi [1]."
+   ]
+  },
+  {
+   "heading": "Indikator va rang o'zgarishi",
+   "content": [
+    "Ekvivalent nuqtada eritmaning sariq rangi to'q sariq-sariq rangga o'tadi; ya'ni limon-sariq loyqa eritma 15–20 soniya davomida yo'qolmaydigan to'q sariq-sariq tusga kiradi. Usul aniqligi 1–3 mg/dm3 ni tashkil etadi [1].",
+    "Past konsentratsiyalarda (10 mg/dm3 gacha) kumush nitrat o'rniga simob nitrati bilan difenilkarbazon indikatorli titrlash qo'llanadi. Bu variantda ham ekvivalent nuqta rang o'zgarishi bilan aniqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Reaktivlar",
+   "content": [
+    "Aniqlash uchun kumush nitrat standart eritmasi, kaliy xromat indikator eritmasi, natriy xlorid standart eritmasi (kumush nitrat titrini tekshirish uchun), distillangan suv va kerak bo'lsa neytrallash uchun kislota yoki ishqor ishlatiladi. Reaktivlar analitik toza bo'lishi kerak [1].",
+    "Kumush nitrat eritmasi yorug'likda parchalanishi mumkin, shuning uchun u to'q rangli idishda saqlanadi. Titr natriy xlorid standart eritmasiga nisbatan aniqlanib, tuzatish koeffitsiyenti (K) hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Asbob va idishlar",
+   "content": [
+    "Titrlash uchun byuretka, konussimon kolbalar, pipetkalar, o'lchov silindrlari va analitik tarozi ishlatiladi. Byuretka toza bo'lishi, kumush nitrat eritmasi bilan chayilishi va hajmi aniq o'qilishi lozim [1].",
+    "Kumush nitrat teriga tegsa dog' qoldiradi, shuning uchun u bilan ishlaganda qo'lqop kiyiladi. Titrlash oq fonda bajariladi, shunda rang o'zgarishi aniq ko'rinadi [1]."
+   ]
+  },
+  {
+   "heading": "Tahlil tartibi",
+   "content": [
+    "Aniq hajmda (masalan, 100 sm3) suv namunasi kolbaga olinadi, pH neytral bo'lishi tekshiriladi, 1 sm3 kaliy xromat eritmasi qo'shiladi. So'ngra eritma kumush nitrat bilan qizg'ish-sariq rang paydo bo'lguncha titrlanadi [1].",
+    "Oldin taxminiy (orientirovochnyy) titrlash o'tkaziladi, keyin esa aniq titrlash uchun yangi namuna olinadi va dastlabki titrlangan eritma nazorat sifatida ishlatiladi. Shunda rang farqini aniq ko'rish mumkin bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Natijani hisoblash",
+   "content": [
+    "Xlorid ionlari miqdori sarflangan kumush nitrat hajmi, uning konsentratsiyasi, tuzatish koeffitsiyenti va namuna hajmi bo'yicha mg/dm3 ga o'tkazib hisoblanadi. 1 sm3 0,05 n kumush nitrat eritmasi 1,773 mg xlor ionlariga to'g'ri keladi [1].",
+    "Natija ikki parallel titrlashning o'rtachasi sifatida beriladi. Namunadagi xlorid miqdori yuqori bo'lsa, namuna suyultiriladi va natija suyultirish koeffitsiyentiga ko'paytiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Xalaqit beruvchi omillar",
+   "content": [
+    "Aniqlashga bromidlar, yodidlar, sulfidlar, tiosulfatlar va organik moddalar xalaqit beradi; bundan tashqari kuchli kislotali yoki kuchli ishqoriy muhitda indikator va cho'kma noto'g'ri ishlaydi. Shu sababli namuna pH 6,5–10 atrofiga keltiriladi [1].",
+    "Rangli yoki loyqa suvlar avval filtrlanadi yoki rang tuzatiladi. Sulfidlar va boshqa xalaqitlar mavjud bo'lsa, ular vodorod peroksid bilan oksidlanadi yoki ajratiladi [1]."
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Xloridlarni aniqlash uchun suv namunasi umumiy qoidalarga muvofiq toza idishga olinadi; maxsus konservatsiya talab etilmaydi, namuna esa bir necha kun davomida saqlanishi mumkin. Idish suv bilan chayiladi [1, 2].",
+    "Namuna olish nuqtasi suv tarmog'ining turli joylaridan tanlanadi, shunda xlorid miqdori tarmoq bo'ylab o'zgarishi baholanadi. Natija namuna olish sanasi va joyi bilan birga yoziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijani baholash",
+   "content": [
+    "Aniqlangan xlorid miqdori O'zMSt 133:2024 dagi 250 (350) mg/dm3 norma bilan solishtiriladi. Norma oshganda manba, tozalash va tarmoq holati tekshiriladi, ifloslanish manbalari izlanadi [2].",
+    "Xloridlar miqdori sho'rlangan yer osti suvlari va oqava suvlar ta'siridagi manbalarda yuqori bo'ladi. Shu bois yer osti suvlari va sug'orish suvlarida bu ko'rsatkich muhim ahamiyatga ega [2]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati va xavfsizlik",
+   "content": [
+    "Titrlash natijalari takroriy aniqlash, standart eritma bilan tekshirish va asboblarni davriy qiyoslash bilan nazorat qilinadi. Bo'sh (nazorat) tajriba reaktivlar xatosini aniqlaydi [1].",
+    "Kumush nitratli chiqindilar kumush tuzlari saqlanadigan alohida idishlarda yig'iladi va oddiy kanalizatsiyaga tashlanmaydi. Kimyoviy chiqindi bilan ishlash qoidalariga amal qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Xloridlar va suv sifatining boshqa ko'rsatkichlari",
+   "content": [
+    "Xloridlar miqdori mineralizatsiya, quruq qoldiq va qattiqlik bilan birga suvning umumiy tuz tarkibini ifodalaydi. Sho'r suvlarda xloridlar natriy bilan birga uchraydi va korroziya hamda ta'm muammolarini keltiradi, shu bois xloridlar tez-tez nazorat qilinadi [2].",
+    "Xloridlar ko'pligi ifloslanish belgisi bo'lishi mumkin: xlorid va azotli birikmalar (ammiak, nitrit, nitrat) birga ko'payganda maishiy oqava ta'siri ehtimoli yuqori bo'ladi. Shu sababli natijalar boshqa ko'rsatkichlar bilan birga baholanadi [2]."
+   ]
+  },
+  {
+   "heading": "Titrlash nuqtasi va titr hisobi",
+   "content": [
+    "Kumush nitrat eritmasining aniq konsentratsiyasi natriy xlorid standart eritmasi bilan titrlash orqali topiladi: ma'lum hajm natriy xlorid eritmasi xromat ishtirokida titrlanib, tuzatish koeffitsiyenti K hisoblanadi. K ning birdan farqi katta bo'lsa, eritma yangidan tayyorlanadi [1].",
+    "Titrlash tezligi ekvivalent nuqtaga yaqinlashganda sekinlashtirilishi, har bir tomchidan keyin aralashtirilishi kerak. Shunda rang o'zgarishi o'z vaqtida ko'rinadi va titrlash xatosi kamayadi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ichimlik suvidagi xloridni aniqlashda titrant sifatida kumush nitrat standart eritmasi, indikator sifatida kaliy xromat ishlatiladi; ekvivalent nuqtada rang sariqdan to'q sariq-sariq tusga o'tadi. Aniqlik 1–3 mg/dm3, norma O'zMSt 133:2024 bo'yicha 250 (350) mg/dm3, usul GOST 4245 [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 4245-72. Ichimlik suvi. Xloridlar miqdorini aniqlash usullari. xayrullokomilov.uz/kutubxona, material ID 945, 1972.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024."
+ ]
+}

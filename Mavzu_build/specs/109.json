@@ -1,0 +1,115 @@
+{
+ "number": 109,
+ "title": "109. Alyuminiyni aniqlash uchun kyuveta qaysi qatlam qalinligi bilan ishlatiladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Alyuminiy ichimlik suvida koagulyatsiya jarayonida ishlatiladigan alyuminiy sulfat tufayli ham, tabiiy yo'l bilan ham uchraydi. Uni aniqlash uchun GOST 18165-89 bo'yicha fotometrik usul qo'llanadi, bunda optik zichlik ish yuzalari orasidagi masofasi 30 mm bo'lgan kyuvetada o'lchanadi [1, 2].",
+    "Ushbu mavzuda alyuminiyning gigienik ahamiyati, ichimlik suvi uchun norma, usulning mohiyati, to'lqin uzunligi, kyuveta qatlam qalinligi, reaktivlar, diapazon, xalaqit beruvchi moddalar va natijani hisoblash tartibi ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Alyuminiyning gigienik ahamiyati",
+   "content": [
+    "Alyuminiy suvni tozalashda koagulyant sifatida qo'llanadi va qoldiq miqdori ichimlik suviga o'tishi mumkin. Ortiqcha alyuminiy suv loyqaligini oshiradi, ta'mni yomonlashtiradi va uzoq muddatli iste'molda asab tizimiga ta'sir qilishi mumkinligi ko'rib chiqiladi [2].",
+    "Shu sababli suv tayyorlash korxonalarida koagulyantning dozasi nazorat qilinadi va tozalangan suvdagi qoldiq alyuminiy muntazam aniqlanadi. Namuna ftorlovchi reagent kiritilguncha olinishi shart, chunki ftor alyuminiyni bog'laydi [1]."
+   ]
+  },
+  {
+   "heading": "Ichimlik suvi uchun norma",
+   "content": [
+    "O'zMSt 133:2024 ichimlik suvida alyuminiy miqdorini 0,2 (0,5) mg/dm3 gacha o'rnatadi; qavs ichidagi qiymat alohida shartlarda (suv tayyorlash texnologiyasiga qarab) qo'llanishi mumkin. Aniqlash uchun GOST 18165 usuli ko'rsatiladi [2].",
+    "Bu norma alyuminiyning organoleptik va toksikologik ta'sirini hisobga oladi. Usulning pastki aniqlash chegarasi shu qiymatdan ancha past bo'lishi talab etiladi, GOST 18165-89 bu talabga javob beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Usulning mohiyati",
+   "content": [
+    "Usul alyuminiyning aluminon reaktivi bilan kompleks birikma (rangli lak) hosil qilishiga asoslangan. Reaksiya sust kislotali muhitda, pH 4,50–4,65 da, rang laki barqarorligini ta'minlovchi ammoniy sulfat ishtirokida olib boriladi [1].",
+    "Hosil bo'lgan lakning rang intensivligi alyuminiy miqdoriga mutanosib bo'ladi, uni fotometrik usulda o'lchash orqali konsentratsiya topiladi. Rang rivojlanishi uchun belgilangan vaqt kutiladi [1]."
+   ]
+  },
+  {
+   "heading": "To'lqin uzunligi",
+   "content": [
+    "Optik zichlik fotoelektrokolorimetr yoki spektrofotometrda 525–540 nm to'lqin uzunligida o'lchanadi. Kalibrlash grafigini tuzishda va namuna eritmalarini o'lchashda 540 nm ishlatiladi, shu to'lqin uzunligi barcha o'lchashlarda bir xil bo'lishi lozim [1].",
+    "To'lqin uzunligining tanlanishi lakning maksimal yutilishiga yaqin bo'lishi sezgirlikni oshiradi. Asbobning to'lqin uzunligi sozlamasi davriy tekshiriladi, chunki siljish natija aniqligiga ta'sir qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Kyuveta qatlam qalinligi",
+   "content": [
+    "Optik zichlik ish yuzalari (gran) orasidagi masofasi 30 mm bo'lgan kyuvetada, nolinchi eritmaga nisbatan o'lchanadi. Aynan shu qatlam qalinligi bilan alyuminiyning 0,04 dan 0,56 mg/dm3 gacha bo'lgan konsentratsiyalari aniqlanadi [1].",
+    "Kyuveta qalinligi Buger–Lambert–Ber qonuniga muvofiq optik zichlikka to'g'ridan-to'g'ri ta'sir qiladi: qatlam qalinroq bo'lsa, zichlik ortadi va sezgirlik oshadi. Shuning uchun kalibrlash ham, namunalar ham bir xil qalinlikda o'lchanishi shart [1, 3]."
+   ]
+  },
+  {
+   "heading": "Reaktivlar va asboblar",
+   "content": [
+    "Aniqlash uchun alyuminiyning standart eritmasi, aluminon reaktivi, ammoniy sulfat, buferli eritma, xlorid kislota (1000 sm3 distillangan suvga 3 sm3) va distillangan suv kerak. Asboblar: fotoelektrokolorimetr yoki spektrofotometr, laboratoriya tarozisi, pH-metr, qum yoki elektr isitgich [1].",
+    "O'lchov kolbalari, pipetkalar va probirkalar tahlilga mos hajmda bo'lishi lozim. Reaktivlar toza, idishlar alyuminiyni ajratmaydigan bo'lishi, shisha idishlar kislota bilan yuvilishi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Tahlil tartibi",
+   "content": [
+    "Namuna 25 sm3 hajmda olinib, reaksiya aralashmasi qo'shiladi va aralashtiriladi. 25–30 daqiqadan keyin optik zichlik 540 nm da, kyuveta qalinligi 30 mm bo'lgan sharoitda, nolinchi eritmaga nisbatan o'lchanadi [1].",
+    "Aniqlash yana ikki-uch marta takrorlanadi va o'rtacha optik zichlik hisoblanadi. Kalibrlash grafigi standart eritmalar yordamida tuziladi, namunaning alyuminiy miqdori grafikdan topiladi [1]."
+   ]
+  },
+  {
+   "heading": "Aniqlash chegarasi va diapazon",
+   "content": [
+    "Alyuminiyni aniqlash chegarasi ishonchlilik ehtimoli P = 0,95 da 25 sm3 namunada 0,02 mg/dm3 ni tashkil etadi. O'lchanadigan konsentratsiyalar diapazoni 0,04 dan 0,56 mg/dm3 gacha [1].",
+    "Namunadagi alyuminiy miqdori yuqori bo'lsa, namuna distillangan suv bilan suyultiriladi va natija suyultirish darajasiga ko'paytiriladi. Past konsentratsiyalarda namuna hajmini oshirish yoki konsentrlash tavsiya etiladi [1]."
+   ]
+  },
+  {
+   "heading": "Xalaqit beruvchi omillar",
+   "content": [
+    "Aniqlashga temir, ftor va boshqa ionlar xalaqit beradi: ftor alyuminiyni kompleks hosil qilib bog'laydi, shuning uchun namuna ftorlovchi reagent kiritilguncha olinadi. Temir miqdori yuqori bo'lsa, uni tegishli reaktivlar yordamida bartaraf etish kerak [1].",
+    "Tahlildagi xatolar reaktivlarning ifloslanishi, idishlar sifati, pH ning noto'g'ri sozlanishi va rang rivojlanish vaqtiga amal qilmaslikdan paydo bo'ladi. Shu sababli nazorat (bo'sh) tajriba doimo o'tkaziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijani hisoblash va baholash",
+   "content": [
+    "Alyuminiyning massa konsentratsiyasi kalibrlash grafigidan mg/dm3 hisobida topiladi, suyultirilgan bo'lsa, tegishli koeffitsiyentga ko'paytiriladi. Natija ikki parallel aniqlashning o'rtachasi sifatida beriladi [1].",
+    "Olingan qiymat ichimlik suvi uchun 0,2 (0,5) mg/dm3 norma bilan solishtiriladi. Norma oshganda koagulyant dozasi, tozalash texnologiyasi va filtrlar holati tekshiriladi, qayta namuna olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati va xavfsizlik",
+   "content": [
+    "Kyuvetalar toza, tirnalmagan bo'lishi, asbob davriy qiyoslanishi va kalibrlash grafigi muntazam yangilanishi kerak. Optik shisha kyuvetalar barmoq izlari bilan ifloslantirilmaydi, ish yuzalari yumshoq mato bilan artiladi [1, 3].",
+    "Kislotalar va isituvchi asboblar bilan ishlaganda himoya ko'zoynagi va qo'lqop kiyiladi. Qoldiq eritmalar kimyoviy chiqindi sifatida yig'iladi va tashlab yuborilmaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Alyuminiy aniqlashda sifat nazorati",
+   "content": [
+    "Natijalar ishonchliligi uchun har bir seriyada nazorat (bo'sh) tajriba va ma'lum konsentratsiyali standart eritma o'lchanadi. Kalibrlash grafigi to'g'ri chiziqli bo'lishi, nuqtalar chiziqdan sezilarli chetlanmasligi kerak, aks holda reaktivlar yoki asbob tekshiriladi [1, 3].",
+    "Natijani qayta tekshirish uchun saqlangan namunadan takroriy aniqlash o'tkaziladi, ikki aniqlash orasidagi farq ruxsat etilgan chegaradan oshmasligi lozim. Laboratoriya natijalarni qayd etib, usul, asbob va tahlilchi ma'lumotlarini saqlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Koagulyant dozasi va alyuminiy",
+   "content": [
+    "Suv tayyorlash korxonalarida alyuminiy sulfat loyqalikni va rangni kamaytiruvchi koagulyant sifatida ishlatiladi; doza ortiq bo'lsa, filtrdan o'tgan suvda qoldiq alyuminiy ko'payadi. Shu bois tozalangan suvdagi alyuminiy muntazam o'lchanadi va koagulyant dozasi shunga qarab tuzatiladi [2].",
+    "Optimal doza suv loyqaligi, pH, harorat va ishqoriylikka bog'liq. Alyuminiy aniqlash natijalari tozalash texnologiyasini boshqarishda qaytarma aloqa vazifasini bajaradi, shu tufayli ichimlik suvi sifati barqaror saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Alyuminiyni ichimlik suvida aniqlashda aluminon bilan hosil bo'lgan lakning optik zichligi 525–540 nm da, ish yuzalari orasidagi masofasi 30 mm bo'lgan kyuvetada o'lchanadi. Diapazon 0,04–0,56 mg/dm3, aniqlash chegarasi 0,02 mg/dm3, norma esa O'zMSt 133:2024 bo'yicha 0,2 (0,5) mg/dm3 [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 18165-89. Voda pit'yevaya. Metod opredeleniya massovoy kontsentratsii alyuminiya. xayrullokomilov.uz/kutubxona, material ID 985, 1989.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}
