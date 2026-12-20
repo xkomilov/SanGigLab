@@ -1,0 +1,5 @@
+from mk import add
+add(87,"Past havo tezligining gigienik talqini",["Past havo tezligi yopiq xonalarda havo almashinuvi yetarli emasligini ko'rsatishi mumkin. Havo harakati 0,1 m/s dan past bo'lsa, tana atrofida issiq va nam havo qatlami hosil bo'ladi, issiqlik berish qiyinlashadi va xodim noqulaylik sezadi [1, 2].",
+"Shu sababli past tezlik ham nazorat qilinadi: ventilyatsiya ishi va xonadagi havo oqimlari baholanadi, kerak bo'lsa havo uzatish sozlanadi. Natijalar harorat va namlik bilan birga talqin qilinadi, chunki ularning uyg'unligi issiqlik sezgisini belgilaydi [1, 2]."])
+add(87,"Katatermometr turlari va tayyorlash",["Katatermometrlar sferik rezervuarli va silindrsimon rezervuarli turlarga bo'linadi, shkalasi 35–38 °C yoki 33–40 °C oralig'ida bo'lishi mumkin. Har bir asbobning omili F alohida aniqlanadi va pasportga yoziladi, shu sababli asboblar o'zaro almashtirilmaydi [1].",
+"Asbobni tayyorlashda rezervuar qaynoq suvga ehtiyotkorlik bilan botiriladi, spirt yuqori kengaytmaning yarmigacha ko'tarilganda chiqarib olinadi, quruq mato bilan artiladi va darhol osiladi. Qizdirish juda uzoq bo'lsa, asbob shikastlanadi [1]."])

@@ -1,0 +1,118 @@
+{
+ "number": 86,
+ "title": "86. Havoning harorati qanday birliklarda o'lchanadi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havo harorati mikroiqlimning asosiy ko'rsatkichi bo'lib, ishchining issiqlik holatini va ish qobiliyatini belgilaydi. Mikroiqlim normalarida harorat Selsiy darajasida, ya'ni °C da ifodalanadi, shu sababli laboratoriyada o'lchovlar ham shu birlikda bajariladi [1, 2].",
+    "Ushbu mavzuda harorat birliklari: Selsiy, Kelvin va Farengeyt shkalalari, ular orasidagi bog'liqlik, o'lchash asboblari, mikroiqlim me'yorlaridagi harorat qiymatlari, o'lchash balandliklari hamda o'lchash noaniqligi ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Harorat tushunchasi",
+   "content": [
+    "Harorat jism molekulalarining o'rtacha kinetik energiyasini va issiqlik holatini ifodalovchi kattalik. Havo harorati konveksion issiqlikni baholaydi, inson tanasining issiqlik almashinuviga ta'sir qiladi va mikroiqlimning to'rt ko'rsatkichidan biri hisoblanadi [1, 2].",
+    "Nurlanish issiqligi esa boshqa ko'rsatkich bilan, ya'ni issiqlik nurlanishi intensivligi bilan Vt/m2 da o'lchanadi. Havo harorati ana shu nurlanishdan ajratilgan holda termometr yordamida baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Selsiy shkalasi",
+   "content": [
+    "Gigiena va mehnat muhofazasida havo harorati odatda Selsiy darajasida (°C) o'lchanadi. Shkalada suvning muzlash nuqtasi 0 °C va qaynash nuqtasi (normal bosimda) 100 °C deb qabul qilingan, oraliq 100 teng qismga bo'lingan [2].",
+    "Mikroiqlim normalarida harorat qiymatlari °C da beriladi: masalan sovuq davrda Ia toifa uchun optimal harorat 22–24 °C, iliq davrda 25–27 °C. Asboblar ham °C shkalasida darajalangan bo'ladi [2]."
+   ]
+  },
+  {
+   "heading": "Kelvin shkalasi",
+   "content": [
+    "Xalqaro birliklar tizimida (SI) termodinamik harorat birligi Kelvin (K). Kelvin shkalasi absolyut nolga asoslanadi va Selsiy bilan T(K) = t(°C) + 273,15 formulasi orqali bog'lanadi. Intervallar kattaligi bir xil [2, 3].",
+    "Kelvin ilmiy hisoblarda, masalan gaz hajmini normal sharoitga keltirishda ishlatiladi. Havo namunasi hajmini normal sharoitga keltirishda harorat Kelvinda hisobga olinadi [3]."
+   ]
+  },
+  {
+   "heading": "Farengeyt shkalasi",
+   "content": [
+    "Farengeyt shkalasi (°F) ayrim mamlakatlarda, jumladan AQSHda ishlatiladi. U Selsiy bilan t(°F) = 1,8 · t(°C) + 32 formulasi orqali bog'lanadi: 0 °C = 32 °F, 100 °C = 212 °F [3].",
+    "O'zbekistonda me'yoriy hujjatlar va laboratoriya amaliyotida Farengeyt ishlatilmaydi, biroq import asboblar yoki xorijiy adabiyot bilan ishlaganda o'tkazish talab qilinishi mumkin. Natijalar baribir °C da yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Harorat o'lchash asboblari",
+   "content": [
+    "Havo harorati termometrlar (simobli, spirtli), termograflar va psixrometrlarning quruq termometrlari bilan o'lchanadi. Amalda harorat o'lchovi namlik bilan bir vaqtda Avgust va Assman psixrometrlari quruq termometrlari yordamida 50 °C gacha olinadi [1].",
+    "Infraqizil nurlanish bo'lgan joylarda termometrga nurlanish ta'sirini yo'qotish choralari ko'riladi. Assman psixrometri bu maqsadga mos, chunki uning termometrlari uchi maxsus qoplama bilan yopilgan; termograflar ham nurlanishdan himoyalanadi [1]."
+   ]
+  },
+  {
+   "heading": "O'lchash balandliklari",
+   "content": [
+    "Havo harorati o'tirib ishlaydigan joylarda polidan 1,0 m, tik turib ishlaydigan joylarda 1,5 m balandlikda o'lchanadi. Vertikal farq baholanishi uchun 0,1; 1,0 va 1,7 m balandliklarda ham o'lchovlar bajariladi [1, 2].",
+    "O'lchovlar sovuq va iliq davrlarda smenaning boshi, o'rtasi va oxirida bajariladi. Katta xonalarda nuqtalar soni maydonga bog'liq: 100 m2 gacha 4 ta, 101–400 m2 uchun 8 ta [2]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim me'yorlaridagi harorat",
+   "content": [
+    "Ish zonasida optimal va ruxsat etilgan harorat ish toifasiga va yil davriga bog'liq. Sovuq davrda Ia toifa uchun optimal 22–24 °C, III toifa uchun 16–18 °C; iliq davrda Ia uchun 25–27 °C, III uchun 21–23 °C [2].",
+    "Ruxsat etilgan qiymatlar chegaralar bilan beriladi: masalan, iliq davrda Ia toifa uchun yuqori chegara 31 °C (doimiy ish joylarida 31, doimiy bo'lmaganlarda 32 °C), quyi chegara 24 °C. Haroratning balandlik bo'yicha farqi 3 °C gacha ruxsat etiladi [2]."
+   ]
+  },
+  {
+   "heading": "Sirt harorati",
+   "content": [
+    "Ish zonasini o'rab turgan konstruksiyalar va uskunalarning tashqi sirt harorati optimal sharoitda havo haroratining optimal qiymatidan 2 °C dan ko'p chetga chiqmasligi kerak. Issiqlik jarohatlarining oldini olish uchun to'siq sirtlar harorati 45 °C dan oshmasligi lozim [2].",
+    "Sirt harorati kontaktli termometrlar yoki infraqizil pirometrlar bilan o'lchanadi. Natija °C da yoziladi va me'yor bilan solishtiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Suv va boshqa muhitlarda harorat",
+   "content": [
+    "Ichimlik suvini saqlash va tashishda namuna harorati ham o'lchanadi: mikrobiologik namunalar 4–10 °C da tashiladi, kimyoviy namunalar sovutilgan holda saqlanadi. Bu yerda ham birlik °C [4].",
+    "Suv havzalarida yozgi harorat oqova suv tushganligi tufayli eng issiq oyning o'rtacha harorati ustiga 3 °C dan ortiq ko'tarilmasligi kerak. Harorat farqi darajalarda emas, °C birligida baholanadi [5]."
+   ]
+  },
+  {
+   "heading": "Asbob xatoligi va kalibrovka",
+   "content": [
+    "Termometrlarning xatoligi shkala bo'limi qiymati va asbob sinfiga bog'liq. Asboblar belgilangan davrda tekshiriladi, ko'rsatkichlari etalon termometr bilan solishtiriladi va tuzatish kiritiladi [3, 6].",
+    "Natija noaniqligi tekshiruv guvohnomasida ko'rsatilgan qiymat bilan hisobga olinadi. Chegaraviy qiymatlar yaqinida baholashda noaniqlik muhim bo'ladi va hisobotda qayd etiladi [3, 6]."
+   ]
+  },
+  {
+   "heading": "Natijalarni rasmiylashtirish",
+   "content": [
+    "Harorat natijalari o'lchov sanasi, vaqti, nuqtasi, balandligi, asbob turi va °C birligi bilan yoziladi. Ish toifasi va yil davri aniq ko'rsatiladi, chunki me'yor shularga bog'liq [2].",
+    "Qiymatlar ruxsat etilgan chegara bilan solishtiriladi va xulosa yoziladi. Mos kelmasa, sabab va chora-tadbirlar belgilanadi: ventilyatsiya, isitish, issiqlik izolyatsiyasi yoki ish rejimi [2]."
+   ]
+  },
+  {
+   "heading": "Birliklar o'rtasida o'tkazish",
+   "content": [
+    "Birliklar orasida o'tkazish formulalar bilan bajariladi: Kelvindan Selsiyga t = T − 273,15, Selsiydan Farengeytga t(°F) = 1,8 t(°C) + 32. Masalan, 22 °C taxminan 295,15 K va 71,6 °F ga teng. Hisoblashda yaxlitlash qoidalariga rioya qilinadi [2, 3].",
+    "Laboratoriyada xorijiy asbob yoki qo'llanma bilan ishlaganda ko'rsatkichlar avval °C ga o'tkaziladi, so'ngra me'yor bilan solishtiriladi. Birlikni xato ishlatish natijani to'liq buzishi mumkin, shuning uchun hisobotda birlik doimo yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Haroratni o'lchashda amaliy ehtiyot choralari",
+   "content": [
+    "Termometr ish joyiga o'rnatilgandan so'ng ko'rsatish barqarorlashishi uchun yetarli vaqt kutiladi, ayniqsa harorat farqi katta bo'lsa. Termometr rezervuari qo'l bilan ushlanmaydi, quyosh nuri va issiq sirtlardan himoyalanadi, ko'rsatkich ko'z darajasida o'qiladi [1, 6].",
+    "Simobli termometr singan taqdirda simob demerkurizatsiya qoidalariga muvofiq yig'iladi. Spirtli termometrlar xavfsizroq bo'lib, ish joylarida ko'proq tanlanadi; ko'rsatkichlar jurnalga yoziladi [1, 6]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Havo harorati Selsiy darajasida (°C) o'lchanadi, ilmiy hisoblarda Kelvin (K), ayrim xorijiy manbalarda Farengeyt (°F) ishlatiladi. Mikroiqlim normalari va laboratoriya hisobotlarida harorat °C da beriladi, o'lchov standart balandliklarda va kalibrovka qilingan asboblar bilan bajariladi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "SanPiN 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitar-gigiyenik normativlari. xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "GOST 31862-2012. Ichimlik suvi. Namuna olish. xayrullokomilov.uz/kutubxona, material ID 1013, 2012.",
+  "SanPiN 0172-06. O'zbekiston Respublikasi hududidagi yer usti suvlarini muhofaza qilishga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 934, 2006.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

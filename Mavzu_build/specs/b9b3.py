@@ -1,0 +1,5 @@
+from mk import add
+add(84,"Tabiiy yoritilganlik talablari",["Tabiiy yoritilganlik me'yorlari ham qurilish me'yorlari doirasida o'rnatiladi. Tabiiy yoritilganlik yuqoridan va yon tomondan yoritishning joylashuviga, deraza o'lchamiga va tozaligiga, xona rangi va qarshisidagi to'siqlarga bog'liq [1].",
+"Maxsus muassasalarda tabiiy yoritilganlik koeffitsienti alohida cheklanadi: ko'rish qobiliyati zaif bolalar maktablarida kamida 1,5 foiz. Deraza oynalarini muntazam tozalash tabiiy yorug'likni saqlashning oddiy usuli [1, 3]."])
+add(84,"Hujjatlar ierarxiyasi va qo'llash tartibi",["Yoritish bo'yicha umumiy me'yorlar qurilish hujjatlarida, ob'ektlar uchun maxsus talablar esa sanitariya qoidalarida beriladi. Ikkalasi ham majburiy: qurilish me'yori loyihalash uchun, sanitariya qoidasi esa foydalanish va nazorat uchun asos bo'ladi [1, 2].",
+"Laboratoriya o'lchovda sanitariya xizmatining talabi bilan ishlaydi: ob'ekt turini aniqlaydi, mos hujjatni tanlaydi va o'lchov dasturini shu hujjat asosida tuzadi. Muvofiq bo'lmasa, taklif va tuzatish choralari belgilanadi [1, 2]."])

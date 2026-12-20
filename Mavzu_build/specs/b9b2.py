@@ -1,0 +1,5 @@
+from mk import add
+add(83,"Dinamik yoritish va monotoniyaning oldini olish",["Gigienada yoritilganlikning yangi yo'nalishi sifatida dinamik yoritish yaratildi: smena davomida yoritilganlik intensivligi yoki nurlanish spektri o'zgartiriladi. Bu holat monotoniya paydo bo'lishining oldini oladi va charchash profilaktikasiga xizmat qiladi [1].",
+"Dinamik yoritish tabiiy yoritilganlik yetarli bo'lmaganda taklif etiladi, ko'zga katta yuklama tushadigan ishlarda ham qo'llanadi. Quyosh nuri spektrining kun davomida o'zgarishi hisobga olinadi, natijada markaziy nerv tizimi holati va ish sifati yaxshilanadi [1]."])
+add(83,"Ko'rish a'zosi uchun ahamiyati",["Yoritilganlik va uning sifati ko'rish a'zosi funksiyasining holatini belgilaydi. Past yoritilganlikda kontrast sezuvchanlik, adaptatsiya, aniq ko'rish turg'unligi va ko'rish o'tkirligi pasayadi; shu sabab umumiy ish qobiliyati kamayadi [1].",
+"Kombinatsiyalangan yoritish ko'rish funksiyalarini me'yorda saqlab, ko'z mushak apparatining charchashini kamaytiradi. Shu sababli u aniq ishlar bilan band bo'lgan xodimlarning kasbiy salomatligini saqlashning muhim vositasi hisoblanadi [1, 2]."])

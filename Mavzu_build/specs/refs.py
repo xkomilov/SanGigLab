@@ -112,3 +112,4 @@ R.update({'1308m':"Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, materi
 '1050':"GOST R 54562-2011. Izvest' khlornaya. Tekhnicheskie usloviya. xayrullokomilov.uz/kutubxona, material ID 1050.",
 '1884d':"Demerkurizatsiya pomeshcheniy. xayrullokomilov.uz/kutubxona, material ID 1884.",
 's0203':"SanPiN 0203-06. Ishlab chiqarish xonalari mikroiqlimining sanitariya-gigiyena normalari. xayrullokomilov.uz/kutubxona, material ID 792, 2006."})
+R.update({'1032':"GOST 12.1.005-88. Sistema standartov bezopasnosti truda. Obshchie sanitarno-gigienicheskie trebovaniya k vozdukhu rabochey zony. Moskva: Standartinform, 2005. xayrullokomilov.uz/kutubxona, material ID 1032."})

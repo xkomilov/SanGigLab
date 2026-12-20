@@ -1,0 +1,5 @@
+from mk import add
+add(86,"Birliklar o'rtasida o'tkazish",["Birliklar orasida o'tkazish formulalar bilan bajariladi: Kelvindan Selsiyga t = T − 273,15, Selsiydan Farengeytga t(°F) = 1,8 t(°C) + 32. Masalan, 22 °C taxminan 295,15 K va 71,6 °F ga teng. Hisoblashda yaxlitlash qoidalariga rioya qilinadi [2, 3].",
+"Laboratoriyada xorijiy asbob yoki qo'llanma bilan ishlaganda ko'rsatkichlar avval °C ga o'tkaziladi, so'ngra me'yor bilan solishtiriladi. Birlikni xato ishlatish natijani to'liq buzishi mumkin, shuning uchun hisobotda birlik doimo yoziladi [2, 3]."])
+add(86,"Haroratni o'lchashda amaliy ehtiyot choralari",["Termometr ish joyiga o'rnatilgandan so'ng ko'rsatish barqarorlashishi uchun yetarli vaqt kutiladi, ayniqsa harorat farqi katta bo'lsa. Termometr rezervuari qo'l bilan ushlanmaydi, quyosh nuri va issiq sirtlardan himoyalanadi, ko'rsatkich ko'z darajasida o'qiladi [1, 6].",
+"Simobli termometr singan taqdirda simob demerkurizatsiya qoidalariga muvofiq yig'iladi. Spirtli termometrlar xavfsizroq bo'lib, ish joylarida ko'proq tanlanadi; ko'rsatkichlar jurnalga yoziladi [1, 6]."])

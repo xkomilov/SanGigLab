@@ -1,0 +1,115 @@
+{
+ "number": 87,
+ "title": "87. Past havo tezligi qanday asbobda o'lchanadi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ishlab chiqarish va yashash xonalarida havo harakati tezligi ko'pincha juda kichik, ya'ni 1 m/s dan past bo'ladi. Bunday kichik tezliklarni oddiy anemometrlar o'lchay olmaydi, shu sababli ular kataterometr (katatermometr) bilan o'lchanadi [1, 2].",
+    "Ushbu mavzuda past tezliklarning gigienik ahamiyati, katatermometrning tuzilishi va ishlash prinsipi, o'lchash tartibi, hisoblash formulalari, xatolar manbalari, anemometr bilan farqi va natijalarni me'yor bilan solishtirish ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Havo harakati tezligining ahamiyati",
+   "content": [
+    "Havo harakati inson tanasidan issiqlikning konveksiya va bug'lanish orqali chiqishiga ta'sir qiladi. Sovuq davrda doimiy ish joylarida havo tezligi 0,1–0,3 m/s optimal, iliq davrda 0,1–0,4 m/s bo'ladi, ruxsat etilgan qiymatlar kattaroq [2].",
+    "Bu qiymatlar ko'pincha 1 m/s dan past, shuning uchun gigienik baholash uchun sezgir asbob talab qilinadi. Past tezlik xonada ventilyatsiya va yopiq sharoitda yetarli bo'lishi ham muhim [1, 2]."
+   ]
+  },
+  {
+   "heading": "Katatermometr",
+   "content": [
+    "Katatermometr spirtli termometr bo'lib, uning pastki rezervuari katta, yuqori qismi shkalali kapillyar naycha. Shkalada odatda 35 °C va 38 °C belgilari bor. Asbob jism sovishi tezligi orqali havoning sovitish xususiyatini aniqlaydi [1].",
+    "Havo harakati qanchalik tez bo'lsa, rezervuardagi spirt shunchalik tez soviydi. Shu sababli sovish vaqtini o'lchab, havoning sovitish kuchi, undan esa havo harakati tezligi hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "O'lchash tartibi",
+   "content": [
+    "Katatermometr rezervuari qaynoq suvga solinadi, spirt kapillyarning yuqori kengaygan qismigacha ko'tariladi. Asbob artiladi va o'lchash joyiga osiladi. Spirt sovishi jarayonida uning 38 dan 35 °C gacha tushish vaqti sekundlarda (t) belgilanadi [1].",
+    "O'lchash ketma-ket bir necha marta takrorlanadi va o'rtacha vaqt olinadi. Asbob issiq sirtlar, nurlanish va to'g'ridan-to'g'ri oqimdan himoyalangan joyga o'rnatiladi, shunda natija faqat havo harakatini aks ettiradi [1]."
+   ]
+  },
+  {
+   "heading": "Hisoblash",
+   "content": [
+    "Havoning sovitish kuchi H = F / t formulasi bilan topiladi, bunda F katatermometr omili (asbob pasportida ko'rsatilgan), t esa sovish vaqti. Sovitish kuchini hisobga olib, havo tezligi hisoblanadi: V = ((H/Q − 0,2)/0,4)2, bunda Q havo haroratining 36,5 °C dan farqi [1].",
+    "Hisoblashda harorat farqi ham kerak bo'ladi, shuning uchun havo harorati bir vaqtda o'lchanadi. Hisob-kitob grafik yoki jadval bo'yicha ham bajariladi, natija m/s da yoziladi [1]."
+   ]
+  },
+  {
+   "heading": "Anemometrdan farqi",
+   "content": [
+    "Anemometr (qanotli yoki kosachali) 1 m/s dan yuqori tezliklarni o'lchaydi: kosachali 1–30 m/s, qanotli 1–10 m/s. 1 m/s dan kam havo harakatlari esa katatermometrda o'lchanadi, chunki kichik tezlikda anemometr qanotlari aylanmaydi [1].",
+    "Ikkala asbob bir-birini to'ldiradi. Gigienik amaliyotda anemometr ishlab chiqarish sexlarida, katatermometr esa laboratoriya, maktab va yashash xonalari kabi sokin joylarda qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Elektr termoanemometr",
+   "content": [
+    "Elektr termoanemometr ham past tezliklarni o'lchashga imkon beradi. Uning prinsipi qizdirilgan sezgir elementning havo oqimi ta'sirida sovishiga asoslangan va natijani raqamli ko'rsatadi. Bu asbob katatermometrga nisbatan tezroq natija beradi [1].",
+    "Asbobdan foydalanishdan oldin u tayyorlanadi, nolga o'rnatiladi va ishlatish qo'llanmasiga muvofiq kalibrovka qilinadi. Sezgir elementni chang va namlikdan himoyalash zarur [1]."
+   ]
+  },
+  {
+   "heading": "O'lchash joylari va balandliklari",
+   "content": [
+    "Havo tezligi o'tirib ishlaydigan joylarda polidan 1,0 m, tik turib ishlaydigan joylarda 1,5 m balandlikda o'lchanadi. Vertikal farq 0,1; 1,0 va 1,7 m balandliklarda aniqlanishi mumkin [2].",
+    "Nuqtalar lokal issiqlik, sovish yoki namlik manbalaridan minimal va maksimal uzoqlikda tanlanadi. Katta xonalarda nuqtalar soni 100 m2 gacha 4 ta, 101–400 m2 uchun 8 ta [2]."
+   ]
+  },
+  {
+   "heading": "Xatolar manbalari",
+   "content": [
+    "Katatermometr natijalariga nurlanish, atrofdagi sirt harorati, asbobning noto'g'ri joylashishi, spirt hajmining o'zgarishi va qo'l orqali tegish ta'sir qiladi. Sovish vaqti kichik bo'lsa, ajratish aniqligi pasayadi, shuning uchun bir necha takroriy o'lchov kerak [1].",
+    "Xatoni kamaytirish uchun asbob toza, shishasi shikastlanmagan bo'lishi, o'lchovlar bir xil sharoitda bajarilishi va harorat aniq o'lchanishi lozim. Natijalar noaniqligi hisobotda ko'rsatiladi [3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Hisoblangan tezlik me'yor bilan solishtiriladi. Masalan, sovuq davrda Ia toifa ishlari uchun optimal tezlik 0,1 m/s, ruxsat etilgan qiymat esa 0,1 m/s dan oshmasligi kerak; iliq davrda esa 0,3–0,5 m/s [2].",
+    "Past haroratda tezlik past, yuqori haroratda yuqori qiymat mos keladi. Oraliq haroratlar uchun interpolyatsiya qo'llanadi, minimal haroratda tezlik 0,1 m/s dan past bo'lishi ham mumkin [2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Katatermometrni qizdirish qaynoq suv bilan bajariladi, shuning uchun kuyish xavfi bor. Asbob spirtli, ya'ni yonuvchan suyuqlik bilan to'ldirilgan, shishadan yasalgan: sinishi mumkin. Ish ehtiyot bilan bajariladi, sinish bo'lsa spirt yig'ib olinadi [1].",
+    "Spirt qizdirilganda juda yuqorilab ketmasligi kerak: kapillyarning yuqori kengaytmasidan oshsa, asbob shikastlanishi mumkin. O'lchovchi himoya qo'lqopi bilan ishlaydi va yo'riqnomaga rioya qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya amaliyotida",
+   "content": [
+    "Laboratoriyada havo tezligi ventilyatsiya, mo'rili shkaf va havo harakatini nazorat qilishda o'lchanadi. Katatermometr xonadagi sokin sharoitni baholash uchun qulay, ammo qaytarilishi uchun asbob kalibrovka va tekshiruvdan o'tgan bo'lishi kerak [1].",
+    "Natijalar protokolda yoziladi: asbob raqami, omil F, vaqt, harorat, hisoblangan tezlik va me'yor bilan taqqoslash. Takroriy nazorat vaqti belgilanadi va tuzatish tadbirlari rejalashtiriladi [3]."
+   ]
+  },
+  {
+   "heading": "Past havo tezligining gigienik talqini",
+   "content": [
+    "Past havo tezligi yopiq xonalarda havo almashinuvi yetarli emasligini ko'rsatishi mumkin. Havo harakati 0,1 m/s dan past bo'lsa, tana atrofida issiq va nam havo qatlami hosil bo'ladi, issiqlik berish qiyinlashadi va xodim noqulaylik sezadi [1, 2].",
+    "Shu sababli past tezlik ham nazorat qilinadi: ventilyatsiya ishi va xonadagi havo oqimlari baholanadi, kerak bo'lsa havo uzatish sozlanadi. Natijalar harorat va namlik bilan birga talqin qilinadi, chunki ularning uyg'unligi issiqlik sezgisini belgilaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Katatermometr turlari va tayyorlash",
+   "content": [
+    "Katatermometrlar sferik rezervuarli va silindrsimon rezervuarli turlarga bo'linadi, shkalasi 35–38 °C yoki 33–40 °C oralig'ida bo'lishi mumkin. Har bir asbobning omili F alohida aniqlanadi va pasportga yoziladi, shu sababli asboblar o'zaro almashtirilmaydi [1].",
+    "Asbobni tayyorlashda rezervuar qaynoq suvga ehtiyotkorlik bilan botiriladi, spirt yuqori kengaytmaning yarmigacha ko'tarilganda chiqarib olinadi, quruq mato bilan artiladi va darhol osiladi. Qizdirish juda uzoq bo'lsa, asbob shikastlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "1 m/s dan kam havo harakati tezligi katatermometrda o'lchanadi: rezervuar qizdirilib, spirtning 38 dan 35 °C gacha sovish vaqti o'lchanadi va undan sovitish kuchi hamda tezlik hisoblanadi. Elektr termoanemometr ham past tezliklar uchun ishlatiladi, anemometr esa 1 m/s dan yuqori tezliklar uchun [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "SanPiN 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitar-gigiyenik normativlari. xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

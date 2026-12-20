@@ -1,0 +1,108 @@
+{
+ "number": 90,
+ "title": "90. Havo tarkibidagi chang miqdorini aniqlash uchun amalda qanday usuldan foydalaniladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ish joylari havosidagi chang miqdori gigiyena tadqiqotlarida asosan mg/m3 birligida aniqlanadi, chunki changning me'yori aynan shu birlikda beriladi. Amalda eng ko'p qo'llanadigan usul tortish (gravimetrik) usuli hisoblanadi [1, 2].",
+    "Ushbu mavzuda tortish usulining mohiyati, kerakli asboblar, namuna olish tartibi, hisoblash formulalari, normal sharoitga keltirish, sanash usuli bilan farqi, xatolar manbalari, natijalarni baholash va xavfsizlik ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Usulning mohiyati",
+   "content": [
+    "Tortish usuli chang aralashgan havoning ma'lum hajmini avvaldan og'irligi aniq bo'lgan filtr orqali o'tkazib, uning sathida ushlanib qolgan chang miqdoriga qarab mg/m3 da hisoblashga asoslangan [1].",
+    "Usul oddiy, arzon va natijasi to'g'ridan-to'g'ri me'yor bilan solishtiriladi. Shu sababli u sanitariya amaliyotida asosiy hisoblanadi, boshqa usullar esa qo'shimcha ma'lumot beradi [1]."
+   ]
+  },
+  {
+   "heading": "Asbob-uskunalar",
+   "content": [
+    "Kerakli asboblar: sathida chang ushlab qolish uchun sanoat ishlab chiqargan elektr zaryadlangan matodan tayyorlangan AFA filtrlari (oddiy filtr qog'ozi yoki yog'sizlantirilgan paxta ham ishlatilishi mumkin), filtrni ushlab turuvchi allonjlar, havo tortuvchi aspirator, o'tayotgan havo hajmini ko'rsatuvchi reometr va analitik tarozi [1].",
+    "Asboblar to'liq tizimga yig'iladi: allonj filtr bilan aspiratorga ulanadi, reometr o'rtada joylashtiriladi. Tizim zich bo'lishi, havo faqat filtr orqali o'tishi uchun ulanishlar tekshiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Namuna olish tartibi",
+   "content": [
+    "Ish tartibi: filtrlarni analitik tarozida tortib massasi aniqlanadi (m1), asboblar ish joyiga joylashtiriladi, havo namunasi olinadigan joy aniqlanadi va allonjlar o'rnatiladi. Keyin namuna olinadi, filtrlar qayta tortiladi va og'irlik farqi aniqlanadi [1].",
+    "Chang uchun filtr orqali o'tadigan havo tezligi kamida 10 l/min bo'lishi tavsiya etiladi. Amaliy mashg'ulotda filtr orqali 15–20 l/min tezlikda 3–5 daqiqa davomida tekshiriladigan havo o'tkaziladi va o'tgan havo hajmi aniqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Hisoblash",
+   "content": [
+    "Changning miqdori X = (m2 − m1) · 1000 / V20 formulasi bilan topiladi, bunda m1 namuna olinishidan oldingi filtr massasi (mg), m2 namuna olingandan keyingi massa, V20 filtrdan o'tkazilgan havo hajmining normal sharoitga qayta hisoblangan miqdori (litr). Natija mg/m3 da ifodalanadi [1].",
+    "Havo hajmi namuna olish vaqti T va tezlikka bog'liq: V20 = V · K, bunda K haroratga va bosimga bog'liq tuzatish koeffitsienti. Normal sharoitga keltirish natija aniqligi uchun zarur, chunki havo zichligi harorat va bosim bilan o'zgaradi [1]."
+   ]
+  },
+  {
+   "heading": "Namuna olish joylari va davomiyligi",
+   "content": [
+    "Chang miqdori eng xarakterli ish joylarida o'lchanadi; bir xil uskuna yoki operatsiya bo'lsa, tanlab nazorat qilinadi. Ish zonasi o'rtasida va chekkasida nuqtalar tanlanadi, nafas olish zonasi (ish joyi) ustuvor [2].",
+    "Fibrogen ta'sirli moddalar uchun bir nuqtada namuna olishning umumiy vaqti 30 daqiqa, toksik moddalar uchun 15 daqiqa. Smena davomida bir nuqtada kamida uchta namuna olinadi, fibrogen aerozollar uchun bitta namuna ham ruxsat etiladi [2]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Natija ish zonasi havosidagi chang uchun ruxsat etilgan miqdor bilan solishtiriladi. Changning me'yori kimyoviy tarkibga qarab o'rnatiladi, SiO2 tutgan chang uchun tarkibdagi miqdor bo'yicha: 70 foizdan yuqori 1, 10–70 foiz 2, 2–10 foiz 4, 2 foizdan kam 6 mg/m3 [1, 2].",
+    "Aralash tarkibli changlar eng zararli qismi bo'yicha baholanadi. Natija ruxsat etilgan miqdordan oshsa, texnologik va sanitariya tadbirlari (mahalliy so'rish, nam tozalash, himoya vositalari) rejalashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sanash usuli",
+   "content": [
+    "Asosiy usuldan tashqari sanash usuli ham mavjud: u 1 sm3 havodagi chang zarrachalari sonini maxsus kameralarda yoki A3-5 asbobi yordamida aniqlaydi. Amalda bu usul juda kam qo'llanadi [1].",
+    "Sababi olingan natijani baholash uchun tasdiqlangan me'yor yo'q. Shu bois sanash usuli changning disperslik xususiyatlarini o'rganish uchun qo'shimcha ma'lumot manbai sifatida qoladi, asosiy baholash tortish usuli bilan bajariladi [1]."
+   ]
+  },
+  {
+   "heading": "Dispersligini aniqlash",
+   "content": [
+    "Chang zarrachalarining o'lchamini aniqlash uchun tortish usulida namuna olingan filtrdan preparat tayyorlanadi: filtrning chang o'tirgan tomoni buyum oynasi bilan yopiladi va filtr qaynoq aseton bug'iga tutiladi. Filtr tiniqlashadi va zarrachalar oynaga yopishadi [1].",
+    "Preparat mikroskopda okulyar chizg'ich bilan ko'riladi, 100 ta zarrachaning o'lchami aniqlanadi. Zarrachalar 5 mikrongacha, 5–10 va 10 mikrondan katta guruhlarga bo'linib, foizda ifodalanadi [1]."
+   ]
+  },
+  {
+   "heading": "Aniqlik va xatolar",
+   "content": [
+    "Natijaga ta'sir qiluvchi omillar: filtrning namlik tortishi va massasi o'zgarishi, havo hajmini noto'g'ri o'lchash, tizimdagi sizish, tarozi xatosi, allonj qismida chang cho'kishi va namuna olish vaqtining qisqaligi. Filtrlar tortishdan oldin bir xil sharoitda ushlab turiladi [1, 3].",
+    "Xatoni kamaytirish uchun nazorat filtr (sinov uchun ishlatilmaydigan) bilan tortish, parallel namunalar, reometrni kalibrovka qilish va tarozini tekshirish amalga oshiriladi. Natija noaniqligi laboratoriya sifat tizimida baholanadi [3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Changli joylarda namuna olayotgan xodim respirator yoki chang niqobidan foydalanadi, aspirator elektr xavfsizligi talablariga javob beradi. Portlash xavfi bo'lgan changlarda (un, ko'mir) uchqun chiqarmaydigan jihozlar tanlanadi [1].",
+    "Namunalar yopiq idishda tashiladi, chang yig'ilgan filtrlar ehtiyotkorlik bilan saqlanadi. Kremniy tutgan chang bilan ishlashda xavf yuqori, shu sababli namunani ochishda ham himoya choralari ko'riladi [1]."
+   ]
+  },
+  {
+   "heading": "Natijalarni rasmiylashtirish",
+   "content": [
+    "Protokolga namuna olingan joy, sana, vaqt, tezlik, havo hajmi, filtr massalari, hisoblangan miqdor, haroratga tuzatish va me'yor bilan solishtirish yoziladi. Chang tarkibi (SiO2 miqdori) ma'lum bo'lsa, tegishli me'yor aniq ko'rsatiladi [1, 2].",
+    "Xulosada changlanganlik darajasi me'yorga mosligi yoziladi, mos kelmasa, tuzatish choralari va takroriy tekshiruv muddati belgilanadi. Natijalar ish joylarini attestatsiya qilish uchun asos bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Boshqa usullar",
+   "content": [
+    "Tortish usulidan tashqari optik, nefelometrik va lazer zarracha hisoblagichlari ham mavjud. Ular tezkor ma'lumot beradi, ammo gravimetrik usul bilan kalibrovka qilinishi shart, chunki me'yor tortish usuli natijalariga asoslangan [1, 3].",
+    "Zamonaviy asboblar real vaqtda chang konsentratsiyasini ko'rsatadi, lekin ularning ko'rsatkichi chang turiga bog'liq. Shu sababli rasmiy baholash uchun tortish usuli saqlanib qoladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Havo tarkibidagi chang miqdorini aniqlashda amalda tortish (gravimetrik) usuli qo'llanadi: havo AFA filtri orqali aspirator yordamida o'tkaziladi, filtr massasining ortishi bo'yicha X = (m2 − m1) · 1000 / V20 mg/m3 hisoblanadi va natija ruxsat etilgan miqdor bilan solishtiriladi. Sanash usuli kam qo'llanadi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "GOST 12.1.005-88. Sistema standartov bezopasnosti truda. Obshchie sanitarno-gigienicheskie trebovaniya k vozdukhu rabochey zony. Moskva: Standartinform, 2005. xayrullokomilov.uz/kutubxona, material ID 1032.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

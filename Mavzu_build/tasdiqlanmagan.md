@@ -39,3 +39,12 @@
 - 078: QMQ 2.04.05-97 ning 16-ilovasi (laboratoriya ventilyatsiyasi) matni OCR da yo'q; faqat 4.45, 4.49, 4.50 bandlari va atamalar ishlatilgan; mo'rili shkaf so'rish tezligi raqami keltirilmagan.
 - 079: ISO/IEC 17025 (GOST ISO/IEC 17025-2019, O'zDSt nusxasi) 3.8, 3.9, 7.2.1, 7.2.2 bandlaridan; [3] 1626 va [6]–[7] darsliklar zaif bog'langan.
 - 080: yoritgich turlari 1308 (2009) dan; «konstruktiv turlar» (changdan/namdan himoyalangan) umumiy bilim; himoya burchagi qiymatlari OCR da ishonchsiz, keltirilmadi; QMQ 2.01.05-98 matni kutubxonada yo'q.
+
+## 081–090 (qo'shimcha)
+- 081–084: yoritish me'yorlari 1308 (2009) o'quv qo'llanmasi, SanPiN 0313-14 va 0341-16 dan; QMQ 2.01.05-98 matni kutubxonada yo'q, raqamli yoritilganlik qiymatlari (ish razryadlari bo'yicha) keltirilmadi. 083 va 081–082 o'zaro mazmunan yaqin (savollar takrorlanadi). Yoritgich himoya burchagi OCR da ishonchsiz.
+- 085: gigrografning tuzilishi (soch/parda elementi, baraban) umumiy asbobshunoslik bilimi; 1309 dagi faqat «mikrometr va gigrograf» va psixrometr bilan solishtirish haqidagi fikr tasdiqlangan; lokal issiqlik manbai bo'lmaganda termograf/gigrograf qo'llanishi SanPiN 0324-16 3.7-band (matn kesilgan) asosida; kalibrovka tafsilotlari umumiy bilim; havo namligi ko'rsatkichi sifatida «lyuminessent nurlanish» o'rniga issiq sirt/infraqizil nurlanish ma'nosi nazarda tutilgan (tahrirda aniqlashtirish mumkin).
+- 086: Kelvin/Farengeyt formulalari umumiy fizika bilimi ([3] skoog havolasi umumiy darslik sifatida); ichimlik suvi namunasi haroratlari 31862 dan.
+- 087: katatermometr formulasi (V = ((H/Q − 0,2)/0,4)^2, Q = 36,5 − t_havo) umumiy gigiena bilimi; 1309 OCR da kvadrat belgisi ko'rinmaydi va F, H, Q belgilari chalkash; spirt shkalasi 35–38 °C 1309 dan.
+- 088: anemometr turlari va diapazonlari, o'lchash tartibi 1309 dan; elektron anemometr turlari umumiy bilim.
+- 089: chang tasnifi «organik/anorganik/aralash» umumiy gigiena bilimi (1309 nazorat savolida javobsiz), dezintegratsiya/kondensatsiya aerozoli va PDK qiymatlari GOST 12.1.005-88 (ID 1032) OCR jadvalidan (qatorlar aralashgan bo'lishi mumkin).
+- 090: tortish usuli 1309 dan (AFA filtr, 10 l/min, X formulasi); namuna davomiyligi (30/15 min, ≥3 namuna) GOST 12.1.005-88 4.2.2–4.2.3; K koeffitsienti formulasi va optik usullar umumiy bilim.

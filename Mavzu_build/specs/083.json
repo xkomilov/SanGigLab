@@ -1,0 +1,115 @@
+{
+ "number": 83,
+ "title": "83. Kombinatsiyalangan yoritish nima?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kombinatsiyalangan yoritish umumiy yoritishga ish joylarida mahalliy yoritgichlarni qo'shib hosil qilinadigan sun'iy yoritish tizimidir. U yuqori aniqlik talab qiladigan ishlarda yoritilganlikning kerakli darajasini kam energiya sarfi bilan ta'minlaydi va ko'z charchashini kamaytiradi [1, 2].",
+    "Ushbu mavzuda kombinatsiyalangan yoritishning ta'rifi, tarkibi, qo'llanish sharti, umumiy va mahalliy qismlar nisbati, lampa va yoritgich tanlash, sifat talablari, o'lchash tartibi va maktab hamda laboratoriya sharoitidagi qo'llanishi ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yoritish tizimlari",
+   "content": [
+    "Sun'iy yoritishda ikki asosiy tizim farqlanadi: umumiy va kombinatsiyalashgan. Umumiy yoritishda barcha yoritgichlar xonada tekis yoki ish joylariga mos tarqatiladi. Kombinatsiyalashgan tizim esa umumiy yoritishni mahalliy yoritgichlar bilan to'ldiradi [1].",
+    "Tabiiy yoritishda tizimlar yuqoridan yoki kombinatsiyalashgan hamda yon tomondan yoritishdir. Yoritish tizimini tanlash ish xususiyati, ob'ekt o'lchami, fon va kontrast kabi omillarga bog'liq [1]."
+   ]
+  },
+  {
+   "heading": "Kombinatsiyalangan yoritishning tarkibi",
+   "content": [
+    "Kombinatsiyalangan yoritish ikki qismdan iborat: umumiy yoritgichlar xonaning umumiy yoritilganligini hosil qiladi, mahalliy yoritgichlar esa ish yuzasida qo'shimcha yoritilganlikni ta'minlaydi. Ikkalasi ham ish joyidagi umumiy natijaga hissa qo'shadi [1].",
+    "Umumiy qism yetarli bo'lmasa, mahalliy yoritgich atrofdagi fondan keskin yorqin bo'ladi va ko'z moslashuvi buziladi. Shu sababli umumiy qism ma'lum darajadan past bo'lmasligi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qo'llanish sharti",
+   "content": [
+    "Kombinatsiyalangan yoritish yuqori va o'rtacha aniqlik ishlarida, ob'ekt mayda, fon to'q yoki kontrast kichik bo'lganda qo'llanadi. Bunda faqat umumiy yoritish bilan kerakli yoritilganlikka erishish iqtisodiy jihatdan maqsadga muvofiq emas [1].",
+    "Misol sifatida mikroskop bilan ishlash, titrlash, chizmachilik va aniq o'lchash ish joylari tilga olinadi. Bunday joylarda umumiy yoritish bilan birga mahalliy yoritgichdan foydalanish ko'rish funksiyasini saqlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Maktab va maxsus muassasalarda",
+   "content": [
+    "Ko'rish qobiliyati zaif bolalar maktablarida kombinatsiyalashgan yoritishda cho'g'lanma lampalar ishlatiladi. Umumiy yoritilganlik 400 lyuksdan oshmasligi, mahalliy lampa quvvati esa 40 Vt bo'lishi kerak. Yuqori miyopiya yoki uzoqni ko'rishda umumiy yoritilganlik 1000 lyuks bo'ladi [2].",
+    "To'r parda yoki ko'ruv asabi kasalliklarida 1000–1500 lyuks, fotofobiyada esa 500 lyuksdan oshmaydigan yoritilganlik qo'llanadi. Bu qiymatlar bolaning ko'rish xususiyatiga moslashtiriladi va individual tanlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Umumiy maktab yoritilganligi",
+   "content": [
+    "Umumiy ta'lim maktablarida o'quv stollarida yoritilganlik 300–500 lyuks, chizmachilik xonalarida 500 lyuks, sport zallarida polda 200 lyuks va dam olish xonalarida 150 lyuks me'yorlari mavjud. Bu qiymatlar kombinatsiyalangan yoki umumiy yoritish bilan ta'minlanadi [3].",
+    "Mahalliy yoritgichlar o'quv xonalarida ko'pincha talab etilmaydi, ular maxsus xonalarda, masalan maxsus fan kabinetlari va ustaxonalarda qo'llanadi. Yoritilganlik o'lchovlari ish joyi sathida bajariladi [3]."
+   ]
+  },
+  {
+   "heading": "Lampa tanlash",
+   "content": [
+    "Kombinatsiyalangan yoritishda umumiy qism uchun lyuminessent lampalar, mahalliy qism uchun ko'pincha cho'g'lanma lampalar qo'llanadi. Rang ajratish ishlari uchun LDS, LXE, LBS turidagi lyuminessent lampalar maqsadga muvofiq [1].",
+    "Lampalar spektri bir-biriga mos bo'lishi kerak, chunki turli rangdagi nur ish joyida ranglarni buzib ko'rsatishi mumkin. Dinamik yoritishda kun davomida lampa turlarini almashtirish (ertalab LDS, kunning oxirida BS) tavsiya qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Sifat talablari",
+   "content": [
+    "Yoritilganlik ish sathida tekis taqsimlanishi, yorug'lik oqimi yo'nalishi to'g'ri tanlanishi, soya yumshoq bo'lishi va ko'zni qamashtirmasligi kerak. Ish joyidagi yorqinlik farqi keskin bo'lmasligi lozim [1].",
+    "Yorug'lik oqimi vaqt bo'yicha tebranmasligi, ya'ni pulsatsiya minimal bo'lishi muhim. Pulsatsiyalanuvchi yorug'lik markaziy nerv tizimiga ta'sir qiladi va tormozlanish jarayoniga olib keladi [1]."
+   ]
+  },
+  {
+   "heading": "O'lchash tartibi",
+   "content": [
+    "Kombinatsiyalangan sun'iy yoritilganlik o'lchanganda avval umumiy yoritgichlar yoqiladi va yoritilganlik o'lchanadi, so'ngra ish joyidagi mahalliy yoritgichlar yoqilib, yig'indi yoritilganlik o'lchanadi. O'lchovlar kamida 5 nuqtada va 3 namunada bajariladi [1].",
+    "O'lchov lyuksmetr bilan ish yuzasi sathida, ish joyida va yo'laklarda o'tkaziladi. Natijalar me'yor bilan solishtiriladi va ish joylari bo'yicha alohida baholanadi [1]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Mahalliy yoritgichlar xavfsiz kuchlanishda, ya'ni 36 V dan oshmaydigan tarmoqda ishlashi talab qilinadi, ayniqsa nam va metall changli sharoitda. Elektr jihozlari yerga ulanadi va izolyatsiyasi tekshiriladi [1].",
+    "Avariya yoritishi kombinatsiyalangan tizimdan alohida bo'lishi kerak: xavfsizlik yoritishi ishchi yoritilganlikning 5 foizini, evakuatsiya yoritishi xonalarda 0,5 lyuksni ta'minlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Ekspluatatsiya",
+   "content": [
+    "Yoritgichlar muntazam tozalanadi, kuygan lampalar o'z vaqtida almashtiriladi, devor va shiftlar tozalanadi. Yoritilganlikning pasayishi ko'pincha ifloslanish va lampa eskirishi bilan bog'liq [1].",
+    "Tarmoqdagi kuchlanish barqaror bo'lishi kerak: kuchlanish pasayishi yorug'lik oqimini kamaytiradi. Ekspluatatsiya qoidalariga rioya qilinmasa, yoritish tizimi loyihaviy ko'rsatkichlarni bermaydi [1]."
+   ]
+  },
+  {
+   "heading": "Afzalliklari",
+   "content": [
+    "Kombinatsiyalangan yoritish yuqori yoritilganlikni ish joyida kam quvvat bilan ta'minlaydi, yorug'lik yo'nalishini moslashtirish imkonini beradi va ko'zni charchashdan himoya qiladi. Ish unumdorligi va sifati oshadi, shikastlanish xavfi kamayadi [1].",
+    "Iqtisodiy jihatdan bu tizim butun xonani yuqori yoritilganlik bilan yoritishdan arzonroq. Gigienik jihatdan esa yoritilganlik me'yorlariga erishilib, ko'rish a'zosi sog'lig'i muhofaza qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Dinamik yoritish va monotoniyaning oldini olish",
+   "content": [
+    "Gigienada yoritilganlikning yangi yo'nalishi sifatida dinamik yoritish yaratildi: smena davomida yoritilganlik intensivligi yoki nurlanish spektri o'zgartiriladi. Bu holat monotoniya paydo bo'lishining oldini oladi va charchash profilaktikasiga xizmat qiladi [1].",
+    "Dinamik yoritish tabiiy yoritilganlik yetarli bo'lmaganda taklif etiladi, ko'zga katta yuklama tushadigan ishlarda ham qo'llanadi. Quyosh nuri spektrining kun davomida o'zgarishi hisobga olinadi, natijada markaziy nerv tizimi holati va ish sifati yaxshilanadi [1]."
+   ]
+  },
+  {
+   "heading": "Ko'rish a'zosi uchun ahamiyati",
+   "content": [
+    "Yoritilganlik va uning sifati ko'rish a'zosi funksiyasining holatini belgilaydi. Past yoritilganlikda kontrast sezuvchanlik, adaptatsiya, aniq ko'rish turg'unligi va ko'rish o'tkirligi pasayadi; shu sabab umumiy ish qobiliyati kamayadi [1].",
+    "Kombinatsiyalangan yoritish ko'rish funksiyalarini me'yorda saqlab, ko'z mushak apparatining charchashini kamaytiradi. Shu sababli u aniq ishlar bilan band bo'lgan xodimlarning kasbiy salomatligini saqlashning muhim vositasi hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Kombinatsiyalangan yoritish umumiy yoritishga ish joyidagi mahalliy yoritgichlarni qo'shib hosil qilinadigan sun'iy yoritish tizimi. U aniq ishlarda yoritilganlikni me'yorga yetkazadi, o'lchovlar umumiy va mahalliy yoritgichlar bilan ketma-ket bajariladi, mahalliy yoritgichlar xavfsizlik uchun 36 V dan oshmaydigan kuchlanishda ishlaydi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308 (bob: ishlab chiqarishda yoritilganlik).",
+  "SanPiN 0313-14. Maxsus ta'lim-tarbiya maktablari (ko'zi ojiz va zaif ko'ruvchi bolalar uchun) qurilmasi, jihozlanishi, saqlanishi va o'qish tartibi sanitariya qoidalari. xayrullokomilov.uz/kutubxona, material ID 716, 2014.",
+  "SanPiN 0341-16. Umumta'lim maktablarida o'qitishning sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar. xayrullokomilov.uz/kutubxona, material ID 742, 2016."
+ ]
+}

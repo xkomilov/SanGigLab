@@ -1,0 +1,115 @@
+{
+ "number": 85,
+ "title": "85. Sanoat binolarida kun davomida nisbiy namlikni qayd qilish uchun qanday asbobdan foydalaniladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sanoat binolarida havoning nisbiy namligi kun davomida o'zgarib turadi, shu sababli uning dinamikasini uzluksiz yozib boradigan asbob zarur bo'ladi. Bunday vazifani nisbiy namlikni uzluksiz qayd etuvchi asbob, ya'ni gigrograf bajaradi [1, 2].",
+    "Ushbu mavzuda gigrografning vazifasi, tuzilishi va ishlash prinsipi, qo'llanish sharoitlari, cheklovlari, psixrometr bilan solishtirish, o'lchash va ma'lumotlarni qayta ishlash tartibi, kalibrovka hamda sanitariya me'yorlari bilan solishtirish ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nisbiy namlik tushunchasi",
+   "content": [
+    "Havo namligi absolyut, maksimal va nisbiy ko'rsatkichlar bilan aniqlanadi. Absolyut namlik bir kub metr havodagi suv bug'lari miqdori, maksimal namlik shu sharoitda havoni to'liq to'yintirish uchun zarur suv bug'lari miqdori. Nisbiy namlik absolyut namlikning maksimal namlikka nisbati bo'lib, foizda ifodalanadi [1].",
+    "Gigiena amaliyotida havoning namlik darajasi nisbiy namlik bo'yicha baholanadi. Ishlab chiqarish xonalarida nisbiy namlik yil davri va ish toifasiga qarab me'yorlanadi, masalan sovuq davrda optimal 40–60 %, ruxsat etilgan 75 % dan oshmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Gigrograf",
+   "content": [
+    "Nisbiy namlikni o'lchash uchun mikrometr (gigrometr) va gigrograf asboblaridan foydalaniladi. Gigrograf nisbiy namlikni vaqt bo'yicha uzluksiz yozib boruvchi asbob bo'lib, kun davomidagi o'zgarishni lenta (diagramma) ustida chizadi [1].",
+    "Asbobning sezgir elementi namlikka qarab uzunligi o'zgaradigan material (masalan, inson sochi yoki sintetik parda) bo'lib, uning o'zgarishi yozuvchi pero orqali aylanuvchi barabandagi qog'ozga uzatiladi. Baraban sutkalik yoki haftalik bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Termograf va gigrograf birgalikda",
+   "content": [
+    "Haroratni uzluksiz yozib boruvchi termograf namlikni yozuvchi gigrograf bilan birga ishlatiladi, chunki ikkala ko'rsatkich bir-biri bilan bog'liq. Sutkalik va haftalik termograf va gigrograflar xonadagi mikroiqlim barqarorligini baholashga imkon beradi [2].",
+    "Ular tebranishlar, masalan smena boshida va oxirida namlik o'zgarishini, shamollatish va isitish tizimining ta'sirini ko'rsatadi. Bu ma'lumotlar mikroiqlimni yaxshilash choralarini rejalashtirishda ishlatiladi [2]."
+   ]
+  },
+  {
+   "heading": "Qo'llanish shartlari",
+   "content": [
+    "Lokal issiqlik manbai, ya'ni lyuminessent nurlanish va issiq sirtlar bo'lmasa, harorat va nisbiy namlik kunlik va haftalik termograf hamda gigrograflar bilan baholanishi mumkin. Shart: ularning ko'rsatkichi psixrometr bilan solishtiriladi [2].",
+    "Ishlab chiqarish sharoitida bu asboblardan doim foydalanib bo'lmaydi, chunki ularning ishiga havo harakati tezligi va infraqizil nurlanish ta'sir qiladi. Natijada olingan ma'lumotlar talabga javob bermasligi mumkin [1]."
+   ]
+  },
+  {
+   "heading": "Psixrometr bilan solishtirish",
+   "content": [
+    "Ishlab chiqarish amaliyotida nisbiy namlik ko'pincha Avgust va Assman psixrometrlari va maxsus jadvallar yordamida aniqlanadi. Psixrometr ikki yonma-yon termometrdan iborat bo'lib, ulardan biri maxsus mato bilan o'ralgan va namlanadi [1].",
+    "Ko'rsatkichlar Avgust psixrometridan 15–20 daqiqadan, Assman psixrometridan 3–4 daqiqadan so'ng yoziladi. Quruq va nam termometr ko'rsatkichlari bo'yicha maxsus jadvaldan nisbiy namlik foizda topiladi; gigrograf shu qiymat bilan tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash tartibi",
+   "content": [
+    "Gigrograf ish joyida o'tirib ishlaydigan holatda polidan 1,0 m, tik turib ishlaydigan holatda 1,5 m balandlikda joylashtiriladi. Asbob issiq sirtlardan, derazadan va to'g'ridan-to'g'ri havo oqimidan uzoqda o'rnatiladi [2].",
+    "O'lchovlar sovuq va iliq davrlarda bajariladi. Kun davomida smena boshi, o'rtasi va oxirida qiymatlar alohida baholanadi, ish xonasining katta-kichikligiga qarab nuqtalar soni tanlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Ma'lumotlarni qayta ishlash",
+   "content": [
+    "Diagramma lentasidan har soatlik yoki smenaning belgilangan vaqtlaridagi qiymatlar o'qiladi. O'rtacha, eng katta va eng kichik namlik aniqlanadi, ular ruxsat etilgan qiymatlar bilan solishtiriladi [2].",
+    "Iliq davrda yuqori haroratda namlik chegaralanadi: 32 °C da 30 %, 31 °C da 35 %, 30 °C da 40 %, 29 °C da 45 % dan oshmasligi kerak. Shu sababli namlik doim harorat bilan birga baholanadi [2]."
+   ]
+  },
+  {
+   "heading": "Kalibrovka va xizmat ko'rsatish",
+   "content": [
+    "Gigrograf muntazam kalibrovka qilinadi: psixrometr ko'rsatkichi bilan taqqoslanadi va farq katta bo'lsa, sozlash vintlari yordamida tuzatiladi. Sezgir element chang va moy bilan ifloslanmasligi kerak, aks holda ko'rsatish buziladi [1, 3].",
+    "Diagramma lentasi va yozuv siyoh yoki pero yangilab turiladi, soat mexanizmi sozligi tekshiriladi. Asbob tekshiruv muddati davomida laboratoriya jurnaliga yoziladi va sifat tizimining bir qismi sifatida nazorat qilinadi [3]."
+   ]
+  },
+  {
+   "heading": "Aniqlik va xatolar",
+   "content": [
+    "Gigrografning asosiy xatolari sezgir elementning inertsiyasi, gisterezis, haroratga bog'liqlik va uzoq muddat ishlaganda siljish. Past namlik va yuqori namlikda xatolik oshadi, shuning uchun kalibrovka butun diapazonda tekshiriladi [1, 3].",
+    "Natijaning noaniqligi psixrometr noaniqligiga ham bog'liq. Hisobotda asbob turi, tekshiruv sanasi va aniqlik xarakteristikasi ko'rsatiladi, natijalar ruxsat etilgan chegaraga yaqin bo'lsa, noaniqlik hisobga olinadi [3]."
+   ]
+  },
+  {
+   "heading": "Boshqa asboblar",
+   "content": [
+    "Namlikni o'lchash uchun aspiratsion psixrometr, elektron gigrometrlar va datalogerlar ham ishlatiladi. Elektron asboblar ma'lumotlarni raqamli yozib boradi va kompyuterga uzatadi, biroq ularning kalibrovkasi ham zarur [1, 3].",
+    "Tanlangan asbob turidan qat'i nazar, o'lchash me'yorlarda talab qilingan nuqta va balandliklarda bajariladi. Uzluksiz yozuv talab qilinsa, gigrograf yoki dataloggerdan foydalaniladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya sharoitida",
+   "content": [
+    "Laboratoriyada namlik tarozi xonasi, mikrobiologik bo'lim, kimyoviy tahlil xonasi va saqlash joylarida nazorat qilinadi. Yuqori namlik tarozi va gigroskopik reaktivlarga, past namlik esa statik elektr va chang ko'tarilishiga ta'sir qiladi [3].",
+    "Gigrograf yoki datalogerning kunlik ma'lumotlari analitik tahlil sharoitlarini hujjatlashtirishda ishlatiladi. Chetlanish aniqlansa, tahlil natijalari uchun ta'sirni baholash va tuzatish choralarini ko'rish talab qilinadi [3]."
+   ]
+  },
+  {
+   "heading": "Namlik o'zgarishining sabablari",
+   "content": [
+    "Sanoat binolarida nisbiy namlik kun davomida texnologik jarayonlar (ochiq vannalar, bug', yuvish), tashqi havo holati, ventilyatsiya ishi, ishlovchilar soni va isitish tizimiga qarab o'zgaradi. Shu sababli bir martalik o'lchov kun bo'yicha namlikning haqiqiy holatini aks ettirmasligi mumkin [1, 2].",
+    "Gigrograf yozuvi bu o'zgarishlarni ko'rsatadi va ularning davriyligini aniqlashga yordam beradi: masalan ertalab ish boshlanishida, tushlik vaqtida yoki kechqurun. Shundan so'ng namlikni barqarorlashtirish bo'yicha tadbirlar rejalashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namlik me'yoridan chetlanish oqibatlari",
+   "content": [
+    "Yuqori namlik issiqlik berishni qiyinlashtiradi, terlashni oshiradi va ish qobiliyatini pasaytiradi, past namlik esa nafas yo'llari shilliq pardasining qurishiga olib keladi. Shuning uchun namlik doimiy nazoratda bo'ladi [1, 2].",
+    "Gigrograf ma'lumotlari namlik me'yordan chetga chiqqan vaqt va davomiyligini ko'rsatadi, bu gigiyenik baholashda muhim. Sababi aniqlanib, namlantirish, quritish yoki ventilyatsiyani sozlash choralari ko'riladi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Sanoat binolarida nisbiy namlikni kun davomida qayd qilish uchun gigrograf (termograf bilan birga) ishlatiladi. U lokal issiqlik manbai bo'lmaganda qo'llanadi, ko'rsatkichi psixrometr bilan solishtiriladi va natijalar harorat va yil davriga mos ruxsat etilgan namlik qiymatlari bilan baholanadi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "SanPiN 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitar-gigiyenik normativlari. xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

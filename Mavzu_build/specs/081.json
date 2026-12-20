@@ -1,0 +1,108 @@
+{
+ "number": 81,
+ "title": "81. Qaysi ko'rsatkichlarda kombinatsiyalangan yoritish normallashtiriladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kombinatsiyalangan yoritish umumiy va mahalliy yoritishning birgalikda ishlatilishidan iborat bo'lib, ishlab chiqarishda aniq ko'rish ishlari uchun qo'llanadi. Uning me'yorlari bajariladigan ish xususiyatiga, ob'ekt o'lchamiga, fon va kontrastga qarab o'rnatiladi, shu sababli yoritilganlik me'yori yagona raqam emas [1].",
+    "Ushbu mavzuda kombinatsiyalangan yoritish normallashtiriladigan ko'rsatkichlar: ko'rish ishi razryadi, ob'ektning eng kichik o'lchami, fon rangi, kontrast, yoritish turi va tizimi, yoritilganlik tekisligi, sifat ko'rsatkichlari, nazorat va o'lchash tartibi ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Normallashtirish tamoyili",
+   "content": [
+    "Yoritilganlik miqdori amaldagi qurilish me'yorlari bo'yicha (QMQ 2.01.05-98 «Tabiiy va sun'iy yoritish») mos bo'lishi kerak. Me'yor ko'rish ishining tavsifi va yoritish turi bilan belgilanadi, shuning uchun bir xonada turli ish joylari uchun turli qiymatlar qo'llanadi [1].",
+    "Kombinatsiyalangan yoritishda me'yor odatda umumiy yoritilganlik va mahalliy yoritgich hosil qiladigan umumiy yoritilganlik uchun alohida beriladi. Mahalliy yoritgich faqat ish yuzasiga qaratilganda, umumiy yoritilganlik fon sifatida yetarli bo'lishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ko'rish ishi razryadi",
+   "content": [
+    "Birinchi ko'rsatkich ko'rish ishining aniqlik razryadi bo'lib, u sakkiz razryaddan iborat: o'ta yuqori aniqlik (1), juda yuqori (2), yuqori (3), o'rtacha (4), kichik (5), juda kichik (6) aniqlik hamda issiq sexlarda yarqiragan ashyo bilan ishlash va ishlab chiqarish jarayonini umumiy kuzatish (ikkalasi ham 6 razryad) [1].",
+    "Razryad qancha past raqamli bo'lsa, ish shuncha aniq va yoritilganlik talabi yuqori bo'ladi. Razryad aniqlanganda ko'rish ishining xususiyati va farqlanadigan ob'ekt o'lchami birgalikda hisobga olinadi [1]."
+   ]
+  },
+  {
+   "heading": "Farqlanadigan ob'ektning o'lchami",
+   "content": [
+    "Ikkinchi ko'rsatkich farqlanadigan ob'ektning eng kichik yoki ekvivalent o'lchami bo'lib, millimetrda ifodalanadi: 0,15 dan kam, 0,15 dan 0,3 gacha, 0,5 dan 1,0 gacha, 1 dan 5 gacha va 5 dan ortiq [1].",
+    "Ob'ekt qancha mayda bo'lsa, uni ajratish uchun shuncha yuqori yoritilganlik kerak. Shu sababli soat tuzatish, elektron yig'ish kabi mayda detallar bilan ishlaydigan ish joylarida kombinatsiyalangan yoritish majburiy bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Fon rangi",
+   "content": [
+    "Uchinchi ko'rsatkich sath rangi, ya'ni fon bo'lib, qaytarish koeffitsienti bo'yicha uch guruhga bo'linadi: och fon (0,4 dan ortiq), o'rtacha fon (0,2–0,4) va to'q fon (0,2 dan kam) [1].",
+    "Fon qancha to'q bo'lsa, ob'ektni ajratish shuncha qiyin va talab qilinadigan yoritilganlik shuncha yuqori. Qaytarish koeffitsienti xonaning shifti uchun taxminan 60–80 foiz, devor uchun 30–40 foiz, jihozlar uchun 40–60 foiz bo'lishi tavsiya qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Ob'ekt va fon kontrasti",
+   "content": [
+    "To'rtinchi ko'rsatkich ob'ekt va fon orasidagi kontrast bo'lib, katta (0,5 dan ortiq: ob'ekt va fon yorqinligi keskin farq qiladi), o'rtacha (0,2–0,5) va kichik (0,2 dan kam, ob'ekt va fon juda kam farq qiladi) turlarga bo'linadi [1].",
+    "Kontrast kichik bo'lganda ob'ekt fon bilan qo'shilib ketadi, shu sababli ko'z zo'riqadi va ishning sifati pasayadi. Bunday ishlarda mahalliy yoritgich bilan yoritilganlikni oshirish ko'zni charchashdan himoya qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Yoritish turi va tizimi",
+   "content": [
+    "Beshinchi ko'rsatkich yoritish turi: sun'iy, tabiiy yoki aralash. Oltinchi ko'rsatkich yoritish tizimi: sun'iy yoritishda umumiy yoki kombinatsiyalashgan, tabiiy yoritishda yuqoridan yoki kombinatsiyalashgan hamda yon tomondan [1].",
+    "Kombinatsiyalangan tizim yuqori talabli ishlar uchun tanlanadi. Faqat mahalliy yoritishdan foydalanish tavsiya etilmaydi, chunki ish joyi va atrofdagi yorqinlik farqi ko'zning doimiy moslashishini buzadi [1]."
+   ]
+  },
+  {
+   "heading": "Yoritilganlikning sifat ko'rsatkichlari",
+   "content": [
+    "Yoritish sifati yoritilganlikning sath bo'yicha bir xil taqsimlanishi, yorug'lik manbalarini bajariladigan ishga mos tanlash, spektr tarkibi bo'yicha tanlash hamda yoritish tizimlari va yoritgichlarni to'g'ri tanlashga bog'liq [1].",
+    "Sifat ko'rsatkichlariga to'g'ri va tarqoq nur, yoritilganlikning notekis taqsimlanishi, manba spektri, yorug'lik oqimi yo'nalishi, soya xususiyati va chuqurligi hamda yorqinlik kiradi. Ular me'yorlarda cheklanadi [1]."
+   ]
+  },
+  {
+   "heading": "Yorqinlik va ko'zni qamashtirish",
+   "content": [
+    "Gigienik jihatdan ruxsat etilgan yorqinlik 0,5–0,75 stilb atrofida bo'lib, himoyalanmagan yorug'lik manbalari ko'rlik keltirib chiqarishi mumkin. Shu sababli yoritgichlarda himoya burchagi hisobga olinadi va ochiq turdagi lampalar qo'llanmaydi [1].",
+    "Yorug'lik oqimining vaqt bo'yicha tebranishi (pulsatsiya) ham sifat ko'rsatkichi: impulsli yoritilganlik ko'rish a'zosiga va markaziy nerv tizimiga salbiy ta'sir qiladi. Shuning uchun yoritilganlik barqaror bo'lishi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Mahalliy yoritgichlar kuchlanishi",
+   "content": [
+    "Ishchilar xavfsizligini ta'minlash uchun mahalliy yoritgichlar tarmoq kuchlanishi 36 V dan oshmaganda qo'llanadi. Bu elektr toki xavfini kamaytiradi va nam hamda metall ishlab chiqarishda ayniqsa muhim [1].",
+    "Maktablarda ko'rish qobiliyati zaif bolalar uchun kombinatsiyalangan yoritishda mahalliy lampa quvvati 40 Vt dan oshmaydi, umumiy yoritilganlik esa 400 lyuksdan ko'p bo'lmaydi; cho'g'lanma lampalar qo'llaniladi [2]."
+   ]
+  },
+  {
+   "heading": "Maktab va maxsus muassasalar",
+   "content": [
+    "Maktablarda o'quv stollari uchun yoritilganlik 300–500 lyuks, chizmachilik xonalarida 500 lyuks, sport zallarida polda 200 lyuks, dam olish xonalarida 150 lyuks bo'lishi nazarda tutilgan. Bu o'quv muassasalari uchun qo'llanadigan sanitariya normalari qiymatlari [3].",
+    "Ko'zi ojiz va ko'rish qobiliyati zaif bolalar maktablarida tabiiy yoritilganlik koeffitsienti (TYK) kamida 1,5 foiz bo'lishi, ko'rish va eshitish qobiliyati zaif bolalar uchun esa 2,5 foiz bo'lishi kerak. Bu me'yorlar ish xususiyatiga moslangan [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yoritilganlikni o'lchash",
+   "content": [
+    "Yoritilganlikni nazorat qilishda ish joylarida va yo'laklarda yoritilganlik o'lchanadi. Nazorat nuqtalari kamida 5 ta, namunalar soni kamida 3 ta bo'lishi kerak. Tabiiy yoritilganlik kunning qorong'i bo'lmagan vaqtida, sun'iy yoritilganlik qorong'ida o'lchanadi [1].",
+    "Kombinatsiyalangan sun'iy yoritilganlikda avval umumiy yoritgichlar, so'ngra yoqilgan mahalliy yoritgichlar bilan o'lchanadi. Natijalar me'yor bilan solishtiriladi va ishchi o'rinlar bo'yicha baholanadi [1]."
+   ]
+  },
+  {
+   "heading": "Nazorat va ekspluatatsiya",
+   "content": [
+    "Yoritilganlik miqdori yoritgichlar soni, quvvati, yoritish tizimining oqilona bo'lishi, yoritgichlarni o'z vaqtida tozalash, lampalar xizmat muddati va tarmoq kuchlanishi barqarorligiga bog'liq. Kuygan lampalar almashtiriladi, devor va shiftlar tozalanadi [1].",
+    "Ekspluatatsiya yomon bo'lsa, loyihadagi yoritilganlik pasayadi va me'yor bajarilmaydi. Shu sababli yoritish tizimi muntazam ko'rikdan o'tadi va o'lchovlar jadval bo'yicha takrorlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Kombinatsiyalangan yoritish ko'rish ishi razryadi, farqlanadigan ob'ektning eng kichik o'lchami, fon rangi (qaytarish koeffitsienti), ob'ekt va fon kontrasti, yoritish turi va tizimi bo'yicha normallashtiriladi, shuningdek yoritilganlikning sifat ko'rsatkichlari ham hisobga olinadi. O'lchovlar kamida 5 nuqtada va 3 namunada bajariladi [1]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308 (bob: ishlab chiqarishda yoritilganlik).",
+  "SanPiN 0313-14. Maxsus ta'lim-tarbiya maktablari (ko'zi ojiz va zaif ko'ruvchi bolalar uchun) qurilmasi, jihozlanishi, saqlanishi va o'qish tartibi sanitariya qoidalari. xayrullokomilov.uz/kutubxona, material ID 716, 2014.",
+  "SanPiN 0341-16. Umumta'lim maktablarida o'qitishning sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar. xayrullokomilov.uz/kutubxona, material ID 742, 2016."
+ ]
+}

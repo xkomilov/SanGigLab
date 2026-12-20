@@ -1,0 +1,5 @@
+from mk import add
+add(88,"Anemometr hisobotini rasmiylashtirish",["O'lchov natijalari yozuvga aniq kiritiladi: o'lchov sanasi, ob'ekt, nuqta raqami va balandligi, asbob turi va raqami, boshlang'ich va oxirgi ko'rsatkichlar, o'lchash vaqti, hisoblangan tezlik. Natija ish toifasi va yil davriga mos me'yor bilan solishtiriladi [1, 2].",
+"Xulosada havo tezligi talabga mosligi, mos kelmagan nuqtalar va ularning sabablari ko'rsatiladi. Zarur bo'lsa, ventilyatsiya tizimini sozlash va takroriy o'lchov bo'yicha takliflar beriladi [1, 2]."])
+add(88,"Elektron anemometrlar",["Hozirgi vaqtda issiq simli, qanotli raqamli va ultratovushli anemometrlar ishlatiladi. Ular tezlikni to'g'ridan-to'g'ri m/s da ko'rsatadi, o'rtacha, eng katta va eng kichik qiymatlarni xotirada saqlaydi, ma'lumotni kompyuterga uzatadi [1, 3].",
+"Elektron asboblar uchun ham tekshiruv va kalibrovka zarur, chunki sezgir element ifloslanib, ko'rsatish siljishi mumkin. Asbobning ish diapazoni va ish sharoitlari (harorat, namlik) hisobga olinadi [3]."])

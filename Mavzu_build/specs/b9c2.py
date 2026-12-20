@@ -1,0 +1,5 @@
+from mk import add
+add(85,"Namlik o'zgarishining sabablari",["Sanoat binolarida nisbiy namlik kun davomida texnologik jarayonlar (ochiq vannalar, bug', yuvish), tashqi havo holati, ventilyatsiya ishi, ishlovchilar soni va isitish tizimiga qarab o'zgaradi. Shu sababli bir martalik o'lchov kun bo'yicha namlikning haqiqiy holatini aks ettirmasligi mumkin [1, 2].",
+"Gigrograf yozuvi bu o'zgarishlarni ko'rsatadi va ularning davriyligini aniqlashga yordam beradi: masalan ertalab ish boshlanishida, tushlik vaqtida yoki kechqurun. Shundan so'ng namlikni barqarorlashtirish bo'yicha tadbirlar rejalashtiriladi [1, 2]."])
+add(85,"Namlik me'yoridan chetlanish oqibatlari",["Yuqori namlik issiqlik berishni qiyinlashtiradi, terlashni oshiradi va ish qobiliyatini pasaytiradi, past namlik esa nafas yo'llari shilliq pardasining qurishiga olib keladi. Shuning uchun namlik doimiy nazoratda bo'ladi [1, 2].",
+"Gigrograf ma'lumotlari namlik me'yordan chetga chiqqan vaqt va davomiyligini ko'rsatadi, bu gigiyenik baholashda muhim. Sababi aniqlanib, namlantirish, quritish yoki ventilyatsiyani sozlash choralari ko'riladi [2]."])
