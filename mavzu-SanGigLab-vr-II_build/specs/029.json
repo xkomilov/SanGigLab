@@ -1,0 +1,127 @@
+{
+ "number": 29,
+ "title": "29. O'zDSt 950-2011 bo'yicha nitratlarning ruxsat etilgan miqdori (mg/l) qancha?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Nitratlar ichimlik suvidagi eng ko'p uchraydigan kimyoviy ifloslantiruvchilar qatoriga kiradi, chunki ular o'g'itlar, oqava suvlar va chorvachilik chiqindilari bilan yer osti va yer usti suv manbalariga tushadi. Ular odam salomatligiga xavfli, ayniqsa chaqaloqlar uchun, shu bois ichimlik suvida nitratlar miqdori qat'iy cheklanadi.",
+    "Ushbu mavzuda O'zDSt 950-2011 bo'yicha nitratlar uchun ruxsat etilgan miqdor, uning gigienik asosi, nitrat bilan bog'liq kasalliklar, aniqlash usullari, namuna olish va nazorat davriyligi hamda natijalarni baholash tartibi ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "O'zDSt 950-2011 va keyingi O'zMSt 133:2024 ichimlik suvi talablarida nitratlar (NO3) uchun ruxsat etilgan miqdor 45,0 mg/dm3 (mg/l) etib belgilangan. Bu qiymat suvning umumiy sog'liqqa ta'siri bo'yicha kimyoviy ko'rsatkichlari jadvalida beriladi va o'lchash usuli uchun GOST 18826 (yangi hujjatda GOST 33045) ko'rsatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qiymatning tabiati",
+   "content": [
+    "Nitratlar uchun chegara sanitariya-toksikologik zararlilik belgisi bo'yicha belgilanadi: suvda nitrat miqdori oshganda organizmda ular nitritlarga aylanadi, qon gemoglobiniga ta'sir qiladi. Ruxsat etilgan 45 mg/l qiymati nitratlar miqdorini NO3- ionida ifodalaydi, azot bo'yicha hisoblash esa boshqa qiymatni beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Nitritlar bilan bog'liqlik",
+   "content": [
+    "Nitritlar (NO2-) uchun chegara ancha past, ya'ni 3,0 mg/dm3, chunki ular zaharliligi yuqori. Nitratlar va nitritlar mavjud suvda yig'indi tarzida baholanishi mumkin: nitrat miqdorining 45 mg/l ga nisbatan va nitrit miqdorining 3 mg/l ga nisbatan ulushlari yig'indisi birdan oshmasligi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sog'liq uchun xavfi",
+   "content": [
+    "Nitratlar yuqori konsentratsiyada ichak mikroflorasi ta'sirida nitritga aylanib, gemoglobinni methemoglobinga o'tkazadi va kislorod tashishni buzadi. Natijada bolalarda, ayniqsa 6 oygacha bo'lgan chaqaloqlarda, suv-nitrat methemoglobinemiya (ko'karish kasalligi) rivojlanadi. Uzoq muddatli ta'sirda nitrozaminlar hosil bo'lib, saraton xavfini oshiradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Nitratlarning manbalari",
+   "content": [
+    "Suv manbalariga nitratlar mineral va organik o'g'itlar, go'ng, kanalizatsiya, septiklar, sanoat oqavalari va atmosfera yog'inlari orqali tushadi. Sayoz quduqlar va unumdor yerlar atrofidagi yer osti suvlari ayniqsa xavfli. Fermer xo'jaliklari va chorvachilik komplekslari yaqinida kuzatuv kuchaytiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlash usullari",
+   "content": [
+    "Nitratlar suvda fotometrik usullar (salitsilat natriy bilan sariq birikma hosil qilish, fenoldisulfokislota, xromotrop kislota), ion-selektiv elektrod, ionli xromatografiya va nitratni nitritga qaytarish usullari bilan aniqlanadi. O'zDSt 950-2011 o'lchash uchun GOST 18826 ni ko'rsatadi, ya'ni suv uchun ishlatiladigan standart usul bilan [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natriy salitsilat usuli",
+   "content": [
+    "Salitsilat usulida suvda bug'latib quritilgan qoldiq natriy salitsilat va konsentrlangan sulfat kislota bilan ishlanadi; hosil bo'lgan nitrosalitsil kislotasi ishqoriy muhitda sariq rang beradi, uning optik zichligi taxminan 410 nm da o'lchanadi. Rang konsentratsiyaga proporsional, kalibrlash grafigi nitrat standartlari bilan quriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Suv namunasi toza polietilen yoki shisha idishga olinadi, idish suv bilan chayiladi. Ichimlik suvini namuna olish GOST 31862 bo'yicha bajariladi, namuna sovuq joyda saqlanadi va tezda, imkon qadar 24 soat ichida tahlil qilinadi. Konservatsiya talab etilsa, sulfat kislota yoki xloroform ishlatiladi [4]."
+   ]
+  },
+  {
+   "heading": "Natijani hisoblash va ifodalash",
+   "content": [
+    "Kalibrlash grafigidan topilgan nitrat konsentratsiyasi mg/dm3 (mg/l) da beriladi, suyultirish hisobga olinadi. Natija 45 mg/l bilan solishtiriladi; agar tahlil azot bo'yicha berilgan bo'lsa, NO3 ga o'tkazish uchun 4,43 koeffitsienti ishlatiladi: 1 mg NO3-N = 4,43 mg NO3. Aniqlik uchun parallel o'lchovlar bajariladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Nazorat davriyligi",
+   "content": [
+    "Nitratlar umumiy fizik-kimyoviy nazorat tarkibiga kiradi, uning davriyligi aholi soni va suv manbai turiga bog'liq: yer osti manbalari uchun yiliga 2 dan 24 martagacha, yer usti manbalari uchun 4 dan 24 martagacha o'tkaziladi. Davriylik yuqori nitrat xavfi bo'lgan hududlarda oshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijani baholash",
+   "content": [
+    "Nitrat miqdori 45 mg/l dan oshmasa, suv ushbu ko'rsatkich bo'yicha xavfsiz hisoblanadi. Oshgan holda suv ichishga yaroqsiz hisoblanadi, suv ta'minoti boshqa joydan tashkil etiladi yoki suv tozalanadi. Aholi, ayniqsa homilador ayollar va chaqaloqlar toza suvdan foydalanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Suvni nitratdan tozalash",
+   "content": [
+    "Nitratlarni suvdan olib tashlash uchun ion almashinish, teskari osmos, elektrodializ va biologik denitrifikatsiya qo'llanadi. Oddiy qaynatish nitratni kamaytirmaydi, aksincha konsentratsiyasini oshiradi. Shu sababli suv ta'minoti uchun toza manbani tanlash eng arzon va ishonchli yo'ldir [1, 3]."
+   ]
+  },
+  {
+   "heading": "Nitratlar va oziq-ovqat",
+   "content": [
+    "Ichimlik suvidan tashqari nitratlar sabzavot va ko'katlar, kolbasa va boshqa mahsulotlar orqali ham tushadi. Shu bois suvdagi nitrat chegarasi umumiy iste'molning bir qismi hisoblanadi, uni nazorat qilish bolalar ovqatlanishi uchun ayniqsa muhim. Bolalar ovqati suvi tozaligi talablari alohida o'rnatilgan [1, 3]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya sifat nazorati",
+   "content": [
+    "Tahlil sifati bo'sh tajriba, nazorat eritmalari, parallel aniqlashlar va ma'lum nitrat qo'shilgan namunalar bilan nazorat qilinadi. Fotometr kalibrlanadi, reaktivlar toza bo'lishi kerak: suv o'z tarkibida xlorid va organik moddalar ham saqlashi mumkin, shu sababli xalaqit beruvchi ta'sirlar baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya xavfsizligi",
+   "content": [
+    "Konsentrlangan sulfat kislota va salitsilat reaktivlari bilan ishlashda shamollatish shkafi, qo'lqop, ko'zoynak ishlatiladi. Ishqor va kislotalar ehtiyotkorlik bilan aralashtiriladi, sachragan modda neytrallanadi. Chiqindi eritmalar belgilangan idishlarda yig'iladi [3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni rasmiylashtirish",
+   "content": [
+    "Sinov bayonnomasida namuna ma'lumotlari, usul, topilgan qiymat, ruxsat etilgan miqdor (45 mg/l) va xulosa ko'rsatiladi. Natijalar imzolanadi va arxivlanadi, nomuvofiqlik aniqlansa, suv ta'minoti tashkiloti va sanitariya nazorati organlariga xabar beriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aholi uchun choralar",
+   "content": [
+    "Nitratlar yuqori bo'lgan hududlarda chaqaloqlar va homilador ayollar uchun suv toza manbadan yoki sertifikatlangan qadoqlangan suvdan olinadi. Quduq suvini muntazam tekshirish, quduqni o'g'it va go'ng saqlanadigan joydan uzoqda qazish va muhofaza zonasini saqlash profilaktikaning asosiy choralari hisoblanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "O'zDSt 950-2011 bo'yicha ichimlik suvida nitratlar (NO3) ruxsat etilgan miqdori 45,0 mg/dm3 (mg/l) ga teng; shu qiymat O'zMSt 133:2024 da ham saqlangan. Nitratlar fotometrik usullar bilan aniqlanadi, nazorat davriyligi aholi soniga bog'liq bo'lib, ortiqcha miqdor chaqaloqlarda methemoglobinemiya xavfi tug'diradi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zDSt 950-2011. Ichimlik suvi. Gigienik talablar va sifat nazorati. xayrullokomilov.uz/kutubxona, material ID 1045, 2011.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "GOST 31862-2012. Ichimlik suvi. Namuna olish. xayrullokomilov.uz/kutubxona, material ID 1013, 2012."
+ ]
+}

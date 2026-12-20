@@ -19,3 +19,12 @@
 - 018: mikotoksin turlari umumiy bilim; aflatoksin 15 mkg/kg (yeryong'oq) Codex ID 1337 dan.
 - 019: tortish idishlari (byuks, soat oynasi) umumiy bilim; tarozi xonasi maydoni ID 2756 dan.
 - 020: quritgichlar ro'yxati umumiy kimyo bilimi; kutubxonada mos hujjat topilmadi.
+## 021–030
+- 021–022: hisoblash masalalari; M(NaCl)=58,44 g/mol, ρ=1,84 g/sm3 — standart kimyo ma'lumotlari.
+- 023: surtmada simob: GOST 26927-86 (nomi/raqami SanPiN 0340-16 dan); parchalash eritmalari (nitrat/sulfat kislota, permanganat, qalay xlorid) umumiy bilim, usul matni ko'rilmadi.
+- 024, 026: havo tarkibi va sutkalik havo hajmi (12–15 m3) umumiy fiziologiya ma'lumoti, kutubxonadan tasdiqlanmadi.
+- 025: ko'zoynak turlari ID 1309 (kirill o'zbekcha) dan.
+- 027: GOST R 54562-2011 (ID 1050): faol xlor ≥25,0 % (1-nav), ≥20,0 % (2-nav); yodometrik usul shu hujjatdan.
+- 028: namuna olish tomoni (shamol ostida) — RD 52.04.186-89 va GOST 17.2.3.01-86 veb-katalog; bo'limlari ko'rilmadi; 1,5–2 m balandlik tasdiqlanmagan.
+- 029: nitrat 45,0 mg/dm3 — O'zDSt 950:2011 (ID 1045) va O'zMSt 133:2024 (ID 1035); nazorat davriyligi jadvali OCR dan (aniqligi cheklangan).
+- 030: MRK turlari va qo'llanishi umumiy gigiyena bilimiga asoslangan.

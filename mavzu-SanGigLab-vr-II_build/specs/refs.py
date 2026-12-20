@@ -189,3 +189,7 @@ R.update({
 'solan':"Kartoshka glikoalkaloidlari (α-solanin, α-chakonin) ni YUSSX-MS/MS bilan aniqlash. Farmatsiya va farmakologiya jurnali, 2024 (pharmpharm.ru, veb-manba, matni tekshirilmagan).",
 })
 R.update({'codex1337':"Codex Alimentarius. Oziq-ovqat va ozuqalardagi ifloslantiruvchilar va toksinlar bo'yicha umumiy standart. xayrullokomilov.uz/kutubxona, material ID 1337."})
+R.update({
+'rd186':"RD 52.04.186-89. Atmosfera ifloslanishini nazorat qilish bo'yicha qo'llanma. meganorm.ru/Index1/44/44486.htm (veb-manba, bo'limlari tekshirilmagan).",
+'g17231':"GOST 17.2.3.01-86. Tabiatni muhofaza qilish. Atmosfera. Aholi punktlari havosi sifatini nazorat qilish qoidalari. meganorm.ru (veb-manba, matni tekshirilmagan).",
+})

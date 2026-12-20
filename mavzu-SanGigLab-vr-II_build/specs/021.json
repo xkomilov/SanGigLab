@@ -1,0 +1,119 @@
+{
+ "number": 21,
+ "title": "21. Zichligi 1,84 g/sm3 bo'lgan 10 ml sulfat kislotaning massasi (g) qancha?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriyada suyuq reaktivlar hajm bilan o'lchanadi, lekin hisoblashlar ko'pincha massa asosida olib boriladi. Shu sababli hajm va massa orasidagi bog'lanishni, ya'ni zichlikni to'g'ri qo'llash tahlilchining asosiy ko'nikmalaridan biridir. Konsentrlangan sulfat kislota tarkibi, zichligi va xavfliligi bilan alohida e'tibor talab qiladi.",
+    "Ushbu mavzuda zichlik tushunchasi, massani hajm va zichlikdan hisoblash formulasi, 10 ml sulfat kislota massasini topish, hisoblash natijasining izohi, sulfat kislotaning laboratoriyadagi o'rni, o'lchash usullari va xavfsizlik choralari ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Zichlik tushunchasi",
+   "content": [
+    "Zichlik moddaning birlik hajmidagi massasi bo'lib, ρ = m / V formulasi bilan ifodalanadi. Laboratoriyada u odatda g/sm3 yoki g/ml birliklarida beriladi, chunki 1 sm3 aynan 1 ml ga teng. Zichlik haroratga bog'liq: qizdirilganda suyuqlik kengayadi va zichligi kamayadi, shu sababli ma'lumotnomalarda harorat ham yoziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Massani hisoblash formulasi",
+   "content": [
+    "Massani topish uchun zichlik formulasi o'zgartiriladi: m = ρ · V. Bunda ρ zichlik (g/sm3), V hajm (ml yoki sm3), m esa massa (g) hisoblanadi. Birliklar bir-biriga mos bo'lishi kerak: zichlik g/sm3 da berilgan bo'lsa, hajm sm3 yoki ml da, natijada esa gramm olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Berilgan ma'lumotlar",
+   "content": [
+    "Masalada sulfat kislotaning zichligi ρ = 1,84 g/sm3 va hajmi V = 10 ml berilgan. Bunday zichlik konsentrlangan sulfat kislotaga xos bo'lib, uning massa ulushi taxminan 96–98 % ga yaqin. Zichlik qiymati ma'lumotnoma yoki ishlab chiqaruvchi etiketkasidan olinadi va haroratga bog'liqligini hisobga olish zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hisoblash",
+   "content": [
+    "Formulaga qiymatlar qo'yiladi: m = 1,84 g/sm3 · 10 sm3 = 18,4 g. Demak, 10 ml konsentrlangan sulfat kislotaning massasi 18,4 g ga teng. Birliklar tekshiriladi: sm3 qisqarib, gramm qoladi, bu natijaning to'g'ri o'lchamga ega ekanini tasdiqlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijaning izohi",
+   "content": [
+    "18,4 g massa 10 ml suvning massasi (10 g) dan ancha katta, chunki sulfat kislota suvdan 1,84 marta zichroq. Bu farq laboratoriyada hajmni emas, massani o'lchash zarurati bilan bog'liq: bir xil hajmda kislota va suvning massasi turlicha, shu sababli hisoblashlarda zichlik albatta hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sof sulfat kislota miqdori",
+   "content": [
+    "Agar kislotaning massa ulushi 96 % bo'lsa, 18,4 g eritmada sof H2SO4 massasi 18,4 · 0,96 ≈ 17,7 g bo'ladi. Mol hisobida bu 17,7 / 98 ≈ 0,18 mol ni tashkil etadi. Bunday hisoblash eritma tayyorlashda aniq konsentratsiyani olish uchun zarur, chunki reaktiv tarkibidagi suv ham hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sulfat kislota zichligini o'lchash",
+   "content": [
+    "Kislota zichligi areometr (densimetr) yordamida o'lchanadi: idishga kislota quyiladi, areometr sekin tushiriladi va shkaladagi qiymat o'qiladi. O'lchov harorati qayd etiladi va kerak bo'lsa tuzatiladi. Zichlik bo'yicha jadvaldan eritmaning massa ulushini topish mumkin [1]."
+   ]
+  },
+  {
+   "heading": "Suyultirish va zichlik",
+   "content": [
+    "Sulfat kislota suv bilan suyultirilganda uning zichligi pasayadi: 98 % li kislotada 1,84 g/sm3, 50 % da taxminan 1,40, 20 % da 1,14 g/sm3 atrofida bo'ladi. Shu bois turli konsentratsiyadagi kislota uchun alohida zichlik qiymati qo'llanishi, aks holda massa noto'g'ri hisoblanishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash idishlari",
+   "content": [
+    "Hajmni o'lchash uchun o'lchov silindri (taxminiy), pipetka yoki byuretka (aniq) ishlatiladi. Konsentrlangan sulfat kislotani og'iz bilan pipetkaga tortish qat'iyan man etiladi, buning uchun rezina nok yoki dozator ishlatiladi. Kislota quyilgan idish toza va quruq bo'lishi lozim [1, 2]."
+   ]
+  },
+  {
+   "heading": "Massani tortish bilan o'lchash",
+   "content": [
+    "Aniq ish uchun kislota hajm bo'yicha emas, massa bo'yicha tortib olinadi: idish tarozida tortilib, kerakli massa to'ldiriladi. Bu usul zichlik va harorat xatosini yo'q qiladi, ammo kislota bug'lanishi va nam shimilishi hisobga olinadi. Kislotani o'lchagandan so'ng qoldig'i asosiy idishga qaytarilmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sulfat kislotaning kimyoviy xossalari",
+   "content": [
+    "Konsentrlangan sulfat kislota kuchli kislota, suvsizlantiruvchi va oksidlovchi, organik moddalarni ko'mirlashtiradi, suv bilan aralashganda ko'p issiqlik ajratadi. Shu xossalari uni laboratoriyada namunani parchalash, quritish va pH sozlash uchun qulay qiladi, ammo xavfli qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Suyultirish tartibi",
+   "content": [
+    "Konsentrlangan sulfat kislota doim suvga asta-sekin, aralashtirib turgan holda qo'shiladi, aksincha emas. Teskari tartibda suv kislota yuzasida qaynab, sachrab ketadi va kuyish xavfi tug'iladi. Suyultirish issiqlikka chidamli shisha idishda, sovutish bilan olib boriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya xavfsizligi",
+   "content": [
+    "Sulfat kislota bilan ishlashda himoya ko'zoynagi, kislotaga chidamli qo'lqop, xalat va shamollatish shkafi ishlatiladi. Teriga tushsa, ko'p miqdorda oqar suv bilan kamida 15 daqiqa yuviladi, so'ngra 2 % li soda eritmasi bilan neytrallanadi va tibbiy yordamga murojaat qilinadi. Sachragan kislota soda yoki ohak bilan zararsizlantiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hisoblashdagi odatiy xatolar",
+   "content": [
+    "Odatiy xatolar: zichlik o'rniga tasodifiy qiymatni ishlatish, hajmni litrda, zichlikni g/sm3 da aralashtirish, kislota konsentratsiyasini hisobga olmasdan massani to'g'ri deb olish va haroratni e'tiborsiz qoldirish. Natijani tekshirish uchun birliklar va mantiqiy kattalik baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Boshqa suyuqliklar uchun misol",
+   "content": [
+    "Shu formula boshqa suyuqliklar uchun ham ishlatiladi: 10 ml suv 10 g ga teng (ρ = 1), 10 ml simob 135,5 g (ρ = 13,55), 10 ml xlorid kislota (37 %) taxminan 11,9 g (ρ ≈ 1,19). Bunday taqqoslash zichlikning amaliy ahamiyatini ko'rsatadi va hisoblash ko'nikmasini mustahkamlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Ish daftarida qayd etish",
+   "content": [
+    "Hisoblash va tayyorlash ish daftarida yoziladi: reaktiv nomi, markasi, zichligi, o'lchangan hajm, hisoblangan massa, harorat, sana va ijrochi. Bu ma'lumotlar eritmani qayta tayyorlash va natijani tekshirish uchun zarur, shuningdek laboratoriya sifat tizimi talablariga mos keladi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Zichligi 1,84 g/sm3 bo'lgan 10 ml sulfat kislotaning massasi m = ρ · V = 1,84 · 10 = 18,4 g ga teng. Hisoblashda birliklar mosligiga, haroratga va kislota konsentratsiyasiga e'tibor beriladi, kislota bilan ishlashda esa xavfsizlik qoidalariga qat'iy rioya qilinadi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Skoog D.A., West D.M., Holler F.J., Crouch S.R. Fundamentals of Analytical Chemistry. 9th ed. Cengage Learning, 2014. ISBN 978-0-495-55828-6."
+ ]
+}
