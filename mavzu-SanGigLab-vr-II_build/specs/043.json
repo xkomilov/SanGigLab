@@ -1,0 +1,127 @@
+{
+ "number": 43,
+ "title": "43. Kosmetik kremlarda umumiy ishqorni aniqlash uchun titrlashda qanday o'zgarishlar yuz beradi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kosmetik kremlar tarkibida sovun, erkin ishqor yoki ishqoriy tuzlar bo'lishi mumkin, ular teri pH iga va mahsulot barqarorligiga ta'sir qiladi. Umumiy ishqor miqdori titrimetrik usulda aniqlanadi, bunda eritma kislota bilan neytrallanadi va indikator rangi o'zgaradi.",
+    "Ushbu mavzuda krem namunasida umumiy ishqorni aniqlash prinsipi, titrlash davomida kechadigan kimyoviy va ko'rinadigan o'zgarishlar (indikator rangi, pH, emulsiya holati), tahlil tartibi, hisoblash va xatolar manbalari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Titrlash vaqtida ishqoriy eritma kislota ta'sirida neytrallanadi: pH sekin pasayadi, ekvivalent nuqta yaqinida keskin o'zgaradi va indikator rangi o'zgaradi. Metiloranj ishlatilsa, sariq rang to'q sariq-pushti ranggacha, fenolftalein ishlatilsa, pushti-qizil rang rangsizlanishgacha o'tadi. Krem emulsiyasi ham buziladi, yog' kislotalari ajralib chiqadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Umumiy ishqor tushunchasi",
+   "content": [
+    "Umumiy ishqor — kremdagi barcha ishqoriy reaksiyali birikmalar (erkin ishqor, ishqoriy metall sovunlari, karbonatlar) yig'indisi, odatda natriy oksidi yoki natriy gidroksid hisobida ifodalanadi. U terining himoya qatlamiga ta'sir qiladi va mahsulotning ishqoriylik darajasini baholaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Titrlash prinsipi",
+   "content": [
+    "Kislotali titrant (0,1 mol/dm3 xlorid kislota) ishqoriy komponentlar bilan reaksiyaga kirishadi: OH- + H+ → H2O, sovun RCOONa + HCl → RCOOH + NaCl. Titrant sarfi ishqor miqdoriga mutanosib, ekvivalent nuqta indikator rangi yoki pH-metr bilan aniqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namunani tayyorlash",
+   "content": [
+    "Krem aniq tortilib, issiq neytral etanolda yoki etanol-suv aralashmasida eritiladi (yoki erituvchida qizdiriladi). Emulsiyani buzish va ishqoriy qismlarni ekstraksiya qilish uchun aralashma qizdirilib aralashtiriladi. Erituvchi oldindan indikator bilan neytrallanadi, shunda bo'sh tajriba xatosi kamayadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Indikator tanlash",
+   "content": [
+    "Indikator ishqoriy-kuchsiz kislotali sistemaga mos tanlanadi. Metiloranj (o'tish zonasi pH 3,1–4,4) kuchli kislota bilan karbonat va sovunlarni titrlash uchun mos, fenolftalein (pH 8,2–10) esa erkin ishqorni aniqlashda ishlatiladi. Indikator noto'g'ri tanlansa, ekvivalent nuqta siljiydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Metiloranj bilan rang o'zgarishi",
+   "content": [
+    "Metiloranj ishqoriy muhitda sariq rangda bo'ladi. Titrlash davomida kislota qo'shilgan sayin rang sariqdan to'q sariq (piyoz po'sti) ga, ekvivalent nuqtada esa pushti-qizg'ish tusga o'tadi. Rang o'tishi bir tomchi kislota qo'shilganda ham ko'rinishi uchun titrlash sekin va aralashtirib olib boriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Fenolftalein bilan rang o'zgarishi",
+   "content": [
+    "Fenolftalein ishqoriy eritmada pushti-qizil rangda bo'ladi. Titrlash davomida eritmaning ishqoriyligi kamayadi, rang oqarib boradi va ekvivalent nuqtada butunlay rangsizlanadi. Rang yo'qolishi bir tomchi ortiqcha kislotadan keyin 30 soniya davomida qaytmasa, titrlash tugagan hisoblanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "pH o'zgarishi",
+   "content": [
+    "Titrlash boshida eritma pH i yuqori (10–12), kislota qo'shilgan sari asta-sekin pasayadi va ekvivalent nuqta atrofida keskin sakrab (pH 4–9 oralig'ida) tushadi. So'ngra ortiqcha kislota tufayli pH 2–3 ga yaqinlashadi. pH-metr bilan titrlash egri chizig'i tuzilib, ekvivalent nuqta aniqroq topiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Emulsiya holatining o'zgarishi",
+   "content": [
+    "Krem moy-suv emulsiyasi bo'lib, sovunlar emulgator vazifasini bajaradi. Kislota qo'shilganda sovun yog' kislotalariga aylanadi va emulsiya buziladi: eritma loyqalanadi, ustida yog'simon qatlam yoki oq cho'kma ajraladi. Shu sababli etanolli muhit ishlatiladi, yog' kislotalari erib, rangni kuzatish osonlashadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Titrlash tartibi",
+   "content": [
+    "Tayyorlangan namuna indikator bilan aralashtirilib, byuretkadagi xlorid kislota eritmasi bilan titrlanadi. Titrlash tezligi ekvivalent nuqtadan oldin sekinlashtiriladi. Rang o'zgarishi aniqlangach, kislota sarfi o'qiladi. Tajriba kamida ikki marta takrorlanadi va ikkala natija orasidagi farq ruxsat etilgan chegarada bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hisoblash",
+   "content": [
+    "Umumiy ishqor X (% hisobida natriy oksidi) = V · C · 0,031 · 100 / m formulasi bilan topiladi, bu yerda V — kislota sarfi (cm3), C — kislota konsentratsiyasi (mol/dm3 / 0,1), 0,031 — 1 cm3 0,1 mol/dm3 kislotaga to'g'ri keladigan Na2O massasi (g), m — namuna massasi (g). Natija qo'shimcha parallel tajribalar o'rtachasi bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kislotali va ishqoriy krem",
+   "content": [
+    "Kislotali kremlarda (masalan, mevali kislotalar bilan) umumiy ishqor aniqlanmaydi, aksincha umumiy kislotalilik aniqlanadi. Neytralga yaqin kremlarda ishqor miqdori juda kam bo'lib, titrant sarfi kichik bo'ladi, shu sababli 0,01 mol/dm3 kislota ishlatiladi. Aniqlash turi krem tarkibiga bog'liq [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xalaqit beruvchi omillar",
+   "content": [
+    "Aniqlashga kremdagi bo'yoqlar (rang o'zgarishini ko'rishga xalaqit beradi), kuchsiz asoslar (aminlar), karbonatlar, buferli tuzlar va uchuvchan ishqoriy moddalar ta'sir qiladi. Bunday hollarda potensiometrik titrlash ishlatiladi: pH-metr bilan egri chiziq tuziladi va ekvivalent nuqta indikatorsiz topiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xatolar manbalari",
+   "content": [
+    "Eng ko'p xatolar: namunani to'liq eritmaslik, erituvchini neytrallamaslik, havodagi CO2 ni yutishi natijasida ishqor kamayishi, titrlashni tez olib borish, byuretka ko'rsatkichini noto'g'ri o'qish, kislota konsentratsiyasini tekshirmaslik. Ular natijani buzadi va qayta tahlilni talab qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Titrant standartlanadi (bura yoki natriy karbonat bilan), bo'sh tajriba bajariladi, parallel aniqlashlar o'rtachasi olinadi. Idishlar toza va quruq, byuretka kalibrlangan bo'lishi kerak. Natijalar jurnalga yoziladi, kosmetika sifat talablaridagi ruxsat etilgan qiymat bilan taqqoslanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Kislotalar bilan ishlashda qo'lqop va ko'zoynak kiyiladi, etanol yonuvchan bo'lgani uchun ochiq olovdan uzoqda qizdiriladi (suv hammomida). Tajriba oxirida eritmalar alohida idishga yig'iladi. Elektr plitkalar o'rniga issiq suv hammomi ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ekvivalent nuqtani aniqlash usullari",
+   "content": [
+    "Ekvivalent nuqtani nafaqat indikator bilan, balki potensiometrik titrlashda pH-metr yordamida, konduktometrik usulda elektr o'tkazuvchanlik o'zgarishi bilan ham aniqlash mumkin. Rangli kremlarda va emulsiyalarda potensiometrik usul ishonchliroq, chunki rang va loyqalik xalaqit bermaydi [1, 3].",
+    "Konduktometrik titrlashda kislota qo'shilgan sari eritma o'tkazuvchanligi avval pasayadi (OH- ioni kamayadi), ekvivalent nuqtadan keyin esa ortiqcha H+ tufayli oshadi. Egri chiziqning egilish joyi ekvivalent nuqtani beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Krem umumiy ishqorini titrlashda eritma pH i pasayadi, ekvivalent nuqtada keskin o'zgaradi, indikator rangi o'zgaradi (metiloranj sariq → pushti-to'q sariq, fenolftalein pushti → rangsiz) va emulsiya buzilib, yog' kislotalari ajraladi. Natija kislota sarfidan hisoblanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0340-16. Parfyumeriya-kosmetika mahsulotlarini ishlab chiqarish va xavfsizligiga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 740, 2016.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "number": 44,
+ "title": "44. Shampunlar bo'yicha qanday tahlillar olib boriladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Shampunlar sochni va bosh terisini tozalash uchun kundalik ishlatiladigan kosmetik vosita bo'lib, ular teri va ko'z bilan bevosita aloqada bo'ladi. Shu sababli sifati, xavfsizligi va barqarorligi laboratoriya tahlillari yordamida nazorat qilinadi.",
+    "Ushbu mavzuda shampunlarning organoleptik, fizik-kimyoviy, sanitariya-kimyoviy, mikrobiologik va toksikologik tahlillari, ularning mohiyati, usullari va natijalarni baholash tartibi yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Shampunlarda tashqi ko'rinish, rang va hid, pH, quruq modda massa ulushi, xloridlar, ko'pik hosil qilish qobiliyati, sirt-faol moddalar miqdori, og'ir metallar (qo'rg'oshin, mishyak, simob), mikrobiologik ko'rsatkichlar va terini bezovta qilish darajasi tekshiriladi. Bu ko'rsatkichlar ruxsat etilgan talablar bilan taqqoslanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Organoleptik ko'rsatkichlar",
+   "content": [
+    "Tashqi ko'rinish (tiniq yoki bir xil, qatlamlanishsiz), rang va hid mahsulot nomiga mos bo'lishi kerak. Shampun begona qo'shimcha va cho'kmasiz, yoqimsiz hidsiz bo'ladi. Ko'rinish va hid sinov namunasini shaffof idishda ko'zdan kechirish va hidlash yo'li bilan baholanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Vodorod ko'rsatkichi (pH)",
+   "content": [
+    "Sintetik sirt-faol moddali shampunlarda pH qiymati 5,0–8,5 oralig'ida bo'lishi lozim. U odatda 10 % li suvli eritmada pH-metr bilan o'lchanadi. Terining normal pH i kislotali (taxminan 5,5), shu sababli haddan tashqari ishqoriy shampun terini quritadi va soch tuzilmasini buzadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Quruq modda massa ulushi",
+   "content": [
+    "Quruq modda massa ulushi namunani doimiy massagacha quritish bilan aniqlanadi. Sirt-faol moddalar va qo'shimchalar miqdorini aks ettiradi. Suyuq shampunlar uchun bu ko'rsatkich jelsimon va kremsimon shampunlarga nisbatan pastroq chegaraga ega: suyuq, jelsimon va kremsimon turlar uchun mos ravishda 7, 10 va 27 % qiymatlar qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xloridlar massa ulushi",
+   "content": [
+    "Xloridlar (asosan natriy xlorid) shampunning qovushqoqligini oshirish uchun qo'shiladi, ammo ko'p bo'lsa, terini bezovta qiladi. Ularning massa ulushi argentometrik titrlash bilan aniqlanadi va suyuq shampunlar uchun 3 % dan oshmasligi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ko'pik hosil qilish",
+   "content": [
+    "Ko'pik hosil qilish qobiliyati va uning barqarorligi shampunning iste'mol xossalarini belgilaydi. Namuna eritmasi silindrda chayqatilib, ko'pik balandligi o'lchanadi va 5 daqiqadan keyin qayta tekshiriladi. Ko'pik yuvish sifatiga to'g'ridan-to'g'ri bog'liq bo'lmasa-da, iste'molchi uchun muhim ko'rsatkich [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sirt-faol moddalar",
+   "content": [
+    "Sirt-faol moddalar (natriy lauril sulfat, natriy lauret sulfat, betainlar) massa ulushi shampunning tozalash kuchini belgilaydi. Anion faol moddalar metilen ko'k bilan ikki fazali titrlash yoki xromatografik usulda aniqlanadi. Kamayish ko'pik va tozalash qobiliyati pasayishiga olib keladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Og'ir metallar",
+   "content": [
+    "Qo'rg'oshin, mishyak va simob birikmalari shampunda bo'lmasligi lozim, ya'ni aniqlash chegarasidan past bo'ladi. Namuna kislotali minerallashtirishdan keyin atom-absorbsion yoki voltamperometrik usul bilan tahlil qilinadi. Bu metallar xom ashyo va bo'yoqlar bilan tushishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mikrobiologik tahlil",
+   "content": [
+    "Shampunda mezofil aerob va fakultativ anaerob mikroorganizmlar soni, xamirturush va mog'orlar soni, shuningdek patogen mikroorganizmlar (Staphylococcus aureus, Pseudomonas aeruginosa, Escherichia coli) yo'qligi tekshiriladi. Shampun suvli muhit bo'lgani sababli mikroblar rivojlanishi xavfi yuqori, shu uchun konservantlar qo'shiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Konservantlar nazorati",
+   "content": [
+    "Konservantlar (parabenlar, fenoksietanol, benzoat) faqat ruxsat etilgan chegarada ishlatiladi. Ularning miqdori xromatografik usulda aniqlanadi. Ortiqcha konservant terini bezovta qilsa, kam bo'lsa, mikroblar ko'payadi, shu sababli ikkala chegara ham nazoratga olinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Teri va ko'zni bezovta qilish",
+   "content": [
+    "Toksikologik tekshiruvda shampunning teri va ko'z shilliq pardasiga ta'siri o'rganiladi: teri-ta'sir sinovi, ko'zni bezovta qilish sinovi, allergik reaksiya. Bolalar shampunlari uchun talablar qattiqroq: ular ko'zni achitmasligi va yumshoq bo'lishi kerak [1, 3]."
+   ]
+  },
+  {
+   "heading": "Barqarorlik sinovi",
+   "content": [
+    "Shampun barqarorligi turli haroratlarda (past, xona, yuqori) saqlab, qatlamlanish, loyqalanish, rang va hid o'zgarishi, pH va qovushqoqlik o'zgarishi kuzatish bilan baholanadi. Bu sinov yaroqlilik muddatini aniqlash va tarkibni takomillashtirish uchun kerak [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qovushqoqlik va zichlik",
+   "content": [
+    "Qovushqoqlik viskozimetr bilan, zichlik piknometr yoki areometr bilan o'lchanadi. Qovushqoqlik shampunning dozalanishi va ishlatish qulayligiga ta'sir qiladi. Zichlikning o'zgarishi esa qatlamlanish yoki tarkib buzilishidan dalolat berishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Namunalar ishlab chiqarilgan partiyadan olinadi, o'ram butunligi, yorlig'i va yaroqlilik muddati tekshiriladi. Tahlil uchun toza, quruq idishga yetarli miqdorda olinadi, namuna sovutgichsiz, ammo yorug'lik va issiqlikdan himoyalangan holda saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Markalash tekshiruvi",
+   "content": [
+    "Yorliqda mahsulot nomi, tarkibi, hajmi, ishlab chiqaruvchi, yaroqlilik muddati va ehtiyot choralari bo'lishi kerak. Yorliq ma'lumotlari mahsulot tarkibiga mos kelishi tekshiriladi. Noto'g'ri yoki to'liq bo'lmagan markalash sanitariya talablarining buzilishi hisoblanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni rasmiylashtirish",
+   "content": [
+    "Tahlil natijalari bayonnomada tegishli usul, topilgan qiymat va ruxsat etilgan chegara bilan birga yoziladi. Ko'rsatkichlar talabga javob bersa, partiya sifatli deb topiladi. Chetlanish bo'lsa, partiya sinovdan o'tmagan hisoblanadi va qo'shimcha tekshiruv yoki muomaladan chiqarish choralari ko'riladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Bolalar shampunlari",
+   "content": [
+    "Bolalar uchun shampunlar yumshoq tarkibli, ko'zni achitmaydigan, kuchli xushbo'y moddalarsiz va past allergen xavfli bo'lishi kerak. Ularning pH i teriga yaqin (5,0–7,0), mikrobiologik talablari esa qattiqroq. Yosh chegarasi yorliqda aniq yoziladi [1, 3].",
+    "Bunday mahsulotlar uchun dermatologik va klinik sinovlar o'tkaziladi, ayniqsa yangi tarkibli shampunlar uchun. Ishlab chiqaruvchi tarkibdagi har bir komponent bolalar uchun xavfsiz ekanligini tasdiqlashi shart [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ishlab chiqarish va suv sifati",
+   "content": [
+    "Shampun ishlab chiqarishda asosiy xom ashyo suv hisoblanadi, shu sababli ishlatiladigan suvning sifati (deminerallashtirilgan, mikrobiologik toza) nazorat qilinadi. Ifloslangan suv tayyor mahsulotda mikroorganizmlar rivojlanishiga olib keladi va konservantlar samarasini kamaytiradi [1, 2].",
+    "Ishlab chiqarish uskunalari muntazam yuvilib, dezinfeksiya qilinadi, xom ashyo kirish nazoratidan o'tadi, har bir partiyadan namuna saqlanadi. Bu tartib sifat nazoratining ishonchliligini va noqulay holatlarda sababni aniqlashni ta'minlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Saqlash va yaroqlilik muddati",
+   "content": [
+    "Shampun yopiq idishda, quruq, yorug'likdan himoyalangan joyda, odatda 5–25 °C haroratda saqlanadi. Muzlatish va qizdirish emulsiya va qovushqoqlikni buzadi. Yaroqlilik muddati ishlab chiqaruvchi barqarorlik sinovlari asosida belgilaydi va yorliqda yoziladi [1, 3].",
+    "Ochilgan idishdagi mahsulot ishlatish davomida mikrobiologik ifloslanishga moyil, shuning uchun ochilgandan keyingi saqlash muddati (PAO belgisi) ham ko'rsatiladi. Iste'molchi idishni yopiq saqlashi va suv tushishidan himoya qilishi lozim [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Shampunlar organoleptik, fizik-kimyoviy (pH, quruq modda, xloridlar, ko'pik), sirt-faol moddalar, og'ir metallar, mikrobiologik va toksikologik ko'rsatkichlar bo'yicha tekshiriladi. Natijalar ruxsat etilgan qiymatlar bilan taqqoslanib, mahsulot xavfsizligi va sifati haqida xulosa beriladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0340-16. Parfyumeriya-kosmetika mahsulotlarini ishlab chiqarish va xavfsizligiga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 740, 2016.",
+  "GOST 22567.1-77. Sintetik yuvish vositalari. Ko'pik hosil qilish qobiliyatini aniqlash usuli. xayrullokomilov.uz/kutubxona, material ID 996.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}

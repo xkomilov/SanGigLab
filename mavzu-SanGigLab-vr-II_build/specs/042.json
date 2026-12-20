@@ -1,0 +1,128 @@
+{
+ "number": 42,
+ "title": "42. Sintetik yuvish vositalari bo'yicha qanday tahlillar olib boriladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sintetik yuvish vositalari (kir yuvish kukunlari, suyuq vositalar, idish yuvish gellari) kundalik hayotda keng ishlatiladi va ular teri, nafas yo'llari hamda suv havzalariga ta'sir qiladi. Shu sababli ularning sifati va xavfsizligi laboratoriya tahlillari bilan nazorat qilinadi.",
+    "Ushbu mavzuda sintetik yuvish vositalarini tekshirishda qo'llanadigan organoleptik, fizik-kimyoviy, sanitariya-kimyoviy, toksikologik va ekologik tahlillar, ularning mohiyati, usullari va natijalarni baholash tartibi yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Sintetik yuvish vositalarida tashqi ko'rinish, rang va hid, pH, anion faol sirt-faol moddalar (SFM) massa ulushi, ko'pik hosil qilish qobiliyati, namlik, fosfatlar, faol kislorod yoki xlor, sochilish xossalari, shuningdek zaharli og'ir metallar, toksikologik va biologik parchalanuvchanlik ko'rsatkichlari tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Organoleptik tahlil",
+   "content": [
+    "Tashqi ko'rinish (kukun bir xil, quyqasiz, yiriklashmagan; suyuq vosita tiniq yoki bir xil), rang va hid baholanadi. Hid mahsulot turiga mos va o'tkir bo'lmasligi kerak. Organoleptik tahlil tez va oddiy, ammo buzilgan yoki yaroqsiz mahsulotni dastlabki aniqlashga imkon beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "pH ni aniqlash",
+   "content": [
+    "Vositaning 1 % li suvli eritmasi tayyorlanib, pH-metr bilan o'lchanadi. Kir yuvish kukunlarining pH i odatda 9–11 atrofida ishqoriy, qo'l bilan idish yuvish vositalarida esa betarafga yaqin bo'ladi. Haddan tashqari ishqoriy vositalar teri uchun xavfli, shu sababli pH nazorat qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Anion faol SFM",
+   "content": [
+    "Anion faol sirt-faol moddalar massa ulushi vositaning yuvish qobiliyatini belgilaydi. Ular ikki fazali titrlash (metilen ko'k bilan) yoki xloroform-metilen ko'k fotometrik usuli bilan aniqlanadi. Spirtli ekstraksiya usuli hakamlik usuli hisoblanadi, chunki u noorganik tuzlardan toza ajratishga imkon beradi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Ko'pik hosil qilish",
+   "content": [
+    "Ko'pik hosil qilish qobiliyati vositaning ko'pik balandligi bilan o'lchanadi: eritma silindrda chayqatilib, ko'pik ustuni balandligi va uning barqarorligi (5 daqiqadan keyingi qoldiq) aniqlanadi. Sintetik yuvish vositalari uchun bu sinash alohida usul bilan o'tkaziladi. Ko'pik yuvish sifatiga bevosita bog'liq emas, ammo iste'molchi uchun muhim [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namlik va uchuvchi moddalar",
+   "content": [
+    "Kukunsimon vositalar namligi quritish shkafida doimiy massaga yetguncha quritish bilan aniqlanadi. Yuqori namlik kukunning yiriklashishi va faol kislorod yo'qolishiga olib keladi. Suyuq vositalarda esa quruq qoldiq massa ulushi baholanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Fosfatlar va boshqa qo'shimchalar",
+   "content": [
+    "Fosfatlar suv havzalarini evtrofikatsiya qilish xavfi tufayli nazorat qilinadi: ular molibdat usulida fotometrik aniqlanadi. Silikatlar, karbonatlar, perborat yoki perkarbonat, ferment va optik oqartirgichlar miqdori ham tekshirilishi mumkin. Har bir qo'shimcha uchun ruxsat etilgan chegara mavjud [1, 2]."
+   ]
+  },
+  {
+   "heading": "Faol kislorod va faol xlor",
+   "content": [
+    "Oqartiruvchi komponentli vositalarda faol kislorod permanganatometrik titrlash bilan, faol xlor esa yodometrik titrlash bilan aniqlanadi. Bu ko'rsatkich oqartirish qobiliyati va saqlash davomida barqarorlikni aks ettiradi. Past qiymat vositaning saqlash natijasida sifatsizlashganini bildiradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Sanitariya-kimyoviy tahlil",
+   "content": [
+    "Sanitariya-kimyoviy tahlil vositadan havoga va suvga ajraladigan zararli moddalarni baholaydi: uchuvchan organik birikmalar, formaldegid, ammiak va xlor ajralishi, shuningdek ishlab chiqarish havosidagi chang va sirt-faol moddalar. Ishlab chiqarish xonalari havosi ruxsat etilgan konsentratsiya bilan taqqoslanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Og'ir metallar",
+   "content": [
+    "Qo'rg'oshin, mishyak, simob va kadmiy kabi og'ir metallar vosita xom ashyosi bilan tushishi mumkin, shu sababli ularning miqdori atom-absorbsion usulda aniqlanadi. Ularning nazorati ayniqsa bolalar kiyimi va idishlari bilan aloqada bo'ladigan vositalar uchun muhim [1, 3]."
+   ]
+  },
+  {
+   "heading": "Toksikologik tekshiruv",
+   "content": [
+    "Teriga ta'sir, ko'zni bezovta qilish, allergik reaksiya va o'tkir toksiklik hayvonlarda yoki muqobil usullarda baholanadi. Natijalar vositaning xavflilik sinfini aniqlashga imkon beradi. Yangi tarkibdagi vositalar uchun bunday tekshiruv majburiy, tarkib o'zgarganda esa qayta o'tkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Biologik parchalanuvchanlik",
+   "content": [
+    "Sirt-faol moddalar biologik parchalanuvchan bo'lishi kerak: kamida 80–90 % birlamchi parchalanish talab qilinadi. Qiyin parchalanadigan moddalar suv ob'ektlarida ko'pik hosil qilib, ekotizimga zarar yetkazadi. Parchalanuvchanlik laboratoriya sharoitida maxsus sinovlar bilan baholanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Vositalardan namuna partiyadan tasodifiy olinadi, o'ramning butunligi tekshiriladi, tahlil uchun kerakli miqdorda toza, quruq idishga solinadi. Namuna yorlig'ida partiya, ishlab chiqarilgan sana va ishlab chiqaruvchi yoziladi. Namuna zichlangan holda namlikdan himoya qilinib, laboratoriyaga yetkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Topilgan qiymatlar tahlil bayonnomasiga yoziladi va sanitariya talablaridagi ruxsat etilgan chegara bilan taqqoslanadi. Bitta ko'rsatkichning ham buzilishi partiyani sifatsiz deb topishga sabab bo'ladi. Takroriy tekshiruv yoki hakamlik tahlili talab qilinishi mumkin [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ishlab chiqarish nazorati",
+   "content": [
+    "Ishlab chiqarish korxonasida xom ashyo kirishi, texnologik jarayon va chiqish mahsuloti nazorat qilinadi. Ishchilar zonasidagi havoda chang va sirt-faol moddalar konsentratsiyasi ruxsat etilgan darajadan oshmasligi kerak. Ishchilar himoya vositalari bilan ta'minlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik choralari",
+   "content": [
+    "Laboratoriyada kuchli ishqoriy kukunlar va oqartiruvchi vositalar bilan ishlashda qo'lqop, ko'zoynak va xalat ishlatiladi. Kimyoviy reaktivlar (xloroform, metilen ko'k) tortma shkafda ishlatiladi. Chiqindi eritmalar alohida idishda yig'iladi va xavfsiz tartibda yo'q qilinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kukun va suyuq vositalar o'rtasidagi farq",
+   "content": [
+    "Kukun vositalarda sochiluvchanlik, zichlik, namlik va kukunning yiriklashishi qo'shimcha tekshiriladi, suyuq vositalarda esa zichlik, qovushqoqlik, tiniqlik va past haroratda barqarorlik. Har bir shakl uchun saqlash sharoiti va muddati farq qiladi [1, 2].",
+    "Bolalar kiyimi uchun mo'ljallangan vositalar qo'shimcha talablarga bo'ysunadi: ular teriga yumshoq bo'lishi, chayilgandan keyin qoldiq qoldirmasligi va kuchli xushbo'y moddalar saqlamasligi kerak. Shu sababli qoldiq SFM va pH alohida nazorat qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Sintetik yuvish vositalari organoleptik, fizik-kimyoviy (pH, anion faol SFM, ko'pik, namlik, fosfatlar, faol kislorod/xlor), sanitariya-kimyoviy, toksikologik va biologik parchalanuvchanlik jihatidan tekshiriladi. Natijalar ruxsat etilgan chegara bilan taqqoslanib, vosita xavfsizligi va sifati haqida xulosa beriladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0207-06. Sintetik yuvish vositalarini ishlab chiqarishda sanitariya qoidalari va gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 796, 2006.",
+  "GOST 22567.1-77. Sintetik yuvish vositalari. Ko'pik hosil qilish qobiliyatini aniqlash usuli. xayrullokomilov.uz/kutubxona, material ID 996.",
+  "GOST 30828-2002. Anionaktiv sirt faol moddalar. Faol modda miqdorini aniqlash usullari. cn.gostinfo.ru/catalog/Details/?id=4117294 (veb-manba, matni tekshirilmagan).",
+  "GOST 28954-91. Anionaktiv faol modda miqdorini to'g'ridan-to'g'ri ikki fazali titrlash bilan aniqlash. dnaop.com (veb-manba, matni tekshirilmagan)."
+ ]
+}

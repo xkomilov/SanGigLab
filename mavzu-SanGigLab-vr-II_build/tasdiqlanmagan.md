@@ -39,3 +39,14 @@
 - 037: yutuvchi eritma (KMnO4+H2SO4, ICl), tezlik 0,5–1 dm3/min — veb-qidiruvda aniq MU topilmadi; umumiy amaliyot.
 - 038/039: formaldegid namuna olish vaqti (20–30 min) va tezligi (0,5–3 dm3/min): faqat RD 52.04.824-2015 (20 dm3) va RD 52.04.823-2015 (60 dm3) hajmlari veb-manbadan; xromotrop kislota MU topilmadi — tasdiqlanmagan.
 - 040: melamin DKM «ruxsat etilmaydi» (SanPiN 0214-06 qo'shimcha 1, kutubxona ID 802) tasdiqlangan; model muhitlar va sinov sharoitlari umumiy bilim, tasdiqlanmagan.
+
+## 041–050
+- 041: pH 5,0–8,5 (shampun), 3–8,5 (osvetlitel), sovun sifat soni ≥74, mikrobiologik 10^3 — SanPiN 0340-16 (kutubxona ID 740) bo'yicha tasdiqlangan; qolgan umumiy talablar umumiy bilim.
+- 042: pH 9–11 (kukun), biologik parchalanish 80–90 % — umumiy ma'lumot, tasdiqlanmagan; spirtli ekstraksiya hakamlik usuli (GOST 28954-91, GOST 30828-2002) — veb-manba, etanol foizi tekshirilmagan.
+- 043: titrlash indikator ranglari (metiloranj sariq→pushti, fenolftalein pushti→rangsiz), 0,031 koeffitsient — umumiy analitik kimyo; kremdagi umumiy ishqor usuli bo'yicha normativ hujjat topilmadi.
+- 044: shampun pH 5,0–8,5, xloridlar ≤3,0 % (GOST 26878-86), quruq modda (suyuq/jelsimon/kremsimon 7/10/27 %) — SanPiN 0340-16 jadvali (OCR'da «менее» deb o'qildi, yo'nalishi — «kamida» bo'lishi mumkin; tasdiqlanmagan).
+- 045: lab bo'yog'i erish harorati 55–75 °C va mikrobiologik 10^3/10^2 (3-guruh) — erish harorati umumiy bilim, qolgani SanPiN 0340-16.
+- 046: 4 % sirka kislota, 22±2 °C, 24 soat (ISO 6486-1) — veb-manba, matni o'qilmagan; to'lqin uzunliklari 283,3/228,8 nm umumiy bilim.
+- 047: bufer pH va og'ish 95–105 % — umumiy bilim.
+- 048: 4-aminoantipirin usuli, to'lqin uzunliklari 510/460 nm, reaktiv foizlari — umumiy bilim, GOST matni o'qilmagan.
+- 049/050: 20 °C va 37 °C (havo), 37 °C 3 soat (suv, 1:10), muvozanat 24–48 soat, 1 hajm/soat, 100 g/m3, formaldegid va stirol DKM — SanPiN 0287-10 (kutubxona ID 686) bo'yicha tasdiqlangan; SanPiN 0354-18 da modellashtirish sharoiti matni topilmadi (faqat modelli muhit distillangan suv va chegaralar jadvali).
