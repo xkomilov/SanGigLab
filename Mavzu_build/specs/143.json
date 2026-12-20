@@ -1,0 +1,100 @@
+{
+ "number": 143,
+ "title": "143. Qaysi bolalar ta'lim muassasalari uchun ish joylarining yuqori darajada yoritilishi tavsiya etiladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Bolalar ta'lim muassasalarida yoritilganlik ko'rish a'zosi holatiga, charchashga va o'zlashtirishga ta'sir qiladi. Umumiy ta'lim maktablari uchun o'rtacha yoritilganlik me'yorlari belgilanadi, ammo ko'rish qobiliyati buzilgan bolalar uchun yuqori daraja talab qilinadi [1, 2].",
+    "Ushbu mavzuda umumta'lim maktablari va ko'zi ojiz hamda zaif ko'ruvchi bolalar uchun mo'ljallangan maxsus maktab-internatlardagi yoritilganlik darajalari, tabiiy yoritilish talablari, sun'iy yoritish tizimlari, ko'rish patologiyasiga qarab farqlar va gigienik nazorat ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qisqacha javob",
+   "content": [
+    "Ish joylarining yuqori darajada yoritilishi ko'zi ojiz va zaif ko'ruvchi bolalar uchun maxsus maktab-internatlarda (ko'rish nuqsonlari bor bolalar muassasalarida) tavsiya etiladi. Ularda sun'iy yoritilganlik ko'rish patologiyasi turiga qarab 1000 lyuksdan 1500 lyuksgacha bo'lishi mumkin [1].",
+    "Oddiy umumta'lim maktablarida esa o'quv xonalarida stollar va doska uchun 300–500 lyuks yetarli hisoblanadi. Shu bilan ko'rish nuqsonlari bor bolalar muassasalarida talablar qariyb ikki–uch barobar yuqori [1, 2]."
+   ]
+  },
+  {
+   "heading": "Umumta'lim maktablarida yoritilganlik",
+   "content": [
+    "Umumta'lim maktablarining o'quv xonalarida, auditoriyalarda va laboratoriyalarda yoritilganlik ish stollarida 300–500 lyuks, texnik chizmachilik va rasm xonalarida 500 lyuks, informatika xonalarida stollarda 300–500 lyuks, doskada 300–500 lyuks bo'lishi lozim. Zallarda polda 200 lyuks, rekreatsiyalarda 150 lyuks [2].",
+    "Kompyuter bilan ishlash va daftarga yozishni uyg'unlashtirganda o'quvchilar stollaridagi yoritilganlik 300 lyuksdan past bo'lmasligi kerak. Xonalarda umumiy yoritish tizimi qo'llanadi va bir xonada lyuminessent va cho'g'lanma lampalarni aralashtirish mumkin emas [2]."
+   ]
+  },
+  {
+   "heading": "Maxsus maktab-internatlar",
+   "content": [
+    "Ko'zi ojiz va zaif ko'ruvchi bolalar uchun maxsus maktab-internatlar alohida sanitariya qoidalari bilan tartibga solinadi. Bunday muassasalarda o'quv xonalari, laboratoriyalar, ustaxonalar va o'qish zallari kombinatsiyalangan sun'iy yoritish tizimi (umumiy va mahalliy) bilan jihozlanishi kerak [1].",
+    "Zaif ko'ruvchi bolalarning ko'rish a'zosiga yuklama katta, shu sababli yorug'lik sharoitlari ko'rish ishi uchun optimal bo'lishi lozim. Yoritilganlik darajasi har bir o'quvchining ko'rish patologiyasiga muvofiq tanlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Ko'rish patologiyasiga qarab darajalar",
+   "content": [
+    "Umumiy va mahalliy yoritishdan hosil bo'lgan jami yoritilganlik yuqori darajali murakkab miopiya va yuqori darajali uzoqni ko'rmaslik (gipermetropiya) bo'lgan o'quvchilar uchun 1000 lyuks, to'r parda va ko'rish nervi zararlanishida (yorug'likdan qo'rqmasdan) 1000–1500 lyuks bo'lishi kerak [1].",
+    "Yorug'likdan qo'rquvchi (fotofobiya) o'quvchilar uchun yoritilganlik 500 lyuksdan oshmasligi lozim. Shunday qilib, yuqori yoritilganlik hamma ko'rish buzilishi uchun emas, balki aniq patologiyalar uchun tavsiya etiladi [1]."
+   ]
+  },
+  {
+   "heading": "Umumiy va mahalliy yoritish",
+   "content": [
+    "Maxsus maktablarda umumiy yoritishdan hosil bo'ladigan yoritilganlik 400 lyuksdan oshmasligi kerak, qolgan qismi mahalliy yoritish hisobiga olinadi. Har bir ish joyida 40 Vt li cho'g'lanma lampali mahalliy yoritgich bo'lishi shart [1].",
+    "Mahalliy yoritgichlar stol yuzasiga qattiq mahkamlanib, egiluvchan kronshteynga ega bo'lishi, nur qiyaligi va balandligini o'zgartirish imkonini berishi kerak. Xavfsizlik uchun elektr simlari yashirin o'tkaziladi [1]."
+   ]
+  },
+  {
+   "heading": "Yorug'likdan qo'rqish holati",
+   "content": [
+    "Fotofobiya bor o'quvchilar uchun parta ustidagi umumiy yoritish yoritgichlarining alohida guruhlarini ajratib yoqish imkoniyati bo'lishi shart. Bunda ularning o'quv stollari ustidagi yoritilganlik pasaytirilib, qulay yorug'lik sharoiti yaratiladi [1].",
+    "Ushbu yondashuv bir xonada turli ehtiyojli bolalar o'qiganda har biriga individual yorug'lik sharoitini ta'minlaydi. Yoritish tizimi o'quvchining ko'rish holatiga ko'ra sozlanishi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Tabiiy yoritilish",
+   "content": [
+    "Maxsus maktab-internatlarda o'quv xonalarida tabiiy yoritilganlik koeffitsienti (TYK) kamida 1,5 %, ko'rish va eshitish buzilgan bolalar uchun maktab-internatlarda kamida 2,5 % bo'lishi kerak. O'quv xonalarida faqat chap tomonlama yon yoritish bo'lishi shart [1].",
+    "Doskadagi quyosh nuri va yorqin akslarni oldini olish uchun oynalar old devordan 0,75 m gacha yetkazilmaydi; daraxtlar binodan kamida 10 m, butalar 5 m masofada ekiladi; derazalarga gul qo'yilmaydi va oyna toza saqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Devor va jihozlar ranglari",
+   "content": [
+    "Yoritilganlik darajasini oshirish bilan birga sirt ranglari ham muhim: shift va devorning yuqori qismi oq, panellar och yashil, och sariq, bej yoki pushti ranglarda (qaytarish koeffitsienti 0,25–0,30), parta va stollar yuzasi qaytarish koeffitsienti 0,11–0,45 bo'lgan ranglarda bo'ladi [1].",
+    "Sinf doskasi to'q yashil yoki to'q jigarrang rangda (qaytarish koeffitsienti 0,10–0,30) bo'lishi kerak. Mat bo'yoqlar ishlatiladi, yaltiroq sirtlar yaltirash (blik) xavfini oshirgani uchun tavsiya etilmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Lampalar va yoritgichlar",
+   "content": [
+    "Ko'zi ojiz va zaif ko'ruvchi bolalar maktablarida kombinatsiyalangan tizimda cho'g'lanma lampalar qo'llanadi; bir xonada lyuminessent va cho'g'lanma lampalarni aralashtirish mumkin emas. Yangi turdagi lampa va yoritish apparaturasi faqat sanitariya xizmati ruxsati bilan ishlatiladi [1].",
+    "Yoritgichlar tozalanadi, ishlamay qolgan lampalar almashtiriladi. Lyuminessent yoritgichlar o'quv xonalarida deraza chizig'iga parallel o'rnatiladi, oyna esa yiliga 3–4 marta tashqaridan va oyiga kamida bir marta ichkaridan yuviladi [1]."
+   ]
+  },
+  {
+   "heading": "Nazorat va o'lchash",
+   "content": [
+    "Yoritilganlik lyuksmetr (lyuksmetr-fotometr) bilan ish joyi sathida (stol, doska) o'lchanadi. O'lchash natijalari ruxsat etilgan darajalar bilan solishtiriladi va chetga chiqish bo'lsa, yoritish tizimi sozlanadi yoki lampalar almashtiriladi [1, 2].",
+    "Tabiiy yoritilganlik koeffitsienti ham o'lchanadi va binoning loyihasiga mosligi tekshiriladi. O'lchovlar sanitariya laboratoriyasi tomonidan davriy va shikoyat bo'yicha o'tkaziladi, natijalar bayonnomada rasmiylashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qo'shimcha yorug'lik talablari",
+   "content": [
+    "Ko'rish nuqsonlari bor bolalar muassasalarida yoritishdan tashqari yorug'lik sharoitining boshqa jihatlari – bir tekis taqsimot, qamashtirishning yo'qligi, yorug'lik rangi va yorug'lik manbalarining turg'unligi – ham nazorat qilinadi. Yoritish tizimi o'quv vaqtida uzilishsiz ishlashi kerak [1].",
+    "Yoritgichlar muntazam tozalanib, ishlamay qolgan lampalar zudlik bilan almashtiriladi, chunki yoritilganlik pasayishi ko'rish yuklamasini oshiradi va bolaning ko'rish holatiga ta'sir qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ish joylarining yuqori darajada yoritilishi ko'zi ojiz va zaif ko'ruvchi bolalar uchun maxsus maktab-internatlarda tavsiya etiladi (ko'rish patologiyasiga qarab 1000 yoki 1000–1500 lyuks, fotofobiyada 500 lyuksgacha). Umumta'lim maktablarida stollar uchun 300–500 lyuks yetarli [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0313-14. Maxsus ta'lim-tarbiya maktablari (ko'zi ojiz va zaif ko'ruvchi bolalar uchun) qurilmasi, jihozlanishi, saqlanishi va o'qish tartibi sanitariya qoidalari. xayrullokomilov.uz/kutubxona, material ID 716, 2014.",
+  "SanPiN 0341-16. Umumta'lim maktablarida o'qitishning sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar. xayrullokomilov.uz/kutubxona, material ID 742, 2016."
+ ]
+}

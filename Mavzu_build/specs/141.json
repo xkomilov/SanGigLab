@@ -1,0 +1,101 @@
+{
+ "number": 141,
+ "title": "141. Shovqin va tebranishlarni o'lchash asboblarini ayting.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ish joylaridagi shovqin va tebranish darajalarini ob'ektiv baholash uchun maxsus o'lchash vositalari ishlatiladi: shovqin o'lchagichlar, oktava va uchinchi oktava filtrlari, ovoz analizatorlari, dozimetrlar, vibratsiya o'lchagichlar va kalibratorlar. Asboblar aniqlik sinfi va ishlash rejimi bo'yicha sanitariya qoidalariga mos bo'lishi shart [1, 2, 3].",
+    "Ushbu mavzuda shovqinni o'lchash asboblari, tebranishni o'lchash vositalari, infratovush va ultratovush o'lchash talablari, o'lchash tartibi, kalibrlash va qiyoslash, o'lchash natijalarini rasmiylashtirish va odatiy xatolar ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Shovqin o'lchagich (shumomer)",
+   "content": [
+    "Shovqinni o'lchashning asosiy asbobi – shovqin o'lchagich (shumomer, ovoz darajasi o'lchagich). Sanitariya qoidalariga ko'ra o'lchash 1- yoki 2-sinf aniqlikdagi integrallovchi yoki integrallovchi-o'rtalashtiruvchi shovqin o'lchagichlar bilan o'tkaziladi [1].",
+    "Asbob mikrofon, kuchaytirgich, chastota tuzatuvchi filtrlar («A», «C», «Lin»), vaqt tuzatishlari («sekin», «tezkor», «impuls») va indikatordan iborat. Doimiy shovqin «sekin» tuzatish bilan o'lchanadi, impulsli shovqin esa «impuls» rejimida [1, 2]."
+   ]
+  },
+  {
+   "heading": "Oktava va uchinchi oktava filtrlari",
+   "content": [
+    "Shovqin o'lchagichlar oktava va uchinchi oktava filtrlari bilan jihozlangan bo'lishi shart: ular shovqinni chastota tarkibi bo'yicha 31,5; 63; 125; 250; 500; 1000; 2000; 4000 va 8000 Gts markaziy chastotali oktava polosalarida o'lchaydi [1].",
+    "Spektr bo'yicha tahlil shovqinning tonal yoki keng polosali ekanini aniqlaydi va oktava polosalaridagi ruxsat etilgan darajalar bilan solishtirishga imkon beradi. Ayrim ishlab chiqarish shovqinlarida muayyan polosada tonal komponent ustun bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ovoz analizatori va dozimetr",
+   "content": [
+    "Murakkab shovqinni batafsil o'rganish uchun ovoz analizatorlari (spektr analizatorlar) ishlatiladi, ular ovozni qayd etib, keyin laboratoriyada qo'shimcha asboblar – ossillograf, o'zi yozuvchi asbob, statistik taqsimlash analizatori – bilan tahlil qiladi [2].",
+    "Shovqin dozimetri xodim tanasida mahkamlanib, ish smenasi davomida shovqin ta'sirining o'rtacha (ekvivalent) darajasini avtomatik hisoblaydi. U harakatchan ishchilar yoki o'zgaruvchan shovqin sharoitida qulay, chunki ish joylari ko'p almashadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tebranishni o'lchash vositalari",
+   "content": [
+    "Tebranish o'lchash vositalari (vibratsiya o'lchagichlar) tebranish tezlanishi va tezligini oktava yoki uchinchi oktava polosalarida o'lchaydi. Ular tebranish qabul qilgichi (akselerometr), kuchaytirgich, filtrlar va indikatordan iborat; qabul qilgich ishlov berilayotgan asbob yoki tayanch yuzasiga mahkamlanadi [3].",
+    "Lokal tebranish qo'l bilan ushlanadigan asbob dastasida, umumiy tebranish esa ish joyi polida, o'rindiqda yoki platformada o'lchanadi. O'lchash X, Y, Z o'qlari bo'yicha olinadi, natijalar dB yoki m/s2 va m/s birliklarida ifodalanadi [3]."
+   ]
+  },
+  {
+   "heading": "Infratovush va ultratovush o'lchash",
+   "content": [
+    "Infratovush o'lchashda 2 Gts chastotadan boshlanuvchi kuchaytirgichli I sinf shovqin o'lchagich va oktava filtrlari qo'llanishi shart. Tahminiy baholashda 2 Gts gacha kuchaytirgich va 5 Gts gacha mikrofonli I sinf shovqin o'lchagichning «Lin» va «A» shkalalari ishlatilishi mumkin [1].",
+    "Havo ultratovushini o'lchashda 1-sinf aniqlikdagi uch oktavali shovqin o'lchagich-analizator ishlatiladi. Bu asboblar yuqori chastotali mikrofon va filtrlarga ega bo'lib, odatiy shovqin o'lchagichdan kengroq diapazonda ishlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash va qiyoslash",
+   "content": [
+    "Har bir o'lchash oldidan va keyin shovqin o'lchagich akustik kalibrator bilan tekshiriladi, vibratsiya o'lchagich esa tebranish kalibratori bilan sozlanadi. Kalibrlash natijasi o'lchash jurnaliga yoziladi, chetga chiqish bo'lsa, o'lchovlar yaroqsiz hisoblanadi [1, 3].",
+    "Asboblar davlat qiyoslashidan o'tishi kerak; o'lchash bayonnomasida asbobning davlat qiyoslashi haqida ma'lumotlar (raqami, sanasi, guvohnoma) ko'rsatiladi. Qiyoslash muddati o'tgan asbob rasmiy o'lchashda ishlatilmaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Shovqinni o'lchash tartibi",
+   "content": [
+    "O'lchashlar doimiy ish joylarida, mashinalarni boshqarish pultlari va kabinalarida yoki xizmat ko'rsatish xonalarida, ish zonasining kamida uch nuqtasida o'tkaziladi. Mikrofon pol sathidan 1,5 m balandlikda, ish joyidagi kishidan kamida 0,5 m masofada o'rnatiladi, kabinada esa uning markazida [2].",
+    "Ishlab chiqarishda shovqin o'lchash tegishli sanitariya normalari bo'yicha amalga oshiriladi; natijalar maxsus qayd varaqasiga (shaklga) yoziladi va ruxsat etilgan darajalar bilan solishtiriladi. Havo tezligi 0,5 m/s dan oshsa, shamoldan himoya ekrani ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tebranishni o'lchash tartibi",
+   "content": [
+    "Tebranish doimiy ish joylarida, asbob ishlayotgan odatiy rejimda o'lchanadi; qabul qilgich dasta yoki tayanch yuza bilan mustahkam bog'lanadi. Chastota polosalari bo'yicha o'lchovlar bir necha takrorlanadi, tebranish ta'sir etish vaqti qayd etiladi [3].",
+    "Natijalar ish smenasi davomida ekvivalent (korreksiyalangan) darajaga keltirilib, ruxsat etilgan qiymatlar bilan solishtiriladi. O'lchash bayonnomasida asbob, shartlar, joy va natijalar ko'rsatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni rasmiylashtirish",
+   "content": [
+    "O'lchash natijalari bayonnomaga kiritiladi: korxona va ish joyi, o'lchash sanasi, asbob turi va raqami, kalibrlash va qiyoslash ma'lumotlari, o'lchash nuqtalari, oktava polosalaridagi darajalar, ekvivalent va maksimal darajalar, ruxsat etilgan qiymatlar va xulosa. Natijalar sanitariya vrachiga beriladi [2, 3].",
+    "Xulosada ish joyi ruxsat etilgan darajaga mosligi yoki mos kelmasligi ko'rsatiladi, kerak bo'lsa, tuzatish choralari – shovqin manbaini kamaytirish, yakka himoya vositalari, ish va dam olish rejimi – tavsiya qilinadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Odatiy xatolar",
+   "content": [
+    "O'lchash xatolari: noto'g'ri mikrofon joylashuvi, kalibrlashning bajarilmasligi, shamol va ifloslangan mikrofon, noto'g'ri vaqt tuzatishi, fon shovqinini hisobga olmaslik, qabul qilgich mahkamlanishining noto'g'riligi va qiyoslash muddatidan o'tgan asbobdan foydalanish [1, 3].",
+    "Xatolardan qochish uchun xodim asbob yo'riqnomasini o'rganadi, o'lchashdan oldin sozlaydi va takroriy o'lchovlar o'tkazadi. Natijalarni baholashda asbob xatosi hisobga olinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Asboblarni saqlash va ishlatish shartlari",
+   "content": [
+    "Aniq o'lchash asboblari quruq, changsiz va barqaror haroratli joyda saqlanadi, mikrofon himoya qopqog'ida turadi, batareyalar muntazam almashtiriladi. Mikrofonga tegmaslik va urilishdan saqlanish tavsiya etiladi, chunki bu sezgirlikni o'zgartiradi [1, 3].",
+    "Katta namlik, kuchli elektromagnit maydon va yuqori haroratda ishlatish asbob ko'rsatishiga ta'sir qiladi. Shu sababli o'lchash shartlari (harorat, namlik, havo tezligi) yozib qo'yiladi va asbob ishlab chiqaruvchisining ishchi diapazoniga moslanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Shovqinni o'lchash uchun oktava va uchinchi oktava filtrli, 1- yoki 2-sinf integrallovchi shovqin o'lchagichlar, ovoz analizatorlari va dozimetrlar; tebranishni o'lchash uchun akselerometrli vibratsiya o'lchagichlar ishlatiladi. Asboblar kalibrator bilan tekshiriladi va davlat qiyoslashidan o'tgan bo'lishi kerak [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN 0111-26. Ish joylaridagi shovqin, tebranish, infratovush va ultratovush darajalariga doir sanitariya qoidalari, normalari va gigiena normativlari. Qo'mitaning 24.03.2026 y. 5-son qarori. xayrullokomilov.uz/kutubxona, material ID 683.",
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
+  "SanPiN 0326-16. Ish joylaridagi umumiy va lokal tebranishning sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 728, 2016."
+ ]
+}

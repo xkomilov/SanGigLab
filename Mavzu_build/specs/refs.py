@@ -154,3 +154,13 @@ R.update({'1218':"Standartlash va metrologiya bo'limi boshlig'i lavozim yo'riqno
 R.update({'1022b':R['ind1022']})
 
 R.update({'s0342':"SanPiN 0342-17. Kasalxona ichi infeksiyalarining oldini olish (SanPiN RUz N 0342-17; SanPiN 0304-12 o'rniga). xayrullokomilov.uz/kutubxona, material ID 2729, 2017."})
+
+R.update({'s0269':"SanPiN 0269-09. Radiochastotalar elektromagnit maydonlari manbalari bilan ishlashning sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 836, 2009.",
+'s0119':"SanPiN 0119-01. Sanoat chastotasidagi (50 Gts) elektr maydonlarining ruxsat etilgan darajalari sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 592, 2001.",
+'s0165':"SanPiN 0165-04. Ish joylarida sanoat chastotasidagi (50 Gts) uzluksiz magnit maydonlar kuchlanganligi (induksiyasi) ruxsat etilgan qiymatlari sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 929, 2004.",
+'g12006':"GOST 12.1.006-84. Mehnat xavfsizligi standartlari tizimi. Radiochastotalar elektromagnit maydonlari. Ruxsat etilgan darajalar va nazorat talablari. xayrullokomilov.uz/kutubxona, material ID 1051.",
+'ppe':"Elektromagnit maydonlardan himoya vositalari bo'yicha veb-qidiruv natijalari (consultant.ru, bsuir.by va boshqa, shaxsiy himoya vositalari ro'yxati va ekranlovchi to'qimalar tavsifi)."})
+
+R.update({'s0189':"SanPiN 0189-05. Mobil telefonlardan foydalanishda sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 782, 2005."})
+
+R.update({'nistppe':"Radiochastotali maydonlardan himoya vositalarining ekranlash xossalarini baholash va ekranlovchi to'qimalar bo'yicha veb-materiallar (NIIMT, bsuir.by; internet qidiruvi)."})

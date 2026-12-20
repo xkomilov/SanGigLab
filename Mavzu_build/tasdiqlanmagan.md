@@ -102,3 +102,13 @@
 - 137: Birinchi yordam amallari (15–20 daqiqa yuvish, soda/sirka neytrallash, termik kuyish 10–15 daqiqa va h.k.) umumiy tibbiy bilim; faqat formaldegid/dezinfeksiya vositalari qismi SanPiN 0342-17 (ID 2729) dan; 1308/1309 umumiy kontekst sifatida ko'rsatilgan.
 - 138: Namuna tayyorlash usullari umumiy analitik kimyo (Skoog/Miller); 80–120 % qaytarilish va 0,45 mkm filtr misol sifatida umumiy amaliyot.
 - 139: Nafas yo'li 80–90 %, teri 33 %, alveola yuzasi 90–100 m2 — ID 1308 (kirill-o'zbek matni).
+
+## 140–148
+- 140: tebranish kasalligi tafsilotlari kutubxona manbalaridan (ID 2777, 1308); umumiy tebranish (vestibulyar apparat, umurtqa) va kasb guruhlari umumiy bilimga asoslangan — matn bilan tasdiqlanmagan.
+- 141: asbob turlari (akselerometr, kalibrator, dozimetr) umumiy bilim; 1/2-sinf talabi SanQvaN 0111-26 dan.
+- 142: shovqinning organlarga ta'siri ID 1308 dan; yurak-qon tomir va endokrin tizimga ta'sir hamda kasbiy karlik haqidagi qismlar umumiy bilim.
+- 143–144: SanPiN 0313-14 va 0341-16 qiymatlari kutubxonadan; optik vositalar, ko'z dam olish tanaffuslari umumiy bilim.
+- 145: SanQvaN 0060-23 qiymatlari (OTQ 1000 mkVt/sm2, qo'llar 5000, energiya ≤200 mkVt/sm2·s). Qo'llar uchun K koeffitsienti (10–12,5) ishonchsiz; 8 soatga 25 mkVt/sm2 hisoblangan qiymat.
+- 146: ko'p hujjatli sharh; aholi uchun radiochastota me'yorlari kutubxonada topilmadi; mobil telefon (0189-05) va o'yinchoq (0354-18) bayonlari shu hujjatlardan.
+- 147: manbalar ro'yxati ID 1308 dan (generator, transformator, kondensator, havo liniyalari); OTQ, 330–750 kV, induksion pechlar, payvandlash umumiy bilim; chegaralar 0119-01 va 0165-04 dan.
+- 148: kutubxonada faqat ekranlovchi jamoaviy va yakka himoya vositalari (0269-09, 4.3); kombinezon, kapyushon, ekran, qo'lqop, paypoq — veb (consultant.ru); metall qoplamali ko'zoynak umumiy bilim; Ep/Em belgilari ID 1308 dan. 'ppe' va 'nistppe' havolalari veb-asosli, matni tekshirilmagan.

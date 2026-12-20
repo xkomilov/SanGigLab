@@ -1,0 +1,101 @@
+{
+ "number": 145,
+ "title": "145. 300 MGts dan 300 GGts gacha bo'lgan radiochastota diapazoni uchun elektromagnit nurlanishning (EMR) ruxsat etilgan maksimal darajasini ayting.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "300 MGts dan 300 GGts gacha bo'lgan radiochastota diapazonida elektromagnit nurlanishning intensivligi elektr va magnit maydon kuchlanganligi bilan emas, balki energiya oqimining sirt zichligi (EOZ) va u hosil qiladigan energiya ekspozitsiyasi bilan me'yorlanadi. Ruxsat etilgan maksimal daraja ish joylarida amal qiladi [1, 2, 3].",
+    "Ushbu mavzuda EOZ va energiya ekspozitsiyasi tushunchalari, ruxsat etilgan maksimal EOZ (1000 mkVt/sm2), energiya ekspozitsiyasi chegarasi (200 mkVt/sm2·soat), qo'llarga mahalliy nurlanish, aylanuvchi antennalar, o'lchash tartibi va nazorat ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Qisqacha javob",
+   "content": [
+    "300 MGts–300 GGts diapazonida ish joylari uchun EMR ning ruxsat etilgan maksimal darajasi sirt energiya oqimi zichligi (EOZ) bo'yicha 1000 mkVt/sm2 ni tashkil etadi. Energiya ekspozitsiyasi ish kuni davomida 200 mkVt/sm2·soat dan oshmasligi kerak [1, 2].",
+    "Qo'llarning mahalliy nurlanishida (faqat qo'llar ta'sir ostida bo'lsa) EOZ 5000 mkVt/sm2 gacha ruxsat etiladi. Ruxsat etilgan EOZ qiymati ekspozitsiya vaqtiga ham bog'liq: vaqt kamaysa, mos ravishda yuqoriroq daraja ruxsat etiladi, lekin 1000 mkVt/sm2 dan oshmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "EOZ va energiya ekspozitsiyasi",
+   "content": [
+    "Energiya oqimining sirt zichligi (EOZ) – birlik yuza orqali o'tadigan elektromagnit energiya oqimi (mkVt/sm2). Energiya ekspozitsiyasi (EE) – EOZ ning ta'sir etish vaqtiga ko'paytmasi, ya'ni birlik yuza orqali ta'sir davomida o'tgan jami energiya (mkVt/sm2·soat) [1, 2].",
+    "Bu ikki ko'rsatkich birgalikda nurlanishning biologik ta'sirini baholaydi: EOZ lahzalik intensivlikni, EE esa ish kuni davomidagi jami yuklamani aks ettiradi. Shuning uchun ish joyida ham maksimal daraja, ham ekspozitsiya nazorat qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan EOZ hisoblash",
+   "content": [
+    "Ish kuni davomida ruxsat etilgan EOZ ekspozitsiya chegarasi va ta'sir vaqti orqali EOZ(rux) = EE(rux)/T formulasidan aniqlanadi, lekin u 1000 mkVt/sm2 dan oshmasligi kerak. Masalan, 8 soatlik smenada ruxsat etilgan EOZ taxminan 25 mkVt/sm2 ni tashkil etadi (200/8) [1, 2].",
+    "Ta'sir vaqti kamayganda ruxsat etilgan EOZ ortadi: 1 soatda 200 mkVt/sm2, 0,2 soatda 1000 mkVt/sm2 (maksimal daraja) va undan yuqori emas. Shu sababli ish rejimi va ekspozitsiya vaqti birgalikda baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qo'llarning mahalliy nurlanishi",
+   "content": [
+    "Elektromagnit maydon faqat qo'llarga ta'sir qilsa (mahalliy nurlanish), EOZ 5000 mkVt/sm2 dan oshmasligi kerak. Mikrostrip qurilmalar bilan ishlashda bu qoida qo'llanadi, chunki qo'llar maydon ta'siriga nisbatan chidamliroq [1, 2].",
+    "Ekspozitsiyani hisoblashda qo'llarning mahalliy nurlanishi uchun biologik faollikni kamaytirish koeffitsienti kiritiladi; bu koeffitsient qiymati qoidalarda berilgan (taxminan 10 dan 12,5 gacha) [1, 2]."
+   ]
+  },
+  {
+   "heading": "Aylanuvchi va skanerlovchi antennalar",
+   "content": [
+    "Aylanuvchi yoki skanerlovchi antennalardan nurlanishda (aylanish chastotasi 1 Gts dan oshmaydi, davomiyligi kamida 20) biologik ta'sir kuchsizroq hisoblanadi: ularning ekspozitsiyasi koeffitsient (10) bilan kamaytiriladi, ya'ni EE = 0,1·EOZ·T [1, 2].",
+    "Doimiy va aylanuvchi manbalardan bir vaqtda ta'sirda jami energiya yuklamasi ikki ekspozitsiyaning yig'indisi sifatida hisoblanadi va 200 mkVt/sm2·soat dan oshmasligi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Boshqa diapazonlar bilan taqqoslash",
+   "content": [
+    "30 kGts–300 MGts diapazonida me'yorlash EOZ bo'yicha emas, balki elektr (E, V/m) va magnit (H, A/m) maydon kuchlanganligi bo'yicha olib boriladi: ish kuni davomida E 50 V/m (0,03–3 MGts), 30 V/m (3–30 MGts), 10 V/m (30–300 MGts); H 5 A/m (past chastotalar) [1, 2].",
+    "Maksimal ruxsat etilgan kuchlanganliklar: E – 500, 300, 80 V/m va H – 50 A/m; 300 MGts–300 GGts da esa faqat EOZ – 1000 mkVt/sm2 normallanadi. Shuning uchun savoldagi diapazon uchun E va H qiymatlari emas, EOZ ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash talablari",
+   "content": [
+    "EOZ o'lchovlari izotrop datchikli asboblar bilan olinadi; datchik o'lchanayotgan maydon tuzilishini sezilarli buzmasligi, kabel antenna ta'siriga ega bo'lmasligi va chastota diapazoniga mos bo'lishi kerak. Yaqin nurlanish zonasida o'lchash uchun maydon qutblanishini hisobga oluvchi antennalar ham qo'llanadi [1, 2].",
+    "O'lchovlar polidan 0,5; 1,0 va 1,7 m balandliklarda (o'tirgan operator uchun 0,5; 1,0 va 1,2 m) olinadi. Asboblar davlat qiyoslashidan o'tgan bo'lishi, o'lchash natijalari bayonnomada rasmiylashtirilishi shart [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nazorat davriyligi",
+   "content": [
+    "Elektromagnit maydon o'lchovlari kamida yiliga bir marta o'tkaziladi, shuningdek yangi jihoz ishga tushirilganda, jihoz yoki ish rejimi o'zgarganda, ta'mirdan keyin, himoya vositalari o'zgarganda, yangi ish joylari tashkil etilganda, ish joylarini attestatsiyalashda va sertifikatlash sinovlarida [1].",
+    "Sanitariya-epidemiologik xulosa berish yoki yangilash jarayonida ham o'lchovlar talab qilinadi. Natijalar ruxsat etilgan darajalar bilan solishtirilib, oshgan holatda himoya choralari ko'riladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xalqaro standartlar va davlatlararo standart",
+   "content": [
+    "Radiochastotali elektromagnit maydonlar uchun davlatlararo standart (GOST 12.1.006-84) 60 kGts–300 GGts diapazonida ish joylari uchun ruxsat etilgan darajalarni va nazorat talablarini belgilaydi. Standart mikrostrip SVCH qurilmalar va qisqa ekspozitsiyalarga tatbiq etilmaydi [3].",
+    "Milliy sanitariya qoidalari shu yondashuvni davom ettiradi: yuqori chastotalarda EOZ va energiya ekspozitsiyasi bo'yicha me'yorlash qo'llanadi. Qiymatlar manbalarda biroz farq qilishi mumkin, shu sababli amaldagi milliy hujjat ustuvor [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik va himoya",
+   "content": [
+    "Ruxsat etilgan darajadan oshganda tashkiliy (ish rejimi, ta'sir vaqtini cheklash), muhandislik-texnik (manba yoki ish joyini ekranlash, manbalarni oqilona joylashtirish) va davolash-profilaktika (tibbiy ko'riklar) choralari qo'llanadi [2].",
+    "Shaxsiy himoya vositalari va ekranlar qoidalar bo'yicha ruxsat etilgan darajadan oshgan joylarda ishlatiladi. Bunday joylarda ogohlantiruvchi belgilar o'rnatiladi va xodimlar o'qitiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish",
+   "content": [
+    "O'lchash natijalari elektromagnit maydon kuchlanganligini o'lchash bayonnomasiga yoziladi: tashkilot nomi, o'lchash joyi, o'lchash sababi, asboblar, davlat qiyoslashi haqida ma'lumotlar, EMR asosiy manbalari, xona eskizi va o'lchash nuqtalari raqamlari, xulosa [1, 2].",
+    "Bayonnomada EOZ qiymatlari har bir nuqta uchun balandlik bo'yicha ko'rsatiladi, ish kunidagi jami ekspozitsiya hisoblanadi va ruxsat etilgan daraja bilan solishtiriladi. Xulosa laboratoriyaning sanitariya-epidemiologik tavsiyalari uchun asos bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "300 MGts–300 GGts diapazonida EMR ning ruxsat etilgan maksimal darajasi ish joylari uchun EOZ bo'yicha 1000 mkVt/sm2 (qo'llarning mahalliy nurlanishida 5000 mkVt/sm2), energiya ekspozitsiyasi esa ish kuni davomida 200 mkVt/sm2·soat dan oshmasligi kerak [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN (SanPiN) 0060-23. Radiochastotalarning elektromagnit maydonlari manbalari bilan ishlashning sanitariya qoidalari va normalari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 05.12.2023 y. 27-son qarori ilovasi. xayrullokomilov.uz/kutubxona, material ID 637.",
+  "SanPiN 0269-09. Radiochastotalar elektromagnit maydonlari manbalari bilan ishlashning sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 836, 2009.",
+  "GOST 12.1.006-84. Mehnat xavfsizligi standartlari tizimi. Radiochastotalar elektromagnit maydonlari. Ruxsat etilgan darajalar va nazorat talablari. xayrullokomilov.uz/kutubxona, material ID 1051."
+ ]
+}

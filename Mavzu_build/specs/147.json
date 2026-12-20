@@ -1,0 +1,94 @@
+{
+ "number": 147,
+ "title": "147. Ish joyida 50 Gts chastotali elektr va magnit maydonlarining asosiy manbalari nimalardan iborat?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "50 Gts sanoat chastotasidagi elektr va magnit maydonlar elektr energiyasini ishlab chiqarish, uzatish, taqsimlash va iste'mol qilish jarayonlarida paydo bo'ladi. Maydon manbasi bo'lgan elektr qurilmalarga yaqin ish joylarida xodimlar bu maydonlar ta'siri ostida bo'ladi [1, 2, 3].",
+    "Ushbu mavzuda 50 Gts maydonlarining fizik mohiyati, asosiy manbalar – yuqori kuchlanishli elektr uzatish liniyalari, taqsimlash qurilmalari, transformatorlar, generatorlar, kuchli tokli shinalar va texnologik qurilmalar, ruxsat etilgan darajalar, o'lchash va himoya choralari ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "50 Gts maydonlarining mohiyati",
+   "content": [
+    "Sanoat chastotasidagi (50 Gts) o'zgaruvchan tok atrofida o'zgaruvchan elektr va magnit maydon hosil bo'ladi. Elektr maydon kuchlanish (potensial) bilan, magnit maydon esa tok kuchi bilan bog'liq, shu sababli ularning manbalari ham har xil: yuqori kuchlanish – elektr maydon, katta tok – magnit maydon [1, 3].",
+    "Past chastotali maydonlar elektromagnit tebranishlarning ionlashtirmaydigan spektriga kiradi: elektrostatik, doimiy magnit, past chastotali (50 Gts), radiochastotali maydonlar, infraqizil, ultrabinafsha nurlanish va lazer. 50 Gts maydon alohida gigienik me'yorlanadi [3]."
+   ]
+  },
+  {
+   "heading": "Asosiy manba: elektr uzatish liniyalari",
+   "content": [
+    "Elektr energiyasini uzoq masofalarga uzatuvchi havo elektr uzatish liniyalari (EUL) 50 Gts elektr maydonning eng muhim manbalaridan biri bo'lib, kuchlanish qanchalik yuqori bo'lsa, maydon kuchlanganligi shunchalik katta bo'ladi [3].",
+    "EUL ostida va yaqinida ishlovchilar – liniya xizmatchilari, montajchilar, ta'mirlovchilar – elektr maydon ta'sirida bo'ladi. Ayniqsa yuqori kuchlanishli (330–750 kV) liniyalarda maydon kuchlanganligi bir necha kV/m ga yetadi va ruxsat etilgan darajadan oshishi mumkin [3]."
+   ]
+  },
+  {
+   "heading": "Taqsimlash qurilmalari va podstansiyalar",
+   "content": [
+    "Ochiq taqsimlash qurilmalari (OTQ) va podstansiyalar – shinalar, uzgichlar, ajratgichlar, transformatorlar, kondensatorlar – 50 Gts elektr maydonining kuchli manbalari hisoblanadi. Bu yerda xodimlar xizmat ko'rsatish va ta'mirlash davomida maydon zonasida ishlaydi [3].",
+    "Yopiq taqsimlash qurilmalarida elektr maydon kuchsizroq, ammo katta tok o'tuvchi shinalar va kabellar atrofida magnit maydon yuqori bo'ladi. Bunday joylarda ish vaqti va masofa himoya choralari sifatida ishlatiladi [3]."
+   ]
+  },
+  {
+   "heading": "Transformatorlar, generatorlar va kondensatorlar",
+   "content": [
+    "Ishlab chiqarish korxonalarida elektromagnit maydon manbalariga generatorlar, transformatorlar, kondensatorlar, havo uzatish simlarini yerga ulash qurilmalari va boshqalar kiradi. Ularning atrofida o'zgaruvchan elektr va magnit maydonlar paydo bo'ladi [3].",
+    "Elektr stansiyalarida generator va transformator zallari xodimlari uchun maydon sezilarli bo'lishi mumkin. Ularning atrofida o'lchovlar o'tkazilib, xavfli zonalar belgilanadi va ish vaqti cheklanadi [3]."
+   ]
+  },
+  {
+   "heading": "Kuchli tokli qurilmalar va texnologiya",
+   "content": [
+    "Magnit maydon (50 Gts) elektr o'tkazgichlar, shinalar, induksion pechlar, payvandlash apparatlari, elektrolizyorlar, kuchli elektr motorlar va boshqa katta tok iste'mol qiladigan sanoat, ilmiy, tibbiyot va qishloq xo'jaligi qurilmalari atrofida hosil bo'ladi. Bunday qurilmalar uchun magnit maydon me'yorlari mavjud [2].",
+    "Tokning qiymati qanchalik katta bo'lsa, magnit maydon induksiyasi shunchalik yuqori bo'ladi, shu sababli o'lchashda qurilmaning ish toki hisobga olinadi va natija maksimal ruxsat etilgan tokka nisbatan qayta hisoblanadi [2]."
+   ]
+  },
+  {
+   "heading": "Texnologik va notexnologik manbalar",
+   "content": [
+    "Ish joylarida elektromagnit maydon texnologik (jarayon uchun maxsus ishlatiladigan, masalan, induksion qizdirish) va notexnologik (jarayonning yon omili sifatida paydo bo'ladigan, «parazit») bo'lishi mumkin. Notexnologik maydon ko'pincha ekranlar yoki himoya vositalarining germetikligi buzilganda paydo bo'ladi [3].",
+    "Shu sababli sanitariya vrachi ish joyini tekshirganda texnologik manbalar bilan birga yon manbalarni ham qidiradi: ular boshqa xonalardagi xodimlarga ham ta'sir qilishi mumkin [3]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan darajalar: elektr maydon",
+   "content": [
+    "Ish joylarida 50 Gts elektr maydon kuchlanganligining ish kuni davomida ruxsat etilgan darajasi 5 kV/m. 20–50 kV/m da ta'sir vaqti 10 daqiqadan oshmasligi kerak, 5–20 kV/m oralig'ida ruxsat etilgan vaqt kuchlanganlikka qarab formula bilan hisoblanadi [1].",
+    "Bu talablar faqat yerga ulangan izolyatsiyalangan buyumlar, konstruksiyalar va jihoz qismlari bo'lgandagina o'rinli. Bir kunda turli kuchlanganlikli zonalarda bo'lganda qisqartirilgan vaqt hisoblanadi va u 8 soatdan oshmasligi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan darajalar: magnit maydon",
+   "content": [
+    "Magnit maydon uchun ish kuni (8 soat) davomida ruxsat etilgan daraja umumiy ta'sirda 80 A/m (100 mkTl), mahalliy (oyoq-qo'llarga) ta'sirda 800 A/m (1000 mkTl). 1 soat ta'sirda umumiy 1600 A/m (2000 mkTl), mahalliy 6400 A/m (8000 mkTl) [2].",
+    "Magnit maydon ta'siridagi hudud – kuchlanganligi 80 A/m (100 mkTl) dan oshadigan zona. O'lchash nuqtalari shu zonaga kirishi uchun tanlanadi, qiymatlar 0,5; 1,5 va 1,8 m balandlikda olinadi [2]."
+   ]
+  },
+  {
+   "heading": "O'lchash va nazorat",
+   "content": [
+    "Elektr maydon kuchlanganligi inson ish bajarayotgan zonada o'lchanadi; himoya vositalari bo'lmasa, yerdan 1,8 m balandlikda, kollektiv himoya vositalari bo'lsa 0,5; 1,0 va 1,8 m da. Nazorat yangi elektr qurilmalarni qabul qilishda, yangi ish joylari tashkil etilganda va joriy sanitariya nazorati tartibida har ikki yilda bir marta o'tkaziladi [1].",
+    "Magnit maydon o'lchovlari xatosi ± 10 % dan oshmaydigan, davlat qiyoslashidan o'tgan asboblar bilan olinadi. Natijalar bayonnomaga yoziladi (shu jumladan o'lchash sharoiti, asbob ma'lumotlari, ish kuchlanishi) va ruxsat etilgan darajalar bilan solishtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Himoya choralari",
+   "content": [
+    "Elektr va magnit maydondan himoya: ish vaqtini cheklash, masofani oshirish, ekranlash, yerga ulash, texnologiya va jihozlarni qayta loyihalash hamda shaxsiy himoya vositalari (ekranlovchi kiyim, himoya to'siqlari). Ruxsat etilgan darajadan oshgan holatlarda himoya vositalari majburiy [1, 2, 3].",
+    "18 yoshga to'lmagan shaxslar magnit maydon sharoitida ishlashga qo'yilmaydi, ishlovchilar davriy tibbiy ko'rikdan o'tadi. Ish joylari attestatsiyalanadi va laboratoriya natijalari asosida tuzatish choralari tashkil etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ish joylarida 50 Gts elektr va magnit maydonlarining asosiy manbalari: yuqori kuchlanishli havo elektr uzatish liniyalari, ochiq va yopiq taqsimlash qurilmalari hamda podstansiyalar, transformatorlar, generatorlar, kondensatorlar, kuchli tokli shinalar va texnologik qurilmalar. Ruxsat etilgan daraja elektr maydon uchun 5 kV/m, magnit maydon uchun 80 A/m [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0119-01. Sanoat chastotasidagi (50 Gts) elektr maydonlarining ruxsat etilgan darajalari sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 592, 2001.",
+  "SanPiN 0165-04. Ish joylarida sanoat chastotasidagi (50 Gts) uzluksiz magnit maydonlar kuchlanganligi (induksiyasi) ruxsat etilgan qiymatlari sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 929, 2004.",
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009."
+ ]
+}
