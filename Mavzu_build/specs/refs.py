@@ -91,3 +91,14 @@ R.update({
 '4151':"GOST 4151-72. Ichimlik suvi. Umumiy qattiqlikni aniqlash usuli. xayrullokomilov.uz/kutubxona, material ID 944, 1972.",
 '2874':"GOST 2874-82. Ichimlik suvi. xayrullokomilov.uz/kutubxona, material ID 1057, 1982.",
 })
+R.update({
+'134':"O'zMSt 134:2024. Markazlashtirilgan xo'jalik-ichimlik suvi bilan ta'minlash manbalari. Gigienik, texnik talablar va tanlash qoidalari. xayrullokomilov.uz/kutubxona, material ID 1036, 2024.",
+'sp172':"SanPiN 0172-06. O'zbekiston Respublikasi hududidagi yer usti suvlarini muhofaza qilishga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 934, 2006.",
+'sp182':"SanPiN 0182-05. Markazlashmagan suv ta'minoti suvi sifatiga qo'yiladigan gigienik talablar va aholi yashash joylarini sanitariya muhofazasi. xayrullokomilov.uz/kutubxona, material ID 942, 2005.",
+'sp200':"SanQvaN 0200-06. Yer usti va yer osti suv manbalari sinflarini gigienik baholash, aniqlash va ularni markazlashtirilgan suv ta'minoti uchun tanlash sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 789, 2006.",
+'sp211':"SanQvaN 0211-06. O'zbekiston aholisining markazlashtirilgan xo'jalik-ichimlik suv ta'minoti tizimlari suvi sifatining gigienik mezonlari va nazorati. xayrullokomilov.uz/kutubxona, material ID 800, 2006.",
+'sp256':"SanPiN 0256-08. Markazlashtirilgan xo'jalik-ichimlik suv ta'minoti tizimlarida suv tayyorlash jarayonlariga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 821, 2008.",
+'hypo':"GOST 25263-82. Neytral kalsiy gipoxlorit. Texnik shartlar. xayrullokomilov.uz/kutubxona, material ID 998, 1982.",
+'bleach':"GOST R 54562-2011. Xlorli ohak. Texnik shartlar. xayrullokomilov.uz/kutubxona, material ID 1050, 2011.",
+'1031':"GOST 32035-2013. Aroq va maxsus aroqlar. Qabul qilish qoidalari va tahlil usullari. xayrullokomilov.uz/kutubxona, material ID 1031, 2013.",
+})
