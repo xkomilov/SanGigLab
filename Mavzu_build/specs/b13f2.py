@@ -1,0 +1,5 @@
+from mk import add
+add(126,"Sanitariya laboratoriyalaridagi qo'llanilishi",["Sanitariya-epidemiologiya laboratoriyalarida qiyosiy sinovlar ichimlik suvi, havo, oziq-ovqat va ish joyi omillari bo'yicha o'tkaziladi. Markaziy laboratoriyalar viloyat laboratoriyalari uchun namunalar tayyorlab, natijalarni bir xil darajada saqlashga yordam beradi [2, 3].",
+"Bunday dasturlar natijasida laboratoriyalar o'rtasida usullar birxillashtiriladi, jihozlar va xodimlar malakasidagi tafovutlar aniqlanadi. Bu rasmiy sanitariya xulosalarining ishonchliligini oshiradi [2, 3]."])
+add(126,"Qiyosiy sinov va ichki nazorat",["Ichki sifat nazorati laboratoriya ichida kundalik natijalar barqarorligini ta'minlaydi: takroriy o'lchovlar, nazorat namunalari va kontrol kartalar. Qiyosiy sinov esa ichki nazorat topa olmaydigan tizimli xatolarni boshqa laboratoriyalar bilan solishtirish orqali ko'rsatadi [1, 3].",
+"Shu sababli ikkala nazorat bir-birini to'ldiradi: ichki nazorat doimiy, qiyosiy sinov davriy. Faqat ichki nazoratga tayanish laboratoriyaning yagona tizimli xatosini yashirishi mumkin, tashqi baholash esa uni fosh qiladi [1, 3]."])

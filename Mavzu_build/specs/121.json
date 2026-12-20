@@ -1,0 +1,109 @@
+{
+ "number": 121,
+ "title": "121. Kimyoviy moddalarni aniqlash uchun atmosfera havosidan namuna olish usulini ko'rsating.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Atmosfera havosidagi kimyoviy moddalar miqdorini aniqlash namuna olishdan boshlanadi, chunki keyingi tahlil natijalarining to'g'riligi namunaning vakolatliligiga bog'liq. Noto'g'ri olingan namunani eng aniq asbob ham tuzata olmaydi, shu sababli namuna olish tahlilning eng mas'uliyatli bosqichlaridan biri hisoblanadi [1, 2].",
+    "Ushbu mavzuda atmosfera havosidan namuna olishning maqsadi, nuqtalarni tanlash, aspiratsion va bir martalik usullar, yutuvchi qurilmalar, filtrlar, namuna hajmi, olish vaqti, ruxsat etilgan konsentratsiyalar bilan bog'liqlik, saqlash va hujjatlashtirish ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olishning maqsadi",
+   "content": [
+    "Atmosfera havosidan namuna olish aholi punktlari havosining ifloslanish darajasini baholash, ifloslantiruvchi manbalarning ta'sirini aniqlash, sanitariya-himoya zonalari samaradorligini tekshirish va ruxsat etilgan konsentratsiyalarga muvofiqlikni nazorat qilish uchun o'tkaziladi [1, 3].",
+    "Bundan tashqari namuna olish rejali sanitariya nazorati, shikoyatlar bo'yicha tekshiruvlar, yangi korxonalar ishga tushirilishida va epidemiologik tadqiqotlarda ham qo'llanadi. Maqsad aniq belgilangani namuna olish tartibini, hajmini va vaqtini belgilaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna olish nuqtalarini tanlash",
+   "content": [
+    "Namuna olish nuqtalari ifloslantiruvchi manba yo'nalishi, shamol yo'nalishi, aholi zichligi, relyef va binolarning joylashuvi hisobga olingan holda tanlanadi. Nuqta aholi nafas olish zonasida, odatda yer sathidan 1,5 m atrofidagi balandlikda joylashtiriladi [1, 2].",
+    "Manba atrofida nuqtalar shamol yo'nalishi bo'yicha manbadan turli masofada joylashtiriladi, sanitariya-himoya zonasi chegarasida va turar-joy maydonlarida ham olinadi. Fon nuqtasi ifloslanish ta'siridan tashqarida tanlanadi va solishtirish uchun xizmat qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aspiratsion usul",
+   "content": [
+    "Aspiratsion usulda havo aspirator yoki nasos yordamida yutuvchi qurilma yoki filtr orqali o'tkaziladi, aniqlanadigan modda yutuvchi muhitda to'planadi. Usul kam konsentratsiyalarni aniqlash imkonini beradi, chunki katta hajmdagi havodan modda to'planadi [2].",
+    "Havo oqimi tezligi reometr yoki rotametr bilan o'lchanadi, namuna hajmi tezlik va vaqtning ko'paytmasi sifatida hisoblanadi. Aspiratsion usul laboratoriya amaliyotida eng keng tarqalgan usul bo'lib, namuna olish vaqti 20–30 minutdan sutkagacha o'zgaradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Bir martalik namuna olish",
+   "content": [
+    "Bir martalik (hajmli) usulda havo oldindan vakuumlangan yoki to'ldirilgan idishga – shisha ballon, gaz pipetkasi, plastik xaltaga – bir zumda olinadi. Usul yuqori konsentratsiyalarni, qisqa muddatli chiqindilarni va uchuvchan moddalarni aniqlashda qulay [2].",
+    "Bunday usulda namuna olingan hajm kichik bo'ladi, shu sababli sezgirlik aspiratsion usulga nisbatan past. Idish materiali aniqlanadigan moddani yutmasligi va u bilan reaksiyaga kirishmasligi kerak, aks holda yo'qotish yuz beradi [2]."
+   ]
+  },
+  {
+   "heading": "Yutuvchi qurilmalar",
+   "content": [
+    "Gazsimon va bug'simon moddalar yutuvchi qurilmalarda – Petri, Polejayev, Drexsel, Zaytsev absorberlarida – tegishli yutuvchi eritma bilan ushlanadi. Qurilma turi moddaning eruvchanligi va reaksiya tezligiga qarab tanlanadi, yutish samaradorligi esa havo oqimi tezligiga bog'liq [2].",
+    "Eritmaning tarkibi aniqlanadigan modda uchun tanlanadi: kislotali, ishqoriy yoki organik erituvchili. Yutish to'liqligini tekshirish uchun ikki ketma-ket qurilma ishlatilishi mumkin: ikkinchisida modda aniqlanmasa, yutish yetarli hisoblanadi [2]."
+   ]
+  },
+  {
+   "heading": "Filtrlar va aerozollar",
+   "content": [
+    "Aerozollar va changni to'plash uchun AFA turidagi filtrlar qo'llanadi: havo filtr orqali o'tkaziladi, filtrdagi zarrachalar og'irligi yoki kimyoviy tarkibi aniqlanadi. Filtr materiali aniqlanadigan modda uchun mos va bo'sh namuna bilan solishtiriladi [2].",
+    "Chang uchun havo oqimi tezligi kattaroq, odatda 10 l/min dan yuqori bo'ladi, chunki yetarli massa to'planishi kerak. Filtr namuna olishdan oldin va keyin bir xil sharoitda tortiladi, chunki namlik og'irlikka ta'sir qiladi [2]."
+   ]
+  },
+  {
+   "heading": "Namuna hajmi va vaqti",
+   "content": [
+    "Namuna hajmi aniqlanadigan modda konsentratsiyasi, usulning sezgirligi va ruxsat etilgan konsentratsiyaga bog'liq. Namuna olish usuli ruxsat etilgan konsentratsiyaning ma'lum bo'lagini, odatda yarmini ishonchli aniqlashga yetarli bo'lishi kerak [2, 3].",
+    "Atmosfera havosida maksimal-bir martalik konsentratsiya 20–30 minutlik namuna olishda aniqlanadi, o'rtacha sutkalik konsentratsiya esa sutka davomidagi bir necha bir martalik namunalar yoki uzluksiz 24 soatlik namuna olishdan hisoblanadi [3]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan konsentratsiyalar bilan bog'liqlik",
+   "content": [
+    "Atmosfera havosidagi ruxsat etilgan konsentratsiyalar maksimal bir martalik, o'rtacha sutkalik, o'rtacha oylik va o'rtacha yillik qiymatlar sifatida farqlanadi. Namuna olish rejimi qiyoslanadigan qiymatga mos tanlanadi, bir martalik namunalar bir martalik qiymat bilan solishtiriladi [3, 4].",
+    "Masalan, azot dioksidi uchun maksimal bir martalik qiymat 0,085 mg/m3, o'rtacha sutkalik 0,06 mg/m3, o'rtacha yillik 0,04 mg/m3. Bir necha moddaning birgalikdagi ta'siri qo'shilish qoidasi bo'yicha baholanadi, konsentratsiyalar nisbatlari yig'indisi birdan oshmasligi kerak [4]."
+   ]
+  },
+  {
+   "heading": "Namuna olishda hisobga olinadigan sharoitlar",
+   "content": [
+    "Namuna olishda meteorologik sharoitlar qayd etiladi: havo harorati, bosimi, shamol yo'nalishi va tezligi, bulutlilik, yog'inlar. Chunki bu omillar ifloslantiruvchi moddalarning tarqalishiga va namunadagi konsentratsiyaga ta'sir qiladi [1, 2].",
+    "Namuna hajmi normal sharoitga keltirib hisoblanadi, buning uchun harorat va bosim o'lchanadi. Bunday hisoblash turli kunlar va joylardagi natijalarni to'g'ri solishtirish imkonini beradi [2]."
+   ]
+  },
+  {
+   "heading": "Namunalarni saqlash va tashish",
+   "content": [
+    "Olingan namunalar tegishli idishlarda, yorug'lik va isitishdan himoyalangan holda laboratoriyaga yetkaziladi. Beqaror moddalar uchun tahlilgacha o'tadigan vaqt qisqartiriladi, yutuvchi eritmalar sovutgichda saqlanadi, filtrlar maxsus konvertlarda tashiladi [2].",
+    "Har bir namunaga yorliq yopishtiriladi: olingan joy, sana, vaqt, hajm, moddaning nomi, namuna olgan shaxs. Namunalar tahlil muddatiga qadar belgilangan sharoitda saqlanadi, aks holda modda parchalanishi yoki bug'lanishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna olish dalolatnomasi",
+   "content": [
+    "Namuna olish dalolatnomasida olish joyi, nuqta raqami, sana, boshlanish va tugash vaqti, havo oqimi tezligi, hajm, meteorologik sharoit, manbaning ish rejimi va namuna olgan shaxs ko'rsatiladi. Bu ma'lumotlar tahlil natijalarini sharhlash uchun zarur [1, 2].",
+    "Dalolatnomadagi ma'lumotlar laboratoriya jurnaliga ko'chiriladi, namuna kodlanadi. Natijalar bo'yicha bayonnoma tuzilganda namuna olish shartlari ham kiritiladi, shunda natijani qayta baholash mumkin bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati va xatolar",
+   "content": [
+    "Namuna olishdagi xatolar ko'pincha tahlilning o'zidagi xatolardan katta bo'ladi: noto'g'ri nuqta tanlash, tezlikni noto'g'ri o'lchash, yutuvchi qurilmaning sinishi yoki namunaning yo'qolishi. Shu sababli asboblar muntazam kalibrlanadi va qurilmalar sizib chiqishga tekshiriladi [2].",
+    "Kimyoviy tahlil xatosi odatda 25 % dan oshmasligi kerak, shuning uchun namuna olish bosqichida ham bo'sh namunalar va takroriy namunalar bilan nazorat o'tkaziladi. Natijalar nazorat varaqlarida yuritiladi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Atmosfera havosidan kimyoviy moddalar uchun namuna olish nuqtalarni to'g'ri tanlash, aspiratsion yoki bir martalik usulni qo'llash, yutuvchi qurilma yoki filtrdan foydalanish, hajm va vaqtni ruxsat etilgan konsentratsiyaga mos belgilash, shuningdek namunalarni to'g'ri saqlash va hujjatlashtirishni o'z ichiga oladi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0350-17. O'zbekiston Respublikasi aholi punktlari atmosfera havosini muhofaza qilish bo'yicha sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 748, 2017.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "SanPiN 0293-11. O'zbekiston Respublikasi hududida aholi punktlari atmosfera havosidagi ifloslantiruvchi moddalarning ruxsat etilgan konsentratsiyalari ro'yxati. xayrullokomilov.uz/kutubxona, material ID 696, 2011.",
+  "SanQvaN 0053-23. Aholi yashash punktlari atmosfera havosidagi zararli va zaharli moddalar, produtsent mikroorganizmlar, bakterial preparatlar va aeroionlarning ruxsat etilgan gigienik normalari. Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2023-yil 7-iyuldagi 18-son qarori, 1-ilova. xayrullokomilov.uz/kutubxona, material ID 628."
+ ]
+}

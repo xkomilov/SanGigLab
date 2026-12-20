@@ -1,0 +1,109 @@
+{
+ "number": 127,
+ "title": "127. Sinovning yakuniy natijasi qanday?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sinovning yakuniy natijasi – laboratoriya mijozga yoki nazorat organiga taqdim etadigan, ishonchli hisoblangan yagona qiymat yoki xulosa. U bir yoki bir necha takroriy o'lchash natijalaridan olinadi va aniqlik tavsiflari bilan birga beriladi [1, 2].",
+    "Ushbu mavzuda yakuniy natijaning tarkibi, o'lchashlardan hisoblash, takroriy o'lchovlarni qayta ishlash, yaxlitlash, o'lchash noaniqligi, birliklar, chegara qiymatlar bilan solishtirish, sinov hisoboti va natija sifatini nazorat qilish ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Yakuniy natija tushunchasi",
+   "content": [
+    "Yakuniy natija – tahlil jarayonining oxirgi bosqichida olingan qiymat bo'lib, u xom o'lchash ma'lumotlaridan (optik zichlik, hajm, massa, signal) kalibrlash va hisoblash orqali olinadi. Natija aniq birlikda ifodalanadi va namunaga tegishli sharoit bilan birga yoziladi [1, 3].",
+    "Natija faqat son emas: unga usul, o'lchash sharoiti, noaniqlik va chegara qiymatga muvofiqlik xulosasi ham kiradi. Shu sababli yakuniy natija laboratoriya hisobotining asosiy mazmunini tashkil etadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Takroriy o'lchovlar",
+   "content": [
+    "Aniq tahlilda namuna bir necha marta (odatda ikki yoki uch marta) tahlil qilinadi va natijalar solishtiriladi. Takroriy o'lchovlar orasidagi farq usulning takrorlanuvchanligi chegarasidan oshmasligi kerak, aks holda o'lchovlar takrorlanadi [3, 4].",
+    "Yakuniy natija sifatida takroriy o'lchovlarning o'rtacha arifmetik qiymati olinadi. Chetki qiymat aniqlansa, statistik mezonlar yordamida tekshirilib, sababi aniqlanadi; sababsiz chetlash nojoiz hisoblanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Hisoblash",
+   "content": [
+    "Natija kalibrlash grafigi yoki formula bo'yicha hisoblanadi: o'lchangan signal kalibrlash tenglamasiga qo'yilib konsentratsiya olinadi, so'ng suyultirish koeffitsiyenti, namuna hajmi yoki massasi hisobga olinadi. Bo'sh namuna natijasi ayriladi [3, 4].",
+    "Hisoblash bosqichida birliklar to'g'ri ishlatilishi, normal sharoitga keltirish (havo uchun harorat va bosim bo'yicha) va hisoblash xatolarining oldini olish muhim. Hisob-kitob ikkinchi xodim tomonidan tekshirilishi mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yaxlitlash",
+   "content": [
+    "Natija o'lchash noaniqligiga mos raqamlar soni bilan beriladi: ortiqcha raqamlar aniqlik haqida noto'g'ri tasavvur beradi. Odatda noaniqlik bitta yoki ikkita ma'noli raqamda ifodalanadi, natija esa noaniqlik oxirgi raqami bilan bir xil o'rinda yaxlitlanadi [3, 4].",
+    "Yaxlitlash chegara qiymatga yaqin natijalarda ayniqsa ehtiyotkorlik talab qiladi: yaxlitlashdan keyin natija chegarani oshishi yoki oshmasligi mumkin. Shu sababli yaxlitlash qoidasi usulda oldindan belgilanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "O'lchash noaniqligi",
+   "content": [
+    "Yakuniy natija o'lchash noaniqligi bilan birga beriladi, chunki natijaning to'g'riligini noaniqliksiz baholash mumkin emas. Noaniqlik kalibrlash, takrorlanuvchanlik, namuna tayyorlash, reaktivlar va asboblar xatolari qo'shilib hisoblanadi [1, 3, 4].",
+    "Sanitariya amaliyotida tahlil xatosi odatda 25 % dan oshmasligi kerak deb baholanadi; ayrim usullar uchun aniqroq tavsiflar bor. Noaniqlik natijani chegara qiymat bilan solishtirishda xulosa chiqarishga ta'sir qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Muvofiqlik xulosasi",
+   "content": [
+    "Yakuniy natija ruxsat etilgan qiymat bilan solishtiriladi va muvofiqlik xulosasi beriladi: «mos» yoki «mos emas». Chegaraga yaqin natijalarda noaniqlik hisobga olinadi va xulosa laboratoriya qabul qilgan qoidaga muvofiq chiqariladi [1, 2].",
+    "Masalan, ichimlik suvida ftorid yoki xloridlar uchun natija chegaraviy qiymat bilan solishtiriladi, atmosfera havosida esa maksimal bir martalik yoki o'rtacha sutkalik qiymat bilan. Xulosa qaysi me'yor bo'yicha berilganini ko'rsatadi [2]."
+   ]
+  },
+  {
+   "heading": "Sinov bayonnomasi",
+   "content": [
+    "Yakuniy natija sinov bayonnomasiga yoziladi: laboratoriya nomi va aniqligi, buyurtmachi, namuna identifikatsiyasi, olish sanasi va joyi, usul, natijalar, birliklar, noaniqlik va xulosa. Bayonnoma raqamlanadi va imzolanadi [1].",
+    "Bayonnomaga o'zgartirish kiritish kerak bo'lsa, yangi tahrir alohida belgilanadi, avvalgisi bekor qilinadi. Natijalar ishonchliligini ta'minlash uchun tahlil yozuvlari va bayonnoma muddat davomida saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natija sifatini nazorat qilish",
+   "content": [
+    "Natija chiqarilishidan oldin sifat nazorati o'tkaziladi: nazorat namunasi, bo'sh sinov, dublikat, standart namuna natijalari tekshiriladi. Nazorat natijasi qabul qilinadigan oraliqdan chiqsa, namunalar partiyasi qayta tahlil qilinadi [1, 3].",
+    "Rahbar yoki sifat bo'yicha mas'ul shaxs natijalarni tekshirib, tasdiqlaydi. Tasdiqlangan natijaning o'zgarishi mumkin emas; xato topilsa, tuzatish hujjatlashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijani izlab topish",
+   "content": [
+    "Natija izlanuvchan bo'lishi kerak: har bir yakuniy qiymat boshlang'ich yozuvlarga – o'lchash sanasi, asbob, kalibrlash, xodim, reaktivlar partiyasi – bog'lanadi. Bu natijani keyinroq qayta tekshirish va nizoli holatda isbotlash imkonini beradi [1, 2].",
+    "Jurnal va elektron yozuvlar yagona tartibda yuritiladi, har bir qadam ijrochi va sana bilan ro'yxatga olinadi. Laboratoriya saqlash muddatini oldindan belgilaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijani taqdim etish",
+   "content": [
+    "Natija mijozga aniq va tushunarli shaklda yetkaziladi: birlik, aniqlik, muvofiqlik xulosasi va zarurat bo'lsa, izohlar. Natijaning faqat asoslangan qismi taqdim etiladi, taxminiy yoki tasdiqlanmagan qiymatlar yakuniy natija sifatida berilmaydi [1, 2].",
+    "Maxfiylik talablariga rioya qilinadi: natijalar faqat vakolatli shaxslarga topshiriladi. Noaniq holatlarda laboratoriya mijoz bilan bog'lanib, qo'shimcha tekshiruv o'tkazishni tavsiya qilishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijani tuzatish va qayta tekshirish",
+   "content": [
+    "Yakuniy natija chiqarilgandan keyin xato aniqlansa, laboratoriya uni yashirmaydi: sababni aniqlaydi, to'g'rilangan natijani yangi tahrirda beradi va mijozga xabar qiladi. Dastlabki bayonnoma esa bekor qilinadi [1, 2].",
+    "Nizoli natijalarda saqlangan namuna qayta tahlil qilinadi yoki boshqa laboratoriyada tekshiriladi. Bunday holatlar uchun namunalarning bir qismi belgilangan muddatgacha saqlanadi, tahlil usuli va natijalar esa yozuvlarda mavjud bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijaning ishonchlilik darajasi",
+   "content": [
+    "Yakuniy natijaning ishonchliligi usul aniqligi, takroriy o'lchovlar soni va nazorat natijalariga bog'liq. Ishonch oraliq (noaniqlik chegarasi) katta bo'lsa, chegara qiymatga yaqin natijalar bo'yicha qat'iy xulosa chiqarilmaydi, qo'shimcha tahlil o'tkaziladi [3, 4].",
+    "Shu bois laboratoriya natija bilan birga uning aniqlik chegarasini ham bilishi kerak. Ruxsat etilgan qiymatdan faqat sezilarli darajada past yoki yuqori natijalar aniq xulosa beradi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Sinovning yakuniy natijasi – takroriy o'lchovlardan hisoblangan, to'g'ri birlikda va yaxlitlangan qiymat bo'lib, u o'lchash noaniqligi, muvofiqlik xulosasi va tahlil shartlari bilan birga sinov bayonnomasida beriladi. Natija sifatini ichki nazorat va izlab topish ta'minlaydi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Akkreditatsiya tizimi: sinov laboratoriyalarini akkreditatsiya qilish bo'yicha uslubiy tavsiyalar (Rospotrebnadzor tizimi). xayrullokomilov.uz/kutubxona, material ID 2043 [Rossiya hujjati, O'zbekiston talablari bilan solishtirilmagan].",
+  "Ukazatel' mezhgosudarstvennykh standartov, deystvuyushchikh na territorii Uzbekistana po sostoyaniyu na 01.02.2021, ch. 5 (GOST ISO 5725-1...6). xayrullokomilov.uz/kutubxona, material ID 1024, 2021.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2."
+ ]
+}

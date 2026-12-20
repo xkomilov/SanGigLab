@@ -1,0 +1,116 @@
+{
+ "number": 130,
+ "title": "130. Tadqiqot natijalariga qanday talablar qo'yiladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya tadqiqot natijalari qaror qabul qilish, nazorat va aholi salomatligini baholash uchun asos bo'lgani sababli ularga qat'iy talablar qo'yiladi. Natija ishonchli, aniq, izlanuvchan, o'z vaqtida olingan va hujjatlashtirilgan bo'lishi kerak [1, 2].",
+    "Ushbu mavzuda natijalarga qo'yiladigan asosiy talablar – to'g'rilik va aniqlik, ishonchlilik, takrorlanuvchanlik, noaniqlik, izlanuvchanlik, birliklar, hujjatlashtirish, maxfiylik, o'z vaqtidalik va sifat nazorati ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "To'g'rilik va aniqlik",
+   "content": [
+    "Natija haqiqiy qiymatga yaqin bo'lishi (to'g'rilik) va takroriy o'lchovlarda bir-biriga yaqin (takrorlanuvchanlik) bo'lishi kerak. Ikkala tavsif birgalikda aniqlikni tashkil etadi, ular standart namunalar va takroriy sinovlar yordamida baholanadi [3, 4].",
+    "Tizimli xato (siljish) va tasodifiy xato farqlanadi: tizimli xato kalibrlash va usulni tuzatish bilan kamaytiriladi, tasodifiy xato esa takroriy o'lchovlar bilan baholanadi. Ikkala xato nazorat ostida bo'lishi lozim [3, 4]."
+   ]
+  },
+  {
+   "heading": "Usulning mosligi",
+   "content": [
+    "Natija validatsiyadan o'tgan va maqsadga mos usul bilan olinishi kerak. Usul tanlashda amaldagi me'yoriy usullar yoki xalqaro tan olingan usullar afzal ko'riladi, yangi usul esa tasdiqlanishi shart [1, 2].",
+    "Usulning tavsiflari – aniqlash chegarasi, o'lchash diapazoni, tanlovchanlik, takrorlanuvchanlik – aniqlanadigan modda uchun belgilangan chegara qiymatdan past konsentratsiyani ishonchli o'lchashga yetarli bo'lishi kerak [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namunaning vakolatliligi",
+   "content": [
+    "Natijaning ishonchliligi namuna olish sifatiga bog'liq: namuna tekshirilayotgan ob'ektni to'liq aks ettirishi, ifloslanmagan, to'g'ri saqlangan va yorliqlangan bo'lishi kerak. Noto'g'ri olingan namuna tahlil aniqligidan qat'i nazar xato natija beradi [1, 2].",
+    "Namuna olish usuli, nuqtalar, hajm, idish, saqlash sharoiti va tahlilgacha vaqt tegishli qoidalarga mos bo'lishi shart. Bu shartlar bajarilmasa, natija rasmiy xulosa uchun qabul qilinmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash vositalarining holati",
+   "content": [
+    "Natijani olishda qo'llanilgan asboblar kalibrlangan yoki qiyoslangan, ishlash holatida va ishlatish sharoitiga mos bo'lishi kerak. Har bir asbobning kalibrlash holati belgilanadi va davriy tekshiruv jadvali yuritiladi [1].",
+    "O'lchov birliklarining izlanuvchanligi etalon yoki sertifikatlangan standart namunalar bilan ta'minlanadi. Nosoz yoki muddati o'tgan asbobda olingan natijalar yaroqsiz deb topiladi va qayta tahlil qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xodimlar malakasi",
+   "content": [
+    "Tahlilni malakali, kerakli o'qitishdan o'tgan va usulga tayyorlangan xodim bajaradi. Xodimlar ma'lumoti, tajribasi va malaka oshirish yozuvlari saqlanadi, yangi usul bo'yicha ish boshlashdan oldin xodimning layoqati tasdiqlanadi [1, 2].",
+    "Natijani ikkinchi xodim yoki rahbar tekshiradi va tasdiqlaydi. Bu inson xatosi ehtimolini kamaytiradi va natijaga ishonchni oshiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Izlanuvchanlik va hujjatlashtirish",
+   "content": [
+    "Har bir natija boshlang'ich yozuvlar bilan bog'langan bo'lishi kerak: kim, qachon, qaysi asbob va usul bilan, qaysi reaktivlar bilan o'lchagani. Yozuvlar o'chirilmaydi, tuzatish alohida belgi bilan kiritiladi va saqlanadi [1, 2].",
+    "Sinov bayonnomasi namuna identifikatsiyasi, usul, sharoit, natija, birlik va noaniqlikni o'z ichiga oladi. Yozuvlar kelishilgan muddat davomida saqlanadi, bu natijani keyinroq tekshirish imkonini beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Noaniqlik va birliklar",
+   "content": [
+    "Natija o'lchash noaniqligi bilan birga taqdim etiladi yoki noaniqlik so'ralganda ma'lum bo'lishi kerak. Natija xalqaro birliklar tizimida (mg/dm3, mg/m3, dBA, lyuks va boshqalar) beriladi, raqamlar noaniqlikka mos yaxlitlanadi [3, 4].",
+    "Birliklar chegara qiymat birliklariga mos kelishi shart, aks holda taqqoslashda xato yuz beradi. Konsentratsiyalar normal sharoitga o'tkazilganda shartlar yoziladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Natija sifatini ichki nazorat – bo'sh sinov, nazorat namunalari, dublikatlar, kontrol kartalar – va tashqi nazorat – laboratoriyalararo taqqoslashlar – ta'minlaydi. Nazorat natijalari qabul qilingan oraliqdan chiqsa, tahlil takrorlanadi va sabablar aniqlanadi [1, 2].",
+    "Sifat nazorati yozuvlari tahlil qilinadi va rahbariyatning ko'rib chiqishida muhokama qilinadi. Natijalar sifati doimiy yaxshilanadi va nazorat organlariga isbotlanishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Maxfiylik va xolislik",
+   "content": [
+    "Laboratoriya natijalari xolis va mustaqil bo'lishi, manfaatlar to'qnashuvi yo'q qilinishi kerak. Mijoz ma'lumotlari va natijalar maxfiy saqlanadi, faqat vakolatli shaxslarga yoki qonunda nazarda tutilgan hollarda uchinchi tomonga beriladi [1, 2].",
+    "Xodimlarga natijani buzib ko'rsatishga bosim o'tkazilishi taqiqlanadi. Laboratoriya ishining xolisligi akkreditatsiya talablarining asosiy tamoyillaridan biri [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'z vaqtidalik",
+   "content": [
+    "Natija belgilangan muddatda taqdim etilishi shart: ayniqsa epidemiologik tekshiruvlarda, ovqatdan zaharlanish holatlarida va shoshilinch sanitariya nazoratida natijaning tezligi hayotiy ahamiyatga ega. Namunalar tahlil muddatiga qadar to'g'ri saqlanadi [1, 2].",
+    "Muddat usulga bog'liq: ayrim tahlillar bir necha daqiqada, mikrobiologik tahlillar bir necha kunda bajariladi. Laboratoriya tahlil muddatini mijozga oldindan bildiradi va ularga rioya qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash va sharhlash",
+   "content": [
+    "Natijalar chegara qiymat va qoidalar bilan solishtirilib sharhlanadi. Muvofiqlik xulosasi qaysi me'yoriy talab bo'yicha berilganini ko'rsatishi kerak, chunki turli hujjatlarda turli qiymatlar bo'lishi mumkin [1, 2].",
+    "Xulosa tahlil natijalari bilan mos kelishi, aniq va tushunarli bo'lishi lozim. Noaniq, qarama-qarshi yoki asoslanmagan xulosalar chiqarilmaydi, zarur hollarda qo'shimcha tekshiruv o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijalarni qayta ishlash",
+   "content": [
+    "Ma'lumotlarni qayta ishlashda hisoblash vositalari (jadval dasturlari, laboratoriya dasturlari) tekshirilgan bo'lishi, formulalar to'g'ri kiritilgani isbotlanishi kerak. Qo'lda kiritilgan ma'lumotlar ikkinchi marta tekshiriladi, nusxa ko'chirishdagi xatolar kamaytiriladi [1, 2].",
+    "Elektron yozuvlar zaxira nusxasi bilan saqlanadi va ruxsatsiz o'zgartirishdan himoyalanadi. Natijalar faqat vakolatli xodimlar tomonidan kiritiladi va o'zgartiriladi, har bir o'zgarish izlanuvchan bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijalarni tasdiqlash tartibi",
+   "content": [
+    "Natija tasdiqlanishidan oldin tekshiruvchi tahlil jurnalini, hisoblashlarni, nazorat namunalari natijalarini va birliklarni ko'rib chiqadi. Tekshiruv natijasi imzo va sana bilan rasmiylashtiriladi, shundan so'ng natija mijozga topshirilishi mumkin [1, 2].",
+    "Tasdiqlash nuqtalari laboratoriya tartibida oldindan belgilanadi: kim tekshiradi, kim tasdiqlaydi, qaysi holatlarda ikkinchi tekshiruvchi jalb qilinadi. Bu tartib natijaning jiddiy xatolar bilan chiqib ketishining oldini oladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tadqiqot natijalariga qo'yiladigan asosiy talablar: to'g'rilik va aniqlik, validatsiyalangan usul, vakolatli namuna, kalibrlangan asboblar, malakali xodimlar, izlanuvchanlik, noaniqlik va to'g'ri birliklar, sifat nazorati, xolislik, maxfiylik va o'z vaqtidalik. Bu talablarni bajarish natija ishonchliligini ta'minlaydi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Akkreditatsiya tizimi: sinov laboratoriyalarini akkreditatsiya qilish bo'yicha uslubiy tavsiyalar (Rospotrebnadzor tizimi). xayrullokomilov.uz/kutubxona, material ID 2043 [Rossiya hujjati, O'zbekiston talablari bilan solishtirilmagan].",
+  "Ukazatel' mezhgosudarstvennykh standartov, deystvuyushchikh na territorii Uzbekistana po sostoyaniyu na 01.02.2021, ch. 5 (GOST ISO 5725-1...6). xayrullokomilov.uz/kutubxona, material ID 1024, 2021.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2."
+ ]
+}

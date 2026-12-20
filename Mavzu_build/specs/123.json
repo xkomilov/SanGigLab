@@ -1,0 +1,109 @@
+{
+ "number": 123,
+ "title": "123. Tarozi va tahlil xonalarida qanday harorat bo'lishi kerak?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Tarozi va tahlil xonalaridagi harorat o'lchash natijalarining aniqligiga bevosita ta'sir qiladi: tarozining mexanik va elektron qismlari, reaktivlar, standart eritmalar va o'lchov idishlari harorat o'zgarishiga sezgir. Shu sababli bu xonalarda mikroiqlim barqaror ushlab turilishi talab qilinadi [1, 2, 3].",
+    "Ushbu mavzuda tarozixona va tahlil xonasining vazifalari, harorat talablari, namlik, havo harakati, tebranish va yoritish omillari, mikroiqlimni nazorat qilish, xona joylashuvi va laboratoriya sifat tizimidagi o'rni ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Tarozixonaning vazifasi",
+   "content": [
+    "Tarozixona analitik va texnik tarozilarda tortishni o'tkazish uchun mo'ljallangan alohida xona. Sanitariya laboratoriyalarini loyihalash ma'lumotlarida har bir tarozi uchun kamida 4 m2 maydon nazarda tutiladi, lekin xona umumiy maydoni 6 m2 dan kam bo'lmasligi kerak [1].",
+    "Tarozixona boshqa xonalardan ajratilgan, shamollatish tizimi, bug' va changdan himoyalangan bo'ladi. Bunday xonada hech qanday reaktiv bilan ishlanmaydi va hech qanday tahlil jarayoni olib borilmaydi, chunki bug'lar tarozi qismlarini korroziyaga uchratadi [1]."
+   ]
+  },
+  {
+   "heading": "Harorat talabi",
+   "content": [
+    "Analitik tarozi uchun xona harorati odatda 20–25 °C oraliqda tutiladi va asosiy talab uning barqarorligi: sutka davomida o'zgarish 1–2 °C dan oshmasligi tavsiya etiladi. Aniq raqam tarozi ishlab chiqaruvchisining ko'rsatmasida belgilanadi va undan chetga chiqilmaydi [2, 3].",
+    "Yuqori aniqlikdagi tarozilar uchun sutkalik o'zgarish ±1 °C dan oshmasligi, bitta tortish davomida 0,5 °C dan kam bo'lishi tavsiya etiladi. Haroratning tez o'zgarishi tarozi ko'rsatkichlarining siljishiga (drift) olib keladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Harorat oqibatlari",
+   "content": [
+    "Tarozi sezgirligi haroratga bog'liq: har bir daraja o'zgarishda tarozi ko'rsatishi million ulushlarda siljiydi, shu sababli kichik massalarni tortishda xato sezilarli bo'lishi mumkin. Tarozi yoqilgandan keyin isish vaqti kutiladi [3].",
+    "Tortiladigan namuna xona haroratida bo'lishi shart: sovuq yoki issiq namuna atrofida havo oqimi paydo bo'ladi va tarozi pallasiga bosim hosil qilib, ko'rsatishni o'zgartiradi. Shu sababli eksikatordan olingan idish sovub, xona haroratiga yetguncha kutiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namlik talabi",
+   "content": [
+    "Tarozixonada nisbiy namlik 40–60 % oralig'ida saqlanishi tavsiya etiladi, ishlab chiqaruvchilar 45–60 % ni afzal ko'radi. Namlik 40 % dan pasayganda statik elektr to'planib, tarozi ko'rsatkichlari beqaror bo'lib qoladi [2, 3].",
+    "Namlik 80 % dan oshganda esa namuna namni yutadi, metall qismlar korroziyaga uchraydi va elektronika ishdan chiqishi mumkin. Shu sababli xonada namlik o'lchagich bo'lishi va qiymatlar jurnalga yozilishi lozim [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tahlil xonasi talabi",
+   "content": [
+    "Tahlil (kimyoviy) xonasida harorat tahlil usuli talab qilgan sharoitga mos bo'ladi. Ko'pchilik fotometrik, titrimetrik va potensiometrik usullarda xona harorati 20 °C atrofida bo'lishi nazarda tutiladi, standart eritma va o'lchov idishlari shu haroratga kalibrlanadi [1, 3].",
+    "Hajmiy idishlar (kolba, pipetka, byuretka) odatda 20 °C da kalibrlanadi, shu sababli harorat chetga chiqsa, hajm xatosi paydo bo'ladi. Aniq tahlilda eritma harorati va xona harorati nazorat qilinadi, o'lchovlar bir xil sharoitda o'tkaziladi [3]."
+   ]
+  },
+  {
+   "heading": "Havo harakati va shamollatish",
+   "content": [
+    "Tarozi atrofida havo oqimi bo'lmasligi kerak: shamollatish teshiklari, konditsioner va derazalardan keladigan oqimlar tortishga xalaqit beradi. Tarozi xonada eshik va oynadan uzoqda, turg'un havo sharoitida o'rnatiladi [2, 3].",
+    "Tahlil xonalarida esa mahalliy so'rish shkaflari ishlaydi va umumiy shamollatish mavjud. Tarozixona va tahlil xonasi o'rtasida havo almashinuvi yo'nalishi shunday tashkil etiladiki, kimyoviy bug'lar tarozixonaga o'tmasin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tebranish va yoritish",
+   "content": [
+    "Tarozi barqaror, tebranmaydigan stolga qo'yiladi: ko'pincha bino bilan bog'lanmagan monolit stol yoki tebranishni so'ndiruvchi taglik ishlatiladi. Yaqin atrofda markazdan qochma asboblar, kompressor va og'ir transport harakati bo'lmasligi kerak [3].",
+    "Tarozi quyosh nurlari va isitish asboblaridan himoyalangan joyda turadi, chunki bir tomonlama isitish haroratning notekis taqsimlanishiga olib keladi. Yoritish tekis va yetarli bo'lishi, yorug'lik manbalari tarozidan issiqlik chiqarmasligi lozim [2, 3]."
+   ]
+  },
+  {
+   "heading": "Nazorat va qayd etish",
+   "content": [
+    "Tarozixonada termogigrometr o'rnatiladi, harorat va namlik har ish kunida tortishdan oldin o'lchanib, jurnalga yoziladi. Qiymatlar ruxsat etilgan oraliqdan chiqsa, ish to'xtatiladi yoki sharoit tiklanguncha kutiladi [2, 3].",
+    "Laboratoriya sifat tizimi atrof-muhit sharoitlarini nazorat qilish va qayd etishni talab qiladi, chunki sharoit natijaning to'g'riligiga ta'sir qiladi. Termogigrometr ham muntazam kalibrlanadi va yozuvlar saqlanadi [4]."
+   ]
+  },
+  {
+   "heading": "Tarozini sozlash va tekshirish",
+   "content": [
+    "Tarozi joyiga qo'yilgach, sathga (gorizontalga) o'rnatiladi va ichki yoki tashqi toshlar bilan kalibrlanadi. Harorat o'zgargan yoki tarozi ko'chirilgan hollarda sozlash takrorlanadi [3].",
+    "Tarozi muntazam qiyoslanadi va ishlatishdan oldin nazorat toshi bilan tekshiriladi. Tekshiruv natijalari jurnalga yoziladi, chetga chiqish bo'lsa, tarozi ishdan chiqariladi va sozlanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Odatiy xatolar",
+   "content": [
+    "Eng ko'p uchraydigan xatolar: tarozini deraza yonida o'rnatish, xonada kimyoviy ish olib borish, issiq idishni tortish, tarozini qizdirmasdan ishlatish, namlikni nazorat qilmaslik va statik zaryadni hisobga olmaslik. Bularning barchasi natijaning noaniqligiga olib keladi [2, 3].",
+    "Statik zaryadni kamaytirish uchun antistatik moslamalar, namlik oshirish yoki metall idishlardan foydalaniladi. Tortish kamerasi eshiklari yopiq holda ishlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xonani rejalashtirish",
+   "content": [
+    "Tarozixona va tahlil xonasini rejalashtirishda tarozixona ishlatiladigan jihozlardan, kimyoviy xonalardan va issiqlik manbalaridan uzoqda joylashtiriladi. Xona devorlari silliq, yuvishga qulay, pol esa tebranmaydigan bo'lishi kerak [1, 3].",
+    "Tarozixonaga kirish tamburli bo'lsa, harorat o'zgarishi kamayadi. Odamlar soni cheklanadi, chunki har bir odam issiqlik va namlik chiqaradi, tortish paytida ishtirok etmaydiganlar xonadan chiqariladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Mavsumiy o'zgarishlar",
+   "content": [
+    "Yoz oylarida tashqi harorat ko'tarilganda konditsioner yoki ventilyator tarozixonada haroratni barqaror saqlashga yordam beradi, biroq oqim to'g'ridan-to'g'ri tarozi tomon yo'naltirilmaydi. Qish davrida esa isitish asboblari tekis isitishni ta'minlashi kerak [2, 3].",
+    "Mavsum almashishida harorat va namlik sezilarli tebranishi mumkinligi sababli tarozini sozlash va nazorat toshlari bilan tekshirish chastotasi oshiriladi. Natijalar jurnalga qayd qilinadi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tarozi va tahlil xonalarida harorat barqaror bo'lishi muhim: odatda 20–25 °C oraliq va sutkalik o'zgarish 1–2 °C dan oshmasligi, nisbiy namlik 40–60 %. Aniq qiymat asbob ishlab chiqaruvchisining ko'rsatmasi va laboratoriya sifat tizimi talablari bilan belgilanadi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "Laboratoriya xonalarini joylashtirish va jihozlashga doir sanitariya talablari. xayrullokomilov.uz/kutubxona, material ID 2756.",
+  "NIST. Good Measurement Practice (GMP) 10: Assignment and Adjustment of Calibration Intervals / Weighing operation factors (veb-qidiruv, nist.gov, 2019). Tarozi xonasi harorati va namligi bo'yicha umumiy tavsiyalar.",
+  "Mettler Toledo. Weighing the Right Way (ishlab chiqaruvchi qo'llanmasi, mt.com).",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

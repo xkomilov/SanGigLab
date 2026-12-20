@@ -79,3 +79,16 @@
 - 118: Namlik oraliqlari SanPiN 0331-16 va 0341-16; psixrometr/gigrometr tavsifi umumiy bilim.
 - 119: Pt-Co/Hazen va dixromat-kobalt shkalalari, 1 mg Pt = 1 gradus, 24 soat saqlash — umumiy bilim (manbada tasdiqlanmagan); 20(25) gradus va loyqalik O'zMSt 133:2024.
 - 120: Tezlik oraliqlari SanPiN 0331-16 va 0341-16; anemometr turlari umumiy bilim.
+
+## 121–130 va 134
+- 121: Namuna olish nuqtasi balandligi (1,5 m), absorber turlari, 10 l/min chang oqimi — ID 1309 va umumiy amaliyot; 20–30 minutlik / 24 soatlik namuna — SanPiN 0293-11 (ID 696); REM qiymatlari SanQvaN 0053-23.
+- 122: Usullar (FTIR, GC, HPLC, AAS) tavsifi umumiy bilim + ID 1886 jihoz ro'yxati; aniq usul hujjatlari (GOST/MUK) topilmadi.
+- 123: Kutubxonada tarozixona harorati talabi YO'Q. 20–25 °C, sutkalik ±1–2 °C, namlik 40–60 % — NIST GMP 10 va Mettler Toledo (veb), O'zbekiston/GOST talabi tasdiqlanmagan; 4 m2/6 m2 — ID 2756.
+- 124: Formaldegidni aniqlash uchun alohida GOST/MUK kutubxonada topilmadi; xromotrop kislotali usul tamoyili umumiy bilim va ID 1626 reaktiv ro'yxatiga asoslanadi; SanPiN 0287-10 da formaldegid qiymatlari tekshirilmagan (0354-18 da tasdiqlangan).
+- 125: SanPiN 0354-18 (ID 752) to'liq tasdiqlangan; texnik reglament (VMQ 451, 2020) — faqat veb xabarlari, matn o'qilmagan.
+- 126: «yiliga kamida bir marta qatnashish», z-ball chegaralari (2/3), Grabbs/Kokren — umumiy statistik amaliyot, kutubxonada tasdiqlanmagan.
+- 127: Yaxlitlash va noaniqlik tamoyillari umumiy bilim; 25 % xato — ID 1309.
+- 128: Ftorid 0,7 mg/dm3 (O'zMSt 133:2024), 0,5–0,6 ftorlash va karies 97 % (SanPiN 0217-06); fotometrik/ion-selektiv usul va polietilen idish — umumiy bilim.
+- 129: Rol va vazifalar umumiy mazmun; ID 1626, 1886, 2756 faktlari bilan; [1] manba sifatida ID 2043 umumiy kontekst uchun.
+- 130: Talablar umumiy laboratoriya sifat tizimi amaliyoti (ISO/IEC 17025, ISO 5725).
+- 134: SanQvaM shaklidagi hujjat kutubxonada topilmadi; SanPiN 0354-18 (60/65/70, 70/75/80, 75/85, 90 dBA) va SanPiN 0287-10 (65/75/95 dBA) qiymatlari ID 752 va 686 dan; savoldagi SanQvaM mavjudligi tasdiqlanmagan.

@@ -141,3 +141,10 @@ R.update({'ind1022':"O'zbekiston amaldagi davlat standartlari ko'rsatkichi (juml
 'akred349':"O'zbekiston Respublikasi Vazirlar Mahkamasining 2019-yildagi 349-son qarori (muvofiqlikni baholash organlarini akkreditatsiya qilish tartibi to'g'risidagi nizom; akkreditatsiya O'zbekiston akkreditatsiya markazi tomonidan amalga oshiriladi). lex.uz [internet; qaror matni tekshirilmagan]."})
 R.update({'metlaw':"O'zbekiston Respublikasining «Metrologiya to'g'risida»gi Qonuni (yangi tahrir; 2023-yil 26-oktyabrdagi O'RQ-872-son qonun bilan o'zgartirishlar kiritilgan). lex.uz [internet; matn to'liq tekshirilmagan]."})
 R.update({'2777':"Mahmudova Sh. Kasb kasalliklari. O'quv adabiyoti. xayrullokomilov.uz/kutubxona, material ID 2777 [yili va nashriyoti faylda tekshirilmadi]."})
+
+R.update({'toyreg': "O'zbekiston Respublikasi Vazirlar Mahkamasining 2020-yil 23-iyuldagi 451-sonli qarori bilan tasdiqlangan Bolalar o'yinchoqlarining xavfsizligi to'g'risidagi umumiy texnik reglament (veb-qidiruv xabarlari: kun.uz, uza.uz)."})
+R.update({'nist':"NIST. Good Measurement Practice (GMP) 10: Assignment and Adjustment of Calibration Intervals / Weighing operation factors (veb-qidiruv, nist.gov, 2019). Tarozi xonasi harorati va namligi bo'yicha umumiy tavsiyalar.",
+'mtbal':"Mettler Toledo. Weighing the Right Way (ishlab chiqaruvchi qo'llanmasi, mt.com).",
+'s2756':R.get('s2756')})
+
+R.update({'s0273':"SanPiN 0273-09. Sintetik polimer materiallarni ishlab chiqarish va qayta ishlashga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 846, 2009."})

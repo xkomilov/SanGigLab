@@ -1,0 +1,9 @@
+from mk import add
+add(123,"Xonani rejalashtirish",["Tarozixona va tahlil xonasini rejalashtirishda tarozixona ishlatiladigan jihozlardan, kimyoviy xonalardan va issiqlik manbalaridan uzoqda joylashtiriladi. Xona devorlari silliq, yuvishga qulay, pol esa tebranmaydigan bo'lishi kerak [1, 3].",
+"Tarozixonaga kirish tamburli bo'lsa, harorat o'zgarishi kamayadi. Odamlar soni cheklanadi, chunki har bir odam issiqlik va namlik chiqaradi, tortish paytida ishtirok etmaydiganlar xonadan chiqariladi [1, 3]."])
+add(128,"Aholi darajasidagi nazorat",["Ftorid miqdori kam hududlarda sanitariya xizmati suv ta'minoti tizimlari bo'yicha ftorid tahlilini muntazam o'tkazadi va natijalarni aholi salomatligi ko'rsatkichlari bilan solishtiradi. Bolalar orasida karies tarqalishi bo'yicha stomatologik ko'riklar tashkil etiladi [2, 3].",
+"Natijalar asosida ftorlash yoki ftorli profilaktika dasturlari tavsiya etiladi. Dasturlarning samaradorligi kariesning tarqalishi kamayishi va ftorid miqdorini doimiy nazorat qilish orqali baholanadi [2, 3]."])
+add(128,"Namuna olish va saqlash",["Ftorid uchun namuna polietilen idishga olinadi, chunki shisha idish ftoridni yutishi mumkin. Namuna kranni bir necha daqiqa oqizgandan keyin olinadi va yorliq bilan jo'natiladi. Namuna olishning umumiy qoidalariga rioya qilinadi [3].",
+"Namuna tahlilgacha sovuq joyda saqlanadi, tahlil imkon qadar tez o'tkaziladi. Natija noaniq bo'lsa, qayta namuna olinadi va tahlil takrorlanadi [1, 3]."])
+add(123,"Mavsumiy o'zgarishlar",["Yoz oylarida tashqi harorat ko'tarilganda konditsioner yoki ventilyator tarozixonada haroratni barqaror saqlashga yordam beradi, biroq oqim to'g'ridan-to'g'ri tarozi tomon yo'naltirilmaydi. Qish davrida esa isitish asboblari tekis isitishni ta'minlashi kerak [2, 3].",
+"Mavsum almashishida harorat va namlik sezilarli tebranishi mumkinligi sababli tarozini sozlash va nazorat toshlari bilan tekshirish chastotasi oshiriladi. Natijalar jurnalga qayd qilinadi [2, 4]."])

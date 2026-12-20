@@ -1,0 +1,116 @@
+{
+ "number": 126,
+ "title": "126. Laboratoriyalararo qiyosiy sinovlar nima uchun o'tkaziladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriyalararo qiyosiy sinovlar bir xil yoki o'xshash namunalarni bir necha laboratoriyada sinab, natijalarni taqqoslashdan iborat. Ular laboratoriya natijalarining boshqa laboratoriyalar natijalariga mosligini va o'lchash tizimining ishonchliligini tashqaridan baholashning asosiy vositasi hisoblanadi [1, 2].",
+    "Ushbu mavzuda qiyosiy sinovlarning maqsadi, turlari, ishtirokchilar, o'tkazish tartibi, natijalarni statistik baholash, qoniqarsiz natijada ko'riladigan choralar, akkreditatsiya talablari va laboratoriya sifat tizimidagi o'rni ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Tushuncha",
+   "content": [
+    "Laboratoriyalararo qiyosiy sinov – bir yoki bir necha laboratoriya ishtirokida bir xil namunalarni oldindan kelishilgan shartlarda o'lchash va natijalarni baholash. Bu tashqi sifat nazoratining shakllaridan biri bo'lib, ichki nazoratni to'ldiradi [1].",
+    "Sinov dasturini tashkilotchi (koordinator) ishlab chiqadi: namunalar tayyorlaydi, bir xilligi va barqarorligini tekshiradi, ishtirokchilarga yuboradi va natijalarni statistik qayta ishlaydi. Ishtirokchilarga namunalar shifrlangan holda beriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Asosiy maqsadlar",
+   "content": [
+    "Qiyosiy sinovlar laboratoriya o'lchash natijalarining to'g'riligi va takrorlanuvchanligini boshqa laboratoriyalar bilan solishtirib baholash, tizimli xatolarni aniqlash va usulning tavsiflarini tasdiqlash uchun o'tkaziladi. Bu laboratoriya vakolatliligining ob'ektiv isboti [1, 2].",
+    "Shuningdek qiyosiy sinovlar yangi usulni joriy etishda, standart namunani sertifikatlashda, laboratoriya xodimlari malakasini baholashda va akkreditatsiya talablarini bajarilishini tasdiqlashda ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Akkreditatsiya talabi sifatida",
+   "content": [
+    "Sinov va kalibrlash laboratoriyalari kompetentligining umumiy talablarida natijalar yaroqliligini kuzatish nazarda tutilgan: laboratoriya imkon bo'lganda laboratoriyalararo taqqoslashlarda yoki malakani tekshirish dasturlarida ishtirok etishi kerak [1].",
+    "Akkreditatsiya tizimining uslubiy hujjatlarida ham tajribaviy tekshiruv sifatida shifrlangan namunalar, standart namunalar va taqqoslash tahlillari ko'zda tutilgan. Shu sababli akkreditatsiyalangan laboratoriya qiyosiy sinovlarda muntazam qatnashadi [2]."
+   ]
+  },
+  {
+   "heading": "Qiyosiy sinov turlari",
+   "content": [
+    "Qiyosiy sinovlar bir necha shaklda bo'ladi: malakani tekshirish sinovlari (laboratoriya natijasi belgilangan qiymat bilan solishtiriladi), laboratoriyalararo hamkorlikdagi tadqiqotlar (usulni baholash uchun) va ikki-uch laboratoriyalar o'rtasidagi ikki tomonlama taqqoslashlar [1, 3].",
+    "Qatnashish tartibi davriy yoki bir martalik bo'lishi mumkin. Davriy dasturlar laboratoriya natijalarining vaqt davomida barqarorligini ko'rsatsa, bir martalik tadqiqot yangi usulning aniqligini baholaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlik va takrorlanuvchanlik",
+   "content": [
+    "Qiyosiy sinov natijalari asosida usulning takrorlanuvchanligi (bir laboratoriya ichida) va qayta takrorlanuvchanligi (laboratoriyalar o'rtasida) baholanadi. Bu tavsiflar o'lchash usulining aniqligini xalqaro aniqlik standartlari tizimiga muvofiq baholash imkonini beradi [3, 4].",
+    "Takrorlanuvchanlik dispersiyasi odatda qayta takrorlanuvchanlik dispersiyasidan kichik bo'ladi, chunki laboratoriyalararo farqlar ham qo'shiladi. Ularning nisbati usulning barqarorligi haqida ma'lumot beradi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Natijalarni statistik baholash",
+   "content": [
+    "Ishtirokchi natijasi tayinlangan (referens) qiymatdan chetlanishi standart chetlanishga nisbatan z-ball yordamida baholanadi. Odatda |z| ≤ 2 qoniqarli, 2 dan 3 gacha shubhali, 3 dan katta qoniqarsiz hisoblanadi [4].",
+    "Chetki natijalarni aniqlash uchun statistik mezonlar, masalan, Grabbs va Kokren testlari qo'llanadi. Tayinlangan qiymat ishtirokchilar natijalarining mustahkam o'rtachasi yoki sertifikatlangan qiymat bo'lishi mumkin [3, 4]."
+   ]
+  },
+  {
+   "heading": "Qoniqarsiz natijada choralar",
+   "content": [
+    "Qoniqarsiz natija olinsa, laboratoriya sababni aniqlaydi: xodim xatosi, asbob nosozligi, kalibrlashdagi muammo, reaktiv sifati, usulning noto'g'ri qo'llanishi. Tahlil natijalari tuzatuvchi harakat sifatida hujjatlashtiriladi [1, 2].",
+    "Tuzatuvchi harakatdan keyin laboratoriya qayta sinovdan o'tishi yoki qo'shimcha tekshiruvlar o'tkazishi mumkin. Takroriy qoniqarsiz natijalar akkreditatsiyani to'xtatish yoki sohani qisqartirish asosi bo'lishi mumkin [2]."
+   ]
+  },
+  {
+   "heading": "Amaliy afzalliklar",
+   "content": [
+    "Qiyosiy sinovlar laboratoriyaga o'z xatolarini aniqlash, usullarni takomillashtirish va xodimlar malakasini oshirish imkonini beradi. Shuningdek mijozlar va nazorat organlari oldida natijalar ishonchliligining ob'ektiv isbotini beradi [1, 2].",
+    "Ular laboratoriyalar o'rtasida natijalarning qiyoslanuvchanligini ta'minlaydi, bu ayniqsa ichimlik suvi, oziq-ovqat va havo tahlillarida muhim, chunki bir namuna turli laboratoriyalarda sinalishi mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namunalar va tayyorlash",
+   "content": [
+    "Qiyosiy sinov namunalari bir xil, barqaror va ishtirokchilar uchun bir xil sharoitda yuboriladigan bo'lishi kerak. Namuna tayyorlash tashkilotchi tomonidan bir xilligi va barqarorligi tekshirilgandan so'ng amalga oshiriladi [3, 4].",
+    "Ishtirokchilar namunani xuddi oddiy namuna kabi, odatiy usulda va odatiy xodim tomonidan tahlil qilishi kerak. Natijani ataylab sozlash qiyosiy sinov maqsadiga zid, shu bois xodim namunani rutin tartibda ishlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Hisobotlar va yozuvlar",
+   "content": [
+    "Ishtirokchi natijasi tashkilotchiga kelishilgan muddatda yuboriladi, so'ngra umumiy hisobot qabul qiladi: ishtirokchilar natijalari kodlangan, statistika va individual baholar beriladi. Hisobot laboratoriyada saqlanadi va tahlil qilinadi [1, 3].",
+    "Sifat bo'yicha mas'ul shaxs hisobotni ko'rib chiqadi, xulosalar rahbariyat tahlil yig'ilishida muhokama qilinadi. Natijalar akkreditatsiya baholashida taqdim etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qatnashish chastotasi",
+   "content": [
+    "Laboratoriya qiyosiy sinovlarda qatnashishni sifat tizimi rejasida belgilaydi: akkreditatsiya sohasidagi asosiy ko'rsatkichlar bo'yicha muntazam, odatda yiliga kamida bir marta, imkon bo'lsa bir necha marta qatnashish tavsiya etiladi [1, 2].",
+    "Tashqi dasturlar mavjud bo'lmagan ko'rsatkichlar uchun laboratoriyalararo ikki tomonlama taqqoslash, qayta tahlil yoki standart namunalar bilan tekshiruv qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sanitariya laboratoriyalaridagi qo'llanilishi",
+   "content": [
+    "Sanitariya-epidemiologiya laboratoriyalarida qiyosiy sinovlar ichimlik suvi, havo, oziq-ovqat va ish joyi omillari bo'yicha o'tkaziladi. Markaziy laboratoriyalar viloyat laboratoriyalari uchun namunalar tayyorlab, natijalarni bir xil darajada saqlashga yordam beradi [2, 3].",
+    "Bunday dasturlar natijasida laboratoriyalar o'rtasida usullar birxillashtiriladi, jihozlar va xodimlar malakasidagi tafovutlar aniqlanadi. Bu rasmiy sanitariya xulosalarining ishonchliligini oshiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qiyosiy sinov va ichki nazorat",
+   "content": [
+    "Ichki sifat nazorati laboratoriya ichida kundalik natijalar barqarorligini ta'minlaydi: takroriy o'lchovlar, nazorat namunalari va kontrol kartalar. Qiyosiy sinov esa ichki nazorat topa olmaydigan tizimli xatolarni boshqa laboratoriyalar bilan solishtirish orqali ko'rsatadi [1, 3].",
+    "Shu sababli ikkala nazorat bir-birini to'ldiradi: ichki nazorat doimiy, qiyosiy sinov davriy. Faqat ichki nazoratga tayanish laboratoriyaning yagona tizimli xatosini yashirishi mumkin, tashqi baholash esa uni fosh qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriyalararo qiyosiy sinovlar laboratoriya natijalarining to'g'riligini tashqaridan baholash, tizimli xatolarni aniqlash, usulni tasdiqlash va akkreditatsiya talablarini bajarish uchun o'tkaziladi. Natijalar statistik usulda baholanib, qoniqarsiz holatda tuzatuvchi choralar ko'riladi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Akkreditatsiya tizimi: sinov laboratoriyalarini akkreditatsiya qilish bo'yicha uslubiy tavsiyalar (Rospotrebnadzor tizimi). xayrullokomilov.uz/kutubxona, material ID 2043 [Rossiya hujjati, O'zbekiston talablari bilan solishtirilmagan].",
+  "Ukazatel' mezhgosudarstvennykh standartov, deystvuyushchikh na territorii Uzbekistana po sostoyaniyu na 01.02.2021, ch. 5 (GOST ISO 5725-1...6). xayrullokomilov.uz/kutubxona, material ID 1024, 2021.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2."
+ ]
+}
