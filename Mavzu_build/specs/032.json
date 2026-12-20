@@ -1,0 +1,94 @@
+{
+ "number": 32,
+ "title": "32. Toksikologik tadqiqotlar turlari. Kimyoviy moddalarning organizmga o'ziga xos ta'sirini o'rganish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Toksikologik tadqiqotlar kimyoviy moddaning tirik organizmga ta'sirini, zaharlilik mexanizmini va xavfsiz darajasini aniqlash uchun o'tkaziladi. Ular tajriba hayvonlarida va hujayra modellarida olib boriladi, natijalar gigienik me'yorlarni asoslash uchun asosiy ma'lumot beradi [1, 2].",
+    "Ushbu mavzuda tadqiqotlarning asosiy turlari: o'tkir, yarim o'tkir, surunkali tajribalar hamda moddaning o'ziga xos ta'sirlari (teri-rezorbtiv, kumulyativ, allergen, gonadotrop, embriotrop, mutagen va kanserogen) ketma-ket ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tadqiqot turlarining umumiy tasnifi",
+   "content": [
+    "Toksikologik tadqiqotlar ta'sir davomiyligiga qarab tasniflanadi: o'tkir tajriba moddaning bir martalik yoki sutka ichida bir necha marta kiritilishidan keyin kuzatiladi, yarim o'tkir tajriba bir necha hafta, surunkali tajriba esa oylar davomida davom etadi. Har bir tur o'z maqsadiga ega [1, 2].",
+    "Ikkinchi tasnif belgisi tadqiqotning vazifasi: dastlabki baholash, kengaytirilgan o'rganish va maxsus ta'sirlarni aniqlash. Birinchi bosqichda xavf sinfi taxminan belgilanadi, keyingi bosqichlarda me'yorlash uchun zarur chuqur ma'lumotlar yig'iladi [1]."
+   ]
+  },
+  {
+   "heading": "O'tkir tajriba",
+   "content": [
+    "O'tkir tajribada modda bir marta turli dozalarda kiritilib, hayvonlarning o'lim darajasi va zaharlanish belgilari kuzatiladi. Natijada o'rtacha o'ldiruvchi doza (LD50) va kerak bo'lganda LD10 hamda LD100 aniqlanadi. Bu ko'rsatkichlar moddaning xavf sinfini baholash asosi hisoblanadi [1, 2].",
+    "Tajribada dozalar oralig'i oldindan tanlanadi, har bir guruhda yetarli miqdorda hayvon ishlatiladi va kuzatuv ikki hafta davom ettiriladi. Hayvonlarning xulq-atvori, ovqatlanishi, tana vazni va o'lim vaqti qayd etilib, ehtimollik usullari bilan qayta ishlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Yarim o'tkir va surunkali tajribalar",
+   "content": [
+    "Yarim o'tkir tajribada modda takroriy kiritiladi va uning kuchsiz dozalari ta'sirida paydo bo'ladigan o'zgarishlar baholanadi. Bunda qon tarkibi, jigar va buyrak vazifasi, ichki a'zolar vazni va gistologik tuzilish tekshiriladi. Natija zaharlilik chegarasini aniqlashga yordam beradi [1, 2].",
+    "Surunkali tajriba uzoq muddat davom etadi va moddaning kichik dozalari organizmda yillar davomida to'planishi oqibatlarini modellashtiradi. Ish joyi havosi uchun tajriba ko'pincha kuniga bir necha soatlik ingalyatsion ta'sir ko'rinishida o'tkaziladi, doza esa ruxsat etilgan darajaga yaqin qiymatlargacha pasaytiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Teri orqali va mahalliy ta'sirni o'rganish",
+   "content": [
+    "Teri-rezorbtiv ta'sir moddaning butun teri orqali organizmga so'rilib, umumiy zaharlanish keltirib chiqarish qobiliyatini ko'rsatadi. Mahalliy ta'sir esa terining, ko'z shilliq qavatining qizarishi, shishishi va yallig'lanishi bilan baholanadi. Ikkala natija ham qo'llanish sharoiti bilan taqqoslanadi [1, 2].",
+    "Tajriba oldindan tayyorlangan teri qismida o'tkaziladi, ta'sir vaqti va modda miqdori nazorat qilinadi. Reaksiya darajasi ballarda baholanadi va nazorat hayvonlari bilan solishtiriladi. Natija kosmetika, ro'zg'or kimyosi va ish kiyimiga tegishli mahsulotlar xavfsizligini aniqlashda qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kumulyativ ta'sirni baholash",
+   "content": [
+    "Kumulyatsiya moddaning yoki uning ta'sirining organizmda to'planib borishini bildiradi. Uni aniqlash uchun hayvonlarga modda kichik dozalarda ko'p marta kiritiladi va o'lim kuzatilguncha yoki ma'lum muddat tugaguncha davom ettiriladi. Kumulyatsiya darajasi o'tkir zaharlilik ma'lumotlari bilan taqqoslab baholanadi [1, 2].",
+    "Kuchli kumulyativ moddalar uchun ruxsat etilgan daraja qat'iyroq belgilanadi, chunki oz miqdorda ham uzoq ta'sir salomatlikka jiddiy zarar yetkazishi mumkin. Ba'zi og'ir metallar va xlororganik birikmalar shunday xususiyatga ega [1, 2]."
+   ]
+  },
+  {
+   "heading": "Allergen va immunotoksik ta'sir",
+   "content": [
+    "Allergen ta'sir organizmning moddaga takroriy duch kelganda kuchaygan immun javobi bilan namoyon bo'ladi. Uni aniqlash uchun hayvonlar dastlab sezgirlantiriladi, so'ngra uyg'otuvchi doza qo'llanadi va reaksiya darajasi o'lchanadi. Bu usul ro'zg'or va kosmetik mahsulotlar uchun muhim [1, 2].",
+    "Immunotoksik ta'sir esa immunitet tizimini susaytirishi yoki me'yordan tashqari kuchaytirishi mumkin. Tekshiruv immun a'zolari vazni, antitana hosil bo'lishi va hujayraviy immunitet ko'rsatkichlarini o'z ichiga oladi. Natija moddaning uzoq muddatli xavfini baholashga yordam beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Gonadotrop, embriotrop va teratogen ta'sir",
+   "content": [
+    "Gonadotrop ta'sir erkak va ayol jinsiy a'zolari faoliyati va urug'lanish qobiliyatining buzilishi bilan namoyon bo'ladi. Embriotrop ta'sir homila rivojlanishini susaytiradi, teratogen ta'sir esa rivojlanish nuqsonlarini keltirib chiqaradi. Ularni aniqlash homiladorlikning turli bosqichlarida modda kiritib o'rganishni talab qiladi [1, 2].",
+    "Bu tadqiqotlar nasl uchun xavfni baholash va reproduktiv yoshdagi ishchilar uchun xavfsiz darajani belgilashda ahamiyatli. Baholashda tug'ilgan avlodlarning soni, vazni, rivojlanish ko'rsatkichlari va anomaliyalar chastotasi ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mutagen va kanserogen ta'sir",
+   "content": [
+    "Mutagen ta'sir irsiy materialning o'zgarishiga olib keladigan ta'sirdir. Uni aniqlash uchun bakteriyalar, hujayra kulturalari va hayvonlarda xromosoma o'zgarishlari, gen mutatsiyalari va DNK zararlanishi tekshiriladi. Mutagen modda ko'pincha kanserogen xususiyatga ham ega bo'ladi [1, 2].",
+    "Kanserogen ta'sirni o'rganish uzoq muddatli tajribalarni va katta miqdordagi hayvonlarni talab qiladi, shu sababli dastlabki baholashda qisqa muddatli mutagenlik sinovlari qo'llanadi. Tasdiqlangan kanserogenlar uchun xavfsiz daraja alohida yondashuv bilan belgilanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash va qo'llash",
+   "content": [
+    "Toksikologik tadqiqot natijalari statistik usullar bilan qayta ishlanadi: o'rtacha ko'rsatkichlar, ishonch oralig'i va guruhlar o'rtasidagi farq ahamiyati hisoblanadi. Keyin zaharlilik chegarasi (ta'sir qilmaydigan dozasi) aniqlanib, ruxsat etilgan daraja ishonchlilik koeffitsienti hisobga olingan holda asoslanadi [1, 3].",
+    "Natijalar protokolga kiritiladi: tajriba sharoiti, hayvonlar turi, dozalar, kuzatuv muddati va aniqlangan o'zgarishlar yoziladi. Hujjatlar laboratoriya hisobotining bir qismi sifatida saqlanadi va keyingi baholash uchun asos bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Etik va xavfsizlik talablari",
+   "content": [
+    "Hayvonlar bilan ishlashda ularni og'riqsiz usullar bilan tajribaga jalb qilish, zarur bo'lgan eng kam sonli hayvondan foydalanish va imkon bo'lsa muqobil usullarni qo'llash tamoyillariga amal qilinadi. Hayvonlarni saqlash sharoitlari ham nazorat qilinadi [1, 3].",
+    "Xodimlarni himoya qilish uchun ishlar mo'rili shkaf yoki ventilyatsiyasi yaxshi xonada o'tkaziladi, shaxsiy himoya vositalari ishlatiladi va chiqindilar belgilangan tartibda zararsizlantiriladi. Xodimlar toksik modda bilan ishlash bo'yicha maxsus instruksiyadan o'tadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Toksikologik tadqiqotlar o'tkir, yarim o'tkir va surunkali tajribalar hamda moddaning o'ziga xos ta'sirlarini o'rganuvchi sinovlardan iborat. Ularning birgalikdagi natijalari xavf sinfini aniqlash, ruxsat etilgan darajani asoslash va mahsulotlar xavfsizligini baholash imkonini beradi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

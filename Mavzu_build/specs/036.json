@@ -1,0 +1,104 @@
+{
+ "number": 36,
+ "title": "36. Noionlashtiruvchi tabiatning fizik omillari turlarining tasnifi, omillarning asosiy xarakteristikalari, ruxsat etilgan darajadagi sanitariya me'yorlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Noionlashtiruvchi fizik omillar modda atomlarini ionlashtirish uchun yetarli energiyaga ega bo'lmagan ta'sirlardir. Ularga elektromagnit maydonlar, ultrabinafsha va infraqizil nurlanish, ko'rinadigan yorug'lik, shovqin, tebranish, infratovush, ultratovush va mikroiqlim parametrlari kiradi [1, 2].",
+    "Ushbu mavzuda noionlashtiruvchi omillarning tasnifi, ularning asosiy xarakteristikalari, o'lchov birliklari va ruxsat etilgan darajalarga oid sanitariya normalaridan asosiy qiymatlar izchil ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Tasnif asoslari",
+   "content": [
+    "Fizik omillarni uchta asosiy belgi bo'yicha guruhlash mumkin: ta'sir tabiati (elektromagnit, mexanik, termik), manbasi (ishlab chiqarish, maishiy, tabiiy) va ta'sir ko'rinishi (umumiy, mahalliy, doimiy, impulsli). Har bir guruh uchun o'ziga xos o'lchash va me'yorlash uslublari ishlab chiqilgan [1, 2].",
+    "Elektromagnit omillar chastotasi bo'yicha statik maydonlar, sanoat chastotasi (50 Gts), radiochastotalar, infraqizil, ko'rinadigan va ultrabinafsha nurlanishlarga bo'linadi. Mexanik omillar esa tovush diapazoniga qarab infratovush, eshitiladigan shovqin va ultratovushga ajratiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Elektromagnit maydonlar",
+   "content": [
+    "Radiochastotali maydonlar 30 kHz dan 300 GHz gacha diapazonni qamrab oladi. 30 kHz–300 MHz oralig'ida ular elektr va magnit maydon kuchlanganligi bilan, 300 MHz–300 GHz oralig'ida esa energiya oqimi zichligi (mkVt/sm2) bilan baholanadi. Ishchi o'rinlarda 300 MHz dan yuqorida ruxsat etilgan energiya oqimi zichligi 1000 mkVt/sm2 [1].",
+    "Sanoat chastotasi (50 Gts) elektr maydonida ish kuni davomida ruxsat etilgan daraja 5 kV/m, 20–50 kV/m oralig'ida ta'sir vaqti 10 daqiqadan oshmasligi kerak. Doimiy magnit maydon uchun ish kunida ruxsat etilgan umumiy ta'sir 80 A/m (100 mkTl) deb belgilangan, elektrostatik maydon uchun esa 20 kV/m gacha daraja qo'llanadi [4, 5, 6]."
+   ]
+  },
+  {
+   "heading": "Optik nurlanish",
+   "content": [
+    "Ultrabinafsha nurlanish uchta diapazonga bo'linadi: UF-A (400–315 nm), UF-B (315–280 nm) va UF-C (280–200 nm). Ruxsat etilgan daraja spektral tarkibga bog'liq: masalan, kuchli nurlanishning to'rt soat ta'sirida UF-A uchun 10 Vt/m2, UF-B uchun 0,01 Vt/m2 dan oshmasligi kerak [7].",
+    "Ko'rinadigan yorug'lik yoritilganlik (lyuks) va yorqinlik bilan tavsiflanadi. Infraqizil nurlanish esa issiqlik ta'sirini keltirib chiqaradi va intensivlik bilan o'lchanadi. Optik nurlanishdan himoya uchun ko'zoynak, niqob va maxsus kiyim ishlatiladi [7]."
+   ]
+  },
+  {
+   "heading": "Shovqin",
+   "content": [
+    "Shovqin tartibsiz tovush tebranishlari majmuasi bo'lib, chastota tarkibi, ekvivalent tovush darajasi va vaqt bo'yicha o'zgarishi bilan ifodalanadi. Sanitariya normalarida shovqinning dBA birligidagi ruxsat etilgan darajasi mehnat og'irligiga qarab belgilanadi, tovush darajasi ish kunining 480 daqiqasiga keltiriladi [2, 8].",
+    "Maksimal tovush darajasi vaqtli tuzatish bilan o'lchanganda sekin rejimda 110 dBA va impuls rejimida 125 dBA dan oshmasligi kerak. Har qanday oktava polosasida 135 dB va undan yuqori tovush bosimi bo'lgan joylarda ishlash taqiqlanadi [2, 8]."
+   ]
+  },
+  {
+   "heading": "Tebranish",
+   "content": [
+    "Tebranish umumiy va mahalliy turlarga ajratiladi. Umumiy tebranish tayanch yuzalar orqali butun tanaga, mahalliy tebranish esa qo'l yoki oyoqqa uzatiladi. Tebranish tebranma tezlanish (m/s2) yoki uning logarifmik darajasi (dB) bilan xarakterlanadi, chastota diapazonlari oktava polosalarida baholanadi [2, 9].",
+    "Ruxsat etilgan darajalar tebranish yo'nalishi, chastota va ta'sir vaqtiga bog'liq. Smena davomidagi ekvivalent qiymat hisoblanib, normaga solishtiriladi. Vibratsion kasallik asosan qo'l tebranishi ta'sirida rivojlanadi, shu sababli mahalliy tebranish uchun alohida talablar mavjud [2, 9]."
+   ]
+  },
+  {
+   "heading": "Infratovush va ultratovush",
+   "content": [
+    "Infratovush 20 Gts dan past chastotadagi tovush tebranishlari, ultratovush esa 20 kGts dan yuqori chastotadagi to'lqinlardir. Ular odam eshitish diapazonidan tashqarida bo'lsa-da, markaziy asab tizimi, vestibulyar apparat va ichki a'zolarga ta'sir qiladi [2, 10].",
+    "Infratovush darajasi oktava polosalarida o'lchanadi va umumiy tovush bosimi darajasi bilan baholanadi. Ultratovush manbalari ishlab chiqarish detallarini tozalash, kavitatsiya va defektoskopiyada uchraydi, kontakt ultratovush alohida baholanadi. Ularni o'lchash uchun yuqori sinfdagi shovqinolchagich ishlatiladi [2, 10]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim",
+   "content": [
+    "Mikroiqlim havo harorati, nisbiy namlik, havo harakati tezligi va atrofdagi sirtlar haroratidan iborat. Normalar ish kategoriyasi (Ia, Ib, IIa, IIb, III) va yil davri bo'yicha optimal va ruxsat etilgan qiymatlarni belgilaydi. Masalan, sovuq davrda yengil Ia ishlar uchun optimal harorat 22–24 °C, nisbiy namlik 40–60 % [3].",
+    "Optimal sharoit ishchining issiqlik muvozanatini barqaror ushlaydi, ruxsat etilgan qiymatlar esa texnik jihatdan optimal sharoitni ta'minlash imkoni bo'lmaganda qo'llanadi. Ish joylaridagi harorat o'zgarishi ish zonasining gorizontal va vertikal yo'nalishida ham cheklanadi [3]."
+   ]
+  },
+  {
+   "heading": "Havo ionlanishi",
+   "content": [
+    "Havo ionlanishi yengil, o'rta va og'ir ionlar sonini ifodalaydi va ion hisoblagichi bilan o'lchanadi. Ionlanish darajasi 1 sm3 havodagi ionlar soni va qutblanish ko'rsatkichi orqali tavsiflanadi. Minimal zarur daraja musbat ionlar uchun 400, manfiy ionlar uchun 600 ion/sm3 [11].",
+    "Markazlashtirilgan konditsionerlash yengil manfiy ionlar sonini kamaytirishi mumkin, shu sababli ba'zi xonalarda sun'iy ionlashtirish uchun ionizatorlar qo'llanadi. Havo ionlanishi xona havosi sifatining ko'rsatkichlaridan biri sifatida ishlatiladi [11]."
+   ]
+  },
+  {
+   "heading": "Yoritilganlik",
+   "content": [
+    "Yoritilganlik yorug'lik oqimining sirt birligiga tushishini ifodalaydi va lyuks (lk) bilan o'lchanadi. Ta'lim muassasalarida o'quv xonalari uchun ish stollarida 300–500 lk, texnik chizma va rasm xonalarida 500 lk, sport zallarida pol sathida 200 lk talab etiladi [12].",
+    "Tabiiy yoritilganlik tabiiy yoritilganlik koeffitsienti (TYoK) bilan baholanadi: ko'zi ojiz bolalar maktablarida o'quv xonalari uchun u kamida 2,5 % bo'lishi kerak. Sun'iy va tabiiy yoritilganlikning uyg'unligi ko'rish charchoqini kamaytiradi [12, 13]."
+   ]
+  },
+  {
+   "heading": "Normalarni qo'llash tartibi",
+   "content": [
+    "Ruxsat etilgan daraja ishlayotgan kishining butun ish staji davomida kasallikka olib kelmaydigan darajasidir. Normalar xodimlar uchun belgilanadi va aholi yashash joylari uchun qattiqroq bo'lishi mumkin. Normalar ishlab chiqarish obyektlarini loyihalash va ishga tushirishda ham qo'llanadi [1, 2].",
+    "Normativlardan oshib ketgan holatlarda ishchilar ish vaqtini qisqartirish, himoya vositalaridan foydalanish va manbani sozlash choralari ko'riladi. Natijalar bayonnomalarda yoziladi va davriy sanitariya nazoratida qayta tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Noionlashtiruvchi fizik omillar tabiati bo'yicha elektromagnit, optik, mexanik va iqlimiy guruhlarga bo'linadi. Har bir guruh o'ziga xos birliklar va ruxsat etilgan darajalar bilan tavsiflanadi. Sanitariya normalaridan foydalanib o'lchash natijalarini baholash ishchilar va aholi salomatligini himoya qilishning asosiy usuli hisoblanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN (SanPiN) 0060-23. Radiochastotalarning elektromagnit maydonlari manbalari bilan ishlashning sanitariya qoidalari va normalari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 05.12.2023 y. 27-son qarori ilovasi. xayrullokomilov.uz/kutubxona, material ID 637.",
+  "SanQvaN 0111-26. Ish joylaridagi shovqin, tebranish, infratovush va ultratovush darajalariga doir sanitariya qoidalari, normalari va gigiena normativlari. Qo'mitaning 24.03.2026 y. 5-son qarori. xayrullokomilov.uz/kutubxona, material ID 683.",
+  "SanPiN 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitar-gigiyenik normativlari. xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+  "SanPiN 0119-01. Sanoat chastotasi (50 Gts) elektr maydonlarining ruxsat etilgan darajalarining sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 592, 2001.",
+  "SanPiN 0165-04. Doimiy magnit maydonlar kuchlanganligi (induksiyasi) ning ruxsat etilgan qiymatlarining sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 929, 2004.",
+  "SanPiN 0121-01. Ish joylarida elektrostatik maydonlarning ruxsat etilgan darajalarining sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 904, 2001.",
+  "SanPiN 0142-03. Ishlab chiqarish sharoitida ultrabinafsha nurlanishning sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 913, 2003.",
+  "SanPiN 0325-16. Ish joylarida ruxsat etilgan shovqin darajalarining sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 727, 2016.",
+  "SanPiN 0326-16. Ish joylaridagi umumiy va lokal tebranishning sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 728, 2016.",
+  "SanPiN 0117-01. Ish joylarida infratovush darajalarining sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 591, 2001.",
+  "SanPiN 0124-01. Turar, jamoat va ishlab chiqarish xonalari havosining ionlanishining ruxsat etilgan darajalari sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 905, 2001.",
+  "SanPiN 0341-16. Umumta'lim maktablarida o'qitishning sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar. xayrullokomilov.uz/kutubxona, material ID 742, 2016.",
+  "SanPiN 0313-14. Maxsus ta'lim-tarbiya maktablari (ko'zi ojiz va zaif ko'ruvchi bolalar uchun) qurilmasi, jihozlanishi, saqlanishi va o'qish tartibi sanitariya qoidalari. xayrullokomilov.uz/kutubxona, material ID 716, 2014."
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "number": 37,
+ "title": "37. Atrof-muhitning fizik omillarini o'rganishni o'lchash usullari va vositalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Fizik omillarni o'lchash gigienik baholashning asosini tashkil etadi, chunki ruxsat etilgan darajalar sonli qiymatlar bilan ifodalanadi. O'lchash usuli va vositasi omilning tabiatiga, kutilgan qiymatlar diapazoniga va talab qilinadigan aniqlikka qarab tanlanadi [1, 2].",
+    "Ushbu mavzuda mikroiqlim, issiqlik nurlanishi, shovqin, tebranish, elektromagnit maydon va changni o'lchash usullari va asboblari, ularning ishlash tamoyillari, qo'llash chegaralari hamda metrologik nazoratga qo'yiladigan talablar ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Havo haroratini o'lchash",
+   "content": [
+    "Havo harorati asosan termometrlar va termograflar bilan o'lchanadi. Amaliyotda haroratni o'lchash namlikni o'lchash bilan birga psixrometrlarning quruq termometri orqali bajariladi, bunda harorat 50 °C gacha bo'lganda August va Assman psixrometrlari ishlatiladi [1].",
+    "Ish joylarida infraqizil nurlanish bo'lsa, uning termometrga ta'sirini yo'qotish choralari ko'riladi. Bu maqsadda Assman psixrometri mos keladi, chunki uning termometrlari uchi maxsus qoplama bilan himoyalangan. Termograf bilan o'lchashda ham asbob nurlanishdan saqlanishi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Havo namligini o'lchash",
+   "content": [
+    "Havoning namligi absolyut, maksimal va nisbiy ko'rsatkichlar bilan ifodalanadi, gigiyena amaliyotida esa nisbiy namlik baholanadi. Nisbiy namlikni o'lchash uchun mikrometr va gigrograf ishlatiladi, ammo havo harakati va infraqizil nurlanish ta'siri tufayli bu asboblar ishlab chiqarishda har doim qo'llanavermaydi [1].",
+    "Shu sababli mehnat gigiyenasida nisbiy namlik August va Assman psixrometrlari va maxsus jadvallar yordamida aniqlanadi. Psixrometr ikkita yonma-yon termometrdan iborat bo'lib, birining uchi nam mato bilan o'ralgan. Ko'rsatkichlar August psixrometridan 15–20 daqiqadan, Assman psixrometridan esa 3–4 daqiqadan keyin yozib olinadi [1]."
+   ]
+  },
+  {
+   "heading": "Havo harakati tezligini o'lchash",
+   "content": [
+    "Havo harakati tezligi anemometrlar bilan o'lchanadi. Anemometrlar qanotli va kosachali turlarga bo'linadi: kosachali anemometr 1 dan 30 m/s gacha, qanotli anemometr 1 dan 10 m/s gacha tezlikni o'lchaydi. 1 m/s dan past havo harakati katatermometr bilan aniqlanadi [1].",
+    "Anemometr tezlikni to'g'ridan-to'g'ri ko'rsatmaydi: arrasimon sanagich ko'rsatkichining o'zgarishi vaqtga bo'linib, parrak aylanishi hisoblanadi, so'ngra maxsus grafik yordamida tezlik m/s da topiladi. Elektrotermoanemometr tezlikni bevosita o'lchashga moslashgan asbob hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Issiqlik nurlanishini o'lchash",
+   "content": [
+    "Infraqizil nurlanish intensivligi aktinometr, spektroradiometr va dozimetrlar bilan o'lchanadi, gigiyena tekshiruvlarida ko'proq aktinometr ishlatiladi. Aktinometrning qabul qiluvchi qismi kumush va qora rangli bo'lakchalardan iborat bo'lib, qora qismi nurlanishni yutib isiydi [1].",
+    "Nurlanish manbadan ishchi o'rniga tarqalish yo'nalishiga perpendikulyar qo'yilgan asbob bilan poldan yoki ish maydonidan 0,5, 1,0 va 1,5 m balandliklarda o'lchanadi. Umumiy issiqlik yuklamasini baholash uchun qora shar (Glob termometri) ham qo'llanadi [1]."
+   ]
+  },
+  {
+   "heading": "Shovqinni o'lchash",
+   "content": [
+    "Shovqin darajasi integrallovchi yoki integrallovchi-o'rtalashtiruvchi shovqinolchagich bilan o'lchanadi, asbob 1 yoki 2-aniqlik sinfiga ega va oktava hamda uchdan bir oktava filtrlari bilan jihozlangan bo'lishi kerak. Natijada ekvivalent tovush darajasi va oktava polosalaridagi tovush bosimi aniqlanadi [2].",
+    "Infratovushni o'lchashda 2 Gts chastotali 1-sinf shovqinolchagich va oktava filtrlari, havo ultratovushi uchun esa 1-sinf aniqlikdagi uch oktavali shovqinolchagich ishlatiladi. O'lchashdan oldin asbob akustik kalibrator bilan tekshiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Tebranishni o'lchash",
+   "content": [
+    "Tebranish tebranma tezlanish datchigi (akselerometr) va uni qayta ishlovchi vibrometr yordamida o'lchanadi. Datchik tebranish manbai bilan aloqada bo'lgan joyga, masalan stul yoki platforma yuzasiga, qo'l uchun esa asbob dastasiga o'rnatiladi. O'lchash umumiy yoki mahalliy tebranishning me'yorlangan chastota diapazonlarida bajariladi [2, 4].",
+    "Natija tuzatilgan tezlanish yoki logarifmik daraja shaklida ifodalanadi, smena davomidagi ekvivalent qiymat esa ta'sir vaqti bo'yicha hisoblanadi. Mahkamlash sifati va datchik massasi ko'rsatkichlarga ta'sir ko'rsatadi, shu sababli asbob pasportidagi talablarga rioya qilinadi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Elektromagnit maydonni o'lchash",
+   "content": [
+    "Radiochastotali maydon o'lchagichlari ikki turga bo'linadi: polyarizatsiyani hisobga olishni talab qiladigan antennali qurilmalar (yaqin zonada) va izotrop datchikli qurilmalar (yaqin va uzoq zonada). Antenna maydon tuzilishini buzmasligi va chastota diapazoni o'lchanayotgan maydonga mos bo'lishi kerak [3].",
+    "Sanoat chastotasi (50 Gts) elektr maydoni kuchlanganligi kV/m da o'lchanadi, o'lchash balandliklari 0,5, 1,0 va 1,8 m. Sozlash zonddan, tanlangan shkaladan va kalitning holatidan boshlanadi, natijalar shkalaning yuqori qismida olinishi maqsadga muvofiq [3, 5]."
+   ]
+  },
+  {
+   "heading": "Yoritilganlikni o'lchash",
+   "content": [
+    "Yoritilganlik lyuksmetr bilan o'lchanadi. Asbob fotoelement va ko'rsatuvchi qurilmadan iborat; fotoelement ish sathiga gorizontal yoki vertikal joylashtiriladi. Natijada ish stoli, doska yoki pol sathidagi yoritilganlik lyuksda topiladi [6].",
+    "Tabiiy yoritishni baholash uchun xona ichidagi va tashqaridagi yoritilganlik bir vaqtda o'lchanib, nisbat tabiiy yoritilganlik koeffitsienti sifatida hisoblanadi. O'lchash soatlari bulutlilik va kun vaqtini hisobga olib tanlanadi [6]."
+   ]
+  },
+  {
+   "heading": "Changni o'lchash",
+   "content": [
+    "Havodagi chang miqdori mg/m3 birligida aniqlanadi, chunki me'yorlar shu birlikda berilgan. Asosiy usul tortish usuli bo'lib, chang bosilgan havo maxsus filtr (AFA) orqali aspirator yordamida o'tkaziladi va filtr massasining o'zgarishi bo'yicha konsentratsiya hisoblanadi [1].",
+    "Qo'shimcha sifatida sanash usuli ham bor: 1 sm3 havodagi zarrachalar soni maxsus qurilma bilan aniqlanadi, lekin natijani baholash uchun tasdiqlangan me'yor mavjud emasligi sababli u kam qo'llanadi. Zarrachalar o'lchami mikroskop yordamida tayyorlangan preparatda baholanadi [1]."
+   ]
+  },
+  {
+   "heading": "Metrologik nazorat va xavfsizlik",
+   "content": [
+    "Barcha o'lchash vositalari belgilangan muddatlarda tekshiruvdan va kalibrlashdan o'tishi, ish oldidan sozlanishi kerak. Natija noaniqligi asbobning aniqlik sinfi, atrof-muhit sharoiti va o'lchash soni bilan belgilanadi, shuning uchun takroriy o'lchashlar tavsiya etiladi [7].",
+    "Xavfsizlik talablariga ko'ra elektr qurilmalari yonida o'lchaganda asbob va xodim tokli qismlardan xavfsiz masofada bo'lishi kerak. Elektromagnit maydon yoki shovqinli joylarda xodim shaxsiy himoya vositalarini ishlatadi [3, 5, 7]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Fizik omillarni o'lchash omil tabiatiga mos usul va vositani tanlashni talab qiladi: haroratni termometr va psixrometr, havo tezligini anemometr va katatermometr, shovqinni shovqinolchagich, tebranishni vibrometr, yoritilganlikni lyuksmetr, changni tortish usuli bilan aniqlash eng keng tarqalgan. Metrologik nazorat natijaning ishonchliligini ta'minlaydi [1, 2, 7]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "SanQvaN 0111-26. Ish joylaridagi shovqin, tebranish, infratovush va ultratovush darajalariga doir sanitariya qoidalari, normalari va gigiena normativlari. Qo'mitaning 24.03.2026 y. 5-son qarori. xayrullokomilov.uz/kutubxona, material ID 683.",
+  "SanQvaN (SanPiN) 0060-23. Radiochastotalarning elektromagnit maydonlari manbalari bilan ishlashning sanitariya qoidalari va normalari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 05.12.2023 y. 27-son qarori ilovasi. xayrullokomilov.uz/kutubxona, material ID 637.",
+  "SanPiN 0326-16. Ish joylaridagi umumiy va lokal tebranishning sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 728, 2016.",
+  "SanPiN 0119-01. Sanoat chastotasi (50 Gts) elektr maydonlarining ruxsat etilgan darajalarining sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 592, 2001.",
+  "SanPiN 0341-16. Umumta'lim maktablarida o'qitishning sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar. xayrullokomilov.uz/kutubxona, material ID 742, 2016.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

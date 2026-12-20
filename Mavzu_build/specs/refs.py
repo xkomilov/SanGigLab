@@ -18,3 +18,46 @@ R.update({
 '1309':"Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
 '1308':"Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
 })
+
+R.update({
+'ems':"SanQvaN (SanPiN) 0060-23. Radiochastotalarning elektromagnit maydonlari manbalari bilan ishlashning sanitariya qoidalari va normalari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 05.12.2023 y. 27-son qarori ilovasi. xayrullokomilov.uz/kutubxona, material ID 637.",
+'shov':"SanQvaN 0111-26. Ish joylaridagi shovqin, tebranish, infratovush va ultratovush darajalariga doir sanitariya qoidalari, normalari va gigiena normativlari. Qo'mitaning 24.03.2026 y. 5-son qarori. xayrullokomilov.uz/kutubxona, material ID 683.",
+'h53':"SanPiN 0053-23. O'zbekiston hududidagi aholi yashash punktlarining atmosfera havosidagi zararli moddalar, produtsent mikroorganizmlar va ularning komponentlarining ruxsat etilgan konsentratsiyalari. xayrullokomilov.uz/kutubxona, material ID 628, 2023.",
+'h350':"SanPiN 0350-17. O'zbekiston Respublikasi aholi yashash joylari atmosfera havosini muhofaza qilish bo'yicha sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 748, 2017.",
+'mik324':"SanPiN 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitar-gigiyenik normativlari. xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+'shov325':"SanPiN 0325-16. Ish joylarida ruxsat etilgan shovqin darajalarining sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 727, 2016.",
+'vib326':"SanPiN 0326-16. Ish joylaridagi umumiy va lokal tebranishning sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 728, 2016.",
+})
+
+R.update({
+'950':"O'zDSt 950-2011. Ichimlik suvi. Gigienik talablar va sifat nazorati. xayrullokomilov.uz/kutubxona, material ID 1045, 2011.",
+'s0112':"SanQvaM 0112-26. Tuproqning sanitariya-gigienik holatini baholash hamda tuproqdagi ekzogen zararli moddalarning ruxsat etilgan konsentratsiyalari. xayrullokomilov.uz/kutubxona, material ID 2702, 2026.",
+'133':"O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+})
+
+R.update({
+'toy18':"SanPiN 0354-18. Bolalar uchun o'yinchoqlar (o'yinlar) xavfsizligiga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 752, 2018.",
+'toy10':"SanPiN 0287-10. Bolalar salomatligi uchun o'yinchoqlar (o'yinlar) xavfsizligiga qo'yiladigan sanitariya-gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 686, 2010.",
+'cos340':"SanPiN 0340-16. Parfyumeriya-kosmetika mahsulotlarini ishlab chiqarish va xavfsizligiga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 740, 2016.",
+'see192':"SanPiN 0192-05. Oziq-ovqat mahsulotlariga doir texnik hujjatlarning sanitariya-epidemiologik ekspertizasi tartibi. xayrullokomilov.uz/kutubxona, material ID 784, 2005.",
+'uv142':"SanPiN 0142-03. Ishlab chiqarish sharoitida ultrabinafsha nurlanishning sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 913, 2003.",
+'es121':"SanPiN 0121-01. Ish joylarida elektrostatik maydonlarning ruxsat etilgan darajalarining sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 904, 2001.",
+'mag165':"SanPiN 0165-04. Doimiy magnit maydonlar kuchlanganligi (induksiyasi) ning ruxsat etilgan qiymatlarining sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 929, 2004.",
+'e50':"SanPiN 0119-01. Sanoat chastotasi (50 Gts) elektr maydonlarining ruxsat etilgan darajalarining sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 592, 2001.",
+'inf117':"SanPiN 0117-01. Ish joylarida infratovush darajalarining sanitariya normalari. xayrullokomilov.uz/kutubxona, material ID 591, 2001.",
+'ses':"QMQ 2.08.06-97. Sanitariya-epidemiologiya stansiyalari. xayrullokomilov.uz/kutubxona, material ID 1130, 1997.",
+})
+R.update({
+'sp313':"SanPiN 0313-14. Maxsus ta'lim-tarbiya maktablari (ko'zi ojiz va zaif ko'ruvchi bolalar uchun) qurilmasi, jihozlanishi, saqlanishi va o'qish tartibi sanitariya qoidalari. xayrullokomilov.uz/kutubxona, material ID 716, 2014.",
+'sp341':"SanPiN 0341-16. Umumta'lim maktablarida o'qitishning sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar. xayrullokomilov.uz/kutubxona, material ID 742, 2016.",
+'sp355':"SanPiN 0355-18. Maktabgacha ta'lim tashkilotlarining saqlanishi, qurilmasi va ish tartibini tashkil etishga qo'yiladigan sanitariya-gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 639, 2018.",
+})
+R.update({
+'ion124':"SanPiN 0124-01. Turar, jamoat va ishlab chiqarish xonalari havosining ionlanishining ruxsat etilgan darajalari sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 905, 2001.",
+})
+R.update({
+'31862':"GOST 31862-2012. Ichimlik suvi. Namuna olish. xayrullokomilov.uz/kutubxona, material ID 1013, 2012.",
+})
+R.update({
+'1886':"SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886, 2022.",
+})

@@ -1,0 +1,106 @@
+{
+ "number": 40,
+ "title": "40. Sanitariya-epidemiologik ekspertiza va mahsulotlarni gigienik baholash uchun fizik-kimyoviy tadqiqotlarning dolzarb muammolari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sanitariya-epidemiologik ekspertiza va mahsulotlarni gigienik baholashda fizik-kimyoviy tadqiqotlar yetakchi o'rinni egallaydi, chunki xavfsizlik aynan moddalar miqdori va xossalarini aniqlash orqali tasdiqlanadi. Shu bilan birga, bu sohada usullar, jihozlar, me'yoriy baza va kadrlar bilan bog'liq muammolar saqlanib qolmoqda [1, 2].",
+    "Ushbu mavzuda usullarning yangilanishi, ko'p komponentli tahlil, namuna tayyorlash, noaniqlikni baholash, aniqlash chegarasi va me'yor mosligi, o'lchash vositalari, ma'lumotlarni boshqarish hamda xodimlarni tayyorlash kabi dolzarb muammolar ketma-ket ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Usullarning eskirishi va yangilanishi",
+   "content": [
+    "Ko'plab rasmiy usullar o'tgan asrning yetmishinchi, saksoninchi yillarida ishlab chiqilgan. Ichimlik suvida qo'rg'oshin, rux va kumushni aniqlash usuli 1972 yilda, alyuminiyni aniqlash usuli 1989 yilda joriy etilgan va ular hozir ham keng qo'llanadi [4, 5].",
+    "Zamonaviy usullar (induktiv bog'langan plazma, ion xromatografiyasi, xromato-mass-spektrometriya) sezgirlik va tanlovchanlikni oshiradi, lekin ularni joriy etish uchun qimmat jihoz, malakali xodim va usul validatsiyasi kerak. Eski va yangi usullar o'rtasidagi natijalar moslikni ta'minlash alohida vazifa [3, 4]."
+   ]
+  },
+  {
+   "heading": "Aniqlash chegarasi va me'yorga mosligi",
+   "content": [
+    "Usulning aniqlash chegarasi ruxsat etilgan darajadan past bo'lishi kerak. Ichimlik suvini nazorat qilishda xalqaro usullarni qo'llashga ruxsat etilgan darajaning 0,3 qismiga teng sezgirlik sharti bilan yo'l qo'yiladi [6].",
+    "Juda past me'yorlarga ega moddalar (masalan, simob 0,0005 mg/dm3, berilliy 0,0002 mg/dm3) uchun oddiy usullar yetarli emas, shuning uchun sezgirligi yuqori usullar va namunani konsentrlash talab qilinadi. Bunday tahlillar murakkab va ko'p vaqtni oladi [6]."
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash muammolari",
+   "content": [
+    "Ko'p hollarda tahlil xatosining asosiy qismi namuna tayyorlash bosqichida yuzaga keladi: mineralizatsiya, ekstraksiya, konsentrlash va tozalash. Matritsaning murakkabligi (yog'li, shakarli, sho'r mahsulotlar) aniqlanadigan modda ajralishiga va tahlil sezgirligiga ta'sir qiladi [3, 4].",
+    "Namuna tayyorlash vaqt va reaktiv sarfini oshiradi, ifloslanish xavfini kuchaytiradi. Shu sababli avtomatlashtirilgan tayyorlash tizimlari, mikroto'lqinli parchalash va qattiq fazali ekstraksiya kabi usullarni joriy etish dolzarb vazifa hisoblanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Bir vaqtda ko'p moddani aniqlash",
+   "content": [
+    "Mahsulotlarni baholash ko'pincha o'nlab ko'rsatkichni, masalan og'ir metallar, pestitsidlar va mikotoksinlarni aniqlashni talab qiladi. Har bir ko'rsatkich uchun alohida usul qo'llash vaqtni ko'paytiradi, tahlil uchun sarflanadigan mutaxassis vaqti esa ayrim usullarda 100 daqiqadan ham oshadi [1].",
+    "Masalan, polyarografik usulda qo'rg'oshin, kadmiy, mis va ruxni aniqlash uchun 105 daqiqa, aflatoksinlar uchun 155 daqiqa, xlororganik pestitsidlar uchun 125 daqiqa sarflanishi kutiladi. Multikomponent usullar bu vaqtni qisqartiradi va nazorat samaradorligini oshiradi [1]."
+   ]
+  },
+  {
+   "heading": "Noaniqlik va natijani baholash",
+   "content": [
+    "Natija ruxsat etilgan darajaga yaqin bo'lganda noaniqlikni hisobga olish muhim. Biroq amaliyotda noaniqlik ko'pincha baholanmaydi yoki rasmiy yo'l bilan ko'rsatiladi. Bu mahsulotni asossiz rad etish yoki xavfli mahsulotni o'tkazib yuborishga olib keladi [3, 7].",
+    "Noaniqlik validatsiya ma'lumotlari, ichki nazorat natijalari va laboratoriyalararo sinovlar asosida baholanadi. Natijani me'yor bilan solishtirish qoidalari (qaror qabul qilish qoidalari) oldindan belgilanishi va buyurtmachi bilan kelishilishi lozim [3, 7]."
+   ]
+  },
+  {
+   "heading": "Standart namunalar va kalibrlash",
+   "content": [
+    "Aniq natija olish uchun sertifikatlangan standart namunalar va kalibrlash eritmalari zarur. Ularning yetishmasligi, muddati o'tishi yoki yetkazib berishdagi uzilishlar tahlilning ishonchliligini buzadi. Ayrim moddalar uchun standart namunalarni tayyorlash o'zi murakkab vazifa [3, 7].",
+    "Shu sababli laboratoriyalar o'z ichki standartlarini tayyorlashda ularni sertifikatlangan namunalar bilan taqqoslab tekshirishi kerak. Bu tekshiruvlar natijasi hujjatlashtiriladi va kalibrlash grafiklarining o'zgarmasligi muntazam kuzatiladi [3, 7]."
+   ]
+  },
+  {
+   "heading": "Asbob-uskunalar bilan ta'minlash",
+   "content": [
+    "Zamonaviy tadqiqotlar qimmat asbob-uskunalarni talab qiladi: spektrometrlar, xromatograflar, voltamperometrik analizatorlar. Hududiy laboratoriyalar jihozlanishi turlicha, shu sababli bir xil ko'rsatkichni bajarish imkoniyati hamma joyda mavjud emas [8].",
+    "Asbob-uskunalarni muntazam texnik xizmat, tekshirish va kalibrlash bilan ta'minlash ham muammo, chunki ehtiyot qismlar, gazlar va sarflanadigan materiallarning kechikishi ishlarning to'xtashiga olib keladi. Jihozlash normalari va ularning amalga oshirilishi nazorat qilinadi [8]."
+   ]
+  },
+  {
+   "heading": "Metrologik ta'minot",
+   "content": [
+    "Metrologik ta'minot o'lchash vositalarini turlicha davriylikda tekshirish, kalibrlash va natijalarning o'lchash birliklarining yagonaligini ta'minlashni o'z ichiga oladi. Asbobning tekshiruv muddati o'tgan bo'lsa, undan olingan natija ishonchli hisoblanmaydi [3, 7].",
+    "Laboratoriyalar o'lchash vositalarining ro'yxatini yuritadi, tekshiruv jadvallarini tuzadi va asbob holatini o'rtasida ham tekshiradi. Bu faoliyatni vakolatli xodim boshqaradi va hisobotlar saqlanadi [3, 7]."
+   ]
+  },
+  {
+   "heading": "Kadrlar va malaka",
+   "content": [
+    "Fizik-kimyoviy tadqiqotlar yuqori malakali kimyogar-analitik, metrolog va muhandislarni talab qiladi. Xodimlar usullarning nazariy asoslarini, asbob bilan ishlashni va xavfsizlik qoidalarini bilishi, natijalarni tahlil qila olishi kerak [3, 8].",
+    "Malakani oshirish doimiy bo'lishi lozim: yangi usullarni o'rganish, laboratoriyalararo sinovlarda ishtirok etish va amaliy mashg'ulotlar. Xodimlar vakolatini baholash va tasdiqlash hujjatlashtiriladi [3, 8]."
+   ]
+  },
+  {
+   "heading": "Ma'lumotlarni boshqarish",
+   "content": [
+    "Tadqiqot natijalarini qog'oz jurnalda yuritish xatolar va yo'qotishlar xavfini oshiradi. Zamonaviy laboratoriya axborot tizimlari namunalarni kuzatish, hisob-kitoblarni avtomatlashtirish va hisobotlarni shakllantirishga imkon beradi, lekin ular ma'lumotlar himoyasi va yaxlitligini ta'minlashi shart [3, 7].",
+    "Elektron yozuvlarni o'zgartirib bo'lmaydigan tarzda saqlash, kirish huquqlarini cheklash va zaxira nusxa yaratish talab etiladi. Bu tartib natijalarning izlanuvchanligini ta'minlaydi va audit vaqtida muhim rol o'ynaydi [3, 7]."
+   ]
+  },
+  {
+   "heading": "Atrof-muhit va xavfsizlik masalalari",
+   "content": [
+    "Fizik-kimyoviy tahlil jarayonida zaharli reaktivlar va erituvchilar ishlatiladi, ular xodimlar salomatligi va atrof-muhitga xavf tug'diradi. Reaktiv miqdorini kamaytiruvchi usullar (kichik hajmli tahlil, yashil kimyo) va chiqindilarni boshqarish tizimi dolzarb [3, 8].",
+    "Mo'rili shkaf, shaxsiy himoya vositalari va xavfli chiqindilarni ajratib yig'ish xavfsizlikning minimal talablaridir. Xodimlar muntazam instruktajdan o'tishi kerak, hodisalar esa hujjatlashtirilishi lozim [3, 8]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Fizik-kimyoviy tadqiqotlarning dolzarb muammolari usullarning yangilanishi, sezgirlik va namuna tayyorlash masalalari, noaniqlikni hisobga olish, standart namunalar, jihozlash, metrologik ta'minot va kadrlar tayyorlashdan iborat. Ularni hal qilish sanitariya-epidemiologik ekspertiza va gigienik baholash natijalarining ishonchliligini oshiradi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST 18293-72. Voda pit'yevaya. Metody opredeleniya soderzhaniya svintsa, tsinka, serebra. xayrullokomilov.uz/kutubxona, material ID 987, 1972.",
+  "GOST 18165-89. Voda pit'yevaya. Metod opredeleniya massovoy kontsentratsii alyuminiya. xayrullokomilov.uz/kutubxona, material ID 985, 1989.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886, 2022."
+ ]
+}

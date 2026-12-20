@@ -1,0 +1,98 @@
+{
+ "number": 35,
+ "title": "35. Atrof-muhitning fizik omillarini tadqiq etishning dolzarb muammolari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Fizik omillar ta'siri zamonaviy hayotda kengayib bormoqda: yangi aloqa tizimlari, ishlab chiqarish uskunalari va maishiy asboblar elektromagnit maydon, shovqin va tebranish manbalarining sonini oshirmoqda. Ularni o'rganishda uslubiy, texnik va tashkiliy muammolar saqlanib qolmoqda [1, 2].",
+    "Ushbu mavzuda me'yorlash va o'lchash uslublarining yangilanishi, ko'p omilli ta'sirni baholash, asboblar bazasi, xodimlar malakasi, aholi yashash hududlarida ta'sirni nazorat qilish va profilaktika bilan bog'liq dolzarb muammolar ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Me'yoriy bazani yangilash zarurati",
+   "content": [
+    "Sanitariya normalari tez yangilanmoqda: ish joylaridagi shovqin, tebranish, infratovush va ultratovushga oid qoidalar yangi tahrirda tasdiqlandi, radiochastotali maydonlar normalari ham yangilangan. Laboratoriyalar yangi talablarni o'z vaqtida o'rganib, uslubiyotlarini moslashtirishi lozim [1, 2].",
+    "Eskirgan hujjatlar bilan ishlash natijalarning noto'g'ri baholanishiga olib kelishi mumkin. Shu sababli amaldagi hujjatlar ro'yxatini muntazam tekshirish, kuchini yo'qotgan normalarni ishlatmaslik va xodimlarni o'qitish dolzarb vazifa bo'lib qolmoqda [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ko'p omilli ta'sirni baholash",
+   "content": [
+    "Real sharoitda ishchiga bir vaqtning o'zida shovqin, tebranish, mikroiqlim va elektromagnit maydon ta'sir qiladi. Normalar esa asosan har bir omil uchun alohida belgilangan. Omillarning birgalikdagi ta'sirini baholash uslubi hali yetarli rivojlanmagan [2, 3].",
+    "Yig'indi ta'sirini hisoblash uchun ayrim sohalarda formulalar mavjud: masalan, bir necha chastota yoki bir necha maydon turlari uchun nisbatlar yig'indisi birdan oshmasligi kerak. Boshqa omillar uchun shunday uslublarni ishlab chiqish va amalga joriy etish dolzarb [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash vositalari bilan bog'liq muammolar",
+   "content": [
+    "Zamonaviy o'lchash vositalari qimmat, ularni tekshirish va kalibrlash esa maxsus laboratoriyalarni talab qiladi. Ba'zi tumanlarda kerakli aniqlik sinfiga ega shovqinolchagich yoki izotrop datchikli maydon o'lchagichi yetishmaydi; shu sabab tadqiqot hajmi cheklanadi [1, 2].",
+    "Shuningdek, eskirgan asboblar yangi normalar talablariga to'liq mos kelmasligi mumkin: masalan, tasdiqlangan qoidalarda integrallovchi shovqinolchagich va oktava filtrlari talab etiladi. Asbobning o'z vaqtida yangilanishi va metrologik nazorat natijaning ishonchliligi uchun asosiy shartdir [2, 4]."
+   ]
+  },
+  {
+   "heading": "Shovqin va tebranish muammolari",
+   "content": [
+    "Shovqin va tebranish ishlab chiqarishdagi kasbiy kasalliklarning asosiy sabablaridan biri bo'lib qolmoqda. Smena davomida ta'sir qiladigan ekvivalent darajani hisoblash murakkab, chunki shovqin vaqt bo'yicha o'zgaradi, ishchi esa turli ish joylarida bo'ladi [2].",
+    "Yana bir muammo shaxsiy himoya vositalari samaradorligini baholash bilan bog'liq: ularni o'rtacha qiymat bo'yicha hisobga olish yoki real foydalanish sharoitida o'lchash zarur. Bundan tashqari, 80 dB dan yuqori shovqinda ishlovchilar uchun davriy tibbiy ko'rik o'z vaqtida o'tkazilishi kerak [2]."
+   ]
+  },
+  {
+   "heading": "Elektromagnit nurlanishlarning tarqalishi",
+   "content": [
+    "Mobil aloqa bazaviy stansiyalari, radiolokatsion qurilmalar va simsiz tarmoqlar sonining ko'payishi aholi yashash joylarida elektromagnit fonni oshirmoqda. Bunday sharoitda sanitariya-muhofaza zonalarini aniqlash, qurilish cheklangan maydonlarni belgilash va o'lchash nuqtalarini tanlash murakkab vazifaga aylanadi [1].",
+    "Aholi uchun uzoq muddatli past intensivlikdagi ta'sirning oqibatlari yetarlicha o'rganilmagan. Shu sababli epidemiologik kuzatuvlar va uzoq muddatli monitoring natijalari to'planishi, shuningdek me'yorlarni ilmiy asoslash bo'yicha tadqiqotlar davom ettirilishi zarur [1, 3]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim va ventilyatsiya muammolari",
+   "content": [
+    "Mikroiqlim ko'rsatkichlari mavsum va ish kategoriyasiga qarab o'zgaradi, laboratoriya xonalarida esa qo'shimcha talablar mavjud: tarozi va tahlil xonalarida harorat va namlikning barqarorligi o'lchash aniqligiga ta'sir qiladi. Issiq mavsumda konditsionerlarning ishi asosiy muammo hisoblanadi [5].",
+    "Havo almashinuvi yetarli bo'lmasa, zararli moddalar va namlik to'planadi. Ventilyatsiya tizimlarini ishga tushirish, ularning samaradorligini o'lchash va muntazam texnik xizmat ko'rsatish bu sohadagi amaliy vazifalardir [5]."
+   ]
+  },
+  {
+   "heading": "Yoritish va ionlanish masalalari",
+   "content": [
+    "Yoritilganlik ko'rsatkichlari ish turining aniqlik razryadiga bog'liq, laboratoriyalarda esa mayda tafsilotlar bilan ishlash yuqori yoritilganlikni talab etadi. Sun'iy yoritish manbalarining turi (lyuminestsent, LED) o'zgarishi bilan yorug'lik sifati va miltillash masalalari yuzaga keladi [6].",
+    "Havo ionlanishi ham muhim: kondensionerlangan xonalarda yengil manfiy ionlar kamayadi. Normalar yengil ionlarning minimal zarur darajasini belgilaydi: musbat ionlar uchun 400, manfiy ionlar uchun 600 ion/sm3. Ionlanishni o'lchash va sun'iy ionlashtirish usullari yanada ishlab chiqilishi lozim [7]."
+   ]
+  },
+  {
+   "heading": "Kadrlar va uslubiy ta'minot",
+   "content": [
+    "Fizik omillarni o'rganish ko'p fanli tayyorgarlikni talab qiladi: xodim fizika, gigiyena va metrologiya asoslarini bilishi, asbob bilan ishlay olishi kerak. Mutaxassislarni malakasini oshirish va ular uchun amaliy mashg'ulotlar o'tkazish dolzarb vazifa hisoblanadi [3, 4].",
+    "Uslubiy ta'minot sohasida ham bo'shliqlar bor: ayrim omillar bo'yicha o'lchash usullari eskirgan, ularni zamonaviy asboblarga moslashtirish zarur. Uslubiy ko'rsatmalarni yangilash va ularni validatsiyadan o'tkazish tadqiqotlar ishonchliligini oshiradi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash va qaror qabul qilish",
+   "content": [
+    "Natija ruxsat etilgan daraja yaqinida bo'lsa, noaniqlikni hisobga olish zarur: bir xil o'lchash natijasi noaniqlik oralig'ida talabga mos yoki mos emas deb baholanishi mumkin. Bu masalani hal etish uchun noaniqlikni baholash tartibini joriy etish talab qilinadi [4].",
+    "Sanoat korxonalarida ish joylarini attestatsiyalash natijalaridan foydalanish, ularni mehnat sharoitini yaxshilash bo'yicha tadbirlar bilan bog'lash ham dolzarb. Natijalarning tahlili profilaktika choralarini ustuvorlashtirish uchun asos bo'ladi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Aholi punktlari va transport sharoitlari",
+   "content": [
+    "Shahar sharoitida transport shovqini va tebranishi asosiy ifloslantiruvchi omillar hisoblanadi, ularni turar joy binolari ichida baholash uchun alohida uslublar kerak. Bino tashqarisidagi o'lchashlar va xona ichidagi darajalar o'rtasidagi bog'liqlik yetarlicha o'rganilmagan, devor va oynalar shovqinni turlicha susaytiradi [2, 3].",
+    "Shu sababli aholi shikoyatlari asosida o'lchash o'tkazish tartibi, o'lchash vaqtini tanlash va natijalarni sutka davomidagi tebranishlar bilan bog'lash masalalari dolzarbdir. Bu jarayonda laboratoriya ko'pincha tez javob berishi va natijalarni oshkora tarzda taqdim etishi talab qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Fizik omillarni tadqiq etishning dolzarb muammolari me'yoriy bazani yangilash, ko'p omilli ta'sirni baholash, o'lchash vositalari va kadrlar bilan ta'minlash, elektromagnit fonni nazorat qilish hamda noaniqlikni hisobga olishdan iborat. Ularning yechimi laboratoriya natijalari ishonchliligini va aholi salomatligini muhofaza qilishni kuchaytiradi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN (SanPiN) 0060-23. Radiochastotalarning elektromagnit maydonlari manbalari bilan ishlashning sanitariya qoidalari va normalari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 05.12.2023 y. 27-son qarori ilovasi. xayrullokomilov.uz/kutubxona, material ID 637.",
+  "SanQvaN 0111-26. Ish joylaridagi shovqin, tebranish, infratovush va ultratovush darajalariga doir sanitariya qoidalari, normalari va gigiena normativlari. Qo'mitaning 24.03.2026 y. 5-son qarori. xayrullokomilov.uz/kutubxona, material ID 683.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "SanPiN 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitar-gigiyenik normativlari. xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+  "SanPiN 0341-16. Umumta'lim maktablarida o'qitishning sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar. xayrullokomilov.uz/kutubxona, material ID 742, 2016.",
+  "SanPiN 0124-01. Turar, jamoat va ishlab chiqarish xonalari havosining ionlanishining ruxsat etilgan darajalari sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 905, 2001."
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "number": 39,
+ "title": "39. Sanitariya-gigiyena tadqiqotlari, sinovlari va toksikologik tekshiruvlarini o'tkazish tartibi. Huquqiy asos.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sanitariya-gigiyena tadqiqotlari, sinovlari va toksikologik tekshiruvlar qonun va sanitariya normalari asosida, vakolatli laboratoriyalar tomonidan tasdiqlangan usullar bo'yicha o'tkaziladi. Tartibga rioya qilish natijalarning huquqiy kuchini va ishonchliligini ta'minlaydi [1, 2].",
+    "Ushbu mavzuda huquqiy asos darajalari, tadqiqot va sinovlarni tashkil etish bosqichlari, toksikologik tekshiruvlarning tartibi, laboratoriya vakolatliligiga qo'yiladigan talablar, hujjatlashtirish va natijalarning huquqiy ahamiyati ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Huquqiy asosning tuzilishi",
+   "content": [
+    "Huquqiy asos bir necha daraja hujjatlardan iborat. Eng yuqori darajada «Aholining sanitariya-epidemiologik osoyishtaligi to'g'risida»gi Qonun turadi, unga muvofiq vakolatli organ sanitariya qoidalari, normalari va gigiena normativlarini tasdiqlaydi. Bunday qarorlar Adliya vazirligida ro'yxatdan o'tkaziladi [2].",
+    "Keyingi darajada milliy standartlar va o'lchash usullariga oid hujjatlar, so'ng laboratoriyaning ichki hujjatlari (qo'llanmalar, yo'riqnomalar, usullar) turadi. Hujjatlar o'zaro muvofiq bo'lishi va ularning amaldagi tahriri qo'llanishi kerak [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sanitariya qoidalari va normalari",
+   "content": [
+    "Sanitariya qoidalari va normalari (SanQvaN) ishchilar va aholi uchun xavfsiz sharoitlarni belgilaydi: shovqin, tebranish, elektromagnit maydonlar, mikroiqlim, ichimlik suvi va atmosfera havosi sifati bo'yicha ruxsat etilgan darajalar ularda keltiriladi. Yangi tahrirlar ilgarigi hujjatlarning kuchini yo'qotgan deb topadi [2, 4].",
+    "Laboratoriya amaldagi hujjatlar ro'yxatini muntazam yangilab turishi kerak. Masalan, ish joylaridagi shovqin va tebranishga oid 2026 yilgi qoidalar ilgarigi normalar o'rniga qabul qilingan. Eskirgan hujjat bo'yicha o'tkazilgan baholash huquqiy jihatdan e'tiroz uyg'otishi mumkin [2, 4]."
+   ]
+  },
+  {
+   "heading": "Tadqiqotlarni tashkil etish",
+   "content": [
+    "Tadqiqot buyurtma qabul qilish bilan boshlanadi. Buyurtma talablari, usullar va laboratoriyaning imkoniyatlari ko'rib chiqiladi, shartnoma yoki topshiriq rasmiylashtiriladi. Laboratoriya bajarish mumkin bo'lmagan tadqiqotni qabul qilmasligi kerak [3, 5].",
+    "Keyin namuna olinadi va ro'yxatga olinadi, ishchi guruhga tadqiqot topshiriladi, o'lchashlar va hisob-kitoblar bajariladi, natijalar tekshiriladi. Har bir bosqich hujjatlashtiriladi: ish jurnallari, protokollar va hisobotlar tadqiqotning izlanuvchanligini ta'minlaydi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Sinovlarni o'tkazish talablari",
+   "content": [
+    "Sinovlar tasdiqlangan, validatsiyadan o'tgan usullar bo'yicha o'tkaziladi. Sinov sharoitlari (harorat, namlik, reaktivlar sifati) usul talablariga mos bo'lishi, asboblar kalibrlangan va tekshiruvdan o'tgan bo'lishi kerak. Ichki nazorat takroriy o'lchash va nazorat namunalari orqali olib boriladi [3, 5].",
+    "Sinov natijalari kamida ikkita parallel aniqlash bo'yicha olinadi, qabul qilinadigan tafovut usulda belgilangan chegaradan oshmasligi kerak. Tafovut oshsa, sinov takrorlanadi va sabab aniqlanadi. Natijalar asosiy ma'lumotlar bilan birga saqlanadi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Toksikologik tekshiruvlar tartibi",
+   "content": [
+    "Toksikologik tekshiruv dastlab moddaning fizik-kimyoviy xossalari va ma'lum toksikologik ma'lumotlarini o'rganishdan boshlanadi. Keyin o'tkir tajriba (LD50), teri va shilliq qavatga ta'sirni baholash, takroriy ta'sir va maxsus ta'sirlar bo'yicha sinovlar bosqichma-bosqich bajariladi [6, 7].",
+    "Hayvonlarda tajriba laboratoriya sharoitiga moslashtirilgan, sog'lom hayvonlar bilan, oldindan tasdiqlangan dastur asosida o'tkaziladi. Dastur dozalar, kuzatish muddati va baholanadigan ko'rsatkichlarni o'z ichiga oladi. Hayvonlar bilan ishlashda etik qoidalar va xavfsizlik talablariga rioya qilinadi [6, 7]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya vakolatliligi va akkreditatsiya",
+   "content": [
+    "Sinov va kalibrlash laboratoriyasi o'z faoliyatida vakolatliligini isbotlashi kerak: xolislik, maxfiylik, tashkiliy tuzilma, xodimlar malakasi, jihozlar, usullar, natijalar sifati nazorati va hisobot berish talablari belgilangan. Shu talablar vakolatlilik bo'yicha xalqaro tizimning milliy tahrirlarida yoritiladi [3, 5].",
+    "Akkreditatsiya laboratoriya vakolatliligini tashqi baholash orqali tasdiqlaydi. Akkreditatsiyadan o'tgan laboratoriya natijalari rasmiy ekspertiza va sertifikatlashda e'tirof etiladi. Akkreditatsiya talablariga muvofiqlik muntazam nazoratdan o'tkaziladi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va saqlash tartibi",
+   "content": [
+    "Namuna olish tartibi mahsulot turi va sinov maqsadiga qarab belgilanadi. Ichimlik suvidan namuna olishda toza yoki steril idish ishlatiladi, parazitologik nazorat uchun kamida 50 dm3 suv olinadi. Namuna olish joyi, vaqti, sharoitlari va ishtirokchilar dalolatnomada qayd etiladi [8].",
+    "Namunalar tadqiqotgacha ushbu sharoitda saqlanadi, bu natijaga ta'sir qiladigan o'zgarishlarni oldini oladi. Mikrobiologik tahlil uchun suv namunalari 4–10 °C da tashiladi, kimyoviy ko'rsatkichlar uchun konservatsiya va saqlash muddatlari usul talablariga mos bo'ladi [8]."
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish va natijalarni rasmiylashtirish",
+   "content": [
+    "Tadqiqotning har bir bosqichi hujjatlashtiriladi: ish jurnali, sinov bayonnomasi, namuna ro'yxati, hisob-kitoblar va xulosa. Hisobotda sinov obyekti, usul, sharoit, natija, noaniqlik va tegishli mas'ul shaxsning imzosi bo'lishi kerak [3, 5].",
+    "Hujjatlar o'zgartirishsiz saqlanadi, tuzatishlar izi qoldiriladigan tarzda kiritiladi. Hisobotga ruxsatsiz kirish mumkin emas, maxfiy ma'lumotlar himoya qilinadi. Bu tartib natijaning hujjat sifatida huquqiy kuchini ta'minlaydi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Natijalarning huquqiy ahamiyati",
+   "content": [
+    "Vakolatli laboratoriya bayonnomasi sanitariya-epidemiologik xulosa, ruxsatnoma, sertifikat va ma'muriy qarorlarning asosi hisoblanadi. Natija ruxsat etilgan darajadan oshgan bo'lsa, sanitariya xizmati ishlab chiqaruvchiga ko'rsatma berishi, mahsulotni taqiqlashi yoki jarayonni to'xtatishi mumkin [2, 4].",
+    "E'tiroz bildirilganda qayta tahlil uchun saqlanadigan namuna va to'liq hujjatlar muhim ahamiyatga ega. Shuning uchun laboratoriya natijalarining izlanuvchanligi, usul validatsiyasi va nazorat yozuvlari saqlanishi kerak [3, 5]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik va mehnat muhofazasi talablari",
+   "content": [
+    "Tadqiqotlar xavfsizlik talablariga rioya qilgan holda o'tkaziladi. Toksik, yonuvchan va korroziv moddalar bilan ishlashda mo'rili shkaf, shaxsiy himoya vositalari va ventilyatsiya ishlatiladi, xodimlar instruktajdan o'tadi. Xavfli chiqindilar maxsus tartibda yig'iladi va zararsizlantiriladi [3, 7].",
+    "Baxtsiz hodisa yuz berganda birinchi yordam ko'rsatiladi va hodisa hujjatlashtiriladi. Laboratoriya rahbari xavfsizlik bo'yicha tegishli yo'riqnomalarni tasdiqlaydi va ularning bajarilishini nazorat qiladi [3, 7]."
+   ]
+  },
+  {
+   "heading": "Tadqiqot dasturini rejalashtirish",
+   "content": [
+    "Tadqiqotlar dasturi oldindan tuziladi va unda maqsad, obyekt, aniqlanadigan ko'rsatkichlar, usullar, namunalar soni, muddatlar va mas'ul shaxslar ko'rsatiladi. Dastur ustuvor ko'rsatkichlarni tanlash imkonini beradi va keraksiz tahlillarni kamaytirib, laboratoriya resurslaridan samarali foydalanishga yordam beradi [1, 3].",
+    "Murakkab tadqiqotlar uchun dastur bir necha bosqichga bo'linadi: dastlabki skrining, aniqlashtiruvchi tahlillar va tasdiqlovchi sinovlar. Har bir bosqich natijasi keyingisini rejalashtirish uchun asos bo'ladi. Dastur o'zgarganda, o'zgarish sabablari yozib boriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Sanitariya-gigiyena tadqiqotlari, sinovlari va toksikologik tekshiruvlari qonun, sanitariya normalari, milliy standartlar va laboratoriya hujjatlari asosida tashkil etiladi. Vakolatli laboratoriya, tasdiqlangan usullar, to'g'ri namuna olish va to'liq hujjatlashtirish natijalarning huquqiy kuchini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "SanQvaN 0111-26. Ish joylaridagi shovqin, tebranish, infratovush va ultratovush darajalariga doir sanitariya qoidalari, normalari va gigiena normativlari. Qo'mitaning 24.03.2026 y. 5-son qarori. xayrullokomilov.uz/kutubxona, material ID 683.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "SanQvaN (SanPiN) 0060-23. Radiochastotalarning elektromagnit maydonlari manbalari bilan ishlashning sanitariya qoidalari va normalari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 05.12.2023 y. 27-son qarori ilovasi. xayrullokomilov.uz/kutubxona, material ID 637.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
+  "GOST 31862-2012. Ichimlik suvi. Namuna olish. xayrullokomilov.uz/kutubxona, material ID 1013, 2012."
+ ]
+}
