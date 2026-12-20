@@ -220,3 +220,4 @@ R.update({
 's0095':"SanQvaN 0095-25. Oziq-ovqat mahsulotlari va ozuqani ifloslantiruvchi ayrim moddalarning ruxsat etilgan maksimal darajalariga doir sanitariya qoidalari, normalari va gigiyena normativlari. SEO va JSQ qo'mitasining 2025-yil 20-iyundagi 15-son qarori. xayrullokomilov.uz/kutubxona, material ID 671.",
 'plan1296':"Atrof tabiiy muhitning sanitariya-gigiyenik monitoringi bo'yicha 2023-yil uchun laboratoriya-instrumental tekshiruvlar reja-jadvali (Forish tumani). xayrullokomilov.uz/kutubxona, material ID 1296.",
 })
+R.update({'n879':"SanPiN 0008-20. Turar joylarda, jamoat binolarida, aholi yashash hududlarida va dam olish zonalarida ruxsat etilgan shovqin darajasining sanitariya qoidalari (Cyrillic-Uzbek matn). xayrullokomilov.uz/kutubxona, material ID 879, 2020."})

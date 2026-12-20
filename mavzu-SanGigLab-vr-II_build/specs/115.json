@@ -1,0 +1,141 @@
+{
+ "number": 115,
+ "title": "115. Laboratoriya ish rejasi qanday bandlardan iborat?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya ish rejasi — laboratoriya faoliyatini ma'lum davrga (yil, chorak, oy) tashkil etuvchi hujjat. U maqsadlarni, vazifalarni, bajariladigan ishlar hajmini, muddatlarni, mas'ullarni va resurslarni belgilaydi. Yaxshi tuzilgan reja tahlillarning o'z vaqtida va sifatli bajarilishini ta'minlaydi.",
+    "Ushbu mavzuda ish rejasining tuzilishi, uning asosiy bandlari (maqsad va vazifalar, tahlillar jadvali, namuna oqimi, resurslar, kadrlar, sifat nazorati, xavfsizlik, hisobot), tuzish tartibi, kelishish va bajarilishini nazorat qilish yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Reja turlari",
+   "content": [
+    "Laboratoriya rejalari davomiyligiga qarab yillik, choraklik, oylik va haftalik bo'ladi. Yillik reja umumiy yo'nalishlarni, qisqa muddatli rejalar esa aniq ishlar va muddatlarni beradi. Bundan tashqari, alohida loyihalar (monitoring, tekshiruv) uchun maxsus rejalar tuziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Maqsad va vazifalar bandi",
+   "content": [
+    "Reja avval maqsad va vazifalarni ko'rsatadi: qaysi obyektlar, qanday ko'rsatkichlar bo'yicha, qancha hajmda tahlil o'tkaziladi, sifatni oshirish va yangi usullarni joriy etish vazifalari. Maqsadlar o'lchanadigan va muddatli bo'lishi lozim [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tahlillar jadvali",
+   "content": [
+    "Reja asosini tahlillar jadvali tashkil etadi: nazorat obyektlari, ko'rsatkichlar, namuna soni, namuna olish davriyligi, tahlil usullari va muddatlari. Jadval nazorat dasturlari, xavf darajasi va oldingi natijalar asosida tuziladi, shuning uchun u haqiqiy ehtiyojni aks ettiradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna oqimi va tahlil muddatlari",
+   "content": [
+    "Reja namunalar tushish tartibini va har bir tahlil uchun muddatni ko'zda tutadi: qabuldan bayonnomagacha. Mikrobiologik tahlillar uchun inkubatsiya muddati, kimyoviy tahlillar uchun tayyorlash vaqti hisobga olinadi. Muddatlar buyurtmachi va me'yoriy talablarga mos bo'ladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Vaqt me'yorlari va yuklama",
+   "content": [
+    "Tahlillar uchun mutaxassislar sarflaydigan vaqt me'yorlari reja hajmini xodimlar soniga moslashtirish uchun ishlatiladi. Hisoblangan yuklama xodim ish vaqtiga solishtiriladi; ortiqcha yuklama bo'lsa, resurs qo'shiladi yoki ishlar qayta taqsimlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Resurslar bandi",
+   "content": [
+    "Reja zarur resurslarni ko'rsatadi: asbob-uskunalar, reaktivlar, standart namunalar, sarf materiallari, idishlar va moliyaviy mablag'. Resurslar tahlillar hajmiga mos hisoblanadi, kamchilik bo'lsa, xarid rejasi tuziladi. Resurslar yetishmasa, ishlar xavf ostida qoladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kadrlar va mas'ullar",
+   "content": [
+    "Har bir ish yoki bo'lim uchun mas'ul xodim belgilanadi. Reja xodimlar vakolatiga mos tuziladi: usulni bajarishga ruxsati bor mutaxassis tayinlanadi. Ta'til, kasallik va boshqa holatlar uchun almashtirish tartibi ko'zda tutiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "O'qitish va malaka oshirish",
+   "content": [
+    "Reja xodimlarni o'qitish va malaka oshirishni o'z ichiga oladi: yangi usullar, uskunalar, xavfsizlik, sifat tizimi bo'yicha treninglar, instruktajlar va attestatsiya. O'qitish muddatlari va ishtirokchilar ko'rsatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati bandi",
+   "content": [
+    "Ichki sifat nazorati (nazorat namunalari, takroriy aniqlashlar), tashqi taqqoslash sinovlarida ishtirok, uskunalarni kalibrlash va tekshirish, ichki audit va rahbariyat tahlili ham rejaga kiritiladi. Ularning muddatlari va mas'ullari belgilanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Uskunalar texnik xizmati va kalibrlash",
+   "content": [
+    "Rejada uskunalar profilaktik xizmati, kalibrlash va qiyoslash jadvali ko'rsatiladi. Muddatlar tahlil jadvaliga qarama-qarshi kelmasligi uchun bir-biriga moslashtiriladi. Ta'mir davrida zahira asboblar yoki boshqa usullar nazarda tutiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik va mehnat muhofazasi",
+   "content": [
+    "Rejada xavfsizlik chora-tadbirlari: instruktajlar, evakuatsiya mashqlari, tibbiy ko'riklar, himoya vositalarini berish, chiqindilarni zararsizlantirish va xavfli ishlar uchun alohida ruxsatnomalar. Bu tadbirlar ish rejasi bilan bog'langan holda tashkil etiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Rejadan tashqari va shoshilinch ishlar",
+   "content": [
+    "Rejaga zahira vaqt qo'shiladi: shikoyatlar, avariyalar, epidemiologik tekshiruvlar va nazorat organlarining shoshilinch so'rovlari uchun. Zahira nazorat sinovlari, takroriy tahlillar va kutilmagan holatlar uchun ham ishlatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlar va hisobot",
+   "content": [
+    "Reja hujjatlar bilan ishlash tartibini ham o'z ichiga oladi: bayonnomalarni rasmiylashtirish muddatlari, jurnal yuritish, arxivlash, hisobotlarni tayyorlash va topshirish. Hisobot shakllari va muddatlari oldindan belgilanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Reja tuzish tartibi",
+   "content": [
+    "Reja yil oxirida keyingi yil uchun tayyorlanadi: oldingi natijalar tahlil qilinadi, ehtiyoj hisoblanadi, resurslar baholanadi, loyiha tuziladi, bo'lim rahbarlari bilan kelishiladi va laboratoriya mudiri tomonidan tasdiqlanadi. Tasdiqlangan reja xodimlarga yetkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rejani bajarilishini nazorat qilish",
+   "content": [
+    "Rejaning bajarilishi muntazam kuzatiladi: haftalik, oylik hisobotlar, bajarilmagan ishlar va kechikishlar tahlili. Og'ishlar aniqlansa, sabablar topiladi, rejaga tuzatishlar kiritiladi va rahbariyatga ma'lum qilinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Reja bandlarini moslashtirish",
+   "content": [
+    "Reja laboratoriya hajmi va yo'nalishiga moslashtiriladi: kichik laboratoriyada bandlar soddalashtirilgan, katta laboratoriyada bo'limlar bo'yicha batafsil bo'ladi. Muhimi, barcha asosiy elementlar (ish, resurs, mas'ul, muddat, nazorat) aks etishi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Reja bandlari bo'yicha qisqacha namuna tuzilma",
+   "content": [
+    "Yillik reja odatda quyidagi bo'limlardan iborat: umumiy ma'lumot va maqsadlar; ish hajmi va tahlillar jadvali; resurslar (kadr, uskuna, reaktiv); sifat nazorati dasturi; o'qitish rejasi; xavfsizlik tadbirlari; hisobot va nazorat tartibi. Har bir bo'lim uchun mas'ul va muddat yoziladi [1, 3].",
+    "Tuzilma tashkilot hajmiga moslashadi, ammo bo'limlar ketma-ketligi mantiqiy bo'lishi lozim: avval nima qilinadi, so'ng kim va qanday resurs bilan, qachon va qanday nazorat qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rejadagi o'zgarishlar bilan ishlash",
+   "content": [
+    "Reja bajarilish jarayonida o'zgarishi mumkin: yangi buyurtmalar, uskuna buzilishi, xodim yetishmasligi. O'zgarishlar hujjatlashtiriladi, rahbariyat bilan kelishiladi va ta'sir qilishi mumkin bo'lgan xodimlarga yetkaziladi [1, 2].",
+    "Muhim o'zgarishlarda ustuvorliklar qayta belgilanadi: avval shoshilinch va xavfi yuqori tahlillar, so'ng rejalilari bajariladi. Bu qaror ham yozib qo'yiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Reja va buyurtmachi talablari",
+   "content": [
+    "Buyurtmachilarning talablari (tahlil muddatlari, ko'rsatkichlar, hajm) ham rejaga kiritiladi. Laboratoriya buyurtmani qabul qilishdan oldin uning imkoniyatlari va resurslari yetarli ekanini tekshiradi, shundan so'ng ishni rejaga qo'shadi [1, 3].",
+    "Buyurtmalar o'zgarsa yoki qo'shimcha buyurtma kelsa, reja qayta ko'riladi va buyurtmachiga mumkin bo'lgan muddatlar haqida xabar beriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya ish rejasi maqsad va vazifalar, tahlillar jadvali, namuna oqimi va muddatlar, resurslar, kadrlar va o'qitish, sifat nazorati, uskunalar xizmati, xavfsizlik, zahira ishlar, hujjatlar va hisobot bandlaridan iborat. Reja tuzish, tasdiqlash va bajarilishini nazorat qilish tizimli ishlashni ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Laboratoriya sifat menejmenti tizimiga kirish (o'quv taqdimoti). xayrullokomilov.uz/kutubxona, material ID 2076.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

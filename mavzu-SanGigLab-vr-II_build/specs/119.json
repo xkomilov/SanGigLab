@@ -1,0 +1,147 @@
+{
+ "number": 119,
+ "title": "119. Laboratoriyada tekshirish uchun namunalarni qabul qilish qoidalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Namunani qabul qilish tahlil jarayonining birinchi va eng mas'uliyatli bosqichi: namuna sifati va unga oid ma'lumotlar yetarli bo'lmasa, eng aniq usul ham ishonchli natija bermaydi. Qabul qilish qoidalari namunaning ro'yxatga olinishi, identifikatsiyasi va saqlanishini ta'minlaydi.",
+    "Ushbu mavzuda namunani qabul qilish tartibi, hujjatlar, ko'zdan kechirish, identifikatsiya, nomuvofiqliklar, saqlash sharoitlari, rad etish asoslari va yozuvlar yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Qabul qilishning maqsadi",
+   "content": [
+    "Qabul qilishdan maqsad namunaning tahlilga yaroqliligini aniqlash, uni noyob identifikatsiya qilish va tahlil tugaguncha sifatini saqlashdir. Bu bosqichda namuna butunligi, yorliqning to'g'riligi va hujjatlarning mosligi tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namunalarni qabul qiluvchi shaxs",
+   "content": [
+    "Namunalarni laboratoriyaning vakolatli xodimi (odatda namuna qabuli bo'yicha mas'ul) qabul qiladi. U qabul qilish tartibini biladi, namunani tekshiradi, hujjatlarni rasmiylashtiradi va tegishli bo'limga uzatadi. Mas'ul xodim ish vaqtida mavjud bo'lishi kerak [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hamroh hujjatlar",
+   "content": [
+    "Namuna bilan birga hamroh hujjat (yo'llanma, dalolatnoma, ariza) keladi. Unda namuna nomi, olingan joy va sana, namuna olgan shaxs, ko'rsatkichlar, sinov maqsadi, namuna olish usuli, konservatsiya va tashish sharoitlari bo'lishi kerak. Yetishmagan ma'lumotlar buyurtmachidan so'raladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namunani ko'zdan kechirish",
+   "content": [
+    "Qabul vaqtida idish butunligi, germetikligi, muhrning mavjudligi, yorliq va hajm tekshiriladi. Namunaning ko'rinishi, rangi, hidi, tiniqligi yoki cho'kma bor-yo'qligi qayd etiladi. Shubhali o'zgarishlar (oqish, buzilish) yozib qo'yiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna idishi va hajmi",
+   "content": [
+    "Idish tahlil turiga mos bo'lishi kerak: kimyoviy tahlil uchun toza shisha yoki polimer, mikrobiologik tahlil uchun steril idish. Namuna hajmi barcha ko'rsatkichlar va takroriy o'lchashlarni bajarishga yetarli bo'lishi lozim. Yetarli bo'lmasa, qabul qilish kelishiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Identifikatsiya",
+   "content": [
+    "Har bir namunaga noyob raqam beriladi va u yorliq hamda jurnalga yoziladi. Identifikatsiya tizimi namunani tahlil davomida boshqa namunalardan adashtirishni oldini oladi va laboratoriya ichida va undan tashqarida ko'chirilishida ham saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Qabul jurnali",
+   "content": [
+    "Qabul jurnaliga namuna raqami, qabul sanasi va vaqti, nomi, buyurtmachi, ko'rsatkichlar, qabul qilgan xodim, namuna holati va izohlar yoziladi. Jurnal elektron yoki qog'ozda yuritiladi va ma'lumotlarning to'liqligi nazorat qilinadi. Yozuvlar keyinchalik izlanuvchanlikni ta'minlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish vaqti va yetkazish muddati",
+   "content": [
+    "Ko'p ko'rsatkichlar uchun namuna olingandan tahlilgacha o'tadigan vaqt cheklangan: mikrobiologik tahlil uchun bir necha soat, ayrim kimyoviy ko'rsatkichlar uchun tezkor tahlil. Qabulda ushbu muddatga rioya qilinganligi tekshiriladi, muddat buzilsa, natija ishonchsiz bo'lishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tashish va saqlash sharoitlari",
+   "content": [
+    "Qabulda namunani tashish harorati va sharoiti baholanadi: mikrobiologik namunalar sovutgichda, ba'zilari muzlatilgan holda, yorug'likdan himoyalangan holda keltiriladi. Haroratni tekshirish usuli (termometr, indikator) ishlatiladi va natija yozib qo'yiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Nomuvofiqliklar",
+   "content": [
+    "Namuna belgilangan talablarga mos kelmasa (idishi buzilgan, hajmi yetarli emas, muddat o'tgan, yorliq noaniq), nomuvofiqlik qayd etiladi. Shubha bo'lsa, buyurtmachi bilan bog'lanib, namuna ishlatilishi yoki yo'qligi kelishiladi, qaror hujjatda yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namunani rad etish",
+   "content": [
+    "Quyidagi hollarda namuna rad etiladi: hamroh hujjat yo'q, identifikatsiya mumkin emas, idish buzilgan, muddat o'tgan, hajm yetarli emas yoki saqlash sharoiti buzilgan. Rad etish sababi buyurtmachiga bildiriladi va yozuvlarda saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qabul qilingan namunani saqlash",
+   "content": [
+    "Qabul qilingan namunalar tahlilgacha mos sharoitda saqlanadi: sovutgich, qorong'i joy, yopiq shkaf. Ularga ruxsatsiz shaxslar kirishi cheklanadi. Saqlash sharoiti (harorat) nazorat qilinadi va yozib boriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namunani tahlilga uzatish",
+   "content": [
+    "Ro'yxatga olingan namuna tahlilni bajaruvchi bo'limga uzatiladi, bunda uzatilgan namunalar ro'yxati va qabul qilgan xodim imzosi yoziladi. Uzatish davomida namuna butunligi va identifikatsiyasi saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Qolgan namunani saqlash",
+   "content": [
+    "Tahlildan keyin qolgan namuna shartnoma yoki ichki tartibda belgilangan muddat saqlanadi, bu natijani takroran tekshirish imkonini beradi. Saqlash muddati tugagach, namuna yo'q qilinadi va yozuv yuritiladi. Xavfli namunalar maxsus tartibda yo'q qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Maxfiylik",
+   "content": [
+    "Namuna va natijalarga oid ma'lumotlar buyurtmachining mulki va maxfiy hisoblanadi. Qabul xodimi ma'lumotlarni begonalarga bermaydi. Maxfiylik talablari xodimlar bilan kelishuvlarda ham ko'zda tutiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Namunalar infeksion yoki zaharli bo'lishi mumkin, shuning uchun qabulda shaxsiy himoya vositalari qo'llaniladi, idish tashqi tomondan tozalanadi, oqish bo'lsa, dezinfeksiya o'tkaziladi. Ishchi joyni yuvish va dezinfeksiya qilish tartibga muvofiq amalga oshiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: hamroh hujjatni tekshirmaslik, yorliqdagi noaniqlikni e'tiborsiz qoldirish, muddat o'tgan namunani qabul qilish, nomuvofiqlikni yozmaslik, haroratni nazorat qilmaslik. Oldini olish uchun qabul tekshiruv ro'yxati va xodimlarni o'qitish qo'llanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna turlari bo'yicha qabul xususiyatlari",
+   "content": [
+    "Suv namunalari qabulida namuna olish vaqti, konservant va tashish harorati nazorat qilinadi, oziq-ovqat namunalarida esa partiya raqami, ishlab chiqarilgan sana va qadoq butunligi. Havo va ish muhiti namunalari filtrlar yoki yutuvchi eritmalar bilan keladi, ularning identifikatsiyasi ayniqsa muhim [1, 3].",
+    "Har bir turdagi namuna uchun qabul tekshiruvlari ro'yxati ishlab chiqiladi, shu sababli qabul xodimi namuna turiga mos talablarni tezda tekshira oladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qabul jarayonini sifat jihatidan nazorat qilish",
+   "content": [
+    "Qabul jarayoni vaqti-vaqti bilan ichki audit orqali tekshiriladi: yozuvlar to'liqligi, nomuvofiqliklarni qayd etish, identifikatsiya to'g'riligi. Aniqlangan kamchiliklar tuzatiladi va xodimlar qayta o'qitiladi [1, 2].",
+    "Qabul bo'yicha shikoyatlar va kelishmovchiliklar tahlil qilinib, tartib takomillashtiriladi, shu sababli laboratoriya ishiga ishonchni oshiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qabul xodimining ko'nikmalari",
+   "content": [
+    "Qabul xodimi e'tiborli, hujjatlarni to'g'ri to'ldiradigan va xavfsizlik qoidalarini biladigan bo'lishi kerak. U namuna turlarini farqlaydi, saqlash sharoitini baholaydi va noaniqlik bo'lsa, mas'ul mutaxassis bilan maslahatlashadi [1, 2].",
+    "Ko'nikmalar amaliy mashg'ulotlar va ichki o'qitish bilan rivojlanadi, xodim malakasi muntazam baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Namunalarni qabul qilish qoidalari hamroh hujjatni tekshirish, namunani ko'zdan kechirish, identifikatsiya qilish, jurnalga yozish, tashish va saqlash sharoitlarini baholash, nomuvofiqlik yoki rad etishni rasmiylashtirishni o'z ichiga oladi. Ularga rioya natijalar ishonchliligining asosi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Laboratoriya sifat menejmenti tizimiga kirish (o'quv taqdimoti). xayrullokomilov.uz/kutubxona, material ID 2076."
+ ]
+}

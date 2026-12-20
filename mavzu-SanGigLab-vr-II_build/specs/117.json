@@ -1,0 +1,147 @@
+{
+ "number": 117,
+ "title": "117. Laboratoriya ishini ma'lum vaqt oralig'ida rejalashtirish qobiliyati.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya ishini ma'lum vaqt oralig'ida (yil, chorak, oy, hafta, kun) rejalashtirish qobiliyati mutaxassisning muhim kasbiy ko'nikmasi. U ish hajmi, muddatlar, resurslar va xavfsizlikni birlashtirib, tahlillarni sifatli va o'z vaqtida bajarishni ta'minlaydi.",
+    "Ushbu mavzuda rejalashtirish qobiliyatining mazmuni, uning tarkibiy qismlari (ehtiyojni hisoblash, ustuvorlikni belgilash, resurslarni taqsimlash, muddatlarni belgilash, rejani nazorat qilish va moslashtirish), qo'llaniladigan vositalar va tipik xatolar yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Qobiliyat mazmuni",
+   "content": [
+    "Rejalashtirish qobiliyati ish maqsadlarini aniqlash, ularni vazifalarga bo'lish, har bir vazifaga vaqt va resurs ajratish, bog'liqliklarni hisobga olish hamda bajarilishini kuzatishni o'z ichiga oladi. Bunday qobiliyat mutaxassis tajribasi va tizimli yondashuvga asoslanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Vaqt oralig'i bo'yicha rejalar",
+   "content": [
+    "Ish rejalari yillik (asosiy yo'nalishlar va yirik tadbirlar), choraklik (ish hajmi va resurslar), oylik (aniq tahlillar va muddatlar), haftalik va kundalik (navbatdagi ishlar va mas'ullar) bo'ladi. Qisqa rejalar uzoq muddatli rejaga bog'langan va uni amalga oshirishga xizmat qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ish hajmini hisoblash",
+   "content": [
+    "Ish hajmi nazorat dasturi, namunalar soni va ko'rsatkichlar bo'yicha hisoblanadi: tahlillar soni × har bir tahlilga ketadigan vaqt. Natija mavjud ish vaqti bilan solishtiriladi va yuklama aniqlanadi. Vaqt me'yorlari hisoblashni asoslaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ustuvorliklarni belgilash",
+   "content": [
+    "Ishlar ahamiyati va shoshilinchligiga qarab tartiblanadi: epidemiya xavfi, shikoyat, nazorat organi so'rovi, avariya tahlillari birinchi navbatda, rejali monitoring va ilmiy ishlar keyin. Ustuvorliklar aniq belgilansa, resurslar asosiy ishlarga yo'naltiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Resurslarni taqsimlash",
+   "content": [
+    "Xodimlar, uskunalar va reaktivlar ishlar o'rtasida taqsimlanadi: usulni bajarishga vakolatli xodim, mos uskuna, yetarli reaktivlar. Bir uskunaga bir vaqtda ko'p ish to'planib qolmasligi uchun jadval tuziladi. Zahira xodim va asboblar ham nazarda tutiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Muddatlarni belgilash",
+   "content": [
+    "Har bir ish uchun boshlanish, tugash va oraliq muddatlar belgilanadi. Muddatlar namuna qabuli, tayyorlash, o'lchash, hisoblash va bayonnoma bosqichlarini qamrab oladi. Mikrobiologik tahlil uchun inkubatsiya, uskuna isitish vaqti ham hisobga olinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Bog'liqliklarni hisobga olish",
+   "content": [
+    "Ba'zi ishlar boshqalarga bog'liq: kalibrlash tahlildan oldin, reaktiv tayyorlash o'lchashdan oldin, namuna qabuli tahlildan oldin. Bog'liqliklar xaritalanadi va muddatlar shunga moslashtiriladi. Bu to'xtab qolishlarning oldini oladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rejalashtirish vositalari",
+   "content": [
+    "Jadvallar, ish grafiklari, yuklama kartalari, Gantt diagrammasi, elektron kalendar va laboratoriya axborot tizimi rejalashtirishda ishlatiladi. Vositalar rejani ko'rinadigan qiladi va o'zgarishlarni tez kiritishga imkon beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Zahira va moslashuvchanlik",
+   "content": [
+    "Rejada zahira vaqt qoldiriladi: kutilmagan tahlillar, uskuna nosozligi, xodim yo'qligi uchun. Odatda ish vaqtining ma'lum qismi zahira sifatida saqlanadi. Moslashuvchan reja noqulay vaziyatda ham muhim muddatlarni ushlab turadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rejani nazorat qilish",
+   "content": [
+    "Reja bajarilishi muntazam kuzatiladi: bajarilgan, kechikkan va yangi ishlar. Haftalik yig'ilishlar va hisobotlar og'ishlarni aniqlaydi. Kechikishlar sabablari tahlil qilinib, tuzatish choralari ko'riladi va reja yangilanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Rejani tuzatish",
+   "content": [
+    "Vaziyat o'zgarsa, reja tuzatiladi: ustuvorliklar qayta belgilanadi, ishlar boshqa xodimga topshiriladi yoki muddat o'zgartiriladi. Tuzatishlar yozib boriladi va ta'sir qilishi mumkin bo'lgan barcha xodimlarga yetkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sifat va xavfsizlik jihatlari",
+   "content": [
+    "Reja sifat nazorati, kalibrlash, o'qitish va xavfsizlik tadbirlari uchun vaqt ko'zda tutadi. Shoshilinchlik tufayli ular qisqartirilmaydi, chunki bu natija ishonchliligi va xodimlar xavfsizligiga zarar yetkazadi. Xavfli ishlar uchun alohida vaqt va ruxsat beriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Jamoada ishlash",
+   "content": [
+    "Reja jamoa bilan muhokama qilinadi, har bir xodim o'z vazifasi va muddatini biladi. Muloqot va axborot almashinuvi rejaning bajarilishini yaxshilaydi. Mas'uliyatlar aniq taqsimlansa, ishning takrorlanishi va o'tkazib yuborilishi kamayadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: ish hajmini kam baholash, zahira vaqt qoldirmaslik, bog'liqliklarni e'tiborsiz qoldirish, ustuvorliklarni aniqlamaslik, rejani nazorat qilmaslik va o'zgarishlarni hujjatlashtirmaslik. Ular kechikish va sifat pasayishiga olib keladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Qobiliyatni rivojlantirish",
+   "content": [
+    "Rejalashtirish qobiliyati tajriba, o'qitish va tahlil orqali rivojlanadi: oldingi rejalar bajarilishi tahlil qilinadi, kechikish sabablari aniqlanadi, yangi vositalar o'zlashtiriladi. Yosh mutaxassislar tajribali ustoz yordamida o'rganadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qobiliyatni baholash",
+   "content": [
+    "Mutaxassisning rejalashtirish qobiliyati reja sifati, muddatlarga rioya, resurslardan foydalanish, o'zgarishlarga moslashuvchanlik va hisobotlar bilan baholanadi. Baholash natijalari malaka oshirishni rejalashtirishga asos bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna rejalashtirish: kunlik amaliyot",
+   "content": [
+    "Kunlik ish rejasida kelgan namunalar soni, ularning tezkorligi, uskunaning bo'sh vaqti va xodimlar yuklamasi hisobga olinadi. Ertalab namunalar qabul qilinadi va ustuvorlik bo'yicha taqsimlanadi, uskunalar tayyorlanadi va nazorat o'lchashlari o'tkaziladi [1, 3].",
+    "Kun oxirida bajarilgan ishlar va qolgan topshiriqlar yoziladi, ertasi kun uchun rejaga qo'shiladi. Bu uzluksizlikni ta'minlaydi va ishlarning yo'qolishining oldini oladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rejalashtirishda xavfni hisobga olish",
+   "content": [
+    "Xavfi yuqori ishlar (zaharli reaktivlar, infeksion materiallar) alohida vaqt, xavfsizlik chorasi va qo'shimcha xodim bilan rejalashtiriladi. Ular boshqa ishlar bilan bir vaqtda o'tkazilmaydi, chunki e'tiborning bo'linishi xatarni oshiradi [1, 2].",
+    "Rejalashtirishda mumkin bo'lgan to'xtashlar (elektr o'chishi, suv yo'qligi) uchun zaxira variantlar ham ko'rib chiqiladi: tahlillar saqlanadi yoki boshqa vaqtga ko'chiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rejalashtirishda ma'lumotlardan foydalanish",
+   "content": [
+    "Oldingi davrlar ma'lumotlari (namunalar soni, mavsumiy o'zgarishlar, tahlillarga ketgan vaqt) kelgusi rejani aniqroq tuzishga yordam beradi. Masalan, yozda ichimlik suvi va oziq-ovqat namunalari ko'payadi, shu sababli yuklamani oldindan baholashga imkon beradi [1, 3].",
+    "Tahlil natijalari reja sifatini oshiradi: haqiqiy sarflangan vaqt rejadagi bilan solishtiriladi va me'yorlar aniqlashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rejaning hisobot bilan bog'liqligi",
+   "content": [
+    "Reja bajarilishi oylik va yillik hisobotda aks etadi: nechta namuna tahlil qilingan, qaysi muddatda va qanday natija bilan. Hisobot keyingi rejalashtirish uchun asos bo'ladi va rahbariyatga resurs ehtiyojini ko'rsatadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya ishini ma'lum vaqt oralig'ida rejalashtirish qobiliyati ish hajmini hisoblash, ustuvorliklarni aniqlash, resurslarni taqsimlash, muddatlarni belgilash, zahira qoldirish, nazorat qilish va rejani tuzatishni o'z ichiga oladi. Bu qobiliyat tahlillar sifati va o'z vaqtida bajarilishini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Laboratoriya sifat menejmenti tizimiga kirish (o'quv taqdimoti). xayrullokomilov.uz/kutubxona, material ID 2076.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

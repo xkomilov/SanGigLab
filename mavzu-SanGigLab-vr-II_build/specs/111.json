@@ -1,0 +1,141 @@
+{
+ "number": 111,
+ "title": "111. Tahlil usullarining metrologik tavsiflari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Tahlil usulining metrologik tavsiflari — usul natijalarining sifatini miqdoriy ifodalovchi ko'rsatkichlar: aniqlik, takrorlanuvchanlik, qayta ishlab chiqarilish, sezgirlik, aniqlash chegarasi, chiziqlilik va boshqalar. Ular usul maqsadga mosligini baholash va natijalarning ishonchli ekanini ko'rsatish uchun zarur.",
+    "Ushbu mavzuda usullarning asosiy metrologik tavsiflari, ularning ma'nosi, baholash usullari, kalibrlash va noaniqlik bilan bog'liqligi, usulni tasdiqlashdagi roli va laboratoriya amaliyotida qo'llanilishi yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Metrologik tavsiflar tushunchasi",
+   "content": [
+    "Metrologik tavsiflar usulning o'lchash natijalariga ta'sir qiluvchi xossalarini miqdoriy ifodalaydi. Ular usulni ishlab chiqish yoki joriy etishda aniqlanadi va usul hujjatida beriladi. Tavsiflar yig'indisi usul ishlash imkoniyatlarini ko'rsatadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "To'g'rilik",
+   "content": [
+    "To'g'rilik — o'rtacha natijaning haqiqiy (qabul qilingan) qiymatga yaqinligi. U sistematik xato (og'ish) bilan ifodalanadi va standart namunalar, qayta tiklanish tajribasi yoki boshqa usul bilan solishtirish orqali baholanadi. Sistematik xato kalibrlash yoki tuzatish bilan kamaytiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlik",
+   "content": [
+    "Aniqlik tushunchasi to'g'rilik va aniq takrorlanuvchanlikni birga qamrab oladi: natija ham haqiqiy qiymatga yaqin, ham tasodifiy xatodan kam. Yuqori aniqlik sistematik va tasodifiy xatolarning ikkalasi ham kichik bo'lganda erishiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Takrorlanuvchanlik",
+   "content": [
+    "Takrorlanuvchanlik — bir xil sharoitda (bir xodim, bir asbob, qisqa vaqt ichida) takroriy natijalarning yaqinligi. U parallel aniqlashlar orasidagi standart og'ish yoki nisbiy standart og'ish bilan ifodalanadi. Parallel natijalar orasidagi ruxsat etilgan farq usulda beriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qayta ishlab chiqarilish",
+   "content": [
+    "Qayta ishlab chiqarilish — turli sharoitda (turli xodim, asbob, laboratoriya, kun) olingan natijalarning yaqinligi. U takrorlanuvchanlikdan kattaroq tarqoqlikka ega. Laboratoriyalararo sinovlarda aniqlanadi va usulning mustahkamligini ko'rsatadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Aniqlash chegarasi",
+   "content": [
+    "Aniqlash chegarasi — modda mavjudligini ishonchli aniqlash mumkin bo'lgan eng kam konsentratsiya. Odatda bo'sh tajriba standart og'ishining uch baravariga mos qiymat sifatida baholanadi. Miqdoriy aniqlash chegarasi esa aniq o'lchash mumkin bo'lgan eng kam konsentratsiya bo'lib, odatda o'n baravar standart og'ishga to'g'ri keladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sezgirlik",
+   "content": [
+    "Sezgirlik — kalibrlash grafigining qiyaligi: konsentratsiya birligi o'zgarganda signalning o'zgarishi. Sezgirligi yuqori usul kichik konsentratsiya farqlarini ajrata oladi. U aniqlash chegarasi bilan bog'liq, ammo bir xil tushuncha emas [1, 3]."
+   ]
+  },
+  {
+   "heading": "Chiziqlilik va ishchi diapazon",
+   "content": [
+    "Chiziqlilik signal va konsentratsiya orasidagi chiziqli bog'lanish sohasi. Ishchi diapazon usul aniqlik talablariga javob beradigan konsentratsiyalar oralig'i. Diapazondan tashqarida suyultirish yoki konsentrlash zarur. Chiziqlilik korrelyatsiya koeffitsiyenti va qoldiqlar tahlili bilan baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tanlovchanlik (spetsifiklik)",
+   "content": [
+    "Tanlovchanlik — usulning aniqlanadigan moddani boshqa komponentlar mavjudligida ajratish qobiliyati. Xalaqit beruvchi moddalar bor namunalarda tanlovchanlik muhim: namuna tayyorlash, niqoblash yoki xromatografik ajratish bilan oshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mustahkamlik",
+   "content": [
+    "Mustahkamlik — usul sharoitlaridagi kichik tasodifiy o'zgarishlarga (harorat, pH, reaktiv hajmi, vaqt) natija sezgirligi. Mustahkam usul laboratoriyada barqaror ishlaydi. U usulni validatsiya qilishda, parametrlarni bir oz o'zgartirib sinash orqali baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qayta tiklanish",
+   "content": [
+    "Qayta tiklanish (retsoveri) — namunaga ma'lum miqdorda qo'shilgan moddaning qancha foizi topilishi. U namuna tayyorlash va matritsa ta'siridagi yo'qotishlarni baholaydi. Odatda 80–120 % atrofida (modda va konsentratsiyaga bog'liq) maqbul hisoblanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash tavsiflari",
+   "content": [
+    "Kalibrlash grafigining tavsiflari: qiyalik, kesishma, korrelyatsiya koeffitsiyenti, nuqtalar soni. Ular grafikning yaroqliligini ko'rsatadi. Kalibrlash muntazam tekshiriladi va yangi reaktiv partiyasi bilan qayta tuziladi. Nol nuqta (bo'sh tajriba) hisobga olinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Noaniqlik",
+   "content": [
+    "O'lchash noaniqligi natijaning ishonchlilik diapazonini ko'rsatadi. U metrologik tavsiflardan (takrorlanuvchanlik, to'g'rilik, kalibrlash noaniqligi) va boshqa manbalardan (namuna tayyorlash, harorat, hajm o'lchash) hisoblanadi. Natija me'yor chegarasiga yaqin bo'lsa, noaniqlik hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tavsiflarni baholash tartibi",
+   "content": [
+    "Baholash uchun standart namunalar, nazorat namunalari, qo'shib qo'yish tajribalari va ko'p marta takroriy aniqlashlar o'tkaziladi. Natijalar statistik ishlanadi: o'rtacha, standart og'ish, ishonch intervali, regressiya. Ularni usul talablari bilan solishtirib, usulning yaroqliligi xulosa qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tavsiflarning usul hujjatidagi o'rni",
+   "content": [
+    "Usul tavsifida diapazon, aniqlash chegarasi, takrorlanuvchanlik va qayta ishlab chiqarilish ko'rsatkichlari yoziladi. Laboratoriya o'z sharoitida bu ko'rsatkichlarga erishishini verifikatsiya orqali tasdiqlaydi. Tavsiflar kutilganidan yomon bo'lsa, usul to'g'ri ishlamayapti [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tavsiflarning nazorat qilinishi",
+   "content": [
+    "Metrologik tavsiflar usul ishlatilayotgan davrda ham nazorat qilinadi: nazorat kartalari, takroriy tekshiruvlar, taqqoslash sinovlari. Tavsiflarning yomonlashishi (masalan, takrorlanuvchanlikning oshishi) muammo belgisi bo'lib, sabab izlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Statistik asoslar",
+   "content": [
+    "Metrologik tavsiflarni baholashda o'rtacha, standart og'ish, nisbiy standart og'ish, ishonch intervali va Styudent mezoni ishlatiladi. Parallel o'lchashlar soni qanchalik ko'p bo'lsa, baho shunchalik ishonchli. Kamida 6–10 takroriy o'lchash bilan tavsif aniqlanadi [1, 3].",
+    "Chetga chiqqan natijalar (promaxlar) statistik mezonlar (Dixon, Grabbs) bilan aniqlanadi va asosli ravishda chiqarib tashlanadi, ammo ularning sabablari ham tahlil qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tavsiflar va ruxsat etilgan chegaralar",
+   "content": [
+    "Usul aniqligi va sezgirligi ruxsat etilgan chegaralarni baholashga imkon berishi kerak. Masalan, agar aniqlash chegarasi ruxsat etilgan konsentratsiyaga yaqin bo'lsa, usul bu me'yorni nazorat qilish uchun yaroqsiz. Shu sababli usul tanlashda tavsiflar me'yor bilan solishtiriladi [1, 2].",
+    "Natija chegaraga juda yaqin bo'lsa, noaniqlik hisobga olinib, xulosa ehtiyotkorlik bilan beriladi yoki tahlil takrorlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tavsiflarni usulni joriy etishda tekshirish",
+   "content": [
+    "Laboratoriya yangi usulni joriy etayotganda asosiy tavsiflarni o'z sharoitida tekshiradi: nazorat namunasi bilan to'g'rilik, takroriy aniqlashlar bilan takrorlanuvchanlik, bo'sh tajriba bilan aniqlash chegarasi. Natijalar yozib olinadi va usul talablari bilan solishtiriladi [1, 3].",
+    "Tekshiruv natijalari talablarga javob bersagina, usul ish amaliyotiga kiritiladi. Aks holda sabab (reaktiv, asbob, xodim) tahlil qilinadi va tuzatish choralari ko'riladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tahlil usulining metrologik tavsiflari (to'g'rilik, takrorlanuvchanlik, qayta ishlab chiqarilish, aniqlash chegarasi, sezgirlik, chiziqlilik, tanlovchanlik, mustahkamlik, qayta tiklanish va noaniqlik) usul ishonchliligini ko'rsatadi. Ular usulni tanlash, tasdiqlash va nazorat qilishning asosi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

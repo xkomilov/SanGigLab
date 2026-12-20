@@ -1,0 +1,141 @@
+{
+ "number": 116,
+ "title": "116. Boshqariladigan ob'ektdagi xavfli ko'rsatkichlarni aniqlash uchun zaruriy tadqiqotlar rejasi qaysi hujjatga muvofiq tuziladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Nazorat qilinadigan obyektdagi (korxona, suv manbai, oziq-ovqat ishlab chiqarish, bino) xavfli ko'rsatkichlarni aniqlash uchun laboratoriya tadqiqotlari rejasi tuziladi. Reja tasodifiy emas, tegishli hujjatlar talablariga va obyektning xavf darajasiga asoslanadi.",
+    "Ushbu mavzuda tadqiqotlar rejasi qaysi hujjatlarga muvofiq tuzilishi: sanitariya qoidalari va me'yorlari, ishlab chiqarish nazorati dasturi, nazorat tekshiruvlari rejasi, monitoring dasturi, xavf tahlili hamda reja mazmuni va kelishish tartibi yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Reja obyektga tegishli sanitariya qoidalari, normalari va gigiyena normativlari (SanQvaN, SanPiN), davlat sanitariya nazorati yillik rejasi, obyektning ishlab chiqarish nazorati dasturi hamda xavf tahlili natijalariga muvofiq tuziladi. Ko'rsatkichlar ro'yxati va davriylik shu hujjatlardan olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sanitariya qoidalari va me'yorlari",
+   "content": [
+    "Obyekt turiga qarab tegishli sanitariya qoidalari mavjud: ichimlik suvi, atmosfera havosi, ish joylari, oziq-ovqat, turar-joy, bolalar muassasalari va boshqalar. Ular nazorat qilinadigan ko'rsatkichlar, ruxsat etilgan darajalar va nazorat usullarini aniqlaydi, shu sababli reja asosi bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ishlab chiqarish nazorati dasturi",
+   "content": [
+    "Korxona sanitariya qoidalariga rioya etilishini o'zi nazorat qilish uchun ishlab chiqarish nazorati dasturini tuzadi: nazorat nuqtalari, ko'rsatkichlar, davriyligi va mas'ullar. Laboratoriya tekshiruvlari rejasi bu dasturga mos bo'lib, uning bajarilishini ta'minlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Davlat nazorati rejasi",
+   "content": [
+    "Davlat sanitariya nazorati organlari yillik nazorat rejasini tuzadi: obyektlar ro'yxati, tekshiruv turi va muddatlari. Laboratoriya tadqiqotlari bu rejaga bog'langan: tekshiruv davomida qaysi ko'rsatkichlar bo'yicha namuna olinishi oldindan ko'zda tutiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavf tahlili",
+   "content": [
+    "Obyektdagi xavf manbalari aniqlanadi va xavf darajasi baholanadi. Xavfi yuqori ko'rsatkichlar (zaharli moddalar, patogenlar, me'yordan oshish ehtimoli yuqori omillar) ustuvor nazorat qilinadi. HACCP kabi tizimlarda kritik nazorat nuqtalari asosida tadqiqotlar rejalashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Obyekt ma'lumotlari",
+   "content": [
+    "Rejani tuzishdan oldin obyekt haqida ma'lumot yig'iladi: faoliyat turi, texnologik jarayon, xomashyo, chiqindilar, ishlovchilar soni, oldingi tekshiruv natijalari, shikoyatlar va avariya holatlari. Bu ma'lumotlar xavfli ko'rsatkichlarni aniqlashga yordam beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ko'rsatkichlarni tanlash",
+   "content": [
+    "Ko'rsatkichlar obyekt faoliyati va qo'llaniladigan moddalarga qarab tanlanadi: ishlab chiqarishda ishlatiladigan zaharli moddalar, chiqindilar tarkibi, ifloslantiruvchilar. Umumiy ko'rsatkichlar (harorat, namlik, shovqin) ham kiradi. Tanlov me'yoriy hujjatlar ro'yxatiga va xavfga asoslanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish nuqtalari va davriyligi",
+   "content": [
+    "Reja namuna olish nuqtalarini, davriyligini va namuna turini ko'rsatadi. Nuqtalar xavf manbalari, ish joylari va aholi joylashuviga qarab tanlanadi. Davriylik amaldagi qoidalardagi tartibga yoki xavf darajasiga mos qilib aniqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tahlil usullari",
+   "content": [
+    "Rejada har bir ko'rsatkich uchun tasdiqlangan tahlil usuli yoziladi. Usullar laboratoriya akkreditatsiya sohasiga kirishi yoki tasdiqlangan bo'lishi kerak. Usul tanlash aniqlik va sezgirlikka mos bo'lishi shart [2, 3]."
+   ]
+  },
+  {
+   "heading": "Reja mazmuni",
+   "content": [
+    "Reja quyidagilarni o'z ichiga oladi: obyekt nomi va manzili, tekshiruv maqsadi, ko'rsatkichlar ro'yxati, nuqtalar va davriylik, usullar, mas'ullar, muddatlar va hisobot tartibi. Zarur bo'lsa, rejaga xarita yoki sxema ilova qilinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kelishish va tasdiqlash",
+   "content": [
+    "Reja laboratoriya rahbari tomonidan tuziladi, obyekt vakillari bilan kelishiladi va vakolatli rahbar tomonidan tasdiqlanadi. Davlat nazorati rejalari tegishli yuqori organ bilan kelishiladi. Tasdiqlangan reja ijrochilarga yetkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rejaning dolzarbligi",
+   "content": [
+    "Reja davriy qayta ko'riladi: yangi me'yoriy hujjatlar, texnologiya o'zgarishi, yangi xavf manbalari yoki oldingi natijalarda me'yordan chiqishlar kuzatilganda tuzatiladi. Eskirgan reja amaldagi xavfni qamrab olmasligi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xatolar va kamchiliklar",
+   "content": [
+    "Keng tarqalgan kamchiliklar: eskirgan me'yoriy hujjatlarga asoslanish, xavfli ko'rsatkichlarni qoldirish, nuqtalar va davriylikni noto'g'ri belgilash, obyektning haqiqiy faoliyatini hisobga olmaslik. Ular nazoratning samarasiz bo'lishiga olib keladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni qayta ishlash",
+   "content": [
+    "Tadqiqot natijalari rejadagi ko'rsatkichlar bo'yicha yig'iladi, me'yoriy qiymatlar bilan solishtiriladi va xulosa beriladi. Me'yordan chiqishlar aniqlansa, tuzatuvchi choralar ko'riladi, keyingi reja kuchaytirilgan tarzda tuziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish",
+   "content": [
+    "Reja va unga asoslangan barcha yozuvlar (namuna olish dalolatnomalari, tahlil jurnallari, bayonnomalar) saqlanadi. Ular nazorat organlariga ko'rsatilishi va natijalarni qayta tekshirishga imkon berishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Obyekt turlari bo'yicha misollar",
+   "content": [
+    "Suv ta'minoti obyektida reja ichimlik suvi me'yorlariga mos organoleptik, mikrobiologik va kimyoviy ko'rsatkichlar bo'yicha; sanoat korxonasida ish zonasi havosi, chang, shovqin va chiqindilar bo'yicha; oziq-ovqat ishlab chiqarishda mikrobiologik va kimyoviy ko'rsatkichlar bo'yicha tuziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rejaning me'yoriy asoslari bilan bog'liqligi",
+   "content": [
+    "Har bir ko'rsatkich uchun rejada unga mos me'yoriy talab yozib qo'yiladi: masalan, suvdagi nitrat, havodagi chang yoki ishchi zonadagi shovqin uchun amaldagi qoidalar. Bu laboratoriya natijalarini to'g'ri baholash va xulosaga asoslanish imkonini beradi [1, 3].",
+    "Me'yoriy hujjat o'zgarsa, reja tuzatiladi. Shuning uchun laboratoriya hujjatlar fondini muntazam yangilab, rejalarni davriy qayta ko'rib chiqadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tadqiqotlar rejasini amalga oshirish",
+   "content": [
+    "Tasdiqlangan reja asosida namuna olish va tahlillar tashkil etiladi. Har bir bosqich uchun mas'ullar va muddatlar belgilanadi, namunalar belgilangan tartibda olinadi va laboratoriyaga yetkaziladi. Reja bajarilishi nazorat qilinadi [1, 2].",
+    "Obyektda xavfli ko'rsatkich aniqlansa, reja qo'shimcha tekshiruvlar bilan kengaytiriladi, takroriy namunalar olinadi va sabab aniqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tadqiqot rejasida zahira va ustuvorlik",
+   "content": [
+    "Reja xavfi yuqori ko'rsatkichlar uchun ustuvorlik va ko'proq davriylikni nazarda tutadi, xavfi past ko'rsatkichlar uchun esa kamroq. Bunday taqsimot laboratoriya resurslarini oqilona ishlatishga yordam beradi va eng muhim xavflar nazoratdan chetda qolmasligini ta'minlaydi [1, 3].",
+    "Shoshilinch holatlar (avariya, shikoyat) uchun zahira namuna va vaqt ko'zda tutiladi. Rejadan tashqari tahlillar ham reja hisobotida alohida ko'rsatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Xavfli ko'rsatkichlarni aniqlash uchun tadqiqotlar rejasi obyektga tegishli sanitariya qoidalari va me'yorlari, ishlab chiqarish nazorati dasturi, davlat nazorati rejasi va xavf tahlili natijalariga muvofiq tuziladi. Reja ko'rsatkichlar, nuqtalar, davriylik, usullar va mas'ullarni aniq belgilaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0350-17. O'zbekiston Respublikasi aholi punktlari atmosfera havosini muhofaza qilish bo'yicha sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 748, 2017.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

@@ -114,3 +114,10 @@
 - 107: umumiy polimer gigiyenasi; aniq me'yor raqamlari kiritilmagan.
 - 108: monitoring umumiy tuzilma (ID 1296 faqat sarlavha/reja-jadval; mazmuni OCR da yo'q).
 - 109–110: umumiy analitik kimyo va sifat menejmenti bilimi (Skoog, Miller, ISO/IEC 17025).
+
+## 111–120
+- 111, 112, 114, 115: umumiy analitik kimyo va sifat boshqaruvi bilimi (Miller, Skoog, ISO/IEC 17025). 112: z-score chegaralari (|z|≤2, 2–3, >3) va Shewhart ±2s/±3s qoidalari umumiy; 111: LOD/LOQ (3s/10s), qaytarilish 80–120% umumiy.
+- 113: umumiy asbob amaliyoti. Oktava polosalari 31.5–8000 Hz, 5 dBA, 10 dBA tonal (ID 879); 22±5 °C, 40–60% (ID 674). Ekran markazigacha masofa (OCR "50±0.2") noaniq. Fon shovqini manbadan ≥10 dBA past — umumiy bilim. ID 1296 faqat sarlavha.
+- 114: ID 1280 (haftada 40 soat, tanaffus 30 daq–2 soat, 6 oyda takroriy yo'riqnoma, yillik tibbiy ko'rik); MVQ-272 namunaviy nizom o'qilmagan (faqat sarlavha).
+- 116: «sanitariya qoidalari, ishlab chiqarish nazorati dasturi, davlat nazorati rejasi, xavf tahlili» javobi umumiy, aniq hujjat raqamiga bog'lanmagan.
+- 117, 118, 119, 120: ISO/IEC 17025 7.1 va 7.4 bandlari (ID 1049) va umumiy laboratoriya amaliyoti; aniq milliy hujjat raqamlari keltirilmagan. Zahira vaqt ulushi va tashish haroratlari umumiy bayon.

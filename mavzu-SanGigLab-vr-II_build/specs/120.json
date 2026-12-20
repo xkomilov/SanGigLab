@@ -1,0 +1,155 @@
+{
+ "number": 120,
+ "title": "120. Topshiriqqa mos keladigan namunani tayyorlash va sinovdan o'tkazish usulini tanlash qobiliyati.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Topshiriqqa mos namunani tayyorlash va sinov usulini tanlash qobiliyati laboratoriya mutaxassisining asosiy ko'nikmalaridan biri. Usul noto'g'ri tanlansa, natija noaniq yoki muammoli bo'lib, qaror qabul qilish uchun yaroqsiz bo'ladi.",
+    "Ushbu mavzuda topshiriq tahlili, obyekt va ko'rsatkich xususiyatlariga qarab usul tanlash mezonlari, namuna tayyorlash variantlari, usul validatsiyasi va tanlovni hujjatlashtirish yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Topshiriqni tahlil qilish",
+   "content": [
+    "Avval topshiriq tahlil qilinadi: nima tekshiriladi, qaysi ko'rsatkichlar, qanday konsentratsiya diapazonida, qaysi me'yor bilan solishtiriladi va natija qancha aniqlik bilan kerak. Aniq maqsad bo'lsa, usul to'g'ri tanlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Obyekt xususiyatlari",
+   "content": [
+    "Namuna matritsasi usulni belgilaydi: ichimlik suvi, oqava suv, oziq-ovqat, havo, tuproq, sirt surtmasi har xil tayyorlanadi. Matritsa murakkabligi, tarkibidagi aralashmalar va holati (suyuq, qattiq, aerozol) tayyorlash usuliga ta'sir qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlanadigan modda xususiyatlari",
+   "content": [
+    "Ko'rsatkichning kimyoviy tabiati (organik yoki anorganik, uchuvchan yoki yo'q, ion yoki molekula) usulni aniqlaydi. Masalan, og'ir metallar atom-absorbsion yoki voltamperometrik, organik ifloslantiruvchilar xromatografik, ionlar fotometrik yoki potensiometrik usulda aniqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Usul tanlash mezonlari",
+   "content": [
+    "Mezonlar: aniqlash chegarasi, o'lchash diapazoni, aniqlik va takrorlanuvchanlik, tanlovchanlik, tahlil davomiyligi, narx, uskuna mavjudligi, xodim malakasi. Usul me'yordan past konsentratsiyani ishonchli o'lchashi kerak, odatda me'yorning ma'lum qismida [2, 3]."
+   ]
+  },
+  {
+   "heading": "Standartlashtirilgan usullar",
+   "content": [
+    "Imkon bo'lsa, standart yoki me'yoriy hujjat bilan tasdiqlangan usullar tanlanadi. Ular validatsiyadan o'tgan, ko'p laboratoriyalarda sinalgan va natijalar solishtiriladi. Laboratoriya standart usulni qo'llashdan oldin uni o'z sharoitida tekshiradi (verifikatsiya) [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nostandart usullar",
+   "content": [
+    "Standart usul bo'lmasa yoki mos kelmasa, laboratoriya ishlab chiqilgan yoki o'zgartirilgan usulni qo'llashi mumkin. Bunday usul validatsiyadan o'tkazilishi va buyurtmachi bilan kelishilishi kerak. Validatsiya aniqlik, takrorlanuvchanlik, aniqlash chegarasi va tanlovchanlikni baholaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Akkreditatsiya sohasi",
+   "content": [
+    "Usul laboratoriya akkreditatsiya sohasida bo'lishi kerak, aks holda natijalar akkreditatsiya belgisi ostida berilmaydi. Soha tashqarisidagi usul zarur bo'lsa, buyurtmachiga ma'lum qilinadi yoki ish boshqa laboratoriyaga topshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash variantlari",
+   "content": [
+    "Tayyorlash tahlil turiga bog'liq: filtrlash, suyultirish, ekstraksiya, mineralizatsiya, gomogenizatsiya, konsentrlash. Maqsad aniqlanadigan moddani o'lchash uchun qulay shaklga keltirish va xalaqit beruvchi omillarni kamaytirishdir [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mineralizatsiya va ekstraksiya",
+   "content": [
+    "Oziq-ovqat va biologik namunalarda metallarni aniqlash uchun organik asos kislotalar bilan parchalanadi (nam yoki quruq mineralizatsiya), organik moddalar esa mos erituvchi bilan ajratib olinadi. Yo'qotishlar va ifloslanishning oldini olish uchun toza idish va sof reaktivlar ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna miqdori va tanlov",
+   "content": [
+    "Namunadan tahlil uchun olinadigan miqdor aniqlash chegarasi va uskuna sezgirligiga mos bo'lishi kerak. Bir jinsli bo'lmagan namunalarda vakillik qiluvchi bo'lak olinadi, aralashtirilib, parallel o'lchovlar bajariladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xalaqit beruvchi omillar",
+   "content": [
+    "Xalaqitlar (boshqa ionlar, rang, loyqalik, organik moddalar) natijani buzishi mumkin. Ularni bartaraf etish uchun niqoblovchi reagentlar, ajratish, hajmni oshirish yoki suyultirish qo'llanadi. Usul tanlovida xalaqit ehtimoli e'tiborga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Usulni tekshirish (verifikatsiya)",
+   "content": [
+    "Standart usul laboratoriyada birinchi marta qo'llanilganda uning ishlashi tekshiriladi: standart namunalar, qaytarilishlik, takrorlanuvchanlik va aniqlash chegarasi. Natijalar usul talablariga mos bo'lsa, usul ishga qo'yiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik va ekologiya",
+   "content": [
+    "Usul tanlashda reaktivlar xavfi, chiqindilar miqdori va uskuna xavfsizligi ham hisobga olinadi. Boshqa teng sharoitda kamroq xavfli reaktivlar va kam chiqindi beruvchi usul afzal ko'riladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tanlovni hujjatlashtirish",
+   "content": [
+    "Tanlangan usul va tayyorlash tartibi ish topshirig'iga, ish daftariga yoki bayonnomaga yoziladi. Usul raqami, tahriri, o'zgartirishlar va chetlanishlar qayd etiladi. Bu natija izlanuvchanligini ta'minlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Buyurtmachi bilan kelishish",
+   "content": [
+    "Tanlangan usul buyurtmachi talablariga mosligi va unga ma'lum qilinishi lozim, ayniqsa nostandart usul yoki me'yordan chetlashish bo'lsa. Kelishuv yozma shaklda saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: matritsani hisobga olmaslik, aniqlash chegarasi me'yordan yuqori usulni tanlash, xalaqitlarni e'tiborsiz qoldirish, akkreditatsiya sohasini tekshirmaslik, validatsiyasiz usulni qo'llash. Oldini olish uchun usul tanlash tartibi va tekshiruv ro'yxati ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Usul tanlash algoritmi",
+   "content": [
+    "Amaliyotda usul tanlash bosqichma-bosqich o'tkaziladi: topshiriq aniqlanadi, me'yor va aniqlash chegarasi belgilanadi, mos standart usul qidiriladi, uning laboratoriya imkoniyatiga mosligi baholanadi, zarur bo'lsa muqobil usul tanlanadi va tasdiqlanadi [1, 2].",
+    "Algoritm qarorni asosli qiladi va xodim tajribasiga qaramlikni kamaytiradi. Qaror yozib qo'yiladi va keyingi o'xshash topshiriqlarda ishlatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Usulni qo'llash sharoitini tayyorlash",
+   "content": [
+    "Usul tanlangach, uskuna holati, reaktivlar, kalibrlash eritmalari va ish sharoiti (harorat, namlik) tekshiriladi. Xodim usul talablarini o'rganadi va nazorat namunalarini tayyorlaydi. Tayyorgarlik to'liq bo'lsa, tahlil to'xtovsiz va xatosiz o'tadi [1, 3].",
+    "Tayyorlik natijasi ish daftarida qayd etiladi va kamchilik bo'lsa, tahlil boshlanmaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash va nazorat namunalarini tanlash",
+   "content": [
+    "Usul bilan birga kalibrlash eritmalari va nazorat namunalari tanlanadi: ular aniqlanadigan konsentratsiya diapazonini qamrab olishi va matritsaga yaqin bo'lishi kerak. Sertifikatlangan standart namunalar mavjud bo'lsa, ular afzal, chunki natija izlanuvchanligini ta'minlaydi [1, 2].",
+    "Kalibrlash chizig'i kamida bir necha nuqtadan iborat bo'ladi, korrelyatsiya koeffitsienti baholanadi va noaniqlik hisoblanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlashda ifloslanishning oldini olish",
+   "content": [
+    "Tayyorlash vaqtida namuna ifloslanishi yoki analit yo'qolishi mumkin: idish devoriga yopishish, havo bilan reaksiya, reaktivdagi aralashmalar. Shuning uchun toza idish, sof reaktivlar va bo'sh (blank) namunalar ishlatiladi [1, 3].",
+    "Blank natijasi hisobga olinadi va yuqori bo'lsa, tayyorlash jarayoni takrorlanadi yoki reaktiv almashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Usul tanlovida tezkorlik va tejamkorlik",
+   "content": [
+    "Zarur aniqlikka erishilsa, tezroq va arzonroq usul afzal. Skrining (tezkor) usullar ko'p namunani saralash uchun qulay, tasdiqlovchi usullar esa chegaraga yaqin natijalarni aniqlashtirish uchun qo'llanadi [1, 2].",
+    "Ikki bosqichli yondashuv resurslarni tejaydi va natija ishonchliligini saqlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Topshiriqqa mos namuna tayyorlash va usul tanlash qobiliyati topshiriq, obyekt va moddaning xususiyatlarini tahlil qilish, tanlov mezonlarini qo'llash, standart yoki validatsiyalangan usulni tanlash, namuna tayyorlashni to'g'ri bajarish va tanlovni hujjatlashtirishdan iborat [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}
