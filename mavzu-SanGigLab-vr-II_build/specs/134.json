@@ -1,0 +1,155 @@
+{
+ "number": 134,
+ "title": "134. Tadqiqot uchun taqdim etilgan arizani baholash, yashash muhiti ob'ektini laboratoriyada o'tkazish uchun sinovlarni o'tkazish qobiliyatiga ega bo'lish tartibi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Tadqiqot uchun taqdim etilgan ariza va yashash muhiti ob'ektini tahlil qilish talabini laboratoriya baholab, sinovlarni o'tkazish imkoniyatiga egaligini aniqlaydi. Bu baholash noto'g'ri majburiyat olinishining oldini oladi va natija sifatini kafolatlaydi.",
+    "Ushbu mavzuda arizani baholash tartibi, ob'ekt va ko'rsatkichlarni aniqlash, laboratoriya imkoniyatini tekshirish, resurslar, usullar, malaka, muddat, qaror qabul qilish va yozuvlar yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Arizani baholashning mazmuni",
+   "content": [
+    "Baholash arizadagi talablar aniq, bajariladigan va laboratoriya imkoniyatlariga mos ekanini aniqlaydi. U ob'ekt turi, ko'rsatkichlar, me'yoriy talablar, muddat va natija shaklini qamrab oladi. Baholash natijasi bo'yicha ariza qabul qilinadi yoki qaytariladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ariza tarkibini tekshirish",
+   "content": [
+    "Arizada buyurtmachi, ob'ekt (suv, havo, tuproq, oziq-ovqat, bino), tadqiqot maqsadi, ko'rsatkichlar, namuna olish joyi va usuli, me'yoriy talablar, muddat va hujjatlar bo'lishi kerak. Yetishmagan ma'lumotlar aniqlashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ob'ekt xususiyatlarini aniqlash",
+   "content": [
+    "Yashash muhiti ob'ekti turi va holati o'rganiladi: manba, ifloslanish xavfi, foydalanish maqsadi, aholi bilan bog'liqlik. Bu ko'rsatkichlar ro'yxati va namuna olish rejasiga ta'sir qiladi. Zarur bo'lsa, ob'ektni joyida ko'rib chiqiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ko'rsatkichlarni aniqlash",
+   "content": [
+    "Ob'ekt xavfsizligini baholash uchun zarur ko'rsatkichlar aniqlanadi: organoleptik, kimyoviy, mikrobiologik, radiologik va fizik. Ro'yxat ariza talablari va ob'ekt xususiyatlariga mos tuziladi. Ortiqcha yoki yetishmaydigan ko'rsatkichlar buyurtmachi bilan muhokama qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Me'yoriy asosni tanlash",
+   "content": [
+    "Har bir ko'rsatkich uchun amaldagi sanitariya qoidalari va me'yorlari, davlat standartlari va texnik reglamentlar tanlanadi. Hujjatning joriy tahriri tekshiriladi. Natijani qaysi me'yor bilan solishtirish buyurtmachi bilan kelishiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya imkoniyatini baholash",
+   "content": [
+    "Laboratoriya har bir ko'rsatkich bo'yicha usul, uskuna, reaktiv, vakolatli xodim va akkreditatsiya sohasiga egami, tekshiradi. Imkoniyat yo'q bo'lsa, ko'rsatkich bo'yicha ish boshqa akkreditatsiyalangan laboratoriyaga topshirilishi yoki ariza rad etilishi mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Usullar va uskunalarni tekshirish",
+   "content": [
+    "Tanlangan usullar validatsiyalangan va amaldagi, uskunalar kalibrlangan va yaroqli bo'lishi lozim. Usulning aniqlash chegarasi me'yordan past ekani tekshiriladi. Zarur reaktivlar va standart namunalar mavjudligi aniqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xodimlar malakasi",
+   "content": [
+    "Sinovni vakolatli xodim bajaradi: malakasi, usulni bilishi va tegishli o'qitishdan o'tgani tasdiqlanadi. Xodimlar yetishmasa yoki yangi usul bo'lsa, o'qitish rejalashtiriladi. Xodimlar yuklamasi ham hisobga olinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish imkoniyati",
+   "content": [
+    "Laboratoriya namuna olishni o'zi bajarishi yoki buyurtmachidan qabul qilishi mumkin. Namuna olish bo'yicha mutaxassis, asbob-uskuna va tashish vositalari mavjudligi baholanadi. Namuna olish tartibi ob'ekt turiga mos bo'lishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Muddat va yuklamani baholash",
+   "content": [
+    "Ishning muddati tahlil vaqti, inkubatsiya, tayyorlash va bayonnoma tayyorlash bosqichlariga bog'liq. Laboratoriya yuklamasi hisobga olinib, real muddat belgilanadi. Muddat haqiqatga mos bo'lmasa, buyurtmachi bilan kelishiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavf va xavfsizlik baholash",
+   "content": [
+    "Ob'ekt xavfli (infeksion, zaharli, radioaktiv) bo'lishi mumkin. Xavfsiz ishlash uchun himoya vositalari, maxsus xonalar va chiqindilarni yo'q qilish imkoniyati baholanadi. Zarur xavfsizlik sharoiti bo'lmasa, ish qabul qilinmaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xolislik va manfaatlar to'qnashuvi",
+   "content": [
+    "Laboratoriya buyurtmachi bilan manfaatlar to'qnashuvi yo'qligini va natijalarga ta'sir qilish ehtimoli yo'qligini tekshiradi. Xolislik tamoyili buzilishi mumkin bo'lgan hollar rahbariyatga ma'lum qilinadi. Maxfiylik majburiyatlari qabul qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qaror qabul qilish",
+   "content": [
+    "Baholash natijalariga ko'ra qaror qabul qilinadi: ariza qabul qilinadi, aniqlashtirish uchun qaytariladi, qisman qabul qilinadi (ayrim ko'rsatkichlar) yoki rad etiladi. Qaror asoslanadi va mas'ul shaxs tomonidan tasdiqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Buyurtmachi bilan kelishuv",
+   "content": [
+    "Qaror buyurtmachiga ma'lum qilinadi, ko'rsatkichlar, usullar, muddat va narx kelishiladi. Kelishuv shartnoma yoki ish dasturi shaklida rasmiylashtiriladi. O'zgarishlar yuz bersa, kelishuv qayta ko'rib chiqiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yozuvlar",
+   "content": [
+    "Baholash bosqichlari, topilmalar, buyurtmachi bilan muzokaralar va qaror yozib saqlanadi. Ular laboratoriyaning asosli ish yuritishini va shikoyat yoki nazorat paytida o'z qarorlarini tushuntirishini ta'minlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: arizani sirpanib o'qish, ko'rsatkichlarni to'liq aniqlamaslik, akkreditatsiya sohasini tekshirmaslik, muddatni real baholamaslik, xavfsizlik jihatlarini e'tiborsiz qoldirish. Oldini olish uchun baholash varag'i qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Baholash varag'i",
+   "content": [
+    "Amaliyotda baholash varag'i ishlatiladi: ob'ekt aniqlanganmi, ko'rsatkichlar to'liqmi, me'yor aniqmi, usul va uskuna bormi, xodim malakasi yetarlimi, muddat real, xavfsizlik ta'minlanganmi. Har bir band bo'yicha «ha/yo'q» belgisi va izoh yoziladi [1, 2].",
+    "Varaq baholashni bir xil va to'liq o'tkazishga yordam beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Murakkab ob'ektlar bo'yicha qo'shimcha baholash",
+   "content": [
+    "Murakkab yoki noodatiy ob'ektlar (ishlab chiqarish chiqindilari, yangi qurilish materiallari) bo'yicha ariza kelsa, qo'shimcha mutaxassislar jalb etiladi, usullar bo'yicha adabiyot o'rganiladi va zarur bo'lsa, tajriba sinovi o'tkaziladi [1, 3].",
+    "Tajriba sinovi natijalari ishni qabul qilish yoki rad etish qaroriga asos bo'ladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ishni boshlashdan oldin tayyorgarlik",
+   "content": [
+    "Ariza qabul qilingach, ish rejaga kiritiladi, mas'ul tayinlanadi, kerakli reaktivlar va idishlar tayyorlanadi, namuna olish yoki qabul qilish tartibi kelishiladi. Barcha ishtirokchilar vazifalari va muddatlarini biladi [1, 2].",
+    "Tayyorgarlik tugagach, sinovlar boshlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Baholash natijasi bo'yicha hisobot",
+   "content": [
+    "Ariza baholash natijalari qisqa hisobotda yoziladi: aniqlangan ko'rsatkichlar, tanlangan usullar, resurslar, xavflar va yakuniy qaror. Hisobot ish rejasini tuzishda asos bo'ladi va keyinchalik shikoyat yoki nazorat paytida laboratoriya qarori asosliligini ko'rsatadi [1, 2].",
+    "Hisobot tegishli xodimlarga yetkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qayta baholash holatlari",
+   "content": [
+    "Ish davomida yangi ma'lumotlar paydo bo'lsa (ob'ekt xususiyati boshqacha chiqsa, qo'shimcha ko'rsatkich talab qilinsa), ariza qayta baholanadi. Qayta baholash natijalari buyurtmachiga bildiriladi va shartnoma o'zgartiriladi [1, 3].",
+    "Barcha o'zgartirishlar yozib boriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tadqiqot uchun arizani baholash va yashash muhiti ob'ektini sinash qobiliyatiga ega bo'lish tartibi arizani tekshirish, ob'ekt va ko'rsatkichlarni aniqlash, me'yoriy asos tanlash, usullar, uskunalar, xodimlar, xavfsizlik va muddatni baholash hamda qaror qabul qilishni o'z ichiga oladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "QMQ 2.08.06-97. Sanitariya-epidemiologiya stansiyalari. xayrullokomilov.uz/kutubxona, material ID 1130, 1997."
+ ]
+}

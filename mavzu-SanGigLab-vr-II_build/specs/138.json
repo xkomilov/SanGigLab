@@ -1,0 +1,160 @@
+{
+ "number": 138,
+ "title": "138. Sinov vositalarini tahlil qilish jarayoniga tayyorlash tartibi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sinov vositalari (asboblar, idishlar, reaktivlar, standart eritmalar, nazorat namunalari) tahlildan oldin tayyorlanishi natijaning to'g'riligi uchun zarur. Tayyorgarlik noto'g'ri bo'lsa, eng yaxshi usul ham ishonchsiz natija beradi.",
+    "Ushbu mavzuda sinov vositalari turlari, tayyorlash bosqichlari, asboblarni sozlash va kalibrlash, idishlarni yuvish, reaktivlar va eritmalar tayyorlash, nazorat va yozuvlar tartibi yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Sinov vositalari tushunchasi",
+   "content": [
+    "Sinov vositalariga o'lchash asboblari, yordamchi uskunalar, laboratoriya idishlari, reaktivlar, standart namunalar, indikatorlar va sarflanadigan materiallar kiradi. Har bir vosita o'z tayyorlash tartibiga ega va tahlilda to'g'ri ishlatilishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tayyorgarlikning ahamiyati",
+   "content": [
+    "Vositalar tayyorgarligi natija aniqligi, takrorlanuvchanligi va xavfsizligiga ta'sir qiladi. Tayyorlanmagan asbob xato ko'rsatadi, ifloslangan idish natijani buzadi, muddati o'tgan reaktiv reaksiyani o'zgartiradi. Shu sababli tayyorgarlik tahlilning ajralmas bosqichi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tayyorgarlik rejasi",
+   "content": [
+    "Tahlil oldidan zarur vositalar ro'yxati tuziladi: asboblar, idishlar, reaktivlar va standart eritmalar. Ro'yxat bo'yicha ularning mavjudligi, holati va yaroqliligi tekshiriladi. Yetishmaydiganlari oldindan tayyorlanadi yoki sotib olinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Asboblarni tekshirish",
+   "content": [
+    "Asbobning tashqi holati, ulanishlari, batareya yoki quvvat manbai, displey ko'rsatkichlari tekshiriladi. Metrologik tasdiqlash muddati (kalibrlash, qayta tekshirish) o'tmaganligi ko'riladi. Nosoz asbob ishlatilmaydi, belgilanadi va ta'mirga yuboriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Asboblarni isitish va sozlash",
+   "content": [
+    "Spektrofotometr, xromatograf, AAS va boshqa asboblar ishchi rejimga chiqishi uchun isitiladi. Nol chizig'i, to'lqin uzunligi, sezgirlik sozlanadi. pH-metr bufer eritmalar bilan kalibrlanadi. Sozlash natijalari jurnalga yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash",
+   "content": [
+    "Instrumental usullar uchun kalibrlash eritmalari yoki standart namunalar bilan kalibrlash grafigi tuziladi. Kalibrlash ish kuni boshida yoki seriya oldidan o'tkaziladi va uning to'g'riligi nazorat eritmasi bilan tekshiriladi. Chetga chiqish bo'lsa, kalibrlash takrorlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tarozilarni tayyorlash",
+   "content": [
+    "Analitik tarozi tekis, tebranishsiz stolga o'rnatiladi, isitiladi, sathi sozlanadi va nazorat toshi bilan tekshiriladi. Tortish idishlari toza va quruq bo'lishi kerak. Tarozi ishlatilgandan keyin tozalanadi va yopiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya idishlarini tayyorlash",
+   "content": [
+    "Idishlar yuviladi (yuvuvchi vosita, kislota), distillangan suv bilan chayiladi va quritiladi. Mikrobiologik ishlar uchun idishlar sterillanadi. Iz miqdordagi metallar uchun kislotada ushlab turilgan idish ishlatiladi. Idish yorilmagan va toza bo'lishi lozim [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hajm o'lchash idishlarini tekshirish",
+   "content": [
+    "Pipetka, byuretka va o'lchov kolbalari tozaligi, yoriq yo'qligi va belgi aniqligi bilan baholanadi. Suv tomchilari devorga yopishmasdan oqishi toza idish belgisi. Kerak bo'lsa, hajm tortish usuli bilan tekshiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Reaktivlarni tayyorlash",
+   "content": [
+    "Reaktivlar kerakli tozalik darajasida (analitik toza, kimyoviy toza) tanlanadi, yaroqlilik muddati va saqlash holati tekshiriladi. Eritmalar aniq tortma va hajm bilan tayyorlanadi, kerak bo'lsa, titr bo'yicha tekshiriladi. Idishlarga yorliq yopishtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Standart eritmalar",
+   "content": [
+    "Standart (titrlangan) eritmalar aniq konsentratsiyada tayyorlanadi va standartlashtiriladi. Titri vaqt o'tishi bilan o'zgarishi mumkin, shu sababli tekshiriladi. Kalibrlash eritmalari davriy yangilanadi, yorliqda sana, konsentratsiya va tayyorlagan xodim ko'rsatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Distillangan va deionizatsiyalangan suv",
+   "content": [
+    "Tahlilda ishlatiladigan suv sifati nazorat qilinadi: elektr o'tkazuvchanlik, pH, tozalik. Suv ifloslanmasligi uchun toza idishda saqlanadi va uzoq tutilmaydi. Past konsentratsiyali tahlillarda yuqori tozalikdagi suv ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Nazorat namunalari va blank",
+   "content": [
+    "Tahlil seriyasi uchun nazorat namunalari va blank tayyorlanadi. Nazorat namunasi usulning to'g'riligini, blank esa reaktivlar va idish ifloslanishini tekshiradi. Ularning natijalari seriya natijalarini qabul qilishda hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Atrof-muhit va ish joyi",
+   "content": [
+    "Ish joyi tozalanadi, yoritilganlik va havo harorati sharoitlari tekshiriladi, mo'rili shkaf va ventilyatsiya ishlayotganligi ko'riladi. Xalaqit beruvchi omillar (tebranish, chang, to'g'ridan-to'g'ri quyosh nuri) bartaraf etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Vositalarni tayyorlashda himoya vositalari (qo'lqop, ko'zoynak, xalat) kiyiladi, kislotalar va ishqorlar mo'rili shkafda ishlatiladi. Idishlar yorilsa, ehtiyotkorlik bilan yig'iladi. Reaktivlar xavfsizlik pasportiga mos saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yozuvlar",
+   "content": [
+    "Tayyorgarlik yozuvlari yuritiladi: asbob holati va kalibrlash, reaktivlar tayyorlash sanasi, titri, ijrochi, nazorat natijalari. Yozuvlar tahlil natijasi bilan bog'lanadi va izlanuvchanlikni ta'minlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: kalibrlashni o'tkazmaslik, isitmasdan ishlash, ifloslangan idish, muddati o'tgan reaktiv, eritma titrini tekshirmaslik, yorliq yopishtirmaslik. Oldini olish uchun tayyorgarlik tekshiruv ro'yxati ishlatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tayyorgarlik tekshiruv ro'yxati",
+   "content": [
+    "Tahlil oldidan ro'yxat to'ldiriladi: asbob yoqilganmi va isitilganmi, kalibrlash o'tkazilganmi, idishlar toza va quruqmi, reaktivlar muddati yaroqlimi, standart eritmalar tayyormi, blank va nazorat namunasi bormi, ish joyi tartibda. Har bir band belgilanadi [1, 2].",
+    "Ro'yxat xodimga muhim jihatlarni qoldirmaslikka yordam beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Vositalarni saqlash va ishdan keyingi parvarish",
+   "content": [
+    "Tahlildan keyin asboblar tozalanadi va o'chiriladi, elektrodlar saqlash eritmasiga qo'yiladi, idishlar yuviladi, reaktivlar joyiga qaytariladi. Ishdan keyingi parvarish asbob muddatini uzaytiradi va keyingi ish tayyorgarligini osonlashtiradi [1, 3].",
+    "Foydalanish jurnalida asbob holati va muammolar qayd etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sarflanadigan materiallarni boshqarish",
+   "content": [
+    "Filtrlar, qog'oz, tomizgichlar, steril idishlar va boshqa sarf materiallari zaxirada saqlanadi, ularning yaroqlilik muddati kuzatiladi. Yetishmovchilik tahlilni to'xtatmasligi uchun minimal zaxira darajasi belgilanadi va buyurtma o'z vaqtida beriladi [1, 2].",
+    "Yangi partiya materiallari ishlatishdan oldin sifat bo'yicha tekshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tayyorgarlikda yangi xodimlarni o'qitish",
+   "content": [
+    "Yangi xodim vositalarni tayyorlashni tajribali xodim ko'rsatmasi ostida o'rganadi: idish yuvish, eritma tayyorlash, asbobni sozlash. Dastlab kuzatadi, so'ng nazorat ostida bajaradi va keyin mustaqil ishlaydi [1, 2].",
+    "Mustaqillik huquqi bilim va ko'nikma tekshirilgandan keyin beriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Vositalarni yaroqsiz deb topish",
+   "content": [
+    "Muddati o'tgan, shikastlangan yoki sifati shubhali vosita ishlatilmaydi, alohida joyga ajratiladi va belgilanadi. Sababi aniqlanadi va kerak bo'lsa, vosita yo'q qilinadi yoki ta'mirlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Sinov vositalarini tahlilga tayyorlash asboblarni tekshirish, sozlash va kalibrlash, idishlarni yuvish, reaktiv va standart eritmalarni tayyorlash, nazorat namunalari va blankni tayyorlash, ish joyini tartibga keltirish va yozuvlarni yuritishdan iborat. Tayyorgarlik sifati natija ishonchliligini belgilaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

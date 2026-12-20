@@ -1,0 +1,153 @@
+{
+ "number": 136,
+ "title": "136. Kommunal gigiena to'g'risidagi nizomga muvofiq namunalarni o'tkazishni o'zlashtira olish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kommunal gigiena aholi yashash muhiti sanitariya holatini o'rganadi: ichimlik suvi, aholi punktlari havosi, tuproq, maishiy chiqindilar, turar joy va jamoat binolari. Sinovlar tegishli nizom va sanitariya talablariga muvofiq o'tkazilishi, namunalar to'g'ri olinishi va tahlil qilinishi kerak.",
+    "Ushbu mavzuda kommunal gigiena ob'ektlari, namuna olish va o'tkazish tartibi, ob'ektlar bo'yicha namunalar, ko'nikmani o'zlashtirish usullari, yozuvlar va xavfsizlik yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Kommunal gigienaning mazmuni",
+   "content": [
+    "Kommunal gigiena aholi punktlarini obodonlashtirish, suv bilan ta'minlash, kanalizatsiya, chiqindilarni yig'ish, aholi yashash joylari va jamoat binolarining sanitariya holatini o'rganadi. Laboratoriya sinovlari bu ob'ektlarning xavfsizligini baholashga asos bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namunalarni o'tkazish tushunchasi",
+   "content": [
+    "Namunalarni o'tkazish namuna olish, ro'yxatga olish, tashish, saqlash, tahlilga tayyorlash va sinov o'tkazish bosqichlarini qamrab oladi. Har bir bosqich nizom va usul hujjati talablariga muvofiq bajarilishi kerak, aks holda natija ishonchsiz bo'ladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Me'yoriy asos",
+   "content": [
+    "Sinovlar sanitariya qoidalari va me'yorlari, davlat standartlari va texnik reglamentlarga tayanadi. Mutaxassis amaldagi hujjatlarni bilishi, ulardan kerakli talabni topishi va qo'llay olishi lozim. Hujjatlar yangilanib turadi, shuning uchun tahrirlar nazorat qilinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ichimlik suvi namunalari",
+   "content": [
+    "Ichimlik suvi manbalardan, tozalash inshootlaridan, tarmoqdan va iste'molchi jo'mragidan olinadi. Mikrobiologik va kimyoviy tahlil uchun alohida idishlar ishlatiladi. Namuna olishdan oldin jo'mrak tozalanadi, suv oqiziladi, namuna sovutilgan holda tashiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Atmosfera havosi namunalari",
+   "content": [
+    "Aholi punktlari havosi aspirator yordamida mos filtr yoki yutuvchi eritma orqali olinadi. Namuna olish nuqtalari, vaqti va meteorologik sharoit yozib boriladi. Chang, gazlar va boshqa ifloslantiruvchilar aniqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tuproq namunalari",
+   "content": [
+    "Tuproq namunalari «konvert» usulida yoki boshqa tartibda bir necha nuqtadan olinadi, aralashtiriladi va o'rtacha namuna tayyorlanadi. Sanitariya-kimyoviy, mikrobiologik va parazitologik tahlillar bajariladi. Namuna olish chuqurligi va maydoni yoziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Turar joy va jamoat binolari",
+   "content": [
+    "Turar joy va jamoat binolarida mikroiqlim, yoritilganlik, shovqin, havo tarkibi va ventilyatsiya o'lchanadi. O'lchash nuqtalari xona o'lchamiga va maqsadiga qarab tanlanadi. Natijalar yashash sharoitlari talablari bilan solishtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Maishiy chiqindilar va oqava suvlar",
+   "content": [
+    "Maishiy chiqindilar va oqava suvlardan namuna olish tartibi chiqindi turi va tarkibiga bog'liq. Xavfli chiqindilarda himoya vositalari va maxsus idishlar ishlatiladi. Oqava suvlar sanitariya-kimyoviy va mikrobiologik ko'rsatkichlar bo'yicha tekshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish rejasi",
+   "content": [
+    "Namuna olish rejasi ob'ekt, nuqtalar, ko'rsatkichlar, davriylik va mas'ul shaxsni o'z ichiga oladi. Reja vakillik namuna olishni ta'minlaydi. Reja nizom talablariga muvofiq tuziladi va rahbariyat tomonidan tasdiqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish asboblari va idishlar",
+   "content": [
+    "Namuna olish uchun toza, steril yoki konservant qo'shilgan idishlar, batometr, aspirator, belkurak va boshqa asboblar ishlatiladi. Idish materiali ko'rsatkichga mos bo'ladi. Asboblar ifloslanmasligi uchun avval yuviladi yoki sterillanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namunani rasmiylashtirish",
+   "content": [
+    "Har bir namuna yorliqlanadi va akt yoki yo'llanma bilan rasmiylashtiriladi: ob'ekt, nuqta, sana, vaqt, ko'rsatkichlar, namuna oluvchi. Akt namuna bilan birga laboratoriyaga yetkaziladi. Aniq yozuvlar identifikatsiya va izlanuvchanlikni ta'minlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tashish va saqlash",
+   "content": [
+    "Namunalar tezlik bilan laboratoriyaga yetkaziladi. Mikrobiologik namunalar sovutilgan holda va tegishli muddatda tahlilga topshiriladi. Kimyoviy namunalar uchun konservatsiya va yorug'likdan himoya talab qilinishi mumkin. Tashish sharoitlari yozib qo'yiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Laboratoriyada tahlil",
+   "content": [
+    "Qabul qilingan namunalar ro'yxatga olinadi va ko'rsatkichlar bo'yicha tahlil qilinadi. Sanitariya-kimyoviy, mikrobiologik, fizik va radiologik tadqiqotlar mos usullar bilan bajariladi. Natijalar me'yor bilan solishtirilib, xulosa beriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ko'nikmani o'zlashtirish usullari",
+   "content": [
+    "Ko'nikma nazariy o'qitish, namunalarni birgalikda olish, laboratoriyada amaliy tahlil, vaziyatli masalalar va mustaqil topshiriqlar orqali shakllanadi. Yangi xodim tajribali xodim bilan birga ishlaydi, dastlab kuzatadi, so'ng mustaqil bajaradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yozuvlar va hisobot",
+   "content": [
+    "Namuna olish va sinov natijalari bayonnomalarda aks etadi, yig'ma hisobotlar tayyorlanadi. Hisobot sanitariya xizmatiga uzatiladi va ob'ekt holatini baholash, qaror qabul qilishda ishlatiladi. Hujjatlar muddatli saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Namuna olishda xodimlar himoya vositalaridan foydalanadi, xavfli hududlarda ehtiyot choralari ko'riladi. Suv havzalarida, kanalizatsiya va chiqindi joylarida infeksiya xavfi bor, shu sababli qo'lqop, niqob va dezinfeksiya talab qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: noto'g'ri nuqta tanlash, idishni to'g'ri tayyorlamaslik, konservatsiya qilmaslik, aktni to'ldirmaslik, namunani kechikib yetkazish. Oldini olish uchun yo'riqnoma, tekshiruv ro'yxati va amaliy o'qitish zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ob'ektlar bo'yicha tekshiruv ro'yxati",
+   "content": [
+    "Har bir ob'ekt turi uchun tekshiruv ro'yxati tuziladi: namuna olish nuqtalari, kerakli idishlar, konservantlar, ko'rsatkichlar, hujjat va asboblar. Ro'yxat bo'yicha ish rejalashtiriladi va muhim jihatlar unutilmaydi [1, 2].",
+    "Ro'yxatlar yangilanib turadi va xodimlar tajribasi bilan boyitiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olishdagi ob-havo va mavsumiy omillar",
+   "content": [
+    "Havo va suv namunalari ob-havo sharoitiga bog'liq: yog'ingarchilik, shamol, harorat. Namuna olishda ushbu omillar yozib boriladi va natijalarni sharhlashda hisobga olinadi. Mavsumiy o'zgarishlar tufayli ayrim ko'rsatkichlar yilning turli fasllarida takroran o'lchanadi [1, 3].",
+    "Bu natijalarni to'g'ri baholashga yordam beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "O'zlashtirish natijasini nazorat qilish",
+   "content": [
+    "Xodimning ko'nikmasi ichki nazorat orqali baholanadi: rahbar uning namuna olish ishini kuzatadi, yozuvlarni tekshiradi, parallel namuna olib natijalarni solishtiradi. Kamchilik topilsa, qo'shimcha o'qitish o'tkaziladi [1, 2].",
+    "Muvaffaqiyatli o'zlashtirgan xodimga mustaqil ishlash vakolati beriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish bo'yicha ishchi daftar",
+   "content": [
+    "Xodim ishchi daftarda namuna olingan ob'ektlar, nuqtalar va kuzatuvlarni yozib boradi. Bu keyingi namuna olishda tajribadan foydalanish, muammoli nuqtalarni aniqlash va takroriy namuna olishni rejalashtirishga yordam beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Kommunal gigiena bo'yicha namunalarni o'tkazishni o'zlashtirish me'yoriy asosni bilish, namuna olish rejasini tuzish, ob'ektlar bo'yicha namunalarni to'g'ri olish, rasmiylashtirish, tashish va tahlil qilishni o'z ichiga oladi. Bu ko'nikma natijalar ishonchliligini va sanitariya nazorati samaradorligini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "QMQ 2.08.06-97. Sanitariya-epidemiologiya stansiyalari. xayrullokomilov.uz/kutubxona, material ID 1130, 1997."
+ ]
+}

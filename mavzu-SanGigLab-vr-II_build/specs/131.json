@@ -1,0 +1,147 @@
+{
+ "number": 131,
+ "title": "131. Laboratoriyalararo qiyosiy natijalar orqali baholashni o'tkazish tartibi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriyalararo qiyosiy sinovlar bir necha laboratoriya bir xil namunani tahlil qilib, natijalarni o'zaro solishtirishini anglatadi. Bu laboratoriya natijalarining to'g'riligini tashqi nuqtai nazardan baholashning asosiy usuli bo'lib, ichki nazoratni to'ldiradi.",
+    "Ushbu mavzuda qiyosiy sinovlar turlari, ishtirokchilar, namunalar, o'tkazish bosqichlari, statistik baholash, z-ball, natijalar sharhi, tuzatuvchi choralar va yozuvlar yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Qiyosiy sinovlarning maqsadi",
+   "content": [
+    "Maqsad laboratoriya natijalarini boshqa laboratoriyalar yoki ma'lum qiymat bilan solishtirib, tizimli xatolarni aniqlash, usul va xodimlar malakasini tasdiqlash hamda buyurtmachilar ishonchini oshirishdir. Bunday sinovlar laboratoriya akkreditatsiyasi uchun ham muhim [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qiyosiy sinovlar turlari",
+   "content": [
+    "Malaka sinovlari (proficiency testing) tashkilotchi tarqatgan namunani ko'p laboratoriya tahlil qilishini nazarda tutadi. Laboratoriyalararo solishtirish ikki yoki bir necha laboratoriya o'rtasida o'tkaziladi. Bundan tashqari, standart namuna bilan solishtirish ham qo'llanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tashkilotchi va ishtirokchilar",
+   "content": [
+    "Sinovni tashkil etuvchi malakali tashkilot namunalarni tayyorlaydi, bir jinsliligi va barqarorligini tekshiradi, ishtirokchilarga tarqatadi va natijalarni statistik qayta ishlaydi. Ishtirokchi laboratoriyalar o'zlarining oddiy usullari bilan ishtirok etadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ishtirok etishni rejalashtirish",
+   "content": [
+    "Laboratoriya yil davomida ishtirok etish rejasini tuzadi: qaysi ko'rsatkichlar va ob'ektlar bo'yicha, qaysi tashkilotchilar bilan. Reja akkreditatsiya sohasini qamrab oladi va tashqi nazorat chastotasiga mos bo'ladi. Ro'yxatdan o'tish va to'lovlar oldindan amalga oshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sinov namunalari",
+   "content": [
+    "Namunalar bir jinsli, barqaror va ishtirokchilarga bir xil bo'lishi kerak. Ular odatda real matritsaga yaqin (suv, oziq-ovqat, tuproq) tayyorlanadi va qadoqlanadi. Namunalarni olgach, laboratoriya ularni saqlash va tahlil qilish ko'rsatmasiga amal qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namunani qabul qilish va tahlil",
+   "content": [
+    "Namuna qabul qilinadi, ro'yxatga olinadi va oddiy namuna kabi tahlil qilinadi, maxsus yoki qayta tahlil qilish mumkin emas. Bu natija laboratoriyaning haqiqiy imkoniyatini aks ettirishi uchun zarur. Tahlil muddati va natija shakli tashkilotchi talablariga mos bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni topshirish",
+   "content": [
+    "Natijalar tashkilotchi talabi bo'yicha, o'lchov birligi va noaniqlik bilan, belgilangan muddatda topshiriladi. Hisoblashlar va natijalar yozib, ikki marta tekshiriladi. Natijani almashtirish yoki boshqa laboratoriya bilan kelishish man etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tayinlangan qiymat",
+   "content": [
+    "Tashkilotchi namuna uchun tayinlangan (maqsad) qiymatni aniqlaydi: etalon laboratoriya natijasi, tayyorlash paytidagi qiymat yoki ishtirokchilar konsensusi (mustahkam o'rtacha). Tayinlangan qiymat va uning noaniqligi baholash asosiga aylanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Z-ball hisoblash",
+   "content": [
+    "Z-ball z = (x − X) / σ formulasi bilan hisoblanadi, bu yerda x — laboratoriya natijasi, X — tayinlangan qiymat, σ — baholash uchun standart og'ish. Z-ball natijaning tayinlangan qiymatdan necha standart og'ishga farq qilishini ko'rsatadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Z-ball sharhi",
+   "content": [
+    "|z| ≤ 2 bo'lsa, natija qoniqarli; 2 < |z| < 3 bo'lsa, ogohlantirish (shubhali); |z| ≥ 3 bo'lsa, qoniqarsiz hisoblanadi. Qoniqarsiz natija sabablarini aniqlash zarur. Ketma-ket ogohlantirishlar tizimli muammoni ko'rsatishi mumkin [2, 3]."
+   ]
+  },
+  {
+   "heading": "Boshqa baholash ko'rsatkichlari",
+   "content": [
+    "Z-ballga qo'shimcha En-ball (noaniqlikni hisobga oluvchi) yoki nisbiy og'ish foizi qo'llanishi mumkin. En-ball |En| ≤ 1 bo'lsa, natija mos hisoblanadi. Ko'rsatkich tashkilotchi tanlagan statistik rejaga bog'liq [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijalar hisoboti",
+   "content": [
+    "Tashkilotchi barcha ishtirokchilar uchun hisobot chiqaradi: tayinlangan qiymat, taqsimot, har bir laboratoriya (anonim kod bilan) natijasi va baholash. Laboratoriya o'z natijasini boshqalar bilan solishtirib, o'rnini aniqlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Qoniqarsiz natijani tahlil qilish",
+   "content": [
+    "Qoniqarsiz natija uchun sabablar qidiriladi: yozuv xatosi, hisoblash xatosi, kalibrlash, reaktiv sifati, namuna tayyorlash, xodim malakasi. Sabab aniqlanadi, tuzatish choralari ko'riladi va ularning samaradorligi tekshiriladi. Zarur bo'lsa, nazorat tahlillari takrorlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qoniqarli natijalarni qo'llash",
+   "content": [
+    "Qoniqarli natija laboratoriya natijalari ishonchli ekanini tasdiqlaydi, ammo takomillashtirish imkoniyatlarini tahlil qilish baribir zarur. Natijalar tendensiyasi (z-ballar harakati) kuzatiladi: doimiy bir tomonlama siljish tizimli xato belgisi bo'lishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yozuvlar va hisobot",
+   "content": [
+    "Ishtirok yozuvlari saqlanadi: ro'yxatdan o'tish, namuna tahlili, topshirilgan natija, tashkilotchi hisoboti, tahlil va ko'rilgan choralar. Yillik hisobotda ishtirok etilgan sinovlar va natijalar umumlashtiriladi. Yozuvlar tashqi baholash va auditda taqdim etiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Maxfiylik va xolislik",
+   "content": [
+    "Natijalarni boshqa laboratoriyalar bilan kelishmaslik, ma'lumotni almashmaslik tamoyili xolislikni ta'minlaydi. Tashkilotchi ishtirokchilar kodlarini maxfiy saqlaydi. Laboratoriya sinovni oddiy ishdek bajarishi shart [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: namunani alohida e'tibor bilan tahlil qilish, natijani almashtirish, muddatni o'tkazib yuborish, qoniqarsiz natijani tahlil qilmaslik, yozuvlarni yuritmaslik. Oldini olish uchun ishtirok tartibi va mas'ul tayinlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ishtirok samaradorligini oshirish",
+   "content": [
+    "Muvaffaqiyatli ishtirok uchun namuna kelganda tezda ro'yxatga olinadi, saqlash sharoitiga rioya qilinadi, tahlil nazoratdagi asbob va tasdiqlangan usul bilan o'tkaziladi. Hisoblashlar mustaqil tekshiriladi, natija shakli tashkilotchi talabiga mos to'ldiriladi [1, 2].",
+    "Har bir ishtirok tajribasi umumlashtirilib, keyingi ishtirokni yaxshilashga xizmat qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tashqi baholashning laboratoriya sifatiga ta'siri",
+   "content": [
+    "Qiyosiy natijalar laboratoriya sifat ko'rsatkichlari qatoriga kiritiladi va rahbariyat tahlilida muhokama qilinadi. Qoniqarli natijalar tashqi buyurtmachilarga laboratoriya ishonchli ekanligini ko'rsatadi, qoniqarsiz natijalar esa takomillashtirish uchun asos bo'ladi [1, 3].",
+    "Barqaror yaxshi natija akkreditatsiyaning davomiyligiga ham yordam beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kichik laboratoriyalar uchun ishtirok imkoniyatlari",
+   "content": [
+    "Ko'rsatkichlar bo'yicha malaka sinovlari mavjud bo'lmasa, laboratoriya boshqa laboratoriya bilan ikki tomonlama solishtirish o'tkazadi yoki sertifikatlangan standart namunadan foydalanadi. Bunday tadbirlar ham yozuvlar va statistik baholash bilan rasmiylashtiriladi [1, 2].",
+    "Ular ishtirok chastotasi va qamrovini to'ldiradi, sifat tizimiga ishonchni oshiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriyalararo qiyosiy sinovlar laboratoriya natijalarining to'g'riligini tashqi baholash vositasi. Tartib rejalashtirish, namunani oddiy tahlil qilish, natijani topshirish, z-ball bilan baholash, tuzatuvchi choralar va yozuvlarni o'z ichiga oladi. Muntazam ishtirok sifat tizimi ishonchliligini oshiradi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "Laboratoriya sifat menejmenti tizimiga kirish (o'quv taqdimoti). xayrullokomilov.uz/kutubxona, material ID 2076."
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "number": 140,
+ "title": "140. Keyingi sinovlar, o'lchovlar uchun zarur shart-sharoitlarni aniqlash tartibi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sinov va o'lchovlar natijasi atrof-muhit, ish joyi, asboblar va xodimlar holatiga bog'liq. Keyingi sinovlar uchun zarur shart-sharoitlarni oldindan aniqlash ishning to'xtovsiz, xavfsiz va ishonchli bo'lishini ta'minlaydi.",
+    "Ushbu mavzuda shart-sharoitlar turlari, ularni aniqlash bosqichlari, atrof-muhit talablari, uskuna va reaktivlar, xodimlar, xavfsizlik, kuzatish va yozuvlar tartibi yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Shart-sharoit tushunchasi",
+   "content": [
+    "Shart-sharoitlar jumlasiga ish xonasi parametrlari (harorat, namlik, yoritilganlik, shovqin), uskunalar, reaktivlar, suv va elektr ta'minoti, xodimlar malakasi, xavfsizlik va tashkiliy talablar kiradi. Ular sinov usuli va ob'ekt xususiyatlariga bog'liq [1, 2]."
+   ]
+  },
+  {
+   "heading": "Aniqlashning zarurati",
+   "content": [
+    "Shart-sharoit buzilsa, o'lchash xatosi oshadi yoki sinov imkonsiz bo'lib qoladi. Masalan, tarozi tebranishda noto'g'ri tortadi, haroratga sezgir asbob esa barqaror ishlamaydi. Oldindan aniqlash bunday muammolarning oldini oladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Usul talablarini o'rganish",
+   "content": [
+    "Shart-sharoitlarni aniqlash usul tavsifini o'rganishdan boshlanadi: harorat va namlik diapazoni, asboblar, reaktivlar, vaqt, xonaga talablar. Talablar ro'yxatga olinadi va laboratoriya imkoniyatlari bilan solishtiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Atrof-muhit sharoitlari",
+   "content": [
+    "Ko'p usullar uchun harorat, nisbiy namlik, atmosfera bosimi, changsizlik va yoritilganlik muhim. Masalan, analitik tarozi, spektrofotometr, mikrobiologik ishlar uchun tegishli sharoit kerak. Sharoitlar o'lchanadi va yozib boriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xonalar va ish joylari",
+   "content": [
+    "Xona tahlil turiga mos bo'lishi kerak: kimyoviy ishlar uchun mo'rili shkafli, mikrobiologik ishlar uchun steril boks va toza zonali, fizik o'lchashlar uchun tebranish va shovqindan himoyalangan. Xonaning sanitariya holati va ventilyatsiyasi tekshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Muhandislik ta'minoti",
+   "content": [
+    "Elektr, suv, kanalizatsiya, gaz, siqilgan havo va ventilyatsiya talab qilinadigan darajada ta'minlanadi. Kuchlanishning barqarorligi, yerga ulanish, suvning sifati va bosimi tekshiriladi. Zahira manbalari (UPS) muhim asboblar uchun tayyorlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Uskunalar va asboblar",
+   "content": [
+    "Zarur asboblar ro'yxati, ularning holati, kalibrlash muddati va mavjudligi aniqlanadi. Zahira asboblar va ehtiyot qismlar, sarf materiallari ham hisobga olinadi. Uskuna o'rnatish va sozlash uchun joy va vaqt ajratiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Reaktivlar va materiallar",
+   "content": [
+    "Kerakli reaktivlar, standart namunalar, oziq muhitlari va sarf materiallari aniqlanadi, ularning miqdori, tozaligi va yaroqlilik muddati tekshiriladi. Saqlash sharoitlari (sovutgich, qorong'i joy, xavfli moddalar shkafi) ta'minlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xodimlar",
+   "content": [
+    "Sinov uchun vakolatli xodimlar soni va malakasi aniqlanadi. Yangi usul bo'lsa, o'qitish rejalashtiriladi. Xodimlar yuklamasi va navbatchilik jadvali tuziladi. Xavfli ishlarda qo'shimcha xodim ishtirok etadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna va ob'ekt bilan bog'liq sharoitlar",
+   "content": [
+    "Namuna turi va hajmiga qarab saqlash, tayyorlash va tashish sharoitlari aniqlanadi: sovutish, konservatsiya, vaqt. Joyida o'lchash uchun ob'ektga kirish, ish vaqti va texnologik jarayonlar bilan kelishuv zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik sharoitlari",
+   "content": [
+    "Xavfsizlik talablari: himoya vositalari, mo'rili shkaf, o't o'chirish vositalari, birinchi yordam to'plami, favqulodda chiqish yo'llari, chiqindilarni yig'ish idishlari. Xavfli ishlar uchun alohida ruxsat va yo'riqnoma kerak [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ekologik jihatlar",
+   "content": [
+    "Sinov chiqindilari (reaktivlar, mikrobiologik material) yig'ish va yo'q qilish uchun sharoit aniqlanadi. Kimyoviy chiqindilar ajratilib saqlanadi, mikrobiologik chiqindilar zararsizlantiriladi. Bu atrof-muhitni ifloslanishdan himoya qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Muddat va vaqt sharoitlari",
+   "content": [
+    "Sinovning davomiyligi, inkubatsiya muddati, namuna saqlash chegaralari va natija berish muddati hisobga olinadi. Jadval tuzilganda ularning o'zaro bog'liqligi nazarda tutiladi. Vaqt yetishmasa, bu rejalashtirishda ko'riladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sharoitlarni yaratish va tekshirish",
+   "content": [
+    "Yetishmayotgan shart-sharoitlar yaratiladi: xona jihozlanadi, ventilyatsiya sozlanadi, asbob o'rnatiladi, reaktivlar buyurtma qilinadi. Sinovdan oldin sharoitlar talablarga mosligi tekshiriladi va tekshiruv natijasi yozib qo'yiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sharoitlarni kuzatish",
+   "content": [
+    "Sinov davomida harorat, namlik va boshqa parametrlar kuzatiladi, termogigrometr ko'rsatkichlari jurnalga yoziladi. Sharoit chegaradan chiqsa, sinov to'xtatiladi yoki natijaga tuzatish kiritiladi, sababi aniqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yozuvlar",
+   "content": [
+    "Sinov sharoitlari bo'yicha yozuvlar saqlanadi: sana, parametr qiymatlari, asboblar holati, chetga chiqishlar va ularning bartaraf etilishi. Yozuvlar natijaning ishonchliligini isbotlaydi va audit vaqtida taqdim etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: usul talablarini tekshirmaslik, haroratni nazorat qilmaslik, xonani sinovga tayyorlamaslik, zahira asbob bo'lmasligi, xavfsizlik shart-sharoitlarini e'tiborsiz qoldirish. Oldini olish uchun shart-sharoitlar ro'yxati va nazorat tizimi qo'llanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Shart-sharoitlar jadvali",
+   "content": [
+    "Amalda har bir sinov turi uchun shart-sharoitlar jadvali tuziladi: parametr, talab qilinadigan qiymat, nazorat asbobi, tekshirish davriyligi va mas'ul. Jadval mutaxassisga tez ma'lumot beradi va nazorat qilishni soddalashtiradi [1, 2].",
+    "Jadval yangi usul joriy etilganda to'ldiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Shart-sharoitlarni takomillashtirish",
+   "content": [
+    "Laboratoriya faoliyati davomida shart-sharoitlar tahlil qilinadi: qaysi sinovlar sharoit buzilishi tufayli takrorlandi, qaysi xonalarda muammo ko'p. Tahlil asosida ta'mirlash, jihozlarni yangilash va yangi uskunalar rejalashtiriladi [1, 3].",
+    "Takomillashtirish natijalari xarajat va foyda nuqtai nazaridan baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Keyingi sinovlarni rejalashtirishda shart-sharoit tahlili",
+   "content": [
+    "Rejalashtirishda shart-sharoit tahlili sinovlar ketma-ketligini belgilaydi: bir xil xonada o'tadigan ishlar birlashtiriladi, sezgir o'lchashlar tinch vaqtga qo'yiladi. Shu tariqa vaqt va resurslar tejaladi [1, 2].",
+    "Tahlil natijalari jadvalga kiritiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Shart-sharoitni aniqlashda buyurtmachi talablari",
+   "content": [
+    "Buyurtmachi namuna turi, muddat va hisobot shakliga alohida talablar qo'yishi mumkin. Ularni hisobga olish uchun sinovdan oldin buyurtmachi bilan kelishiladi va shart-sharoitlar shunga moslashtiriladi [1, 2].",
+    "Kelishuv yozib qo'yiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Favqulodda holatlarga tayyorgarlik",
+   "content": [
+    "Elektr o'chishi, suv uzilishi, asbob buzilishi yoki xodim yo'qligi kabi holatlar uchun zahira rejasi tuziladi. Muhim namunalar, reaktivlar va ma'lumotlar himoyalanadi, tahlilni boshqa vaqt yoki joyda davom ettirish imkoniyati ko'riladi [1, 3].",
+    "Zahira rejasi xodimlarga ma'lum qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Shart-sharoitlarni baholashda mas'uliyat",
+   "content": [
+    "Shart-sharoitlarni aniqlash va ta'minlash uchun mas'ul xodim tayinlanadi, u talablarni bilishi, nazoratni yuritishi va muammolar haqida rahbariyatga xabar berishi kerak. Javobgarlik hujjatlarda aniq belgilanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Keyingi sinov va o'lchovlar uchun shart-sharoitlarni aniqlash usul talablarini o'rganish, atrof-muhit, muhandislik, uskunalar, reaktivlar, xodimlar va xavfsizlik talablarini baholash, kerakli sharoitlarni yaratish, kuzatish va yozuvlarni yuritishdan iborat [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "QMQ 2.08.06-97. Sanitariya-epidemiologiya stansiyalari. xayrullokomilov.uz/kutubxona, material ID 1130, 1997."
+ ]
+}

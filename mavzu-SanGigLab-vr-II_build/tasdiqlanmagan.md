@@ -128,3 +128,11 @@
 - 127: usullar guruhlari umumiy tasnif; ob'ektlar bo'yicha aniq GOST/SanPiN raqamlari matnga kiritilmagan.
 - 128, 129: ISO/IEC 17025 va umumiy hujjat yuritish amaliyoti; milliy hujjat yuritish me'yori (saqlash muddatlari) kiritilmagan.
 - 130: statistik formulalar (t-mezon, Student, Dixon/Grabbs, 3s/10s) umumiy; t = 2,78 (n−1=4, 95%) umumiy jadval qiymati.
+
+## 131–140
+- 131: z-ball chegaralari (|z|≤2, 2–3, ≥3), En-ball (|En|≤1) — malaka sinovlari bo'yicha umumiy bilim (ISO/IEC 17043/13528 tamoyillari); kutubxonada alohida milliy hujjat topilmadi.
+- 132, 133, 134: umumiy boshqaruv va ISO/IEC 17025 (ID 1049, band 7.1) amaliyoti; samaradorlik ko'rsatkichlari ro'yxati umumiy.
+- 135: o'quv-metodik mazmun; aniq normativ raqam yo'q. Misolda temir uchun fotometrik usul umumiy tanlov sifatida berilgan.
+- 136: «Kommunal gigiena to'g'risidagi nizom»ning aniq matni topilmadi; ob'ektlar bo'yicha namuna olish tartibi umumiy bayon. Tuproq «konvert» usuli umumiy amaliyot.
+- 137: joyida o'lchash hujjatlari (protokol, dalolatnoma) umumiy tuzilma; aniq shakl raqamlari keltirilmagan.
+- 138, 139, 140: umumiy laboratoriya amaliyoti. 139: baholovchilar soni (3–5) va 20/60 °C — umumiy organoleptik amaliyot; GOST ISO 8586, 6658 matni o'qilmagan.

@@ -1,0 +1,161 @@
+{
+ "number": 132,
+ "title": "132. Laboratoriya faoliyatini muayyan davrdagi samaradorlikni baholash bilan tahlil qilish tartibi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya faoliyatini ma'lum davr uchun (chorak, yarim yil, yil) tahlil qilish ishning natijadorligi, sifati va resurslardan foydalanish samaradorligini ko'rsatadi. Tahlil rahbariyatga qaror qabul qilish, kamchiliklarni aniqlash va keyingi davr rejasini tuzishga imkon beradi.",
+    "Ushbu mavzuda tahlil maqsadi, ko'rsatkichlar, ma'lumot yig'ish, hisoblash, solishtirish, sabablarni aniqlash, xulosalar va hisobot tuzish tartibi yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Tahlilning maqsadi",
+   "content": [
+    "Tahlil davr davomida rejalashtirilgan va bajarilgan ishlar nisbatini, sifat ko'rsatkichlarini, resurslar sarfini va xavfsizlikni baholaydi. Maqsad samarali jihatlarni mustahkamlash va muammolarni bartaraf etishdir [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ko'rsatkichlar tizimi",
+   "content": [
+    "Samaradorlik ko'rsatkichlari: bajarilgan tahlillar soni, rejaga nisbatan foiz, tahlil muddati, nomuvofiq natijalar ulushi, ichki nazorat va malaka sinovlari natijalari, shikoyatlar soni, uskunalar ish vaqti, xodimlar yuklamasi va xarajatlar [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hajm ko'rsatkichlari",
+   "content": [
+    "Hajm ko'rsatkichlariga o'tkazilgan sinovlar soni, qabul qilingan namunalar soni, ob'ektlar bo'yicha taqsimot va ko'rsatkichlar kiradi. Ular laboratoriya yuklamasi va xizmat doirasini ko'rsatadi, davrlararo solishtirishga imkon beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Sifat ko'rsatkichlari",
+   "content": [
+    "Sifat ko'rsatkichlariga takroriy tahlillar ulushi, nazorat namunalari natijalari, qoniqarli malaka sinovlari, buyurtmachi shikoyatlari va tuzatuvchi choralar soni kiradi. Ular laboratoriya natijalarining ishonchliligini baholaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Muddat ko'rsatkichlari",
+   "content": [
+    "Namunani qabul qilishdan natija berishgacha o'rtacha vaqt va muddatni buzish holatlari soni tahlil qilinadi. Qisqa va barqaror muddat laboratoriya samaradorligi va buyurtmachi qoniqishining muhim belgisi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Resurs ko'rsatkichlari",
+   "content": [
+    "Xodimlar yuklamasi, uskunalardan foydalanish darajasi, reaktivlar sarfi, energiya va boshqa xarajatlar hisoblanadi. Bir tahlilga ketadigan o'rtacha xarajat aniqlanadi. Resurslardan oqilona foydalanish samaradorlikning moliyaviy jihatini ko'rsatadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik ko'rsatkichlari",
+   "content": [
+    "Xavfsizlik tahlilida baxtsiz hodisalar soni, o'qitish qamrovi, xavfsizlik tekshiruvlari natijalari va yo'riqnoma bajarilishi baholanadi. Nolga yaqin hodisa va to'liq o'qitish yaxshi ish madaniyatini bildiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ma'lumot yig'ish",
+   "content": [
+    "Ma'lumotlar jurnallar, axborot tizimi, hisobotlar, nazorat kartalari va yozuvlardan yig'iladi. Ma'lumot to'liq va aniq bo'lishi uchun manbalar avvaldan belgilanadi. Ma'lumotlar bir xil davr va birliklarda keltiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hisoblash va solishtirish",
+   "content": [
+    "Ko'rsatkichlar hisoblanadi va reja, oldingi davr hamda mo'ljallangan qiymat bilan solishtiriladi. Foizlar, o'rtacha qiymatlar va o'zgarish dinamikasi aniqlanadi. Natijalar jadval va grafiklarda taqdim etiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tendensiyalarni aniqlash",
+   "content": [
+    "Bir necha davr ma'lumotlari bo'yicha tendensiyalar baholanadi: o'sish, pasayish yoki barqarorlik. Mavsumiy o'zgarishlar hisobga olinadi. Tendensiyalar muammolarni erta aniqlash va resurslarni oldindan rejalashtirishga yordam beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sabablarni tahlil qilish",
+   "content": [
+    "Rejadan chetga chiqish yoki past ko'rsatkichlarning sabablari tahlil qilinadi: xodimlar yetishmasligi, uskuna nosozligi, reaktiv yetishmasligi, tashkiliy muammolar. Sabab-oqibat diagrammasi va «nima uchun» usuli qo'llanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kuchli va zaif tomonlar",
+   "content": [
+    "Tahlil natijasida laboratoriyaning kuchli tomonlari (yuqori sifat, tezkor ish, malakali xodimlar) va zaif tomonlari (eskirgan uskuna, yuklamaning notekisligi) ajratiladi. Bu takomillashtirish ustuvorliklarini belgilashga yordam beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Samaradorlikni baholash mezonlari",
+   "content": [
+    "Baholash mezonlari rejadagi maqsad qiymatlarga nisbatan olinadi: ko'rsatkich maqsadga erishgan, qisman erishgan yoki erishmagan deb baholanadi. Mezonlar aniq va o'lchanadigan bo'lishi, avvaldan kelishilgan bo'lishi kerak [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosalar va takliflar",
+   "content": [
+    "Tahlil asosida xulosalar chiqariladi va takomillashtirish takliflari tayyorlanadi: xodimlarni o'qitish, uskuna sotib olish, jarayonlarni qayta tashkil etish, rejalar tuzatish. Takliflar bajariladigan, muddati va mas'uli aniq bo'lishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hisobot tuzish",
+   "content": [
+    "Tahlil hisoboti qisqa, aniq va tushunarli bo'lib, asosiy ko'rsatkichlar, dinamika, sabablar, xulosalar va takliflarni o'z ichiga oladi. U rahbariyatga taqdim etiladi va yig'ilishda muhokama qilinadi. Qarorlar yozib, bajarilishi nazorat qilinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalardan foydalanish",
+   "content": [
+    "Tahlil natijalari keyingi davr rejasi, byudjet, xodimlarni o'qitish va uskunalarni yangilashda hisobga olinadi. Qabul qilingan qarorlar bajarilishi keyingi tahlilda tekshiriladi, shu tariqa tizim doimiy takomillashadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: ko'rsatkichlarni aniq belgilamaslik, ma'lumotni to'liq yig'maslik, sabablarni tahlil qilmaslik, xulosalarni amalga oshirmaslik, tahlilni formal o'tkazish. Oldini olish uchun ko'rsatkichlar tizimi va mas'ul tayinlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Samaradorlikni oshirish yo'llari",
+   "content": [
+    "Samaradorlikni oshirish uchun ish jarayonlari soddalashtiriladi, takrorlanadigan ishlar avtomatlashtiriladi, xodimlar ko'p funksiyali o'qitiladi va resurslar muvozanatli taqsimlanadi. Uskunalarni o'z vaqtida kalibrlash va texnik xizmat ham to'xtashlarni kamaytiradi [1, 2].",
+    "Har bir takomillashtirish choralari natijalari keyingi davrda baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tahlilni tashkil etishning amaliy jihatlari",
+   "content": [
+    "Tahlil muntazam, masalan har chorakda o'tkaziladi, mas'ul shaxs (sifat menejeri yoki laboratoriya rahbari) ma'lumotlarni yig'adi va tayyorlaydi. Yig'ilishda barcha bo'lim rahbarlari ishtirok etadi, natijalar muhokama qilinadi [1, 3].",
+    "Qabul qilingan qarorlar jadvalga kiritiladi, javobgarlar va muddatlar belgilanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ko'rsatkichlarni hisoblash formulalari",
+   "content": [
+    "Bajarilish foizi = bajarilgan ish / rejalashtirilgan ish × 100; nomuvofiqlik ulushi = nomuvofiq natijalar soni / jami natijalar soni × 100; o'rtacha muddat = barcha namunalar muddati yig'indisi / namunalar soni. Formulalar bir xil davrda va bir xil birliklarda qo'llanadi [1, 2].",
+    "Hisoblashlar yozib boriladi, shu sababli keyingi davrlarda solishtirish mumkin bo'ladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Buyurtmachilar fikrini hisobga olish",
+   "content": [
+    "Samaradorlik baholashda buyurtmachilar fikri ham muhim: so'rovnomalar, shikoyatlar va minnatdorchilik xatlari yig'iladi, tahlil qilinadi. Qoniqish darajasi laboratoriya xizmati sifatining muhim ko'rsatkichi [1, 3].",
+    "Shikoyatlar sabablari bartaraf etiladi va buyurtmachiga javob beriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hisobot natijalarini saqlash",
+   "content": [
+    "Davriy tahlil hisobotlari saqlanadi va dinamikani kuzatish uchun asos bo'ladi. Ko'p yillik ma'lumotlar uzoq muddatli tendensiyalarni ko'rsatadi, rejalashtirish va akkreditatsiya baholashida ishlatiladi [1, 2].",
+    "Hisobotlar maxfiy hisoblanadi va faqat vakolatli shaxslarga beriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya faoliyatini davr bo'yicha samaradorlikni baholab tahlil qilish ko'rsatkichlarni belgilash, ma'lumot yig'ish, solishtirish, sabablarni aniqlash, xulosa va takliflarni tayyorlash, hisobot va qarorlar bajarilishini nazorat qilishdan iborat [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Laboratoriya sifat menejmenti tizimiga kirish (o'quv taqdimoti). xayrullokomilov.uz/kutubxona, material ID 2076."
+ ]
+}
