@@ -1,0 +1,141 @@
+{
+ "number": 101,
+ "title": "101. Atmosfera havosi gigiyenasining asosiy muammolari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Atmosfera havosi inson hayoti uchun eng zarur muhit omillaridan biri. Uning ifloslanishi nafas yo'llari, yurak-qon tomir tizimi kasalliklarining ko'payishiga, umumiy kasallanish va o'lim ko'rsatkichlarining o'sishiga olib keladi. Shu sababli atmosfera havosi gigiyenasi sanitariya nazoratining muhim yo'nalishi hisoblanadi.",
+    "Ushbu mavzuda atmosfera havosi ifloslanishining manbalari, asosiy ifloslantiruvchi moddalar, ularning sog'liqqa ta'siri, ruxsat etilgan konsentratsiyalar, sanitariya himoya zonalari, monitoring va havoni muhofaza qilish muammolari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Ifloslanish manbalari",
+   "content": [
+    "Atmosfera havosi sanoat korxonalari, energetika, avtotransport, qishloq xo'jaligi, qurilish, maishiy chiqindilarni yoqish va tabiiy jarayonlar (changli bo'ronlar, yong'inlar) tufayli ifloslanadi. Shaharlarda avtotransport, sanoat hududlarida esa ishlab chiqarish chiqindilari asosiy hissa qo'shadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Asosiy ifloslantiruvchilar",
+   "content": [
+    "Eng muhim ifloslantiruvchilar: chang va muallaq zarralar (PM10, PM2,5), oltingugurt dioksidi, azot oksidlari, uglerod oksidi, uchuvchan organik birikmalar, og'ir metallar, ozon, ammiak va formaldegid. Ular alohida yoki birga ta'sir ko'rsatadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Sog'liqqa ta'siri",
+   "content": [
+    "Ifloslangan havo o'tkir va surunkali nafas yo'llari kasalliklari, bronxial astma, yurak-qon tomir kasalliklari, ko'z va teri qitiqlanishi, allergiya va saraton xavfining oshishiga olib keladi. Bolalar, qariyalar va surunkali kasalligi bo'lganlar ayniqsa ta'sirchan [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan konsentratsiyalar",
+   "content": [
+    "Aholi yashash punktlari havosi uchun zararli moddalarning ruxsat etilgan konsentratsiyalari (maksimal bir martalik va o'rtacha sutkalik) belgilanadi. Ularning oshishi sog'liq uchun xavf deb baholanadi. Bir nechta modda birga bo'lsa, ularning nisbiy konsentratsiyalari yig'indisi hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sinergizm",
+   "content": [
+    "Ayrim moddalar birgalikda ta'sir etganda ularning zararli ta'siri kuchayadi (masalan, oltingugurt dioksidi va chang, azot dioksidi va ozon). Shu sababli ruxsat etilgan konsentratsiyalar baholanayotganda moddalarning birgalikdagi ta'siri alohida e'tiborga olinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sanitariya himoya zonalari",
+   "content": [
+    "Ifloslanish manbalari bilan aholi yashash joylari orasida sanitariya himoya zonasi tashkil etiladi. Uning kengligi sanoat obyekti xavf sinfiga bog'liq. Zona qisqartirilishi uchun uzoq muddatli kuzatuv ma'lumotlari talab qilinadi: I–II sinf uchun kamida 50, III–V sinf uchun kamida 30 kuzatuv kuni [1, 3]."
+   ]
+  },
+  {
+   "heading": "Meteorologik omillar",
+   "content": [
+    "Havo ifloslanishi shamol, harorat inversiyasi, tuman va yog'ingarchilik bilan bog'liq. Shtil va inversiya sharoitida zararli moddalar yer yuzasida to'planib, konsentratsiyalar keskin oshadi. Shu sababli kuzatuvda meteorologik sharoit yozib boriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shahar muammolari",
+   "content": [
+    "Shaharlarda transport, zich qurilish va yashil zonalarning kamligi havo ifloslanishini kuchaytiradi. Avtomobil chiqindilari, ayniqsa magistrallar bo'yida, azot oksidlari va uglerod oksidi manbai. Chang mavsumiy bo'ronlar va qurilish ishlari bilan oshadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sanoat muammolari",
+   "content": [
+    "Sanoat korxonalari (kimyo, metallurgiya, qurilish materiallari, energetika) turli xavf sinfidagi moddalar chiqaradi. Chiqindilarni tozalash inshootlarining yo'qligi yoki samarasizligi, texnologik buzilishlar va avariyalar yuqori ifloslanishga olib keladi. Nazorat chiqindilar manbalarida ham o'tkaziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ichki havo",
+   "content": [
+    "Turar-joy va jamoat binolari ichki havosi ham ifloslanadi: formaldegid, uchuvchan organik moddalar, radon, tamaki tutuni, chang va mikroorganizmlar. Yetarli bo'lmagan shamollatish bu ifloslanishni kuchaytiradi. Ichki havo atmosfera havosi bilan chambarchas bog'liq [2, 3]."
+   ]
+  },
+  {
+   "heading": "Monitoring",
+   "content": [
+    "Atmosfera havosi monitoringi doimiy postlar, ko'chma laboratoriya va marshrutli kuzatuvlar orqali olib boriladi. Namuna olish nuqtalari xavf manbalari, shamol yo'nalishi va aholi joylashuviga qarab tanlanadi. Natijalar me'yorlar bilan solishtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya nazorati",
+   "content": [
+    "Laboratoriya havo namunalarini aspirator yordamida yutuvchi eritma yoki filtrga yig'ib, fotometrik, xromatografik va boshqa usullar bilan tahlil qiladi. Namuna olish shamol va meteorologik sharoitni hisobga olgan holda amalga oshiriladi, natijalar bayonnomada rasmiylashtiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Havoni muhofaza qilish choralari",
+   "content": [
+    "Choralar: zararli chiqindilarni kamaytiruvchi texnologiyalar, gaz va chang tozalash inshootlari, transport nazorati, yashil zonalarni ko'paytirish, shaharsozlikda sanitariya himoya zonalariga rioya qilish va manbalar ustidan doimiy nazorat [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aholi salomatligini baholash",
+   "content": [
+    "Havo ifloslanishi bilan kasallanish o'rtasidagi bog'liqlik epidemiologik usullar bilan o'rganiladi. Xavfni baholash ta'sir darajasi, kasallanish ko'rsatkichlari va aholi guruhlarini taqqoslashga asoslanadi. Natijalar ifloslanishni kamaytirish rejalarini asoslaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Iqlim va global muammolar",
+   "content": [
+    "Atmosfera ifloslanishi global iqlim o'zgarishi, ozon qatlamining yupqalashishi va kislotali yomg'irlar bilan ham bog'liq. Mintaqaviy chiqindilar chegaralardan o'tadi, shu sababli hamkorlik va bir xil monitoring usullari zarur [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ommaviy xabardorlik",
+   "content": [
+    "Aholi havo sifati haqida xabardor qilinadi, noqulay sharoitda (chang, tutun) tavsiyalar beriladi: ochiq havoda faollikni kamaytirish, niqob taqish, derazalarni yopish. Bu ayniqsa xavf guruhlari uchun muhim [1, 3]."
+   ]
+  },
+  {
+   "heading": "Mahalliy muammolar",
+   "content": [
+    "O'zbekistonda quruq iqlim, chang bo'ronlari, sanoat va transport yuklamasi, shuningdek cho'llanish jarayonlari havo sifatiga ta'sir etadi. Shaharlarda issiq mavsumda ozon va chang konsentratsiyasi ortishi mumkin [1, 3].",
+    "Qishloq joylarda esa qishloq xo'jaligi ishlari, pestitsidlar sepish va somon yoqish ham havo ifloslanishi manbalaridir. Mahalliy sharoitga mos monitoring va muhofaza dasturlari tuziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olishning sanitariya ahamiyati",
+   "content": [
+    "Havo namunalarini to'g'ri olish baholash ishonchliligining asosi: nuqtalar tanlash, shamol yo'nalishi, balandlik, davomiylik va yozuvlar muhim. Noto'g'ri namuna ifloslanishni kam yoki ortiq ko'rsatishi, noto'g'ri qarorlarga olib kelishi mumkin [1, 2].",
+    "Shu sababli laboratoriya xodimlari namuna olish bo'yicha o'qitiladi va ishlar ichki yo'riqnomalar asosida bajariladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Havo gigiyenasida profilaktik yo'nalish",
+   "content": [
+    "Profilaktik nazorat loyihalash bosqichida boshlanadi: yangi korxona uchun sanitariya himoya zonasi hisoblanadi, chiqindilar tarqalishi baholanadi va tozalash inshootlari talab qilinadi. Bu ifloslanishning oldini oladi va qimmat tuzatuvchi choralarga ehtiyojni kamaytiradi [1, 3].",
+    "Joriy nazorat esa mavjud korxonalar chiqindilarini, ularning me'yorlarga muvofiqligini va tozalash inshootlari ishini muntazam tekshirishni o'z ichiga oladi. Buzilishlar aniqlansa, ma'muriy choralar ko'riladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Atmosfera havosi gigiyenasining asosiy muammolari ifloslanish manbalari, ko'p tarkibli ifloslantiruvchilar, ularning sog'liqqa ta'siri, meteorologik omillar, sanitariya himoya zonalari, monitoring va muhofaza choralari bilan bog'liq. Laboratoriya nazorati va me'yorlar aholini himoya qilishning asosi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0053-23. O'zbekiston hududidagi aholi yashash punktlarining atmosfera havosidagi zararli moddalar, produtsent mikroorganizmlar va ularning komponentlarining ruxsat etilgan konsentratsiyalari. xayrullokomilov.uz/kutubxona, material ID 628, 2023.",
+  "SanPiN 0350-17. O'zbekiston Respublikasi aholi punktlari atmosfera havosini muhofaza qilish bo'yicha sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 748, 2017.",
+  "SanPiN 0293-11. O'zbekiston Respublikasi hududida aholi punktlari atmosfera havosidagi ifloslantiruvchi moddalarning ruxsat etilgan konsentratsiyalari ro'yxati. xayrullokomilov.uz/kutubxona, material ID 696, 2011."
+ ]
+}

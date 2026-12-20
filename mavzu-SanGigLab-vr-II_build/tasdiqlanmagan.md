@@ -103,3 +103,14 @@
 - 098: bosqichlar va «≤5 yil», «yilda kamida 1 marta nazorat» ID 2043 (Rossiya Rospotrebnadzor tizimi) dan; O'zbekiston akkreditatsiya markazi (VMQ-349, 2019) tartibining aniq bosqichlari va muddati tekshirilmagan.
 - 099: vakolat talablari umumiy (ISO/IEC 17025 tuzilmasi); o'zbek me'yoriy baholash qoidalari tekshirilmagan.
 - 100: usullar tasnifi umumiy analitik kimyo bilimi (Skoog), raqamli me'yorlar kiritilmagan.
+
+## 101–110
+- 101: SZZ qisqartirish uchun kuzatuv kunlari (I–II sinf ≥50, III–V ≥30) — SanPiN 0350-17 va 0293-11 (ID 748, 696); boshqa fikrlar umumiy gigiyena bilimi.
+- 102: organoleptik me'yorlar (hid/ta'm 2 ball, loyqalik 1,5 (2,0), rang 20 (25), pH 6–9, nitrat 45, temir 0,3, qattiqlik 7(10)) — O'zDSt 950:2011 va O'zMSt 133:2024 (ID 1045, 1035). Nazorat davriyligining aniq raqamlari kiritilmagan (OCR ustunlar xaritasi taxminiy).
+- 103: SanQvaN 0102-25 (ID 674): radon 370 Bk/m3, yengil musbat ionlar 400–600/1500–5000/≤5000, gamma +0,3 mkZv/soat, o'lchash sharoiti 22±5 °C va 40–60 %, yashash xonalari yertolada taqiqlanadi, G'arbga 200–290° yo'nalish cheklovi — matndan tasdiqlangan.
+- 104: SanQvaN 0095-25 (ID 671): nitratlar (ismaloq 3500, konservalangan 2000, salat bargi 2000–5000 mg/kg) matndan; qolgan bayonlar umumiy gigiyena bilimi, HACCP SanQvaN 0108-26 (ID 681) matni o'qilmadi.
+- 105: umumiy mehnat gigiyenasi bilimi (ID 1308, 1309); ish soati 40 soat/hafta — ID 1280.
+- 106: xavf sinflari, tara chiziqlari, ishga qo'yish cheklovlari (18 yosh, erkak >55, ayol >50, 4/6 soat) — SanPiN 0321-15 (ID 724) va SanQvaM 0150-04 (ID 635) dan.
+- 107: umumiy polimer gigiyenasi; aniq me'yor raqamlari kiritilmagan.
+- 108: monitoring umumiy tuzilma (ID 1296 faqat sarlavha/reja-jadval; mazmuni OCR da yo'q).
+- 109–110: umumiy analitik kimyo va sifat menejmenti bilimi (Skoog, Miller, ISO/IEC 17025).

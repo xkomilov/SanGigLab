@@ -1,0 +1,147 @@
+{
+ "number": 105,
+ "title": "105. Mehnat gigiyenasining asosiy muammolari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Mehnat gigiyenasi ish sharoitlarining xodim salomatligiga ta'sirini o'rganadi va kasb kasalliklari hamda ish bilan bog'liq kasalliklarning oldini olishga qaratilgan. Ishlab chiqarish muhitidagi zararli omillar xodim sog'lig'i va mehnat unumdorligiga to'g'ridan-to'g'ri ta'sir qiladi.",
+    "Ushbu mavzuda mehnat gigiyenasining asosiy muammolari: kimyoviy va chang omillari, shovqin va tebranish, mikroiqlim, yoritilganlik, nurlanish va elektromagnit maydonlar, ishning og'irligi va zo'riqishi, kasb kasalliklari va profilaktika choralari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Ishlab chiqarish omillari",
+   "content": [
+    "Ishlab chiqarish muhiti zararli va xavfli omillarni o'z ichiga oladi: fizik (shovqin, tebranish, mikroiqlim, nurlanish), kimyoviy (zaharli moddalar, chang), biologik (mikroorganizmlar) va mehnat jarayoni omillari (og'irlik, zo'riqish). Har bir omil o'z me'yorlariga ega [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kimyoviy omillar",
+   "content": [
+    "Ish zonasi havosidagi zaharli gaz, bug' va aerozollar nafas yo'llari, teri va ovqat hazm qilish tizimi orqali ta'sir etadi. Ular o'tkir va surunkali zaharlanishlarga sabab bo'ladi. Moddalarning ruxsat etilgan konsentratsiyalari va xavf sinflari belgilanadi, nazorat laboratoriya o'lchashlari orqali o'tkaziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Chang",
+   "content": [
+    "Ishlab chiqarish changi (silikoz, pnevmokonioz), ayniqsa kremniy dioksidi, asbest va metall changi o'pka kasalliklariga sabab bo'ladi. Chang konsentratsiyasi, dispersligi va tarkibi o'lchanadi. Profilaktika mahalliy so'rg'ichlar, ho'llash va respiratorlar bilan ta'minlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Shovqin va tebranish",
+   "content": [
+    "Ishlab chiqarish shovqini eshitish qobiliyatining pasayishi, asab va yurak-qon tomir tizimi buzilishlarini keltirib chiqaradi. Tebranish esa tebranish kasalligiga olib keladi. Ish joylaridagi shovqin, tebranish, infratovush va ultratovush darajalari uchun alohida sanitariya me'yorlari mavjud [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim",
+   "content": [
+    "Ish joyidagi harorat, namlik, havo harakati va issiqlik nurlanishi xodimning issiqlik almashinuviga ta'sir qiladi. Issiq sharoit zo'riqish va issiq urishiga, sovuq esa shamollashga olib keladi. O'zbekiston iqlimida yoz mavsumida ish joylarida qizib ketish xavfi katta [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yoritilganlik",
+   "content": [
+    "Ish joyining yetarli va to'g'ri yoritilishi ko'rish ishlarini yengillashtiradi, charchoqni kamaytiradi va jarohatlarning oldini oladi. Yoritilganlik ish aniqligi razryadiga mos bo'lishi, yorqinlik va tovlanish me'yordan oshmasligi kerak [1, 3]."
+   ]
+  },
+  {
+   "heading": "Elektromagnit maydonlar va nurlanish",
+   "content": [
+    "Radiochastotalar, sanoat chastotasi, ionlashtiruvchi va ultrabinafsha nurlanishlar xodimlar salomatligiga ta'sir qiladi. Ruxsat etilgan darajalar va ta'sir vaqti cheklanadi. O'lchash kalibrlangan asboblar bilan, ish joyida o'tkaziladi, himoya vositalari qo'llanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ish og'irligi va zo'riqishi",
+   "content": [
+    "Jismoniy og'irlik (yuk ko'tarish, majburiy holat) va asab-ruhiy zo'riqish (monotonlik, vaqt yetishmasligi) charchoq, tayanch-harakat tizimi kasalliklari va stressga olib keladi. Ish va dam olish rejimi optimallashtiriladi, ergonomik talablar hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Biologik omillar",
+   "content": [
+    "Tibbiyot, qishloq xo'jaligi, oziq-ovqat sanoati va laboratoriyalarda ishlovchi xodimlar mikroorganizmlar, zamburug'lar va parazitlar bilan aloqada bo'ladi. Profilaktika vaksinatsiya, himoya vositalari, gigiyena va infeksion xavfsizlik qoidalariga rioya qilishni o'z ichiga oladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kasb kasalliklari",
+   "content": [
+    "Kasb kasalliklari ish sharoitlari tufayli rivojlanadi: pnevmokoniozlar, intoksikatsiyalar, tebranish va shovqin kasalliklari, teri kasalliklari va boshqalar. Ularni erta aniqlash uchun dastlabki va davriy tibbiy ko'riklar o'tkaziladi, kasb kasalliklari ro'yxatga olinadi va tekshiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tibbiy ko'riklar",
+   "content": [
+    "Ishga qabul qilinishda (dastlabki) va ish davomida (davriy) tibbiy ko'rik o'tkaziladi. Kontrendikatsiyalari bo'lgan shaxslar zararli sharoitda ishlamaydi. Davriy ko'rik natijalari guruh bo'yicha tahlil qilinib, ish sharoitlarini yaxshilash uchun asos bo'ladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ish joylarini attestatsiya",
+   "content": [
+    "Ish joylarini mehnat sharoitlari bo'yicha attestatsiya qilishda zararli omillar laboratoriya usullari bilan o'lchanadi va sharoit klassi (maqbul, joiz, zararli, xavfli) aniqlanadi. Natijalar imtiyozlar, kompensatsiya va profilaktika choralari uchun asos [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shaxsiy himoya vositalari",
+   "content": [
+    "Shaxsiy himoya vositalari (respirator, quloqchinlar, ko'zoynak, qo'lqop, maxsus kiyim) jamoaviy himoya choralari yetarli bo'lmagan hollarda ishlatiladi. Ular tanlanishi, sinalishi va to'g'ri qo'llanilishi kerak. Himoya vositalari zararli omillarni yo'q qilmaydi, faqat ta'sirni kamaytiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ish va dam olish rejimi",
+   "content": [
+    "Ish vaqti haftasiga 40 soatdan oshmaydi, ovqatlanish uchun tanaffus beriladi, zararli sharoitda ishlovchilar uchun qisqartirilgan ish kuni va qo'shimcha ta'til nazarda tutiladi. Tanaffuslar charchoqni kamaytirishga xizmat qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Mehnat muhofazasi bilan bog'liqlik",
+   "content": [
+    "Mehnat gigiyenasi mehnat muhofazasi bilan chambarchas bog'liq: instruktajlar, xavfsizlik qoidalari, yong'in xavfsizligi va baxtsiz hodisalarning oldini olish. Mehnat muhofazasi qoidalari buzilishi xodim sog'lig'iga bevosita xavf soladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya nazorati",
+   "content": [
+    "Sanitariya laboratoriyasi ish zonasi havosi, chang, shovqin, tebranish, mikroiqlim, yoritilganlik va nurlanish ko'rsatkichlarini o'lchaydi, natijalarni me'yorlar bilan solishtiradi va xulosa beradi. Tekshiruvlar rejali yoki xodimlar murojaatiga ko'ra o'tkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Profilaktika choralari",
+   "content": [
+    "Choralar: texnologik jarayonlarni yaxshilash, zararli moddalarni kamroq xavfli bilan almashtirish, shamollatish, jamoaviy himoya vositalari, shaxsiy himoya, tibbiy nazorat, o'qitish va ish-dam rejimi. Birinchi navbatda manbada zararli omilni kamaytirish afzal [1, 3]."
+   ]
+  },
+  {
+   "heading": "Mehnat gigiyenasida xavfni baholash",
+   "content": [
+    "Xavfni baholash zararli omil darajasi, ta'sir davomiyligi va xodim guruhining sezgirligiga asoslanadi. Natijada ish joylari xavf darajasi bo'yicha tasniflanadi va ustuvor profilaktik choralar belgilanadi [1, 2].",
+    "Muntazam o'lchashlar va tibbiy ko'rik natijalarini taqqoslash profilaktikaning samaradorligini baholashga imkon beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Maxsus guruhlar",
+   "content": [
+    "Ayollar, o'smirlar va homilador xodimlar uchun ayrim zararli va og'ir ishlar cheklanadi yoki taqiqlanadi. Ularning ish sharoitlari alohida baholanadi, yengillashtirilgan ish rejimlari nazarda tutiladi [1, 3].",
+    "Qariyalar va surunkali kasalligi bo'lgan xodimlar uchun ham tibbiy xulosaga ko'ra ish sharoitlari moslashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Mehnat sharoitlarini yaxshilash",
+   "content": [
+    "Mehnat sharoitlarini yaxshilash muhandislik-texnik (yopiq jarayonlar, avtomatlashtirish, shamollatish), tashkiliy (ish-dam rejimi, o'qitish) va tibbiy (ko'riklar, profilaktik ovqatlanish) choralarni birlashtiradi. Choralar zararli omil manbaiga qaratilganda eng samarali bo'ladi [1, 2].",
+    "Mehnat sharoitini yaxshilash bo'yicha rejalar yillik tuziladi va ularning bajarilishi laboratoriya o'lchashlari bilan baholanadi. Natijalar korxona rahbariyati va sanitariya xizmati bilan muhokama qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Mehnat gigiyenasining asosiy muammolari kimyoviy va chang omillari, shovqin, tebranish, mikroiqlim, yoritilganlik, nurlanish, ish og'irligi va biologik omillar, shuningdek kasb kasalliklari bilan bog'liq. Laboratoriya o'lchashlari, tibbiy ko'rik va profilaktik choralar xodimlar salomatligini himoya qiladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "SanQvaN 0111-26. Ish joylaridagi shovqin, tebranish, infratovush va ultratovush darajalariga doir sanitariya qoidalari, normalari va gigiena normativlari. Qo'mitaning 24.03.2026 y. 5-son qarori. xayrullokomilov.uz/kutubxona, material ID 683."
+ ]
+}

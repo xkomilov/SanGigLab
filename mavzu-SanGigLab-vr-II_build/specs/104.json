@@ -1,0 +1,147 @@
+{
+ "number": 104,
+ "title": "104. Oziq-ovqat gigiyenasining asosiy muammolari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Oziq-ovqat gigiyenasi mahsulotlarning xavfsizligi va sifatini ta'minlash, oziqaviy zaharlanishlar va ovqat orqali yuqadigan kasalliklarning oldini olishga qaratilgan. Oziq-ovqat xavfsizligi ishlab chiqarishdan iste'molgacha butun zanjir bo'ylab nazorat qilinadi.",
+    "Ushbu mavzuda oziq-ovqat gigiyenasining asosiy muammolari: mikrobiologik ifloslanish, kimyoviy ifloslantiruvchilar (nitratlar, og'ir metallar, mikotoksinlar, pestitsidlar), qo'shimchalar, tamg'alash, HACCP, saqlash va tashish, laboratoriya nazorati yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Oziq-ovqat xavfsizligi tushunchasi",
+   "content": [
+    "Oziq-ovqat xavfsizligi mahsulotning iste'molchi salomatligiga zarar yetkazmasligini bildiradi. U biologik, kimyoviy va fizik xavflarni nazorat qilish orqali ta'minlanadi. Ruxsat etilgan maksimal darajalar va gigiyena normativlari bu nazoratning asosi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mikrobiologik ifloslanish",
+   "content": [
+    "Mikroorganizmlar (salmonellalar, E. coli, listeriyalar, stafilokokklar, kampilobakterlar) oziq-ovqatni ifloslantirib, ichak infeksiyalari va oziqaviy zaharlanishga sabab bo'ladi. Gigiyena qoidalariga rioya qilmaslik, noto'g'ri saqlash va issiqlik ishlovining yetarli emasligi asosiy sabablar [1, 3]."
+   ]
+  },
+  {
+   "heading": "Nitratlar",
+   "content": [
+    "O'simlik mahsulotlari, ayniqsa ismaloq va salat bargi, nitratlarni to'playdi. Yangi ismaloqda nitratning ruxsat etilgan maksimal darajasi 3500 mg/kg, konservalangan yoki muzlatilgan ismaloqda 2000 mg/kg, salat bargida esa mavsum va yetishtirish usuliga qarab 2000–5000 mg/kg atrofida. Ortiqcha nitrat bolalar uchun xavfli [2, 3]."
+   ]
+  },
+  {
+   "heading": "Og'ir metallar",
+   "content": [
+    "Qo'rg'oshin, kadmiy, simob va mishyak oziq-ovqatga tuproq, suv, havo va qadoqlash orqali tushadi. Ular organizmda to'planib, asab, buyrak va qon tizimini zararlaydi. Mahsulot turlari bo'yicha ruxsat etilgan maksimal darajalar belgilanadi, baliqda esa metilsimob alohida baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Mikotoksinlar",
+   "content": [
+    "Mikotoksinlar (aflatoksinlar, ohratoksin A, dezoksinivalenol, patulin) zamburug'lar tomonidan hosil bo'ladi va don, yong'oq, quritilgan mevalar, sharbatlarni ifloslantiradi. Ular jigarga zarar yetkazadi va saratonga sabab bo'lishi mumkin. Nazorat uchun xromatografik usullar qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Pestitsid qoldiqlari",
+   "content": [
+    "Qishloq xo'jaligida ishlatiladigan pestitsidlar qoldiqlari mahsulotlarda qoladi. Mahsulot turlari uchun qoldiq miqdorlarning ruxsat etilgan chegaralari mavjud. Pestitsidlarni ishlatish qoidalariga rioya etish va kutish muddatlarini saqlash bu qoldiqlarni kamaytiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Oziq-ovqat qo'shimchalari",
+   "content": [
+    "Qo'shimchalar (bo'yoqlar, konservantlar, antioksidantlar, ta'm kuchaytirgichlar) texnologik maqsadlarda ishlatiladi. Ularning turlari va miqdori cheklanadi, markirovkada ko'rsatiladi. Ruxsat etilmagan yoki ortiqcha qo'shimcha salomatlik uchun xavf tug'diradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Qadoqlash va kontakt materiallari",
+   "content": [
+    "Oziq-ovqat bilan kontaktdagi materiallar (polimer, shisha, metall, qog'oz) tarkibidagi moddalar mahsulotga o'tishi mumkin. Shu sababli ular migratsiya bo'yicha tekshiriladi. Noto'g'ri qadoq mahsulot sifati va xavfsizligini buzadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavf tahlili va HACCP",
+   "content": [
+    "HACCP (xavflar tahlili va kritik nazorat nuqtalari) tizimi ishlab chiqarishda xavflarni aniqlash va nazorat qilish uchun qo'llanadi: xavflar tahlili, kritik nazorat nuqtalari, kritik chegaralar, monitoring, tuzatuvchi choralar, tekshirish va hujjatlashtirish. Bu tizim oldindan ogohlantirishga asoslangan [1, 2]."
+   ]
+  },
+  {
+   "heading": "Saqlash va tashish",
+   "content": [
+    "Mahsulotlar harorat va namlik rejimiga muvofiq saqlanadi va tashiladi. Sovutish zanjirining uzilishi mikroorganizmlar ko'payishiga olib keladi. Saqlash muddatlari va sharoitlari markirovkada ko'rsatiladi. Bir-biri bilan mos kelmaydigan mahsulotlar alohida saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Shaxsiy gigiyena",
+   "content": [
+    "Oziq-ovqat ishlab chiqaruvchi va sotuvchi xodimlar tibbiy ko'rikdan o'tadi, shaxsiy gigiyena qoidalariga rioya qiladi: qo'l yuvish, toza kiyim, jarohatlarni yopish. Kasal xodimlar mahsulot bilan ishlashdan chetlashtiriladi. Bu infeksiya tarqalishining oldini oladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Korxonalarning sanitariya holati",
+   "content": [
+    "Ishlab chiqarish, savdo va umumiy ovqatlanish obyektlari tozalik, shamollatish, suv ta'minoti, kanalizatsiya, hasharot va kemiruvchilarga qarshi kurash talablariga javob berishi kerak. Muntazam tozalash va dezinfeksiya, jihozlarni yuvish tartibi bajarilishi lozim [1, 2]."
+   ]
+  },
+  {
+   "heading": "Soxtalashtirish va sifat",
+   "content": [
+    "Mahsulotni soxtalashtirish (arzon xomashyo qo'shish, noto'g'ri nomlash) iste'molchini aldaydi va salomatlikka zarar yetkazishi mumkin. Laboratoriya tahlillari mahsulot tarkibini va tamg'alash haqiqiyligini tekshiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ozuqaviy qiymat va dietalar",
+   "content": [
+    "Oziq-ovqat gigiyenasi faqat xavfsizlik emas, balki to'g'ri ovqatlanishni ham qamrab oladi: oqsil, yog', uglevod, vitaminlar va minerallarning muvozanati. Yod tuzlari (iodlangan tuz) kabi boyitilgan mahsulotlar mikroelement yetishmasligining oldini oladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya nazorati",
+   "content": [
+    "Laboratoriya mahsulot namunalarini mikrobiologik, kimyoviy, toksikologik va organoleptik ko'rsatkichlar bo'yicha tekshiradi. Namuna olish tartibi, tahlil usullari va natijalar me'yoriy qiymatlar bilan solishtiriladi. Natija mahsulotni sotishga ruxsat berish yoki olib qo'yish qaroriga asos bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Oziqaviy zaharlanishlar",
+   "content": [
+    "Oziqaviy zaharlanishlar bakterial toksinlar (stafilokokk, botulizm), mikroblar, kimyoviy moddalar, zaharli o'simlik va zamburug'lar sabab bo'ladi. Ular tekshirilganda gumon qilingan mahsulot namunalari laboratoriyaga topshiriladi va epidemiologik tekshiruv o'tkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aholi bilan ishlash",
+   "content": [
+    "Aholini oziq-ovqat xavfsizligi, saqlash, tayyorlash, qo'l yuvish va mahsulotlarni tanlash qoidalari haqida o'qitish zarur. Etiketkani o'qish va yaroqlilik muddatini tekshirish iste'molchi madaniyatining qismi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfli guruhlar uchun ovqat",
+   "content": [
+    "Bolalar, homilador ayollar, keksalar va kasallar uchun oziq-ovqat xavfsizligiga talablar qat'iyroq. Chaqaloq ozuqasi va bolalar mahsulotlari uchun ruxsat etilgan darajalar pastroq, mikrobiologik ko'rsatkichlar qat'iy nazorat qilinadi [1, 3].",
+    "Maktab va bog'chalarda ovqatlanishni tashkil etish sanitariya talablariga muvofiq o'tkaziladi, menyu, mahsulotlar sifati va tayyorlash sharoitlari muntazam tekshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Oziq-ovqat xavfsizligining xalqaro jihatlari",
+   "content": [
+    "Xalqaro savdoda mahsulotlar xalqaro standartlar (Codex Alimentarius) talablariga muvofiqligi tekshiriladi. Ruxsat etilgan darajalar va usullar mamlakatlar o'rtasida uyg'unlashtiriladi, bu eksport imkoniyatlarini va aholi xavfsizligini oshiradi [1, 2].",
+    "O'zbekistonda me'yoriy talablar xalqaro amaliyotga moslashtirilmoqda, bu laboratoriya usullari va nazorat tizimini yangilashni talab qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Oziq-ovqat nazoratida namuna olish",
+   "content": [
+    "Oziq-ovqat namunasi partiyaning vakili bo'lishi uchun belgilangan tartibda olinadi: nuqtalar, miqdor, steril idish va yorliq. Namuna sovuq zanjirni buzmasdan laboratoriyaga yetkaziladi. Noto'g'ri olingan namuna natijani ishonchsiz qiladi [1, 2].",
+    "Mikrobiologik tahlil uchun steril asboblar va idishlar, kimyoviy tahlil uchun toza idishlar ishlatiladi. Namuna qabul qilinganda uning holati, harorati va hujjatlari tekshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Oziq-ovqat gigiyenasining asosiy muammolari mikrobiologik va kimyoviy ifloslanish, nitratlar, og'ir metallar, mikotoksinlar, pestitsid qoldiqlari, qo'shimchalar, qadoqlash, saqlash, shaxsiy gigiyena va soxtalashtirish bilan bog'liq. HACCP va laboratoriya nazorati oziq-ovqat xavfsizligini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN 0095-25. Oziq-ovqat mahsulotlari va ozuqani ifloslantiruvchi ayrim moddalarning ruxsat etilgan maksimal darajalariga doir sanitariya qoidalari, normalari va gigiyena normativlari. SEO va JSQ qo'mitasining 2025-yil 20-iyundagi 15-son qarori. xayrullokomilov.uz/kutubxona, material ID 671.",
+  "Codex Alimentarius. Oziq-ovqat va ozuqalardagi ifloslantiruvchilar va toksinlar bo'yicha umumiy standart. xayrullokomilov.uz/kutubxona, material ID 1337.",
+  "SanQvaN 0094-25. Oziq-ovqat mahsulotlari va ozuqalarda pestitsidlarning qoldiq miqdorlari bo'yicha sanitariya qoidalari, normalari va gigiena normativlari. xayrullokomilov.uz/kutubxona, material ID 666, 2025."
+ ]
+}

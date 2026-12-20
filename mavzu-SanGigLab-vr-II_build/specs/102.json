@@ -1,0 +1,141 @@
+{
+ "number": 102,
+ "title": "102. Suv va suv havzalari gigiyenasining asosiy muammolari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Suv hayot va sog'liq uchun zarur, ammo ifloslangan suv yuqumli kasalliklar, zaharlanishlar va surunkali kasalliklarning sababi bo'lishi mumkin. Suv va suv havzalari gigiyenasi ichimlik suvi sifatini, suv manbalarini muhofaza qilishni va oqava suvlarni boshqarishni o'rganadi.",
+    "Ushbu mavzuda suv ta'minoti manbalari, ichimlik suvi sifatiga qo'yiladigan talablar, ifloslanish manbalari, suv orqali tarqaladigan kasalliklar, suv tozalash va dezinfeksiya, suv havzalarini muhofaza qilish va monitoring muammolari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Suv manbalari",
+   "content": [
+    "Suv ta'minoti manbalari yer usti (daryo, kanal, suv ombori) va yer osti (quduq, buloq) suvlariga bo'linadi. O'zbekistonda yer usti suvlari asosiy rol o'ynaydi, ularning sifati hududning irrigatsiya va sanoat faoliyatiga bog'liq. Manba sinfi gigienik baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ichimlik suvi sifati",
+   "content": [
+    "Ichimlik suvi epidemik jihatdan xavfsiz, kimyoviy tarkibi bo'yicha zararsiz va organoleptik xossalari (hid, ta'm, rang, loyqalik) bo'yicha yaxshi bo'lishi kerak. Sifat mikrobiologik, parazitologik, kimyoviy va radiologik ko'rsatkichlar bilan baholanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Organoleptik ko'rsatkichlar",
+   "content": [
+    "Ichimlik suvi uchun hid va ta'm 2 balldan, loyqalik 1,5 (2,0) mg/dm3 dan, rang 20 (25) gradusdan oshmasligi kerak, pH 6–9 oralig'ida bo'ladi. Bu ko'rsatkichlar suv iste'mol qilinishiga ta'sir etadi va ifloslanish yoki tozalash sifatining ko'rsatkichi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kimyoviy tarkib",
+   "content": [
+    "Suvda nitratlar (45 mg/dm3 gacha), temir (0,3 mg/dm3), umumiy qattiqlik 7 (10) mg-ekv/dm3, xloridlar, sulfatlar, ftoridlar, og'ir metallar va boshqa moddalar nazorat qilinadi. Ularning ortiqcha yoki yetishmasligi sog'liqqa ta'sir etadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Mikrobiologik xavf",
+   "content": [
+    "Suv orqali ichak infeksiyalari (tif, dizenteriya, vabo, gepatit A), parazitar kasalliklar tarqaladi. Fekal ifloslanish ko'rsatkichlari sifatida umumiy koliform bakteriyalar va E. coli aniqlanadi. Ularning mavjudligi suv xavfsiz emasligini bildiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ifloslanish manbalari",
+   "content": [
+    "Suv havzalari ifloslanadi: sanoat va maishiy oqava suvlar, qishloq xo'jaligi oqimlari (pestitsidlar, o'g'itlar), qattiq maishiy chiqindilar, neft mahsulotlari va transport. Yer osti suvlari ham ifloslanishi mumkin, ayniqsa kanalizatsiyasiz hududlarda [1, 3]."
+   ]
+  },
+  {
+   "heading": "Suv tozalash",
+   "content": [
+    "Suv tozalash bosqichlari: koagulyatsiya va cho'ktirish, filtrlash va dezinfeksiya. Koagulyant (alyuminiy sulfat) loyqalik va rangni kamaytiradi, filtrlash zarralar va mikroorganizmlarni ajratadi, dezinfeksiya (xlorlash, ozonlash, UB nurlari) patogenlarni yo'q qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xlorlash",
+   "content": [
+    "Xlorlash eng keng tarqalgan dezinfeksiya usuli. Xlor suvda qoldiq faol xlor sifatida ushlanib, tarmoqda qayta ifloslanishdan himoya qiladi. Qoldiq xlor soatlik nazorat qilinadi, dozalar sifatiga qarab o'zgartiriladi. Ortiqcha xlor ta'm va hidni yomonlashtiradi, xlorli organik birikmalar hosil bo'lishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Markazlashtirilgan suv ta'minoti",
+   "content": [
+    "Markazlashtirilgan suv ta'minoti tizimining sifati manba, tozalash inshootlari, taqsimlash tarmog'i va saqlash sig'imlariga bog'liq. Eskirgan quvurlar, bosimning pastligi va sizish ikkilamchi ifloslanishga olib keladi. Tarmoqda muntazam laboratoriya nazorati o'tkaziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Markazlashtirilmagan ta'minot",
+   "content": [
+    "Qishloq joylarda quduq va buloq suvidan foydalanish ko'p. Ularning sanitariya holati (joylashuvi, himoya zonasi, tozalash) ko'pincha qoniqarsiz. Shaxsiy manbalar sifatini nazorat qilish va aholini xabardor qilish alohida muammo [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va tahlil",
+   "content": [
+    "Namunalar suv manbasi, tozalash inshooti chiqishi va tarmoq nuqtalaridan olinadi. Mikrobiologik namuna steril idishda olinadi, kimyoviy tahlil uchun toza shisha yoki polietilen idish ishlatiladi. Tahlillar standart usullar bilan o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Suv havzalarini muhofaza qilish",
+   "content": [
+    "Suv havzalarini muhofaza qilish uchun sanitariya himoya zonalari belgilanadi, oqava suvlar tozalanadi, havzaga tashlash me'yorlari nazorat qilinadi. Suv havzalari suv iste'moli, rekreatsiya va baliqchilik uchun tasniflanadi va ularga qo'yiladigan talablar farqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Oqava suvlar",
+   "content": [
+    "Maishiy va sanoat oqava suvlari tozalash inshootlarida ishlov beriladi, so'ng havzaga chiqariladi. Tozalanmagan oqava suvlar suv manbalarini ifloslantiradi va epidemik xavf tug'diradi. Oqava suvning kimyoviy va mikrobiologik ko'rsatkichlari muntazam nazorat qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Suv tanqisligi va sifat",
+   "content": [
+    "Suv resurslarining kamayishi va iqlim o'zgarishi sifat muammolarini kuchaytiradi: sho'rlanish, mineralizatsiyaning oshishi, ifloslanishning konsentratsiyalanishi. Suvni tejash va qayta ishlatish ham gigienik jihatdan baholanishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Rekreatsion suv",
+   "content": [
+    "Suzish havzalari, plyajlar va boshqa rekreatsion suv obyektlarining sanitariya holati ham nazorat qilinadi. Mikrobiologik ko'rsatkichlar, pH, xlor miqdori va tiniqlik baholanadi. Suv orqali teri va ichak infeksiyalari tarqalishi mumkin [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aholi bilan ishlash",
+   "content": [
+    "Aholini ichimlik suvi sifati, suvni qaynatish, uy filtrlari va shaxsiy gigiyena haqida o'qitish suv bilan bog'liq kasalliklar profilaktikasining muhim qismi. Sanitariya xizmati shaxsiy manbalar bo'yicha maslahat beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Suv sifatining laboratoriya nazorati",
+   "content": [
+    "Suv nazorati davriylik bo'yicha o'tkaziladi: aholi soni ko'p bo'lgan punktlarda va yer usti suv manbalarida qisqartirilgan nazorat (organoleptik ko'rsatkichlar) yiliga ko'p marta, aholi soni kam bo'lgan punktlarda va yer osti manbalarida esa nisbatan kam o'tkaziladi. Aniq davriylik ichimlik suvi me'yorining ilovasidan olinadi [2, 3].",
+    "Qoldiq faol xlor soatlik nazorat qilinadi, boshqa ko'rsatkichlar esa jadval asosida tekshiriladi. Natijalar suv ta'minoti tashkiloti va sanitariya xizmati o'rtasida almashiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Suv orqali tarqaladigan kasalliklar profilaktikasi",
+   "content": [
+    "Profilaktika suv manbasini himoya qilish, tozalash va dezinfeksiya, tarmoqni nazorat qilish va aholini xabardor qilishni o'z ichiga oladi. Epidemik vaziyatda suv sifati tezkor tekshiriladi va dezinfeksiya kuchaytiriladi [1, 2].",
+    "Suv orqali yuqadigan kasalliklar tarqalganda, sabab aniqlanguncha ichimlik suvi qaynatiladi yoki zararsizlantiriladi, zaruriy hollarda suv yetkazib berish vaqtincha cheklanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Suv havzalarining gigienik tasnifi",
+   "content": [
+    "Yer usti va yer osti suv manbalari sifatiga qarab sinflarga ajratiladi. Sinf manbadan ichimlik suvi tayyorlash uchun qanday tozalash kerakligini aniqlaydi: yaxshi manba oddiy dezinfeksiya bilan yetarli, ifloslangan manba esa murakkab tozalashni talab qiladi [1, 3].",
+    "Sinf aniqlash laboratoriya tahlillari natijalariga, manba atrofining sanitariya holatiga va ifloslanish xavfiga asoslanadi. Natijada suv ta'minoti tizimi loyihasi va tozalash texnologiyasi tanlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Suv va suv havzalari gigiyenasining asosiy muammolari manba sifati va muhofazasi, tozalash va dezinfeksiya, tarmoq holati, oqava suvlar, qishloq ta'minoti, suv tanqisligi va doimiy laboratoriya nazorati bilan bog'liq. Sifat ko'rsatkichlariga rioya qilish aholi salomatligini himoya qiladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zDSt 950-2011. Ichimlik suvi. Gigienik talablar va sifat nazorati. xayrullokomilov.uz/kutubxona, material ID 1045, 2011.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "SanQvaN 0211-06. O'zbekiston aholisining markazlashtirilgan xo'jalik-ichimlik suv ta'minoti tizimlari suvi sifatining gigienik mezonlari va nazorati. xayrullokomilov.uz/kutubxona, material ID 800, 2006."
+ ]
+}

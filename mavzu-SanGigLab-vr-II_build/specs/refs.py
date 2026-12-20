@@ -215,3 +215,8 @@ R.update({
 'b12':"Sog'liqni saqlash vazirligi huzuridagi SEO va JSQ buyrug'i № 12, 2024-yil 9-fevral (markaziy apparat, Milliy referens laboratoriya, hududiy boshqarmalar va tizim tashkilotlarida «Ustoz-shogird» an'analarini joriy etish). xayrullokomilov.uz/kutubxona, material ID 379 [matn tekshirilmadi].",
 })
 R.update({'bio1619':"Laboratoriya biologik xavfsizlikni ta'minlash prinsiplari va usullari (1-modul: Biologik xavfsizlik). xayrullokomilov.uz/kutubxona, material ID 1619 [muallif va yili faylda ko'rsatilmagan]."})
+R.update({
+'s0102':"SanQvaN 0102-25. Turar joy obyektlarini loyihalashtirish va qurishga doir sanitariya qoidalari, normalari va gigiyena normativlari. SEO va JSQ qo'mitasining 2025-yil 4-avgustdagi 22-son qarori. xayrullokomilov.uz/kutubxona, material ID 674.",
+'s0095':"SanQvaN 0095-25. Oziq-ovqat mahsulotlari va ozuqani ifloslantiruvchi ayrim moddalarning ruxsat etilgan maksimal darajalariga doir sanitariya qoidalari, normalari va gigiyena normativlari. SEO va JSQ qo'mitasining 2025-yil 20-iyundagi 15-son qarori. xayrullokomilov.uz/kutubxona, material ID 671.",
+'plan1296':"Atrof tabiiy muhitning sanitariya-gigiyenik monitoringi bo'yicha 2023-yil uchun laboratoriya-instrumental tekshiruvlar reja-jadvali (Forish tumani). xayrullokomilov.uz/kutubxona, material ID 1296.",
+})

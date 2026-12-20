@@ -1,0 +1,148 @@
+{
+ "number": 108,
+ "title": "108. Ijtimoiy-gigiyenik monitoring asoslari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ijtimoiy-gigiyenik monitoring aholi salomatligi va atrof-muhit omillari holatini muntazam kuzatish, baholash va bashorat qilish tizimi. U sog'liqqa ta'sir qiluvchi omillarni aniqlaydi, ularning dinamikasini o'rganadi va boshqaruv qarorlari uchun ilmiy asos beradi.",
+    "Ushbu mavzuda monitoringning maqsad va vazifalari, tarkibi, ma'lumot manbalari, atrof-muhit obyektlarini kuzatish dasturlari, laboratoriya-instrumental tekshiruvlar rejasi, ma'lumotlarni tahlil qilish va natijalardan foydalanish yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Monitoringning mohiyati",
+   "content": [
+    "Monitoring — kuzatuv, baholash va bashorat qilishdan iborat uzluksiz jarayon. Ijtimoiy-gigiyenik monitoringda aholi salomatligi ko'rsatkichlari va atrof-muhit, mehnat, ovqatlanish, yashash sharoitlari omillari o'zaro bog'liq tarzda o'rganiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Maqsad va vazifalar",
+   "content": [
+    "Asosiy maqsad aholi salomatligiga ta'sir qiluvchi omillarni aniqlash va xavfni kamaytirishdir. Vazifalar: ma'lumotlarni to'plash, ularni tahlil qilish, sabab-oqibat bog'liqliklarini baholash, xavf guruhlarini aniqlash, profilaktik choralarni asoslash va ularning samaradorligini baholash [1, 3]."
+   ]
+  },
+  {
+   "heading": "Monitoring tarkibi",
+   "content": [
+    "Monitoring ikki yo'nalishni birlashtiradi: salomatlik ko'rsatkichlari (kasallanish, o'lim, tug'ilish, jismoniy rivojlanish) va omillar (atmosfera havosi, suv, tuproq, oziq-ovqat, mehnat sharoitlari, turar-joy muhiti). Bu ikkala yo'nalish ma'lumotlari taqqoslanib, bog'liqlik aniqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ma'lumot manbalari",
+   "content": [
+    "Ma'lumotlar laboratoriya o'lchashlari, davlat sanitariya nazorati natijalari, kasalxona va poliklinika hisobotlari, statistika organlari, meteorologiya xizmati va aholi so'rovlaridan olinadi. Ma'lumotlarning to'liqligi, solishtirilishi va ishonchliligi nazorat qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Atrof-muhit obyektlarini kuzatish",
+   "content": [
+    "Atrof tabiiy muhitning sanitariya-gigiyenik monitoringi atmosfera havosi, suv, tuproq va oziq-ovqat sifati bo'yicha yillik reja-jadvallar asosida o'tkaziladi. Tuman darajasida laboratoriya-instrumental tekshiruvlar yil davomida belgilangan nuqtalar va ko'rsatkichlar bo'yicha bajariladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Reja-jadval tuzish",
+   "content": [
+    "Reja-jadvalda nazorat nuqtalari, ko'rsatkichlar, davriyligi, namuna olish usullari, mas'ul xodimlar va muddatlar ko'rsatiladi. Nuqtalar xavf manbalari, aholi zichligi, shamollar guli va oldingi natijalar asosida tanlanadi. Reja yilda bir marta tasdiqlanadi va zarurat bo'lsa yangilanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Atmosfera havosi monitoringi",
+   "content": [
+    "Atmosfera havosi monitoringida muallaq zarralar, oltingugurt dioksidi, azot oksidlari, uglerod oksidi, ozon, og'ir metallar va boshqa ifloslantiruvchilar o'lchanadi. Natijalar aholi yashash punktlari havosi uchun belgilangan ruxsat etilgan konsentratsiyalar bilan solishtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Suv monitoringi",
+   "content": [
+    "Ichimlik suvi manbalari, tozalash inshootlari va taqsimlash tarmog'ida organoleptik, kimyoviy va mikrobiologik ko'rsatkichlar muntazam kuzatiladi. Suv havzalari va oqava suvlar ham tekshiriladi. Ko'rsatkichlarning o'zgarish tendensiyasi ifloslanishning erta signalini beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tuproq va oziq-ovqat monitoringi",
+   "content": [
+    "Tuproqning sanitariya holati (og'ir metallar, pestitsidlar, mikrobiologik ko'rsatkichlar) va oziq-ovqat mahsulotlari (nitratlar, mikotoksinlar, og'ir metallar) kuzatiladi. Bu ma'lumotlar xavfsiz ovqatlanish va qishloq xo'jaligi faoliyatini boshqarish uchun muhim [1, 3]."
+   ]
+  },
+  {
+   "heading": "Mehnat sharoitlari monitoringi",
+   "content": [
+    "Ish joylaridagi zararli omillar (chang, gazlar, shovqin, mikroiqlim, yoritilganlik) davriy o'lchanadi, kasb kasalliklari va tibbiy ko'riklar natijalari tahlil qilinadi. Natijalar korxona uchun xavf darajasini baholash va profilaktika rejalarini tuzishda ishlatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Salomatlik ko'rsatkichlari",
+   "content": [
+    "Aholi salomatligi umumiy va tur bo'yicha kasallanish, o'lim, bolalar salomatligi, yuqumli va yuqumli bo'lmagan kasalliklar ko'rsatkichlari bilan baholanadi. Ma'lumotlar hududlar, yosh va jins guruhlari bo'yicha tahlil qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ma'lumotlarni tahlil qilish",
+   "content": [
+    "Tahlil statistik usullar (o'rtacha, dinamika, korrelyatsiya, regressiya) va epidemiologik baholash (nisbiy xavf, shansalar nisbati) yordamida o'tkaziladi. Omillar bilan kasalliklar o'rtasidagi bog'liqlikning kuchi va ishonchliligi baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfni baholash",
+   "content": [
+    "Xavfni baholash xavfni aniqlash, ta'sir-javob bog'liqligini baholash, ta'sirni baholash va xavfni tavsiflash bosqichlaridan iborat. Natijalar xavf darajasini ko'rsatadi va ustuvor choralarni tanlashga imkon beradi. Xavf tahlili sanitariya nazoratida ham qo'llanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Axborot tizimlari",
+   "content": [
+    "Monitoring ma'lumotlari ma'lumotlar bazasida saqlanadi va geoaxborot tizimlarida xaritalarda ko'rsatiladi. Raqamli tizimlar ma'lumot almashinuvini tezlashtiradi, tahlilni osonlashtiradi va tendensiyalarni vaqtida aniqlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalardan foydalanish",
+   "content": [
+    "Monitoring natijalari rahbariyatga, davlat organlariga va aholiga yetkaziladi. Ular sanitariya tadbirlari, nazorat rejasi, me'yorlarni takomillashtirish va aholini xabardor qilish uchun asos bo'ladi. Samaradorlik takroriy monitoring bilan baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sifat va ishonchlilik",
+   "content": [
+    "Monitoring ma'lumotlarining ishonchliligi laboratoriya sifat nazorati, standart usullar, kalibrlangan asboblar va o'qitilgan xodimlar bilan ta'minlanadi. Namuna olish va ma'lumot kiritishdagi xatolar kamaytiriladi. Natijalar solishtirma bo'lishi uchun usullar birlashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Monitoring bosqichlari",
+   "content": [
+    "Monitoring bosqichlari: maqsadni belgilash, ko'rsatkichlarni tanlash, nuqtalarni aniqlash, ma'lumot yig'ish, laboratoriya tahlili, ma'lumotlarni qayta ishlash, baholash, bashorat va tavsiyalar tayyorlash, qarorlar qabul qilish va natijani qayta tekshirish [1, 3].",
+    "Har bir bosqichda mas'ullar va muddatlar belgilanadi, natijalar hujjatlashtiriladi va keyingi bosqichga uzatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Monitoring va xavfni boshqarish",
+   "content": [
+    "Monitoring natijalari xavfni boshqarish tizimining asosi: xavf aniqlansa, kamaytirish choralari rejalashtiriladi, ular bajarilgach, takroriy monitoring samaradorlikni ko'rsatadi. Tsikl doimiy takrorlanadi [1, 2].",
+    "Xavfsizlik chegarasi oshgan hollarda aholi va rahbariyat tezkor xabardor qilinadi, qo'shimcha nazorat nuqtalari tashkil etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Monitoring ko'rsatkichlarini tanlash",
+   "content": [
+    "Ko'rsatkichlar aholi salomatligi bilan bog'liqligi isbotlangan, o'lchash mumkin, takrorlanuvchan va xarajat jihatidan maqbul bo'lishi kerak. Ular qamrov va ahamiyatiga ko'ra ustuvor ko'rsatkichlarga ajratiladi. Ko'rsatkichlar ro'yxati hududdagi asosiy xavf manbalariga qarab tuziladi [1, 3].",
+    "Vaqt o'tishi bilan ko'rsatkichlar ro'yxati qayta ko'rib chiqiladi: yangi xavf omillari qo'shiladi, ahamiyatini yo'qotganlari chiqariladi. Bu monitoringni dolzarb tutadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Monitoring tizimida laboratoriyaning o'rni",
+   "content": [
+    "Laboratoriya monitoring tizimining asosiy ma'lumot manbai: atrof-muhit obyektlarining ko'rsatkichlarini ob'ektiv o'lchaydi. Laboratoriyaning akkreditatsiyasi, sifat nazorati va metrologik ta'minoti ma'lumotlar ishonchliligini kafolatlaydi [1, 2].",
+    "Laboratoriya natijalari statistik qayta ishlanib, tendensiyalar va me'yordan chiqish hollari aniqlanadi hamda tegishli xizmatlarga o'z vaqtida yetkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ijtimoiy-gigiyenik monitoring salomatlik ko'rsatkichlari va atrof-muhit omillarini uzluksiz kuzatish, tahlil qilish va xavfni baholash tizimi. U reja-jadvallar, laboratoriya o'lchashlari, statistik va epidemiologik tahlil, axborot tizimlari va natijalardan amaliy foydalanishga asoslanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Atrof tabiiy muhitning sanitariya-gigiyenik monitoringi bo'yicha 2023-yil uchun laboratoriya-instrumental tekshiruvlar reja-jadvali (Forish tumani). xayrullokomilov.uz/kutubxona, material ID 1296.",
+  "SanQvaN 0053-23. Aholi yashash punktlari atmosfera havosidagi zararli va zaharli moddalar, produtsent mikroorganizmlar, bakterial preparatlar va aeroionlarning ruxsat etilgan gigienik normalari. Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2023-yil 7-iyuldagi 18-son qarori, 1-ilova. xayrullokomilov.uz/kutubxona, material ID 628.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}
