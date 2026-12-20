@@ -1,0 +1,158 @@
+{
+ "number": 121,
+ "title": "121. Tegishli sinov va o'lchov vositalarini tanlash qobiliyati.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sinov va o'lchov vositalarini to'g'ri tanlash natijaning aniqligi va ishonchliligini belgilaydi. Mutaxassis topshiriq talablariga, aniqlanadigan ko'rsatkichga va me'yorga mos asbobni tanlashi, uning texnik holati va metrologik ta'minotini tekshirishi kerak.",
+    "Ushbu mavzuda vositalarni tanlash mezonlari, o'lchash diapazoni, aniqlik sinfi, sezgirlik, kalibrlash va qayta tekshirish, yordamchi jihozlar va hujjatlashtirish yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Tanlash qobiliyatining mohiyati",
+   "content": [
+    "Qobiliyat topshiriq talablarini asbob xususiyatlari bilan solishtirib, eng mos variantni aniqlashni anglatadi. Mutaxassis asbobning ishlash prinsipini, imkoniyat va cheklovlarini biladi hamda ularni amaliy vaziyatga bog'laydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Topshiriq talablaridan boshlash",
+   "content": [
+    "Tanlash topshiriq tahlilidan boshlanadi: qaysi ko'rsatkich, qanday konsentratsiya yoki qiymat oralig'ida, qanday aniqlikda o'lchanadi. Me'yoriy qiymat ma'lum bo'lsa, asbob uni ishonchli aniqlay oladigan sezgirlikka ega bo'lishi lozim [2, 3]."
+   ]
+  },
+  {
+   "heading": "O'lchash diapazoni",
+   "content": [
+    "Asbobning o'lchash diapazoni kutilayotgan qiymatlarni qamrab olishi kerak, ideal holda o'lchanadigan qiymat shkala o'rta qismida bo'ladi. Diapazon chegarasiga yaqin o'lchashlarda xatolik oshadi, shuning uchun mos diapazonli asbob yoki suyultirish qo'llanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlik va xatolik",
+   "content": [
+    "Asbob xatoligi o'lchash natijasi talab qilingan aniqlikdan yomonlashmasligi kerak. Aniqlik sinfi, bo'linish qiymati va ruxsat etilgan xatolik tekshiriladi. Natijaning kengaytirilgan noaniqligiga asbob xatoligi ham hissa qo'shadi, shuning uchun u kichik bo'lgani ma'qul [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sezgirlik va aniqlash chegarasi",
+   "content": [
+    "Mikroelementlar va zaharli moddalarni aniqlashda asbobning aniqlash chegarasi me'yordan sezilarli past bo'lishi kerak. Sezgirligi yetarli bo'lmagan asbob me'yor darajasidagi miqdorni o'lchay olmaydi, shu sababli yuqori sezgirlikdagi usul (AAS, xromatografiya) tanlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tanlovchanlik",
+   "content": [
+    "Asbob yoki usulning tanlovchanligi boshqa komponentlar xalaqitini kamaytiradi. Murakkab matritsada tanlovchanligi past asbob xato beradi, shuning uchun detektor, to'lqin uzunligi yoki ajratish usuli mos tanlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Asbob turlari",
+   "content": [
+    "Sanitariya laboratoriyasida fotometr va spektrofotometr, pH-metr va ionometr, konduktometr, analitik tarozi, AAS, xromatograf, shovqin o'lchagich, lyuksmetr, anemometr, termogigrometr, aspirator va mikrobiologik jihozlar qo'llanadi. Ularning har biri o'z vazifasi va chegarasiga ega [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hajm o'lchash vositalari",
+   "content": [
+    "Hajm o'lchash idishlari (pipetka, byuretka, o'lchov kolbasi, silindr) aniqlik sinfiga qarab tanlanadi. Aniq tayyorlash uchun o'lchov kolbasi va bir belgili pipetka, taxminiy hajm uchun silindr ishlatiladi. Idish toza va kalibrlangan bo'lishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tarozi tanlash",
+   "content": [
+    "Tarozi tortiladigan massa va talab qilingan aniqlikka qarab tanlanadi: standart eritmalar uchun analitik tarozi, texnik tortishlar uchun oddiy laboratoriya tarozisi. Tarozi tekis joyga o'rnatilib, sozlanadi va nazorat toshi bilan tekshiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Metrologik ta'minot",
+   "content": [
+    "Asbob kalibrlangan yoki davlat qayta tekshiruvidan o'tgan bo'lishi, uning tasdiqlanish muddati tugamaganligi tekshiriladi. Metrologik izlanuvchanlik o'lchash natijasini milliy etalonga bog'laydi. Muddati o'tgan asbob bilan sinov o'tkazilmaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash va qayta tekshirish",
+   "content": [
+    "Asboblar belgilangan davriylikda kalibrlanadi va qayta tekshiriladi, natijalar guvohnoma yoki sertifikatda saqlanadi. Kalibrlash natijalari asbobni ishga yaroqli deb tan olishga asos bo'ladi. Kalibrlash orasida oraliq tekshiruvlar ham o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Texnik holatni tekshirish",
+   "content": [
+    "Foydalanishdan oldin asbobning tashqi holati, ulanishlari, ko'rsatkichlarning barqarorligi va nol chizig'i tekshiriladi. Nosoz asbob ishlatilmaydi, ustiga «ishlamaydi» belgisi qo'yiladi va ta'mirlashga yuboriladi. Ta'mirdan keyin kalibrlash takrorlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Atrof-muhit sharoitlari",
+   "content": [
+    "Asbob ishlashi uchun talab qilingan harorat, namlik, tebranishdan himoya va elektr ta'minot sharoitlari ta'minlanadi. Sharoit buzilsa, natija xato bo'lishi mumkin. Masalan, tarozi tebranishsiz stolda, spektrofotometr changsiz xonada o'rnatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yordamchi jihozlar va reaktivlar",
+   "content": [
+    "Asbob bilan birga yordamchi jihozlar (filtrlar, kyuvetalar, termostatlar, aralashtirgichlar) va reaktivlar tanlanadi. Kyuvetaning optik yo'l uzunligi, reaktivlarning tozalik darajasi va distillangan suv sifati natijaga ta'sir qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik jihatlari",
+   "content": [
+    "Asbob tanlashda xavfsizlik ham hisobga olinadi: yuqori kuchlanish, qizdirish elementlari, bosim ostidagi gazlar, lazer yoki ionlashtiruvchi nurlanish manbalari. Xodim asbob xavfsizlik talablarini biladi va himoya vositalarini qo'llaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xodim malakasi",
+   "content": [
+    "Asbobni faqat o'qitilgan va vakolatli xodim ishlatadi. Murakkab asboblar (xromatograf, AAS) uchun maxsus tayyorgarlik talab qilinadi. Xodim ish tartibini, texnik xizmat va kalibrlashni biladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Iqtisodiy va amaliy mulohazalar",
+   "content": [
+    "Boshqa teng sharoitda ishlatish oson, arzon va tezkor asbob afzal. Narx, sarflanadigan materiallar, texnik xizmat va tahlil davomiyligi hisobga olinadi, lekin aniqlik talablari hisobiga tejamkorlik qilinmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tanlovni hujjatlashtirish",
+   "content": [
+    "Tanlangan asbob nomi, zavod raqami, kalibrlash holati ish daftari yoki bayonnomaga yoziladi. Bu natijaning izlanuvchanligini va keyin qayta tekshirish imkonini ta'minlaydi. Asbob jurnalida foydalanish tarixi yuritiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: diapazonga mos kelmaydigan asbobni tanlash, muddati o'tgan kalibrlash, nol chizig'ini tekshirmaslik, yordamchi jihozlarni e'tiborsiz qoldirish, asbob jurnalini yuritmaslik. Oldini olish uchun tekshiruv ro'yxati ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tanlash misollari: suv tahlili",
+   "content": [
+    "Ichimlik suvida qattiqlikni titrimetrik, nitratlarni fotometrik, og'ir metallarni AAS yoki voltamperometrik aniqlash mumkin. Har bir ko'rsatkich uchun mos asbob aniqlash chegarasi va diapazon bo'yicha tanlanadi [1, 3].",
+    "Mikrobiologik tahlil uchun termostat, avtoklav va steril boks, fizik omillar uchun shovqin o'lchagich va elektromagnit maydon o'lchagich tanlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Asboblar ro'yxati va nazorat",
+   "content": [
+    "Laboratoriya asboblarining ro'yxati yuritiladi: nomi, turi, zavod raqami, kalibrlash sanasi, mas'ul xodim va joylashuvi. Ro'yxat asboblarni o'z vaqtida kalibrlash va almashtirishni rejalashtirishga yordam beradi [1, 2].",
+    "Nazoratdan keyin yaroqsiz asbob ro'yxatdan chiqariladi yoki ta'mirlanadi, shu sababli sinovlar faqat yaroqli vositalar bilan bajariladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Asbobni almashtirish va yangilash",
+   "content": [
+    "Eskirgan yoki doimiy nosoz asbob zamonaviy, aniqroq analogga almashtiriladi. Almashtirishdan oldin yangi asbobning texnik xususiyatlari topshiriqlarga mosligi baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Sinov va o'lchov vositalarini tanlash qobiliyati topshiriq talablari, diapazon, aniqlik, sezgirlik, tanlovchanlik, metrologik ta'minot, atrof-muhit sharoitlari va xavfsizlikni birgalikda baholashni o'z ichiga oladi. To'g'ri tanlov natijaning ishonchliligini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}

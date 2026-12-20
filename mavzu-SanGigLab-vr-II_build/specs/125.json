@@ -1,0 +1,160 @@
+{
+ "number": 125,
+ "title": "125. Laboratoriya ichidagi nazoratni o'tkazish, olingan natijalarning maqbulligini, yaqinligini, aniqligini baholash qobiliyati.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya ichidagi nazorat natijalar sifatini doimiy kuzatish va tasdiqlash tizimi. U analitik ishning takrorlanuvchanligi, to'g'riligi va aniqligini baholash orqali natijalarning maqbulligini ta'minlaydi, nosozliklarni vaqtida aniqlaydi.",
+    "Ushbu mavzuda ichki nazorat turlari, nazorat namunalari, takrorlanuvchanlik, to'g'rilik va aniqlik tushunchalari, nazorat kartalari, maqbullik mezonlari va tuzatuvchi choralar yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Ichki nazoratning maqsadi",
+   "content": [
+    "Maqsad natijalarning belgilangan sifat talablariga mosligini doimiy tasdiqlash, tizimli va tasodifiy xatolarni vaqtida aniqlash va ishonchni saqlashdir. Nazorat reja asosida, har bir tahlil seriyasida o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Asosiy tushunchalar",
+   "content": [
+    "Takrorlanuvchanlik bir xil sharoitda qisqa vaqt ichida olingan natijalar yaqinligini, qayta ishlab chiqarilish laboratoriya ichida turli kunlar va xodimlarda yaqinligini, to'g'rilik o'rtacha natijaning haqiqiy qiymatga yaqinligini, aniqlik esa to'g'rilik va yaqinlik birligini anglatadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Nazorat namunalari",
+   "content": [
+    "Nazoratda sertifikatlangan standart namunalar, ichki nazorat namunalari, qo'shimcha (spike) bilan boyitilgan namunalar va parallel o'lchovlar ishlatiladi. Namunalar tahlil qilinadigan matritsaga yaqin va ma'lum konsentratsiyada bo'lishi kerak [1, 3]."
+   ]
+  },
+  {
+   "heading": "Takrorlanuvchanlikni baholash",
+   "content": [
+    "Takrorlanuvchanlik bir namunaning parallel o'lchovlari orasidagi farq yoki standart og'ish bilan baholanadi. Parallel natijalar farqi usul chegarasidan oshmasa, takrorlanuvchanlik qoniqarli deb hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "To'g'rilikni baholash",
+   "content": [
+    "To'g'rilik nazorat namunasining aniqlangan va ma'lum qiymati o'rtasidagi farq (siljish) bilan baholanadi. Qaytarilish (recovery) foizi spike bilan tekshirilganda hisoblanadi, odatda 80–120% atrofida maqbul hisoblanadi, lekin chegara usulga bog'liq [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlikni baholash",
+   "content": [
+    "Aniqlik umumiy xatolik sifatida baholanadi: tasodifiy va tizimli xatolar birgalikda. U nazorat namunasi bo'yicha kunlararo o'lchovlar o'rtacha qiymati va tarqoqligi orqali ko'rsatiladi. Maqbul aniqlik usul talabiga mos bo'lishi kerak [1, 3]."
+   ]
+  },
+  {
+   "heading": "Nazorat kartalari",
+   "content": [
+    "Shewhart nazorat kartasida nazorat namunasi natijalari vaqt bo'yicha chiziladi, markaziy chiziq o'rtacha qiymat, chegaralar esa ogohlantirish (±2s) va harakat (±3s) darajalari bo'ladi. Karta jarayon barqarorligini va og'ishlarni ko'rsatadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kartalarni sharhlash",
+   "content": [
+    "Nuqta ±3s chegarasidan chiqsa, jarayon nazoratdan tashqarida hisoblanadi. Ketma-ket bir necha nuqtaning bir tomonga siljishi yoki tendensiyasi ham ogohlantiradi. Bunday hollarda tahlil to'xtatiladi va sabab qidiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qayta o'lchash natijalari",
+   "content": [
+    "Bir namunani turli xodim yoki kunlarda qayta o'lchash qayta ishlab chiqarilishni baholaydi. Natijalar farqi qabul qilingan chegarada bo'lishi kerak. Muntazam qayta o'lchash xodim malakasi va asbob barqarorligini ko'rsatadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Bo'sh namuna nazorati",
+   "content": [
+    "Bo'sh namuna reaktivlar, idish va muhitdan kelgan ifloslanishni aniqlaydi. Blank natijasi doimiy ravishda kuzatiladi, yuqori qiymat ifloslanish yoki reaktiv sifati pasayganini bildiradi. Blank chegarasi usul talabiga mos bo'lishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Maqbullikni baholash",
+   "content": [
+    "Natijalarning maqbulligi nazorat namunalari natijasi va parallel o'lchovlar qabul qilingan mezonlarga mosligi bilan baholanadi. Maqbul bo'lsa, seriya natijalari tasdiqlanadi, aks holda seriya qayta o'lchanadi yoki bekor qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Nazorat chastotasi",
+   "content": [
+    "Nazorat chastotasi tahlil hajmi, usul barqarorligi va xavfga qarab belgilanadi: har seriyada nazorat namunasi, muntazam parallel o'lchovlar, davriy qayta o'lchash. Yangi usul yoki xodim uchun nazorat tez-tez o'tkaziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Laboratoriyalararo nazoratga bog'liqlik",
+   "content": [
+    "Ichki nazorat tashqi nazorat (malaka sinovlari) bilan to'ldiriladi. Ichki nazorat vaqtida aniqlanmagan tizimli xatoni tashqi baholash ko'rsatishi mumkin. Ikkala nazorat birgalikda sifat tizimining to'liq tasviri beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tuzatuvchi choralar",
+   "content": [
+    "Nazorat natijalari qoniqarsiz bo'lsa, sabab aniqlanadi: reaktiv, kalibrlash, asbob, xodim yoki namuna tayyorlash. Sababni bartaraf etgach, o'lchash takrorlanadi, oldingi seriya natijalarining ta'siri baholanadi va zarur bo'lsa, buyurtmachiga xabar beriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yozuvlar",
+   "content": [
+    "Nazorat natijalari, kartalar, og'ishlar va ko'rilgan choralar yozib boriladi. Yozuvlar nazorat tahlilini, takomillashtirish va tekshiruvlarga (audit) taqdim etishni ta'minlaydi. Muddati belgilab saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xodim ko'nikmalari",
+   "content": [
+    "Mutaxassis nazorat natijalarini hisoblash va baholash, kartalarni yuritish, xatolarning sabablarini topish va tuzatuvchi chora ko'rishni biladi. Ko'nikmalar o'qitish va amaliyot bilan shakllanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: nazorat namunasini muntazam o'tkazmaslik, kartani to'ldirmaslik, ogohlantirish belgilariga e'tibor bermaslik, nazorat natijasi yomon bo'lganda tahlilni davom ettirish, yozuvlarni yuritmaslik. Oldini olish uchun nazorat rejasi va mas'ul tayinlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nazorat natijalari bo'yicha hisoblash misollari",
+   "content": [
+    "Standart og'ish s = √[Σ(xi − x̄)² / (n − 1)] formulasi bilan hisoblanadi, nisbiy standart og'ish esa s/x̄ ko'rinishida foizda beriladi. Qaytarilish foizi (aniqlangan − dastlabki) / qo'shilgan × 100 shaklida topiladi [1, 2].",
+    "Hisoblanganlar nazorat kartasiga kiritiladi va ular qabul qilingan chegaralar bilan solishtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Nazoratni takomillashtirish",
+   "content": [
+    "Nazorat natijalari vaqti-vaqti bilan umumiy tahlil qilinadi: qaysi usulda og'ishlar ko'p, qaysi xodimda xatolar yuqori. Bu asosida o'qitish, asbob almashtirish yoki usulni qayta ko'rib chiqish rejalashtiriladi [1, 3].",
+    "Tahlillar rahbariyat yig'ilishida muhokama qilinadi va qarorlar yozib qo'yiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Standart namunalardan foydalanish",
+   "content": [
+    "Sertifikatlangan standart namunalar eng ishonchli nazorat vositasi, chunki ularning qiymati va noaniqligi ma'lum. Laboratoriya natijasi sertifikatdagi qiymat bilan solishtiriladi, farq ruxsat etilgan chegarada bo'lishi lozim [1, 2].",
+    "Standart namuna bo'lmasa, ichki tayyorlangan nazorat namunasi yoki spike bilan boyitilgan namuna ishlatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xodimlar o'rtasida taqqoslash",
+   "content": [
+    "Turli xodimlar bir xil namunani o'lchasa, natijalar yaqinligi xodimlar malakasini ko'rsatadi. Katta farq paydo bo'lsa, tayyorlash va o'lchash texnikasi tahlil qilinadi, kerak bo'lsa, qo'shimcha o'qitish o'tkaziladi [1, 3].",
+    "Bunday taqqoslash muntazam rejaga kiritiladi va natijalari yozib boriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Nazorat bo'yicha o'qitish",
+   "content": [
+    "Xodimlarga nazorat kartalarini yuritish, chegaralarni hisoblash va og'ishlarni sharhlash o'rgatiladi. Amaliy mashqlar va real misollar ko'nikmani mustahkamlaydi, natijada xodim nazorat natijalarini mustaqil baholay oladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya ichidagi nazorat nazorat namunalari, parallel o'lchovlar, blank, nazorat kartalari orqali takrorlanuvchanlik, to'g'rilik va aniqlikni baholaydi. Natijalarning maqbulligi aniq mezonlar bilan belgilanadi, og'ishlarda tuzatuvchi choralar ko'riladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Laboratoriya sifat menejmenti tizimiga kirish (o'quv taqdimoti). xayrullokomilov.uz/kutubxona, material ID 2076."
+ ]
+}

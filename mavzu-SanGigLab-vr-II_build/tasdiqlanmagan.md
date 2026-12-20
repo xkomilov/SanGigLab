@@ -121,3 +121,10 @@
 - 114: ID 1280 (haftada 40 soat, tanaffus 30 daq–2 soat, 6 oyda takroriy yo'riqnoma, yillik tibbiy ko'rik); MVQ-272 namunaviy nizom o'qilmagan (faqat sarlavha).
 - 116: «sanitariya qoidalari, ishlab chiqarish nazorati dasturi, davlat nazorati rejasi, xavf tahlili» javobi umumiy, aniq hujjat raqamiga bog'lanmagan.
 - 117, 118, 119, 120: ISO/IEC 17025 7.1 va 7.4 bandlari (ID 1049) va umumiy laboratoriya amaliyoti; aniq milliy hujjat raqamlari keltirilmagan. Zahira vaqt ulushi va tashish haroratlari umumiy bayon.
+
+## 121–130
+- 121–125: umumiy laboratoriya amaliyoti va ISO/IEC 17025 (ID 1049) talablari; aniq milliy hujjat raqami keltirilmagan. 125: qaytarilish 80–120% va Shewhart ±2s/±3s qoidalari umumiy bilim; chegaralar usulga bog'liq.
+- 126: sanitariya laboratoriyalarida qo'llaniladigan dasturlar umumiy (ofis, elektron jadval, asbob dasturi, LIMS); aniq dastur nomlari va ularning sanitariya ro'yxati kutubxonada topilmadi.
+- 127: usullar guruhlari umumiy tasnif; ob'ektlar bo'yicha aniq GOST/SanPiN raqamlari matnga kiritilmagan.
+- 128, 129: ISO/IEC 17025 va umumiy hujjat yuritish amaliyoti; milliy hujjat yuritish me'yori (saqlash muddatlari) kiritilmagan.
+- 130: statistik formulalar (t-mezon, Student, Dixon/Grabbs, 3s/10s) umumiy; t = 2,78 (n−1=4, 95%) umumiy jadval qiymati.

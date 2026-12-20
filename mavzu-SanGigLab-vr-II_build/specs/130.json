@@ -1,0 +1,147 @@
+{
+ "number": 130,
+ "title": "130. Tahlil natijalarini tahlil qilish va qayta ishlash uchun statistik usullardan foydalanish tartibi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Statistik usullar o'lchash natijalarini ob'ektiv baholash, ularning ishonchliligini aniqlash va xulosalarni asoslash uchun zarur. Sanitariya laboratoriyasida ular natijalar takrorlanuvchanligi, me'yor bilan muvofiqlik va ma'lumotlar tendensiyasini baholashda qo'llanadi.",
+    "Ushbu mavzuda asosiy statistik ko'rsatkichlar, xatolar tasnifi, ishonch oralig'i, chetga chiqqan qiymatlarni aniqlash, regressiya, gipotezalarni tekshirish, nazorat kartalari va natijalarni taqdim etish tartibi yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Statistikaning laboratoriyadagi o'rni",
+   "content": [
+    "Har qanday o'lchashda xato bor, shuning uchun natija bitta qiymat emas, balki o'rtacha va tarqoqlik bilan ifodalanadi. Statistik usullar xatoni hisoblash, usul tanlash, natijalarni solishtirish va xulosa chiqarishning ilmiy asosini beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash xatolari",
+   "content": [
+    "Xatolar tizimli (doimiy yo'nalishli), tasodifiy (tarqoq) va qo'pol (xato) turlarga bo'linadi. Tizimli xato kalibrlash, reaktiv yoki asbob bilan bog'liq, tasodifiy xato esa mavjud sharoit o'zgarishidan. Qo'pol xatolar texnik sababga ko'ra aniqlanadi va rad etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Markaziy tendensiya ko'rsatkichlari",
+   "content": [
+    "O'rtacha arifmetik qiymat parallel o'lchovlarning markaziy ko'rsatkichi. Mediana chetga chiqqan qiymatlarga kamroq sezgir. Natijaga xulosa chiqarish uchun o'rtacha qiymat qo'llanadi, ma'lumot taqsimoti noto'g'ri bo'lsa, mediana ham hisobga olinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tarqoqlik ko'rsatkichlari",
+   "content": [
+    "Standart og'ish va dispersiya natijalar tarqoqligini ifodalaydi, nisbiy standart og'ish (variatsiya koeffitsienti) esa tarqoqlikni o'rtachaga nisbatan foizda ko'rsatadi. Kichik qiymat yuqori takrorlanuvchanlikni bildiradi. Qamrov (max−min) ham sodda baho beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ishonch oralig'i",
+   "content": [
+    "O'rtacha qiymatning ishonch oralig'i x̄ ± t·s/√n formulasi bilan hisoblanadi, bu yerda t Student koeffitsienti. Odatda 95% ishonch darajasi olinadi. Oraliq qancha tor bo'lsa, natija shuncha aniq. O'lchovlar soni oshganda oraliq qisqaradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Normal taqsimot",
+   "content": [
+    "Ko'p analitik ma'lumotlar normal taqsimotga yaqin deb qabul qilinadi. Shu taxminga tayangan usullar (t-mezon, ishonch oralig'i) qo'llanishidan oldin taqsimot grafik va oddiy mezonlar bilan baholanadi. Taqsimot normal bo'lmasa, parametrik bo'lmagan usullar ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Chetga chiqqan qiymatlar",
+   "content": [
+    "Shubhali qiymatlarni aniqlash uchun Dixon yoki Grabbs mezonlari qo'llanadi: hisoblangan qiymat jadvaldagi kritik qiymat bilan solishtiriladi. Qiymat rad etilsa, uning sababi yozib qo'yiladi. Texnik sabab bo'lmasa ham ketma-ket rad etish tavsiya etilmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Regressiya va kalibrlash",
+   "content": [
+    "Kalibrlash grafigi chiziqli regressiya (eng kichik kvadratlar usuli) bilan tuziladi: y = a + bx. Korrelyatsiya koeffitsienti va qoldiqlar chiziqlilikni baholaydi. Noma'lum konsentratsiya regressiya tenglamasidan hisoblanadi va uning noaniqligi baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlash va miqdoriy aniqlash chegarasi",
+   "content": [
+    "Aniqlash chegarasi blank signalining standart og'ishidan, odatda 3s ga mos, miqdoriy aniqlash chegarasi 10s ga mos hisoblanadi. Bu qiymatlar usul sezgirligini ko'rsatadi va me'yor bilan solishtiriladi. Chegara qiymatidan past natijalar maxsus ko'rsatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Gipotezalarni tekshirish",
+   "content": [
+    "Ikki natijaning farqi tasodifiymi yoki ahamiyatlimi, t-mezon (o'rtachalar uchun) va F-mezon (dispersiyalar uchun) bilan tekshiriladi. Qiymat kritik qiymatdan katta bo'lsa, farq ahamiyatli. Bu usullar ikki usul yoki ikki xodim natijalarini solishtirishda ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Dispersiya tahlili",
+   "content": [
+    "Bir necha guruhni (xodimlar, kunlar, asboblar) solishtirishda dispersiya tahlili qo'llanadi. U natijalar o'zgaruvchanligining qaysi qismi guruhlar o'rtasidagi farqdan, qaysi qismi tasodifiy xatodan kelishini ko'rsatadi. Laboratoriyalararo tadqiqotlarda ham ishlatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Nazorat kartalari",
+   "content": [
+    "Nazorat kartasi vaqt o'tishi bilan nazorat namunasi natijalari barqarorligini kuzatadi. Chegaralar o'rtacha ±2s va ±3s bo'yicha o'rnatiladi. Nuqtalar chegaradan chiqsa yoki bir tomonga siljish ko'rinsa, jarayon tekshiriladi va tuzatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namunaviy so'rovlar va tanlov hajmi",
+   "content": [
+    "Namuna soni va olish usuli statistik asoslangan bo'lishi kerak: kam namuna ishonchsiz xulosa beradi, ortiqcha esa resursni sarflaydi. Bir jinsli bo'lmagan ob'ektlarda tasodifiy yoki ketma-ket tanlov qo'llanadi. Tanlov hajmi kerakli aniqlikka bog'liq [2, 3]."
+   ]
+  },
+  {
+   "heading": "Me'yor bilan muvofiqlikni baholash",
+   "content": [
+    "Natija chegaraga yaqin bo'lsa, noaniqlik hisobga olinadi va muvofiqlik haqida xulosa kelishilgan qoida asosida chiqariladi. Statistik baholash yolg'on xulosa ehtimolini kamaytiradi. Bunday xulosalar buyurtmachi bilan kelishiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Dasturlar va hisoblash",
+   "content": [
+    "Statistik hisoblashlar elektron jadvallar yoki maxsus dasturlarda bajariladi. Dastur natijalari kichik misolda qo'lda tekshiriladi. Hisoblash bosqichlari, jumladan ishlatilgan mezon va ishonch darajasi, hujjatlashtiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni taqdim etish",
+   "content": [
+    "Natijalar o'rtacha, standart og'ish, o'lchovlar soni va ishonch oralig'i bilan taqdim etiladi. Jadvallar va grafiklar tushunarli bo'lishi, birliklar ko'rsatilishi lozim. Raqamlar ma'noli xonalar bilan yaxlitlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: yetarlicha o'lchovsiz xulosa chiqarish, qiymatlarni asossiz rad etish, taqsimotni tekshirmaslik, korrelyatsiya koeffitsientiga haddan tashqari tayanish, ishonch darajasini ko'rsatmaslik. Oldini olish uchun statistik tartib va o'qitish zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hisoblash misoli",
+   "content": [
+    "Besh parallel o'lchov natijalari bo'yicha o'rtacha va standart og'ish hisoblanadi, so'ng 95% ishonch oralig'i topiladi (n−1 = 4 erkinlik darajasi uchun t = 2,78). Oraliq me'yor bilan solishtiriladi va natijaning me'yordan past yoki yuqori ekanligi aniqlanadi [1, 2].",
+    "Bunday hisoblash natijani faqat bitta qiymat sifatida emas, balki ishonchlilik bilan birga taqdim etishga imkon beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Statistik usullarni o'qitish",
+   "content": [
+    "Xodimlar statistik tushunchalarni (o'rtacha, tarqoqlik, ishonch oralig'i, mezonlar) real holatlarda o'rganadi. O'qitish laboratoriya ma'lumotlari asosida, elektron jadvalda hisoblash mashqlari bilan o'tkaziladi [1, 3].",
+    "Malakali xodim murakkab savollarda maslahat beradi, bu xatolarni kamaytiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Statistik natijalarni tekshirish",
+   "content": [
+    "Statistik hisoblashlar ikkinchi xodim yoki alohida usul bilan tekshiriladi. Natija mantiqan baholanadi: o'rtacha qiymat o'lchovlar oralig'ida bo'lishi, standart og'ish musbat va o'lchov usuli imkoniyatiga mos bo'lishi kerak [1, 2].",
+    "Ko'rinmas xatolar aniqlansa, ma'lumotlar qaytadan kiritiladi va hisoblash takrorlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Statistik usullar sanitariya laboratoriyasida natijalarni ishonchli baholash, xatolarni aniqlash, usullarni solishtirish va sifatni nazorat qilish uchun qo'llanadi. Ulardan foydalanish tartibi ko'rsatkichlarni hisoblash, mezonlarni to'g'ri tanlash, natijalarni sharhlash va hujjatlashtirishni o'z ichiga oladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

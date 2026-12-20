@@ -1,0 +1,160 @@
+{
+ "number": 122,
+ "title": "122. Namunani tahlilga tayyorlash jarayoni.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Namunani tahlilga tayyorlash natija aniqligiga eng ko'p ta'sir qiluvchi bosqichlardan biri. Notog'ri tayyorlangan namuna eng sezgir usulda ham xato natija beradi, shuning uchun jarayon aniq tartibda va ifloslanishsiz bajariladi.",
+    "Ushbu mavzuda tayyorlash maqsadi, bosqichlari (gomogenizatsiya, filtrlash, konservatsiya, mineralizatsiya, ekstraksiya, suyultirish), nazorat namunalari, xavfsizlik va yozuvlar yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Tayyorlashning maqsadi",
+   "content": [
+    "Maqsad namunani aniqlanadigan moddani o'lchash uchun qulay shaklga keltirish, xalaqit beruvchi omillarni kamaytirish va vakillik xususiyatini saqlashdir. Tayyorlash davomida analit yo'qolmasligi va ifloslanish bo'lmasligi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tayyorgarlik bosqichi",
+   "content": [
+    "Ishni boshlashdan oldin usul tavsifi o'rganiladi, kerakli idishlar, reaktivlar va asboblar tayyorlanadi. Ish joyi tozalanadi, himoya vositalari kiyiladi. Namuna holati, raqami va saqlash muddati tekshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namunani aralashtirish va gomogenizatsiya",
+   "content": [
+    "Bir jinsli bo'lmagan namunalar (oziq-ovqat, tuproq, loyqa suv) tahlil bo'lagini olishdan oldin yaxshilab aralashtiriladi yoki maydalanadi. Bu bo'lakning butun namunani ifodalashini ta'minlaydi. Mexanik maydalash vaqtida ifloslanish xavfi hisobga olinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namunadan bo'lak olish",
+   "content": [
+    "Tahlil bo'lagi tarozida yoki hajm bo'yicha aniq o'lchanadi. Bo'lak miqdori usul talablari va aniqlash chegarasiga mos bo'ladi. Parallel o'lchovlar uchun bir nechta bo'lak tayyorlanadi, natijalar solishtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Filtrlash va sentrifugalash",
+   "content": [
+    "Loyqa va muallaq zarrali namunalar filtrlanadi yoki sentrifugalanadi. Filtr turi (qog'oz, membrana) tahlilga mos tanlanadi, chunki ba'zi filtrlar analitni yutishi yoki ifloslantirishi mumkin. Birinchi qismi tashlab yuboriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Konservatsiya",
+   "content": [
+    "Namuna tarkibini o'zgarishdan saqlash uchun konservantlar qo'shiladi yoki sovutiladi: metallar uchun kislota, boshqa ko'rsatkichlar uchun sovutish yoki ma'lum reagent. Konservant turi ko'rsatkichga bog'liq, noto'g'ri tanlansa, natija buziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Mineralizatsiya",
+   "content": [
+    "Organik matritsali namunalarda metallarni aniqlash uchun organik moddalar kislotalar aralashmasida yoki yuqori haroratda parchalanadi (nam yoki quruq mineralizatsiya). Jarayon to'liq ketishi, uchuvchan elementlar yo'qolmasligi va sof reaktivlar ishlatilishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ekstraksiya",
+   "content": [
+    "Organik ifloslantiruvchilar (pestitsidlar, mikotoksinlar) namunadan mos erituvchi bilan ajratib olinadi. Ekstraksiya samaradorligi erituvchi turi, vaqt va haroratga bog'liq. Ekstrakt kerak bo'lsa tozalanadi va konsentrlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Suyultirish",
+   "content": [
+    "Konsentratsiya o'lchash diapazonidan yuqori bo'lsa, namuna suyultiriladi. Suyultirish koeffitsienti aniq hisoblanadi va natijada hisobga olinadi. Suyultirishda toza erituvchi ishlatiladi va aniqlik o'lchov kolbasi bilan ta'minlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Reagent qo'shish va rang hosil qilish",
+   "content": [
+    "Fotometrik usullarda namunaga reagentlar tartib bilan va aniq miqdorda qo'shiladi, pH sozlanadi, rang rivojlanishi uchun belgilangan vaqt kutiladi. Tartibning buzilishi rang intensivligini va natijani o'zgartiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xalaqitlarni bartaraf etish",
+   "content": [
+    "Xalaqit beruvchi ionlar, rang yoki loyqalik niqoblovchi reagentlar, ajratish yoki oldindan oksidlash bilan kamaytiriladi. Xalaqit ehtimoli oldindan baholanadi va nazorat tajribalari bilan tekshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Blank va nazorat namunalari",
+   "content": [
+    "Namuna bilan bir qatorda bo'sh (blank) namuna va nazorat namunasi tayyorlanadi. Blank reaktivlar va idishdan kelib chiqadigan ifloslanishni, nazorat namunasi esa tayyorlash samaradorligini ko'rsatadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ifloslanishdan himoya",
+   "content": [
+    "Ifloslanishning oldini olish uchun idishlar kislotada yuviladi va distillangan suvda chayiladi, reaktivlar toza saqlanadi, namunalar ochiq havoda uzoq qoldirilmaydi. Mikrobiologik namunalarda aseptika qoidalariga qat'iy rioya qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Mikrobiologik tayyorlash",
+   "content": [
+    "Mikrobiologik tahlilda namuna steril sharoitda ochiladi, steril suyultiruvchi eritma bilan o'nlik suyultirishlar tayyorlanadi, tegishli oziq muhitga ekiladi. Har bir bosqichda steril asboblar va spirt lampasi yoki boks ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Vaqt va haroratni nazorat qilish",
+   "content": [
+    "Namunani tayyorlash muddati va harorati nazorat qilinadi, chunki ayrim ko'rsatkichlar tez o'zgaradi. Tayyorlangan namuna tezlik bilan tahlil qilinadi yoki mos sharoitda saqlanadi. Kutish vaqti yozib boriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Tayyorlashda kislotalar, erituvchilar va infeksion material bilan ishlash xavfi bor. Mo'rili shkaf, himoya ko'zoynagi, qo'lqop va xalat ishlatiladi. Chiqindilar mos idishlarga yig'iladi va xavfsiz yo'q qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yozuvlar",
+   "content": [
+    "Tayyorlash ishi ish daftarida yoziladi: sana, namuna raqami, bo'lak massasi yoki hajmi, reaktivlar, suyultirish, ijrochi. Yozuvlar natijaning izlanuvchanligini ta'minlaydi va xato bo'lsa sababini topishga yordam beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: aralashtirmaslik, noto'g'ri konservant, ifloslangan idish, o'lchov xatosi, vaqt buzilishi, blank o'tkazmaslik. Ularni oldini olish uchun tartib yozma, xodimlar o'qitilgan va nazorat muntazam bo'lishi kerak [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tayyorlashni nazorat qilish va takrorlash",
+   "content": [
+    "Tayyorlash sifati nazorat namunalari, qo'shimcha (spike) tajribalari va parallel o'lchovlar bilan tekshiriladi. Qaytarilish ko'rsatkichi qabul qilingan chegarada bo'lmasa, tayyorlash qaytadan bajariladi [1, 2].",
+    "Nazorat natijalari yozib boriladi va tayyorlash usulini takomillashtirishga asos bo'ladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash uskunalari",
+   "content": [
+    "Tayyorlashda aralashtirgich, sentrifuga, qizdirgich plita, termoblok, ultratovush vannasi, vakuum filtr va mo'rili shkaf ishlatiladi. Ularning holati va tozaligi tekshiriladi, chunki ifloslangan uskuna namunani buzishi mumkin [1, 3].",
+    "Uskunalar muntazam tozalanadi, kalibrlanadi va texnik xizmatdan o'tkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tayyorlashda tortish va hajm o'lchash",
+   "content": [
+    "Namunadan bo'lak tortishda tarozi nolga sozlanadi, idish tozaligi tekshiriladi va tortish natijasi darhol yoziladi. Hajm o'lchashda meniskning pastki chegarasi belgiga to'g'rilanadi, pipetka ichki devori namuna bilan chayiladi [1, 2].",
+    "Bu oddiy qoidalar tayyorlash aniqligini oshiradi va tasodifiy xatolarni kamaytiradi, shu sababli xodimlar ularni muntazam mashq qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tayyor namunani tahlilgacha saqlash",
+   "content": [
+    "Tayyorlangan eritma yoki ekstrakt tahlilgacha mos idishda, kerak bo'lsa sovutilgan va yorug'likdan himoyalangan holda saqlanadi. Saqlash muddati cheklangan, chunki vaqt o'tishi bilan analit konsentratsiyasi o'zgarishi mumkin [1, 3].",
+    "Idishga namuna raqami, tayyorlash sanasi va suyultirish koeffitsienti yoziladi, shu bilan eritmalar aralashib ketmaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Namunani tahlilga tayyorlash gomogenizatsiya, bo'lak olish, filtrlash, konservatsiya, mineralizatsiya yoki ekstraksiya, suyultirish va xalaqitlarni bartaraf etishdan iborat. Ifloslanishsiz, aniq va hujjatlashtirilgan tayyorlash ishonchli natijaning asosi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}

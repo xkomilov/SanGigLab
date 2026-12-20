@@ -1,0 +1,160 @@
+{
+ "number": 124,
+ "title": "124. Olingan natijalarni qayta ishlash va ularni mos ravishdagi tartibi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sinov va o'lchov natijalari xom ma'lumot sifatida olinadi va ular qayta ishlanmaguncha foydalanib bo'lmaydi. Qayta ishlash o'lchash ma'lumotlarini hisoblash, tekshirish, yaxlitlash va me'yor bilan solishtirishni o'z ichiga oladi.",
+    "Ushbu mavzuda natijalarni qayta ishlash tartibi, hisoblash, dastlabki ma'lumotlarni tekshirish, chetga chiqqan qiymatlar, noaniqlik, yaxlitlash, taqdim etish va saqlash yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Qayta ishlashning vazifasi",
+   "content": [
+    "Vazifa o'lchash ma'lumotlaridan tegishli birlikdagi ishonchli natija olish, uning xatoligini baholash va natijani me'yoriy talab bilan solishtirishdir. Ish aniq tartibda va qayta tekshirilishi mumkin bo'lgan shaklda bajariladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Dastlabki ma'lumotlarni tekshirish",
+   "content": [
+    "Hisoblashdan oldin dastlabki ma'lumotlar tekshiriladi: asbob ko'rsatkichlari, massa, hajm, suyultirish, sana va namuna raqami. Ko'rinadigan xatolar (noto'g'ri belgi, birlik) aniqlanadi. Yozuvlar to'liq va o'qiladigan bo'lishi kerak [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash grafigi bo'yicha hisoblash",
+   "content": [
+    "Fotometrik va boshqa instrumental usullarda konsentratsiya kalibrlash grafigi yoki tenglamasi bo'yicha topiladi. Grafik chiziqlilik va korrelyatsiya koeffitsientiga ko'ra baholanadi, o'lchangan signal grafik diapazoni ichida bo'lishi kerak [1, 3]."
+   ]
+  },
+  {
+   "heading": "Titrimetrik hisoblash",
+   "content": [
+    "Titrimetriyada natija sarflangan titrant hajmi, uning normalligi, titr tuzatish koeffitsienti va tahlil bo'lagi hajmi bo'yicha hisoblanadi. Parallel titrlashlar farqi ruxsat etilgan chegarada bo'lsa, o'rtacha qiymat olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Blank va suyultirishni hisobga olish",
+   "content": [
+    "Blank natijasi ayiriladi, suyultirish koeffitsienti ko'paytiriladi, kerak bo'lsa, namuna konsentrlash koeffitsienti hisobga olinadi. Bu tuzatishlar natijaning to'g'riligi uchun zarur va yozma hisoblashda aniq ko'rsatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Parallel natijalarni solishtirish",
+   "content": [
+    "Parallel o'lchovlar o'rtasidagi farq takrorlanuvchanlik chegarasi bilan solishtiriladi. Farq ruxsat etilgan chegaradan kichik bo'lsa, o'rtacha arifmetik qiymat olinadi, aks holda o'lchash takrorlanadi yoki qo'shimcha o'lchovlar bajariladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Chetga chiqqan qiymatlar",
+   "content": [
+    "Ayrim qiymatlar boshqalardan keskin farq qilsa, ularni statistik mezonlar (Grabbs, Dixon) bilan tekshirish mumkin. Chetga chiqqan qiymat faqat texnik sabab aniqlangan yoki statistik asoslangan bo'lsa, rad etiladi. Tushuntirishsiz tashlab yuborish mumkin emas [2, 3]."
+   ]
+  },
+  {
+   "heading": "O'rtacha va tarqoqlik",
+   "content": [
+    "Parallel o'lchovlar bo'yicha o'rtacha qiymat va tarqoqlik ko'rsatkichlari (standart og'ish, nisbiy standart og'ish) hisoblanadi. Ular natijaning takrorlanuvchanligini ko'rsatadi va ishonch oralig'ini baholashda ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash noaniqligi",
+   "content": [
+    "Natija bilan birga uning o'lchash noaniqligi baholanishi kerak, ayniqsa natija me'yor chegarasiga yaqin bo'lsa. Noaniqlik kalibrlash, tortish, hajm o'lchash va takrorlanuvchanlik manbalaridan tashkil topadi va kengaytirilgan noaniqlik sifatida beriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlash chegarasidan past qiymatlar",
+   "content": [
+    "Natija aniqlash chegarasidan past bo'lsa, aniq qiymat emas, «aniqlash chegarasidan kam» deb yoziladi va chegara qiymati ko'rsatiladi. Bu noto'g'ri aniqlik taassurotini oldini oladi. Chegara usul hujjati yoki laboratoriya tekshiruvi asosida olinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yaxlitlash",
+   "content": [
+    "Natija ma'noli raqamlar bilan va usul aniqligiga mos yaxlitlanadi. Oraliq hisoblashlarda yaxlitlash kechiktiriladi, oxirgi natijada bajariladi. Ortiqcha raqamlar yozish noto'g'ri aniqlik illyuziyasini yaratadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchov birliklari",
+   "content": [
+    "Natija talab qilingan birlikda (mg/dm3, mg/kg, mg/m3, Bk/m3, dB va hokazo) ifodalanadi. Birlik o'zgartirilganda koeffitsientlar tekshiriladi. Me'yor bilan solishtirish bir xil birlikda bajariladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Me'yor bilan solishtirish",
+   "content": [
+    "Qayta ishlangan natija me'yoriy qiymat bilan solishtiriladi va muvofiqlik haqida xulosa beriladi. Natija chegaradan kichik, teng yoki katta bo'lishiga qarab xulosa qaror qabul qilish qoidasiga ko'ra chiqariladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Hisoblashni tekshirish",
+   "content": [
+    "Muhim hisoblashlar ikkinchi xodim tomonidan mustaqil tekshiriladi. Elektron jadvallar formulalari tekshirilgan va himoyalangan bo'lishi kerak. Qo'lda hisoblash natijalari qayta hisoblash bilan solishtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Taqdim etish",
+   "content": [
+    "Natijalar bayonnoma yoki jurnalga tartibli yoziladi: namuna identifikatsiyasi, o'lchangan qiymat, birlik, noaniqlik, usul, sana va ijrochi. Bayonnoma aniq va tushunarli bo'ladi, qo'shimcha izohlar zarur bo'lsa, qo'shiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Saqlash",
+   "content": [
+    "Dastlabki ma'lumotlar, hisoblashlar va natijalar belgilangan muddat saqlanadi, ularga kirish cheklanadi. Saqlash natijani keyinchalik qayta tekshirish va shikoyatlarni ko'rib chiqish imkonini beradi. Elektron ma'lumotlar zaxiralanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: blank va suyultirishni hisobga olmaslik, birlikni adashtirish, ortiqcha raqam yozish, noaniqlikni ko'rsatmaslik, chetga chiqqan qiymatni asossiz rad etish. Oldini olish uchun hisoblash tartibi va mustaqil tekshiruv qo'llanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni elektron qayta ishlash",
+   "content": [
+    "Hisoblashlar elektron jadvallar yoki laboratoriya axborot tizimida bajarilishi mumkin. Dasturdagi formulalar tekshirilgan va o'zgartirishdan himoyalangan bo'lishi kerak, ma'lumotlar zaxiralanishi lozim [1, 2].",
+    "Dasturdan chiqqan natijalar qo'lda tekshirib ko'riladi, ayniqsa yangi formulalar kiritilganda [2, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni tahlil qilish va tendensiyalarni kuzatish",
+   "content": [
+    "To'plangan natijalar vaqt bo'yicha solishtirilib, tendensiyalar kuzatiladi: nazorat qilinayotgan obyektda ifloslanishning o'sishi yoki pasayishi, mavsumiy o'zgarishlar. Bu muammolarni erta aniqlashga yordam beradi [1, 3].",
+    "Jadvallar va grafiklar tendensiyani ko'rsatadi, xulosalar rahbariyat va sanitariya xizmatiga yetkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalar haqida xulosa yozish",
+   "content": [
+    "Qayta ishlangan natijalar asosida xulosa tuziladi: o'lchangan qiymat me'yor chegarasidan oshmaydimi yoki oshadimi. Xulosa aniq, bir ma'noli va natijalar bilan tasdiqlangan bo'lishi kerak, taxminlar yoki asossiz bayonotlar kiritilmaydi [1, 2].",
+    "Mas'ul mutaxassis xulosani tekshiradi va imzolaydi, shundan so'ng natijalar buyurtmachiga yuboriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni qayta ishlashda sifat nazorati",
+   "content": [
+    "Natijalarni qayta ishlash bosqichida ham nazorat o'tkaziladi: hisoblash namunalari qo'lda tekshiriladi, elektron jadvaldagi formulalar yangilanganda sinovdan o'tkaziladi, ma'lumotlar kiritishda ikki marta tekshiruv qo'llanadi [1, 3].",
+    "Bunday tekshiruvlar ma'lumotlarni uzatish va hisoblashdagi xatolarni kamaytiradi hamda natija ishonchliligini oshiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ma'lumotlarni uzatish",
+   "content": [
+    "Natijalar buyurtmachi yoki mas'ul organga o'z vaqtida va to'liq uzatiladi. Uzatilgan ma'lumotlar ro'yxatga olinadi, maxfiylik talablariga rioya qilinadi va qabul qilganlik tasdiqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Natijalarni qayta ishlash dastlabki ma'lumotlarni tekshirish, hisoblash, parallel o'lchovlarni baholash, noaniqlikni aniqlash, yaxlitlash va me'yor bilan solishtirishdan iborat. Tartibli qayta ishlash natijalar ishonchliligini va qayta tekshirilishini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

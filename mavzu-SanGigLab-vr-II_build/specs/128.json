@@ -1,0 +1,155 @@
+{
+ "number": 128,
+ "title": "128. Ish hujjatlarini yuritish tartibi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya faoliyati hujjatlar bilan tasdiqlanadi: yozuvlar bo'lmasa, bajarilgan ish va natijalarni isbotlab bo'lmaydi. Ish hujjatlarini to'g'ri yuritish izlanuvchanlik, javobgarlik va sifat tizimining asosiy shartlaridan biri.",
+    "Ushbu mavzuda ish hujjatlarining turlari, yuritish qoidalari, tuzatish tartibi, saqlash, nazorat, elektron hujjatlar, maxfiylik va tipik xatolar yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjat yuritishning ahamiyati",
+   "content": [
+    "Hujjatlar laboratoriya ishining rasmiy dalili: ular natijaning kimdan, qachon, qanday usul va asbob bilan olinganini ko'rsatadi. Hujjatlar shikoyat, nazorat va akkreditatsiya baholashida tekshiriladi, shuning uchun to'liq va aniq bo'lishi shart [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hujjatlar turlari",
+   "content": [
+    "Laboratoriyada tashkiliy hujjatlar (nizom, lavozim yo'riqnomalari), uslubiy hujjatlar (usullar, yo'riqnomalar), ish yozuvlari (jurnallar, ish daftarlari), natijalar hujjatlari (bayonnomalar, dalolatnomalar) va asboblar hujjatlari bo'ladi. Har bir tur o'z tartibida yuritiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna qabul jurnali",
+   "content": [
+    "Qabul jurnali namunalarni ro'yxatga olish uchun ishlatiladi: raqam, sana, buyurtmachi, namuna nomi, ko'rsatkichlar va qabul qilgan xodim. Jurnal sahifalari raqamlanadi, uzilmaydi va unda bo'sh joy qoldirilmaydi. Namuna raqami keyingi hujjatlarda ham saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ish daftarlari",
+   "content": [
+    "Tahlil jarayonida ish daftariga sana, namuna raqami, usul, reaktivlar, asbob ko'rsatkichlari, hisoblashlar va ijrochi yoziladi. Yozuvlar ish bajarilayotgan vaqtda, o'chmaydigan siyoh bilan va tushunarli yoziladi. Ish daftari boshqa xodimga natijani qayta tiklash imkonini berishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Asboblar jurnallari",
+   "content": [
+    "Har bir asbob uchun foydalanish, texnik xizmat, ta'mir va kalibrlash jurnali yuritiladi. Unda sana, ijrochi, o'lchash sharoiti va ko'rilgan nosozliklar yoziladi. Jurnal asbobning holatini baholash va qayta tekshirishni rejalashtirishga yordam beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Reaktivlar va standart eritmalar jurnali",
+   "content": [
+    "Reaktivlar kelgan, ochilgan va ishlatilgan sanalar yoziladi, standart eritmalar tayyorlash sanasi, konsentratsiyasi, titri va yaroqlilik muddati yoziladi. Bu eritmalar sifatini nazorat qilish va muddati o'tganlarini o'z vaqtida chiqarishga imkon beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Bayonnomalar",
+   "content": [
+    "Sinov bayonnomasida ob'ekt va namuna identifikatsiyasi, namuna olish sanasi, usul hujjati, natijalar, o'lchov birliklari, noaniqlik, me'yor bilan solishtirish va mas'ul shaxs imzosi bo'ladi. Bayonnomaning har bir sahifasi raqamlanadi va identifikatsiya qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hujjatlarni to'ldirish qoidalari",
+   "content": [
+    "Yozuvlar aniq, to'liq va o'qiladigan bo'lishi, ixtisoslar va birliklar bir xil qo'llanishi kerak. Bo'sh kataklar chiziq bilan to'ldiriladi, yozuvlar o'z vaqtida kiritiladi. Boshqa xodim nomidan yozish yoki oldindan yozib qo'yish mumkin emas [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tuzatish tartibi",
+   "content": [
+    "Xato yozuv o'chirilmaydi, bo'yalmaydi yoki yopishtirib qo'yilmaydi: u bitta chiziq bilan chiziladi, to'g'ri qiymat yoziladi, tuzatish sanasi va imzo qo'yiladi. Tuzatish sababi qisqa izohlanadi. Dastlabki yozuv o'qilishi saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlarni tasdiqlash",
+   "content": [
+    "Ish yozuvlari va bayonnomalar mas'ul shaxs tomonidan tekshiriladi va imzolanadi. Tasdiqlashdan oldin hisoblashlar, o'lchov birliklari va identifikatsiyaning mosligi tekshiriladi. Tasdiqlanmagan hujjat buyurtmachiga berilmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hujjatlarni saqlash",
+   "content": [
+    "Hujjatlar arxivda tartibli, qulflanadigan joyda va zararlanishdan himoyalangan holda saqlanadi. Har bir turdagi hujjat uchun saqlash muddati belgilanadi va u tugagach, hujjat dalolatnoma bilan yo'q qilinadi. Arxivga kirish cheklanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlar nazorati",
+   "content": [
+    "Hujjatlarning amaldagi tahrirlari ro'yxati yuritiladi, yangilangan hujjat ishchi joylarga yetkaziladi, eskirgani olib tashlanadi. Hujjatlarga o'zgartirishlar tasdiqlangan tartibda kiritiladi. Bu xodimlar faqat amaldagi talablar bo'yicha ishlashini ta'minlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Elektron hujjatlar",
+   "content": [
+    "Elektron yozuvlar ham qog'ozdagilar kabi himoyalanadi: parollar, kirish huquqlari, o'zgartirishlar jurnali va zaxira nusxalari. Elektron imzo ishlatilganda uning haqiqiyligi nazorat qilinadi. Elektron va qog'oz nusxalar mosligi tekshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Maxfiylik",
+   "content": [
+    "Buyurtmachi ma'lumotlari va natijalari maxfiy. Hujjatlar faqat vakolatli shaxslarga beriladi, nusxalash va tarqatish nazorat qilinadi. Qonunda ko'zda tutilgan hollarda ma'lumot ochilsa, buyurtmachi xabardor qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hujjatlarni topshirish",
+   "content": [
+    "Hujjatlar boshqa bo'limga yoki tashkilotga topshirilganda qabul qilish dalolatnomasi yoki jurnaliga yoziladi. Xodim ishdan bo'shaganda yoki lavozimni topshirganda hujjatlar ro'yxat bo'yicha topshiriladi. Yo'qolgan hujjat haqida rahbariyat xabardor qilinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: yozuvni kechiktirish, o'chirish yoki bo'yash, imzosiz hujjat, raqamlanmagan sahifalar, muddati o'tgan hujjat bilan ishlash, jurnalni yuritmaslik. Oldini olish uchun hujjat yuritish yo'riqnomasi, o'qitish va muntazam ichki tekshiruv zarur [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjat yuritishdagi mas'uliyat",
+   "content": [
+    "Har bir xodim o'z yozuvlari uchun javobgar, rahbar esa hujjat yuritish tizimini tashkil etadi va nazorat qiladi. Hujjat yuritish bo'yicha mas'ullar tayinlanadi, xodimlar o'qitiladi va yo'riqnoma bilan tanishtiriladi [1, 2].",
+    "Hujjatlarni soxtalashtirish yoki yashirish qat'iyan man etiladi va intizomiy yoki huquqiy javobgarlikka olib keladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlarni ichki tekshirish",
+   "content": [
+    "Hujjatlar to'liqligi va to'g'riligi muntazam ichki tekshiruvdan o'tkaziladi: tanlanma bo'yicha ish daftari bayonnoma bilan solishtiriladi, jurnallar uzilishsiz yuritilgani tekshiriladi. Topilgan kamchiliklar yozilib, tuzatiladi [1, 3].",
+    "Tekshiruv natijalari rahbariyat yig'ilishida muhokama qilinib, hujjat yuritishni yaxshilash rejalari tuziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlar shakllari va shablonlar",
+   "content": [
+    "Bir xil shakllar va shablonlar yozuvlarni tartibli qiladi va ma'lumotlarning to'liq kiritilishini ta'minlaydi. Shakllar tasdiqlanadi, raqamlanadi va ishchi joylarga tarqatiladi. Yangi shakl kiritilsa, xodimlar o'qitiladi [1, 2].",
+    "Shablonlar vaqti-vaqti bilan qayta ko'rib chiqilib, ish amaliyotiga moslashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Arxivlash va yo'q qilish",
+   "content": [
+    "Muddati tugagan hujjatlar ekspertiza komissiyasi ishtirokida ko'rib chiqiladi, yo'q qilinadigan hujjatlar ro'yxati tuziladi va dalolatnoma rasmiylashtiriladi. Yo'q qilish xavfsiz usulda bajariladi va maxfiy ma'lumotlar saqlanib qolmaydi [1, 3].",
+    "Doimiy saqlanadigan hujjatlar esa arxivga topshiriladi va ro'yxatga olinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjat yuritishda elektron tizimlardan foydalanish",
+   "content": [
+    "Elektron jurnallar va axborot tizimlari yozuvlarni tezkor kiritish, qidirish va tahlil qilishni osonlashtiradi. Ularda har bir o'zgartirish vaqti va ijrochi bilan saqlanadi, bu izlanuvchanlikni oshiradi [1, 2].",
+    "Biroq tizimga kirish nazorati va zaxiralash tartibi saqlanmasa, ma'lumot yo'qolishi mumkin, shu sababli ular ham yozma tartib bilan boshqariladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ish hujjatlarini yuritish tartibi hujjat turlarini aniqlash, yozuvlarni aniq va o'z vaqtida to'ldirish, tuzatishni to'g'ri bajarish, tasdiqlash, saqlash, nazorat qilish va maxfiylikni ta'minlashni o'z ichiga oladi. Bu laboratoriya faoliyatining izlanuvchanligi va ishonchliligini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Laboratoriya sifat menejmenti tizimiga kirish (o'quv taqdimoti). xayrullokomilov.uz/kutubxona, material ID 2076."
+ ]
+}
