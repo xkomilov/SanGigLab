@@ -1,0 +1,160 @@
+{
+ "number": 141,
+ "title": "141. Olingan namunalarni belgilangan tartibda rasmiylashtirish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Olingan namunalarni tartibli rasmiylashtirish ularning identifikatsiyasi, izlanuvchanligi va natijalarning huquqiy kuchini ta'minlaydi. Namuna olingan paytdan boshlab hujjatlar to'g'ri to'ldirilishi, yorliqlanishi va ro'yxatga olinishi kerak.",
+    "Ushbu mavzuda rasmiylashtirish maqsadi, namuna olish dalolatnomasi, yorliqlash, muhrlash, ro'yxatga olish, hamroh hujjatlar, tashish bilan bog'liq yozuvlar va xatolar yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Rasmiylashtirishning maqsadi",
+   "content": [
+    "Rasmiylashtirish namunaning qayerdan, qachon, kim tomonidan va qanday sharoitda olinganini hujjatlashtiradi. Bu natijani aniq ob'ektga bog'lash, namunani almashtirish yoki adashtirishning oldini olish va nizo vaqtida dalil sifatida foydalanish imkonini beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Rasmiylashtirish bosqichlari",
+   "content": [
+    "Jarayon bosqichlari: namuna olish rejasini tekshirish, namuna olish, idish va yorliq, dalolatnoma yozish, muhrlash, tashish va laboratoriyada qabul qilish. Har bir bosqich yozuv bilan tasdiqlanadi va keyingisiga uzatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish dalolatnomasi",
+   "content": [
+    "Dalolatnomada sana va vaqt, ob'ekt va manzil, namuna olish nuqtasi, namuna turi, hajmi, olish usuli, konservatsiya, ob-havo yoki ish sharoiti, namuna oluvchi va ob'ekt vakilining ismlari, imzolari bo'ladi. Dalolatnoma bir necha nusxada tuziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namunaning identifikatsiyasi",
+   "content": [
+    "Har bir namuna noyob raqam yoki kod bilan belgilanadi. Bu raqam dalolatnoma, yorliq, jurnal va keyingi hujjatlarda bir xil yoziladi. Identifikatsiya tahlil tugaguncha va natija berilgandan keyin ham izlanuvchanlikni ta'minlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yorliqlash",
+   "content": [
+    "Idishga o'chmaydigan yorliq yopishtiriladi: namuna raqami, nomi, olingan joyi, sana va vaqt, namuna oluvchi, konservant, ko'rsatkichlar. Yorliq nam va sovuqda ham saqlanishi kerak. Idishning o'ziga ham belgi qo'yish tavsiya etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Muhrlash",
+   "content": [
+    "Namuna idishi, kerak bo'lsa, muhr yoki plomba bilan yopiladi, shunda ruxsatsiz ochish ko'rinadi. Muhr raqami dalolatnomada ko'rsatiladi, laboratoriyada qabul paytida butunligi tekshiriladi. Muhrlash namuna butunligini kafolatlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ob'ekt vakilining ishtiroki",
+   "content": [
+    "Namuna olishda ob'ekt vakili ishtirok etadi va dalolatnomani imzolaydi, bu namuna to'g'ri olinganini tasdiqlaydi. Vakil rad etsa yoki yo'q bo'lsa, buning sababi dalolatnomada yoziladi, guvohlar jalb etilishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna olish usuli haqida yozuv",
+   "content": [
+    "Dalolatnomada namuna olish usuli, asbob va idish turi, olingan hajm va namuna olish chuqurligi yoziladi. Bu namunaning vakolatliligini baholashga va takroriy namuna olishga yordam beradi. Usul raqami ham yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Konservatsiya va saqlash sharoiti",
+   "content": [
+    "Dalolatnomada konservant turi va miqdori, saqlash harorati, tashish sharoiti va tahlilgacha bo'lgan muddat yoziladi. Bu laboratoriyaga namuna sifatini baholashga va kerakli tahlil muddatiga rioya qilishga imkon beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Qo'shimcha ma'lumotlar",
+   "content": [
+    "Ob'ektga oid foydali ma'lumotlar (ob'ekt turi, ishlab chiqarish partiyasi, yaroqlilik muddati, texnologik holat, shubhali belgilar) dalolatnomaga yoziladi. Ular natijalarni sharhlashda muhim. Ob'ekt fotosurati yoki sxemasi ham ilova qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hamroh hujjatlar",
+   "content": [
+    "Namuna bilan birga yo'llanma yoki so'rov, dalolatnoma, kerak bo'lsa, ob'ekt hujjatlari nusxalari (sertifikat, partiya hujjati) topshiriladi. Hujjatlar to'liq va o'qiladigan bo'lishi kerak. Ular laboratoriya qabulida tekshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tashish jurnali",
+   "content": [
+    "Namunalar tashilganda tashish jurnaliga yoki hujjatga yozuv kiritiladi: kim topshirdi, kim qabul qildi, sana va vaqt, harorat. Hujjat «saqlash zanjiri»ni tasdiqlaydi va namunaning nazoratsiz qolmaganini ko'rsatadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Laboratoriyada ro'yxatga olish",
+   "content": [
+    "Qabul qilingan namuna laboratoriya jurnaliga ichki raqam bilan yoziladi va dalolatnoma raqamiga bog'lanadi. Namuna butunligi, yorliq va hujjatlar mosligi tekshiriladi. Nomuvofiqlik bo'lsa, qayd etiladi va buyurtmachi xabardor qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Elektron rasmiylashtirish",
+   "content": [
+    "Elektron tizimlarda namuna ma'lumotlari tizimga kiritiladi, shtrix-kod yoki QR-kod chop etiladi va yorliqqa yopishtiriladi. Bu xatolarni kamaytiradi va qidiruvni tezlashtiradi. Elektron yozuvlar qog'oz hujjatlar bilan bog'lanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yozuvlarni tuzatish",
+   "content": [
+    "Dalolatnoma va yorliqdagi xato chiziladi, to'g'ri yozuv kiritiladi va imzo bilan tasdiqlanadi. Hujjatni o'chirish yoki yangidan yozish mumkin emas. Muhim xato bo'lsa, namuna qayta olinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlarni saqlash",
+   "content": [
+    "Namuna olish dalolatnomalari va hamroh hujjatlar laboratoriya arxivida muddati bilan saqlanadi. Ular tahlil natijalari bilan birga topshiriladi va keyinchalik kelishmovchilik, shikoyat yoki tekshiruv paytida taqdim etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: dalolatnomani keyinroq to'ldirish, noaniq yorliq, namuna olish vaqtini yozmaslik, muhrlamaslik, vakilning imzosi yo'qligi, identifikatsiya raqamining mos kelmasligi. Oldini olish uchun shakllar va tekshiruv ro'yxati qo'llanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rasmiylashtirish shakllari",
+   "content": [
+    "Dalolatnoma va jurnal shakllari laboratoriya tomonidan tasdiqlanadi va bir xil bo'ladi. Shakllarda barcha zarur bandlar oldindan ko'zda tutiladi, bu xodimga ma'lumotlarni qoldirmasdan yozishga yordam beradi [1, 2].",
+    "Shakllar yangilanib boriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namunani ikkinchi nusxada saqlash",
+   "content": [
+    "Ba'zan namuna ikki yoki undan ortiq idishga olinadi, biri tahlil uchun, boshqasi nazorat yoki hakamlik uchun saqlanadi. Har bir idish alohida identifikatsiya qilinadi va bu dalolatnomada ko'rsatiladi [1, 3].",
+    "Saqlash muddati va sharoiti ichki tartibda belgilanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rasmiylashtirish sifatini nazorat qilish",
+   "content": [
+    "Namuna olish va rasmiylashtirish sifati ichki audit yoki tanlanma tekshiruv bilan nazorat qilinadi: dalolatnomalar to'liqligi, imzolar, yorliq va jurnal mosligi. Kamchiliklar tahlil qilinadi va xodimlar qayta o'qitiladi [1, 2].",
+    "Natijalar yozib boriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish muhitiga oid yozuvlar",
+   "content": [
+    "Dalolatnomada namuna olish vaqtidagi muhit sharoitlari ham yoziladi: havo harorati, yog'ingarchilik, shamol, suv sathi, ob'ektning ishlash rejimi. Bunday ma'lumotlar natijalarni to'g'ri sharhlashga, takroriy namuna olishda sharoitlarni takrorlashga imkon beradi [1, 2].",
+    "Yozuvlar aniq va qisqa bo'lishi kerak [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rasmiylashtirishda maxfiylik",
+   "content": [
+    "Namuna va ob'ekt haqidagi ma'lumotlar maxfiy hisoblanadi. Dalolatnomalar va jurnallarga faqat vakolatli xodimlar kirishi mumkin, nusxa berilishi qayd etiladi. Buyurtmachi nomidan boshqa shaxslarga ma'lumot berilmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Namunalarni rasmiylashtirish dalolatnoma tuzish, yorliqlash, muhrlash, identifikatsiya, hamroh hujjatlar va tashish yozuvlarini yuritish, laboratoriyada ro'yxatga olishni o'z ichiga oladi. To'g'ri rasmiylashtirish natijalarning ishonchliligi va huquqiy kuchini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "QMQ 2.08.06-97. Sanitariya-epidemiologiya stansiyalari. xayrullokomilov.uz/kutubxona, material ID 1130, 1997."
+ ]
+}

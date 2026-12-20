@@ -136,3 +136,8 @@
 - 136: «Kommunal gigiena to'g'risidagi nizom»ning aniq matni topilmadi; ob'ektlar bo'yicha namuna olish tartibi umumiy bayon. Tuproq «konvert» usuli umumiy amaliyot.
 - 137: joyida o'lchash hujjatlari (protokol, dalolatnoma) umumiy tuzilma; aniq shakl raqamlari keltirilmagan.
 - 138, 139, 140: umumiy laboratoriya amaliyoti. 139: baholovchilar soni (3–5) va 20/60 °C — umumiy organoleptik amaliyot; GOST ISO 8586, 6658 matni o'qilmagan.
+
+## 141–147
+- 141, 142, 143: umumiy laboratoriya amaliyoti; 143 da aniq SanQvaN raqami keltirilmagan (me'yor turlari umumiy sanalgan). Chegaraviy qiymatlar matnga kiritilmagan.
+- 144: birinchi yordam bo'yicha umumiy, keng qabul qilingan qoidalar (kimyoviy kuyishda 15–20 daqiqa yuvish, ko'zni 15 daqiqa chayish, jonlantirishda 30:2, tez yordam raqami 103). Aniq milliy yo'riqnoma raqami kutubxonada topilmadi (ID 2777 faqat zaharlanishda yordam ahamiyatini eslatadi). Tibbiy tavsiyalar mutaxassis tomonidan tekshirilishi kerak.
+- 145, 146, 147: xromatografiya bo'yicha umumiy darslik bilimlari (Snyder, McNair, Skoog); Rs = 2(tR2−tR1)/(w1+w2), N = 16(tR/w)2, Rs ≥ 1,5 — umumiy qabul qilingan formulalar. Milliy standart raqami keltirilmagan.

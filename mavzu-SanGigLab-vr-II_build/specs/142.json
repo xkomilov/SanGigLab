@@ -1,0 +1,161 @@
+{
+ "number": 142,
+ "title": "142. O'lchov natijalarining maqbulligini baholash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "O'lchov natijasining maqbulligi uning qabul qilingan sifat talablariga mosligini bildiradi. Natija maqbul bo'lmasa, uni buyurtmachiga berish, me'yor bilan solishtirish va qaror qabul qilishda ishlatish mumkin emas. Shu sababli baholash tahlilning majburiy bosqichi.",
+    "Ushbu mavzuda maqbullik tushunchasi, baholash mezonlari, parallel o'lchovlar, nazorat namunalari, blank, kalibrlash, chetga chiqqan qiymatlar, noaniqlik, qaror va yozuvlar tartibi yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Maqbullik tushunchasi",
+   "content": [
+    "Maqbul natija — to'g'ri usul bilan, yaroqli asbobda, nazorat qilinadigan sharoitda olingan va statistik talablarga mos natija. U sifat nazorati mezonlariga javob bersa, ishonchli hisoblanadi va keyingi qarorlarga asos bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Baholash vaqti",
+   "content": [
+    "Maqbullik baholash natijani hisoblagandan keyin, bayonnomani rasmiylashtirishdan oldin o'tkaziladi. Seriya natijalari nazorat natijalari bilan birga baholanadi. Natija maqbul emas deb topilsa, tahlil takrorlanadi yoki seriya bekor qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Baholash mezonlari",
+   "content": [
+    "Mezonlar: parallel o'lchovlar farqi, nazorat namunasi natijasi, blank ko'rsatkichi, kalibrlash grafigi sifati, qaytarilish, o'lchash diapazoniga mosligi va noaniqlik. Har bir mezon uchun qabul qilish chegarasi oldindan belgilanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Parallel o'lchovlarni tekshirish",
+   "content": [
+    "Parallel natijalar o'rtasidagi farq usul chegarasi bilan solishtiriladi. Farq chegaradan kichik bo'lsa, o'rtacha olinadi, aks holda o'lchash takrorlanadi. Takroriy natijalar ham qabul qilinmasa, sabab izlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nazorat namunasi natijasi",
+   "content": [
+    "Nazorat namunasining o'lchangan va ma'lum qiymati orasidagi farq ruxsat etilgan chegarada bo'lishi kerak. Chegaradan chiqsa, seriya natijalari maqbul emas hisoblanadi. Nazorat natijalari kartaga qo'yilib, tendensiya kuzatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Blank natijasi",
+   "content": [
+    "Blank signali kutilgan past darajada bo'lishi lozim. Yuqori blank ifloslangan reaktiv, idish yoki muhitdan dalolat beradi va natijalarni siljitadi. Blank ruxsat etilgan qiymatdan oshsa, sabab bartaraf etiladi va tahlil takrorlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash sifati",
+   "content": [
+    "Kalibrlash grafigining chiziqliligi (korrelyatsiya koeffitsienti), kalibrlash nuqtalarining qoldiqlari va kalibrlash eritmalari to'g'riligi baholanadi. Namuna signali kalibrlash diapazoni ichida bo'lishi kerak, aks holda suyultiriladi yoki kalibrlash kengaytiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qaytarilish (recovery)",
+   "content": [
+    "Qaytarilish ma'lum miqdor qo'shilgan namuna tahlili bilan baholanadi: (topilgan − dastlabki) / qo'shilgan × 100. Qaytarilish usul uchun qabul qilingan chegarada bo'lsa, matritsa ta'siri qabul qilinarli deb hisoblanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Chetga chiqqan qiymatlar",
+   "content": [
+    "Shubhali qiymatlar statistik mezonlar (Dixon, Grabbs) yoki texnik tahlil bilan baholanadi. Texnik xato aniqlansa, qiymat rad etiladi va sabab yoziladi. Asossiz rad etish mumkin emas, chunki bu natijani sun'iy yaxshilaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "O'lchash noaniqligi",
+   "content": [
+    "Natija bilan birga kengaytirilgan noaniqlik baholanadi. Noaniqlik katta bo'lsa, natija me'yor chegarasi bilan solishtirish uchun yetarli aniq bo'lmasligi mumkin. Noaniqlik talab qilinadigan darajadan oshsa, aniqroq usul tanlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Diapazon va aniqlash chegarasi",
+   "content": [
+    "Natija usulning ishchi diapazonida bo'lishi shart. Aniqlash chegarasidan past natija aniq son bilan emas, «chegaradan kam» shaklida beriladi. Diapazondan yuqori natija suyultirilib qayta o'lchanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xodim va uskuna holati",
+   "content": [
+    "Natija maqbulligini baholashda xodimning vakolati va asbobning yaroqliligi tekshiriladi: kalibrlash muddati, ishchi jurnal, nazorat natijalari. Asbob ishlash davomida nosozlik ko'rsatgan bo'lsa, natijalar qayta ko'rib chiqiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni mantiqiy tekshirish",
+   "content": [
+    "Natijalar kutilgan darajaga, oldingi ma'lumotlarga va boshqa ko'rsatkichlarga solishtiriladi. Masalan, umumiy qattiqlik kalsiy va magniy yig'indisiga mos kelishi, nitrit nitratdan ancha kam bo'lishi kutiladi. Mantiqsiz natija qayta tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qaror qabul qilish",
+   "content": [
+    "Natija maqbul bo'lsa, tasdiqlanadi va bayonnomaga kiritiladi. Maqbul bo'lmasa, sabab aniqlanadi, tuzatuvchi chora ko'riladi, tahlil takrorlanadi va oldingi seriyaga ta'siri baholanadi. Qaror mas'ul shaxs tomonidan tasdiqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yozuvlar",
+   "content": [
+    "Baholash natijalari ish daftarida yoki jurnalda yoziladi: tekshirilgan mezonlar, qiymatlar, qaror, ijrochi va sana. Maqbul bo'lmagan natijalar va ko'rilgan choralar alohida qayd etiladi. Yozuvlar auditda taqdim etiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: nazorat natijasini hisobga olmaslik, blankni e'tiborsiz qoldirish, asossiz qiymatni rad etish, noaniqlikni baholamaslik, qiymatni diapazondan tashqarida o'lchash, yozuvlarni yuritmaslik. Oldini olish uchun baholash varag'i qo'llanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Baholash varag'i bo'yicha tekshiruv",
+   "content": [
+    "Maqbullik baholash varag'ida har bir mezon uchun maydon bor: parallel farq, nazorat natijasi, blank, kalibrlash, qaytarilish va noaniqlik. Xodim qiymatlarni yozadi va «maqbul» yoki «maqbul emas» belgilaydi. Varaq mas'ul shaxs tomonidan tasdiqlanadi [1, 2].",
+    "Bunday varaq baholashni bir xil qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Maqbul bo'lmagan natijalar bilan ishlash",
+   "content": [
+    "Maqbul bo'lmagan natija bayonnomaga kiritilmaydi, sababi tahlil qilinadi. Takroriy tahlil natijalari qoniqarli bo'lgandagina qabul qilinadi. Takroran muammo bo'lsa, usul, asbob yoki xodimning malakasi tekshiriladi [1, 3].",
+    "Barcha holatlar nomuvofiqliklar jurnaliga yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Maqbullikni baholashni o'rganish",
+   "content": [
+    "Xodimlar maqbullik mezonlarini real namunalar va nazorat kartalari misolida o'rganadi. Ustoz sharhlari yordamida ular qaysi holatda tahlilni takrorlash, qachon seriyani bekor qilish kerakligini farqlashga o'rganadi [1, 2].",
+    "Bu ko'nikma mustaqil ishlashda muhim [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qo'shimcha tekshirish usullari",
+   "content": [
+    "Natija maqbulligiga shubha bo'lsa, boshqa usul bilan tekshirish, standart qo'shish usuli yoki boshqa xodim tomonidan takroriy o'lchash qo'llanadi. Natijalar mos kelsa, ishonch oshadi, mos kelmasa, sabab izlanadi [1, 2].",
+    "Qo'shimcha tekshirishlar qayd etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Maqbullikni baholash tartibi",
+   "content": [
+    "Baholash tartibi ichki ish yo'riqnomasiga yoziladi, xodim uni biladi va qo'llaydi. Yo'riqnomada mezonlar qiymati, qaror qabul qilish tartibi va mas'ul shaxslar aniq yoziladi [1, 3].",
+    "Yo'riqnoma yangilanishi xodimlarga yetkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Maqbullik va natijalarni uzatish muddati",
+   "content": [
+    "Maqbullikni baholash natijalarni berish muddatiga ta'sir qiladi: takroriy tahlil vaqt talab qiladi. Shu sababli baholash tahlil bilan parallel olib boriladi va muammo tez aniqlanadi. Muddat buzilishi xavfi bo'lsa, buyurtmachi bilan kelishiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "O'lchov natijalarining maqbulligini baholash parallel o'lchovlar, nazorat namunalari, blank, kalibrlash, qaytarilish, chetga chiqqan qiymatlar, noaniqlik va mantiqiy tekshiruvlarni o'z ichiga oladi. Maqbul natijalargina tasdiqlanadi va foydalaniladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Laboratoriya sifat menejmenti tizimiga kirish (o'quv taqdimoti). xayrullokomilov.uz/kutubxona, material ID 2076."
+ ]
+}

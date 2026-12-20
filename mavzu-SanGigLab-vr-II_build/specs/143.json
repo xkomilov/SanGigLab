@@ -1,0 +1,154 @@
+{
+ "number": 143,
+ "title": "143. Olingan natijalarning gigienik me'yorlar, sanitariya qoidalari va me'yorlariga muvofiqligini belgilash tartibi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sinov natijasi o'z-o'zidan xulosa bermaydi: u gigienik me'yor yoki sanitariya qoidalari talabi bilan solishtirilgandagina ob'ekt xavfsiz yoki xavfli ekanini ko'rsatadi. Muvofiqlikni aniqlash laboratoriya ishining yakuniy va mas'uliyatli bosqichi.",
+    "Ushbu mavzuda muvofiqlikni aniqlash tartibi, me'yoriy hujjatni tanlash, birliklarni solishtirish, chegaraviy natijalar, noaniqlikni hisobga olish, xulosa yozish va tipik xatolar yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Muvofiqlik tushunchasi",
+   "content": [
+    "Muvofiqlik natijaning ob'ektga tegishli gigienik chegara (chegaraviy ruxsat etilgan konsentratsiya, yo'l qo'yiladigan daraja, kerakli qiymat oralig'i) bilan mosligini bildiradi. Muvofiq natija ob'ektning shu ko'rsatkich bo'yicha xavfsizligini ko'rsatadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Me'yoriy asosning turlari",
+   "content": [
+    "Muvofiqlik O'zbekiston sanitariya qoidalari va me'yorlari (SanQvaN), davlat standartlari (O'zDSt, GOST), texnik reglamentlar va hududiy me'yorlarga asoslanadi. Ob'ekt turi (suv, havo, oziq-ovqat, bino) bo'yicha mos hujjat tanlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatni to'g'ri tanlash",
+   "content": [
+    "Me'yoriy hujjat ob'ekt turiga, maqsadiga va qo'llanish sohasiga mos bo'lishi, uning amaldagi tahriri ishlatilishi kerak. Bir ko'rsatkich bo'yicha turli hujjatlarda farq bo'lsa, buyurtmachi bilan kelishiladi, milliy hujjat ustuvor hisoblanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ob'ekt kategoriyasini aniqlash",
+   "content": [
+    "Me'yorlar ko'pincha ob'ekt kategoriyasiga bog'liq: ichimlik suvi yoki xo'jalik suvi, turar joy yoki ishlab chiqarish xonasi, bolalar muassasasi yoki oddiy bino. Kategoriya noto'g'ri aniqlansa, muvofiqlik xulosasi ham noto'g'ri bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ko'rsatkichlar va birliklarni moslashtirish",
+   "content": [
+    "Natija va me'yor bir xil birlikda (mg/dm3, mg/kg, mg/m3, Bk/m3, dB, lyuks va boshqa) ifodalanadi. Zarur bo'lsa, birlik o'zgartiriladi. Ko'rsatkich aniqlangan shakl (masalan, jami yoki erigan, azot yoki nitrat ioni) me'yor shakliga mos bo'lishi kerak [1, 3]."
+   ]
+  },
+  {
+   "heading": "Solishtirish tartibi",
+   "content": [
+    "Natija me'yor bilan bevosita solishtiriladi: qiymat chegaradan kam, teng yoki ortiq. Me'yor oraliq (pH, harorat) bo'lsa, natija oraliq ichida bo'lishi kerak. Pastki chegara (masalan, kislorod) uchun natija undan kam bo'lmasligi lozim [2, 3]."
+   ]
+  },
+  {
+   "heading": "Chegaraviy natijalar",
+   "content": [
+    "Natija me'yor chegarasiga yaqin bo'lsa, o'lchash noaniqligi hisobga olinadi. Qaror qabul qilish qoidasi (oddiy yoki himoya zonasi bilan) buyurtmachi bilan kelishiladi va hujjatlashtiriladi. Noaniq holatlarda takroriy sinov o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Aniqlash chegarasidan past natija",
+   "content": [
+    "Natija aniqlash chegarasidan past bo'lsa, u «chegaradan kam» deb yoziladi. Agar aniqlash chegarasi me'yordan past bo'lsa, ob'ekt muvofiq hisoblanadi. Chegara me'yordan yuqori bo'lsa, usul yaroqsiz bo'lib, aniqroq usul tanlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna va ob'ekt vakilligi",
+   "content": [
+    "Muvofiqlik xulosasi namuna butun ob'ektni ifodalaganda to'g'ri. Namuna olish rejasi va soni xulosaga ta'sir qiladi. Ko'p nuqtali ob'ektlarda har bir nuqta uchun alohida va umumiy xulosa beriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Bir nechta ko'rsatkichlar",
+   "content": [
+    "Ob'ektda bir necha ko'rsatkich tekshirilganda, har biri alohida baholanadi va umumiy xulosa chiqariladi: bitta ko'rsatkich nomuvofiq bo'lsa, ob'ekt talabga muvofiq emas. Ba'zi zararli moddalar uchun ta'sirlar yig'indisi (kombinatsiya) ham tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa shakli",
+   "content": [
+    "Xulosa aniq va bir ma'noli yoziladi: «talabga muvofiq» yoki «muvofiq emas» va qaysi ko'rsatkich, qaysi me'yor hujjati bo'yicha. Xulosada natija, me'yor qiymati va muvofiqlik darajasi ko'rsatiladi. Taxminiy iboralar ishlatilmaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Nomuvofiqlik haqida xabar berish",
+   "content": [
+    "Nomuvofiq natija aniqlansa, buyurtmachiga va nazorat organiga belgilangan tartibda tezkor xabar beriladi, ayniqsa xavf aholiga tahdid solsa. Xabar bilan birga takroriy namuna olish va sababni aniqlash tavsiya etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Bayonnomada aks ettirish",
+   "content": [
+    "Bayonnomada natijalar, me'yoriy hujjat raqami va nomi, me'yor qiymati va muvofiqlik haqida xulosa keltiriladi. Bayonnoma mas'ul shaxs tomonidan imzolanadi. Xulosa laboratoriya vakolati doirasida beriladi, sanitariya xulosasi esa vakolatli organ tomonidan chiqariladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mas'uliyat",
+   "content": [
+    "Muvofiqlikni belgilash vakolatli mutaxassis tomonidan bajariladi va ikkinchi mutaxassis tomonidan tekshiriladi. Noto'g'ri xulosa aholi salomatligiga zarar yetkazishi mumkin, shuning uchun mas'uliyat yuqori va tartib qat'iy bajariladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Me'yorlar yangilanishi",
+   "content": [
+    "Me'yorlar o'zgarishi mumkin, shuning uchun laboratoriya amaldagi hujjatlar ro'yxatini yuritadi va yangilanishlarni kuzatadi. Yangi tahrir kuchga kirgach, xodimlar o'qitiladi, hisobot shakllari va solishtirish jadvallari yangilanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Xatolar: eskirgan me'yor ishlatish, birlikni adashtirish, noto'g'ri kategoriya tanlash, noaniqlikni hisobga olmaslik, bir nechta ko'rsatkichdan faqat bittasini baholash, xulosani noaniq yozish. Oldini olish uchun solishtirish jadvallari va ikkinchi tekshiruv qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Solishtirish jadvali namunasi",
+   "content": [
+    "Amaliyotda solishtirish jadvali yuritiladi: ko'rsatkich, o'lchov birligi, natija, noaniqlik, me'yor qiymati, hujjat va xulosa. Jadval xulosani ko'rgazmali qiladi va tekshirishni osonlashtiradi [1, 2].",
+    "Jadvallar laboratoriya dasturida yoki elektron jadvalda yuritilishi mumkin [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qaror qabul qilish qoidasi",
+   "content": [
+    "Chegaraga yaqin natijalarda muvofiqlik haqidagi qaror qoidasi oldindan kelishiladi: natija chegaradan noaniqlik bilan o'tmasa muvofiq, o'tsa nomuvofiq. Qoida ikkala tomon manfaatini muvozanatlaydi va keyingi bahslarni kamaytiradi [1, 3].",
+    "Qoida bayonnomada yoki shartnomada yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosani sanitariya xizmatiga uzatish",
+   "content": [
+    "Laboratoriya natijalari va muvofiqlik baholari vakolatli sanitariya organiga uzatiladi, ular sanitariya-epidemiologik xulosa va chora-tadbirlar bo'yicha qaror qabul qiladi. Ma'lumot aniq, vaqtida va maxfiylikka rioya qilingan holda beriladi [1, 2].",
+    "Takroriy nazorat tadbirlari rejalashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosani tushuntirish va maslahat berish",
+   "content": [
+    "Buyurtmachi natijani tushunmasa, mutaxassis uni tushuntiradi: nima o'lchangani, me'yor qanday va natija xavfni qanday ko'rsatishi. Maslahat bo'yicha shaxsiy xulosalar va noaniq bashoratlar berilmaydi, faqat asoslangan ma'lumot beriladi [1, 2].",
+    "Maslahat holatlari yozib boriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Muvofiqlikni baholashni o'rganish",
+   "content": [
+    "Xodimlar muvofiqlik baholashni real natijalar va me'yorlar misolida o'rganadi: ichimlik suvi, havo, oziq-ovqat. Ustoz noto'g'ri solishtirish misollarini ko'rsatib, xatolarni tushuntiradi. Bu ko'nikma mustaqil ravishda to'g'ri xulosa yozishga tayyorlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Natijalarning gigienik me'yorlar va sanitariya qoidalariga muvofiqligini belgilash me'yoriy hujjatni to'g'ri tanlash, kategoriya va birliklarni moslashtirish, solishtirish, chegaraviy natijalarni noaniqlik bilan baholash, aniq xulosa yozish va nomuvofiqlik haqida xabar berishni o'z ichiga oladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0350-17. O'zbekiston Respublikasi aholi punktlari atmosfera havosini muhofaza qilish bo'yicha sanitariya normalari va qoidalari. xayrullokomilov.uz/kutubxona, material ID 748, 2017.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}
