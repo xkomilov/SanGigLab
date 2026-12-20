@@ -1,0 +1,103 @@
+{
+ "number": 23,
+ "title": "23. Fizik-kimyoviy usullarning afzalliklari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Fizik-kimyoviy usullar klassik, ya'ni gravimetrik va titrimetrik usullar bilan solishtirganda sezgirlik, tanlovchanlik, tezkorlik va avtomatlashtirish imkoniyatlari bo'yicha ustun bo'lib, zamonaviy sanitariya laboratoriyalarida asosiy o'rin egallaydi. Ularning afzalliklari past ruxsat etilgan darajalarni nazorat qilishga imkon beradi [4, 5].",
+    "Ushbu mavzuda sezgirlik, tanlovchanlik, namunaning kichik hajmi, tezkorlik, ko'p komponentli tahlil, avtomatlashtirish, ma'lumotlarni raqamli qayta ishlash, masofadan va uzluksiz nazorat imkoniyatlari hamda iqtisodiy jihatlar ketma-ket ko'rib chiqiladi. Afzalliklarga mos cheklovlar ham eslab o'tiladi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Yuqori sezgirlik",
+   "content": [
+    "Fizik-kimyoviy usullar juda past konsentratsiyalarni aniqlay oladi. Masalan, ichimlik suvida alyuminiyni fotometrik aniqlashda aniqlash chegarasi 0,02 mg/dm3, inversion voltamperometriya va atom-absorbsion usullar esa undan ham past qiymatlarga yetadi. Bu og'ir metallar kabi zaharli moddalar uchun muhim [2, 4, 5].",
+    "Titrimetriya va gravimetriya bunday konsentratsiyalarni aniqlay olmaydi, chunki ularning signali juda kuchsiz bo'ladi. Shu sababli iz miqdorlarni nazorat qilish faqat fizik-kimyoviy usullar yordamida mumkin va ruxsat etilgan darajalarning pasayishi bilan ularning ahamiyati oshadi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Tanlovchanlik",
+   "content": [
+    "Fizik-kimyoviy usullar aniqlanadigan moddani boshqa tarkibiy qismlar ishtirokida tanlab aniqlash imkonini beradi. Xromatografiyada komponentlar ajratiladi, spektrda har bir element o'ziga xos to'lqin uzunligiga ega, voltamperometriyada har bir metall alohida potensialda signal beradi [4, 5].",
+    "Yuqori tanlovchanlik oldindan ajratish bosqichlarini kamaytiradi va tahlilni soddalashtiradi. Mass-spektrometrik detektor eng yuqori ishonchni ta'minlaydi: u moddani massa spektri bo'yicha aniqlaydi, shu bois tasdiqlovchi tahlilda ishlatiladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Namuna hajmining kichikligi",
+   "content": [
+    "Ko'pgina usullar kichik namuna hajmi bilan ishlaydi: spektrofotometrda bir necha millilitr, atom-absorbsion usulda yuz mikrolitrdan kam, xromatografiyada mikrolitrlar kiritiladi. Bu qimmatli yoki cheklangan namunalarni tahlil qilish va namuna tashishni osonlashtirish imkonini beradi [4, 5].",
+    "Namuna sarfining kamayishi reaktiv va erituvchi sarfini ham kamaytiradi, bu tahlil narxi va ekologik yuklanishga ijobiy ta'sir qiladi. Biroq kichik hajm namunaning bir jinsligiga yuqori talab qo'yadi, aks holda namuna vakilligi buziladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Tezkorlik va unumdorlik",
+   "content": [
+    "Fizik-kimyoviy usullar odatda klassik usullarga qaraganda tezroq: potensiometrik o'lchash bir necha soniya, spektrofotometrik o'lchash bir necha daqiqa oladi. Avtonamunakiritgich va kyuveta kassetalari bilan bir kunda yuzlab namunani tahlil qilish mumkin [4, 5].",
+    "Biroq tahlilning umumiy vaqti ko'pincha namuna tayyorlash bilan belgilanadi. Masalan, xromatografik tahlilga ajratilgan mutaxassis vaqti 155–185 daqiqa, polarografik tahlil esa 105 daqiqa. Shu sababli tezkorlik afzalligi namuna tayyorlashni soddalashtirish bilan birga ko'riladi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Ko'p komponentli tahlil",
+   "content": [
+    "Ko'pgina usullar bir yurishda bir necha komponentni aniqlay oladi. Polarografik usulda qo'rg'oshin, kadmiy, mis va rux bir vaqtda, xromatografiyada o'nlab pestitsid bir yurishda, atom-emission usulda bir necha element birgalikda aniqlanadi [1, 5].",
+    "Ko'p komponentli tahlil vaqt va namuna sarfini kamaytiradi hamda natijalarning o'zaro taqqoslanishini ta'minlaydi, chunki barcha ko'rsatkichlar bir xil namuna va sharoitda aniqlanadi. Bu ayniqsa murakkab ifloslanishni baholashda foydali [1, 5]."
+   ]
+  },
+  {
+   "heading": "Avtomatlashtirish va ma'lumotlarni qayta ishlash",
+   "content": [
+    "Zamonaviy asboblar avtomatik namuna kiritish, kalibrlash va natija hisoblashni bajaradi. Bu inson omilini kamaytiradi, takrorlanuvchanlikni oshiradi va xodim vaqtini ozod qiladi. Raqamli ma'lumotlar saqlanadi, tahlil qilinadi va hisobotlarga avtomatik kiritiladi [4, 5].",
+    "Avtomatlashtirish xatolarga ham yo'l ochishi mumkin: hisoblash dasturlari foydalanishdan oldin tekshirilishi, o'zgarishlar nazorat qilinishi kerak. Ma'lumotlar yaxlitligi va kuzatiluvchanligi laboratoriya natijalariga ishonchning zarur sharti [4]."
+   ]
+  },
+  {
+   "heading": "Uzluksiz va dala sharoitidagi nazorat",
+   "content": [
+    "Datchiklar va ko'chma asboblar fizik-kimyoviy usullarni dala sharoitiga olib chiqadi: suvning pH, o'tkazuvchanlik, erigan kislorod va qoldiq xlor ko'rsatkichlari uzluksiz kuzatiladi. Bu avariya yoki ifloslanishni darhol aniqlashga imkon beradi [4, 5].",
+    "Dala o'lchashlari natijasi laboratoriya tahlili bilan tekshirilib turiladi, chunki dala sharoitida aniqlik pastroq bo'lishi mumkin. Shunga qaramay, tezkor ma'lumot epidemiologik vaziyatda qaror qabul qilish uchun muhim [4, 5]."
+   ]
+  },
+  {
+   "heading": "Iqtisodiy jihatlar",
+   "content": [
+    "Fizik-kimyoviy jihozlar dastlab qimmat, lekin bir namunaga sarflanadigan reaktiv va vaqt kam, shu sababli ommaviy tahlilda umumiy tannarx past bo'ladi. Elektrokimyoviy va fotometrik jihozlar nisbatan arzon va ko'plab laboratoriyalarda keng tarqalgan [4, 5].",
+    "Eng qimmat usullar, masalan mass-spektrometriya, faqat tasdiqlovchi tahlil uchun asoslangan. Laboratoriya resurslari va xodimlar malakasiga qarab usul tanlanishi xarajatlar va natija sifati o'rtasida muvozanatni ta'minlaydi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Natija ishonchliligiga ta'siri",
+   "content": [
+    "Fizik-kimyoviy usullar sonli natija va metrologik ko'rsatkichlarni, ya'ni to'g'rilik, takrorlanuvchanlik, aniqlash chegarasi, noaniqlikni baholashga imkon beradi. Bu natijani ruxsat etilgan daraja bilan ishonchli solishtirish va laboratoriyalar o'rtasida taqqoslash uchun zarur [3, 4].",
+    "Laboratoriya natijalar ishonchliligini kuzatishi, usulni validatsiya qilishi va noaniqlikni baholashi shart. Instrumental usullarning raqamli signali bu jarayonni soddalashtiradi: nazorat kartalari va statistik tahlil avtomatik yuritiladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Afzalliklarning cheklovlari",
+   "content": [
+    "Afzalliklar mutlaq emas: jihoz qimmat, kalibrlashga bog'liq, matritsa ta'siriga sezgir va yuqori malakali xodimni talab qiladi. Nisbiy usullar sertifikatlangan taqqoslash materiallarisiz to'g'ri natija bermaydi, jihoz holati esa doimiy nazoratni talab qiladi [4, 5].",
+    "Shu sababli fizik-kimyoviy usullar klassik usullarni to'liq almashtirmaydi: titrimetriya yuqori konsentratsiyalar uchun hamon arzon va aniq, gravimetriya esa mutlaq usul sifatida qo'llanadi. Usullar bir-birini to'ldiradi [2, 5]."
+   ]
+  },
+  {
+   "heading": "Sanitariya laboratoriyasi uchun ahamiyati",
+   "content": [
+    "Sanitariya nazorati ruxsat etilgan darajalar bilan solishtiriladigan sezgir va ishonchli natijalarni talab qiladi. Fizik-kimyoviy usullar suv, havo, tuproq va oziq-ovqatdagi toksik moddalarni ruxsat etilgan darajadan past konsentratsiyada aniqlab, aholi salomatligini himoya qilishga xizmat qiladi [1, 4].",
+    "Ularning tezkorligi, avtomatlashtirilishi va tanlovchanligi nazorat hajmini oshirishga imkon beradi. Shuning uchun laboratoriya jihozlanishi va xodimlar malakasini oshirish fizik-kimyoviy usullarni to'liq qo'llash uchun asosiy shart bo'lib qoladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Fizik-kimyoviy usullarning asosiy afzalliklari yuqori sezgirlik, tanlovchanlik, kichik namuna hajmi, tezkorlik, ko'p komponentli tahlil, avtomatlashtirish va uzluksiz nazorat imkoniyatidir. Bu afzalliklar jihoz narxi va malaka talabi bilan cheklanadi, shuning uchun usullar tahlil maqsadiga mos tanlanib, klassik usullar bilan birga qo'llanadi [1, 4, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "GOST 18165-89. Voda pit'yevaya. Metod opredeleniya massovoy kontsentratsii alyuminiya. xayrullokomilov.uz/kutubxona, material ID 985, 1989.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Skoog D.A., West D.M., Holler F.J., Crouch S.R. Fundamentals of Analytical Chemistry. 9th ed. Cengage Learning, 2014. ISBN 978-0-495-55828-6."
+ ]
+}

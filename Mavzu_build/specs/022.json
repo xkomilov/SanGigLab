@@ -1,0 +1,105 @@
+{
+ "number": 22,
+ "title": "22. Fizikaviy-kimyoviy usullarning tasnifi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Fizikaviy-kimyoviy tahlil usullari moddaning tarkibini uning fizik xossalari yoki kimyoviy reaksiya paytida paydo bo'ladigan fizik effektlar orqali aniqlaydi. Usullar juda ko'p bo'lgani uchun ularni tasniflash tahlil maqsadiga mos usulni tanlash va ularning umumiy xususiyatlarini tushunishga yordam beradi [5, 6].",
+    "Ushbu mavzuda tasnifning asosiy yondashuvlari, ya'ni o'lchanadigan xossa, ishlatiladigan signal, tahlil obyekti va o'lchash tamoyili bo'yicha guruhlar ketma-ket ko'rib chiqiladi. Har bir guruhning sanitariya laboratoriyalaridagi qo'llanishi misollar bilan yoritiladi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Tasnif asoslari",
+   "content": [
+    "Tasnif bir necha asosga qurilishi mumkin: o'lchanadigan fizik xossa, moddaning energiya bilan o'zaro ta'siri turi, tahlil usulining tayyorlik darajasi, aniqlash chegarasi va qo'llanish doirasi. Eng keng tarqalgani o'lchanadigan xossa yoki signal turiga asoslangan tasnif [5, 6].",
+    "Amaliyotda ko'pincha bir usul bir necha guruhga tegishli bo'ladi. Masalan, atom-absorbsion spektrometriya spektral guruhga kiradi, lekin namuna atomizatsiyasi uchun termik jarayonlardan foydalanadi. Shu sababli tasnif shartli bo'lib, usulni tushunish uchun yordamchi vosita xizmatini o'taydi [5, 6]."
+   ]
+  },
+  {
+   "heading": "Optik va spektral usullar",
+   "content": [
+    "Optik usullar elektromagnit nurlanishning modda bilan o'zaro ta'siriga asoslanadi. Ular yutilish (fotometriya, spektrofotometriya, atom-absorbsion), nurlanish (atom-emission, alangali fotometriya), nur sochilishi (nefelometriya, turbidimetriya), lyuminessensiya va yorug'likning sinishi va qutblanishi (refraktometriya, polarimetriya) usullariga bo'linadi [5, 6].",
+    "Sanitariya amaliyotida fotometrik usul keng qo'llanadi: masalan ichimlik suvidagi alyuminiy aluminon bilan rangli birikma hosil qilib, 525–540 nm to'lqin uzunligida aniqlanadi. Aniqlash chegarasi 25 sm3 namunada 0,02 mg/dm3 [2, 5]."
+   ]
+  },
+  {
+   "heading": "Elektrokimyoviy usullar",
+   "content": [
+    "Elektrokimyoviy usullar eritmadagi elektrod jarayonlari bilan bog'liq signalni o'lchaydi: potensial (potensiometriya), o'tkazuvchanlik (konduktometriya), zaryad miqdori (kulonometriya) va tok (voltamperometriya, polarografiya). Ular ionlar va metall tahlilida keng qo'llanadi [5, 6].",
+    "Suvdagi qo'rg'oshin va rux polarografik usulda aniqlanadi, sut kislotaliligi esa potensiometrik titrlash orqali baholanadi. Sanitariya laboratoriyalari ro'yxatidagi tahlillarda polarografik usul bir vaqtda to'rt metallni aniqlashga imkon beradi [1, 3, 5]."
+   ]
+  },
+  {
+   "heading": "Xromatografik usullar",
+   "content": [
+    "Xromatografik usullar aralashmani komponentlarga ajratib, ularni aniqlaydi. Ajratish tamoyiliga ko'ra gaz, suyuqlik va yupqa qatlamli xromatografiya, ion va gel-xromatografiya farqlanadi. Detektor turi ajratilgan komponentlarni aniqlash usulini belgilaydi [5, 6].",
+    "Sanitariya amaliyotida bu usullar pestitsidlar, mikotoksinlar, vitaminlar va ichimliklardagi uchuvchan komponentlarni aniqlashda ishlatiladi. Xromatografik tahlil mutaxassislar vaqtining katta qismini oladi: masalan aflatoksin aniqlash uchun jami 155 daqiqa ajratilgan [1, 5]."
+   ]
+  },
+  {
+   "heading": "Mass-spektrometrik va radiometrik usullar",
+   "content": [
+    "Mass-spektrometriya ionlarni massa-zaryad nisbatiga ko'ra ajratib, moddani yuqori ishonch bilan aniqlaydi. U xromatografiya bilan birlashtirilganda eng kuchli tasdiqlovchi usullardan biri bo'ladi. Radiometrik usullar radioaktiv nurlanishni o'lchab, radionuklidlar tarkibini aniqlaydi [5, 6].",
+    "Bu usullar qimmat jihoz va yuqori malakani talab qiladi, shu sababli odatda ixtisoslashtirilgan laboratoriyalarda qo'llanadi. Sanitariya laboratoriyalarida ular boshqa usullar bilan olingan shubhali natijani tasdiqlash uchun ishlatiladi [5, 6]."
+   ]
+  },
+  {
+   "heading": "Termik va boshqa usullar",
+   "content": [
+    "Termik usullar moddaning qizdirilganda o'zgarishini kuzatadi: termogravimetriya massa o'zgarishini, differensial termik tahlil esa issiqlik effektlarini o'lchaydi. Bu usullar polimer va qurilish materiallarining tarkibi, namlik va barqarorligini baholashda foydali [5, 6].",
+    "Kinetik usullar reaksiya tezligining aniqlanadigan modda konsentratsiyasiga bog'liqligidan foydalanadi, shuningdek immunoferment va boshqa biokimyoviy usullar ham fizik-kimyoviy tahlil bilan bog'liq. Ular juda past konsentratsiyalarni aniqlashga imkon beradi [5, 6]."
+   ]
+  },
+  {
+   "heading": "To'g'ridan-to'g'ri va bilvosita usullar",
+   "content": [
+    "To'g'ridan-to'g'ri usulda signal konsentratsiya bilan bevosita bog'lanadi: masalan, pH-metrda potensial pH ni beradi. Bilvosita usulda o'lchash tahlil qilinadigan moddani aniqlamaydi, balki titrlash tugagan nuqtani topadi: amperometrik, potensiometrik va fotometrik titrlash shunday [5, 6].",
+    "Bilvosita usullar odatda aniqroq va ishonchliroq, chunki ular signalning mutlaq qiymatiga emas, nisbatan o'zgarishiga tayanadi. To'g'ridan-to'g'ri usullar esa tezroq va avtomatlashtirishga qulayroq. Tanlov aniqlik talabi va tahlil tezligi o'rtasidagi muvozanatga bog'liq [5, 6]."
+   ]
+  },
+  {
+   "heading": "Miqdoriy hisoblash usullari bo'yicha tasnif",
+   "content": [
+    "Miqdoriy hisoblash usullari kalibrlash grafigi, taqqoslash eritmasi, qo'shimcha kiritish va ichki taqqoslash moddasi usullariga bo'linadi. Absolyut usullar, masalan kulonometriya va gravimetriya, taqqoslash moddasini talab qilmaydi, nisbiy usullar esa har doim kalibrlash bilan bog'liq [5, 6].",
+    "Laboratoriya natijalari metrologik izchillikka ega bo'lishi uchun nisbiy usullarda taqqoslash moddalari sertifikatlangan bo'lishi shart. Kalibrlash zanjiri hujjatlashtirilishi va uning noaniqlikka qo'shgan hissasi hisobga olinishi lozim [4, 5]."
+   ]
+  },
+  {
+   "heading": "Aniqlash chegarasi va sezgirlik bo'yicha tasnif",
+   "content": [
+    "Usullar sezgirligiga qarab guruhlanadi. Gravimetriya va titrimetriya nisbatan yuqori konsentratsiyalar uchun mos, spektral va elektrokimyoviy usullar mg/dm3 darajasini, inversion voltamperometriya, grafit pechli atom-absorbsiya va mass-spektrometriya iz miqdorlarni aniqlaydi [5, 6].",
+    "Ruxsat etilgan daraja past bo'lgan ko'rsatkichlar, masalan og'ir metallar yoki pestitsidlar, uchun faqat yuqori sezgir usullar yaroqli. Shu sababli aniqlash chegarasi usulni tanlashning birinchi mezoni sifatida qaraladi [2, 5]."
+   ]
+  },
+  {
+   "heading": "Qo'llanish obyektlari bo'yicha tasnif",
+   "content": [
+    "Usullar tahlil obyektiga qarab ham tasniflanadi: suv, havo, tuproq, oziq-ovqat, kosmetika va o'yinchoq tahlili usullari. Har bir obyektda namuna tayyorlash va ruxsat etilgan daraja farq qiladi, shuning uchun mos usullar tanlanadi va standartlashtiriladi [2, 3, 7].",
+    "Masalan, sut mahsulotlarida titrimetrik, ichimlik suvida fotometrik va potensiometrik, o'simlik moylarida titrimetrik kislota soni usullari qo'llanadi. Obyekt bo'yicha tasnif laboratoriya xodimlariga kerakli usullar to'plamini tuzishga yordam beradi [2, 3, 7]."
+   ]
+  },
+  {
+   "heading": "Usul tanlashga tasnifning ta'siri",
+   "content": [
+    "Tasnif laboratoriyaga mos usullar to'plamini rejalashtirishda yordam beradi: har bir guruhdan eng zarur usul tanlanib, jihozlar va xodimlar tayyorgarligi shunga moslanadi. Jihoz sotib olishda guruhlar o'rtasidagi o'zaro to'ldirish imkoniyati hisobga olinadi [1, 5].",
+    "Masalan, spektral, elektrokimyoviy va xromatografik guruhlardan bittadan sezgir usul mavjud bo'lsa, laboratoriya ko'pgina sanitariya ko'rsatkichlarini qamrab oladi, tasdiqlash uchun esa mustaqil guruhdagi usul qo'llanadi. Bunday yondashuv natijaga ishonchni oshiradi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Fizikaviy-kimyoviy usullar o'lchanadigan xossa, signal turi, o'lchash tamoyili, sezgirlik va qo'llanish obyekti bo'yicha tasniflanadi. Asosiy guruhlar optik va spektral, elektrokimyoviy, xromatografik, mass-spektrometrik, radiometrik va termik usullardir. Tasnif sanitariya laboratoriyasida maqsadga mos, ishonchli usulni tanlash uchun asos bo'ladi [1, 4, 5, 6]."
+   ]
+  }
+ ],
+ "references": [
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "GOST 18165-89. Voda pit'yevaya. Metod opredeleniya massovoy kontsentratsii alyuminiya. xayrullokomilov.uz/kutubxona, material ID 985, 1989.",
+  "GOST 3624-92. Moloko i molochnye produkty. Titrimetricheskie metody opredeleniya kislotnosti. xayrullokomilov.uz/kutubxona, material ID 1060, 1992.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Skoog D.A., West D.M., Holler F.J., Crouch S.R. Fundamentals of Analytical Chemistry. 9th ed. Cengage Learning, 2014. ISBN 978-0-495-55828-6.",
+  "O'zDSt 1203:2009 (O'zgartirish №1, 2013). Rastitel'nye masla. Metod opredeleniya kislotnogo chisla. xayrullokomilov.uz/kutubxona, material ID 1054."
+ ]
+}

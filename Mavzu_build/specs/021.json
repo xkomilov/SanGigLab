@@ -1,0 +1,108 @@
+{
+ "number": 21,
+ "title": "21. Suv, havo, tuproq, oziq-ovqat mahsulotlarini sinashda fizik-kimyoviy tadqiqot usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Suv, havo, tuproq va oziq-ovqat mahsulotlari sanitariya nazoratining asosiy obyektlari bo'lib, ularning xavfsizligi fizik-kimyoviy usullar yordamida aniqlangan ko'rsatkichlar bilan baholanadi. Har bir obyekt o'ziga xos matritsa va nazorat qilinadigan moddalar doirasiga ega, shu sababli usullar tanlovi obyektga qarab farqlanadi [1, 2, 9].",
+    "Ushbu mavzuda obyektlar bo'yicha qo'llanadigan titrimetrik, potensiometrik, fotometrik, atom-absorbsion, xromatografik va elektrokimyoviy usullar, namuna olish va tayyorlashning o'ziga xos jihatlari hamda natija sifatini ta'minlash masalalari ketma-ket ko'rib chiqiladi [8, 9]."
+   ]
+  },
+  {
+   "heading": "Usullar tanlovi mezonlari",
+   "content": [
+    "Usul tanlashda aniqlanadigan modda turi, kutilayotgan konsentratsiya, ruxsat etilgan daraja, matritsa murakkabligi va tahlil tezligi hisobga olinadi. Usulning aniqlash chegarasi nazorat qilinadigan ruxsat etilgan darajadan past bo'lishi shart, aks holda natija ishonchli xulosa uchun yetarli bo'lmaydi [8, 9].",
+    "Shuningdek, usulning rasmiy tan olinganligi va laboratoriya validatsiyasi muhim. Standartlashtirilgan usullar afzal ko'riladi, ular bo'lmasa laboratoriya ishlab chiqqan usul to'liq validatsiyadan o'tkaziladi. Laboratoriya jihozi va xodimlar malakasi ham tanlovga ta'sir qiladi [1, 8]."
+   ]
+  },
+  {
+   "heading": "Suv tahlili: umumiy ko'rsatkichlar",
+   "content": [
+    "Ichimlik suvida pH potensiometrik usul bilan o'lchanadi, bunda shisha elektrod va taqqoslash elektrodidan iborat o'lchash tizimi ishlatiladi; suv pH ini aniqlash uchun xalqaro usul mavjud (ISO 10523:2008). Umumiy minerallanish, o'tkazuvchanlik va qattiqlik ham fizik-kimyoviy usullarda o'lchanadi [2, 9].",
+    "Titrimetrik usullar xlorid, umumiy qattiqlik, ishqoriylik va oksidlanuvchanlikni aniqlashda keng qo'llanadi. Ular arzon va sodda, ammo ranglangan yoki loyqa suvlarda titrlash oxirini aniqlash qiyin bo'lishi mumkin, bunda potensiometrik indikatsiya qo'llanadi [9]."
+   ]
+  },
+  {
+   "heading": "Suv tahlili: metallar",
+   "content": [
+    "Ichimlik suvidagi alyuminiy fotometrik usul bilan aniqlanadi: alyuminiy ioni aluminon bilan to'q sariq-qizil lak hosil qiladi va u 525–540 nm to'lqin uzunligida o'lchanadi. Usulning aniqlash chegarasi 25 sm3 namunada 0,02 mg/dm3, o'lchanadigan diapazon 0,04–0,56 mg/dm3 [3].",
+    "Qo'rg'oshin, rux va kumushni aniqlash uchun kolorimetrik va polarografik usullar mavjud. Namuna konservatsiyasi metall turiga bog'liq: qo'rg'oshin uchun azot kislotasi yoki sirka kislotasi, rux uchun xlorid kislotasi qo'shiladi. Iz miqdordagi metallarni grafit pechli atom-absorbsion usul bilan aniqlash ham xalqaro usullarda mavjud (ISO 15586:2003) [2, 10]."
+   ]
+  },
+  {
+   "heading": "Suv tahlili: organik ifloslantiruvchilar",
+   "content": [
+    "Suvdagi xlororganik insektitsidlar, polixlorbifenillar va xlorbenzollar suyuqlik-suyuqlik ekstraksiyasidan keyin gaz xromatografiyasi bilan aniqlanadi (ISO 6468:1996). Azot va fosfor saqlovchi organik birikmalar uchun ham gaz xromatografiyasi qo'llanadi (ISO 10695:2000) [2].",
+    "Fosfor miqdori spektrometrik usul bilan, ammoniy molibdat reaksiyasi asosida aniqlanadi (ISO 6878:2004). Organik ifloslantiruvchilarni aniqlash murakkab tayyorlashni, sezgir detektorlarni va yuqori malakali xodimlarni talab qiladi, shu sababli bunday tahlillar maxsus laboratoriya sharoitida o'tkaziladi [2, 9]."
+   ]
+  },
+  {
+   "heading": "Havo tahlili",
+   "content": [
+    "Atmosfera va ish zonasi havosida ifloslantiruvchilar avval sorbent yoki yutuvchi eritmaga to'planadi, so'ng fotometrik, xromatografik yoki elektrokimyoviy usul bilan aniqlanadi. Havo namunasi aniq tezlikda tortilishi va hajmi me'yorlashtirilgan sharoitga keltirilishi shart [9].",
+    "Simob, azot oksidlari, oltingugurt dioksidi, formaldegid, changdagi og'ir metallar kabi ko'rsatkichlarning har biri uchun maxsus usul bor. Sezgirlik yuqori bo'lishi lozim, chunki havodagi ruxsat etilgan konsentratsiyalar juda past bo'ladi [9]."
+   ]
+  },
+  {
+   "heading": "Tuproq tahlili",
+   "content": [
+    "Tuproq namunalari quritiladi, maydalanadi, elanadi va ekstraksiya yoki minerallashtirishga tayyorlanadi. Og'ir metallar kislotali parchalashdan keyin atom-absorbsion yoki inversion voltamperometrik usul bilan, pestitsidlar organik erituvchi bilan ekstraksiyadan keyin xromatografik usul bilan aniqlanadi [9].",
+    "Tuproq pH, namlik, organik modda va tuz tarkibi ham sanitariya baholashda ahamiyatli. Matritsa murakkab bo'lgani uchun qaytarilishni nazorat qilish, qo'shimcha kiritish usulidan foydalanish va sertifikatlangan tuproq materiallari bilan tekshirish talab etiladi [8, 9]."
+   ]
+  },
+  {
+   "heading": "Oziq-ovqat: titrimetrik usullar",
+   "content": [
+    "Sut va sut mahsulotlarining kislotaliligi potensiometrik usul bilan, natriy gidroksid eritmasi bilan pH 8,9 gacha titrlab, yoki fenolftalein indikatori bilan aniqlanadi; potensiometrik usul nizoli holatlarda qo'llanadi [4].",
+    "Qandolat mahsulotlarida titrlanadigan kislotalik natriy gidroksid eritmasi bilan fenolftalein ishtirokida pushti rang paydo bo'lguncha titrlab aniqlanadi, faol kislotalik esa pH ko'rsatkichi bilan ifodalanadi. O'simlik moylarining kislota soni ham titrimetrik usul bilan aniqlanadi [5, 6]."
+   ]
+  },
+  {
+   "heading": "Oziq-ovqat: xromatografik va spektral usullar",
+   "content": [
+    "Ichimliklar va ular tarkibidagi aldegidlar, murakkab efirlar, spirtlar gaz xromatografiyasi bilan aniqlanadi; bunday usullar uchun takrorlanuvchanlik va qayta ishlab chiqarilish ko'rsatkichlari xalqaro aniqlik standartlari bo'yicha baholanadi [7].",
+    "Vitaminlar, mikotoksinlar va pestitsidlar yuqori samarali suyuqlik xromatografiyasi, yupqa qatlamli xromatografiya yoki gaz xromatografiyasi bilan aniqlanadi. Bunday tahlillar murakkab tayyorlashni talab etadi va mutaxassislar vaqtining katta qismini oladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va tayyorlashning o'ziga xosligi",
+   "content": [
+    "Suv namunalari idishga to'ldirilib, konservatsiya qilinadi va belgilangan muddatda tahlilga yetkaziladi: alyuminiy uchun 3 sutkadan oshmasligi kerak. Oziq-ovqat namunalari bir jinsli holatga keltiriladi, tuproq quritiladi, havo namunalari esa sorbentga yig'iladi [3, 4].",
+    "Har bir obyekt uchun namuna olish tartibi namunaning vakilligini ta'minlashi shart. Namuna olish xatosi tahlil xatosidan katta bo'lishi mumkin, shu sababli u noaniqlik hisobida hisobga olinadi [1, 8]."
+   ]
+  },
+  {
+   "heading": "Natija sifatini ta'minlash",
+   "content": [
+    "Barcha obyektlarda tahlil natijalari ishonchliligi nazorat namunalari, bo'sh tajribalar, qaytarilish va takroriy tahlillar yordamida kuzatiladi. Laboratoriya standartlashtirilmagan usullarni validatsiyadan o'tkazadi va natija noaniqligini baholaydi [8, 9].",
+    "Tashqi nazorat uchun malaka sinovlarida qatnashiladi. Suv, havo, tuproq va oziq-ovqat bo'yicha dasturlarda muntazam qatnashish laboratoriya natijalari boshqa laboratoriyalar bilan taqqoslanishini ta'minlaydi va akkreditatsiya talablariga mos keladi [1, 8]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik va chiqindilar",
+   "content": [
+    "Tahlilda kislotalar, ishqorlar, organik erituvchilar va og'ir metall tuzlari qo'llanadi. Ular bilan ishlash mo'rili shkafda, himoya vositalarida olib boriladi. Tahlildan keyin qolgan eritmalar va erituvchilar alohida idishlarda to'planib, utilizatsiya qilinadi [1, 9].",
+    "Namuna olish va tashishda ham xavfsizlik e'tiborga olinadi: kimyoviy, biologik va radiatsion xavf mumkin bo'lgan obyektlarda maxsus tayyorgarlik va himoya talab etiladi. Xodimlarning xavfsizlik bo'yicha brifing va o'qitishi muntazam o'tkaziladi [1, 8]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Suv, havo, tuproq va oziq-ovqat tahlilida titrimetrik, potensiometrik, fotometrik, atom-absorbsion, xromatografik va elektrokimyoviy usullar qo'llanadi. Usul tanlovi obyektga, aniqlanadigan moddaga va ruxsat etilgan darajaga bog'liq, natija ishonchliligi esa namuna olish sifati, validatsiya va nazorat bilan ta'minlanadi [1, 2, 3, 8]."
+   ]
+  }
+ ],
+ "references": [
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Perechen' mezhdunarodnykh standartov, deystvuyushchikh na territorii Respubliki Uzbekistan (ISO 6468:1996; ISO 6878:2004; ISO 10523:2008; ISO 10695:2000; ISO 15586:2003). xayrullokomilov.uz/kutubxona, material ID 1021 [yili faylda ko'rsatilmagan].",
+  "GOST 18165-89. Voda pit'yevaya. Metod opredeleniya massovoy kontsentratsii alyuminiya. xayrullokomilov.uz/kutubxona, material ID 985, 1989.",
+  "GOST 3624-92. Moloko i molochnye produkty. Titrimetricheskie metody opredeleniya kislotnosti. xayrullokomilov.uz/kutubxona, material ID 1060, 1992.",
+  "GOST 5898-87. Izdeliya konditerskie. Metody opredeleniya kislotnosti i shchelochnosti. xayrullokomilov.uz/kutubxona, material ID 954, 1987.",
+  "O'zDSt 1203:2009 (O'zgartirish №1, 2013). Rastitel'nye masla. Metod opredeleniya kislotnogo chisla. xayrullokomilov.uz/kutubxona, material ID 1054.",
+  "GOST 32035-2013. Vodki i vodki osobye. Pravila priemki i metody analiza. xayrullokomilov.uz/kutubxona, material ID 1031, 2013.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "GOST 18293-72. Voda pit'yevaya. Metody opredeleniya soderzhaniya svintsa, tsinka, serebra. xayrullokomilov.uz/kutubxona, material ID 987, 1972."
+ ]
+}

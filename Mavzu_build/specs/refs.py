@@ -7,3 +7,12 @@ R={
 '1626':"Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
 '18293':"GOST 18293-72. Voda pit'yevaya. Metody opredeleniya soderzhaniya svintsa, tsinka, serebra. xayrullokomilov.uz/kutubxona, material ID 987, 1972.",
 }
+R.update({
+'1021':"Perechen' mezhdunarodnykh standartov, deystvuyushchikh na territorii Respubliki Uzbekistan (ISO 6468:1996; ISO 6878:2004; ISO 10523:2008; ISO 10695:2000; ISO 15586:2003). xayrullokomilov.uz/kutubxona, material ID 1021 [yili faylda ko'rsatilmagan].",
+'18165':"GOST 18165-89. Voda pit'yevaya. Metod opredeleniya massovoy kontsentratsii alyuminiya. xayrullokomilov.uz/kutubxona, material ID 985, 1989.",
+'3624':"GOST 3624-92. Moloko i molochnye produkty. Titrimetricheskie metody opredeleniya kislotnosti. xayrullokomilov.uz/kutubxona, material ID 1060, 1992.",
+'5898':"GOST 5898-87. Izdeliya konditerskie. Metody opredeleniya kislotnosti i shchelochnosti. xayrullokomilov.uz/kutubxona, material ID 954, 1987.",
+'1203':"O'zDSt 1203:2009 (O'zgartirish №1, 2013). Rastitel'nye masla. Metod opredeleniya kislotnogo chisla. xayrullokomilov.uz/kutubxona, material ID 1054.",
+'32035':"GOST 32035-2013. Vodki i vodki osobye. Pravila priemki i metody analiza. xayrullokomilov.uz/kutubxona, material ID 1031, 2013.",
+'fac':"Skoog D.A., West D.M., Holler F.J., Crouch S.R. Fundamentals of Analytical Chemistry. 9th ed. Cengage Learning, 2014. ISBN 978-0-495-55828-6.",
+})
