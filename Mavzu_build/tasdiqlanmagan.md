@@ -92,3 +92,13 @@
 - 129: Rol va vazifalar umumiy mazmun; ID 1626, 1886, 2756 faktlari bilan; [1] manba sifatida ID 2043 umumiy kontekst uchun.
 - 130: Talablar umumiy laboratoriya sifat tizimi amaliyoti (ISO/IEC 17025, ISO 5725).
 - 134: SanQvaM shaklidagi hujjat kutubxonada topilmadi; SanPiN 0354-18 (60/65/70, 70/75/80, 75/85, 90 dBA) va SanPiN 0287-10 (65/75/95 dBA) qiymatlari ID 752 va 686 dan; savoldagi SanQvaM mavjudligi tasdiqlanmagan.
+
+## 131–133, 135–139
+- 131: Hujjat turlari (birlamchi/ishlab chiqarish/hisobot) guruhlari umumiy laboratoriya amaliyoti (ISO/IEC 17025, ID 2076, 1626, 1218); aniq shakllar ro'yxati SEO va JSQ ichki hujjatlarida bo'lishi mumkin, topilmadi.
+- 132: Standartlashtirish va metrologiya qonunlari matni (ID 208, 213) yuklab bo'lmadi (404); veb-qidiruvdagi parchalar (lex.uz, O'RQ-872) ishlatildi; kalibrlash/qiyoslash muddatlari tasdiqlanmagan; O'zDSt 3444:2020 faqat nomi (ID 1022).
+- 133: Atamalar ID 1309 (kirill-o'zbek matni) dan: LD100/LD50/LD, bo'sag'a, o'tkir ta'sir zonasi, kumulyatsiya koeffitsienti guruhlari, xavf sinflari jadvali; «Lim ch» va uzoq oqibatlar ro'yxati qisman umumiy toksikologiya.
+- 135: AES tamoyili, ICP harorati (6000–10000 K), ichki standart — umumiy analitik kimyo (Skoog); ICP-OES ro'yxatda — ID 1886.
+- 136: Tasnif umumiy analitik kimyo; aniqlash chegaralari taxminiy.
+- 137: Birinchi yordam amallari (15–20 daqiqa yuvish, soda/sirka neytrallash, termik kuyish 10–15 daqiqa va h.k.) umumiy tibbiy bilim; faqat formaldegid/dezinfeksiya vositalari qismi SanPiN 0342-17 (ID 2729) dan; 1308/1309 umumiy kontekst sifatida ko'rsatilgan.
+- 138: Namuna tayyorlash usullari umumiy analitik kimyo (Skoog/Miller); 80–120 % qaytarilish va 0,45 mkm filtr misol sifatida umumiy amaliyot.
+- 139: Nafas yo'li 80–90 %, teri 33 %, alveola yuzasi 90–100 m2 — ID 1308 (kirill-o'zbek matni).

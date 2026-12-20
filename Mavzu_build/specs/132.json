@@ -1,0 +1,117 @@
+{
+ "number": 132,
+ "title": "132. Laboratoriya tadqiqotlarini standartlashtirish va metrologik ta'minlash asoslari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya tadqiqotlarining ishonchliligi ikki asosga tayanadi: standartlashtirish (usul va talablarning yagona qoidalari) va metrologik ta'minot (o'lchashlarning to'g'riligi va birligini ta'minlash). Ikkalasi birgalikda natijalarning qiyoslanuvchanligini va ishonchliligini kafolatlaydi [1, 2, 3].",
+    "Ushbu mavzuda standartlashtirishning mohiyati va hujjatlari, metrologiya asosiy tushunchalari, o'lchash vositalarini qiyoslash va kalibrlash, standart namunalar, metrologik izlanuvchanlik, laboratoriyada standartlash va metrologiya bo'limining vazifalari ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Standartlashtirishning mohiyati",
+   "content": [
+    "Standartlashtirish – faoliyat sohasida takrorlanuvchan masalalar uchun yagona qoidalar, tavsiflar va usullarni belgilab, tartibga solishga erishish. Laboratoriya amaliyotida u sinov usullari, namuna olish, o'lchash birliklari va hisobot shakllarining bir xilligini ta'minlaydi [1].",
+    "Standartlar milliy, davlatlararo va xalqaro darajada ishlab chiqiladi. O'zbekistonda amaldagi davlat standartlari ko'rsatkichlari muntazam nashr etiladi, ularga xalqaro standartlar ro'yxati ham kiradi; laboratoriya amaldagi tahrirni qo'llashi shart [1]."
+   ]
+  },
+  {
+   "heading": "Laboratoriyada qo'llaniladigan hujjatlar",
+   "content": [
+    "Sanitariya laboratoriyalarida standartlar (O'zDSt, GOST), sanitariya qoidalari (SanQvaN, SanPiN) va uslubiy ko'rsatmalar birgalikda qo'llanadi. Standartlar usullarni, qoidalar esa me'yoriy qiymatlarni beradi, shu sababli natija ikkalasiga muvofiq tuziladi [1].",
+    "Standartlar kutubxonasi yuritiladi: nazorat nusxalari ro'yxati, o'zgartirishlar, bekor qilingan hujjatlarni olib qo'yish. Bu ishni standartlash va metrologiya bo'limi nazorat qiladi va laboratoriyalarda amaldagi talablar qo'llanishini ta'minlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Metrologiya tushunchasi",
+   "content": [
+    "Metrologiya – o'lchashlar, ularning birligi va talab qilinadigan aniqlikka erishish usullari haqidagi fan. O'zbekistonda metrologiya sohasi maxsus qonun bilan tartibga solinadi; o'lchashlarning yagona birlikda bo'lishini ta'minlash uning asosiy vazifalaridan biri hisoblanadi [3].",
+    "Metrologiya qonuni xalqaro birliklar tizimi (SI) birliklarini qo'llashga ruxsat beradi va metrologiya xizmatlari faoliyatini belgilaydi. Laboratoriya natijalari faqat qonuniy birliklarda berilishi kerak [3]."
+   ]
+  },
+  {
+   "heading": "Qiyoslash va kalibrlash",
+   "content": [
+    "Qiyoslash – o'lchash vositasining metrologik talablarga mosligini vakolatli metrologiya xizmati tomonidan tasdiqlash; kalibrlash esa o'lchash vositasi ko'rsatishi va etalon qiymati o'rtasidagi bog'lanishni aniqlash. Ikkala jarayon ham o'lchash vositalari ishonchliligini ta'minlaydi [2, 3].",
+    "Qiyoslash o'tkazuvchi metrologiya xizmatlarining vakolatiga alohida talablar mavjud, ular davlat standartida berilgan. Kalibrlash muddatlari esa laboratoriya dasturi asosida aniqlanadi va asbob turi, ishlatilish intensivligi hisobga olinadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Metrologik izlanuvchanlik",
+   "content": [
+    "Metrologik izlanuvchanlik – o'lchash natijasini qiyoslash zanjiri orqali etalonlarga bog'lash xossasi. Laboratoriya natijalari izlanuvchan bo'lishi uchun asboblar kalibrlangan, standart namunalar sertifikatlangan bo'lishi va kalibrlash natijalari hujjatlangan bo'lishi kerak [2].",
+    "Sinov laboratoriyalari kompetentligiga umumiy talablar o'lchash vositalarini kalibrlash dasturi, kalibrlash holatini belgilash va muddatlarini nazorat qilishni talab qiladi. Bu laboratoriya natijalari ishonchliligining asosi [2]."
+   ]
+  },
+  {
+   "heading": "Standart namunalar va reaktivlar",
+   "content": [
+    "Standart namunalar – ma'lum, sertifikatlangan xossali materiallar bo'lib, kalibrlash, usulni tasdiqlash va sifat nazorati uchun ishlatiladi. Ular tahlil usulining to'g'riligini tekshirishga imkon beradi [2, 4].",
+    "Reaktivlar va tayyorlangan standart eritmalar sifati hujjatlangan: tayyorlash sanasi, konsentratsiya, yaroqlilik muddati va saqlash sharoiti yozuvlarda mavjud. Muddati o'tgan reaktivlar ishlatilmaydi [2, 4]."
+   ]
+  },
+  {
+   "heading": "O'lchash vositalari ro'yxati",
+   "content": [
+    "Sanitariya-epidemiologiya xizmati sinov laboratoriyalari uchun zarur jihozlar va o'lchov vositalari ro'yxati belgilangan: ionometrlar, psixrometrlar, areometrlar, spektrofotometrlar, xromatograflar, gaz tahlilchilari, aspiratorlar, tarozilar va boshqalar. Ularning har biri metrologik nazoratga olinadi [4].",
+    "O'lchash vositalari uchun hisobga olish kartochkasi yuritiladi, qiyoslash yoki kalibrlash sanalari belgilanadi. Muddati o'tgan yoki nosoz asboblar ishlatilmaydi, ularning holati belgi bilan ko'rsatiladi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Standartlash va metrologiya bo'limining vazifalari",
+   "content": [
+    "Sanitariya-epidemiologiya xizmatida standartlash va metrologiya bo'limi standartlar va hujjatlarning amaldagi tahrirlarini nazorat qiladi, o'lchash vositalari va sinov jihozlari bilan ta'minlanishni o'rganadi, ularni yangilash va ro'yxatdan chiqarish bo'yicha takliflar kiritadi, laboratoriyalarni baholashga (attestatsiyaga) tayyorlashda qatnashadi [5].",
+    "Bo'lim shuningdek standartlashtirish va metrologiya bo'yicha topshiriqlarning bajarilishini nazorat qiladi, hisobotlarning o'z vaqtida topshirilishini ta'minlaydi. Bo'lim boshlig'i oliy ma'lumotli va tegishli tajribaga ega bo'lishi kerak [5]."
+   ]
+  },
+  {
+   "heading": "Usullarni tasdiqlash",
+   "content": [
+    "Standart usul qo'llanilganda ham laboratoriya uni o'z sharoitida tasdiqlashi kerak: aniqlik, takrorlanuvchanlik, aniqlash chegarasi va ishchi diapazon tekshiriladi. Nostandart yoki o'zgartirilgan usullar to'liq validatsiyadan o'tkaziladi [2].",
+    "Usullarning amaldagi tahriri qo'llanadi, hujjatlar muntazam yangilanadi. Yangi tahrir chiqqanda laboratoriya o'zgarishlarni baholab, kerak bo'lsa, usulni qayta tasdiqlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijalar sifatini ta'minlash",
+   "content": [
+    "Metrologik ta'minot natijalar sifatini nazorat qilish bilan to'ldiriladi: ichki nazorat namunalari, takroriy o'lchovlar, laboratoriyalararo taqqoslashlar va usulning sifat nazorati kartalari qo'llanadi. Bu tizimli xatolarni aniqlashga yordam beradi [2, 3].",
+    "Natijalar noaniqligi hisoblanadi va kerak bo'lganda bayonnomada ko'rsatiladi. Laboratoriya qiyoslash va kalibrlash natijalarini hamda sifat nazorati yozuvlarini saqlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Qonunchilik asoslari",
+   "content": [
+    "Standartlashtirish va metrologiya sohasi maxsus qonunlar bilan tartibga solinadi: standartlashtirish to'g'risidagi qonun hamda metrologiya to'g'risidagi qonun (yangi tahrir). Metrologiya bo'yicha milliy organ davlat boshqaruvini amalga oshiradi va metrologiya xizmatlari faoliyatini muvofiqlashtiradi [3].",
+    "Qonunlar vaqt-vaqti bilan o'zgartiriladi: metrologiya qonuniga 2023-yilda o'lchash vositalarini qiyoslash sohasiga xususiy sektorni jalb qilish bo'yicha o'zgartirishlar kiritilgan. Laboratoriya amaldagi tahrirni kuzatib borishi lozim [3]."
+   ]
+  },
+  {
+   "heading": "O'lchash birliklari",
+   "content": [
+    "O'zbekistonda xalqaro birliklar tizimi (SI) birliklarini qo'llashga yo'l qo'yiladi; sanitariya laboratoriyasi natijalari mg/dm3, mg/m3, dBA, lyuks, V/m va boshqa SI bilan bog'liq birliklarda beriladi. Birliklarni to'g'ri qo'llash chegara qiymatlar bilan to'g'ri taqqoslash uchun zarur [2, 3].",
+    "Turli hujjatlarda birliklar farq qilishi mumkin: masalan, suv rangi gradusda, ovoz dBA da, nurlanish mkVt/sm2 da ifodalanadi. Xodim birliklarni o'zgartirishda hisoblash xatolariga yo'l qo'ymasligi kerak [2, 3]."
+   ]
+  },
+  {
+   "heading": "Metrologik nazorat jadvali",
+   "content": [
+    "Laboratoriya har bir o'lchash vositasi uchun kalibrlash va qiyoslash jadvalini tuzadi: asbob raqami, oxirgi qiyoslash sanasi, keyingi muddat, mas'ul shaxs. Jadval metrologiya bo'limi tomonidan nazorat qilinadi, muddati yaqinlashgan asboblar oldindan topshiriladi [2, 4, 5].",
+    "Asbob qiyoslashdan o'tmagan yoki muddati o'tgan bo'lsa, undan rasmiy sinovlarda foydalanilmaydi. Ish o'rtasida asbob nosozligi aniqlansa, avvalgi natijalarning ishonchliligi baholanadi va kerak bo'lsa, tahlillar qayta bajariladi [2, 5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya tadqiqotlarini standartlashtirish yagona usullar va talablarni ta'minlaydi, metrologik ta'minot esa asboblarni kalibrlash va qiyoslash, standart namunalar va izlanuvchanlik orqali o'lchashlarning to'g'riligini kafolatlaydi. Bu ishlarni standartlash va metrologiya bo'limi muvofiqlashtiradi [1, 2, 3, 4, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston amaldagi davlat standartlari ko'rsatkichi (jumladan O'zDSt 3444:2020 qiyoslash o'tkazuvchi metrologiya xizmatlarining vakolatliligiga umumiy talablar). xayrullokomilov.uz/kutubxona, material ID 1022.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "O'zbekiston Respublikasining «Metrologiya to'g'risida»gi Qonuni (yangi tahrir; 2023-yil 26-oktyabrdagi O'RQ-872-son qonun bilan o'zgartirishlar kiritilgan). lex.uz [internet; matn to'liq tekshirilmagan].",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886, 2022.",
+  "Standartlash va metrologiya bo'limi boshlig'i lavozim yo'riqnomasi (SEO va JSQ xizmati). xayrullokomilov.uz/kutubxona, material ID 1218."
+ ]
+}

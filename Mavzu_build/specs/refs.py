@@ -148,3 +148,9 @@ R.update({'nist':"NIST. Good Measurement Practice (GMP) 10: Assignment and Adjus
 's2756':R.get('s2756')})
 
 R.update({'s0273':"SanPiN 0273-09. Sintetik polimer materiallarni ishlab chiqarish va qayta ishlashga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 846, 2009."})
+R.update({'1218':"Standartlash va metrologiya bo'limi boshlig'i lavozim yo'riqnomasi (SEO va JSQ xizmati). xayrullokomilov.uz/kutubxona, material ID 1218.",
+'2076':"Laboratoriya sifat menejmenti tizimiga kirish (o'quv taqdimoti). xayrullokomilov.uz/kutubxona, material ID 2076."})
+
+R.update({'1022b':R['ind1022']})
+
+R.update({'s0342':"SanPiN 0342-17. Kasalxona ichi infeksiyalarining oldini olish (SanPiN RUz N 0342-17; SanPiN 0304-12 o'rniga). xayrullokomilov.uz/kutubxona, material ID 2729, 2017."})

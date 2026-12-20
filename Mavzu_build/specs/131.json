@@ -1,0 +1,109 @@
+{
+ "number": 131,
+ "title": "131. Laboratoriya hujjatlari: birlamchi, ishlab chiqarish, hisobot va shakllari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya faoliyati hujjatlashtirilgan bo'lishi kerak: har bir tahlil, namuna, asbob va xodim bo'yicha yozuvlar natijalarning izlanuvchanligi va ishonchliligini ta'minlaydi. Hujjatlar tizimi sifat menejmentining asosiy elementlaridan biri hisoblanadi [1, 2, 3].",
+    "Ushbu mavzuda laboratoriya hujjatlarining turlari – birlamchi, ishlab chiqarish, hisobot hujjatlari, ularning shakllari, yuritish va saqlash tartibi, nazorat nusxalari, o'zgartirish kiritish, elektron hujjatlar va hujjatlar bilan ishlashdagi odatiy xatolar ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlar tizimining ahamiyati",
+   "content": [
+    "Hujjat va yozuvlar boshqaruvi sifat tizimining muhim bo'g'ini bo'lib, laboratoriya faoliyati bo'yicha barcha ma'lumotlarni tartibli saqlash va ularga tezkor kirishni ta'minlaydi. Hujjatsiz natijalar ishonchsiz hisoblanadi, chunki ularni tekshirib bo'lmaydi [1, 2].",
+    "Hujjatlar tizimi tahlil jarayonini qayta tiklash imkonini beradi: kim, qachon, qaysi asbob va usul bilan ishlagani yozuvlardan ma'lum bo'ladi. Bu nizoli vaziyatlarda natijani himoya qilish va tuzatish choralarini aniqlash uchun zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hujjatlar tasnifi",
+   "content": [
+    "Laboratoriya hujjatlari amaliyotda uch guruhga bo'linadi: birlamchi hujjatlar (tahlil jarayonida to'g'ridan-to'g'ri hosil bo'ladigan yozuvlar), ishlab chiqarish (boshqaruv va uslubiy) hujjatlari va hisobot hujjatlari. Bu bo'linish hujjatlarni yuritish va saqlash tartibini soddalashtiradi [2, 3].",
+    "Sifat menejmenti tizimi hujjatlari ham darajalarga bo'linadi: sifat bo'yicha qo'llanma, tartiblar, ish yo'riqnomalari va shakllar, yozuvlar. Ular birgalikda laboratoriyaning har bir jarayoni qanday bajarilishini belgilaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Birlamchi hujjatlar",
+   "content": [
+    "Birlamchi hujjatlar – tahlil jarayonida bevosita to'ldiriladigan yozuvlar: namuna qabul qilish jurnali, namuna olish dalolatnomasi, tahlil ish jurnallari, o'lchash natijalari, grafiklar, xromatogrammalar, spektrlar, kalibrlash yozuvlari, reaktivlar tayyorlash jurnali [2, 3].",
+    "Birlamchi yozuvlarda sana, namuna identifikatsiyasi, usul, asbob, reaktivlar partiyasi, o'lchash natijalari va ijrochi imzosi ko'rsatiladi. Yozuvlar doimiy siyoh bilan, o'chirilmasdan, tuzatishlar belgilangan tartibda kiritiladi, ular ma'lumotning yagona haqiqiy manbai hisoblanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ishlab chiqarish hujjatlari",
+   "content": [
+    "Ishlab chiqarish (boshqaruv va uslubiy) hujjatlariga laboratoriya haqidagi nizom, lavozim yo'riqnomalari, ish rejalari, sinov usullari, standart operatsion tartiblar, xavfsizlik yo'riqnomalari, jihozlar pasportlari, kalibrlash va qiyoslash jadvallari kiradi [1, 4].",
+    "Bu hujjatlar tahlilni qanday bajarish, jihozlardan qanday foydalanish va nazoratni qanday tashkil etishni belgilaydi. Ularning dolzarbligi muhim: faqat amaldagi tahrir ish joyida bo'lishi kerak, eskirgan hujjatlar olib qo'yiladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Hisobot hujjatlari",
+   "content": [
+    "Hisobot hujjatlari laboratoriya ishining yakuniy natijalarini va faoliyatini ifodalaydi: sinov bayonnomalari, sanitariya-epidemiologik xulosalar, davriy hisobotlar, tahlillar bo'yicha statistik ma'lumotlar, sifat nazorati hisobotlari, ichki audit hisobotlari [2, 4].",
+    "Hisobotlar belgilangan shakllarda va muddatlarda yuqori tashkilotga yoki mijozga topshiriladi. Ular birlamchi yozuvlar asosida tuziladi, shu sababli hisobotdagi har bir raqam birlamchi yozuvga bog'langan bo'lishi kerak [2, 4]."
+   ]
+  },
+  {
+   "heading": "Hujjat shakllari",
+   "content": [
+    "Laboratoriya hujjatlari uchun yagona shakllar ishlab chiqiladi: namuna qabul qilish varaqasi, tahlil jurnali, bayonnoma shakli, jihoz kartochkasi, kalibrlash guvohnomasi shakli. Yagona shakl ma'lumotlarning to'liqligini va taqqoslanuvchanligini ta'minlaydi [1, 2].",
+    "Shaklda tegishli bandlar bo'lishi kerak: laboratoriya nomi, hujjat raqami, sana, ob'ekt, usul, natija, birlik, noaniqlik, ijrochi va tasdiqlovchi imzolari. Shakllar sifat tizimida tasdiqlanadi va o'zgartirish tartib bilan kiritiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yuritish va saqlash",
+   "content": [
+    "Yozuvlar o'z vaqtida, to'g'ri va aniq yuritiladi; jurnallar sahifa raqamlangan, tikilgan va muhrlangan bo'lishi mumkin. Saqlash muddati hujjat turiga qarab belgilanadi; muddat davomida hujjatlar yo'qolishdan, shikastlanishdan va ruxsatsiz kirishdan himoyalanadi [1, 3].",
+    "Nazorat nusxalari ro'yxatga olinadi, o'zgartirish kiritilganda eski nusxalar qaytarib olinadi va bekor qilingan hujjatlar ajratib saqlanadi. Bunday tartib standartlar kutubxonasini yuritish tartibida ham qat'iy nazorat qilinadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "O'zgartirish va tuzatish",
+   "content": [
+    "Yozuvga tuzatish kiritish zarur bo'lganda, noto'g'ri yozuv bitta chiziq bilan chiziladi, to'g'risi yoniga yoziladi, sana va imzo qo'yiladi. Eski yozuv o'qilishi mumkin bo'lib qolishi kerak, shu sababli o'chirish yoki qoplash taqiqlanadi [1, 3].",
+    "Bayonnomaga o'zgartirish kerak bo'lsa, yangi tahrir alohida raqam bilan beriladi va avvalgisi bekor deb belgilanadi. Bu tartib natijalarning izlanuvchanligini saqlaydi va soxtalashtirishning oldini oladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Elektron hujjatlar",
+   "content": [
+    "Elektron yozuvlar va laboratoriya axborot tizimlari qog'oz hujjatlar bilan bir xil talablarga javob beradi: ruxsatsiz kirishdan himoya, o'zgarishlarni qayd etish (audit izi), zaxira nusxalar, ma'lumotlarning yaxlitligi. Dastur ishlashining to'g'riligi tekshiriladi [1, 3].",
+    "Asbobdan to'g'ridan-to'g'ri olingan ma'lumotlar (grafik, xromatogramma) saqlanadi va natija hisoblash qaydi bilan bog'lanadi. Elektron hujjat bosma shaklga chiqarilganda ham uning asl nusxasi saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlarni nazorat qilish",
+   "content": [
+    "Hujjatlar nazorati mas'ul shaxs (sifat bo'yicha mas'ul yoki standartlash va metrologiya bo'limi) tomonidan olib boriladi: yangi hujjatlarni ishlab chiqish, tasdiqlash, tarqatish, o'zgartirish va bekor qilishni nazorat qiladi [4].",
+    "Standartlash va metrologiya bo'limi standartlarning nazorat nusxalari saqlanishini, o'zgartirishlar kiritilganligini va bekor qilingan hujjatlar qaytarib olinishini tekshiradi. Bu laboratoriyalarda faqat amaldagi talablar qo'llanishini ta'minlaydi [4]."
+   ]
+  },
+  {
+   "heading": "Odatiy xatolar",
+   "content": [
+    "Hujjatlar bilan ishlashda tez-tez uchraydigan kamchiliklar: yozuvlarning kech kiritilishi, qoralama qog'ozlarga yozish va keyin ko'chirish, imzo yoki sananing yo'qligi, tuzatishlarning noto'g'ri bajarilishi, eskirgan shakllardan foydalanish va hujjatlarni ajratilgan joyda saqlamaslik [1, 3].",
+    "Bunday xatolar natijaning ishonchliligiga shubha tug'diradi va ichki audit hamda akkreditatsiya nazoratida nomuvofiqlik sifatida aniqlanadi. Xodimlar o'qitiladi, ichki audit vaqtida hujjatlar tekshiriladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlarni arxivlash",
+   "content": [
+    "Muddati o'tgan hujjatlar va jurnallar arxivga topshiriladi, arxivda saqlash joyi quruq, yong'indan himoyalangan va ruxsatsiz kirishdan himoyalangan bo'ladi. Arxiv hujjatlari ro'yxatga olinadi, kerak bo'lganda tezda topish mumkin [1, 3].",
+    "Saqlash muddati tugagach hujjatlar dalolatnoma asosida yo'q qilinadi, maxfiy ma'lumotlar saqlanishiga e'tibor beriladi. Arxiv yozuvlari akkreditatsiya va nazorat vaqtida natijalarni tasdiqlash uchun ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya hujjatlari birlamchi (jurnal, bayonnoma yozuvlari), ishlab chiqarish (yo'riqnoma, usullar, jihoz pasportlari) va hisobot (sinov bayonnomalari, xulosalar, davriy hisobotlar) guruhlariga bo'linadi. Yagona shakllar, to'g'ri yuritish, nazorat nusxalari va saqlash natijalarning izlanuvchanligini ta'minlaydi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Laboratoriya sifat menejmenti tizimiga kirish (o'quv taqdimoti). xayrullokomilov.uz/kutubxona, material ID 2076.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Standartlash va metrologiya bo'limi boshlig'i lavozim yo'riqnomasi (SEO va JSQ xizmati). xayrullokomilov.uz/kutubxona, material ID 1218."
+ ]
+}

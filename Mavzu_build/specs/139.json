@@ -1,0 +1,101 @@
+{
+ "number": 139,
+ "title": "139. Kimyo sanoatida zaharlarning organizmga tushishining asosiy usullarini ayting.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kimyo sanoatida ishchilar turli zaharli moddalar bilan kontaktda bo'ladi: gazlar, bug'lar, changlar, aerozollar va suyuqliklar. Zaharlanish xavfi moddaning organizmga kirish yo'liga bog'liq, shu sababli profilaktika choralari aynan kirish yo'llarini hisobga olgan holda tanlanadi [1, 2].",
+    "Ushbu mavzuda zaharlarning organizmga tushishining asosiy yo'llari – nafas yo'llari, teri va shilliq qavatlar, ovqat hazm qilish tizimi – ularning ahamiyati, so'rilish mexanizmi, omillari, kasbiy zaharlanishlardagi ulushi va profilaktika choralari ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Asosiy kirish yo'llari",
+   "content": [
+    "Ishlab chiqarish sharoitida kimyoviy moddalar organizmga asosan uch yo'l bilan kiradi: nafas yo'llari orqali, teri va shilliq qavatlar orqali, ovqat hazm qilish yo'llari orqali. Bu uch yo'l gigienik tasniflashda kirish yo'llariga ko'ra guruhlash asosini tashkil etadi [1].",
+    "Yo'llarning ahamiyati teng emas: eng ko'p va xavfli nafas yo'li, ikkinchi o'rinda teri, uchinchi o'rinda ovqat hazm qilish yo'li turadi. Moddaning fizik holati (gaz, bug', aerozol, suyuqlik) kirish yo'lini belgilaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nafas yo'llari orqali kirish",
+   "content": [
+    "Ishlab chiqarishda kimyoviy moddalarning nafas yo'llari orqali kirishi eng ko'p kuzatiladi va eng xavfli hisoblanadi. Kasbiy zaharlanishlarning 80–90 foizi nafas yo'llari orqali bo'lishi haqida ma'lumot mavjud [1].",
+    "Katta odam o'pka alveolalarining umumiy yuzasi 90–100 m2 atrofida bo'lib, devor qalinligi 0,001–0,004 mm, shu sababli gaz va bug'lar qonga juda tez o'tadi. Zaharli modda jigarda zararsizlantirilmasdan to'g'ridan-to'g'ri qon aylanishiga tushadi [1]."
+   ]
+  },
+  {
+   "heading": "O'pkada so'rilish qonuniyatlari",
+   "content": [
+    "Nafas yo'li orqali kiruvchi gaz va bug'lar ikki guruhga bo'linadi: o'zgarmaydigan (ular organizmda deyarli o'zgarishga uchramaydi, masalan, aromatik uglevodorodlar) va o'zgaruvchan (organizmda eriydi va boshqa o'zgarishlarga uchraydi) [1].",
+    "O'zgaruvchan gaz va bug'larning qonga o'tishi diffuziya qonuniga muvofiq, o'pka havosi va qondagi moddaning parsial bosimlari farqiga bog'liq. Tezlik ventilyatsiya, qon aylanishi va moddaning qonda erishiga qarab o'zgaradi [1]."
+   ]
+  },
+  {
+   "heading": "Chang va aerozollar",
+   "content": [
+    "Chang va aerozol shaklidagi moddalar nafas yo'llariga tushganda zarrachalar o'lchamiga qarab turli bo'limlarda to'planadi: yirik zarrachalar yuqori yo'llarda, mayda zarrachalar alveolalarga yetib boradi. Ular shilliq qavatni ta'sirlaydi yoki qonga so'riladi [1, 3].",
+    "Zarrachalar qismi yutilib, ovqat hazm qilish yo'li orqali ham tushadi. Fibrogen changlar o'pkada to'planib, pnevmokoniozga olib keladi, shu sababli ularning kirishi nafas filtrlari va mahalliy so'rish bilan kamaytiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Teri orqali kirish",
+   "content": [
+    "Ishlab chiqarish sharoitida teri orqali kirish ikkinchi o'rinni egallaydi; kasbiy zaharlanishlarning taxminan uchdan biri (33 % ga yaqin) kimyoviy moddalarning teri orqali kirishi bilan bog'liq deb keltiriladi [1].",
+    "Moddalar teridan epidermis, soch follikulalari, yog' va ter bezlari yo'llari orqali o'tadi. Teri orqali so'rilish fizologik jarayon bo'lib, moddalar teri qatlamlaridan qon va limfaga o'tadi; yog'da eruvchan moddalar tezroq so'riladi [1]."
+   ]
+  },
+  {
+   "heading": "Teri orqali kirishga ta'sir qiluvchi omillar",
+   "content": [
+    "Teri orqali so'rilish moddaning yog' va suvda eruvchanligi, teri holati (jarohat, nam, qizishi), ta'sir yuzasi, konsentratsiya va kontakt vaqtiga bog'liq. Qizigan va terlagan teri orqali so'rilish kuchayadi, teriga tushgan erituvchilar esa uni yog'sizlantirib himoyani kamaytiradi [1, 2].",
+    "Teri orqali tez so'riladigan moddalar qatoriga anilin, nitrobenzol, fosfororganik pestitsidlar, ba'zi erituvchilar va simob kiradi. Bu moddalar bilan ishlaganda himoya kiyimi va qo'lqoplar zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ovqat hazm qilish yo'li orqali kirish",
+   "content": [
+    "Ovqat hazm qilish yo'li orqali kirish ishlab chiqarishda kam uchraydi va asosan shaxsiy gigiyena qoidalariga rioya qilinmaganda – qo'l yuvilmay ovqatlanish, ish joyida ovqatlanish, chekish – yuz beradi. Shuningdek yutilgan chang va yuqori nafas yo'llaridan so'ngan shilimshiq ham sabab bo'ladi [1, 2].",
+    "Ovqat hazm qilish yo'lida modda me'da va ichakdan so'riladi, so'ng qon bilan darvoza venasi orqali jigarga tushib, qisman zararsizlantiriladi. Shu sababli bu yo'l bilan kirgan zahar nafas yo'liga nisbatan kamroq xavfli bo'lishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kirishdan keyingi jarayonlar",
+   "content": [
+    "Organizmga kirgan zahar qon orqali tarqaladi, ayrim a'zolarda to'planadi, o'zgarishlarga (biotransformatsiyaga) uchraydi va chiqariladi. Chiqarish yo'llari: o'pka, buyrak, ichak, teri va sut bezlari [1, 2].",
+    "Moddalar biotransformatsiyada ko'pincha kam zaharli shaklga o'tadi, biroq ba'zan (metabolik aktivatsiya) zaharliroq birikmalar hosil bo'ladi. Bu jarayonlar zaharning ta'sir kuchi va davomiyligini belgilaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kimyo sanoatidagi tipik manbalar",
+   "content": [
+    "Kimyo sanoatida zaharlarning chiqish manbalari: texnologik jihozlarning zichlanmagan qismlari, qadoqlash va to'ldirish, reaktorlarni tozalash, tashish, laboratoriya ishlari, avariyalar. Bu jarayonlar gaz, bug' va aerozol shaklida ish zonasi havosini ifloslantiradi [1, 3].",
+    "Ishlab chiqarish jarayonining germetikligi, mahalliy so'rish, shamollatish va avtomatlashtirish orqali moddaning ish zonasiga chiqishi kamaytiriladi. Ish zonasi havosi namunalari muntazam olinib tahlil qilinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Profilaktika choralari",
+   "content": [
+    "Zaharlarning kirish yo'llariga qarab profilaktika: nafas yo'llari uchun – mahalliy so'rish, nafas himoya vositalari; teri uchun – maxsus kiyim, qo'lqop, himoya malhamlari, ish tugagach yuvinish; ovqat hazm qilish uchun – ish joyida ovqatlanmaslik va chekmaslik [1, 2].",
+    "Bundan tashqari ishchilar dastlabki va davriy tibbiy ko'rikdan o'tadi, instruktaj olib boradi, zahar ta'siri ostidagi muhit laboratoriya nazoratida bo'ladi. Birinchi yordam vositalari ish joyida tayyor turishi shart [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shilliq qavatlar orqali kirish",
+   "content": [
+    "Ko'z, burun va og'iz shilliq qavatlari teriga qaraganda yupqa va qon bilan yaxshi ta'minlanadi, shu bois ularga tushgan moddalar tez so'riladi. Zaharli bug'lar va tomchilar ko'zga tushganda mahalliy shikastlanish bilan birga umumiy zaharlanish ham yuz berishi mumkin [1, 2].",
+    "Shu sababli kimyoviy sanoatda himoya ko'zoynaklari, yuz niqoblari va ko'z yuvish moslamalari ish joyida bo'lishi shart. Shilliq qavatga zahar tushganda ko'p miqdorda suv bilan uzoq vaqt yuviladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Kimyo sanoatida zaharlar organizmga asosan nafas yo'llari orqali (eng ko'p va xavfli), teri va shilliq qavatlar orqali (ikkinchi o'rinda) va ovqat hazm qilish yo'li orqali (kam) kiradi. Profilaktika kirish yo'liga mos tanlanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "GOST 12.1.005-88. Sistema standartov bezopasnosti truda. Obshchie sanitarno-gigienicheskie trebovaniya k vozdukhu rabochey zony. Moskva: Standartinform, 2005. xayrullokomilov.uz/kutubxona, material ID 1032."
+ ]
+}

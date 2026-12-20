@@ -1,0 +1,101 @@
+{
+ "number": 133,
+ "title": "133. Toksikologik atamalarni sanab o'ting.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Toksikologiya zaharli moddalarning organizmga ta'sirini o'rganadigan fan bo'lib, o'ziga xos atamalar tizimiga ega. Bu atamalar sanitariya laboratoriyasi va gigiyena amaliyotida zaharlilik darajasini baholash, xavf sinfini aniqlash va ruxsat etilgan konsentratsiyalarni belgilash uchun ishlatiladi [1, 2].",
+    "Ushbu mavzuda toksikologik asosiy atamalar – zaharli modda, doza va konsentratsiya, o'tkir va surunkali ta'sir, o'lim chaqiruvchi miqdorlar, bo'sag'a ta'sir, kumulyatsiya, xavf sinflari, mahalliy va uzoq ta'sir oqibatlari – tartib bilan sanab o'tiladi va izohlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Zaharli modda va zaharlanish",
+   "content": [
+    "Zaharli modda (toksikant) – organizmga tushganda kasallik yoki o'limga olib keluvchi kimyoviy modda. Zaharlanish (intoksikatsiya) – zaharli modda ta'sirida organizm funksiyalarining buzilishi bo'lib, o'tkir yoki surunkali kechadi [1, 2].",
+    "Toksiklik (zaharlilik) – moddaning zarar yetkazish xossasi; uning o'lchovi organizmga zarar yetkazuvchi miqdor bilan ifodalanadi. Modda qanchalik kam miqdorda zarar yetkazsa, uning toksikligi shunchalik yuqori hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Doza va konsentratsiya",
+   "content": [
+    "Doza – organizmga tushgan modda miqdori bo'lib, odatda tana vazni birligiga (mg/kg) nisbatan ifodalanadi; me'da yoki teri orqali ta'sirda ishlatiladi. Konsentratsiya – nafas olinadigan havoning bir kub metrida modda miqdori (mg/m3) [2].",
+    "Ta'sir miqdori doza yoki konsentratsiya shaklida berilishi mumkin; ikkala ko'rsatkich ham ta'sir davomiyligi bilan bog'liq. Shu sababli toksikologik tajribalarda modda miqdori bilan birga ta'sir yo'li va vaqti ko'rsatiladi [2]."
+   ]
+  },
+  {
+   "heading": "O'tkir va surunkali ta'sir",
+   "content": [
+    "O'tkir ta'sir – moddaning organizmga bir marta (yoki qisqa vaqt ichida) ta'sir etishi; surunkali ta'sir – ko'p marta, uzoq vaqt kichik miqdorlarda ta'sir etishi. Ikkala holatda ham oqibatlar va tadqiqot usullari farq qiladi [1, 2].",
+    "O'tkir zaharlanish tez rivojlanib, kuchli belgilar bilan namoyon bo'ladi; surunkali zaharlanish asta-sekin, ko'pincha yashirin kechadi. Kasbiy zaharlanishlarda surunkali shakl ko'proq uchraydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lim chaqiruvchi miqdorlar",
+   "content": [
+    "Mutlaq o'lim chaqiruvchi miqdor (LD100, LK100) – tajribadagi barcha hayvonlar o'limiga olib keluvchi eng kam miqdor. O'rtacha o'lim chaqiruvchi miqdor (LD50, LK50) – hayvonlarning 50 % ini o'ldiruvchi miqdor; moddaning zaharlilik darajasi aynan shu ko'rsatkich bilan baholanadi [2].",
+    "Minimal o'lim chaqiruvchi miqdor (LD, LK) hayvonlarning 10 % ini o'ldiradi, maksimal tolerant (chidab bo'ladigan) miqdor esa o'limga olib kelmaydigan eng katta miqdor. LD50 qanchalik kichik bo'lsa, modda shunchalik zaharli [2]."
+   ]
+  },
+  {
+   "heading": "Bo'sag'a ta'sir",
+   "content": [
+    "Bo'sag'a ta'sir miqdori – organizm ko'rsatkichlarida birinchi o'zgarishlar paydo bo'ladigan eng kichik miqdor. Bir martalik ta'sir uchun bo'sag'a ta'sir (Lim ac), ko'p martalik ta'sir uchun surunkali bo'sag'a (Lim ch) aniqlanadi [2].",
+    "Bo'sag'aga yetmaydigan miqdor ta'sir ko'rsatmaydigan (ta'sirsiz) miqdor hisoblanadi; ruxsat etilgan konsentratsiyalar shu miqdorlar asosida, xavfsizlik zaxirasi bilan belgilanadi [2]."
+   ]
+  },
+  {
+   "heading": "O'tkir ta'sir zonasi",
+   "content": [
+    "O'tkir ta'sir zonasi – o'lim chaqiruvchi miqdorning bo'sag'a ta'sir miqdoriga nisbati bo'lib, o'tkir zaharlanish xavfini ifodalaydi. Zona kengroq bo'lsa, ya'ni bu nisbat katta bo'lsa, o'tkir zaharlanish xavfi kamroq [2].",
+    "Nisbat kichik bo'lsa, o'lim chaqiruvchi va bo'sag'a miqdorlar bir-biriga yaqin bo'lib, o'tkir zaharlanish xavfi yuqori bo'ladi. Shu sababli bunday moddalar bilan ishlashda alohida ehtiyot choralari ko'riladi [2]."
+   ]
+  },
+  {
+   "heading": "Kumulyatsiya",
+   "content": [
+    "Kumulyatsiya – moddaning takroriy ta'sirida organizmda to'planib borish xossasi. Moddiy kumulyatsiyada modda organizmning o'zida to'planadi (og'ir metallar kabi), funksional kumulyatsiyada esa modda emas, uning ta'siri to'planadi (organik erituvchilar kabi) [2].",
+    "Kumulyatsiya koeffitsienti (KK) takroriy ta'sirdagi LD50 ga nisbatan aniqlanadi: o'ta kuchli kumulyatsiyada KK birdan kichik, 1–3 oralig'ida yaqqol, 3–5 da o'rtacha, 5 dan ortiq bo'lsa sust kumulyatsiya. Koeffitsient surunkali zaharlanish xavfini baholaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavf sinflari",
+   "content": [
+    "Zaharli kimyoviy moddalar organizmga ta'sir xavfiga ko'ra to'rt sinfga bo'linadi: 1-sinf – o'ta xavfli, 2-sinf – yuqori xavfli, 3-sinf – o'rtacha xavfli, 4-sinf – kam xavfli. Sinf bir nechta ko'rsatkich – ish zonasi havosidagi ruxsat etilgan konsentratsiya, LD50 va LK50 – asosida aniqlanadi [2].",
+    "Masalan, ish zonasi havosidagi ruxsat etilgan konsentratsiya 1-sinf uchun 0,1 mg/m3 dan kichik, 2-sinfda 0,1–1, 3-sinfda 1,1–10, 4-sinfda 10 mg/m3 dan katta. Sinf moddaga qo'yiladigan nazorat va xavfsizlik talablarining darajasini belgilaydi [2]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan konsentratsiya",
+   "content": [
+    "Ruxsat etilgan konsentratsiya – kuniga muayyan vaqt davomida ta'sir etganda kasallik yoki sog'liq o'zgarishlarini keltirib chiqarmaydigan modda konsentratsiyasi. Ish zonasi havosi, atmosfera havosi, suv va tuproq uchun alohida ruxsat etilgan konsentratsiyalar belgilanadi [1, 3].",
+    "Atmosfera havosida maksimal bir martalik, o'rtacha sutkalik va o'rtacha yillik konsentratsiyalar farqlanadi; ish zonasi uchun esa maksimal bir martalik va o'rtacha smenali qiymatlar qo'llanadi. Ular zaharlilik tajribalari asosida asoslanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Mahalliy va rezorbtiv ta'sir",
+   "content": [
+    "Mahalliy ta'sir moddaning tegib turgan joyda – teri, shilliq qavat, nafas yo'llarida – ta'sirlash, kuydirish yoki sezuvchanlikni oshirishda namoyon bo'ladi. Rezorbtiv ta'sir moddaning qonga so'rilib, butun organizm va ichki a'zolarga ta'sir qilishi [1, 2].",
+    "Ba'zi moddalar faqat mahalliy, ba'zilari faqat rezorbtiv, ko'pchiligi ikkala ta'sirga ega. Atmosfera havosidagi ruxsat etilgan konsentratsiyalar ham refleks va rezorbtiv ta'sirning chegarasiga qarab belgilanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Uzoq oqibatlar",
+   "content": [
+    "Zaharli moddalarning uzoq oqibatlari – moddaga ta'sir to'xtagandan so'ng yoki ancha vaqt o'tgach paydo bo'ladigan ta'sirlar: gonadotrop (jinsiy a'zolarga), embriotrop (homilaga), teratogen (nuqsonlar), mutagen, kanserogen ta'sirlar va allergenlik [1, 2].",
+    "Bunday ta'sirlar bo'sag'asiz bo'lishi mumkin, shu bois kanserogen va mutagen moddalar uchun xavfsiz dozani aniqlash qiyin. Ularga nisbatan alohida qat'iy cheklovlar qo'yiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Toksikologik asosiy atamalar: zaharli modda, zaharlanish, toksiklik, doza va konsentratsiya, o'tkir va surunkali ta'sir, LD100, LD50, LD, maksimal tolerant miqdor, bo'sag'a ta'sir, o'tkir ta'sir zonasi, kumulyatsiya va kumulyatsiya koeffitsienti, xavf sinflari, ruxsat etilgan konsentratsiya, mahalliy, rezorbtiv va uzoq ta'sirlar [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "SanQvaN 0053-23. Aholi yashash punktlari atmosfera havosidagi zararli va zaharli moddalar, produtsent mikroorganizmlar, bakterial preparatlar va aeroionlarning ruxsat etilgan gigienik normalari. Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2023-yil 7-iyuldagi 18-son qarori, 1-ilova. xayrullokomilov.uz/kutubxona, material ID 628."
+ ]
+}

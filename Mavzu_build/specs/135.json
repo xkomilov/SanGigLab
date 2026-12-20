@@ -1,0 +1,109 @@
+{
+ "number": 135,
+ "title": "135. Atom emissiya spektrometrida miqdoriy yoki sifat tahlil o'tkaziladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Atom emissiya spektrometriyasi (AES) qo'zg'atilgan atomlar va ionlar chiqaradigan yorug'likni o'lchashga asoslangan usul. Namunadagi elementlar yuqori haroratda (alanga, yoy, uchqun, induktiv bog'langan plazma) qo'zg'atiladi va ular xarakterli to'lqin uzunliklarida nurlanadi. Atom emissiya spektrometrida ham sifat, ham miqdoriy tahlil o'tkaziladi [1, 2].",
+    "Ushbu mavzuda usulning tamoyili, sifat va miqdoriy tahlil mohiyati, jihoz tuzilishi, afzalliklari, xalaqit beruvchi omillar, kalibrlash va laboratoriyada qo'llanishi ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Usulning tamoyili",
+   "content": [
+    "Namunadagi atomlar qo'zg'atilganda tashqi elektronlar yuqori energiya sathlariga o'tadi va asl holatga qaytayotib, har bir element uchun xarakterli to'lqin uzunligidagi nur chiqaradi. Bu emissiya spektrini hosil qiladi, uning chiziqlari elementning o'ziga xos belgisi [1].",
+    "Nur intensivligi namunadagi element konsentratsiyasiga bog'liq, shu sababli spektrdagi chiziq joyi element turini, intensivligi esa uning miqdorini aniqlash uchun ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sifat tahlil",
+   "content": [
+    "Sifat tahlilda spektrdagi chiziqlarning to'lqin uzunliklari aniqlanib, jadval ma'lumotlari bilan solishtiriladi va namunada qaysi elementlar borligi belgilanadi. Element bir necha xarakterli chiziqlar bilan tasdiqlanadi, bu xatolikni kamaytiradi [1, 2].",
+    "Sifat tahlil tez va bir vaqtning o'zida ko'p elementni qamrab oladi, shuning uchun noma'lum namunani dastlabki tekshirish (skrining) uchun qulay. Chiziqlar ustma-ust tushganda boshqa chiziq bilan tasdiqlash zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Miqdoriy tahlil",
+   "content": [
+    "Miqdoriy tahlilda tanlangan chiziq intensivligi o'lchanib, kalibrlash grafigi yordamida element konsentratsiyasi hisoblanadi. Kalibrlash ma'lum konsentratsiyali standart eritmalar qatori bilan o'tkaziladi, har bir tahlilda bo'sh namuna ham o'lchanadi [1, 2].",
+    "Aniqlikni oshirish uchun ichki standart (namunaga ma'lum miqdorda qo'shiladigan element) ishlatiladi: u qo'zg'atish sharoitlari va namunani kiritishdagi o'zgarishlarni qoplaydi. Natijalar mg/dm3 yoki mg/kg birliklarida beriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qo'zg'atish manbalari",
+   "content": [
+    "Qo'zg'atish manbalari quyidagilar: alanga (nisbatan past harorat, asosan ishqoriy metallar uchun), elektr yoyi va uchqun (qattiq namunalar uchun) hamda induktiv bog'langan plazma (ICP) – yuqori haroratli (taxminan 6000–10000 K) manba, ko'p elementlarni yuqori sezgirlikda aniqlash imkonini beradi [1, 2].",
+    "Sanitariya laboratoriyalarining jihozlari ro'yxatida induktiv bog'langan plazmali optik emissiya spektrometri (ICP-OES yoki ICP-AES) asosiy jihozlar qatoriga kiritilgan. U suv, oziq-ovqat, tuproq va boshqa ob'ektlarda metallarni aniqlash uchun ishlatiladi [3]."
+   ]
+  },
+  {
+   "heading": "Jihoz tuzilishi",
+   "content": [
+    "Atom emissiya spektrometri namuna kiritish tizimi (nebulayzer), qo'zg'atish manbai, optik tizim (monoxromator yoki poliqromator), detektor va ma'lumotlarni qayta ishlash bloklaridan iborat. Poliqromatorli tizimlar bir vaqtda ko'p elementni o'lchaydi [1, 2].",
+    "Suyuq namunalar nebulayzer orqali aerozolga aylantirilib, plazmaga yuboriladi. Argon gazi plazma hosil qilish uchun ishlatiladi, shu sababli argon ta'minoti va shamollatish jihozning ishlash shartlari hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Afzalliklari",
+   "content": [
+    "Usulning asosiy afzalliklari: bir vaqtda ko'p elementni aniqlash, keng chiziqli diapazon, yuqori sezgirlik, kichik namuna hajmi, tezkorlik. ICP usulida kimyoviy xalaqitlar nisbatan kam; shu sababli murakkab matritsali namunalarni tahlil qilish mumkin [1, 2].",
+    "Bu xususiyatlar usulni og'ir metallar va mikroelementlarni nazorat qilishda keng qo'llash imkonini beradi. Sanitariya amaliyotida u qo'rg'oshin, kadmiy, mishyak, simob, mis va boshqa elementlarni aniqlashda ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xalaqit beruvchi omillar",
+   "content": [
+    "Spektral xalaqitlar boshqa elementlar chiziqlarining ustma-ust tushishidan yuzaga keladi; ularning oldini olish uchun chiziqni boshqa to'lqin uzunligida tanlash yoki tuzatish koeffitsientlari qo'llanadi. Matritsa effektlari plazma barqarorligi va namuna kiritishga ta'sir qiladi [1, 2].",
+    "Matritsa ta'sirini kamaytirish uchun namunalar suyultiriladi, kalibrlash eritmalari namuna tarkibiga yaqin tayyorlanadi yoki ichki standart ishlatiladi. Ifloslanish va xotira effektlari uchun asbob namunalar orasida yuviladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash",
+   "content": [
+    "Qattiq va organik namunalar tahlildan oldin mineralizatsiya (kislotali eritish yoki mikroto'lqinli parchalash) orqali eritmaga aylantiriladi; suv namunalari odatda kislotalanadi va filtrlanadi. Namunani tayyorlashdagi yo'qotishlar yoki ifloslanish natijaga katta ta'sir qiladi [1, 2].",
+    "Reaktivlar yuqori tozalikda bo'lishi, idishlar kislota bilan yuvilgan bo'lishi, bo'sh sinov (reagent blank) har bir partiyada qo'yilishi kerak. Natija bo'sh sinov qiymati ayirilgan holda hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Tahlilda sertifikatlangan standart namunalar, nazorat eritmalari va takroriy o'lchovlar bilan sifat nazorati o'tkaziladi. Kalibrlash chizig'ining chiziqliligi (korrelyatsiya koeffitsienti) va nazorat namunasi natijalari qabul qilingan oraliqda bo'lishi kerak [2, 4].",
+    "Asbobning to'lqin uzunligi kalibrlashi, sezgirligi va barqarorligi muntazam tekshiriladi. Natijalar jurnalga yoziladi, nomuvofiqlik topilsa, tahlil takrorlanadi va sabab aniqlanadi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Boshqa usullar bilan taqqoslash",
+   "content": [
+    "Atom-absorbsion spektrometriya (AAS) bitta elementni bir vaqtda aniqlaydi, AES esa ko'p elementni; ICP-MS sezgirligi yuqoriroq (izotop darajasida), voltamperometriya esa ayrim og'ir metallar uchun arzon va sezgir alternativa hisoblanadi [1, 2, 3].",
+    "Usul tanlovi aniqlanadigan element, kutilayotgan konsentratsiya, namunalar soni va jihozlar mavjudligiga bog'liq. Shu sababli laboratoriyada bir nechta usul qo'llanishi odatiy hol [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Sanitariya amaliyotida qo'llanishi",
+   "content": [
+    "Sanitariya-epidemiologiya laboratoriyalarida ICP-OES ichimlik suvi, oziq-ovqat, tuproq va kosmetika mahsulotlarida metallarni aniqlashda ishlatiladi. Aniqlash chegarasi ruxsat etilgan konsentratsiyadan past bo'lgani uchun natijalar ishonchli xulosa berish imkonini beradi [3, 4].",
+    "Misol uchun, ichimlik suvida alyuminiy, kadmiy, qo'rg'oshin, mis, rux va simob uchun ruxsat etilgan qiymatlar mavjud, ularni bir vaqtda aniqlash vaqtni tejaydi. Shu sababli ICP usuli rutin va nazorat tahlillarida keng tarqalgan [3, 4]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Spektrometr bilan ishlashda argon gazi ballonlari mahkamlanadi, plazma ishlayotganda ultrabinafsha nurlanish va yuqori harorat xavfi hisobga olinadi, shamollatish va chiqindi gazlarni olib chiqish tizimi ishlashi shart. Kislotalar bilan namuna tayyorlash mahalliy so'rish shkafida o'tkaziladi [1, 3].",
+    "Plazma mash'alasi va asbob qismlari qizigan holda ochilmaydi, elektr xavfsizligi qoidalari saqlanadi. Xodimlar asbob bilan ishlashga alohida o'qitiladi va xavfsizlik yo'riqnomasidan o'tadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Atom emissiya spektrometriyasi ham sifat (spektr chiziqlari to'lqin uzunliklari bo'yicha elementni aniqlash), ham miqdoriy (chiziq intensivligi bo'yicha konsentratsiyani kalibrlash grafigi orqali aniqlash) tahlil uchun ishlatiladi. Sanitariya laboratoriyalarida u metallarni aniqlashda keng qo'llanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886, 2022.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

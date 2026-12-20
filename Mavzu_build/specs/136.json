@@ -1,0 +1,116 @@
+{
+ "number": 136,
+ "title": "136. Fizikaviy-kimyoviy tadqiqotlar tasnifi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Fizik-kimyoviy tadqiqot usullari moddaning fizik xossalari (optik, elektr, issiqlik) va uning kimyoviy tarkibi o'rtasidagi bog'liqlikka asoslanadi. Ular klassik kimyoviy (gravimetrik, titrimetrik) usullardan sezgirligi, tezligi va namunani kam sarflashi bilan farq qiladi [1, 2].",
+    "Ushbu mavzuda fizik-kimyoviy usullarning tasnifi – optik, elektrokimyoviy, xromatografik, spektroskopik, massa-spektrometrik, issiqlik usullari va boshqalar, ularning mohiyati, qo'llanish sohalari, tanlash mezonlari va sanitariya laboratoriyasidagi o'rni ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Tasnif asoslari",
+   "content": [
+    "Fizik-kimyoviy usullar o'lchanadigan xossa turi bo'yicha guruhlanadi: nurning moddadan o'tishi yoki chiqarilishi (optik), elektr xossalari (elektrokimyoviy), moddalarni ajratish (xromatografik), issiqlik ta'siridagi o'zgarishlar (termik) va massa-zaryad nisbati [1, 2].",
+    "Boshqa tasniflar aniqlash maqsadiga qarab: sifat va miqdoriy; ob'ektga qarab: yalpi va elementli; sezgirlikka ko'ra: makro, mikro va iz tahlil. Amaliyotda birinchi tasnif (xossa turi bo'yicha) ko'proq ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Optik usullar",
+   "content": [
+    "Optik usullar nurlanishning moddadan o'tishi, yutilishi yoki sochilishini o'lchaydi: fotometriya va spektrofotometriya (ko'rinadigan va ultrabinafsha sohada), kolorimetriya, nefelometriya va turbidimetriya, refraktometriya, polyarimetriya, lyuminestsent usullar, infraqizil spektroskopiya [1, 2].",
+    "Sanitariya laboratoriyalarida fotometrik usullar eng keng tarqalgan: suvdagi alyuminiy, formaldegid, nitratlar, ftorid, ammiak va boshqa moddalar rangli birikma hosil qilib aniqlanadi. Rang va loyqalik ham optik usullar bilan baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Elektrokimyoviy usullar",
+   "content": [
+    "Elektrokimyoviy usullar eritmaning elektr xossalarini o'lchaydi: potensiometriya (pH, ion-selektiv elektrodlar), konduktometriya, kulonometriya, voltamperometriya va polyarografiya, amperometriya. Ular ion konsentratsiyasi, pH va og'ir metallarni aniqlash uchun qo'llanadi [1, 2].",
+    "Inversion voltamperometriya qo'rg'oshin, kadmiy, mis va ruxni bir vaqtda aniqlaydi; ushbu usul sanitariya laboratoriyalarida qo'llanilib, hozirgi jihoz ro'yxatlariga kiradi. Ionometrlar pH va ionlarni o'lchash uchun asosiy jihoz [3]."
+   ]
+  },
+  {
+   "heading": "Xromatografik usullar",
+   "content": [
+    "Xromatografiya – aralashma komponentlarini harakatchan va harakatsiz faza o'rtasida taqsimlanish farqi bo'yicha ajratish usuli: gaz xromatografiyasi, suyuqlik (yuqori samarali) xromatografiyasi, ionli xromatografiya, yupqa qatlamli va qog'oz xromatografiyasi [1, 2].",
+    "Xromatografiya murakkab aralashmalarni ajratib, har bir komponentni aniqlash imkonini beradi, shu sababli pestitsidlar, polimerlardan ajraladigan moddalar, uchuvchi organik birikmalar va boshqa organik ifloslantiruvchilarni aniqlashda ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Spektroskopik usullar",
+   "content": [
+    "Atom spektroskopiyasi (atom-absorbsion, atom-emission, ICP-OES) elementlar tarkibini aniqlaydi; molekulyar spektroskopiya (UB, IQ, Raman, lyuminestsensiya) molekulalar tuzilishi va miqdorini. Massa-spektrometriya moddani massa-zaryad nisbati bo'yicha aniqlaydi, ko'pincha xromatografiya bilan qo'shib ishlatiladi [1, 2, 3].",
+    "Birlashtirilgan (gibrid) usullar – GC-MS, LC-MS/MS, ICP-MS – eng yuqori sezgirlik va tanlovchanlikni beradi. Ular sanitariya-toksikologik tadqiqotlarda va iz miqdordagi ifloslantiruvchilarni aniqlashda qo'llanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Termik va boshqa usullar",
+   "content": [
+    "Termik usullar (termogravimetriya, differensial skanerlovchi kalorimetriya) qizdirilganda moddaning massa va issiqlik o'zgarishlarini o'rganadi, polimerlar va qattiq materiallarni tavsiflash uchun ishlatiladi. Rentgen difraksiyasi kristall tuzilishini aniqlaydi [1, 2].",
+    "Radiometrik usullar nurlanish faolligini o'lchaydi; reologik, mexanik va akustik o'lchovlar fizik xossalarni aniqlaydi. Bular sanitariya amaliyotida ayrim hollarda (materiallar, radionuklidlar) qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Klassik usullar bilan bog'lanish",
+   "content": [
+    "Fizik-kimyoviy usullar klassik kimyoviy usullarga (gravimetriya, titrimetriya) nisbatan sezgirroq, tezroq va avtomatlashtirishga qulay. Biroq ular standart eritmalar va kalibrlashni talab qiladi, klassik usullar esa mutlaq (kalibrlashsiz) hisoblanadi [1, 2].",
+    "Titrimetrik usullar (masalan, xloridlarni kumush nitrat bilan aniqlash) ichimlik suvi tahlilida hanuzgacha ishlatiladi va fizik-kimyoviy usullarni tekshirish uchun qiyoslash vositasi bo'lib xizmat qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Usulni tanlash mezonlari",
+   "content": [
+    "Usulni tanlashda aniqlanadigan modda, kutilayotgan konsentratsiya, matritsa murakkabligi, aniqlik talabi, tahlil tezligi, namunalar soni va jihozlar mavjudligi hisobga olinadi. Usulning aniqlash chegarasi ruxsat etilgan konsentratsiyadan past bo'lishi kerak [1, 3].",
+    "Rasmiy sanitariya tekshiruvlarida amaldagi me'yoriy usullar yoki validatsiyalangan usullar qo'llanadi. Usulning takrorlanuvchanligi, tanlovchanligi va xatosi tekshirilgan bo'lishi shart [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sifat va miqdoriy tahlil",
+   "content": [
+    "Fizik-kimyoviy usullar sifat (moddaning mavjudligi va turi) va miqdoriy (konsentratsiya) tahlil uchun ishlatiladi. Sifat tahlil spektrdagi chiziq yoki cho'qqi joylashuvi bo'yicha, miqdoriy tahlil esa signal balandligi yoki maydoni bo'yicha o'tkaziladi [1, 2].",
+    "Miqdoriy tahlil kalibrlash grafigiga yoki standart qo'shish usuliga asoslanadi; natijaning ishonchliligi kalibrlash sifati va nazorat namunalariga bog'liq. Sifat tahlil esa skrining bosqichida qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sanitariya laboratoriyasidagi o'rni",
+   "content": [
+    "Sanitariya laboratoriyalarida fizik-kimyoviy usullar ichimlik suvi, oziq-ovqat, havo, tuproq va ishlab chiqarish omillari bo'yicha ko'plab tahlillarni qamrab oladi. Ular xavfli moddalarni ruxsat etilgan konsentratsiya darajasida aniqlash imkonini beradi [2, 3].",
+    "Jihozlar ro'yxatiga spektrofotometrlar, xromatograflar, ionometrlar, atom-spektral jihozlar va boshqa asboblar kiradi. Ularning to'g'ri ishlashi kalibrlash va xodimlar malakasiga bog'liq [3, 4]."
+   ]
+  },
+  {
+   "heading": "Usullarning aniqlash chegaralari",
+   "content": [
+    "Fizik-kimyoviy usullar aniqlash chegarasi bo'yicha farq qiladi: fotometriya odatda mg/dm3 ning o'ndan va yuzdan bir ulushlarigacha, atom-spektral va xromatografik usullar mikrogramm, ICP-MS va ayrim xromatografik-massaspektrometrik usullar undan ham past konsentratsiyagacha aniqlay oladi [1, 2].",
+    "Usulning aniqlash chegarasi ruxsat etilgan konsentratsiyadan kamida bir necha marta past bo'lishi kerak, aks holda ruxsat etilgan darajaga yaqin natijalar ishonchsiz bo'ladi. Bu usulni tanlashning asosiy mezonlaridan biri [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash va xatolar",
+   "content": [
+    "Fizik-kimyoviy usullarning ko'pchiligi nisbiy usullar bo'lib, kalibrlashni talab qiladi: tegishli standart eritmalar qatori tayyorlanib, signal-konsentratsiya grafigi quriladi. Kalibrlash sifati usul aniqligining asosi hisoblanadi [1, 2].",
+    "Xatolar manbalari: namuna tayyorlash, standartlar tayyorlash, asbob barqarorligi, matritsa ta'siri va operator xatosi. Xatolarni kamaytirish uchun bo'sh sinovlar, takroriy o'lchovlar va nazorat namunalari ishlatiladi [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Avtomatlashtirish va dasturlar",
+   "content": [
+    "Zamonaviy fizik-kimyoviy asboblar kompyuter dasturlari bilan boshqariladi: ular o'lchash, kalibrlash, hisoblash va hisobot tayyorlashni avtomatlashtiradi. Dastur sozlamalari va hisoblash qoidalari tekshirilgan bo'lishi kerak [1, 4].",
+    "Avtomatlashtirish inson xatosini kamaytiradi va tezlikni oshiradi, biroq asbobning kalibrlashi va xodimning tushunishi baribir zarur. Dastur chiqargan natija ham noto'g'ri kalibrlash tufayli xato bo'lishi mumkin [1, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Fizik-kimyoviy tadqiqotlar optik, elektrokimyoviy, xromatografik, spektroskopik (shu jumladan massa-spektrometriya), termik va boshqa usullarga tasniflanadi. Usul tanlovi modda, konsentratsiya, matritsa, aniqlik talabi va jihozlarga bog'liq, natijalar sifat nazoratidan o'tishi kerak [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886, 2022.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "number": 138,
+ "title": "138. Kimyoviy tadqiqot uchun namunalar tayyorlash usullarini sanab bering.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Namuna tayyorlash tahlil jarayonining eng muhim va ko'p vaqt oladigan bosqichi hisoblanadi: aniqlanadigan modda o'lchash uchun qulay shaklga o'tkaziladi, xalaqit beruvchi komponentlar chiqariladi va konsentratsiya usul sezgirligiga moslanadi. Bu bosqichdagi xatolar umumiy xatoning katta qismini beradi [1, 2].",
+    "Ushbu mavzuda namuna tayyorlash usullarining asosiy guruhlari – o'rtachalash va maydalash, eritish va mineralizatsiya, ekstraksiya, ajratish va tozalash, konsentrlash, derivatizatsiya, filtrlash va saqlash – hamda tanlash mezonlari va sifat nazorati ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlashning maqsadi",
+   "content": [
+    "Namuna tayyorlash maqsadi aniqlanadigan modda namunadan to'liq chiqarilib, o'lchash uchun mos shaklga (odatda eritma) o'tkazilishi, matritsa xalaqitlari yo'qotilishi va konsentratsiya o'lchash diapazoniga keltirilishidir. Tayyorlash usuli tahlil usuli va namuna turiga bog'liq [1, 2].",
+    "Yaxshi tayyorlash modda yo'qolishi va ifloslanishsiz o'tadi. Yo'qotishlar bug'lanish, adsorbsiya, parchalanish tufayli, ifloslanish esa reaktivlar, idish va havo orqali yuz beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va o'rtachalash",
+   "content": [
+    "Tahlil namuna olishdan boshlanadi: laboratoriyaga yetkazilgan namuna butun partiyani aks ettirishi kerak. Bir jinsli bo'lmagan namunalar (tuproq, oziq-ovqat, chang) bir necha nuqtadan olib aralashtiriladi, so'ng to'rtlash usuli bilan tahlil uchun kerakli hajmgacha kamaytiriladi [1, 2].",
+    "Namuna olishdagi xato keyingi bosqichlarda tuzatilmaydi, shu sababli namuna olish qoidalari qat'iy bajariladi. Namuna olish vaqti, joy, hajm va saqlash sharoiti yozib qo'yiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mexanik ishlov: maydalash va quritish",
+   "content": [
+    "Qattiq namunalar maydalanadi, ezib, elanadi va quritiladi; maqsad bir jinsli, mayda zarrachali namuna olish. Quritish ma'lum haroratda (masalan, 105 °C yoki past haroratda) o'tkaziladi, uchuvchan moddalar uchun past harorat yoki liofil quritish qo'llanadi [1, 2].",
+    "Maydalashda ifloslanish (mill materialidan) va qizish natijasida yo'qotish bo'lishi mumkin. Namuna bir jinsligi tekshiriladi, namlik ulushi alohida aniqlanadi va natija quruq massaga nisbatan hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Eritish va mineralizatsiya",
+   "content": [
+    "Organik va noorganik matritsali namunalar metallarni aniqlash uchun mineralizatsiya qilinadi: nam usul (konsentrlangan kislotalar – azot, xlorid, sulfat, vodorod peroksid bilan qizdirish), quruq kuydirish (muffel pechida) yoki mikroto'lqinli parchalash. Maqsad organik moddalarni yo'q qilish va metallarni eritmaga o'tkazish [1, 2].",
+    "Mikroto'lqinli parchalash yopiq idishlarda yuqori harorat va bosim ostida bajariladi, uchuvchan elementlar (simob, mishyak) yo'qolmaydi, ifloslanish xavfi kam. Quruq kuydirishda ba'zi elementlar yo'qolishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ekstraksiya",
+   "content": [
+    "Ekstraksiya – aniqlanadigan moddani namunadan erituvchiga o'tkazish: suyuqlik-suyuqlik ekstraksiyasi (ajratish voronkasida), qattiq fazali ekstraksiya (SPE kartrijlarida), Soksle ekstraksiyasi, ultratovush yordamida ekstraksiya, tezlashtirilgan erituvchili ekstraksiya [1, 2].",
+    "Erituvchi moddaning eruvchanligi va matritsaga mos tanlanadi; ekstrakt konsentrlanadi va xromatografik tahlilga yuboriladi. Qattiq fazali ekstraksiya erituvchini tejaydi va toza ekstrakt beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ajratish va tozalash",
+   "content": [
+    "Xalaqit beruvchi komponentlar ajratiladi: cho'ktirish va filtrlash, ion almashinuvi, adsorbsiya (faol ko'mir, silikagel, alyuminiy oksidi), distillash va haydash, dializ, gel-filtratsiya. Tozalash ekstraktdagi yog', pigmentlar, oqsillarni yo'qotadi [1, 2].",
+    "Biologik va oziq-ovqat matritsalarda oqsillar cho'ktiriladi (kislota yoki organik erituvchi bilan) va sentrifugalanadi. Tozalash tahlil sezgirligini oshiradi va asbobni ifloslanishdan himoya qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Konsentrlash",
+   "content": [
+    "Past konsentratsiyali moddalarni aniqlash uchun namuna konsentrlanadi: erituvchini bug'latish (aylanma bug'latgich, azot oqimi), qattiq fazali ekstraksiya, muzlatib quritish, cho'ktirish. Konsentrlash tahlil sezgirligini bir necha barobar oshiradi [1, 2].",
+    "Konsentrlashda uchuvchan moddalar yo'qolishi, idish devoriga yopishishi mumkin, shuning uchun qaytarilish (recovery) tekshiriladi. Qaytarilish ko'rsatkichi usul sifati haqida ma'lumot beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Derivatizatsiya",
+   "content": [
+    "Derivatizatsiya – moddani tahlil uchun qulayroq birikmaga aylantirish: gaz xromatografiyasi uchun uchuvchanlikni oshirish, UB yoki lyuminestsent aniqlash uchun xromofor guruh qo'shish. Reaksiya to'liq va takrorlanuvchan bo'lishi kerak [1, 2].",
+    "Masalan, formaldegid xromotrop kislota bilan rangli birikma hosil qilib, fotometrik aniqlanadi; aminlar va spirtlar silillash yoki asillash bilan uchuvchan hosilalarga o'tkaziladi. Bu usullar sezgirlik va tanlovchanlikni oshiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Suyultirish, filtrlash va pH sozlash",
+   "content": [
+    "Konsentratsiyasi yuqori namunalar o'lchash diapazoniga mos suyultiriladi, muallaq zarrachalar filtrlash (0,45 mkm membrana) yoki sentrifugalash bilan chiqariladi. Suv namunalarida pH sozlanadi, buferlar qo'shiladi, kerak bo'lsa kislotalanadi [1, 2].",
+    "Suyultirishda aniq pipetka va hajmiy kolbalar ishlatiladi, suyultirish koeffitsienti hisobga olinadi. Filtr materiali moddani yutmasligi va ifloslantirmasligi kerak, shuning uchun bo'sh sinov o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namunalarni saqlash va barqarorlashtirish",
+   "content": [
+    "Tahlilgacha namunalar barqarorlashtiriladi: metallar uchun kislotalash (pH < 2), organik moddalar uchun sovutish va qorong'ida saqlash, uchuvchan moddalar uchun yopiq idish. Saqlash muddati modda turiga bog'liq va tahlil imkon qadar tez bajariladi [1, 3].",
+    "Namuna idishi materiali (shisha, polietilen) moddaga mos tanlanadi: masalan, ftorid uchun polietilen. Namunalar yorliqlanadi, saqlash sharoiti jurnalga yoziladi, ularning to'liqligi va izlanuvchanligi ta'minlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Namuna tayyorlash sifati bo'sh sinov (reagent blank), qo'shimcha qo'shilgan namuna (spike) bilan qaytarilish, dublikat tayyorlash va sertifikatlangan standart namunalar yordamida nazorat qilinadi. Qaytarilish odatda ma'lum oraliqda (masalan, 80–120 %) bo'lishi kutiladi [2, 3].",
+    "Nazorat natijalari qabul qilingan oraliqdan chiqsa, tayyorlash qaytadan o'tkaziladi va sabab aniqlanadi. Bu tizimli xatolarni va ifloslanishni aniqlashga yordam beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna turlariga qarab tanlash",
+   "content": [
+    "Suv namunalari odatda to'g'ridan-to'g'ri o'lchanadi yoki filtrlanib, kislotalanadi; oziq-ovqat va biologik namunalar mineralizatsiya va ekstraksiyani talab qiladi; havo namunalari yutuvchi eritma yoki filtrdan desorbsiya qilinadi; tuproq va chang esa kislotali eritishdan o'tadi [1, 2].",
+    "Polimer buyumlar uchun modelli muhitga ajratma tayyorlanadi, kosmetikada esa namuna ekstraksiya yoki mineralizatsiya qilinadi. Har bir turdagi namuna uchun tayyorlash tartibi tahlil usulida oldindan aniqlangan bo'lishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Kimyoviy tadqiqot uchun namuna tayyorlash usullariga o'rtachalash, maydalash va quritish, eritish va mineralizatsiya, ekstraksiya, ajratish va tozalash, konsentrlash, derivatizatsiya, suyultirish va filtrlash hamda saqlash va barqarorlashtirish kiradi. Tanlov moddaga, matritsaga va tahlil usuliga bog'liq [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}
