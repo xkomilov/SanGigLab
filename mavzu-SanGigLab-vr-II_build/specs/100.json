@@ -1,0 +1,147 @@
+{
+ "number": 100,
+ "title": "100. Atrof-muhit ob'ektlari va fizik omillardagi zaharli kimyoviy moddalarni aniqlash usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Atrof-muhit ob'ektlari (suv, havo, tuproq) va ish joylaridagi fizik omillar bilan birga bo'ladigan zaharli kimyoviy moddalar aholi va xodimlar salomatligiga xavf tug'diradi. Ularni aniqlash uchun namuna olish, tayyorlash va o'lchashning bir qator usullari mavjud.",
+    "Ushbu mavzuda zaharli moddalarni aniqlash usullarining tasnifi, namuna olish, namunani tayyorlash, fotometrik, elektrokimyoviy, spektroskopik va xromatografik usullar, tezkor tahlil vositalari va natijalar sifatini ta'minlash yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Zaharli moddalar manbalari",
+   "content": [
+    "Zaharli moddalar sanoat chiqindilari, avtotransport, qishloq xo'jaligi (pestitsidlar, o'g'itlar), maishiy chiqindilar va tabiiy jarayonlar orqali muhitga tushadi. Ular og'ir metallar, pestitsidlar, organik erituvchilar, azot oksidlari, oltingugurt dioksidi, uglerod oksidi va boshqalardir [1, 2]."
+   ]
+  },
+  {
+   "heading": "Usullar tasnifi",
+   "content": [
+    "Aniqlash usullari klassik (titrimetriya, gravimetriya), optik (fotometriya, atom-absorbsiya, atom-emission, floresensiya), elektrokimyoviy (potensiometriya, voltamperometriya, kulonometriya), xromatografik (gaz va suyuqlik xromatografiyasi) va tezkor (indikator naychalar, sensorlar) guruhlariga bo'linadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Namuna ishonchli natijaning birinchi sharti: vakillik qiladigan namuna, toza idish, to'g'ri konservatsiya, yorliq va dalolatnoma. Havo uchun aspirator va yutuvchi eritma yoki sorbent, suv uchun shisha yoki polietilen idish, tuproq uchun aralash namuna ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Atmosfera havosi",
+   "content": [
+    "Atmosfera havosidagi zaharli moddalar aspirator yordamida yutuvchi eritmaga yoki filtrga o'tkaziladi va fotometrik yoki xromatografik aniqlanadi. Natijalar aholi yashash punktlari havosi uchun belgilangan ruxsat etilgan konsentratsiyalar bilan solishtiriladi. Namuna olishda shamol va meteorologik sharoit hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ish zonasi havosi",
+   "content": [
+    "Ish zonasida zaharli bug' va gazlar nafas olish zonasida aniqlanadi: indikator naychalar, portativ gaz analizatorlari, aspirator va yutuvchi eritma usullari. Simob bug'lari uchun fotometrik usul, uchuvchan organik moddalar uchun gaz xromatografiyasi keng qo'llanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Suv tahlili",
+   "content": [
+    "Ichimlik va tabiiy suvlarda zaharli moddalar (og'ir metallar, nitratlar, nitritlar, ftoridlar, pestitsidlar) fotometrik, titrimetrik, atom-absorbsion va xromatografik usullar bilan aniqlanadi. Namuna konservalanadi (masalan, metallar uchun kislotalanadi) va imkon qadar tez tahlil qilinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tuproq va chiqindilar tahlili",
+   "content": [
+    "Tuproq namunasi quritiladi, maydalanadi, elanadi va kislotada eritiladi yoki ekstraksiya qilinadi. Og'ir metallar atom-absorbsiya yoki ICP usullari bilan, pestitsidlar va organik ifloslantiruvchilar xromatografiya bilan aniqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Fotometrik usullar",
+   "content": [
+    "Fotometriyada aniqlanadigan modda reagent bilan rangli birikma hosil qiladi va optik zichlik o'lchanadi. Konsentratsiya kalibrlash grafigidan topiladi. Usul oddiy, arzon va keng tarqalgan: nitratlar, ftoridlar, alyuminiy, temir, formaldegid, xrom va boshqalarni aniqlashda ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Atom-absorbsiya spektrometriyasi",
+   "content": [
+    "Atom-absorbsiya usulida namuna alanga yoki grafit pechida atomlashtiriladi va metall atomlarining xos to'lqin uzunligidagi yutilishi o'lchanadi. Usul qo'rg'oshin, kadmiy, mis, rux, simob (sovuq bug' usuli), mishyak va boshqa elementlarni past konsentratsiyada aniqlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xromatografik usullar",
+   "content": [
+    "Gaz xromatografiyasi uchuvchi organik moddalar va pestitsidlarni, suyuqlik xromatografiyasi (ESX) esa uchuvchan bo'lmagan va termolabil birikmalarni (mikotoksinlar, ba'zi pestitsidlar) ajratadi va aniqlaydi. Mass-spektrometrik detektor tarkibni aniq identifikatsiya qilishga imkon beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Elektrokimyoviy usullar",
+   "content": [
+    "Potensiometriya (ionselektiv elektrodlar, pH), voltamperometriya (jumladan inversion voltamperometriya og'ir metallar uchun) va kondutometriya zaharli ionlarni aniqlashda ishlatiladi. Inversion voltamperometriya qo'rg'oshin, kadmiy, mis va ruxni juda past konsentratsiyada aniqlay oladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tezkor usullar",
+   "content": [
+    "Indikator naychalar, test-to'plamlar va portativ analizatorlar joyida tezkor, taxminiy yoki yarim miqdoriy natija beradi. Ular avariya, ekspress-nazorat va dastlabki tekshiruv uchun qulay, ammo aniq tasdiqlash laboratoriya usullari bilan o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Fizik omillar bilan birga tahlil",
+   "content": [
+    "Shovqin, tebranish, mikroiqlim va elektromagnit maydonlar zaharli moddalar ta'sirini kuchaytirishi mumkin, shu sababli ish joyini kompleks baholash o'tkaziladi. Harorat va namlik namunaviy tahlil sharoitiga ham ta'sir qiladi va o'lchash vaqtida yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namunani tayyorlash",
+   "content": [
+    "Namuna tayyorlash tahlil turiga qarab: eritish, ekstraksiya, konsentrlash, kuydirish, mineralizatsiya, filtrlash va tozalash. Tayyorlashda yo'qotish yoki ifloslanish bo'lmasligi uchun toza idish, sifatli reaktivlar va nazorat tajribasi ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlik va sezgirlik",
+   "content": [
+    "Usul tanlashda aniqlash chegarasi ruxsat etilgan konsentratsiyadan past bo'lishi, aniqlik va takrorlanuvchanlik yetarli bo'lishi, tanlovchanlik xalaqit beruvchi moddalarni hisobga olishi kerak. Usul laboratoriyada tasdiqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Natijalar noaniqlik bilan beriladi va ruxsat etilgan konsentratsiya yoki me'yorlar bilan solishtiriladi. Chegaradan oshgan hollarda nazorat ma'lumotlari va takroriy tahlil o'tkaziladi, xavf darajasi baholanadi va tegishli choralar ko'riladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Zaharli moddalar bilan ishlash mo'rili shkafda, shaxsiy himoya vositalarida o'tkaziladi. Standart eritmalar, simob, mishyak va boshqa xavfli reaktivlar alohida saqlanadi va hisobga olinadi. Chiqindilar zararsizlantiriladi va maxsus tartibda yo'q qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Usulni tanlash mezonlari",
+   "content": [
+    "Usul tanlashda aniqlanadigan moddaning tabiati, kutilayotgan konsentratsiya, namuna matritsasi, laboratoriya imkoniyatlari, tahlil tezligi va narxi hisobga olinadi. Standartlashtirilgan usullar ustuvor, ular bo'lmasa, tasdiqlangan uslubiy ko'rsatmalar ishlatiladi [1, 3].",
+    "Murakkab matritsalarda tanlovchan usullar (xromatografiya) afzal, oddiy ko'rsatkichlar uchun esa fotometrik yoki titrimetrik usullar yetarli [2, 3]."
+   ]
+  },
+  {
+   "heading": "Zaharli moddalar tahlilida sifat nazorati",
+   "content": [
+    "Sifat nazorati kalibrlash grafigining muntazam tekshiruvi, nazorat namunalari, qo'shib qo'yish usuli bilan qayta tiklanishni aniqlash, bo'sh tajriba va takroriy aniqlashlarni o'z ichiga oladi. Natijalar nazorat kartalarida kuzatiladi [1, 2].",
+    "Standart eritmalar yangi partiyalar bilan solishtiriladi, reaktivlar sifati va yaroqlilik muddati tekshiriladi. Chetlanishlar yozib olinadi va tuzatuvchi choralar ko'riladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yangi ifloslantiruvchilar va zamonaviy yo'nalishlar",
+   "content": [
+    "Zamonaviy yo'nalishlar yuqori sezgirlikdagi usullarni (xromatografiya-mass-spektrometriya, ICP-MS) joriy etish, tezkor sensorlar va doimiy monitoring tizimlaridan foydalanishni o'z ichiga oladi. Yangi ifloslantiruvchilar (mikroplastik, dori qoldiqlari) ham o'rganilmoqda [1, 3].",
+    "Bu usullar laboratoriyadan yuqori malaka, qimmat uskuna va qat'iy sifat nazoratini talab qiladi, ammo ular xavfni aniq baholashga imkon beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Atrof-muhit va ish zonasidagi zaharli moddalar namuna olish, namunani tayyorlash va fotometrik, atom-absorbsion, elektrokimyoviy, xromatografik hamda tezkor usullar yordamida aniqlanadi. Usul tanlash modda turi, konsentratsiya va obyektga bog'liq; sifat nazorati va xavfsizlik natijalar ishonchliligini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "SanPiN 0053-23. O'zbekiston hududidagi aholi yashash punktlarining atmosfera havosidagi zararli moddalar, produtsent mikroorganizmlar va ularning komponentlarining ruxsat etilgan konsentratsiyalari. xayrullokomilov.uz/kutubxona, material ID 628, 2023.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}

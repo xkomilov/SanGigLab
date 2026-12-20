@@ -214,3 +214,4 @@ R.update({
 'vmq48':"O'zbekiston Respublikasi Vazirlar Mahkamasining 2025-yil 29-yanvardagi 48-son qarori (Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi to'g'risidagi nizom). xayrullokomilov.uz/kutubxona, material ID 86 [faqat nomi kutubxona ro'yxatida; matn tekshirilmadi].",
 'b12':"Sog'liqni saqlash vazirligi huzuridagi SEO va JSQ buyrug'i № 12, 2024-yil 9-fevral (markaziy apparat, Milliy referens laboratoriya, hududiy boshqarmalar va tizim tashkilotlarida «Ustoz-shogird» an'analarini joriy etish). xayrullokomilov.uz/kutubxona, material ID 379 [matn tekshirilmadi].",
 })
+R.update({'bio1619':"Laboratoriya biologik xavfsizlikni ta'minlash prinsiplari va usullari (1-modul: Biologik xavfsizlik). xayrullokomilov.uz/kutubxona, material ID 1619 [muallif va yili faylda ko'rsatilmagan]."})

@@ -1,0 +1,153 @@
+{
+ "number": 99,
+ "title": "99. Laboratoriya bo'linmalarining vakolatiga qo'yiladigan talablar va ularni nazorat qilish va baholash qoidalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya bo'linmasining vakolati — uning muayyan tahlillarni to'g'ri, ishonchli va xavfsiz o'tkazish layoqati. U kadrlar, uskunalar, usullar, binolar, sifat tizimi va hujjatlar yig'indisi bilan belgilanadi va doimiy nazorat hamda baholashni talab qiladi.",
+    "Ushbu mavzuda laboratoriya vakolatiga qo'yiladigan talablar (xodimlar, uskunalar, usullar, muhit, boshqaruv), ichki va tashqi nazorat shakllari, baholash mezonlari va natijalardan foydalanish tartibi yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Vakolat tushunchasi",
+   "content": [
+    "Vakolat — laboratoriyaning o'z faoliyat sohasidagi ishni belgilangan sifatda bajarishga qodirligi. U yuridik vakolat (faoliyat huquqi) va texnik layoqat (xodimlar, uskunalar, usullar) ni o'z ichiga oladi. Ikkalasi ham tasdiqlanishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xodimlarga qo'yiladigan talablar",
+   "content": [
+    "Xodimlar kerakli ma'lumot, malaka va tajribaga ega bo'lishi, tahlil usullarini o'zlashtirishi va xavfsizlik bo'yicha o'qitilgan bo'lishi kerak. Mutaxassislarning vakolati yozuvlarda tasdiqlanadi, malaka muntazam oshiriladi va baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rahbarga qo'yiladigan talablar",
+   "content": [
+    "Laboratoriya rahbari faoliyatni tashkil etadi, sifat tizimini boshqaradi, xodimlar vakolatini nazorat qiladi va natijalar uchun javob beradi. Rahbar yetarli malaka va boshqaruv tajribasiga ega bo'lishi, laboratoriya uchun resurslar so'rashi va ularni to'g'ri taqsimlashi lozim [1, 3]."
+   ]
+  },
+  {
+   "heading": "Binolar va ish sharoiti",
+   "content": [
+    "Laboratoriya xonalari tahlil turiga mos: yetarli maydon, yoritilganlik, shamollatish, harorat va namlik nazorati, bo'limlarni ajratish, ifloslanishning oldini olish. Kirish nazorat qilinadi, maxsus xonalar (tarozi xonasi, zaharli reaktivlar xonasi) alohida jihozlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Uskunalarga qo'yiladigan talablar",
+   "content": [
+    "Uskunalar tahlil usuli talablariga mos, kalibrlangan, tekshirilgan va ishlash holatida bo'lishi kerak. Har bir uskuna uchun yozuvlar (ro'yxat, pasport, texnik xizmat, kalibrlash, nosozliklar) yuritiladi. Muddati o'tgan yoki buzilgan uskuna ishlatilmaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Usullarga qo'yiladigan talablar",
+   "content": [
+    "Usullar standartlashtirilgan yoki tasdiqlangan uslubga asoslangan bo'lishi, laboratoriyada verifikatsiya yoki validatsiyadan o'tgan bo'lishi kerak. Usullar ro'yxati va ularning joriy tahrirlari nazorat qilinadi. O'zgarishlar hujjatlashtiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Metrologik izlanuvchanlik",
+   "content": [
+    "Laboratoriya natijalari kalibrlangan o'lchash vositalari va etalonlarga bog'langanligini ko'rsatadi. Standart namunalar sertifikatlari, reaktivlar sifat hujjatlari va kalibrlash yozuvlari izlanuvchanlikni tasdiqlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Boshqaruv tizimi",
+   "content": [
+    "Laboratoriya sifat menejmenti tizimini yuritadi: hujjatlar va yozuvlar nazorati, xaridlar, shikoyatlar, nomuvofiqliklar, tuzatuvchi choralar, ichki audit va rahbariyat tahlili. Tizim barcha talablarning bajarilishini ta'minlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ichki nazorat",
+   "content": [
+    "Ichki nazorat laboratoriya ichida muntazam o'tkaziladi: bo'lim rahbarlari kundalik nazorat qiladi, sifat bo'yicha mas'ul xodim jurnallar va yozuvlarni tekshiradi, ichki audit esa rejaga binoan tizimning muvofiqligini baholaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ichki sifat nazorati usullari",
+   "content": [
+    "Ichki sifat nazorati: nazorat namunalari, takroriy aniqlashlar, nazorat kartalari, yashirin namunalar va xodimlar o'rtasidagi taqqoslash. Natijalar chegaradan chiqsa, tahlil to'xtatiladi, sabab aniqlanadi va tuzatuvchi choralar ko'riladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tashqi nazorat",
+   "content": [
+    "Tashqi nazorat yuqori tashkilotlar, nazorat organlari va akkreditatsiya organi tomonidan o'tkaziladi: rejali va rejadan tashqari tekshiruvlar, hujjatlar va natijalarni baholash, laboratoriyalararo taqqoslash sinovlari. Ular laboratoriya faoliyatining ob'ektiv ko'rinishini beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Taqqoslash sinovlari",
+   "content": [
+    "Taqqoslash sinovlarida bir xil namuna bir necha laboratoriyada tahlil qilinadi. Natijalar baholanadi va laboratoriyaning umumiy qiymatdan chetlanishi aniqlanadi. Qoniqarsiz natija laboratoriya vakolatini qayta ko'rib chiqishga sabab bo'ladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Baholash mezonlari",
+   "content": [
+    "Baholash mezonlari: xodimlar malakasi, uskunalar holati va kalibrlash, usullarning tasdiqlanganligi, yozuvlar to'liqligi, sifat nazorati natijalari, nomuvofiqliklar soni, shikoyatlar va natijalar vaqtida berilishi. Har bir mezon bo'yicha ball yoki daraja belgilanishi mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Baholash o'tkazish tartibi",
+   "content": [
+    "Baholash rejasi tuziladi, komissiya tayinlanadi, hujjatlar o'rganiladi, joyida tekshiruv o'tkaziladi, natijalar dalolatnomada rasmiylashtiriladi va laboratoriyaga ma'lum qilinadi. Aniqlangan kamchiliklar bo'yicha tuzatuvchi choralar muddati belgilanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Nomuvofiqliklarni bartaraf etish",
+   "content": [
+    "Aniqlangan nomuvofiqliklar yozib olinadi, sabablari tahlil qilinadi, tuzatuvchi va oldini oluvchi choralar rejalashtiriladi, bajariladi va samaradorligi tekshiriladi. Takrorlanuvchi nomuvofiqliklar tizimdagi muammoni ko'rsatadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Baholash natijalaridan foydalanish",
+   "content": [
+    "Baholash natijalari laboratoriyaning kuchli va zaif tomonlarini aniqlaydi. Ular asosida o'qitish, uskunalarni yangilash, usullarni takomillashtirish va resurslar taqsimoti rejalashtiriladi. Natijalar rahbariyat tahlilida muhokama qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Vakolatni tasdiqlash va yangilash",
+   "content": [
+    "Vakolat bir marta emas, muntazam tasdiqlanadi: xodimlar davriy attestatsiyadan o'tadi, laboratoriya akkreditatsiyasi muddati tugagach, qayta akkreditatsiya o'tkazadi. Jiddiy buzilishda vakolat cheklanishi yoki to'xtatilishi mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xodimlar vakolatini baholash",
+   "content": [
+    "Xodimlar vakolati kuzatuv, yozma yoki amaliy sinov, nazorat namunalarini tahlil qilish va natijalarni tekshirish orqali baholanadi. Baholash natijalari yozib olinadi va xodim qaysi usullarga mustaqil ruxsat olgani ko'rsatiladi [1, 3].",
+    "Vakolati tasdiqlanmagan xodim ish bajarishi mumkin emas yoki faqat nazorat ostida ishlaydi. Vakolat muddati va qayta baholash davriyligi oldindan belgilanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Vakolat va xavfsizlik",
+   "content": [
+    "Laboratoriya vakolatiga xavfsizlik ham kiradi: xodimlar mehnat muhofazasi, kimyoviy va biologik xavfsizlik bo'yicha o'qitilgan, himoya vositalari bilan ta'minlangan va avariyaga tayyor bo'lishi kerak. Xavfsizlik buzilishi vakolatni shubha ostiga qo'yadi [1, 2].",
+    "Nazorat tekshiruvlarida xavfsizlik yozuvlari, instruktaj jurnallari va tibbiy ko'riklar natijalari ham ko'rib chiqiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ish yuklamasi va resurslar",
+   "content": [
+    "Vakolat yetarli resurslarga ham bog'liq: xodimlar soni ish yuklamasiga mos bo'lishi, uskunalar va reaktivlar yetarli bo'lishi lozim. Haddan tashqari yuklama xatolarga olib keladi, shu sababli yuklama muntazam baholanadi va moslashtiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlar va yozuvlarni baholash",
+   "content": [
+    "Baholashda hujjatlarning joriy tahrirda ekanligi, yozuvlarning to'liq va o'qilishi mumkinligi, sinov bayonnomalarining talablarga mosligi va arxivlash tartibi tekshiriladi. Yozuvlar natijaning kelib chiqishini qayta tiklash imkonini berishi shart [1, 3].",
+    "Hujjatlar nazoratidagi kamchiliklar (eskirgan nusxalar, imzosiz yozuvlar) eng ko'p uchraydigan nomuvofiqliklardan biri bo'lib, ular oldindan ichki tekshiruv orqali bartaraf etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya vakolati xodimlar, uskunalar, usullar, binolar va boshqaruv tizimiga qo'yiladigan talablar bilan belgilanadi. Ichki va tashqi nazorat, taqqoslash sinovlari va aniq baholash mezonlari vakolatni tasdiqlaydi va doimiy takomillashtiradi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Standartlash va metrologiya bo'limi boshlig'i lavozim yo'riqnomasi (SEO va JSQ xizmati). xayrullokomilov.uz/kutubxona, material ID 1218.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}

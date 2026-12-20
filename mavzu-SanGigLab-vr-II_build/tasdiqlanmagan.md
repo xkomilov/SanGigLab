@@ -93,3 +93,13 @@
 - 088: ftorid 600±10 nm, diapazon 0,05–1,0 mg/dm3, Al ≤0,2, Fe ≤0,7 mg/dm3 — GOST 4386-89 (veb, meganorm.ru; tasdiqlanmagan). Kyuveta qalinligi (30–50 mm) matnni tekshirib bo'lmadi — taxminiy, tasdiqlanmagan; ftor me'yori raqami berilmagan.
 - 089: QMQ 2.08.06-97 (ID 1130, OCR): uchastka 1,6 m to'siq, 5 m yashil zona, vivariy ≥50 m, deraza yo'nalishi, o'quv xonasi 4 m2/o'rin (≥30 m2). PQ-4790 va VMQ-48 matnlari kutubxonada yo'q (faqat nomi), mazmuni umumiy ifodalangan (tasdiqlanmagan).
 - 090: qonun, qaror va buyruq mazmuni matn bo'yicha tekshirilmagan; faqat hujjat turlari va tizimi tavsiflangan; ID 1218 lavozim yo'riqnomasidan funksiyalar olingan.
+
+## 091–100
+- 091–094: SES laboratoriya tashkil etish, ish yuritish va faoliyat mavzulari umumiy ma'lumotlar (QMQ 2.08.06-97 ID 1130, ID 1626 vaqt me'yorlari, ID 1218 lavozim yo'riqnomasi). Konkret me'yoriy raqamlar kiritilmagan.
+- 092: buxgalteriya hisobi va hisobot shakllari umumiy bilimga asoslangan; O'zbekistondagi aniq hisob shakllari (nomlari, raqamlari) tekshirilmagan.
+- 095: laboratoriya texnikasi umumiy analitik kimyo bilimi (ID 1626, s2756, Skoog).
+- 096: ID 1619 (biologik xavfsizlik moduli) va ID 1280 (instruktaj har olti oyda) dan; kimyoviy kuyishda kamida 15 daqiqa yuvish umumiy birinchi yordam bilimi.
+- 097: standart va metrologiya umumiy tushunchalar; O'zbekiston metrologiya qonunining aniq moddalari tekshirilmagan (lex.uz).
+- 098: bosqichlar va «≤5 yil», «yilda kamida 1 marta nazorat» ID 2043 (Rossiya Rospotrebnadzor tizimi) dan; O'zbekiston akkreditatsiya markazi (VMQ-349, 2019) tartibining aniq bosqichlari va muddati tekshirilmagan.
+- 099: vakolat talablari umumiy (ISO/IEC 17025 tuzilmasi); o'zbek me'yoriy baholash qoidalari tekshirilmagan.
+- 100: usullar tasnifi umumiy analitik kimyo bilimi (Skoog), raqamli me'yorlar kiritilmagan.
