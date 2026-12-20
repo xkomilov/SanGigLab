@@ -84,3 +84,12 @@
 - 076–077: shamol o'lchash balandligi (10 m), tezlik tasnifi va «shamol atirguli» 12,5 % chegarasi umumiy meteorologik bilim; RD 52.04.186-89 tekshirilmagan.
 - 078–079: foiz hisoblari va BaCl2 molyar massalari umumiy kimyo ma'lumoti (hisoblab tekshirilgan).
 - 080: bir vaqtdagi nuqtalar soni uchun aniq me'yoriy raqam topilmadi; matnda ehtiyotkor ifoda ishlatilgan (RD 52.04.186-89 tekshirilmagan).
+
+## 081–090
+- 081: 0,5 g/100 sm3 natriy salitsilat — GOST 18826-73 (ID 990) dan tasdiqlangan; molyar massa ≈160 g/mol umumiy bilim.
+- 082–083: indikator, bufer, 0,05 n trilon B (9,31 g/dm3), 3,269 g Zn, nisbiy farq ≤2 % — GOST 4151-72 (ID 944) dan tasdiqlangan; 7(10) mg-ekv/dm3 — O'zMSt 133:2024 (ID 1035). Kalsiyni murexid bilan aniqlash umumiy bilim.
+- 084–085: aluminon, pH 4,50–4,65, 525–540 nm (grafik 540 nm), diapazon 0,04–0,56 mg/dm3, kyuveta 30 mm — GOST 18165-89 (ID 985) dan tasdiqlangan. «0,5 mg/dm3 chegara» matn ichidagi eslatmaga asoslangan.
+- 086–087: fenoldisulfokislota 480 nm (ko'k filtr), salitsilat — binafsha filtr, kyuveta 1–5 sm — GOST 18826-73 (ID 990) dan tasdiqlangan. Spektrofotometrda 400–420 nm oralig'i va kyuveta qalinligini konsentratsiyaga qarab tanlash jadvali umumiy bilim (tasdiqlanmagan). 45 mg/dm3 — O'zDSt 950 (ID 1045).
+- 088: ftorid 600±10 nm, diapazon 0,05–1,0 mg/dm3, Al ≤0,2, Fe ≤0,7 mg/dm3 — GOST 4386-89 (veb, meganorm.ru; tasdiqlanmagan). Kyuveta qalinligi (30–50 mm) matnni tekshirib bo'lmadi — taxminiy, tasdiqlanmagan; ftor me'yori raqami berilmagan.
+- 089: QMQ 2.08.06-97 (ID 1130, OCR): uchastka 1,6 m to'siq, 5 m yashil zona, vivariy ≥50 m, deraza yo'nalishi, o'quv xonasi 4 m2/o'rin (≥30 m2). PQ-4790 va VMQ-48 matnlari kutubxonada yo'q (faqat nomi), mazmuni umumiy ifodalangan (tasdiqlanmagan).
+- 090: qonun, qaror va buyruq mazmuni matn bo'yicha tekshirilmagan; faqat hujjat turlari va tizimi tavsiflangan; ID 1218 lavozim yo'riqnomasidan funksiyalar olingan.

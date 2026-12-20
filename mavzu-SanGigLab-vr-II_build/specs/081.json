@@ -1,0 +1,129 @@
+{
+ "number": 81,
+ "title": "81. Natriy salitsilatning 0,5% li eritmasini tayyorlash uchun 100 ml distillangan suvda necha gramm natriy salitsilat eritish kerak?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Natriy salitsilat (salitsil kislotaning natriyli tuzi) laboratoriyada ichimlik suvidagi nitratlarni fotometrik aniqlashda reaktiv sifatida ishlatiladi. Uning 0,5 % li eritmasini tayyorlash oddiy hisob-kitob bo'lsa-da, foiz turini to'g'ri tushunish zarur.",
+    "Ushbu mavzuda 0,5 % li natriy salitsilat eritmasi uchun tortma massasi, hisoblash yo'li, tayyorlash tartibi, eritmaning nitratni aniqlashdagi roli, saqlash va xavfsizlik jihatlari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "100 ml distillangan suvda 0,5 g natriy salitsilat eritiladi. Bu 0,5 % li (massa-hajm) eritmaga mos keladi: 100 sm3 eritmada 0,5 g modda. Nitrat aniqlash usulida ham xuddi shu miqdor ishlatiladi: 0,5 g natriy salitsilat 100 sm3 distillangan suvda eritiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hisoblash",
+   "content": [
+    "Massa-hajm foizi formulasi: m = C% · V / 100, bu yerda V — eritma hajmi (sm3). 0,5 · 100 / 100 = 0,5 g. Agar 250 sm3 eritma kerak bo'lsa, 0,5 · 250 / 100 = 1,25 g tortiladi. Hisoblashda foizning turi (massa-hajm) aniq yozilishi lozim [1, 3]."
+   ]
+  },
+  {
+   "heading": "Massa foizi bilan farqi",
+   "content": [
+    "Qat'iy massa foizi bo'yicha 0,5 % li eritmaning 100 g ida 0,5 g tuz va 99,5 g suv bo'ladi. Suv zichligi 1 g/sm3 ga yaqin, shuning uchun juda suyultirilgan eritmada massa va massa-hajm foizlari orasidagi farq amalda sezilarsiz. Shunga qaramay yozuvda foiz turini ko'rsatish ma'qul [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tayyorlash tartibi",
+   "content": [
+    "Analitik tarozida 0,5 g natriy salitsilat tortiladi, 100 sm3 sig'imli o'lchov kolbasiga o'tkaziladi, 60–70 sm3 distillangan suvda eritiladi va belgigacha suv bilan to'ldirilib aralashtiriladi. Agar kolbasiz tayyorlansa, 0,5 g tuz 100 sm3 suvda eritiladi. Eritma tiniq bo'lishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Reaktiv sifati",
+   "content": [
+    "Reaktiv tahlil uchun toza (ch.d.a.) bo'lishi lozim. Natriy salitsilat havoda va yorug'likda asta-sekin qorayishi mumkin, shu sababli kulrang yoki qo'ng'ir tusga kirgan reaktiv ishlatilmaydi. Distillangan suv tozaligi ham muhim, chunki nitrat qo'shimchalari natijani buzadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nitratni aniqlashdagi roli",
+   "content": [
+    "Sulfat kislota ishtirokida nitratlar natriy salitsilat bilan reaksiyaga kirishib, nitrosalitsil kislota tuzini hosil qiladi, ishqorli muhitda u sariq rangga bo'yaladi. Rang intensivligi nitrat miqdoriga mutanosib va fotometrik o'lchanadi. Usulning sezgirligi nitrat azoti bo'yicha 0,1 mg/dm3 ga yaqin [2, 3]."
+   ]
+  },
+  {
+   "heading": "Reaksiya bosqichlari",
+   "content": [
+    "Ichimlik suvidan 10 sm3 olinadi, chinni idishda 1 sm3 natriy salitsilat eritmasi qo'shilib, suv hammomida quritiladi. Quruq qoldiq 1 sm3 konsentrlangan sulfat kislota bilan namlanib, 10 daqiqa qoldiriladi, so'ng suv va ishqor qo'shiladi. Hosil bo'lgan sariq rang o'lchanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Eritma sifatini nazorat qilish",
+   "content": [
+    "Eritma yangi tayyorlangan yoki yaqinda tayyorlangan bo'lishi kerak: u vaqt o'tishi bilan oksidlanib, rangsiz bo'lishdan to'xtaydi. Bo'sh tajriba (nol namuna) ham xuddi shu reaktivlar bilan o'tkaziladi; uning optik zichligi yuqori bo'lsa, reaktiv almashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Saqlash",
+   "content": [
+    "Eritma qora yoki to'q rangli shisha idishda, yorug'likdan himoyalangan holda, salqin joyda saqlanadi. Yorliqda nomi, konsentratsiyasi (0,5 %, m/V), tayyorlangan sana va tayyorlagan shaxs yoziladi. Odatda kamida kundalik yangilash ma'qul, uzoq saqlangan eritma ishlatilmaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlik va tortish",
+   "content": [
+    "0,5 g miqdorni tortishda analitik tarozi (±0,0001 g) qo'llanadi. Tortma xatosi 1 % dan oshmasligi uchun oddiy texnik tarozi kam aniqlikka ega bo'lgani sabab ma'qul emas. Tuz namligi (gigroskopikligi) ham nazarda tutilib, idish yopiq saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Natriy salitsilat salitsil kislota hosilasi bo'lib, ko'zni va terini qitiqlashi mumkin, katta miqdorda yutilsa zaharlidir. Ishda xalat, qo'lqop va ko'zoynak ishlatiladi, chang hosil qilmaslikka e'tibor beriladi. Eritma ichilmaydi, ovqatlanish ish joyida taqiqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sulfat kislota bilan ishlash",
+   "content": [
+    "Nitrat usulida konsentrlangan sulfat kislota ishlatiladi, shuning uchun reaksiya mo'rili shkafda o'tkaziladi. Kislota suvga oz-ozdan, ehtiyotkorlik bilan qo'shiladi, aksincha emas. Ishqor (natriy gidroksid) ham kuchli kuydiruvchi, uning bilan ishlashda ham himoya vositalari qo'llanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Keng tarqalgan xatolar",
+   "content": [
+    "Xatolar: 0,5 g o'rniga 5 g tortish (foiz va g/dm3 aralashishi), eritma hajmini noto'g'ri o'lchash, nam yoki qorayib qolgan reaktiv, eski eritmadan foydalanish va suv sifatiga e'tibor bermaslik. Natijada bo'sh tajriba va kalibrlash grafigi buziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Boshqa konsentratsiyalar uchun hisob",
+   "content": [
+    "Agar 1 % li eritma kerak bo'lsa, 100 sm3 uchun 1,0 g tortiladi; 0,25 % uchun 0,25 g. Umuman, m(g) = foiz · V(sm3) / 100. Hisob ish daftariga yoziladi va tekshiruvchi tomonidan ham tasdiqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tayyorlashdagi amaliy ketma-ketlik",
+   "content": [
+    "Avval idish va asboblar yuviladi va distillangan suv bilan chayiladi. So'ng tortma qog'oz yoki tortish idishida aniq tortiladi va to'liq kolbaga o'tkaziladi, qolgan tuz suv bilan yuviladi. Shu usul tortma yo'qotilishini oldini oladi [1, 2].",
+    "Eritma to'liq erigach, belgigacha to'ldiriladi va kamida 5–6 marta aylantirib aralashtiriladi. Tayyor eritma yorliqlanadi va ish daftariga yoziladi, bu keyingi tekshiruvlarda izlanuvchanlikni ta'minlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Natriy salitsilatning xossalari",
+   "content": [
+    "Natriy salitsilat — oq kristall yoki kukun, suvda yaxshi eriydi, spirtda ham eriydi. Eritmasi neytralga yaqin muhitga ega. Tibbiyotda og'riq qoldiruvchi va yallig'lanishga qarshi vosita sifatida, laboratoriyada esa nitrat va boshqa ionlarni aniqlashda reagent sifatida ishlatiladi [1, 3].",
+    "Uning molyar massasi taxminan 160 g/mol. Aromatik halqadagi gidroksil va karboksilat guruhlari reaksiyada nitro guruhini biriktirishga imkon beradi, shu sababli sariq rangli kompleks hosil bo'ladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Nazorat savollari va o'z-o'zini tekshirish",
+   "content": [
+    "Tayyorlangan eritma konsentratsiyasini tekshirish uchun tortma va kolba hajmi qayta hisoblanadi. 0,5 % li eritmaning 250 sm3 uchun 1,25 g, 500 sm3 uchun 2,5 g kerakligi hisoblab ko'riladi. Natijalar bir-biriga mos kelishi hisobning to'g'riligini ko'rsatadi [1, 3].",
+    "Laboratoriyada tayyorlangan har bir eritma bo'yicha yozuv bo'lishi, reaktiv partiyasi va yaroqlilik muddati hujjatlashtirilishi shart. Bu sifat menejmenti tizimining asosiy talablaridan biri hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "0,5 % li natriy salitsilat eritmasi uchun 100 ml distillangan suvga 0,5 g natriy salitsilat tortiladi. Hisoblash massa-hajm foiziga asoslanadi, eritma yangi tayyorlanadi, qorong'i idishda saqlanadi va nitratni fotometrik aniqlashda reaktiv sifatida ishlatiladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 18826-73. Ichimlik suvi. Nitratlar miqdorini aniqlash usullari. xayrullokomilov.uz/kutubxona, material ID 990, 1973.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2."
+ ]
+}

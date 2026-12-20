@@ -1,0 +1,134 @@
+{
+ "number": 82,
+ "title": "82. Umumiy qattiqlikni aniqlash tahlilida qaysi indikatordan foydalaniladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Suvning umumiy qattiqligi undagi kalsiy va magniy ionlarining yig'indisi bilan belgilanadi va ichimlik suvining muhim ko'rsatkichi hisoblanadi. Uni aniqlashda eng ko'p qo'llanadigan usul kompleksonometrik titrlash bo'lib, uning aniqligi indikator tanlashga bog'liq.",
+    "Ushbu mavzuda umumiy qattiqlikni aniqlashda ishlatiladigan indikatorlar (eriokrom qora T, xromogen qora maxsus ET-00, xromli to'q ko'k), ularning ishlash mexanizmi, tayyorlash tartibi, rang o'zgarishi va xatolar manbalari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Umumiy qattiqlikni trilon B bilan titrlashda indikator sifatida xromogen qora maxsus ET-00 (eriokrom qora T) yoki xromli to'q ko'k kislotali indikator ishlatiladi. Titrlash pH 10 atrofida ammiakli bufer eritmasi ishtirokida o'tkaziladi, ekvivalent nuqtada rang qizilbinafshadan ko'k (yashil tusli) rangga o'tadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qattiqlik tushunchasi",
+   "content": [
+    "Qattiqlik suvdagi kalsiy va magniy ionlarining ekvivalent miqdori bilan ifodalanadi va mol/m3 (mg-ekv/dm3) birligida o'lchanadi. Qattiq suv sovun ko'pikini kamaytiradi, qozonlarda nakip hosil qiladi va ichimlik sifatiga ta'sir etadi. Shu sababli sanitariya nazoratida albatta aniqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Usul tamoyili",
+   "content": [
+    "Usul trilon B (etilendiamintetraasetat dinatriy tuzi) ning kalsiy va magniy ionlari bilan mustahkam kompleks hosil qilishiga asoslangan. Titrlash pH 10 da indikator ishtirokida olib boriladi. Indikator avval metall ionlari bilan rangli kompleks hosil qiladi, so'ng trilon B ularni indikatordan siqib chiqaradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Eriokrom qora T indikatori",
+   "content": [
+    "Eriokrom qora T (xromogen qora ET-00) azo bo'yoq bo'lib, pH 10 da o'zi ko'k rangga ega, kalsiy va magniy ionlari bilan esa qizilbinafsha rangli kompleks beradi. Titrlash oxirida trilon B metallni olgach, indikator erkin holatga qaytib, ko'k rangga o'tadi. Bu rang o'zgarishi ekvivalent nuqtani ko'rsatadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xromli to'q ko'k indikatori",
+   "content": [
+    "Xromli to'q ko'k kislotali indikator ham xuddi shu tamoyilda ishlaydi. Unda ekvivalent nuqta ko'kimtir-binafsha rang bilan ifodalanadi. GOST usulida ikkala indikator ham ruxsat etiladi, ammo har birida oxirgi rang bir oz farq qiladi, shu sababli ish davomida bitta indikator doimiy ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Indikator eritmasini tayyorlash",
+   "content": [
+    "0,5 g indikator 20 sm3 bufer eritmasida eritiladi va etil spirti bilan 100 sm3 gacha to'ldiriladi. Xromli to'q ko'k eritmasi uzoq saqlanadi, xromogen qora eritmasi esa taxminan 10 sutka barqaror. Quruq shakldan ham foydalanish mumkin: 0,25 g indikator 50 g quruq NaCl bilan yaxshilab ezib aralashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Bufer eritmasi",
+   "content": [
+    "Bufer eritmasi: 10 g ammoniy xlorid distillangan suvda eritiladi, 50 sm3 25 % li ammiak qo'shiladi va 500 sm3 gacha suv bilan to'ldiriladi. Bufer pH ni 10 atrofida ushlab turadi, shu sababli indikator va kompleksning to'g'ri ishlashi uchun zarur. Ammiak yo'qolmasligi uchun idish zich yopiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Titrlash tartibi",
+   "content": [
+    "Konussimon kolbaga 100 sm3 filtrlangan suv (yoki 100 sm3 gacha suyultirilgan ozroq hajm) solinadi, 5 sm3 bufer, 5–7 tomchi indikator (yoki taxminan 0,1 g quruq aralashma) qo'shiladi va 0,05 n trilon B eritmasi bilan kuchli chayqatib titrlanadi. Rang ko'k (yashil tusli) bo'lguncha davom ettiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hisoblash",
+   "content": [
+    "Umumiy qattiqlik X = v · 0,05 · K · 1000 / V formulasi bilan mol/m3 da topiladi, bunda v — sarflangan trilon B (sm3), K — trilon B normalligiga tuzatish koeffitsiyenti, V — suv hajmi (sm3). Takroriy aniqlashlar orasidagi farq nisbiy 2 % dan oshmasligi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna hajmi",
+   "content": [
+    "Umumiy qattiqlik uchun kamida 250 sm3 suv namunasi olinadi. Agar sarflangan trilon B miqdori 10 sm3 dan oshsa, kalsiy va magniy miqdori yuqori, shu sababli kamroq hajm olinib, 100 sm3 gacha distillangan suv bilan suyultiriladi va aniqlash takrorlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mudofaa ionlari ta'siri",
+   "content": [
+    "Mis va rux ionlari indikator rangining noaniq o'zgarishiga olib keladi: ularni bartaraf etish uchun 1–2 sm3 natriy sulfid eritmasi qo'shiladi. Marganets bo'lsa, indikator rangsizlanib, kulrang bo'ladi: bunda 1 % li gidroksilamin xlorid eritmasidan besh tomchi qo'shiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yuqori ishqoriylik",
+   "content": [
+    "Suvning ishqoriyligi yuqori bo'lsa, titrlash cho'zilib, ekvivalent nuqta noaniq bo'ladi. Bunda 0,1 n xlorid kislota bilan ishqoriylik neytrallanadi va 5 daqiqa qaynatiladi yoki havo puflanadi, so'ng bufer va indikator qo'shilib titrlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Indikator rang o'zgarishi: ko'zga ko'ra baholash",
+   "content": [
+    "Rang o'zgarishini ko'rish uchun oq fonda ishlash, bir xil yoritilishda titrlash va shu bilan birga nazorat idishidan foydalanish yordam beradi. Ekvivalent nuqta oldidan trilon B sekin tomiziladi, har bir tomchidan so'ng chayqatiladi. Rang o'zgarishi sekin bo'lsa, titrlash tezligi kamaytiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Indikatorni nazorat qilish",
+   "content": [
+    "Indikator sifati ma'lum qattiqlikdagi standart eritma (rux xlorid yoki magniy sulfat) bilan trilon B ni titrlash orqali tekshiriladi. Rang o'zgarishi aniq bo'lmasa, indikator eskirgan hisoblanadi va almashtiriladi. Natijalar jurnalga yoziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qattiqlik me'yori",
+   "content": [
+    "O'zbekiston ichimlik suvi standartida umumiy qattiqlik 7 (10) mg-ekv/dm3 dan oshmasligi lozim; qavs ichidagi qiymat alohida sharoitda ruxsat etiladi. Natija shu chegara bilan solishtiriladi va umumiy sifat baholanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Ammiak, spirt va indikatorlar bilan ishlashda mo'rili shkaf va himoya vositalari (ko'zoynak, qo'lqop) ishlatiladi. Ammiak bug'lari ko'z va nafas yo'llarini qitiqlaydi. Qoldiq eritmalar maxsus yig'iladi va zararsizlantiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Metallokrom indikatorlarning umumiy tamoyili",
+   "content": [
+    "Metallokrom indikatorlar metall ionlari bilan rangli kompleks hosil qiladigan organik bo'yoqlardir. Kompleks barqarorligi trilon B kompleksidan past bo'lishi shart, aks holda indikator ekvivalent nuqtada rangini o'zgartirmaydi. Shu xususiyat indikator tanlashning asosiy mezoni [1, 3].",
+    "Eriokrom qora T uchun pH 7–11 oralig'i ishlaydi, optimal pH 10. Shu sababli bufer eritmasi ishlatilmasa, rang o'zgarishi aniq bo'lmaydi va natija noto'g'ri chiqadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Indikator tanlashdagi xatolar",
+   "content": [
+    "Indikatorning rangsizlanishi (bloklanishi) temir, alyuminiy yoki mis kabi ionlar mavjudligida kuzatiladi: indikator ularni mahkam bog'lab, rangini o'zgartirmaydi. Bunday hollarda niqoblovchi moddalar (trietanolamin, sianid) ishlatiladi, ammo zaharli moddalardan ehtiyotkorlik bilan foydalaniladi [1, 3].",
+    "Eskirgan indikator, noto'g'ri pH va eritmaning haddan tashqari suyultirilishi ham rang o'zgarishini noaniq qiladi. Natijalar ishonchsiz bo'lsa, tahlil yangi reaktivlar bilan takrorlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Umumiy qattiqlikni aniqlashda indikator sifatida xromogen qora maxsus ET-00 (eriokrom qora T) yoki xromli to'q ko'k ishlatiladi, titrlash trilon B bilan pH 10 da bufer ishtirokida olib boriladi va ekvivalent nuqtada rang qizilbinafshadan ko'kka o'tadi. To'g'ri indikator, bufer va titrlash tartibi natija aniqligini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 4151-72. Ichimlik suvi. Umumiy qattiqlikni aniqlash usuli. xayrullokomilov.uz/kutubxona, material ID 944, 1972.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}

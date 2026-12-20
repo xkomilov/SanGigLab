@@ -1,0 +1,134 @@
+{
+ "number": 83,
+ "title": "83. Qattiqlikni aniqlashda titrlash uchun qaysi eritmadan foydalaniladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Suv qattiqligini aniqlashda kompleksonometrik titrlash eng keng tarqalgan usul bo'lib, uning asosiy titrant eritmasi trilon B hisoblanadi. Titrant konsentratsiyasi va uning aniq titri natija to'g'riligini belgilaydi.",
+    "Ushbu mavzuda qattiqlikni aniqlash uchun ishlatiladigan titrant eritmasi (0,05 n trilon B), uni tayyorlash, standartlashtirish (rux xlorid yoki magniy sulfat bilan), titrlash tartibi va hisoblash yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Qattiqlikni aniqlashda titrlash uchun trilon B (etilendiamintetraasetat kislotaning dinatriyli tuzi, kompleksón III) ning 0,05 n eritmasi ishlatiladi. U kalsiy va magniy ionlari bilan mustahkam kompleks hosil qiladi. Titrlash indikator ishtirokida pH 10 da bajariladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Trilon B tabiati",
+   "content": [
+    "Trilon B — oq kristall kukun, suvda yaxshi eriydi. U ko'p valentli metall ionlari bilan 1:1 nisbatda barqaror xelat kompleks hosil qiladi. Kalsiy va magniy bilan reaksiya pH 10 atrofida to'liq boradi, shu sababli qattiqlik bilan bog'liq titrlashga qulay [1, 3]."
+   ]
+  },
+  {
+   "heading": "0,05 n eritmani tayyorlash",
+   "content": [
+    "9,31 g trilon B distillangan suvda eritiladi va hajm 1 dm3 gacha to'ldiriladi. Eritma loyqa bo'lsa, filtrlanadi. U bir necha oy barqaror. 0,05 n eritma 0,025 mol/dm3 ga teng, chunki trilon B ikki ekvivalentli [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hisoblash asosi",
+   "content": [
+    "0,05 n eritmaning 1 sm3 i 0,05 mmol-ekv (kalsiy va magniy ekvivalenti) bilan reaksiyaga kiradi. Shuning uchun suv namunasidagi qattiqlik X = v · 0,05 · K · 1000 / V (mol/m3) formulasidan topiladi. K tuzatish koeffitsiyenti titrant aniq konsentratsiyasini hisobga oladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Titr koeffitsiyenti K",
+   "content": [
+    "Trilon B eritmasi aniq 0,05 n bo'lmasa, tuzatish koeffitsiyenti K = amaldagi normallik / 0,05 sifatida aniqlanadi. Uni topish uchun eritma standart eritma bilan titrlanadi. K qiymati ish daftariga yoziladi va muntazam tekshiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Standart eritmalar",
+   "content": [
+    "Standartlash uchun 0,05 n rux xlorid yoki magniy sulfat eritmalaridan foydalaniladi. Rux xlorid: 3,269 g granulalangan rux xlorid kislotada eritilib, 1 dm3 gacha to'ldiriladi. Magniy sulfat esa fiksanaldan tayyorlanadi. Bu eritmalarning aniq konsentratsiyasi ma'lum bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Standartlash tartibi",
+   "content": [
+    "Konussimon kolbaga 10 sm3 0,05 n rux xlorid (yoki magniy sulfat) solinadi, distillangan suv bilan 100 sm3 gacha suyultiriladi, 5 sm3 bufer va 5–7 tomchi indikator qo'shiladi va trilon B bilan rang ko'kka o'tguncha titrlanadi. Natija bo'yicha K topiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Indikator va bufer",
+   "content": [
+    "Titrlash indikator (eriokrom qora T yoki xromli to'q ko'k) ishtirokida, ammiakli bufer (NH4Cl + NH3) yordamida pH 10 da olib boriladi. Ekvivalent nuqtada rang qizilbinafshadan ko'k (yashil tusli) rangga o'tadi. Indikator va bufersiz titrlash noto'g'ri natija beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Titrlash jarayoni",
+   "content": [
+    "Suv namunasi (100 sm3) bufer va indikator bilan trilon B eritmasi bilan kuchli chayqatib titrlanadi. Ekvivalent nuqtaga yaqinlashganda trilon B sekin qo'shiladi, chunki kompleks hosil bo'lishi sekinlashadi. Sarflangan titrant hajmi byuretkadan o'qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Byuretka bilan ishlash",
+   "content": [
+    "Titrlashda 25 yoki 50 sm3 li byuretka ishlatiladi. U titrant bilan chayiladi, havo pufakchalari chiqariladi va nol belgisiga to'ldiriladi. Meniskning pastki qirrasi bo'yicha hajm o'qiladi. Titrant sarfi 10 sm3 dan oshsa, namuna hajmi kamaytiriladi va tahlil takrorlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Qattiqlik birliklari",
+   "content": [
+    "Qattiqlik mol/m3 (mg-ekv/dm3), shuningdek nemis (°dH) yoki frantsuz graduslarida ifodalanishi mumkin. Mol/m3 va mg-ekv/dm3 son jihatdan teng. O'zbekistonda me'yoriy hujjatlarda qattiqlik mg-ekv/dm3 yoki mol/m3 birligida yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kalsiy va magniyni ajratish",
+   "content": [
+    "Titrlash umumiy qattiqlikni beradi. Kalsiy alohida aniqlansa, pH 12–13 da (ishqor qo'shib, magniy gidroksid cho'ktiriladi) murexid indikatori bilan titrlanadi, magniy esa farq orqali topiladi. Bu usul faqat alohida ion tahlili kerak bo'lganda qo'llanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlik talablari",
+   "content": [
+    "Parallel aniqlashlar orasidagi farq nisbiy 2 % dan oshmasligi lozim. Natija ikki parallel aniqlashning o'rtachasi sifatida yoziladi. Aniqlik byuretka sifatiga, titrant K ga va indikator rang o'zgarishini to'g'ri baholashga bog'liq [1, 2]."
+   ]
+  },
+  {
+   "heading": "Titrantni saqlash",
+   "content": [
+    "Trilon B eritmasi polietilen yoki shisha idishda, yopiq holda, uzoq muddat barqaror saqlanadi. Eritma loyqalansa yoki cho'kma paydo bo'lsa, ishlatilmaydi. Ish davomida K qiymati davriy tekshiriladi va sanasi bilan yoziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Muqobil usullar",
+   "content": [
+    "Titrlash o'rniga ionselektiv elektrodlar, atom-absorbsion usul yoki ion xromatografiya orqali kalsiy va magniy aniqlanishi mumkin, ammo kompleksonometrik titrlash soddaligi va arzonligi tufayli sanitariya laboratoriyasida asosiy usul bo'lib qolmoqda [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Ammiakli bufer bilan mo'rili shkafda ishlanadi, kislotalar bilan ehtiyotkorlik talab qilinadi. Qoldiq eritmalar yig'ib, zararsizlantiriladi. Trilon B toksikligi past, ammo ko'z va teriga tegmasligi kerak. Himoya vositalari ishlatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kompleks hosil bo'lishi kimyosi",
+   "content": [
+    "Trilon B (H2Y(2−)) metall ioni bilan reaksiyaga kirishib, MY(2−) kompleksini beradi va ikki proton ajraladi: M(2+) + H2Y(2−) → MY(2−) + 2H+. Protonlar ajralgani uchun bufer pH ni doimiy ushlab turadi [1, 3].",
+    "Kompleksning barqarorligi pH ga bog'liq, shu sababli titrlash 10 atrofida o'tkaziladi. Past pH da kompleks yetarli barqaror bo'lmaydi va aniq ekvivalent nuqta kuzatilmaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Titrant bilan ishlashda amaliy jihatlar",
+   "content": [
+    "Titrant idishi har safar ishlatishdan oldin aralashtiriladi, chunki uzoq turganda konsentratsiya idish devorlarida o'zgarishi mumkin. Byuretka toza distillangan suv bilan chayiladi, so'ng titrant bilan 2–3 marta chayiladi. Bu uslub titrant suyulishini oldini oladi [1, 2].",
+    "Titrlash natijalari kamida ikki marta takrorlanadi va o'rtachasi olinadi. Farq katta bo'lsa, qayta aniqlash o'tkaziladi va sabab izlanadi: indikator, bufer, byuretka yoki titrant [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Qattiqlikni aniqlashda titrlash uchun trilon B ning 0,05 n eritmasi ishlatiladi: u rux xlorid yoki magniy sulfat bilan standartlanadi va indikator hamda ammiakli bufer ishtirokida pH 10 da titrlanadi. Tuzatish koeffitsiyenti K va byuretka aniqligi natija ishonchliligini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 4151-72. Ichimlik suvi. Umumiy qattiqlikni aniqlash usuli. xayrullokomilov.uz/kutubxona, material ID 944, 1972.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}

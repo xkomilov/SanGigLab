@@ -1,0 +1,135 @@
+{
+ "number": 85,
+ "title": "85. Alyuminiyni aniqlash uchun kyuveta qaysi qatlam qalinligi bilan ishlatiladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Fotometrik tahlilda kyuveta (yorug'lik o'tadigan idish) qatlamining qalinligi optik zichlikka bevosita ta'sir qiladi: qatlam qanchalik qalin bo'lsa, optik zichlik shunchalik katta bo'ladi. Shu sababli har bir usulda kyuveta qalinligi aniq saqlanishi kerak.",
+    "Ushbu mavzuda alyuminiyni aluminon bilan aniqlashda ishlatiladigan kyuveta qalinligi (30 mm), uning kalibrlash grafigi bilan bog'liqligi, kyuveta turlari, tozalash va foydalanish qoidalari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Alyuminiyni aluminon bilan aniqlashda optik zichlik ish yuzalari (qatlam) orasidagi masofasi 30 mm bo'lgan kyuvetada 540 nm da o'lchanadi. Kalibrlash grafigi ham xuddi shu qalinlikdagi kyuvetada tuziladi. Boshqa qalinlikdagi kyuveta ishlatilsa, grafik mos kelmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kyuveta nima",
+   "content": [
+    "Kyuveta — fotometrda eritma solinadigan, ikki parallel shaffof devori bo'lgan idish. Devorlar orasidagi masofa yorug'lik yo'lining uzunligini (qatlam qalinligini) belgilaydi. Kyuvetalar shisha, kvars yoki plastmassadan tayyorlanadi, odatda 1, 2, 3, 5, 10, 20, 30, 50 mm qalinlikda chiqariladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Qatlam qalinligi va optik zichlik",
+   "content": [
+    "Buger–Lambert–Ber qonuniga ko'ra A = ε · l · c: qatlam qalinligi l ikki baravar oshsa, optik zichlik ham ikki baravar oshadi. Shu sababli kam konsentratsiyali eritmalar uchun uzun kyuveta (30–50 mm), yuqori konsentratsiyali uchun esa qisqa kyuveta (1–10 mm) tanlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Nega aynan 30 mm",
+   "content": [
+    "Alyuminiy ichimlik suvida juda kam konsentratsiyalarda (0,04–0,56 mg/dm3) aniqlanadi, shu sababli yetarli optik zichlik olish uchun nisbatan uzun, 30 mm li kyuveta ishlatiladi. Qisqaroq kyuvetada optik zichlik past bo'ladi va xato ortadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash va o'lchashda bir xil kyuveta",
+   "content": [
+    "Kalibrlash grafigi, nol eritma va namuna bir xil qalinlikdagi kyuvetada o'lchanadi. Kyuvetalar juftlikda (nol eritma va namuna uchun) bir xil bo'lishi, optik xossalari bir-biriga mos bo'lishi kerak. Mos kelmasa, tuzatish koeffitsiyenti aniqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Boshqa qalinlik ishlatilsa",
+   "content": [
+    "Agar 30 mm li kyuveta bo'lmasa, boshqa qalinlikdagi kyuveta ishlatilishi mumkin, ammo kalibrlash grafigi shu kyuvetada qayta tuziladi yoki optik zichlik qalinlik nisbatiga qayta hisoblanadi. Bu o'zgarish laboratoriya ichki yozuvida aks ettirilishi va tasdiqlanishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kyuveta materiali",
+   "content": [
+    "Ko'rinadigan sohada (400–750 nm) shisha va plastmassa kyuvetalar yaroqli, ultrabinafsha sohada esa kvars kyuveta zarur. 540 nm ko'rinadigan sohaga kirgani sababli oddiy optik shisha kyuveta yetarli. Kyuvetaning sifati va yuzasi tozaligi muhim [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kyuvetani tozalash",
+   "content": [
+    "Kyuveta har tahlildan keyin distillangan suv bilan chayiladi, kerak bo'lsa suyultirilgan kislota yoki spirt bilan tozalanadi. Ishqorli kuchli eritmalar va qattiq mexanik tozalash shishani tirnaydi. Quritilgan kyuvetaning ish yuzalari filtr qog'ozi yoki mayin matoga bilan artiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Foydalanish qoidalari",
+   "content": [
+    "Kyuveta faqat yon (xira) yuzalaridan ushlanadi, ish yuzalariga barmoq tegmaydi. Eritma yuzada pufakchalarsiz solinadi, kyuveta 2/3 qismigacha to'ldiriladi va tashqi tomoni artiladi. Kyuveta yoritilish yo'nalishida to'g'ri o'rnatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kyuvetani tekshirish",
+   "content": [
+    "Kyuvetalarning bir-biriga mosligi ikkalasiga ham distillangan suv solib, optik zichlikni o'lchash orqali tekshiriladi. Farq 0,005 dan oshmasa, juft mos hisoblanadi. Tirnalgan, siniq yoki xira kyuvetalar ishlatilmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qatlam qalinligini tanlash qoidasi",
+   "content": [
+    "Optik zichlik 0,1–0,8 oralig'ida bo'lishi eng ma'qul. Agar natija 0,05 dan past bo'lsa, uzunroq kyuveta tanlanadi, 1,0 dan yuqori bo'lsa, qisqaroq kyuveta olinadi yoki namuna suyultiriladi. Ushbu qoida barcha fotometrik usullarga tegishli [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna hajmi va kyuveta sig'imi",
+   "content": [
+    "30 mm li kyuveta sig'imi odatda 10–15 sm3. Shu sababli 50 sm3 reaksion aralashmadan kyuvetani to'ldirishga yetarli. Hajm yetarli bo'lmasa, o'lchash noto'g'ri bo'ladi, chunki yorug'lik nuri suyuqlik orqali to'liq o'tishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Spektrofotometr bilan ishlash",
+   "content": [
+    "Spektrofotometrda kyuveta kyuveta tutqichiga o'rnatiladi, avval nol eritma, so'ng namuna o'lchanadi. To'lqin uzunligi 540 nm ga o'rnatiladi. Asbob ishga tushgach, 15–20 daqiqa isitiladi, nolni va 100 % o'tkazishni tekshirish ham shart [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xatolar manbalari",
+   "content": [
+    "Xatolar: kyuveta qalinligi kalibrlashdagidan farq qilishi, kyuveta ifloslanishi, tirnalgan yuzalar, pufakchalar, noto'g'ri joylashtirish va haroratning o'zgarishi. Ular optik zichlikni o'zgartirib, natijani noto'g'ri qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish",
+   "content": [
+    "Ish daftariga kyuveta qalinligi, to'lqin uzunligi, optik zichlik, kalibrlash sanasi va asbob raqami yoziladi. Bu ma'lumotlar natijani keyinroq qayta tekshirish imkonini beradi va sifat menejmenti talablariga mos [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kyuveta tanlashda boshqa omillar",
+   "content": [
+    "Kyuveta tanlashda eritma hajmi, kerakli sezgirlik va asbob xususiyatlari hisobga olinadi. Mikrokyuvetalar kam hajmli namunalar uchun, oqimli kyuvetalar esa avtomatlashtirilgan tizimlar uchun ishlatiladi. Sanitariya laboratoriyasida odatda standart to'g'ri to'rtburchak kyuvetalar qo'llanadi [1, 3].",
+    "Kyuveta ish yuzalarining parallelligi va sifati yuqori bo'lishi lozim. Mayda nuqsonlar ham yorug'likni sochib, optik zichlikni noto'g'ri ko'rsatishi mumkin. Shu sababli kyuvetalar maxsus qutida va ehtiyotkorlik bilan saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kyuveta bilan ishlashda tipik savollar",
+   "content": [
+    "Bir xil qalinlikdagi kyuvetalar farqli ishlab chiqaruvchidan bo'lsa ham, optik farq bo'lishi mumkin. Shuning uchun ularni juftlab, farqini baholab, kerak bo'lsa tuzatish koeffitsiyenti qo'llanadi. Yangi kyuvetalar ishlatilishdan oldin tekshiriladi [1, 3].",
+    "Qatlam qalinligi kalibrlash grafigining qiyaligiga ham ta'sir qiladi: qalinroq kyuvetada qiyalik katta, shuning uchun sezgirlik yuqori. Lekin juda katta optik zichlik (1,0 dan yuqori) chiziqlilikni buzishi mumkin [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kyuveta qalinligining sezgirlikka ta'siri",
+   "content": [
+    "Bir xil konsentratsiyada 30 mm li kyuvetada optik zichlik 10 mm li kyuvetadagiga nisbatan uch baravar katta bo'ladi. Shu sababli kam konsentratsiyali ionlarni (alyuminiy, temir, ftor) aniqlashda uzun kyuvetalar afzal, chunki ular usul sezgirligini oshiradi va aniqlash chegarasini pasaytiradi [1, 3].",
+    "Ammo uzun kyuvetaga ko'proq eritma kerak va yorug'lik yutilishi ko'payadi. Shuning uchun laboratoriya eritma hajmi va asbob imkoniyatiga qarab qalinlikni tanlaydi va usul hujjatida qayd etadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Alyuminiyni aluminon bilan aniqlashda optik zichlik 30 mm qatlam qalinligidagi kyuvetada, 540 nm to'lqin uzunligida, nol eritmaga nisbatan o'lchanadi. Kalibrlash va o'lchash bir xil kyuvetada o'tkaziladi, kyuveta toza saqlanadi va faqat yon yuzalaridan ushlanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 18165-89. Voda pit'yevaya. Metod opredeleniya massovoy kontsentratsii alyuminiya. xayrullokomilov.uz/kutubxona, material ID 985, 1989.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

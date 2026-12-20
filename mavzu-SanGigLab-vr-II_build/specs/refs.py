@@ -208,3 +208,9 @@ R.update({
 R.update({
 'g21094':"GOST 21094-75. Non va non mahsulotlari. Namlikni aniqlash usuli. xayrullokomilov.uz/kutubxona, material ID 995.",
 })
+R.update({'18826':"GOST 18826-73. Ichimlik suvi. Nitratlar miqdorini aniqlash usullari. xayrullokomilov.uz/kutubxona, material ID 990, 1973."})
+R.update({
+'pq4790':"O'zbekiston Respublikasi Prezidentining 2020-yil 27-iyuldagi PQ-4790-son qarori «Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati faoliyatini tashkil qilish chora-tadbirlari to'g'risida». xayrullokomilov.uz/kutubxona, material ID 29 [faqat nomi kutubxona ro'yxatida; matn tekshirilmadi].",
+'vmq48':"O'zbekiston Respublikasi Vazirlar Mahkamasining 2025-yil 29-yanvardagi 48-son qarori (Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi to'g'risidagi nizom). xayrullokomilov.uz/kutubxona, material ID 86 [faqat nomi kutubxona ro'yxatida; matn tekshirilmadi].",
+'b12':"Sog'liqni saqlash vazirligi huzuridagi SEO va JSQ buyrug'i № 12, 2024-yil 9-fevral (markaziy apparat, Milliy referens laboratoriya, hududiy boshqarmalar va tizim tashkilotlarida «Ustoz-shogird» an'analarini joriy etish). xayrullokomilov.uz/kutubxona, material ID 379 [matn tekshirilmadi].",
+})

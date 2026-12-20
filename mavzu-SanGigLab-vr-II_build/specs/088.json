@@ -1,0 +1,141 @@
+{
+ "number": 88,
+ "title": "88. Ichimlik suvidagi ftorni aniqlash uchun kyuveta qaysi qatlam qalinligida ishlatiladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ftor ichimlik suvida ikki tomonlama ahamiyatga ega: me'yoridan kam bo'lsa, tish kariesi xavfi oshadi, ko'p bo'lsa, tish va suyak fluorozi rivojlanadi. Shu sababli suvdagi ftorid ionlari doimiy nazorat qilinadi va ularni aniqlashda fotometrik usul qo'llanadi.",
+    "Ushbu mavzuda ftoridlarni alizarinkompleksonat bilan fotometrik aniqlash, to'lqin uzunligi (600 ± 10 nm), kyuveta qatlam qalinligini tanlash, kalibrlash, xalaqit beruvchi ionlar va xatolar yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Ftoridlarni aniqlashda kyuveta qatlam qalinligi aniq bitta qiymat sifatida emas, kalibrlash grafigi tuzilgan va asbobga mos holda tanlanadi: ko'pincha 30–50 mm li kyuveta ishlatiladi, chunki konsentratsiyalar kam (0,05–1,0 mg/dm3). Kalibrlash va namuna o'lchashi bir xil kyuvetada bajariladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ftor me'yori",
+   "content": [
+    "Ichimlik suvidagi ftorid miqdori O'zbekistonda cheklanadi, chegaraviy qiymat ichimlik suvi me'yorida amal qiladi. Ftor tabiiy suvlarda va ayrim sanoat oqava suvlarida uchraydi, shu sababli nazorat zarur [2, 3]."
+   ]
+  },
+  {
+   "heading": "Usul tamoyili",
+   "content": [
+    "Ftorid ioni alizarinkompleksonning lantan bilan hosil qilgan qizil kompleksiga ta'sir etib, uni ko'k rangli uch komponentli kompleksga aylantiradi. Rang o'zgarishi ftorid miqdoriga mutanosib bo'lib, 600 nm atrofida o'lchanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "To'lqin uzunligi",
+   "content": [
+    "Ftorni fotometrik aniqlashda optik zichlik 600 ± 10 nm to'lqin uzunligida o'lchanadi, bu ko'k-binafsha kompleks yutilishi maksimumiga to'g'ri keladi. Spektrofotometr yoki fotokolorimetr 590–610 nm oralig'ida o'lchash imkonini berishi kerak [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kyuveta qatlam qalinligi",
+   "content": [
+    "Ftor aniqlashda kyuveta qalinligi konsentratsiyaga qarab tanlanadi. Kam konsentratsiyalarda (0,05–0,3 mg/dm3) qalin kyuveta (30–50 mm), yuqori konsentratsiyada (1,0 mg/dm3 gacha) esa ingichkaroq kyuveta olinadi. Aniq qalinlik kalibrlash grafigi bilan birga tasdiqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Diapazon va sezgirlik",
+   "content": [
+    "Usulning o'lchash diapazoni 0,05–1,0 mg/dm3, aniqlash chegarasi 25 sm3 namunada taxminan 0,04 mg/dm3. Ftor ichimlik suvida ko'pincha shu miqdorlarda uchrashi sababli ushbu diapazon amaliyotda yetarli. Yuqori konsentratsiyalar suyultiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Reaktivlar",
+   "content": [
+    "Alizarinkompleksonat reaktivi, lantan nitrat yoki xlorid, ammoniy atsetat yoki atsetat bufer, aseton (ayrim variantlarda) va ftoridning standart eritmasi ishlatiladi. Natriy ftoridning standart eritmasi tahlil uchun toza natriy ftoriddan tayyorlanadi. Reaktivlar plastmassa idishda saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Plastmassa idishlar",
+   "content": [
+    "Ftoridlar shishani yemirib, uning kremniyidan ham ta'sirlanishi mumkin, shu sababli standart eritmalar va namunalar polietilen yoki boshqa plastmassa idishda saqlanadi. Ayniqsa konsentrlangan ftorid eritmalari shisha idishda uzoq saqlanmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash grafigi",
+   "content": [
+    "Ftor standart eritmasidan turli miqdor (masalan, 0–1,0 mg/dm3 ga mos) olinib, reaktiv qo'shiladi va rang rivojlangach optik zichlik o'lchanadi. Optik zichlik nol eritmadan ayiriladi va grafik tuziladi. Kalibrlash har yangi reaktiv partiyasi uchun takrorlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna tahlili",
+   "content": [
+    "Namuna filtrlanadi, kerak bo'lsa, ftoridlar distillash yoki ion almashinuvi bilan ajratiladi. Reaktiv qo'shilib, belgilangan vaqt ushlanadi, so'ng optik zichlik kalibrlashdagi qalinlikdagi kyuvetada o'lchanadi. Natija grafikdan topiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xalaqit beruvchi ionlar",
+   "content": [
+    "Alyuminiy (0,2 mg/dm3 dan ortiq) va temir (0,7 mg/dm3 dan ortiq) ftorid bilan mustahkam kompleks hosil qilib, natijani pasaytiradi. Fosfatlar, sulfatlar va tarkibida organik moddalar ham xalaqit beradi. Bunday hollarda ftorid distillash yoki boshqa usullar bilan ajratiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namunani rangsizlantirish va chlorni yo'qotish",
+   "content": [
+    "Qoldiq xlor reaktivni oksidlab, rangni buzishi mumkin, shu sababli tiosulfat bilan zararsizlantiriladi. Rangli yoki loyqa namunalar filtrlanadi yoki faollashtirilgan ko'mir bilan ishlanadi. Bu tayyorgarlik natijani to'g'ri qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlik",
+   "content": [
+    "Aniqlikni oshirish uchun parallel aniqlashlar, nol tajriba va nazorat namunasi qo'llanadi. Harorat o'zgarishi rang rivojlanishiga ta'sir etadi, shu sababli standart va namuna bir xil haroratda ishlanadi. Natijalar jurnalda yoziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kyuveta bilan ishlash",
+   "content": [
+    "Kyuveta toza, ish yuzalari tirnalmagan bo'lishi kerak. Faqat yon yuzalaridan ushlanadi, tahlildan keyin chayiladi. Kyuveta juftligi moslashtiriladi, qalinligi kalibrlash va o'lchashda o'zgarmaydi. Ftor tahlilida kyuvetani shishani yemiradigan eritmalar bilan uzoq saqlamaslik kerak [1, 3]."
+   ]
+  },
+  {
+   "heading": "Muqobil usullar",
+   "content": [
+    "Ftoridni ionselektiv (ftorid) elektrod bilan potensiometrik aniqlash ham keng qo'llanadi: u rangli yoki loyqa namunalarda qulay va kyuvetasiz. Ion xromatografiya ham ishlatiladi. Fotometrik usul esa arzonligi va soddaligi bilan keng tarqalgan [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Ftoridlar zaharli: katta miqdorda yutilsa, kalsiy almashinuvini buzadi. Konsentrlangan ftorid kislota va tuzlari terini kuydiradi, shuning uchun himoya vositalari (qo'lqop, ko'zoynak, xalat) shart. Aseton alangali, shu sababli yong'in xavfsizligiga rioya qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ftorning sog'liq uchun ahamiyati",
+   "content": [
+    "Ichimlik suvida ftor kam bo'lsa, tish emali yetarlicha mustahkamlanmaydi va karies xavfi ortadi, ortiqcha bo'lsa, tishlarda dog'lar paydo bo'ladi, uzoq muddatli yuqori ta'sirda suyak fluorozi kuzatiladi. Shu sababli optimal konsentratsiya cheklangan oraliqda saqlanishi lozim [2, 3].",
+    "Sanitariya laboratoriyasi hududlar bo'yicha ftor miqdorini kuzatadi: kam yoki ortiq bo'lgan joylarda aholiga tegishli tavsiyalar va tozalash choralari (ftorlash yoki defluoridatsiya) ko'riladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash va nazorat jihatlari",
+   "content": [
+    "Kalibrlash uchun kamida 5–6 nuqta tayyorlanadi, bo'sh tajriba bilan birga. Grafikning chiziqliligi tekshiriladi, korrelyatsiya koeffitsiyenti baholanadi. Yangi reaktiv partiyasi yoki kyuveta almashtirilganda kalibrlash qayta o'tkaziladi. Natijalar jurnalda yoziladi [1, 3].",
+    "Ichki sifat nazorati uchun ma'lum konsentratsiyali nazorat namunasi vaqti-vaqti bilan tahlil qilinadi. Natijaning og'ishi yo'l qo'yiladigan chegaradan oshsa, tahlil to'xtatiladi va sabab izlanadi: reaktiv, kyuveta, asbob yoki idish [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va saqlash",
+   "content": [
+    "Ftorid uchun namuna polietilen idishga olinadi va konservantsiz saqlanishi mumkin. Idishlar oldindan toza suv bilan yuviladi, namuna olishdan oldin tahlil qilinadigan suv bilan chayiladi. Namuna imkon qadar tez tahlil qilinadi, saqlash muddati va sharoiti yozib qo'yiladi [1, 2].",
+    "Namuna olish nuqtasi va sanasi ham yoziladi, chunki ftor tabiiy manbada mavsumiy o'zgarishi mumkin. Yer osti suvlarida ftor miqdori geologik tuzilishga bog'liq bo'lib, ayrim hududlarda me'yordan yuqori bo'ladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ftoridni aniqlashda kyuvetaning qatlam qalinligi kalibrlash grafigi tuzilgan qalinlikka mos bo'lishi kerak: kam konsentratsiyalarda odatda 30–50 mm, to'lqin uzunligi esa 600 ± 10 nm. Plastmassa idish, xalaqit beruvchi ionlarni nazorat qilish va bir xil kyuvetadan foydalanish natija aniqligini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 4386-89. Ichimlik suvi. Ftoridlarning massa konsentratsiyasini aniqlash usullari. O'zMSt 133:2024 ilovasidagi sinov usullari ro'yxatida nomi keltiriladi (ID 1035); fotometrik usul tavsifi (λ = 600 ± 10 nm): meganorm.ru/Data2/1/4294823/4294823877.htm [kutubxonada matni yo'q, internetdan olindi].",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

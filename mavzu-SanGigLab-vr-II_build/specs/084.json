@@ -1,0 +1,141 @@
+{
+ "number": 84,
+ "title": "84. Fotokolorimetrda ichimlik suvidagi alyuminiy qanday to'lqin uzunligida aniqlanadi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Alyuminiy tabiiy suvlarda va ayniqsa koagulyant sifatida alyuminiy sulfat ishlatiladigan suv tozalash inshootlarida uchrab turadi. Uning ichimlik suvidagi miqdori sanitariya nazoratining muhim ko'rsatkichlaridan biri bo'lib, fotometrik usul bilan aniqlanadi.",
+    "Ushbu mavzuda alyuminiyni aluminon reaktivi bilan fotometrik aniqlash usuli, ishlatiladigan to'lqin uzunligi, reaksiya sharoiti, kalibrlash, xalaqit beruvchi ionlar va natijalarni hisoblash yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Ichimlik suvidagi alyuminiy aluminon bilan hosil qilingan to'q sariq-qizil bo'yoq (lak) ning optik zichligini 525–540 nm to'lqin uzunligida o'lchash yo'li bilan aniqlanadi; kalibrlash grafigi 540 nm da tuziladi. Reaksiya pH 4,50–4,65 da, ammoniy sulfat ishtirokida o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Usul mohiyati",
+   "content": [
+    "Alyuminiy ioni aluminon (auritrikarbon kislotaning ammoniyli tuzi) bilan kuchsiz kislotali muhitda to'q sariq-qizil rangli kompleks lak hosil qiladi. Ammoniy sulfat rang barqarorligini saqlaydi. Rang intensivligi alyuminiy miqdoriga mutanosib va fotoelektrokolorimetr yoki spektrofotometrda o'lchanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "To'lqin uzunligini tanlash",
+   "content": [
+    "To'lqin uzunligi yutilish spektrining maksimumiga yaqin tanlanadi: maksimumda sezgirlik eng yuqori va o'lchash xatosi minimal bo'ladi. Aluminon–alyuminiy kompleksi uchun bu soha 525–540 nm, ya'ni yashil-sariq qismida joylashgan. Kalibrlash va o'lchash bir xil to'lqin uzunligida o'tkaziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Fotokolorimetrda yorug'lik filtri",
+   "content": [
+    "Fotoelektrokolorimetrda to'lqin uzunligi yorug'lik filtri bilan beriladi. Alyuminiy uchun 525–540 nm ga mos yashil filtr ishlatiladi. Spektrofotometrda esa monoxromator 540 nm ga o'rnatiladi. Filtr noto'g'ri tanlansa, sezgirlik pasayadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Aniqlash chegarasi va diapazon",
+   "content": [
+    "Usulning aniqlash chegarasi 25 sm3 namunada 0,02 mg/dm3, o'lchanadigan konsentratsiyalar diapazoni esa 0,04–0,56 mg/dm3. Alyuminiy ichimlik suvi uchun ruxsat etilgan miqdori 0,5 mg/dm3 atrofida bo'lgani sababli, bu diapazon me'yor chegarasini qamrab oladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Reaktivlar",
+   "content": [
+    "Aluminon eritmasi (0,500 g aluminon 125 sm3 issiq suvda eritilib, 125 sm3 suyultirilgan atsetat buferi qo'shiladi), ammoniy sulfat eritmasi (50 g/100 sm3), askorbin kislota, atsetat bufer va alyuminiyning standart eritmasi ishlatiladi. Reaksion aralashma 1:2:22 hajm nisbatida tayyorlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash grafigi",
+   "content": [
+    "Standart eritmadan 0; 1,0; 2,0; 4,0; 7,0; 10,0 va 14,0 mkg alyuminiy tegishli kolbalarga solinadi, kislotalangan distillangan suv bilan to'ldiriladi va 25,0 sm3 reaksion aralashma qo'shiladi. 25–30 daqiqadan so'ng optik zichlik 540 nm da o'lchanadi va grafik tuziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namunani tahlilga tayyorlash",
+   "content": [
+    "25,0 sm3 oldindan konservalangan namuna kolbaga olinadi (alyuminiy yuqori bo'lsa, 10,0 yoki 5,0 sm3 olinib, kislotalangan suv bilan 25 sm3 gacha suyultiriladi) va 25,0 sm3 reaksion aralashma qo'shiladi. Parallel ravishda nol (kontrol) eritma tayyorlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash tartibi",
+   "content": [
+    "Aralashma 25–30 daqiqa turgach, optik zichlik kyuvetada nol eritmaga nisbatan o'lchanadi. Kyuvetaning ish yuzalari orasidagi masofa 30 mm. O'lchash oldidan kyuveta toza, quruq va barmoq izlarsiz bo'lishi kerak. Har bir namuna kamida ikki parallel aniqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hisoblash",
+   "content": [
+    "Alyuminiy konsentratsiyasi kalibrlash grafigi yoki regressiya tenglamasi bo'yicha mg/dm3 da topiladi. Namuna suyultirilgan bo'lsa, suyultirish koeffitsiyenti hisobga olinadi. Yakuniy natija ikki parallel aniqlash o'rtachasi sifatida yoziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xalaqit beruvchi omillar",
+   "content": [
+    "Temir (III) xuddi shunday rangli birikma hosil qiladi va askorbin kislota bilan qaytarib chiqarib tashlanadi. Qoldiq xlor 0,5 mg/dm3 gacha ham askorbin kislotada neytrallanadi; undan ko'p bo'lsa, natriy tiosulfat qo'shiladi. Ftoridlar (0,3 mg/dm3 dan ortiq) va fosfatlar ham xalaqit beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Persulfat bilan ishlov",
+   "content": [
+    "Ftorid, fosfat yoki organik moddalar (fulvokislotalar) ko'p bo'lsa, namuna ammoniy persulfat bilan oldindan ishlanadi: kam hajmda sulfat kislotaning quyuq bug'lari chiqquncha bug'latiladi, qoldiq kislotalangan suvda eritiladi. Shundan so'ng reaksion aralashma qo'shiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlik",
+   "content": [
+    "Natijaning nisbiy xatosi 0,15–0,1 mg/dm3 va undan kam konsentratsiyalarda 25 % gacha, 0,2 mg/dm3 va undan yuqorida 10 % gacha. Parallel natijalar orasidagi ruxsat etilgan farq ham konsentratsiyaga bog'liq. Kalibrlash grafigi haftada bir marta 3–4 nuqtada tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Asbobni tayyorlash",
+   "content": [
+    "Fotokolorimetr ish boshlashdan oldin isitiladi (barqarorlashadi), to'lqin uzunligi yoki filtr to'g'ri tanlanadi, nol eritma bilan optik zichlik nolga o'rnatiladi. Yorug'lik manbai va detektor holati tekshiriladi. Kyuvetalar bir xil juftlikda ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va saqlash",
+   "content": [
+    "Alyuminiy uchun namuna polietilen yoki shisha idishga olinadi va kislotalab konservalanadi. Shunda alyuminiy gidroksid shaklida cho'kib qolmaydi. Namuna tahlilga imkon qadar tezroq yuboriladi, saqlash sharoiti va muddat yozib boriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Kislotalar va reaktivlar bilan ishlashda xalat, qo'lqop va ko'zoynak ishlatiladi, bug'latish mo'rili shkafda o'tkaziladi. Sulfat kislota bug'lari xavfli, shu sababli ehtiyotkorlik zarur. Qoldiq eritmalar yig'ilib zararsizlantiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Fotometriya asoslari",
+   "content": [
+    "Fotometrik tahlil Buger–Lambert–Ber qonuniga asoslanadi: eritmaning optik zichligi A = ε · l · c, ya'ni yutuvchi modda konsentratsiyasi c va yorug'lik yo'li uzunligi l ga mutanosib. To'lqin uzunligi maksimum yutilishda tanlansa, ε katta bo'ladi va sezgirlik ortadi [1, 3].",
+    "Qonun faqat ma'lum konsentratsiyalar sohasida bajariladi, shuning uchun juda yuqori konsentratsiyali namuna suyultiriladi. Optik zichlik 0,1–0,8 oralig'ida o'lchanganda eng yuqori aniqlik ta'minlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Alyuminiyning sanitariya ahamiyati",
+   "content": [
+    "Alyuminiy suv tozalashda koagulyant sifatida ishlatilgani sababli tozalangan suvda qoldiq alyuminiy qolishi mumkin. Yuqori konsentratsiyalar suvning organoleptik xossalariga (loyqalik, rang) ta'sir qiladi. Shu sababli alyuminiy ichimlik suvi sifatining nazorat qilinadigan ko'rsatkichlari ro'yxatiga kiritilgan [2, 3].",
+    "Uning miqdori suv tozalash jarayoni samaradorligining ko'rsatkichi ham hisoblanadi: koagulyant dozasi ortiqcha bo'lsa, qoldiq alyuminiy oshadi. Laboratoriya natijalari asosida doza tuzatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xatolar va tekshirish",
+   "content": [
+    "Xatolar: to'lqin uzunligining noto'g'ri tanlanishi, reaktivlarning eskirishi, pH ning me'yordan chiqishi, kyuveta ifloslanishi va nol eritmaning noto'g'ri tayyorlanishi. Alyuminiy ko'pincha shisha idishdan ham sizib chiqishi mumkin, shu sababli idishlar kislotada yuviladi [1, 3].",
+    "Sifat nazorati uchun vaqti-vaqti bilan standart eritma yoki nazorat namunasi tahlil qilinadi. Natija kutilgandan farq qilsa, jarayon qayta tekshiriladi va sabab hujjatlashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ichimlik suvidagi alyuminiy aluminon bilan rangli lak hosil qilib, 525–540 nm (kalibrlash 540 nm) to'lqin uzunligida fotometrik aniqlanadi. Reaksiya pH 4,5–4,65 da o'tadi, kyuvetada 30 mm qatlam ishlatiladi, xalaqit beruvchi omillar askorbin kislota va persulfat bilan bartaraf etiladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 18165-89. Voda pit'yevaya. Metod opredeleniya massovoy kontsentratsii alyuminiya. xayrullokomilov.uz/kutubxona, material ID 985, 1989.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2."
+ ]
+}

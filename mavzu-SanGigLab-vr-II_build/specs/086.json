@@ -1,0 +1,135 @@
+{
+ "number": 86,
+ "title": "86. Ichimlik suvida nitratni aniqlash uchun qanday to'lqin uzunligida ko'riladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Nitratlar ichimlik suvida eng muhim sanitariya ko'rsatkichlaridan biri hisoblanadi: ularning ortiqcha miqdori bolalarda methemoglobinemiya xavfini oshiradi. Nitratlarni aniqlash uchun fotometrik usullar keng ishlatiladi, ularning har birida o'ziga xos to'lqin uzunligi yoki yorug'lik filtri talab etiladi.",
+    "Ushbu mavzuda nitratni fenoldisulfokislota va natriy salitsilat bilan aniqlash usullari, to'lqin uzunligi (480 nm, ko'k filtr) yoki ko'k-binafsha filtr, kalibrlash va xalaqit beruvchi omillar yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Fenoldisulfokislota usulida nitratlar hosil qilgan sariq rang fotoelektrokolorimetrda ko'k yorug'lik filtri bilan (λ = 480 nm) o'lchanadi; natriy salitsilat usulida esa binafsha (ko'k-binafsha) yorug'lik filtri ishlatiladi. Kyuvetalar qatlam qalinligi 1–5 sm [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nitratning ahamiyati",
+   "content": [
+    "Nitratlar tuproqdagi organik moddalarning parchalanishi, o'g'itlar va oqava suvlar tufayli suvga tushadi. O'zbekistonda ichimlik suvi uchun nitrat chegarasi 45 mg/dm3 (nitrat bo'yicha). Shu sababli sanitariya nazoratida nitratni aniqlash majburiy [2, 3]."
+   ]
+  },
+  {
+   "heading": "Fenoldisulfokislota usuli",
+   "content": [
+    "Nitratlar fenoldisulfokislota bilan nitrofenol hosil qiladi, ishqor (ammiak) qo'shilganda u sariq rangli birikma beradi. Rang intensivligi nitrat miqdoriga mutanosib. Usul sezgirligi nitrat azoti bo'yicha 0,1 mg/dm3 [1, 2]."
+   ]
+  },
+  {
+   "heading": "Fenoldisulfokislota usulida to'lqin uzunligi",
+   "content": [
+    "Optik zichlik fotoelektrokolorimetrda ko'k yorug'lik filtri bilan (taxminan 480 nm) o'lchanadi. Sariq eritma ko'k nurni kuchli yutadi, shu sababli ko'k filtr maksimal sezgirlik beradi. Nol eritma optik zichligi ayiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natriy salitsilat usuli",
+   "content": [
+    "Nitratlar sulfat kislota ishtirokida natriy salitsilat bilan nitrosalitsil kislota hosil qiladi, ishqorda sariq rangli tuz beradi. Bu usul fenoldisulfokislota usuliga nisbatan reaktivi barqaror va oddiy. Optik zichlik binafsha yorug'lik filtri bilan o'lchanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Spektrofotometrda sozlash",
+   "content": [
+    "Agar elektrofotokolorimetr bo'lmasa, spektrofotometrda nitrofenol tuzi sariq rangi uchun taxminan 400–420 nm sohasi tanlanadi, filtr ishlatilganda 480 nm (ko'k) yoki binafsha filtr. Aniq qiymat asbob va usulga qarab kalibrlash orqali tasdiqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash grafigi",
+   "content": [
+    "Kaliy nitratning standart eritmasidan (1 sm3 = 0,01 mg N) 0,5–10 sm3 olinib, namuna kabi qayta ishlanadi. Rang rivojlangach, optik zichlik o'lchanadi va nol eritma ayiriladi. Kalibrlash grafigi nitrat azoti bo'yicha tuziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xalaqit beruvchi omillar",
+   "content": [
+    "Xloridlar (10 mg/dm3 dan yuqori) fenoldisulfokislota usulida xalaqit beradi va kumush sulfat bilan cho'ktiriladi. Nitritlar (0,7 mg/dm3 dan yuqori), suv rangi (20–25° dan yuqori) va temir (0,5 mg/dm3 dan ortiq) ham natijaga ta'sir qiladi. Rang alyuminiy gidroksid suspenziyasi bilan olib tashlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash",
+   "content": [
+    "Namuna 10 yoki 100 sm3 olinib, kerak bo'lsa kumush sulfat qo'shiladi va chinni idishda suv hammomida quritiladi. Qoldiqqa fenoldisulfokislota yoki salitsilat qo'shilib, shisha tayoqcha bilan aralashtiriladi, so'ng suv va ishqor qo'shiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "O'lchash",
+   "content": [
+    "Rang to'liq rivojlangach, optik zichlik tegishli filtr yoki to'lqin uzunligida o'lchanadi. Nol eritma bilan solishtirish va kyuvetalar bir xilligi talab etiladi. O'lchash rang barqaror bo'lgan vaqt ichida o'tkaziladi, odatda reaktiv qo'shilgandan keyin 10 daqiqa ichida [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hisoblash",
+   "content": [
+    "Nitrat miqdori kalibrlash grafigidan topilib, nitrat azotiga o'tkazilgan qiymat nitrat ioniga qayta hisoblanadi (nitrat azotidan nitratga o'tish koeffitsiyenti taxminan 4,43). Takroriy aniqlashlar orasidagi farq 0,1 mg/dm3 dan oshmasligi kerak (nitrat azoti 5 mg/dm3 gacha) [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlik va nazorat",
+   "content": [
+    "Aniqlikni oshirish uchun parallel aniqlashlar, nol tajriba va standart eritma bilan nazorat qilinadi. Reaktivlar sifati va suv tozaligi ham muhim: distillangan suvda nitrat bo'lmasligi kerak. Natijalar jurnalda yoziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Boshqa usullar",
+   "content": [
+    "Nitratni aniqlash uchun ion xromatografiya, UV spektrofotometriya (220 nm), kadmiy kolonkada qaytarish va ionselektiv elektrod usullari ham ishlatiladi. Ular yuqori sezgirlik yoki avtomatlashtirish imkonini beradi, ammo fotometrik usul soddaligi sababli keng tarqalgan [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namunani saqlash",
+   "content": [
+    "Nitrat uchun namuna toza shisha yoki polietilen idishga olinadi va imkon qadar tez tahlil qilinadi. Saqlash zarur bo'lsa, sovutgichda +2...+5 °C da saqlanadi. Mikroorganizmlar nitratni o'zgartirishi mumkin, shu sababli muddat qisqa bo'lishi lozim [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Sulfat kislota, fenoldisulfokislota va ammiak bilan mo'rili shkafda ishlanadi, himoya ko'zoynagi va qo'lqop ishlatiladi. Kislotali bug'latish ehtiyotkorlikni talab qiladi. Qoldiqlar yig'ib, zararsizlantiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Rang va to'lqin uzunligi o'rtasidagi bog'liqlik",
+   "content": [
+    "Eritma o'ziga to'ldiruvchi rangdagi nurni eng ko'p yutadi: sariq eritma ko'k va ko'k-binafsha nurni (400–490 nm) yutadi. Shu sababli sariq rangli nitrofenol eritmasi uchun ko'k yoki binafsha filtr tanlanadi. Bu qoida fotometrik tahlilda filtr tanlashning asosi [1, 3].",
+    "Filtr tanlashda yutilish spektri maksimumi hisobga olinadi, ammo amaliyotda mavjud asbob filtrlari to'plamidan eng yaqin sohasi tanlanadi. Kalibrlash shu filtr bilan o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nitrat me'yori va sanitariya ahamiyati",
+   "content": [
+    "Ichimlik suvidagi nitrat me'yori 45 mg/dm3 bo'lib, bu qiymatdan oshish ayniqsa chaqaloqlar va homilador ayollar uchun xavfli. Nitratlar organizmda nitritlarga aylanib, qonning kislorod tashish qobiliyatini kamaytiradi [2, 3].",
+    "Shuning uchun quduq suvlari va qishloq joylardagi suv manbalari muntazam tekshiriladi. Natijalar me'yor bilan solishtirilib, ruxsat etilgan darajadan oshgan hollarda manbani almashtirish yoki tozalash choralari ko'riladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kyuveta va filtr tanlashdagi amaliy jihatlar",
+   "content": [
+    "Nitrat usullarida kyuvetalar qatlam qalinligi 1–5 sm oralig'ida ishlatiladi: past konsentratsiyada qalin, yuqori konsentratsiyada ingichka kyuveta tanlanadi. Kyuveta qalinligi kalibrlash grafigida ham, namunada ham bir xil bo'lishi shart [1, 2].",
+    "Filtr ko'k yoki binafsha bo'lishi rang intensivligini eng yaxshi ajratadi. Asbob filtrlarining to'lqin uzunligi pasportda ko'rsatiladi, shu sababli tahlil oldidan pasport tekshiriladi va kalibrlash o'sha filtr bilan o'tkaziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ichimlik suvida nitrat fenoldisulfokislota usulida sariq rang ko'rinishida ko'k yorug'lik filtri (480 nm) bilan, natriy salitsilat usulida binafsha filtr bilan, kyuvetalar qatlam qalinligi 1–5 sm bo'lganda fotometrik aniqlanadi. Xalaqit beruvchi omillar bartaraf etilishi va kalibrlash grafigi zarur [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 18826-73. Ichimlik suvi. Nitratlar miqdorini aniqlash usullari. xayrullokomilov.uz/kutubxona, material ID 990, 1973.",
+  "O'zDSt 950-2011. Ichimlik suvi. Gigienik talablar va sifat nazorati. xayrullokomilov.uz/kutubxona, material ID 1045, 2011.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}

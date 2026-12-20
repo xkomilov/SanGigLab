@@ -1,0 +1,135 @@
+{
+ "number": 87,
+ "title": "87. Nitratni aniqlash uchun kyuveta qaysi qatlam qalinligida ishlatiladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Nitratni fotometrik aniqlashda kyuveta qatlam qalinligi optik zichlikka va usul sezgirligiga to'g'ridan-to'g'ri ta'sir etadi. Qatlam noto'g'ri tanlansa, optik zichlik juda kichik yoki juda katta bo'lib, natija aniqligi pasayadi.",
+    "Ushbu mavzuda nitratni aniqlashda ishlatiladigan kyuveta qalinligi (1–5 sm), uni konsentratsiyaga qarab tanlash, kalibrlash bilan bog'liqlik, kyuveta bilan ishlash qoidalari va xatolar manbalari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Nitratni fenoldisulfokislota yoki natriy salitsilat usulida fotometrik aniqlashda kyuvetalarning ish qatlami qalinligi 1–5 sm (10–50 mm) bo'lishi kerak. Nitrat miqdori kam bo'lsa, qalinroq kyuveta (masalan, 5 sm), ko'p bo'lsa, ingichkaroq kyuveta (1 sm) tanlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qatlam qalinligining ma'nosi",
+   "content": [
+    "Qatlam qalinligi yorug'lik nuri eritma ichida o'tadigan yo'lning uzunligi. Optik zichlik shu yo'lga mutanosib: l oshsa, A ham oshadi. Shu sababli bir xil rangli eritma uchun turli kyuvetalarda turli optik zichlik olinadi, shuning uchun kalibrlash va o'lchash bir xil qalinlikda bajariladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Nega 1–5 sm oralig'i",
+   "content": [
+    "Nitrat sariq rangi o'rtacha intensivlikka ega, kalibrlash 0,5–10 mg/dm3 nitrat azoti oralig'ida o'tkaziladi. Bunday sohada yetarli optik zichlik olish uchun 1–5 sm li kyuvetalar mos keladi: past konsentratsiyada qalin kyuveta sezgirlikni oshiradi, yuqorida esa chiziqlilik buzilmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qalinlikni tanlash qoidasi",
+   "content": [
+    "Optik zichlik 0,1–0,8 oralig'ida bo'lishi eng ma'qul. Kam konsentratsiyada (0,5–2 mg/dm3) 3–5 sm kyuveta, o'rtacha konsentratsiyada 2–3 sm, yuqori konsentratsiyada (6–10 mg/dm3) 1 sm kyuveta ishlatiladi. Aniq tanlov asbob va namuna rangiga bog'liq [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash bilan bog'liqlik",
+   "content": [
+    "Kalibrlash grafigi qaysi qalinlikdagi kyuvetada tuzilgan bo'lsa, namunalar ham shu kyuvetada o'lchanadi. Qalinlik o'zgarsa, grafik yangidan tuziladi yoki qiymatlar qalinliklar nisbatiga qayta hisoblanadi. Aks holda natija noto'g'ri chiqadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nol eritma",
+   "content": [
+    "Nol eritma (reaktiv sinov eritmasi) ham xuddi shu qalinlikdagi kyuvetada o'lchanadi va uning optik zichligi barcha o'lchashlardan ayiriladi. Nol eritma optik zichligi yuqori bo'lsa, reaktivlar yoki suv tozaligini tekshirish kerak [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kyuveta turlari",
+   "content": [
+    "Ko'rinadigan sohada oddiy optik shisha kyuvetalar ishlatiladi. Nitratda sariq rang o'lchangani sababli, kvars kyuveta shart emas. Kyuvetalar to'g'ri to'rtburchak, ish yuzalari silliq va parallel bo'lishi, tirnalish va dog'lar bo'lmasligi kerak [1, 3]."
+   ]
+  },
+  {
+   "heading": "Sig'im va hajm",
+   "content": [
+    "1–5 sm kyuvetalarning sig'imi taxminan 3–25 sm3 atrofida. Namuna hajmi kyuvetani yetarli darajada to'ldirishi (devor ish yuzalaridan yuqori) kerak. Hajm yetarli bo'lmasa, yorug'lik nuri suyuqlik orqali to'liq o'tmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tozalash",
+   "content": [
+    "Kyuveta tahlildan keyin distillangan suv bilan, zarur bo'lsa suyultirilgan kislota (nitrat usulida xlorid) bilan yuviladi. Sulfat kislotali namuna kuchli ta'sir etadi, shu sababli kyuveta darhol chayiladi. Shisha tirnalmasligi uchun qattiq cho'tka ishlatilmaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Foydalanish tartibi",
+   "content": [
+    "Kyuveta faqat yon yuzalaridan ushlanadi, eritma pufakchalarsiz quyiladi, ish yuzalari quruq toza mato bilan artiladi va asbobga to'g'ri yo'nalishda o'rnatiladi. Nol va namuna kyuvetalari juftlik sifatida ishlatiladi va bir-biri bilan almashtirilmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kyuvetalarning mosligini tekshirish",
+   "content": [
+    "Ikki kyuvetaga distillangan suv solinib, optik zichlik o'lchanadi: farq 0,005 dan oshsa, juft mos emas. Moslik yo'q bo'lsa, tuzatish koeffitsiyenti qo'llanadi yoki kyuvetalar almashtiriladi. Bu tekshiruv muntazam, masalan oyiga bir marta o'tkaziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Fotokolorimetr sozlamasi",
+   "content": [
+    "Fotokolorimetrda tegishli filtr (nitrat uchun ko'k yoki binafsha) tanlanadi, kyuveta o'rnatiladi, nol eritma bilan asbob nolga sozlanadi. Asbob isitiladi va barqarorlashadi. O'lchash orasida nol takroran tekshiriladi, chunki asbob siljishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Rang barqarorligi",
+   "content": [
+    "Sariq rang reaktiv qo'shilgach rivojlanadi va ma'lum vaqt barqaror bo'ladi (natriy salitsilat usulida 10 daqiqa). O'lchash shu vaqt ichida o'tkaziladi. Kyuvetaga solingan eritma uzoq qoldirilsa, rang o'zgarishi va natija og'ishi mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xatolar manbalari",
+   "content": [
+    "Xatolar: kalibrlash va o'lchashda har xil qalinlikdagi kyuvetalar ishlatish, kyuveta ifloslanishi, pufakchalar, noto'g'ri filtr, rangning barqarorlik muddatidan keyin o'lchash va kyuvetani noto'g'ri o'rnatish. Ular sistematik xatoga olib keladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish",
+   "content": [
+    "Jurnalda kyuveta qalinligi, filtr, nol eritma optik zichligi, namuna optik zichligi va hisoblash yoziladi. Shunday yozuvlar natijalarni keyinroq tekshirish va solishtirishga yordam beradi. Kyuvetalar raqamlanib, ro'yxatga olinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Optik zichlik va konsentratsiya",
+   "content": [
+    "Optik zichlik A = lg(I0/I) bo'lib, I0 tushayotgan, I esa o'tgan yorug'lik intensivligi. Qatlam qalinligi katta bo'lganda I kamayadi va A oshadi. A juda katta (1,5–2) bo'lsa, I juda kichik bo'ladi va asbob shovqiniga ko'proq ta'sirlanadi [1, 3].",
+    "Optik zichlik juda kichik (0,02 dan past) bo'lsa, nisbiy xato oshadi. Shu sababli har bir konsentratsiya sohasi uchun mos kyuveta tanlash aniqlikni oshiradi va natijaning takrorlanuvchanligini yaxshilaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kyuvetani almashtirishda ehtiyot choralari",
+   "content": [
+    "Qalinroq kyuvetaga o'tishda eritmaning ko'proq hajmi talab etiladi va reaktivlar sarfi oshishi mumkin. Shu sababli tahlil rejasida kyuveta qalinligi oldindan tanlanadi va namuna tayyorlash hajmlari unga moslashtiriladi [1, 2].",
+    "Har bir kyuveta uchun alohida pasport yoki yorliq yuritiladi: qalinlik, nomer va oxirgi tekshiruv sanasi. Siniq yoki tirnalgan kyuveta chiqarib tashlanadi, yangisi kalibrlashdan oldin tekshiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Nitrat tahlilida kyuveta bilan bog'liq amaliy holatlar",
+   "content": [
+    "Rangli suvlarda yoki rangsizlantirish to'liq bo'lmaganda nol eritma optik zichligi yuqori chiqadi; kyuveta toza ekaniga ishonch hosil qilgach, namunani qayta tayyorlash kerak bo'ladi. Shuningdek, kyuvetaning ichki yuzasidagi dog' optik zichlikni oshirishi mumkin [1, 3].",
+    "Agar nitrat konsentratsiyasi kalibrlash chegarasidan yuqori bo'lsa, namuna aniq hajmda suyultiriladi va suyultirish koeffitsiyenti hisobga olinadi. Bu kyuvetani almashtirishdan ko'ra ishonchliroq yo'l hisoblanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Nitratni aniqlashda kyuvetalar ish qatlami qalinligi 1–5 sm bo'ladi; kam konsentratsiyada qalinroq, ko'p konsentratsiyada ingichkaroq kyuveta olinadi. Kalibrlash va o'lchashda bir xil qalinlikdan foydalanish, nol eritma, toza kyuveta va rang barqarorligi hisobga olinishi natija ishonchliligini ta'minlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 18826-73. Ichimlik suvi. Nitratlar miqdorini aniqlash usullari. xayrullokomilov.uz/kutubxona, material ID 990, 1973.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}
