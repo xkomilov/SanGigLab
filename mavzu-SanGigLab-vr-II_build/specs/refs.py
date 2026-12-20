@@ -201,3 +201,7 @@ R.update({
 'i6561':"O'zDSt ISO 6561-1:2013, ISO 6561-2:2011, ISO 6633:2015, ISO 6634:2013. Meva, sabzavot va ularni qayta ishlash mahsulotlari: kadmiy, qo'rg'oshin va mishyak miqdorini aniqlash (AAS, spektrofotometriya). O'zbekiston davlat standartlari ko'rsatkichi, xayrullokomilov.uz/kutubxona, material ID 1022.",
 'i15141':"O'zDSt ISO 15141-1:2013 va 15141-2:2013. Oziq-ovqat mahsulotlari: don va don mahsulotlarida ohratoksin miqdorini YUSSX bilan aniqlash. O'zbekiston davlat standartlari ko'rsatkichi, xayrullokomilov.uz/kutubxona, material ID 1022.",
 })
+R.update({
+'o1091':"O'zDSt 1091:2017. Yodlangan oziq-ovqat tuzi. Texnik shartlar. xayrullokomilov.uz/kutubxona, material ID 1048, 2017.",
+'s0290':"SanPiN 0290-11. Yodlangan oziq-ovqat tuzini ishlab chiqarish, saqlash, tashish va sotishga qo'yiladigan gigienik talablar. xayrullokomilov.uz/kutubxona, material ID 690, 2011.",
+})

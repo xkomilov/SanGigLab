@@ -1,0 +1,127 @@
+{
+ "number": 70,
+ "title": "70. Tuz tarkibidagi yodni aniqlashda kraxmalning vazifasi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Yodlangan osh tuzidagi yod miqdori sanitariya laboratoriyasi nazoratining asosiy ko'rsatkichlaridan biri bo'lib, u yodometrik titrlash usulida aniqlanadi. Bu usulda kraxmal muhim reaktiv bo'lib, titrlash tugashini ko'zga ko'rinadigan rang o'zgarishi bilan ko'rsatadi.",
+    "Ushbu mavzuda kraxmalning yodometriyadagi vazifasi, kraxmal-yod kompleksining hosil bo'lishi, kraxmal eritmasini tayyorlash, qo'shish vaqti, yodni aniqlash tartibi, xatolar manbalari va saqlash tartibi yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Kraxmal yodometrik titrlashda indikator vazifasini bajaradi: erkin yod bilan to'q ko'k rangli kompleks hosil qiladi. Titrlash davomida yod natriy tiosulfat bilan yo'qotiladi va ko'k rang yo'qolishi ekvivalent nuqtani, ya'ni yodning to'liq titrlanganini ko'rsatadi. Kraxmal yod miqdori kam bo'lganda ham rang o'zgarishini juda aniq ko'rsatadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yodometrik usulning mohiyati",
+   "content": [
+    "Yodlangan tuzdagi yodat kislotali muhitda kaliy yodid bilan reaksiyaga kirib erkin yod ajratadi: IO3- + 5I- + 6H+ → 3I2 + 3H2O. Hosil bo'lgan yod natriy tiosulfat bilan titrlanadi: I2 + 2S2O3 2- → 2I- + S4O6 2-. Titrlash tugaganini aniqlash uchun kraxmal indikatori qo'shiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kraxmal-yod kompleksi",
+   "content": [
+    "Kraxmalning amiloza komponenti spiral shaklida bo'lib, yod molekulalari (I3-, I5- zanjirlari) shu spiral ichiga joylashadi va to'q ko'k rangli kompleks hosil qiladi. Bu kompleks yod juda oz bo'lganda ham kuchli rang beradi, shu sababli kraxmal yod uchun eng sezgir indikator hisoblanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Indikator sifatidagi ahamiyati",
+   "content": [
+    "Erkin yodning sarg'ish-jigarrang rangi kam konsentratsiyada ko'rinmaydi, shu sababli titrlash oxirini aniqlash qiyin. Kraxmal qo'shilganda eritma to'q ko'k rangga o'tadi, tiosulfat ortiqcha bo'lganda esa rang keskin yo'qoladi. Bu rang o'zgarishi titrlashni aniq tugatishga imkon beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kraxmalni qo'shish vaqti",
+   "content": [
+    "Kraxmal titrlashning boshida qo'shilmaydi: avval yod rangi och sariqqa o'tguncha tiosulfat bilan titrlanadi, shundan keyingina kraxmal qo'shiladi va ko'k rang yo'qolguncha titrlash davom ettiriladi. Agar kraxmal erta qo'shilsa, yodning katta qismi kraxmalga adsorbsiya bo'ladi va rang o'zgarishi noaniq bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kraxmal eritmasini tayyorlash",
+   "content": [
+    "Yodlangan tuz tahlilida ishlatiladigan 0,5 % li eritma uchun 2,5 g eruvchan kraxmal 20–30 cm3 to'yingan natriy xlorid eritmasi bilan bir xil suspenziya hosil bo'lguncha aralashtiriladi, so'ngra qaynatilgan 470–480 cm3 to'yingan natriy xlorid eritmasiga quyiladi. Eritma tinitilgach ishlatiladi, saqlash muddati 3 oy [1, 2]."
+   ]
+  },
+  {
+   "heading": "To'yingan NaCl dan foydalanish sababi",
+   "content": [
+    "To'yingan natriy xlorid eritmasi kraxmal eritmasini mikroorganizmlar rivojlanishidan va achishdan saqlaydi, shu sababli uni ancha vaqt saqlash mumkin. Shuningdek, yodlangan tuz tahlilida tuz eritmasi bilan moslik ta'minlanadi. Boshqa konservantlar (salitsil kislota, simob yodid) ham ishlatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tahlil tartibi",
+   "content": [
+    "20,0 g tuz 100 cm3 distillangan suvda eritiladi, filtrlanadi. Filtratga 0,5 cm3 sulfat kislota va 2 cm3 10 % li kaliy yodid eritmasi qo'shilib, qorong'i joyda 10 daqiqa saqlanadi. So'ngra 0,005 mol/dm3 natriy tiosulfat bilan och sariq rangga qadar, keyin 1 cm3 kraxmal qo'shib, ko'k rang yo'qolguncha titrlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Rang o'zgarishi",
+   "content": [
+    "Titrlash boshida yodli eritma to'q sariq-jigarrang. Tiosulfat qo'shilishi bilan rang och sariqqa o'tadi, kraxmal qo'shilgach to'q ko'k rang paydo bo'ladi. Titrlash davom etsa, ko'k rang kamayib, ekvivalent nuqtada butunlay rangsizlanadi. Rang yo'qolishi 30 soniya turgach qaytmasa, titrlash tugagan hisoblanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Hisoblash",
+   "content": [
+    "Yodat miqdori X = (V − V1) · Kn · 0,00017835 · 10^6 / m formulasi bilan g/t (mg/kg) birligida hisoblanadi, bu yerda V — tiosulfat sarfi, V1 — nazorat tajriba sarfi, Kn — tuzatish koeffitsienti, 0,00017835 — 1 cm3 0,005 mol/dm3 tiosulfatga mos KIO3 massasi (g), m — tuz massasi. Natija yodlangan tuz uchun 40 ± 15 mg/kg yodga mos [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nazorat (bo'sh) tajriba",
+   "content": [
+    "Reaktivlar va tuzdagi begona moddalar ta'sirini hisobga olish uchun yodlanmagan tuz yoki toza NaCl bilan bir xil reaktivlar qo'shilib, nazorat tajriba o'tkaziladi. Uning tiosulfat sarfi asosiy tajribadan ayriladi. Bu reaktivlardagi qoldiq yod yoki oksidlovchi aralashmalar xatosini yo'qotadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kraxmal eritmasining sifati",
+   "content": [
+    "Eskirgan yoki achigan kraxmal eritmasi noaniq, binafsha-qo'ng'ir rang berishi mumkin. Shuning uchun eritma yangi tayyorlanadi yoki konservant bilan saqlanadi, uning sifati kichik sinov bilan tekshiriladi: yodning ozgina miqdori bilan to'q ko'k rang berishi kerak. Rangsiz, tiniq eritma ma'qul [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kraxmal yodometriyada qo'llanilishi",
+   "content": [
+    "Kraxmal faqat tuzdagi yodni aniqlashda emas, balki yodometrik usullarning barchasida, jumladan suvda va xlorli ohakda faol xlorni, peroksid sonini, oksidlovchilar va ayrim vitaminlarni aniqlashda indikator sifatida ishlatiladi. Usulning universalligi shu bilan izohlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Harorat va muhit ta'siri",
+   "content": [
+    "Kraxmal-yod kompleksi haroratga sezgir: yuqori haroratda (>50 °C) rang yo'qoladi, shu sababli titrlash xona haroratida o'tkaziladi. Kuchli kislotali yoki ishqoriy muhit ham kraxmalni gidrolizlaydi va rang hosil bo'lishini susaytiradi. Muhit sulfat kislota bilan sozlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xatolar manbalari",
+   "content": [
+    "Xatolar: kraxmalni titrlashning boshida qo'shish, eskirgan kraxmal ishlatish, yodning uchib ketishi (ochiq idishda uzoq saqlash), yorug'lik ta'siri, tiosulfat tuzatish koeffitsientini hisobga olmaslik va suvdagi oksidlovchi aralashmalar. Ular natijaning noto'g'ri chiqishiga olib keladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik choralari",
+   "content": [
+    "Yodometriyada sulfat kislota va yod bilan ishlanadi, shu sababli qo'lqop, ko'zoynak ishlatiladi, ish yaxshi shamollatiladigan joyda bajariladi. Yod bug'lari nafas yo'llariga zararli. Ishlatilgan eritmalar tiosulfat bilan zararsizlantirilib, chiqindi idishiga yig'iladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kraxmal o'rniga boshqa indikatorlar",
+   "content": [
+    "Ba'zan kraxmal o'rniga eruvchan kraxmal yoki sintetik indikatorlar (masalan, tiodene) ishlatiladi, ularning eritmalari barqarorroq. Biroq kraxmal arzon, sezgir va hammaga tanish bo'lgani uchun yodometriyada eng keng qo'llanadi. Boshqa indikator tanlanganda uning rang o'zgarishi kraxmalnikiga mos kelishi tekshiriladi [1, 2].",
+    "Potensiometrik titrlashda esa indikator kerak bo'lmaydi: platina elektrod potensiali o'lchanib, ekvivalent nuqta egri chiziqdan topiladi. Bu usul rangli eritmalar uchun qulay, ammo asbob talab qiladi va oddiy tuz tahlilida kam qo'llanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Kraxmal yodometrik titrlashda indikator vazifasini bajaradi: erkin yod bilan to'q ko'k kompleks hosil qiladi va titrlash oxirida, yod to'liq tiosulfat bilan bog'langanda, ko'k rang yo'qolishi bilan ekvivalent nuqtani ko'rsatadi. Uni titrlashning oxirida (yod och sariq bo'lganda) qo'shish va yangi tayyorlangan eritmadan foydalanish talab qilinadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zDSt 1091:2017. Yodlangan oziq-ovqat tuzi. Texnik shartlar. xayrullokomilov.uz/kutubxona, material ID 1048, 2017.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan].",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2."
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "number": 63,
+ "title": "63. Qanday idishlar o'lchash vositasi deb ataladi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya amaliyotida shisha idishlarning bir qismi faqat saqlash yoki aralashtirish uchun ishlatiladi, boshqa qismi esa suyuqlik hajmini aniq o'lchash uchun mo'ljallangan. Aynan ikkinchi guruh idishlar o'lchash vositasi hisoblanadi, ularning metrologik xossalari qat'iy talablarga bo'ysunadi.",
+    "Ushbu mavzuda o'lchash vositasi tushunchasi, o'lchov idishlarining turlari (o'lchov kolbasi, pipetka, byuretka, o'lchov silindri, menzurka), aniqlik sinflari, kalibrlash va metrologik tekshiruv, ishlatish qoidalari va parvarishlash yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "O'lchash vositasi deb hajm shkalasi yoki belgisi bo'lgan, aniqlik sinfi ma'lum, metrologik jihatdan tekshirilgan va suyuqlik hajmini belgilangan xatolik chegarasida o'lchashga mo'ljallangan idishlar aytiladi: o'lchov kolbalari, pipetkalar, byuretkalar, o'lchov silindrlari va menzurkalar. Oddiy kimyoviy stakan va konussimon kolbalar o'lchash vositasi emas, ular faqat taxminiy hajmni ko'rsatadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash vositasi tushunchasi",
+   "content": [
+    "Metrologiyada o'lchash vositasi — o'lchash uchun mo'ljallangan va me'yorlangan metrologik xarakteristikalarga ega texnik vosita. Hajm o'lchovchi shisha idishlar uchun bu me'yorlangan xarakteristika — hajmni belgilash xatoligining ruxsat etilgan chegarasi, kalibrlash harorati (odatda 20 °C) va aniqlik sinfi hisoblanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "O'lchov kolbasi",
+   "content": [
+    "O'lchov kolbasi (Mor kolbasi) bitta belgi bilan aniq hajmni to'ldirish uchun mo'ljallangan yassi tubli kolba. U eritmalarni tayyorlash va suyultirishda ishlatiladi. Hajmi 10, 25, 50, 100, 250, 500, 1000 cm3 va ko'proq bo'ladi. Aniqligi yuqori (1-sinf), shuning uchun standart eritmalar tayyorlashda asosiy idish [1, 2]."
+   ]
+  },
+  {
+   "heading": "Pipetkalar",
+   "content": [
+    "Pipetkalar suyuqlikning aniq hajmini boshqa idishga o'tkazadi. Bir belgili (Mor) pipetka bitta aniq hajmni, darajalangan (Mohr yoki ikki belgili) pipetka esa bir necha hajmni o'lchaydi. Bir belgili pipetka aniqroq. Ular 1–100 cm3 hajmda bo'ladi, aniqlik sinfi 1 yoki 2 [1, 3]."
+   ]
+  },
+  {
+   "heading": "Byuretkalar",
+   "content": [
+    "Byuretka titrlashda reaktiv hajmini aniq o'lchaydigan darajalangan nay, pastida jo'mrak bilan. Standart hajmi 10, 25, 50 cm3, bo'linma qiymati 0,1 yoki 0,05 cm3. Mikrobyuretkalar 1–5 cm3 hajmda va 0,01 cm3 aniqlikda. Byuretka titrlashning aniqligini belgilovchi asosiy asbob [2, 3]."
+   ]
+  },
+  {
+   "heading": "O'lchov silindrlari va menzurkalar",
+   "content": [
+    "O'lchov silindri va menzurka darajalangan, ammo kolba va pipetkaga nisbatan kam aniq o'lchash vositasi. Ular taxminiy hajm o'lchash, eritmalarni aralashtirish uchun qo'llanadi. Menzurka konussimon shaklda, silindr esa tekis silindrik. Aniq titrlash uchun ishlatilmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Aniqlik sinflari",
+   "content": [
+    "Hajm o'lchovchi shisha idishlar aniqlik bo'yicha 1-sinf (yuqori aniqlik) va 2-sinf (oddiy aniqlik)ga bo'linadi. Sinf idishda belgilanadi (A yoki B harfi bilan, yoki raqam bilan). 1-sinf idishlarning ruxsat etilgan xatoligi 2-sinfga nisbatan taxminan ikki baravar kam. Aniq tahlil uchun A sinfi ishlatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Idishdagi belgilar",
+   "content": [
+    "Idishda hajm (cm3 yoki ml), kalibrlash harorati (20 °C), kalibrlash turi («In» — ichiga to'ldirish uchun, «Ex» — to'kib olish uchun), aniqlik sinfi, ishlab chiqaruvchi belgisi va kerak bo'lsa partiya raqami yoziladi. Bu belgilar idishni to'g'ri ishlatishga va metrologik tekshirishga imkon beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash harorati",
+   "content": [
+    "Shisha idishlar 20 °C haroratda kalibrlanadi, chunki shisha va suyuqlik harorat ta'sirida kengayadi. Eritma harorati 20 °C dan sezilarli farq qilsa, hajm xatoligi paydo bo'ladi. Shu sababli hajm o'lchovchi idishlar issiq eritmalar bilan ishlatilmaydi va quritish shkafida isitilmaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Menisk va hajmni o'qish",
+   "content": [
+    "Suyuqlik hajmi menisk (suyuqlik yuzasi egriligi) bo'yicha o'qiladi: shaffof suyuqliklarda menisk pastki chizig'i, rangli (masalan, KMnO4) suyuqliklarda esa yuqori chetki bo'yicha. Ko'z menisk balandligida bo'lishi kerak, aks holda parallaks xatosi paydo bo'ladi. Qora fonli kartochka o'qishni osonlashtiradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Metrologik tekshiruv",
+   "content": [
+    "Hajm o'lchovchi idishlar davlat metrologik nazorati va qonun hujjatlariga muvofiq birlamchi va davriy tekshiruvdan o'tkaziladi. Tekshiruv idish hajmini suv massasi yoki etalon asbob bilan solishtirish orqali o'tkaziladi. Natija tekshiruv guvohnomasi yoki belgisi bilan tasdiqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Laboratoriyada hisobga olish",
+   "content": [
+    "O'lchov idishlari laboratoriya o'lchash vositalari ro'yxatiga kiritiladi, ularning tekshiruv muddati kuzatiladi. Aniq tahlilda qo'llanadigan idishlar ajratib qo'yiladi. Yorilgan, chetlari sinib qolgan yoki belgisi o'chgan idish ishlatilmaydi va ro'yxatdan chiqariladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yuvish va parvarishlash",
+   "content": [
+    "Idishlar ishlatilgandan so'ng darhol yuviladi: dastlab suv, so'ngra yuvish vositasi yoki xrom aralashmasi (xavfsiz o'rinbosarlar bilan), keyin distillangan suv bilan chayiladi. Toza idish devorida suv bir tekis yoyiladi, tomchi hosil qilmaydi. Quritish xona haroratida o'tkaziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ishlatish qoidalari",
+   "content": [
+    "Pipetka ishlatishdan oldin ishlatiladigan eritma bilan chayiladi, byuretka ham shunday. O'lchov kolbasi esa chayilmaydi, faqat distillangan suv bilan. Kolbaga hajm belgigacha oxirgi qismi tomizgich bilan to'ldiriladi. Pipetkada suyuqlikning oxirgi tomchisi uchun maxsus kutish vaqti (taxminan 15 soniya) saqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tipik xatolar",
+   "content": [
+    "Eng ko'p xatolar: harorat 20 °C dan farqli bo'lishi, meniskni noto'g'ri o'qish, namlangan idishni ishlatish, kolbani isitish, pipetka uchidagi havo pufakchasi va byuretka jo'mragidagi havo. Bu xatolar aniq tahlilda natijani buzadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik choralari",
+   "content": [
+    "Shisha idishlar mo'rt: singan idishdan kesilish xavfi mavjud. Pipetkani og'iz bilan so'rish taqiqlanadi, rezina nok yoki avtomatik pipetatordan foydalaniladi. Kislotali, ishqoriy va zaharli eritmalar bilan ishlaganda qo'lqop va ko'zoynak kiyiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Oddiy laboratoriya idishlaridan farqi",
+   "content": [
+    "Kimyoviy stakan, konussimon (Erlenmeyer) kolba, probirka va voronka o'lchash vositasi emas: ularning hajm belgilari taxminiy va metrologik tekshiruvdan o'tmaydi. Shu sababli ular reaksiya va aralashtirish uchun qo'llanadi, aniq hajm o'lchash uchun emas [1, 2].",
+    "Reaktiv eritmalarini aniq tayyorlashda stakan va kolba hajmiga tayanib bo'lmaydi: o'lchov kolbasi va pipetka ishlatiladi. Idish tanlashdagi xato eritma konsentratsiyasining buzilishiga va tahlil natijalarining noto'g'ri chiqishiga sabab bo'ladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "O'lchash vositasi deb hajmni aniq o'lchashga mo'ljallangan, aniqlik sinfi va kalibrlash harorati ma'lum, metrologik tekshiruvdan o'tgan idishlar (o'lchov kolbasi, pipetka, byuretka, o'lchov silindri, menzurka) aytiladi. Oddiy stakan va konussimon kolba o'lchash vositasi emas [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasining «Metrologiya to'g'risida»gi Qonuni (yangi tahrir; 2023-yil 26-oktyabrdagi O'RQ-872-son qonun bilan o'zgartirishlar kiritilgan). lex.uz [internet; matn to'liq tekshirilmagan].",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}

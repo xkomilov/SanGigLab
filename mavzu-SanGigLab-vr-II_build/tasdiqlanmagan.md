@@ -61,3 +61,16 @@
 - 057: 10 % NaOH zichligi 1,109 g/cm3 — umumiy ma'lumotnoma qiymati.
 - 058: solanin 200 mg/kg chegarasi va 1–3 mg/kg toksik doza — umumiy ma'lumot, tasdiqlanmagan (Codex solaninni umumiy standartdan tashqarida deb qayd etadi, ID 1337); YUSSX-MS/MS 2024 maqolasi o'qilmagan.
 - 059: pestitsid atamasi etimologiyasi — umumiy bilim.
+
+## 061–070
+- 061: solanin reaktivlari (kislotali metanol-suv, patron, standartlar, Marquis/Mandelin) — umumiy bilim; YUSSX-MS/MS maqolasi matni o'qilmagan; kutubxonada solanin uchun usul topilmadi.
+- 062: 25 % ammiak zichligi 0,907, 5 % — 0,977 g/cm3 — umumiy ma'lumotnoma qiymati; hisob (20 / 21,5 cm3).
+- 063: idish turlari va aniqlik sinflari A/B — umumiy bilim; metrologiya qonuni (metlaw) manba sifatida.
+- 064: tarozi aniqlik (0,1 mg, 0,01 mg, 1 mkg), sinflar (I–IIII), minimal tortim — umumiy bilim; kutubxonada tarozi xonasi talabi (≥4 m2 har bir tarozi, xona ≥6 m2 — ID 2756) tasdiqlangan.
+- 065: fosfororganik zaharlanish belgilari, atropin/pralidoksim, xolinesteraza 25–30 % pasayish — umumiy toksikologik bilim; SanQvaM 0150-04 (ID 635) da belgilar bo'limi topilmadi.
+- 066: 18 yosh, homilador/emizikli, erkak >55, ayol >50, tibbiy ko'rik, kuniga 4 soat (I–II), 6 soat (III–IV) — SanQvaM 0150-04 (ID 635, kirillcha o'zbekcha) 1.9–1.10-bandlari bo'yicha tasdiqlangan; ombordagi taqiqlar 2.14-band.
+- 067: kislota zichliklari (H2SO4 1,84; HNO3 1,40; HCl 1,18) — umumiy ma'lumotnoma qiymatlari.
+- 068: yod 40±15 g/t, KIO3 (67,5±25,3)·10^-4 %, KI (52,3±19,6)·10^-4 %, tiosulfat (25±5)·10^-3 %, saqlash 1 yil/3 oy — O'zDSt 1091:2017 (ID 1048) bo'yicha tasdiqlangan; kunlik yod ehtiyoji (150/250 mkg) — umumiy ma'lumot.
+- 069: umumiy qattiqlik 7 (10) mg-ekv/dm3 — O'zMSt 133:2024 (ID 1035) bo'yicha tasdiqlangan; gradus o'tkazishi (1 mg-ekv ≈ 2,8 °dH) umumiy bilim.
+- 070: 0,5 % kraxmal (2,5 g + to'yingan NaCl), 10 % KI (10 g/90 ml), 0,005 mol/dm3 tiosulfat, 20 g tuz, formula (0,00017835) — O'zDSt 1091:2017 (ID 1048) bo'yicha tasdiqlangan.
+- Eslatma: 035-mavzudagi temir 0,3 mg/dm3 chegarasi O'zMSt 133:2024 (ID 1035, GOST 4011) bilan tasdiqlandi.
