@@ -1,0 +1,3 @@
+from mk import add
+add(8,"Markirovka va iste'molchiga ma'lumot",["Tayyor buyumning yorlig'ida tola tarkibi, o'lcham, ishlab chiqaruvchi va parvarish qoidalari ko'rsatiladi; yangi tug'ilganlar kiyimida «Oldindan yuvish shart» yozuvi qo'yiladi. Bunday yozuv iste'molchiga yangi kiyimni kiyishdan oldin yuvib, qoldiq kimyoviy moddalarni kamaytirish imkonini beradi [1].",
+"Tarkib haqida noto'g'ri ma'lumot berish ham gigienik xavf tug'diradi, chunki ota-ona allergiyaga moyil bolaga tanlashda shu yorliqqa tayanadi. Sertifikat ma'lumotlari va yorliq mazmuni mos kelmasa, partiya sinovdan qayta o'tkaziladi [1, 2]."])
