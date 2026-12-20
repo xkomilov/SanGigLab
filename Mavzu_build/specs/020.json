@@ -1,0 +1,102 @@
+{
+ "number": 20,
+ "title": "20. Fizikaviy-kimyoviy tadqiqotlarning dolzarb muammolari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Fizikaviy-kimyoviy tadqiqot usullari sanitariya-gigiyena nazoratining asosiy vositasi bo'lib, ular suv, havo, tuproq va oziq-ovqatdagi ifloslantiruvchi moddalarni aniqlashga imkon beradi. Zamonaviy talablar ortib borishi bilan ularning amaliy qo'llanilishida bir qator dolzarb muammolar paydo bo'lmoqda [1, 3, 4].",
+    "Ushbu mavzuda muammolar guruhlari ketma-ket ko'rib chiqiladi: iz miqdorlarni aniqlash, murakkab matritsalar, namuna olish va tayyorlash, natijalar ishonchliligi va noaniqlik, jihoz va taqqoslash materiallari ta'minoti, xodimlar malakasi, standartlashtirish, yangi ifloslantiruvchilar va ekologik muammolar [2, 4]."
+   ]
+  },
+  {
+   "heading": "Iz miqdordagi ifloslantiruvchilarni aniqlash",
+   "content": [
+    "Ruxsat etilgan darajalar pasaygani sari usullarning sezgirligi va aniqlash chegarasiga talab oshadi. Og'ir metallar, pestitsidlar, mikotoksinlar va organik ifloslantiruvchilar juda past konsentratsiyada nazorat qilinadi; shu sababli iz tahlil usullari va toza sharoitlar talab etiladi [3, 4].",
+    "Past konsentratsiyalarda ifloslanish, yo'qotish va matritsa ta'siri nisbatan kuchli bo'ladi. Shu sababli reaktivlar, idish va laboratoriya muhiti tozaligi, bo'sh tajribalar nazorati hal qiluvchi ahamiyat kasb etadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Murakkab matritsalar",
+   "content": [
+    "Oziq-ovqat, biologik materiallar va tuproq namunalari murakkab tarkibga ega, shu sababli matritsa komponentlari aniqlashga xalaqit beradi, signalni pasaytiradi yoki oshiradi. Namunani tozalash va ajratish bosqichi tahlilning eng uzoq va xato manbai bo'lgan qismi [3, 4].",
+    "Matritsa ta'sirini kamaytirish uchun qo'shimcha kiritish usuli, matritsali kalibrlash, ichki taqqoslash moddasi yoki selektiv tozalash qo'llanadi. Har bir yangi matritsa uchun usulning qo'llanilishi alohida tasdiqlanishi kerak [3, 4]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va tayyorlash",
+   "content": [
+    "Natija sifati namuna olishdan boshlanadi: vakillik qilmaydigan namuna eng aniq tahlilni ham ma'nosiz qiladi. Namunani saqlash va tashishda moddalar parchalanishi, bug'lanishi yoki idish devoriga yopishishi mumkin. Shuning uchun namuna olish tartibi va uning noaniqligi nazoratga olinadi [1, 2].",
+    "Namuna tayyorlash ko'p vaqt oladi va xato manbai bo'lgani uchun uni soddalashtirish, avtomatlashtirish va miniatyuralash dolzarb yo'nalish. Bu tayyorlash vaqtini, erituvchi sarfini va operator ta'sirini kamaytiradi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Natijalar ishonchliligi va noaniqlik",
+   "content": [
+    "Laboratoriya natijalari rasmiy qarorlar asosi bo'lgani uchun ularning ishonchliligi va noaniqligini baholash zarur. Sinov laboratoriyasi noaniqlikni baholashi va natija ishonchliligini nazorat qilishi shart, bunga validatsiya, nazorat namunalari va malaka sinovlari kiradi [1, 2].",
+    "Muammo shundaki, noaniqlikni baholash murakkab va kam laboratoriyalar uni to'liq bajaradi. Natija ruxsat etilgan darajaga yaqin bo'lganda noaniqlikni hisobga olmaslik noto'g'ri xulosaga olib kelishi mumkin. Shu sababli xodimlarni o'qitish va uslubiy yordam kerak [1, 4]."
+   ]
+  },
+  {
+   "heading": "Jihoz va infratuzilma",
+   "content": [
+    "Zamonaviy instrumental usullar, ya'ni xromatografiya, atom-absorbsion va mass-spektrometriya qimmat jihozni, barqaror elektr ta'minotini, toza gazlar va suvni talab qiladi. Ko'p laboratoriyalarda jihoz eskirgan yoki yetishmaydi; tahlil imkoniyatlari cheklanadi [3, 4].",
+    "Jihoz muntazam kalibrlanishi, xizmat ko'rsatilishi va nazorat qilinishi kerak, bu qo'shimcha resurs talab qiladi. Laboratoriya jihozlari va o'lchov vositalari ro'yxati sinov turlari va xodimlar vaqt sarflariga mos shakllantiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Taqqoslash materiallari ta'minoti",
+   "content": [
+    "Sertifikatlangan taqqoslash materiallari, ayniqsa mahalliy matritsalar uchun, yetishmaydi yoki qimmat. Natijada laboratoriyalar o'zlari tayyorlagan ikkilamchi materiallarga tayanadi, ularning qiymati esa ishonchli tasdiqlanmasligi mumkin [1, 2].",
+    "Muammoning yechimi ishonchli ishlab chiqaruvchilardan olinadigan sertifikatlangan materiallar, milliy darajada taqqoslash materiallari ishlab chiqarish va laboratoriyalararo qiyosiy testlar orqali ikkilamchi materiallar qiymatini tasdiqlashdir [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xodimlar malakasi",
+   "content": [
+    "Zamonaviy usullar yuqori malakali xodimlarni talab qiladi: asbob ishlashini, statistika va metrologiyani, xavfsizlikni bilish zarur. Xodimlar almashinuvi va malaka yetishmasligi natija sifatiga va laboratoriya barqarorligiga ta'sir qiladi [1, 2].",
+    "Malaka oshirish, amaliy mashg'ulotlar, nazorat namunalari bilan ishlashni o'rgatish va xodimlar kompetentligini doimiy baholash dolzarb vazifa. Kompetentlik yozuvlari akkreditatsiya talablarining ajralmas qismi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Standartlashtirish va usullarni yangilash",
+   "content": [
+    "Normativ hujjatlar va usullar ro'yxati juda keng, ularning bir qismi eskirgan yoki bir-biriga mos kelmaydi. Ko'p usullar xalqaro va davlatlararo talablar asosida joriy etiladi, shuning uchun milliy amaliyotda ularni tanlash va yangilab turish dolzarb masala [2, 3].",
+    "Laboratoriya amaldagi tahrirdagi usullardan foydalanishi, o'zgarishlar monitoringini yuritishi va standartlashtirilmagan usullarni validatsiya qilishi zarur. Bu natijalarning qonuniy kuchi va laboratoriyalar o'rtasida taqqoslanishini ta'minlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yangi ifloslantiruvchilar",
+   "content": [
+    "Atrof-muhitda doimiy yangi moddalar paydo bo'ladi: dori vositalari qoldiqlari, mikroplastik, perftorli birikmalar va yangi pestitsidlar. Ularni nazorat qilish uchun yangi tahlil usullari va ruxsat etilgan darajalar ishlab chiqilishi kerak, bunda sezgir va tanlovchan usullarga ehtiyoj oshadi [3, 4].",
+    "Mass-spektrometrik usullar tahlilchi imkoniyatlarini kengaytiradi, lekin jihoz va malaka talabini ham oshiradi. Yangi moddalar uchun taqqoslash materiallari va usul validatsiyasi ma'lumotlarini yig'ish ham hal qilinishi lozim bo'lgan muammo [3, 4]."
+   ]
+  },
+  {
+   "heading": "Ekologik xavfsizlik",
+   "content": [
+    "Tahlilda ishlatiladigan erituvchilar, kislotalar va og'ir metall tuzlari laboratoriya chiqindilarini hosil qiladi. Chiqindilarni to'plash, zararsizlantirish va utilizatsiya qilish xodimlar xavfsizligi va atrof-muhit muhofazasi uchun muhim, ammo ko'p laboratoriyalarda bu tizim yetarli rivojlanmagan [1, 2].",
+    "Yashil kimyo yo'nalishi erituvchi sarfini kamaytirish, zaharli reaktivlarni almashtirish va miniatyuralashni ilgari suradi. Masalan, simob elektrodlari o'rnini bismut va qattiq elektrodlar egallamoqda, suyuqlik xromatografiyasida erituvchi sarfi kam kolonkalar qo'llanmoqda [3, 4]."
+   ]
+  },
+  {
+   "heading": "Avtomatlashtirish va ma'lumotlar boshqaruvi",
+   "content": [
+    "Avtomatik namunakiritgichlar, laboratoriya axborot tizimlari va raqamli yozuvlar tahlil sifatini oshiradi, lekin yangi xavflarni ham yuzaga keltiradi: ma'lumotlar yaxlitligi, dasturlar validatsiyasi va zaxira nusxalash. Hisoblash dasturlari qo'llanishdan oldin tekshirilishi kerak [1, 2].",
+    "Raqamli tizimlarda natijalarni o'zgartirish yoki o'chirishning kuzatiluvchanligi ta'minlanadi. Ma'lumotlar to'g'ri nusxalanishi va uzatilishi, ularga ruxsatsiz kirishning oldi olinishi laboratoriya natijalariga ishonchning zaruriy shartidir [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Fizikaviy-kimyoviy tadqiqotlarning dolzarb muammolari iz miqdorlarni aniqlash, murakkab matritsalar, namuna olish, noaniqlikni baholash, jihoz va taqqoslash materiallari ta'minoti, xodimlar malakasi, usullarni yangilash, yangi ifloslantiruvchilar va ekologik xavfsizlik bilan bog'liq. Ularni hal qilish laboratoriya natijalarining ishonchliligi va sanitariya nazoratining samaradorligini oshiradi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2."
+ ]
+}

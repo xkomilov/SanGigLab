@@ -1,0 +1,102 @@
+{
+ "number": 18,
+ "title": "18. Sertifikatlangan eritmalar va sertifikatlangan aralashmalarni tayyorlashda xatolikni hisoblash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sertifikatlangan eritmalar va aralashmalar kalibrlash, nazorat va usulni baholashda asosiy taqqoslash vositasi bo'lgani uchun ularning konsentratsiyasi xatosi barcha keyingi natijalarga o'tadi. Shu sababli tayyorlash jarayonidagi har bir amal xatosini hisoblash va umumiy noaniqlikni baholash zarur [1, 2, 4].",
+    "Ushbu mavzuda eritma konsentratsiyasini hisoblash formulasi, massa, hajm va tozalik xatolari, suyultirishda xatolarning to'planishi, noaniqlik tarkibiy qismlarini birlashtirish, xatoni kamaytirish yo'llari va hujjatlashtirish masalalari ketma-ket ko'rib chiqiladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Konsentratsiyani hisoblash",
+   "content": [
+    "Eritma konsentratsiyasi aniqlanadigan moddaning massasi, uning tozaligi, molyar massasi va eritma hajmidan topiladi: konsentratsiya massa va tozalik ko'paytmasining molyar massa va hajm ko'paytmasiga nisbatiga teng. Har bir kattalik o'lchash xatosiga ega, shuning uchun konsentratsiya ham xato bilan olinadi [3, 4].",
+    "Konsentratsiyaning umumiy xatosi tarkibiy kattaliklar xatolariga bog'liq. Ko'paytma va nisbatda nisbiy xatolar kvadratlari yig'indisining ildizi olinadi. Shuning uchun eng katta nisbiy xatoga ega kattalik natijaga hal qiluvchi hissa qo'shadi va aynan unga e'tibor beriladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Massani o'lchash xatosi",
+   "content": [
+    "Moddaning massasi analitik tarozida o'lchanadi. Tarozining xatosi kalibrlash sertifikati, takrorlanuvchanlik, chiziqlilik va muvozanat sezgirligi bilan belgilanadi. Namuna massasi kichik bo'lsa, tarozining mutlaq xatosi nisbiy xatoga katta hissa qo'shadi [3, 4].",
+    "Massaning nisbiy xatosini kamaytirish uchun ko'proq modda tortiladi, so'ngra aniq hajmda eritilib kerakli konsentratsiyaga suyultiriladi. Tarozi kalibrlanishi, havo oqimi va harorat ta'siridan himoyalanishi, tortish idishi toza va quruq bo'lishi talab etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hajmni o'lchash xatosi",
+   "content": [
+    "Hajm o'lchov kolbalari, pipetkalar va byuretkalar bilan o'lchanadi. Har bir idishning sertifikatlangan sig'imi va ruxsat etilgan xatosi bor, bundan tashqari haroratning kalibrlash haroratidan farqi ham suyuqlik hajmini o'zgartiradi. Meniskni noto'g'ri o'qish tasodifiy xatoga olib keladi [3, 4].",
+    "Hajm xatosi odatda aniq idish sinfi bilan, haroratni nazorat qilish bilan va diqqat bilan o'qish bilan kamaytiriladi. Kalibrlangan idishlar ishlatilsa, ularning sertifikat qiymatlari hisobga olinadi. Bu xatolar yig'ilib, umumiy noaniqlikka kiritiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Moddaning tozaligi",
+   "content": [
+    "Taqqoslash moddasining tozaligi sertifikatda ko'rsatiladi va uning noaniqligi bor. Modda tozaligi yuz foizdan past bo'lsa, tortilgan massa tozalik ko'paytmasi bilan tuzatiladi. Namlik yoki kristallanish suvi bor bo'lsa, ular ham hisobga olinadi [1, 2].",
+    "Tozaligi noma'lum modda sertifikatlangan eritma tayyorlashga yaramaydi. Tozalik noaniqligi nisbiy xatolarga qo'shiladi, ayniqsa oddiy reaktiv ishlatilganda u massa va hajm xatosidan katta bo'lishi mumkin. Shuning uchun sertifikatlangan toza moddalar afzal [1, 2]."
+   ]
+  },
+  {
+   "heading": "Molyar massa noaniqligi",
+   "content": [
+    "Molyar massa elementlarning atom massalari yig'indisidan topiladi va ularning noaniqligi odatda juda kichik. Shu sababli molyar massa noaniqligi ko'pincha e'tiborga olinmaydi, lekin juda aniq tayyorlashda hisobga olinadi [3, 4].",
+    "Kristallogidratlar yoki izotop tarkibi o'zgaruvchan elementlar uchun molyar massani aniq belgilash muhim. Moddaning ma'lum shakli (suvli yoki suvsiz) hisoblashda to'g'ri tanlanishi kerak, aks holda tizimli xato paydo bo'ladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Suyultirishda xatoning to'planishi",
+   "content": [
+    "Sertifikatlangan aralashmaning ish eritmalarini tayyorlash ketma-ket suyultirishlar orqali amalga oshadi. Har bir suyultirish bosqichi pipetka va kolba xatolarini qo'shadi, ular kvadratik tarzda jamlanadi. Bosqichlar ko'p bo'lgani sari umumiy xato oshib boradi [3, 4].",
+    "Xatoni kamaytirish uchun bosqichlar soni minimal saqlanadi, katta hajmli idishlar ishlatiladi va bir bosqichda juda katta suyultirish koeffitsientidan qochiladi. Eritma tayyorlash sxemasi oldindan hisoblanib, umumiy noaniqlik baholanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Noaniqlik tarkibiy qismlarini birlashtirish",
+   "content": [
+    "Standart noaniqliklar tarkibiy qismlar bo'yicha, ya'ni massa, tozalik, molyar massa, hajm va harorat bo'yicha aniqlanadi, so'ng ular nisbiy ko'rinishda kvadratlar yig'indisining ildizi bilan birlashtiriladi. Natija birlashtirilgan standart noaniqlik hisoblanadi [3, 4].",
+    "Kengaytirilgan noaniqlik birlashtirilgan noaniqlikni qoplash koeffitsientiga, odatda ikkiga ko'paytirish orqali topiladi va 95 foiz ishonchlilik darajasini beradi. Sertifikatlangan eritma konsentratsiyasi shu noaniqlik bilan birga yoziladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Barqarorlik va saqlash ta'siri",
+   "content": [
+    "Eritma tayyorlangandan keyin uning konsentratsiyasi o'zgarishi mumkin: erituvchi bug'lanishi, modda idish devoriga adsorbsiyalanishi, parchalanishi yoki ifloslanishi. Bu o'zgarishlar noaniqlikka qo'shiladi va yaroqlilik muddatini belgilaydi [1, 2].",
+    "Iz miqdordagi metallar eritmalari kislotalangan holda plastik idishda saqlanadi, yorug'likka sezgir moddalar qorong'i idishda. Saqlash davomida eritma qiymati vaqti-vaqti bilan yangi tayyorlangan eritma yoki sertifikatlangan material bilan solishtirilib turiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xatoni kamaytirish yo'llari",
+   "content": [
+    "Noaniqlikni kamaytirish uchun toza va sertifikatlangan moddalar, kalibrlangan tarozi va idishlar, nazorat qilinadigan harorat ishlatiladi. Tortish va suyultirishda keraksiz bosqichlar qisqartiriladi, eritmalar bir xodim tomonidan, ikkinchi xodim tekshiruvi bilan tayyorlanadi [1, 2].",
+    "Yangi tayyorlangan eritma oldingi eritma yoki sertifikatlangan namuna bilan tekshiriladi: ularning signallari o'rnatilgan chegarada mos kelishi kerak. Shu usul tayyorlashdagi yirik xatolarni darhol aniqlaydi va nazoratni kuchaytiradi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Hisoblash va hisobotlash",
+   "content": [
+    "Tayyorlash jarayonidagi barcha kattaliklar, tarozi va idishlar raqamlari, tayyorlash sanasi, xodim, hisoblash va noaniqlik jadvali yozib boriladi. Bu yozuvlar eritma qiymati va noaniqligini keyinchalik tasdiqlash, natijalarga bog'lash imkonini beradi [1, 2].",
+    "Hisoblash dasturlari yoki jadvallari foydalanishdan oldin tekshiriladi. Qiymatlarni o'tkazishda xatolarning oldini olish uchun natija ikkinchi xodim tomonidan qayta tekshiriladi. Eritma idishiga konsentratsiya, noaniqlik va yaroqlilik muddati yoziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sanitariya laboratoriyasidagi ahamiyati",
+   "content": [
+    "Sanitariya laboratoriyasida kalibrlash eritmalari konsentratsiyasi xatosi ruxsat etilgan darajalar bilan solishtiriladigan natijalarga to'g'ridan-to'g'ri o'tadi. Masalan, og'ir metallar yoki pestitsidlarni aniqlashda kalibrlash eritmasi xatosi natijani me'yor chegarasi tomon siljitib, noto'g'ri xulosaga olib kelishi mumkin [1, 2].",
+    "Shu sababli iz miqdorlarni aniqlashda eritmalar tayyorlash qat'iy nazorat qilinadi, ayniqsa chunki ularda ifloslanish va yo'qotish nisbiy ta'sir ko'rsatadi. Noaniqlikni baholash natijani chegara bilan to'g'ri solishtirish imkonini beradi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Sertifikatlangan eritma va aralashmalarni tayyorlashda xato massa, tozalik, molyar massa, hajm va suyultirish bosqichlari xatolaridan tashkil topadi. Ularni nisbiy xatolar bo'yicha kvadratik birlashtirish, noaniqlikni baholash, xatoni kamaytirish va hujjatlashtirish natijalarning to'g'riligini va metrologik izchilligini ta'minlaydi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

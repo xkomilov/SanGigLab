@@ -1,0 +1,103 @@
+{
+ "number": 13,
+ "title": "13. Miqdoriy kimyoviy tahlil natijalari sifatini nazorat qilish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Miqdoriy kimyoviy tahlil natijalari sifatini nazorat qilish laboratoriya olgan qiymatlarning to'g'riligi, takrorlanuvchanligi va ishonchliligini doimiy kuzatish va baholash tizimidir. Sanitariya laboratoriyalarida natija huquqiy ahamiyatga ega bo'lgani uchun nazorat tahlilning ajralmas qismi hisoblanadi [1, 2, 4].",
+    "Ushbu mavzuda nazorat maqsadi, uning turlari, nazorat namunalari, bo'sh tajriba, parallel aniqlashlar, qaytarilish, nazorat kartalari, chetga chiqish holatida ko'riladigan choralar va hujjatlashtirish masalalari ketma-ket ko'rib chiqiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Nazoratning maqsadi",
+   "content": [
+    "Nazoratning asosiy maqsadi natija ishonchli ekanini isbotlash va chetga chiqishlarni o'z vaqtida aniqlashdir. Laboratoriya natijalar ishonchliligini kuzatish tartibiga ega bo'lishi, olingan ma'lumotlarni tendensiyalarni ko'rsatadigan tarzda qayd etishi va imkon bo'lsa statistik usullardan foydalanishi kerak [1, 2].",
+    "Nazorat rejalashtiriladi va uning natijalari tahlil qilinadi. Reja har bir usul uchun nazorat turi, davriyligi va qabul mezonlarini o'z ichiga oladi. Reja bo'lmasa, nazorat tasodifiy va samarasiz bo'lib qoladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nazorat turlari",
+   "content": [
+    "Sifat nazorati ichki va tashqi turlarga bo'linadi. Ichki nazorat laboratoriya o'zi o'tkazadigan tekshiruvlar majmuasi: nazorat namunalari, parallel aniqlashlar, bo'sh tajribalar, takroriy tahlillar. Tashqi nazorat boshqa laboratoriyalar yoki malaka sinovlari provayderi bilan taqqoslashga asoslanadi [1, 2].",
+    "Ikkala tur bir-birini to'ldiradi: ichki nazorat har kuni natija barqarorligini kuzatsa, tashqi nazorat ayrim tizimli xatolarni, laboratoriyaning o'zi payqay olmaydigan siljishlarni ham topadi. Faqat bittasi bilan cheklanish yetarli emas [2, 4]."
+   ]
+  },
+  {
+   "heading": "Nazorat namunalari",
+   "content": [
+    "Nazorat namunasi tarkibi va konsentratsiyasi ma'lum bo'lgan material bo'lib, u sertifikatlangan taqqoslash namunasi, laboratoriyada tayyorlangan aralashma yoki oldingi tahlildan saqlangan namuna bo'lishi mumkin. Uning natijasi o'rnatilgan qiymat bilan solishtiriladi [1, 2].",
+    "Nazorat namunasi oddiy namunalar bilan bir xil tartibda tahlil qilinishi kerak, aks holda u tahlilning haqiqiy sifatini ko'rsatmaydi. Konsentratsiyasi ish diapazonining o'rtasiga yaqin tanlanadi, ba'zan esa ruxsat etilgan daraja atrofida ham olinadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Bo'sh tajriba",
+   "content": [
+    "Bo'sh tajriba namunasiz, lekin barcha reaktivlar va bosqichlar bilan o'tkaziladigan tahlil bo'lib, uning signali reaktivlar, idish va muhitdan keladigan ifloslanishni ko'rsatadi. Bu signal namuna natijasidan ayriladi va aniqlash chegarasi uchun asos beradi [4, 5].",
+    "Bo'sh tajriba signali oshib ketsa, reaktivlar tozaligi, distillangan suv, idish yuvilishi yoki laboratoriya havosi tekshiriladi. Iz tahlilida, masalan og'ir metallarda, bo'sh tajriba nazoratining ahamiyati ayniqsa yuqori [2, 4]."
+   ]
+  },
+  {
+   "heading": "Parallel va takroriy aniqlashlar",
+   "content": [
+    "Har bir namuna bir necha marta aniqlanib, parallel natijalarning farqi takrorlanuvchanlik chegarasi bilan solishtiriladi. Chegaradan oshish usul sharoiti, jihoz yoki operator ishidagi muammoni bildiradi va aniqlash takrorlanadi [1, 4].",
+    "Takroriy tahlil saqlangan namuna yordamida ham o'tkaziladi: bunda ayni namuna ma'lum vaqtdan keyin qayta aniqlanib, natijalar mosligi tekshiriladi. Shuningdek, bir usul bilan olingan natija boshqa usul bilan tasdiqlanishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qaytarilishni nazorat qilish",
+   "content": [
+    "Namunaga aniqlanadigan moddaning ma'lum miqdori qo'shilib, tahlil qilinsa, topilgan miqdorning qo'shilgan miqdorga nisbati qaytarilishni beradi. U yuz foizga yaqin bo'lishi usulda moddaning yo'qolmasligini va matritsa ta'sirining yo'qligini ko'rsatadi [4, 5].",
+    "Qaytarilish muntazam nazorat qilinadi, ayniqsa yangi turdagi matritsa kelganda. Qaytarilish pasayib borsa, ekstraksiya, minerallashtirish yoki asbob sezgirligi bilan bog'liq muammo bo'lishi mumkin va sababi izlanishi kerak [4, 5]."
+   ]
+  },
+  {
+   "heading": "Nazorat kartalari",
+   "content": [
+    "Nazorat kartasi nazorat namunasi natijalarini vaqt bo'yicha chizadigan grafik bo'lib, unda o'rtacha qiymat, ogohlantirish va harakat chegaralari ko'rsatiladi. Chegaralar odatda o'rtacha qiymatdan ikki va uch standart og'ish masofada o'rnatiladi [4, 5].",
+    "Natija harakat chegarasidan chiqsa yoki ketma-ket bir necha nuqta bir tomonda bo'lsa, tahlil to'xtatilib, sabab izlanadi. Nazorat kartasi tendensiya va siljishlarni oldindan ko'rsatadi, shu bois u xatolarni natija chiqmasdan avval ushlaydi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Asbob va jihozni nazorat qilish",
+   "content": [
+    "Natija sifati jihoz holatiga bevosita bog'liq. O'lchash vositalari natijaning ishonchliligiga ta'sir qilsa yoki metrologik izchillik uchun zarur bo'lsa, kalibrlanadi. Kalibrlash oralig'ida jihoz ishlashini tekshirish uchun oraliq tekshiruvlar o'tkaziladi [1, 2].",
+    "Tarozi, pH-metr, spektrofotometr, xromatograf kabi asboblar uchun taqqoslash eritmalari yoki sertifikatlangan namunalar bilan o'rnatilgan davriylikda tekshiriladi. Nosoz jihoz ishdan chiqariladi va uning natijalari qayta ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Chetga chiqish holatida choralar",
+   "content": [
+    "Nazorat natijalari o'rnatilgan mezondan chiqsa, noto'g'ri natijalar hisobotga kiritilmasligi uchun tegishli choralar ko'riladi. Avvalo tahlil to'xtatiladi, sabab aniqlanadi, nazorat namunasi qayta tahlil qilinadi, so'ng jihoz, reaktivlar va xodim harakatlari tekshiriladi [1, 2].",
+    "Sabab topilgach, shu davrda olingan namunalar natijalari qayta ko'rib chiqiladi. Zarur bo'lsa, tahlil takrorlanadi yoki mijoz xabardor qilinadi. Tuzatish choralari va ularning samaradorligi hujjatlashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish va tahlil",
+   "content": [
+    "Barcha nazorat natijalari, kartalar, chetga chiqishlar va ko'rilgan choralar yozib boriladi. Ma'lumotlar vaqti-vaqti bilan, masalan har chorakda, tahlil qilinib, laboratoriya ishini yaxshilash uchun ishlatiladi [1, 2].",
+    "Yozuvlar nazoratning o'tkazilganini va natija ishonchli ekanini keyinchalik isbotlash imkonini beradi. Akkreditatsiya baholashida ham aynan shu yozuvlar laboratoriya kompetentligining dalili bo'ladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va saqlash nazorati",
+   "content": [
+    "Natija sifati namuna olishdan boshlanadi: namuna vakillik qilmasa, eng aniq tahlil ham noto'g'ri xulosaga olib keladi. Shu sababli namuna olish tartibi, idish turi, konservatsiya va saqlash muddati oldindan belgilanadi va nazorat qilinadi. Namuna olish noaniqlikka hissa qo'shadi va hisobga olinadi [1, 2].",
+    "Qo'shimcha nazoratga dala sharoitida bo'sh namuna, parallel namuna va transport vaqtida saqlanadigan nazorat idishi kiradi. Ular ifloslanish yoki yo'qotish bosqichini ko'rsatadi. Namuna belgilanishi va uzatish zanjiri hujjatlashtiriladi, bu natijani kuzatib borishga imkon beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Miqdoriy tahlil sifatini nazorat qilish ichki va tashqi nazorat, nazorat namunalari, bo'sh tajriba, qaytarilish, parallel aniqlashlar va nazorat kartalarini birlashtiruvchi muntazam tizimdir. U chetga chiqishni o'z vaqtida aniqlab, noto'g'ri natijalarning rasmiy xulosaga tushishining oldini oladi va laboratoriya natijalariga ishonchni ta'minlaydi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Ukazatel' mezhgosudarstvennykh standartov, deystvuyushchikh na territorii Uzbekistana po sostoyaniyu na 01.02.2021, ch. 5 (GOST ISO 5725-1...6). xayrullokomilov.uz/kutubxona, material ID 1024, 2021.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

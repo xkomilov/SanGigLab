@@ -1,0 +1,103 @@
+{
+ "number": 16,
+ "title": "16. Laboratoriya ichidagi nazorat turlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya ichidagi nazorat natija ishonchliligini ta'minlash uchun laboratoriya o'zi o'tkazadigan turli tekshiruvlar majmuasidir. Nazorat turlari tahlilning qaysi qismi kuzatilayotganiga, tekshiruv chastotasiga va ishlatiladigan vositaga qarab farqlanadi, shu sababli to'g'ri tanlash tahlil sifati uchun muhim [1, 2, 4].",
+    "Ushbu mavzuda operativ, statistik, davriy va maxsus nazorat turlari, nazorat namunalaridan foydalanish, parallel va takroriy sinovlar, jihozni oraliq tekshirish, shifrlangan namunalar hamda ichki taqqoslashlar ketma-ket ko'rib chiqiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Operativ nazorat",
+   "content": [
+    "Operativ nazorat har bir tahlil seriyasida o'tkaziladi va natijani darhol baholashga imkon beradi. Unda nazorat namunasi, bo'sh tajriba, parallel aniqlash va kalibrlash o'rta nuqtasini tekshirish qo'llanadi. Natija chegaradan chiqsa, seriya natijalari chiqarilmaydi [1, 2].",
+    "Bu tur nazoratning afzalligi tezkorligida: muammo namunalar tahlili tugamasdan oldin topiladi, shu bois qayta ishlash kam bo'ladi. Kamchiligi shundaki, u faqat bu seriyaning holatini ko'rsatadi va uzoq muddatli tendensiyalarni ko'rsatmaydi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Statistik nazorat",
+   "content": [
+    "Statistik nazorat natijalarni vaqt bo'yicha yig'ish va nazorat kartalarida tahlil qilishga asoslanadi. Kartalarda o'rtacha qiymatdan chiqishlar, ketma-ket bir tomonga siljishlar va tarqalish o'zgarishi kuzatiladi. Bu jarayonning statistik nazoratda ekanini ko'rsatadi [4, 5].",
+    "Ma'lumotlar tendensiyalarni aniqlash uchun qayd etib boriladi va imkon bo'lganda statistik usullar qo'llanadi. Statistik nazorat sekin rivojlanayotgan muammolarni, masalan reaktiv sifatining yomonlashuvi yoki asbob sezgirligining pasayishini erta aniqlaydi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Nazorat namunalari bilan tekshirish",
+   "content": [
+    "Sertifikatlangan taqqoslash namunalari yoki sifat nazorati namunalaridan foydalanish nazoratning asosiy turlaridan biri. Nazorat namunasi natijasi qiymat bilan solishtirilib, to'g'rilik baholanadi, uni vaqt bo'yicha kuzatish esa oraliq aniqlikni ko'rsatadi [1, 2].",
+    "Bunday nazorat to'g'rilikni ham, aniqlikni ham baholay oladigan yagona usul bo'lgani uchun eng ishonchli hisoblanadi. Uning qiymati nazorat materialining sifatiga bog'liq: material sertifikatlangan bo'lsa, tizimli xato yuqori ishonch bilan aniqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Parallel va takroriy sinovlar",
+   "content": [
+    "Bir xil yoki turli usullar bilan sinovni takrorlash nazoratning yana bir turi. Parallel sinovlar farqi takrorlanuvchanlik chegarasi bilan baholanadi. Turli usul bilan takrorlash esa usulga bog'liq tizimli xatoni topishga yordam beradi [1, 2].",
+    "Saqlangan namunalarni qayta sinash vaqt davomida natijaning qayta ishlab chiqarilishini ko'rsatadi. Bunday namunalar yetarlicha barqaror bo'lishi kerak, aks holda farq namuna o'zgarishidan kelib chiqib, tahlil xatosi bilan adashtiriladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Jihozni nazorat qilish",
+   "content": [
+    "O'lchash va sinov jihozining ishlashi tekshiriladi, kerak bo'lsa alternativ kalibrlangan jihoz qo'llanib, natijalar izchilligi ta'minlanadi. Oraliq tekshiruvlar kalibrlash oralig'ida jihozga ishonchni saqlaydi va oldindan o'rnatilgan tartibda bajariladi [1, 2].",
+    "Tekshiruv natijalari yozib boriladi va jihozning vaqt davomida o'zgarishi kuzatiladi. Sezgirlik yoki shovqin darajasidagi tendensiya jihozga xizmat ko'rsatish yoki kalibrlash zarurligini oldindan ko'rsatadi. Nosoz jihozdan foydalanish taqiqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namuna xususiyatlari orasidagi bog'liqlik",
+   "content": [
+    "Namunaning turli xususiyatlari natijalari orasida bog'liqlik mavjud bo'lsa, ular o'zaro solishtirilib nazorat qilinadi. Masalan suvda umumiy minerallanish, o'tkazuvchanlik va ionlar yig'indisi o'zaro mos bo'lishi kerak. Bunday mos kelmaslik tahlildagi xatoga ishora qiladi [1, 4].",
+    "Usul keng tarqalgan emas, lekin murakkab tahlillarda, ko'p ko'rsatkich o'lchanadigan hollarda samarali. U qo'shimcha reaktiv yoki vaqt talab qilmaydi, mavjud natijalarning ichki mantiqiy izchilligini tekshiradi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Ichki taqqoslashlar",
+   "content": [
+    "Laboratoriya ichidagi taqqoslashlarda bir namuna turli xodimlar, asboblar yoki usullar bilan tahlil qilinib, natijalar solishtiriladi. Bu oraliq aniqlikni baholashga, xodimlarning malakasini kuzatishga va jihozlar orasidagi farqni topishga yordam beradi [1, 2].",
+    "Ichki taqqoslash yangi xodim ishga kirganda yoki jihoz almashtirilganda ayniqsa foydali. Natijalar oldindan o'rnatilgan farq chegarasidan oshsa, sababi topilib, tuzatish kiritiladi. Bunday taqqoslash tashqi sinovdan oldingi tayyorgarlik bosqichi bo'lib xizmat qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shifrlangan namunalar",
+   "content": [
+    "Shifrlangan namunalar tahlilchiga qiymati ma'lum emasligi bildirilmagan holda beriladi va oddiy namunalar qatoriga qo'shiladi. Natija haqiqiy qiymat bilan solishtiriladi. Bu usul tahlilchi nazorat borligini bilsa ishlash uslubini o'zgartirishi ehtimolini bartaraf etadi [1, 2].",
+    "Shifrlangan namunalar nazorat dasturining mustaqil qismi bo'lib, uni sifat bo'yicha mas'ul xodim tayyorlaydi. U tahlilning haqiqiy kundalik sifatini ko'rsatadi va xodimlarning tayyorgarligini baholash uchun ham ishlatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nazorat turini tanlash",
+   "content": [
+    "Nazorat turi sinovning xarakteriga qarab tanlanadi: miqdoriy iz tahlilida nazorat namunasi, bo'sh tajriba va qaytarilish, sifat tahlilida esa musbat va manfiy nazorat. Har bir sinov uchun kamida bitta to'g'rilik va bitta aniqlik nazorati ta'minlanishi lozim [1, 4].",
+    "Nazorat hajmi xavf darajasiga mutanosib: natijasi huquqiy qaror asosi bo'ladigan sinovlarda nazorat kuchaytiriladi. Nazorat rejasi sinov usuli bilan birga ko'rib chiqilib, tegishli vaqtda yangilanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijalarni tahlil qilish va choralar",
+   "content": [
+    "Nazorat natijalari doimiy tahlil qilinadi, o'rnatilgan mezondan chiqqanda noto'g'ri natijalar hisobotga kiritilmasligi uchun choralar ko'riladi. Tahlil to'xtatiladi, sabab aniqlanadi va tuzatish kiritiladi, ta'sirlangan natijalar qayta ko'rib chiqiladi [1, 2].",
+    "Yozuvlar saqlanadi va laboratoriya faoliyatini yaxshilash uchun rahbariyat tomonidan baholanadi. Natijada nazorat nafaqat xatoni topuvchi, balki sifatni doimiy oshiruvchi tizimga aylanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Bo'sh tajriba va ifloslanish nazorati",
+   "content": [
+    "Bo'sh tajriba reaktivlar, idish va muhitdan kelib chiqadigan ifloslanishni ko'rsatadigan asosiy nazorat vositasi. Namunasiz, ammo barcha bosqichlardan o'tkaziladi va uning signali natijadan ayriladi. Signal yuqori bo'lsa, ifloslanish manbai topilguncha tahlil davom ettirilmaydi [1, 4].",
+    "Dala sharoitida olingan nazorat namunalari, masalan transport davomida ochiq qoldirilgan idish, namuna olish va tashish bosqichidagi ifloslanishni ko'rsatadi. Bunday nazorat iz miqdordagi og'ir metall, pestitsid va mikrobiologik tahlillarda alohida ahamiyatga ega [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya ichidagi nazorat operativ va statistik nazorat, nazorat namunalari, parallel va takroriy sinovlar, jihozni tekshirish, xususiyatlar bog'liqligini tahlil qilish, ichki taqqoslash va shifrlangan namunalarni o'z ichiga oladi. Ularning to'g'ri tanlanishi va birgalikda qo'llanishi natijalarning ishonchliligini va laboratoriya faoliyatining barqarorligini ta'minlaydi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Ukazatel' mezhgosudarstvennykh standartov, deystvuyushchikh na territorii Uzbekistana po sostoyaniyu na 01.02.2021, ch. 5 (GOST ISO 5725-1...6). xayrullokomilov.uz/kutubxona, material ID 1024, 2021.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

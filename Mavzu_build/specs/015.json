@@ -1,0 +1,103 @@
+{
+ "number": 15,
+ "title": "15. Sinov, analitik algoritmlar va nazorat standartlari sifatini ichki laboratoriya nazorati.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ichki laboratoriya nazorati sinov natijalari sifatini laboratoriyaning o'zi muntazam kuzatib, tahlil jarayonining barqarorligi va natija ishonchliligini tasdiqlash tizimidir. U har bir sinovning analitik algoritmi, ya'ni namuna tayyorlashdan natijani hisoblashgacha bo'lgan ketma-ketlik bo'yicha, shuningdek nazorat materiallari sifatiga nisbatan ham amalga oshiriladi [1, 2, 4].",
+    "Ushbu mavzuda ichki nazoratning tashkil etilishi, analitik algoritm bosqichlarini kuzatish, nazorat materiallari (nazorat namunalari va taqqoslash eritmalari) sifatini baholash, qabul mezonlari, statistik vositalar va natijalarni tahlil qilish masalalari ketma-ket ko'rib chiqiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Analitik algoritm tushunchasi",
+   "content": [
+    "Analitik algoritm tahlilning barcha bosqichlarini aniq ketma-ketlikda qamrab oladi: namuna olish, saqlash, tayyorlash, o'lchash, kalibrlash, hisoblash va natijani rasmiylashtirish. Har bir bosqich natijaga xato qo'shadi, shuning uchun nazorat butun zanjirni qamrab olishi kerak [1, 4].",
+    "Algoritmni oldindan yozib qo'yish sinovni takrorlanuvchan qiladi: turli xodimlar bir xil tartib bilan ishlaydi, tartibdan chetga chiqish esa darhol seziladi. Yozilgan tartib validatsiyadan o'tgan bo'lishi, o'zgarishlar esa nazorat ostida kiritilishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nazoratni rejalashtirish",
+   "content": [
+    "Laboratoriya ichki nazorat uchun reja tuzadi: qaysi sinov, qanday nazorat materiali, qanday davriylik va qabul mezoni ko'rsatiladi. Natijalar ishonchliligini kuzatish tartibi mavjud bo'lishi, ma'lumotlar tendensiyalarni topadigan tarzda qayd etilishi shart [1, 2].",
+    "Reja sinovning muhimligi, xavf darajasi va ishlatilish chastotasiga qarab farqlanadi. Ruxsat etilgan daraja bilan solishtiriladigan, huquqiy qaror asosi bo'ladigan sinovlarga nazorat kuchaytiriladi, ularning har bir seriyasida nazorat materiali tahlil qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nazorat materiallari",
+   "content": [
+    "Nazorat materiali sifatida sertifikatlangan taqqoslash namunasi, ikkilamchi laboratoriya namunasi yoki tarkibi ma'lum aralashma ishlatiladi. Material tahlil qilinadigan namunalarga matritsasi bo'yicha yaqin bo'lishi, bir jinsli va barqaror bo'lishi kerak. Faqat shundagina nazorat natijasi haqiqiy namunalar sifatini aks ettiradi [1, 2, 4].",
+    "Laboratoriyada tayyorlangan nazorat materialining qiymati sertifikatlangan material bilan, mustaqil usul bilan yoki laboratoriyalararo tajribada tasdiqlanadi. Qiymat ishonchli aniqlanmagan material nazoratga yaramaydi, chunki undagi xatoni natijadagi xatodan ajratib bo'lmaydi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Taqqoslash eritmalari sifati",
+   "content": [
+    "Kalibrlash va nazorat uchun taqqoslash eritmalari tozaligi ma'lum moddalardan tayyorlanadi. Eritmalar idishida tayyorlangan sana, konsentratsiya va saqlash muddati yoziladi. Yaroqlilik muddati o'tgan yoki shubhali eritmalar ishlatilmaydi [1, 2].",
+    "Yangi tayyorlangan eritma oldingisi bilan solishtirib tekshiriladi: ularning signallari o'rnatilgan chegarada mos kelishi kerak. Mos kelmasa, xato tayyorlashda yoki saqlashda deb qaralib, eritma qayta tayyorlanadi. Bunday tekshiruv kalibrlash xatosining oldini oladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Qabul mezonlari",
+   "content": [
+    "Nazorat natijasi qabul qilinadigan chegara oldindan o'rnatiladi. Chegara usul validatsiyasi va oldingi nazorat ma'lumotlaridan olingan tarqalishga asoslanadi, odatda o'rtacha qiymatdan ikki va uch standart og'ish masofada ogohlantirish va harakat chegaralari ko'rinishida beriladi [4, 5].",
+    "Mezon juda keng bo'lsa, haqiqiy muammolar seziladi, juda tor bo'lsa, tahlil ortiqcha to'xtatiladi. Shu sababli mezon vaqt o'tishi bilan yig'ilgan ma'lumotlar asosida yangilanadi, o'zgartirish sababi esa hujjatlashtiriladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Nazorat kartalari",
+   "content": [
+    "Nazorat kartasi nazorat materiali natijalarini vaqt bo'yicha ko'rsatadi. Chizma o'rtacha qiymat va chegara chiziqlari bilan birga yuritilib, nuqtalar chegaradan chiqishi yoki ketma-ket bir tomonda joylashishi bo'yicha jarayon holati baholanadi [4, 5].",
+    "Karta turlari: o'rtacha qiymat kartasi tizimli siljishni, diapazon kartasi esa parallel aniqlashlar orasidagi tarqalishni nazorat qiladi. Ikkalasi birga qo'llanganda to'g'rilik va takrorlanuvchanlikni alohida kuzatish mumkin [4, 5]."
+   ]
+  },
+  {
+   "heading": "Analitik algoritm bosqichlarini nazorat qilish",
+   "content": [
+    "Namuna tayyorlash bosqichi qaytarilish bilan, o'lchash bosqichi nazorat eritmasi bilan, kalibrlash bosqichi esa o'rta nuqtani qayta o'lchash bilan tekshiriladi. Bosqichma-bosqich nazorat xatoning qaysi qismda paydo bo'layotganini aniq ko'rsatadi [1, 4].",
+    "Hisoblash bosqichi ikkinchi xodim yoki dastur orqali tekshiriladi. Natijalarni uzatishdagi xatolar ham sinov sifatini pasaytiradi, shuning uchun yozuvlar to'g'riligi va hisobotning dastlabki ma'lumotlarga mosligi nazorat qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Jihozni oraliq tekshirish",
+   "content": [
+    "Jihozning ishonchli ishlashiga ishonchni saqlash uchun kalibrlash oralig'ida oraliq tekshiruvlar o'tkaziladi. Bunday tekshiruv oldindan o'rnatilgan tartibda bajariladi: tarozi nazorat toshlari bilan, pH-metr bufer eritmalari bilan, spektrofotometr nazorat eritmalari bilan tekshiriladi [1, 2].",
+    "Tekshiruv natijasi chegaradan chiqsa, jihoz ishdan chiqariladi va oxirgi muvaffaqiyatli tekshiruvdan keyingi natijalar qayta ko'rib chiqiladi. Kalibrlash natijasida paydo bo'lgan tuzatish koeffitsientlari yangilanib, to'g'ri qo'llanishi ta'minlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Chetga chiqishni tahlil qilish",
+   "content": [
+    "Nazorat natijasi chegaradan chiqsa, tahlil to'xtatiladi va sabab izlanadi: reaktiv, eritma, jihoz, xodim yoki namuna. Sabab topilguncha, shu davrda olingan natijalar chiqarilmaydi. Tekshirish nazorat materialini qayta tahlil qilishdan boshlanadi [1, 2].",
+    "Sabab aniqlangach, tuzatish kiritiladi va nazorat takrorlanadi. Ta'sirlangan namunalar qayta tahlil qilinadi. Tuzatish harakatlari va ularning samaradorligi yoziladi. Agar chetga chiqish takrorlansa, algoritm yoki nazorat rejasi qayta ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ma'lumotlarni statistik tahlil qilish",
+   "content": [
+    "Yig'ilgan nazorat ma'lumotlari tendensiyalarni ko'rsatish uchun statistik usullar bilan tahlil qilinadi. O'rtacha qiymat, standart og'ish va nisbiy standart og'ish davr bo'yicha hisoblanadi va oldingi davr bilan solishtiriladi [1, 4].",
+    "Standart og'ishning keskin o'sishi takrorlanuvchanlik yomonlashganini, o'rtacha qiymat siljishi esa tizimli xato paydo bo'lganini bildiradi. Bunday signallar kichik bo'lsa ham e'tiborsiz qoldirilmaydi, chunki ular jiddiy muammoning erta belgisi bo'lishi mumkin [4, 5]."
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish va hisobot",
+   "content": [
+    "Ichki nazorat natijalari, kartalar, chetga chiqishlar, sabab tahlili va tuzatish choralari muntazam yuritiladigan yozuvlarda saqlanadi. Yozuvlar laboratoriya natijalariga ishonch dalili bo'lib, tashqi baholash vaqtida taqdim etiladi [1, 2].",
+    "Rahbariyat vaqti-vaqti bilan nazorat natijalarini ko'rib chiqadi va sifat tizimini takomillashtirish qarorlarini qabul qiladi. Shu orqali ichki nazorat sinov sifatini boshqarishning doimiy vositasiga aylanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ichki laboratoriya nazorati analitik algoritmning barcha bosqichlarini va nazorat materiallari sifatini rejali kuzatishga asoslangan. Nazorat namunalari, kartalar, qabul mezonlari va chetga chiqishlarni tahlil qilish tizimi sinov natijalarining barqarorligi va ishonchliligini ta'minlaydi hamda sanitariya xulosalarining asosliligini kafolatlaydi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Ukazatel' mezhgosudarstvennykh standartov, deystvuyushchikh na territorii Uzbekistana po sostoyaniyu na 01.02.2021, ch. 5 (GOST ISO 5725-1...6). xayrullokomilov.uz/kutubxona, material ID 1024, 2021.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

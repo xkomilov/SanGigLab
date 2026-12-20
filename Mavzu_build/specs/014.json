@@ -1,0 +1,103 @@
+{
+ "number": 14,
+ "title": "14. Miqdoriy kimyoviy tahlil natijalarini ichki va tashqi sifat nazorati.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Natijalar sifatini ichki va tashqi nazorat qilish bir-birini to'ldiruvchi ikki yo'nalishdan iborat. Ichki nazoratni laboratoriya o'zi doimiy o'tkazadi, tashqi nazorat esa natijalarni boshqa laboratoriyalar yoki malaka sinovlari provayderi natijalari bilan taqqoslashga asoslanadi [1, 2].",
+    "Ushbu mavzuda ichki nazoratning vositalari, tashqi nazoratning shakllari, malaka sinovlari va laboratoriyalararo taqqoslashlar, natijalarni baholash mezonlari, chetga chiqish holatida choralar va ikki nazorat o'rtasidagi bog'liqlik ko'rib chiqiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ichki nazorat vositalari",
+   "content": [
+    "Ichki nazoratga sertifikatlangan taqqoslash namunalari yoki sifat nazorati namunalaridan foydalanish, alternativ kalibrlangan jihozdan foydalanish, o'lchash va sinov jihozining ishlashini tekshirish, nazorat kartalari yuritish va oraliq tekshiruvlar o'tkazish kiradi [1, 2].",
+    "Shuningdek, bir xil yoki turli usullar bilan tahlilni takrorlash, saqlangan namunalarni qayta sinash, namuna xususiyatlari natijalari orasidagi bog'liqlikni tahlil qilish, ichki laboratoriya taqqoslashlari va shifrlangan namunalarni sinash ham ichki nazoratning vositalari hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ichki nazoratning kuchli va zaif tomonlari",
+   "content": [
+    "Ichki nazoratning kuchi tezkorligi va doimiyligida: har bir tahlil seriyasida kuzatuv o'tkazish mumkin, natijalar darhol baholanadi. U laboratoriya o'z jarayonlarini boshqarishiga imkon beradi va muammoni yirik oqibatlarga yetmasdan topadi [1, 4].",
+    "Zaif tomoni shundaki, laboratoriya o'zi bilan o'zini taqqoslaydi. Ichki nazorat namunalari doimo bir xil tarzda tayyorlansa, tizimli xato nazoratda ham, namunalarda ham bir xil bo'lishi va sezilmasligi mumkin. Shu bois tashqi nazorat zarur [1, 4]."
+   ]
+  },
+  {
+   "heading": "Tashqi nazorat shakllari",
+   "content": [
+    "Laboratoriya faoliyatini boshqa laboratoriyalar natijalari bilan taqqoslab kuzatadi. Tashqi nazorat malaka sinovlarida qatnashish va malaka sinovi bo'lmagan laboratoriyalararo taqqoslashlarda ishtirok etishdan iborat. Bunday monitoring rejalashtiriladi va uning natijalari tahlil qilinadi [1, 2].",
+    "Malaka sinovlari ISO/IEC 17043 talablariga javob beruvchi provayderlar tomonidan o'tkaziladi va bunday provayderlar vakolatli hisoblanadi. Laboratoriya o'z faoliyat sohasiga mos dasturda qatnashadi va ishtirok tarixini saqlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Malaka sinovlarining o'tkazilishi",
+   "content": [
+    "Malaka sinovida provayder bir xil bir jinsli namunalarni qatnashchi laboratoriyalarga yuboradi, laboratoriyalar belgilangan muddatda natijani qaytaradi. Provayder natijalarni statistik qayta ishlab, har bir laboratoriya uchun baholash ko'rsatkichini hisoblaydi [2, 4].",
+    "Qatnashuvchi sinov namunasini odatiy namunalar kabi, odatiy usul va xodim bilan tahlil qilishi kerak. Natijani ataylab yaxshilash yoki boshqa laboratoriya bilan kelishish sinov maqsadini yo'qqa chiqaradi va haqiqiy sifat tasvirini buzadi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Baholash ko'rsatkichlari",
+   "content": [
+    "Natijalar odatda z-ko'rsatkich bilan baholanadi: laboratoriya natijasi bilan maqsadli qiymat orasidagi farq tarqalish o'lchoviga bo'linadi. Qiymat ikkidan oshmasa natija qoniqarli, ikki bilan uch orasida shubhali, uchdan yuqori bo'lsa qoniqarsiz deb baholanadi [4, 5].",
+    "Qoniqarsiz yoki shubhali natija sababini tahlil qilish va tuzatish choralarini ko'rish talab etiladi. Ketma-ket bir tomonga siljigan natijalar tizimli xatoga ishora qiladi, alohida natijalar qoniqarli bo'lsa ham [4, 5]."
+   ]
+  },
+  {
+   "heading": "Laboratoriyalararo taqqoslashlar",
+   "content": [
+    "Malaka sinovlaridan boshqa laboratoriyalararo taqqoslashlarda bir necha laboratoriya o'zaro kelishuv asosida bir xil namunani tahlil qilib, natijalarini solishtiradi. Bunday taqqoslash yangi usulni joriy etishda yoki nizoli natijalarni hal qilishda foydali [1, 2].",
+    "Bunday tajribalarda usulning qayta ishlab chiqarilishi baholanadi, natijalar statistik qayta ishlanadi, chetga chiqqan laboratoriyalar aniqlanadi. Bu usulning amaliy aniqligi haqida yagona laboratoriya tajribasidan ko'ra to'liqroq ma'lumot beradi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Tashqi nazorat natijalarini tahlil qilish",
+   "content": [
+    "Tashqi nazorat natijalari boshqarish tizimida tahlil qilinadi va laboratoriya faoliyatini yaxshilash uchun foydalaniladi. Natijalar o'rnatilgan mezonlardan chiqsa, noto'g'ri natijalar hisobotga tushmasligi uchun tegishli choralar ko'riladi [1, 2].",
+    "Chora sifatida sabab tahlili, jihozni qayta kalibrlash, xodimni qayta o'qitish, usulni tuzatish va oldingi natijalarni qayta ko'rib chiqish qo'llanadi. Tuzatish samaradorligi keyingi nazorat davrida tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ikki nazoratning o'zaro aloqasi",
+   "content": [
+    "Ichki nazorat tashqi nazoratga tayyorgarlik beradi: barqaror ichki nazoratdan o'tgan laboratoriya malaka sinovida odatda yaxshi natija ko'rsatadi. Tashqi nazorat esa ichki nazorat namunalari qiymatlarini tekshirib, ularni tuzatish imkonini beradi [1, 4].",
+    "Shu sababli sifat tizimida ikki nazorat yagona reja doirasida olib boriladi. Reja har bir usul uchun nazorat turini, davriyligini va javobgar xodimni belgilaydi. Bu resurslarni oqilona taqsimlashga yordam beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sanitariya laboratoriyasidagi o'rni",
+   "content": [
+    "Sanitariya laboratoriyalarida natijalar huquqiy qarorlar, jumladan mahsulotni sotuvdan olish yoki ishlab chiqarishni to'xtatish uchun asos bo'lgani sababli tashqi nazorat ayniqsa muhim. Turli hududlar laboratoriyalari natijalarining taqqoslanishi nazorat tizimi bir xilligini ta'minlaydi [1, 2].",
+    "Laboratoriya sohasidagi malaka sinovlarida suv, oziq-ovqat, havo va mikrobiologik ko'rsatkichlar bo'yicha ishtirok etadi. Natijalar akkreditatsiyani saqlash va mijozlarning laboratoriyaga ishonchini oshirish uchun zarur dalil [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish",
+   "content": [
+    "Barcha ishtirok natijalari, baholash hisobotlari, aniqlangan chetga chiqishlar va tuzatish choralari saqlanadi. Bu yozuvlar nazoratning o'tkazilganini va laboratoriya faoliyati kuzatib borilayotganini isbotlaydi [1, 2].",
+    "Ma'lumotlar tahlili vaqt davomida laboratoriya faoliyatida tendensiyalarni ko'rsatadi. Yozuvlar tashqi baholovchiga ham ochiq bo'lishi kerak, shuning uchun ular aniq, to'liq va izchil yuritiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nazorat davriyligi va rejalashtirish",
+   "content": [
+    "Nazorat davriyligi usulning muhimligi, tahlillar soni, jihozning barqarorligi va oldingi nazorat natijalariga bog'liq. Kam ishlatiladigan usul uchun har seriyada, kundalik ishlatiladigan usul uchun esa muntazam, masalan har ish kuni yoki har o'ntacha namunada nazorat o'tkaziladi. Davriylik rejada belgilanadi [1, 2].",
+    "Tashqi nazorat uchun malaka sinovida qatnashish ko'lami laboratoriya faoliyat sohasini qamrab olishi lozim: muhim usullar muntazam, qolganlari esa aylanma tartibda tekshiriladi. Rejani yil boshida tuzib, resurslar va muddatlarni oldindan belgilash zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ichki nazorat laboratoriya jarayonlarini kundalik boshqarish vositasi, tashqi nazorat esa natijalarni mustaqil taqqoslash vositasi. Ular birgalikda tizimli va tasodifiy xatolarni aniqlab, miqdoriy tahlil natijalarining ishonchliligini va laboratoriyalararo taqqoslanishini ta'minlaydi, sanitariya qarorlarining asosliligini kafolatlaydi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Ukazatel' mezhgosudarstvennykh standartov, deystvuyushchikh na territorii Uzbekistana po sostoyaniyu na 01.02.2021, ch. 5 (GOST ISO 5725-1...6). xayrullokomilov.uz/kutubxona, material ID 1024, 2021.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2.",
+  "Skoog D.A., Holler F.J., Crouch S.R. Principles of Instrumental Analysis. 7th ed. Cengage Learning, 2018. ISBN 978-1-305-57721-3."
+ ]
+}

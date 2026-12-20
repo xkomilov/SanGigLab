@@ -1,0 +1,102 @@
+{
+ "number": 12,
+ "title": "12. Tahlil natijalarini statistik qayta ishlash. Metrologik tavsiflarni hisoblash. O'lchov natijasi va uning tarkibiy qismlarining xatosi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Tahlil natijasini statistik qayta ishlash parallel aniqlashlardan o'rtacha qiymatni, uning tarqalishini va xatosini topish, so'ng metrologik tavsiflarni, ya'ni takrorlanuvchanlik, to'g'rilik va noaniqlikni hisoblash jarayonidir. Bu jarayon laboratoriya natijasining ishonchliligini sonli baholashga imkon beradi [3, 4].",
+    "Ushbu mavzuda parallel natijalarni qayta ishlash tartibi, takrorlanuvchanlik standart og'ishini hisoblash, tizimli va tasodifiy xato tarkibiy qismlari, ularni birlashtirish va natijani to'liq rasmiylashtirish masalalari ketma-ket ko'rib chiqiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Parallel aniqlashlarni qayta ishlash",
+   "content": [
+    "Har bir namuna kamida ikki parallel aniqlanadi. Parallel natijalar farqi takrorlanuvchanlik chegarasi bilan solishtiriladi: farq chegaradan kichik bo'lsa, natijalarning o'rtachasi olinadi, katta bo'lsa, qo'shimcha aniqlash o'tkaziladi va sabab izlanadi [3, 4].",
+    "Qo'shimcha aniqlashdan so'ng natijalar to'plami chetga chiqqan qiymatlar uchun tekshiriladi. Mezon chetga chiqishni tasdiqlasa, qiymat sababi aniqlanib, chetlatiladi yoki qoldiriladi va bu qaror hujjatlashtiriladi. Qaror ixtiyoriy bo'lmasligi lozim [3, 4]."
+   ]
+  },
+  {
+   "heading": "Takrorlanuvchanlik standart og'ishini hisoblash",
+   "content": [
+    "Takrorlanuvchanlik standart og'ishi bir nechta namunaning parallel aniqlashlari farqlaridan topiladi: farqlar kvadratlari yig'indisi ikki marta namunalar soniga bo'linadi va ildiz chiqariladi. Bunday hisoblash turli namunalardan ma'lumotlarni birlashtirib, ishonchli bahoni beradi [3, 4].",
+    "Konsentratsiya o'zgarishi bilan standart og'ish o'zgarsa, nisbiy standart og'ish ishlatiladi. Hisoblash faqat o'xshash konsentratsiya diapazonidagi namunalar uchun birlashtiriladi. Aks holda baho yuqori konsentratsiyalar bilan siljib, past konsentratsiyalar uchun noto'g'ri bo'ladi [3]."
+   ]
+  },
+  {
+   "heading": "Ishonchlilik oralig'i",
+   "content": [
+    "O'rtacha qiymat uchun ishonchlilik oralig'i Student koeffitsienti va o'rtachaning standart xatosi orqali hisoblanadi. Erkinlik darajasi soni kichik bo'lsa, koeffitsient katta bo'ladi va oraliq kengayadi. Natija o'rtacha qiymat va shu oraliq bilan birga yoziladi [3, 4].",
+    "Agar standart og'ish ko'p o'lchashlardan ilgari ma'lum bo'lsa, uni qo'llab oraliq torroq qilinadi. Bu validatsiya davrida to'plangan ma'lumotlarning foydasini ko'rsatadi: usulning tarqalishi kundalik tahlilda ham deyarli o'zgarmasa, ikki parallel aniqlash yetarli bo'ladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Tasodifiy xato",
+   "content": [
+    "Tasodifiy xato o'lchash jarayonidagi nazoratsiz omillar, masalan harorat tebranishi, bo'lakchalar tarqalishi, o'qish xatosi tufayli yuzaga keladi va natijalarni ikki tomonga tarqatadi. U takrorlanuvchanlik standart og'ishi bilan baholanadi va o'lchashlar soni oshirilishi bilan o'rtachada kamayadi [3, 4].",
+    "Tasodifiy xato manbalarini kamaytirish uchun asboblar barqaror sharoitda ishlatiladi, namuna tayyorlash va o'lchash bir xil tartibda bajariladi. Eng katta hissa qo'shayotgan bosqich aniqlansa, usulni takomillashtirish eng samarali bo'ladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Tizimli xato",
+   "content": [
+    "Tizimli xato natijani doimiy ravishda bir yo'nalishda siljitadi: noto'g'ri kalibrlangan asbob, sifatsiz taqqoslash eritmasi, tahlil paytida moddaning yo'qolishi yoki matritsa ta'siri uning sabablari bo'lishi mumkin. U o'rtacha qiymatni haqiqiy qiymatdan chetga suradi va takroriy o'lchash bilan kamaymaydi [3, 4].",
+    "Tizimli xato sertifikatlangan taqqoslash namunasini tahlil qilish, usullarni solishtirish, qaytarilishni aniqlash va laboratoriyalararo taqqoslashlar yordamida topiladi. Aniqlangan tizimli xato tuzatish koeffitsienti bilan kiritilishi yoki sababi bartaraf etilishi lozim [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xato tarkibiy qismlarini birlashtirish",
+   "content": [
+    "Natijaning umumiy xatosi tarkibiy qismlar hissalarini birlashtirib hisoblanadi: mustaqil hissalar kvadratlari yig'indisining ildizi olinadi. Tarkibiy qismlarga namuna olish, namuna tayyorlash, kalibrlash eritmasi tayyorlash, asbob signali va tasodifiy tarqalish kiradi [1, 3].",
+    "Namuna olish xatosi tahlil xatosidan ko'p marta katta bo'lishi mumkin, shu sababli noaniqlikni baholashda namuna olish hissasi ham hisobga olinadi. Bu hissani e'tiborsiz qoldirish natija ishonchliligini sun'iy oshirib ko'rsatadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijani rasmiylashtirish",
+   "content": [
+    "Natija o'rtacha qiymat, o'lchov birligi, kengaytirilgan noaniqlik va ishonchlilik darajasi bilan yoziladi. Raqamlar soni noaniqlikka mos yaxlitlanadi. Hisobotda usul, namuna holati va muhim shartlar ham ko'rsatiladi, shunda natijani mustaqil izohlash mumkin [1, 2].",
+    "Natijani ruxsat etilgan daraja bilan solishtirishda noaniqlik hisobga olinadi. Qiymat chegaraga yaqin bo'lsa, qaror qabul qilish qoidasi oldindan kelishilgan bo'lishi kerak. Hisoblash jarayoni va dastlabki ma'lumotlar kuzatish mumkin bo'lishi uchun saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hisoblashni nazorat qilish",
+   "content": [
+    "Hisoblashlar ikkinchi xodim tomonidan yoki dastur orqali qayta tekshiriladi. Hisoblash dasturlari qo'llanishdan oldin to'g'riligi tasdiqlanadi va ularning o'zgarishlari nazorat qilinadi. Natijalarni nusxalash va uzatishda xatolar bo'lmasligi ta'minlanadi [1, 2].",
+    "Ma'lumotlar tahlilida tendensiyalarni aniqlash uchun statistik usullar qo'llanadi, nazorat kartalari yuritiladi. Natijalar belgilangan mezonlardan chiqsa, to'g'ri hisobotga o'tmasligi uchun tegishli chora ko'riladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash xatosi",
+   "content": [
+    "Kalibrlash eritmalari konsentratsiyasi xatosi barcha natijalarga tizimli ta'sir qiladi. Taqqoslash moddasining tozaligi, tarozi va o'lchov idishlarining aniqligi, suyultirish bosqichlari soni bu xatoga hissa qo'shadi. Shu sababli kalibrlash eritmalari sertifikatlangan moddalardan tayyorlanadi [2, 3].",
+    "Regressiya orqali topilgan konsentratsiyaning xatosi kalibrlash grafigining kesishma va og'ish xatolaridan hisoblanadi. U grafikning o'rtasida eng kichik bo'lib, chekkalarga yaqinlashgan sari ortadi. Shu uchun namuna signali grafikning o'rta qismiga tushishi maqsadga muvofiq [3, 4]."
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash xatosi",
+   "content": [
+    "Namunani tayyorlash bosqichida massa yoki hajmni o'lchash, ekstraksiya, minerallashtirish va suyultirish kabi amallar xato kiritadi. Har bir amalning xatosi alohida baholanib, umumiy hisobga qo'shiladi. Ayniqsa ko'p bosqichli tayyorlashda xatolar yig'ilib, natijada katta hissa beradi [1, 3].",
+    "Namuna bir jinsli bo'lmasa, namuna olish xatosi tayyorlash va o'lchash xatosidan oshadi. Shu sababli sinov uchun namuna olish tartibi va namunaning vakilligi alohida nazorat qilinadi, ayrim hollarda esa parallel namunalar olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qaytarilishni hisobga olish",
+   "content": [
+    "Tahlil jarayonida aniqlanadigan moddaning bir qismi yo'qolsa, natija kamaytirib ko'rsatiladi. Qaytarilish ma'lum miqdor qo'shilgan namunalar yordamida aniqlanadi va natija shu koeffitsientga tuzatiladi. Tuzatish noaniqligi umumiy noaniqlikka qo'shiladi [3, 4].",
+    "Qaytarilish yuz foizdan keskin farq qilsa, tuzatish o'rniga usul sharoitini takomillashtirish afzal. Bunda ekstraksiya yoki minerallashtirish bosqichi qayta ko'rib chiqiladi. Tuzatish faqat yo'qotish barqaror va takrorlanuvchan bo'lgandagina asosli [3, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tahlil natijalarini statistik qayta ishlash parallel aniqlashlar asosida o'rtacha qiymat, takrorlanuvchanlik, ishonchlilik oralig'i va umumiy xatoni hisoblash imkonini beradi. Tasodifiy va tizimli xato tarkibiy qismlarini aniqlash, birlashtirish va natijani to'g'ri rasmiylashtirish laboratoriya natijalarining ishonchliligi uchun asos hisoblanadi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Ukazatel' mezhgosudarstvennykh standartov, deystvuyushchikh na territorii Uzbekistana po sostoyaniyu na 01.02.2021, ch. 5 (GOST ISO 5725-1...6). xayrullokomilov.uz/kutubxona, material ID 1024, 2021.",
+  "Miller J.N., Miller J.C. Statistics and Chemometrics for Analytical Chemistry. 6th ed. Pearson/Prentice Hall, Harlow, 2010. ISBN 978-0-273-73042-2."
+ ]
+}
