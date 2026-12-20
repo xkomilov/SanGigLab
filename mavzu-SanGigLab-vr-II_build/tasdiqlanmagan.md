@@ -50,3 +50,14 @@
 - 047: bufer pH va og'ish 95–105 % — umumiy bilim.
 - 048: 4-aminoantipirin usuli, to'lqin uzunliklari 510/460 nm, reaktiv foizlari — umumiy bilim, GOST matni o'qilmagan.
 - 049/050: 20 °C va 37 °C (havo), 37 °C 3 soat (suv, 1:10), muvozanat 24–48 soat, 1 hajm/soat, 100 g/m3, formaldegid va stirol DKM — SanPiN 0287-10 (kutubxona ID 686) bo'yicha tasdiqlangan; SanPiN 0354-18 da modellashtirish sharoiti matni topilmadi (faqat modelli muhit distillangan suv va chegaralar jadvali).
+
+## 051–060
+- 051: AAS/ICP/inversion voltamperometriya/simob analizatori — umumiy analitik bilim; O'zDSt ISO 6561-1/-2 (Cd), 6633 (Pb), 6634 (As) kutubxona ko'rsatkichidan (ID 1022) nomlari tasdiqlangan, matnlari yo'q.
+- 052: 50 % KI hisobi (50 g/100 cm3; 50 g + 50 g) — kimyoviy hisob; KI eruvchanligi 144 g/100 g suv — umumiy ma'lumot.
+- 053: ohratoksin A 5 mkg/kg (bug'doy, arpa, javdar) va PTWI 0,0001 mg/kg — Codex STAN 193-1995 (kutubxona ID 1337) bo'yicha tasdiqlangan; O'zbekiston milliy chegarasi topilmadi (matnda cheklangan so'z bilan ifodalandi); YUSSX parametrlari (333/460 nm) umumiy bilim.
+- 054: DON (un 1000, xom don 2000, bolalar 200 mkg/kg), patulin (olma sharbati 50 mkg/kg), aflatoksin 10–15 mkg/kg — Codex (ID 1337); zearalenon, T-2, ergot haqidagi ma'lumotlar umumiy bilim.
+- 055/060: GC/YUSSX/LC-MS/MS tavsifi umumiy bilim; GOST 32689, 30710 matnlari o'qilmagan (veb-manba).
+- 056: xavf sinflari I–IV, LD50 (oshqozon, teri), havo LC50, qadoq chiziqlari (qizil/sariq/ko'k/yashil) — SanPiN 0321-15 (ID 724) bo'yicha tasdiqlangan.
+- 057: 10 % NaOH zichligi 1,109 g/cm3 — umumiy ma'lumotnoma qiymati.
+- 058: solanin 200 mg/kg chegarasi va 1–3 mg/kg toksik doza — umumiy ma'lumot, tasdiqlanmagan (Codex solaninni umumiy standartdan tashqarida deb qayd etadi, ID 1337); YUSSX-MS/MS 2024 maqolasi o'qilmagan.
+- 059: pestitsid atamasi etimologiyasi — umumiy bilim.

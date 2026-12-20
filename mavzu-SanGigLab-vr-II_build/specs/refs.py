@@ -197,3 +197,7 @@ R.update({
 'rd824':"RD 52.04.824-2015. Atmosfera havosidagi formaldegid massa konsentratsiyasi (fenilgidrazin, fotometrik usul). meganorm.ru/mega_doc/norm/metodika/2/rd_52_04_824-2015_rukovodyashchiy_dokument_massovaya.html (veb-manba, to'liq matni tekshirilmagan).",
 'rd823':"RD 52.04.823-2015. Atmosfera havosidagi formaldegid massa konsentratsiyasi (atsetilatseton, fotometrik usul). meganorm.ru (veb-manba, to'liq matni tekshirilmagan).",
 })
+R.update({
+'i6561':"O'zDSt ISO 6561-1:2013, ISO 6561-2:2011, ISO 6633:2015, ISO 6634:2013. Meva, sabzavot va ularni qayta ishlash mahsulotlari: kadmiy, qo'rg'oshin va mishyak miqdorini aniqlash (AAS, spektrofotometriya). O'zbekiston davlat standartlari ko'rsatkichi, xayrullokomilov.uz/kutubxona, material ID 1022.",
+'i15141':"O'zDSt ISO 15141-1:2013 va 15141-2:2013. Oziq-ovqat mahsulotlari: don va don mahsulotlarida ohratoksin miqdorini YUSSX bilan aniqlash. O'zbekiston davlat standartlari ko'rsatkichi, xayrullokomilov.uz/kutubxona, material ID 1022.",
+})

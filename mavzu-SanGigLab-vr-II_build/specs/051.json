@@ -1,0 +1,127 @@
+{
+ "number": 51,
+ "title": "51. Oziq-ovqat tarkibidagi qo'rg'oshin, kadmiy, simob, mis, rux qanday asbob yordamida aniqlanadi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Qo'rg'oshin, kadmiy, simob, mis va rux oziq-ovqat mahsulotlarida uchraydigan eng muhim toksik va mikroelementlar bo'lib, ularning miqdori sanitariya-gigiyena nazoratining majburiy qismi hisoblanadi. Ularni aniqlash uchun kam konsentratsiyalarni ishonchli o'lchaydigan sezgir asboblar kerak.",
+    "Ushbu mavzuda og'ir metallarni aniqlashda qo'llanadigan asosiy asboblar (atom-absorbsion spektrometr, inversion voltamper analizator, ICP spektrometrlar, simob analizatori), ularning ishlash prinsipi, namunani tayyorlash va usul tanlash mezonlari yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Asosiy javob",
+   "content": [
+    "Qo'rg'oshin, kadmiy, mis va ruxni aniqlashda eng ko'p atom-absorbsion spektrometr (alanga yoki grafit pechli) va inversion voltamperometrik analizator qo'llanadi; ko'p elementni birdaniga aniqlash uchun ICP-OES yoki ICP-MS ishlatiladi. Simob esa sovuq bug' usuliga asoslangan simob analizatorida (yoki atom-absorbsion qo'shimcha qurilmada) aniqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Atom-absorbsion spektrometr",
+   "content": [
+    "Atom-absorbsion spektrometr namunadagi atomlarning yorug'likni tanlab yutishiga asoslanadi: element lampasidan chiqqan nur atomlar bulutidan o'tadi, yutilish miqdori element konsentratsiyasiga mutanosib. Asbob monoxromator, atomizator (alanga yoki grafit pech), detektor va kompyuterdan iborat. U tanlovchan va sezgir [1, 2]."
+   ]
+  },
+  {
+   "heading": "Alangali atomizatsiya",
+   "content": [
+    "Alangali variantda namuna eritmasi asetilen-havo alangasiga purkaladi. Usul tez, arzon va mis, rux kabi nisbatan yuqori konsentratsiyali elementlar uchun qulay. Kadmiy va qo'rg'oshin uchun alangali usul ham mumkin, ammo kam konsentratsiyalarda sezgirligi yetmaydi, shu sababli grafit pechli variantga o'tiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Grafit pechli atomizatsiya",
+   "content": [
+    "Grafit pechli usulda kichik hajm (10–20 mkl) grafit naychaga kiritilib, bosqichma-bosqich quritiladi, kuydiriladi va atomizatsiya qilinadi. Sezgirligi alangali usuldan 100–1000 baravar yuqori, shu sababli qo'rg'oshin va kadmiyni oz miqdorda aniqlashda ishlatiladi. Kadmiy va qo'rg'oshinni grafit pechli AAS orqali aniqlash usullari milliy standartlarda ham mavjud [2, 3]."
+   ]
+  },
+  {
+   "heading": "Inversion voltamperometriya",
+   "content": [
+    "Inversion voltamper analizatorlarda metall ionlari avval elektrod yuzasida elektrokimyoviy to'planadi, so'ngra potensial o'zgartirilganda eriydi va hosil bo'lgan tok cho'qqisi konsentratsiyani beradi. Usul Zn, Cd, Pb, Cu elementlarini bir namunada ketma-ket aniqlashga imkon beradi, asbob arzon va sezgir, ayniqsa sanitariya laboratoriyalarida keng qo'llanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "ICP-OES va ICP-MS",
+   "content": [
+    "Induktiv bog'langan plazmali spektrometrlarda namuna argon plazmasida atomlashtirilib ionlashtiriladi; OES nurlanishni, MS esa ionlarni o'lchaydi. Ular o'nlab elementni bir vaqtda aniqlaydi, dinamik diapazoni keng va sezgirligi juda yuqori. Ammo asbob qimmat va yuqori malakali xodim talab qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Simobni aniqlash asboblari",
+   "content": [
+    "Simob oson bug'lanadigan bo'lgani uchun alohida usul bilan, sovuq bug' atom-absorbsion usulida aniqlanadi. Simob analizatorlarida namuna kislotada minerallashtirilib, simob qaytariladi va bug' hosil bo'lib kyuvetaga yuboriladi, 253,7 nm da yutilish o'lchanadi. Ba'zi asboblar qattiq namunani to'g'ridan-to'g'ri termik ajratish bilan ishlaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mis va ruxni aniqlash",
+   "content": [
+    "Mis va rux kam toksik, ammo hayot uchun zarur mikroelementlar, ularning konsentratsiyalari oziq-ovqatda yuqori, shu sababli ko'pincha alangali atom-absorbsion spektrometriya yetarli. Inversion voltamperometriya ham qo'llanadi. Ortiqcha miqdorlari mahsulotning organoleptik xossalari va xavfsizligini buzadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namunani tayyorlash",
+   "content": [
+    "Oziq-ovqat namunasi organik matritsadan ozod qilinadi: quruq kuydirish (muffel pechda 450 °C da) yoki kislotali parchalash (nitrat va perxlorat kislota, vodorod peroksid) mikroto'lqinli yoki issiq plitada. Natijada metallar eritmaga o'tadi. Kuydirish simob va kadmiy yo'qolishiga olib kelmasligi uchun harorat nazorat qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xalaqitlar va tuzatish",
+   "content": [
+    "Aniqlashga matritsa (tuzlar, yog'lar, uglevodlar) va spektral xalaqitlar ta'sir qiladi. Ularni kamaytirish uchun matritsa modifikatorlari (palladiy nitrat, magniy nitrat), fonni tuzatish (deyterium lampasi, Zeeman) va qo'shimcha qo'shish usuli qo'llanadi. Bu natijaning to'g'riligini oshiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Kalibrlash",
+   "content": [
+    "Har bir element uchun sertifikatlangan standart eritmalar yordamida kalibrlash grafigi tuziladi. Konsentratsiya diapazoni kutilayotgan qiymatni qamrashi, grafik chiziqli bo'lishi kerak. Har seriyada nazorat standart va bo'sh tajriba o'lchanadi, asbob barqarorligi tekshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlash chegarasi",
+   "content": [
+    "Asbobning aniqlash chegarasi ruxsat etilgan miqdorning kamida beshdan bir qismidan past bo'lishi kerak. Kadmiy va qo'rg'oshin chegaralari past, shu sababli grafit pech yoki ICP-MS afzal. Mis va rux uchun esa alangali usul yetarli. Simob uchun sovuq bug' usuli eng past chegarani ta'minlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijani hisoblash",
+   "content": [
+    "Namunadagi metall miqdori C = c · V / m formulasi bilan topiladi: c — eritmadagi konsentratsiya, V — eritma hajmi, m — namuna massasi. Natija mg/kg da yoziladi va ruxsat etilgan miqdor bilan taqqoslanadi. Parallel aniqlashlar o'rtachasi olinadi, suyultirish koeffitsienti hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan miqdorlar",
+   "content": [
+    "Qo'rg'oshin, kadmiy va simob uchun xalqaro Kodeks umumiy standartida mahsulot turlari bo'yicha maksimal ruxsat etilgan darajalar belgilanadi. Milliy sanitariya me'yorlarida ham mahsulot guruhlari uchun toksik elementlar chegarasi bor. Chegara mahsulot turiga qarab farq qiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Laboratoriyada sertifikatlangan standart namunalar (SRM), bo'sh tajriba, parallel namunalar va tiklanish sinovi qo'llanadi. Asboblar kalibrlanadi, lampalar tekshiriladi. Laboratoriyalararo sinovlarda ishtirok etish natijalarning ishonchliligini tasdiqlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlik choralari",
+   "content": [
+    "Kuchli kislotalar va perxlorat kislota bilan ishlashda tortma shkaf, ko'zoynak va qo'lqop majburiy. Grafit pechli asbobda yuqori harorat va gaz (argon) ishlatiladi, shu sababli shamollatish va gaz xavfsizligi nazorat qilinadi. Simob va kadmiy bilan ishlash alohida ehtiyotkorlikni talab qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Asbob tanlashda amaliy yondashuv",
+   "content": [
+    "Kam sonli namunalar va kam elementlar uchun inversion voltamperometriya iqtisodiy jihatdan qulay, ko'p namunali va ko'p elementli nazorat uchun esa AAS yoki ICP afzal. Laboratoriya imkoniyati, xodimlar malakasi va kerakli sezgirlik tanlovda hal qiluvchi omil bo'ladi [1, 3].",
+    "Yangi usul joriy qilinganda uning aniqlik, takrorlanuvchanlik va aniqlash chegarasi sertifikatlangan namunalar bilan tasdiqlanadi (verifikatsiya). Bu natijalarning laboratoriyalararo solishtirilishini ta'minlaydi va akkreditatsiya talablariga mos keladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Qo'rg'oshin, kadmiy, mis va ruxni aniqlashda atom-absorbsion spektrometr (alangali yoki grafit pechli), inversion voltamper analizator va ICP spektrometrlar, simob uchun sovuq bug' simob analizatori ishlatiladi. Natijaning to'g'riligi namuna tayyorlash, kalibrlash va sifat nazoratiga bog'liq [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zDSt ISO 6561-1:2013, ISO 6561-2:2011, ISO 6633:2015, ISO 6634:2013. Meva, sabzavot va ularni qayta ishlash mahsulotlari: kadmiy, qo'rg'oshin va mishyak miqdorini aniqlash (AAS, spektrofotometriya). O'zbekiston davlat standartlari ko'rsatkichi, xayrullokomilov.uz/kutubxona, material ID 1022.",
+  "Codex Alimentarius. Oziq-ovqat va ozuqalardagi ifloslantiruvchilar va toksinlar bo'yicha umumiy standart. xayrullokomilov.uz/kutubxona, material ID 1337.",
+  "Uslubiy qo'llanma: SEO va JSX tashkilotlarida sanitariya-epidemiologik xulosa rasmiylashtirish va laboratoriya tahlillari o'tkazish uchun sarflanadigan mutaxassislar vaqti. xayrullokomilov.uz/kutubxona, material ID 1626 [yili faylda ko'rsatilmagan]."
+ ]
+}
