@@ -1,0 +1,71 @@
+{
+  "number": 5,
+  "title": "5. Suvning sifatini belgilovchi gigienik me'yorlar qanday.",
+  "sections": [
+    {"heading": "Kirish", "content": [
+      "Ichimlik suvining sifatini belgilovchi gigienik me'yorlar suvning epidemik jihatdan xavfsiz, kimyoviy tarkibi bo'yicha zararsiz, organoleptik xususiyatlari yoqimli va radiatsion jihatdan xavfsiz bo'lishini ta'minlaydigan miqdoriy mezonlar majmuasidir. Ular mikrobiologik, parazitologik, toksikologik, organoleptik va radiatsion ko'rsatkichlar guruhlariga bo'linadi [1, 2].",
+      "Ushbu mavzuda har bir ko'rsatkichlar guruhi bo'yicha amaldagi qiymatlar, ularning gigienik asoslari, zararsizlantirish reagentlari qoldig'i, kompleks baholash usullari va nazorat tartibi ketma-ket ko'rib chiqiladi. Markazlashtirilgan hamda markazlashmagan suv ta'minoti uchun belgilangan talablar alohida yoritiladi [1, 2, 3]."
+    ]},
+    {"heading": "Me'yorlashning asosiy talablari", "content": [
+      "Ichimlik suvi epidemik jihatdan xavfsiz, kimyoviy tarkibi bo'yicha zararsiz, yoqimli organoleptik xususiyatlarga ega va radiatsion jihatdan xavfsiz bo'lishi shart. Bu to'rt talab bir-birini to'ldiradi, birining bajarilishi boshqasining o'rnini bosmaydi, shuning uchun har bir guruh bo'yicha mustaqil nazorat olib boriladi [1, 2].",
+      "Talablar bajarilganligi sifat ko'rsatkichlarining jadvaldagi me'yorlarga mosligi bilan tasdiqlanadi va ruxsat etilgan usullar bo'yicha o'tkazilgan nazorat natijalari asosida tekshiriladi. Hozirgi tahrir 2024-yilda tasdiqlangan O'zMSt 133:2024 bo'lib, u O'z DSt 950:2011 o'rniga ishlab chiqilgan [1]."
+    ]},
+    {"heading": "Mikrobiologik ko'rsatkichlar", "content": [
+      "Mikrobiologik me'yorlar suvning epidemik xavfsizligini belgilaydi. Umumiy mikroblar soni 1 cm3 suvda ko'pi bilan 100 ta, ichak tayoqchalari guruhi bakteriyalari (koli-indeks) 1 dm3 da ko'pi bilan 3 ta bo'lishi kerak. Bu qiymatlar markazlashtirilgan ta'minot uchun yagona qabul qilingan [1, 2].",
+      "Yangi najasli ifloslanish ko'rsatkichi bo'lgan esherixiyalar 300 cm3 suvda, kolifaglar esa 200 cm3 suvda mavjud bo'lmasligi lozim. Koli-indeks 3 dan oshganda esherixiyalar qo'shimcha tekshiriladi, 20 dan oshganda takroriy namunalar olinadi [1]."
+    ]},
+    {"heading": "Parazitologik ko'rsatkichlar", "content": [
+      "Parazitologik ko'rsatkichlar bo'yicha ichakning patogen protozoalari, ya'ni lyambliya sistalari, dizenteriya amyobalari va balantidiylarning sistalari 25 dm3 suvda mavjud bo'lmasligi kerak. Shu hajmda gelmintlar tuxumi va lichinkalari ham topilmasligi talab qilinadi [1].",
+      "Bunday tekshiruv epidemiologik ko'rsatmalar bo'yicha, ayniqsa ochiq suv manbalaridan oziqlanadigan suv quvurlarida o'tkaziladi. Sistalar xlor ta'siriga chidamli bo'lgani uchun faqat bakteriologik natijaning me'yorda bo'lishi suvning parazitologik jihatdan xavfsizligini kafolatlamaydi [1, 4]."
+    ]},
+    {"heading": "Toksikologik ko'rsatkichlar: noorganik komponentlar", "content": [
+      "Toksikologik me'yorlar suvdagi zaharli moddalarning chegaraviy yo'l qo'yiladigan konsentratsiyalarini belgilaydi. Mishyak uchun 0,05, qo'rg'oshin uchun 0,03, kadmiy uchun 0,001, simob uchun 0,0005, selen uchun 0,01 va xrom uchun 0,05 mg/dm3 qabul qilingan. Aluminiy 0,2 mg/dm3 bo'lib, aluminiyli reagentlar qo'llanganda 0,5 mg/dm3 gacha ruxsat etiladi [1].",
+      "Berilliy uchun 0,0002, bor uchun 0,5, molibden uchun 0,25, nikel uchun 0,1, stronsiy uchun 7,0 mg/dm3 belgilangan. Sianidlar 0,035, formaldegid esa 0,05 mg/dm3 dan oshmasligi kerak. Yuqori toksik elementlarning me'yori juda past bo'lgani uchun ularni aniqlashda sezgir atom-absorbsion va atom-emission usullar qo'llaniladi [1]."
+    ]},
+    {"heading": "Azot saqlovchi birikmalar", "content": [
+      "Nitratlar uchun chegaraviy qiymat 45,0 mg/dm3, nitritlar uchun 3,0 mg/dm3, ammiak uchun 2,0 mg/dm3 etib belgilangan. Markazlashmagan suv ta'minotida ham nitratlar 45 mg/l dan oshmasligi kerak. Bu birikmalar organik moddalarning parchalanishidan hosil bo'lib, suvning ifloslanganligini ko'rsatadi [1, 3].",
+      "Nitratlarning gigienik ahamiyati emizikli yoshdagi bolalarda metgemoglobinemiyaning rivojlanishi bilan bog'liq: ichak mikroflorasi nitratni nitritga aylantiradi, nitrit esa gemoglobinni bloklaydi. O'smirlar va kattalarda bunday o'zgarish deyarli kuzatilmaydi. Shu sababli nitrat me'yori bolalar ovqatini tayyorlashda alohida e'tibor talab qiladi [4]."
+    ]},
+    {"heading": "Ftor va boshqa mikroelementlar", "content": [
+      "Ichimlik suvida ftorning chegaraviy qiymati 0,7 mg/dm3 etib belgilangan. Ftor tarkibi me'yordan past bo'lganda tish kariyesi ko'payadi, me'yordan oshganda esa flyuoroz rivojlanishi mumkin. Shu sababli bu element bo'yicha yuqori va quyi chegaralarni hisobga olgan holda nazorat yuritiladi [1, 4].",
+      "Elementlar guruhida mis 1,0, rux 3,0, marganes 0,1 va temir 0,3 mg/dm3 bilan cheklanadi. Bu mikroelementlar tirik organizm uchun zarur bo'lsa-da, miqdori oshganda suvning ta'mi va rangini yomonlashtiradi. Shu bois ular organoleptik ta'sir belgisi bo'yicha me'yorlanadigan komponentlar qatoriga kiritilgan [1]."
+    ]},
+    {"heading": "Organoleptik ko'rsatkichlar", "content": [
+      "Organoleptik ko'rsatkichlar iste'molchi sezgi a'zolari bilan qabul qiladigan xususiyatlarni ifodalaydi. Ta'm va hid 2 balldan oshmasligi, loyqalik 1,5 mg/dm3 (suv zararsizlantirilishi ishonchli kafolatlanganda 2,0), rangdorlik 20 daraja (alohida sharoitda 25) bo'lishi kerak. Qavs ichidagi qiymatlar faqat izohda ko'rsatilgan shartlarda ruxsat etiladi [1].",
+      "Ta'm, hid, rang va loyqalik GOST 3351 bo'yicha aniqlanadi, rangdorlik uchun GOST 31868 ham qo'llanadi. Markazlashmagan ta'minotda loyqalik 1,5 dan 2,0 birlikkacha, ta'm va hid 2-3 ball chegarasida belgilangan. Yoqimsiz organoleptik belgilar aholini sifatsiz manbadan foydalanishga majbur qilishi mumkin [1, 3]."
+    ]},
+    {"heading": "Umumiy mineral tarkib va fizik-kimyoviy ko'rsatkichlar", "content": [
+      "Vodorod ko'rsatkichi pH 6 dan 9 gacha, quruq qoldiq 1000 mg/dm3 (maxsus tozalashsiz suv quvurlarida 1500), umumiy qattiqlik 7 mg-ekv/dm3 (10 gacha) bo'lishi kerak. Qavs ichidagi qiymatlar suvni maxsus tozalashsiz yetkazib beradigan suv quvurlari uchun ruxsat etiladi [1].",
+      "Sulfatlar 400 mg/dm3 (500 gacha), xloridlar 250 mg/dm3 (350 gacha), polifosfatlar 3,5, neft mahsulotlari 0,1, bariy 0,1 mg/dm3 bilan cheklanadi. Permanganat oksidlanishi 5,0 mg/dm3 dan oshmasligi kerak. Yuqori minerallanish suvning ta'mini o'zgartiradi va ichak hamda siydik chiqarish tizimiga salbiy ta'sir qilishi mumkin [1]."
+    ]},
+    {"heading": "Radiatsion xavfsizlik ko'rsatkichlari", "content": [
+      "Radiatsion xavfsizlik umumiy alfa-radioaktivlik va umumiy beta-radioaktivlik bo'yicha baholanadi. Alfa-radioaktivlik uchun chegara 0,1 Bk/dm3, beta-radioaktivlik uchun 1,0 Bk/dm3 qilib belgilangan. Bu ko'rsatkichlar suvning ichki nurlanish xavfini integral tarzda tavsiflaydi [1].",
+      "Ko'rsatilgan qiymatlardan oshganda ifloslanishning radionuklid tarkibi qo'shimcha nazorat qilinadi, bunda uran-238, radiy-226, radon-222 va stronsiy-90 aniqlanadi. Alfa va beta faollik ISO 9696 hamda ISO 9697 usullari bilan o'lchanadi. Tabiiy radionuklidlarga boy yer osti suvlarida bu nazorat ayniqsa muhimdir [1]."
+    ]},
+    {"heading": "Zararsizlantirish reagentlari qoldig'i", "content": [
+      "Xlor va ozon bilan zararsizlantirishda qoldiq reagent miqdori har soatda kamida bir marta aniqlanadi. Toza suv rezervuarlaridan keyin erkin qoldiq xlor 0,2-0,5 mg/dm3, bog'langan qoldiq xlor 0,8-1,2 mg/dm3, aralashtirish kamerasidan keyin qoldiq ozon 0,1-0,3 mg/dm3 bo'lishi kerak [1].",
+      "Reagentning suv bilan aloqa vaqti erkin xlor uchun kamida 30 daqiqa, bog'langan xlor uchun kamida 60 daqiqa, ozon uchun kamida 12 daqiqa bo'lishi talab qilinadi. Qoldiq xlor GOST 18190, qoldiq ozon GOST 18301 bo'yicha aniqlanadi. Shu tariqa zararsizlantirishning ishonchliligi tasdiqlanadi [1]."
+    ]},
+    {"heading": "Kompleks baholash va biosinov", "content": [
+      "Suvda toksikologik zararlilik belgisi bo'yicha me'yorlanadigan bir nechta modda aniqlanganda ularning haqiqiy konsentratsiyalarining mos ChYQK ga nisbatlari yig'indisi birdan oshmasligi kerak. Bu kompleks ko'rsatkich moddalarning birgalikdagi ta'sirini hisobga oladi va alohida me'yorlardan qat'i nazar qo'llanadi [1, 2].",
+      "Aniqlashning sodda va sezgir usullari bo'lmagan kimyoviy ifloslanish gumon qilinganda infuzoriyalar yoki dafniyalar bo'yicha biosinov o'tkaziladi. Suv xlorsizlantirilgandan keyin toksiklik indeksi 50 foizdan oshmasligi kerak. Jadvalga kiritilmagan moddalar uchun qo'shimcha nazorat joriy etiladi [1, 2]."
+    ]},
+    {"heading": "Markazlashmagan suv ta'minoti sharoitida sifat talablari", "content": [
+      "Quduq va kaptajli buloq suvi uchun ham alohida talablar belgilangan: pH 6-9, umumiy qattiqlik 7-10 mg-ekv/l, nitratlar 45 mg/l dan ko'p emas, quruq qoldiq 1000-1500, permanganat oksidlanishi 5-7, sulfatlar 500 va xloridlar 350 mg/l dan ko'p emas. Kimyoviy moddalar ChYQK dan oshmasligi shart [3].",
+      "Mikrobiologik jihatdan umumiy mikroblar soni 1 ml da 100 koloniya, umumiy va termotolerant koliform bakteriyalar hamda kolifaglar 100 ml da mavjud bo'lmasligi kerak. Mahalliy tabiiy, sanitariya sharoiti va epidemik holat bo'yicha nazorat ro'yxati kengaytirilishi mumkin [3]."
+    ]},
+    {"heading": "Nazorat turlari va namuna olish davriyligi", "content": [
+      "Nazorat qisqartirilgan, umumiy fizik-kimyoviy, maxsus parazitologik, virusologik, toksikologik va radiatsion turlarga bo'linadi. Qisqartirilgan nazoratga umumiy mikroblar soni, koli-indeks, hid, ta'm, rangdorlik, loyqalik va pH kiradi. Taqsimlash tarmog'ida suv sifati qisqartirilgan nazorat ko'rsatkichlari bo'yicha tekshiriladi [1].",
+      "Tarmoqdan olinadigan namunalar soni xizmat ko'rsatiladigan aholiga bog'liq: 10 mingga qadar aholi uchun oyiga 2, 10-20 ming uchun 10, 20-50 ming uchun 30, 50-100 ming uchun 100 va 100 mingdan ortiq uchun 200 namuna olinadi. Me'yordan chetlanishda takroriy namunalar olinadi [1]."
+    ]},
+    {"heading": "Xulosa", "content": [
+      "Suvning sifatini belgilovchi gigienik me'yorlar mikrobiologik, parazitologik, toksikologik, organoleptik va radiatsion ko'rsatkichlarning chegaraviy qiymatlari hamda zararsizlantirish reagentlari qoldig'i va nazorat davriyligini o'z ichiga oladi. Amaldagi asos O'zMSt 133:2024 bo'lib, markazlashmagan ta'minot uchun SanPiN 0182-05 qo'shimcha qo'llanadi [1, 2, 3]."
+    ]}
+  ],
+  "references": [
+    "O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. Toshkent: O'zbekiston standartlar instituti, 2024. xayrullokomilov.uz/kutubxona, material ID 1035.",
+    "SanPiN RUz № 0211-06. Gigienik mezonlar va O'zbekiston aholisining markazlashtirilgan xo'jalik-ichimlik suv ta'minoti tizimlari suvi sifatini nazorat qilish. Toshkent, 2006. xayrullokomilov.uz/kutubxona, material ID 800.",
+    "SanPiN RUz № 0182-05. Markazlashmagan suv ta'minoti suvi sifatiga qo'yiladigan gigienik talablar va manbalarni sanitariya muhofazasi. Toshkent, 2005. xayrullokomilov.uz/kutubxona, material ID 942.",
+    "Duschanov B.A., Iskandarova Sh.T. Umumiy gigiyena. 4-nashr. Toshkent: Yangi asr avlodi, 2008. xayrullokomilov.uz/kutubxona, material ID 2767."
+  ]
+}

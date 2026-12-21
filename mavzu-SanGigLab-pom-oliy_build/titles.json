@@ -1,0 +1,594 @@
+{
+ "1": {
+  "asl": "Kasb kasalliklariga chalingan bemorlarga kasallik varaqasini to‘ldirishda qanday hujjatlar talab qilinadi.",
+  "yangi": "1. Kasb kasalliklariga chalingan bemorlarga kasallik varaqasini to'ldirishda qanday hujjatlar talab qilinadi."
+ },
+ "2": {
+  "asl": "Vrachlik mehnat ekspertizasi vazifallariga nimalar kiradi.",
+  "yangi": "2. Vrachlik mehnat ekspertizasi vazifalariga nimalar kiradi."
+ },
+ "3": {
+  "asl": "Simobdan zaharlanishning og‘ir turida bemorlarda qanday holat kuzatiladi.",
+  "yangi": "3. Simobdan zaharlanishning og'ir turida bemorlarda qanday holat kuzatiladi."
+ },
+ "4": {
+  "asl": "Gigiyenada qaysi usullar yordamida tekshirishlar olib boradi.",
+  "yangi": "4. Gigiyenada qaysi usullar yordamida tekshirishlar olib boriladi."
+ },
+ "5": {
+  "asl": "Suvning sifatini belgilovchi gigienik me‘yorlar qanday.",
+  "yangi": "5. Suvning sifatini belgilovchi gigienik me'yorlar qanday."
+ },
+ "6": {
+  "asl": "Kattalarda, bolalarda suv qancha muddatda yangilanib turadi",
+  "yangi": "6. Kattalarda, bolalarda suv qancha muddatda yangilanib turadi."
+ },
+ "7": {
+  "asl": "Kasbiy zararlar necha turga bo‘inadi.",
+  "yangi": "7. Kasbiy zararlar necha turga bo'linadi."
+ },
+ "8": {
+  "asl": "Suvning koli titri meyorda qancha bo‘ladi.",
+  "yangi": "8. Suvning koli-titri me'yorda qancha bo'ladi."
+ },
+ "9": {
+  "asl": "Tomirlarning varikoz kengayish kasalligi qanday kasbdagi kishilarda uchraydi.",
+  "yangi": "9. Tomirlarning varikoz kengayishi kasalligi qanday kasbdagi kishilarda uchraydi."
+ },
+ "10": {
+  "asl": "Pnevmokoniozni o‘pka silidan ajralib turadigan klinik belgilari.",
+  "yangi": "10. Pnevmokoniozning o'pka silidan ajralib turadigan klinik belgilari."
+ },
+ "11": {
+  "asl": "Pestitsidlar bilan zaharlanganda shoshilinch yordam ko‘rsatish.",
+  "yangi": "11. Pestitsidlar bilan zaharlanganda shoshilinch yordam ko'rsatish."
+ },
+ "12": {
+  "asl": "Karbokoniozlar qanday rivojlanadi.",
+  "yangi": "12. Karbokoniozlar qanday rivojlanadi."
+ },
+ "13": {
+  "asl": "Bemorlarni mehnatga layoqatliligini aniqlashda nimalar hisobga olinadi.",
+  "yangi": "13. Bemorlarning mehnatga layoqatliligini aniqlashda nimalar hisobga olinadi."
+ },
+ "14": {
+  "asl": "Qo‘rg‘oshinli sanchiqni qaysi kasallik bilan taqqoslanadi.",
+  "yangi": "14. Qo'rg'oshinli sanchiq qaysi kasallik bilan taqqoslanadi."
+ },
+ "15": {
+  "asl": "Fosfor organik birikmalar bilan zaharlanganda qaysi antidot qo‘llaniladi",
+  "yangi": "15. Fosfororganik birikmalar bilan zaharlanganda qaysi antidot qo'llaniladi."
+ },
+ "16": {
+  "asl": "Vodoprovod suvida me‘yorda saprofit bakteriyalar soni qancha bo’lishi kerak.",
+  "yangi": "16. Vodoprovod suvida me'yorda saprofit bakteriyalar soni qancha bo'lishi kerak."
+ },
+ "17": {
+  "asl": "Xona havosida karbonat angidrid qancha bo‘lganda yoqimsiz hid paydo bo‘ladi.",
+  "yangi": "17. Xona havosida karbonat angidrid qancha bo'lganda yoqimsiz hid paydo bo'ladi."
+ },
+ "18": {
+  "asl": "Terining yiringli kasalliklari qaysi kasb egalarida kuzatiladi.",
+  "yangi": "18. Terining yiringli kasalliklari qaysi kasb egalarida kuzatiladi."
+ },
+ "19": {
+  "asl": "Kasbga oid egzemada bemorning shikoyatlari.",
+  "yangi": "19. Kasbga oid ekzemada bemorning shikoyatlari."
+ },
+ "20": {
+  "asl": "Kasbi bilan bog‘liq bronxial astmada bemorga birinchi yordam ko‘rsating.",
+  "yangi": "20. Kasbi bilan bog'liq bronxial astmada bemorga birinchi yordam ko'rsating."
+ },
+ "21": {
+  "asl": "Nur kasalligining klinik belgilariga nimalar kiradi.",
+  "yangi": "21. Nur kasalligining klinik belgilariga nimalar kiradi."
+ },
+ "22": {
+  "asl": "Elektromagnit manbaidagi yuqori chastotali nurlanish bilan ishlash natijasida ko‘zda qanday zaharlanish kuzatiladi.",
+  "yangi": "22. Elektromagnit manbaidagi yuqori chastotali nurlanish bilan ishlash natijasida ko'zda qanday zaharlanish kuzatiladi."
+ },
+ "23": {
+  "asl": "Bitsinozning asoratlari.",
+  "yangi": "23. Bitsinozning asoratlari."
+ },
+ "24": {
+  "asl": "Pestitsidlar bilan zaharlanganda ko‘zga tomiziladi.",
+  "yangi": "24. Pestitsidlar bilan zaharlanganda ko'zga tomiziladi."
+ },
+ "25": {
+  "asl": "Qo‘rg‘oshindan zaharlanishda me’da-ichak sindromi.",
+  "yangi": "25. Qo'rg'oshindan zaharlanishda me'da-ichak sindromi."
+ },
+ "26": {
+  "asl": "Qo‘rg‘oshin organizmga kirganda ko‘proq qaysi organda to‘planadi.",
+  "yangi": "26. Qo'rg'oshin organizmga kirganda ko'proq qaysi organda to'planadi."
+ },
+ "27": {
+  "asl": "Pnevmokoniozning birinchi bosqichida rentgenologik tekshiruvdagi o‘zgarishlar.",
+  "yangi": "27. Pnevmokoniozning birinchi bosqichida rentgenologik tekshiruvdagi o'zgarishlar."
+ },
+ "28": {
+  "asl": "Pnevmokoniozning ikkinchi bosqichida rentgenologik tekshiruvdagi o‘zgarishlar.",
+  "yangi": "28. Pnevmokoniozning ikkinchi bosqichida rentgenologik tekshiruvdagi o'zgarishlar."
+ },
+ "29": {
+  "asl": "Astma xurujlari mehnat faoliyatining qaysi davrida paydo bo‘ladi.",
+  "yangi": "29. Astma xurujlari mehnat faoliyatining qaysi davrida paydo bo'ladi."
+ },
+ "30": {
+  "asl": "Surunkali kasbiy zaharlanish kuzatilganda shoshilinch xabarnoma olgandan so‘ng yakunlovchi tashxis qo‘yguncha qancha vaqt davomida sababi aniqlanadi.",
+  "yangi": "30. Surunkali kasbiy zaharlanish kuzatilganda shoshilinch xabarnoma olgandan so'ng yakunlovchi tashxis qo'yguncha qancha vaqt davomida sababi aniqlanadi."
+ },
+ "31": {
+  "asl": "Ish zonasi havosiga o‘tkir yo‘nalishli mexanizm ta’siriga ega zararli moddalarni tushish ehtimoli bo‘lganda namuna qancha muddat ichida olib boriladi.",
+  "yangi": "31. Ish zonasi havosiga o'tkir yo'nalishli mexanizm ta'siriga ega zararli moddalar tushish ehtimoli bo'lganda namuna qancha muddat ichida olib boriladi."
+ },
+ "32": {
+  "asl": "Metalokoniozni keltirib chiqaruvchi omillar.",
+  "yangi": "32. Metallokoniozni keltirib chiqaruvchi omillar."
+ },
+ "33": {
+  "asl": "Kimyoviy ishlab chiqarish omillarining kumulyatsiyasi.",
+  "yangi": "33. Kimyoviy ishlab chiqarish omillarining kumulyatsiyasi."
+ },
+ "34": {
+  "asl": "Polinevrotik sindromda bemorlarga qo‘llaniladigan preparatlar.",
+  "yangi": "34. Polinevrotik sindromda bemorlarga qo'llaniladigan preparatlar."
+ },
+ "35": {
+  "asl": "Simob ishlatadigan korxonalar havosida simobning ruxsat etilgan dozasi.",
+  "yangi": "35. Simob ishlatadigan korxonalar havosida simobning ruxsat etilgan dozasi."
+ },
+ "36": {
+  "asl": "Asab tizimiga ta’sir etuvchi qanday organik erituvchilarni bilasiz.",
+  "yangi": "36. Asab tizimiga ta'sir etuvchi qanday organik erituvchilarni bilasiz."
+ },
+ "37": {
+  "asl": "Qon va qon hosil qiluvchi a’zolarga ta’sir etuvchi organik erituvchilarni ayting.",
+  "yangi": "37. Qon va qon hosil qiluvchi a'zolarga ta'sir etuvchi organik erituvchilarni ayting."
+ },
+ "38": {
+  "asl": "MNS qo‘rg‘oshin bilan zaharlanganda qanday sindromlar faqrqlanadi",
+  "yangi": "38. MNS qo'rg'oshin bilan zaharlanganda qanday sindromlar farqlanadi."
+ },
+ "39": {
+  "asl": "Pallesteziometriya nima.",
+  "yangi": "39. Pallesteziometriya nima."
+ },
+ "40": {
+  "asl": "Reovazagrafiyada nimalar aniqlanadi.",
+  "yangi": "40. Reovazografiyada nimalar aniqlanadi."
+ },
+ "41": {
+  "asl": "Fosfororganik birikmalar bilan zaharlanganda bemorga birinchi yordam ko‘rsating.",
+  "yangi": "41. Fosfororganik birikmalar bilan zaharlanganda bemorga birinchi yordam ko'rsating."
+ },
+ "42": {
+  "asl": "Qaysi ma’lumotlar asosida kasallanishning chuqurlashtirilgan tahlilini olib borish yaxshiroq.",
+  "yangi": "42. Qaysi ma'lumotlar asosida kasallanishning chuqurlashtirilgan tahlilini olib borish yaxshiroq."
+ },
+ "43": {
+  "asl": "Infra qizil nur ta’sirida ko‘zda qanday kasallik rivojlanadi.",
+  "yangi": "43. Infraqizil nur ta'sirida ko'zda qanday kasallik rivojlanadi."
+ },
+ "44": {
+  "asl": "Aerozollarning fibrogen ta’sirini xavfi asosan nimaga bog‘liq.",
+  "yangi": "44. Aerozollarning fibrogen ta'sirining xavfi asosan nimaga bog'liq."
+ },
+ "45": {
+  "asl": "Ko‘rsatilgan a’zolardan qaysi biri fibrogen changga eng ta’sir.",
+  "yangi": "45. Ko'rsatilgan a'zolardan qaysi biri fibrogen changga eng ta'sirchan."
+ },
+ "46": {
+  "asl": "Simob uzoq muddat organizmga kirishidan qanday kasallik yuzaga keladi.",
+  "yangi": "46. Simob uzoq muddat organizmga kirishidan qanday kasallik yuzaga keladi."
+ },
+ "47": {
+  "asl": "Qanday kimyoviy moddalarda material kumulyatsiya holati kuzatiladi.",
+  "yangi": "47. Qanday kimyoviy moddalarda material kumulyatsiya holati kuzatiladi."
+ },
+ "48": {
+  "asl": "Kasbdan zaharlanish va kasb kasalliklarini tekshirishda qanday hujjat rasmiylashtiriladi.",
+  "yangi": "48. Kasbiy zaharlanish va kasb kasalliklarini tekshirishda qanday hujjat rasmiylashtiriladi."
+ },
+ "49": {
+  "asl": "Sarkaidoz kasalligi necha bosqichda kechadi.",
+  "yangi": "49. Sarkoidoz kasalligi necha bosqichda kechadi."
+ },
+ "50": {
+  "asl": "Ishlab chiqarish korxonasida ish faoliyatini to‘xtatish haqidagi qaror qanday vaziyatlarda chiqariladi.",
+  "yangi": "50. Ishlab chiqarish korxonasida ish faoliyatini to'xtatish haqidagi qaror qanday vaziyatlarda chiqariladi."
+ },
+ "51": {
+  "asl": "O‘pka karsinomatozini tekshirish usullari.",
+  "yangi": "51. O'pka karsinomatozini tekshirish usullari."
+ },
+ "52": {
+  "asl": "Ko‘z bilan bajariladigan ishlarda razryad qanday aniqlanadi.",
+  "yangi": "52. Ko'z bilan bajariladigan ishlarda razryad qanday aniqlanadi."
+ },
+ "53": {
+  "asl": "To‘g‘ri kolorametriya Salomatlikni ifodalovchi ko‘rsatkichlari.",
+  "yangi": "53. To'g'ri kolorimetriya. Salomatlikni ifodalovchi ko'rsatkichlari."
+ },
+ "54": {
+  "asl": "Bronxial astmaning infeksion allergik turi qanday rivojlanadi.",
+  "yangi": "54. Bronxial astmaning infeksion-allergik turi qanday rivojlanadi."
+ },
+ "55": {
+  "asl": "Egzogen allergik alveolidlar qanday kasallik.",
+  "yangi": "55. Ekzogen allergik alveolitlar qanday kasallik."
+ },
+ "56": {
+  "asl": "Nafas olish tizimining zaharli kimyoviy omillar ta’siridan rivojlangan kasb kasalliklari.",
+  "yangi": "56. Nafas olish tizimining zaharli kimyoviy omillar ta'siridan rivojlangan kasb kasalliklari."
+ },
+ "57": {
+  "asl": "Organoleptik xossalaridan -suvning tiniqligini aniqlash tartibi qanday.",
+  "yangi": "57. Organoleptik xossalaridan: suvning tiniqligini aniqlash tartibi qanday."
+ },
+ "58": {
+  "asl": "Gavda vaziyatiga bog‘liq qanday kasb kasalliklarini bilasiz.",
+  "yangi": "58. Gavda vaziyatiga bog'liq qanday kasb kasalliklarini bilasiz."
+ },
+ "59": {
+  "asl": "Suvni ozonlash orqali zararsizlantirish.",
+  "yangi": "59. Suvni ozonlash orqali zararsizlantirish."
+ },
+ "60": {
+  "asl": "Oqava suvlarni mexanik tozalash qurilmalarini ayting.",
+  "yangi": "60. Oqava suvlarni mexanik tozalash qurilmalarini ayting."
+ },
+ "61": {
+  "asl": "Ho‘randalardan bo‘shagan idish- tavoqlar yuvilish tartibi qanday.",
+  "yangi": "61. Xo'randalardan bo'shagan idish-tovoqlar yuvilish tartibi qanday."
+ },
+ "62": {
+  "asl": "Tayyor ovqatni tarqatadigan hodimlarga qoyiladigan gigienik talablar.",
+  "yangi": "62. Tayyor ovqatni tarqatadigan xodimlarga qo'yiladigan gigienik talablar."
+ },
+ "63": {
+  "asl": "Tuproqning o‘z- o‘zidan tozalanish bosqichlarini ayting.",
+  "yangi": "63. Tuproqning o'z-o'zidan tozalanish bosqichlarini ayting."
+ },
+ "64": {
+  "asl": "Suyuq axlatlarni yig’ish va tashib ketish.",
+  "yangi": "64. Suyuq axlatlarni yig'ish va tashib ketish."
+ },
+ "65": {
+  "asl": "Qattiq chiqindilarni olib ketish va zararsizlantirish usullari.",
+  "yangi": "65. Qattiq chiqindilarni olib ketish va zararsizlantirish usullari."
+ },
+ "66": {
+  "asl": "Paxta tozalash zavodi yonidagi axolidan changlanish ko‘p bo‘lishi to‘g‘risida shikoyat tushdi. Mehnat gigiena vrachi (MGV) shu holat bo‘yicha olib boradigan ishlari.",
+  "yangi": "66. Paxta tozalash zavodi yonidagi aholidan changlanish ko'p bo'lishi to'g'risida shikoyat tushdi. Mehnat gigiyenasi vrachi (MGV) shu holat bo'yicha olib boradigan ishlari."
+ },
+ "67": {
+  "asl": "Ishlab chiqarish ob‘ektlariga yer maydoni ajratishda SEO va JSQ (DSNEM)ning qaysi mutaxasislari ishtirok etadi.",
+  "yangi": "67. Ishlab chiqarish ob'ektlariga yer maydoni ajratishda SEO va JSQ (DSENM)ning qaysi mutaxassislari ishtirok etadi."
+ },
+ "68": {
+  "asl": "Radio elektron ishlab chiqarish korxonasida davriy tibbiy ko‘rik o‘tkazilganda bir qancha ishchilarda uyqu buzilganligi, gipotoniya, bradikardiya, ko‘rish qobiliyatini pasayishi, kuzatiladi. Bu nimadan dalolat beradi va nima chora qilish lozim.",
+  "yangi": "68. Radioelektron ishlab chiqarish korxonasida davriy tibbiy ko'rik o'tkazilganda bir qancha ishchilarda uyqu buzilganligi, gipotoniya, bradikardiya, ko'rish qobiliyatining pasayishi kuzatiladi. Bu nimadan dalolat beradi va qanday chora qilish lozim."
+ },
+ "69": {
+  "asl": "Yig‘uv korxonasida elektr payvandlash ishlari olib borilishida ikki ishchi ko‘zining qattiq og‘rig‘iga, ko‘z yoshlanishiga, qizarishiga shikoyat qildilar. Bu qanday kasallanish sabablari.",
+  "yangi": "69. Yig'uv korxonasida elektr payvandlash ishlari olib borilganda ikki ishchi ko'zining qattiq og'rig'iga, ko'z yoshlanishiga, qizarishiga shikoyat qildilar. Bu qanday kasallanish sabablari."
+ },
+ "70": {
+  "asl": "Ish smenasida shovqin darajasi 5 dBA gacha o‘zgarib tursa, qanday shovqin deyiladi.",
+  "yangi": "70. Ish smenasida shovqin darajasi 5 dBA gacha o'zgarib tursa, qanday shovqin deyiladi."
+ },
+ "71": {
+  "asl": "Ish joylarida tovush bosimi oktava yo‘llarida va dBA larda me‘yorlash qaysi shovqinga mansub.",
+  "yangi": "71. Ish joylarida tovush bosimi oktava yo'llarida va dBA larda me'yorlash qaysi shovqinga mansub."
+ },
+ "72": {
+  "asl": "Ishlab chiqarishda shovqinni me‘yorlashda nimalar ko‘zda tutilgan.",
+  "yangi": "72. Ishlab chiqarishda shovqinni me'yorlashda nimalar ko'zda tutilgan."
+ },
+ "73": {
+  "asl": "Ishchi zonasiga o‘tkir tasir mexanizmiga ega bo‘lgan zararli moddalar tushishi mumkin bo‘lgan holatda qancha sinama olinadi.",
+  "yangi": "73. Ishchi zonasiga o'tkir ta'sir mexanizmiga ega bo'lgan zararli moddalar tushishi mumkin bo'lgan holatda qancha sinama olinadi."
+ },
+ "74": {
+  "asl": "Qichishtiruvchi qaysi gazlar bir daqiqada o‘lim chaqiradi.",
+  "yangi": "74. Qichishtiruvchi qaysi gazlar bir daqiqada o'lim chaqiradi."
+ },
+ "75": {
+  "asl": "Zaxarlanishni sabablarini aniqlamasdan tez yordam xizmati vrachi «o‘tkir qo‘rg‘oshindan kasb zaxarlanish» diagnozini qo‘ydi. Shoshilinch xabarnoma SEO va JSK(DSENM)ga 1 sutkadan so‘ng yuborildi. Shu holatga baxo bering.",
+  "yangi": "75. Zaharlanish sabablarini aniqlamasdan tez yordam xizmati vrachi «o'tkir qo'rg'oshindan kasbiy zaharlanish» diagnozini qo'ydi. Shoshilinch xabarnoma SEO va JSQ (DSENM)ga 1 sutkadan so'ng yuborildi. Shu holatga baho bering."
+ },
+ "76": {
+  "asl": "Mehnat gigiyenasi vrachi surunkali kasbiy kasalliklar(zaxarlanish) to‘g‘risidagi yakuniy diagnoz qo‘yilganlik xabari olgan paytdan qancha vaqt davomida taftish olib borishi mumkin.",
+  "yangi": "76. Mehnat gigiyenasi vrachi surunkali kasbiy kasalliklar (zaharlanish) to'g'risidagi yakuniy diagnoz qo'yilganlik xabari olgan paytdan qancha vaqt davomida tekshiruv olib borishi mumkin."
+ },
+ "77": {
+  "asl": "Korxona loyixalash va qurilish ustidan ogoxlantiruvchi san nazorati o‘tkazishda asosan qanday xujjatlardan foydalaniladi.",
+  "yangi": "77. Korxona loyihalash va qurilish ustidan ogohlantiruvchi sanitariya nazorati o'tkazishda asosan qanday hujjatlardan foydalaniladi."
+ },
+ "78": {
+  "asl": "Kechki navbatchilikda kanop ishlab chiqaradigan zavodda ventilyasiya orqali tozalanmagan havo chiqarildi, mehnat gigiena vrachi qanday chora qo‘llash kerak.",
+  "yangi": "78. Kechki navbatchilikda kanop ishlab chiqaradigan zavodda ventilyatsiya orqali tozalanmagan havo chiqarildi, mehnat gigiyenasi vrachi qanday chora qo'llashi kerak."
+ },
+ "79": {
+  "asl": "Sanitariya-himoya mintaqasida qanday inshoatlar qurish ta'qiqlanadi.",
+  "yangi": "79. Sanitariya-himoya mintaqasida qanday inshootlar qurish taqiqlanadi."
+ },
+ "80": {
+  "asl": "Mehnat gigienasi vrachi ishlab chiqarish ob’yekti uchun er ajratish komissiyasi tarkibida qanday masalalarni hal etadi.",
+  "yangi": "80. Mehnat gigiyenasi vrachi ishlab chiqarish ob'ekti uchun yer ajratish komissiyasi tarkibida qanday masalalarni hal etadi."
+ },
+ "81": {
+  "asl": "Sanitar baktereologik tekshirish usuli orqali tuproqninig qaysi ko‘rsatkichlari aniqlanadi.",
+  "yangi": "81. Sanitar-bakteriologik tekshirish usuli orqali tuproqning qaysi ko'rsatkichlari aniqlanadi."
+ },
+ "82": {
+  "asl": "Epidemiologik nuqtai nazardan qaysi mikroorganizm suvning havfsizligini ta'minlovchi ko‘rsatkichi hisoblanadi.",
+  "yangi": "82. Epidemiologik nuqtai nazardan qaysi mikroorganizm suvning xavfsizligini ta'minlovchi ko'rsatkichi hisoblanadi."
+ },
+ "83": {
+  "asl": "Chiqindilarni vaqtincha saqlash joylariga qo‘yiladigan gigiyenik talablar.",
+  "yangi": "83. Chiqindilarni vaqtincha saqlash joylariga qo'yiladigan gigienik talablar."
+ },
+ "84": {
+  "asl": "Kasalxonada har bir bemor uchun qancha umumiy maydon ajratiladi.",
+  "yangi": "84. Kasalxonada har bir bemor uchun qancha umumiy maydon ajratiladi."
+ },
+ "85": {
+  "asl": "Kasalxonaga ishga kirish uchun xodimlar qanday tibbiy ko‘rikdan o‘tkaziladi.",
+  "yangi": "85. Kasalxonaga ishga kirish uchun xodimlar qanday tibbiy ko'rikdan o'tkaziladi."
+ },
+ "86": {
+  "asl": "Sanitariya va maorif ishining usul va vositalari.",
+  "yangi": "86. Sanitariya-maorif ishining usul va vositalari."
+ },
+ "87": {
+  "asl": "Yoritilish qaysi uskanalarida aniqlanadi, ta’biy va sun’iy yoritilishni aniqlash.",
+  "yangi": "87. Yoritilish qaysi uskunalarida aniqlanadi, tabiiy va sun'iy yoritilishni aniqlash."
+ },
+ "88": {
+  "asl": "Bolalarning jismoniy rivojlanishini tekshirish va baholash.",
+  "yangi": "88. Bolalarning jismoniy rivojlanishini tekshirish va baholash."
+ },
+ "89": {
+  "asl": "Turar joylarning havo haroratini o‘lchash va tahlil qilish.",
+  "yangi": "89. Turar joylarning havo haroratini o'lchash va tahlil qilish."
+ },
+ "90": {
+  "asl": "Havoning yo‘nalish tezligini o‘lchash va tahlil qilish.",
+  "yangi": "90. Havoning yo'nalish tezligini o'lchash va tahlil qilish."
+ },
+ "91": {
+  "asl": "Atmosfera bosimi, havo namligini o‘lchash va tahlil qilish.",
+  "yangi": "91. Atmosfera bosimi, havo namligini o'lchash va tahlil qilish."
+ },
+ "92": {
+  "asl": "Suvdan kimyoviy va bakteriologik tekshirish uchun sinama olish.",
+  "yangi": "92. Suvdan kimyoviy va bakteriologik tekshirish uchun sinama olish."
+ },
+ "93": {
+  "asl": "Suvdan sinama olish va uning organoleptik, fizik, kimyoviy xususiyatlarini tekshirish.",
+  "yangi": "93. Suvdan sinama olish va uning organoleptik, fizik, kimyoviy xususiyatlarini tekshirish."
+ },
+ "94": {
+  "asl": "Turar joyning sanitariya jihatdan tekshirish kartasini to‘ldirish.",
+  "yangi": "94. Turar joyni sanitariya jihatdan tekshirish kartasini to'ldirish."
+ },
+ "95": {
+  "asl": "Rasmiy va hisobot hujjatlari bilan ishlash, dalolatnoma to‘ldirish,ekologik muhit omillarini aniqlash.",
+  "yangi": "95. Rasmiy va hisobot hujjatlari bilan ishlash, dalolatnoma to'ldirish, ekologik muhit omillarini aniqlash."
+ },
+ "96": {
+  "asl": "Havo harorati, namligi, harakat tezligi, atmosfera bosimini aniqlash.",
+  "yangi": "96. Havo harorati, namligi, harakat tezligi, atmosfera bosimini aniqlash."
+ },
+ "97": {
+  "asl": "Hisoblash jadvali yordamida havo namligini hisoblab topish.",
+  "yangi": "97. Hisoblash jadvali yordamida havo namligini hisoblab topish."
+ },
+ "98": {
+  "asl": "Havodan sinama olish, havoni ifloslantiruvchi manbalarni sanitariya jihatidan tekshirish va dalolatnoma to‘ldirish.",
+  "yangi": "98. Havodan sinama olish, havoni ifloslantiruvchi manbalarni sanitariya jihatidan tekshirish va dalolatnoma to'ldirish."
+ },
+ "99": {
+  "asl": "Tayyor mahsulotlarning kaloriyasini, bakteriyalar bilan zararlanganligini, vitaminlar bilan sun’iy boyitilishini aniqlash uchun namuna olish.",
+  "yangi": "99. Tayyor mahsulotlarning kaloriyasini, bakteriyalar bilan zararlanganligini, vitaminlar bilan sun'iy boyitilishini aniqlash uchun namuna olish."
+ },
+ "100": {
+  "asl": "Suvdan sinama olish va dalolatnoma to‘ldirish,suvning organoleptik ko‘rsatkichlarini aniqlash.",
+  "yangi": "100. Suvdan sinama olish va dalolatnoma to'ldirish, suvning organoleptik ko'rsatkichlarini aniqlash."
+ },
+ "101": {
+  "asl": "Suvning koli-titr va koli-indeksini aniqlash.",
+  "yangi": "101. Suvning koli-titri va koli-indeksini aniqlash."
+ },
+ "102": {
+  "asl": "Tuproqni sinamaga olish, kimyoviy moddalarni aniqlashga tekshirish.",
+  "yangi": "102. Tuproqdan sinama olish, kimyoviy moddalarni aniqlashga tekshirish."
+ },
+ "103": {
+  "asl": "Tuproqning donadorligini va undagi gijja tuxumlari soni, ichak tayoqchasi titrini aniqlash.",
+  "yangi": "103. Tuproqning donadorligini va undagi gijja tuxumlari sonini, ichak tayoqchasi titrini aniqlash."
+ },
+ "104": {
+  "asl": "Ishlab chiqarishdagi changni aniqlash.",
+  "yangi": "104. Ishlab chiqarishdagi changni aniqlash."
+ },
+ "105": {
+  "asl": "SEOM(SEO va JSK) ning radiologik laboratoriyalarida tekshiruv asboblari (dozimetrlar, radiometrlar) yordamida o’lchash ishini olib borish va natijalarini tahlil qilish.",
+  "yangi": "105. SEOM (SEO va JSQ) ning radiologik laboratoriyalarida tekshiruv asboblari (dozimetrlar, radiometrlar) yordamida o'lchash ishini olib borish va natijalarini tahlil qilish."
+ },
+ "106": {
+  "asl": "Changlanish darajasini aniqlash uchun havodan namuna olish, namunani aspiratsion usulda aniqlash.",
+  "yangi": "106. Changlanish darajasini aniqlash uchun havodan namuna olish, namunani aspiratsion usulda aniqlash."
+ },
+ "107": {
+  "asl": "Ishlab chiqarish korxonalarida shovqin darajasini o‘lchash va natijalarni baholash.",
+  "yangi": "107. Ishlab chiqarish korxonalarida shovqin darajasini o'lchash va natijalarni baholash."
+ },
+ "108": {
+  "asl": "Ekspress usuli yordamida havodagi zararli moddalarni aniqlash.",
+  "yangi": "108. Ekspress usuli yordamida havodagi zararli moddalarni aniqlash."
+ },
+ "109": {
+  "asl": "Metall aerozollarni nefelometrik yo‘l bilan aniqlash.",
+  "yangi": "109. Metall aerozollarni nefelometrik yo'l bilan aniqlash."
+ },
+ "110": {
+  "asl": "Yorug‘lik koefisenti qanday aniqlanadi.",
+  "yangi": "110. Yorug'lik koeffitsienti qanday aniqlanadi."
+ },
+ "111": {
+  "asl": "Yuqori havo xarakati tezligi qaysi asbobolarda va qanday o‘lchanadi.",
+  "yangi": "111. Yuqori havo harakati tezligi qaysi asboblarda va qanday o'lchanadi."
+ },
+ "112": {
+  "asl": "Ish joyidagi yorug‘likni o‘lchash, o‘lchov natijalarini baholash va dalolatnoma tuzish, yorug‘likni yaxshilash uchun ko‘rsatma berish.",
+  "yangi": "112. Ish joyidagi yorug'likni o'lchash, o'lchov natijalarini baholash va dalolatnoma tuzish, yorug'likni yaxshilash uchun ko'rsatma berish."
+ },
+ "113": {
+  "asl": "Pestisidlarni saqlash, tarqatish va qo‘llash ustidan sanitariya nazorati o‘tkazish.",
+  "yangi": "113. Pestitsidlarni saqlash, tarqatish va qo'llash ustidan sanitariya nazorati o'tkazish."
+ },
+ "114": {
+  "asl": "Qurilish ishida mehnat hamda texnika xavfsizligi ustidan nazorat olib borish.",
+  "yangi": "114. Qurilish ishida mehnat hamda texnika xavfsizligi ustidan nazorat olib borish."
+ },
+ "115": {
+  "asl": "Laboratoriya tekshiruv natijalarini hisobga olib, kasallanish va shikastlanish ko‘rsatkichlarini tahlil qilish.",
+  "yangi": "115. Laboratoriya tekshiruv natijalarini hisobga olib, kasallanish va shikastlanish ko'rsatkichlarini tahlil qilish."
+ },
+ "116": {
+  "asl": "SEOM (SEO va JSK) ning bolalar va o‘smirlar gigiyenasi bo‘limi ish rejasi, hisobot hujjatlari va jurnallarini rasmiylashtirish.",
+  "yangi": "116. SEOM (SEO va JSQ) ning bolalar va o'smirlar gigiyenasi bo'limi ish rejasi, hisobot hujjatlari va jurnallarini rasmiylashtirish."
+ },
+ "117": {
+  "asl": "Bolalar va o‘smirlar muassasasini sanitariya-gigiyenik jihatdan tekshirish sxemasini tuzish.",
+  "yangi": "117. Bolalar va o'smirlar muassasasini sanitariya-gigiyenik jihatdan tekshirish sxemasini tuzish."
+ },
+ "118": {
+  "asl": "Bolalar va o‘smirlar muassasalarini (bog‘cha, maktab,lisey, kollej) sanitariya-gigiyenik jihatdan tekshirib,dalolatnoma to‘ldirish.",
+  "yangi": "118. Bolalar va o'smirlar muassasalarini (bog'cha, maktab, litsey, kollej) sanitariya-gigiyenik jihatdan tekshirib, dalolatnoma to'ldirish."
+ },
+ "119": {
+  "asl": "Bolalar va o‘smirlar muassasalarida tibbiy ko‘rik o‘tkazishni tashkil etish.",
+  "yangi": "119. Bolalar va o'smirlar muassasalarida tibbiy ko'rik o'tkazishni tashkil etish."
+ },
+ "120": {
+  "asl": "Bolalar o‘rtasida antropometrik va fiziometrik o‘lchash ishlarini bajarish.",
+  "yangi": "120. Bolalar o'rtasida antropometrik va fiziometrik o'lchash ishlarini bajarish."
+ },
+ "121": {
+  "asl": "Jismoniy rivojlanish ko‘rsatkichlariga asosan baholash.",
+  "yangi": "121. Jismoniy rivojlanish ko'rsatkichlariga asosan baholash."
+ },
+ "122": {
+  "asl": "Bolalar va o‘smirlar muassasalaridagi kun tartibini tahlil qilib, baholash.",
+  "yangi": "122. Bolalar va o'smirlar muassasalaridagi kun tartibini tahlil qilib, baholash."
+ },
+ "123": {
+  "asl": "Maktab o‘quvchilarining dars jadvalini gigiyenik jihatdan baholash.",
+  "yangi": "123. Maktab o'quvchilarining dars jadvalini gigiyenik jihatdan baholash."
+ },
+ "124": {
+  "asl": "Laborator tekshirish taxlillari yakuniga asosan dalolatnoma yozish va chora tadbirlarni belgilash.",
+  "yangi": "124. Laboratoriya tekshirish tahlillari yakuniga asosan dalolatnoma yozish va chora-tadbirlarni belgilash."
+ },
+ "125": {
+  "asl": "O‘quvchilar o‘rtasida xronometraj kuzatuvlarini olib borish.",
+  "yangi": "125. O'quvchilar o'rtasida xronometraj kuzatuvlarini olib borish."
+ },
+ "126": {
+  "asl": "Bolalar muassasalarda jismoniy tarbiya darslarining tashkil qilinishini analiz qilish.",
+  "yangi": "126. Bolalar muassasalarida jismoniy tarbiya darslarining tashkil qilinishini tahlil qilish."
+ },
+ "127": {
+  "asl": "Bolalar va o‘smirlar muassasalaridagi oshxonalar va bufetlarni tekshirish.",
+  "yangi": "127. Bolalar va o'smirlar muassasalaridagi oshxonalar va bufetlarni tekshirish."
+ },
+ "128": {
+  "asl": "Suvning yuqumli kasalliklar tarqalishidagi ro‘li.",
+  "yangi": "128. Suvning yuqumli kasalliklar tarqalishidagi roli."
+ },
+ "129": {
+  "asl": "Oshxona ishchi xodimlari va ularning ishini gigiyenik nazorat qilish.",
+  "yangi": "129. Oshxona ishchi xodimlari va ularning ishini gigiyenik nazorat qilish."
+ },
+ "130": {
+  "asl": "Bolalar va o‘smirlarning to‘g‘ri ovqatlanishi uchun haftalik taomnoma tuzish.",
+  "yangi": "130. Bolalar va o'smirlarning to'g'ri ovqatlanishi uchun haftalik taomnoma tuzish."
+ },
+ "131": {
+  "asl": "Havodagi CO2 gazi qanday aniqlanadi.",
+  "yangi": "131. Havodagi CO2 gazi qanday aniqlanadi."
+ },
+ "132": {
+  "asl": "Havoni bakteriologik tekshirishda qanday usullar qo’llaniladi.",
+  "yangi": "132. Havoni bakteriologik tekshirishda qanday usullar qo'llaniladi."
+ },
+ "133": {
+  "asl": "Bolalar va o‘smirlarning ovqatlanishiga qo‘yilgan gigiyenik talablarga asosan o‘tkazilgan tekshirish dalolatnomasini yozish va natijasiga ko‘ra tadbirlar ishlab chiqish.",
+  "yangi": "133. Bolalar va o'smirlarning ovqatlanishiga qo'yilgan gigienik talablarga asosan o'tkazilgan tekshirish dalolatnomasini yozish va natijasiga ko'ra tadbirlar ishlab chiqish."
+ },
+ "134": {
+  "asl": "Bolalar va o‘smirlar muassasalarida tibbiy xizmatning tashkil qilinganligini tekshirish.",
+  "yangi": "134. Bolalar va o'smirlar muassasalarida tibbiy xizmatning tashkil qilinganligini tekshirish."
+ },
+ "135": {
+  "asl": "Ishchi xodimlar: o‘qituvchilar, tarbiyachilar, taom tayyorlovchi va boshqalarni tibbiy ko‘rikdan o‘tganligini tekshirish.",
+  "yangi": "135. Ishchi xodimlar: o'qituvchilar, tarbiyachilar, taom tayyorlovchi va boshqalarning tibbiy ko'rikdan o'tganligini tekshirish."
+ },
+ "136": {
+  "asl": "Tekshiriluvchi muassasalardan suv namunasini olish va laboratoriya tahlili uchun yo‘llanma yozib yuborish.",
+  "yangi": "136. Tekshiriluvchi muassasalardan suv namunasini olish va laboratoriya tahlili uchun yo'llanma yozib yuborish."
+ },
+ "137": {
+  "asl": "Bolalar va o‘smirlar muassasalarida sanitariya epidemiologik tekshirish o‘tkazish va dalolatnoma yozib tavsiyalar berish.",
+  "yangi": "137. Bolalar va o'smirlar muassasalarida sanitariya-epidemiologik tekshirish o'tkazish va dalolatnoma yozib tavsiyalar berish."
+ },
+ "138": {
+  "asl": "Bolalar va o‘smirlar muassasalarini jihozlash va mehnat ta’limini tashkil qilishga doir gigiyenik tekshirish o‘tkazish, baholash, dalolatnoma yozib,profilaktik tadbirlar ishlab chiqish.",
+  "yangi": "138. Bolalar va o'smirlar muassasalarini jihozlash va mehnat ta'limini tashkil qilishga doir gigiyenik tekshirish o'tkazish, baholash, dalolatnoma yozib, profilaktik tadbirlar ishlab chiqish."
+ },
+ "139": {
+  "asl": "Kompyuter sinflaridagi mikroiqlim va yoritilganlikni o‘lchash.",
+  "yangi": "139. Kompyuter sinflaridagi mikroiqlim va yoritilganlikni o'lchash."
+ },
+ "140": {
+  "asl": "Yozgi dam olish muassasalari uchun ajratilgan yerlarga baho berish.",
+  "yangi": "140. Yozgi dam olish muassasalari uchun ajratilgan yerlarga baho berish."
+ },
+ "141": {
+  "asl": "Bolalar o‘ynash maydonchalarini tekshirib, baho berishni.",
+  "yangi": "141. Bolalar o'ynash maydonchalarini tekshirib, baho berish."
+ },
+ "142": {
+  "asl": "Sanitariya epidemiologiya osoyishtalik markazining ovqatlanish gigiyenasi bo‘limining hujjatlari va ish rejasi.",
+  "yangi": "142. Sanitariya-epidemiologiya osoyishtalik markazining ovqatlanish gigiyenasi bo'limining hujjatlari va ish rejasi."
+ },
+ "143": {
+  "asl": "Davolovchi-profilaktik parhez taomlar, ovqat ratsioniga baho berish bo‘yicha menyu-taomnoma tuzish.",
+  "yangi": "143. Davolovchi-profilaktik parhez taomlar, ovqat ratsioniga baho berish bo'yicha menyu-taomnoma tuzish."
+ },
+ "144": {
+  "asl": "To‘g‘ri ovqatlanishning ahamiyati bo‘yicha aholi o‘rtasida sanitariya–maorif ishlarini olib borish.",
+  "yangi": "144. To'g'ri ovqatlanishning ahamiyati bo'yicha aholi o'rtasida sanitariya-maorif ishlarini olib borish."
+ },
+ "145": {
+  "asl": "Oziq-ovqat mahsulotlaridan namuna olish va laboratoriyaga tekshirishga olinganligi to‘g‘risida dalolatnoma to‘ldirish.",
+  "yangi": "145. Oziq-ovqat mahsulotlaridan namuna olish va laboratoriyaga tekshirishga olinganligi to'g'risida dalolatnoma to'ldirish."
+ },
+ "146": {
+  "asl": "Oziq-ovqat mahsulotlarini organoleptik, fizik-ximik xususiyatlarini tekshirish.",
+  "yangi": "146. Oziq-ovqat mahsulotlarini organoleptik, fizik-kimyoviy xususiyatlarini tekshirish."
+ },
+ "147": {
+  "asl": "Go‘sht, baliq, sut, sut mahsuloti, bankali konservalar, alkogolsiz ichimliklarning, organoleptik xususiyatini tekshirish uchun namuna olish.",
+  "yangi": "147. Go'sht, baliq, sut, sut mahsuloti, bankali konservalar, alkogolsiz ichimliklarning organoleptik xususiyatini tekshirish uchun namuna olish."
+ },
+ "148": {
+  "asl": "Ovqat mahsulotlarini tekshirish uchun namuna (go‘sht, kolbasa, non, sut, sut mahsuloti, konservalar) olish.",
+  "yangi": "148. Ovqat mahsulotlarini tekshirish uchun namuna (go'sht, kolbasa, non, sut, sut mahsuloti, konservalar) olish."
+ }
+}
