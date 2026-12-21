@@ -1,0 +1,512 @@
+{
+  "081": [
+    {
+      "q": "0,5 % li natriy salitsilat eritmasini tayyorlash uchun 100 ml distillangan suvda necha gramm tuz eritiladi?",
+      "c": "0,5 g natriy salitsilat",
+      "w": [
+        "5 g natriy salitsilat",
+        "0,25 g natriy salitsilat",
+        "2,5 g natriy salitsilat"
+      ],
+      "x": "«100 ml distillangan suvda 0,5 g natriy salitsilat eritiladi.»"
+    },
+    {
+      "q": "0,5 % li eritmadan 250 sm3 tayyorlash uchun necha gramm tuz tortiladi?",
+      "c": "1,25 g tuz tortiladi",
+      "w": [
+        "0,25 g tuz tortiladi",
+        "0,5 g tuz tortiladi",
+        "2,5 g tuz tortiladi"
+      ],
+      "x": "«Agar 250 sm3 eritma kerak bo'lsa, 0,5 · 250 / 100 = 1,25 g tortiladi.»"
+    },
+    {
+      "q": "Natriy salitsilat eritmasi qanday idishda va qayerda saqlanadi?",
+      "c": "to'q rangli shisha idishda",
+      "w": [
+        "oq shisha idishda, yorug'likda",
+        "o'lchov kolbasida, yorug'likda",
+        "chinni idishda, suv hammomida"
+      ],
+      "x": "«Eritma qora yoki to'q rangli shisha idishda, yorug'likdan himoyalangan holda, salqin joyda saqlanadi.»"
+    },
+    {
+      "q": "0,5 g miqdorni tortishda qaysi tarozi qo'llanadi?",
+      "c": "Analitik tarozi (±0,0001 g)",
+      "w": [
+        "Oddiy texnik tarozi, kam aniqlikka ega",
+        "Tortish idishi, yopiq saqlanadigan",
+        "O'lchov kolbasi, 100 sm3 sig'imli"
+      ],
+      "x": "«0,5 g miqdorni tortishda analitik tarozi (±0,0001 g) qo'llanadi.»"
+    },
+    {
+      "q": "Nitratlar natriy salitsilat bilan reaksiyaga kirishishi uchun qaysi modda ishtirok etadi?",
+      "c": "Sulfat kislota",
+      "w": [
+        "Natriy gidroksid",
+        "Salitsil kislota",
+        "Distillangan suv"
+      ],
+      "x": "«Sulfat kislota ishtirokida nitratlar natriy salitsilat bilan reaksiyaga kirishib, nitrosalitsil kislota tuzini hosil qiladi, ishqorli muhitda u sariq rangga bo'yaladi.»"
+    },
+    {
+      "q": "Ishqorli muhitda nitrosalitsil kislota tuzi qanday rangga bo'yaladi?",
+      "c": "Sariq rang",
+      "w": [
+        "Qo'ng'ir rang",
+        "Kulrang bo'ladi",
+        "Rangsiz bo'ladi"
+      ],
+      "x": "«ishqorli muhitda u sariq rangga bo'yaladi»"
+    },
+    {
+      "q": "Natriy salitsilat reaktivi qaysi holatda tahlilda ishlatilmaydi?",
+      "c": "Kulrang yoki qo'ng'ir tusga kirganda",
+      "w": [
+        "Eritma tiniq bo'lganda",
+        "Yopiq idishda saqlanganda",
+        "Analitik tarozida aniq tortilganda"
+      ],
+      "x": "«kulrang yoki qo'ng'ir tusga kirgan reaktiv ishlatilmaydi»"
+    },
+    {
+      "q": "Bo'sh tajribaning optik zichligi yuqori bo'lsa, nima qilinadi?",
+      "c": "Reaktiv almashtiriladi",
+      "w": [
+        "Eritma yorliqlanadi",
+        "Tortma qayta tortiladi",
+        "Kolba aralashtiriladi"
+      ],
+      "x": "«uning optik zichligi yuqori bo'lsa, reaktiv almashtiriladi»"
+    },
+    {
+      "q": "Eritma tayyorlashdagi keng tarqalgan xatolardan biri qaysi?",
+      "c": "0,5 g o'rniga 5 g tortish",
+      "w": [
+        "Yangi tayyorlangan eritmadan foydalanish",
+        "Eritmani qora idishda saqlash",
+        "Analitik tarozida aniq tortish"
+      ],
+      "x": "«0,5 g o'rniga 5 g tortish»"
+    },
+    {
+      "q": "Nitrat aniqlashda ichimlik suvidan necha sm3 olinib, chinni idishda reaksiya o'tkaziladi?",
+      "c": "10 sm3",
+      "w": [
+        "1 sm3",
+        "100 sm3",
+        "250 sm3"
+      ],
+      "x": "«Ichimlik suvidan 10 sm3 olinadi, chinni idishda 1 sm3 natriy salitsilat eritmasi qo'shilib, suv hammomida quritiladi.»"
+    }
+  ],
+  "082": [
+    {
+      "q": "Quyidagilardan qaysi biri umumiy qattiqlikni aniqlashda indikator hisoblanadi?",
+      "c": "Eriokrom qora T",
+      "w": [
+        "Trietanolamin eritmasi",
+        "Gidroksilamin xlorid",
+        "Ammiakli bufer eritmasi"
+      ],
+      "x": "«indikator sifatida xromogen qora maxsus ET-00 (eriokrom qora T) yoki xromli to'q ko'k kislotali indikator ishlatiladi»"
+    },
+    {
+      "q": "Eriokrom qora T uchun optimal pH qancha?",
+      "c": "Optimal pH 10 atrofida",
+      "w": [
+        "Past chegara pH 7 atrofida",
+        "Eng yuqori chegara pH 11 atrofida",
+        "Ishlash oralig'i pH 7–11"
+      ],
+      "x": "«Eriokrom qora T uchun pH 7–11 oralig'i ishlaydi, optimal pH 10.»"
+    },
+    {
+      "q": "Ekvivalent nuqtada indikator rangi qanday o'zgaradi?",
+      "c": "Qizilbinafshadan ko'k rangga",
+      "w": [
+        "Kulrang rangdan ko'k rangga",
+        "Rangsizdan kulrang rangga",
+        "Qizilbinafshadan kulrang rangga"
+      ],
+      "x": "«ekvivalent nuqtada rang qizilbinafshadan ko'k (yashil tusli) rangga o'tadi»"
+    },
+    {
+      "q": "Bufer eritmasi uchun 10 g ammoniy xloridga qancha 25 % li ammiak qo'shiladi?",
+      "c": "50 sm3",
+      "w": [
+        "5 sm3",
+        "100 sm3",
+        "500 sm3"
+      ],
+      "x": "«10 g ammoniy xlorid distillangan suvda eritiladi, 50 sm3 25 % li ammiak qo'shiladi va 500 sm3 gacha suv bilan to'ldiriladi»"
+    },
+    {
+      "q": "Qaysi indikator eritmasi uzoq saqlanadi?",
+      "c": "Xromli to'q ko'k eritmasi",
+      "w": [
+        "Xromogen qora eritmasi",
+        "Quruq NaCl aralashmasi",
+        "Ammoniy xlorid eritmasi"
+      ],
+      "x": "«Xromli to'q ko'k eritmasi uzoq saqlanadi, xromogen qora eritmasi esa taxminan 10 sutka barqaror.»"
+    },
+    {
+      "q": "Takroriy aniqlashlar orasidagi farq qancha bo'lishi kerak?",
+      "c": "Nisbiy 2 % dan oshmasligi kerak",
+      "w": [
+        "Nisbiy 10 % dan oshmasligi kerak",
+        "Nisbiy 1 % dan oshmasligi kerak",
+        "Nisbiy 5 % dan oshmasligi kerak"
+      ],
+      "x": "«Takroriy aniqlashlar orasidagi farq nisbiy 2 % dan oshmasligi kerak»"
+    },
+    {
+      "q": "Sarflangan trilon B 10 sm3 dan oshsa, nima qilinadi?",
+      "c": "Kamroq hajm olinib, suv bilan suyultiriladi",
+      "w": [
+        "Ko'proq hajm olinib, bufer va indikator qo'shiladi",
+        "Titrlash to'xtatilib, natija yoziladi",
+        "Natriy sulfid qo'shilib, qaynatiladi"
+      ],
+      "x": "«kamroq hajm olinib, 100 sm3 gacha distillangan suv bilan suyultiriladi va aniqlash takrorlanadi»"
+    },
+    {
+      "q": "Mis va rux ionlarining ta'sirini bartaraf etish uchun nima qo'shiladi?",
+      "c": "Natriy sulfid eritmasi qo'shiladi",
+      "w": [
+        "Gidroksilamin xlorid eritmasi qo'shiladi",
+        "Trietanolamin eritmasi qo'shiladi",
+        "Xlorid kislota bilan neytrallanadi"
+      ],
+      "x": "«ularni bartaraf etish uchun 1–2 sm3 natriy sulfid eritmasi qo'shiladi»"
+    },
+    {
+      "q": "O'zbekiston ichimlik suvi standartida umumiy qattiqlik qancha bo'lishi lozim?",
+      "c": "7 (10) mg-ekv/dm3 dan oshmasligi",
+      "w": [
+        "10 (7) mg-ekv/dm3 dan oshmasligi",
+        "5 (10) mg-ekv/dm3 dan oshmasligi",
+        "7 (5) mg-ekv/dm3 dan oshmasligi"
+      ],
+      "x": "«umumiy qattiqlik 7 (10) mg-ekv/dm3 dan oshmasligi lozim»"
+    },
+    {
+      "q": "Metallokrom indikator kompleksining barqarorligi qanday bo'lishi shart?",
+      "c": "Trilon B kompleksidan past",
+      "w": [
+        "Kalsiy kompleksidan yuqori",
+        "Magniy kompleksidan yuqori",
+        "Indikator kompleksidan yuqori"
+      ],
+      "x": "«Kompleks barqarorligi trilon B kompleksidan past bo'lishi shart»"
+    }
+  ],
+  "083": [
+    {
+      "q": "Qattiqlikni aniqlashda titrlash uchun qaysi eritma ishlatiladi?",
+      "c": "Trilon B ning 0,05 n eritmasi",
+      "w": [
+        "Rux xloridning 0,05 n eritmasi",
+        "Magniy sulfatning 0,05 n eritmasi",
+        "Ammiakli buferning 0,05 n eritmasi"
+      ],
+      "x": "«Qattiqlikni aniqlashda titrlash uchun trilon B (etilendiamintetraasetat kislotaning dinatriyli tuzi, kompleksón III) ning 0,05 n eritmasi ishlatiladi»"
+    },
+    {
+      "q": "1 dm3 0,05 n eritma tayyorlash uchun necha gramm trilon B eritiladi?",
+      "c": "9,31 g trilon B",
+      "w": [
+        "3,269 g trilon B",
+        "5 g trilon B",
+        "25 g trilon B"
+      ],
+      "x": "«9,31 g trilon B distillangan suvda eritiladi va hajm 1 dm3 gacha to'ldiriladi»"
+    },
+    {
+      "q": "Trilon B eritmasini standartlash uchun qaysi eritmalar ishlatiladi?",
+      "c": "Rux xlorid yoki magniy sulfat",
+      "w": [
+        "Murexid yoki eriokrom qora T",
+        "Ammiakli bufer yoki ishqor",
+        "Kalsiy yoki magniy ionlari"
+      ],
+      "x": "«Standartlash uchun 0,05 n rux xlorid yoki magniy sulfat eritmalaridan foydalaniladi»"
+    },
+    {
+      "q": "Tuzatish koeffitsiyenti K qanday formula bilan topiladi?",
+      "c": "K = amaldagi normallik / 0,05",
+      "w": [
+        "K = 0,05 / amaldagi normallik",
+        "K = amaldagi normallik · 0,05",
+        "K = amaldagi normallik / 1000"
+      ],
+      "x": "«K = amaldagi normallik / 0,05»"
+    },
+    {
+      "q": "Kalsiy alohida aniqlansa, titrlash qanday sharoitda o'tkaziladi?",
+      "c": "Murexid indikatori, pH 12–13 atrofida",
+      "w": [
+        "Murexid indikatori, pH 10 atrofida",
+        "Eriokrom qora T, pH 12–13 atrofida",
+        "Xromli to'q ko'k, pH 10 atrofida"
+      ],
+      "x": "«pH 12–13 da (ishqor qo'shib, magniy gidroksid cho'ktiriladi) murexid indikatori bilan titrlanadi»"
+    },
+    {
+      "q": "Qaysi qattiqlik birliklari son jihatdan teng?",
+      "c": "Mol/m3 va mg-ekv/dm3",
+      "w": [
+        "Mol/m3 va nemis graduslari",
+        "Mg-ekv/dm3 va frantsuz graduslari",
+        "Nemis va frantsuz graduslari"
+      ],
+      "x": "«Mol/m3 va mg-ekv/dm3 son jihatdan teng.»"
+    },
+    {
+      "q": "Trilon B eritmasi qanday idishda saqlanadi?",
+      "c": "Shisha idishda, yopiq holda",
+      "w": [
+        "Konussimon kolbada, yopiq holda",
+        "Byuretkada, nol belgisigacha",
+        "Distillangan suvda, yopiq holda"
+      ],
+      "x": "«Trilon B eritmasi polietilen yoki shisha idishda, yopiq holda, uzoq muddat barqaror saqlanadi.»"
+    },
+    {
+      "q": "Titrant sarfi 10 sm3 dan oshsa, nima qilinadi?",
+      "c": "Namuna hajmi kamaytiriladi va tahlil takrorlanadi",
+      "w": [
+        "Titrant hajmi oshiriladi va tahlil takrorlanadi",
+        "Bufer hajmi kamaytiriladi va indikator almashtiriladi",
+        "Indikator hajmi kamaytiriladi va tahlil takrorlanadi"
+      ],
+      "x": "«Titrant sarfi 10 sm3 dan oshsa, namuna hajmi kamaytiriladi va tahlil takrorlanadi»"
+    },
+    {
+      "q": "Protonlar ajralgani uchun pH ni doimiy ushlab turadigan modda qaysi?",
+      "c": "Ammiakli bufer",
+      "w": [
+        "Murexid indikatori",
+        "Rux xlorid eritmasi",
+        "Magniy gidroksid"
+      ],
+      "x": "«Protonlar ajralgani uchun bufer pH ni doimiy ushlab turadi»"
+    },
+    {
+      "q": "Sanitariya laboratoriyasida qattiqlikni aniqlashning asosiy usuli qaysi?",
+      "c": "Kompleksonometrik titrlash",
+      "w": [
+        "Atom-absorbsion usul bilan aniqlash",
+        "Ion xromatografiya",
+        "Ionselektiv elektrodlar"
+      ],
+      "x": "«kompleksonometrik titrlash soddaligi va arzonligi tufayli sanitariya laboratoriyasida asosiy usul bo'lib qolmoqda»"
+    }
+  ],
+  "084": [
+    {
+      "q": "Aluminon bilan hosil qilingan lakning optik zichligi qaysi to'lqin uzunligida o'lchanadi?",
+      "c": "525–540 nm oralig'ida",
+      "w": [
+        "0,04–0,56 nm oralig'ida",
+        "25–30 nm oralig'ida",
+        "4,50–4,65 nm oralig'ida"
+      ],
+      "x": "«aluminon bilan hosil qilingan to'q sariq-qizil bo'yoq (lak) ning optik zichligini 525–540 nm to'lqin uzunligida o'lchash yo'li bilan aniqlanadi»"
+    },
+    {
+      "q": "Kalibrlash grafigi qaysi to'lqin uzunligida tuziladi?",
+      "c": "Kalibrlash 540 nm da tuziladi",
+      "w": [
+        "Grafik 525 nm da tuziladi",
+        "Reaksiya 25 nm da o'tkaziladi",
+        "O'lchash 30 nm da tuziladi"
+      ],
+      "x": "«kalibrlash grafigi 540 nm da tuziladi»"
+    },
+    {
+      "q": "Aluminon bilan reaksiya qaysi pH oralig'ida o'tkaziladi?",
+      "c": "Reaksiya pH 4,50–4,65 da o'tkaziladi",
+      "w": [
+        "Kalibrlash pH 0,1–0,8 da o'tkaziladi",
+        "Namuna pH 25–30 da o'tkaziladi",
+        "Aniqlash pH 0,02 da o'tkaziladi"
+      ],
+      "x": "«Reaksiya pH 4,50–4,65 da, ammoniy sulfat ishtirokida o'tkaziladi»"
+    },
+    {
+      "q": "Rang barqarorligini qaysi modda saqlaydi?",
+      "c": "Ammoniy sulfat",
+      "w": [
+        "Atsetat bufer",
+        "Alyuminiy sulfat",
+        "Standart eritma"
+      ],
+      "x": "«Ammoniy sulfat rang barqarorligini saqlaydi.»"
+    },
+    {
+      "q": "Usulning aniqlash chegarasi 25 sm3 namunada qancha?",
+      "c": "0,02 mg/dm3",
+      "w": [
+        "0,04 mg/dm3",
+        "0,56 mg/dm3",
+        "0,1 mg/dm3"
+      ],
+      "x": "«Usulning aniqlash chegarasi 25 sm3 namunada 0,02 mg/dm3»"
+    },
+    {
+      "q": "Temir (III) ning xalaqit berishi nima bilan bartaraf etiladi?",
+      "c": "Askorbin kislota",
+      "w": [
+        "Natriy tiosulfat",
+        "Ammoniy persulfat",
+        "Aluminon eritmasi"
+      ],
+      "x": "«Temir (III) xuddi shunday rangli birikma hosil qiladi va askorbin kislota bilan qaytarib chiqarib tashlanadi.»"
+    },
+    {
+      "q": "Qoldiq xlor 0,5 mg/dm3 dan ko'p bo'lsa, nima qo'shiladi?",
+      "c": "Natriy tiosulfat qo'shiladi",
+      "w": [
+        "Askorbin kislota qo'shiladi",
+        "Ammoniy persulfat qo'shiladi",
+        "Atsetat bufer qo'shiladi"
+      ],
+      "x": "«undan ko'p bo'lsa, natriy tiosulfat qo'shiladi»"
+    },
+    {
+      "q": "Ftorid, fosfat yoki fulvokislotalar ko'p bo'lsa, namuna oldindan nima bilan ishlanadi?",
+      "c": "Ammoniy persulfat bilan oldindan ishlanadi",
+      "w": [
+        "Askorbin kislota bilan oldindan ishlanadi",
+        "Natriy tiosulfat bilan oldindan ishlanadi",
+        "Aluminon eritmasi bilan oldindan ishlanadi"
+      ],
+      "x": "«namuna ammoniy persulfat bilan oldindan ishlanadi»"
+    },
+    {
+      "q": "Natijaning nisbiy xatosi 0,2 mg/dm3 va undan yuqori konsentratsiyalarda qancha?",
+      "c": "10 % gacha",
+      "w": [
+        "25 % gacha",
+        "0,5 % gacha",
+        "0,1 % gacha"
+      ],
+      "x": "«0,2 mg/dm3 va undan yuqorida 10 % gacha»"
+    },
+    {
+      "q": "Alyuminiy gidroksid shaklida cho'kib qolmasligi uchun namuna nima qilinadi?",
+      "c": "Kislotalab konservalanadi",
+      "w": [
+        "Suv bilan suyultiriladi",
+        "Nol eritma bilan aralashtiriladi",
+        "Ammoniy sulfat bilan ishlanadi"
+      ],
+      "x": "«Alyuminiy uchun namuna polietilen yoki shisha idishga olinadi va kislotalab konservalanadi.»"
+    }
+  ],
+  "085": [
+    {
+      "q": "Alyuminiyni aluminon bilan aniqlashda kyuvetaning ish yuzalari orasidagi masofa qancha?",
+      "c": "30 mm li kyuvetada",
+      "w": [
+        "10 mm li kyuvetada",
+        "20 mm li kyuvetada",
+        "50 mm li kyuvetada"
+      ],
+      "x": "«optik zichlik ish yuzalari (qatlam) orasidagi masofasi 30 mm bo'lgan kyuvetada 540 nm da o'lchanadi»"
+    },
+    {
+      "q": "Qatlam qalinligi ikki baravar oshsa, optik zichlik qanday o'zgaradi?",
+      "c": "Ikki baravar oshadi",
+      "w": [
+        "Uch baravar oshadi",
+        "Bir xil bo'ladi",
+        "Ikki baravar past bo'ladi"
+      ],
+      "x": "«qatlam qalinligi l ikki baravar oshsa, optik zichlik ham ikki baravar oshadi»"
+    },
+    {
+      "q": "Kam konsentratsiyali eritmalar uchun qaysi kyuveta tanlanadi?",
+      "c": "Uzun kyuveta (30–50 mm)",
+      "w": [
+        "Qisqa kyuveta (1–10 mm)",
+        "Mikrokyuveta",
+        "Oqimli kyuveta"
+      ],
+      "x": "«kam konsentratsiyali eritmalar uchun uzun kyuveta (30–50 mm), yuqori konsentratsiyali uchun esa qisqa kyuveta (1–10 mm) tanlanadi»"
+    },
+    {
+      "q": "Bir xil konsentratsiyada 30 mm li kyuvetada optik zichlik 10 mm li kyuvetadagiga nisbatan qanday bo'ladi?",
+      "c": "Uch baravar katta",
+      "w": [
+        "Ikki baravar katta",
+        "Uch baravar past",
+        "Bir xil bo'ladi"
+      ],
+      "x": "«30 mm li kyuvetada optik zichlik 10 mm li kyuvetadagiga nisbatan uch baravar katta bo'ladi»"
+    },
+    {
+      "q": "Ultrabinafsha sohada qaysi kyuveta zarur?",
+      "c": "Kvars kyuveta",
+      "w": [
+        "Shisha kyuveta",
+        "Plastmassa kyuveta",
+        "Standart kyuveta"
+      ],
+      "x": "«ultrabinafsha sohada esa kvars kyuveta zarur»"
+    },
+    {
+      "q": "Kyuveta qaysi yuzalaridan ushlanadi?",
+      "c": "Yon (xira) yuzalaridan",
+      "w": [
+        "Ish yuzalaridan",
+        "Barcha ish yuzalaridan",
+        "Kyuveta tutqichidan"
+      ],
+      "x": "«Kyuveta faqat yon (xira) yuzalaridan ushlanadi, ish yuzalariga barmoq tegmaydi.»"
+    },
+    {
+      "q": "Ikkita kyuveta juft sifatida mos hisoblanishi uchun optik zichlik farqi qancha bo'lishi kerak?",
+      "c": "0,005 dan oshmasligi",
+      "w": [
+        "0,05 dan oshmasligi",
+        "0,1 dan oshmasligi",
+        "0,8 dan oshmasligi"
+      ],
+      "x": "«Farq 0,005 dan oshmasa, juft mos hisoblanadi.»"
+    },
+    {
+      "q": "Qaysi optik zichlik oralig'ida eng yuqori aniqlik ta'minlanadi?",
+      "c": "0,1–0,8 oralig'ida",
+      "w": [
+        "0,05–1,0 oralig'ida",
+        "0,1–1,0 oralig'ida",
+        "0,005–0,8 oralig'ida"
+      ],
+      "x": "«Optik zichlik 0,1–0,8 oralig'ida bo'lishi eng ma'qul.»"
+    },
+    {
+      "q": "Optik zichlik 1,0 dan yuqori bo'lsa, nima qilinadi?",
+      "c": "Qisqaroq kyuveta olinadi yoki namuna suyultiriladi",
+      "w": [
+        "Uzunroq kyuveta olinadi yoki grafik qayta tuziladi",
+        "Kyuveta 2/3 qismigacha to'ldirilib artiladi",
+        "Kyuveta distillangan suv bilan chayiladi"
+      ],
+      "x": "«1,0 dan yuqori bo'lsa, qisqaroq kyuveta olinadi yoki namuna suyultiriladi»"
+    },
+    {
+      "q": "30 mm li kyuvetaning sig'imi odatda qancha?",
+      "c": "10–15 sm3",
+      "w": [
+        "50 sm3",
+        "15–20 sm3",
+        "1–10 sm3"
+      ],
+      "x": "«30 mm li kyuveta sig'imi odatda 10–15 sm3.»"
+    }
+  ]
+}

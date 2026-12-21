@@ -1,0 +1,542 @@
+{
+  "021": [
+    {
+      "q": "Zichlik nima?",
+      "c": "Moddaning birlik hajmidagi massasi",
+      "w": [
+        "Moddaning birlik massasidagi hajmi",
+        "Eritmadagi sof moddaning massa ulushi",
+        "Moddaning haroratga bog'liq kengayishi"
+      ],
+      "x": "«Zichlik moddaning birlik hajmidagi massasi bo'lib, ρ = m / V formulasi bilan ifodalanadi»"
+    },
+    {
+      "q": "Zichlik g/sm3 da berilsa, massani hisoblashda hajm qaysi birliklarda olinadi?",
+      "c": "Hajm sm3 yoki ml birligida olinadi",
+      "w": [
+        "Hajm litr yoki gramm birligida olinadi",
+        "Hajm mol yoki sm3 birligida olinadi",
+        "Hajm ml yoki gramm birligida olinadi"
+      ],
+      "x": "«zichlik g/sm3 da berilgan bo'lsa, hajm sm3 yoki ml da, natijada esa gramm olinadi»"
+    },
+    {
+      "q": "Zichligi 1,84 g/sm3 bo'lgan 10 ml sulfat kislotaning massasi qancha?",
+      "c": "Massa 18,4 g ga teng",
+      "w": [
+        "Massa 10 g ga teng",
+        "Massa 17,7 g ga teng",
+        "Massa 135,5 g ga teng"
+      ],
+      "x": "«Demak, 10 ml konsentrlangan sulfat kislotaning massasi 18,4 g ga teng»"
+    },
+    {
+      "q": "Qizdirilganda suyuqlikning zichligi qanday o'zgaradi?",
+      "c": "Suyuqlik kengayadi va zichligi kamayadi",
+      "w": [
+        "Suyuqlik qisqaradi va zichligi ortadi",
+        "Suyuqlik kengayadi va zichligi ortadi",
+        "Harorat o'zgarsa ham zichlik o'zgarmaydi"
+      ],
+      "x": "«qizdirilganda suyuqlik kengayadi va zichligi kamayadi»"
+    },
+    {
+      "q": "20 % li sulfat kislotaning zichligi taxminan qancha bo'ladi?",
+      "c": "1,14 g/sm3",
+      "w": [
+        "1,40 g/sm3",
+        "1,84 g/sm3",
+        "1,19 g/sm3"
+      ],
+      "x": "«98 % li kislotada 1,84 g/sm3, 50 % da taxminan 1,40, 20 % da 1,14 g/sm3 atrofida bo'ladi»"
+    },
+    {
+      "q": "Konsentrlangan sulfat kislotani suyultirishda qanday tartibga amal qilinadi?",
+      "c": "Kislota suvga asta-sekin, aralashtirib turgan holda qo'shiladi",
+      "w": [
+        "Suv kislotaga asta-sekin, aralashtirib turgan holda qo'shiladi",
+        "Suv kislota yuzasiga qaynab, sachrab qo'shiladi",
+        "Kislota va suv bir vaqtda idishga quyiladi"
+      ],
+      "x": "«Konsentrlangan sulfat kislota doim suvga asta-sekin, aralashtirib turgan holda qo'shiladi, aksincha emas»"
+    },
+    {
+      "q": "Sulfat kislota teriga tushsa, avval nima qilinadi?",
+      "c": "Oqar suv bilan kamida 15 daqiqa yuviladi",
+      "w": [
+        "Soda yoki ohak bilan zararsizlantiriladi",
+        "2 % li soda eritmasi bilan neytrallanadi",
+        "Rezina nok yoki dozator bilan artiladi"
+      ],
+      "x": "«Teriga tushsa, ko'p miqdorda oqar suv bilan kamida 15 daqiqa yuviladi»"
+    },
+    {
+      "q": "Konsentrlangan sulfat kislotani pipetkaga tortishda nima ishlatiladi?",
+      "c": "Rezina nok yoki dozator",
+      "w": [
+        "Areometr yoki densimetr",
+        "O'lchov silindri yoki byuretka",
+        "Himoya ko'zoynagi yoki qo'lqop"
+      ],
+      "x": "«Konsentrlangan sulfat kislotani og'iz bilan pipetkaga tortish qat'iyan man etiladi, buning uchun rezina nok yoki dozator ishlatiladi»"
+    },
+    {
+      "q": "Kislota zichligi qaysi asbob yordamida o'lchanadi?",
+      "c": "Areometr (densimetr) yordamida",
+      "w": [
+        "Pipetka yoki byuretka yordamida",
+        "O'lchov silindri yordamida",
+        "Pipetka yordamida"
+      ],
+      "x": "«Kislota zichligi areometr (densimetr) yordamida o'lchanadi»"
+    },
+    {
+      "q": "Aniq ish uchun kislota qanday olinadi?",
+      "c": "Hajm bo'yicha emas, massa bo'yicha tortib olinadi",
+      "w": [
+        "Massa bo'yicha emas, hajm bo'yicha o'lchab olinadi",
+        "O'lchov silindri bilan taxminiy hajmda olinadi",
+        "Pipetka bilan og'iz orqali tortib olinadi"
+      ],
+      "x": "«Aniq ish uchun kislota hajm bo'yicha emas, massa bo'yicha tortib olinadi»"
+    }
+  ],
+  "022": [
+    {
+      "q": "Molyar konsentratsiya nima?",
+      "c": "Erigan modda mol miqdorining eritma hajmiga nisbati",
+      "w": [
+        "Erigan modda massasining eritma massasiga nisbati",
+        "Erigan modda massasining eritma hajmiga nisbati",
+        "Eritma massasining erigan modda mol miqdoriga nisbati"
+      ],
+      "x": "«erigan modda mol miqdorining (n) eritma hajmiga (V, dm3) nisbati: C = n / V»"
+    },
+    {
+      "q": "Eritma tayyorlash uchun kerakli massa qaysi formula bilan topiladi?",
+      "c": "Massa m = C · M · V formulasi bilan topiladi",
+      "w": [
+        "Massa m = C · V / M formulasi bilan topiladi",
+        "Massa m = n / M formulasi bilan topiladi",
+        "Massa n = C · M · V formulasi bilan topiladi"
+      ],
+      "x": "«Ikki formulani birlashtirsak, massani topish formulasi hosil bo'ladi: m = C · M · V»"
+    },
+    {
+      "q": "Natriy xloridning molyar massasi qancha?",
+      "c": "58,44 g/mol",
+      "w": [
+        "22,99 g/mol",
+        "35,45 g/mol",
+        "116,88 g/mol"
+      ],
+      "x": "«jami M(NaCl) = 58,44 g/mol»"
+    },
+    {
+      "q": "2 mol/dm3 natriy xlorid eritmasining 1 dm3 ini tayyorlash uchun qancha NaCl tortiladi?",
+      "c": "taxminan 116,9 g",
+      "w": [
+        "taxminan 58,44 g",
+        "taxminan 233,8 g",
+        "taxminan 29,22 g"
+      ],
+      "x": "«Demak, 2 mol/dm3 natriy xlorid eritmasining 1 dm3 ini tayyorlash uchun taxminan 116,9 g NaCl tortiladi»"
+    },
+    {
+      "q": "2 mol/dm3 eritmaning 250 ml ini tayyorlashda NaCl massasi qancha bo'ladi?",
+      "c": "29,22 g NaCl kerak bo'ladi",
+      "w": [
+        "11,69 g NaCl kerak bo'ladi",
+        "58,44 g NaCl kerak bo'ladi",
+        "233,8 g NaCl kerak bo'ladi"
+      ],
+      "x": "«100 ml (0,1 dm3) uchun 11,69 g, 250 ml uchun 29,22 g, 500 ml uchun 58,44 g, 2 dm3 uchun 233,8 g NaCl kerak»"
+    },
+    {
+      "q": "Natriy xlorid tortishdan oldin nima sababdan quritiladi?",
+      "c": "NaCl namlikni shimishi mumkin",
+      "w": [
+        "NaCl eritilganda hajm biroz o'zgaradi",
+        "Eritmada mikroorganizmlar o'sishi mumkin",
+        "NaCl eritmasi massa foizida 10,9 % bo'ladi"
+      ],
+      "x": "«chunki NaCl namlikni shimishi mumkin»"
+    },
+    {
+      "q": "Eritma xona haroratiga kelgach, nima qilinadi?",
+      "c": "Suv belgi chizig'igacha to'ldiriladi va yaxshilab chayqatiladi",
+      "w": [
+        "Suv kolbaning taxminan 2/3 qismigacha quyiladi",
+        "Tortilgan modda o'lchov kolbasiga voronka orqali solinadi",
+        "Menisk pastki qismi tomizg'ich bilan chayqatiladi"
+      ],
+      "x": "«Eritma xona haroratiga kelgach, suv belgi chizig'igacha to'ldiriladi va yaxshilab chayqatiladi»"
+    },
+    {
+      "q": "Hajm belgigacha to'ldirilgach, aralashtirish qanday bajariladi?",
+      "c": "Kolbaning tiqinini yopib, 10–15 marta ag'darib",
+      "w": [
+        "Kolbaning tiqinini ochib, 10–15 marta chayqatib",
+        "Tomizg'ich bilan menisk belgisigacha aralashtirib",
+        "Voronka orqali 2/3 qismigacha ag'darib"
+      ],
+      "x": "«Aralashtirish kolbaning tiqinini yopib, 10–15 marta ag'darib bajariladi»"
+    },
+    {
+      "q": "Aniq konsentratsiya qaysi usul bilan tekshiriladi?",
+      "c": "Titrlash (Mor usuli, kumush nitrat bilan)",
+      "w": [
+        "Zichlikni areometr bilan o'lchab, jadvaldan topish",
+        "Reaktivni 105–110 °C da doimiy massagacha quritish",
+        "Eritmani belgigacha to'ldirib chayqatish"
+      ],
+      "x": "«Aniq konsentratsiya titrlash (Mor usuli, kumush nitrat bilan) orqali tekshiriladi»"
+    },
+    {
+      "q": "Qoldiq natriy xlorid eritmalari qachon kanalizatsiyaga ko'p suv bilan to'kiladi?",
+      "c": "Og'ir metallar bilan ifloslanmagan bo'lsa",
+      "w": [
+        "Titrlash natijasi tayyorlash hisobiga mos kelmasa",
+        "Eritma xiralashganda, muddati o'tmagan bo'lsa",
+        "Yaroqlilik muddati belgilanmagan bo'lsa"
+      ],
+      "x": "«Qoldiq eritmalar kanalizatsiyaga ko'p suv bilan to'kiladi, agar ular og'ir metallar bilan ifloslanmagan bo'lsa»"
+    }
+  ],
+  "023": [
+    {
+      "q": "Surtmadagi simob qaysi usul bilan aniqlanadi?",
+      "c": "Sovuq bug' atom-absorbsion usul qo'llanadi",
+      "w": [
+        "Sovuq bug' atom-flyuoressent usuli qo'llanadi",
+        "Voltamperometriya usuli qo'llanadi",
+        "Fotometrik ditizon usuli qo'llanadi"
+      ],
+      "x": "«Surtmadagi simob GOST 26927-86 ruhidagi sovuq bug' atom-absorbsion usul bilan aniqlanadi»"
+    },
+    {
+      "q": "Surtma namunasini parchalash uchun qaysi aralashma ishlatiladi?",
+      "c": "Nitrat kislota bilan sulfat kislota aralashmasi",
+      "w": [
+        "Qalay xlorid bilan natriy borgidrid aralashmasi",
+        "Kaliy dixromat bilan yodli eritma aralashmasi",
+        "Gidroksilamin bilan askorbin kislotasi aralashmasi"
+      ],
+      "x": "«Parchalash uchun konsentrlangan nitrat kislota bilan sulfat kislota aralashmasi, ko'pincha vodorod peroksid yoki kaliy permanganat qo'shib ishlatiladi»"
+    },
+    {
+      "q": "Hg2+ ni elementar simobga qaytarish uchun qaysi eritma ishlatiladi?",
+      "c": "Kislotali muhitda qalay(II) xlorid eritmasi",
+      "w": [
+        "Kislotali muhitda kaliy permanganat eritmasi",
+        "Kislotali muhitda simob(II) xlorid eritmasi",
+        "Kislotali muhitda askorbin kislotasi eritmasi"
+      ],
+      "x": "«Qaytaruvchi sifatida kislotali muhitda qalay(II) xlorid eritmasi yoki natriy borgidrid ishlatiladi»"
+    },
+    {
+      "q": "Ortiqcha permanganat nima bilan qaytariladi?",
+      "c": "Gidroksilamin yoki askorbin kislotasi ishlatiladi",
+      "w": [
+        "Qalay xlorid yoki natriy borgidrid ishlatiladi",
+        "Kaliy dixromat yoki yodli eritma ishlatiladi",
+        "Vodorod peroksid yoki nitrat kislota ishlatiladi"
+      ],
+      "x": "«Ortiqcha permanganat gidroksilamin yoki askorbin kislotasi bilan qaytariladi»"
+    },
+    {
+      "q": "Namunadan ajralgan simob bug'ini yutish uchun qaysi eritmalar ishlatiladi?",
+      "c": "Kislotali permanganat yoki kaliy dixromat eritmalari",
+      "w": [
+        "Kislotali qalay xlorid yoki natriy borgidrid eritmalari",
+        "Gidroksilamin yoki askorbin kislotasi eritmalari",
+        "Simob(II) xlorid yoki temir xlorid eritmalari"
+      ],
+      "x": "«yutish uchun kislotali permanganat yoki kaliy dixromat eritmalari, shuningdek yodli eritmalar ishlatiladi»"
+    },
+    {
+      "q": "Simobning ishchi standart eritmalari nima sababdan har kuni yangi tayyorlanadi?",
+      "c": "Simob idish devoriga adsorbsiyalanadi",
+      "w": [
+        "Qaytaruvchi havoda oksidlanadi",
+        "Simob bug'i kyuvetga olib boriladi",
+        "Permanganat ortiqcha bo'lib qoladi"
+      ],
+      "x": "«Ishchi eritmalar suyultirish yo'li bilan har kuni yangi tayyorlanadi, chunki simob idish devoriga adsorbsiyalanadi»"
+    },
+    {
+      "q": "Simob to'kilganda demerkurizatsiyada joyga qaysi eritma surtiladi?",
+      "c": "Kaliy permanganat yoki temir xlorid eritmasi",
+      "w": [
+        "Konsentrlangan sulfat kislota eritmasi",
+        "Konsentrlangan nitrat kislota eritmasi",
+        "Sulfat kislota va vodorod peroksid aralash eritmasi"
+      ],
+      "x": "«so'ngra joyga kaliy permanganat yoki temir xlorid eritmasi surtiladi»"
+    },
+    {
+      "q": "Surtmada simob aniqlansa, partiya qanday hisoblanadi?",
+      "c": "Nomuvofiq hisoblanadi va savdodan olinadi",
+      "w": [
+        "Talabga mos hisoblanadi va savdoda qoladi",
+        "Sanitariya talabi bilan solishtirilib, qaytariladi",
+        "Bayonnomaga yoziladi va arxivlanadi"
+      ],
+      "x": "«aniqlansa, partiya nomuvofiq hisoblanadi va savdodan olinadi»"
+    },
+    {
+      "q": "Simob tutgan eritmalar va idishlar qanday yig'iladi?",
+      "c": "Maxsus yopiq idishga yig'iladi",
+      "w": [
+        "Kanalizatsiyaga to'kiladi",
+        "Shamollatish shkafida ochiq isitiladi",
+        "Kislotada oldindan yuviladi"
+      ],
+      "x": "«Simob tutgan eritmalar va idishlar maxsus yopiq idishga yig'iladi, kanalizatsiyaga to'kilmaydi»"
+    },
+    {
+      "q": "Surtmadagi simob miqdori nima sababdan qat'iy nazorat qilinadi?",
+      "c": "Simob so'rilib, buyrak va asab tizimini shikastlaydi",
+      "w": [
+        "Simob havoda oksidlanib, faolligini yo'qotadi",
+        "Simob idish devoriga adsorbsiyalanib, kyuvetga o'tadi",
+        "Simob kyuvetga gaz oqimi bilan o'tadi"
+      ],
+      "x": "«Surtma terining katta yuzasiga uzoq muddat qo'llangani uchun simob so'rilib, buyrak va asab tizimini shikastlaydi»"
+    },
+    {
+      "q": "Quruq kuydirish usulida simobni nima ushlaydi?",
+      "c": "Oltin amalgama ushlaydi",
+      "w": [
+        "Qalay xlorid ushlaydi",
+        "Kaliy permanganat ushlaydi",
+        "Askorbin kislotasi ushlaydi"
+      ],
+      "x": "«simob oltin amalgama bilan ushlanadi»"
+    }
+  ],
+  "024": [
+    {
+      "q": "Quruq atmosfera havosida hajm bo'yicha azot taxminan qancha ulushni tashkil etadi?",
+      "c": "Taxminan 78,1 % azot",
+      "w": [
+        "Taxminan 20,9 % azot",
+        "Taxminan 0,9 % azot",
+        "Taxminan 0,1 % azot"
+      ],
+      "x": "«Quruq atmosfera havosi hajm bo'yicha taxminan 78,1 % azot, 20,9 % kislorod, 0,9 % argon va 0,03–0,04 % karbonat angidriddan iborat»"
+    },
+    {
+      "q": "Chiqarilgan havoda karbonat angidrid taxminan qancha bo'ladi?",
+      "c": "Taxminan 3,5–4 % karbonat angidrid",
+      "w": [
+        "Taxminan 0,03–0,04 % karbonat angidrid",
+        "Taxminan 16–17 % karbonat angidrid",
+        "Taxminan 78 % karbonat angidrid"
+      ],
+      "x": "«karbonat angidrid esa taxminan 3,5–4 % gacha ortadi»"
+    },
+    {
+      "q": "Nafas koeffitsienti nima?",
+      "c": "Organizm yutgan kislorod va chiqargan karbonat angidrid miqdorlari nisbati",
+      "w": [
+        "Organizm yutgan azot va chiqargan karbonat angidrid miqdorlari nisbati",
+        "Organizm yutgan kislorod va chiqargan suv bug'i miqdorlari nisbati",
+        "Organizm chiqargan kislorod va yutgan karbonat angidrid miqdorlari nisbati"
+      ],
+      "x": "«Organizm yutgan kislorod va chiqargan karbonat angidrid miqdorlari nisbati nafas koeffitsienti deyiladi»"
+    },
+    {
+      "q": "Yog'lar uchun nafas koeffitsienti qancha?",
+      "c": "Yog'lar uchun 0,7 ga yaqin",
+      "w": [
+        "Yog'lar uchun 1,0 ga yaqin",
+        "Yog'lar uchun 0,9 ga yaqin",
+        "Yog'lar uchun 0,1 ga yaqin"
+      ],
+      "x": "«uglevodlar uchun taxminan 1,0, yog'lar uchun 0,7 ga yaqin»"
+    },
+    {
+      "q": "Havoda kislorod miqdori 16–17 % ga tushganda nima sodir bo'ladi?",
+      "c": "Ish qobiliyati pasayadi",
+      "w": [
+        "Ong buziladi",
+        "O'lim xavfi tug'iladi",
+        "Bosh og'rig'i va charchoq chaqiradi"
+      ],
+      "x": "«Havoda uning miqdori 16–17 % ga tushganda ish qobiliyati pasayadi»"
+    },
+    {
+      "q": "Karbonat angidrid qancha bo'lsa, xona havosining yomonlashganini bildiradi?",
+      "c": "0,1 % dan yuqori",
+      "w": [
+        "0,9 % dan yuqori",
+        "17 % dan kam",
+        "6 % dan kam"
+      ],
+      "x": "«0,1 % dan yuqori bo'lsa havoning yomonlashganini bildiradi»"
+    },
+    {
+      "q": "Balandlikda nima kamayadi?",
+      "c": "Umumiy bosim va kislorodning parsial bosimi",
+      "w": [
+        "Havo tarkibidagi kislorod va azot miqdori",
+        "Havodagi karbonat angidrid va argon miqdori",
+        "Havoning harorati va suv bug'i miqdori"
+      ],
+      "x": "«lekin umumiy bosim va kislorodning parsial bosimi kamayadi»"
+    },
+    {
+      "q": "Maktab va bolalar bog'chalarida havoning toza bo'lishi nima uchun muhimroq?",
+      "c": "Bolalar kislorod tanqisligiga sezgir",
+      "w": [
+        "Bolalar tinch holatda ko'proq kislorod yutadi",
+        "Bolalar xonasida azot miqdori ortadi",
+        "Bolalar chiqargan havoda argon ortadi"
+      ],
+      "x": "«Bolalar organizmi vazniga nisbatan ko'proq havo o'tkazadi va kislorod tanqisligiga sezgir»"
+    },
+    {
+      "q": "Quduq va silosxona kabi joylarga kirishdan oldin nima qilinadi?",
+      "c": "Gaz tarkibi o'lchanadi",
+      "w": [
+        "Chiqarilgan havo harorati o'lchanadi",
+        "Namuna shisha pipetkaga olinadi",
+        "Nazorat vositalari qayta kalibrlanadi"
+      ],
+      "x": "«Bunday joylarga kirishdan oldin gaz tarkibi o'lchanadi»"
+    },
+    {
+      "q": "Karbonat angidrid bilvosita ko'rsatkich sifatida nimani bildiradi?",
+      "c": "U ortsa, boshqa chiqindilar ham ortganini bildiradi",
+      "w": [
+        "U ortsa, kislorod ham ortganini bildiradi",
+        "U kamaysa, boshqa chiqindilar ortganini bildiradi",
+        "U ortsa, havo almashinuvi yetarli ekanini bildiradi"
+      ],
+      "x": "«u ortsa, boshqa chiqindilar ham ortganini bildiradi»"
+    },
+    {
+      "q": "Atmosfera havosida tabiiy tarkibga kirmaydigan ifloslantiruvchilar qaysilar?",
+      "c": "Azot oksidlari, oltingugurt dioksidi, uglerod oksidi",
+      "w": [
+        "Neon, geliy, kripton, vodorod va ozon gazlarining izlari",
+        "Azot, kislorod, argon va karbonat angidrid",
+        "Vodorod, ozon, suv bug'i va karbonat angidrid"
+      ],
+      "x": "«azot oksidlari, oltingugurt dioksidi, uglerod oksidi, chang, uglevodorodlar»"
+    }
+  ],
+  "025": [
+    {
+      "q": "Mehnat jarayonida ko'z va yuzning eng ko'p uchraydigan shikastlanishi qaysi?",
+      "c": "Mexanik jarohat",
+      "w": [
+        "Kimyoviy modda kuyishi",
+        "Nur energiyasi kuyishi",
+        "Issiqlik ta'sirida kuyish"
+      ],
+      "x": "«Mehnat jarayonida ko'p uchraydigan shikastlanish mexanik jarohat, ya'ni zarracha, parcha yoki chang tushishidir»"
+    },
+    {
+      "q": "Rangsiz oynali ochiq himoya ko'zoynaklari nimadan himoya qiladi?",
+      "c": "Mexanik zarralar, chang va yengil sachrashdan",
+      "w": [
+        "Elektr payvandlash nurlanishidan va ultrabinafsha nurdan",
+        "Kislota va ishqorning to'liq sachrashidan va bug'idan",
+        "Millimetr diapazondagi elektromagnit to'lqinlardan"
+      ],
+      "x": "«mexanik zarralar, chang va yengil sachrashdan himoya qiladi»"
+    },
+    {
+      "q": "Yopiq ko'zoynakning qaysi turi kimyoviy suyuqlik sachrashidan ishonchliroq himoya qiladi?",
+      "c": "Bilvosita ventilyatsiyali turi",
+      "w": [
+        "Bevosita ventilyatsiyali turi",
+        "Yorug'lik filtrli ochiq turi",
+        "Rangsiz oynali ochiq turi"
+      ],
+      "x": "«bilvosita ventilyatsiyali turi kimyoviy suyuqlik sachrashidan, bevositasi esa chang va mexanik zarralardan ishonchliroq himoya qiladi»"
+    },
+    {
+      "q": "Elektr payvandlashda yorug'lik filtrli niqob ko'zni qaysi nurlanishdan himoyalaydi?",
+      "c": "Ultrabinafsha, ko'rinadigan va infraqizil nurlanishdan",
+      "w": [
+        "Mexanik zarra, parcha, chang va sachrashdan",
+        "Elektromagnit, lazer va bakteritsid nurlanishdan himoyalaydi",
+        "Kimyoviy sachrash, bug' va chang zarralaridan"
+      ],
+      "x": "«ular ko'zni ultrabinafsha, ko'rinadigan va infraqizil nurlanishdan himoyalaydi»"
+    },
+    {
+      "q": "Oddiy tuzatuvchi ko'zoynak nima sababdan himoya vositasi bo'la olmaydi?",
+      "c": "Yonlari ochiq",
+      "w": [
+        "Rangsiz oynali ochiq turi",
+        "Yuzga zich tegib turadi",
+        "Yon tomondan qalqonga ega"
+      ],
+      "x": "«Oddiy tuzatuvchi ko'zoynak himoya vositasi bo'la olmaydi, chunki yonlari ochiq»"
+    },
+    {
+      "q": "Himoya vositasi ish boshlanishidan oldin qaysi nuqsonlarga qarab tekshiriladi?",
+      "c": "Shikast, yoriq, tirnalish va kir",
+      "w": [
+        "Ko'rish maydoni, og'irlik va qulaylik",
+        "Sertifikat, belgi va sinov muddati",
+        "Sachrash, bug', chang va nurlanish"
+      ],
+      "x": "«shikast, yoriq, tirnalish va kir uchun tekshiriladi, shikastlangani ishlatilmaydi»"
+    },
+    {
+      "q": "Ko'zga kimyoviy modda tushganda zudlik bilan nima qilinadi?",
+      "c": "Ko'zni oqar suv bilan kamida 15 daqiqa yuviladi",
+      "w": [
+        "Ko'zni ishqalab, toza suv bilan yuviladi",
+        "Kontakt linzalar bilan shifokorga yuboriladi",
+        "Qovoqlar yopiq ushlab turilib, ko'z artiladi"
+      ],
+      "x": "«Ko'zga kimyoviy modda tushganda zudlik bilan ko'zni oqar suv bilan kamida 15 daqiqa yuviladi»"
+    },
+    {
+      "q": "Kislota, ishqor va erituvchilar sachrashi mumkin bo'lgan ishlarda qaysi vositalar birga ishlatiladi?",
+      "c": "Zich himoya ko'zoynagi va yuz ekrani",
+      "w": [
+        "Ochiq ko'zoynak va oddiy tuzatuvchi ko'zoynak",
+        "Yorug'lik filtrli niqob va qalqon",
+        "Respirator va gaz niqobi"
+      ],
+      "x": "«Kislota, ishqor va erituvchilar sachrashi mumkin bo'lgan ishlarda zich himoya ko'zoynagi, kerak bo'lsa, yuz ekrani bilan birga ishlatiladi»"
+    },
+    {
+      "q": "Ish davomida ko'zoynak bilan nima qilish ruxsat etilmaydi?",
+      "c": "Peshonaga ko'tarib qo'yish yoki olib tashlash",
+      "w": [
+        "Yuzga zich o'rnatib, tasmalarni sozlash",
+        "Shikastlangan bo'lsa, ishlatmasdan tekshirish",
+        "Qisqich va tasmalarni sozlab qo'yish"
+      ],
+      "x": "«Ish davomida ko'zoynakni peshonaga ko'tarib qo'yish yoki olib tashlash ruxsat etilmaydi»"
+    },
+    {
+      "q": "Himoya ko'zoynaklari ishlatilgandan keyin qanday parvarishlanadi?",
+      "c": "Iliq suv va yumshoq vosita bilan yuviladi",
+      "w": [
+        "Iliq suv bilan yuvilib, tirnalgan oyna ishlatiladi",
+        "Yumshoq mato bilan artilib, ish joyida qoldiriladi",
+        "Toza joyda saqlanib, zararsizlantirilmaydi"
+      ],
+      "x": "«Himoya ko'zoynaklari ishlatilgandan keyin iliq suv va yumshoq vosita bilan yuviladi»"
+    },
+    {
+      "q": "Tirnalgan oynalar nima sababdan almashtiriladi?",
+      "c": "Yorug'likni sochib, ko'rish sifatini pasaytiradi",
+      "w": [
+        "Yorug'likni o'tkazib, ko'rish maydonini kengaytiradi",
+        "Yuzga zich tegib, bug' hosil qiladi",
+        "Oynasi organik moddadan tayyorlanadi"
+      ],
+      "x": "«Tirnalgan oynalar yorug'likni sochib, ko'rish sifatini pasaytiradi, shuning uchun almashtiriladi»"
+    }
+  ]
+}

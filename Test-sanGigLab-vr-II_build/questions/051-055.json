@@ -1,0 +1,542 @@
+{
+  "051": [
+    {
+      "q": "Simobni aniqlash uchun qaysi usul qo'llanadi?",
+      "c": "Sovuq bug' atom-absorbsion usuli",
+      "w": [
+        "Grafit pechli atomizatsiya usuli",
+        "Inversion voltamperometriya usuli",
+        "Asetilen-havo alangali usuli"
+      ],
+      "x": "«Simob oson bug'lanadigan bo'lgani uchun alohida usul bilan, sovuq bug' atom-absorbsion usulida aniqlanadi.»"
+    },
+    {
+      "q": "Grafit pechli usulning sezgirligi alangali usuldan necha baravar yuqori?",
+      "c": "100–1000 baravar yuqori",
+      "w": [
+        "10–20 baravar yuqori",
+        "450–1000 baravar yuqori",
+        "253,7 baravar past"
+      ],
+      "x": "«Sezgirligi alangali usuldan 100–1000 baravar yuqori, shu sababli qo'rg'oshin va kadmiyni oz miqdorda aniqlashda ishlatiladi.»"
+    },
+    {
+      "q": "Simob analizatorida yutilish qaysi qiymatda o'lchanadi?",
+      "c": "Yutilish 253,7 nm da o'lchanadi",
+      "w": [
+        "Yutilish 450 nm da o'lchanadi",
+        "Yutilish 100–1000 nm da o'lchanadi",
+        "Yutilish 10–20 nm da o'lchanadi"
+      ],
+      "x": "«Simob analizatorlarida namuna kislotada minerallashtirilib, simob qaytariladi va bug' hosil bo'lib kyuvetaga yuboriladi, 253,7 nm da yutilish o'lchanadi.»"
+    },
+    {
+      "q": "Inversion voltamperometriya bir namunada qaysi elementlarni ketma-ket aniqlashga imkon beradi?",
+      "c": "Zn, Cd, Pb, Cu elementlarini",
+      "w": [
+        "Hg, Cd, Pb, Zn elementlarini",
+        "Cu, Hg, Cd, Zn elementlarini",
+        "Pb, Hg, Cu, Zn elementlarini"
+      ],
+      "x": "«Usul Zn, Cd, Pb, Cu elementlarini bir namunada ketma-ket aniqlashga imkon beradi, asbob arzon va sezgir, ayniqsa sanitariya laboratoriyalarida keng qo'llanadi»"
+    },
+    {
+      "q": "Namunani quruq kuydirish qanday sharoitda bajariladi?",
+      "c": "Muffel pechda kuydiriladi, harorat 450 °C",
+      "w": [
+        "Muffel pechda kuydiriladi, harorat 1000 °C",
+        "Muffel pechda kuydiriladi, harorat 253,7 °C",
+        "Muffel pechda kuydiriladi, harorat 100 °C"
+      ],
+      "x": "«quruq kuydirish (muffel pechda 450 °C da)»"
+    },
+    {
+      "q": "Asbobning aniqlash chegarasi ruxsat etilgan miqdorning qancha qismidan past bo'lishi kerak?",
+      "c": "Kamida beshdan bir qismidan",
+      "w": [
+        "Kamida o'ndan bir qismidan",
+        "Kamida beshdan to'rt qismidan",
+        "Kamida uchdan bir qismidan"
+      ],
+      "x": "«Asbobning aniqlash chegarasi ruxsat etilgan miqdorning kamida beshdan bir qismidan past bo'lishi kerak.»"
+    },
+    {
+      "q": "Kislotali parchalashda qaysi moddalar ishlatiladi?",
+      "c": "Nitrat va perxlorat kislota, vodorod peroksid",
+      "w": [
+        "Asetilen-havo alangasi va argon gazi",
+        "Palladiy nitrat, magniy nitrat va deyterium lampasi",
+        "Sertifikatlangan eritmalar va bo'sh tajriba namunasi"
+      ],
+      "x": "«kislotali parchalash (nitrat va perxlorat kislota, vodorod peroksid)»"
+    },
+    {
+      "q": "Matritsa va spektral xalaqitlarni kamaytirish uchun nima qo'llanadi?",
+      "c": "Matritsa modifikatorlari, fonni tuzatish va qo'shimcha qo'shish usuli",
+      "w": [
+        "Kuydirish haroratini nazorat qilish va suyultirish koeffitsienti",
+        "Kalibrlash grafigi, bo'sh tajriba va nazorat eritmalari",
+        "Tortma shkaf, ko'zoynak va qo'lqopdan foydalanish"
+      ],
+      "x": "«Ularni kamaytirish uchun matritsa modifikatorlari (palladiy nitrat, magniy nitrat), fonni tuzatish (deyterium lampasi, Zeeman) va qo'shimcha qo'shish usuli qo'llanadi.»"
+    },
+    {
+      "q": "C = c · V / m formulasida m nimani ifodalaydi?",
+      "c": "Namuna massasi",
+      "w": [
+        "Eritma hajmi",
+        "Eritmadagi konsentratsiya",
+        "Parallel aniqlashlar o'rtachasi"
+      ],
+      "x": "«c — eritmadagi konsentratsiya, V — eritma hajmi, m — namuna massasi»"
+    },
+    {
+      "q": "ICP spektrometrlarining kamchiligi nimada?",
+      "c": "Asbob qimmat va yuqori malakali xodim talab qiladi",
+      "w": [
+        "Sezgirligi past va dinamik diapazoni tor bo'ladi",
+        "Faqat bir elementni aniqlaydi, asbob arzon",
+        "Alangada ishlagani sababli sezgirligi yetmaydi"
+      ],
+      "x": "«Ammo asbob qimmat va yuqori malakali xodim talab qiladi»"
+    }
+  ],
+  "052": [
+    {
+      "q": "100 cm3 hajmdagi 50 % li (m/V) KI eritmasi qanday tayyorlanadi?",
+      "c": "50 g KI olinib, suvda eritiladi",
+      "w": [
+        "25 g KI olinib, suvda eritiladi",
+        "500 g KI olinib, suvda eritiladi",
+        "200 g KI olinib, suvda eritiladi"
+      ],
+      "x": "«50 g KI olinib, distillangan suvda eritiladi va hajmi 100 cm3 gacha yetkaziladi»"
+    },
+    {
+      "q": "200 cm3 hajmdagi 50 % li eritma uchun qancha KI kerak bo'ladi?",
+      "c": "100 g KI kerak bo'ladi",
+      "w": [
+        "250 g KI kerak bo'ladi",
+        "12,5 g KI kerak bo'ladi",
+        "125 g KI kerak bo'ladi"
+      ],
+      "x": "«200 cm3 uchun 100 g; 500 cm3 uchun 250 g; 25 cm3 uchun 12,5 g KI kerak bo'ladi»"
+    },
+    {
+      "q": "Massa foizi bo'yicha 100 g 50 % li KI eritmasi uchun nimalar olinadi?",
+      "c": "50 g KI va 50 g suv",
+      "w": [
+        "100 g KI va 100 g suv",
+        "50 g KI va 100 g suv",
+        "100 g KI va 50 g suv"
+      ],
+      "x": "«Massa foizi bo'yicha 100 g 50 % eritma uchun 50 g KI va 50 g suv olinadi.»"
+    },
+    {
+      "q": "Kaliy yodidning 20 °C dagi eruvchanligi qanday?",
+      "c": "100 g suvda taxminan 144 g gacha",
+      "w": [
+        "100 g suvda taxminan 50 g gacha",
+        "100 g suvda taxminan 20 g gacha",
+        "100 g suvda taxminan 500 g gacha"
+      ],
+      "x": "«Kaliy yodid suvda juda yaxshi eriydi: 20 °C da 100 g suvda taxminan 144 g gacha.»"
+    },
+    {
+      "q": "Nima sababdan hajm tuzatish xona haroratida o'tkaziladi?",
+      "c": "Eritish endotermik jarayon, eritma biroz soviydi",
+      "w": [
+        "Eritish endotermik jarayon, eritma biroz qiziydi",
+        "Eritma yorug'likda oksidlanib, sariq tusga kiradi",
+        "Reaktivda erkin yod bo'lsa, hajm o'zgaradi"
+      ],
+      "x": "«Eritish endotermik jarayon, ya'ni eritma biroz soviydi, shu sababli hajm tuzatish xona haroratida o'tkaziladi»"
+    },
+    {
+      "q": "Kaliy yodid reaktivi sarg'aygan bo'lsa, bu nimani bildiradi?",
+      "c": "Undagi erkin yod mavjudligidan darak beradi",
+      "w": [
+        "Eritma to'yinmagan bo'lishidan darak beradi",
+        "Modda qayta kristallanganidan darak beradi",
+        "Yodat kislotali muhitdan darak beradi"
+      ],
+      "x": "«Reaktiv sarg'aygan bo'lsa, undagi erkin yod mavjudligidan darak beradi, bunday modda ishlatilmaydi yoki qayta kristallanadi»"
+    },
+    {
+      "q": "Havo kislorodi va yorug'lik ta'sirida kaliy yodid eritmasida nima sodir bo'ladi?",
+      "c": "Erkin yod hosil bo'lib, sariq-jigarrang tusga kiradi",
+      "w": [
+        "Natriy tiosulfat hosil bo'lib, rangsiz holatda qoladi",
+        "Yodat hosil bo'lib, eritma to'yinmagan bo'ladi",
+        "Kraxmal hosil bo'lib, eritma qorong'i tusga kiradi"
+      ],
+      "x": "«Kaliy yodid eritmasi havo kislorodi va yorug'lik ta'sirida oksidlanib, erkin yod hosil qiladi va sariq-jigarrang tusga kiradi»"
+    },
+    {
+      "q": "Kaliy yodid eritmasi qanday idishda saqlanadi?",
+      "c": "To'q rangli shishada, qorong'i joyda",
+      "w": [
+        "Rangsiz plastik idishda, yorug' joyda",
+        "Qorong'i joyda, havo kislorodi ta'sirida",
+        "Metall idishda, havo ta'sirida"
+      ],
+      "x": "«Shu sababli eritma to'q rangli shishada, qorong'i joyda saqlanadi va uzoq saqlanmaydi»"
+    },
+    {
+      "q": "50 g 50 % li (m/m) eritma tayyorlash uchun nimalar aralashtiriladi?",
+      "c": "25 g KI va 25 g suv",
+      "w": [
+        "25 g KI va 50 g suv",
+        "50 g KI va 25 g suv",
+        "12,5 g KI va 25 g suv"
+      ],
+      "x": "«50 g 50 % (m/m) eritma kerak bo'lsa, 25 g KI va 25 g suv aralashtiriladi.»"
+    },
+    {
+      "q": "50 % (m/V) kaliy yodid eritmasining molyar konsentratsiyasi qancha?",
+      "c": "Taxminan 3,0 mol/dm3",
+      "w": [
+        "Taxminan 166,0 mol/dm3",
+        "Taxminan 500 mol/dm3",
+        "Taxminan 144 mol/dm3"
+      ],
+      "x": "«50 % (m/V) eritmaning molyar konsentratsiyasi: 500 g/dm3 / 166,0 g/mol ≈ 3,0 mol/dm3 (KI molyar massasi 166,0 g/mol).»"
+    },
+    {
+      "q": "Yodometrik titrlashda nima sababdan KI ortiqcha qo'shiladi?",
+      "c": "Yod I3- kompleksiga o'tib, uchuvchanligi kamayadi",
+      "w": [
+        "Yod natriy tiosulfat bilan titrlanib, rangi o'zgaradi",
+        "Eritma yorug'likda oksidlanib, sariq tusga kiradi",
+        "Kraxmal-yodli indikator erkin yodni parchalaydi"
+      ],
+      "x": "«Yodometrik titrlashda KI ortiqcha qo'shiladi, chunki hosil bo'lgan yod I3- kompleksiga o'tib erimaydigan holatdan qutuladi va uchuvchanligi kamayadi.»"
+    }
+  ],
+  "053": [
+    {
+      "q": "Bug'doy, arpa va javdarda ohratoksin A uchun maksimal ruxsat etilgan daraja qancha?",
+      "c": "5 mkg/kg",
+      "w": [
+        "100 mkg/kg",
+        "14 mkg/kg",
+        "70 mkg/kg"
+      ],
+      "x": "«bug'doy, arpa va javdarning o'zida 5 mkg/kg ni tashkil etadi»"
+    },
+    {
+      "q": "Ohratoksin A uchun ruxsat etilgan haftalik iste'mol miqdori qancha olingan?",
+      "c": "Tana massasining 1 kg ga 0,0001 mg",
+      "w": [
+        "Tana massasining 1 kg ga 5 mkg/kg",
+        "Tana massasining 1 kg ga 14 mg",
+        "Tana massasining 1 kg ga 70 ng"
+      ],
+      "x": "«Kodeksda ohratoksin A bo'yicha ruxsat etilgan haftalik iste'mol miqdori sifatida tana massasining 1 kg ga 0,0001 mg (100 ng/kg) olingan»"
+    },
+    {
+      "q": "Ohratoksin A xalqaro saraton tadqiqotlari agentligi bo'yicha qaysi guruhga kiritilgan?",
+      "c": "2B guruhga (ehtimoliy kantserogen)",
+      "w": [
+        "1 guruhga (aniq kantserogen)",
+        "3 guruhga (ehtimoliy kantserogen)",
+        "1 guruhga (ehtimoliy kantserogen)"
+      ],
+      "x": "«xalqaro saraton tadqiqotlari agentligi tomonidan 2B guruhga (ehtimoliy kantserogen) kiritilgan»"
+    },
+    {
+      "q": "Don namligi qancha bo'lsa, ohratoksin hosil bo'lish xavfi ortadi?",
+      "c": "14–15 % dan yuqori bo'lsa",
+      "w": [
+        "70 % dan yuqori bo'lsa",
+        "13–14 % dan yuqori bo'lsa",
+        "15 °C dan yuqori bo'lsa"
+      ],
+      "x": "«Don namligi 14–15 % dan yuqori bo'lsa, ohratoksin hosil bo'lish xavfi ortadi.»"
+    },
+    {
+      "q": "Ohratoksin A qaysi usul bilan aniqlanadi?",
+      "c": "YUSSX bilan flyuorestsent detektor orqali",
+      "w": [
+        "ELISA tezkor skrining testi va ustun orqali",
+        "Immunoaffin ustunning o'zi orqali tozalash",
+        "Teskari fazali C18 ustun orqali aniqlash"
+      ],
+      "x": "«Ohratoksin A yuqori samarali suyuqlik xromatografiyasi (YUSSX) bilan flyuorestsent detektor orqali aniqlanadi»"
+    },
+    {
+      "q": "Namuna olish nima sababdan natija xatosining eng katta manbai hisoblanadi?",
+      "c": "Mikotoksinlar partiyada notekis tarqalgan",
+      "w": [
+        "Ohratoksin A termik barqaror bo'lgan",
+        "Namuna immunoaffin ustundan o'tkazilmagan",
+        "Don namligi 14–15 % dan oshgan"
+      ],
+      "x": "«Mikotoksinlar partiyada notekis tarqalgan: ba'zi donlarda juda ko'p, ko'pchiligida kam bo'ladi.»"
+    },
+    {
+      "q": "Nazorat namunada tiklanish qancha bo'lishi kerak?",
+      "c": "Tiklanish 70–110 % bo'lishi kerak",
+      "w": [
+        "Tiklanish 14–15 % bo'lishi kerak",
+        "Tiklanish 70–100 % bo'lishi kerak",
+        "Tiklanish 13–70 % bo'lishi kerak"
+      ],
+      "x": "«tiklanish 70–110 % bo'lishi kerak»"
+    },
+    {
+      "q": "Flyuorestsent detektor qanday to'lqin uzunliklarida ishlaydi?",
+      "c": "Ekstsitatsiya 333 nm, emissiya 460 nm",
+      "w": [
+        "Ekstsitatsiya 460 nm, emissiya 333 nm",
+        "Ekstsitatsiya 333 nm, emissiya 100 nm",
+        "Ekstsitatsiya 70 nm, emissiya 460 nm"
+      ],
+      "x": "«Flyuorestsent detektor ekstsitatsiya 333 nm, emissiya 460 nm atrofida ishlaydi.»"
+    },
+    {
+      "q": "Don omborida saqlashda nisbiy namlik va harorat qanday bo'lishi maqsadga muvofiq?",
+      "c": "Namlik 70 % dan yuqori emas, harorat 15 °C dan past",
+      "w": [
+        "Namlik 14–15 % dan yuqori, harorat 15 °C dan past",
+        "Namlik 70 % dan yuqori emas, harorat 15 °C dan yuqori",
+        "Namlik 13–14 % dan past, harorat 70 °C dan past"
+      ],
+      "x": "«Don omborlarida nisbiy namlik 70 % dan yuqori bo'lmasligi, harorat 15 °C dan past bo'lishi maqsadga muvofiq»"
+    },
+    {
+      "q": "Ohratoksin A tozalash va maydalashda qanday o'zgaradi?",
+      "c": "Katta qismi kepak va chiqitlarga o'tadi",
+      "w": [
+        "Tozalash va maydalashda to'liq yo'qoladi",
+        "Katta qismi un va chiqitlarda qoladi",
+        "Pishirish va qovurishda to'liq parchalanib ketadi"
+      ],
+      "x": "«tozalash va maydalashda katta qismi kepak va chiqitlarga o'tadi, ammo to'liq yo'qolmaydi.»"
+    }
+  ],
+  "054": [
+    {
+      "q": "Aflatoksinlarni qaysi zamburug'lar ishlab chiqaradi?",
+      "c": "Aspergillus flavus va A. parasiticus",
+      "w": [
+        "Claviceps purpurea va Fusarium verticillioides",
+        "Fusarium sporotrichioides va Penicillium",
+        "Penicillium va Claviceps purpurea turlari"
+      ],
+      "x": "«Aflatoksinlar (B1, B2, G1, G2) Aspergillus flavus va A. parasiticus tomonidan ishlab chiqariladi.»"
+    },
+    {
+      "q": "Aflatoksin B1 qanday kasallikni keltirib chiqaradi?",
+      "c": "Jigar saratonini keltirib chiqaradi",
+      "w": [
+        "Qizilo'ngach saratonini keltirib chiqaradi",
+        "Leykoensefalomalatsiyani keltirib chiqaradi",
+        "Ergotizm kasalligini keltirib chiqaradi"
+      ],
+      "x": "«Aflatoksin B1 eng kuchli tabiiy kantserogenlardan biri bo'lib, jigar saratonini keltirib chiqaradi.»"
+    },
+    {
+      "q": "Ohratoksin A organizmga qanday ta'sir qiladi?",
+      "c": "Buyrakni zararlaydi, immunitetni susaytiradi",
+      "w": [
+        "Jigarni zararlaydi, qon tomirlarini toraytiradi",
+        "Terini bezovta qiladi, qon yaratish tizimiga zarar yetkazadi",
+        "Asab tizimini buzadi, qusishga olib keladi"
+      ],
+      "x": "«Ohratoksin A buyrakni zararlaydi, immunitetni susaytiradi.»"
+    },
+    {
+      "q": "Dezoksinivalenol qanday ta'sir ko'rsatadi?",
+      "c": "Qusish, ishtaha pasayishi va immunitet susayishiga olib keladi",
+      "w": [
+        "Gormonal buzilishlarga olib keladi, reproduktiv tizimga ta'sir qiladi",
+        "Qon tomirlarini toraytiradi va ergotizm kasalligiga olib keladi",
+        "Qizilo'ngach saratoni va leykoensefalomalatsiyaga olib keladi"
+      ],
+      "x": "«Qusish, ishtaha pasayishi va immunitet susayishiga olib keladi.»"
+    },
+    {
+      "q": "Zearalenon qanday buzilishlarga sabab bo'ladi?",
+      "c": "Gormonal buzilishlarga sabab bo'ladi",
+      "w": [
+        "Ergotizm kasalligiga sabab bo'ladi",
+        "Jigar saratoniga sabab bo'ladi",
+        "Qizilo'ngach saratoniga sabab bo'ladi"
+      ],
+      "x": "«tuzilishi bo'yicha estrogenga o'xshaydi va gormonal buzilishlarga sabab bo'ladi»"
+    },
+    {
+      "q": "T-2 va HT-2 toksinlari asosan qaysi donlarda hosil bo'ladi?",
+      "c": "Suli, arpa va bug'doyda",
+      "w": [
+        "Makkajo'xori, yeryong'oq va guruchda",
+        "Bug'doy, arpa va makkajo'xorida",
+        "Javdar va bug'doyda"
+      ],
+      "x": "«asosan suli, arpa va bug'doyda hosil qilinadi.»"
+    },
+    {
+      "q": "Fumonizinlar odamda qaysi kasallik bilan bog'liq deb gumon qilinadi?",
+      "c": "Qizilo'ngach saratoni",
+      "w": [
+        "Gormonal buzilishlar",
+        "Ergotizm kasalligi",
+        "Jigar saratoni"
+      ],
+      "x": "«odamda esa qizilo'ngach saratoni bilan bog'liq deb gumon qilinadi»"
+    },
+    {
+      "q": "Ergot alkaloidlari qaysi zamburug' tufayli hosil bo'ladi?",
+      "c": "Claviceps purpurea",
+      "w": [
+        "Fusarium verticillioides",
+        "Aspergillus parasiticus",
+        "Fusarium sporotrichioides"
+      ],
+      "x": "«Ergot (shoxcha) javdar va bug'doyga Claviceps purpurea zamburug'i tushganda paydo bo'ladi va alkaloidlar ishlab chiqaradi.»"
+    },
+    {
+      "q": "Patulin asosan qaysi mahsulotlarda uchraydi?",
+      "c": "Olma va olma sharbatida",
+      "w": [
+        "Makkajo'xori va yeryong'oqda",
+        "Javdar, bug'doy va makkajo'xorida",
+        "Kofe va uzumda"
+      ],
+      "x": "«Patulin asosan olma va olma sharbatida, boshqa mevalarda uchraydi, don mahsulotlarida kam.»"
+    },
+    {
+      "q": "Notekis namuna olish natija xatosining qancha qismini beradi?",
+      "c": "80 % ga yaqin qismini",
+      "w": [
+        "10 % ga yaqin qismini",
+        "15 % ga yaqin qismini",
+        "13 % ga yaqin qismini"
+      ],
+      "x": "«Notekis namuna olish natija xatosining 80 % ga yaqin qismini beradi, shu sababli tartib qat'iy bajariladi»"
+    },
+    {
+      "q": "Qaysi usul ko'p toksinni birdaniga aniqlash imkonini beradi?",
+      "c": "Suyuqlik xromatografiya-mass-spektrometriya",
+      "w": [
+        "Yupqa qatlamli xromatografiya skrining usuli",
+        "Immunoferment tahlil va yupqa qatlamli usul",
+        "YUSSX flyuorestsent yoki UB detektori orqali"
+      ],
+      "x": "«suyuqlik xromatografiya-mass-spektrometriya (LC-MS/MS, ko'p toksinni birdaniga aniqlash)»"
+    }
+  ],
+  "055": [
+    {
+      "q": "Pestitsidlarni aniqlashda qaysi usullar asosiy hisoblanadi?",
+      "c": "Gaz va suyuqlik xromatografiyasi",
+      "w": [
+        "Fermentativ va immunoanalitik usullar",
+        "Yupqa qatlamli xromatografiya va ELISA",
+        "Kolonkali xromatografiya va gel-filtratsiya"
+      ],
+      "x": "«Pestitsidlar asosan gaz va suyuqlik xromatografiyasi (mass-spektrometrik yoki selektiv detektorlar bilan) usullarida aniqlanadi»"
+    },
+    {
+      "q": "QuEChERS usuli nimaga asoslanadi?",
+      "c": "Atsetonitril ekstraksiyasi va tuz bilan ajratishga",
+      "w": [
+        "Florisil kolonkasi va alyuminiy oksidi bilan tozalashga",
+        "Rang beruvchi reaktiv va plastinkada ajratishga",
+        "Suyuq-suyuq va qattiq fazali ekstraksiyaga"
+      ],
+      "x": "«atsetonitril ekstraksiyasi va tuz bilan ajratishga asoslanadi va ko'p pestitsidni birdaniga ajratishga imkon beradi»"
+    },
+    {
+      "q": "Elektron tutuvchi detektor (ECD) qaysi birikmalar uchun juda sezgir?",
+      "c": "Galogenli birikmalar",
+      "w": [
+        "Fosfororganik birikmalar",
+        "Termik beqaror birikmalar",
+        "Qutbli birikmalar"
+      ],
+      "x": "«Elektron tutuvchi detektor (ECD) galogenli birikmalar uchun, azot-fosforli (NPD) fosfororganiklar uchun juda sezgir»"
+    },
+    {
+      "q": "YUSSX bilan qanday pestitsidlar aniqlanadi?",
+      "c": "Termik beqaror va qutbli pestitsidlar",
+      "w": [
+        "Uchuvchan va termik barqaror pestitsidlar",
+        "Xlororganik pestitsidlar va piretroidlar",
+        "Fosfororganik va xlororganik pestitsidlar"
+      ],
+      "x": "«Termik beqaror va qutbli pestitsidlar (karbamatlar, fenoksikislotalar, sulfonilmochevinalar, neonikotinoidlar) YUSSX bilan aniqlanadi.»"
+    },
+    {
+      "q": "Yupqa qatlamli xromatografiya (TLC) qanday usul hisoblanadi?",
+      "c": "Oddiy va arzon skrining usuli",
+      "w": [
+        "Eng sezgir va tanlovchan usul",
+        "Tasdiqlovchi va juda sezgir usul",
+        "Aniq va juda sezgir miqdoriy usul"
+      ],
+      "x": "«Yupqa qatlamli xromatografiya (TLC) oddiy va arzon skrining usuli»"
+    },
+    {
+      "q": "Fermentativ skrining usullarining asosi nima?",
+      "c": "Pestitsidlar xolinesterazani ingibirlaydi",
+      "w": [
+        "Pestitsidlar massa/zaryad nisbatini o'zgartiradi",
+        "Pestitsidlar ELISA test-sistemasida yutiladi",
+        "Pestitsidlar kapillyar ustunda ajraladi"
+      ],
+      "x": "«Fosfororganik va karbamat pestitsidlari xolinesterazani ingibirlaydi, bu xususiyat tezkor skrining usullariga asos bo'ladi.»"
+    },
+    {
+      "q": "Usulning aniqlash chegarasi (LOQ) odatda qancha bo'lishi kerak?",
+      "c": "0,01 mg/kg yoki past",
+      "w": [
+        "4 mg/kg yoki past",
+        "70–120 mg/kg yoki past",
+        "0,01 mg/kg yoki yuqori"
+      ],
+      "x": "«Usulning aniqlash chegarasi (LOQ) ruxsat etilgan qoldiq miqdoridan past bo'lishi kerak, odatda 0,01 mg/kg yoki past.»"
+    },
+    {
+      "q": "Skrining usuli ijobiy natija bergan hollarda natija qanday tasdiqlanadi?",
+      "c": "Mass-spektrometr bilan tasdiqlanadi",
+      "w": [
+        "Immunoanaliz bilan tasdiqlanadi",
+        "Yupqa qatlamli xromatografiya bilan takrorlanadi",
+        "Xolinesteraza ingibirlanishi bilan takrorlanadi"
+      ],
+      "x": "«Skrining usuli ijobiy natija bergan hollarda natija mass-spektrometr bilan tasdiqlanadi»"
+    },
+    {
+      "q": "Ekstrakt konsentrlanganda nimaga e'tibor beriladi?",
+      "c": "Quruqlikkacha bug'latilmaydi, uchuvchan pestitsidlar yo'qoladi",
+      "w": [
+        "Plastik idishlarda saqlanadi, adsorbsiya kuchayadi",
+        "Qorong'i joyda muzlatiladi, fosfororganiklar parchalanadi",
+        "Ekstrakt filtrlanadi, xalaqit beruvchi moddalar ajraladi"
+      ],
+      "x": "«Ekstrakt konsentrlanganda quruqlikkacha bug'latilmaydi, chunki uchuvchan pestitsidlar yo'qoladi.»"
+    },
+    {
+      "q": "Pestitsid qoldiqlari ekstraksiyadan oldin qanday saqlanadi?",
+      "c": "Sovutgichda (taxminan 4 °C) yoki muzlatilgan holda",
+      "w": [
+        "Plastik idishda, issiqlik va yorug'lik ta'sirida",
+        "Tortma shkafda, ochiq shisha idishda",
+        "Quruqlikkacha bug'latilgan holda, qorong'i joyda"
+      ],
+      "x": "«Pestitsid qoldiqlari ekstraksiyadan oldin sovutgichda (taxminan 4 °C) yoki muzlatilgan holda saqlanadi»"
+    },
+    {
+      "q": "Ekstraktdan xalaqit beruvchi moddalar qaysi usullar bilan ajratiladi?",
+      "c": "Kolonkali xromatografiya yoki gel-filtratsiya",
+      "w": [
+        "Gaz xromatografiyasi yoki mass-spektrometriya",
+        "Immunoanaliz yoki fermentativ usullar",
+        "Elektron tutuvchi va azot-fosforli detektorlar"
+      ],
+      "x": "«kolonkali xromatografiya (florisil, alyuminiy oksidi, silikagel), gel-filtratsiya yoki dispersiv qattiq fazali ekstraksiya (PSA, C18)»"
+    }
+  ]
+}

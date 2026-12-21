@@ -1,0 +1,562 @@
+{
+  "136": [
+    {
+      "q": "Kommunal gigiena nimani o'rganadi?",
+      "c": "Aholi yashash muhiti sanitariya holatini",
+      "w": [
+        "Laboratoriya asboblarining kalibrlash holatini",
+        "Namunalarni tashish uchun idishlar materialini",
+        "Xodimlar ko'nikmasini baholash usullarini"
+      ],
+      "x": "«Kommunal gigiena aholi yashash muhiti sanitariya holatini o'rganadi»"
+    },
+    {
+      "q": "Namunalarni o'tkazishning har bir bosqichi nimaga muvofiq bajarilishi kerak?",
+      "c": "Nizom va usul hujjati talablariga",
+      "w": [
+        "Rahbariyat va mas'ul shaxs xohishiga",
+        "Sanitariya qoidalari va me'yorlari talabiga",
+        "Sinov asboblari va idishlar ro'yxatiga"
+      ],
+      "x": "«Har bir bosqich nizom va usul hujjati talablariga muvofiq bajarilishi kerak»"
+    },
+    {
+      "q": "Ichimlik suvi namunasini olishdan oldin nima qilinadi?",
+      "c": "Jo'mrak tozalanadi va suv oqiziladi",
+      "w": [
+        "Idish konservant bilan to'ldiriladi va yopiladi",
+        "Asbob sterillanadi va hujjat to'ldiriladi",
+        "Idish yuviladi va namuna yorliqlanadi"
+      ],
+      "x": "«Namuna olishdan oldin jo'mrak tozalanadi, suv oqiziladi»"
+    },
+    {
+      "q": "Aholi punktlari havosi namunasi qanday olinadi?",
+      "c": "Aspirator yordamida mos filtr orqali",
+      "w": [
+        "Batometr yordamida steril idish orqali",
+        "Belkurak yordamida konvert usuli orqali",
+        "Idish yordamida yutuvchi eritma ichida"
+      ],
+      "x": "«Aholi punktlari havosi aspirator yordamida mos filtr yoki yutuvchi eritma orqali olinadi»"
+    },
+    {
+      "q": "Tuproqdan o'rtacha namuna qanday tayyorlanadi?",
+      "c": "Bir necha nuqtadan olinadi va aralashtiriladi",
+      "w": [
+        "Bitta nuqtadan olinadi va sovutiladi",
+        "Bir necha nuqtadan olinadi va sterillanadi",
+        "Bitta chuqurlikdan olinadi va yuviladi"
+      ],
+      "x": "«bir necha nuqtadan olinadi, aralashtiriladi va o'rtacha namuna tayyorlanadi»"
+    },
+    {
+      "q": "Namuna olish rejasi nimalarni o'z ichiga oladi?",
+      "c": "Ob'ekt, nuqtalar, ko'rsatkichlar, davriylik va mas'ul shaxsni",
+      "w": [
+        "Idish, asbob, konservant, yorliq va namuna oluvchini",
+        "Sana, vaqt, ob'ekt, identifikator va namuna turini",
+        "Idishlar, konservantlar, ko'rsatkichlar, hujjat va asboblarni"
+      ],
+      "x": "«Namuna olish rejasi ob'ekt, nuqtalar, ko'rsatkichlar, davriylik va mas'ul shaxsni o'z ichiga oladi»"
+    },
+    {
+      "q": "Namuna rasmiylashtirilgach, namuna bilan birga laboratoriyaga yetkaziladigan hujjat qaysi?",
+      "c": "Akt yoki yo'llanma",
+      "w": [
+        "Reja yoki tekshiruv ro'yxati",
+        "Bayonnoma yoki yig'ma hisobot",
+        "Ro'yxat yoki ishchi daftar"
+      ],
+      "x": "«Har bir namuna yorliqlanadi va akt yoki yo'llanma bilan rasmiylashtiriladi»"
+    },
+    {
+      "q": "Mikrobiologik namunalar laboratoriyaga qanday holatda yetkaziladi?",
+      "c": "Sovutilgan holda va tegishli muddatda",
+      "w": [
+        "Yorug'likdan himoyalangan holda va konservatsiya qilib",
+        "Yorliqlangan holda va akt bilan birga",
+        "Ro'yxatga olingan holda va tahlilga tayyorlangan"
+      ],
+      "x": "«Mikrobiologik namunalar sovutilgan holda va tegishli muddatda tahlilga topshiriladi»"
+    },
+    {
+      "q": "Suv havzalari, kanalizatsiya va chiqindi joylarida namuna olishda nima talab qilinadi?",
+      "c": "Qo'lqop, niqob va dezinfeksiya",
+      "w": [
+        "Batometr, belkurak va aspirator",
+        "Yorliq, akt va yo'llanma",
+        "Konservant, filtr va idish"
+      ],
+      "x": "«shu sababli qo'lqop, niqob va dezinfeksiya talab qilinadi»"
+    },
+    {
+      "q": "Yangi xodim namuna olish ko'nikmasini qanday o'zlashtiradi?",
+      "c": "Tajribali xodim bilan ishlab, dastlab kuzatadi",
+      "w": [
+        "Mustaqil ishlab, dastlab natijani yozadi",
+        "Rahbar bilan ishlab, dastlab hisobot tuzadi",
+        "Laboratoriyada ishlab, dastlab idish yuvadi"
+      ],
+      "x": "«Yangi xodim tajribali xodim bilan birga ishlaydi, dastlab kuzatadi, so'ng mustaqil bajaradi»"
+    },
+    {
+      "q": "Xodimning namuna olish ko'nikmasi qanday baholanadi?",
+      "c": "Ichki nazorat orqali",
+      "w": [
+        "Davlat standarti orqali",
+        "Ishchi daftar orqali",
+        "Yig'ma hisobot orqali"
+      ],
+      "x": "«Xodimning ko'nikmasi ichki nazorat orqali baholanadi»"
+    }
+  ],
+  "137": [
+    {
+      "q": "Joyida tahlil qilishning afzalligi nimada?",
+      "c": "Namuna o'zgarishini oldini oladi",
+      "w": [
+        "Asbob kalibrlash muddatini uzaytiradi",
+        "Dala daftarini yuritishni soddalashtiradi",
+        "Protokol imzolanishini bekor qiladi"
+      ],
+      "x": "«Joyida tahlil namuna o'zgarishini oldini oladi va tezkor qaror qabul qilish imkonini beradi»"
+    },
+    {
+      "q": "Namuna olingach tez o'zgaradigan ko'rsatkichlar qaysilar?",
+      "c": "Erigan kislorod, pH, harorat, qoldiq xlor",
+      "w": [
+        "Shovqin, yoritilganlik, mikroiqlim va tebranish",
+        "Havo harakati tezligi, namlik, bosim va ob-havo",
+        "Sana, vaqt, nuqta, asbob raqami"
+      ],
+      "x": "«Ko'p ko'rsatkichlar namuna olingach tez o'zgaradi: erigan kislorod, pH, harorat, qoldiq xlor»"
+    },
+    {
+      "q": "O'lchash oldidan asboblarning qaysi holati tekshiriladi?",
+      "c": "Kalibrlash holati va batareyalar",
+      "w": [
+        "Elektrodlar eritmasi va g'ilofi",
+        "Dala daftari va sahifalar raqami",
+        "Namuna hajmi va konservatsiya"
+      ],
+      "x": "«kalibrlash holati va batareyalar tekshiriladi»"
+    },
+    {
+      "q": "Xonalarda o'lchash nuqtalari qanday tanlanadi?",
+      "c": "Turli balandlik va joylarda",
+      "w": [
+        "Faqat ish zonasi darajasida",
+        "Sxemada belgilanmagan bitta joyda",
+        "Ob'ekt vakili ruxsat bergan joyda"
+      ],
+      "x": "«xonalarda turli balandlik va joylarda»"
+    },
+    {
+      "q": "Ko'rsatkichlar qachon dala daftari yoki shaklga yoziladi?",
+      "c": "O'lchash vaqtida darhol",
+      "w": [
+        "Keyin dala daftariga ko'chirib",
+        "Namuna olingach, keyinroq yozib",
+        "Vakil protokolni imzolaganda"
+      ],
+      "x": "«Ko'rsatkichlar o'lchash vaqtida darhol dala daftari yoki shaklga yoziladi»"
+    },
+    {
+      "q": "Natijalarni joyida yozishda yozuvlarda nimalar bo'lishi kerak?",
+      "c": "Sana, vaqt, nuqta, asbob raqami, qiymat va birlik",
+      "w": [
+        "Ob'ekt nomi, manzili, usul, sharoit va ijrochi",
+        "Namuna turi, hajmi, joyi, konservatsiya va identifikator",
+        "Harorat, namlik, bosim, ob-havo va odamlar soni"
+      ],
+      "x": "«Yozuvlarda sana, vaqt, nuqta, asbob raqami, qiymat va birlik bo'lishi kerak»"
+    },
+    {
+      "q": "O'lchash protokoli qanday yoziladi?",
+      "c": "Aniq, to'liq va o'qiladigan",
+      "w": [
+        "Elektron, to'liq va o'chmaydigan",
+        "Zaxiralangan, imzolangan va o'qiladigan",
+        "Imzosiz, to'liq va o'qiladigan"
+      ],
+      "x": "«Protokol aniq, to'liq va o'qiladigan yoziladi»"
+    },
+    {
+      "q": "Namuna olish dalolatnomasi laboratoriyada nimaga bog'lanadi?",
+      "c": "Qabul jurnaliga",
+      "w": [
+        "Asbob guvohnomasiga",
+        "Protokol shakliga",
+        "Ish rejasiga"
+      ],
+      "x": "«Dalolatnoma namuna bilan laboratoriyaga topshiriladi va qabul jurnaliga bog'lanadi»"
+    },
+    {
+      "q": "Dala daftari qanday bo'ladi?",
+      "c": "Raqamlangan sahifali, tikilgan",
+      "w": [
+        "Elektron xotirali, zaxiralangan",
+        "Sahifasiz, bo'sh joylar chizilgan",
+        "Imzolangan, ob'ekt vakili nusxali"
+      ],
+      "x": "«Dala daftari raqamlangan sahifali, tikilgan bo'ladi»"
+    },
+    {
+      "q": "Shubhali yoki chegaraga yaqin natija bo'lsa, nima qilinadi?",
+      "c": "Boshqa vaqtda yoki asbob bilan takrorlanadi",
+      "w": [
+        "Natija ob'ekt vakiliga topshiriladi",
+        "Natija dala daftariga ko'chirilib saqlanadi",
+        "Ish zonasida kechiktirib qo'yiladi"
+      ],
+      "x": "«Shubhali yoki chegaraga yaqin natija bo'lsa, o'lchash boshqa vaqtda yoki boshqa asbob bilan takrorlanadi»"
+    },
+    {
+      "q": "Hujjatlardagi xatolar natijaga qanday ta'sir qiladi?",
+      "c": "Natijaning qonuniy kuchini yo'qotadi",
+      "w": [
+        "Natijaning ishonchliligini oshiradi",
+        "Asbobning kalibrlash muddatini o'zgartiradi",
+        "Namunaning identifikatorini yo'qotadi"
+      ],
+      "x": "«Bunday kamchiliklar natijaning qonuniy kuchini yo'qotadi»"
+    }
+  ],
+  "138": [
+    {
+      "q": "Ifloslangan idish tahlilga qanday ta'sir qiladi?",
+      "c": "Natijani buzadi",
+      "w": [
+        "Reaksiyani o'zgartiradi",
+        "Xato ko'rsatadi",
+        "Sezgirlikni sozlaydi"
+      ],
+      "x": "«ifloslangan idish natijani buzadi»"
+    },
+    {
+      "q": "Nosoz asbob bilan nima qilinadi?",
+      "c": "Ishlatilmaydi, belgilanadi va ta'mirga yuboriladi",
+      "w": [
+        "Isitiladi, sozlanadi va jurnalga yoziladi",
+        "Tozalanadi, o'chiriladi va saqlash eritmasiga qo'yiladi",
+        "Kalibrlanadi, tekshiriladi va nazorat toshi bilan sinaladi"
+      ],
+      "x": "«Nosoz asbob ishlatilmaydi, belgilanadi va ta'mirga yuboriladi»"
+    },
+    {
+      "q": "pH-metr kalibrlanishi uchun qaysi eritma ishlatiladi?",
+      "c": "Bufer eritmalar",
+      "w": [
+        "Saqlash eritmasi",
+        "Distillangan suv",
+        "Yuvuvchi vosita"
+      ],
+      "x": "«pH-metr bufer eritmalar bilan kalibrlanadi»"
+    },
+    {
+      "q": "Instrumental usullar uchun kalibrlash qachon o'tkaziladi?",
+      "c": "Ish kuni boshida yoki seriya oldidan",
+      "w": [
+        "Ish kuni oxirida yoki seriyadan keyin",
+        "Idish yuvilgandan keyin yoki ta'mirdan oldin",
+        "Reaktiv tayyorlangach yoki blank o'tkazilgach"
+      ],
+      "x": "«Kalibrlash ish kuni boshida yoki seriya oldidan o'tkaziladi»"
+    },
+    {
+      "q": "Analitik tarozi qanday stolga o'rnatiladi?",
+      "c": "Tekis, tebranishsiz stolga",
+      "w": [
+        "Mo'rili shkaf ichidagi stolga",
+        "To'g'ridan-to'g'ri quyosh tushadigan stolga",
+        "Chang va tebranish tushadigan stolga"
+      ],
+      "x": "«Analitik tarozi tekis, tebranishsiz stolga o'rnatiladi»"
+    },
+    {
+      "q": "Toza hajm o'lchash idishining belgisi nima?",
+      "c": "Suv tomchilari devorga yopishmasdan oqishi",
+      "w": [
+        "Idish devorida suv tomchilari qolishi",
+        "Yorliqda sana va konsentratsiya yozilishi",
+        "Hajm tortish usuli bilan tekshirilishi"
+      ],
+      "x": "«Suv tomchilari devorga yopishmasdan oqishi toza idish belgisi»"
+    },
+    {
+      "q": "Iz miqdordagi metallar uchun qanday idish ishlatiladi?",
+      "c": "Kislotada ushlab turilgan idish",
+      "w": [
+        "Distillangan suvda chayilgan idish",
+        "Sterillangan va quritilgan idish",
+        "Yuvuvchi vositada yuvilgan idish"
+      ],
+      "x": "«Iz miqdordagi metallar uchun kislotada ushlab turilgan idish ishlatiladi»"
+    },
+    {
+      "q": "Blank nimani tekshiradi?",
+      "c": "Reaktivlar va idish ifloslanishini",
+      "w": [
+        "Usulning to'g'riligi va aniqligini",
+        "Asbobning kalibrlash muddatini",
+        "Eritmaning titri va yaroqliligini"
+      ],
+      "x": "«blank esa reaktivlar va idish ifloslanishini tekshiradi»"
+    },
+    {
+      "q": "Standart eritma titri nima uchun tekshiriladi?",
+      "c": "Vaqt o'tishi bilan o'zgarishi mumkin",
+      "w": [
+        "Idish yorlig'i yopishtirilmagan bo'lishi mumkin",
+        "Asbob nol chizig'idan chetga chiqishi mumkin",
+        "Reaktiv muddati o'tgan bo'lishi mumkin"
+      ],
+      "x": "«Titri vaqt o'tishi bilan o'zgarishi mumkin, shu sababli tekshiriladi»"
+    },
+    {
+      "q": "Tahlildan keyin elektrodlar bilan nima qilinadi?",
+      "c": "Saqlash eritmasiga qo'yiladi",
+      "w": [
+        "Distillangan suv bilan chayiladi",
+        "Mo'rili shkafda saqlanadi",
+        "Bufer eritmada kalibrlanadi"
+      ],
+      "x": "«elektrodlar saqlash eritmasiga qo'yiladi»"
+    },
+    {
+      "q": "Yetishmovchilik tahlilni to'xtatmasligi uchun sarf materiallari bo'yicha nima belgilanadi?",
+      "c": "Minimal zaxira darajasi",
+      "w": [
+        "Reaktivlar yaroqlilik muddati",
+        "Tayyorgarlik tekshiruv ro'yxati",
+        "Asboblar tekshiruv ro'yxati"
+      ],
+      "x": "«Yetishmovchilik tahlilni to'xtatmasligi uchun minimal zaxira darajasi belgilanadi va buyurtma o'z vaqtida beriladi»"
+    }
+  ],
+  "139": [
+    {
+      "q": "Organoleptik tahlil xususiyatlarni qaysi vosita orqali baholaydi?",
+      "c": "Sezgi a'zolari orqali",
+      "w": [
+        "Kolorimetr va turbidimetr orqali",
+        "Sinov eritmalari orqali",
+        "Etalon namunalar orqali"
+      ],
+      "x": "«xususiyatlarini sezgi a'zolari (ko'rish, hid bilish, ta'm bilish, teginish) orqali baholaydi»"
+    },
+    {
+      "q": "Qaysi omillar organoleptik baholash natijasini buzadi?",
+      "c": "Begona hid, yoritilganlik, harorat, charchoq",
+      "w": [
+        "Kodlash, tanaffus, etalon va tasodifiy tartib",
+        "Kolorimetr, turbidimetr, oq fon va shkala",
+        "Shisha, chinni, qoshiq, stakan va suv"
+      ],
+      "x": "«tashqi ta'sirlar (begona hid, yoritilganlik, harorat, charchoq) natijani buzadi»"
+    },
+    {
+      "q": "Baholovchilar tahlil oldidan nimalardan saqlanadi?",
+      "c": "Hidli kosmetika, sigaret va o'tkir ovqatdan",
+      "w": [
+        "Shamollash, charchoq va begona hiddan",
+        "Ballik shkala va etalon namunalardan",
+        "Tanaffus, mustaqil baholash va kodlashdan"
+      ],
+      "x": "«Tahlil oldidan hidli kosmetika, sigaret va o'tkir ovqatdan saqlanadi»"
+    },
+    {
+      "q": "Baholash xonasida nima mumkin emas?",
+      "c": "Ovqat tayyorlash yoki chekish",
+      "w": [
+        "Ballar bilan baholash yoki kodlash",
+        "Bir martalik qoshiq ishlatish",
+        "Baholovchilar bilan tanaffus qilish"
+      ],
+      "x": "«Xonada ovqat tayyorlash yoki chekish mumkin emas»"
+    },
+    {
+      "q": "Namunalar kodlanganda nima bo'ladi?",
+      "c": "Baholovchi mahsulot nomini bilmaydi",
+      "w": [
+        "Baholovchilar o'rtasida fikr almashmaydi",
+        "Namunalar bir xil haroratda taqdim etiladi",
+        "Namuna hajmi va shakli bir xil bo'ladi"
+      ],
+      "x": "«Namunalar kodlanadi, shunda baholovchi mahsulot nomini bilmaydi»"
+    },
+    {
+      "q": "Namunalar baholovchilarga qanday sharoitda taqdim etiladi?",
+      "c": "Bir xil haroratda, hajm va shaklda",
+      "w": [
+        "Turli haroratda, hajm va shaklda",
+        "Bir xil haroratda, turli hajmda",
+        "Turli haroratda, bir xil hajmda"
+      ],
+      "x": "«Namunalar bir xil haroratda, bir xil hajm va shaklda taqdim etiladi»"
+    },
+    {
+      "q": "Hid baholanganda intensivlik qanday yoziladi?",
+      "c": "Ballar orqali",
+      "w": [
+        "Tavsif orqali",
+        "Etalon orqali",
+        "Baholovchi orqali"
+      ],
+      "x": "«intensivlik ballar bilan, xususiyat (yer, xlor, baliq va hokazo) tavsif bilan yoziladi»"
+    },
+    {
+      "q": "Ta'm qachon baholanadi?",
+      "c": "Mahsulot xavfsizligi tasdiqlangan hollarda",
+      "w": [
+        "Namunalar kodlangan barcha hollarda",
+        "Baholovchi sezgisi o'tkir bo'lgan hollarda",
+        "Etalon namunalar bilan solishtirilgan hollarda"
+      ],
+      "x": "«Ta'm faqat mahsulot xavfsizligi tasdiqlangan hollarda baholanadi»"
+    },
+    {
+      "q": "Baholash uchun qulay vaqt qaysi?",
+      "c": "Kunning birinchi yarmi, ovqatdan bir necha soat keyin",
+      "w": [
+        "Kunning ikkinchi yarmi, ovqatdan oldin va tanaffusdan keyin",
+        "Kunning oxiri, sezgi charchagandan keyin",
+        "Kunning birinchi yarmi, tanaffusdan oldin"
+      ],
+      "x": "«Baholash uchun qulay vaqt kunning birinchi yarmi, ovqatdan bir necha soat keyin»"
+    },
+    {
+      "q": "Bir seansda baholanadigan namunalar soni nima uchun cheklanadi?",
+      "c": "Sezgi charchaydi",
+      "w": [
+        "Etalon muddati o'tadi",
+        "Harorat bir xil bo'lmaydi",
+        "Baholovchilar fikr almashadi"
+      ],
+      "x": "«Bir seansda baholanadigan namunalar soni cheklanadi, chunki sezgi charchaydi»"
+    },
+    {
+      "q": "Baholovchilar soni oshgani sari nima kamayadi?",
+      "c": "Sub'ektiv farqlar",
+      "w": [
+        "Idishlar tozaligi",
+        "Etalon muddati",
+        "Baholash davomiyligi"
+      ],
+      "x": "«Baholovchilar soni oshgani sari sub'ektiv farqlar kamayadi»"
+    }
+  ],
+  "140": [
+    {
+      "q": "Shart-sharoitlarni aniqlash qaysi bosqichdan boshlanadi?",
+      "c": "Usul tavsifini o'rganish",
+      "w": [
+        "Zarur asboblar ro'yxati",
+        "Xodimlar yuklamasi jadvali",
+        "Sharoitlarni kuzatish"
+      ],
+      "x": "«Shart-sharoitlarni aniqlash usul tavsifini o'rganishdan boshlanadi»"
+    },
+    {
+      "q": "Shart-sharoit buzilsa, nima bo'ladi?",
+      "c": "O'lchash xatosi oshadi yoki sinov imkonsiz bo'lib qoladi",
+      "w": [
+        "Xodimlar yuklamasi oshadi yoki navbatchilik jadvali o'zgaradi",
+        "Asboblar soni oshadi yoki zahira manbalari tayyorlanadi",
+        "Reaktivlar miqdori oshadi yoki saqlash sharoiti o'zgaradi"
+      ],
+      "x": "«Shart-sharoit buzilsa, o'lchash xatosi oshadi yoki sinov imkonsiz bo'lib qoladi»"
+    },
+    {
+      "q": "Kimyoviy ishlar uchun xona qanday bo'lishi kerak?",
+      "c": "Mo'rili shkafli xona",
+      "w": [
+        "Steril boks va toza zonali xona",
+        "Tebranish va shovqindan himoyalangan xona",
+        "Zahira manbali xona"
+      ],
+      "x": "«kimyoviy ishlar uchun mo'rili shkafli, mikrobiologik ishlar uchun steril boks va toza zonali»"
+    },
+    {
+      "q": "Zahira manbalari (UPS) qaysi asboblar uchun tayyorlanadi?",
+      "c": "Muhim asboblar",
+      "w": [
+        "Sezgir o'lchashlar",
+        "Xavfli ishlar",
+        "Zahira asboblar"
+      ],
+      "x": "«Zahira manbalari (UPS) muhim asboblar uchun tayyorlanadi»"
+    },
+    {
+      "q": "Muhandislik ta'minotida nimalar tekshiriladi?",
+      "c": "Kuchlanishning barqarorligi, yerga ulanish, suvning sifati va bosimi",
+      "w": [
+        "Xona harorati, namlik, yoritilganlik, changsizlik va bosimi",
+        "Zahira asboblar, ehtiyot qismlar va sarf materiallari miqdori",
+        "Himoya vositalari, o't o'chirish vositalari va chiqish yo'llari"
+      ],
+      "x": "«Kuchlanishning barqarorligi, yerga ulanish, suvning sifati va bosimi tekshiriladi»"
+    },
+    {
+      "q": "Xavfli ishlarda xodimlar bo'yicha nima talab qilinadi?",
+      "c": "Qo'shimcha xodim ishtirok etadi",
+      "w": [
+        "Navbatchilik jadvali bekor qilinadi",
+        "Yangi usul qayta o'qitiladi",
+        "Xodimlar malakasi aniqlanadi"
+      ],
+      "x": "«Xavfli ishlarda qo'shimcha xodim ishtirok etadi»"
+    },
+    {
+      "q": "Kimyoviy sinov chiqindilari qanday saqlanadi?",
+      "c": "Ajratilib saqlanadi",
+      "w": [
+        "Zararsizlantirilib saqlanadi",
+        "Sovutgichda saqlanadi",
+        "Qorong'i joyda saqlanadi"
+      ],
+      "x": "«Kimyoviy chiqindilar ajratilib saqlanadi»"
+    },
+    {
+      "q": "Sinov davomida sharoit chegaradan chiqsa, nima qilinadi?",
+      "c": "Sinov to'xtatiladi yoki natijaga tuzatish kiritiladi",
+      "w": [
+        "Jadval tuziladi yoki xodim o'qitiladi",
+        "Asbob sozlanadi yoki reaktiv buyurtma qilinib, tekshiriladi",
+        "Jadval yangilanadi yoki xona jihozlanadi"
+      ],
+      "x": "«Sharoit chegaradan chiqsa, sinov to'xtatiladi yoki natijaga tuzatish kiritiladi, sababi aniqlanadi»"
+    },
+    {
+      "q": "Shart-sharoitlar jadvalida nimalar bo'ladi?",
+      "c": "Parametr, talab qilinadigan qiymat, nazorat asbobi, tekshirish davriyligi va mas'ul",
+      "w": [
+        "Sana, parametr qiymatlari, asboblar holati, chetga chiqishlar va ularning bartaraf etilishi",
+        "Talab, reaktiv, tozalik, miqdor, yaroqlilik muddati va saqlash joyi",
+        "Xona, uskuna, reaktiv, xodim, xavfsizlik talabi va jadval"
+      ],
+      "x": "«parametr, talab qilinadigan qiymat, nazorat asbobi, tekshirish davriyligi va mas'ul»"
+    },
+    {
+      "q": "Rejalashtirishda sezgir o'lchashlar qayerga qo'yiladi?",
+      "c": "Tinch vaqtga",
+      "w": [
+        "Bir xil xonaga",
+        "Zahira jadvaliga",
+        "Navbatchilik vaqtiga"
+      ],
+      "x": "«sezgir o'lchashlar tinch vaqtga qo'yiladi»"
+    },
+    {
+      "q": "Buyurtmachi bilan sinovdan oldin kelishilgach, nima qilinadi?",
+      "c": "Shart-sharoitlar shunga moslashtiriladi",
+      "w": [
+        "Zahira asboblar ro'yxati tuziladi",
+        "Takomillashtirish xarajati baholanadi",
+        "Xodimlar navbatchilik jadvali tuziladi"
+      ],
+      "x": "«Ularni hisobga olish uchun sinovdan oldin buyurtmachi bilan kelishiladi va shart-sharoitlar shunga moslashtiriladi»"
+    }
+  ]
+}

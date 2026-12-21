@@ -1,0 +1,512 @@
+{
+  "041": [
+    {
+      "q": "Sovunda sifat soni qancha bo'lishi talab qilinadi?",
+      "c": "kamida 74 g",
+      "w": [
+        "kamida 5,0 g",
+        "kamida 8,5 g",
+        "kamida 3 g"
+      ],
+      "x": "«Sifat soni kamida 74 g bo'lishi, natriy xlorid va erkin natriy oksidi esa chegaralangan miqdorda bo'lishi talab qilinadi»"
+    },
+    {
+      "q": "Ko'pchilik kosmetika mahsulotlarida qaysi birikmalar bo'lmasligi shart?",
+      "c": "qo'rg'oshin, mishyak va simob birikmalari",
+      "w": [
+        "xloridlar, yog' kislotalari va sovun tarkibi",
+        "xamirturush, mog'orlar va patogen bakteriyalar",
+        "taqiqlangan moddalar, konservantlar va bo'yoqlar"
+      ],
+      "x": "«Ko'pchilik kosmetika mahsulotlari uchun qo'rg'oshin, mishyak va simob birikmalari bo'lmasligi shart»"
+    },
+    {
+      "q": "Og'ir metallar nazorati uchun qaysi usullar qo'llanadi?",
+      "c": "atom-absorbsion va boshqa spektral usullar",
+      "w": [
+        "ko'z bilan baholanadigan organoleptik usullar",
+        "teri-ta'sir va allergik reaksiya sinovlari",
+        "mikroorganizmlar soni va patogen bakteriyalar nazorati"
+      ],
+      "x": "«Bu ko'rsatkichlar uchun atom-absorbsion va boshqa spektral usullar qo'llanadi»"
+    },
+    {
+      "q": "Kremlarda qaysi organoleptik ko'rsatkichlar nazorat qilinadi?",
+      "c": "qatlamlanish, quruq ajralish va begona qo'shimchalar yo'qligi",
+      "w": [
+        "pH, quruq modda, xloridlar va yog' kislotalari massa ulushi",
+        "qo'rg'oshin, mishyak va simob birikmalari aniqlash chegarasi",
+        "MAFAnM, xamirturush, mog'orlar soni va patogen bakteriyalar"
+      ],
+      "x": "«Kremlarda qatlamlanish, quruq ajralish va begona qo'shimchalar yo'qligi nazorat qilinadi»"
+    },
+    {
+      "q": "Mikrobiologik talablar qaysi mahsulotlarga qattiqroq qo'llanadi?",
+      "c": "bolalar, ko'z atrofi va shilliq pardalar uchun mahsulotlarga",
+      "w": [
+        "teriga surtiladigan ko'pchilik mahsulotlarga va sovunga",
+        "dekorativ kosmetika, parfyumeriya va sovun mahsulotlariga",
+        "sochni parvarishlash vositalari va shampun mahsulotlariga"
+      ],
+      "x": "«bolalar, ko'z atrofi va shilliq pardalar uchun mahsulotlarga qattiqroq»"
+    },
+    {
+      "q": "Teri funksional holati qaysi ko'rsatkichlar bo'yicha o'lchanadi?",
+      "c": "pH, namlik va yog'lilik",
+      "w": [
+        "xloridlar, yog' kislotalari va sovun tarkibi",
+        "MAFAnM, xamirturush va mog'orlar soni",
+        "qo'rg'oshin, mishyak va simob miqdori"
+      ],
+      "x": "«Teri funksional holati (pH, namlik, yog'lilik) mahsulotni qo'llashdan oldin va keyin o'lchanib»"
+    },
+    {
+      "q": "Aerozol ballonlari qanday bo'lishi lozim?",
+      "c": "bosimga chidamli",
+      "w": [
+        "yorug'likdan himoyalangan",
+        "yuvilib dezinfeksiya qilinadigan",
+        "shamollatiladigan"
+      ],
+      "x": "«Aerozol ballonlari bosimga chidamli bo'lishi, dozalagich esa to'g'ri ishlashi lozim»"
+    },
+    {
+      "q": "Ishlab chiqarishda xodimlarga qanday talab qo'yiladi?",
+      "c": "tibbiy ko'rikdan o'tishi kerak",
+      "w": [
+        "xom ashyo sertifikatlangan bo'lishi kerak",
+        "yuvilib dezinfeksiya qilinishi kerak",
+        "davlat tilida yozilishi kerak"
+      ],
+      "x": "«xodimlar tibbiy ko'rikdan o'tishi»"
+    },
+    {
+      "q": "Mahsulot bozorga chiqarilishidan oldin nima bilan tasdiqlanadi?",
+      "c": "sanitariya-gigiyena xulosasi yoki muvofiqlik sertifikati",
+      "w": [
+        "klinik xulosa, bayonnoma va ruxsat etilgan qiymat belgisi",
+        "davlat tilidagi yorliq, tarkib va yaroqlilik muddati",
+        "toksikologik xulosa va laboratoriya tekshiruvi bayonnomasi"
+      ],
+      "x": "«sanitariya-gigiyena xulosasi yoki muvofiqlik sertifikati bilan tasdiqlanadi»"
+    },
+    {
+      "q": "Qaysi mahsulotlar uchun o't-o'chirish xavfsizligi qo'shimcha talablari mavjud?",
+      "c": "aerozollar, spirtli va yonuvchan mahsulotlar",
+      "w": [
+        "bolalar kosmetikasi, sovun va shampunlar",
+        "krem, emulsiya va sovun mahsulotlari",
+        "lab bo'yog'i, pudra va soyalar mahsulotlari"
+      ],
+      "x": "«Aerozollar, spirtli va yonuvchan mahsulotlar uchun o't-o'chirish xavfsizligi qo'shimcha talablari mavjud»"
+    }
+  ],
+  "042": [
+    {
+      "q": "pH o'lchash uchun vositadan qanday eritma tayyorlanadi?",
+      "c": "1 % li suvli eritma",
+      "w": [
+        "1 % li metilen ko'k eritmasi",
+        "1 % li spirtli ekstrakt",
+        "1 % li permanganat eritmasi"
+      ],
+      "x": "«Vositaning 1 % li suvli eritmasi tayyorlanib, pH-metr bilan o'lchanadi»"
+    },
+    {
+      "q": "Anion faol SFM aniqlashda qaysi usul hakamlik usuli hisoblanadi?",
+      "c": "spirtli ekstraksiya usuli",
+      "w": [
+        "ikki fazali titrlash usuli",
+        "xloroform-metilen ko'k fotometrik usuli",
+        "molibdat fotometrik usuli"
+      ],
+      "x": "«Spirtli ekstraksiya usuli hakamlik usuli hisoblanadi»"
+    },
+    {
+      "q": "Fosfatlar nima sababdan nazorat qilinadi?",
+      "c": "suv havzalarini evtrofikatsiya qilish xavfi tufayli",
+      "w": [
+        "teri va nafas yo'llariga ta'sir qilish xavfi tufayli",
+        "zaharli og'ir metallar tushishi xavfi tufayli",
+        "faol kislorod yo'qolishi xavfi tufayli"
+      ],
+      "x": "«Fosfatlar suv havzalarini evtrofikatsiya qilish xavfi tufayli nazorat qilinadi»"
+    },
+    {
+      "q": "Faol xlor qanday usulda aniqlanadi?",
+      "c": "yodometrik titrlash usulida",
+      "w": [
+        "permanganatometrik titrlash usulida",
+        "molibdat fotometrik usulda",
+        "atom-absorbsion usulda"
+      ],
+      "x": "«faol xlor esa yodometrik titrlash bilan aniqlanadi»"
+    },
+    {
+      "q": "Sirt-faol moddalar uchun qancha birlamchi parchalanish talab qilinadi?",
+      "c": "kamida 80–90 % birlamchi parchalanish",
+      "w": [
+        "kamida 9–11 % birlamchi parchalanish",
+        "kamida 1 % birlamchi parchalanish",
+        "kamida 5 % birlamchi parchalanish"
+      ],
+      "x": "«kamida 80–90 % birlamchi parchalanish talab qilinadi»"
+    },
+    {
+      "q": "Kukunsimon vositalar namligi qanday aniqlanadi?",
+      "c": "quritish shkafida doimiy massaga yetguncha quritish",
+      "w": [
+        "silindrda chayqatib, ko'pik balandligini o'lchash",
+        "atom-absorbsion usulda og'ir metallarni aniqlash",
+        "molibdat usulida fosfatlarni fotometrik aniqlash"
+      ],
+      "x": "«Kukunsimon vositalar namligi quritish shkafida doimiy massaga yetguncha quritish bilan aniqlanadi»"
+    },
+    {
+      "q": "Og'ir metallar nazorati ayniqsa qaysi vositalarda muhim?",
+      "c": "bolalar kiyimi bilan aloqada bo'ladigan vositalarda",
+      "w": [
+        "oqartiruvchi komponentli, faol kislorodli vositalarda",
+        "yangi tarkibli, toksikologik tekshiruvdagi vositalarda",
+        "qo'l bilan idish yuvish vositalarida"
+      ],
+      "x": "«bolalar kiyimi va idishlari bilan aloqada bo'ladigan vositalar uchun muhim»"
+    },
+    {
+      "q": "Laboratoriyada kuchli ishqoriy kukunlar bilan ishlashda nimalar ishlatiladi?",
+      "c": "qo'lqop, ko'zoynak va xalat",
+      "w": [
+        "tortma shkaf, xloroform va metilen ko'k",
+        "himoya vositalari, chang va sirt-faol moddalar",
+        "pH-metr, silindr va quritish shkafi"
+      ],
+      "x": "«Laboratoriyada kuchli ishqoriy kukunlar va oqartiruvchi vositalar bilan ishlashda qo'lqop, ko'zoynak va xalat ishlatiladi»"
+    },
+    {
+      "q": "Namuna yorlig'ida nimalar yoziladi?",
+      "c": "partiya, ishlab chiqarilgan sana va ishlab chiqaruvchi",
+      "w": [
+        "tahlil usuli, pH va namlik ko'rsatkichlari",
+        "topilgan qiymat, ruxsat etilgan chegara va tahlil xulosasi",
+        "o'ram butunligi, toza idish va namuna miqdori"
+      ],
+      "x": "«Namuna yorlig'ida partiya, ishlab chiqarilgan sana va ishlab chiqaruvchi yoziladi»"
+    },
+    {
+      "q": "Organoleptik tahlil nimaga imkon beradi?",
+      "c": "buzilgan yoki yaroqsiz mahsulotni dastlabki aniqlashga",
+      "w": [
+        "anion faol SFM massa ulushini aniqlashga",
+        "fosfatlar miqdorini dastlabki baholashga",
+        "biologik parchalanuvchanlikni dastlabki baholashga"
+      ],
+      "x": "«buzilgan yoki yaroqsiz mahsulotni dastlabki aniqlashga imkon beradi»"
+    }
+  ],
+  "043": [
+    {
+      "q": "Fenolftalein bilan titrlashda rang qanday o'zgaradi?",
+      "c": "pushti-qizil rangdan rangsizlanishgacha",
+      "w": [
+        "sariq rangdan to'q sariq-pushti ranggacha",
+        "rangsizlikdan pushti-qizil ranggacha",
+        "pushti-qizildan to'q sariq ranggacha"
+      ],
+      "x": "«fenolftalein ishlatilsa, pushti-qizil rang rangsizlanishgacha o'tadi»"
+    },
+    {
+      "q": "Metiloranj ishqoriy muhitda qanday rangda bo'ladi?",
+      "c": "sariq rangda",
+      "w": [
+        "pushti-qizil rangda",
+        "rangsiz holatda",
+        "to'q sariq rangda"
+      ],
+      "x": "«Metiloranj ishqoriy muhitda sariq rangda bo'ladi»"
+    },
+    {
+      "q": "Titrlash vaqtida pH qanday o'zgaradi?",
+      "c": "sekin pasayadi, ekvivalent nuqta yaqinida keskin o'zgaradi",
+      "w": [
+        "avval keskin pasayadi, ekvivalent nuqta yaqinida sekin o'zgaradi",
+        "o'zgarmaydi, ekvivalent nuqta yaqinida keskin ortadi",
+        "sekin ortadi, ekvivalent nuqta yaqinida keskin pasayadi"
+      ],
+      "x": "«pH sekin pasayadi, ekvivalent nuqta yaqinida keskin o'zgaradi»"
+    },
+    {
+      "q": "Kislota qo'shilganda sovun nimaga aylanadi?",
+      "c": "yog' kislotalariga",
+      "w": [
+        "natriy oksidi va karbonatlarga",
+        "etanol-suv aralashmasiga",
+        "ishqoriy metall sovunlariga"
+      ],
+      "x": "«Kislota qo'shilganda sovun yog' kislotalariga aylanadi va emulsiya buziladi»"
+    },
+    {
+      "q": "Erituvchini oldindan neytrallash qaysi xatoni kamaytiradi?",
+      "c": "bo'sh tajriba xatosi",
+      "w": [
+        "namunani eritmaslik xatosi",
+        "kislota konsentratsiyasini tekshirmaslik xatosi",
+        "havodagi CO2 yutilish xatosi"
+      ],
+      "x": "«Erituvchi oldindan indikator bilan neytrallanadi, shunda bo'sh tajriba xatosi kamayadi»"
+    },
+    {
+      "q": "Krem namunasi qanday erituvchida eritiladi?",
+      "c": "issiq neytral etanolda yoki etanol-suv aralashmasida",
+      "w": [
+        "0,1 mol/dm3 xlorid kislota va indikator eritmasida",
+        "natriy oksidi yoki natriy gidroksid eritmasida",
+        "metiloranj va fenolftalein indikator aralashmasida"
+      ],
+      "x": "«Krem aniq tortilib, issiq neytral etanolda yoki etanol-suv aralashmasida eritiladi»"
+    },
+    {
+      "q": "Potensiometrik titrlashda ekvivalent nuqta qanday topiladi?",
+      "c": "pH-metr bilan egri chiziq tuzib, indikatorsiz",
+      "w": [
+        "indikator bilan, rang o'zgarishini kuzatib",
+        "elektr o'tkazuvchanlik o'zgarishini o'lchab",
+        "kislota sarfini hisoblab, namuna massasiga ko'ra"
+      ],
+      "x": "«pH-metr bilan egri chiziq tuziladi va ekvivalent nuqta indikatorsiz topiladi»"
+    },
+    {
+      "q": "Umumiy ishqor odatda qaysi birikma hisobida ifodalanadi?",
+      "c": "natriy oksidi yoki natriy gidroksid hisobida",
+      "w": [
+        "xlorid kislota yoki natriy xlorid hisobida",
+        "yog' kislotalari yoki sovun hisobida",
+        "etanol yoki fenolftalein hisobida"
+      ],
+      "x": "«odatda natriy oksidi yoki natriy gidroksid hisobida ifodalanadi»"
+    },
+    {
+      "q": "Kislotali kremlarda nima aniqlanadi?",
+      "c": "umumiy kislotalilik",
+      "w": [
+        "umumiy ishqor",
+        "erkin ishqor va karbonatlar",
+        "natriy oksidi massa ulushi"
+      ],
+      "x": "«umumiy ishqor aniqlanmaydi, aksincha umumiy kislotalilik aniqlanadi»"
+    },
+    {
+      "q": "Konduktometrik titrlashda eritma o'tkazuvchanligi qanday o'zgaradi?",
+      "c": "avval pasayadi, ekvivalent nuqtadan keyin oshadi",
+      "w": [
+        "avval oshadi, ekvivalent nuqtadan keyin pasayadi",
+        "avval kamayadi, ekvivalent nuqtadan keyin ham kamayadi",
+        "avval oshadi, ekvivalent nuqtadan keyin ham oshadi"
+      ],
+      "x": "«ekvivalent nuqtadan keyin esa ortiqcha H+ tufayli oshadi»"
+    }
+  ],
+  "044": [
+    {
+      "q": "Sintetik sirt-faol moddali shampunlarda pH qiymati qaysi oraliqda bo'lishi lozim?",
+      "c": "5,0–8,5 oralig'ida",
+      "w": [
+        "5,0–7,0 oralig'ida",
+        "5–25 oralig'ida",
+        "taxminan 5,5 oralig'ida"
+      ],
+      "x": "«Sintetik sirt-faol moddali shampunlarda pH qiymati 5,0–8,5 oralig'ida bo'lishi lozim»"
+    },
+    {
+      "q": "Suyuq, jelsimon va kremsimon shampunlar uchun quruq modda massa ulushi mos ravishda qancha?",
+      "c": "mos ravishda 7, 10 va 27 % qiymatlar",
+      "w": [
+        "mos ravishda 3, 7 va 10 % qiymatlar",
+        "mos ravishda 27, 10 va 7 % qiymatlar",
+        "mos ravishda 5, 10 va 27 % qiymatlar"
+      ],
+      "x": "«suyuq, jelsimon va kremsimon turlar uchun mos ravishda 7, 10 va 27 % qiymatlar qo'llanadi»"
+    },
+    {
+      "q": "Suyuq shampunlarda xloridlar massa ulushi qancha dan oshmasligi kerak?",
+      "c": "3 % dan oshmasligi",
+      "w": [
+        "7 % dan oshmasligi",
+        "10 % dan oshmasligi",
+        "27 % dan oshmasligi"
+      ],
+      "x": "«suyuq shampunlar uchun 3 % dan oshmasligi kerak»"
+    },
+    {
+      "q": "Xloridlar massa ulushi qanday aniqlanadi?",
+      "c": "argentometrik titrlash",
+      "w": [
+        "metilen ko'k bilan ikki fazali titrlash",
+        "doimiy massagacha quritish",
+        "viskozimetr bilan o'lchash"
+      ],
+      "x": "«Ularning massa ulushi argentometrik titrlash bilan aniqlanadi»"
+    },
+    {
+      "q": "Konservantlar miqdori qaysi usulda aniqlanadi?",
+      "c": "xromatografik usulda",
+      "w": [
+        "piknometr usulida",
+        "pH-metr usulida",
+        "atom-absorbsion usulda"
+      ],
+      "x": "«Ularning miqdori xromatografik usulda aniqlanadi»"
+    },
+    {
+      "q": "Shampun barqarorligi nimani kuzatish bilan baholanadi?",
+      "c": "qatlamlanish, loyqalanish, rang va hid o'zgarishini kuzatish",
+      "w": [
+        "ko'pik balandligi va sirt-faol moddalar miqdori o'zgarishini kuzatish",
+        "og'ir metallar va mikroorganizmlar soni o'zgarishini kuzatish",
+        "yorliq, yaroqlilik muddati va hajm o'zgarishini kuzatish"
+      ],
+      "x": "«qatlamlanish, loyqalanish, rang va hid o'zgarishi, pH va qovushqoqlik o'zgarishi kuzatish bilan baholanadi»"
+    },
+    {
+      "q": "Haddan tashqari ishqoriy shampun nimaga olib keladi?",
+      "c": "terini quritadi va soch tuzilmasini buzadi",
+      "w": [
+        "xloridlar ko'payib, qovushqoqlikni oshiradi",
+        "konservantlar samarasini oshirib, mikroblarni kamaytiradi",
+        "terini bezovta qilmaydi, qovushqoqlikni oshiradi"
+      ],
+      "x": "«haddan tashqari ishqoriy shampun terini quritadi va soch tuzilmasini buzadi»"
+    },
+    {
+      "q": "Yaroqlilik muddati nimaga asoslanib belgilanadi?",
+      "c": "barqarorlik sinovlari asosida",
+      "w": [
+        "mikrobiologik ko'rsatkichlar asosida",
+        "xloridlar massa ulushi asosida",
+        "terining normal pH i asosida"
+      ],
+      "x": "«Yaroqlilik muddati ishlab chiqaruvchi barqarorlik sinovlari asosida belgilaydi va yorliqda yoziladi»"
+    },
+    {
+      "q": "Ifloslangan suv tayyor mahsulotda nimaga olib keladi?",
+      "c": "mikroorganizmlar rivojlanishiga olib keladi",
+      "w": [
+        "qovushqoqlik oshishiga olib keladi",
+        "ko'pik hosil bo'lishiga olib keladi",
+        "sirt-faol moddalar ko'payishiga olib keladi"
+      ],
+      "x": "«Ifloslangan suv tayyor mahsulotda mikroorganizmlar rivojlanishiga olib keladi va konservantlar samarasini kamaytiradi»"
+    },
+    {
+      "q": "Bolalar shampunlariga qanday talab qo'yiladi?",
+      "c": "yumshoq tarkibli va ko'zni achitmaydigan bo'lishi",
+      "w": [
+        "pH i ishqoriy va xushbo'y moddali bo'lishi",
+        "konservantlarsiz va yosh chegarasisiz bo'lishi",
+        "qovushqoqligi yuqori va ko'pikli bo'lishi"
+      ],
+      "x": "«yumshoq tarkibli, ko'zni achitmaydigan, kuchli xushbo'y moddalarsiz va past allergen xavfli bo'lishi kerak»"
+    }
+  ],
+  "045": [
+    {
+      "q": "Lab bo'yog'i asosining erish harorati odatda qaysi oraliqda bo'ladi?",
+      "c": "55–75 °C oralig'ida",
+      "w": [
+        "30–35 °C oralig'ida",
+        "10^2 °C oralig'ida",
+        "10^3 °C oralig'ida"
+      ],
+      "x": "«uning erish harorati odatda 55–75 °C oralig'ida bo'ladi»"
+    },
+    {
+      "q": "Lab bo'yog'ida mezofil aerob va fakultativ anaerob mikroorganizmlar soni qancha dan oshmasligi kerak?",
+      "c": "10^3 KOE/g dan oshmasligi",
+      "w": [
+        "10^2 KOE/g dan oshmasligi",
+        "55 KOE/g dan oshmasligi",
+        "30 KOE/g dan oshmasligi"
+      ],
+      "x": "«mezofil aerob va fakultativ anaerob mikroorganizmlar soni 10^3 KOE/g, xamirturush va mog'orlar soni 10^2 KOE/g dan oshmasligi»"
+    },
+    {
+      "q": "Mikrobiologik tahlil uchun lab bo'yog'i qanday tayyorlanadi?",
+      "c": "aniq tortilib, steril sharoitda isitilgan erituvchida",
+      "w": [
+        "tortimi yoqib kullantirilib, kislotada eritilib",
+        "kislotali minerallashtirilib, tortma shkafda eritilib",
+        "oq qog'ozga surtilib, ko'z bilan baholanib"
+      ],
+      "x": "«lab bo'yog'i aniq tortilib, steril sharoitda isitilgan erituvchida»"
+    },
+    {
+      "q": "Yog' va mum asosi sifatini baholash uchun qaysi ko'rsatkichlar aniqlanadi?",
+      "c": "kislota soni va peroksid soni",
+      "w": [
+        "erish harorati va mexanik mustahkamlik",
+        "qo'rg'oshin, mishyak va simob miqdori",
+        "mazok xossasi va rang tonusi"
+      ],
+      "x": "«Asos sifatini baholash uchun kislota soni va peroksid soni aniqlanadi»"
+    },
+    {
+      "q": "Yuqori harorat lab bo'yog'i tayoqchasiga qanday ta'sir qiladi?",
+      "c": "tayoqchani yumshatadi",
+      "w": [
+        "qattiq va mo'rt qiladi",
+        "begona hid beradi",
+        "oq g'ubor hosil qiladi"
+      ],
+      "x": "«Yuqori harorat tayoqchani yumshatadi»"
+    },
+    {
+      "q": "Oq qog'ozga surtilganda lab bo'yog'i qanday iz qoldirishi kerak?",
+      "c": "ravon, bir tekis, yog'siz iz",
+      "w": [
+        "uzilib-uzilib, bo'laklangan iz",
+        "oq g'uborli, yog' tomchili iz",
+        "yorilgan, qattiq, mo'rt iz"
+      ],
+      "x": "«Lab bo'yog'ini oq qog'ozga yoki teriga surtganda ravon, bir tekis, yog'siz iz qoldirishi kerak»"
+    },
+    {
+      "q": "Hid baholash nega bir necha mutaxassis tomonidan o'tkaziladi?",
+      "c": "chunki bu sub'ektiv usul",
+      "w": [
+        "chunki bu kapillyar usul",
+        "chunki bu atom-absorbsion usul",
+        "chunki bu isituvchi stol usuli"
+      ],
+      "x": "«Hid baholash bir necha mutaxassis tomonidan o'tkaziladi, chunki bu sub'ektiv usul»"
+    },
+    {
+      "q": "Lab bo'yog'ida og'ir metallar nazorati nima sababdan ayniqsa muhim?",
+      "c": "yutilish xavfi tufayli",
+      "w": [
+        "erish harorati tufayli",
+        "mazok xossasi tufayli",
+        "mexanik mustahkamlik tufayli"
+      ],
+      "x": "«Bu ko'rsatkichlar yutilish xavfi tufayli ayniqsa muhim»"
+    },
+    {
+      "q": "Lab bo'yog'idagi og'ir metallar qanday tahlil qilinadi?",
+      "c": "atom-absorbsion yoki voltamperometrik usulda",
+      "w": [
+        "kapillyar yoki isituvchi stol usulida",
+        "oq qog'ozga surtib, ko'z bilan baholash usulida",
+        "izopropil miristat bilan emulsiyalash usulida"
+      ],
+      "x": "«atom-absorbsion yoki voltamperometrik usulda tahlil qilinadi»"
+    },
+    {
+      "q": "Lab bo'yog'ining mexanik mustahkamligi qanday sinaladi?",
+      "c": "burchak ostida kuch qo'yish yoki yuk osish",
+      "w": [
+        "oq qog'ozga yoki teriga surtib ko'rish",
+        "tabiiy yoki standart yorug'likda ko'z bilan baholash",
+        "kislotada eritib, kapillyar usulda tahlil qilish"
+      ],
+      "x": "«Sinov burchak ostida kuch qo'yish yoki yuk osish bilan o'tkaziladi»"
+    }
+  ]
+}

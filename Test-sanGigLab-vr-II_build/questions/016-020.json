@@ -1,0 +1,562 @@
+{
+  "016": [
+    {
+      "q": "Solanin kartoshkaning qaysi qismlarida ko'p to'planadi?",
+      "c": "Yashil qismlarida, nurda qolgan va unib chiqqan tuganaklarida",
+      "w": [
+        "Kraxmal va chiplarida, po'st ostidagi qatlamda",
+        "Pomidor va baqlajon kabi boshqa tunukadoshlarda",
+        "Tuganakning ichki qismida va yashil bo'lmagan po'stida, suvli qatlamida"
+      ],
+      "x": "«kartoshkaning yashil qismlarida, nurda qolgan va unib chiqqan tuganaklarida ko'p to'planadi»"
+    },
+    {
+      "q": "Solanin qaysi ishlov jarayonlarida to'liq parchalanmaydi?",
+      "c": "Qaynatish va qovurishda",
+      "w": [
+        "Filtrlash va ekstraksiyada",
+        "Namunani sovuq saqlashda",
+        "Yorug'likdan himoyalashda"
+      ],
+      "x": "«U qaynatishda va qovurishda to'liq parchalanmaydi»"
+    },
+    {
+      "q": "Laboratoriya o'zi tanlagan usul bilan nima qilishi zarur?",
+      "c": "Usulni tasdiqlashi (verifikatsiya) va hujjatlashtirishi",
+      "w": [
+        "Usulni yupqa qatlamli xromatografiya bilan almashtirishi",
+        "Usulni faqat skrining uchun qo'llashi va arxivlashi",
+        "Usulni ishlab chiqaruvchiga yetkazishi va tasdiqlashi"
+      ],
+      "x": "«laboratoriya o'zi tanlagan usulni tasdiqlashi (verifikatsiya) va hujjatlashtirishi zarur»"
+    },
+    {
+      "q": "Namuna nima uchun turli tuganaklardan, yashil va unib chiqqan qismlardan alohida olinadi?",
+      "c": "Solanin tuganak bo'ylab bir tekis taqsimlanmaydi",
+      "w": [
+        "Solanin qaynatishda to'liq parchalanib ketadi",
+        "Yashil qismlar namunani yorug'likdan himoyalaydi",
+        "Tuganak po'sti ekstraksiyani tezlashtiradi"
+      ],
+      "x": "«solanin tuganak bo'ylab bir tekis taqsimlanmaydi»"
+    },
+    {
+      "q": "Glikoalkaloidlarni erishi uchun qaysi moddalar ishlatiladi?",
+      "c": "Sirka kislotasi, metanol, etanol va piridin",
+      "w": [
+        "Silikagel plastinka, denzitometr va standart",
+        "Kislotali spirt va silikagel plastinka",
+        "Bo'sh tajriba, standart eritmalar va metanol"
+      ],
+      "x": "«sirka kislotasi, metanol, etanol va piridin α-solanin va α-chakonin erishi uchun ishlatiladi»"
+    },
+    {
+      "q": "Zamonaviy amaliyotda qaysi usul yuqori sezgirligi va ishonchliligi tufayli afzal?",
+      "c": "YUSSX-MS/MS usuli",
+      "w": [
+        "Titrimetrik usul",
+        "Denzitometrik usul",
+        "Spektrofotometrik usul"
+      ],
+      "x": "«YUSSX-MS/MS usuli yuqori sezgirligi va ishonchliligi tufayli afzal»"
+    },
+    {
+      "q": "Denzitometrik, spektrofotometrik va titrimetrik usullar nima uchun skrining uchun ishlatiladi?",
+      "c": "Ular arzonroq, ammo tanlovchanligi past",
+      "w": [
+        "Ular qimmatroq, ammo tanlovchanligi yuqori",
+        "Ular zaharli erituvchilarsiz ishlaydi",
+        "Ular natijalarni YUSSX bilan almashtiradi"
+      ],
+      "x": "«Ular arzonroq, ammo tanlovchanligi past, shu sababli skrining uchun foydalaniladi»"
+    },
+    {
+      "q": "Topilgan solanin miqdori xavfsizlik chegarasidan yuqori bo'lsa, partiya qanday baholanadi?",
+      "c": "Iste'molga yaroqsiz deb baholanadi",
+      "w": [
+        "Namuna qayta tayyorlanib, tozalanadi",
+        "Sotuvdan olinib, bozorda tekshiriladi",
+        "Ishlab chiqaruvchiga xabar berilmaydi"
+      ],
+      "x": "«Chegaradan yuqori bo'lsa, partiya iste'molga yaroqsiz deb baholanadi»"
+    },
+    {
+      "q": "Solanin to'planishining oldini olish uchun kartoshka qanday joyda saqlanadi?",
+      "c": "Salqin, qorong'i joyda, yorug'likdan uzoq",
+      "w": [
+        "Nurda qolgan, issiq va nam joyda",
+        "Namlik va issiqlik yuqori bo'lgan omborda",
+        "Nurda qoldirilib, shamollatiladigan joyda"
+      ],
+      "x": "«kartoshka yorug'likdan, namlik va issiqlikdan uzoq, salqin, qorong'i joyda saqlanadi»"
+    },
+    {
+      "q": "Solanin bilan zaharlanishning og'ir hollarida nima kuzatiladi?",
+      "c": "Ongning buzilishi, qon bosimining pasayishi va tutqanoq",
+      "w": [
+        "Ko'ngil aynishi, qusish va bosh aylanishi",
+        "Diareya, bosh og'rig'i va qorin og'rig'i",
+        "Ichak shilliq pardasining bezovta bo'lishi va qusish"
+      ],
+      "x": "«Og'ir hollarda ongning buzilishi, qon bosimining pasayishi va tutqanoq kuzatiladi»"
+    },
+    {
+      "q": "Metanol va piridin bilan qanday sharoitda ishlanadi?",
+      "c": "Shamollatish shkafida, qo'lqop va ko'zoynakda",
+      "w": [
+        "Qorong'i joyda, sovuq holatda",
+        "Zaharli eritmalarni yorug'likdan himoyalab",
+        "Namunani maydalab, yorug'likdan himoyalab"
+      ],
+      "x": "«Ular bilan shamollatish shkafida, qo'lqop va ko'zoynakda ishlanadi»"
+    }
+  ],
+  "017": [
+    {
+      "q": "Foizli konsentratsiya nimani bildiradi?",
+      "c": "Eritmaning 100 qismidagi erigan modda miqdorini",
+      "w": [
+        "Eritmaning 100 qismidagi suv miqdorini",
+        "Erigan modda massasining erituvchi massasiga nisbatini",
+        "Modda hajmining erituvchi hajmiga nisbatini"
+      ],
+      "x": "«Foizli konsentratsiya eritmaning 100 qismidagi erigan modda miqdorini bildiradi»"
+    },
+    {
+      "q": "Boshlang'ich eritma sifatida odatda qanday vodorod peroksid ishlatiladi?",
+      "c": "30 % li vodorod peroksid (perhidrol)",
+      "w": [
+        "3 % li vodorod peroksid dorixona eritmasi",
+        "5 % li vodorod peroksid ishchi eritmasi",
+        "100 % li vodorod peroksid eritmasi"
+      ],
+      "x": "«Boshlang'ich eritma sifatida odatda 30 % li vodorod peroksid (perhidrol) ishlatiladi»"
+    },
+    {
+      "q": "Suyultirishda nima o'zgarmaydi?",
+      "c": "Erigan moddaning miqdori",
+      "w": [
+        "Eritmaning umumiy hajmi",
+        "Eritmaning konsentratsiyasi",
+        "Boshlang'ich eritmaning zichligi"
+      ],
+      "x": "«Suyultirishda erigan moddaning miqdori o'zgarmaydi»"
+    },
+    {
+      "q": "Zichlikni hisobga olmaydigan taxminiy usulda 100 ml 5 % li eritma uchun qancha perhidrol olinadi?",
+      "c": "Taxminan 16,7 ml perhidrol",
+      "w": [
+        "Taxminan 8,3 ml perhidrol",
+        "Taxminan 33,3 ml perhidrol",
+        "Taxminan 83,3 ml perhidrol"
+      ],
+      "x": "«V1 = 5·100 / 30 = 16,7 ml perhidrol olinadi»"
+    },
+    {
+      "q": "Zichlikni hisobga olgan aniq hisoblashda 100 g 5 % li eritma uchun necha ml perhidrol olinadi?",
+      "c": "Natijada 15,0 ml perhidrol suv bilan to'ldiriladi",
+      "w": [
+        "Natijada 16,7 ml perhidrol suv bilan to'ldiriladi",
+        "Natijada 33,3 ml perhidrol suv bilan to'ldiriladi",
+        "Natijada 83,3 ml perhidrol suv bilan to'ldiriladi"
+      ],
+      "x": "«Natijada 15,0 ml perhidrol suv bilan umumiy massasi 100 g bo'lguncha to'ldiriladi»"
+    },
+    {
+      "q": "Taxminiy usulda 500 ml 5 % li eritma uchun qancha perhidrol kerak?",
+      "c": "Taxminan 83,3 ml perhidrol",
+      "w": [
+        "Taxminan 33,3 ml perhidrol",
+        "Taxminan 16,7 ml perhidrol",
+        "Taxminan 8,3 ml perhidrol"
+      ],
+      "x": "«500 ml uchun 83,3 ml perhidrol (taxminiy usul bilan)»"
+    },
+    {
+      "q": "5 % li eritma tayyorlash uchun 3 % li eritma nima sababdan yaroqsiz?",
+      "c": "U allaqachon talab qilinganidan past konsentratsiyaga ega",
+      "w": [
+        "U distillangan suv bilan aralashmaydi",
+        "U organik moddalar bilan portlaydi",
+        "Uning zichligi yuqori bo'lgani va suv bilan aralashgani sababli suyultiriladi"
+      ],
+      "x": "«3 % li eritma suyultirish uchun yaroqsiz, chunki u allaqachon talab qilinganidan past konsentratsiyaga ega»"
+    },
+    {
+      "q": "Perhidrolni suvga qo'shish tartibi nimani kamaytiradi?",
+      "c": "Issiqlik ajralishi va sachrashni",
+      "w": [
+        "Peroksidning parchalanishini tezlashtirishni",
+        "Konsentratsiyani titrlash orqali tekshirishni",
+        "Chang va metall ionlari ta'sirini"
+      ],
+      "x": "«Perhidrolni suvga qo'shish tartibi issiqlik ajralishi va sachrashni kamaytiradi»"
+    },
+    {
+      "q": "Peroksid eritmasini saqlash uchun qanday idish ishlatiladi?",
+      "c": "Qoramtir plastmassa yoki sirli shisha idish",
+      "w": [
+        "Zich yopiladigan toza metall idish",
+        "Toza shisha idish, qopqog'i to'liq zich yopiq",
+        "Organik qoldiqli yuvilgan idish"
+      ],
+      "x": "«Saqlash uchun qoramtir plastmassa yoki sirli shisha idish ishlatiladi»"
+    },
+    {
+      "q": "Tayyorlangan peroksid eritmasining haqiqiy konsentratsiyasi qanday tekshiriladi?",
+      "c": "Kaliy permanganat bilan titrlash orqali",
+      "w": [
+        "Natriy tiosulfat bilan neytrallash orqali",
+        "Sulfat kislota bilan suyultirish orqali",
+        "Distillangan suv bilan chayish orqali"
+      ],
+      "x": "«kaliy permanganat bilan titrlash orqali tekshiriladi»"
+    },
+    {
+      "q": "Idishdagi qaysi omillar peroksidning parchalanishini tezlashtiradi?",
+      "c": "Chang va metall ionlari",
+      "w": [
+        "Distillangan suv va sirli shisha",
+        "Salqin va qorong'i joy",
+        "Qoramtir plastmassa va etiketka"
+      ],
+      "x": "«chang va metall ionlari peroksidning parchalanishini tezlashtiradi»"
+    }
+  ],
+  "018": [
+    {
+      "q": "Mikotoksin nima?",
+      "c": "Mog'or zamburug'larining zaharli ikkilamchi metabolitlari",
+      "w": [
+        "Zamburug' o'lganda mahsulotdan yo'qoladigan zaharli modda",
+        "Mahsulotda o'sadigan va tarqalgan zamburug'ning o'zi",
+        "Don namligini oshiradigan kimyoviy qo'shimcha"
+      ],
+      "x": "«Mikotoksinlar mog'or zamburug'larining ikkilamchi metabolitlari bo'lib»"
+    },
+    {
+      "q": "Mikotoksinlar qanday sharoitda hosil bo'ladi?",
+      "c": "Yuqori namlik, iliq harorat, yetarli kislorod va shikastlanishda",
+      "w": [
+        "Past namlik, sovuq harorat va kislorodsiz muhitda saqlashda",
+        "Qurg'oqchilik, hasharot zararlanishi va past namlik sharoitida",
+        "Past kislorod, qurg'oqchilik va yorug'lik ta'sirida"
+      ],
+      "x": "«Mikotoksinlar yuqori namlik (14 % dan yuqori donda), iliq harorat (20–30 °C), yetarli kislorod va mahsulotning mexanik shikastlanishi sharoitida hosil bo'ladi»"
+    },
+    {
+      "q": "Aflatoksinlarni qaysi zamburug'lar ishlab chiqaradi?",
+      "c": "Aspergillus flavus va A. parasiticus",
+      "w": [
+        "Fusarium zamburug'lari va ergot alkaloidlari",
+        "Faqat Penicillium turlari",
+        "Ergot alkaloidlari zamburug'lari"
+      ],
+      "x": "«Aflatoksinlar Aspergillus flavus va A. parasiticus tomonidan ishlab chiqariladi»"
+    },
+    {
+      "q": "Ohratoksin A qaysi organni zararlaydi?",
+      "c": "Buyrakni zararlaydi",
+      "w": [
+        "Jigarni zararlaydi",
+        "Immunitetni zararlaydi",
+        "Homilani zararlaydi"
+      ],
+      "x": "«Ohratoksin A buyrakni zararlaydi»"
+    },
+    {
+      "q": "Patulin asosan qaysi mahsulotlarda topiladi?",
+      "c": "Buzilgan olma va olma sharbatida",
+      "w": [
+        "Yeryong'oq va makkajo'xori ozuqasida",
+        "Qahva, mayiz va sharobda",
+        "Qahva, mayiz, sharob va don mahsulotlarida"
+      ],
+      "x": "«asosan buzilgan olma hamda olma sharbatida topiladi»"
+    },
+    {
+      "q": "Dezoksinivalenol (DON) qanday ta'sir chaqiradi?",
+      "c": "Qusish va ishtahaning pasayishi",
+      "w": [
+        "Estrogen ta'sirli qusish va diareya",
+        "Jigar va buyrak shikastlanishi",
+        "Immunitetning pasayishi va bepushtlik"
+      ],
+      "x": "«dezoksinivalenol (qusish, ishtahaning pasayishi)»"
+    },
+    {
+      "q": "Mog'orlagan mahsulotni qaynatish yoki qovurish toksinga qanday ta'sir qiladi?",
+      "c": "Toksinni yo'qotmaydi",
+      "w": [
+        "Toksinni zararsizlantiradi",
+        "Zamburug' o'lgan bo'lsa, toksinni yo'qotadi",
+        "Toksinni zamburug' bilan birga yo'qotadi"
+      ],
+      "x": "«Mog'orlagan mahsulotni qaynatish yoki qovurish toksinni yo'qotmaydi»"
+    },
+    {
+      "q": "Mikotoksinlarda namuna olish nima uchun natijaning asosiy xatoligini beradi?",
+      "c": "Mikotoksinlar mahsulot bo'ylab bir tekis taqsimlanmagan",
+      "w": [
+        "Mikotoksinlar namlik ortganda mahsulot bo'ylab yo'qoladi",
+        "Namuna laboratoriyaga yuborilganda namlikni yo'qotadi",
+        "Skrining usullarida soxta musbat natija ehtimoli bor"
+      ],
+      "x": "«Mikotoksinlar mahsulot bo'ylab bir tekis taqsimlanmagani uchun namuna olish natijaning asosiy xatoligini beradi»"
+    },
+    {
+      "q": "Skrining usullari nima sababdan yagona rasmiy xulosa asosi bo'la olmaydi?",
+      "c": "Soxta musbat natija ehtimoli bor",
+      "w": [
+        "Namuna olish nuqtalari juda ko'p bo'ladi",
+        "Ular faqat don mahsulotlarida qo'llanadi",
+        "Ular termik ishlovga chidamli emas"
+      ],
+      "x": "«Skrining usullarida soxta musbat natija ehtimoli bo'lgani sababli ular yagona rasmiy xulosa asosi bo'la olmaydi»"
+    },
+    {
+      "q": "Mikotoksikozlarning xususiyati qanday?",
+      "c": "Yuqumli emas, mikrobiologik tahlilda patogen topilmaydi",
+      "w": [
+        "Yuqumli bo'lib, mikrobiologik tahlilda patogen topiladi",
+        "Bitta kishida paydo bo'lib, patogen topiladi",
+        "Yuqumli emas, aflatoksin M1 topiladi"
+      ],
+      "x": "«ular yuqumli emas, bir necha kishida bir mahsulotdan keyin paydo bo'ladi va mikrobiologik tahlilda patogen topilmaydi»"
+    },
+    {
+      "q": "Aflatoksin va ohratoksin qoldiqlarini zararsizlantirish uchun qaysi modda ishlatiladi?",
+      "c": "Natriy gipoxlorit eritmasi",
+      "w": [
+        "Ammiak eritmasi",
+        "Adsorbent qo'shilgan eritma",
+        "Immunoaffin tozalash eritmasi"
+      ],
+      "x": "«Aflatoksin va ohratoksin qoldiqlari natriy gipoxlorit bilan zararsizlantiriladi»"
+    }
+  ],
+  "019": [
+    {
+      "q": "Standart eritma uchun reaktiv odatda qanday idishda tortiladi?",
+      "c": "Quruq va toza tortish stakanchasida (byuks)",
+      "w": [
+        "Toza va quruq o'lchov kolbasida (belgigacha)",
+        "Voronka va chayish idishida",
+        "Eksikator ichidagi tarozi pallasida"
+      ],
+      "x": "«reaktiv odatda quruq va toza tortish stakanchasida (byuks) yoki soat oynasi, tortish kemachasi kabi kichik idishda analitik tarozida tortiladi»"
+    },
+    {
+      "q": "Namlikni shimadigan yoki uchuvchi reaktivlar qaysi idishda tortiladi?",
+      "c": "Qopqoqli byuksda",
+      "w": [
+        "Plastmassa kemachada",
+        "Soat oynasida",
+        "Alyuminiy kemachada"
+      ],
+      "x": "«Namlikni shimadigan yoki uchuvchi reaktivlar qopqoqli byuksda tortiladi»"
+    },
+    {
+      "q": "Reaktiv nima sababdan tarozi pallasiga to'g'ridan-to'g'ri solinmaydi?",
+      "c": "Pallani ifloslaydi va korroziya yoki shikast keltiradi",
+      "w": [
+        "Statik zaryad hosil bo'lib, reaktiv idishdan to'kilib qoladi",
+        "Tarozi nolga keltirilmay, tortish xatosi ortib qoladi",
+        "Reaktiv namlikni shimib, tarozi pallasiga yopishadi"
+      ],
+      "x": "«Reaktiv tarozi pallasiga to'g'ridan-to'g'ri solinsa, pallani ifloslaydi va korroziya yoki shikast keltiradi»"
+    },
+    {
+      "q": "Ayirma usuli qaysi moddalar uchun ma'qul?",
+      "c": "Namlikni shimadigan gigroskopik moddalar",
+      "w": [
+        "Barqaror, namlik shimmaydigan quruq moddalar",
+        "Yuqori tozalikdagi birlamchi standartlar",
+        "Statik zaryad hosil qiluvchi plastmassa moddalar"
+      ],
+      "x": "«Bu usul gigroskopik moddalar uchun ma'qul»"
+    },
+    {
+      "q": "To'g'ridan-to'g'ri tortish usuli qanday bajariladi?",
+      "c": "Bo'sh idish tortiladi, tarozi nolga keltiriladi, so'ngra reaktiv qo'shiladi",
+      "w": [
+        "Byuks reaktiv bilan tortiladi, so'ngra qayta tortilib, farq hisoblanadi",
+        "Reaktiv kolbaga to'kiladi, so'ngra idish quritiladi va tortiladi",
+        "Idish eksikatorda sovitiladi, so'ngra reaktiv pallaga solinadi"
+      ],
+      "x": "«To'g'ridan-to'g'ri usulda bo'sh idish tortiladi, tarozi nolga keltiriladi (taraga), so'ngra reaktiv qo'shilib, qiymat o'qiladi»"
+    },
+    {
+      "q": "Bir necha tarozi bo'lsa, sanitariya laboratoriyasida tortish xonasi kamida qancha yuzaga ega bo'lishi kerak?",
+      "c": "Kamida 6 m2",
+      "w": [
+        "Kamida 4 m2",
+        "Kamida 0,2 m2",
+        "Kamida 110 m2"
+      ],
+      "x": "«bir necha tarozi bo'lsa kamida 6 m2»"
+    },
+    {
+      "q": "Standart eritma uchun tortma massasi qanday tanlanadi?",
+      "c": "Imkon qadar katta, odatda kamida 0,1–0,2 g",
+      "w": [
+        "Imkon qadar kichik, odatda kamida 0,1 mg gacha",
+        "Idish massasiga teng, odatda 0,1 mg",
+        "Tarozi aniqligidan kam, kamida 0,1 mg"
+      ],
+      "x": "«tortma massasi imkon qadar katta (odatda kamida 0,1–0,2 g) tanlanadi»"
+    },
+    {
+      "q": "Isitilgan idishni tortish qanday xatolikka olib keladi?",
+      "c": "Konveksiya oqimi tufayli xatolik",
+      "w": [
+        "Statik zaryad tufayli xatolik",
+        "Teri yog'i tufayli xatolik",
+        "Namlik shimilishi tufayli xatolik"
+      ],
+      "x": "«isitilgan idishni tortish (konveksiya oqimi)»"
+    },
+    {
+      "q": "Plastmassa kemacha nima sababdan xatolik beradi?",
+      "c": "Statik zaryad hosil qilishi mumkin",
+      "w": [
+        "Namlikni shimib, massasini o'zgartiradi",
+        "Reaktiv bilan reaksiyaga kirishib, korroziya beradi",
+        "Qirrasi bo'lmagani uchun modda to'kiladi"
+      ],
+      "x": "«Plastmassa kemacha statik zaryad hosil qilishi mumkin»"
+    },
+    {
+      "q": "Tortish idishi nima sababdan qo'l bilan ushlanmaydi?",
+      "c": "Teri yog'i va namligi massani o'zgartiradi",
+      "w": [
+        "Yorug'lik o'tkazib, reaktivni parchalaydi",
+        "Idish qopqog'i tushib, modda to'kiladi",
+        "Tarozi nolga keltirilmay qoladi"
+      ],
+      "x": "«chunki teri yog'i va namligi massani o'zgartiradi»"
+    },
+    {
+      "q": "To'kilgan reaktiv nima sababdan asosiy idishga qaytarilmaydi?",
+      "c": "Asosiy reaktiv ifloslanadi",
+      "w": [
+        "Reaktiv namlikni shimib qoladi",
+        "Tarozi pallasi ifloslanadi",
+        "Konsentratsiya noto'g'ri bo'ladi"
+      ],
+      "x": "«qoldiq idishga qaytarilmaydi, chunki asosiy reaktiv ifloslanadi»"
+    }
+  ],
+  "020": [
+    {
+      "q": "Suvsiz natriy sulfatning kamchiligi nima?",
+      "c": "Sekin va kam samarali ishlaydi",
+      "w": [
+        "Spirtlar bilan kompleks hosil qiladi",
+        "Juda nozik kukun filtrlashni qiyinlashtiradi",
+        "Suv bilan kuchli reaksiyaga kirib, yonadi"
+      ],
+      "x": "«Uning kamchiligi sekin va kam samarali ishlashi»"
+    },
+    {
+      "q": "Suvsiz magniy sulfat natriy sulfatdan nimasi bilan farq qiladi?",
+      "c": "Natriy sulfatga qaraganda tezroq va to'liqroq quritadi",
+      "w": [
+        "Natriy sulfatga qaraganda sekinroq quritadi",
+        "Natriy sulfatga qaraganda faqat gaz quritish naychalarida ishlatiladi",
+        "Natriy sulfatga qaraganda spirtlar bilan reaksiyaga kirishadi"
+      ],
+      "x": "«Suvsiz magniy sulfat natriy sulfatga qaraganda tezroq va to'liqroq quritadi»"
+    },
+    {
+      "q": "Kalsiy xlorid qaysi birikmalar uchun ishlatilmaydi?",
+      "c": "Spirtlar, aminlar, fenollar, aldegid va ketonlar",
+      "w": [
+        "Uglevodorodlar, efirlar va galogenli erituvchilar",
+        "Efir, uglevodorod va benzol",
+        "Atsetonitril va dimetilformamid"
+      ],
+      "x": "«ammo spirtlar, aminlar, fenollar, aldegid va ketonlar bilan kompleks hosil qilgani sababli ular uchun ishlatilmaydi»"
+    },
+    {
+      "q": "Molekulyar elaklar qaysi haroratda qizdirib faollashtiriladi?",
+      "c": "200–300 °C da qizdirib",
+      "w": [
+        "300–400 °C da qizdirib",
+        "30 °C da qizdirib",
+        "15–30 °C da qizdirib"
+      ],
+      "x": "«Elaklarni 200–300 °C da qizdirib faollashtiriladi»"
+    },
+    {
+      "q": "Natriy–benzofenon indikatorida ko'k rang nimani bildiradi?",
+      "c": "Erituvchi quruq ekanini",
+      "w": [
+        "Erituvchi xira bo'lganini",
+        "Erituvchi nam ekanini",
+        "Elak faollashganini"
+      ],
+      "x": "«ko'k rang erituvchi quruq ekanini ko'rsatadi»"
+    },
+    {
+      "q": "Kalsiy gidrid qaysi erituvchilarni quritish uchun mos?",
+      "c": "Aminlar, galogenli erituvchilar, atsetonitril va dimetilformamid",
+      "w": [
+        "Spirtlar, fenollar, aldegid va ketonlar kabi birikmalar",
+        "Efir, uglevodorod va benzol kabi chuqur quritiladigan erituvchilar",
+        "Uglevodorodlar, efirlar va spirtlar kabi erituvchilar"
+      ],
+      "x": "«Kalsiy gidrid aminlar, galogenli erituvchilar, atsetonitril va dimetilformamid kabi erituvchilarni quritish uchun mos»"
+    },
+    {
+      "q": "Erituvchining quruqligini tekshirishning eng ishonchli usuli qaysi?",
+      "c": "Karl Fisher titrlashi",
+      "w": [
+        "Kobalt xlorid indikatori",
+        "Natriy–benzofenon rangi",
+        "Yaxshi ko'rinadigan transparentlik"
+      ],
+      "x": "«Eng ishonchli usul Karl Fisher titrlashi bo'lib, ppm darajasidagi suvni o'lchaydi»"
+    },
+    {
+      "q": "Natriy va magniy sulfat qaytadan quritish bilan qanday tiklanadi?",
+      "c": "300–400 °C da qizdirib, eksikatorda sovutiladi",
+      "w": [
+        "200–300 °C da qizdirib, spirt bilan yuviladi",
+        "Natriy metall bilan qayta ishlanadi",
+        "Muzlatilgan spirt bilan zararsizlantiriladi"
+      ],
+      "x": "«ularni 300–400 °C da qizdirib, eksikatorda sovutiladi»"
+    },
+    {
+      "q": "Natriy qoldig'i qanday zararsizlantiriladi?",
+      "c": "Izopropanol yoki etanol bilan sekin parchalanadi",
+      "w": [
+        "Katta miqdordagi suv bilan sekin parchalanadi",
+        "Muzlatilgan spirt bilan zararsizlantiriladi",
+        "Qattiq chiqindi sifatida yo'q qilinadi"
+      ],
+      "x": "«Natriy qoldig'i izopropanol yoki etanol bilan sekin parchalanadi»"
+    },
+    {
+      "q": "Quritilgan erituvchi qanday idishda va muhitda saqlanadi?",
+      "c": "Molekulyar elak solingan idishda, azot yoki argon atmosferasida",
+      "w": [
+        "Molekulyar elaksiz ochiq shisha idishda, havo atmosferasida",
+        "Natriy metall solingan idishda, kislorod atmosferasida",
+        "Septumsiz plastmassa idishda, nam havo atmosferasida"
+      ],
+      "x": "«Quritilgan erituvchi qopqog'i zich yopiladigan, molekulyar elak solingan shisha idishda, azot yoki argon atmosferasida saqlanadi»"
+    },
+    {
+      "q": "Quritgich tanlashda qaysi mezonlar hisobga olinadi?",
+      "c": "Erituvchi bilan reaksiyaga kirishmasligi va quruqlik darajasini ta'minlashi",
+      "w": [
+        "Spirtlar bilan kompleks hosil qilishi va arzon bo'lishi",
+        "Suv bilan kuchli reaksiyaga kirishib, yonish va portlash xavfini tug'dirishi",
+        "Qayta ishlatilmasligi va xavfsizlik qoidalariga amal qilishi"
+      ],
+      "x": "«Quritgich erituvchi bilan reaksiyaga kirishmasligi, talab qilinadigan quruqlik darajasini ta'minlashi, tez va arzon bo'lishi kerak»"
+    }
+  ]
+}

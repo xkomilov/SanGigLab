@@ -1,0 +1,512 @@
+{
+  "066": [
+    {
+      "q": "Pestitsidlar bilan ishlashga necha yoshga to'lmagan shaxslar jalb etilmaydi?",
+      "c": "18 yoshga to'lmagan shaxslar",
+      "w": [
+        "55 yoshga to'lmagan erkaklar",
+        "50 yoshga to'lmagan ayollar",
+        "18 yoshdan oshgan shaxslar"
+      ],
+      "x": "«Pestitsidlar bilan ishlashga 18 yoshga to'lmagan barcha shaxslar, homilador va emizikli ayollar, 55 yoshdan oshgan erkaklar va 50 yoshdan oshgan ayollar hamda tibbiy ko'rik natijasida sog'lig'i bu ishga mos kelmaydi deb topilgan shaxslar jalb etilmaydi.»"
+    },
+    {
+      "q": "Homilador va emizikli ayollar pestitsidlardan nima sababli himoyalanadi?",
+      "c": "Ona suti bilan chaqaloqqa tushishi va homilaga o'tishi mumkin",
+      "w": [
+        "Ularda xolinesteraza faolligi past, kasalliklari ko'proq bo'ladi",
+        "Ularning jigar va nerv tizimi to'liq rivojlanmagan bo'ladi",
+        "Ularning moslashish qobiliyati pastroq va kasalliklari ko'proq"
+      ],
+      "x": "«Pestitsidlar platsenta orqali homilaga o'tishi, ona suti bilan chaqaloqqa tushishi va tug'ma nuqsonlar, nerv tizimi buzilishlariga sabab bo'lishi mumkin.»"
+    },
+    {
+      "q": "Tibbiy ko'rik natijasida ishga ruxsat beruvchi hujjat qanday nomlanadi?",
+      "c": "Tibbiy-sanitariya guvohnomasi (pasport)",
+      "w": [
+        "Xavfsizlik qoidalari o'qitish jurnali",
+        "Himoya vositalari mavjudligi ro'yxati",
+        "Ishga qo'yilganlar umumiy ro'yxati"
+      ],
+      "x": "«Ko'rik natijasi bo'yicha shaxsga ruxsat beruvchi tibbiy-sanitariya guvohnomasi (pasport) beriladi.»"
+    },
+    {
+      "q": "Pestitsidlar bilan ishlashning kunlik ish vaqti sinflar bo'yicha qanday cheklanadi?",
+      "c": "I–II sinf preparatlari bilan 4 soatgacha, III–IV sinf preparatlari bilan 6 soatgacha",
+      "w": [
+        "I–II sinf preparatlari bilan 6 soatgacha, III–IV sinf preparatlari bilan 4 soatgacha",
+        "Zaharliligi yuqori preparatlar bilan 6 soatgacha, zaharliligi kam preparatlar bilan 4 soatgacha",
+        "Zaharliligi kam va yuqori preparatlar bilan ham kuniga 6 soatgacha ruxsat etiladi"
+      ],
+      "x": "«Pestitsidlar bilan ishlash kuniga 4 soatgacha (I–II sinf, zaharliligi yuqori preparatlar bilan), zaharliligi kam (III–IV sinf) preparatlar bilan esa 6 soatgacha ruxsat etiladi.»"
+    },
+    {
+      "q": "Pestitsid omborida nimalar taqiqlanadi?",
+      "c": "Ovqatlanish, chekish va spirtli ichimliklar ichish",
+      "w": [
+        "Maxsus kiyimda ishlash va qo'lqop kiyish",
+        "Ishlov berilgan maydonda ogohlantiruvchi belgi o'rnatish",
+        "Ish vaqtidan keyin yuvinish va dam olish"
+      ],
+      "x": "«Pestitsid omborida ovqatlanish, chekish, suv ichish, spirtli ichimliklar ichish, maxsus kiyimsiz ishlash, chang yoki bug' hosil qiluvchi preparatlar bilan respirator yoki gazniqobsiz ishlash va ishga aloqasi yo'q shaxslarni kiritish mutlaqo taqiqlanadi.»"
+    },
+    {
+      "q": "Pestitsid bilan ishlovchilarni himoya vositalari bilan kim ta'minlashi shart?",
+      "c": "Ularni ishga jalb etgan tashkilot yoki xo'jalik",
+      "w": [
+        "Sanitariya-epidemiologiya xizmatining xodimlari",
+        "Mavsumiy va vaqtincha ishlovchi dehqonlarning o'zi",
+        "Tibbiy ko'rikdan o'tkazgan shifokorlar"
+      ],
+      "x": "«Pestitsid bilan ishlovchilarni ishga jalb etgan tashkilot, korxona yoki xo'jalik ularni zarur himoya vositalari (maxsus kiyim, qo'lqop, respirator yoki gazniqob, ko'zoynak, etik), texnik uskunalar bilan o'z hisobidan ta'minlashi shart.»"
+    },
+    {
+      "q": "Pestitsidlarning qaysi ta'siri ishga qo'yish taqiqlariga asos bo'ladi?",
+      "c": "Mutagen, kantserogen va embriotoksik ta'siri",
+      "w": [
+        "Qo'lqop va respiratorni yemiruvchi ta'siri",
+        "Ish vaqtini va dam olishni uzaytiruvchi ta'siri",
+        "Aholini xabardor qilishni kamaytiruvchi ta'siri"
+      ],
+      "x": "«Taqiqlar pestitsidlarning mutagen, kantserogen, embriotoksik va nerv tizimiga zaharli ta'siriga asoslanadi.»"
+    },
+    {
+      "q": "Tibbiy ko'rikda qaysi holat pestitsid bilan ishlashga to'sqinlik qiladi?",
+      "c": "Avval zaharlanish o'tkazgan, xolinesteraza faolligi past shaxslar",
+      "w": [
+        "Mavsumiy ishlagan, tibbiy ko'rikdan o'tgan sog'lom shaxslar",
+        "Xavfsizlik qoidalari bo'yicha o'qitilgan, guvohnomasi bor shaxslar",
+        "Himoya vositalari bilan ta'minlangan, ko'rikdan o'tgan sog'lom shaxslar"
+      ],
+      "x": "«Shuningdek, avval zaharlanish o'tkazgan va xolinesteraza faolligi past bo'lganlar ham chetlatiladi»"
+    },
+    {
+      "q": "Taqiqlangan shaxsni pestitsid bilan ishlashga jalb etish qanday javobgarlikka olib kelishi mumkin?",
+      "c": "Ma'muriy hamda jinoiy javobgarlikka",
+      "w": [
+        "Ish beruvchini qo'shimcha o'qitishga",
+        "Mavsumiy ishchilarni nazorat qilishga",
+        "Aholini xabardor qilish majburiyatiga"
+      ],
+      "x": "«Taqiqlangan shaxsni pestitsid bilan ishlashga jalb etish sanitariya qonunchiligini buzish hisoblanadi va ma'muriy hamda jinoiy javobgarlikka olib kelishi mumkin.»"
+    },
+    {
+      "q": "Pestitsid bilan ishlashdan chetlatilgan shaxslar (masalan, homilador ayollar) qanday ishga o'tkaziladi?",
+      "c": "Ish haqini saqlab qolgan holda zararli omillarsiz ishga",
+      "w": [
+        "Ish haqisiz holda mavsumiy va vaqtincha ishlovchilar ishiga",
+        "Pestitsid omborida ishlov berish va tayyorlash joylaridagi ishga",
+        "Ishlov berilgan maydonda ogohlantiruvchi belgi o'rnatish ishiga"
+      ],
+      "x": "«Pestitsid bilan ishlashdan chetlatilgan shaxslar (masalan, homilador ayollar) ish haqini saqlab qolgan holda boshqa, zararli omillarsiz ishga o'tkaziladi.»"
+    }
+  ],
+  "067": [
+    {
+      "q": "Kislotalarning zichligi qaysi asbob bilan aniqlanadi?",
+      "c": "Silindrda suzib turuvchi areometr",
+      "w": [
+        "Silindrda haroratni o'lchovchi termometr",
+        "Massa orqali o'lchovchi tarozi",
+        "Silindr devoridagi shkala va menisk"
+      ],
+      "x": "«Kislotalarning zichligi areometr (zichlikmer) bilan aniqlanadi: areometr kislota solingan o'lchov silindrida suzib turadi va shkalasidan zichlik o'qiladi.»"
+    },
+    {
+      "q": "Suyuqlik zichligi o'zgarganda areometr qanday botadi?",
+      "c": "Suyuqlik zichligi qancha katta bo'lsa, shuncha kam botadi",
+      "w": [
+        "Suyuqlik zichligi qancha katta bo'lsa, shuncha ko'p botadi",
+        "Konsentratsiya qancha kam bo'lsa, shuncha kam botadi",
+        "Shkala qancha katta bo'lsa, shuncha kam botadi"
+      ],
+      "x": "«suyuqlik zichligi qancha katta bo'lsa, areometr shuncha kam botadi.»"
+    },
+    {
+      "q": "Konsentrlangan kislotalardan qaysi birining zichligi eng katta?",
+      "c": "Sulfat kislota (96–98 %) taxminan 1,84 g/cm3",
+      "w": [
+        "Nitrat kislota (65 %) taxminan 1,40 g/cm3",
+        "Xlorid kislota (36–37 %) taxminan 1,18 g/cm3",
+        "Suv 4 °C da taxminan 1,000 g/cm3"
+      ],
+      "x": "«Konsentrlangan kislotalar suvdan og'ir: sulfat kislota (96–98 %) taxminan 1,84, nitrat kislota (65 %) 1,40, xlorid kislota (36–37 %) 1,18 g/cm3»"
+    },
+    {
+      "q": "Zichlik o'lchashda haroratni hisobga olish nima uchun kerak?",
+      "c": "Harorat oshganda suyuqlik kengayadi va zichligi kamayadi",
+      "w": [
+        "Harorat oshganda suyuqlik kengayadi va zichligi ortadi",
+        "Harorat pasayganda suyuqlik kengayadi va zichligi kamayadi",
+        "Harorat oshganda areometr kengayadi va shkalasi siljiydi"
+      ],
+      "x": "«Zichlik haroratga bog'liq: harorat oshganda suyuqlik kengayadi va zichligi kamayadi.»"
+    },
+    {
+      "q": "Piknometr usulining areometrdan farqi nimada?",
+      "c": "Aniqroq, ammo ko'p vaqt oladi va tarozi talab etadi",
+      "w": [
+        "Tezroq bo'ladi, ammo kam aniq va tarozi talab etmaydi",
+        "Oz miqdor namuna talab qiladi va tebranish davriga asoslanadi",
+        "Haroratni nazorat qiladi va shkala bo'yicha o'qiladi"
+      ],
+      "x": "«Usul areometrdan aniqroq, ammo ko'p vaqt oladi va tarozi talab etadi.»"
+    },
+    {
+      "q": "Zamonaviy raqamli zichlikmerlar nimaga asoslangan?",
+      "c": "U-shaklli naychaning tebranish chastotasiga",
+      "w": [
+        "Piknometrning massa farqiga va hajmiga",
+        "Areometrning shkaladagi botish chuqurligiga",
+        "Zichlik va konsentratsiya jadvaliga"
+      ],
+      "x": "«Zamonaviy raqamli zichlikmerlar U-shaklli naychaning tebranish chastotasiga asoslangan: naycha suyuqlik bilan to'ldirilganda uning tebranish davri zichlikka bog'liq bo'ladi.»"
+    },
+    {
+      "q": "O'lchangan zichlikdan kislota konsentratsiyasi qanday topiladi?",
+      "c": "Zichlik–konsentratsiya jadvalidan topiladi",
+      "w": [
+        "Piknometr massasi va hajmidan topiladi",
+        "Suvning 4 °C dagi zichligidan topiladi",
+        "Termometr ko'rsatgan haroratdan topiladi"
+      ],
+      "x": "«Kislota konsentratsiyasi uchun ma'lum haroratda zichlik–konsentratsiya jadvali ishlatiladi: o'lchangan zichlikka mos foiz yoki molyarlik jadvaldan topiladi.»"
+    },
+    {
+      "q": "Areometr bilan o'lchashda qaysi xato manbalari uchraydi?",
+      "c": "Areometr devorga tegishi va meniskni noto'g'ri o'qish",
+      "w": [
+        "Silindrni toza va quruq tanlash hamda areometrni yuvish",
+        "Namunaga tuzatma kiritish, haroratni o'lchash va jadvaldan topish",
+        "Areometrni g'ilofda saqlash, yuvish va davriy tekshirish"
+      ],
+      "x": "«Xatolar: harorat tuzatmasi hisobga olinmasligi, areometr devorga tegishi, meniskni noto'g'ri o'qish, silindrdagi havo pufakchalari va areometr ifloslangani»"
+    },
+    {
+      "q": "Sulfat kislotani suyultirishda qanday tartibga rioya qilinadi?",
+      "c": "Kislota suvga oz-ozdan quyiladi",
+      "w": [
+        "Suv kislotaga oz-ozdan quyiladi",
+        "Suv kislotaga quyiladi va namuna sovitiladi",
+        "Kislota qizdirilib, suv qo'shiladi"
+      ],
+      "x": "«Suyultirishda doimo kislota suvga oz-ozdan quyiladi, aksincha emas.»"
+    },
+    {
+      "q": "Kislota teriga tushsa, nima qilinadi?",
+      "c": "Ko'p miqdorda suv bilan yuviladi",
+      "w": [
+        "Neytrallanib alohida idishga yig'iladi",
+        "Distillangan suv bilan yuvilib artiladi",
+        "Tortma shkafda shamollatiladi"
+      ],
+      "x": "«Kislota teriga tushsa, ko'p miqdorda suv bilan yuviladi.»"
+    }
+  ],
+  "068": [
+    {
+      "q": "Bo'qoqning oldini olish uchun osh tuziga qanday modda qo'shiladi?",
+      "c": "Yod birikmalari: kaliy yodat yoki kaliy yodid",
+      "w": [
+        "Tiroksin va triyodtironin gormonlari birikmalari",
+        "Natriy tiosulfat va sulfat kislota birikmalari",
+        "Qo'rg'oshin, mis va kadmiy birikmalari"
+      ],
+      "x": "«Bo'qoqning oldini olish uchun osh tuziga yod birikmalari qo'shiladi: asosan kaliy yodat (KIO3), shuningdek kaliy yodid (KI).»"
+    },
+    {
+      "q": "Yodlangan tuzda elementar yod miqdori qancha bo'lishi kerak?",
+      "c": "Yod miqdori 40 ± 15 mg/kg (g/t) bo'lishi kerak",
+      "w": [
+        "Kaliy yodatning massa ulushi (67,5 ± 25,3)·10^-4 % bo'lishi kerak",
+        "Kaliy yodidning massa ulushi (52,3 ± 19,6)·10^-4 % bo'lishi kerak",
+        "Stabilizatorning massa ulushi (25,0 ± 5,0)·10^-3 % bo'lishi kerak"
+      ],
+      "x": "«Yodlangan tuzda yod miqdori o'rtacha 40 ± 15 mg/kg (g/t) bo'lishi kerak.»"
+    },
+    {
+      "q": "Kaliy yodat qo'shilgan yodlangan tuzning yaroqlilik muddati qancha?",
+      "c": "Ishlab chiqarilgan kundan boshlab 1 yil",
+      "w": [
+        "Ishlab chiqarilgan kundan boshlab 3 oy",
+        "Ishlab chiqarilgan kundan boshlab 10 yil",
+        "Ishlab chiqarilgan kundan boshlab 15 kun"
+      ],
+      "x": "«Kaliy yodat qo'shilgan yodlangan tuzning yaroqlilik muddati ishlab chiqarilgan kundan boshlab 1 yil, kaliy yodid qo'shilganniki esa 3 oy.»"
+    },
+    {
+      "q": "Kaliy yodid qo'shilgan tuzning yaroqlilik muddati nima sababdan qisqa?",
+      "c": "Kaliy yodidning beqarorligi va yodning bug'lanib ketishi",
+      "w": [
+        "Kaliy yodatning barqarorligi va tiosulfatning bug'lanib ketishi",
+        "Natriy tiosulfat stabilizatorining ko'pligi va yodning yo'qolishi",
+        "Tuzdagi toksik elementlarning ko'pligi va yodning yo'qolishi"
+      ],
+      "x": "«Qisqa muddatli saqlash sababi kaliy yodidning beqarorligi va yodning bug'lanib ketishi»"
+    },
+    {
+      "q": "Katta yoshli odam uchun yodning kunlik ehtiyoji taxminan qancha?",
+      "c": "150 mkg",
+      "w": [
+        "250 mkg",
+        "90–120 mkg",
+        "200–400 mkg"
+      ],
+      "x": "«Katta yoshli odam uchun yodning kunlik ehtiyoji taxminan 150 mkg, homilador va emizikli ayollar uchun 250 mkg, bolalar uchun yoshiga qarab 90–120 mkg.»"
+    },
+    {
+      "q": "Kaliy yodid barqaror bo'lishi uchun qaysi stabilizator bilan qo'shiladi?",
+      "c": "Natriy tiosulfat",
+      "w": [
+        "Kaliy yodat",
+        "Sulfat kislota",
+        "Kraxmal indikatori"
+      ],
+      "x": "«Kaliy yodid barqaror bo'lishi uchun natriy tiosulfat stabilizatori bilan qo'shiladi, kaliy yodat esa barqarorroq»"
+    },
+    {
+      "q": "Yodlangan tuzdagi yod miqdori qaysi usulda aniqlanadi?",
+      "c": "Yodometrik titrlash bilan aniqlanadi",
+      "w": [
+        "Sertifikatsiz yodlash uskunasida",
+        "Dozalovchi qurilmalarning aniqligini nazorat qilishda",
+        "Tuz eritmasini qo'lda purkash usulida"
+      ],
+      "x": "«Tuzdagi yod miqdori yodometrik titrlash bilan aniqlanadi: tuz eritmasi sulfat kislota va kaliy yodid bilan ishlanib, ajralgan yod natriy tiosulfat bilan kraxmal indikatori ishtirokida titrlanadi.»"
+    },
+    {
+      "q": "Yodlangan tuz qanday sharoitda saqlanadi?",
+      "c": "Quruq, salqin, yopiq idishda, yorug'lik va namlikdan himoyalangan holda",
+      "w": [
+        "Ochiq idishda, plita yonida, issiqlik va namlik ta'sirida saqlanadi",
+        "Quruq, salqin joyda, ochiq idishda, yorug'lik ta'sirida saqlanadi",
+        "Yopiq idishda, issiq va nam joyda, yorug'likda saqlanadi"
+      ],
+      "x": "«Yodlangan tuz quruq, salqin, yopiq idishda, yorug'lik va namlikdan himoyalangan holda saqlanadi, chunki issiqlik va namlik yod yo'qolishini tezlashtiradi.»"
+    },
+    {
+      "q": "Yodlangan tuzni ovqatga qachon qo'shish ma'qul?",
+      "c": "Pishirishning oxirida yoki tayyor taomga",
+      "w": [
+        "Pishirishning boshida, qaynatish vaqtida",
+        "Uzoq qaynatish davomida, marinadda",
+        "Issiq va nam joyda saqlashdan oldin"
+      ],
+      "x": "«Yod qizdirilganda qisman parchalanadi va bug'lanadi, shu sababli yodlangan tuzni ovqatga pishirishning oxirida yoki tayyor taomga qo'shish ma'qul.»"
+    },
+    {
+      "q": "Yod tanqisligi qalqonsimon bezda qanday o'zgarishga olib keladi?",
+      "c": "Bez kattalashadi (bo'qoq) va gipotireoz rivojlanadi",
+      "w": [
+        "Bez kichrayadi (bo'qoq) va tireotoksikoz rivojlanadi",
+        "Gormon sintezi ortadi va bez kattalashadi (bo'qoq)",
+        "Yod miqdori ortadi va kretinizm hamda gipotireoz kamayadi"
+      ],
+      "x": "«Yod yetishmasa, gormon sintezi pasayadi, bez kattalashadi (bo'qoq) va gipotireoz rivojlanadi.»"
+    }
+  ],
+  "069": [
+    {
+      "q": "Vaqtinchalik qattiqlik qanday nomlanadi?",
+      "c": "Karbonatli (bikarbonatli) qattiqlik",
+      "w": [
+        "Doimiy (karbonatsiz) qattiqlik",
+        "Umumiy kalsiy va magniy qattiqligi",
+        "Xlorid va sulfatli qattiqlik"
+      ],
+      "x": "«Vaqtinchalik qattiqlik karbonatli (bikarbonatli) qattiqlik deb ham ataladi.»"
+    },
+    {
+      "q": "Vaqtinchalik qattiqlik suv qaynatilganda nima uchun yo'qoladi?",
+      "c": "Bikarbonatlar parchalanib, erimaydigan karbonatlar sifatida cho'kadi",
+      "w": [
+        "Xloridlar parchalanib, erimaydigan karbonatlar sifatida cho'kadi",
+        "Sulfatlar va nitratlar parchalanib, erimaydigan holda cho'kadi",
+        "Doimiy qattiqlik parchalanib, erimaydigan sulfatlar sifatida cho'kadi"
+      ],
+      "x": "«U suvda erigan kalsiy va magniy bikarbonatlari (Ca(HCO3)2, Mg(HCO3)2) bilan bog'liq va suv qaynatilganda yo'qoladi, chunki bikarbonatlar parchalanib, erimaydigan karbonatlar sifatida cho'kadi»"
+    },
+    {
+      "q": "Doimiy qattiqlik nimalar bilan bog'liq?",
+      "c": "Kalsiy va magniyning xloridlari, sulfatlari va nitratlari",
+      "w": [
+        "Kalsiy va magniyning bikarbonatlari hamda karbonatlari",
+        "Kalsiy va magniyning bikarbonat ionlari (HCO3-)",
+        "Kalsiy va magniyning ishqoriylik hamda metiloranj"
+      ],
+      "x": "«Doimiy (karbonatsiz) qattiqlik kalsiy va magniyning xloridlari, sulfatlari va nitratlari bilan bog'liq va qaynatish bilan yo'qolmaydi.»"
+    },
+    {
+      "q": "Doimiy qattiqlik qanday usulda kamaytiriladi?",
+      "c": "Kimyoviy yumshatish (soda, fosfat) yoki ion almashtirish orqali",
+      "w": [
+        "Qaynatish va quvur hamda choynak devorida nakip hosil qilish orqali",
+        "Trilon B va ammiakli bufer bilan umumiy qattiqlikni titrlash orqali",
+        "Ishqoriylikni xlorid kislota bilan titrlash orqali"
+      ],
+      "x": "«U faqat kimyoviy yumshatish (soda, fosfat) yoki ion almashtirish bilan kamaytiriladi.»"
+    },
+    {
+      "q": "Umumiy qattiqlik qaysi usulda aniqlanadi?",
+      "c": "Trilon B bilan kompleksonometrik titrlash",
+      "w": [
+        "Xlorid kislota bilan ishqoriylikni titrlash",
+        "Metiloranj bilan bikarbonatni cho'ktirish",
+        "Qaynatish bilan karbonatlarni cho'ktirish"
+      ],
+      "x": "«Umumiy qattiqlik kompleksonometrik titrlash bilan (Trilon B va ammiakli bufer, eriochrome qora T indikatori) aniqlanadi.»"
+    },
+    {
+      "q": "Vaqtinchalik qattiqlik qanday titrlash orqali topiladi?",
+      "c": "Ishqoriylikni xlorid kislota bilan titrlash orqali",
+      "w": [
+        "Umumiy qattiqlikni Trilon B bilan titrlash orqali",
+        "Doimiy qattiqlikni qaynatish bilan ayirish orqali",
+        "Bikarbonatlarni ammiakli bufer bilan titrlash orqali"
+      ],
+      "x": "«Vaqtinchalik qattiqlik bikarbonat ioni miqdori bo'yicha, ya'ni ishqoriylikni xlorid kislota bilan titrlash orqali (metiloranj indikatori bilan) topiladi.»"
+    },
+    {
+      "q": "Doimiy qattiqlik qanday hisoblanadi?",
+      "c": "Umumiy va vaqtinchalik qattiqlik farqiga teng",
+      "w": [
+        "Umumiy va vaqtinchalik qattiqlik yig'indisiga teng",
+        "Ishqoriylik va umumiy qattiqlik yig'indisiga teng",
+        "Vaqtinchalik qattiqlik va ishqoriylik farqiga teng"
+      ],
+      "x": "«Doimiy qattiqlik umumiy va vaqtinchalik qattiqlik farqiga teng»"
+    },
+    {
+      "q": "Ichimlik suvi uchun umumiy qattiqlik necha mg-ekv/dm3 dan oshmasligi kerak?",
+      "c": "7 (10 gacha) mg-ekv/dm3",
+      "w": [
+        "3 (6 gacha) mg-ekv/dm3",
+        "6 (9 gacha) mg-ekv/dm3",
+        "9 (10 gacha) mg-ekv/dm3"
+      ],
+      "x": "«Ichimlik suvi uchun umumiy qattiqlik 7 (10 gacha) mg-ekv/dm3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Vaqtinchalik qattiqlik texnikada qanday zarar keltiradi?",
+      "c": "Nakip hosil qiladi, issiqlik o'tkazuvchanlikni kamaytiradi",
+      "w": [
+        "Nakip hosil qiladi, issiqlik o'tkazuvchanlikni oshiradi",
+        "Sovun sarfini kamaytiradi, quvurlarni yumshatadi",
+        "Qozon quvurlarini tozalab, nakipni yo'qotadi"
+      ],
+      "x": "«Vaqtinchalik qattiqlik qozonxona, isitish qurilmalari, bug' qozonlari va maishiy texnikada nakip hosil qiladi, issiqlik o'tkazuvchanlikni kamaytiradi, quvurlarni tiqadi.»"
+    },
+    {
+      "q": "Qattiq suv gigienik jihatdan qanday zarar keltiradi?",
+      "c": "Ta'mini yomonlashtiradi, sovun sarfini oshiradi, teri va sochni quritadi",
+      "w": [
+        "Ta'mini yaxshilaydi, sovun sarfini kamaytiradi, teri va sochni quritadi",
+        "Mineral tanqisligiga olib keladi, sovun sarfini kamaytiradi, ta'mini yaxshilaydi",
+        "Qaynatilganda yo'qoladi, sovun sarfini kamaytiradi, ta'mini yaxshilaydi"
+      ],
+      "x": "«Qattiq suv ta'mini yomonlashtiradi, sovun va yuvish vositalari sarfini oshiradi, teri va sochni quritadi.»"
+    }
+  ],
+  "070": [
+    {
+      "q": "Tuz tarkibidagi yodni aniqlashda kraxmalning vazifasi nima?",
+      "c": "Titrlash tugashini ko'rsatuvchi indikator vazifasini bajaradi",
+      "w": [
+        "Yodni tiosulfatga aylantiruvchi reaktiv vazifasini bajaradi",
+        "Kislotali muhitni sozlovchi reaktiv vazifasini bajaradi",
+        "Tuz eritmasini saqlovchi konservant vazifasini bajaradi"
+      ],
+      "x": "«Kraxmal yodometrik titrlashda indikator vazifasini bajaradi: erkin yod bilan to'q ko'k rangli kompleks hosil qiladi.»"
+    },
+    {
+      "q": "Kraxmal erkin yod bilan qanday rangli kompleks hosil qiladi?",
+      "c": "To'q ko'k rangli",
+      "w": [
+        "Och sariq rangli",
+        "Sarg'ish-jigarrang",
+        "Binafsha-qo'ng'ir rangli"
+      ],
+      "x": "«Kraxmal yodometrik titrlashda indikator vazifasini bajaradi: erkin yod bilan to'q ko'k rangli kompleks hosil qiladi.»"
+    },
+    {
+      "q": "Kraxmal titrlashning qaysi paytida qo'shiladi?",
+      "c": "Yod rangi och sariqqa o'tgandan keyin",
+      "w": [
+        "Titrlashning boshida, yod rangi to'q sariq bo'lganda",
+        "Tiosulfat bilan titrlashning boshida, yod rangi to'q sariq-jigarrang bo'lganda",
+        "Ko'k rang yo'qolgandan keyin"
+      ],
+      "x": "«avval yod rangi och sariqqa o'tguncha tiosulfat bilan titrlanadi, shundan keyingina kraxmal qo'shiladi va ko'k rang yo'qolguncha titrlash davom ettiriladi.»"
+    },
+    {
+      "q": "Kraxmal titrlashning boshida qo'shilsa nima bo'ladi?",
+      "c": "Yodning katta qismi kraxmalga adsorbsiya bo'ladi va rang o'zgarishi noaniq bo'ladi",
+      "w": [
+        "Yodning katta qismi tiosulfat bilan bog'lanadi va rang o'zgarishi aniq bo'ladi",
+        "Kraxmal eritmasi achib, eritma binafsha-qo'ng'ir rang beradi va noaniq bo'ladi",
+        "Yod bug'lanib ketadi va ekvivalent nuqta ko'k rang bilan ko'rinmaydi"
+      ],
+      "x": "«Agar kraxmal erta qo'shilsa, yodning katta qismi kraxmalga adsorbsiya bo'ladi va rang o'zgarishi noaniq bo'ladi»"
+    },
+    {
+      "q": "Kraxmal eritmasi nima sababdan to'yingan natriy xlorid eritmasida tayyorlanadi?",
+      "c": "Mikroorganizmlar rivojlanishidan va achishdan saqlaydi",
+      "w": [
+        "Yodning bug'lanib ketishidan va kislotali muhitdan saqlaydi",
+        "Titrlash vaqtida haroratni 50 °C dan oshirmaydi",
+        "Tiosulfat sarfini nazorat tajribadan ayirib, yodni saqlaydi"
+      ],
+      "x": "«To'yingan natriy xlorid eritmasi kraxmal eritmasini mikroorganizmlar rivojlanishidan va achishdan saqlaydi, shu sababli uni ancha vaqt saqlash mumkin.»"
+    },
+    {
+      "q": "Titrlash nima sababdan xona haroratida o'tkaziladi?",
+      "c": "Yuqori haroratda (>50 °C) rang yo'qoladi",
+      "w": [
+        "Yuqori haroratda (>50 °C) rang paydo bo'ladi",
+        "Xona haroratida 30 soniya turgach rang yo'qoladi",
+        "Kuchli ishqoriy muhitda (>50 °C) rang paydo bo'ladi"
+      ],
+      "x": "«Kraxmal-yod kompleksi haroratga sezgir: yuqori haroratda (>50 °C) rang yo'qoladi, shu sababli titrlash xona haroratida o'tkaziladi.»"
+    },
+    {
+      "q": "Nazorat (bo'sh) tajribadan maqsad nima?",
+      "c": "Reaktivlar va tuzdagi begona moddalar ta'sirini hisobga olish",
+      "w": [
+        "Kraxmal eritmasining saqlash muddatini va sifatini aniqlash",
+        "Tiosulfat tuzatish koeffitsientini va sarfini hisoblash",
+        "Yod bug'larining nafas yo'llariga zararli ta'sirini kamaytirish"
+      ],
+      "x": "«Reaktivlar va tuzdagi begona moddalar ta'sirini hisobga olish uchun yodlanmagan tuz yoki toza NaCl bilan bir xil reaktivlar qo'shilib, nazorat tajriba o'tkaziladi.»"
+    },
+    {
+      "q": "0,5 % li eritma uchun necha gramm eruvchan kraxmal olinadi?",
+      "c": "2,5 g eruvchan kraxmal",
+      "w": [
+        "20,0 g eruvchan kraxmal",
+        "0,5 g eruvchan kraxmal",
+        "10 g eruvchan kraxmal"
+      ],
+      "x": "«Yodlangan tuz tahlilida ishlatiladigan 0,5 % li eritma uchun 2,5 g eruvchan kraxmal 20–30 cm3 to'yingan natriy xlorid eritmasi bilan bir xil suspenziya hosil bo'lguncha aralashtiriladi»"
+    },
+    {
+      "q": "Eskirgan yoki achigan kraxmal eritmasi qanday rang berishi mumkin?",
+      "c": "Binafsha-qo'ng'ir rang",
+      "w": [
+        "Rangsiz, tiniq eritma",
+        "Sarg'ish-jigarrang rang",
+        "To'q ko'k rangli kompleks"
+      ],
+      "x": "«Eskirgan yoki achigan kraxmal eritmasi noaniq, binafsha-qo'ng'ir rang berishi mumkin.»"
+    },
+    {
+      "q": "Titrlash qachon tugagan hisoblanadi?",
+      "c": "Rang yo'qolishi 30 soniya turgach qaytmasa",
+      "w": [
+        "Eritma to'q ko'k rangga o'tib, rang saqlanganda",
+        "Yod rangi och sariqqa o'tib, kraxmal qo'shilganda",
+        "Kraxmal eritmasi qo'shilib, rang paydo bo'lganda"
+      ],
+      "x": "«Rang yo'qolishi 30 soniya turgach qaytmasa, titrlash tugagan hisoblanadi»"
+    }
+  ]
+}

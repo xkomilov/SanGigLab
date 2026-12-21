@@ -1,0 +1,552 @@
+{
+ "086": [
+  {
+   "q": "Fenoldisulfokislota usulida nitratning sariq rangi qaysi yorug'lik filtri bilan o'lchanadi?",
+   "c": "Ko'k yorug'lik filtri (480 nm)",
+   "w": [
+    "Binafsha yorug'lik filtri (400 nm)",
+    "Sariq yorug'lik filtri (420 nm)",
+    "Ultrabinafsha yorug'lik filtri (220 nm)"
+   ],
+   "x": "«Fenoldisulfokislota usulida nitratlar hosil qilgan sariq rang fotoelektrokolorimetrda ko'k yorug'lik filtri bilan (λ = 480 nm) o'lchanadi»"
+  },
+  {
+   "q": "Natriy salitsilat usulida optik zichlik qaysi filtr bilan o'lchanadi?",
+   "c": "Binafsha (ko'k-binafsha) filtr",
+   "w": [
+    "Ko'k yorug'lik filtri (480 nm)",
+    "Sariq yorug'lik filtri (400 nm)",
+    "Ko'k filtr, kyuveta 1–5 sm"
+   ],
+   "x": "«binafsha (ko'k-binafsha) yorug'lik filtri ishlatiladi»"
+  },
+  {
+   "q": "O'zbekistonda ichimlik suvi uchun nitrat chegarasi qancha?",
+   "c": "45 mg/dm3 (nitrat bo'yicha)",
+   "w": [
+    "10 mg/dm3 (nitrat bo'yicha)",
+    "20 mg/dm3 (nitrat bo'yicha)",
+    "0,7 mg/dm3 (nitrat bo'yicha)"
+   ],
+   "x": "«O'zbekistonda ichimlik suvi uchun nitrat chegarasi 45 mg/dm3 (nitrat bo'yicha)»"
+  },
+  {
+   "q": "Nitratlarning ortiqcha miqdori bolalarda qanday xavfni oshiradi?",
+   "c": "Methemoglobinemiya xavfini oshiradi",
+   "w": [
+    "Suv rangi intensivligini oshiradi",
+    "Optik zichlik qiymatini oshiradi",
+    "Nitritlar miqdorini kamaytiradi"
+   ],
+   "x": "«ularning ortiqcha miqdori bolalarda methemoglobinemiya xavfini oshiradi»"
+  },
+  {
+   "q": "Fenoldisulfokislota usulida xalaqit beruvchi xloridlar qanday bartaraf etiladi?",
+   "c": "Kumush sulfat bilan cho'ktiriladi",
+   "w": [
+    "Sulfat kislota bilan cho'ktiriladi",
+    "Ammiak bilan cho'ktiriladi",
+    "Natriy salitsilat bilan cho'ktiriladi"
+   ],
+   "x": "«Xloridlar (10 mg/dm3 dan yuqori) fenoldisulfokislota usulida xalaqit beradi va kumush sulfat bilan cho'ktiriladi»"
+  },
+  {
+   "q": "Suv rangi nitrat tahlilida nima yordamida olib tashlanadi?",
+   "c": "Alyuminiy gidroksid suspenziyasi",
+   "w": [
+    "Kumush sulfat qo'shib cho'ktiriladi",
+    "Namuna chinni idishda quritiladi",
+    "Ishqor qo'shib aralashtiriladi"
+   ],
+   "x": "«Rang alyuminiy gidroksid suspenziyasi bilan olib tashlanadi»"
+  },
+  {
+   "q": "Kalibrlash uchun kaliy nitratning standart eritmasidan qancha olinadi?",
+   "c": "0,5–10 sm3",
+   "w": [
+    "1–5 sm3",
+    "0,1–0,5 sm3",
+    "0,7–20 sm3"
+   ],
+   "x": "«Kaliy nitratning standart eritmasidan (1 sm3 = 0,01 mg N) 0,5–10 sm3 olinib, namuna kabi qayta ishlanadi»"
+  },
+  {
+   "q": "Optik zichlik reaktiv qo'shilgandan keyin odatda qancha vaqt ichida o'lchanadi?",
+   "c": "10 daqiqa ichida",
+   "w": [
+    "5 daqiqa ichida",
+    "20 daqiqa ichida",
+    "100 daqiqa ichida"
+   ],
+   "x": "«odatda reaktiv qo'shilgandan keyin 10 daqiqa ichida»"
+  },
+  {
+   "q": "Nitrat azotidan nitrat ioniga o'tish koeffitsiyenti taxminan qancha?",
+   "c": "Taxminan 4,43",
+   "w": [
+    "Taxminan 0,01",
+    "Taxminan 0,7",
+    "Taxminan 45"
+   ],
+   "x": "«nitrat azotidan nitratga o'tish koeffitsiyenti taxminan 4,43»"
+  },
+  {
+   "q": "UV spektrofotometriya usulida nitrat qaysi to'lqin uzunligida aniqlanadi?",
+   "c": "220 nm",
+   "w": [
+    "480 nm",
+    "400 nm",
+    "420 nm"
+   ],
+   "x": "«UV spektrofotometriya (220 nm)»"
+  },
+  {
+   "q": "Spektrofotometrda nitrofenol tuzining sariq rangi uchun qaysi soha tanlanadi?",
+   "c": "Taxminan 400–420 nm sohasi",
+   "w": [
+    "Taxminan 220–480 nm sohasi",
+    "Taxminan 480–490 nm sohasi",
+    "Taxminan 0,5–10 nm sohasi"
+   ],
+   "x": "«spektrofotometrda nitrofenol tuzi sariq rangi uchun taxminan 400–420 nm sohasi tanlanadi»"
+  }
+ ],
+ "087": [
+  {
+   "q": "Nitratni aniqlashda kyuvetalarning ish qatlami qalinligi qancha bo'lishi kerak?",
+   "c": "1–5 sm qatlam qalinligi",
+   "w": [
+    "0,5–10 sm qatlam qalinligi",
+    "0,1–0,8 sm qatlam qalinligi",
+    "2–3 sm qatlam qalinligi"
+   ],
+   "x": "«kyuvetalarning ish qatlami qalinligi 1–5 sm (10–50 mm) bo'lishi kerak»"
+  },
+  {
+   "q": "Optik zichlik qaysi oraliqda bo'lishi eng ma'qul?",
+   "c": "0,1–0,8 oralig'ida",
+   "w": [
+    "0,02–0,1 oralig'ida",
+    "0,8–1,5 oralig'ida",
+    "1,5–2 oralig'ida"
+   ],
+   "x": "«Optik zichlik 0,1–0,8 oralig'ida bo'lishi eng ma'qul»"
+  },
+  {
+   "q": "Kam konsentratsiyada (0,5–2 mg/dm3) qaysi kyuveta ishlatiladi?",
+   "c": "3–5 sm kyuveta",
+   "w": [
+    "1 sm kyuveta",
+    "2–3 sm kyuveta",
+    "0,5–2 sm kyuveta"
+   ],
+   "x": "«Kam konsentratsiyada (0,5–2 mg/dm3) 3–5 sm kyuveta, o'rtacha konsentratsiyada 2–3 sm, yuqori konsentratsiyada (6–10 mg/dm3) 1 sm kyuveta ishlatiladi»"
+  },
+  {
+   "q": "Ko'rinadigan sohada qanday kyuvetalar ishlatiladi?",
+   "c": "Oddiy optik shisha kyuvetalar",
+   "w": [
+    "Kvars optik kyuvetalar",
+    "Tirnalgan shisha kyuvetalar",
+    "Ingichkaroq shisha kyuvetalar"
+   ],
+   "x": "«Ko'rinadigan sohada oddiy optik shisha kyuvetalar ishlatiladi»"
+  },
+  {
+   "q": "Kyuveta qanday ushlanadi?",
+   "c": "Faqat yon yuzalaridan ushlanadi",
+   "w": [
+    "Ish yuzalaridan ushlanadi",
+    "Quruq toza mato bilan ushlanadi",
+    "Nol eritma bilan ushlanadi"
+   ],
+   "x": "«Kyuveta faqat yon yuzalaridan ushlanadi»"
+  },
+  {
+   "q": "Ikki kyuvetaga distillangan suv solinganda optik zichlik farqi qancha bo'lsa, juft mos emas?",
+   "c": "0,005 dan oshsa",
+   "w": [
+    "0,02 dan oshsa",
+    "0,1 dan oshsa",
+    "0,8 dan oshsa"
+   ],
+   "x": "«farq 0,005 dan oshsa, juft mos emas»"
+  },
+  {
+   "q": "Sulfat kislotali namuna ishlatilgandan keyin kyuvetaga nima qilinadi?",
+   "c": "Kyuveta darhol chayiladi",
+   "w": [
+    "Kyuveta qattiq cho'tka bilan tozalanadi",
+    "Kyuveta nol eritma bilan almashtiriladi",
+    "Kyuveta juft sifatida o'rnatiladi"
+   ],
+   "x": "«Sulfat kislotali namuna kuchli ta'sir etadi, shu sababli kyuveta darhol chayiladi»"
+  },
+  {
+   "q": "1–5 sm kyuvetalarning sig'imi taxminan qancha?",
+   "c": "Taxminan 3–25 sm3 atrofida",
+   "w": [
+    "Taxminan 1–5 sm3 atrofida",
+    "Taxminan 10–50 sm3 atrofida",
+    "Taxminan 0,5–10 sm3 atrofida"
+   ],
+   "x": "«1–5 sm kyuvetalarning sig'imi taxminan 3–25 sm3 atrofida»"
+  },
+  {
+   "q": "Optik zichlik juda kichik (0,02 dan past) bo'lsa, nima oshadi?",
+   "c": "Nisbiy xato oshadi",
+   "w": [
+    "Asbob shovqini oshadi",
+    "Qatlam qalinligi oshadi",
+    "Rang barqarorligi oshadi"
+   ],
+   "x": "«Optik zichlik juda kichik (0,02 dan past) bo'lsa, nisbiy xato oshadi»"
+  },
+  {
+   "q": "Nol eritma optik zichligi yuqori bo'lsa, nimani tekshirish kerak?",
+   "c": "Reaktivlar yoki suv tozaligini",
+   "w": [
+    "Kalibrlash grafigi qalinligini",
+    "Kyuveta juftligi sig'imini",
+    "Filtr kyuveta qalinligini"
+   ],
+   "x": "«Nol eritma optik zichligi yuqori bo'lsa, reaktivlar yoki suv tozaligini tekshirish kerak»"
+  },
+  {
+   "q": "Kalibrlash grafigi tuzilgan kyuveta qalinligi o'zgarsa, nima qilinadi?",
+   "c": "Grafik yangidan tuziladi",
+   "w": [
+    "Nol eritma yangidan tayyorlanadi",
+    "Filtr yangidan almashtiriladi",
+    "Namuna yangidan suyultiriladi"
+   ],
+   "x": "«Qalinlik o'zgarsa, grafik yangidan tuziladi yoki qiymatlar qalinliklar nisbatiga qayta hisoblanadi»"
+  }
+ ],
+ "088": [
+  {
+   "q": "Ftoridlarni aniqlashda kam konsentratsiyalarda ko'pincha qanday qalinlikdagi kyuveta ishlatiladi?",
+   "c": "30–50 mm li kyuveta",
+   "w": [
+    "5–6 mm li kyuveta",
+    "0,05–0,3 mm li kyuveta",
+    "10–25 mm li kyuveta"
+   ],
+   "x": "«ko'pincha 30–50 mm li kyuveta ishlatiladi»"
+  },
+  {
+   "q": "Ftorni fotometrik aniqlashda optik zichlik qaysi to'lqin uzunligida o'lchanadi?",
+   "c": "600 ± 10 nm",
+   "w": [
+    "590 ± 10 nm",
+    "610 ± 10 nm",
+    "600 ± 30 nm"
+   ],
+   "x": "«optik zichlik 600 ± 10 nm to'lqin uzunligida o'lchanadi»"
+  },
+  {
+   "q": "Ftorid ioni alizarinkompleksonning lantan bilan hosil qilgan qizil kompleksini qanday kompleksga aylantiradi?",
+   "c": "Ko'k rangli uch komponentli kompleks",
+   "w": [
+    "Qizil rangli ikki komponentli kompleks",
+    "Qizil rangli uch komponentli kompleks",
+    "Ko'k rangli ikki komponentli kompleks"
+   ],
+   "x": "«uni ko'k rangli uch komponentli kompleksga aylantiradi»"
+  },
+  {
+   "q": "Ftoridning standart eritmalari va namunalar qanday idishda saqlanadi?",
+   "c": "Polietilen yoki plastmassa idishda",
+   "w": [
+    "Shisha idishda uzoq saqlanadi",
+    "Konsentrlangan shisha idishda",
+    "Tahlil qilinadigan shisha idishda"
+   ],
+   "x": "«shu sababli standart eritmalar va namunalar polietilen yoki boshqa plastmassa idishda saqlanadi»"
+  },
+  {
+   "q": "Alyuminiy qanday miqdordan ortganda ftorid aniqlashga xalaqit beradi?",
+   "c": "0,2 mg/dm3 dan ortiq",
+   "w": [
+    "0,7 mg/dm3 dan ortiq",
+    "0,05 mg/dm3 dan ortiq",
+    "1,0 mg/dm3 dan ortiq"
+   ],
+   "x": "«Alyuminiy (0,2 mg/dm3 dan ortiq) va temir (0,7 mg/dm3 dan ortiq) ftorid bilan mustahkam kompleks hosil qilib, natijani pasaytiradi»"
+  },
+  {
+   "q": "Qoldiq xlor reaktivni oksidlab rangni buzmasligi uchun nima qilinadi?",
+   "c": "Tiosulfat bilan zararsizlantiriladi",
+   "w": [
+    "Aseton bilan zararsizlantiriladi",
+    "Distillash bilan zararsizlantiriladi",
+    "Lantan bilan zararsizlantiriladi"
+   ],
+   "x": "«shu sababli tiosulfat bilan zararsizlantiriladi»"
+  },
+  {
+   "q": "Ftorni fotometrik aniqlash usulining o'lchash diapazoni qanday?",
+   "c": "0,05–1,0 mg/dm3",
+   "w": [
+    "0,04–1,0 mg/dm3",
+    "0,05–0,3 mg/dm3",
+    "0,2–0,7 mg/dm3"
+   ],
+   "x": "«Usulning o'lchash diapazoni 0,05–1,0 mg/dm3»"
+  },
+  {
+   "q": "Ftor tahlilida kalibrlash uchun kamida nechta nuqta tayyorlanadi?",
+   "c": "Kamida 5–6 nuqta",
+   "w": [
+    "Kamida 25 nuqta",
+    "Kamida 10 nuqta",
+    "Kamida 50 nuqta"
+   ],
+   "x": "«Kalibrlash uchun kamida 5–6 nuqta tayyorlanadi, bo'sh tajriba bilan birga»"
+  },
+  {
+   "q": "Ichimlik suvida ftor me'yoridan kam bo'lsa, qanday xavf oshadi?",
+   "c": "Tish kariesi xavfi oshadi",
+   "w": [
+    "Suyak fluorozi rivojlanadi",
+    "Tishlarda dog'lar paydo bo'ladi",
+    "Kalsiy almashinuvini buzadi"
+   ],
+   "x": "«me'yoridan kam bo'lsa, tish kariesi xavfi oshadi»"
+  },
+  {
+   "q": "Ionselektiv elektrod bilan potensiometrik aniqlash qaysi namunalarda qulay?",
+   "c": "Rangli yoki loyqa namunalarda",
+   "w": [
+    "Alyuminiy ko'p bo'lgan namunalarda",
+    "Aseton qo'shilgan namunalarda",
+    "Konservantsiz namunalarda"
+   ],
+   "x": "«u rangli yoki loyqa namunalarda qulay va kyuvetasiz»"
+  }
+ ],
+ "089": [
+  {
+   "q": "SEO va JSQ xizmatining markaziy apparati nimadan iborat?",
+   "c": "Vazirlik huzuridagi qo'mita",
+   "w": [
+    "Viloyat va shahar boshqarmalari",
+    "Tuman bo'limlari va markazlari",
+    "Milliy referens laboratoriya"
+   ],
+   "x": "«markaziy apparat (Sog'liqni saqlash vazirligi huzuridagi qo'mita)»"
+  },
+  {
+   "q": "Davlat sanitariya nazorati qaysi shakllarda amalga oshiriladi?",
+   "c": "Profilaktik va joriy nazorat",
+   "w": [
+    "Hududiy va tuman nazorati",
+    "Ichki va tashqi nazorat",
+    "Metrologik va laboratoriya nazorati"
+   ],
+   "x": "«Bu faoliyat profilaktik (ogohlantiruvchi) va joriy (muntazam) nazorat shakllarida amalga oshiriladi»"
+  },
+  {
+   "q": "Milliy referens laboratoriya qanday vazifani bajaradi?",
+   "c": "Metodik rahbarlik va murakkab tahlillar",
+   "w": [
+    "Namunalarni yorliqlash va dalolatnoma tuzish",
+    "Xodimlarni mehnat muhofazasi bo'yicha o'qitish",
+    "Ichki audit va sifat nazorati"
+   ],
+   "x": "«u metodik rahbarlikni amalga oshiradi, murakkab tahlillarni o'tkazadi»"
+  },
+  {
+   "q": "Vivariy va turar-joy binolari orasida qancha masofa bo'lishi kerak?",
+   "c": "Kamida 50 m",
+   "w": [
+    "Kamida 5 m",
+    "Kamida 30 m",
+    "Kamida 4 m"
+   ],
+   "x": "«vivariy va turar-joy binolari orasida kamida 50 m masofa»"
+  },
+  {
+   "q": "SES uchastkasidagi to'siq balandligi qancha bo'lishi nazarda tutiladi?",
+   "c": "1,6 m balandlikdagi to'siq",
+   "w": [
+    "5 m balandlikdagi to'siq",
+    "4 m balandlikdagi to'siq",
+    "50 m balandlikdagi to'siq"
+   ],
+   "x": "«devor bo'ylab 5 m gacha yashil zona va 1,6 m balandlikdagi to'siq bo'lishi»"
+  },
+  {
+   "q": "Sterillik tekshiruvi boksilari qanday bo'ladi?",
+   "c": "Derazasiz bo'ladi",
+   "w": [
+    "Yashil zona bilan o'ralgan",
+    "Mehnat muhofazasi qoidalariga muvofiq",
+    "Sovutgich kameralari bilan jihozlanadi"
+   ],
+   "x": "«ular derazasiz bo'ladi»"
+  },
+  {
+   "q": "Sinov laboratoriyalari qaysi talablarga muvofiq akkreditatsiyadan o'tadi?",
+   "c": "ISO/IEC 17025 talablariga muvofiq",
+   "w": [
+    "QMQ 2.08.06-97 talablariga muvofiq",
+    "PQ-4790-son talablariga muvofiq",
+    "Prezident qarori talablariga muvofiq"
+   ],
+   "x": "«Sinov laboratoriyalari xalqaro ISO/IEC 17025 talablariga muvofiq akkreditatsiyadan o'tadi»"
+  },
+  {
+   "q": "Qishloq tumanlarida laboratoriya yo'nalishlari qanday tashkil etiladi?",
+   "c": "Bir necha yo'nalish bitta laboratoriyada birlashtiriladi",
+   "w": [
+    "Har bir yo'nalish alohida bo'limga ajratiladi",
+    "Barcha yo'nalishlar Milliy referens laboratoriyaga topshiriladi",
+    "Yo'nalishlar viloyat laboratoriyalariga o'tkaziladi"
+   ],
+   "x": "«qishloq tumanlarida esa bir necha yo'nalish bitta laboratoriyada birlashtiriladi»"
+  },
+  {
+   "q": "O'lchash birligining yagonaligini ta'minlash uchun o'lchash vositalari nima qilinadi?",
+   "c": "Muntazam qiyoslanadi (kalibrlanadi)",
+   "w": [
+    "Muntazam arxivlanadi va saqlanadi",
+    "Muntazam yorliqlanadi va ro'yxatga olinadi",
+    "Muntazam zararsizlantiriladi"
+   ],
+   "x": "«o'lchash vositalari muntazam qiyoslanadi (kalibrlanadi), tekshiruv sertifikatlari saqlanadi»"
+  },
+  {
+   "q": "Xavfni tahlil qilishga asoslangan nazoratda qaysi obyektlar ko'proq tekshiriladi?",
+   "c": "Xavfi yuqori obyektlar",
+   "w": [
+    "Barcha obyektlar bir xil muddatda",
+    "Tuman va shahar obyektlari",
+    "Ishlab chiqarish muhiti obyektlari"
+   ],
+   "x": "«xavfi yuqori obyektlar ko'proq va tez-tez tekshiriladi»"
+  },
+  {
+   "q": "Respublika va viloyat SES larda o'quv xonasi har bir o'ringa qancha maydonga ega bo'lishi kerak?",
+   "c": "4 m2 dan kam bo'lmagan",
+   "w": [
+    "30 m2 dan kam bo'lmagan",
+    "5 m2 dan kam bo'lmagan",
+    "50 m2 dan kam bo'lmagan"
+   ],
+   "x": "«har bir o'ringa 4 m2 dan kam bo'lmagan, jami kamida 30 m2»"
+  }
+ ],
+ "090": [
+  {
+   "q": "Hujjatlar ierarxiyasida quyi daraja hujjat yuqori daraja hujjatga nisbatan qanday bo'ladi?",
+   "c": "Yuqoridagiga zid bo'la olmaydi",
+   "w": [
+    "Yuqoridagidan ustun bo'ladi",
+    "Yuqoridagiga zid bo'lishi mumkin",
+    "Yuqoridagidan oldin qabul qilinadi"
+   ],
+   "x": "«Quyi daraja hujjat yuqoridagiga zid bo'la olmaydi»"
+  },
+  {
+   "q": "Direktiv hujjatlar kim tomonidan kimga beriladi?",
+   "c": "Yuqori organ tomonidan quyi tashkilotlarga",
+   "w": [
+    "Quyi tashkilot tomonidan yuqori organga",
+    "Laboratoriya tomonidan xodimlarga",
+    "Qo'mita tomonidan aholiga"
+   ],
+   "x": "«Direktiv hujjatlar yuqori organ tomonidan quyi tashkilotlarga majburiy bajarish uchun beriladigan farmon, qaror va buyruqlardir»"
+  },
+  {
+   "q": "Sanitariya qoidalari va normalari nimani aniqlaydi?",
+   "c": "Inson uchun xavfsiz atrof-muhit va mahsulot sharoitlarini",
+   "w": [
+    "Xodimlarning huquqlari, vazifalari va javobgarligini",
+    "Hujjatlarning nazorat nusxalarini yuritish tartibini",
+    "Tahlil usullarining aniqlik va takrorlanuvchanlik darajasini"
+   ],
+   "x": "«inson uchun xavfsiz atrof-muhit va mahsulot sharoitlarini aniqlaydi»"
+  },
+  {
+   "q": "Davlat standartlari (O'zDSt, GOST, O'zMSt) nimani belgilaydi?",
+   "c": "Texnik talablarni va sinov usullarini",
+   "w": [
+    "Hujjatlar yuridik kuchini va ierarxiyasini",
+    "Xodimlar vazifalarini va huquqlarini",
+    "Ichki tartib va navbatchilik qoidalarini"
+   ],
+   "x": "«Davlat standartlari (O'zDSt, GOST, O'zMSt) mahsulot, xizmat va usullarga qo'yiladigan texnik talablarni va sinov usullarini belgilaydi»"
+  },
+  {
+   "q": "Uslubiy ko'rsatmalar (MUK, MU) nimani tavsiflaydi?",
+   "c": "Tahlil usullarini batafsil",
+   "w": [
+    "Ichki tartib qoidalarini batafsil",
+    "Laboratoriya vakolatini batafsil",
+    "Yuridik kuch tartibini batafsil"
+   ],
+   "x": "«tahlil usullarini batafsil tavsiflaydi»"
+  },
+  {
+   "q": "Laboratoriyaning ichki hujjatlari qanday bo'lishi shart?",
+   "c": "Yuqori hujjatlarga mos bo'lishi va muddatida yangilanishi",
+   "w": [
+    "Sanitariya qoidalariga zid bo'lmasligi va arxivlanishi",
+    "Prezident qarorlari bilan tasdiqlanishi va yangilanishi",
+    "Vazirlik buyruqlari bilan tasdiqlanishi va ro'yxatga olinishi"
+   ],
+   "x": "«Ular yuqori hujjatlarga mos bo'lishi va muddatida yangilanishi shart»"
+  },
+  {
+   "q": "Hujjatlarni boshqarishda bekor qilingan nusxalar nima qilinadi?",
+   "c": "Olib qo'yiladi",
+   "w": [
+    "Nazorat nusxasi sifatida saqlanadi",
+    "O'zgartirishlar kiritiladi",
+    "Ro'yxatga olish jurnaliga yoziladi"
+   ],
+   "x": "«bekor qilingan nusxalar olib qo'yiladi»"
+  },
+  {
+   "q": "Bir nechta hujjat bir-biriga zid bo'lsa, qaysi hujjat ustun bo'ladi?",
+   "c": "Yuqori yuridik kuchli hujjat",
+   "w": [
+    "Quyi yuridik kuchli hujjat",
+    "Ichki yuridik kuchli hujjat",
+    "Uslubiy ko'rsatma hujjati"
+   ],
+   "x": "«Bir nechta hujjat bir-biriga zid bo'lsa, yuqori yuridik kuchli hujjat ustun»"
+  },
+  {
+   "q": "Yangi hujjat chiqqanda xodimlar u bilan qanday tanishtiriladi?",
+   "c": "Imzo qo'ydirib tanishtiriladi",
+   "w": [
+    "Tekshiruvlarda namoyish etiladi",
+    "Xodimlar o'qitiladi",
+    "Hisobotga kiritib tanishtiriladi"
+   ],
+   "x": "«Yangi hujjat chiqqanda xodimlar u bilan imzo qo'ydirib tanishtiriladi»"
+  },
+  {
+   "q": "Nega forum yoki noma'lum fayl ishonchli hisoblanmaydi?",
+   "c": "Matn buzilgan yoki eskirgan bo'lishi mumkin",
+   "w": [
+    "Yuridik kuchi yuqori bo'lishi mumkin",
+    "Nazorat nusxasi saqlanmagan bo'lishi mumkin",
+    "Hujjat bekor qilinmagan bo'lishi mumkin"
+   ],
+   "x": "«ularda matn buzilgan yoki eskirgan bo'lishi mumkin»"
+  },
+  {
+   "q": "Qonun hujjatlar tizimida nimani beradi?",
+   "c": "Umumiy printsiplarni beradi",
+   "w": [
+    "Aniq texnik talablarni ochib beradi",
+    "Amalga oshirish mexanizmini belgilaydi",
+    "Laboratoriya sharoitiga moslashtiradi"
+   ],
+   "x": "«Qonun umumiy printsiplarni beradi»"
+  }
+ ]
+}

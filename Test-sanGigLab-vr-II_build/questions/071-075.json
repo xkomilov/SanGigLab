@@ -1,0 +1,552 @@
+{
+  "071": [
+    {
+      "q": "Ortiqcha permanganatni qaytarish uchun qaysi eritma ishlatiladi?",
+      "c": "Gidroksilamin eritmasi",
+      "w": [
+        "Qalay (II) xlorid eritmasi",
+        "Natriy borgidrid eritmasi",
+        "Kaliy dixromat eritmasi"
+      ],
+      "x": "«Uni yo'qotish uchun 10–20 % li gidroksilamin gidroxlorid (yoki natriy xlorid-gidroksilamin sulfat) eritmasi rangsizlanguncha qo'shiladi»"
+    },
+    {
+      "q": "Sovuq bug' usulida Hg2+ ni metall simobgacha qaytarish uchun qaysi eritma qo'llanadi?",
+      "c": "Qalay (II) xlorid eritmasi",
+      "w": [
+        "Gidroksilamin gidroxlorid eritmasi",
+        "Kaliy permanganat eritmasi",
+        "Nitrat kislota eritmasi"
+      ],
+      "x": "«Sovuq bug' usulida Hg2+ metall simobgacha qaytariladi: 10 % li qalay (II) xlorid eritmasi xlorid kislotada yoki natriy borgidrid eritmasi (ishqoriy muhitda) qo'llanadi»"
+    },
+    {
+      "q": "Kaliy permanganat eritmasi nima sababdan yangi tayyorlanadi?",
+      "c": "Yorug'likda parchalanadi",
+      "w": [
+        "Havoda oksidlanadi",
+        "Suvda sekin parchalanadi",
+        "Idish devoriga adsorbsiya bo'ladi"
+      ],
+      "x": "«Eritma yangi tayyorlanadi, chunki yorug'likda parchalanadi»"
+    },
+    {
+      "q": "Simobning standart eritmalarini barqarorlashtirish uchun qaysi oksidlovchi stabilizator qo'llanadi?",
+      "c": "K2Cr2O7 yoki KMnO4",
+      "w": [
+        "SnCl2 yoki NaBH4",
+        "Nitrat yoki sulfat kislota",
+        "Hg2+ yoki Hg0"
+      ],
+      "x": "«Shu sababli standart eritmalar kislotali muhitda (1 mol/dm3 HNO3) va oksidlovchi stabilizator (K2Cr2O7 yoki KMnO4) bilan, shisha yoki politetraftoretilen idishda saqlanadi»"
+    },
+    {
+      "q": "Havodagi simob bug'ini yutish uchun qaysi eritma qo'llanadi?",
+      "c": "Sulfat kislotali permanganat",
+      "w": [
+        "Nitrat kislotali dixromat",
+        "Xlorid kislotali qalay xlorid",
+        "Ishqoriy natriy borgidrid"
+      ],
+      "x": "«Havoda simob bug'i yutuvchi eritma (sulfat kislotali permanganat yoki yod monoxlorid) yoki oltin sorbentda ushlanadi»"
+    },
+    {
+      "q": "Bo'sh tajriba nimani hisobga oladi?",
+      "c": "Reaktivlar tarkibidagi simob izlarini",
+      "w": [
+        "Idish devoriga adsorbsiya bo'lgan simobni",
+        "Namunadagi metilsimob shaklini",
+        "Ortiqcha permanganat qoldig'ini"
+      ],
+      "x": "«Bo'sh tajriba reaktivlar tarkibidagi simob izlarini hisobga oladi»"
+    },
+    {
+      "q": "Demerkurizatsiya eritmalari nima maqsadda ishlatiladi?",
+      "c": "Simob to'kilgan yuzani zararsizlantirish",
+      "w": [
+        "Simob bug'ini oltin sorbentda ushlash",
+        "Namunani nitrat kislotada minerallashtirish",
+        "Standart eritmani kislotali muhitda stabillash"
+      ],
+      "x": "«Simob to'kilganda yuzani zararsizlantirish uchun temir (III) xlorid, kaliy permanganat (kislotali), natriy tiosulfat, polisulfid, xlorli ohak, natriy gipoxlorit kabi eritmalar ishlatilishi mumkin»"
+    },
+    {
+      "q": "Metilsimob alohida aniqlanishi kerak bo'lsa, qaysi usul qo'llanadi?",
+      "c": "Xromatografik usul",
+      "w": [
+        "Fotometrik usul",
+        "Mikroto'lqinli usul",
+        "Reflyuks usuli"
+      ],
+      "x": "«Metilsimob alohida aniqlanishi kerak bo'lsa, xromatografik usul qo'llanadi, chunki u oksidlanishdan oldin ajratiladi»"
+    },
+    {
+      "q": "Simob to'kilsa, darhol qanday ish bajariladi?",
+      "c": "Demerkurizatsiya bajariladi",
+      "w": [
+        "Kalibrlash bajariladi",
+        "Stabilizatsiya bajariladi",
+        "Minerallashtirish bajariladi"
+      ],
+      "x": "«Simob to'kilsa, demerkurizatsiya darhol bajariladi»"
+    },
+    {
+      "q": "Simob saqlovchi chiqindilar qanday yig'iladi?",
+      "c": "Alohida idishlarga yig'iladi",
+      "w": [
+        "Tortma shkafda yig'iladi",
+        "Shisha idishda yig'iladi",
+        "Kislotali muhitda yig'iladi"
+      ],
+      "x": "«Simob saqlovchi chiqindilar alohida idishlarga yig'iladi, kanalizatsiyaga tashlanmaydi»"
+    },
+    {
+      "q": "Asosiy standart eritma qaysi tuzdan tayyorlanadi?",
+      "c": "Simob (II) xlorid yoki nitratdan",
+      "w": [
+        "Qalay (II) xlorid yoki nitratdan",
+        "Kaliy dixromat yoki permanganatdan",
+        "Natriy xlorid yoki sulfatdan"
+      ],
+      "x": "«Asosiy standart eritma simob (II) xlorid yoki nitratdan tayyorlanadi»"
+    }
+  ],
+  "072": [
+    {
+      "q": "Mufel pechida namuna nimadan ifloslanmaydi?",
+      "c": "Olov va yoqilg'i mahsulotlaridan",
+      "w": [
+        "Termopara va issiqlik izolyatsiyasidan",
+        "Pinset va eksikator namligidan",
+        "Nixrom sim va shamot kameradan"
+      ],
+      "x": "«Uning ishchi kamerasi (mufel) isitish elementlaridan ajratilgan bo'lib, namuna olov va yoqilg'i mahsulotlari bilan ifloslanmaydi»"
+    },
+    {
+      "q": "Oziq-ovqat mahsulotlarining kul miqdori qanday aniqlanadi?",
+      "c": "Namunani doimiy massagacha kuydirib",
+      "w": [
+        "Namunani quritish shkafida quritib",
+        "Namunani eksikatorda sovitib tortib",
+        "Kulni nitrat kislotada eritib"
+      ],
+      "x": "«Oziq-ovqat mahsulotlarining kul miqdori namunani doimiy massagacha kuydirib aniqlanadi»"
+    },
+    {
+      "q": "Kalsinatsiya nima?",
+      "c": "Moddani yuqori haroratda qizdirib, doimiy massaga keltirish",
+      "w": [
+        "Namunani kislotada eritib, kul hosil qilishni tezlashtirish",
+        "Tigelni eksikatorda sovitib, doimiy massagacha tortish",
+        "Organik matritsani ko'mirlab, uchuvchan elementlarni saqlash"
+      ],
+      "x": "«Kalsinatsiya — moddani yuqori haroratda qizdirib, uchuvchan komponentlarni (suv, CO2) chiqarib, doimiy massaga keltirish»"
+    },
+    {
+      "q": "Kul massasining namuna massasiga nisbati nimani beradi?",
+      "c": "Kul foizini",
+      "w": [
+        "Namlik foizini",
+        "Tiklanish foizini",
+        "Kuyish yo'qotishini"
+      ],
+      "x": "«Kul massasining namuna massasiga nisbati kul foizini beradi»"
+    },
+    {
+      "q": "Quruq minerallashtirishdan keyin kul qaysi kislotada eritiladi?",
+      "c": "Nitrat kislotada",
+      "w": [
+        "Sulfat kislotada",
+        "Magniy nitratda",
+        "Eksikatorda sovitib"
+      ],
+      "x": "«Og'ir metallar (qo'rg'oshin, kadmiy, mis, rux, temir) ni aniqlashdan oldin organik matritsa kuydirib yo'qotiladi: namuna 450–550 °C da kuydirilib, kul kislotada (nitrat kislota) eritiladi»"
+    },
+    {
+      "q": "Tahlildan oldin tigellar nima maqsadda mufelda qizdiriladi?",
+      "c": "Namlik va uchuvchi ifloslanishni yo'qotish",
+      "w": [
+        "Uchuvchan elementlar yo'qolishini baholash",
+        "Pech haroratini termopara bilan nazorat qilish",
+        "Kulni nitrat kislotada eritishga tayyorlash"
+      ],
+      "x": "«Tahlildan oldin chinni, kvarts yoki platina tigellar mufelda 500–800 °C da qizdirilib, namlikni va uchuvchi ifloslanishni yo'qotish uchun tayyorlanadi, so'ngra eksikatorda sovitiladi va tortiladi»"
+    },
+    {
+      "q": "Kuydirishdan oldin namuna nima sababdan ko'mirlanadi?",
+      "c": "Ho'l namuna sachrab ketmasligi",
+      "w": [
+        "Kul kameraga yopishmasligi",
+        "Issiq tigelda namlik yutilmasligi",
+        "Pech tashqi sirti qizimasligi"
+      ],
+      "x": "«Kuydirishdan oldin namuna quritiladi va ko'mirlanadi, aks holda ho'l namuna sachrab ketadi»"
+    },
+    {
+      "q": "Tigel nima sababdan eksikatorda sovitiladi?",
+      "c": "Issiq tigelda kul namlikni yutadi",
+      "w": [
+        "Issiq tigelda namuna sachrab ketadi",
+        "Issiq tigelda kul kislotada eritiladi",
+        "Issiq tigelda massa doimiy bo'ladi"
+      ],
+      "x": "«Sovitish eksikatorda o'tkaziladi, chunki issiq tigelda kul namlikni yutadi»"
+    },
+    {
+      "q": "Organik namunalarni kuydirishda to'liq yonish uchun nima ta'minlanadi?",
+      "c": "Kislorod yetarli bo'lishi",
+      "w": [
+        "Eshik ochilganda isitish o'chirilishi",
+        "Namuna tigel hajmining yarmidan oshmasligi",
+        "Pech tortma shkafda o'rnatilishi"
+      ],
+      "x": "«Organik namunalarni kuydirishda kislorod yetarli bo'lishi, to'liq yonish uchun eshik vaqti-vaqti bilan biroz ochilishi kerak»"
+    },
+    {
+      "q": "Pech harorati metrologik nazoratda qanday tekshiriladi?",
+      "c": "Mustaqil termopara bilan solishtirib",
+      "w": [
+        "Displey ko'rsatkichini jurnalda saqlab",
+        "Kul miqdorini aniqlab solishtirib",
+        "Eksikatorda sovitib tortib"
+      ],
+      "x": "«Pech harorati davriy tekshiruv va kalibrlashdan o'tadi: mustaqil termopara yordamida haqiqiy harorat displey ko'rsatkichi bilan solishtiriladi»"
+    },
+    {
+      "q": "Uchuvchan elementlar yo'qotilishini baholash uchun qanday sinov o'tkaziladi?",
+      "c": "Tiklanish sinovi",
+      "w": [
+        "Kalibrlash sinovi",
+        "Kuyish sinovi",
+        "Blokirovka sinovi"
+      ],
+      "x": "«Yo'qotishlarni baholash uchun tiklanish sinovi o'tkaziladi»"
+    }
+  ],
+  "073": [
+    {
+      "q": "Konsentrlangan (96–98 %) sulfat kislotaning 20 °C dagi zichligi qancha?",
+      "c": "Taxminan 1,84 g/cm3",
+      "w": [
+        "Taxminan 1,61 g/cm3",
+        "Taxminan 1,22 g/cm3",
+        "Taxminan 1,07 g/cm3"
+      ],
+      "x": "«Konsentrlangan sulfat kislotaning (96–98 %) solishtirma og'irligi (zichligi) 20 °C da taxminan 1,84 g/cm3 ga teng»"
+    },
+    {
+      "q": "50 % li sulfat kislota eritmasining zichligi taxminan qancha?",
+      "c": "1,40 g/cm3",
+      "w": [
+        "1,14 g/cm3",
+        "1,81 g/cm3",
+        "1,61 g/cm3"
+      ],
+      "x": "«Kislota suyultirilgan sari zichlik pasayadi: masalan, 50 % li eritma uchun taxminan 1,40, 20 % li uchun taxminan 1,14 g/cm3»"
+    },
+    {
+      "q": "Solishtirma og'irlik nima?",
+      "c": "Moddaning zichligining suv zichligiga nisbati",
+      "w": [
+        "Suv zichligining moddaning zichligiga nisbati",
+        "Kislota massa ulushining zichligiga nisbati",
+        "Moddaning molyar massasining zichligiga nisbati"
+      ],
+      "x": "«Solishtirma og'irlik (nisbiy zichlik) — moddaning zichligining suv zichligiga nisbati; o'lchamsiz kattalik»"
+    },
+    {
+      "q": "Sulfat kislota suyultirilgan sari zichlik qanday o'zgaradi?",
+      "c": "Zichlik pasayadi",
+      "w": [
+        "Qovushqoqlik oshadi",
+        "Qaynash harorati oshadi",
+        "Molyar massa pasayadi"
+      ],
+      "x": "«Kislota suyultirilgan sari zichlik pasayadi»"
+    },
+    {
+      "q": "Konsentrlangan sulfat kislotani suyultirishda qanday tartibga rioya qilinadi?",
+      "c": "Kislota suvga oz-ozdan aralashtirib quyiladi",
+      "w": [
+        "Suv kislotaga oz-ozdan aralashtirib quyiladi",
+        "Kislota va suv sovuq hammomda aralashtiriladi",
+        "Issiqqa chidamli idishda kislota qizdiriladi"
+      ],
+      "x": "«Shu sababli kislota doimo suvga, oz-ozdan va aralashtirib quyiladi, aksincha emas»"
+    },
+    {
+      "q": "96 % li sulfat kislotaning molyar konsentratsiyasi taxminan qancha?",
+      "c": "18 mol/dm3",
+      "w": [
+        "1 mol/dm3",
+        "98,08 mol/dm3",
+        "1766 mol/dm3"
+      ],
+      "x": "«molyar massa 98,08 g/mol bo'lgani uchun molyar konsentratsiya taxminan 18 mol/dm3»"
+    },
+    {
+      "q": "1 mol/dm3 sulfat kislotaning 1 dm3 uchun qancha konsentrlangan kislota olinadi?",
+      "c": "Taxminan 55 cm3",
+      "w": [
+        "Taxminan 18 cm3",
+        "Taxminan 96 cm3",
+        "Taxminan 1766 cm3"
+      ],
+      "x": "«Masalan, 1 mol/dm3 sulfat kislotaning 1 dm3 uchun taxminan 55 cm3 (18 mol/dm3 dan) konsentrlangan kislota olinadi»"
+    },
+    {
+      "q": "Sulfat kislotaning zichligi qaysi asbob bilan o'lchanadi?",
+      "c": "Areometr bilan o'lchanadi",
+      "w": [
+        "Jadval bilan o'lchanadi",
+        "Titrlash bilan o'lchanadi",
+        "Termometr bilan o'lchanadi"
+      ],
+      "x": "«Zichlik areometr (zichlikmer) bilan o'lchanadi: silindrga kislota solinib, areometr tushiriladi va shkaladan o'qiladi»"
+    },
+    {
+      "q": "Sovuq konsentrlangan sulfat kislota qaysi metallarni passivlaydi?",
+      "c": "Temir va alyuminiyni",
+      "w": [
+        "Ko'pchilik metallarni",
+        "Kraxmal va shakarni",
+        "Organik moddalarni"
+      ],
+      "x": "«Sovuq konsentrlangan kislota temir va alyuminiyni passivlaydi»"
+    },
+    {
+      "q": "Sulfat kislota ichilgan bo'lsa, qanday birinchi yordam ko'rsatiladi?",
+      "c": "Qusdirilmaydi, ko'p suv ichiriladi",
+      "w": [
+        "Ohak yoki soda bilan neytrallanadi",
+        "Kuchli ishqor bilan neytrallanadi",
+        "Darhol bo'r bilan yuviladi"
+      ],
+      "x": "«Ichilgan bo'lsa, qusdirilmaydi, ko'p suv ichiriladi va tez yordam chaqiriladi»"
+    },
+    {
+      "q": "Ochiq qolgan sulfat kislotaning zichligi nima sababdan pasayadi?",
+      "c": "Havodan suv yutadi",
+      "w": [
+        "Zichlik jadval bo'yicha topiladi",
+        "Organik moddalarni ko'mirlaydi",
+        "Idish yopiq bo'lishi kerak"
+      ],
+      "x": "«Ochiq qolgan kislota havodan suv yutib, konsentratsiyasi va zichligi pasayadi»"
+    }
+  ],
+  "074": [
+    {
+      "q": "Non namligi qaysi usulda aniqlanadi?",
+      "c": "Quritish shkafida quritish usuli",
+      "w": [
+        "Elektr tarozida tortish usuli",
+        "Mexanik maydalagich bilan ishlash usuli",
+        "Eksikatorda sovitish usuli"
+      ],
+      "x": "«Non namligi quritish usuli bilan aniqlanadi»"
+    },
+    {
+      "q": "Haroratni 130 °C ga yetkazish qancha vaqtdan oshmasligi kerak?",
+      "c": "10 daqiqadan oshmaydi",
+      "w": [
+        "20 daqiqadan oshmaydi",
+        "45 daqiqadan oshmaydi",
+        "40 daqiqadan oshmaydi"
+      ],
+      "x": "«Haroratni 130 °C ga yetkazish 10 daqiqadan oshmaydi, tebranish ±2 °C»"
+    },
+    {
+      "q": "Non namligini aniqlashda namuna nimadan tayyorlanadi?",
+      "c": "Po'stlog'isiz non tarkibidan",
+      "w": [
+        "Po'stloq va qo'shimchalardan",
+        "Mayiz va murabbo qo'shimchasidan",
+        "Idishcha qopqog'ida qolgan bo'lakdan"
+      ],
+      "x": "«non tarkibidan (po'stlog'isiz) tayyorlangan namuna aniq tortilib»"
+    },
+    {
+      "q": "Qopqoqli idishchalar tortimdan oldin qanday tayyorlanadi?",
+      "c": "Quritilib, eksikatorda sovitiladi",
+      "w": [
+        "Maydalanib, eksikatorda saqlanadi",
+        "Kesilib, qirg'ich bilan tozalanadi",
+        "Aylantirilib, avtomatik quritiladi"
+      ],
+      "x": "«Idishchalar oldindan 130 °C da 20 daqiqa quritilib, eksikatorda sovitiladi va 0,05 g aniqlikda tortilib, tarasi aniqlanadi»"
+    },
+    {
+      "q": "Har bir parallel aniqlash uchun qancha tortim olinadi?",
+      "c": "Har ikki parallel tortim 5 g",
+      "w": [
+        "Har ikki parallel tortim 20 g",
+        "Har ikki parallel tortim 50 g",
+        "Har ikki parallel tortim 0,2 kg"
+      ],
+      "x": "«Har ikki parallel aniqlash uchun oldindan quritilgan va tarasi tortilgan idishlarda 5 g dan (0,05 g aniqlikda) tortim olinadi»"
+    },
+    {
+      "q": "Namlik formulasida m nimani bildiradi?",
+      "c": "Tortim massasi (g)",
+      "w": [
+        "Quritishdan oldingi massa (g)",
+        "Quritishdan keyingi massa (g)",
+        "Idishcha tarasi massasi (g)"
+      ],
+      "x": "«bunda m1 — quritishdan oldingi idishcha va tortim massasi (g), m2 — quritishdan keyingi massasi (g), m — tortim massasi (g)»"
+    },
+    {
+      "q": "Parallel aniqlashlar natijalari o'rtasidagi tafovut qancha bo'lishi kerak?",
+      "c": "1 % dan oshmasligi",
+      "w": [
+        "0,25 % dan oshmasligi",
+        "0,75 % dan oshmasligi",
+        "0,5 % dan oshmasligi"
+      ],
+      "x": "«Bir laboratoriyadagi parallel aniqlashlar natijalari o'rtasidagi tafovut 1 % dan oshmasligi kerak»"
+    },
+    {
+      "q": "Quritilgan idishchalar eksikatorda qancha vaqt sovitiladi?",
+      "c": "Kamida 20 daqiqa, 2 soatdan ko'p bo'lmasligi",
+      "w": [
+        "Kamida 10 daqiqa, 2 soatdan ko'p bo'lmasligi",
+        "Kamida 20 daqiqa, 45 daqiqadan ko'p bo'lmasligi",
+        "Kamida 40 daqiqa, 2 soatdan ko'p bo'lmasligi"
+      ],
+      "x": "«Sovitish vaqti kamida 20 daqiqa, 2 soatdan ko'p bo'lmasligi kerak, aks holda namuna havodan namlik yutadi»"
+    },
+    {
+      "q": "Kartoshka tayoqchasi bilan buzilgan non qanday bo'ladi?",
+      "c": "Yopishqoq va yoqimsiz hidli",
+      "w": [
+        "Quruq va qotib qoladigan",
+        "Mog'orlagan va namligi kam",
+        "Namligi kam va quruq"
+      ],
+      "x": "«Kartoshka tayoqchasi bilan buzilish nonning yopishqoq va yoqimsiz hidli bo'lishiga olib keladi»"
+    },
+    {
+      "q": "Namlik aniqlashda qaysi holat xato manbai hisoblanadi?",
+      "c": "Namunani uzoq ochiq qoldirish",
+      "w": [
+        "Qopqoqlarni idish tagiga qo'yish",
+        "Sovitishni eksikatorda o'tkazish",
+        "Haroratni nazorat qilish"
+      ],
+      "x": "«Eng ko'p xatolar: namunani uzoq ochiq qoldirish (namlik yo'qotilishi)»"
+    }
+  ],
+  "075": [
+    {
+      "q": "Organoleptik ko'rsatkichlar qaysi nazorat tarkibiga kiradi?",
+      "c": "Qisqartirilgan (Q) nazorat",
+      "w": [
+        "Umumiy fizik-kimyoviy (UFK) nazorat",
+        "Maxsus toksikologik nazorat",
+        "Maxsus virusologik nazorat"
+      ],
+      "x": "«organoleptik ko'rsatkichlar (hid, ta'm, loyqalik) qisqartirilgan nazorat (Q) tarkibiga kiradi»"
+    },
+    {
+      "q": "Yer osti manbalari uchun organoleptik ko'rsatkichlar yil davomida necha marta aniqlanadi?",
+      "c": "12–52 marta",
+      "w": [
+        "52–720 marta",
+        "12–720 marta",
+        "24–120 marta"
+      ],
+      "x": "«Yer osti manbalari uchun 12–52 marta, yer usti manbalari uchun 52–720 marta o'tkaziladi»"
+    },
+    {
+      "q": "Organoleptik ko'rsatkichlarga qaysilar kiradi?",
+      "c": "Hid, ta'm, rang va loyqalik",
+      "w": [
+        "Hid, ta'm, pH va koli-indeks",
+        "Rang, loyqalik, mikrob soni va pH",
+        "Hid, qoldiq xlor, ozon va loyqalik"
+      ],
+      "x": "«Organoleptik ko'rsatkichlarga hid (20 va 60 °C da, ball bilan), ta'm va ta'm sezgisi (20 °C da, ball bilan), rang (darajada) va loyqalik (mg/dm3 yoki NTU) kiradi»"
+    },
+    {
+      "q": "Qoldiq xlor va ozon miqdori qanchalik tez-tez aniqlanadi?",
+      "c": "Har soatda",
+      "w": [
+        "Kuniga bir marta",
+        "Haftada bir marta",
+        "Oyda bir marta"
+      ],
+      "x": "«qoldiq xlor va ozon miqdori har soatda aniqlanadi»"
+    },
+    {
+      "q": "Yer osti suvlarida nazorat soni nima sababdan kamroq?",
+      "c": "Suv sifati barqaror",
+      "w": [
+        "Aholi soni juda ko'p",
+        "Ifloslanish yog'inga bog'liq",
+        "Daryo va kanal suvidan olinadi"
+      ],
+      "x": "«Yer osti suvlarining sifati barqaror, shu sababli ularda nazorat soni kamroq»"
+    },
+    {
+      "q": "Ta'm qanday suv uchun baholanadi?",
+      "c": "Zararsizlangan va xavfsiz suv",
+      "w": [
+        "Yer usti manbalari suvi",
+        "Filtrlangan va qizdirilgan suv",
+        "Zararsizlangan va filtrlangan suv"
+      ],
+      "x": "«Ta'm faqat zararsizlangan va xavfsiz suv uchun, 20 °C da, og'izga olib baholanadi va yutilmaydi»"
+    },
+    {
+      "q": "Rang qaysi shkala bilan solishtirib aniqlanadi?",
+      "c": "Platina-kobalt shkalasi",
+      "w": [
+        "Turbidimetr (nefelometr) shkalasi",
+        "Nefelometr shkalasi",
+        "NTU shkalasi"
+      ],
+      "x": "«Rang suvni platina-kobalt shkalasi bilan solishtirib (daraja) yoki fotometrik aniqlanadi»"
+    },
+    {
+      "q": "Suv sifatini tashqi nazorat qiluvchi tashkilot qaysi?",
+      "c": "Davlat sanitariya xizmati",
+      "w": [
+        "Suv ta'minoti tashkiloti",
+        "Ishlab chiqarish nazorati xizmati",
+        "Suv tizimi egasi"
+      ],
+      "x": "«Suv ta'minoti tashkiloti (ishlab chiqarish nazorati) va davlat sanitariya xizmati (tashqi nazorat) suv sifatini mustaqil nazorat qiladi»"
+    },
+    {
+      "q": "Epidemiologik xavf paydo bo'lsa, davlat sanitariya xizmati nimani talab qilishi mumkin?",
+      "c": "Nazorat sonini oshirish",
+      "w": [
+        "Nazorat sonini kamaytirish",
+        "Organoleptik nazoratni bekor qilish",
+        "Namunalarni kechiktirib tahlil qilish"
+      ],
+      "x": "«Suv sifati yomonlashsa yoki epidemiologik xavf paydo bo'lsa, davlat sanitariya xizmati nazorat sonini oshirishni talab qilishi mumkin»"
+    },
+    {
+      "q": "Organoleptik ko'rsatkichlar namuna olingandan keyin qancha vaqt ichida aniqlanadi?",
+      "c": "Odatda bir necha soat ichida",
+      "w": [
+        "Odatda yil davomida bir marta",
+        "Namuna filtrlangandan keyin, jurnalga yozilgach",
+        "Hid yo'qolgach, bir necha soat o'tgach"
+      ],
+      "x": "«Organoleptik ko'rsatkichlar suv namunasi olingandan keyin iloji boricha tez, odatda bir necha soat ichida, ayniqsa hid va ta'm uchun, aniqlanadi»"
+    },
+    {
+      "q": "Nazorat davriyligi nimalarga asoslanadi?",
+      "c": "Suv sifati o'zgarishi tezligi, aholi soni va epidemiologik xavf",
+      "w": [
+        "Hid intensivligi, rang darajasi, loyqalik chegarasi va ta'm balli",
+        "Qoldiq xlor miqdori, ozon va ichak tayoqchalari soni hamda pH",
+        "Namuna olish joylari, tahlil jurnali va arxiv saqlash muddati"
+      ],
+      "x": "«Nazorat davriyligi suv sifati o'zgarishi tezligiga, aholi sonining ko'pligiga va epidemiologik xavfga asoslanadi»"
+    }
+  ]
+}

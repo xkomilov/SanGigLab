@@ -1,0 +1,542 @@
+{
+  "056": [
+    {
+      "q": "Vazifasi bo'yicha gerbitsidlar qaysi organizmlarga qarshi ishlatiladi?",
+      "c": "Begona o'tlarga qarshi ishlatiladi",
+      "w": [
+        "Hasharotlarga qarshi ishlatiladi",
+        "Zamburug'larga qarshi ishlatiladi",
+        "Kemiruvchilarga qarshi ishlatiladi"
+      ],
+      "x": "«Insektitsidlar hasharotlarga, fungitsidlar zamburug'larga, gerbitsidlar begona o'tlarga, akaritsidlar kanalarga, nematitsidlar nematodalarga, rodentitsidlar kemiruvchilarga qarshi ishlatiladi»"
+    },
+    {
+      "q": "Xlororganik pestitsidlar nima uchun ko'p mamlakatlarda taqiqlangan?",
+      "c": "Atrof-muhitda uzoq saqlanadi va oziq zanjirida yig'iladi",
+      "w": [
+        "Atrof-muhitda parchalanib, kumulyatsiyasi kam bo'ladi",
+        "Nerv tizimidagi atsetilxolinesterazani ingibirlab, zaharlanish beradi",
+        "Hasharotlarga kuchli, sutemizuvchilarga nisbatan kam toksik bo'ladi"
+      ],
+      "x": "«atrof-muhitda uzoq saqlanadi va oziq zanjirida yig'iladi»"
+    },
+    {
+      "q": "Pestitsid qadog'ida I xavf sinfini bildiruvchi chiziq qanday rangda bo'ladi?",
+      "c": "Qizil rangli chiziq",
+      "w": [
+        "Sariq rangli chiziq",
+        "Ko'k rangli chiziq",
+        "Yashil rangli chiziq"
+      ],
+      "x": "«I sinf — qizil, II sinf — sariq, III sinf — ko'k, IV sinf — yashil chiziq»"
+    },
+    {
+      "q": "Sanitariya sinflashida III sinf pestitsidlar qanday xavf darajasiga kiradi?",
+      "c": "O'rtacha xavfli",
+      "w": [
+        "O'ta xavfli sinf",
+        "Kam xavfli sinf",
+        "Xavfli sinf"
+      ],
+      "x": "«I — o'ta xavfli, II — xavfli, III — o'rtacha xavfli, IV — kam xavfli»"
+    },
+    {
+      "q": "Fosfororganik va karbamat pestitsidlar organizmda qaysi fermentni ingibirlaydi?",
+      "c": "Nerv tizimidagi atsetilxolinesterazani",
+      "w": [
+        "Yog' to'qimasidagi tabiiy piretrinni",
+        "Tuproqdagi mis va oltingugurtni",
+        "Oziq zanjiridagi simob birikmalarini"
+      ],
+      "x": "«Fosfororganik va karbamat pestitsidlar nerv tizimidagi atsetilxolinesterazani ingibirlaydi»"
+    },
+    {
+      "q": "Oshqozonga kiritilganda qattiq preparatlar uchun I sinfda LD50 qancha bo'ladi?",
+      "c": "10 mg/kg va undan kam",
+      "w": [
+        "11–100 mg/kg",
+        "101–1000 mg/kg",
+        "1000 mg/kg va undan ko'p"
+      ],
+      "x": "«I sinfda 10 mg/kg va undan kam, II sinfda 11–100, III sinfda 101–1000, IV sinfda 1000 mg/kg dan ko'p»"
+    },
+    {
+      "q": "Barqaror va kumulyativ pestitsidlar nega qattiqroq cheklanadi yoki taqiqlanadi?",
+      "c": "Uzoq muddatli xavf tug'diradi",
+      "w": [
+        "Ta'sir mexanizmi hasharotlarda aniqlanmaydi",
+        "Qoldiqni aniqlash usullari mavjud emas",
+        "Sutemizuvchilarga o'tkir toksikligi yuqori"
+      ],
+      "x": "«Barqaror va kumulyativ birikmalar uzoq muddatli xavf tug'diradi»"
+    },
+    {
+      "q": "Ta'sir yo'liga ko'ra fumigant guruhidagi pestitsidlar organizmga qaysi yo'l orqali kiradi?",
+      "c": "Nafas yo'llari orqali",
+      "w": [
+        "Hazm yo'li orqali",
+        "O'simlik ichiga kirib",
+        "Teri orqali"
+      ],
+      "x": "«kontakt (teri orqali), ichak (hazm yo'li), sistem (o'simlik ichiga kirib) va fumigant (nafas yo'llari orqali)»"
+    },
+    {
+      "q": "Piretroidlar qanday birikmalar hisoblanadi?",
+      "c": "Tabiiy piretrinning sintetik analoglari",
+      "w": [
+        "Mis va oltingugurt saqlovchi birikmalar",
+        "Simob va margimush birikmalari guruhi",
+        "Nerv tizimiga ta'sir qiluvchi fosfor birikmalari"
+      ],
+      "x": "«Piretroidlar tabiiy piretrinning sintetik analoglari bo'lib»"
+    },
+    {
+      "q": "Insektitsidlar hasharotlarga ta'sir qilish yo'liga ko'ra qanday preparatlarga bo'linadi?",
+      "c": "Kontakt, ichak va sistem preparatlarga",
+      "w": [
+        "Himoya va davolovchi preparatlarga",
+        "Tanlab ta'sir etuvchi va yalpi preparatlarga",
+        "Xlororganik, fosfororganik va karbamat preparatlarga"
+      ],
+      "x": "«Insektitsidlar hasharotlarga ta'sir qilish yo'liga ko'ra kontakt, ichak va sistem preparatlarga bo'linadi»"
+    },
+    {
+      "q": "Yalpi ta'sir etuvchi gerbitsidlar qaysi o'simliklarga ta'sir qiladi?",
+      "c": "Barcha o'simliklarga ta'sir qiladi",
+      "w": [
+        "Faqat ma'lum o'tlarga ta'sir qiladi",
+        "Kemiruvchilar va kanalarga ta'sir qiladi",
+        "Zamburug'lar va nematodalarga ta'sir qiladi"
+      ],
+      "x": "«tanlab ta'sir etuvchi (faqat ma'lum o'tlarga) yoki yalpi (barcha o'simliklarga) bo'lishi mumkin»"
+    }
+  ],
+  "057": [
+    {
+      "q": "10 % (massa-massa) NaOH eritmasining 100 g uchun qancha natriy gidroksid va suv olinadi?",
+      "c": "10 g natriy gidroksid va 90 g suv",
+      "w": [
+        "90 g natriy gidroksid va 10 g suv",
+        "100 g natriy gidroksid va 900 g suv",
+        "50 g natriy gidroksid va 450 g suv"
+      ],
+      "x": "«100 g uchun 10 g natriy gidroksid va 90 g suv olinadi»"
+    },
+    {
+      "q": "10 % (m/V) NaOH eritmasidan 1 dm3 tayyorlash uchun qancha NaOH kerak bo'ladi?",
+      "c": "1 dm3 da 100 g NaOH",
+      "w": [
+        "250 cm3 da 25 g NaOH",
+        "500 cm3 da 50 g NaOH",
+        "100 cm3 da 10 g NaOH"
+      ],
+      "x": "«1 dm3 da 100 g NaOH kerak»"
+    },
+    {
+      "q": "NaOH eritmasi tayyorlashda suv va qattiq modda qanday tartibda qo'shiladi?",
+      "c": "Qattiq modda suvga qo'shiladi",
+      "w": [
+        "Suv qattiq moddaga qo'shiladi",
+        "Issiq suv ustiga NaOH tezda quyiladi",
+        "Eritma sovimasdan kolbada hajmga yetkaziladi"
+      ],
+      "x": "«Qattiq modda suvga qo'shiladi, aksincha emas»"
+    },
+    {
+      "q": "10 % (m/V) NaOH eritmasi molyar konsentratsiya bo'yicha qancha bo'ladi?",
+      "c": "Taxminan 2,5 mol/dm3",
+      "w": [
+        "Taxminan 2,77 mol/dm3",
+        "Taxminan 1 mol/dm3",
+        "Taxminan 100 mol/dm3"
+      ],
+      "x": "«bo'lgani uchun u taxminan 2,5 mol/dm3 ni tashkil etadi»"
+    },
+    {
+      "q": "10 % li NaOH eritmasi qanday idishda saqlanadi?",
+      "c": "Polietilen yoki polipropilen idishda",
+      "w": [
+        "Shisha jilvirli tiqinli idishda",
+        "Issiqqa chidamli shisha stakanda",
+        "O'lchov kolbasida belgigacha to'ldirilgan holda"
+      ],
+      "x": "«10 % NaOH eritmasi polietilen yoki polipropilen idishda, rezina yoki polietilen tiqin bilan saqlanadi»"
+    },
+    {
+      "q": "Zichligi hisobga olinsa, 10 % li NaOH ning 100 g eritmasi qancha hajm egallaydi?",
+      "c": "Taxminan 90,2 cm3",
+      "w": [
+        "Taxminan 100 cm3",
+        "Taxminan 90 cm3",
+        "Taxminan 1,109 cm3"
+      ],
+      "x": "«100 g eritma hajmi taxminan 90,2 cm3»"
+    },
+    {
+      "q": "300 g 10 % li NaOH eritmasi tayyorlash uchun qancha NaOH va suv kerak?",
+      "c": "30 g NaOH va 270 g suv",
+      "w": [
+        "270 g NaOH va 30 g suv",
+        "20 g NaOH va 180 g suv",
+        "50 g NaOH va 450 g suv"
+      ],
+      "x": "«300 · 10 / 100 = 30 g NaOH va 270 g suv»"
+    },
+    {
+      "q": "NaOH ko'zga tushsa, qanday choralar ko'riladi?",
+      "c": "Kamida 15 daqiqa suv bilan yuvilib, shifokorga murojaat qilinadi",
+      "w": [
+        "Ko'p suv bilan yuviladi, so'ngra kuchsiz kislota eritmasi bilan ishlanadi",
+        "Borat yoki sirka eritmasi bilan yuvilib, qo'lqop kiyiladi",
+        "Sovuq suvli hammomga qo'yilib, eritma aralashtiriladi"
+      ],
+      "x": "«ko'zga tushsa, kamida 15 daqiqa suv bilan yuvilib, shifokorga murojaat qilinadi»"
+    },
+    {
+      "q": "Natriy gidroksid suvda erishda nima kuzatiladi?",
+      "c": "Ko'p issiqlik ajratadi, eritma qaynashi va sachrashi mumkin",
+      "w": [
+        "Shisha jilvirli tiqin eritma ta'sirida yopishib qoladi",
+        "Donalar havodan namlik va karbonat angidrid yutadi",
+        "Hajm o'lchash issiq eritma bilan aniq bo'ladi"
+      ],
+      "x": "«Natriy gidroksid suvda erishda ko'p issiqlik ajratadi, eritma qaynashi va sachrashi mumkin»"
+    },
+    {
+      "q": "Foizli eritma tayyorlashda eng ko'p uchraydigan xatolardan biri qaysi?",
+      "c": "Massa va massa-hajm foizlarini aralashtirish",
+      "w": [
+        "Eritma sovigach hajm o'lchov kolbasida belgigacha to'ldirish",
+        "NaOH ni tarozida uzoq tutish",
+        "Idishni zich yopib saqlash"
+      ],
+      "x": "«massa va massa-hajm foizlarini aralashtirish»"
+    },
+    {
+      "q": "Aniq ishlarda NaOH eritmasining konsentratsiyasi qanday tekshiriladi?",
+      "c": "Titrlash bilan tekshiriladi",
+      "w": [
+        "Tarozida tortish bilan tekshiriladi",
+        "Zichlikni hisobga olish bilan tekshiriladi",
+        "Hajm o'lchov kolbasi bilan tekshiriladi"
+      ],
+      "x": "«aniq ishlarda esa eritma konsentratsiyasi titrlash bilan tekshiriladi»"
+    }
+  ],
+  "058": [
+    {
+      "q": "Solanin asosan qaysi mahsulotlarda aniqlanadi?",
+      "c": "Ko'karib qolgan va nish otgan kartoshka tuganaklarida",
+      "w": [
+        "Pishgan pomidor va baqlajon mevasida",
+        "Yangi, sog'lom va pishgan sabzavotlarning ichki qismlarida",
+        "Pishgan sabzavotning go'shtli qismida"
+      ],
+      "x": "«Solanin asosan kartoshka (ayniqsa ko'karib qolgan va nish otgan tuganaklar, po'stlog'i)»"
+    },
+    {
+      "q": "Solaninning eng ko'p miqdori tuganakning qaysi qismlarida to'planadi?",
+      "c": "Tuganakning po'sti va ko'zchalarida",
+      "w": [
+        "Tuganakning yangi va sog'lom joylarida",
+        "Pyure xom ashyosining ichida",
+        "Pishgan sabzavotlarda va pomidorda"
+      ],
+      "x": "«Eng ko'p miqdori tuganakning po'sti va ko'zchalarida, nish va yashil qismlarda to'planadi»"
+    },
+    {
+      "q": "Kartoshkadagi ikkita asosiy glikoalkaloid qaysilar?",
+      "c": "α-solanin va α-chakonin",
+      "w": [
+        "Solanidin va xlorofill",
+        "Atsetilxolinesteraza va solanidin",
+        "Xlorofill va atsetilxolinesteraza"
+      ],
+      "x": "«Kartoshkada ikkita asosiy glikoalkaloid — α-solanin va α-chakonin — bo'lib»"
+    },
+    {
+      "q": "Kartoshkada umumiy glikoalkaloid miqdori qancha dan yuqori bo'lsa, xavfli hisoblanadi?",
+      "c": "200 mg/kg dan yuqori",
+      "w": [
+        "20–100 mg/kg dan yuqori",
+        "1–3 mg/kg dan yuqori",
+        "4–6 mg/kg dan yuqori"
+      ],
+      "x": "«Odatda 200 mg/kg dan yuqori miqdor xavfli hisoblanadi»"
+    },
+    {
+      "q": "Qovurish va qaynatish solaninni nega to'liq parchalamaydi?",
+      "c": "Chunki u termik jihatdan barqaror",
+      "w": [
+        "Chunki u yorug'likda parchalanib ketadi",
+        "Chunki u faqat yashil qismlarda to'planadi",
+        "Chunki u hujayra membranasida joylashadi"
+      ],
+      "x": "«chunki u termik jihatdan barqaror»"
+    },
+    {
+      "q": "Solanin bilan zaharlanishning asosiy belgilari qaysilar?",
+      "c": "Ko'ngil aynish, qusish, qorin og'rig'i va diareya",
+      "w": [
+        "Ko'zchalarning nish otishi, po'stning ko'karishi va achchiq ta'm",
+        "Atsetilxolinesterazani ingibirlash va membranani buzish",
+        "Pomidorning pishishi va tomatin miqdorining kamayishi"
+      ],
+      "x": "«ko'ngil aynish, qusish, qorin og'rig'i, diareya, bosh og'rig'i»"
+    },
+    {
+      "q": "Qaysi zamonaviy usul α-solanin va α-chakoninni bir vaqtda juda kam miqdorda aniqlaydi?",
+      "c": "Zamonaviy YUSSX-MS/MS usuli",
+      "w": [
+        "Tuganak po'stining ko'karishiga qarab baholash",
+        "Achchiq ta'm ko'pligiga qarab baholash",
+        "Ko'zchalarning nish otishiga qarab baholash"
+      ],
+      "x": "«Zamonaviy YUSSX-MS/MS usuli α-solanin va α-chakoninni bir vaqtda juda kam miqdorda aniqlaydi»"
+    },
+    {
+      "q": "Solanin to'planishini kamaytirish uchun kartoshka qanday sharoitda saqlanadi?",
+      "c": "Qorong'i, salqin va quruq joyda",
+      "w": [
+        "Yorug' joyda va yuqori namlikda",
+        "Yorug'likda va past haroratda uzoq muddat",
+        "Yashil rang hosil bo'lguncha yorug'da"
+      ],
+      "x": "«kartoshka qorong'i, salqin va quruq joyda saqlanadi»"
+    },
+    {
+      "q": "Po'stni sidirish va yashil joylarni kesib tashlash solaninning katta qismini nega yo'qotadi?",
+      "c": "Solanin po'st qatlamida ko'proq bo'ladi",
+      "w": [
+        "Solanin tuganakning ichki qismida ko'proq bo'ladi",
+        "Solanin qaynatishda to'liq parchalanadi",
+        "Solanin faqat yashil qismlarda to'planadi"
+      ],
+      "x": "«chunki u po'st qatlamida ko'proq»"
+    },
+    {
+      "q": "Solaninning o'tkir zaharlanishdagi xavfli dozasi taxminan qancha deb baholanadi?",
+      "c": "Tana vazniga nisbatan taxminan 1–3 mg/kg",
+      "w": [
+        "Tana vazniga nisbatan taxminan 20–100 mg/kg",
+        "Tana vazniga nisbatan taxminan 200 mg/kg",
+        "Tana vazniga nisbatan taxminan 4–6 mg/kg"
+      ],
+      "x": "«O'tkir zaharlanishning xavfli dozasi tana vazniga nisbatan taxminan 1–3 mg/kg deb baholanadi»"
+    },
+    {
+      "q": "Pishmagan yashil pomidorda qaysi glikoalkaloidlar bo'ladi?",
+      "c": "Tomatin va tomatidin",
+      "w": [
+        "Solanin va chakonin",
+        "Steroid alkaloid va uglevod",
+        "Solanin va xlorofill"
+      ],
+      "x": "«Pishmagan (yashil) pomidorda tomatin va tomatidin glikoalkaloidlari bo'ladi»"
+    }
+  ],
+  "059": [
+    {
+      "q": "Pestitsidlar nima?",
+      "c": "Zararli organizmlarni yo'q qilish uchun ishlatiladigan kimyoviy moddalar",
+      "w": [
+        "Qishloq xo'jaligi hosildorligini oshirish uchun ishlatiladigan biologik moddalar",
+        "Oziq-ovqat mahsulotlarini saqlash uchun ishlatiladigan kimyoviy moddalar",
+        "Suvni va havoni tozalash uchun ishlatiladigan kimyoviy moddalar"
+      ],
+      "x": "«zararli organizmlarni (hasharotlar, zamburug'lar, begona o'tlar, kemiruvchilar, kanalar) yo'q qilish yoki ularning rivojlanishini cheklash uchun ishlatiladigan kimyoviy moddalar va preparatlar»"
+    },
+    {
+      "q": "Oziq-ovqatda sog'liq uchun xavfsiz qoldiq miqdori qaysi ko'rsatkich yordamida cheklanadi?",
+      "c": "Ruxsat etilgan qoldiq daraja (RQD)",
+      "w": [
+        "Xavf sinfini bildiruvchi rangli chiziq",
+        "Pestitsid saqlanadigan ombor hajmi",
+        "Ishlov berilgan maydonga kirish muddati"
+      ],
+      "x": "«Sog'liq uchun xavfsiz miqdor mahsulotlarda ruxsat etilgan qoldiq daraja (RQD) bilan cheklanadi»"
+    },
+    {
+      "q": "Bolalar pestitsid qoldiqlariga nega sezgirroq?",
+      "c": "Detoksikatsiya tizimi hali to'liq rivojlanmagan",
+      "w": [
+        "Tana vazniga nisbatan kamroq ovqat va suv iste'mol qiladi",
+        "Ular pestitsid qoldiqlarini oqar suvda yuvmaydi",
+        "Ular ro'yxatdan o'tmagan pestitsidlar bilan ishlaydi"
+      ],
+      "x": "«ularning detoksikatsiya tizimi hali to'liq rivojlanmagan»"
+    },
+    {
+      "q": "Pestitsidlar qanday sharoitda saqlanadi?",
+      "c": "Maxsus omborlarda, boshqa mahsulotlardan alohida, qulflangan holda",
+      "w": [
+        "Dori va yem saqlanadigan umumiy omborlarda, oziq-ovqat bilan birga ochiq holda",
+        "Ishlov berilgan maydon yaqinida, qadoqsiz ochiq holda",
+        "Aholi yashash joylarida, boshqa mahsulotlar bilan birga"
+      ],
+      "x": "«Pestitsidlar maxsus omborlarda, boshqa mahsulotlardan alohida, qulflangan holda saqlanadi»"
+    },
+    {
+      "q": "Pestitsid zaharlanishida zaharlangan kishi qayerga olib chiqiladi?",
+      "c": "Toza havoga olib chiqiladi",
+      "w": [
+        "Ishlov berilgan maydonga olib chiqiladi",
+        "Maxsus omborga olib chiqiladi",
+        "Aholi yashash joyiga olib chiqiladi"
+      ],
+      "x": "«zaharlangan kishi toza havoga olib chiqiladi»"
+    },
+    {
+      "q": "Pestitsid qoldiqlarini uy sharoitida kamaytirish uchun nima qilinadi?",
+      "c": "Meva va sabzavotlarni oqar suvda yaxshilab yuvish",
+      "w": [
+        "Meva va sabzavotlarni po'stini tozalamasdan iste'mol qilish",
+        "Meva va sabzavotlarni ishlov berilgan maydonda uzoq saqlash",
+        "Meva va sabzavotlarni saqlash muddatidan keyin iste'mol qilish"
+      ],
+      "x": "«Meva va sabzavotlarni iste'moldan oldin oqar suvda yaxshilab yuvish»"
+    },
+    {
+      "q": "Pestitsidlarga muqobil sifatida qaysi usullar qo'llanadi?",
+      "c": "Biologik kurash, agrotexnik tadbirlar va integrallashgan kurash tizimi",
+      "w": [
+        "Ruxsat etilgan qoldiq daraja va sutkalik qabul qilish me'yori",
+        "Ro'yxatga olish, toksikologik, gigienik va ekologik tekshiruvlar tizimi",
+        "Gaz va suyuqlik xromatografiyasi hamda mass-spektrometriya"
+      ],
+      "x": "«Pestitsidlarga muqobil sifatida biologik kurash (foydali hasharotlar, mikrobiologik preparatlar), agrotexnik tadbirlar va integrallashgan kurash tizimi qo'llanadi»"
+    },
+    {
+      "q": "Noto'g'ri qo'llanganda pestitsidlarning salbiy oqibatlaridan biri qaysi?",
+      "c": "Zararkunandalarda chidamlilik hosil qiladi",
+      "w": [
+        "Saqlash davomidagi yo'qotishlarni kamaytiradi",
+        "Kasallik tashuvchi hasharotlarni yo'qotadi",
+        "Hosilni zararkunandalardan saqlaydi"
+      ],
+      "x": "«tuproq va suvni ifloslantiradi, zararkunandalarda chidamlilik hosil qiladi»"
+    },
+    {
+      "q": "Pestitsidni qo'llashdan oldin davlat ro'yxatidan o'tishda qanday tekshiruvlar bajariladi?",
+      "c": "Toksikologik, gigienik va ekologik tekshiruvlar",
+      "w": [
+        "Gaz va suyuqlik xromatografiyasi bilan tekshiruvlar",
+        "Ishlov berilgan maydon va saqlash muddatini tekshirish",
+        "Qadoq va yorliq butunligini tekshirish"
+      ],
+      "x": "«toksikologik, gigienik va ekologik tekshiruvlar bajariladi»"
+    },
+    {
+      "q": "Pestitsidlar tashishda qaysi mahsulotlar bilan birga tashilmaydi?",
+      "c": "Oziq-ovqat, dori va yem",
+      "w": [
+        "Himoya kiyimi, respirator va qo'lqop",
+        "Qadoq, yorliq va ko'zoynak",
+        "Granula, suspenziya va aerozol"
+      ],
+      "x": "«Tashishda ular oziq-ovqat, dori va yem bilan birga tashilmaydi»"
+    }
+  ],
+  "060": [
+    {
+      "q": "Pestitsidlar miqdori asosan qaysi asbob yordamida aniqlanadi?",
+      "c": "Xromatograf yordamida",
+      "w": [
+        "Gomogenizator yordamida",
+        "Santrifuga yordamida",
+        "Rotor bug'latgich yordamida"
+      ],
+      "x": "«Pestitsidlar miqdori asosan xromatograf yordamida aniqlanadi»"
+    },
+    {
+      "q": "Pestitsidlarni aniqlashda eng sezgir asbob qaysi?",
+      "c": "Xromato-mass-spektrometr",
+      "w": [
+        "UB detektorli suyuqlik xromatografi",
+        "Spektrofotometr yoki fotokolorimetr",
+        "Biosensor va ELISA o'quvchisi"
+      ],
+      "x": "«Eng sezgir asbob — xromato-mass-spektrometr»"
+    },
+    {
+      "q": "Gaz xromatografi qaysi pestitsidlarni aniqlashda ishlatiladi?",
+      "c": "Uchuvchan va termik barqaror pestitsidlarni",
+      "w": [
+        "Qutbli va termik beqaror pestitsidlarni",
+        "Karbamatlar va neonikotinoid pestitsidlarni",
+        "Mis va simob saqlovchi pestitsidlarni"
+      ],
+      "x": "«uchuvchan va termik barqaror moddalar uchun gaz xromatografi»"
+    },
+    {
+      "q": "Elektron tutuvchi detektor (ECD) qaysi birikmalarga juda sezgir?",
+      "c": "Galogenli birikmalarga",
+      "w": [
+        "Fosfor va azot saqlovchi birikmalarga",
+        "Karbamat va fenoksikislota birikmalarga",
+        "Mis va simob saqlovchi birikmalarga"
+      ],
+      "x": "«Elektron tutuvchi detektor (ECD) galogenli (xlororganik, piretroid) birikmalarga juda sezgir»"
+    },
+    {
+      "q": "Suyuqlik xromatografi qaysi qismlardan iborat?",
+      "c": "Nasos, inyektor, termostat, ustun va detektor",
+      "w": [
+        "Inyektor, termostat, kapillyar ustun, detektor va gaz tashuvchi sistema",
+        "Gomogenizator, tebratgich, santrifuga va ultratovush hammomi",
+        "Diod qatorli detektor, flyuorestsent detektor va biosensor"
+      ],
+      "x": "«Suyuqlik xromatografi nasos, inyektor, termostat, ustun (odatda C18) va detektordan iborat»"
+    },
+    {
+      "q": "Spektrofotometr yoki fotokolorimetr bilan pestitsid miqdori qanday aniqlanadi?",
+      "c": "Rang reaksiyalari asosida",
+      "w": [
+        "Massa spektri asosida",
+        "Ushlanish vaqti asosida",
+        "Xolinesteraza ingibirlanishi asosida"
+      ],
+      "x": "«pestitsid miqdori rang reaksiyalari asosida aniqlanadi»"
+    },
+    {
+      "q": "Xromatogrammada har bir pestitsid qaysi ko'rsatkich bilan xarakterlanadi?",
+      "c": "Ushlanish vaqti",
+      "w": [
+        "Cho'qqi balandligi",
+        "Inyektor harorati",
+        "Kalibrlash grafigi"
+      ],
+      "x": "«Xromatogrammada har bir pestitsid ushlanish vaqti bilan xarakterlanadi»"
+    },
+    {
+      "q": "Mass-spektrometrda identifikatsiya uchun nima talab etiladi?",
+      "c": "Kamida ikki xarakterli ion va ularning nisbati",
+      "w": [
+        "Kamida ikki xil ustun va detektor",
+        "Bitta cho'qqi maydoni va balandligi",
+        "Ikki xil ustun va ularning ushlanish vaqti"
+      ],
+      "x": "«Mass-spektrometrda esa kamida ikki xarakterli ion va ularning nisbati standartga mos kelishi talab qilinadi»"
+    },
+    {
+      "q": "Matritsa ta'sirini hisobga olish uchun qaysi kalibrlash qo'llanadi?",
+      "c": "Ichki standart yoki matritsaga mos kalibrlash",
+      "w": [
+        "Bo'sh tajriba yoki nazorat standart",
+        "Bo'sh tajriba, qo'shilgan namuna va parallel aniqlash",
+        "Rang reaksiyasi yoki biosensor"
+      ],
+      "x": "«Matritsa ta'siri uchun ichki standart yoki matritsaga mos kalibrlash qo'llanadi»"
+    },
+    {
+      "q": "Xromatografdan oldin namuna tayyorlashda qaysi asboblar ishlatiladi?",
+      "c": "Gomogenizator, tebratgich, santrifuga va rotor bug'latgich",
+      "w": [
+        "Elektron tutuvchi va alangali fotometrik detektorlar",
+        "Elektron tutuvchi, azot-fosforli va alangali fotometrik detektorlar",
+        "Nasos, inyektor, termostat va kapillyar ustun"
+      ],
+      "x": "«Xromatografdan oldin namuna tayyorlash uchun gomogenizator, tebratgich, santrifuga, rotor bug'latgich, azot bilan puflash qurilmasi, qattiq fazali ekstraksiya manifoldi va ultratovush hammomi ishlatiladi»"
+    }
+  ]
+}

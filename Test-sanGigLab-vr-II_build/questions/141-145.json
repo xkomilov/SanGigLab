@@ -1,0 +1,512 @@
+{
+  "141": [
+    {
+      "q": "Rasmiylashtirish namuna haqida nimani hujjatlashtiradi?",
+      "c": "Namuna qayerdan, qachon, kim tomonidan va qanday sharoitda olinganini",
+      "w": [
+        "Namunaning laboratoriya jurnaliga ichki raqam bilan yozilish tartibini",
+        "Namuna idishining muhr raqami va butunligi qanday tekshirilishini",
+        "Namuna olish rejasi, idish va yorliq qanday tayyorlanishini"
+      ],
+      "x": "«Rasmiylashtirish namunaning qayerdan, qachon, kim tomonidan va qanday sharoitda olinganini hujjatlashtiradi»"
+    },
+    {
+      "q": "Namuna olish dalolatnomasi necha nusxada tuziladi?",
+      "c": "Bir necha nusxada tuziladi",
+      "w": [
+        "Bir nusxada tuziladi",
+        "Ikki nusxada tuziladi",
+        "Muhrlangan nusxada tuziladi"
+      ],
+      "x": "«Dalolatnoma bir necha nusxada tuziladi»"
+    },
+    {
+      "q": "Namuna idishidagi yorliqqa qanday talab qo'yiladi?",
+      "c": "Nam va sovuqda ham saqlanishi kerak",
+      "w": [
+        "Ob'ekt vakili tomonidan yozilishi kerak",
+        "Idishdan alohida yopishtirilishi kerak",
+        "Muhr bilan birga yopishtirilishi kerak"
+      ],
+      "x": "«Yorliq nam va sovuqda ham saqlanishi kerak»"
+    },
+    {
+      "q": "Namuna idishi muhr yoki plomba bilan yopilsa, nima ko'rinadi?",
+      "c": "Ruxsatsiz ochish ko'rinadi",
+      "w": [
+        "Namuna olish chuqurligi ko'rinadi",
+        "Idishdagi konservant miqdori ko'rinadi",
+        "Ob'ekt vakilining imzosi ko'rinadi"
+      ],
+      "x": "«shunda ruxsatsiz ochish ko'rinadi»"
+    },
+    {
+      "q": "Ob'ekt vakili namuna olishda rad etsa yoki yo'q bo'lsa, nima qilinadi?",
+      "c": "Buning sababi dalolatnomada yoziladi",
+      "w": [
+        "Dalolatnoma keyinroq vakilsiz yangidan yoziladi",
+        "Namuna muhrsiz tashiladi va jurnalga yozilmaydi",
+        "Namuna laboratoriyaga qabul qilinmaydi"
+      ],
+      "x": "«buning sababi dalolatnomada yoziladi, guvohlar jalb etilishi mumkin»"
+    },
+    {
+      "q": "Tashish jurnaliga qanday ma'lumotlar yoziladi?",
+      "c": "Kim topshirdi, kim qabul qildi, sana va vaqt, harorat",
+      "w": [
+        "Namuna raqami, nomi, olingan joyi, sana va vaqt, konservant",
+        "Muhr raqami, namuna hajmi, olish chuqurligi va usul raqami",
+        "Ob'ekt turi, ishlab chiqarish partiyasi, yaroqlilik muddati va holat"
+      ],
+      "x": "«kim topshirdi, kim qabul qildi, sana va vaqt, harorat»"
+    },
+    {
+      "q": "Dalolatnoma va yorliqdagi xato qanday tuzatiladi?",
+      "c": "Xato chiziladi, to'g'ri yozuv kiritiladi va imzo bilan tasdiqlanadi",
+      "w": [
+        "Xato o'chiriladi va hujjat yangidan yoziladi, imzo bilan tasdiqlanadi",
+        "Xato keyinroq to'ldiriladi va ob'ekt vakiliga topshiriladi",
+        "Hujjat yangi namuna olinib, jurnalga qayta kiritiladi"
+      ],
+      "x": "«xato chiziladi, to'g'ri yozuv kiritiladi va imzo bilan tasdiqlanadi»"
+    },
+    {
+      "q": "Namuna olish usuli haqidagi yozuvda nimalar yoziladi?",
+      "c": "Usul, asbob va idish turi, olingan hajm va olish chuqurligi",
+      "w": [
+        "Konservant turi va miqdori, saqlash harorati, tahlil muddati",
+        "Havo harorati, yog'ingarchilik, shamol va suv sathi",
+        "Sana, vaqt, ob'ekt manzili va namuna olish nuqtasi"
+      ],
+      "x": "«namuna olish usuli, asbob va idish turi, olingan hajm va namuna olish chuqurligi yoziladi»"
+    },
+    {
+      "q": "Elektron rasmiylashtirishda yorliqqa nima yopishtiriladi?",
+      "c": "Shtrix-kod yoki QR-kod",
+      "w": [
+        "Muhr raqami yozilgan plomba",
+        "Ob'ekt fotosurati yoki sxemasi",
+        "Hamroh hujjatlar nusxasi"
+      ],
+      "x": "«shtrix-kod yoki QR-kod chop etiladi va yorliqqa yopishtiriladi»"
+    },
+    {
+      "q": "Dalolatnomalar va jurnallarga kim kirishi mumkin?",
+      "c": "Faqat vakolatli xodimlar",
+      "w": [
+        "Ob'ekt vakili va guvohlar",
+        "Buyurtmachi nomidan boshqa shaxslar",
+        "Laboratoriyaning barcha xodimlari"
+      ],
+      "x": "«Dalolatnomalar va jurnallarga faqat vakolatli xodimlar kirishi mumkin»"
+    }
+  ],
+  "142": [
+    {
+      "q": "Maqbul natija qanday natija hisoblanadi?",
+      "c": "To'g'ri usul bilan, yaroqli asbobda, nazorat qilinadigan sharoitda olingan natija",
+      "w": [
+        "Kalibrlash grafigi chiziqli bo'lgan, blank qiymati past bo'lgan natija",
+        "Nazorat namunasi qiymatiga yaqin, noaniqligi baholangan va diapazondagi natija",
+        "Suyultirilgan, takroriy o'lchangan va mas'ul shaxs tasdiqlagan natija"
+      ],
+      "x": "«to'g'ri usul bilan, yaroqli asbobda, nazorat qilinadigan sharoitda olingan va statistik talablarga mos natija»"
+    },
+    {
+      "q": "Maqbullikni baholash qachon o'tkaziladi?",
+      "c": "Natijani hisoblagandan keyin, bayonnomani rasmiylashtirishdan oldin",
+      "w": [
+        "Namunani qabul qilgandan keyin, tahlil boshlanishidan oldin",
+        "Bayonnomani rasmiylashtirgandan keyin, tahlilni takrorlashdan oldin",
+        "Kalibrlash grafigini tuzgandan keyin, blank o'lchashdan oldin"
+      ],
+      "x": "«Maqbullik baholash natijani hisoblagandan keyin, bayonnomani rasmiylashtirishdan oldin o'tkaziladi»"
+    },
+    {
+      "q": "Parallel natijalar farqi usul chegarasidan kichik bo'lsa, nima qilinadi?",
+      "c": "O'rtacha olinadi",
+      "w": [
+        "Seriya bekor qilinadi",
+        "Qiymat chetga chiqqan deb rad etiladi",
+        "Usul va xodim malakasi tekshiriladi"
+      ],
+      "x": "«Farq chegaradan kichik bo'lsa, o'rtacha olinadi, aks holda o'lchash takrorlanadi»"
+    },
+    {
+      "q": "Nazorat namunasi natijasi ruxsat etilgan chegaradan chiqsa, nima bo'ladi?",
+      "c": "Seriya natijalari maqbul emas hisoblanadi",
+      "w": [
+        "Parallel natijalarning o'rtachasi olinadi",
+        "Noaniqlik kengaytirilib, natija tasdiqlanadi",
+        "Kalibrlash eritmalari suyultirilib qayta o'lchanadi"
+      ],
+      "x": "«Chegaradan chiqsa, seriya natijalari maqbul emas hisoblanadi»"
+    },
+    {
+      "q": "Blank ruxsat etilgan qiymatdan oshsa, nima qilinadi?",
+      "c": "Sabab bartaraf etiladi va tahlil takrorlanadi",
+      "w": [
+        "Blank qiymati natijadan ayirilib, tahlil tasdiqlanadi",
+        "Namuna suyultirilib, kalibrlash kengaytiriladi",
+        "Qiymat chetga chiqqan deb rad etilib, seriya saqlanadi"
+      ],
+      "x": "«Blank ruxsat etilgan qiymatdan oshsa, sabab bartaraf etiladi va tahlil takrorlanadi»"
+    },
+    {
+      "q": "Qaytarilish (recovery) qanday baholanadi?",
+      "c": "Ma'lum miqdor qo'shilgan namuna tahlili bilan baholanadi",
+      "w": [
+        "Nazorat kartasidagi tendensiya kuzatuvi bilan baholanadi",
+        "Kalibrlash grafigi qoldiqlari tahlili bilan baholanadi",
+        "Blank signali va nazorat natijasi farqi bilan baholanadi"
+      ],
+      "x": "«Qaytarilish ma'lum miqdor qo'shilgan namuna tahlili bilan baholanadi»"
+    },
+    {
+      "q": "Chetga chiqqan qiymatni asossiz rad etish nega mumkin emas?",
+      "c": "Chunki bu natijani sun'iy yaxshilaydi",
+      "w": [
+        "Chunki bu kalibrlash diapazonini kengaytiradi",
+        "Chunki bu nazorat namunasi qiymatini o'zgartiradi",
+        "Chunki bu blank signalini ko'taradi"
+      ],
+      "x": "«Asossiz rad etish mumkin emas, chunki bu natijani sun'iy yaxshilaydi»"
+    },
+    {
+      "q": "Diapazondan yuqori natija bilan nima qilinadi?",
+      "c": "Suyultirilib qayta o'lchanadi",
+      "w": [
+        "O'rtacha olinib bayonnomaga kiritiladi",
+        "Nazorat kartasiga qo'yilib tasdiqlanadi",
+        "Blank qiymatiga qo'shib hisoblanadi"
+      ],
+      "x": "«Diapazondan yuqori natija suyultirilib qayta o'lchanadi»"
+    },
+    {
+      "q": "Natijalarni mantiqiy tekshirishda umumiy qattiqlik qaysi ko'rsatkichlar yig'indisiga mos kelishi kutiladi?",
+      "c": "Kalsiy va magniy yig'indisiga",
+      "w": [
+        "Nitrit va nitrat yig'indisiga",
+        "Blank va nazorat namunasi yig'indisiga",
+        "Parallel natijalar yig'indisiga"
+      ],
+      "x": "«umumiy qattiqlik kalsiy va magniy yig'indisiga mos kelishi, nitrit nitratdan ancha kam bo'lishi kutiladi»"
+    },
+    {
+      "q": "Maqbullik baholash varag'ini kim tasdiqlaydi?",
+      "c": "Mas'ul shaxs",
+      "w": [
+        "Tahlilni takrorlagan xodim",
+        "Asbobni kalibrlagan xodim",
+        "Parallel o'lchagan xodim"
+      ],
+      "x": "«Varaq mas'ul shaxs tomonidan tasdiqlanadi»"
+    }
+  ],
+  "143": [
+    {
+      "q": "Muvofiqlik tushunchasi nimani bildiradi?",
+      "c": "Natijaning ob'ektga tegishli gigienik chegara bilan mosligini",
+      "w": [
+        "Namuna vakilligining ob'ekt kategoriyasi va turiga mosligini",
+        "Asbob kalibrlanishining me'yoriy hujjatlar tahririga mosligini",
+        "Bayonnoma shaklining laboratoriya jurnali shakliga mosligini"
+      ],
+      "x": "«Muvofiqlik natijaning ob'ektga tegishli gigienik chegara (chegaraviy ruxsat etilgan konsentratsiya, yo'l qo'yiladigan daraja, kerakli qiymat oralig'i) bilan mosligini bildiradi»"
+    },
+    {
+      "q": "Me'yoriy hujjat qaysi jihatlarga mos bo'lishi kerak?",
+      "c": "Ob'ekt turiga, maqsadiga va qo'llanish sohasiga",
+      "w": [
+        "Ob'ekt kategoriyasiga, namuna soniga va noaniqlikka",
+        "Ko'rsatkichlar soniga, birligiga va hujjat raqamiga",
+        "Namuna olish rejasiga, ob'ekt vakiliga va xulosa shakliga"
+      ],
+      "x": "«Me'yoriy hujjat ob'ekt turiga, maqsadiga va qo'llanish sohasiga mos bo'lishi»"
+    },
+    {
+      "q": "Bir ko'rsatkich bo'yicha turli hujjatlarda farq bo'lsa, qaysi hujjat ustuvor hisoblanadi?",
+      "c": "Milliy hujjat",
+      "w": [
+        "Hududiy me'yor",
+        "Buyurtmachi hujjati",
+        "Buyurtmachi bilan kelishilgan hujjat"
+      ],
+      "x": "«milliy hujjat ustuvor hisoblanadi»"
+    },
+    {
+      "q": "Pastki chegarali ko'rsatkich (masalan, kislorod) uchun natija qanday bo'lishi lozim?",
+      "c": "Undan kam bo'lmasligi lozim",
+      "w": [
+        "Oraliq ichida bo'lishi lozim",
+        "Chegaradan ortiq bo'lmasligi lozim",
+        "Chegaraga teng bo'lishi lozim"
+      ],
+      "x": "«Pastki chegara (masalan, kislorod) uchun natija undan kam bo'lmasligi lozim»"
+    },
+    {
+      "q": "Aniqlash chegarasi me'yordan yuqori bo'lsa, nima qilinadi?",
+      "c": "Usul yaroqsiz bo'lib, aniqroq usul tanlanadi",
+      "w": [
+        "Ob'ekt muvofiq hisoblanadi va natija yoziladi",
+        "Namuna suyultirilib, takroriy namuna olinadi",
+        "Noaniqlik kengaytirilib, ob'ekt nomuvofiq hisoblanadi"
+      ],
+      "x": "«Chegara me'yordan yuqori bo'lsa, usul yaroqsiz bo'lib, aniqroq usul tanlanadi»"
+    },
+    {
+      "q": "Ob'ektda bitta ko'rsatkich nomuvofiq bo'lsa, umumiy xulosa qanday bo'ladi?",
+      "c": "Ob'ekt talabga muvofiq emas",
+      "w": [
+        "Ob'ekt qolgan ko'rsatkichlar bo'yicha muvofiq",
+        "Xulosa ko'rsatkichlar o'rtachasi bo'yicha chiqariladi",
+        "Ob'ekt me'yor hujjati bo'yicha muvofiq"
+      ],
+      "x": "«bitta ko'rsatkich nomuvofiq bo'lsa, ob'ekt talabga muvofiq emas»"
+    },
+    {
+      "q": "Sanitariya xulosasini kim chiqaradi?",
+      "c": "Vakolatli organ",
+      "w": [
+        "Laboratoriya mas'ul shaxsi",
+        "Ob'ekt vakili",
+        "Buyurtmachi"
+      ],
+      "x": "«sanitariya xulosasi esa vakolatli organ tomonidan chiqariladi»"
+    },
+    {
+      "q": "Muvofiqlikni belgilash kim tomonidan tekshiriladi?",
+      "c": "Ikkinchi mutaxassis tomonidan",
+      "w": [
+        "Buyurtmachi vakili tomonidan",
+        "Ob'ekt vakili tomonidan",
+        "Nazorat organi tomonidan"
+      ],
+      "x": "«Muvofiqlikni belgilash vakolatli mutaxassis tomonidan bajariladi va ikkinchi mutaxassis tomonidan tekshiriladi»"
+    },
+    {
+      "q": "Natija chegaradan noaniqlik bilan o'tmasa, qaror qoidasiga ko'ra qanday baholanadi?",
+      "c": "Natija muvofiq hisoblanadi",
+      "w": [
+        "Natija nomuvofiq hisoblanadi",
+        "Natija noaniqlik bilan qayta hisoblanadi",
+        "Natija takroriy sinovga qaytariladi"
+      ],
+      "x": "«natija chegaradan noaniqlik bilan o'tmasa muvofiq, o'tsa nomuvofiq»"
+    },
+    {
+      "q": "Muvofiqlikni aniqlash uchun natija va me'yor birligi qanday bo'lishi kerak?",
+      "c": "Bir xil birlikda ifodalanadi",
+      "w": [
+        "Turli birlikda, kategoriya bo'yicha ifodalanadi",
+        "Faqat natija birligida ifodalanadi",
+        "Me'yor shaklida, birliksiz ifodalanadi"
+      ],
+      "x": "«Natija va me'yor bir xil birlikda»"
+    }
+  ],
+  "144": [
+    {
+      "q": "Birinchi yordam nima?",
+      "c": "Shifokor kelguniga qadar ko'rsatiladigan shoshilinch choralar",
+      "w": [
+        "Laboratoriya xodimlarini o'qitish va mashq qilish choralari",
+        "Jabrlanuvchini xavfli joydan olib chiqish va ro'yxatga olish",
+        "Baxtsiz hodisa sabablarini tahlil qilish va akt tuzish"
+      ],
+      "x": "«Birinchi yordam shifokor kelguniga qadar jabrlanuvchi hayoti va sog'lig'ini saqlash uchun ko'rsatiladigan shoshilinch choralar»"
+    },
+    {
+      "q": "Birinchi yordamning birinchi tamoyili nima?",
+      "c": "O'z xavfsizligini ta'minlash",
+      "w": [
+        "Jabrlanuvchi holatini baholash va yozish",
+        "Yordam chaqirishni kechiktirish",
+        "Birinchi yordam to'plamini tekshirish"
+      ],
+      "x": "«Birinchi tamoyil — o'z xavfsizligini ta'minlash»"
+    },
+    {
+      "q": "O'zbekistonda tez tibbiy yordam chaqirish raqami qanday?",
+      "c": "103 raqami",
+      "w": [
+        "15 nafas",
+        "30 bosish",
+        "15–20 daqiqa"
+      ],
+      "x": "«Og'ir holatlarda zudlik bilan tez tibbiy yordam chaqiriladi (O'zbekistonda 103 raqami)»"
+    },
+    {
+      "q": "Termik kuyishda kuygan joy qanday sovutiladi?",
+      "c": "Sovuq oqar suvda bir necha daqiqa",
+      "w": [
+        "Yog' yoki malham surtib, bir necha daqiqa",
+        "Ammiak spirti bilan bir necha daqiqa",
+        "Vodorod peroksid bilan bir necha daqiqa"
+      ],
+      "x": "«kuygan joy sovuq oqar suvda bir necha daqiqa sovutiladi»"
+    },
+    {
+      "q": "Kislota yoki ishqor teriga tushsa, zararlangan joy qancha vaqt yuviladi?",
+      "c": "Kamida 15–20 daqiqa oqar suv bilan yuviladi",
+      "w": [
+        "Bir necha daqiqa sovuq oqar suv bilan yuviladi",
+        "Bir necha daqiqa neytrallash vositasi bilan yuviladi",
+        "Ko'p miqdorda yog' yoki malham bilan yuviladi"
+      ],
+      "x": "«zararlangan joy ko'p miqdorda oqar suv bilan kamida 15–20 daqiqa yuviladi»"
+    },
+    {
+      "q": "Ko'zga kimyoviy modda tushganda nima qilinmaydi?",
+      "c": "Ko'z ishqalanmaydi",
+      "w": [
+        "Ko'z yuvish qurilmasi ishlatilmaydi",
+        "Ko'z toza salfetka bilan yopilmaydi",
+        "Oftalmologga olib borilmaydi"
+      ],
+      "x": "«Ko'z ishqalanmaydi. Yuvgandan keyin ko'zni toza salfetka bilan yopib, zudlik bilan oftalmologga olib boriladi»"
+    },
+    {
+      "q": "Og'iz orqali zaharlanganda tibbiy ko'rsatmasiz nima qilinmaydi?",
+      "c": "Qusish chaqirilmaydi",
+      "w": [
+        "Kiyim yechilmaydi",
+        "Yordam chaqirilmaydi",
+        "Toza havoga chiqarilmaydi"
+      ],
+      "x": "«tibbiy ko'rsatmasiz qusish chaqirilmaydi»"
+    },
+    {
+      "q": "Elektr toki urganda birinchi navbatda nima qilinadi?",
+      "c": "Tok manbai o'chiriladi",
+      "w": [
+        "Nafas va yurak faoliyati tekshiriladi",
+        "Jabrlanuvchiga ochiq qo'l bilan tegiladi",
+        "Jabrlanuvchi yon tomonga yotqiziladi"
+      ],
+      "x": "«Avval tok manbai o'chiriladi yoki jabrlanuvchi quruq izolyatsiya qiluvchi buyum bilan ajratiladi»"
+    },
+    {
+      "q": "Yurak-o'pka jonlantirishda odatda necha bosish va necha nafas beriladi?",
+      "c": "30 bosish, so'ng 2 nafas",
+      "w": [
+        "15 bosish, so'ng 2 nafas",
+        "30 bosish, so'ng 15 nafas",
+        "20 bosish, so'ng 30 nafas"
+      ],
+      "x": "«odatda 30 bosish, so'ng 2 nafas, tez va qattiq bosish»"
+    },
+    {
+      "q": "Kuchli arterial qon ketishida jarohat ustiga nima qo'yiladi?",
+      "c": "Bosim bog'lami yoki jgut",
+      "w": [
+        "Steril salfetka va yod eritma",
+        "Kuyishga qarshi vosita yoki yog'",
+        "Vodorod peroksid bilan toza bog'lam"
+      ],
+      "x": "«Kuchli arterial qon ketishida jarohat ustiga bosim bog'lami yoki jgut qo'yiladi»"
+    }
+  ],
+  "145": [
+    {
+      "q": "Xromatografiya qanday tamoyilga asoslanadi?",
+      "c": "Komponentlarning ikki faza o'rtasida turlicha taqsimlanishiga",
+      "w": [
+        "Komponentlarning detektor signali va vaqt o'rtasida turlicha bog'lanishiga",
+        "Komponentlarning gaz va suyuqlik fazalarda uchuvchanligi farqiga",
+        "Komponentlarning ikki detektor o'rtasida turlicha ushlanish vaqtiga"
+      ],
+      "x": "«komponentlarini ikki faza — harakatsiz (statsionar) va harakatlanuvchi (mobil) faza o'rtasida turlicha taqsimlanishiga asoslangan holda ajratish usuli»"
+    },
+    {
+      "q": "Statsionar faza bilan kuchliroq ta'sirlashadigan komponent qanday chiqadi?",
+      "c": "Sekinroq chiqadi",
+      "w": [
+        "Tezroq chiqadi",
+        "Birinchi bo'lib detektorga keladi",
+        "Mobil faza bilan birga chiqadi"
+      ],
+      "x": "«Statsionar faza bilan kuchliroq ta'sirlashadigan komponent sekinroq, kuchsiz ta'sirlashadigani tezroq chiqadi»"
+    },
+    {
+      "q": "Taqsimlanish koeffitsienti (K) nima?",
+      "c": "Statsionar va mobil fazadagi konsentratsiyalar nisbati",
+      "w": [
+        "Komponent kolonkadan chiqish vaqtining oqim tezligiga nisbati",
+        "Cho'qqi balandligining modda miqdoriga mutanosibligi nisbati",
+        "Nazariy plastinkalar soni va ajratish darajasi nisbati"
+      ],
+      "x": "«Komponentning statsionar va mobil fazadagi konsentratsiyalari nisbati taqsimlanish koeffitsienti (K) deb ataladi»"
+    },
+    {
+      "q": "Ushlanish vaqti (tR) nima uchun ishlatiladi?",
+      "c": "Sifat tahlili — moddani aniqlash uchun ishlatiladi",
+      "w": [
+        "Miqdoriy tahlil — cho'qqi yuzasini o'lchash uchun ishlatiladi",
+        "Ajratish samaradorligini baholash uchun ishlatiladi",
+        "Detektor signalini vaqtga bog'lash uchun ishlatiladi"
+      ],
+      "x": "«u moddaga xos bo'lgani uchun sifat tahlili — moddani aniqlash uchun ishlatiladi»"
+    },
+    {
+      "q": "Miqdoriy tahlilda qaysi usullar qo'llanadi?",
+      "c": "Tashqi standart, ichki standart va standart qo'shish",
+      "w": [
+        "Fotometriya, titrimetriya va AAS usullari qo'llanadi",
+        "Yupqa qatlam, qog'oz va gel xromatografiyasi usullari",
+        "Gaz, suyuqlik va ion xromatografiyasi usullari"
+      ],
+      "x": "«Tashqi standart, ichki standart va standart qo'shish usullari qo'llanadi»"
+    },
+    {
+      "q": "Gaz xromatografiyasida qanday moddalar ajratiladi?",
+      "c": "Uchuvchan va termik barqaror moddalar",
+      "w": [
+        "Uchuvchan bo'lmagan yoki termik beqaror moddalar",
+        "Anionlar va kationlar suvli namunalarda",
+        "Mikotoksinlar, vitaminlar va qo'shimchalar"
+      ],
+      "x": "«uchuvchan va termik barqaror moddalar ajratiladi»"
+    },
+    {
+      "q": "Ion xromatografiyasida qaysi detektor ishlatiladi?",
+      "c": "Elektr o'tkazuvchanlik detektori",
+      "w": [
+        "Ultrabinafsha va fluorestsent detektor",
+        "Olovli-ionizatsion yoki elektron tutuvchi detektor",
+        "Diod-matritsali yoki mass-spektrometrik detektor"
+      ],
+      "x": "«Elektr o'tkazuvchanlik detektori ishlatiladi»"
+    },
+    {
+      "q": "Yupqa qatlam xromatografiyasida miqdoriy baholash nima bilan bajariladi?",
+      "c": "Densitometr bilan bajariladi",
+      "w": [
+        "Mass-spektrometr bilan bajariladi",
+        "Ultrabinafsha nur bilan bajariladi",
+        "Olovli-ionizatsion detektor bilan bajariladi"
+      ],
+      "x": "«miqdoriy baholash densitometr bilan bajariladi»"
+    },
+    {
+      "q": "Xromatografiyaning afzalliklari qaysilar?",
+      "c": "Yuqori sezgirlik va tanlovchanlik",
+      "w": [
+        "Qimmat uskuna va malakali xodim zarurligi",
+        "Namuna tayyorlash murakkabligi va tahlil davomiyligi",
+        "Erituvchilar va gazlar sarfi, matritsa ta'siri"
+      ],
+      "x": "«yuqori sezgirlik (mikro- va nanogramm), yuqori tanlovchanlik, murakkab aralashmalarni ajratish»"
+    },
+    {
+      "q": "Fotometriya va titrimetriya xromatografiyadan qanday farq qiladi?",
+      "c": "Sodda va arzon, ammo tanlovchanligi past",
+      "w": [
+        "Murakkab, qimmat, ammo tanlovchanligi yuqori",
+        "Sodda, ammo organik birikmalarni ajratib aniqlaydi",
+        "Metallar uchun yaxshi, organik moddalarda ustun"
+      ],
+      "x": "«Fotometriya va titrimetriya sodda va arzon, ammo tanlovchanligi past, murakkab aralashmalarda xalaqit beradi»"
+    }
+  ]
+}

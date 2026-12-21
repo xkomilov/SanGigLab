@@ -1,0 +1,542 @@
+{
+  "036": [
+    {
+      "q": "Ion-selektiv elektrod usulida qaysi elektrod ishlatiladi?",
+      "c": "Lantan ftorid elektrodi",
+      "w": [
+        "Sirkoniy ftorid elektrodi",
+        "Natriy sitrat elektrodi",
+        "Alizarin kompleksoni elektrodi"
+      ],
+      "x": "«Ion-selektiv elektrod usulida lantan ftorid elektrodi, ionli kuchni va pH ni bir xillashtiruvchi bufer eritma»"
+    },
+    {
+      "q": "TISAB buferi barcha eritmalarda nimani bir xil ushlaydi?",
+      "c": "Ionli kuch va pH qiymati",
+      "w": [
+        "Temperatura va optik zichlikni",
+        "Potensial va loyqalikni",
+        "Rang va elektrod og'ishini"
+      ],
+      "x": "«u barcha eritmalarda ionli kuch va pH ni bir xil ushlaydi»"
+    },
+    {
+      "q": "Ftorni fotometrik aniqlashda qaysi reaktivlar qo'llanadi?",
+      "c": "Alizarin-kompleksonat yoki sirkoniy-alizarin",
+      "w": [
+        "Natriy ftorid yoki lantan ftorid eritmasi",
+        "Atsetat buferi yoki natriy xlorid eritmasi",
+        "Atseton yoki dimetilformamid eritmasi"
+      ],
+      "x": "«Fotometrik usulda alizarin-kompleksonat yoki sirkoniy-alizarin reaktivlari qo'llanadi»"
+    },
+    {
+      "q": "Alizarin-kompleksonat usulida qizil kompleks ftor ishtirokida qanday kompleksga aylanadi?",
+      "c": "Ko'k rangli uch komponentli kompleksga",
+      "w": [
+        "Qizil rangli ikki komponentli kompleksga",
+        "Ko'k rangli bir komponentli kompleksga",
+        "Qizil rangli uch komponentli kompleksga"
+      ],
+      "x": "«qizil kompleks ftor ishtirokida ko'k rangli uch komponentli kompleksga aylanadi»"
+    },
+    {
+      "q": "Asosiy ftor eritmasi qaysi moddadan tayyorlanadi?",
+      "c": "120 °C da quritilgan natriy ftoriddan",
+      "w": [
+        "Distillangan suvda eritilgan lantan nitratdan",
+        "Atsetat buferida eritilgan natriy xloriddan",
+        "Polietilen idishda saqlangan alizarin kompleksonidan"
+      ],
+      "x": "«120 °C da quritilgan natriy ftoriddan tayyorlanadi»"
+    },
+    {
+      "q": "Ftor eritmalari nima sababdan polietilen idishda saqlanadi?",
+      "c": "Ftor shishaga ta'sir qiladi",
+      "w": [
+        "Natriy ftorid polietilenda eriydi",
+        "Loyqa suv shishada filtrlanadi",
+        "Elektrod kuchli kislotada buziladi"
+      ],
+      "x": "«chunki ftor shishaga ta'sir qiladi»"
+    },
+    {
+      "q": "Elektrod usulida kalibrlash grafigi qanday tuziladi?",
+      "c": "Potensialning logarifmik konsentratsiyaga bog'liqlik grafigi",
+      "w": [
+        "Optik zichlikning ionli kuchga va pH ga bog'liqlik grafigi",
+        "Konsentratsiyaning temperaturaga va loyqalikka bog'liqlik grafigi",
+        "Potensialning loyqalikka va rangga bog'liqlik grafigi"
+      ],
+      "x": "«Elektrod usulida potensialning logarifmik konsentratsiyaga bog'liqlik grafigi tuziladi»"
+    },
+    {
+      "q": "Ftor aniqlashga qaysi ionlar kompleks hosil qilib xalaqit beradi?",
+      "c": "Alyuminiy, kremniy va fosfat ionlari",
+      "w": [
+        "Natriy, lantan va sitrat ionlari",
+        "Natriy, nitrat va atsetat ionlari",
+        "Lantan, sitrat va nitrat ionlari"
+      ],
+      "x": "«kremniy va fosfat ionlari kompleks hosil qilib xalaqit beradi»"
+    },
+    {
+      "q": "Natriy ftorid bilan ishlaganda qanday vositalar ishlatiladi?",
+      "c": "Qo'lqop, xalat va ko'zoynak",
+      "w": [
+        "Magnit aralashtirgich, qog'oz va stakan",
+        "Distillangan suv, bufer va elektrod",
+        "Polietilen idish, filtr va jurnal"
+      ],
+      "x": "«Natriy ftorid zaharli modda, shuning uchun u bilan ishlaganda qo'lqop, xalat va ko'zoynak ishlatiladi»"
+    },
+    {
+      "q": "Har bir tahlil seriyasida qaysi tajribalar bajariladi?",
+      "c": "Bo'sh tajriba, nazorat eritmasi va parallel namunalar",
+      "w": [
+        "Distillash, ion almashinuvi va filtrlash",
+        "Kalibrlash grafigi, bufer va magnit aralashtirgich",
+        "Namuna olish, loyqa suvni filtrlash va saqlash"
+      ],
+      "x": "«Har bir tahlil seriyasida bo'sh tajriba, nazorat eritmasi va parallel namunalar bajariladi.»"
+    }
+  ],
+  "037": [
+    {
+      "q": "Havodagi simob bug'ini yutish uchun odatda qaysi eritma qo'llanadi?",
+      "c": "Sulfat kislotali kaliy permanganat eritmasi",
+      "w": [
+        "Natriy borgidridli qalay xlorid eritmasi",
+        "Ditizonli xloroform eritmasi",
+        "Gidroksilaminli oksalat kislota eritmasi"
+      ],
+      "x": "«Havodagi simob bug'ini yutish uchun odatda sulfat kislotali kaliy permanganat eritmasi»"
+    },
+    {
+      "q": "Havoda simob qanday holatda bo'lgani uchun uni oksidlash kerak?",
+      "c": "Atom holatida",
+      "w": [
+        "Ionli holatda",
+        "Kompleks holatda",
+        "Amalgama holatda"
+      ],
+      "x": "«Havoda simob atom holatida bo'lgani uchun ushlab qolish uchun uni oksidlash yoki amalgama hosil qilish kerak»"
+    },
+    {
+      "q": "Oksidlovchi simobni qanday shaklga o'tkazib, eritmada ushlab qoladi?",
+      "c": "Ionli shaklga",
+      "w": [
+        "Atom shaklga",
+        "Amalgama shaklga",
+        "Bug' shaklga"
+      ],
+      "x": "«Oksidlovchi simobni ionli shaklga o'tkazib, eritmada ushlab qoladi.»"
+    },
+    {
+      "q": "Sulfat kislotali kaliy permanganat yutuvchi eritmasi qaysi moddalar aralashmasidan tayyorlanadi?",
+      "c": "KMnO4 va H2SO4",
+      "w": [
+        "ICl va H2SO4",
+        "ICl va KMnO4",
+        "Hg2+ va H2SO4"
+      ],
+      "x": "«0,01–0,05 mol/dm3 KMnO4 va 1–10 % H2SO4 aralashmasidan tayyorlanadi»"
+    },
+    {
+      "q": "Namuna olishda ikkinchi yutgich nima uchun ulanadi?",
+      "c": "Birinchisi yutib ulgurmagan simobni nazorat qiladi",
+      "w": [
+        "Ortiqcha permanganatni oksalat kislota bilan qaytaradi",
+        "Havo hajmini normal sharoitga qayta hisoblaydi",
+        "Simob bug'ini sovuq bug' usulida o'lchaydi"
+      ],
+      "x": "«Ikkinchi yutgich birinchisi yutib ulgurmagan simobni nazorat qiladi.»"
+    },
+    {
+      "q": "Sovuq bug' usulida eritmadagi Hg2+ qaysi moddalar bilan Hg0 ga qaytariladi?",
+      "c": "Qalay (II) xlorid yoki natriy borgidrid",
+      "w": [
+        "Kaliy permanganat yoki yod monoxlorid",
+        "Gidroksilamin yoki oksalat kislota eritmasi",
+        "Sulfat kislota yoki kaliy permanganat eritmasi"
+      ],
+      "x": "«eritmadagi Hg2+ qalay (II) xlorid yoki natriy borgidrid bilan Hg0 ga qaytariladi»"
+    },
+    {
+      "q": "Fotometrik usulda to'q sariq rangli kompleks hosil qiluvchi reagent qaysi?",
+      "c": "Ditizon eritmasi",
+      "w": [
+        "Oksalat kislota eritmasi",
+        "Gidroksilamin eritmasi",
+        "Natriy borgidrid eritmasi"
+      ],
+      "x": "«Fotometrik usulda simob ditizon bilan to'q sariq rangli kompleks hosil qiladi»"
+    },
+    {
+      "q": "Havodagi simob konsentratsiyasi formulasida V0 nimani bildiradi?",
+      "c": "Qayta hisoblangan havo hajmini",
+      "w": [
+        "Aniqlangan simob massasini mkg",
+        "Aspirator havo tezligini dm3/min",
+        "Ikkinchi yutgichdagi eritma hajmini"
+      ],
+      "x": "«V0 — normal sharoitga qayta hisoblangan havo hajmi»"
+    },
+    {
+      "q": "Simob to'kilgan joyda dastlab qanday chora ko'riladi?",
+      "c": "Demerkurizatsiya qilinadi",
+      "w": [
+        "Changyutgich bilan yig'iladi",
+        "Supurgi bilan yig'iladi",
+        "Kanalizatsiyaga tashlanadi"
+      ],
+      "x": "«Simob to'kilgan joy zudlik bilan demerkurizatsiya qilinadi»"
+    },
+    {
+      "q": "Simob saqlovchi yutuvchi eritmalar qanday yo'q qilinadi?",
+      "c": "Alohida yopiq idishlarda yig'ilib, mutaxassis tashkilotga topshiriladi",
+      "w": [
+        "Umumiy kanalizatsiyaga tashlanib, kimyoviy moddalar bilan suyultiriladi",
+        "Tortma shkafda yig'ilib, changyutgich bilan tozalanadi",
+        "Umumiy idishlarda yig'ilib, oltingugurt kukuni bilan ishlanadi"
+      ],
+      "x": "«ular alohida yopiq idishlarda yig'iladi va xavfli chiqindi sifatida mutaxassis tashkilotga topshiriladi»"
+    }
+  ],
+  "038": [
+    {
+      "q": "Havo tortish vaqti nimaga bog'liq?",
+      "c": "Usulga va kerakli hajmga",
+      "w": [
+        "Shamol yo'nalishiga va namlikka",
+        "Yorliqqa va natijani rasmiylashtirishga",
+        "Namuna saqlashga va yutgich sifatiga"
+      ],
+      "x": "«Havo tortish vaqti usulga va kerakli hajmga bog'liq»"
+    },
+    {
+      "q": "Bir martalik konsentratsiyani baholash uchun namuna qancha vaqt davomida olinadi?",
+      "c": "20–30 daqiqa davomida",
+      "w": [
+        "Soatlar davomida",
+        "Sutka davomida",
+        "Uzoq muddat davomida"
+      ],
+      "x": "«Bir martalik konsentratsiyani baholash uchun namuna 20–30 daqiqa davomida olinadi»"
+    },
+    {
+      "q": "Tortish vaqti t = V / v formulasida V nimani bildiradi?",
+      "c": "Kerakli havo hajmini",
+      "w": [
+        "Aspiratsiya tezligini",
+        "Aniqlangan formaldegid massasini",
+        "Normal sharoitdagi havo hajmini"
+      ],
+      "x": "«V — kerakli havo hajmi»"
+    },
+    {
+      "q": "Ikki yutgich ketma-ket ulanishi nimani tekshiradi?",
+      "c": "Yutilish to'liqligini",
+      "w": [
+        "Tortish tezligining nazoratini",
+        "Namuna olish joyining balandligini",
+        "Yutuvchi eritmaning samaradorligini"
+      ],
+      "x": "«Yutilish to'liqligini tekshirish uchun ikki yutgich ketma-ket ulanadi»"
+    },
+    {
+      "q": "Atmosfera havosi namunasi qaysi balandlikda olinadi?",
+      "c": "Nafas olish zonasi balandligida",
+      "w": [
+        "Yutgich eritmasi balandligida",
+        "Imorat va yo'llar balandligida",
+        "Aspirator tezligi balandligida"
+      ],
+      "x": "«Atmosfera havosi namunasi nafas olish zonasi balandligida»"
+    },
+    {
+      "q": "Aspirator tezligini o'lchash uchun qaysi asboblar ishlatiladi?",
+      "c": "Rotametr yoki reometr",
+      "w": [
+        "Bo'sh namuna yoki parallel namuna",
+        "Fenilgidrazin yoki atsetilatseton",
+        "Kalibrlash grafigi yoki jurnal"
+      ],
+      "x": "«Aspirator tezligi rotametr yoki reometr bilan o'lchanadi»"
+    },
+    {
+      "q": "Aspirator tezligi oshib ketsa, yutgichda nima bo'ladi?",
+      "c": "Aloqa vaqti kamayadi va yutilish pasayadi",
+      "w": [
+        "Aloqa vaqti kamayadi va tezlik pasayadi",
+        "Yutgich tashilib, yutilish pasayadi va vaqt kamayadi",
+        "Aloqa vaqti kamayadi va yutilish tezligi oshadi"
+      ],
+      "x": "«Tezlik oshib ketsa, yutgichda aloqa vaqti kamayadi va yutilish pasayadi.»"
+    },
+    {
+      "q": "Namuna olish vaqti qisqa bo'lsa, usul sezgirligi nima sababdan yetmaydi?",
+      "c": "Eritmada modda kam to'planadi",
+      "w": [
+        "Havo hajmi normal sharoitga keltiriladi",
+        "Reaktivlar bilan rang hosil bo'ladi",
+        "Namuna yorug'likdan himoyalanadi"
+      ],
+      "x": "«vaqt qisqa bo'lsa, eritmada modda kam to'planadi va usul sezgirligi yetmaydi»"
+    },
+    {
+      "q": "Uzoq muddatli namuna nimani aks ettiradi?",
+      "c": "O'rtacha ta'sirni",
+      "w": [
+        "Eng yuqori konsentratsiyani",
+        "Bir martalik konsentratsiyani",
+        "Yutilish samaradorligini"
+      ],
+      "x": "«namuna esa o'rtacha ta'sirni aks ettiradi va aholi uchun surunkali xavfni baholashda ishlatiladi»"
+    },
+    {
+      "q": "Formaldegid aniqlashga atmosfera havosidagi qaysi moddalar xalaqit beradi?",
+      "c": "Boshqa aldegidlar, fenollar va azot oksidlari",
+      "w": [
+        "Xromotrop kislota, fenilgidrazin va MBTH reaktivi",
+        "Yutgich, rotametr va reometr",
+        "Sulfat kislota, distillangan suv va atsetilatseton"
+      ],
+      "x": "«Atmosfera havosida boshqa aldegidlar, fenollar va azot oksidlari ham bo'lishi mumkin»"
+    },
+    {
+      "q": "Maydon bo'sh namuna qanday tayyorlanadi?",
+      "c": "Yutgich tashiladi, havo o'tkazilmaydi",
+      "w": [
+        "Yutgich tashilib, havo ikki marta o'tkaziladi",
+        "Yutgich tashilmay, havo rotametr orqali o'tkaziladi",
+        "Yutgich ikkinchi yutgich bilan ketma-ket ulanadi"
+      ],
+      "x": "«yutgich tashilib, havo o'tkazilmaydi»"
+    }
+  ],
+  "039": [
+    {
+      "q": "Yutilish samaradorligi nechadan past bo'lmasligi lozim?",
+      "c": "95 % dan past bo'lmasligi",
+      "w": [
+        "10 % dan past bo'lmasligi",
+        "10 % dan oshmasligi",
+        "95 % dan oshmasligi"
+      ],
+      "x": "«u 95 % dan past bo'lmasligi lozim»"
+    },
+    {
+      "q": "Formaldegid uchun havo tortish tezligi nimaga bog'liq?",
+      "c": "Yutgich turi, yutuvchi eritma hajmi va yutilish samaradorligiga",
+      "w": [
+        "Aspirator turi, quvur uzunligi va batareya zaryadi hamda tezligiga",
+        "Rotametr turi, havo harorati va jurnal yozuvi hamda hajmiga",
+        "Filtr turi, eritma rangi va natija hisobi hamda zaryadiga"
+      ],
+      "x": "«Tezlik yutgich turi, yutuvchi eritma hajmi va yutilish samaradorligiga bog'liq.»"
+    },
+    {
+      "q": "Tezlik oshirilsa, yutilish samaradorligi nega kamayadi?",
+      "c": "Pufakchalar eritma bilan kamroq vaqt aloqada bo'ladi",
+      "w": [
+        "Eritma qatlami balandligi va reagent faolligi oshadi",
+        "Rotametr ko'rsatkichi bosim va haroratga bog'liq bo'ladi",
+        "Ikkinchi yutgichdagi miqdor birinchidan kam bo'ladi"
+      ],
+      "x": "«pufakchalar eritma bilan kamroq vaqt aloqada bo'ladi va samaradorlik kamayadi»"
+    },
+    {
+      "q": "Rotametr ko'rsatkichi nimaga bog'liq?",
+      "c": "Bosim va haroratga",
+      "w": [
+        "Reagent faolligi va eritma qatlamiga",
+        "Batareya zaryadi va filtr tozaligiga",
+        "Yutgich turi va jurnal yozuviga"
+      ],
+      "x": "«chunki ko'rsatkich bosim va haroratga bog'liq»"
+    },
+    {
+      "q": "Aspirator va rotametr qachon kalibrlanadi?",
+      "c": "Namuna olishdan oldin va keyin",
+      "w": [
+        "Natijalar jurnalga yozilgandan keyin",
+        "Ikkinchi yutgich ulangandan keyin",
+        "Sizish tekshirilgandan keyin"
+      ],
+      "x": "«Aspirator va rotametr namuna olishdan oldin va keyin kalibrlanadi»"
+    },
+    {
+      "q": "Tizim zichligi tekshirilganda kirish teshigi yopilsa, rotametr ko'rsatkichi qanday bo'lishi kerak?",
+      "c": "Nolga tushishi kerak",
+      "w": [
+        "Boshlang'ich qiymatida qolishi kerak",
+        "Kalibrlash qiymatiga yetishi kerak",
+        "Sekin tebranib turishi kerak"
+      ],
+      "x": "«kirish teshigi yopilib, rotametr ko'rsatkichi nolga tushishi kerak»"
+    },
+    {
+      "q": "Namuna olishda eng ko'p uchraydigan xatolardan biri qaysi?",
+      "c": "Tezlikning haddan tashqari yuqoriligi",
+      "w": [
+        "Yutgich suyuqligining ko'piklanmasligi",
+        "Rotametr ko'rsatkichining nolga tushishi",
+        "Quvur ulanishlarining zichligi"
+      ],
+      "x": "«Eng ko'p xatolar: tezlikning haddan tashqari yuqoriligi»"
+    },
+    {
+      "q": "Tezlik juda yuqori bo'lganda konsentratsiya qanday chiqadi?",
+      "c": "Haqiqiydan past chiqadi",
+      "w": [
+        "Haqiqiydan yuqori chiqadi",
+        "Haqiqiy qiymatga teng chiqadi",
+        "Haqiqiy konsentratsiyaga yaqin chiqadi"
+      ],
+      "x": "«natijada konsentratsiya haqiqiydan past chiqadi»"
+    },
+    {
+      "q": "Konsentratsiya C = m / V0 formulasida V0 nimani bildiradi?",
+      "c": "Normal sharoitdagi havo hajmini",
+      "w": [
+        "Aniqlangan formaldegid massasini",
+        "Namuna olish tezligini",
+        "Aspirator tezligini"
+      ],
+      "x": "«V0 — normal sharoitdagi havo hajmi»"
+    },
+    {
+      "q": "Optimal tezlik tanlashda qaysi omillar o'rtasida muvozanat saqlanadi?",
+      "c": "Yutish samaradorligi va namuna olish davomiyligi",
+      "w": [
+        "Aspirator quvvati va yutgich eritmasi balandligi",
+        "Rotametr kalibrlanishi va havo harorati bilan bosimi",
+        "Eritma hajmi va aspirator batareyasi zaryadi"
+      ],
+      "x": "«yutish samaradorligi va namuna olish davomiyligi o'rtasida muvozanat»"
+    },
+    {
+      "q": "Aspirator pompasining quvvati nimani yengishi lozim?",
+      "c": "Yutgichning qarshiligini",
+      "w": [
+        "Rotametrning ko'rsatkichini",
+        "Eritma qatlamining balandligini",
+        "Aspirator batareyasining zaryadini"
+      ],
+      "x": "«Pompa quvvati yutgichning qarshiligini yengib, tezlikni doimiy ushlab turishi lozim»"
+    }
+  ],
+  "040": [
+    {
+      "q": "Oziq-ovqat bilan aloqa qiluvchi material mahsulotga nimani bermasligi shart?",
+      "c": "Begona hid, ta'm yoki rang",
+      "w": [
+        "Mo'rtlik, yorilish yoki chidamlilik",
+        "Allergik, mutagen yoki toksik ta'sir",
+        "Marka, belgi yoki hujjat nusxasi"
+      ],
+      "x": "«Material oziq-ovqat bilan aloqada bo'lganda mahsulotga begona hid, ta'm yoki rang bermasligi shart.»"
+    },
+    {
+      "q": "Migratsiya nima?",
+      "c": "Materialdan kimyoviy moddalarning oziq-ovqat mahsulotiga o'tishi",
+      "w": [
+        "Mahsulotdan kimyoviy moddalarning model muhitga o'tishi",
+        "Materialning yuqori haroratda mo'rtlashib yorilishi",
+        "Polimerlashdan so'ng qoldiq monomerlarning materialda qolishi"
+      ],
+      "x": "«Migratsiya — materialdan kimyoviy moddalarning oziq-ovqat mahsulotiga yoki uni imitatsiya qiluvchi model muhitga o'tishi.»"
+    },
+    {
+      "q": "Kislotali mahsulotlar uchun qaysi model muhit ishlatiladi?",
+      "c": "2–3 % sirka kislota",
+      "w": [
+        "Distillangan suv",
+        "3–15 % etanol",
+        "O'simlik yog'i yoki uning o'rinbosari"
+      ],
+      "x": "«2–3 % sirka kislota (kislotali mahsulotlar)»"
+    },
+    {
+      "q": "Ftalatlar qaysi mahsulotlarga yaxshi o'tadi?",
+      "c": "Yog'li mahsulotlarga",
+      "w": [
+        "Kislotali mahsulotlarga",
+        "Neytral mahsulotlarga",
+        "Spirtli mahsulotlarga"
+      ],
+      "x": "«Ftalatlar yog'li mahsulotlarga yaxshi o'tadi»"
+    },
+    {
+      "q": "Oziq-ovqat idishlarida qaysi pigmentlar ishlatilmaydi?",
+      "c": "Og'ir metallarni saqlovchi pigmentlar",
+      "w": [
+        "Ruxsat etilgan ro'yxatdagi pigmentlar",
+        "Stabilizatorlarni saqlovchi pigmentlar",
+        "Antioksidantlarni saqlovchi pigmentlar"
+      ],
+      "x": "«Og'ir metallarni saqlovchi pigmentlar oziq-ovqat idishlarida ishlatilmaydi»"
+    },
+    {
+      "q": "Polivinilxlorid uchun qaysi moddalar migratsiyasi nazorat qilinadi?",
+      "c": "Vinilxlorid va plastifikatorlar",
+      "w": [
+        "Fenol va formaldegid ajralishi",
+        "Melamin va formaldegid ajralishi",
+        "Stirol, akrilonitril va kaprolaktam"
+      ],
+      "x": "«polivinilxlorid uchun esa vinilxlorid va plastifikatorlar»"
+    },
+    {
+      "q": "Aminoplast massalardan tayyorlangan idishlarda nazorat qilinadigan ko'rsatkich qaysi?",
+      "c": "Melamin miqdori",
+      "w": [
+        "Stirol miqdori",
+        "Kaprolaktam miqdori",
+        "Akrilonitril miqdori"
+      ],
+      "x": "«aminoplast massalardan tayyorlangan idishlarda melamin nazorat qilinadigan ko'rsatkich bo'lib»"
+    },
+    {
+      "q": "Buyum yorilgan, rangi o'chgan bo'lsa, nima qilinadi?",
+      "c": "Undan foydalanish to'xtatiladi",
+      "w": [
+        "Migratsiya qayta sinovdan o'tkaziladi",
+        "Ruxsat etilgan ro'yxatga kiritiladi",
+        "Model muhitda qayta aniqlanadi"
+      ],
+      "x": "«undan foydalanish to'xtatiladi»"
+    },
+    {
+      "q": "Materialning oziq-ovqat bilan aloqa qilishi mumkinligi qaysi belgi bilan bildiriladi?",
+      "c": "Qoshiq-vilka yoki qadah belgisi",
+      "w": [
+        "Ishlab chiqaruvchi va material turi belgisi",
+        "Foydalanish harorati belgisi",
+        "Muvofiqlik sertifikati belgisi"
+      ],
+      "x": "«qoshiq-vilka yoki qadah belgisi»"
+    },
+    {
+      "q": "Yangi polimer material qanday toksikologik ta'sirlar bo'yicha baholanadi?",
+      "c": "Allergik, mutagen va kantserogen ta'sirlar",
+      "w": [
+        "Mexanik, issiqlik va organoleptik ta'sirlar",
+        "Hid, ta'm va rang ta'sirlari",
+        "Sanitariya, kimyoviy va model ta'sirlar"
+      ],
+      "x": "«allergik, mutagen va kantserogen ta'sirlar baholanadi»"
+    },
+    {
+      "q": "Kimyoviy tekshiruv qaysi usullarda o'tkaziladi?",
+      "c": "Fotometrik, xromatografik va titrimetrik usullarda",
+      "w": [
+        "Hayvonlarda va in vitro sharoitdagi toksikologik usullarda",
+        "Organoleptik, model va issiqlik usullarda",
+        "Migratsiya, markalash va nazorat usullarida"
+      ],
+      "x": "«Kimyoviy tekshiruv fotometrik, xromatografik va titrimetrik usullar bilan o'tkaziladi.»"
+    }
+  ]
+}

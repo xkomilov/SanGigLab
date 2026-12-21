@@ -1,0 +1,522 @@
+{
+ "046": [
+  {
+   "q": "Gidrolitik chidamlilik qanday baholanadi?",
+   "c": "Suv bilan qaynatib, ishqorni kislota bilan titrlash orqali",
+   "w": [
+    "Sovuq suvga tushirib, yorilishini kuzatish orqali",
+    "Polariskopda ko'z bilan interferensiya rangini ko'rish orqali",
+    "Atom-absorbsion spektrometrda to'lqin uzunligini o'lchash orqali"
+   ],
+   "x": "«Gidrolitik chidamlilik shishani suv bilan qaynatib, ajralgan ishqor miqdorini kislota bilan titrlash orqali baholanadi»"
+  },
+  {
+   "q": "Qo'rg'oshin va kadmiy ajralishini sinash uchun idish qanday eritma bilan to'ldiriladi?",
+   "c": "4 % sirka kislota eritmasi",
+   "w": [
+    "Qo'rg'oshin va kadmiy eritmasi",
+    "Standart kalibrlash eritmasi",
+    "Nazorat va bo'sh tajriba eritmasi"
+   ],
+   "x": "«Sinov uchun idish 4 % sirka kislota eritmasi bilan to'ldirilib, 22 ± 2 °C da 24 soat saqlanadi»"
+  },
+  {
+   "q": "Sirka kislota ekstraktidagi qo'rg'oshin va kadmiy qaysi usulda aniqlanadi?",
+   "c": "Atom-absorbsion usulda aniqlanadi",
+   "w": [
+    "Gidrolitik titrlash usulida aniqlanadi",
+    "Polariskop-polarimetr usulida aniqlanadi",
+    "Hajm idishida tortish usulida aniqlanadi"
+   ],
+   "x": "«so'ngra eritmadagi metallar atom-absorbsion usul bilan aniqlanadi»"
+  },
+  {
+   "q": "Termik zarbaga chidamlilik qanday tekshiriladi?",
+   "c": "Idishni isitib, so'ngra sovuq suvga tushiriladi",
+   "w": [
+    "Suv bilan to'ldirilib, tarozida tortiladi",
+    "Yorug' joyda polariskop yordamida ko'riladi",
+    "Idish yuk ostida va ichki bosimda sinaladi"
+   ],
+   "x": "«Termik zarbaga chidamlilik idishni ma'lum haroratgacha isitib, so'ngra sovuq suvga tushirish bilan tekshiriladi»"
+  },
+  {
+   "q": "Shisha buyumdagi qoldiq kuchlanish qaysi asbob orqali baholanadi?",
+   "c": "Polariskop-polarimetr orqali",
+   "w": [
+    "Atom-absorbsion spektrometr orqali",
+    "Hajm idishi va tarozi orqali",
+    "Gidrolitik titrlash orqali"
+   ],
+   "x": "«Kuchlanish polariskop-polarimetr orqali buyumdagi interferensiya rangi bilan baholanadi»"
+  },
+  {
+   "q": "Shisha buyum ichida qoldiq kuchlanish qachon qoladi?",
+   "c": "Sovitish jarayonida noto'g'ri kuyilsa",
+   "w": [
+    "Buyum yuzasida pufakchalar bo'lsa",
+    "Idish hajmi yorliqdagi qiymatdan farq qilsa",
+    "Idish sirka kislota bilan to'ldirilsa"
+   ],
+   "x": "«Shisha buyum sovitish jarayonida noto'g'ri kuyilsa, ichida qoldiq kuchlanish qoladi va u o'z-o'zidan yorilishga olib kelishi mumkin»"
+  },
+  {
+   "q": "Kristall shisha uchun qo'shimcha nazorat nima sababdan qo'llanadi?",
+   "c": "Kristall shisha tarkibida qo'rg'oshin oksidi bor",
+   "w": [
+    "Kristall shisha devorining qalinligi mustahkamlikka ta'sir qiladi",
+    "Kristall shisha gazli ichimliklar butilkasi sifatida ishlatiladi",
+    "Kristall shisha dekorativ qoplamasi qirib tashlashga chidamli bo'ladi"
+   ],
+   "x": "«Kristall shisha tarkibida qo'rg'oshin oksidi bo'lgani uchun ularga qo'shimcha nazorat qo'llanadi»"
+  },
+  {
+   "q": "Qo'rg'oshin va kadmiy chegaradan oshsa, partiya haqida qanday xulosa chiqariladi?",
+   "c": "Oziq-ovqat bilan aloqa uchun yaroqsiz hisoblanadi",
+   "w": [
+    "Qadoqlashdan oldin nuqsonli deb ajratiladi",
+    "Sifat darajasi bo'yicha boshqa nuqsonlar sifatida baholanadi",
+    "Ruxsat etilgan chegara hajmiga qarab qayta tanlanadi"
+   ],
+   "x": "«Qo'rg'oshin va kadmiy chegaradan oshsa, partiya oziq-ovqat bilan aloqa uchun yaroqsiz hisoblanadi»"
+  },
+  {
+   "q": "Singan shisha bilan qanday ish tutiladi?",
+   "c": "U maxsus idishga yig'iladi",
+   "w": [
+    "U tortma shkafda saqlanadi",
+    "U zaharli chiqindi bo'ladi",
+    "U sovuq suvga tushiriladi"
+   ],
+   "x": "«Singan shisha maxsus idishga yig'iladi»"
+  },
+  {
+   "q": "Shisha buyumlarning namunasi partiyadan qanday olinadi?",
+   "c": "Partiyadan tasodifiy olinadi",
+   "w": [
+    "Qadoqlashdan oldin ajratib olinadi",
+    "Yorug' joyda ko'z bilan tanlanadi",
+    "Yorliqdagi hajmga qarab olinadi"
+   ],
+   "x": "«Namuna partiyadan tasodifiy olinadi, soni partiya hajmiga qarab tanlanadi»"
+  }
+ ],
+ "047": [
+  {
+   "q": "pH qiymatini aniq o'lchash uchun qaysi asbob ishlatiladi?",
+   "c": "Shisha va kumush xlorid solishtirish elektrodli pH-metr",
+   "w": [
+    "Indikator qog'ozli magnit aralashtirgich va displey",
+    "Harorat datchigi bilan jihozlangan kuchaytirgich",
+    "Filtr qog'ozli elektrolitik ko'prik va KCl eritmasi"
+   ],
+   "x": "«pH qiymatini aniq o'lchash uchun shisha va kumush xlorid solishtirish elektrodli pH-metr (ionomer) ishlatiladi»"
+  },
+  {
+   "q": "pH nimani ifodalaydi?",
+   "c": "Vodorod ionlari faolligining manfiy o'nli logarifmini",
+   "w": [
+    "Elektrod potensialining manfiy o'nli logarifmini",
+    "Bufer eritma kuchlanishining o'nli logarifmini",
+    "Vodorod ionlari konsentratsiyasining chiziqli bog'liqligini"
+   ],
+   "x": "«vodorod ionlari faolligining manfiy o'nli logarifmi»"
+  },
+  {
+   "q": "Suvli eritmada pH 7 qanday muhitni bildiradi?",
+   "c": "Betaraf muhitni",
+   "w": [
+    "Kislotali muhitni",
+    "Ishqoriy muhitni",
+    "Bufer muhitni"
+   ],
+   "x": "«Suvli eritmada pH 7 betaraf, 7 dan past kislotali, 7 dan yuqori ishqoriy muhitni bildiradi»"
+  },
+  {
+   "q": "Shisha elektrod potensiali pH ga qanday bog'liq?",
+   "c": "Nernst tenglamasiga muvofiq chiziqli bog'liq",
+   "w": [
+    "Harorat datchigiga muvofiq chiziqli bog'liq",
+    "Bufer eritma partiyasiga muvofiq teskari bog'liq",
+    "Kalibrlash xotirasiga muvofiq logarifmik bog'liq"
+   ],
+   "x": "«bu potensial Nernst tenglamasiga muvofiq pH ga chiziqli bog'liq»"
+  },
+  {
+   "q": "Ishlatilmaganda shisha elektrod qayerda saqlanadi?",
+   "c": "Eritmada (3 mol/dm3 KCl) saqlanadi",
+   "w": [
+    "Quruq holda korpusda saqlanadi",
+    "Sovunli suvda ko'prik bilan saqlanadi",
+    "Distillangan suvda namuna bilan saqlanadi"
+   ],
+   "x": "«Elektrod ishlatilmaganda eritmada (3 mol/dm3 KCl) saqlanadi»"
+  },
+  {
+   "q": "pH-metr nechta nuqtada kalibrlanadi?",
+   "c": "Kamida ikki, yaxshisi uch nuqtada",
+   "w": [
+    "Faqat pH 7 buferda bitta nuqtada",
+    "Har bir namunadan keyin bir nuqtada",
+    "Chayilgandan keyin bir nuqtada"
+   ],
+   "x": "«Asbob kamida ikki, yaxshisi uch nuqtada kalibrlanadi»"
+  },
+  {
+   "q": "Universal indikator qog'oz pH ni qanday aniqlikda baholaydi?",
+   "c": "Taxminan, 1 birlik aniqlikda",
+   "w": [
+    "Aniq, mV birligida",
+    "Kalibrlash nuqtasi aniqligida",
+    "Elektrod og'ishi aniqligida"
+   ],
+   "x": "«Universal indikator qog'oz pH ni taxminan (1 birlik aniqlikda) baholaydi»"
+  },
+  {
+   "q": "pH o'lchashda haroratni hisobga olish uchun nima ishlatiladi?",
+   "c": "Avtomatik harorat kompensatsiyasi",
+   "w": [
+    "Magnit aralashtirgich va displey",
+    "Kalibrlash xotirasi va jurnal",
+    "Elektrolitik ko'prik va KCl"
+   ],
+   "x": "«Shu sababli avtomatik harorat kompensatsiyasi (ATK) datchigi ishlatiladi yoki eritma harorati qo'lda kiritiladi»"
+  },
+  {
+   "q": "Elektrodning yog'li ifloslanishi qanday tozalanadi?",
+   "c": "Sovunli suv yoki spirtli eritma ishlatiladi",
+   "w": [
+    "Pepsin-HCl yoki distillangan suv ishlatiladi",
+    "Kuchsiz kislota yoki KCl eritmasi ishlatiladi",
+    "Filtr qog'ozi bilan yengil quritiladi"
+   ],
+   "x": "«Yog'li ifloslanish sovunli suv yoki spirtli eritma bilan, oqsil pepsin-HCl bilan, noorganik cho'kmalar kuchsiz kislota bilan tozalanadi»"
+  },
+  {
+   "q": "Qaysi holat pH o'lchashda xato manbai hisoblanadi?",
+   "c": "Noto'g'ri yoki eskirgan bufer eritma",
+   "w": [
+    "Elektrodni distillangan suv bilan chayish",
+    "Namunani sekin aralashtirish",
+    "Harorat kompensatsiyasidan foydalanish"
+   ],
+   "x": "«noto'g'ri yoki eskirgan bufer, kalibrlashni o'tkazib yuborish, ifloslangan yoki quruq elektrod»"
+  }
+ ],
+ "048": [
+  {
+   "q": "4-aminoantipirin usulida fenolni aniqlashda eritma qanday rangga bo'yaladi?",
+   "c": "Qizil-to'q sariq rangga bo'yaladi",
+   "w": [
+    "Binafsha rangga bo'yaladi",
+    "Sariq-qo'ng'ir rangga bo'yaladi",
+    "Oq loyqa cho'kma hosil qiladi"
+   ],
+   "x": "«eritma qizil-to'q sariq (qizg'ish-pushti) rangga bo'yaladi»"
+  },
+  {
+   "q": "Fenol eritmasiga temir (III) xlorid qo'shilsa, eritma qanday rangga bo'yaladi?",
+   "c": "Binafsha (ko'k-binafsha) rangga bo'yaladi",
+   "w": [
+    "Qizil-to'q sariq (qizg'ish-pushti) rangga",
+    "Oq cho'kma hosil qilib, rangi yo'qoladi",
+    "Sariq-qo'ng'ir rangdan rangsizga o'tadi"
+   ],
+   "x": "«Fenol eritmasiga temir (III) xlorid qo'shilsa, eritma binafsha (ko'k-binafsha) rangga bo'yaladi»"
+  },
+  {
+   "q": "Fenol brom suvi bilan reaksiyaga kirishsa, nimani hosil qiladi?",
+   "c": "2,4,6-tribromfenolning oq cho'kmasini",
+   "w": [
+    "Indofenol bo'yog'ining qizil eritmasini",
+    "Fenolyat kompleksining binafsha rangini",
+    "Xlorfenolning yoqimsiz hidli bug'ini"
+   ],
+   "x": "«Fenol brom suvi bilan reaksiyaga kirib, 2,4,6-tribromfenolning oq cho'kmasini hosil qiladi»"
+  },
+  {
+   "q": "Namunadagi fenol miqdori qanday topiladi?",
+   "c": "Kalibrlash grafigidan topiladi",
+   "w": [
+    "Bo'sh tajriba natijasidan topiladi",
+    "Distillat hajmidan hisoblab topiladi",
+    "Reaktivlar yangiligidan topiladi"
+   ],
+   "x": "«Rang intensivligi fotometr bilan o'lchanib, fenol miqdori kalibrlash grafigidan topiladi»"
+  },
+  {
+   "q": "Fenol uchuvchan bo'lgani uchun suv namunasi nima bilan konservatsiya qilinadi?",
+   "c": "Natriy gidroksid yoki mis sulfat",
+   "w": [
+    "Fosfat kislota yoki xloroform",
+    "Kaliy geksasianoferrat yoki ammiak",
+    "Brom suvi yoki temir (III) xlorid"
+   ],
+   "x": "«suv namunasi olingach, zudlik bilan natriy gidroksid yoki mis sulfat bilan konservatsiya qilinadi»"
+  },
+  {
+   "q": "Namuna distillanganda fenollar nimaga o'tadi?",
+   "c": "Fenollar distillatga o'tadi",
+   "w": [
+    "Fenollar xloroformda qoladi",
+    "Fenollar sulfidlarga o'tadi",
+    "Fenollar xalaqitchilar bilan qoladi"
+   ],
+   "x": "«Fenollar distillatga o'tadi, oksidlovchilar, sulfidlar va boshqa xalaqitchilar qoladi»"
+  },
+  {
+   "q": "Fenol konsentratsiyasi past bo'lsa, sezgirlikni oshirish uchun nima qilinadi?",
+   "c": "Rangli birikma xloroform bilan ekstraksiya qilinadi",
+   "w": [
+    "Namuna kaliy geksasianoferrat bilan distillanadi",
+    "Eritma ammiakli buferda qizdiriladi",
+    "Namuna natriy gidroksid bilan suyultiriladi"
+   ],
+   "x": "«Fenol konsentratsiyasi past bo'lsa, rangli birikma xloroform bilan ekstraksiya qilinadi»"
+  },
+  {
+   "q": "Qaysi fenollar 4-aminoantipirin bilan reaksiyaga kam kirishadi?",
+   "c": "Para holatida o'rin bosuvchisi bor fenollar",
+   "w": [
+    "Suvda yaxshi eriydigan rangsiz kristall fenol",
+    "Xlorlash natijasida hosil bo'lgan xlorfenol",
+    "Neft mahsulotlari bilan aralashgan fenollar"
+   ],
+   "x": "«Para holatida o'rin bosuvchisi bor fenollar (masalan, para-krezol) reaksiyaga kam kirishadi»"
+  },
+  {
+   "q": "Fenol teriga tushsa, nima qilinadi?",
+   "c": "Ko'p miqdorda suv bilan yuviladi",
+   "w": [
+    "Ammiak va xloroform bilan yuviladi",
+    "Natriy gidroksid eritmasi bilan yuviladi",
+    "Distillat bilan sovuq va qorong'ida saqlanadi"
+   ],
+   "x": "«Teriga tushsa, ko'p miqdorda suv bilan yuviladi»"
+  },
+  {
+   "q": "Barcha namunalar va kalibrlash eritmalari nima uchun bir xil vaqt oralig'ida o'lchanadi?",
+   "c": "Natijalar solishtirilmaydi",
+   "w": [
+    "Reaktivlar eskirib qoladi",
+    "Rang intensivligi o'zgaradi",
+    "Distillat hajmi o'zgaradi"
+   ],
+   "x": "«barcha namunalar va kalibrlash eritmalari bir xil tartib va bir xil vaqt oralig'ida o'lchanadi, aks holda natijalar solishtirilmaydi»"
+  },
+  {
+   "q": "Fenol konsentratsiyasi ortsa, rang qanday o'zgaradi?",
+   "c": "Rang shuncha to'q bo'ladi",
+   "w": [
+    "Rang shuncha och bo'ladi",
+    "Rang oq cho'kmaga o'tadi",
+    "Rang binafshadan sariqqa o'tadi"
+   ],
+   "x": "«Konsentratsiya qancha yuqori bo'lsa, rang shuncha to'q»"
+  }
+ ],
+ "049": [
+  {
+   "q": "Plastik o'yinchoqlardan suv muhitiga ajralish qaysi haroratda modellashtiriladi?",
+   "c": "Suv muhitida 37 °C haroratda",
+   "w": [
+    "Suv muhitida 20 °C haroratda",
+    "Havo muhitida 20 °C haroratda",
+    "Havo muhitida 37 °C haroratda"
+   ],
+   "x": "«suv muhitiga ajralish esa 37 °C da modellashtiriladi»"
+  },
+  {
+   "q": "Uchuvchan moddalar ajralishi havo muhitida qaysi haroratlarda modellashtiriladi?",
+   "c": "20 °C va 37 °C haroratlarda",
+   "w": [
+    "Havo muhitida faqat 37 °C haroratda",
+    "Havo muhitida 20 °C haroratda",
+    "Suv muhitida 37 ± 2 °C haroratda"
+   ],
+   "x": "«O'yinchoqlardan uchuvchan moddalar ajralishi havo muhitida 20 °C va 37 °C haroratlarda»"
+  },
+  {
+   "q": "37 °C haroratni tanlash sababi nima?",
+   "c": "Inson tana haroratiga mos keladi",
+   "w": [
+    "Xona haroratiga mos keladi",
+    "Havo almashinuvi tezligiga mos keladi",
+    "Muvozanat vaqtiga mos keladi"
+   ],
+   "x": "«37 °C inson tana haroratiga mos keladi»"
+  },
+  {
+   "q": "20 °C qaysi haroratni tasvirlaydi?",
+   "c": "Xona haroratini tasvirlaydi",
+   "w": [
+    "Tana haroratini tasvirlaydi",
+    "Isitish sharoitini tasvirlaydi",
+    "Suv ajratmasi haroratini tasvirlaydi"
+   ],
+   "x": "«20 °C xona haroratini, 37 °C esa bolaning tanasi bilan yoki isitiladigan sharoitda ishlatilishini tasvirlaydi»"
+  },
+  {
+   "q": "Havo muhitida modellashtirishda kamerada havo almashinuvi qancha bo'lishi kerak?",
+   "c": "1 hajm/soat bo'lishi kerak",
+   "w": [
+    "1:10 bo'lishi kerak",
+    "24–48 soat bo'lishi kerak",
+    "37 ± 2 °C bo'lishi kerak"
+   ],
+   "x": "«kamerada havo almashinuvi 1 hajm/soat, kamerani o'yinchoq bilan to'ldirish zichligi 100 g/m3 bo'lishi kerak»"
+  },
+  {
+   "q": "Kamerani o'yinchoq bilan to'ldirish zichligi qancha bo'lishi kerak?",
+   "c": "100 g/m3 bo'lishi kerak",
+   "w": [
+    "0,003 mg/m3 bo'lishi kerak",
+    "0,02 mg/m3 bo'lishi kerak",
+    "0,1 mg/dm3 bo'lishi kerak"
+   ],
+   "x": "«kamerani o'yinchoq bilan to'ldirish zichligi 100 g/m3 bo'lishi kerak»"
+  },
+  {
+   "q": "Uchuvchan moddalar ajralishi havo kamerasida muvozanatga qancha vaqtda yetadi?",
+   "c": "24–48 soatda yetadi",
+   "w": [
+    "3 daqiqada yetadi",
+    "1 hajm/soatda yetadi",
+    "20 °C da yetadi"
+   ],
+   "x": "«uchuvchan moddalar ajralishi muvozanatga 24–48 soatda yetadi»"
+  },
+  {
+   "q": "Harorat oshganda polimerdan uchuvchan moddalar ajralishi qanday o'zgaradi?",
+   "c": "Diffuziya va bug'lanish tezlashadi",
+   "w": [
+    "Uchuvchan komponentlar diffuziyasi sekinlashadi",
+    "Ajralish tezligi o'zgarmay qoladi",
+    "Konsentratsiya 20 °C dagidan past bo'ladi"
+   ],
+   "x": "«Harorat oshganda polimerdan uchuvchan komponentlarning diffuziyasi va bug'lanishi tezlashadi»"
+  },
+  {
+   "q": "Polivinilxlorid va plastifikatorli o'yinchoqlardan qaysi moddalar ajraladi?",
+   "c": "Ftalatlar ajraladi",
+   "w": [
+    "Stirol ajraladi",
+    "Izosianatlar ajraladi",
+    "Fenol ajraladi"
+   ],
+   "x": "«Polivinilxlorid va plastifikatorli o'yinchoqlar (ftalatlar), polistirol (stirol), poliuretan (izosianatlar), aminoplast (formaldegid, melamin) va fenoplast (fenol) kabi turli plastiklardan turli moddalar ajraladi»"
+  },
+  {
+   "q": "Yumshoq to'ldirilgan va yog'ochdan tayyorlangan o'yinchoqlar uchun ajralish asosan qaysi muhitda o'lchanadi?",
+   "c": "Havo muhitida",
+   "w": [
+    "Suv muhitida",
+    "Solyanoy kislota muhitida",
+    "Iqlim kamerasi muhitida"
+   ],
+   "x": "«Yumshoq to'ldirilgan va yog'ochdan tayyorlangan o'yinchoqlar uchun ajralish asosan havo muhitida o'lchanadi»"
+  }
+ ],
+ "050": [
+  {
+   "q": "Suv muhitiga ajralishni 37 °C da modellashtirish qancha davom etadi?",
+   "c": "Suv muhitida 3 soat davom etadi",
+   "w": [
+    "Havo muhitida 3 soat davom etadi",
+    "Suv muhitida 24–48 soat davom etadi",
+    "Suv muhitida muvozanat o'rnatilguncha davom etadi"
+   ],
+   "x": "«Suv muhitiga ajralishni modellashtirish 37 °C da 3 soat davom etadi»"
+  },
+  {
+   "q": "Havo muhitida modellashtirish davomiyligi qancha?",
+   "c": "Havo muhitida 24–48 soat davom etadi",
+   "w": [
+    "Havo muhitida 3 soatdan kam davom etadi",
+    "Havo muhitida bir soat davom etadi",
+    "Havo muhitida 1 hajm/soat davom etadi"
+   ],
+   "x": "«havo muhitida esa dinamik muvozanat o'rnatilguncha 24–48 soat davom etadi»"
+  },
+  {
+   "q": "Suvli ajratmada o'yinchoq massasi va suv hajmi nisbati qanday bo'lishi kerak?",
+   "c": "1:10 nisbatda bo'lishi kerak",
+   "w": [
+    "100 g/m3 nisbatda bo'lishi kerak",
+    "1 hajm/soat nisbatda bo'lishi kerak",
+    "70–120 % nisbatda bo'lishi kerak"
+   ],
+   "x": "«Suvli ajratmada o'yinchoq massasi suv hajmiga 1:10 nisbatda bo'lishi kerak»"
+  },
+  {
+   "q": "Uch soatdan uzoqroq vaqt ushlansa, nima bo'lishi mumkin?",
+   "c": "O'yinchoqning o'zi buzilishi mumkin",
+   "w": [
+    "Ajralish to'liq bo'lmasligi mumkin",
+    "Muvozanat darhol o'rnatilishi mumkin",
+    "Bo'sh tajriba natijasi o'zgarishi mumkin"
+   ],
+   "x": "«Qisqaroq vaqtda ajralish to'liq bo'lmasligi, uzoqroq vaqtda esa o'yinchoqning o'zi buzilishi mumkin»"
+  },
+  {
+   "q": "Havo kamerasida muvozanat nima?",
+   "c": "Kameradagi konsentratsiya o'zgarmay qolgan holat",
+   "w": [
+    "Kameradagi havo almashinuvi to'xtab qolgan holat",
+    "Suvli ajratma filtrlangan holat",
+    "Namuna qismlarga bo'lingan holat"
+   ],
+   "x": "«Muvozanat — kameradagi konsentratsiya o'zgarmay qolgan holat»"
+  },
+  {
+   "q": "Termostat harorati qanday oraliqda saqlanadi?",
+   "c": "Harorat 37 ± 2 °C oralig'ida saqlanadi",
+   "w": [
+    "Harorat 70–120 % oralig'ida saqlanadi",
+    "Harorat 80–120 % oralig'ida saqlanadi",
+    "Harorat 24–48 soat oralig'ida saqlanadi"
+   ],
+   "x": "«Harorat 37 ± 2 °C oralig'ida saqlanadi»"
+  },
+  {
+   "q": "Toksikologik indeks havo muhitida qaysi oraliqda bo'lishi talab qilinadi?",
+   "c": "Havo muhitida 80–120 % bo'lishi talab qilinadi",
+   "w": [
+    "Havo muhitida 70–120 % bo'lishi talab qilinadi",
+    "Suv muhitida 80–120 % bo'lishi talab qilinadi",
+    "Suv muhitida 70–120 % bo'lishi talab qilinadi"
+   ],
+   "x": "«Toksikologik indeks suvli muhitda 70–120 %, havo muhitida 80–120 % oralig'ida bo'lishi talab qilinadi»"
+  },
+  {
+   "q": "Topilgan qiymatlar ruxsat etilgan chegaradan oshmasa, o'yinchoq qanday hisoblanadi?",
+   "c": "Sanitariya-kimyoviy talablarga mos hisoblanadi",
+   "w": [
+    "Bolalar uchun xavfli deb topiladi",
+    "Muomaladan chiqarilib, arxivga topshiriladi",
+    "Toksikologik tekshiruvga qayta yuboriladi"
+   ],
+   "x": "«Topilgan qiymatlar ruxsat etilgan chegaradan oshmasa, o'yinchoq sanitariya-kimyoviy talablarga mos hisoblanadi»"
+  },
+  {
+   "q": "Suv muhitidagi tajribada bo'sh tajriba qanday o'tkaziladi?",
+   "c": "O'yinchoqsiz suv bilan o'tkaziladi",
+   "w": [
+    "O'yinchoqsiz havo kamerasida o'tkaziladi",
+    "Distillangan suvsiz o'yinchoq bilan o'tkaziladi",
+    "Sorbent bilan filtrlangan holda o'tkaziladi"
+   ],
+   "x": "«Bo'sh tajriba (o'yinchoqsiz suv) ham o'tkaziladi»"
+  },
+  {
+   "q": "Ajratmani saqlab qo'yish natijani nima sababdan buzadi?",
+   "c": "Moddalar parchalanishi yoki idish devoriga adsorbsiya bo'lishi mumkin",
+   "w": [
+    "Namuna idishlari kimyoviy jihatdan inert bo'lishi kerak bo'ladi",
+    "Havo almashinuvi 1 hajm/soat sozlanishi kerak bo'ladi",
+    "Termostat harorati jurnalga yozilishi kerak bo'ladi"
+   ],
+   "x": "«Ajratmani saqlab qo'yish natijani buzadi, chunki moddalar parchalanishi yoki idish devoriga adsorbsiya bo'lishi mumkin»"
+  }
+ ]
+}

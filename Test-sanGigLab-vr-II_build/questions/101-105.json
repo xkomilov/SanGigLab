@@ -1,0 +1,532 @@
+{
+  "101": [
+    {
+      "q": "Shaharlarda atmosfera havosi ifloslanishiga asosiy hissani nima qo'shadi?",
+      "c": "Avtotransport chiqindilari",
+      "w": [
+        "Maishiy chiqindilarni yoqish",
+        "Qishloq xo'jaligi ishlari",
+        "Changli bo'ronlar va yong'inlar"
+      ],
+      "x": "«Shaharlarda avtotransport, sanoat hududlarida esa ishlab chiqarish chiqindilari asosiy hissa qo'shadi»"
+    },
+    {
+      "q": "Havoda bir nechta modda birga bo'lsa, nima hisobga olinadi?",
+      "c": "Ularning nisbiy konsentratsiyalari yig'indisi",
+      "w": [
+        "Maksimal bir martalik konsentratsiyaning eng kattasi",
+        "O'rtacha sutkalik konsentratsiyaning eng kichigi",
+        "Moddalar xavf sinflarining o'rtachasi"
+      ],
+      "x": "«Bir nechta modda birga bo'lsa, ularning nisbiy konsentratsiyalari yig'indisi hisobga olinadi»"
+    },
+    {
+      "q": "Sinergizm nimani bildiradi?",
+      "c": "Moddalar zararli ta'sirining kuchayishi",
+      "w": [
+        "Zararli moddalarning yer yuzasida to'planishi",
+        "Ifloslanish manbalarining ko'payishi",
+        "Ruxsat etilgan konsentratsiyalarning oshishi"
+      ],
+      "x": "«Ayrim moddalar birgalikda ta'sir etganda ularning zararli ta'siri kuchayadi»"
+    },
+    {
+      "q": "Sanitariya himoya zonasining kengligi nimaga bog'liq?",
+      "c": "Sanoat obyektining xavf sinfiga",
+      "w": [
+        "Aholi joylashuviga va tumanga",
+        "Harorat inversiyasi va tumanga",
+        "Namuna olish nuqtalari soniga"
+      ],
+      "x": "«Uning kengligi sanoat obyekti xavf sinfiga bog'liq»"
+    },
+    {
+      "q": "Sanitariya himoya zonasini qisqartirish uchun nima talab qilinadi?",
+      "c": "Uzoq muddatli kuzatuv ma'lumotlari",
+      "w": [
+        "Chiqindilarni tozalash inshootlari",
+        "Aholi salomatligini baholash natijalari",
+        "Ichki havo laboratoriya tahlillari"
+      ],
+      "x": "«Zona qisqartirilishi uchun uzoq muddatli kuzatuv ma'lumotlari talab qilinadi»"
+    },
+    {
+      "q": "Shtil va inversiya sharoitida atmosfera havosida nima sodir bo'ladi?",
+      "c": "Zararli moddalar yer yuzasida to'planadi",
+      "w": [
+        "Zararli moddalar yuqori qatlamlarga ko'tariladi",
+        "Changli bo'ronlar va yong'inlar kuchayadi",
+        "Ozon qatlami yupqalashadi"
+      ],
+      "x": "«Shtil va inversiya sharoitida zararli moddalar yer yuzasida to'planib, konsentratsiyalar keskin oshadi»"
+    },
+    {
+      "q": "Laboratoriya havo namunalarini qaysi usullar yordamida tahlil qiladi?",
+      "c": "Fotometrik va xromatografik usullar",
+      "w": [
+        "Epidemiologik usullar",
+        "Marshrutli kuzatuv usullari",
+        "Doimiy postlar va ko'chma laboratoriya"
+      ],
+      "x": "«Laboratoriya havo namunalarini aspirator yordamida yutuvchi eritma yoki filtrga yig'ib, fotometrik, xromatografik va boshqa usullar bilan tahlil qiladi»"
+    },
+    {
+      "q": "Monitoringda namuna olish nuqtalari nimaga qarab tanlanadi?",
+      "c": "Xavf manbalari, shamol yo'nalishi va aholi joylashuviga qarab",
+      "w": [
+        "Sanoat xavf sinfi, harorat va qurilish ishlariga qarab",
+        "Yashil zonalar, transport oqimi va yog'ingarchilikka qarab",
+        "Ifloslantiruvchilar nomi va kasallanish ko'rsatkichlariga qarab"
+      ],
+      "x": "«Namuna olish nuqtalari xavf manbalari, shamol yo'nalishi va aholi joylashuviga qarab tanlanadi»"
+    },
+    {
+      "q": "Havo gigiyenasida profilaktik nazorat qachon boshlanadi?",
+      "c": "Loyihalash bosqichida",
+      "w": [
+        "Avariyalar aniqlanganda",
+        "Namuna olish bosqichida",
+        "Buzilishlar aniqlanganda"
+      ],
+      "x": "«Profilaktik nazorat loyihalash bosqichida boshlanadi»"
+    },
+    {
+      "q": "Qishloq joylarda havo ifloslanishining manbalari qaysilar?",
+      "c": "Pestitsidlar sepish va somon yoqish",
+      "w": [
+        "Magistrallar bo'yida avtomobil chiqindilari",
+        "Kimyo va metallurgiya korxonalari chiqindilari",
+        "Ichki havoda formaldegid va radon"
+      ],
+      "x": "«Qishloq joylarda esa qishloq xo'jaligi ishlari, pestitsidlar sepish va somon yoqish ham havo ifloslanishi manbalaridir»"
+    }
+  ],
+  "102": [
+    {
+      "q": "Suv ta'minoti manbalari qanday guruhlarga bo'linadi?",
+      "c": "Yer usti va yer osti suvlariga",
+      "w": [
+        "Markazlashtirilgan va markazlashtirilmagan suvlarga",
+        "Sanoat va maishiy suvlarga",
+        "Organoleptik va kimyoviy suvlarga"
+      ],
+      "x": "«Suv ta'minoti manbalari yer usti (daryo, kanal, suv ombori) va yer osti (quduq, buloq) suvlariga bo'linadi»"
+    },
+    {
+      "q": "Ichimlik suvining organoleptik xossalariga nimalar kiradi?",
+      "c": "Hid, ta'm, rang va loyqalik",
+      "w": [
+        "Nitratlar, temir, xloridlar va sulfatlar",
+        "Koagulyatsiya, filtrlash va dezinfeksiya",
+        "Tif, dizenteriya, vabo va gepatit A"
+      ],
+      "x": "«Ichimlik suvi epidemik jihatdan xavfsiz, kimyoviy tarkibi bo'yicha zararsiz va organoleptik xossalari (hid, ta'm, rang, loyqalik) bo'yicha yaxshi bo'lishi kerak»"
+    },
+    {
+      "q": "Suvning fekal ifloslanish ko'rsatkichlari sifatida nimalar aniqlanadi?",
+      "c": "Umumiy koliform bakteriyalar va E. coli",
+      "w": [
+        "Qoldiq faol xlor va pH ko'rsatkichi",
+        "Nitratlar, temir va ftoridlar miqdori",
+        "Loyqalik va rang gradusi"
+      ],
+      "x": "«Fekal ifloslanish ko'rsatkichlari sifatida umumiy koliform bakteriyalar va E. coli aniqlanadi»"
+    },
+    {
+      "q": "Koagulyant (alyuminiy sulfat) suvda nimani kamaytiradi?",
+      "c": "Loyqalik va rangni",
+      "w": [
+        "Qattiqlik va nitratni",
+        "Ta'm va hidni",
+        "Zarralar va mikroorganizmlarni"
+      ],
+      "x": "«Koagulyant (alyuminiy sulfat) loyqalik va rangni kamaytiradi»"
+    },
+    {
+      "q": "Qoldiq faol xlor tarmoqda qanday vazifani bajaradi?",
+      "c": "Qayta ifloslanishdan himoya qiladi",
+      "w": [
+        "Suvning qattiqligini kamaytiradi",
+        "Loyqalik va rangni kamaytiradi",
+        "Eskirgan quvurlar va sizishni kamaytiradi"
+      ],
+      "x": "«Xlor suvda qoldiq faol xlor sifatida ushlanib, tarmoqda qayta ifloslanishdan himoya qiladi»"
+    },
+    {
+      "q": "Ortiqcha xlor ichimlik suvi sifatiga qanday ta'sir qiladi?",
+      "c": "Ta'm va hidni yomonlashtiradi",
+      "w": [
+        "Ta'm va hidni yaxshilaydi",
+        "Tarmoqda dezinfeksiya kuchaytiriladi",
+        "Fekal ifloslanishni kuchaytiradi"
+      ],
+      "x": "«Ortiqcha xlor ta'm va hidni yomonlashtiradi, xlorli organik birikmalar hosil bo'lishi mumkin»"
+    },
+    {
+      "q": "Markazlashtirilgan suv ta'minoti tarmog'ida ikkilamchi ifloslanishga nima sabab bo'ladi?",
+      "c": "Eskirgan quvurlar, bosimning pastligi va sizish",
+      "w": [
+        "Tozalash inshootlari va saqlash sig'imlari",
+        "Qoldiq xlorning ortiqcha miqdori va filtrlash",
+        "Manba sinfining yuqoriligi va suv ombori"
+      ],
+      "x": "«Eskirgan quvurlar, bosimning pastligi va sizish ikkilamchi ifloslanishga olib keladi»"
+    },
+    {
+      "q": "Mikrobiologik tahlil uchun suv namunasi qanday idishda olinadi?",
+      "c": "Steril idishda",
+      "w": [
+        "Toza shisha idishda",
+        "Polietilen idishda",
+        "Suv manbasi idishida"
+      ],
+      "x": "«Mikrobiologik namuna steril idishda olinadi, kimyoviy tahlil uchun toza shisha yoki polietilen idish ishlatiladi»"
+    },
+    {
+      "q": "Suv resurslari kamayganda qanday sifat muammolari kuchayadi?",
+      "c": "Sho'rlanish va mineralizatsiyaning oshishi",
+      "w": [
+        "Nitratlar va xloridlar oshishi",
+        "Tozalash va dezinfeksiya bosqichlari",
+        "Fekal ifloslanish va qoldiq xlor oshishi"
+      ],
+      "x": "«Suv resurslarining kamayishi va iqlim o'zgarishi sifat muammolarini kuchaytiradi: sho'rlanish, mineralizatsiyaning oshishi, ifloslanishning konsentratsiyalanishi»"
+    },
+    {
+      "q": "Suv manbasining sinfi nimani aniqlaydi?",
+      "c": "Qanday tozalash kerakligini",
+      "w": [
+        "Suv tarmog'ida qoldiq xlor qancha bo'lishini",
+        "Havzaga tashlanadigan oqava suv hajmini",
+        "Namuna olish nuqtalari soni va davriyligini"
+      ],
+      "x": "«Sinf manbadan ichimlik suvi tayyorlash uchun qanday tozalash kerakligini aniqlaydi»"
+    }
+  ],
+  "103": [
+    {
+      "q": "Turar-joy obyektlari qayerda joylashtirilmaydi?",
+      "c": "Sanitariya himoya zonalarida",
+      "w": [
+        "Shamollar guli baholangan hududlarda",
+        "Mikroiqlim maqbul hududlarda",
+        "Elektromagnit maydonlar baholangan joylarda"
+      ],
+      "x": "«Turar-joy obyektlari sanoat korxonalarining sanitariya himoya zonalarida, zararli chiqindilar manbalari yaqinida yoki havo turg'un joylarda joylashtirilmaydi»"
+    },
+    {
+      "q": "Xonalar derazalarining yo'nalishi nimani belgilaydi?",
+      "c": "Insolyatsiya va tabiiy yoritilganlikni",
+      "w": [
+        "Radon konsentratsiyasi va gamma nurlanishni",
+        "Havo ionlari miqdori va shovqinni",
+        "Shamollatish kanallari va namlikni"
+      ],
+      "x": "«Xonalar derazalarining yo'nalishi insolyatsiya (quyosh nuri ta'siri) va tabiiy yoritilganlikni belgilaydi»"
+    },
+    {
+      "q": "Qurilish materiallari radon va nurlanish nuqtai nazaridan nima bo'yicha tekshiriladi?",
+      "c": "Tabiiy radionuklidlar bo'yicha",
+      "w": [
+        "Uchuvchan organik moddalar bo'yicha",
+        "Mikroorganizmlar bo'yicha",
+        "Havo ionlari bo'yicha"
+      ],
+      "x": "«Qurilish materiallari tabiiy radionuklidlar bo'yicha tekshiriladi»"
+    },
+    {
+      "q": "Xona havosida bir nechta modda birga bo'lsa, konsentratsiyalar yig'indisi qanday bo'lishi kerak?",
+      "c": "Birdan oshmasligi kerak",
+      "w": [
+        "Optimal miqdordan oshmasligi kerak",
+        "Ochiq joydagidan ko'p bo'lmasligi kerak",
+        "Eng kam miqdordan past bo'lmasligi kerak"
+      ],
+      "x": "«Bir nechta modda birga bo'lsa, ularning konsentratsiyalari yig'indisi birdan oshmasligi kerak»"
+    },
+    {
+      "q": "Xonalar havosidagi ion tarkibi nimaga bog'liq?",
+      "c": "Elektr jihozlari va changga",
+      "w": [
+        "Shamollar guli va insolyatsiyaga",
+        "Gidroizolyatsiya va quvur sizishiga",
+        "Radon va gamma nurlanishga"
+      ],
+      "x": "«Havo ion tarkibi elektr jihozlari va changga bog'liq»"
+    },
+    {
+      "q": "Shovqin odam salomatligiga qanday ta'sir qiladi?",
+      "c": "Uyquni buzadi va asabiylashtiradi",
+      "w": [
+        "Qizib ketish va charchoqqa olib keladi",
+        "Elektromagnit maydonlarni kuchaytiradi",
+        "Ichki havo ifloslanishini kuchaytiradi"
+      ],
+      "x": "«U uyquni buzadi, asabiylashtiradi va yurak-qon tomir tizimiga ta'sir etadi»"
+    },
+    {
+      "q": "Yetarli bo'lmagan yorug'lik qanday oqibatga olib keladi?",
+      "c": "Ko'zning charchashi va miopiyaga",
+      "w": [
+        "Allergiya va nafas kasalliklariga",
+        "Uyquning buzilishi va asabiylashishga",
+        "Mog'or va zamburug'lar o'sishiga"
+      ],
+      "x": "«Yetarli bo'lmagan yorug'lik ko'zning charchashi va miopiyaga sabab bo'ladi»"
+    },
+    {
+      "q": "Yashash xonalarini qaysi qavatlarda joylashtirish ruxsat etilmaydi?",
+      "c": "Yertola qavatlarda",
+      "w": [
+        "Yuqori qavatlarda",
+        "Yordamchi xonalar qavatida",
+        "Jamoat binolari qavatida"
+      ],
+      "x": "«Yashash xonalarini yertola qavatlarda joylashtirish ruxsat etilmaydi»"
+    },
+    {
+      "q": "Binolarda yuqori namlik va mog'orning asosiy sabablari qaysilar?",
+      "c": "Gidroizolyatsiya buzilishi va quvur sizishi",
+      "w": [
+        "Tabiiy shamollatish va deraza kanallari",
+        "Derazalarning g'arbiy yo'nalishi va insolyatsiya",
+        "Radon va gamma nurlanishining ortishi"
+      ],
+      "x": "«Gidroizolyatsiya buzilishi, quvur sizishi va yetarli bo'lmagan shamollatish asosiy sabablar»"
+    },
+    {
+      "q": "Aholi binoda shikoyat qilsa, sanitariya xizmati sababni qanday aniqlaydi?",
+      "c": "Laboratoriya o'lchashlari orqali",
+      "w": [
+        "Joylashuv va yo'nalishni baholash orqali",
+        "Yoritilganlik va insolyatsiya orqali",
+        "Qurilish materiallarini almashtirish orqali"
+      ],
+      "x": "«sanitariya xizmati laboratoriya o'lchashlari orqali sababni aniqlaydi»"
+    }
+  ],
+  "104": [
+    {
+      "q": "Oziq-ovqat xavfsizligi nimani bildiradi?",
+      "c": "Salomatlikka zarar yetkazmasligini",
+      "w": [
+        "Mahsulotning ozuqaviy qiymati yuqoriligini",
+        "Mahsulotlarning eksportga chiqarilishini",
+        "Mahsulot saqlash muddatining uzunligini"
+      ],
+      "x": "«Oziq-ovqat xavfsizligi mahsulotning iste'molchi salomatligiga zarar yetkazmasligini bildiradi»"
+    },
+    {
+      "q": "Oziq-ovqat xavfsizligi qaysi xavflarni nazorat qilish orqali ta'minlanadi?",
+      "c": "Biologik, kimyoviy va fizik xavflarni",
+      "w": [
+        "Texnologik, tashkiliy va tibbiy xavflarni",
+        "Kritik, tuzatuvchi va hujjatli xavflarni",
+        "Mikrobiologik, toksikologik va soxta xavflarni"
+      ],
+      "x": "«U biologik, kimyoviy va fizik xavflarni nazorat qilish orqali ta'minlanadi»"
+    },
+    {
+      "q": "Qaysi o'simlik mahsulotlari nitratlarni ayniqsa ko'p to'playdi?",
+      "c": "Ismaloq va salat bargi",
+      "w": [
+        "Don va yong'oq",
+        "Quritilgan mevalar va sharbatlar",
+        "Baliq va konservalar"
+      ],
+      "x": "«O'simlik mahsulotlari, ayniqsa ismaloq va salat bargi, nitratlarni to'playdi»"
+    },
+    {
+      "q": "Og'ir metallar organizmda to'planib, qaysi tizimlarni zararlaydi?",
+      "c": "Asab, buyrak va qon tizimini",
+      "w": [
+        "Jigar, ichak va buyrak tizimini",
+        "Asab, jigar va ichak tizimini",
+        "Qon, ichak va jigar tizimini"
+      ],
+      "x": "«Ular organizmda to'planib, asab, buyrak va qon tizimini zararlaydi»"
+    },
+    {
+      "q": "Mikotoksinlar nima tomonidan hosil bo'ladi?",
+      "c": "Zamburug'lar tomonidan",
+      "w": [
+        "Pestitsidlar tomonidan",
+        "Qo'shimchalar tomonidan",
+        "Bakteriyalar tomonidan"
+      ],
+      "x": "«Mikotoksinlar (aflatoksinlar, ohratoksin A, dezoksinivalenol, patulin) zamburug'lar tomonidan hosil bo'ladi»"
+    },
+    {
+      "q": "Pestitsid qoldiqlarini kamaytirish uchun nima qilish kerak?",
+      "c": "Kutish muddatlarini saqlash",
+      "w": [
+        "Qadoqlash materiallarini tekshirish",
+        "Sovutish zanjirni buzmaslik",
+        "Qo'shimchalar miqdorini cheklash"
+      ],
+      "x": "«Pestitsidlarni ishlatish qoidalariga rioya etish va kutish muddatlarini saqlash bu qoldiqlarni kamaytiradi»"
+    },
+    {
+      "q": "HACCP tizimi nimaning qisqartmasi?",
+      "c": "Xavflar tahlili va kritik nazorat nuqtalari",
+      "w": [
+        "Xavfsizlik tahlili va kritik chegaralar tizimi",
+        "Xavflarni baholash va tuzatuvchi choralar",
+        "Kritik nuqtalarni hujjatlashtirish va monitoring"
+      ],
+      "x": "«HACCP (xavflar tahlili va kritik nazorat nuqtalari) tizimi ishlab chiqarishda xavflarni aniqlash va nazorat qilish uchun qo'llanadi»"
+    },
+    {
+      "q": "Sovutish zanjirining uzilishi nimaga olib keladi?",
+      "c": "Mikroorganizmlar ko'payishiga",
+      "w": [
+        "Og'ir metallar to'planishiga",
+        "Pestitsid qoldiqlari ko'payishiga",
+        "Qo'shimchalar ortiqcha bo'lishiga"
+      ],
+      "x": "«Sovutish zanjirining uzilishi mikroorganizmlar ko'payishiga olib keladi»"
+    },
+    {
+      "q": "Oziq-ovqat bilan ishlovchi kasal xodimlar bilan nima qilinadi?",
+      "c": "Mahsulot bilan ishlashdan chetlashtiriladi",
+      "w": [
+        "Qo'l yuvish va toza kiyim tartibiga o'qitiladi",
+        "Jarohatlarni yopib mahsulot bilan ishlashda qoladi",
+        "Toza kiyim kiyib mahsulot bilan ishlashda qoladi"
+      ],
+      "x": "«Kasal xodimlar mahsulot bilan ishlashdan chetlashtiriladi»"
+    },
+    {
+      "q": "Oziq-ovqat namunasi laboratoriyaga qanday yetkaziladi?",
+      "c": "Sovuq zanjirni buzmasdan",
+      "w": [
+        "Tamg'alash haqiqiyligini tekshirib",
+        "Xalqaro savdo talablariga moslab",
+        "Qo'shimchalar qo'shib"
+      ],
+      "x": "«Namuna sovuq zanjirni buzmasdan laboratoriyaga yetkaziladi»"
+    },
+    {
+      "q": "Iodlangan tuz kabi boyitilgan mahsulotlar qanday vazifani bajaradi?",
+      "c": "Mikroelement yetishmasligining oldini oladi",
+      "w": [
+        "Mikrobiologik ifloslanishni kamaytiradi",
+        "Mahsulot sifatini va saqlash muddatini uzaytiradi",
+        "Tamg'alash haqiqiyligini tekshiradi"
+      ],
+      "x": "«Yod tuzlari (iodlangan tuz) kabi boyitilgan mahsulotlar mikroelement yetishmasligining oldini oladi»"
+    }
+  ],
+  "105": [
+    {
+      "q": "Mehnat gigiyenasi nimani o'rganadi?",
+      "c": "Ish sharoitlarining xodim salomatligiga ta'sirini",
+      "w": [
+        "Mehnat unumdorligini oshirish texnologiyasini",
+        "Ishlab chiqarish jarayonlarini avtomatlashtirishni",
+        "Kasb kasalliklarini davolash usullarini"
+      ],
+      "x": "«Mehnat gigiyenasi ish sharoitlarining xodim salomatligiga ta'sirini o'rganadi»"
+    },
+    {
+      "q": "Ishlab chiqarish muhitidagi fizik omillarga qaysilar kiradi?",
+      "c": "Shovqin, tebranish, mikroiqlim va nurlanish",
+      "w": [
+        "Zaharli moddalar va chang",
+        "Mikroorganizmlar, zamburug'lar va parazitlar",
+        "Yuk ko'tarish va majburiy holat"
+      ],
+      "x": "«fizik (shovqin, tebranish, mikroiqlim, nurlanish)»"
+    },
+    {
+      "q": "Ishlab chiqarish changi qaysi kasalliklarga sabab bo'ladi?",
+      "c": "Silikoz va pnevmokoniozga",
+      "w": [
+        "Intoksikatsiya va teri kasalliklariga",
+        "Tebranish va shovqin kasalliklariga",
+        "Stress va monotonlikka"
+      ],
+      "x": "«Ishlab chiqarish changi (silikoz, pnevmokonioz), ayniqsa kremniy dioksidi, asbest va metall changi o'pka kasalliklariga sabab bo'ladi»"
+    },
+    {
+      "q": "Ishlab chiqarish shovqini nimaga sabab bo'ladi?",
+      "c": "Eshitish qobiliyatining pasayishiga",
+      "w": [
+        "Silikoz va pnevmokoniozga",
+        "Issiq urishiga",
+        "Tayanch-harakat tizimi kasalliklariga"
+      ],
+      "x": "«Ishlab chiqarish shovqini eshitish qobiliyatining pasayishi, asab va yurak-qon tomir tizimi buzilishlarini keltirib chiqaradi»"
+    },
+    {
+      "q": "Ish joyidagi issiq sharoit nimaga olib keladi?",
+      "c": "Zo'riqish va issiq urishiga",
+      "w": [
+        "Shamollash va charchoqqa",
+        "Silikoz va intoksikatsiyaga",
+        "Ro'yxatga olingan kasb kasalliklariga"
+      ],
+      "x": "«Issiq sharoit zo'riqish va issiq urishiga, sovuq esa shamollashga olib keladi»"
+    },
+    {
+      "q": "Shaxsiy himoya vositalari qachon ishlatiladi?",
+      "c": "Jamoaviy himoya choralari yetarli bo'lmagan hollarda",
+      "w": [
+        "Ish joyi sharoit klassi maqbul bo'lgan hollarda",
+        "Davriy tibbiy ko'rik o'tkazilgan hollarda",
+        "Ish vaqti haftasiga 40 soatdan oshmagan hollarda"
+      ],
+      "x": "«jamoaviy himoya choralari yetarli bo'lmagan hollarda ishlatiladi»"
+    },
+    {
+      "q": "Ish joylarini attestatsiya qilishda qaysi sharoit klasslari aniqlanadi?",
+      "c": "Maqbul, joiz, zararli va xavfli",
+      "w": [
+        "Dastlabki, davriy, rejali va murojaat bo'yicha",
+        "Fizik, kimyoviy, biologik va mehnat jarayoni",
+        "Jamoaviy, shaxsiy va tibbiy sharoitlar"
+      ],
+      "x": "«sharoit klassi (maqbul, joiz, zararli, xavfli) aniqlanadi»"
+    },
+    {
+      "q": "Zararli sharoitda ishlovchilar uchun nima nazarda tutiladi?",
+      "c": "Qisqartirilgan ish kuni va qo'shimcha ta'til",
+      "w": [
+        "Dastlabki tibbiy ko'rik va qo'shimcha o'qitish",
+        "Ish joyini almashtirish va profilaktik ovqatlanish",
+        "Haftasiga 40 soatdan ortiq ish vaqti"
+      ],
+      "x": "«zararli sharoitda ishlovchilar uchun qisqartirilgan ish kuni va qo'shimcha ta'til nazarda tutiladi»"
+    },
+    {
+      "q": "Mehnat sharoitlarini yaxshilash qaysi choralarni birlashtiradi?",
+      "c": "Muhandislik-texnik, tashkiliy va tibbiy choralarni",
+      "w": [
+        "Texnologik, kimyoviy, fizik va biologik choralarni",
+        "Dastlabki, davriy va rejali tibbiy choralarni",
+        "Maqbul, joiz, zararli va xavfli choralarni"
+      ],
+      "x": "«Mehnat sharoitlarini yaxshilash muhandislik-texnik (yopiq jarayonlar, avtomatlashtirish, shamollatish), tashkiliy (ish-dam rejimi, o'qitish) va tibbiy (ko'riklar, profilaktik ovqatlanish) choralarni birlashtiradi»"
+    },
+    {
+      "q": "Davriy tibbiy ko'rik natijalari guruh bo'yicha tahlil qilinib, nimaga asos bo'ladi?",
+      "c": "Ish sharoitlarini yaxshilashga",
+      "w": [
+        "Xodimni ishga qabul qilishga",
+        "Shaxsiy himoya vositalarini tanlashga",
+        "Ish vaqtini haftasiga 40 soatgacha cheklashga"
+      ],
+      "x": "«Davriy ko'rik natijalari guruh bo'yicha tahlil qilinib, ish sharoitlarini yaxshilash uchun asos bo'ladi»"
+    },
+    {
+      "q": "Qaysi xodimlar uchun ayrim zararli va og'ir ishlar cheklanadi yoki taqiqlanadi?",
+      "c": "Ayollar, o'smirlar va homilador xodimlar",
+      "w": [
+        "Tibbiyot va laboratoriya xodimlari",
+        "Qishloq xo'jaligi va oziq-ovqat xodimlari",
+        "Mehnat muhofazasi va yong'in xavfsizligi xodimlari"
+      ],
+      "x": "«Ayollar, o'smirlar va homilador xodimlar uchun ayrim zararli va og'ir ishlar cheklanadi yoki taqiqlanadi»"
+    }
+  ]
+}

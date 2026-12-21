@@ -1,0 +1,562 @@
+{
+  "026": [
+    {
+      "q": "Katta yoshli sog'lom odam sutkada o'rtacha qancha havoni o'pka orqali o'tkazadi?",
+      "c": "taxminan 12–15 m3 havoni",
+      "w": [
+        "taxminan 9–11 m3 havoni",
+        "taxminan 20 m3 havoni",
+        "taxminan 13,4 m3 havoni"
+      ],
+      "x": "«Katta yoshli sog'lom odam sutkada o'rtacha taxminan 12–15 m3 (12 000–15 000 litr) havoni o'pka orqali o'tkazadi»"
+    },
+    {
+      "q": "Tinch holatda sutkalik havo miqdori qancha atrofida bo'ladi?",
+      "c": "9–11 m3 atrofida bo'ladi",
+      "w": [
+        "12–15 m3 atrofida bo'ladi",
+        "20 m3 atrofida bo'ladi",
+        "13,4 m3 atrofida bo'ladi"
+      ],
+      "x": "«Tinch holatda bu miqdor 9–11 m3 atrofida bo'ladi»"
+    },
+    {
+      "q": "Tinch holatda nafas chastotasi daqiqada necha marta bo'ladi?",
+      "c": "daqiqada 12–16 marta",
+      "w": [
+        "daqiqada 10–20 marta",
+        "daqiqada 40–60 marta",
+        "daqiqada 6–8 marta"
+      ],
+      "x": "«nafas chastotasi daqiqada 12–16 marta»"
+    },
+    {
+      "q": "Tinch nafas olishda daqiqalik ventilyatsiya qancha bo'ladi?",
+      "c": "6–8 litrni tashkil etadi",
+      "w": [
+        "10–20 litrni tashkil etadi",
+        "40–60 litrni tashkil etadi",
+        "12–16 litrni tashkil etadi"
+      ],
+      "x": "«Shuning uchun daqiqalik ventilyatsiya 6–8 litrni tashkil etadi»"
+    },
+    {
+      "q": "Og'ir ishda daqiqalik ventilyatsiya qancha bo'ladi?",
+      "c": "40–60 l va undan ko'p",
+      "w": [
+        "10–20 l va undan ko'p",
+        "6–8 l va undan ko'p",
+        "12–16 l va undan ko'p"
+      ],
+      "x": "«og'ir ishda 40–60 l va undan ko'p bo'ladi»"
+    },
+    {
+      "q": "Sutkalik havo hajmi qaysi formula bilan topiladi?",
+      "c": "daqiqalik ventilyatsiya × 1440 (daqiqa)",
+      "w": [
+        "daqiqalik ventilyatsiya × 24 (soat)",
+        "nafas hajmi × 500 (ml) formulasi",
+        "nafas chastotasi × 1440 (daqiqa) formulasi"
+      ],
+      "x": "«Sutkalik hajm V = daqiqalik ventilyatsiya × 1440 (daqiqa) formulasi bilan topiladi»"
+    },
+    {
+      "q": "8 soat uyqu (5 l/min), 8 soat ish (15 l/min) va 8 soat dam (8 l/min) bo'lganda umumiy sutkalik hajm qancha bo'ladi?",
+      "c": "taxminan 13,4 m3 ga teng",
+      "w": [
+        "taxminan 8,6 m3 ga teng",
+        "taxminan 11,5 m3 ga teng",
+        "taxminan 20 m3 ga teng"
+      ],
+      "x": "«8 soat uyqu (5 l/min), 8 soat ish (15 l/min), 8 soat dam (8 l/min) bo'lganda umumiy hajm taxminan 13,4 m3 ga teng»"
+    },
+    {
+      "q": "Bolalar vazniga nisbatan nima sababdan ko'proq havo o'tkazadi?",
+      "c": "nafas chastotasi yuqori, nafas hajmi esa kichik",
+      "w": [
+        "o'pka hajmi va nafas chastotasi barqaror",
+        "nafas chastotasi past, nafas hajmi esa katta",
+        "o'pka hajmi erkaklarga qaraganda biroz kichik"
+      ],
+      "x": "«nafas chastotasi yuqori, nafas hajmi esa kichik»"
+    },
+    {
+      "q": "Xonada ventilyatsiya orqali toza havo berish nima uchun kerak?",
+      "c": "odam chiqargan karbonat angidrid va suv bug'ini suyultirish kerak",
+      "w": [
+        "chang, azot dioksidi va uglerod oksidini suyultirish kerak",
+        "kimyoviy bug'lar va shamollatish shkaflarini suyultirish kerak",
+        "kislorod, namlik va issiqlik farqini suyultirish kerak"
+      ],
+      "x": "«chunki odam chiqargan karbonat angidrid va suv bug'ini suyultirish kerak»"
+    },
+    {
+      "q": "Chiqarilgan havoda karbonat angidrid miqdori qancha bo'ladi?",
+      "c": "karbonat angidrid 3,5–4 %",
+      "w": [
+        "karbonat angidrid 0,03–0,04 %",
+        "karbonat angidrid 16–17 %",
+        "karbonat angidrid 20,9 %"
+      ],
+      "x": "«chiqarilganda esa kislorod 16–17 %, karbonat angidrid 3,5–4 %»"
+    },
+    {
+      "q": "Havoda zaharli modda konsentratsiyasi 0,1 mg/m3 bo'lsa, odam sutkada 12 m3 havo bilan qancha modda qabul qiladi?",
+      "c": "1,2 mg modda qabul qiladi",
+      "w": [
+        "12 mg modda qabul qiladi",
+        "0,1 mg modda qabul qiladi",
+        "15 mg modda qabul qiladi"
+      ],
+      "x": "«odam sutkada 12 m3 havo bilan 1,2 mg modda qabul qiladi»"
+    }
+  ],
+  "027": [
+    {
+      "q": "Xlorli ohakda faol xlorning massa ulushi 1-navda qanday bo'lishi kerak?",
+      "c": "kamida 25,0 %",
+      "w": [
+        "kamida 20,0 %",
+        "kamida 65 %",
+        "kamida 10 %"
+      ],
+      "x": "«xlorli ohakda faol xlorning massa ulushi 1-navda kamida 25,0 %»"
+    },
+    {
+      "q": "Xlorli ohakning termik barqarorlik koeffitsienti 1-nav uchun qanday bo'lishi kerak?",
+      "c": "kamida 0,90",
+      "w": [
+        "kamida 0,80",
+        "kamida 8 %",
+        "kamida 10 %"
+      ],
+      "x": "«Termik barqarorlik koeffitsienti 1-nav uchun kamida 0,90»"
+    },
+    {
+      "q": "Faol xlor deb nimaga aytiladi?",
+      "c": "xlorli birikmaning kislotali muhitda yodid kaliydan yodni siqib chiqarish qobiliyatiga ega bo'lgan qismiga",
+      "w": [
+        "xlorli birikmaning suv va namlik ta'sirida karbonat angidrid hosil qiladigan yoki yo'qotadigan qismiga",
+        "xlorli birikmaning natriy tiosulfat eritmasida kraxmal bilan reaksiyaga kirishgan bo'lgan qismiga",
+        "xlorli birikmaning kalsiy gidroksid va kalsiy xlorid aralashmasidan iborat bo'lgan qismiga"
+      ],
+      "x": "«Faol xlor deb xlorli birikmaning kislotali muhitda yodid kaliydan yodni siqib chiqarish qobiliyatiga ega bo'lgan qismiga aytiladi»"
+    },
+    {
+      "q": "Xlorli ohak qanday tarkibli kukun hisoblanadi?",
+      "c": "kalsiy gipoxlorit, kalsiy xlorid va kalsiy gidroksid aralashmasidan iborat kukun",
+      "w": [
+        "natriy gipoxlorit, kaliy yodid va natriy tiosulfat aralashmasidan iborat kukun",
+        "kalsiy gipoxlorit, xloramin va sulfat kislota aralashmasidan iborat kukun",
+        "kalsiy xlorid, kraxmal va karbonat angidrid aralashmasidan iborat kukun"
+      ],
+      "x": "«Xlorli ohak kalsiy gipoxlorit, kalsiy xlorid va kalsiy gidroksid aralashmasidan iborat»"
+    },
+    {
+      "q": "Xlorli ohak qaysi omillar ta'sirida faol xlorni yo'qotadi?",
+      "c": "suv, namlik hamda karbonat angidrid ta'sirida",
+      "w": [
+        "kislota, yong'in hamda metall buyumlar ta'sirida",
+        "kaliy yodid, kraxmal hamda tiosulfat ta'sirida",
+        "qadoq, nav hamda ishlab chiqaruvchi ta'sirida"
+      ],
+      "x": "«suv, namlik hamda karbonat angidrid ta'sirida faol xlorni yo'qotadi»"
+    },
+    {
+      "q": "Faol xlor qaysi usul bilan aniqlanadi?",
+      "c": "yodometrik titrlash usuli",
+      "w": [
+        "kvartovka usulida titrlash",
+        "dekantatsiya usulida tindirish",
+        "kraxmal bilan ezish usuli"
+      ],
+      "x": "«Faol xlor yodometrik titrlash bilan aniqlanadi»"
+    },
+    {
+      "q": "Titrlash oxiri kraxmal indikatori bilan qanday aniqlanadi?",
+      "c": "ko'k rangning yo'qolishi bilan tugashni ko'rsatadi",
+      "w": [
+        "och sariq rangning paydo bo'lishi bilan tugashni ko'rsatadi",
+        "ko'k rangning paydo bo'lishi bilan tugashni ko'rsatadi",
+        "sariq rangning yo'qolishi bilan tugashni ko'rsatadi"
+      ],
+      "x": "«Titrlash oxirida kraxmal indikatori ko'k rangning yo'qolishi bilan tugashni ko'rsatadi»"
+    },
+    {
+      "q": "Faol xlorni aniqlash uchun xlorli ohakdan qancha massa tortiladi?",
+      "c": "2,2–2,8 g xlorli ohak tortiladi",
+      "w": [
+        "300 g xlorli ohak tortiladi, kvartovka usulida",
+        "40 g xlorli ohak tortiladi, chinni xovonchada ezilib",
+        "10 g xlorli ohak tortiladi, tortish stakanchasiga"
+      ],
+      "x": "«2,2–2,8 g xlorli ohak tortilib»"
+    },
+    {
+      "q": "Pollarni yuvish uchun xlorli ohakdan necha foizli eritma ishlatiladi?",
+      "c": "0,5 % li eritma",
+      "w": [
+        "10 % li eritma",
+        "0,2 % li eritma",
+        "1 % li eritma"
+      ],
+      "x": "«masalan, pollarni yuvish uchun 0,5 % li, chiqindilarni zararsizlantirish uchun 10 % li osma (yoki tiniqlashtirilgan) eritma ishlatiladi»"
+    },
+    {
+      "q": "Tayyorlangan tiniqlashtirilgan eritma qancha vaqtdan ortiq saqlanmaydi?",
+      "c": "bir sutkadan ortiq saqlanmaydi",
+      "w": [
+        "bir yildan ortiq saqlanmaydi",
+        "uch yildan ortiq saqlanmaydi",
+        "bir soatdan ortiq saqlanmaydi"
+      ],
+      "x": "«Eritma qorong'i, yopiq idishda tayyorlanadi va bir sutkadan ortiq saqlanmaydi»"
+    },
+    {
+      "q": "Xlorli ohakni kislotalar bilan aralashtirish nima sababdan mumkin emas?",
+      "c": "zaharli xlor gazi ajraladi",
+      "w": [
+        "yodid kaliydan yod ajraladi",
+        "kalsiy gidroksid cho'kma hosil qiladi",
+        "kraxmal indikatori rangini yo'qotadi"
+      ],
+      "x": "«Kislotalar bilan aralashtirish mumkin emas, chunki zaharli xlor gazi ajraladi»"
+    }
+  ],
+  "028": [
+    {
+      "q": "Ifloslanish manbasi ta'sirini baholash uchun atmosfera havosidan namuna qaysi tomondan olinadi?",
+      "c": "manbaga nisbatan shamol ostidagi tomondan",
+      "w": [
+        "manbaga nisbatan shamolga qarshi tomondan",
+        "manbadan shamol esib kelayotgan tomondan",
+        "aholi yashash binolari joylashgan tomondan"
+      ],
+      "x": "«Atmosfera havosidan ifloslanishni baholash uchun namuna manbaga nisbatan shamol ostidagi tomondan (ifloslangan oqim ichidan) olinadi»"
+    },
+    {
+      "q": "Fon nuqtasi qayerda tanlanadi?",
+      "c": "manbadan shamol esib kelayotgan tomonda",
+      "w": [
+        "manbadan shamol ostida turli masofalarda",
+        "sanitariya himoya zonasi chegarasida",
+        "aholi yashash joyidagi nazorat nuqtasida"
+      ],
+      "x": "«fon nuqtasi (manbadan shamol esib kelayotgan tomonda)»"
+    },
+    {
+      "q": "Shamol ostida olingan namuna nimani beradi?",
+      "c": "manba hissasini beradi",
+      "w": [
+        "fon ifloslanishini beradi",
+        "shamol tezligini beradi",
+        "nazorat nuqtasini beradi"
+      ],
+      "x": "«shamol ostida olingan namuna esa manba hissasini beradi»"
+    },
+    {
+      "q": "Aholining nafas olish zonasini aks ettirish uchun namuna qaysi balandlikda olinadi?",
+      "c": "yer sathidan nafas olish balandligida (taxminan 1,5–2 m)",
+      "w": [
+        "quvur balandligining bir necha baravari balandlikda",
+        "devor, daraxt va bino ta'siridagi balandlikda",
+        "anemometr va flyuger o'rnatilgan balandlikda"
+      ],
+      "x": "«namuna odatda yer sathidan nafas olish balandligida (taxminan 1,5–2 m) olinadi»"
+    },
+    {
+      "q": "Bir martalik maksimal konsentratsiyani baholash uchun namuna qancha vaqt davomida olinadi?",
+      "c": "20–30 daqiqa davomida",
+      "w": [
+        "sutkalik namuna davomida",
+        "ketma-ket namunalar davomida",
+        "50 daqiqa davomida"
+      ],
+      "x": "«Bir martalik maksimal konsentratsiyani baholash uchun namuna 20–30 daqiqa davomida olinadi»"
+    },
+    {
+      "q": "Gaz va bug'lar uchun qaysi yutuvchi priborlar ishlatiladi?",
+      "c": "yutuvchi priborlar (Rixter, Zaytsev)",
+      "w": [
+        "aspirator va sorbent naycha priborlari",
+        "anemometr va flyuger priborlari",
+        "chang uchun filtr (AFA) priborlari"
+      ],
+      "x": "«Gaz va bug'lar uchun yutuvchi priborlar (Rixter, Zaytsev)»"
+    },
+    {
+      "q": "Avtomobil yo'llari ta'sirini o'rganishda namuna qanday olinadi?",
+      "c": "yo'ldan shamol ostidagi tomondan, yo'l chetidan turli masofalarda",
+      "w": [
+        "yo'ldan shamolga qarshi tomondan, yo'l chetidan bir xil masofada",
+        "yo'l shovqini eng baland tomondan, yashil zonadan turli masofalarda",
+        "bino shakli o'zgargan tomondan, yo'l chetidan bir xil masofada"
+      ],
+      "x": "«namuna yo'ldan shamol ostidagi tomondan, yo'l chetidan turli masofalarda (masalan, 10, 25, 50 m) olinadi»"
+    },
+    {
+      "q": "Sanoat korxonasi atrofida namuna olishda qaysi yo'nalishlar hisobga olinadi?",
+      "c": "eng ko'p shamol esadigan yo'nalishlar",
+      "w": [
+        "yashash binolaridan eng uzoq yo'nalishlar",
+        "yo'l tarmog'i o'tgan yo'nalishlar",
+        "sanoat zonalari joylashgan yo'nalishlar"
+      ],
+      "x": "«Eng ko'p shamol esadigan yo'nalishlar»"
+    },
+    {
+      "q": "Shamol tezligi va yo'nalishi qaysi asboblar yordamida o'lchanadi?",
+      "c": "anemometr va flyuger yoki ob-havo stansiyasi",
+      "w": [
+        "aspirator va filtr yoki sorbent naycha",
+        "Rixter va Zaytsev priborlari yoki AFA filtri",
+        "kalibrlangan asbob yoki nazorat nuqtasi"
+      ],
+      "x": "«Shamol tezligi va yo'nalishi anemometr va flyuger yoki ob-havo stansiyasi bilan o'lchanadi»"
+    },
+    {
+      "q": "Juda kuchsiz shamolda namuna olish natijani nima sababdan buzadi?",
+      "c": "tinch ob-havoda chiqindilar manba yaqinida to'planadi",
+      "w": [
+        "tinch ob-havoda chiqindilar bir yo'nalishda kengayib tarqaladi",
+        "kuchsiz shamolda ifloslantiruvchilar yog'in bilan yuvib ketiladi",
+        "tinch ob-havoda chiqindilar nafas olish balandligida yo'qoladi"
+      ],
+      "x": "«tinch ob-havoda chiqindilar manba yaqinida to'planadi»"
+    },
+    {
+      "q": "Namuna olish dalolatnomasida nimalar yoziladi?",
+      "c": "joy, nuqta koordinatalari, sana, vaqt, shamol, harorat, asbob va usul",
+      "w": [
+        "joy, ijrochi, hajm, sana, vaqt, etiketka raqami va nuqta",
+        "joy, aspirator tezligi, filtr, sorbent, sana va sinov bayonnomasi",
+        "joy, yutuvchi eritma, hajm, harorat, ijrochi va jarima choralari"
+      ],
+      "x": "«Namuna olish dalolatnomasida joy, nuqta koordinatalari, sana, vaqt, shamol, harorat, asbob va usul yoziladi»"
+    }
+  ],
+  "029": [
+    {
+      "q": "O'zDSt 950-2011 bo'yicha ichimlik suvida nitratlar (NO3) ruxsat etilgan miqdori qancha?",
+      "c": "45,0 mg/dm3 (mg/l) ga teng",
+      "w": [
+        "3,0 mg/dm3 (mg/l) ga teng",
+        "4,43 mg/dm3 (mg/l) ga teng",
+        "410 mg/dm3 (mg/l) ga teng"
+      ],
+      "x": "«ichimlik suvida nitratlar (NO3) ruxsat etilgan miqdori 45,0 mg/dm3 (mg/l) ga teng»"
+    },
+    {
+      "q": "Nitritlar (NO2-) uchun chegara qancha?",
+      "c": "ancha past, ya'ni 3,0 mg/dm3",
+      "w": [
+        "ancha yuqori, ya'ni 45,0 mg/dm3",
+        "ancha past, ya'ni 4,43 mg/dm3",
+        "ancha past, ya'ni 6 mg/dm3"
+      ],
+      "x": "«Nitritlar (NO2-) uchun chegara ancha past, ya'ni 3,0 mg/dm3»"
+    },
+    {
+      "q": "Nitratlar uchun chegara qaysi belgi bo'yicha belgilanadi?",
+      "c": "sanitariya-toksikologik zararlilik belgisi bo'yicha",
+      "w": [
+        "umumiy sog'liqqa ta'sir belgisi bo'yicha",
+        "kimyoviy ko'rsatkichlar jadvali belgisi bo'yicha",
+        "sanitariya-epidemiologik zararlilik belgisi bo'yicha"
+      ],
+      "x": "«sanitariya-toksikologik zararlilik belgisi bo'yicha»"
+    },
+    {
+      "q": "Nitratlar ta'sirida 6 oygacha bo'lgan chaqaloqlarda qaysi kasallik rivojlanadi?",
+      "c": "suv-nitrat methemoglobinemiya (ko'karish kasalligi)",
+      "w": [
+        "nitrozaminlar hosil bo'lishi (saraton kasalligi)",
+        "ichak mikroflorasi buzilishi (ko'karish kasalligi)",
+        "gemoglobin ko'payishi (ko'karish kasalligi)"
+      ],
+      "x": "«suv-nitrat methemoglobinemiya (ko'karish kasalligi) rivojlanadi»"
+    },
+    {
+      "q": "Oddiy qaynatish suvdagi nitratga qanday ta'sir qiladi?",
+      "c": "nitratni kamaytirmaydi, aksincha konsentratsiyasini oshiradi",
+      "w": [
+        "nitratni biologik denitrifikatsiya orqali kamaytiradi",
+        "nitratni nitritga qaytarib, konsentratsiyasini kamaytiradi",
+        "nitratni elektrodializ orqali kamaytiradi"
+      ],
+      "x": "«Oddiy qaynatish nitratni kamaytirmaydi, aksincha konsentratsiyasini oshiradi»"
+    },
+    {
+      "q": "Tahlil azot bo'yicha berilgan bo'lsa, NO3 ga o'tkazish uchun qaysi koeffitsient ishlatiladi?",
+      "c": "4,43 koeffitsienti",
+      "w": [
+        "3,0 koeffitsienti",
+        "45,0 koeffitsienti",
+        "410 koeffitsienti"
+      ],
+      "x": "«agar tahlil azot bo'yicha berilgan bo'lsa, NO3 ga o'tkazish uchun 4,43 koeffitsienti ishlatiladi»"
+    },
+    {
+      "q": "Yer osti manbalari uchun nitratlar nazorati qanday davriylikda o'tkaziladi?",
+      "c": "yiliga 2 dan 24 martagacha",
+      "w": [
+        "yiliga 4 dan 24 martagacha",
+        "yiliga 2 dan 4 martagacha",
+        "yiliga 3 dan 24 martagacha"
+      ],
+      "x": "«yer osti manbalari uchun yiliga 2 dan 24 martagacha, yer usti manbalari uchun 4 dan 24 martagacha o'tkaziladi»"
+    },
+    {
+      "q": "Suv namunasi qayerda saqlanadi va qachon tahlil qilinadi?",
+      "c": "sovuq joyda saqlanib, imkon qadar 24 soat ichida tahlil qilinadi",
+      "w": [
+        "sovuq joyda saqlanib, imkon qadar 6 soat ichida tahlil qilinadi",
+        "sovuq joyda saqlanib, imkon qadar 45 soat ichida tahlil qilinadi",
+        "sulfat kislota bilan saqlanib, imkon qadar 2 soat ichida tahlil qilinadi"
+      ],
+      "x": "«namuna sovuq joyda saqlanadi va tezda, imkon qadar 24 soat ichida tahlil qilinadi»"
+    },
+    {
+      "q": "Nitrat miqdori 45 mg/l dan oshgan suv qanday hisoblanadi?",
+      "c": "ichishga yaroqsiz hisoblanadi",
+      "w": [
+        "ushbu ko'rsatkich bo'yicha xavfsiz hisoblanadi",
+        "faqat chaqaloqlar uchun yaroqsiz hisoblanadi",
+        "nitritga aylangunicha yaroqli hisoblanadi"
+      ],
+      "x": "«Oshgan holda suv ichishga yaroqsiz hisoblanadi»"
+    },
+    {
+      "q": "Nitratlarni suvdan olib tashlash uchun qaysi usullar qo'llanadi?",
+      "c": "ion almashinish, teskari osmos, elektrodializ va biologik denitrifikatsiya",
+      "w": [
+        "fotometrik usul, ion-selektiv elektrod va ionli xromatografiya",
+        "natriy salitsilat, xromotrop kislota va fenoldisulfokislota",
+        "bo'sh tajriba, nazorat eritmalari, parallel aniqlashlar va kalibrlash"
+      ],
+      "x": "«ion almashinish, teskari osmos, elektrodializ va biologik denitrifikatsiya qo'llanadi»"
+    },
+    {
+      "q": "Nitrat va nitrit mavjud suvda ularning ulushlari yig'indisi qanday bo'lishi kerak?",
+      "c": "birdan oshmasligi kerak",
+      "w": [
+        "45 dan oshmasligi kerak",
+        "3 dan oshmasligi kerak",
+        "4,43 dan oshmasligi kerak"
+      ],
+      "x": "«ulushlari yig'indisi birdan oshmasligi kerak»"
+    }
+  ],
+  "030": [
+    {
+      "q": "Maksimal ruxsat etilgan konsentratsiya (MRK) nima?",
+      "c": "zararli modda muhitda bo'lganda inson salomatligiga va kelgusi avlodga zarar yetkazmaydigan eng yuqori miqdor",
+      "w": [
+        "zararli modda muhitda bo'lganda ish joyi havosida bir smenada ruxsat etilgan eng yuqori miqdor",
+        "zararli modda muhitda bo'lganda inson salomatligiga zarar yetkazadigan eng past va yuqori miqdorlar oralig'i",
+        "zararli modda muhitda bo'lganda aholi uchun vaqtinchalik xavfsiz ta'sir darajasidan yuqori bo'lgan miqdor"
+      ],
+      "x": "«zararli modda muhitda bo'lganda inson salomatligiga va kelgusi avlodga zarar yetkazmaydigan eng yuqori miqdoridir»"
+    },
+    {
+      "q": "MRK qaysi tadqiqotlar asosida aniqlanadi?",
+      "c": "hayvonlar bilan tajribalar, epidemiologik kuzatuvlar va sanitariya-toksikologik tadqiqotlar",
+      "w": [
+        "ventilyatsiya hisobi, loyihalash, tozalash inshootlari va ishlab chiqarish nazorati tadqiqotlari",
+        "sud ekspertizalari, attestatsiya, ruxsatnomalar va jarima choralari tadqiqotlari",
+        "namuna olish, laboratoriya sinovlari va natijalar hujjatlashtirish tadqiqotlari"
+      ],
+      "x": "«U hayvonlar bilan tajribalar, epidemiologik kuzatuvlar va sanitariya-toksikologik tadqiqotlar asosida ilmiy tarzda aniqlanadi»"
+    },
+    {
+      "q": "Atmosfera havosi uchun qaysi MRK turlari mavjud?",
+      "c": "bir martalik maksimal va o'rtacha sutkalik",
+      "w": [
+        "ish smenasi davomida o'rtacha va maksimal bir martalik",
+        "suv havzalari va ichimlik suvidagi MRK",
+        "ruxsat etilgan qoldiq miqdor va migratsiya"
+      ],
+      "x": "«Atmosfera havosi uchun bir martalik maksimal va o'rtacha sutkalik MRK»"
+    },
+    {
+      "q": "Davlat sanitariya-epidemiologiya xizmati va laboratoriyalari MRK dan nima uchun foydalanadi?",
+      "c": "havo, suv, tuproq va mahsulotlarni tekshirib, natijani MRK bilan solishtiradi",
+      "w": [
+        "ventilyatsiya va tozalash inshootlarini hisoblab, himoya zonasi o'lchamini aniqlaydi",
+        "ish joylarini attestatsiya qilib, himoya vositalarini tanlaydi",
+        "avariya vaqtida aholini evakuatsiya qilib, hududni tozalaydi"
+      ],
+      "x": "«ular havo, suv, tuproq va mahsulotlarni tekshirib, natijani MRK bilan solishtiradi»"
+    },
+    {
+      "q": "Aholi uchun MRK nima sababdan ish joyidagiga qaraganda qattiqroq bo'ladi?",
+      "c": "bolalar, qariyalar va kasallarni ham qamrab olgani sababli",
+      "w": [
+        "ish smenasi davomida o'rtacha va maksimal bo'lgani sababli",
+        "ifloslangan hududda cheklovlar kiritilgani sababli",
+        "sud ekspertizalarida qo'llanilgani sababli"
+      ],
+      "x": "«Aholi uchun MRK bolalar, qariyalar va kasallarni ham qamrab olgani sababli ish joyidagiga qaraganda qattiqroq bo'ladi»"
+    },
+    {
+      "q": "MRK bo'lmagan yangi modda uchun loyihalash bosqichida nima tadqiq qilinadi?",
+      "c": "vaqtinchalik xavfsiz ta'sir darajasi (TXTD)",
+      "w": [
+        "o'rtacha sutkalik ruxsat etilgan konsentratsiya",
+        "bir martalik maksimal ruxsat etilgan miqdor",
+        "ruxsat etilgan migratsiya va qoldiq miqdor"
+      ],
+      "x": "«MRK bo'lmagan yangi modda uchun vaqtinchalik xavfsiz ta'sir darajasi (TXTD) tadqiq qilinadi»"
+    },
+    {
+      "q": "Sanitariya-epidemiologik ekspertizada yangi mahsulotdan ajralib chiqadigan moddalar miqdori nima bilan solishtiriladi?",
+      "c": "MRK yoki ruxsat etilgan migratsiya",
+      "w": [
+        "o'rtacha sutkalik yoki bir martalik chegara",
+        "ish smenasi davomidagi o'rtacha miqdor",
+        "aditivlik yig'indisi va TXTD"
+      ],
+      "x": "«unda ajralib chiqadigan moddalar miqdori MRK yoki ruxsat etilgan migratsiya bilan solishtiriladi»"
+    },
+    {
+      "q": "Avariya va shikoyatlar vaqtida ifloslanish darajasi qanday baholanadi?",
+      "c": "MRK ga nisbatan tezda baholanadi",
+      "w": [
+        "ishlab chiqarish nazorati rejasiga nisbatan baholanadi",
+        "ruxsat etilgan migratsiyaga nisbatan tezda baholanadi",
+        "o'lchov noaniqligini hisobga olmasdan baholanadi"
+      ],
+      "x": "«ifloslanish darajasi MRK ga nisbatan tezda baholanadi»"
+    },
+    {
+      "q": "Bir xil ta'sir yo'nalishiga ega moddalar uchun qaysi shart bajarilishi kerak?",
+      "c": "konsentratsiyalarning MRK ga nisbatlari yig'indisi birdan oshmasligi kerak",
+      "w": [
+        "konsentratsiyalar yig'indisi MRK ning 0,5 qismidan oshmasligi kerak",
+        "konsentratsiyalar o'rtachasi MRK ning 0,5 qismidan oshmasligi kerak",
+        "nisbatlar yig'indisi birdan kam bo'lmasligi kerak, ya'ni MRK dan kam"
+      ],
+      "x": "«ularning konsentratsiyalari MRK ga nisbatan olinib, yig'indisi birdan oshmasligi kerak»"
+    },
+    {
+      "q": "Laboratoriya natijasi MRK ga yaqin bo'lsa, nima qilinadi?",
+      "c": "takroriy o'lchov o'tkaziladi",
+      "w": [
+        "mahsulot bozorga chiqarilmaydi",
+        "aholi evakuatsiya qilinadi",
+        "ruxsatnoma va jarima choralari belgilanadi"
+      ],
+      "x": "«Natija MRK ga yaqin bo'lsa, takroriy o'lchov o'tkaziladi»"
+    },
+    {
+      "q": "MRK barcha odamlar uchun nimani kafolatlamaydi?",
+      "c": "mutlaq xavfsizlikni kafolatlamaydi",
+      "w": [
+        "ish joyidagi qattiq nazoratni kafolatlamaydi",
+        "ilmiy bilimlar o'sishini kafolatlamaydi",
+        "aditivlikni hisobga olishni kafolatlamaydi"
+      ],
+      "x": "«MRK barcha odamlar uchun mutlaq xavfsizlikni kafolatlamaydi»"
+    }
+  ]
+}

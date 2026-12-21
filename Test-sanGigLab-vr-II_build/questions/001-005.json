@@ -1,0 +1,562 @@
+{
+  "001": [
+    {
+      "q": "Polipropilen materiallardan havo muhitiga ajralganda formaldegid miqdori qaysi qiymatdan oshmasligi kerak?",
+      "c": "Havo muhitiga 0,003 mg/m3",
+      "w": [
+        "Suv muhitiga 0,1 mg/l",
+        "Suv muhitiga 0,2 mg/l",
+        "Havo muhitiga 0,01 mg/m3"
+      ],
+      "x": "«havo muhitiga ajralganda 0,003 mg/m3 dan oshmasligi»"
+    },
+    {
+      "q": "Polipropilen va polietilen kabi tolalar qaysi guruhga kiradi?",
+      "c": "Poliolefin tolalar guruhiga",
+      "w": [
+        "Lateks qatlamlari guruhiga",
+        "Bo'yoqlar va yelimlar guruhiga",
+        "Aldegidlar guruhiga"
+      ],
+      "x": "«Polipropilen va polietilen kabi poliolefin tolalar»"
+    },
+    {
+      "q": "Gilam uchun formaldegid me'yorini baholashda qaysi hujjat taqqoslash asosi bo'ladi?",
+      "c": "SanPiN 0235-07 hujjati",
+      "w": [
+        "SanPiN 0354-18 hujjati",
+        "Bolalar o'yinchoqlari bo'yicha hujjat",
+        "Atsetaldegid bo'yicha hujjat"
+      ],
+      "x": "«Eng yaqin hujjat bolalar kiyimi va uning materiallariga oid SanPiN 0235-07 bo'lib»"
+    },
+    {
+      "q": "Laboratoriyada formaldegid qaysi usulda aniqlanadi?",
+      "c": "Xromotrop kislota bilan fotometrik usulda",
+      "w": [
+        "Kalibrlash grafigi bilan standart eritmalarda",
+        "Germetik kamerada namunani o'lchash usulida",
+        "Suvli ajratmada havo ajralishini hisoblash usulida"
+      ],
+      "x": "«formaldegid xromotrop kislota bilan fotometrik usulda aniqlanadi»"
+    },
+    {
+      "q": "Polipropilenning o'zi formaldegid tutmasa, uning manbai nima bo'ladi?",
+      "c": "Bo'yoqlar, yelimlar, laklar va lateks qatlamlari",
+      "w": [
+        "Kalibrlash eritmalari, reaktivlar va nazorat idishi",
+        "Shamollatish tezligi, xona hajmi va harorat",
+        "Tola yuzasi, og'irligi va ajratma hajmi"
+      ],
+      "x": "«ishlab chiqarishda qo'llanadigan bo'yoqlar, yelimlar, laklar va ta'minot sirtini mustahkamlovchi lateks qatlamlari tarkibida formaldegid bo'lishi mumkin»"
+    },
+    {
+      "q": "Modellashtirilgan sharoitda nazorat namunasi sifatida nima ishlatiladi?",
+      "c": "Toza idish",
+      "w": [
+        "Distillangan suv",
+        "Germetik kamera",
+        "Kalibrlash grafigi"
+      ],
+      "x": "«Nazorat namunasi sifatida toza idish ishlatilib, fon qiymati hisobga olinadi»"
+    },
+    {
+      "q": "Dastlabki haftalarda formaldegid ajralishi yuqori bo'lgan yangi gilam bilan nima qilinadi?",
+      "c": "Yangi buyumni shamollatish",
+      "w": [
+        "Namunani mayda bo'laklarga bo'lish",
+        "Namunani yopiq kameraga joylash",
+        "Lateks qatlamini almashtirish"
+      ],
+      "x": "«yangi buyumni ishlatishdan oldin shamollatish»"
+    },
+    {
+      "q": "Bolalar xonasida gilamdan ruxsat etilgan qiymatdan oshish xavfi nima sababdan jiddiy hisoblanadi?",
+      "c": "Bolalar polga yaqin joyda ko'proq vaqt o'tkazadi",
+      "w": [
+        "Bolalar gilamni ishlatish muddatini uzaytiradi",
+        "Bolalar xonasida harorat xona sharoitiga yaqin bo'ladi",
+        "Bolalar xonasida shamollatish shkafi ishlatilmaydi"
+      ],
+      "x": "«chunki bolalar polga yaqin joyda ko'proq vaqt o'tkazadi va havoni tezroq nafas oladi»"
+    },
+    {
+      "q": "Formaldegid miqdori ruxsat etilgan qiymatdan yuqori bo'lsa, mahsulot haqida qanday xulosa chiqariladi?",
+      "c": "Mahsulot savdoga chiqarilmaydi",
+      "w": [
+        "Mahsulot shamollatishdan keyin sotiladi",
+        "Namuna boshqa idishda qayta saqlanadi",
+        "Natija o'rtacha qiymat sifatida yoziladi"
+      ],
+      "x": "«mahsulot sanitariya talablariga mos kelmaydi deb baholanadi va savdoga chiqarilmaydi»"
+    },
+    {
+      "q": "Formaldegid bilan ishlashda qanday himoya vositalaridan foydalaniladi?",
+      "c": "Shamollatish shkafi, kimyoviy chidamli qo'lqop va himoya ko'zoynagi",
+      "w": [
+        "Maxsus kiyim, shamollatish tezligi, germetik kamera va toza idish",
+        "Distillangan suv, kalibrlash eritmasi, nazorat idishi va toza kamera",
+        "Konsentrlangan kislota, binafsha eritma, nazorat idishi va fon qiymati"
+      ],
+      "x": "«shamollatish shkafi, kimyoviy chidamli qo'lqop va himoya ko'zoynagidan foydalaniladi»"
+    },
+    {
+      "q": "Topilgan qiymat ruxsat etilgan chegaraga juda yaqin bo'lsa, nima qilinadi?",
+      "c": "Takroriy sinov o'tkaziladi",
+      "w": [
+        "Natija protokolga yoziladi",
+        "Mahsulot savdodan olinadi",
+        "Namuna qayta kesib olinadi"
+      ],
+      "x": "«aniqlashning o'lchov noaniqligi hisobga olinib, takroriy sinov o'tkaziladi»"
+    }
+  ],
+  "002": [
+    {
+      "q": "Sovun qanday moddalardan iborat?",
+      "c": "Yog' kislotalarining natriy tuzlaridan",
+      "w": [
+        "Natriy xlorid va soda mahsulotlaridan",
+        "Hidlantiruvchilar va bo'yoqlardan",
+        "Qo'rg'oshin va mishyak birikmalaridan"
+      ],
+      "x": "«Sovun yog' kislotalarining natriy tuzlaridan iborat bo'lib»"
+    },
+    {
+      "q": "Organoleptik baholashda sovunning hidi qanday bo'lishi talab qilinadi?",
+      "c": "Mahsulot nomiga xos, o'tkir bo'lmagan",
+      "w": [
+        "Kesimda bir jinsli, begona qo'shimchasiz",
+        "Ekssudat chiqishiga xos, yoqimli",
+        "Hidlantiruvchi qo'shimchalarga xos, o'tkir"
+      ],
+      "x": "«Hid mahsulot nomiga xos, o'tkir bo'lmagan bo'lishi talab qilinadi»"
+    },
+    {
+      "q": "Erkin kaustik ishqor miqdori qaysi usulda aniqlanadi?",
+      "c": "Spirtli eritmani indikator ishtirokida kislota bilan titrlash",
+      "w": [
+        "Namunani belgilangan haroratda doimiy massagacha quritish",
+        "Sovunni mineral kislota bilan parchalab, kislotalarni tortish",
+        "Sovun eritmasining pH qiymatini pH-metrda o'lchash"
+      ],
+      "x": "«sovun spirtli eritmasi indikator ishtirokida kislota bilan titrlanadi»"
+    },
+    {
+      "q": "Sovunda namlik qanday aniqlanadi?",
+      "c": "Sovunni doimiy massagacha quritish",
+      "w": [
+        "Sovunni mineral kislota bilan parchalash",
+        "Eritmani pH-metrda o'lchash",
+        "Ko'pik hajmini eritmada o'lchash"
+      ],
+      "x": "«Namlik sovunni quritish yo'li bilan aniqlanadi»"
+    },
+    {
+      "q": "Yuvish qobiliyati qaysi ko'rsatkichlar bo'yicha baholanadi?",
+      "c": "Ko'pik hosil qilish va ko'pik barqarorligi",
+      "w": [
+        "Namlik, erkin ishqor va umumiy ishqorlik",
+        "Qo'rg'oshin, mishyak va simob birikmalari",
+        "Shakl, rang, hid va kesimdagi bir xillik"
+      ],
+      "x": "«Yuvish qobiliyati ko'pik hosil qilish va ko'pik barqarorligi, eruvchanlik hamda sirt tarangligini kamaytirish bo'yicha baholanadi»"
+    },
+    {
+      "q": "Og'ir metallar bo'yicha kir sovunida qaysi birikmalar mavjud bo'lmasligi talab qilinadi?",
+      "c": "Qo'rg'oshin, mishyak va simob",
+      "w": [
+        "Natriy xlorid, soda va namlik",
+        "Patogen stafilokokklar va pseudomonas",
+        "Hidlantiruvchilar, bo'yoqlar va ekssudat"
+      ],
+      "x": "«sovun toifasida qo'rg'oshin, mishyak va simob birikmalari mavjud bo'lmasligi talab qilinadi»"
+    },
+    {
+      "q": "Sovunda mikroorganizmlarning rivojlanishi nima sababdan cheklangan?",
+      "c": "Sovun yuqori ishqoriy muhitga ega",
+      "w": [
+        "Sovun spirtli eritmada saqlanadi",
+        "Sovun nur va namlikdan himoyalanadi",
+        "Sovun tarkibida og'ir metallar bo'ladi"
+      ],
+      "x": "«Sovun yuqori ishqoriy muhitga ega bo'lgani uchun mikroorganizmlarning rivojlanishi cheklangan»"
+    },
+    {
+      "q": "Biror ko'rsatkich chegaradan chiqsa, birinchi navbatda nima qilinadi?",
+      "c": "Qo'shimcha namunada tekshiruv o'tkaziladi",
+      "w": [
+        "Partiya darhol savdodan olinib, yo'q qilinadi",
+        "Qadoq namlikdan himoya qilinib, yopiladi",
+        "Sovun texnik maqsadga ishlatilishi mumkin"
+      ],
+      "x": "«Biror ko'rsatkich chegaradan chiqsa, qo'shimcha namunada tekshiruv o'tkaziladi»"
+    },
+    {
+      "q": "Spirtli eritmalar laboratoriyada qanday isitiladi?",
+      "c": "Olovdan uzoqda",
+      "w": [
+        "Suvga asta-sekin qo'shib",
+        "Neytrallanib, chiqindi idishida",
+        "Nur va namlikdan himoyalab"
+      ],
+      "x": "«Spirtli eritmalar olovdan uzoqda isitiladi»"
+    },
+    {
+      "q": "Sovun markirovkasida ehtiyot choralari bo'yicha qanday ogohlantirish bo'lishi lozim?",
+      "c": "Ko'zga tushmasligi haqida",
+      "w": [
+        "Namlikdan himoyalash haqida",
+        "Qo'rg'oshin mavjudligi haqida",
+        "Yaroqlilik muddati o'tganligi haqida"
+      ],
+      "x": "«ehtiyot choralari, masalan, ko'zga tushmasligi haqida ogohlantirish bo'lishi lozim»"
+    },
+    {
+      "q": "Yuqori namlik sovunga qanday ta'sir qiladi?",
+      "c": "Sovunni yumshatadi, ekssudat hosil qiladi",
+      "w": [
+        "Sovunda yoriqlar paydo bo'lishiga olib keladi",
+        "Sovunning yog' kislotalari ulushini oshiradi",
+        "Sovunning ishqoriyligini sezilarli kamaytiradi"
+      ],
+      "x": "«Yuqori namlik sovunni yumshatadi, ekssudat hosil qiladi»"
+    }
+  ],
+  "003": [
+    {
+      "q": "Atir sovuni qaysi hujjat doirasida baholanadi?",
+      "c": "SanPiN 0340-16",
+      "w": [
+        "GOST 790-89",
+        "GOST 28546-90",
+        "Kosmetika bo'yicha GOST 29188"
+      ],
+      "x": "«Atir sovuni parfyumeriya-kosmetika mahsulotlarining gigienik talablari bo'yicha SanPiN 0340-16 doirasida baholanadi»"
+    },
+    {
+      "q": "Sifat soni nimani ifodalaydi?",
+      "c": "Yog' kislotalari miqdorini",
+      "w": [
+        "Natriy xloridning massa ulushini",
+        "Soda mahsulotlarining Na2O ulushini",
+        "Erkin ishqor miqdorini"
+      ],
+      "x": "«sifat soni, ya'ni yog' kislotalari miqdorini ifodalovchi ko'rsatkich»"
+    },
+    {
+      "q": "Sovun uchun sifat soni kamida qancha bo'lishi kerak?",
+      "c": "Kamida 74 g bo'lishi",
+      "w": [
+        "0,70 g dan oshmasligi",
+        "0,50 g dan oshmasligi",
+        "0,25 g dan oshmasligi"
+      ],
+      "x": "«sifat soni, ya'ni yog' kislotalari miqdorini ifodalovchi ko'rsatkich kamida 74 g bo'lishi»"
+    },
+    {
+      "q": "Natriy xloridning massa ulushi sovun guruhiga qarab qaysi qiymatlardan oshmasligi kerak?",
+      "c": "0,40, 0,50 yoki 0,70 %",
+      "w": [
+        "0,20 yoki 0,25 %",
+        "0,25, 0,50 yoki 0,70 %",
+        "0,20, 0,40 yoki 0,50 %"
+      ],
+      "x": "«natriy xloridning massa ulushi sovun guruhiga qarab 0,40, 0,50 yoki 0,70 % dan»"
+    },
+    {
+      "q": "Yuqori ishqoriylik terida qanday xavf tug'diradi?",
+      "c": "Terining himoya qatlamini buzishi mumkin",
+      "w": [
+        "Hidning yo'qolishiga sabab bo'lishi mumkin",
+        "Ko'pik ustuni balandligini oshirishi mumkin",
+        "Mikrobiologik ko'rsatkichlarni o'zgartirishi mumkin"
+      ],
+      "x": "«yuqori ishqoriylik terining himoya qatlamini buzishi mumkin»"
+    },
+    {
+      "q": "Atir sovunining ko'pik hosil qilish sinovi qanday o'tkaziladi?",
+      "c": "Silindrni aniq haroratda chayqatish orqali",
+      "w": [
+        "Eritmani kul qilib, atom-absorbsion o'lchash orqali",
+        "Sovunni mineral kislota bilan parchalab tortish orqali",
+        "Namunani bir necha parallel tajribada titrlash orqali"
+      ],
+      "x": "«aniq haroratda silindrni chayqatish orqali o'tkaziladi»"
+    },
+    {
+      "q": "Og'ir metallarni aniqlashdan oldin namuna qanday tayyorlanadi?",
+      "c": "Kul qilinadi yoki parchalanadi",
+      "w": [
+        "Steril bo'laklarga ajratiladi",
+        "Xona haroratida muhofaza qilinadi",
+        "Buferlar bilan sozlanadi"
+      ],
+      "x": "«namuna kul qilinadi yoki parchalanadi»"
+    },
+    {
+      "q": "Atir sovunini teriga qo'yish sinovida nimalar baholanadi?",
+      "c": "Teridagi qizarish, shish va qichishish",
+      "w": [
+        "Ko'pik hajmi, barqarorligi va eruvchanlik",
+        "Sifat soni, namlik va erkin ishqor",
+        "Rang, shakl va hidning bir tekisligi"
+      ],
+      "x": "«teridagi qizarish, shish, qichishish baholanadi»"
+    },
+    {
+      "q": "Toksikologik baholash natijalari nimani belgilaydi?",
+      "c": "Xavflilik sinfini",
+      "w": [
+        "Yaroqlilik muddatini",
+        "Yog' kislotalarini",
+        "Ekspozitsiya vaqtini"
+      ],
+      "x": "«Natijalar xavflilik sinfini belgilaydi»"
+    },
+    {
+      "q": "Qadoqdagi hidlantiruvchi va bo'yoqlar haqidagi ma'lumot kim uchun muhim hisoblanadi?",
+      "c": "Allergiyaga moyil iste'molchilar",
+      "w": [
+        "Ishlab chiqaruvchi va boshqa tahlilchi",
+        "Tibbiy muassasa va ko'ngillilar",
+        "Teri sinovida ishtirok etuvchi ko'ngillilar"
+      ],
+      "x": "«ma'lumot allergiyaga moyil iste'molchilar uchun muhim»"
+    },
+    {
+      "q": "Issiqlik va namlik atir sovunida nimaga sabab bo'ladi?",
+      "c": "Hidning yo'qolishiga va rangning o'zgarishiga",
+      "w": [
+        "Qadoq butunligi buzilishiga va sifat soni pasayishiga",
+        "Ko'pik hajmi oshishiga va terini bezovta qilishga",
+        "Qadoq butunligining buzilishiga va markirovka yo'qolishiga"
+      ],
+      "x": "«issiqlik va namlik hidning yo'qolishiga, rangning o'zgarishiga»"
+    }
+  ],
+  "004": [
+    {
+      "q": "SanPiN 0309-14 hujjati qanday nomlanadi?",
+      "c": "Umumiy ovqatlanish korxonalariga qo'yiladigan sanitariya-gigienik talablar",
+      "w": [
+        "Oziq-ovqat idishlarini yuvish va zararsizlantirishga qo'yiladigan talablar",
+        "Idish yuvish mashinalarini ishlatishga qo'yiladigan sanitariya talablari",
+        "Texnologik jihozlar va inventarga qo'yiladigan sanitariya-gigienik talablar"
+      ],
+      "x": "«Umumiy ovqatlanish korxonalariga qo'yiladigan sanitariya-gigienik talablar»"
+    },
+    {
+      "q": "Ovqat tayyorlash va saqlash uchun qaysi materialdan yasalgan idish ishlatiladi?",
+      "c": "Zanglamaydigan po'latdan",
+      "w": [
+        "Alyuminiy va dyuralyuminiydan",
+        "Emali shikastlangan metalldan",
+        "Yorilgan idishdan"
+      ],
+      "x": "«Ovqat tayyorlash va saqlash uchun zanglamaydigan po'latdan yasalgan idish»"
+    },
+    {
+      "q": "Shisha idish va stol anjomlari uchun qanday vannalar ko'zda tutiladi?",
+      "c": "Ikki seksiyali vannalar",
+      "w": [
+        "Uch seksiyali vannalar",
+        "Idish yuvish mashinalari",
+        "Panjarali tokchalar"
+      ],
+      "x": "«shisha idish va stol anjomlari uchun ikki seksiyali vannalar ko'zda tutiladi»"
+    },
+    {
+      "q": "Stol idishini qo'lda yuvishda chayish qanday suvda va qanday haroratda bajariladi?",
+      "c": "Oqar issiq suvda, kamida 65 °C",
+      "w": [
+        "Yog' eruvchi vositada, kamida 40 °C",
+        "Cho'tka ivitiladigan suvda, kamida 45 °C",
+        "Zararsizlantirishda, kamida 10 daqiqa"
+      ],
+      "x": "«metall to'rlarga qo'yilgan idish kamida 65 °C li oqar issiq suvda chayiladi»"
+    },
+    {
+      "q": "Stol anjomlari oqar suvda chayilgach, pishirish yoki quritish shkaflarida qancha vaqt kuydiriladi?",
+      "c": "10 daqiqa davomida",
+      "w": [
+        "40 daqiqa davomida",
+        "45 daqiqa davomida",
+        "65 daqiqa davomida"
+      ],
+      "x": "«10 daqiqa davomida pishirish yoki quritish shkaflarida kuydiriladi»"
+    },
+    {
+      "q": "Idish yuvish mashinasi ishdan chiqqan bo'lsa, korxona faoliyati qachon taqiqlanadi?",
+      "c": "Qo'lda yuvish sharoiti va bir martalik idish bo'lmaganda",
+      "w": [
+        "Yuvish vositasi plakati osilmaganda va cho'tka mog'orlaganda",
+        "Toza idish kassetali qutilarda saqlanmaganda",
+        "Yuvish suvi harorati termometr bilan tekshirilmaganda"
+      ],
+      "x": "«Idish yuvish mashinasi ishdan chiqqan, qo'lda yuvish sharoiti yo'q yoki bir martalik idish va anjomlar mavjud bo'lmagan hollarda korxona faoliyatiga yo'l qo'yilmaydi»"
+    },
+    {
+      "q": "Stol anjomlari zalda qanday joylanadi?",
+      "c": "Kassetali qutilarda dastasi tepaga qaratib",
+      "w": [
+        "Patnislarga sochma holda, dastasi pastga qaratib",
+        "Yopiq shkafda, patnislarga qo'yilgan holda",
+        "Panjarali tokchalarda, to'nkarilgan holda"
+      ],
+      "x": "«Stol anjomlari zalda maxsus kassetali qutilarda dastasi tepaga qaratib joylanadi»"
+    },
+    {
+      "q": "Yuvish sifati laboratoriyada nima yordamida baholanadi?",
+      "c": "Idish yuzasidan olingan surtmalar",
+      "w": [
+        "Suv haroratini o'lchash natijalari",
+        "Yuvish vositasi konsentratsiyasi plakati",
+        "Cho'tkalar holatini ko'zdan kechirish"
+      ],
+      "x": "«Yuvish sifati laboratoriyada idish yuzasidan olingan surtmalar yordamida baholanadi»"
+    },
+    {
+      "q": "Qanday cho'tkalar ishlatilmaydi?",
+      "c": "Mog'orlagan, ko'rinadigan ifloslangan cho'tkalar",
+      "w": [
+        "Kamida 45 °C li suvda ivitilib, quritilgan cho'tkalar",
+        "Qaynatilib, oqar suvda chayilgan cho'tkalar",
+        "Maxsus ajratilgan joyda saqlangan cho'tkalar"
+      ],
+      "x": "«Mog'orlagan, ko'rinadigan ifloslangan cho'tkalar va sifatli ishlov berib bo'lmaydigan g'ovak materiallar ishlatilmaydi»"
+    },
+    {
+      "q": "Idish yuvuvchi xodimlar qanday talablarga javob berishi kerak?",
+      "c": "Sanitariya minimumini o'tagan va tibbiy ko'rikdan o'tgan",
+      "w": [
+        "Fenolftalein bilan ishlashga o'qitilgan va surtma olgan",
+        "Surtma namunalarini steril eritmaga solgan va quritgan",
+        "Yuvish mashinalarini ta'mirlagan va zararsizlantirgan"
+      ],
+      "x": "«Idish yuvuvchi xodimlar sanitariya minimumini o'tagan, tibbiy ko'rikdan o'tgan va maxsus kiyim bilan ta'minlangan bo'lishi kerak»"
+    },
+    {
+      "q": "Yuvish vositasi qoldig'ini aniqlash uchun qaysi indikatorlardan foydalaniladi?",
+      "c": "Fenolftalein yoki boshqa indikatorlar",
+      "w": [
+        "Ichak tayoqchalari guruhi bakteriyalari",
+        "Steril paxtali tampon yoki salfetka",
+        "Termometr yoki boshqa asboblar"
+      ],
+      "x": "«Yuvish vositasi qoldig'ini aniqlash uchun fenolftalein yoki boshqa indikatorlardan foydalaniladi»"
+    }
+  ],
+  "005": [
+    {
+      "q": "Keramik va emal qoplamalarda qo'rg'oshin birikmalari nima maqsadda ishlatiladi?",
+      "c": "Erituvchanlikni kamaytirish va yorqinlikni oshirish",
+      "w": [
+        "Qoplamani g'ovak qilish va yorqinlikni kamaytirish",
+        "Rangli bezaklarni yo'qotish va pishirish haroratini oshirish",
+        "Sirka kislotasiga chidamlilikni kamaytirish va metallni bo'shatish"
+      ],
+      "x": "«erituvchanlikni kamaytirish va yorqinlikni oshirish uchun ishlatiladi»"
+    },
+    {
+      "q": "Qo'rg'oshin qaysi organ va tizimlarga xavfli?",
+      "c": "Asab tizimi, qon yaratilishi, buyrak va bola organizmi",
+      "w": [
+        "Ichki yuzaga yaqin qatlam, chekka qismlar va bezaklar",
+        "Keramik, shisha-keramik va shisha idishlarning chekkasi",
+        "Sirka kislotasi, spirt va ovqat muhitiga chidamlilik"
+      ],
+      "x": "«asab tizimi, qon yaratilishi, buyrak va rivojlanayotgan bola organizmiga ayniqsa xavfli»"
+    },
+    {
+      "q": "Qo'rg'oshin ko'pincha qayerda uchraydi?",
+      "c": "Rangli bezaklarda va past haroratda pishirilgan sirlarda",
+      "w": [
+        "Shisha idishning tashqi qismida va ovqat muhitida",
+        "Keramik idishning tashqi chekkasida",
+        "Sirka kislotasi eritmasi va kalibrlash eritmalarida"
+      ],
+      "x": "«Qo'rg'oshin ko'pincha rangli bezaklarda, ichki yuzaga yaqin qatlamda va past haroratda pishirilgan sirlarda uchraydi»"
+    },
+    {
+      "q": "ISO 6486 turkumining ikkinchi qismi nimani ifodalaydi?",
+      "c": "Ruxsat etilgan chegaralarni",
+      "w": [
+        "Sinov usuli bo'yicha chegaralarni",
+        "Idish toifalarini aniqlash",
+        "Idish toifalarini aniqlashni"
+      ],
+      "x": "«birinchi qismi sinov usulini, ikkinchi qismi esa ruxsat etilgan chegaralarni ifodalaydi»"
+    },
+    {
+      "q": "Yassi idish uchun ajralish qanday birlikka nisbatan beriladi?",
+      "c": "Yuza birligiga",
+      "w": [
+        "Hajm birligiga",
+        "Idish toifasiga",
+        "Ichki yuzaga"
+      ],
+      "x": "«yassi idish uchun ajralish yuza birligiga»"
+    },
+    {
+      "q": "Sinov uchun idishning ichki yuzasi nima bilan to'ldiriladi?",
+      "c": "4 % li sirka kislotasi eritmasi",
+      "w": [
+        "Spirt va ovqat muhiti eritmasi",
+        "Suv, kislotali va yog'li model muhit",
+        "Qo'rg'oshin va kadmiy eritmalari"
+      ],
+      "x": "«idishning ichki yuzasi 4 % li sirka kislotasi eritmasi bilan to'ldiriladi»"
+    },
+    {
+      "q": "Idishdagi sirka kislotasi eritmasi qancha vaqt va qanday sharoitda ushlab turiladi?",
+      "c": "Qorong'i joyda xona haroratida 24 soat",
+      "w": [
+        "Qorong'i joyda xona haroratida 4 soat",
+        "Pech haroratida qorong'i joyda 24 soat",
+        "Idish ichki yuzasida xona haroratida 4 soat"
+      ],
+      "x": "«qorong'i joyda xona haroratida 24 soat ushlab turiladi»"
+    },
+    {
+      "q": "Idishlarni toifaga ajratish uchun nima o'lchanadi?",
+      "c": "Hajm va chuqurlik",
+      "w": [
+        "Ichki yuza va chekka qismlar",
+        "Pishirish harorati va muddati",
+        "Qoplama yorqinligi va erituvchanligi"
+      ],
+      "x": "«Idishlarni toifaga ajratish uchun hajm va chuqurlik o'lchanadi»"
+    },
+    {
+      "q": "Umumiy ovqatlanish korxonalarida qanday idishdan foydalanish taqiqlanadi?",
+      "c": "Yorilgan, qirrasi uzilgan, shakli buzilgan",
+      "w": [
+        "Sirlangan, emallangan, ichki yuzasi tekshirilgan",
+        "Yangi, sinovdan o'tgan, rangli bezakli",
+        "Keramik, shisha-keramik va shisha idishlar"
+      ],
+      "x": "«yorilgan, qirrasi uzilgan, shakli buzilgan va emali shikastlangan idishdan foydalanish taqiqlanadi»"
+    },
+    {
+      "q": "Biror o'lchangan qiymat ruxsat etilgan chegaradan oshsa, partiya qanday hisoblanadi?",
+      "c": "Nomuvofiq hisoblanadi va sotuvdan olinadi",
+      "w": [
+        "Xavfsiz hisoblanadi va qayta sinovdan o'tadi",
+        "Muvofiq hisoblanadi va savdoga qo'yiladi",
+        "Nomuvofiq hisoblanadi va yangidan pishiriladi"
+      ],
+      "x": "«Biror qiymat oshsa, partiya nomuvofiq hisoblanadi: sotuvdan olinadi»"
+    },
+    {
+      "q": "Sirli idishda qo'rg'oshin ajralishi nimaga bog'liq?",
+      "c": "Qoplamaning pishirish harorati va muddatiga",
+      "w": [
+        "Namunani yuvish va quritish tartibiga",
+        "Atom-absorbsion spektrometr kalibrlanishiga",
+        "Bo'sh tajriba va eritmalar sifatiga"
+      ],
+      "x": "«qo'rg'oshinning ajralishi qoplamaning pishirish haroratiga va muddatiga bog'liq»"
+    }
+  ]
+}

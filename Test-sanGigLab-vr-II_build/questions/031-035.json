@@ -1,0 +1,512 @@
+{
+  "031": [
+    {
+      "q": "Havodan namuna olishning eng keng tarqalgan usuli qanday amalga oshiriladi?",
+      "c": "Aspirator yordamida havoni yutuvchi eritma yoki filtr orqali o'tkazish",
+      "w": [
+        "Havoni vakuumlangan idishga yoki gaz xaltasiga bir martalik olish",
+        "Moddani diffuziya yo'li bilan sorbentda to'plovchi passiv nishonlar",
+        "Filtrni namuna olishdan oldin va keyin tortib farqni topish"
+      ],
+      "x": "«Havodan namuna olishning eng keng tarqalgan usuli aspiratsion usul bo'lib, aspirator yordamida havoni yutuvchi eritma, sorbent yoki filtr orqali o'tkazib, modda to'planadi»"
+    },
+    {
+      "q": "Gaz va bug'larni ushlab qolish uchun qaysi yutuvchi priborlar ishlatiladi?",
+      "c": "Rixter, Zaytsev va Petri yutgichlari",
+      "w": [
+        "Faollashtirilgan ko'mir va silikagel naychalari",
+        "AFA turi va membrana filtrlari",
+        "Vakuumlangan idish va gaz xaltasi"
+      ],
+      "x": "«Gaz va bug'larni ushlab qolish uchun yutuvchi eritmali priborlar (Rixter, Zaytsev, Petri yutgichlari) ishlatiladi»"
+    },
+    {
+      "q": "Sorbent naychalarda to'plangan organik bug'lar keyin qanday tahlilga tayyorlanadi?",
+      "c": "Erituvchi bilan desorbsiya qilinadi yoki gaz xromatografiga beriladi",
+      "w": [
+        "Havo vakuumlangan idish yoki gaz xaltasiga bir martalik olinadi",
+        "Rotametr yoki reometr bilan o'lchanib tezlik nazorat qilinadi",
+        "Aspirator tezligi kalibrlanib bo'sh namuna bilan solishtiriladi"
+      ],
+      "x": "«ular erituvchi bilan desorbsiya qilinadi yoki qizdirib gaz xromatografiga beriladi»"
+    },
+    {
+      "q": "Filtr bilan olingan changning konsentratsiyasi gravimetrik usulda qanday topiladi?",
+      "c": "Filtr oldin va keyin tortiladi, farq konsentratsiyani beradi",
+      "w": [
+        "Chang filtrdan o'tgach yutuvchi eritmada fotometrik usulda o'lchanadi",
+        "Filtr kolorimetrda reagent bilan rangli birikma hosil qiladi",
+        "Filtr aspirator tezligini kalibrlash uchun rotametrda sinaladi"
+      ],
+      "x": "«Filtr namuna olishdan oldin va keyin tortiladi, farq konsentratsiyani beradi»"
+    },
+    {
+      "q": "Passiv namuna oluvchilar qaysi hollarda qulay hisoblanadi?",
+      "c": "Uzoq muddatli o'rtacha konsentratsiyani baholashda",
+      "w": [
+        "Havoning bir lahzadagi tarkibini aniqlashda",
+        "Past konsentratsiyali bug'larni eritmasiz to'plashda",
+        "Chang og'irligini gravimetrik usulda topishda"
+      ],
+      "x": "«ular uzoq muddatli o'rtacha konsentratsiyani, masalan, turar-joy havosida, baholash uchun qulay»"
+    },
+    {
+      "q": "Fotometrik usulda nima o'lchanadi?",
+      "c": "Reagent bilan hosil bo'lgan rangli birikmaning optik zichligi",
+      "w": [
+        "Filtrning namuna olishdan oldingi va keyingi massasi",
+        "Aspiratordan o'tgan havo hajmining normal sharoitdagi qiymati",
+        "Namuna olishda havo oqimining rotametrdagi tezligi"
+      ],
+      "x": "«Fotometrik usulda modda reagent bilan rangli birikma hosil qiladi, uning optik zichligi fotokolorimetr yoki spektrofotometrda o'lchanadi»"
+    },
+    {
+      "q": "Gaz xromatografiyasi qaysi moddalar uchun qo'llanadi?",
+      "c": "Uchuvchan organik moddalar: benzol, toluol, uglevodorodlar, erituvchilar",
+      "w": [
+        "Termolabil va qutbli moddalar: aldegidlar, fenollar, polisiklik uglevodorodlar",
+        "Og'ir metallar: qo'rg'oshin, kadmiy, mishyak, simob",
+        "Azot dioksidi, oltingugurt dioksidi, ammiak, formaldegid"
+      ],
+      "x": "«Gaz xromatografiyasi uchuvchan organik moddalar (benzol, toluol, uglevodorodlar, erituvchilar), suyuqlik xromatografiyasi esa termolabil va qutbli moddalar»"
+    },
+    {
+      "q": "Havo changidagi og'ir metallar qaysi usullarda aniqlanadi?",
+      "c": "Atom-absorbsion spektrometriya, inversion voltamperometriya yoki ICP usullarida",
+      "w": [
+        "Optik zichlikni fotokolorimetr yoki spektrofotometrda o'lchash usullarida",
+        "Gaz yoki suyuqlik xromatografik usullarida",
+        "Filtr namuna olishdan oldin va keyin tortiladigan gravimetrik usullarida"
+      ],
+      "x": "«Havo changidagi og'ir metallar (qo'rg'oshin, kadmiy, mishyak, simob) atom-absorbsion spektrometriya, inversion voltamperometriya yoki ICP usullarida aniqlanadi»"
+    },
+    {
+      "q": "Aspiratsiya hajmi qaysi sharoit uchun qayta hisoblanadi?",
+      "c": "Normal sharoit uchun, ya'ni 0 °C va 101,3 kPa",
+      "w": [
+        "Nafas olish zonasi uchun, ya'ni yer sathidan 1,5–2 m",
+        "Ish zonasi uchun, ya'ni ishchining nafas olish zonasi",
+        "Bir martalik namuna uchun, ya'ni 20–30 daqiqa"
+      ],
+      "x": "«Aspiratsiya natijasi normal sharoit (0 °C, 101,3 kPa) uchun qayta hisoblangan havo hajmi asosida chiqariladi»"
+    },
+    {
+      "q": "Aspirator tezligi me'yordan oshib ketsa, nima sodir bo'ladi?",
+      "c": "Yutilish samaradorligi kamayadi",
+      "w": [
+        "Namuna kam bo'ladi",
+        "Yutuvchi eritma to'yinadi yoki sorbent o'tib ketadi",
+        "Aspirator elektr xavfsizligi tekshiriladi"
+      ],
+      "x": "«Tezlik oshib ketsa, yutilish samaradorligi kamayadi, past bo'lsa, namuna kam bo'ladi»"
+    }
+  ],
+  "032": [
+    {
+      "q": "Psixrometr nimadan iborat?",
+      "c": "Quruq va namlangan termometrdan",
+      "w": [
+        "Bimetall plastina va baraban qog'ozidan",
+        "Termopara va raqamli displeydan",
+        "Kapillyardagi simob yoki spirt ustunidan"
+      ],
+      "x": "«Psixrometr ikki termometrdan iborat: quruq va namlangan»"
+    },
+    {
+      "q": "Termograf haroratni qanday yozib boradi?",
+      "c": "Bimetall plastina egilib, qalam baraban qog'ozida egri chiziq chizadi",
+      "w": [
+        "Datchik signali raqamli displeyda ko'rsatilib, xotiraga yoziladi",
+        "Kapillyardagi simob ustuni kengayib, shkala bo'yicha ko'rsatadi",
+        "Quruq va ho'l termometr farqi nisbiy namlikni aniqlashga imkon beradi"
+      ],
+      "x": "«bimetall plastina yoki Burdon naychasi haroratga qarab egiladi va qalam aylanuvchi baraban qog'ozida egri chiziq chizadi»"
+    },
+    {
+      "q": "Infraqizil termometr nimani o'lchaydi?",
+      "c": "Yuzaning haroratini masofadan, aloqasiz o'lchaydi",
+      "w": [
+        "Havo haroratini bevosita kontakt datchik orqali o'lchaydi",
+        "Havoning nisbiy namligini ho'l termometr orqali aniqlaydi",
+        "Haroratni sutka davomida baraban qog'ozida yozib boradi"
+      ],
+      "x": "«Infraqizil termometr yuzaning haroratini masofadan, aloqasiz o'lchaydi»"
+    },
+    {
+      "q": "Xonada havo harorati qaysi balandlikda o'lchanadi?",
+      "c": "Ish o'rni balandligida, odatda 1,0–1,5 m",
+      "w": [
+        "Isitish yuzalaridan kamida 1–2 m balandlikda",
+        "Quyosh nurlari tushadigan deraza oldida",
+        "Isitish asboblari, quyosh nurlari, deraza va eshik yonida"
+      ],
+      "x": "«Havo harorati xona markazida, ish o'rni balandligida»"
+    },
+    {
+      "q": "Shisha termometr issiqlik muvozanatiga qancha vaqtda erishadi?",
+      "c": "Shisha termometr uchun 5–10 daqiqa",
+      "w": [
+        "Elektron asboblar uchun odatda bir necha daqiqa",
+        "Termograf uchun sutka yoki hafta davomida",
+        "Datalogger uchun xotiraga yozib bo'lgunicha"
+      ],
+      "x": "«shisha termometr uchun 5–10 daqiqa, elektron asboblar uchun odatda bir necha daqiqa»"
+    },
+    {
+      "q": "Simobli termometr sinsa, nima qilinadi?",
+      "c": "Simob darhol demerkurizatsiya qilinadi, tomchilar yopiq idishga solinadi",
+      "w": [
+        "Simob changyutgich bilan yig'ilib, xona shamollatiladi",
+        "Simob tomchilari supurgi bilan supurilib, chiqindi idishiga solinadi",
+        "Simob batareyalar bilan birga alohida chiqindi sifatida topshiriladi"
+      ],
+      "x": "«Simobli termometr sinsa, simob darhol demerkurizatsiya qilinadi: tomchilar yig'ilib, yopiq idishga solinadi»"
+    },
+    {
+      "q": "Termometrga issiq yuzalardan tushadigan nurlanish natijaga qanday ta'sir qiladi?",
+      "c": "Haroratni yuqori ko'rsatishga olib keladi",
+      "w": [
+        "Haroratni past ko'rsatib, muvozanat vaqtini qisqartiradi",
+        "Simob ustunini uzib, asbobni ishlatib bo'lmaydigan qiladi",
+        "Nisbiy namlikni aniqlashga imkon bermaydi"
+      ],
+      "x": "«Termometrga issiq yuzalardan yoki quyoshdan tushadigan nurlanish haroratni yuqori ko'rsatishga olib keladi»"
+    },
+    {
+      "q": "Termogigrometr nimani o'lchaydi?",
+      "c": "Bitta asbobda harorat va nisbiy namlikni",
+      "w": [
+        "Quruq va ho'l termometr bo'yicha havo tezligini",
+        "Haroratni uzluksiz yozib boruvchi qalamli egri chiziqni",
+        "Jism sirtidan chiqadigan nurlanishni masofadan"
+      ],
+      "x": "«Termogigrometr bitta asbobda harorat va nisbiy namlikni o'lchaydi»"
+    },
+    {
+      "q": "Assman aspiratsion psixrometri nurlanish ta'sirini qanday kamaytiradi?",
+      "c": "Ventilyator yordamida havoni doimiy tezlikda so'rib",
+      "w": [
+        "Simob ustunini kapillyarda kengaytirib shkalaga chiqarib",
+        "Bimetall plastinani egib baraban qog'oziga chizib",
+        "Ko'rsatkichni xotiraga belgilangan oraliqlarda yozib"
+      ],
+      "x": "«Assman aspiratsion psixrometri ventilyator yordamida havoni doimiy tezlikda so'rib, nurlanish ta'sirini kamaytiradi»"
+    },
+    {
+      "q": "Datalogger haroratni qanday qayd etadi?",
+      "c": "Haroratni oraliqlarda xotiraga yozib, ma'lumotni kompyuterga uzatadi",
+      "w": [
+        "Haroratni qalam bilan baraban qog'ozida egri chiziq qilib chizadi",
+        "Haroratni shkala bo'yicha simob ustunining kengayishi bilan ko'rsatadi",
+        "Haroratni quruq va ho'l termometrlar farqi bo'yicha aniqlaydi"
+      ],
+      "x": "«Datalogger kichik elektron qurilma bo'lib, haroratni belgilangan oraliqlarda xotiraga yozadi, so'ngra ma'lumot kompyuterga uzatiladi»"
+    }
+  ],
+  "033": [
+    {
+      "q": "1 dm3 hajmdagi 1 mol/dm3 NaOH eritmasini tayyorlash uchun necha gramm NaOH kerak?",
+      "c": "40 g natriy gidroksid",
+      "w": [
+        "20 g natriy gidroksid",
+        "80 g natriy gidroksid",
+        "4 g natriy gidroksid"
+      ],
+      "x": "«1 dm3 1 mol/dm3 NaOH eritmasini tayyorlash uchun 40 g natriy gidroksid olinadi»"
+    },
+    {
+      "q": "250 cm3 hajmda 1 mol/dm3 NaOH eritmasi kerak bo'lsa, necha gramm NaOH tortiladi?",
+      "c": "10 g NaOH",
+      "w": [
+        "8 g NaOH",
+        "40 g NaOH",
+        "80 g NaOH"
+      ],
+      "x": "«m = 1 · 40 · 0,25 = 10 g NaOH tortiladi»"
+    },
+    {
+      "q": "NaOH ning molyar massasi qancha?",
+      "c": "Taxminan 40 g/mol",
+      "w": [
+        "Natriyniki 22,99 g/mol",
+        "Kislorodniki 16,00 g/mol",
+        "Vodorodniki 1,008 g/mol"
+      ],
+      "x": "«NaOH ning molyar massasi taxminan 40 g/mol»"
+    },
+    {
+      "q": "m = C · M · V formulasida M nimani bildiradi?",
+      "c": "Molyar massa (g/mol)",
+      "w": [
+        "Molyar konsentratsiya (mol/dm3)",
+        "Natriyning atom massasi (g/mol)",
+        "Modda massasi (g)"
+      ],
+      "x": "«bu yerda C — molyar konsentratsiya (mol/dm3), M — molyar massa (g/mol), V — hajm (dm3)»"
+    },
+    {
+      "q": "Qattiq NaOH suv bilan qanday aralashtiriladi?",
+      "c": "Suvga oz-ozdan qo'shiladi va aralashtiriladi",
+      "w": [
+        "Qattiq modda suvga birdaniga qo'shiladi",
+        "Avval o'lchov kolbasida sovitmasdan eritiladi",
+        "Shisha jilvirli tiqinli idishda qaynatiladi"
+      ],
+      "x": "«qattiq modda suvga oz-ozdan qo'shiladi va aralashtiriladi, aksincha emas»"
+    },
+    {
+      "q": "NaOH eritmasi qanday idishda saqlanadi?",
+      "c": "Polietilen yoki parafin qoplamali idishda",
+      "w": [
+        "Shisha jilvirli tiqin bilan yopilgan idishda",
+        "Tarelaga qo'yilgan idish bilan stakanda",
+        "Fiksanal ampulasi solingan idishda"
+      ],
+      "x": "«Eritma polietilen yoki parafin qoplamali idishda saqlanadi, chunki NaOH shishani asta-sekin eritadi»"
+    },
+    {
+      "q": "Tayyorlangan NaOH eritmasining aniq konsentratsiyasi qanday aniqlanadi?",
+      "c": "Birlamchi standart modda bilan titrlab",
+      "w": [
+        "Natriy ohakli naycha bilan karbonatni yutib",
+        "Qaynatib sovitilgan distillangan suvda eritib",
+        "Fiksanal ampulasini kolbaga o'tkazib"
+      ],
+      "x": "«Tayyorlangan eritmaning aniq konsentratsiyasi birlamchi standart modda (masalan, kaliy gidroftalat yoki oksalat kislota) bilan titrlab aniqlanadi»"
+    },
+    {
+      "q": "Teriga NaOH tushsa, nima qilinadi?",
+      "c": "Ko'p suv bilan yuvib, kuchsiz kislota eritmasi bilan neytrallanadi",
+      "w": [
+        "Kamida 15 daqiqa suv bilan yuvilib, shifokorga murojaat qilinadi",
+        "Ko'zoynak va qo'lqop kiyilib, tezda tarozida tortiladi",
+        "Natriy ohakli naycha bilan karbonatdan himoya qilinadi"
+      ],
+      "x": "«Teriga tushsa, ko'p suv bilan yuvib, zararsiz kuchsiz kislota (borat yoki sirka) eritmasi bilan neytrallanadi»"
+    },
+    {
+      "q": "Qaysi asos ikki ekvivalentli bo'lgani sababli, uning eritmasi uchun molyar va normal konsentratsiya tengligi kuzatilmaydi?",
+      "c": "Kalsiy gidroksid",
+      "w": [
+        "Natriy gidroksid",
+        "Kaliy gidroftalat",
+        "Oksalat kislota"
+      ],
+      "x": "«Boshqa asoslar, masalan, kalsiy gidroksid, ikki ekvivalentli bo'lganligi sababli, bunday tenglik kuzatilmaydi»"
+    },
+    {
+      "q": "Fiksanal nima?",
+      "c": "Oldindan tortilgan, kafolatlangan miqdorda moddani saqlaydigan ampula",
+      "w": [
+        "Natriy ohakli naycha bilan jihozlangan o'lchov kolbasi",
+        "Birlamchi standart modda bo'lgan kaliy gidroftalat yoki oksalat kislota",
+        "Eritma nomi va sanasi yozilgan polietilen idish"
+      ],
+      "x": "«Fiksanal — oldindan tortilgan va kafolatlangan miqdorda moddani saqlaydigan ampula»"
+    }
+  ],
+  "034": [
+    {
+      "q": "Laboratoriya umumiy xonalarida yilning sovuq davri uchun hisobiy havo harorati qancha?",
+      "c": "Sovuq davrda hisobiy harorat 18 °C",
+      "w": [
+        "Tarozi xonasida barqaror 20±2 °C",
+        "Asboblar uchun ish harorati 15–30 °C",
+        "Yozda ish xonasida 25–26 °C dan yuqori"
+      ],
+      "x": "«yilning sovuq davri uchun hisobiy havo harorati 18 °C etib olinadi»"
+    },
+    {
+      "q": "Tarozi va asbob xonalari uchun qaysi harorat ma'qul hisoblanadi?",
+      "c": "Barqaror, taxminan 20±2 °C",
+      "w": [
+        "Yozda xodimlar charchaydigan 25–26 °C dan yuqori",
+        "Sovutgichdagi, +2 dan +8 °C gacha",
+        "Chuqur muzlatgichdagi, −18 °C va undan past"
+      ],
+      "x": "«Asbob va tarozi xonalari uchun esa barqaror harorat (taxminan 20±2 °C) ma'qul»"
+    },
+    {
+      "q": "Tarozi xonasida haroratning sutkalik tebranishi qancha bo'lishi ma'qul?",
+      "c": "Tebranish 1–2 °C dan oshmasligi",
+      "w": [
+        "Namlik 40–60 % atrofida bo'lishi",
+        "Harorat 18–25 °C oralig'ida bo'lishi",
+        "Sovutgich +2 dan +8 °C gacha bo'lishi"
+      ],
+      "x": "«Tarozi xonasi haroratining sutkalik tebranishi 1–2 °C dan oshmasligi»"
+    },
+    {
+      "q": "Ichak infeksiyalariga tekshirish uchun termostatda qaysi harorat qo'llanadi?",
+      "c": "Ichak tekshiruvi uchun 37 °C",
+      "w": [
+        "Muzlatgich harorati −18 °C va past",
+        "Termostat harorati 43 °C rejimida",
+        "Laboratoriya xonasi harorati 18 °C"
+      ],
+      "x": "«ichak infeksiyalariga tekshirish uchun 37 °C»"
+    },
+    {
+      "q": "Sovutgichlarda reaktivlar va namunalar qaysi haroratda saqlanadi?",
+      "c": "Sovutgichlar +2 dan +8 °C gacha haroratda",
+      "w": [
+        "Chuqur muzlatgichlar −18 °C va undan past haroratda",
+        "Tarozi xonasi harorati 20±2 °C",
+        "Yozgi xona harorati 25–26 °C dan yuqori"
+      ],
+      "x": "«sovutgichlar +2 dan +8 °C gacha, chuqur muzlatgichlar esa −18 °C va undan past haroratda ishlaydi»"
+    },
+    {
+      "q": "Shisha hajmiy idishlar (kolba, pipetka, byuretka) qaysi harorat uchun darajalangan?",
+      "c": "Hajmiy idishlar 20 °C ga darajalangan",
+      "w": [
+        "Muzlatgich −18 °C haroratda ishlaydi",
+        "Sovutgich +2 dan +8 °C gacha ishlaydi",
+        "Termostat inkubatsiya haroratida ishlaydi"
+      ],
+      "x": "«shisha idishlar 20 °C uchun darajalangan»"
+    },
+    {
+      "q": "Yuqori nisbiy namlik laboratoriyada nimaga olib keladi?",
+      "c": "Reaktivlar gidrolizi va metall asboblar korroziyasini tezlashtiradi",
+      "w": [
+        "Statik elektr va changlanishni kuchaytiradi",
+        "Tortma shkaflar xonadan ko'p havo chiqarib, qishda xonani sovitadi",
+        "Tarozi xonasida haroratning sutkalik tebranishini oshiradi"
+      ],
+      "x": "«yuqori namlik reaktivlarning gidrolizi va metall asboblar korroziyasini tezlashtiradi»"
+    },
+    {
+      "q": "Konditsioner filtrlari muntazam tozalanmasa, nima bo'ladi?",
+      "c": "Mikroorganizmlar va changni to'plab, ikkilamchi ifloslanish manbasiga aylanadi",
+      "w": [
+        "Havo oqimi tarozida tebranish va eritmalarda bug'lanishni keltirib chiqaradi",
+        "Tortma shkaflar xonadan ko'p havo chiqarib, uni qishda sovitadi",
+        "Yuqori namlik reaktivlar gidrolizi va korroziyani tezlashtirib yuboradi"
+      ],
+      "x": "«aks holda ular mikroorganizmlar va changni to'plab, ikkilamchi ifloslanish manbasiga aylanadi»"
+    },
+    {
+      "q": "Yozda ish xonasida harorat 25–26 °C dan oshib ketsa, nima bo'lishi mumkin?",
+      "c": "Xodimlar charchaydi, reaktivlar va namunalar o'zgaradi",
+      "w": [
+        "Reaktivlar va namunalar o'zgarmay, tarozi xatosi kamayadi",
+        "Haroratning keskin tebranishi hajmiy idishlar kalibrlanishiga ta'sir qiladi",
+        "Termostatdagi inkubatsiya harorati 37 °C ga tushadi"
+      ],
+      "x": "«Yozda ish xonasida haroratning 25–26 °C dan oshib ketishi xodimlarning charchashiga, reaktivlar va namunalarning o'zgarishiga olib kelishi mumkin»"
+    },
+    {
+      "q": "Uchuvchi va yonuvchi erituvchilar qanday saqlanadi?",
+      "c": "Issiqlik manbalaridan uzoqda, yaxshi shamollatiladigan joyda",
+      "w": [
+        "Quyosh nuri tushadigan deraza oldida, xona haroratida saqlanadi",
+        "Tortma shkaf ichida, konditsioner oqimi ostida",
+        "Tarozi xonasida, barqaror haroratda"
+      ],
+      "x": "«Uchuvchi va yonuvchi erituvchilar issiqlik manbalaridan uzoqda, yaxshi shamollatiladigan joyda saqlanadi»"
+    }
+  ],
+  "035": [
+    {
+      "q": "Sulfosalitsil kislota usulida Fe3+ bilan qanday rangli kompleks hosil bo'ladi?",
+      "c": "Sariq rangli kompleks",
+      "w": [
+        "Qizil rangli kompleks",
+        "To'q qizil-to'q sariq kompleks",
+        "Qo'ng'ir rangli kompleks"
+      ],
+      "x": "«Sulfosalitsil kislota ishqoriy muhitda (ammiak ishtirokida) Fe3+ bilan sariq rangli kompleks hosil qiladi»"
+    },
+    {
+      "q": "Rodanid usulida qaysi reaktivlar ishlatiladi?",
+      "c": "Ammoniy yoki kaliy rodanidi va persulfat",
+      "w": [
+        "1,10-fenantrolin va gidroksilamin gidroxlorid",
+        "Sulfosalitsil kislota va ammiak eritmasi",
+        "Temir-ammoniy achchiq va atsetat buferi"
+      ],
+      "x": "«Rodanid usulida ammoniy yoki kaliy rodanidi va persulfat ishlatiladi»"
+    },
+    {
+      "q": "Fenantrolin usulida Fe3+ ni Fe2+ ga qaytarish uchun nima ishlatiladi?",
+      "c": "Gidroksilamin gidroxlorid",
+      "w": [
+        "Ammoniy persulfat oksidlovchisi",
+        "Ammoniy atsetat bufer eritmasi",
+        "Sulfosalitsil kislota eritmasi"
+      ],
+      "x": "«Fe3+ ni Fe2+ ga qaytaruvchi gidroksilamin gidroxlorid»"
+    },
+    {
+      "q": "Temir standart eritmasi qaysi tuzlardan tayyorlanadi?",
+      "c": "Temir-ammoniy achchiq yoki temir-ammoniy alyuminiy sulfatidan",
+      "w": [
+        "Ammoniy persulfat yoki gidroksilamin gidroxloriddan hosil qilinadi",
+        "Xlorid kislota yoki sulfosalitsil kislotadan hosil qilinadi",
+        "Ammoniy rodanidi yoki kaliy rodanididan hosil qilinadi"
+      ],
+      "x": "«Temir standart eritmasi temir-ammoniy achchiq (Mor tuzi) yoki temir-ammoniy alyuminiy sulfatidan tayyorlanadi»"
+    },
+    {
+      "q": "Temirni aniqlash uchun suv namunasi olingan zahoti nima qilinadi?",
+      "c": "Xlorid kislota bilan kislotalanadi",
+      "w": [
+        "Ammiak bilan ishqorlanib filtrlanadi",
+        "Persulfat qo'shilib, distillangan suvda eritiladi",
+        "Sulfosalitsil kislota bilan to'ldiriladi"
+      ],
+      "x": "«namuna olingan zahoti kislota (masalan, xlorid kislota) bilan kislotalanadi»"
+    },
+    {
+      "q": "Kalibrlash uchun qanday grafik tuziladi?",
+      "c": "Optik zichlikning temir massasiga bog'liqlik grafigi",
+      "w": [
+        "Temir massasining suv hajmiga bog'liqlik grafigi",
+        "Rang intensivligining to'lqin uzunligiga bog'liqlik grafigi",
+        "Kyuveta qalinligining konsentratsiyaga bog'liqlik grafigi"
+      ],
+      "x": "«Optik zichlikning temir massasiga bog'liqlik grafigi tuziladi»"
+    },
+    {
+      "q": "Ichimlik suvidagi temir miqdori ko'p hollarda qancha atrofida cheklanadi?",
+      "c": "0,3 mg/dm3 atrofida",
+      "w": [
+        "0,01 mg/cm3 atrofida",
+        "20–50 mm atrofida",
+        "400–430 nm atrofida"
+      ],
+      "x": "«temir konsentratsiyasi organoleptik ko'rsatkichlar guruhiga kiradi va ko'p hollarda 0,3 mg/dm3 atrofida cheklanadi»"
+    },
+    {
+      "q": "Rangli va loyqa suvlar temirni aniqlashda qanday ishlanadi?",
+      "c": "Filtrlanadi yoki namuna minerallashtiriladi",
+      "w": [
+        "Persulfat qo'shilib, ammiak bilan neytrallanadi",
+        "Kalibrlash grafigi qayta tuzilib, to'lqin uzunligi o'zgartiriladi",
+        "Kislota qo'shilmasdan, kyuvetada ikki marta takrorlanadi"
+      ],
+      "x": "«Rangli va loyqa suvlar filtrlanadi yoki namuna minerallashtiriladi»"
+    },
+    {
+      "q": "Konsentrlangan kislota suv bilan qanday aralashtiriladi?",
+      "c": "Suvga kislota quyiladi",
+      "w": [
+        "Kislotaga suv quyiladi",
+        "Kislota rodanid bilan aralashtiriladi",
+        "Kislota o'lchov kolbasiga bevosita quyiladi"
+      ],
+      "x": "«Konsentrlangan kislotaga suv emas, suvga kislota quyiladi»"
+    },
+    {
+      "q": "Rodanid kuchli kislotalar bilan aralashtirilmaydi, chunki kislota bilan nima chiqishi mumkin?",
+      "c": "Zaharli gaz",
+      "w": [
+        "Temir gidroksidi cho'kmasi",
+        "Qizil rangli kompleks",
+        "Ammoniy persulfat cho'kmasi"
+      ],
+      "x": "«Rodanid kislota bilan zaharli gaz chiqarishi mumkin»"
+    }
+  ]
+}

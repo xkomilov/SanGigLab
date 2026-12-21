@@ -1,0 +1,532 @@
+{
+  "100": [
+    {
+      "q": "Zaharli moddalarni aniqlashda ishonchli natijaning birinchi sharti nima?",
+      "c": "Vakillik qiladigan namuna",
+      "w": [
+        "Kalibrlash grafigining tekshiruvi",
+        "Aniqlash chegarasi yuqori usul",
+        "Bo'sh tajriba natijasi"
+      ],
+      "x": "«Namuna ishonchli natijaning birinchi sharti: vakillik qiladigan namuna»"
+    },
+    {
+      "q": "Suv namunasini olishda qanday idish ishlatiladi?",
+      "c": "Shisha yoki polietilen idish",
+      "w": [
+        "Aspirator va yutuvchi eritma",
+        "Aralash namuna va filtr",
+        "Indikator naycha va sorbent"
+      ],
+      "x": "«suv uchun shisha yoki polietilen idish»"
+    },
+    {
+      "q": "Ish zonasida simob bug'lari uchun qaysi usul keng qo'llanadi?",
+      "c": "Fotometrik usul",
+      "w": [
+        "Kulonometriya usuli",
+        "Gravimetriya usuli",
+        "Potensiometriya usuli"
+      ],
+      "x": "«Simob bug'lari uchun fotometrik usul»"
+    },
+    {
+      "q": "Fotometriyada aniqlanadigan modda reagent bilan birikma hosil qilgach nima o'lchanadi?",
+      "c": "Optik zichlik",
+      "w": [
+        "Elektr potensiali",
+        "Atomlar yutilishi",
+        "Grafit harorati"
+      ],
+      "x": "«aniqlanadigan modda reagent bilan rangli birikma hosil qiladi va optik zichlik o'lchanadi»"
+    },
+    {
+      "q": "Atom-absorbsiya usulida namuna qayerda atomlashtiriladi?",
+      "c": "Alanga yoki grafit pechida",
+      "w": [
+        "Indikator naychada yoki sensorda",
+        "Aspirator yoki yutuvchi eritmada",
+        "Gaz xromatografida yoki filtrda"
+      ],
+      "x": "«namuna alanga yoki grafit pechida atomlashtiriladi»"
+    },
+    {
+      "q": "Suyuqlik xromatografiyasi (ESX) qaysi birikmalarni ajratadi?",
+      "c": "Uchuvchan bo'lmagan va termolabil birikmalarni",
+      "w": [
+        "Uchuvchi organik moddalar va pestitsidlarni",
+        "Simob bug'larini va azot oksidlarini",
+        "Metall atomlarini sovuq bug' usulida"
+      ],
+      "x": "«suyuqlik xromatografiyasi (ESX) esa uchuvchan bo'lmagan va termolabil birikmalarni»"
+    },
+    {
+      "q": "Inversion voltamperometriya qaysi metallarni juda past konsentratsiyada aniqlay oladi?",
+      "c": "Qo'rg'oshin, kadmiy, mis va ruxni",
+      "w": [
+        "Nitratlar, ftoridlar va nitritlarni",
+        "Pestitsidlar va mikotoksinlarni",
+        "Azot oksidlari, oltingugurt dioksidi va uglerod oksidi"
+      ],
+      "x": "«Inversion voltamperometriya qo'rg'oshin, kadmiy, mis va ruxni juda past konsentratsiyada aniqlay oladi»"
+    },
+    {
+      "q": "Indikator naychalar va test-to'plamlar qanday natija beradi?",
+      "c": "Joyida tezkor, taxminiy yoki yarim miqdoriy",
+      "w": [
+        "Laboratoriyada aniq, to'liq miqdoriy",
+        "Joyida identifikatsiya qiluvchi mass-spektrometrik",
+        "Kalibrlash grafigi bo'yicha aniq miqdoriy"
+      ],
+      "x": "«joyida tezkor, taxminiy yoki yarim miqdoriy natija beradi»"
+    },
+    {
+      "q": "Namuna tayyorlashda yo'qotish yoki ifloslanish bo'lmasligi uchun nimalar ishlatiladi?",
+      "c": "Toza idish, sifatli reaktivlar va nazorat tajribasi",
+      "w": [
+        "Toza idish, aspirator, yutuvchi eritma va sorbent",
+        "Kalibrlash grafigi, sifatli filtr va yutuvchi sorbent",
+        "Standart eritma, alanga va grafit pechi, aspirator"
+      ],
+      "x": "«toza idish, sifatli reaktivlar va nazorat tajribasi ishlatiladi»"
+    },
+    {
+      "q": "Zaharli moddalar tahlilida sifat nazorati nimalarni o'z ichiga oladi?",
+      "c": "Nazorat namunalari, bo'sh tajriba va takroriy aniqlashlarni",
+      "w": [
+        "Aspirator, yutuvchi eritma, filtr va indikator naychalarni",
+        "Eritish, ekstraksiya, konsentrlash va mineralizatsiyani",
+        "Mikroplastik, dori qoldiqlari va tezkor sensorlarni"
+      ],
+      "x": "«Sifat nazorati kalibrlash grafigining muntazam tekshiruvi, nazorat namunalari, qo'shib qo'yish usuli bilan qayta tiklanishni aniqlash, bo'sh tajriba va takroriy aniqlashlarni o'z ichiga oladi.»"
+    }
+  ],
+  "096": [
+    {
+      "q": "Kislotalarni suyultirishda qanday tartibga rioya qilinadi?",
+      "c": "Kislota suvga oz-ozdan, doimiy aralashtirib quyiladi",
+      "w": [
+        "Suv kislotaga oz-ozdan, doimiy aralashtirib quyiladi",
+        "Kislota va suv bir vaqtda idishga quyiladi",
+        "Kislota suvga aralashtirmasdan, birdaniga quyiladi"
+      ],
+      "x": "«Kislotalarni suyultirishda kislota suvga oz-ozdan, doimiy aralashtirib quyiladi, aksincha qilinmaydi.»"
+    },
+    {
+      "q": "Xodimlar uchun instruktaj qanday davriylikda takrorlanadi?",
+      "c": "Kamida olti oyda bir marta",
+      "w": [
+        "Kamida yilda bir marta",
+        "Har kuni ish boshlashdan oldin",
+        "Yangi xodim qabul qilinganda"
+      ],
+      "x": "«kamida olti oyda bir marta takrorlanadi»"
+    },
+    {
+      "q": "Uchuvchan, zaharli va hidli moddalar bilan qayerda ishlanadi?",
+      "c": "Ishlaydigan mo'rili shkafda",
+      "w": [
+        "Biologik xavfsizlik shkafida",
+        "Qulflangan saqlash shkafida",
+        "Yonuvchi moddalar shkafida"
+      ],
+      "x": "«Uchuvchan, zaharli va hidli moddalar bilan faqat ishlaydigan mo'rili shkafda ishlanadi.»"
+    },
+    {
+      "q": "Kimyoviy kuyishda zararlangan joy qanday yuviladi?",
+      "c": "Ko'p suv bilan kamida 15 daqiqa yuviladi",
+      "w": [
+        "Dezinfeksiyalovchi vosita bilan ko'p yuviladi",
+        "Sovun bilan yuvilib, bog'lab qo'yiladi",
+        "Avval betaraflashtirilib, so'ng suv bilan yuviladi"
+      ],
+      "x": "«Kimyoviy kuyishda zararlangan joy ko'p suv bilan yuviladi (kamida 15 daqiqa)»"
+    },
+    {
+      "q": "Laboratoriya xonasida quyidagilardan qaysi biri taqiqlanadi?",
+      "c": "Kontakt linzalarni qo'yish va olish",
+      "w": [
+        "Himoya ko'zoynagini kiyish",
+        "Toza laboratoriya xalatini kiyish",
+        "Qo'lni sovun bilan yuvish"
+      ],
+      "x": "«ovqatlanish, ichish, chekish, kontakt linzalarni qo'yish va olish hamda kosmetika surtish taqiqlanadi»"
+    },
+    {
+      "q": "Sinib qolgan shisha va o'tkir buyumlar qanday yig'iladi?",
+      "c": "Maxsus idishga yig'iladi",
+      "w": [
+        "Qo'l bilan tozalanadi",
+        "Yoriq idish bilan birga ishlatiladi",
+        "Ish stolida qo'l ostida qoldiriladi"
+      ],
+      "x": "«Sinib qolgan shisha va o'tkir buyumlar (igna, skalpel) maxsus idishga yig'iladi, qo'l bilan tozalanmaydi.»"
+    },
+    {
+      "q": "Chiqindilar laboratoriyada qanday yig'iladi?",
+      "c": "Rangli kodlar bilan alohida konteynerlarga",
+      "w": [
+        "Umumiy konteynerga aralash holda",
+        "Kanalizatsiyaga to'kiladi, avtoklavlanmaydi",
+        "Ish stolidagi konteynerga qo'l ostida"
+      ],
+      "x": "«Kimyoviy, biologik va boshqa chiqindilar rangli kodlar bilan alohida konteynerlarga yig'iladi.»"
+    },
+    {
+      "q": "Yangi ish yoki usulni boshlashdan oldin nima qilinadi?",
+      "c": "Xavflar baholanadi",
+      "w": [
+        "Evakuatsiya mashqlari o'tkaziladi",
+        "Gaz ballonlari mahkam o'rnatiladi",
+        "Ish yuzalari dezinfeksiyalanadi"
+      ],
+      "x": "«Yangi ish yoki usulni boshlashdan oldin xavflar baholanadi»"
+    },
+    {
+      "q": "Infeksion materiallar bilan qayerda ishlanadi?",
+      "c": "Biologik xavfsizlik shkafida",
+      "w": [
+        "Mo'rili shkafda",
+        "Ochiq ish stolida",
+        "Kimyoviy moddalar shkafida"
+      ],
+      "x": "«Infeksion materiallar bilan ishlash biologik xavfsizlik shkafida va aerozol hosil bo'lishini cheklaydigan usullar bilan olib boriladi.»"
+    },
+    {
+      "q": "Xavfsizlik madaniyati nimaga asoslanadi?",
+      "c": "Ishonch, ochiq muloqot va birgalikdagi mas'uliyatga",
+      "w": [
+        "Xavflarni baholash, nazorat va dastlabki instruktajga",
+        "Himoya vositalari, o't o'chirgichlar va ko'z yuvish vositasiga",
+        "Ichki tartib qoidalari va mehnat intizomiga"
+      ],
+      "x": "«Xavfsizlik madaniyati xodimlar o'rtasida ishonch, ochiq muloqot va birgalikdagi mas'uliyatga asoslanadi.»"
+    },
+    {
+      "q": "Buzilgan elektr asbobini ta'mirlash kim tomonidan bajariladi?",
+      "c": "Vakolatli mutaxassis tomonidan",
+      "w": [
+        "Laboratoriya rahbari tomonidan",
+        "Yangi, tajribasiz xodim tomonidan",
+        "Mas'ul xodim tomonidan"
+      ],
+      "x": "«ta'mirlash faqat vakolatli mutaxassis tomonidan bajariladi»"
+    }
+  ],
+  "097": [
+    {
+      "q": "Qiyoslash nima?",
+      "c": "Vositaning me'yoriy talablarga muvofiqligini tasdiqlash",
+      "w": [
+        "Vosita ko'rsatkichlarini etalon bilan solishtirish",
+        "Vositaning xatolarini statistik usullar bilan baholash",
+        "Vosita holatini ro'yxatga olish va belgilash"
+      ],
+      "x": "«qiyoslash esa vositaning me'yoriy talablarga muvofiqligini tasdiqlash»"
+    },
+    {
+      "q": "Kalibrlash nima?",
+      "c": "O'lchash vositasi ko'rsatkichlarini etalon bilan solishtirish va xatolarni aniqlash",
+      "w": [
+        "O'lchash vositasining me'yoriy talablarga muvofiqligini vakolatli xizmat tomonidan tasdiqlash",
+        "Standart namunalar ko'rsatkichlarini etalon bilan solishtirish va xatolarni bartaraf etish",
+        "O'lchash vositasi holatini kuzatish va yaroqsiz vositani alohida belgilash"
+      ],
+      "x": "«Kalibrlash o'lchash vositasi ko'rsatkichlarini etalon bilan solishtirish va xatolarni aniqlash»"
+    },
+    {
+      "q": "Qiyoslash kim tomonidan o'tkaziladi?",
+      "c": "Vakolatli metrologiya xizmati tomonidan",
+      "w": [
+        "Nazorat organlari tomonidan",
+        "Laboratoriya rahbariyati tomonidan",
+        "Akkreditatsiya baholovchilari tomonidan"
+      ],
+      "x": "«Qiyoslash vakolatli metrologiya xizmati tomonidan o'tkaziladi»"
+    },
+    {
+      "q": "O'lchash birligining yagonaligi qanday ta'minlanadi?",
+      "c": "Xalqaro birliklar tizimi (SI) va etalonlar zanjiri orqali",
+      "w": [
+        "Kalibrlash jadvali va standart namunalar sertifikati orqali",
+        "Qiyoslash guvohnomasi va inventar raqam, holat belgilari orqali",
+        "Statistik usullar va nazorat kartalari, ichki audit orqali"
+      ],
+      "x": "«Bu xalqaro birliklar tizimi (SI) va etalonlar zanjiri orqali ta'minlanadi.»"
+    },
+    {
+      "q": "Milliy standartlar qaysi belgilar bilan yuritiladi?",
+      "c": "O'zDSt va O'zMSt",
+      "w": [
+        "ISO, IEC va GOST",
+        "SI, ISO va GOST",
+        "IEC va mintaqaviy"
+      ],
+      "x": "«milliy (O'zDSt, O'zMSt)»"
+    },
+    {
+      "q": "Standart namunalar qaysi maqsadlarda ishlatiladi?",
+      "c": "Kalibrlash, usulni tekshirish va sifat nazoratida",
+      "w": [
+        "Namuna olish, hisoblash va hisobot tuzishda",
+        "Qiyoslash, akkreditatsiya va hujjatlashtirishda",
+        "Ish sharoitlarini yozib borishda va nazorat qilishda"
+      ],
+      "x": "«kalibrlash, usulni tekshirish va sifat nazoratida ishlatiladi»"
+    },
+    {
+      "q": "O'lchash noaniqligi nimani ko'rsatadi?",
+      "c": "O'lchash natijasining qanchalik ishonchli ekanini",
+      "w": [
+        "Natijaning etalongacha bo'lgan izlanuvchanligini",
+        "O'lchash vositasining qiyoslash davriyligini",
+        "Usulning aniqlash chegarasi va chiziqliligini"
+      ],
+      "x": "«u o'lchash natijasining qanchalik ishonchli ekanini ko'rsatadi»"
+    },
+    {
+      "q": "Chetlanishlarni aniqlashda qaysi usullar qo'llanadi?",
+      "c": "Grabbs va Dixon",
+      "w": [
+        "Regressiya va kalibrlash grafigi",
+        "Standart og'ish va ishonch intervali",
+        "O'rtacha qiymat va nisbiy og'ish"
+      ],
+      "x": "«chetlanishlarni aniqlash (Grabbs, Dixon)»"
+    },
+    {
+      "q": "Laboratoriyalararo taqqoslash sinovlarida namuna bilan qanday ish tutiladi?",
+      "c": "Bir xil namuna bir nechta laboratoriyaga yuboriladi",
+      "w": [
+        "Bir xil namuna bitta laboratoriyada takror aniqlanadi",
+        "Namuna etalon sifatida hisobdan chiqariladi",
+        "Turli namunalar nazorat kartasida kuzatiladi"
+      ],
+      "x": "«bir xil namuna bir nechta laboratoriyaga yuboriladi»"
+    },
+    {
+      "q": "Standartlashtirilgan usulda usulni tasdiqlash bosqichi qanday shaklda o'tadi?",
+      "c": "Verifikatsiya shaklida",
+      "w": [
+        "Kalibrlash jadvali shaklida",
+        "Qiyoslash guvohnomasi shaklida",
+        "Taqqoslash sinovi shaklida"
+      ],
+      "x": "«Standartlashtirilgan usulda bu bosqich verifikatsiya shaklida o'tadi»"
+    }
+  ],
+  "098": [
+    {
+      "q": "Akkreditatsiya laboratoriyaning vakolatliligini kim tomonidan tasdiqlashdir?",
+      "c": "Mustaqil organ tomonidan",
+      "w": [
+        "Laboratoriya rahbari tomonidan",
+        "Buyurtmachilar tomonidan",
+        "Nazorat organlari tomonidan"
+      ],
+      "x": "«mustaqil organ tomonidan rasman tasdiqlash»"
+    },
+    {
+      "q": "ISO/IEC 17025 nimaga umumiy talablarni belgilaydi?",
+      "c": "Sinov va kalibrlash laboratoriyalarining vakolatliligiga",
+      "w": [
+        "Ichki audit va rahbariyat tahlili o'tkazish davriyligiga",
+        "Akkreditatsiya organi va guvohnoma berish tartibiga",
+        "Nomuvofiqliklarni tahlil qilish va bartaraf etish muddatiga"
+      ],
+      "x": "«sinov va kalibrlash laboratoriyalarining vakolatliligiga umumiy talablarni belgilaydi»"
+    },
+    {
+      "q": "Akkreditatsiyaning birinchi bosqichida laboratoriya nima qiladi?",
+      "c": "Ariza va hujjatlar to'plamini topshiradi",
+      "w": [
+        "Baholash komissiyasi tuziladi va joyida baholanadi",
+        "Hujjatlar ekspertizadan o'tadi, kamchiliklar xabar beriladi",
+        "Guvohnoma beriladi va reyestrga kiritiladi"
+      ],
+      "x": "«laboratoriya ariza va hujjatlar to'plamini topshiradi»"
+    },
+    {
+      "q": "Davriy nazorat qanday davriylikda o'tkaziladi?",
+      "c": "Kamida yilda bir marta",
+      "w": [
+        "Kamida besh yilda bir marta",
+        "Shikoyat kelgandagina",
+        "Har bir bosqichdan keyin"
+      ],
+      "x": "«davriy nazorat kamida yilda bir marta»"
+    },
+    {
+      "q": "Rejadan tashqari nazorat qachon o'tkaziladi?",
+      "c": "Shikoyat yoki buzilish haqida ma'lumot kelganda",
+      "w": [
+        "Akkreditatsiya muddati tugashidan oldin",
+        "Yangi usul akkreditatsiya sohasiga qo'shilganda",
+        "Baholash komissiyasi tuzilganda"
+      ],
+      "x": "«rejadan tashqari nazorat esa shikoyat yoki buzilish haqida ma'lumot kelganda o'tkaziladi»"
+    },
+    {
+      "q": "Joyida baholashni o'tkazuvchi komissiya kimlardan iborat?",
+      "c": "Rahbar va texnik ekspertlar",
+      "w": [
+        "Rahbar va nazorat organlari vakillari",
+        "Sifat bo'yicha mas'ul xodim va buyurtmachilar",
+        "Laboratoriya xodimlari va ichki auditorlar"
+      ],
+      "x": "«Komissiya (rahbar va texnik ekspertlar) laboratoriyada»"
+    },
+    {
+      "q": "Hal etilmagan jiddiy nomuvofiqlik nimaga olib keladi?",
+      "c": "Akkreditatsiyaga to'sqinlik qiladi",
+      "w": [
+        "Akkreditatsiya guvohnomasi beriladi",
+        "Ichki auditni o'tkazishga to'sqinlik qiladi",
+        "Xodimlar vakolatini tasdiqlaydi"
+      ],
+      "x": "«Hal etilmagan jiddiy nomuvofiqlik akkreditatsiyaga to'sqinlik qiladi»"
+    },
+    {
+      "q": "Akkreditatsiya guvohnomasida nimalar ko'rsatiladi?",
+      "c": "Akkreditatsiya sohasi va amal qilish muddati",
+      "w": [
+        "Xodimlar ro'yxati va malakasi",
+        "Uskunalar va standart namunalar ro'yxati",
+        "Sinov obyektlari va nazorat natijalari"
+      ],
+      "x": "«Guvohnomada akkreditatsiya sohasi va amal qilish muddati»"
+    },
+    {
+      "q": "Ichki audit kim tomonidan o'tkaziladi?",
+      "c": "Mustaqil xodim tomonidan",
+      "w": [
+        "Akkreditatsiya organi tomonidan",
+        "Baholash komissiyasi tomonidan",
+        "Metrologik xizmat tomonidan"
+      ],
+      "x": "«Audit mustaqil xodim tomonidan o'tkaziladi»"
+    },
+    {
+      "q": "Rahbariyat tahlili qanday davriylikda o'tkaziladi?",
+      "c": "Yiliga kamida bir marta",
+      "w": [
+        "Besh yilda kamida bir marta",
+        "Har bir nazorat tekshiruvidan keyin",
+        "Har bir keyingi bosqichdan oldin"
+      ],
+      "x": "«Rahbariyat tahlili yiliga kamida bir marta o'tkaziladi»"
+    },
+    {
+      "q": "Akkreditatsiya muddati tugashidan oldin nima o'tkaziladi?",
+      "c": "Qayta akkreditatsiya",
+      "w": [
+        "Rejadan tashqari nazorat",
+        "Akkreditatsiya sohasini kengaytirish",
+        "Davriy ichki audit"
+      ],
+      "x": "«Muddat tugashidan oldin qayta akkreditatsiya o'tkaziladi»"
+    }
+  ],
+  "099": [
+    {
+      "q": "Laboratoriya vakolati qaysi ikki qismni o'z ichiga oladi?",
+      "c": "Yuridik vakolat va texnik layoqat",
+      "w": [
+        "Yuridik vakolat va ish yuklamasi",
+        "Texnik layoqat va ichki nazorat",
+        "Xodimlar soni va uskunalar holati"
+      ],
+      "x": "«yuridik vakolat (faoliyat huquqi) va texnik layoqat»"
+    },
+    {
+      "q": "Laboratoriya rahbari qaysi vazifani bajaradi?",
+      "c": "Xodimlar vakolatini nazorat qiladi",
+      "w": [
+        "Uskunalar kalibrlanishini nazorat qiladi",
+        "Taqqoslash sinovlarini o'tkazadi",
+        "Tashqi nazorat o'tkazadi"
+      ],
+      "x": "«xodimlar vakolatini nazorat qiladi»"
+    },
+    {
+      "q": "Laboratoriya xonalariga qo'yiladigan talablardan qaysi biri to'g'ri?",
+      "c": "Harorat va namlik nazorati, ifloslanishning oldini olish",
+      "w": [
+        "Xodimlar soni ish yuklamasiga mosligi va reaktivlar yetarliligi",
+        "Usullar ro'yxati va joriy tahrirlarining nazorati",
+        "Yozuvlarning to'liqligi va o'qilishi mumkinligi"
+      ],
+      "x": "«harorat va namlik nazorati, bo'limlarni ajratish, ifloslanishning oldini olish»"
+    },
+    {
+      "q": "Qanday uskuna laboratoriyada ishlatilmaydi?",
+      "c": "Muddati o'tgan yoki buzilgan uskuna",
+      "w": [
+        "Kalibrlangan va tekshirilgan uskuna",
+        "Texnik xizmatdan o'tgan uskuna",
+        "Pasporti yuritilgan uskuna"
+      ],
+      "x": "«Muddati o'tgan yoki buzilgan uskuna ishlatilmaydi»"
+    },
+    {
+      "q": "Usullar laboratoriyada qanday jarayondan o'tgan bo'lishi kerak?",
+      "c": "Verifikatsiya yoki validatsiyadan",
+      "w": [
+        "Taqqoslash sinovi yoki ichki audit",
+        "Attestatsiya yoki akkreditatsiyadan",
+        "Ekspertiza yoki ichki auditdan"
+      ],
+      "x": "«laboratoriyada verifikatsiya yoki validatsiyadan o'tgan bo'lishi kerak»"
+    },
+    {
+      "q": "Ichki sifat nazoratida natijalar chegaradan chiqsa nima qilinadi?",
+      "c": "Tahlil to'xtatiladi, sabab aniqlanadi",
+      "w": [
+        "Natijalar yozib olinadi, tahlil o'tkaziladi",
+        "Laboratoriya vakolati bekor qilinadi",
+        "Uskunalar yangilanadi, usullar o'zgartiriladi"
+      ],
+      "x": "«Natijalar chegaradan chiqsa, tahlil to'xtatiladi, sabab aniqlanadi va tuzatuvchi choralar ko'riladi»"
+    },
+    {
+      "q": "Tashqi nazorat kimlar tomonidan o'tkaziladi?",
+      "c": "Yuqori tashkilotlar, nazorat organlari va akkreditatsiya organi",
+      "w": [
+        "Bo'lim rahbarlari, sifat bo'yicha mas'ul xodim va ichki auditor",
+        "Laboratoriya rahbari, xodimlar va buyurtmachilar",
+        "Komissiya, mijozlar va yangi xodimlar"
+      ],
+      "x": "«Tashqi nazorat yuqori tashkilotlar, nazorat organlari va akkreditatsiya organi tomonidan o'tkaziladi»"
+    },
+    {
+      "q": "Taqqoslash sinovlarida qoniqarsiz natija nimaga sabab bo'ladi?",
+      "c": "Vakolatni qayta ko'rib chiqishga sabab bo'ladi",
+      "w": [
+        "Baholash mezonlarini o'zgartirishga sabab bo'ladi",
+        "Xodimlar vakolatini tasdiqlashga sabab bo'ladi",
+        "Usullar ro'yxatini yangilashga sabab bo'ladi"
+      ],
+      "x": "«Qoniqarsiz natija laboratoriya vakolatini qayta ko'rib chiqishga sabab bo'ladi»"
+    },
+    {
+      "q": "Xodimlar vakolati qanday baholanadi?",
+      "c": "Kuzatuv, yozma yoki amaliy sinov, nazorat namunalarini tahlil qilish",
+      "w": [
+        "Yozma ariza, ichki audit, rahbariyat tahlili va xaridlar nazorati",
+        "Kalibrlash, qiyoslash va yozuvlarni arxivlash orqali",
+        "Shikoyatlar, nomuvofiqliklar soni va ball orqali"
+      ],
+      "x": "«kuzatuv, yozma yoki amaliy sinov, nazorat namunalarini tahlil qilish»"
+    },
+    {
+      "q": "Haddan tashqari ish yuklamasi nimaga olib keladi?",
+      "c": "Xatolarga olib keladi",
+      "w": [
+        "Uskunalar yangilanishiga olib keladi",
+        "Vakolat tasdiqlanishiga olib keladi",
+        "Baholash mezonlari o'zgarishiga olib keladi"
+      ],
+      "x": "«Haddan tashqari yuklama xatolarga olib keladi»"
+    }
+  ]
+}

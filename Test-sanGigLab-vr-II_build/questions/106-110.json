@@ -1,0 +1,562 @@
+{
+  "106": [
+    {
+      "q": "I sinf pestitsid idishi qaysi rangli chiziq bilan belgilanadi?",
+      "c": "Qizil rangli chiziq",
+      "w": [
+        "Sariq rangli chiziq",
+        "Ko'k rangli chiziq",
+        "Yashil rangli chiziq"
+      ],
+      "x": "«Pestitsid idishlari xavf sinfini ko'rsatuvchi rangli chiziq bilan belgilanadi: I sinf — qizil, II sinf — sariq, III sinf — ko'k, IV sinf — yashil»"
+    },
+    {
+      "q": "Pestitsidlar bilan ishlashga kimlar qo'yilmaydi?",
+      "c": "18 yoshga to'lmaganlar va homilador ayollar",
+      "w": [
+        "Dastlabki tibbiy ko'rikdan o'tgan xodimlar",
+        "Maxsus o'qitilgan xodimlar bilan ayollar",
+        "Himoya vositalari bilan ta'minlangan xodimlar"
+      ],
+      "x": "«Pestitsidlar bilan ishlashga 18 yoshga to'lmaganlar, homilador va emizikli ayollar, 55 yoshdan oshgan erkaklar, 50 yoshdan oshgan ayollar va tibbiy qarshi ko'rsatmali xodimlar qo'yilmaydi»"
+    },
+    {
+      "q": "Pestitsidlar bilan ishlash vaqti xavf sinfiga qarab qanday cheklanadi?",
+      "c": "I–II sinf uchun 4 soatgacha, III–IV sinf uchun 6 soatgacha",
+      "w": [
+        "I–II sinf uchun 6 soatgacha, III–IV sinf uchun 4 soatgacha",
+        "I–II sinf uchun 4 soatgacha, III–IV sinf uchun 4 soatgacha",
+        "I–II sinf uchun 6 soatgacha, III–IV sinf uchun 6 soatgacha"
+      ],
+      "x": "«I–II sinf moddalar bilan kuniga 4 soatgacha, III–IV sinf moddalar bilan 6 soatgacha»"
+    },
+    {
+      "q": "Pestitsidlar bilan ishlaydigan joyda nima taqiqlanadi?",
+      "c": "Ovqatlanish va chekish",
+      "w": [
+        "Dush qabul qilish va qo'lni yuvish",
+        "Ish kiyimini muntazam yuvish",
+        "Ish kiyimini alohida saqlash"
+      ],
+      "x": "«Ovqatlanish va chekish ish joyida taqiqlanadi»"
+    },
+    {
+      "q": "Pestitsidlar omborlarda qanday joyda saqlanadi?",
+      "c": "Aholi punktlaridan uzoqda, qulflangan joyda",
+      "w": [
+        "Chorva uchastkalari yonida, shamollatiladigan joyda",
+        "Ovqat va yem-xashak bilan birga, qulflangan joyda",
+        "Aholi punktlari yaqinida, nam o'tkazmaydigan joyda"
+      ],
+      "x": "«aholi punktlaridan, suv manbalaridan va chorva uchastkalaridan uzoqda, qulflangan, shamollatiladigan va nam o'tkazmaydigan joyda»"
+    },
+    {
+      "q": "Pestitsid ko'zga tegsa, nima qilinadi?",
+      "c": "Ko'p suv bilan 15 daqiqa yuviladi",
+      "w": [
+        "Ko'p suv va sovun bilan yuviladi",
+        "Shaxs toza havoga olib chiqiladi",
+        "Ifloslangan kiyim zudlik bilan yechiladi"
+      ],
+      "x": "«Ko'zga tegsa, ko'p suv bilan 15 daqiqa yuviladi»"
+    },
+    {
+      "q": "Mahsulotdagi pestitsid qoldiqlarini nima kamaytiradi?",
+      "c": "Kutish muddatlariga rioya qilish",
+      "w": [
+        "Yig'imdan oldin pestitsid ishlatish",
+        "Pestitsid miqdorini oshirish",
+        "Bo'sh tarani qayta ishlatish"
+      ],
+      "x": "«Kutish muddatlariga rioya qilish, miqdorni oshirmaslik va yig'imdan oldin ishlatmaslik qoldiqlarni kamaytiradi»"
+    },
+    {
+      "q": "Laboratoriya pestitsid qoldiqlarini qaysi usullar yordamida aniqlaydi?",
+      "c": "Xromatografik usullar (GX, ESX)",
+      "w": [
+        "Agrotexnika va mexanik usullar",
+        "Biologik va mexanik choralar",
+        "Kutish muddatlari va ishlov usullari"
+      ],
+      "x": "«xromatografik usullar (GX, ESX) bilan aniqlaydi»"
+    },
+    {
+      "q": "Integrallashgan usulda kimyoviy vositalar qachon ishlatiladi?",
+      "c": "Eng zarur hollardagina",
+      "w": [
+        "Yig'imdan oldin muntazam",
+        "Agrotexnika choralari bilan birga",
+        "Ishlov berilgandan keyin muntazam"
+      ],
+      "x": "«kimyoviy vositalar eng zarur hollardagina ishlatiladi»"
+    },
+    {
+      "q": "Bo'sh pestitsid idishlari bilan nima qilinadi?",
+      "c": "Chayiladi, zararsizlantiriladi va yo'q qilinadi",
+      "w": [
+        "Maishiy maqsadda qayta ishlatiladi va saqlanadi",
+        "Ovqat va yem-xashak bilan birga saqlanadi",
+        "Suv havzalari va ariqlar yaqinida yo'q qilinadi"
+      ],
+      "x": "«Bo'sh idishlar chayiladi, zararsizlantiriladi va maxsus tartibda yo'q qilinadi»"
+    },
+    {
+      "q": "I sinf qattiq pestitsid uchun oshqozonga kiritganda LD50 qancha?",
+      "c": "10 mg/kg gacha",
+      "w": [
+        "11–100 mg/kg",
+        "101–1000 mg/kg",
+        "1000 mg/kg dan yuqori"
+      ],
+      "x": "«oshqozonga kiritganda LD50 I sinf uchun 10 mg/kg gacha»"
+    }
+  ],
+  "107": [
+    {
+      "q": "Polimer materiallarda migratsiya nima?",
+      "c": "Moddalarning polimerdan muhitga o'tishi",
+      "w": [
+        "Moddalarning muhitdan polimerga o'tishi",
+        "Polimerlarning vaqt o'tishi bilan eskirishi",
+        "Plastmassa chiqindilarini yoqish"
+      ],
+      "x": "«moddalarning polimerdan muhitga (oziq-ovqat, suv, havo, teri) o'tishi»"
+    },
+    {
+      "q": "Migratsiya sinovida real muhitni nima almashtiradi?",
+      "c": "Modellovchi muhitlar",
+      "w": [
+        "Toksiklik indeksi va muhit",
+        "Bo'sh tajriba va nazorat",
+        "Sinov bayonnomasi va sertifikat"
+      ],
+      "x": "«Migratsiya sinovida real muhitni almashtiruvchi modellovchi muhitlar ishlatiladi»"
+    },
+    {
+      "q": "Formaldegid qaysi materiallardan chiqadi?",
+      "c": "Fenol-formaldegid va karbamid-formaldegid smolalari",
+      "w": [
+        "Stabilizatorlar tarkibidagi qo'rg'oshin birikmalari",
+        "Linoleum, laminat va pardozlash plitalari",
+        "Monomerlar, oligomerlar va erituvchilar"
+      ],
+      "x": "«Formaldegid fenol-formaldegid va karbamid-formaldegid smolalaridan chiqib»"
+    },
+    {
+      "q": "Plastifikatorlar (ftalatlar) qaysi tizimga ta'sir qilishi mumkin?",
+      "c": "Gormonal tizimga",
+      "w": [
+        "Nafas yo'llariga",
+        "Ko'z, burun va nafas yo'llariga",
+        "Teri va nafas yo'llariga"
+      ],
+      "x": "«Plastifikatorlar (ftalatlar) gormonal tizimga ta'sir qilishi mumkin»"
+    },
+    {
+      "q": "Stabilizatorlar tarkibidagi qaysi birikmalar zaharli?",
+      "c": "Qo'rg'oshin, kadmiy va kalay birikmalari",
+      "w": [
+        "Formaldegid, fenol va stirol birikmalari",
+        "Ftalatlar, monomerlar va oligomerlar",
+        "Dioksinlar, vodorod xlorid va stirol"
+      ],
+      "x": "«stabilizatorlar tarkibidagi qo'rg'oshin, kadmiy va kalay birikmalari zaharli»"
+    },
+    {
+      "q": "Bolalar o'yinchoqlariga qo'yiladigan talablar nima sababdan qat'iy?",
+      "c": "Og'izga solish va teri bilan uzoq aloqada bo'lish",
+      "w": [
+        "Issiq ovqat va yog'li mahsulotlar bilan aloqa",
+        "Qurilishda ishlatilishi va yangi materiallar",
+        "Quyosh nuri va namlik ta'sirida eskirishi"
+      ],
+      "x": "«Bolalar og'izga solishi, teri bilan uzoq aloqada bo'lishi sababli o'yinchoqlar va bolalar buyumlari uchun talablar qat'iy»"
+    },
+    {
+      "q": "Binoni foydalanishga topshirishdan oldin nima zarur?",
+      "c": "Shamollatish va havo sifatini tekshirish",
+      "w": [
+        "Modellovchi muhitda migratsiyani aniqlash",
+        "Xodimlarni tibbiy kuzatish va markirovka",
+        "Linoleum va laminatni sertifikatlash"
+      ],
+      "x": "«binoni foydalanishga topshirishdan oldin shamollatish va havo sifatini tekshirish zarur»"
+    },
+    {
+      "q": "Plastmassa chiqindilari yoqilganda qanday moddalar chiqadi?",
+      "c": "Dioksinlar va vodorod xlorid",
+      "w": [
+        "Formaldegid, fenol va stirol",
+        "Qo'rg'oshin, kadmiy va kalay",
+        "Stirol, vinilxlorid va fenol"
+      ],
+      "x": "«Plastmassa chiqindilarini yoqish dioksinlar, vodorod xlorid va boshqa zaharli moddalar chiqaradi»"
+    },
+    {
+      "q": "Qaysi polimer idishlar oziq-ovqat uchun yaroqsiz hisoblanadi?",
+      "c": "Xiralashgan, yoriq yoki hidi o'zgargan idishlar",
+      "w": [
+        "Issiq ovqat uchun mo'ljallangan polimer idishlar",
+        "Bolalar uchun sertifikatlangan idishlar",
+        "Yaroqlilik muddati ichidagi yangi idishlar"
+      ],
+      "x": "«uzoq muddat ishlatilgan, xiralashgan, yoriq yoki hidi o'zgargan polimer idishlar oziq-ovqat uchun yaroqsiz hisoblanadi»"
+    },
+    {
+      "q": "Migratsiya sinovida natija qanday hisoblanadi?",
+      "c": "Sinovdan oldingi va keyingi muhit farqi sifatida",
+      "w": [
+        "Namuna va bo'sh tajriba o'rtachasi sifatida",
+        "Ruxsat etilgan chegara va harorat farqi sifatida",
+        "Sertifikat va bayonnoma farqi sifatida"
+      ],
+      "x": "«Natija sinovdan oldingi va keyingi muhit farqi sifatida hisoblanadi»"
+    },
+    {
+      "q": "Mikroplastik nimani ifloslantiradi?",
+      "c": "Tuproq va suvni",
+      "w": [
+        "Havo va yopiq xonalarni",
+        "Oziq-ovqat va bolalar buyumlarini",
+        "Ishlab chiqarishdagi xodimlarni"
+      ],
+      "x": "«Mikroplastik tuproq va suvni ifloslantiradi»"
+    }
+  ],
+  "108": [
+    {
+      "q": "Monitoring qanday jarayon?",
+      "c": "Kuzatuv, baholash va bashorat qilishdan iborat",
+      "w": [
+        "Reja tuzish, tasdiqlash va yangilashdan iborat",
+        "Ma'lumot to'plash, tahlil qilish va yetkazishdan iborat",
+        "Kasallanish, o'lim va tug'ilishni yozishdan iborat"
+      ],
+      "x": "«Monitoring — kuzatuv, baholash va bashorat qilishdan iborat uzluksiz jarayon»"
+    },
+    {
+      "q": "Monitoringning asosiy maqsadi nima?",
+      "c": "Ta'sir qiluvchi omillarni aniqlash va xavfni kamaytirish",
+      "w": [
+        "Kasallanish va o'lim ko'rsatkichlarini hisobga olish",
+        "Laboratoriya asboblarini kalibrlash va tekshirish",
+        "Sanitariya tadbirlari va nazorat rejasini takomillashtirish"
+      ],
+      "x": "«Asosiy maqsad aholi salomatligiga ta'sir qiluvchi omillarni aniqlash va xavfni kamaytirishdir»"
+    },
+    {
+      "q": "Monitoring qaysi ikki yo'nalishni birlashtiradi?",
+      "c": "Salomatlik ko'rsatkichlari va omillar",
+      "w": [
+        "Reja-jadval va nazorat nuqtalari",
+        "Laboratoriya va statistika organlari",
+        "Ma'lumotlar bazasi va geoaxborot tizimlari"
+      ],
+      "x": "«salomatlik ko'rsatkichlari (kasallanish, o'lim, tug'ilish, jismoniy rivojlanish) va omillar (atmosfera havosi, suv, tuproq, oziq-ovqat, mehnat sharoitlari, turar-joy muhiti)»"
+    },
+    {
+      "q": "Reja-jadval yilda necha marta tasdiqlanadi?",
+      "c": "Yilda bir marta",
+      "w": [
+        "Yilda ikki marta",
+        "Har bir nuqtada bir marta",
+        "Yil davomida muntazam"
+      ],
+      "x": "«Reja yilda bir marta tasdiqlanadi»"
+    },
+    {
+      "q": "Nazorat nuqtalari nimalar asosida tanlanadi?",
+      "c": "Xavf manbalari, aholi zichligi va shamollar guli",
+      "w": [
+        "Mas'ul xodimlar, muddatlar va namuna olish usullari",
+        "Statistika organlari, kasalxona hisobotlari va aholi so'rovlari",
+        "Kasallanish, o'lim, tug'ilish va jismoniy rivojlanish"
+      ],
+      "x": "«Nuqtalar xavf manbalari, aholi zichligi, shamollar guli va oldingi natijalar asosida tanlanadi»"
+    },
+    {
+      "q": "Suv ko'rsatkichlarining o'zgarish tendensiyasi nimani beradi?",
+      "c": "Ifloslanishning erta signalini",
+      "w": [
+        "Laboratoriya akkreditatsiyasi muddatini",
+        "Namuna olish nuqtalari sonini",
+        "Reja-jadval tasdiqlash muddatini"
+      ],
+      "x": "«Ko'rsatkichlarning o'zgarish tendensiyasi ifloslanishning erta signalini beradi»"
+    },
+    {
+      "q": "Atmosfera havosida o'lchangan natijalar qanday konsentratsiyalar bilan solishtiriladi?",
+      "c": "Ruxsat etilgan konsentratsiyalar",
+      "w": [
+        "Oldingi yil kasallanish ko'rsatkichlari",
+        "Suv havzalari ko'rsatkichlari",
+        "Mehnat sharoitlari natijalari"
+      ],
+      "x": "«ruxsat etilgan konsentratsiyalar bilan solishtiriladi»"
+    },
+    {
+      "q": "Statistik va epidemiologik tahlilda nima baholanadi?",
+      "c": "Bog'liqlikning kuchi va ishonchliligi",
+      "w": [
+        "Xodimlar malakasi va sifat nazorati",
+        "Aholi zichligi va shamollar guli",
+        "Namuna olish usullari va muddatlari"
+      ],
+      "x": "«Omillar bilan kasalliklar o'rtasidagi bog'liqlikning kuchi va ishonchliligi baholanadi»"
+    },
+    {
+      "q": "Xavfni baholash qaysi bosqichlardan iborat?",
+      "c": "Xavfni aniqlash, ta'sirni baholash va xavfni tavsiflash",
+      "w": [
+        "Xavfni aniqlash, namuna olish va natijani qayta tekshirish",
+        "Maqsadni belgilash, nuqtalarni aniqlash va ma'lumot yig'ish",
+        "Ma'lumot yig'ish, laboratoriya tahlili va ma'lumotlarni qayta ishlash"
+      ],
+      "x": "«Xavfni baholash xavfni aniqlash, ta'sir-javob bog'liqligini baholash, ta'sirni baholash va xavfni tavsiflash bosqichlaridan iborat»"
+    },
+    {
+      "q": "Monitoring ma'lumotlari qayerda saqlanadi?",
+      "c": "Ma'lumotlar bazasida",
+      "w": [
+        "Kasalxona va poliklinika hisobotlarida",
+        "Statistika organlari hisobotlarida",
+        "Meteorologiya xizmati hisobotlarida"
+      ],
+      "x": "«Monitoring ma'lumotlari ma'lumotlar bazasida saqlanadi»"
+    },
+    {
+      "q": "Ish joylaridagi qaysi zararli omillar davriy o'lchanadi?",
+      "c": "Chang, gazlar, shovqin va yoritilganlik",
+      "w": [
+        "Muallaq zarralar, ozon va uglerod oksidi",
+        "Nitratlar, mikotoksinlar va og'ir metallar",
+        "Oltingugurt dioksidi, azot oksidlari, ozon"
+      ],
+      "x": "«Ish joylaridagi zararli omillar (chang, gazlar, shovqin, mikroiqlim, yoritilganlik) davriy o'lchanadi»"
+    }
+  ],
+  "109": [
+    {
+      "q": "Gravimetriyada aniqlanadigan modda qanday ajratiladi?",
+      "c": "Kam eriydigan cho'kma shaklida",
+      "w": [
+        "Rangli birikma shaklida",
+        "Atom bug'i shaklida",
+        "Ionselektiv elektrod shaklida"
+      ],
+      "x": "«aniqlanadigan modda kam eriydigan cho'kma shaklida ajratiladi»"
+    },
+    {
+      "q": "Suv qattiqligi qaysi modda bilan titrlanadi?",
+      "c": "Trilon B",
+      "w": [
+        "Kumush nitrat",
+        "Bariy sulfat",
+        "Ber qonuni"
+      ],
+      "x": "«Suv qattiqligini trilon B bilan, xloridlarni kumush nitrat bilan titrlash misol»"
+    },
+    {
+      "q": "Fotometrik usul nimani o'lchaydi?",
+      "c": "Yorug'lik yutilishini yoki optik zichlikni",
+      "w": [
+        "Elektr signalini va elektr potensialni",
+        "Cho'kma massasini va filtrlash hajmini sarfi",
+        "Titrant sarfini va ekvivalent nuqtani"
+      ],
+      "x": "«uning yorug'lik yutilishini (optik zichlikni) o'lchaydi»"
+    },
+    {
+      "q": "Gaz xromatografiyasi qanday moddalarni aniqlaydi?",
+      "c": "Uchuvchi moddalar",
+      "w": [
+        "Uchuvchan bo'lmagan moddalar",
+        "Og'ir metallar izlari",
+        "Rangli birikmalar"
+      ],
+      "x": "«Gaz xromatografiyasi uchuvchi, suyuqlik xromatografiyasi uchuvchan bo'lmagan moddalar uchun»"
+    },
+    {
+      "q": "Instrumental usullarda signalni konsentratsiyaga bog'laydigan usullar qaysilar?",
+      "c": "Kalibrlash grafigi, ichki standart, qo'shib qo'yish",
+      "w": [
+        "Gravimetriya, titrimetriya va fotometriya usullari",
+        "Indikator, potensiometriya va bo'sh tajriba usullari",
+        "Dixon, Grabbs va regressiya tahlili usullari"
+      ],
+      "x": "«kalibrlash grafigi usuli, ichki standart usuli, qo'shib qo'yish usuli»"
+    },
+    {
+      "q": "Aniqlash chegarasi nima?",
+      "c": "Aniqlash mumkin bo'lgan eng kam konsentratsiya",
+      "w": [
+        "Kalibrlash grafigining qiyaligi",
+        "Ekvivalent nuqtagacha qo'shilgan titrant hajmi",
+        "Tahlil natijalarining o'rtacha qiymati va chetlanishi"
+      ],
+      "x": "«aniqlash chegarasi esa aniqlash mumkin bo'lgan eng kam konsentratsiya»"
+    },
+    {
+      "q": "Takrorlanuvchanlik nima?",
+      "c": "Bir xil sharoitda takroriy natijalar yaqinligi",
+      "w": [
+        "Natijaning haqiqiy qiymatga yaqinligi va aniqligi",
+        "Bo'sh tajribada reaktiv ifloslanishini baholash",
+        "Kalibrlash chiziqli sohasining kengligi"
+      ],
+      "x": "«takrorlanuvchanlik esa bir xil sharoitda takroriy natijalar yaqinligi»"
+    },
+    {
+      "q": "Fotometriyaga qaysi omillar xalaqit beradi?",
+      "c": "Rang va loyqalik",
+      "w": [
+        "Niqoblovchi moddalar va filtrlash",
+        "Standart namunalar va bo'sh tajriba",
+        "Kalibrlash grafigi va qiyalik"
+      ],
+      "x": "«rang va loyqalik fotometriyaga»"
+    },
+    {
+      "q": "Nazorat (bo'sh) tajriba nimani baholaydi?",
+      "c": "Reaktiv ifloslanishini",
+      "w": [
+        "Namuna olishdagi xatolarni va yo'qotishni",
+        "Kalibrlash grafigining chiziqli sohasini",
+        "Standart namunada aniqlikni"
+      ],
+      "x": "«Nazorat (bo'sh) tajriba reaktiv ifloslanishini baholaydi»"
+    },
+    {
+      "q": "Miqdoriy tahlilda eng ko'p xato qaysi bosqichda kuzatiladi?",
+      "c": "Namuna olish va tayyorlash bosqichida",
+      "w": [
+        "Hisoblash va natijani baholash bosqichida",
+        "O'lchash va kalibrlash bosqichida",
+        "Masalani qo'yish va hujjatlashtirish bosqichida"
+      ],
+      "x": "«eng ko'p xato namuna olish va tayyorlash bosqichida kuzatiladi»"
+    },
+    {
+      "q": "Qaysi usullar kalibrlashni talab qilmaydi?",
+      "c": "Gravimetriya va kulonometriya",
+      "w": [
+        "Fotometriya va potensiometriya",
+        "Titrimetriya va xromatografiya",
+        "Voltamperometriya va kondutometriya"
+      ],
+      "x": "«Mutlaq usullar (gravimetriya, kulonometriya) kalibrlashni talab qilmaydi»"
+    }
+  ],
+  "110": [
+    {
+      "q": "Verifikatsiya nima?",
+      "c": "Usul laboratoriya sharoitida kutilgan aniqlik bilan ishlashini tasdiqlash",
+      "w": [
+        "Standart bo'lmagan, o'zgartirilgan yoki yangi usul maqsadga muvofiqligini isbotlash",
+        "Kattalikning qiymatini o'lchash vositasi bilan aniqlash",
+        "Obyektning bir yoki bir nechta xususiyatini aniqlash"
+      ],
+      "x": "«standartlashtirilgan usul laboratoriya sharoitida kutilgan aniqlik bilan ishlashini tasdiqlash»"
+    },
+    {
+      "q": "Validatsiya qanday usullarni qamrab oladi?",
+      "c": "Standart bo'lmagan, o'zgartirilgan yoki yangi usullar",
+      "w": [
+        "Amaldagi tahrirdagi standartlashtirilgan usullar",
+        "Bekor qilingan standart usullar",
+        "Oldin verifikatsiya qilingan va tasdiqlangan usullar"
+      ],
+      "x": "«Validatsiya — standart bo'lmagan, o'zgartirilgan yoki yangi usul maqsadga muvofiqligini isbotlash»"
+    },
+    {
+      "q": "Usulni bir xil bajarishga nima imkon beradi?",
+      "c": "To'liq tavsif",
+      "w": [
+        "Standartdan chetga chiqish",
+        "Laboratoriyalararo sinovlar",
+        "Nazorat kartalari"
+      ],
+      "x": "«To'liq tavsif usulni bir xil bajarishga imkon beradi»"
+    },
+    {
+      "q": "Noto'g'ri namuna olish natijaga qanday ta'sir qiladi?",
+      "c": "Usul aniqligidan qat'i nazar, natijani buzadi",
+      "w": [
+        "Natija ishonchli va aniq bo'ladi",
+        "Noaniqlikni baholashda hisobga olinmaydi",
+        "Natijani kalibrlashdan keyin o'zgartiradi"
+      ],
+      "x": "«Noto'g'ri namuna olish usul aniqligidan qat'i nazar, natijani buzadi»"
+    },
+    {
+      "q": "Muddati o'tgan vosita bilan o'lchash natijasi qanday hisoblanadi?",
+      "c": "Haqiqiy emas",
+      "w": [
+        "Noaniqlik bilan qabul qilinadi",
+        "Verifikatsiya natijasi hisoblanadi",
+        "Izlanuvchan hisoblanadi"
+      ],
+      "x": "«Muddati o'tgan vosita bilan o'lchash natijasi haqiqiy emas hisoblanadi»"
+    },
+    {
+      "q": "Sertifikatlangan standart namunalar nimada ishlatiladi?",
+      "c": "Aniqlikni tekshirishda ishlatiladi",
+      "w": [
+        "Reaktivlar yorliqlanishida ishlatiladi",
+        "Xodimlar vakolatini baholashda ishlatiladi",
+        "Usul tavsifini yozishda ishlatiladi"
+      ],
+      "x": "«Sertifikatlangan standart namunalar aniqlikni tekshirishda ishlatiladi»"
+    },
+    {
+      "q": "O'lchash noaniqligi nimalar yig'indisidan tashkil topadi?",
+      "c": "Namuna olish, tayyorlash, kalibrlash va hisoblashdagi xatolar",
+      "w": [
+        "Reaktivlar, uskunalar, xodimlar va muhit sharoitidagi xatolar",
+        "Verifikatsiya, validatsiya va sertifikatlash bosqichlaridagi xatolar",
+        "Hujjatlashtirish, o'qitish va vakolat yozuvlaridagi xatolar"
+      ],
+      "x": "«u namuna olish, tayyorlash, kalibrlash, o'lchash va hisoblashdagi xatolar yig'indisidan tashkil topadi»"
+    },
+    {
+      "q": "Laboratoriya natijalar haqiqiyligini nimalar yordamida nazorat qiladi?",
+      "c": "Nazorat namunalari va takroriy tahlillar",
+      "w": [
+        "Usul tavsifi va xavfsizlik talablari",
+        "Reaktivlar partiyasi va yorliqlari",
+        "Xodim vakolati va ish daftari yozuvlari"
+      ],
+      "x": "«Laboratoriya natijalarning haqiqiyligini doimiy nazorat qiladi: nazorat namunalari, takroriy tahlillar»"
+    },
+    {
+      "q": "Usulni nazoratsiz o'zgartirish nimaga olib keladi?",
+      "c": "Natijalarning solishtirilmasligiga olib keladi",
+      "w": [
+        "Usul aniqligining oshishiga olib keladi",
+        "Reaktivlar tozaligining oshishiga olib keladi",
+        "Xodimlar vakolatining kengayishiga olib keladi"
+      ],
+      "x": "«Nazoratsiz o'zgartirish natijalarning solishtirilmasligiga olib keladi»"
+    },
+    {
+      "q": "Sinov bayonnomasida nimalar aks etadi?",
+      "c": "Namuna, usul, sana, o'lchash natijalari, hisoblash va noaniqlik",
+      "w": [
+        "Uskuna, reaktivlar, xavfsizlik talablari va xalaqit beruvchi omillar",
+        "Qo'llanish sohasi, mohiyati, aniqlik ko'rsatkichlari va xavfsizlik",
+        "Namuna olish tartibi, idish, konservatsiya va saqlash sharoitlari"
+      ],
+      "x": "«namuna, usul, sana, o'lchash natijalari, hisoblash va noaniqlik»"
+    },
+    {
+      "q": "Xodim yangi usulni mustaqil bajarishidan oldin nima qiladi?",
+      "c": "O'qitiladi va nazorat ostida ishlaydi",
+      "w": [
+        "Usulni o'zgartirib, qayta tasdiqlaydi",
+        "Reaktivlarni yorliqlab, partiyalarni yozadi",
+        "Xavfsizlik bo'yicha sinov bayonnomasini yozadi"
+      ],
+      "x": "«Xodim yangi usulni mustaqil bajarishidan oldin o'qitiladi, nazorat ostida ishlaydi va nazorat namunalarida natijaning to'g'riligini ko'rsatadi»"
+    }
+  ]
+}

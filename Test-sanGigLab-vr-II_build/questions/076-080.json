@@ -1,0 +1,522 @@
+{
+  "076": [
+    {
+      "q": "Shamol yo'nalishini aniqlash uchun nimalar ishlatiladi?",
+      "c": "Flyuger va kompas",
+      "w": [
+        "Kosachali anemometr",
+        "Qanotli anemometr",
+        "Termoanemometr"
+      ],
+      "x": "«shamol yo'nalishini aniqlash uchun esa flyuger (shamol ko'rsatkichi, Vild flyugeri) va kompas ishlatiladi»"
+    },
+    {
+      "q": "Kosachali anemometrda shamol tezligi nimaga mutanosib bo'ladi?",
+      "c": "Kosachalarning aylanish tezligiga",
+      "w": [
+        "Ovoz tezligining o'zgarishiga",
+        "Isitilgan simning sovish darajasiga",
+        "Flyugerning yo'nalishiga"
+      ],
+      "x": "«shamol ularni aylantiradi, aylanish tezligi shamol tezligiga mutanosib»"
+    },
+    {
+      "q": "Termoanemometr qanday prinsipda ishlaydi?",
+      "c": "Isitilgan sim yoki plyonka shamol bilan soviydi",
+      "w": [
+        "Ovoz tezligi shamol ta'sirida o'zgaradi",
+        "Vertikal o'qda kosachalar aylanadi",
+        "Qanotlar shamol yo'nalishiga yo'naltiriladi"
+      ],
+      "x": "«Termoanemometrda isitilgan sim yoki plyonka shamol bilan soviydi, sovish darajasi tezlikka bog'liq.»"
+    },
+    {
+      "q": "Ultratovushli anemometrning o'ziga xos xususiyati nimada?",
+      "c": "Harakatlanuvchi qismsiz tezlik va yo'nalishni beradi",
+      "w": [
+        "Vertikal o'qda aylanuvchi kosachalar bilan ishlaydi",
+        "Isitilgan sim yordamida faqat tezlikni o'lchaydi",
+        "Qanotlar aylanishi orqali tezlikni ko'rsatadi"
+      ],
+      "x": "«harakatlanuvchi qismsiz tezlik hamda yo'nalishni beradi»"
+    },
+    {
+      "q": "Gradusda qaysi yo'nalish 0° (360°) ga to'g'ri keladi?",
+      "c": "Shimol yo'nalishi",
+      "w": [
+        "Sharq yo'nalishi",
+        "Janub yo'nalishi",
+        "G'arb yo'nalishi"
+      ],
+      "x": "«Gradusda shimol 0° (360°), sharq 90°, janub 180°, g'arb 270°.»"
+    },
+    {
+      "q": "Meteorologik standartda shamol qanday balandlikda o'lchanadi?",
+      "c": "Yer sathidan 10 m balandlikda",
+      "w": [
+        "Nafas olish zonasi balandligida (1,5–2 m)",
+        "To'siq balandligidan 2–3 baravar balandlikda",
+        "Yer sathidan 0,3–20 m oralig'ida"
+      ],
+      "x": "«Meteorologik standartda shamol yer sathidan 10 m balandlikda o'lchanadi.»"
+    },
+    {
+      "q": "Shtil (0–0,5 m/s) holatida chiqindilar qayerda to'planadi?",
+      "c": "Manba atrofida to'planadi",
+      "w": [
+        "Manbadan uzoqqa tarqaladi",
+        "Shamol ketayotgan tomonda cho'ziladi",
+        "Ochiq maydon chetida to'planadi"
+      ],
+      "x": "«Shtil (0–0,5 m/s) holatida chiqindilar manba atrofida to'planadi, shu sababli konsentratsiya eng yuqori bo'ladi.»"
+    },
+    {
+      "q": "Shamol atirguli nimani ifodalaydi?",
+      "c": "Shamollarning takrorlanish foizini",
+      "w": [
+        "Shamol tezligining gradusdagi qiymatini",
+        "Havo harorati, bosimi va namligini",
+        "Shamol tezligi va yo'nalishi jadvali"
+      ],
+      "x": "«har bir yo'nalishdagi shamollarning takrorlanish foizi»"
+    },
+    {
+      "q": "Qaysi yo'nalishlar ustun hisoblanadi?",
+      "c": "Takrorlanishi 12,5 % dan yuqori yo'nalishlar",
+      "w": [
+        "Tezligi 10 dan yuqori bo'lgan yo'nalishlar",
+        "Gradusi 270° dan yuqori yo'nalishlar",
+        "Tezligi 0,3–20 m/s oralig'idagi yo'nalishlar"
+      ],
+      "x": "«Takrorlanishi 12,5 % dan yuqori yo'nalishlar ustun hisoblanadi»"
+    },
+    {
+      "q": "Flyugerning yo'nalishi nima bilan tekshiriladi?",
+      "c": "Kompas bilan tekshiriladi",
+      "w": [
+        "Sanagich bilan tekshiriladi",
+        "Meteostansiya bilan tekshiriladi",
+        "Anemometr bilan tekshiriladi"
+      ],
+      "x": "«Flyugerning yo'nalishi kompas bilan tekshiriladi va doimiy o'rnatiladi»"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri xatolar manbaiga kiradi?",
+      "c": "Asbobning noto'g'ri balandlikda o'rnatilishi",
+      "w": [
+        "Asbobning ochiq maydonda joylashtirilishi",
+        "Tezlikning bir necha marta yozib borilishi",
+        "Asbobning metrologik tekshiruvdan o'tishi"
+      ],
+      "x": "«Xatolar: asbobning noto'g'ri balandlikda o'rnatilishi, binolar ta'siri (shamol qaytishi), kalibrlanmagan asbob»"
+    }
+  ],
+  "077": [
+    {
+      "q": "Ifloslanishni aniqlash uchun namunalar manbaning qaysi tomonidan olinadi?",
+      "c": "Shamol ketayotgan tomonidan, shleyf o'qida",
+      "w": [
+        "Shamol esayotgan tomonidan, manbadan oldin",
+        "Aholi yashash joyidan uzoq tomonidan",
+        "Sanitariya himoya zonasi ichidan"
+      ],
+      "x": "«Shamol manbadan chiqqan ifloslantiruvchilarni o'zi bilan olib ketadi va ular shamol ketayotgan tomonda to'planadi.»"
+    },
+    {
+      "q": "Fon namunasi qayerdan olinadi?",
+      "c": "Manbadan shamol esayotgan tomondan",
+      "w": [
+        "Binolar va to'siqlar orqasidan",
+        "Manbadan shamol ketayotgan tomondan",
+        "Aholi yashash joylari oldidan"
+      ],
+      "x": "«Fon namuna manbadan shamol esayotgan tomonda (tashqarida) olinadi»"
+    },
+    {
+      "q": "Manbaning hissasi qanday topiladi?",
+      "c": "Ta'sir zonasidagi konsentratsiyadan fonni ayirib",
+      "w": [
+        "Fon konsentratsiyaga ta'sir zonasini qo'shib",
+        "Ruxsat etilgan konsentratsiyani fonga bo'lib",
+        "Shamol atirguli foizini hisoblab"
+      ],
+      "x": "«Manba hissasi esa ta'sir zonasidagi konsentratsiyadan fonni ayirish yo'li bilan topiladi»"
+    },
+    {
+      "q": "Namuna odatda qanday balandlikda olinadi?",
+      "c": "Nafas olish zonasi balandligida (1,5–2 m)",
+      "w": [
+        "Manba balandligida (200–300 m)",
+        "Shleyf o'qi balandligida (500–1000 m)",
+        "Aholi yashash joyi balandligida (50–100 m)"
+      ],
+      "x": "«Namuna odatda nafas olish zonasi balandligida (1,5–2 m) olinadi, chunki aholi shu qatlam havosidan nafas oladi.»"
+    },
+    {
+      "q": "Ta'sir zonasida namuna olish nuqtalari qanday tanlanadi?",
+      "c": "Manbadan turli masofalarda shleyf o'qida",
+      "w": [
+        "Manbadan shamol esayotgan tomonda bitta nuqtada",
+        "Binolar orqasidagi turbulent zonalarda",
+        "Faqat sanitariya himoya zonasi chegarasida"
+      ],
+      "x": "«nuqtalari manbadan turli masofalarda (masalan, 50, 100, 200, 300, 500, 1000 m va undan uzoqda) shleyf o'qida tanlanadi»"
+    },
+    {
+      "q": "Davlat kuzatuv tarmog'ida postlar qanday turlarga bo'linadi?",
+      "c": "Doimiy (statsionar), marshrutli va ko'chma (mobil)",
+      "w": [
+        "Doimiy (statsionar), fon va ta'sir (mobil) postlari",
+        "Nuqtaviy, chiziqli va maydon (poligon, kanal) postlari",
+        "Marshrutli, aholi va sanoat (shahar) postlari"
+      ],
+      "x": "«postlar doimiy (statsionar), marshrutli va ko'chma (mobil) turlarga bo'linadi»"
+    },
+    {
+      "q": "Avtomagistral kabi chiziqli manba uchun namuna qanday olinadi?",
+      "c": "Yo'lga perpendikulyar ravishda, shamol ostida va oldida",
+      "w": [
+        "Shleyf o'qi bo'ylab, manbadan turli masofalarda",
+        "Maydon chegaralarida va shamol ostidagi yo'nalishda",
+        "Binolar orqasidagi turbulent zonalarda, ochiq joyda"
+      ],
+      "x": "«yo'lga perpendikulyar ravishda (shamol ostida va oldida) olinadi»"
+    },
+    {
+      "q": "Shamol yo'nalishi o'zgarsa, shleyf o'qi bilan nima sodir bo'ladi?",
+      "c": "Shleyf o'qi siljiydi",
+      "w": [
+        "Shleyf o'qi fon nuqtasiga aylanadi",
+        "Sanitariya himoya zonasi kengayadi",
+        "Namuna olish asbobi almashtiriladi"
+      ],
+      "x": "«Shamol yo'nalishi o'zgarsa, shleyf o'qi ham siljiydi va oldingi nuqtadagi namuna endi ta'sir zonasidan chiqib ketadi.»"
+    },
+    {
+      "q": "Sanitariya himoya zonasi nima?",
+      "c": "Ifloslanish manbasi va aholi yashash joyi o'rtasidagi masofa",
+      "w": [
+        "Aholi yashash joyi va statsionar kuzatuv posti o'rtasidagi masofa",
+        "Fon nuqtasi va ta'sir nuqtasi o'rtasidagi masofa",
+        "Namuna olish asbobi va to'siqlar o'rtasidagi masofa"
+      ],
+      "x": "«Sanitariya himoya zonasi — ifloslanish manbasi va aholi yashash joyi o'rtasidagi masofa.»"
+    },
+    {
+      "q": "Namuna olish qaysi meteorologik sharoitda ham o'tkaziladi?",
+      "c": "Noqulay sharoitda (shtil, inversiya)",
+      "w": [
+        "Ochiq sharoitda (shamol, yog'in)",
+        "Namlik va chang ko'p sharoitda",
+        "Fon konsentratsiya past sharoitda"
+      ],
+      "x": "«noqulay meteorologik sharoitda (shtil, inversiya)»"
+    }
+  ],
+  "078": [
+    {
+      "q": "Foizli eritma deb nimaga aytiladi?",
+      "c": "100 qism eritmada erigan modda necha qism bo'lishini ko'rsatadigan eritmaga",
+      "w": [
+        "100 qism erituvchida erigan modda necha qism bo'lishini ko'rsatadigan eritmaga",
+        "100 hajm qismi eritmada necha gramm modda borligini ko'rsatadigan eritmaga",
+        "1 dm3 eritmada erigan modda necha mol bo'lishini ko'rsatadigan eritmaga"
+      ],
+      "x": "«Foizli eritma deb 100 qism eritmada erigan modda necha qism bo'lishini ko'rsatadigan eritmaga aytiladi.»"
+    },
+    {
+      "q": "Massa foizi qanday ifodalanadi?",
+      "c": "Erigan modda massasining eritma massasiga nisbatining 100 ga ko'paytmasi",
+      "w": [
+        "Erigan modda massasining erituvchi massasiga nisbatining 100 ga ko'paytmasi",
+        "Erigan modda hajmining eritma hajmiga nisbatining 100 ga ko'paytmasi",
+        "Eritma massasining erigan modda massasiga nisbatining 100 ga ko'paytmasi"
+      ],
+      "x": "«Massa foizi (w, m/m) erigan modda massasining eritma massasiga nisbatining 100 ga ko'paytmasi»"
+    },
+    {
+      "q": "Massa foizi nima sababdan haroratga bog'liq emas?",
+      "c": "Massa o'zgarmaydi",
+      "w": [
+        "Hajm o'zgarmaydi",
+        "Zichlik o'zgarmaydi",
+        "Erituvchi o'zgarmaydi"
+      ],
+      "x": "«Bu foiz haroratga bog'liq emas, chunki massa o'zgarmaydi»"
+    },
+    {
+      "q": "0,9 % li natriy xlorid (fiziologik eritma) ning 100 sm3 ida necha gramm tuz bor?",
+      "c": "0,9 g tuz bor",
+      "w": [
+        "10 g tuz bor",
+        "190 g tuz bor",
+        "90 g tuz bor"
+      ],
+      "x": "«0,9 % li natriy xlorid (fiziologik eritma) 100 sm3 da 0,9 g tuz bor.»"
+    },
+    {
+      "q": "Hajm foizi odatda qaysi eritmalarda ishlatiladi?",
+      "c": "Suyuqlikning suyuqlikdagi eritmalarida",
+      "w": [
+        "Reaktivlar va tibbiy eritmalarda ishlatiladi",
+        "Kislota va ishqor eritmalarida ishlatiladi",
+        "Kristallogidrat eritmalarida ishlatiladi"
+      ],
+      "x": "«Odatda suyuqlikning suyuqlikdagi eritmalari uchun ishlatiladi»"
+    },
+    {
+      "q": "Suyultirishda konsentratsiyani o'zgartirish formulasi qaysi?",
+      "c": "Suyultirish: w1 · m1 = w2 · m2",
+      "w": [
+        "Kerakli modda massasi: m(modda) = w · m(eritma) / 100",
+        "Erituvchi massasi: m(erituvchi) = m(eritma) − m(modda)",
+        "Eritma massasi: m(eritma) = m(modda) + m(erituvchi)"
+      ],
+      "x": "«Konsentratsiyani o'zgartirishda: w1 · m1 = w2 · m2 (suyultirish).»"
+    },
+    {
+      "q": "Konsentrlangan kislotani suyultirishda qanday ish tutiladi?",
+      "c": "Kislotani suvga ehtiyotkorlik bilan oz-ozdan quyiladi",
+      "w": [
+        "Suvni kislotaga ehtiyotkorlik bilan oz-ozdan quyiladi",
+        "Kislotani ishqorga ehtiyotkorlik bilan oz-ozdan quyiladi",
+        "Kislota va suv bir vaqtda aralashtiriladi"
+      ],
+      "x": "«Muhim: kislotani suvga ehtiyotkorlik bilan va oz-ozdan quyiladi, aksincha emas.»"
+    },
+    {
+      "q": "Foizdan molyar konsentratsiyaga o'tish formulasi qaysi?",
+      "c": "Molyar konsentratsiya: C = 10 · w · ρ / M",
+      "w": [
+        "Molyar konsentratsiya: C = 10 · w · M / ρ",
+        "Zichlik: m = V · ρ",
+        "Massa foizi: w = m(modda)/m(eritma) · 100"
+      ],
+      "x": "«Molyar konsentratsiya C = 10 · w · ρ / M formulasi bo'yicha topiladi»"
+    },
+    {
+      "q": "200 g 5 % li natriy xlorid eritmasi uchun suv massasi qancha?",
+      "c": "Suv massasi 190 g bo'ladi",
+      "w": [
+        "Tuz massasi 10 g bo'ladi",
+        "Suv massasi 200 g bo'ladi",
+        "Eritma massasi 90 g bo'ladi"
+      ],
+      "x": "«suv massasi 200 − 10 = 190 g bo'ladi.»"
+    },
+    {
+      "q": "40 % li eritmadan 10 % li eritma tayyorlash uchun nisbat qanday?",
+      "c": "10 qism konsentrlangan eritmaga 30 qism suv qo'shiladi",
+      "w": [
+        "40 qism konsentrlangan eritmaga 10 qism suv qo'shiladi",
+        "30 qism konsentrlangan eritmaga 10 qism suv qo'shiladi",
+        "10 qism konsentrlangan eritmaga 90 qism suv qo'shiladi"
+      ],
+      "x": "«10 qism konsentrlangan eritmaga 30 qism suv qo'shiladi»"
+    }
+  ],
+  "079": [
+    {
+      "q": "100 g 10 % li bariy xlorid eritmasi uchun necha gramm suvsiz BaCl2 kerak?",
+      "c": "10 g suvsiz BaCl2",
+      "w": [
+        "25 g suvsiz BaCl2",
+        "58,7 g suvsiz BaCl2",
+        "88,27 g suvsiz BaCl2"
+      ],
+      "x": "«Massa foizi bo'yicha 10 % li eritmaning har 100 g ida 10 g suvsiz bariy xlorid va 90 g suv bo'ladi.»"
+    },
+    {
+      "q": "500 g 10 % li eritma uchun necha gramm suvsiz BaCl2 kerak?",
+      "c": "50 g suvsiz BaCl2",
+      "w": [
+        "100 g suvsiz BaCl2",
+        "225 g suvsiz BaCl2",
+        "441,3 g suvsiz BaCl2"
+      ],
+      "x": "«500 g eritma uchun 50 g BaCl2 kerak»"
+    },
+    {
+      "q": "10 g suvsiz tuz o'rniga necha gramm BaCl2·2H2O tortiladi?",
+      "c": "11,73 g BaCl2·2H2O",
+      "w": [
+        "117,3 g BaCl2·2H2O",
+        "244,26 g BaCl2·2H2O",
+        "208,23 g BaCl2·2H2O"
+      ],
+      "x": "«Kristallogidrat BaCl2·2H2O ishlatilsa, 10 g suvsiz tuz o'rniga taxminan 11,73 g tortiladi»"
+    },
+    {
+      "q": "Eritma nima uchun distillangan suvda tayyorlanadi?",
+      "c": "Sulfatlar bariy sulfat cho'kmasini hosil qiladi",
+      "w": [
+        "Bariy xlorid distillangan suvda erimaydigan cho'kma beradi",
+        "Kristallogidrat suvini yo'qotib, tortma noto'g'ri bo'ladi",
+        "Uzoq saqlangan tuz tortishdan oldin namlanadi"
+      ],
+      "x": "«chunki oddiy suvdagi sulfatlar bariy sulfat cho'kmasini hosil qilib, eritmani loyqalantiradi»"
+    },
+    {
+      "q": "Bariy xlorid sulfat-ion bilan qanday cho'kma hosil qiladi?",
+      "c": "Erimaydigan oq bariy sulfat cho'kmasini",
+      "w": [
+        "Oq natriy xlorid cho'kmasini",
+        "Ishqorda erimaydigan magniy sulfat cho'kmasini",
+        "Zaharli bariy xlorid cho'kmasini"
+      ],
+      "x": "«Bariy xlorid sulfat-ion bilan erimaydigan oq bariy sulfat cho'kmasini hosil qiladi»"
+    },
+    {
+      "q": "Qaysi bariy birikmasi erimagani uchun zaharli emas?",
+      "c": "Bariy sulfat",
+      "w": [
+        "Bariy xlorid",
+        "Natriy sulfat",
+        "Magniy sulfat"
+      ],
+      "x": "«Bariy sulfat esa erimagani uchun zaharli emas.»"
+    },
+    {
+      "q": "Bariy qoldiqlari qanday zararsizlantiriladi?",
+      "c": "Sulfat bilan erimaydigan bariy sulfatga aylantiriladi",
+      "w": [
+        "Distillangan suv bilan aralashtirilib kanalizatsiyaga yuviladi",
+        "Natriy xlorid bilan eruvchan bariy tuzlariga aylantiriladi",
+        "Filtrlanib, boshqa reaktivlardan ajratilgan holda saqlanadi"
+      ],
+      "x": "«Ular sulfat bilan (natriy yoki magniy sulfat) erimaydigan bariy sulfatga aylantiriladi»"
+    },
+    {
+      "q": "10 % m/V eritmada suv massasi nega 90 g ga to'g'ri kelmaydi?",
+      "c": "Tuz qo'shilganda eritma hajmi o'zgaradi",
+      "w": [
+        "Tuz qo'shilganda eritma rangi o'zgaradi",
+        "Distillangan suv hajmi o'zgaradi",
+        "Cho'kma xlorid kislotada erimaydi"
+      ],
+      "x": "«Bu holda suv massasi 90 g ga to'g'ri kelmaydi, chunki eritma hajmi tuz qo'shilganda o'zgaradi.»"
+    },
+    {
+      "q": "Sulfatni miqdoriy aniqlashda cho'kma bilan nima qilinadi?",
+      "c": "Filtrlanadi, kuydiriladi va tortiladi",
+      "w": [
+        "Eritiladi, filtrlanadi va yorliqlanadi",
+        "Kuydiriladi, aralashtiriladi va zararsizlantiriladi",
+        "Filtrlanadi, aralashtiriladi va yorliqlanadi"
+      ],
+      "x": "«Miqdoriy usulda cho'kma filtrlanadi, kuydiriladi va tortiladi»"
+    },
+    {
+      "q": "Bariy xlorid eritmasi qayerda saqlanadi?",
+      "c": "Zaharli moddalar uchun mo'ljallangan shkafda",
+      "w": [
+        "Tortish xonasida mahalliy so'rg'ich ostida",
+        "Boshqa reaktivlar bilan umumiy idishda",
+        "Zararsizlantirilgan eritma bilan birga idishda"
+      ],
+      "x": "«zich yopiladigan, yorliqli idishda, boshqa reaktivlardan ajratilgan holda, zaharli moddalar uchun mo'ljallangan shkafda saqlanadi.»"
+    }
+  ],
+  "080": [
+    {
+      "q": "Bir vaqtda namuna olinadigan nuqtalar soni nimalarga bog'liq?",
+      "c": "Maqsadiga, manba turiga, hudud kattaligiga va sharoitiga",
+      "w": [
+        "Aholi soniga, ifloslanish darajasiga va postlar turiga",
+        "Xodimlar soniga, ish xavfsizligi qoidalariga va aloqa vositalariga",
+        "Shamol atirguli, rel'ef va binolar ta'siri"
+      ],
+      "x": "«u tekshiruv maqsadiga, manba turiga, hudud kattaligiga va shamol sharoitiga bog'liq.»"
+    },
+    {
+      "q": "Eng kam nuqtalar to'plami qaysi nuqtalardan iborat?",
+      "c": "Fon nuqtasi va ta'sir nuqtasi",
+      "w": [
+        "Shleyf o'qi va shleyf kengligi nuqtalari",
+        "Aholi yashash joyi va maktab nuqtasi",
+        "Statsionar va ko'chma post nuqtalari"
+      ],
+      "x": "«Eng kam nuqtalar to'plami: fon nuqtasi (manbadan shamol esayotgan tomonda) va ta'sir nuqtasi (shamol ostida).»"
+    },
+    {
+      "q": "Fon va ta'sir nuqtalarini bir vaqtda o'lchash nega muhim?",
+      "c": "Meteorologik sharoit ikkala nuqtada ham bir xil bo'ladi",
+      "w": [
+        "Ikkala nuqtada ham shamol yo'nalishi va tezligi o'zgarmaydi",
+        "Fon nuqtasi ham, ta'sir nuqtasi ham shamol ostida bo'ladi",
+        "Aspiratorlar sarfi ikkala nuqtada ham oldindan kalibrlanadi"
+      ],
+      "x": "«chunki meteorologik sharoit ikkala nuqtada ham bir xil bo'ladi.»"
+    },
+    {
+      "q": "Shleyf o'qi bo'ylab bir nechta nuqta tanlash nimani aniqlashga imkon beradi?",
+      "c": "Konsentratsiyaning masofa bo'yicha o'zgarishini",
+      "w": [
+        "Nuqtalar sonining yetarli bo'lmasligini",
+        "Kalibrlash natijalarini jurnalga yozishni",
+        "Namuna olish boshlanishi va tugashi vaqtini"
+      ],
+      "x": "«shunda konsentratsiyaning masofa bo'yicha o'zgarishi, eng yuqori qiymat va aholi yashash joyidagi daraja aniqlanadi»"
+    },
+    {
+      "q": "Shleyf o'qining ikki yon tomonidagi qo'shimcha nuqtalar nimaga xizmat qiladi?",
+      "c": "Shleyf kengligini va uning siljishini aniqlashga",
+      "w": [
+        "Shleyf o'qini va uning masofasini aniqlashga",
+        "Manba hissasini va fon qiymatini aniqlashga",
+        "Aspiratorlar soni va sarfini aniqlashga"
+      ],
+      "x": "«Bu shleyf kengligini va uning siljishini aniqlash imkonini beradi»"
+    },
+    {
+      "q": "Sinxron namuna olishda nima barcha nuqtalarda bir xil bo'ladi?",
+      "c": "Namuna olish boshlanishi, tugashi vaqti va davomiyligi",
+      "w": [
+        "Aspiratorlar soni, namuna olish guruhlari va nuqtalar koordinatalari",
+        "Shamol tezligi va yo'nalishi, harorat, bosim va namlik",
+        "Manbadan masofa, shleyf kengligi va nuqtalar koordinatalari"
+      ],
+      "x": "«Namuna olish boshlanishi va tugashi vaqti va davomiyligi barcha nuqtalarda bir xil bo'ladi.»"
+    },
+    {
+      "q": "Aspiratorlar oldindan nima maqsadda kalibrlanadi?",
+      "c": "Barcha nuqtalarda bir xil sarf bilan namuna olish",
+      "w": [
+        "Nuqtalarni shleyf o'qi bo'ylab joylashtirish",
+        "Manba hissasini fon qiymatidan ayirish",
+        "Namuna olish guruhlarini aloqa bilan kelishish"
+      ],
+      "x": "«Barcha nuqtalarda bir xil sarf bilan namuna olish uchun aspiratorlar oldindan kalibrlanadi»"
+    },
+    {
+      "q": "Qisqa muddatli namuna olish qancha davom etadi?",
+      "c": "20–30 daqiqa",
+      "w": [
+        "Bir sutka mobaynida",
+        "2–4 daqiqa",
+        "2–3 daqiqa"
+      ],
+      "x": "«qisqa muddatli (20–30 daqiqa)»"
+    },
+    {
+      "q": "Resurslar yetarli bo'lmaganda nuqtalar qanday tanlanadi?",
+      "c": "Avvalo fon va ta'sir nuqtalari, so'ng qo'shimcha nuqtalar",
+      "w": [
+        "Avval shleyf kengligi nuqtalari, so'ng fon nuqtalari",
+        "Faqat shleyf kengligi bo'yicha qo'shimcha nuqtalar tanlanadi",
+        "Aholi yashash joylari, so'ng fon va ta'sir nuqtalari"
+      ],
+      "x": "«avvalo fon va ta'sir nuqtalari, so'ng qo'shimcha nuqtalar tanlanadi»"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri nuqtalar bo'yicha xato hisoblanadi?",
+      "c": "Fon nuqtasining noto'g'ri tanlanishi",
+      "w": [
+        "Aspiratorlarning oldindan kalibrlanishi",
+        "Meteorologik ma'lumotlarning yozilishi",
+        "Namuna olishning bir vaqtda o'tkazilishi"
+      ],
+      "x": "«fon nuqtasining noto'g'ri tanlanishi»"
+    }
+  ]
+}

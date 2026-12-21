@@ -1,0 +1,532 @@
+{
+ "121": [
+  {
+   "q": "Ideal holda o'lchanadigan qiymat asbob shkalasining qaysi qismida bo'lishi kerak?",
+   "c": "Shkala o'rta qismida",
+   "w": [
+    "Diapazon chegarasiga yaqin qismida",
+    "Shkala yuqori qismida",
+    "Shkala tashqi qismida"
+   ],
+   "x": "«ideal holda o'lchanadigan qiymat shkala o'rta qismida bo'ladi»"
+  },
+  {
+   "q": "Mikroelementlar va zaharli moddalarni aniqlashda asbobning aniqlash chegarasi qanday bo'lishi kerak?",
+   "c": "Me'yordan sezilarli past",
+   "w": [
+    "Me'yordan sezilarli yuqori",
+    "Me'yorga teng",
+    "Diapazon chegarasiga yaqin"
+   ],
+   "x": "«Mikroelementlar va zaharli moddalarni aniqlashda asbobning aniqlash chegarasi me'yordan sezilarli past bo'lishi kerak»"
+  },
+  {
+   "q": "Aniq tayyorlash uchun qaysi hajm o'lchash vositalari ishlatiladi?",
+   "c": "O'lchov kolbasi va bir belgili pipetka",
+   "w": [
+    "Silindr va oddiy laboratoriya tarozisi",
+    "Byuretka va nazorat toshi",
+    "Pipetka va termostat"
+   ],
+   "x": "«Aniq tayyorlash uchun o'lchov kolbasi va bir belgili pipetka, taxminiy hajm uchun silindr ishlatiladi»"
+  },
+  {
+   "q": "Texnik tortishlar uchun qanday tarozi tanlanadi?",
+   "c": "Oddiy laboratoriya tarozisi",
+   "w": [
+    "Analitik tarozi va nazorat toshi",
+    "Aniq tayyorlash tarozisi",
+    "Tebranishsiz stoldagi tarozi"
+   ],
+   "x": "«texnik tortishlar uchun oddiy laboratoriya tarozisi»"
+  },
+  {
+   "q": "Metrologik izlanuvchanlik nimani bog'laydi?",
+   "c": "O'lchash natijasini milliy etalonga",
+   "w": [
+    "Asbob xatoligini aniqlik sinfiga",
+    "Kalibrlash guvohnomasini ish daftariga",
+    "Namuna raqamini zavod raqamiga"
+   ],
+   "x": "«Metrologik izlanuvchanlik o'lchash natijasini milliy etalonga bog'laydi»"
+  },
+  {
+   "q": "Nosoz asbob ta'mirlangandan keyin nima takrorlanadi?",
+   "c": "Kalibrlash takrorlanadi",
+   "w": [
+    "Tashqi holatni tekshirish takrorlanadi",
+    "Zavod raqamini yozish takrorlanadi",
+    "Nol chizig'i belgisi qo'yiladi"
+   ],
+   "x": "«Ta'mirdan keyin kalibrlash takrorlanadi»"
+  },
+  {
+   "q": "Spektrofotometr qanday xonada o'rnatiladi?",
+   "c": "Changsiz xonada",
+   "w": [
+    "Tebranishsiz stolda",
+    "Tekis joyga o'rnatilgan stolda",
+    "Tebranishdan himoya va tekis stolda"
+   ],
+   "x": "«spektrofotometr changsiz xonada o'rnatiladi»"
+  },
+  {
+   "q": "Murakkab matritsada tanlovchanligi past asbob nima beradi?",
+   "c": "Xato natija beradi",
+   "w": [
+    "Diapazon chegarasiga yaqin bo'ladi",
+    "Xalaqit ta'sirini kamaytiradi",
+    "Kengaytirilgan noaniqlikni kamaytiradi"
+   ],
+   "x": "«Murakkab matritsada tanlovchanligi past asbob xato beradi»"
+  },
+  {
+   "q": "Murakkab asboblar (xromatograf, AAS) uchun nima talab qilinadi?",
+   "c": "Maxsus tayyorgarlik talab qilinadi",
+   "w": [
+    "Yuqori kuchlanishdan himoya talab qilinadi",
+    "Zavod raqamini yozish talab qilinadi",
+    "Arzon materiallar talab qilinadi"
+   ],
+   "x": "«Murakkab asboblar (xromatograf, AAS) uchun maxsus tayyorgarlik talab qilinadi»"
+  },
+  {
+   "q": "Tanlangan asbob haqida ish daftari yoki bayonnomaga nimalar yoziladi?",
+   "c": "Asbob nomi, zavod raqami, kalibrlash holati",
+   "w": [
+    "Asbob nomi, narxi, texnik xizmat muddati",
+    "Zavod raqami, mas'ul xodim, joylashuvi",
+    "Kalibrlash sanasi, aniqlik sinfi, xavfsizlik"
+   ],
+   "x": "«Tanlangan asbob nomi, zavod raqami, kalibrlash holati ish daftari yoki bayonnomaga yoziladi»"
+  }
+ ],
+ "122": [
+  {
+   "q": "Namunani tahlilga tayyorlashning maqsadi nima?",
+   "c": "Namunani o'lchash uchun qulay shaklga keltirish",
+   "w": [
+    "Namunani sovutib, saqlash muddatini cheklash",
+    "Reaktivlarni tartib bilan qo'shib, rang hosil qilish",
+    "Bo'lakni tarozida aniq o'lchab olish"
+   ],
+   "x": "«Maqsad namunani aniqlanadigan moddani o'lchash uchun qulay shaklga keltirish»"
+  },
+  {
+   "q": "Bir jinsli bo'lmagan namunadan tahlil bo'lagi olishdan oldin nima qilinadi?",
+   "c": "Yaxshilab aralashtiriladi yoki maydalanadi",
+   "w": [
+    "Yaxshilab filtrlanadi yoki sentrifugalanadi",
+    "Kislotalar aralashmasida parchalanadi",
+    "Steril eritma bilan suyultiriladi"
+   ],
+   "x": "«tahlil bo'lagini olishdan oldin yaxshilab aralashtiriladi yoki maydalanadi»"
+  },
+  {
+   "q": "Filtr turi nima uchun tahlilga mos tanlanadi?",
+   "c": "Filtr analitni yutishi yoki ifloslantirishi mumkin",
+   "w": [
+    "Loyqa namuna qog'oz filtrdan o'tmasligi mumkin",
+    "Membrana filtr namunani konservatsiya qiladi",
+    "Qog'oz filtr namunani mineralizatsiya qiladi"
+   ],
+   "x": "«chunki ba'zi filtrlar analitni yutishi yoki ifloslantirishi mumkin»"
+  },
+  {
+   "q": "Konservant turi nimaga bog'liq?",
+   "c": "Aniqlanadigan ko'rsatkichga bog'liq",
+   "w": [
+    "Kutish vaqti va haroratga bog'liq",
+    "Namuna raqamiga bog'liq",
+    "Suyultirish koeffitsientiga bog'liq"
+   ],
+   "x": "«Konservant turi ko'rsatkichga bog'liq»"
+  },
+  {
+   "q": "Mineralizatsiyada organik moddalar qanday parchalanadi?",
+   "c": "Kislotalar aralashmasida yoki yuqori haroratda",
+   "w": [
+    "Mos erituvchi yordamida ajratib olinadi va konsentrlanadi",
+    "Membrana filtr orqali o'tkazib",
+    "Sentrifugalash va spirt lampasi yordamida"
+   ],
+   "x": "«organik moddalar kislotalar aralashmasida yoki yuqori haroratda parchalanadi»"
+  },
+  {
+   "q": "Ekstraksiya samaradorligi nimalarga bog'liq?",
+   "c": "Erituvchi turi, vaqt va haroratga",
+   "w": [
+    "Idish tozaligi, filtr turi va tarozi sozlanishiga",
+    "Konservant, kislota va aseptika qoidalariga",
+    "Bo'lak massasi, hajm va ijrochiga"
+   ],
+   "x": "«Ekstraksiya samaradorligi erituvchi turi, vaqt va haroratga bog'liq»"
+  },
+  {
+   "q": "Blank namuna nimani ko'rsatadi?",
+   "c": "Reaktivlar va idishdan kelib chiqadigan ifloslanishni",
+   "w": [
+    "Tayyorlash samaradorligini va idish tozaligini",
+    "Suyultirish koeffitsientini va o'lchov kolbasini",
+    "Analit konsentratsiyasi o'zgarishini va saqlash muddatini"
+   ],
+   "x": "«Blank reaktivlar va idishdan kelib chiqadigan ifloslanishni, nazorat namunasi esa tayyorlash samaradorligini ko'rsatadi»"
+  },
+  {
+   "q": "Mikrobiologik tahlilda qanday suyultirishlar tayyorlanadi?",
+   "c": "Steril suyultiruvchi eritma bilan o'nlik suyultirishlar",
+   "w": [
+    "Distillangan suvda o'nlik suyultirishlar",
+    "Toza erituvchi bilan o'lchov kolbasidagi suyultirishlar",
+    "Spirt lampasi bilan o'nlik suyultirishlar"
+   ],
+   "x": "«steril suyultiruvchi eritma bilan o'nlik suyultirishlar tayyorlanadi»"
+  },
+  {
+   "q": "Tayyorlash chiqindilari qanday yig'iladi?",
+   "c": "Mos idishlarga yig'iladi va xavfsiz yo'q qilinadi",
+   "w": [
+    "Ish daftariga yozilib, xavfsiz saqlanadi",
+    "Kislotada yuvilib, distillangan suvda chayiladi",
+    "Sovutilib, yorug'likdan himoyalangan holda saqlanadi"
+   ],
+   "x": "«Chiqindilar mos idishlarga yig'iladi va xavfsiz yo'q qilinadi»"
+  },
+  {
+   "q": "Tayyor eritmani saqlash muddati nima uchun cheklangan?",
+   "c": "Vaqt o'tishi bilan analit konsentratsiyasi o'zgarishi mumkin",
+   "w": [
+    "Vaqt o'tishi bilan idish raqami va sana o'zgarishi mumkin",
+    "Ifloslangan uskuna namunani buzishi va ifloslantirishi mumkin",
+    "Tarozi nolga sozlanmasligi mumkin"
+   ],
+   "x": "«chunki vaqt o'tishi bilan analit konsentratsiyasi o'zgarishi mumkin»"
+  },
+  {
+   "q": "Hajm o'lchashda meniskning qaysi chegarasi belgiga to'g'rilanadi?",
+   "c": "Pastki chegarasi",
+   "w": [
+    "Yuqori chegarasi",
+    "Ichki chegarasi",
+    "Ichki devori"
+   ],
+   "x": "«meniskning pastki chegarasi belgiga to'g'rilanadi»"
+  }
+ ],
+ "123": [
+  {
+   "q": "Sinovda me'yoriy hujjatning qaysi tahriri ishlatiladi?",
+   "c": "Amaldagi tahriri",
+   "w": [
+    "Bekor qilingan tahriri",
+    "Buyurtmachi kelishgan tahriri",
+    "Rahbariyat ruxsat etgan tahriri"
+   ],
+   "x": "«Hujjatning amaldagi tahriri ishlatiladi»"
+  },
+  {
+   "q": "Hujjatdagi tushunarsiz joylar qanday hal qilinadi?",
+   "c": "Mas'ul mutaxassis bilan aniqlashtiriladi",
+   "w": [
+    "Buyurtmachi bilan kelishib o'zgartiriladi",
+    "Rahbariyat ruxsati bilan tashlab yuboriladi",
+    "Parallel o'lchov bilan tekshiriladi"
+   ],
+   "x": "«Tushunarsiz joylar mas'ul mutaxassis bilan aniqlashtiriladi»"
+  },
+  {
+   "q": "Kalibrlash natijasi talab qilingan chegaradan chiqsa nima bo'ladi?",
+   "c": "Ish boshlanmaydi",
+   "w": [
+    "Ish blank bilan boshlanadi",
+    "Ish parallel o'lchovda davom etadi",
+    "Ish buyurtmachiga beriladi"
+   ],
+   "x": "«Natija talab qilingan chegaradan chiqsa, ish boshlanmaydi»"
+  },
+  {
+   "q": "Parallel o'lchovlar farqi ruxsat etilgan chegaradan oshsa nima qilinadi?",
+   "c": "O'lchash takrorlanadi va sababi aniqlanadi",
+   "w": [
+    "O'rtacha qiymat olinadi va bayonnomaga yoziladi",
+    "Natija yaxlitlanib buyurtmachiga beriladi",
+    "Blank natijasi ayirilib sinov to'xtatiladi"
+   ],
+   "x": "«Chegaradan oshsa, o'lchash takrorlanadi va sababi aniqlanadi»"
+  },
+  {
+   "q": "Dastlabki ma'lumotlar ish daftariga qachon yoziladi?",
+   "c": "O'lchash vaqtida darhol",
+   "w": [
+    "Ish tugagach, bayonnomaga ko'chirib",
+    "Hisoblashdan keyin, tasdiqlangandan so'ng",
+    "Keyinchalik, ish tugagach"
+   ],
+   "x": "«o'lchash vaqtida darhol ish daftariga yoziladi»"
+  },
+  {
+   "q": "Ish daftarida xato qanday tuzatiladi?",
+   "c": "Chizish bilan tuzatish amalga oshiriladi",
+   "w": [
+    "Natijani yozish bilan tuzatish amalga oshiriladi",
+    "Hisoblash bilan tuzatish amalga oshiriladi",
+    "Ko'chirish bilan tuzatish amalga oshiriladi"
+   ],
+   "x": "«Tuzatish chizish bilan amalga oshiriladi»"
+  },
+  {
+   "q": "Hujjatdan chetga chiqish qanday rasmiylashtiriladi?",
+   "c": "Asoslanadi, rahbariyat tomonidan ruxsat etiladi va hujjatlashtiriladi",
+   "w": [
+    "Asoslanadi, buyurtmachi tomonidan tasdiqlanadi va bayonnomaga yoziladi",
+    "Xodim tomonidan o'zgartirilib ish daftariga yoziladi",
+    "Mas'ul mutaxassis bilan aniqlashtirilib tashlab yuboriladi"
+   ],
+   "x": "«Hujjatdan har qanday chetga chiqish asoslanadi, rahbariyat tomonidan ruxsat etiladi va hujjatlashtiriladi»"
+  },
+  {
+   "q": "Bayonnoma kim tomonidan tekshiriladi va tasdiqlanadi?",
+   "c": "Mas'ul shaxs tomonidan",
+   "w": [
+    "Buyurtmachi tomonidan",
+    "Ijrochi xodim tomonidan",
+    "Rahbariyat tomonidan"
+   ],
+   "x": "«Bayonnoma mas'ul shaxs tomonidan tekshiriladi va tasdiqlanadi»"
+  },
+  {
+   "q": "Blank va nazorat namunasi nimani ko'rsatadi?",
+   "c": "Blank reaktiv tozaligini, nazorat namunasi usul to'g'riligini",
+   "w": [
+    "Blank usul to'g'riligini, nazorat namunasi reaktiv tozaligini",
+    "Blank asbob xatoligini, nazorat namunasi parallel farqni",
+    "Blank suyultirishni, nazorat namunasi kalibrlashni"
+   ],
+   "x": "«Blank reaktiv tozaligini, nazorat namunasi esa usul to'g'riligini ko'rsatadi»"
+  },
+  {
+   "q": "Chegaraga yaqin qiymatlarda nima hisobga olinadi?",
+   "c": "O'lchash noaniqligi",
+   "w": [
+    "Qaror qabul qilish qoidasi",
+    "Asbobning tasdiqlanish muddati",
+    "Suyultirish koeffitsienti"
+   ],
+   "x": "«Chegaraga yaqin qiymatlarda o'lchash noaniqligi hisobga olinadi»"
+  }
+ ],
+ "124": [
+  {
+   "q": "Natijalarni qayta ishlash nimalarni o'z ichiga oladi?",
+   "c": "Hisoblash, tekshirish, yaxlitlash va me'yor bilan solishtirish",
+   "w": [
+    "Namuna raqami, sana, birlik, ijrochi, usul va taqdim etish",
+    "Kalibrlash, sozlash, tortish va hajm o'lchash",
+    "Blank, nazorat namunasi, spike va parallel o'lchash"
+   ],
+   "x": "«Qayta ishlash o'lchash ma'lumotlarini hisoblash, tekshirish, yaxlitlash va me'yor bilan solishtirishni o'z ichiga oladi»"
+  },
+  {
+   "q": "Instrumental usullarda konsentratsiya qanday topiladi?",
+   "c": "Kalibrlash grafigi yoki tenglamasi bo'yicha",
+   "w": [
+    "Titrant hajmi, normalligi va tahlil bo'lagi bo'yicha",
+    "Blank natijasi va suyultirish bo'yicha",
+    "Parallel natijalar farqi bo'yicha"
+   ],
+   "x": "«konsentratsiya kalibrlash grafigi yoki tenglamasi bo'yicha topiladi»"
+  },
+  {
+   "q": "Parallel titrlashlar farqi ruxsat etilgan chegarada bo'lsa nima olinadi?",
+   "c": "O'rtacha qiymat",
+   "w": [
+    "Chetga chiqqan qiymat",
+    "Blank natijasi",
+    "Kengaytirilgan noaniqlik"
+   ],
+   "x": "«Parallel titrlashlar farqi ruxsat etilgan chegarada bo'lsa, o'rtacha qiymat olinadi»"
+  },
+  {
+   "q": "Hisoblashda blank natijasi va suyultirish koeffitsienti bilan nima qilinadi?",
+   "c": "Blank natijasi ayiriladi, suyultirish koeffitsienti ko'paytiriladi",
+   "w": [
+    "Suyultirish koeffitsienti ayiriladi, blank natijasi ko'paytiriladi",
+    "Blank natijasi ayiriladi, noaniqlik ko'paytiriladi",
+    "Kalibrlash koeffitsienti ayiriladi, blank natijasi ko'paytiriladi"
+   ],
+   "x": "«Blank natijasi ayiriladi, suyultirish koeffitsienti ko'paytiriladi»"
+  },
+  {
+   "q": "Chetga chiqqan qiymat qachon rad etiladi?",
+   "c": "Texnik sabab aniqlangan yoki statistik asoslangan bo'lsa",
+   "w": [
+    "Parallel o'lchovlar o'rtasida farq bo'lsa va chegaradan oshsa",
+    "Qiymat me'yor chegarasidan oshsa",
+    "Hisoblash ikkinchi xodim tomonidan tekshirilmasa"
+   ],
+   "x": "«Chetga chiqqan qiymat faqat texnik sabab aniqlangan yoki statistik asoslangan bo'lsa, rad etiladi»"
+  },
+  {
+   "q": "Chetga chiqqan qiymatlarni tekshirishda qaysi statistik mezonlar qo'llanadi?",
+   "c": "Grabbs va Dixon",
+   "w": [
+    "Standart og'ish va nisbiy standart og'ish",
+    "Chiziqlilik va korrelyatsiya koeffitsienti",
+    "Normallik va titr tuzatish koeffitsienti"
+   ],
+   "x": "«ularni statistik mezonlar (Grabbs, Dixon) bilan tekshirish mumkin»"
+  },
+  {
+   "q": "Yaxlitlash qachon bajariladi?",
+   "c": "Oxirgi natijada bajariladi",
+   "w": [
+    "Oraliq hisoblashlarda bajariladi",
+    "Parallel o'lchovlarda bajariladi",
+    "Blank natijasida bajariladi"
+   ],
+   "x": "«Oraliq hisoblashlarda yaxlitlash kechiktiriladi, oxirgi natijada bajariladi»"
+  },
+  {
+   "q": "O'lchash noaniqligi qanday manbalardan tashkil topadi?",
+   "c": "Kalibrlash, tortish, hajm o'lchash va takrorlanuvchanlik",
+   "w": [
+    "Blank, suyultirish, yaxlitlash, saqlash va taqdim etish",
+    "Namuna identifikatsiyasi, sana, ijrochi, birlik va usul",
+    "Titrant hajmi, normalligi, grafik diapazoni va tendensiya"
+   ],
+   "x": "«Noaniqlik kalibrlash, tortish, hajm o'lchash va takrorlanuvchanlik manbalaridan tashkil topadi»"
+  },
+  {
+   "q": "Me'yor bilan solishtirish qanday birlikda bajariladi?",
+   "c": "Bir xil birlikda",
+   "w": [
+    "Dastlabki birlikda",
+    "Kengaytirilgan birlikda",
+    "Kichik birlikda"
+   ],
+   "x": "«Me'yor bilan solishtirish bir xil birlikda bajariladi»"
+  },
+  {
+   "q": "Muhim hisoblashlar kim tomonidan mustaqil tekshiriladi?",
+   "c": "Ikkinchi xodim tomonidan",
+   "w": [
+    "Buyurtmachi tomonidan",
+    "Ijrochi xodim tomonidan",
+    "Sanitariya xizmati tomonidan"
+   ],
+   "x": "«Muhim hisoblashlar ikkinchi xodim tomonidan mustaqil tekshiriladi»"
+  }
+ ],
+ "125": [
+  {
+   "q": "Laboratoriya ichidagi nazorat qanday tizim?",
+   "c": "Natijalar sifatini doimiy kuzatish va tasdiqlash tizimi",
+   "w": [
+    "Tashqi baholash va malaka sinovlari orqali taqqoslash tizimi",
+    "Vaqti-vaqti bilan umumiy tahlil qilish tizimi",
+    "Nazorat kartalari va yozuvlarni saqlash tizimi"
+   ],
+   "x": "«Laboratoriya ichidagi nazorat natijalar sifatini doimiy kuzatish va tasdiqlash tizimi»"
+  },
+  {
+   "q": "Takrorlanuvchanlik nimani anglatadi?",
+   "c": "Bir xil sharoitda qisqa vaqt ichida olingan natijalar yaqinligini",
+   "w": [
+    "Laboratoriya ichida turli kunlar va xodimlarda natijalar yaqinligini",
+    "O'rtacha natijaning haqiqiy qiymatga yaqinligini",
+    "To'g'rilik va yaqinlik birligini"
+   ],
+   "x": "«Takrorlanuvchanlik bir xil sharoitda qisqa vaqt ichida olingan natijalar yaqinligini»"
+  },
+  {
+   "q": "To'g'rilik qaysi farq asosida baholanadi?",
+   "c": "Nazorat namunasining aniqlangan va ma'lum qiymati o'rtasidagi farq",
+   "w": [
+    "Bir namunaning parallel o'lchovlari orasidagi farq yoki standart og'ish",
+    "Kunlararo o'lchovlar o'rtacha qiymati va tarqoqligi orasidagi farq",
+    "Ogohlantirish va harakat darajalari chegaralari orasidagi farq"
+   ],
+   "x": "«To'g'rilik nazorat namunasining aniqlangan va ma'lum qiymati o'rtasidagi farq (siljish) bilan baholanadi»"
+  },
+  {
+   "q": "Takrorlanuvchanlik qachon qoniqarli hisoblanadi?",
+   "c": "Parallel natijalar farqi usul chegarasidan oshmasa",
+   "w": [
+    "Qaytarilish foizi spike bilan tekshirilganda 80–120% atrofida bo'lsa",
+    "Blank natijasi doimiy kuzatilsa",
+    "Nazorat namunasi har seriyada o'tkazilsa"
+   ],
+   "x": "«Parallel natijalar farqi usul chegarasidan oshmasa, takrorlanuvchanlik qoniqarli deb hisoblanadi»"
+  },
+  {
+   "q": "Shewhart nazorat kartasida markaziy chiziq nimani bildiradi?",
+   "c": "O'rtacha qiymat",
+   "w": [
+    "Ogohlantirish darajasi (±2s)",
+    "Harakat darajasi (±3s)",
+    "Qaytarilish foizi"
+   ],
+   "x": "«markaziy chiziq o'rtacha qiymat»"
+  },
+  {
+   "q": "Nuqta ±3s chegarasidan chiqsa nima hisoblanadi?",
+   "c": "Jarayon nazoratdan tashqarida hisoblanadi",
+   "w": [
+    "Jarayon barqaror hisoblanadi",
+    "Seriya natijalari tasdiqlanadi",
+    "Takrorlanuvchanlik qoniqarli hisoblanadi"
+   ],
+   "x": "«Nuqta ±3s chegarasidan chiqsa, jarayon nazoratdan tashqarida hisoblanadi»"
+  },
+  {
+   "q": "Blank natijasining yuqori qiymati nimani bildiradi?",
+   "c": "Ifloslanish yoki reaktiv sifati pasayganini",
+   "w": [
+    "Asbob barqarorligini",
+    "Xodim malakasi va asbob barqarorligini",
+    "Parallel o'lchovlar va nazorat namunasi mosligini"
+   ],
+   "x": "«yuqori qiymat ifloslanish yoki reaktiv sifati pasayganini bildiradi»"
+  },
+  {
+   "q": "Nazorat natijalari maqbul bo'lmasa seriya bilan nima qilinadi?",
+   "c": "Seriya qayta o'lchanadi yoki bekor qilinadi",
+   "w": [
+    "Seriya natijalari tasdiqlanadi va buyurtmachiga beriladi",
+    "Nazorat chastotasi har seriyada o'tkaziladi",
+    "Chegaralar kartaga kiritiladi va solishtiriladi"
+   ],
+   "x": "«Maqbul bo'lsa, seriya natijalari tasdiqlanadi, aks holda seriya qayta o'lchanadi yoki bekor qilinadi»"
+  },
+  {
+   "q": "Ichki nazorat vaqtida aniqlanmagan tizimli xatoni nima ko'rsatishi mumkin?",
+   "c": "Tashqi baholash",
+   "w": [
+    "Nazorat kartasi",
+    "Blank nazorati",
+    "Qayta o'lchash"
+   ],
+   "x": "«Ichki nazorat vaqtida aniqlanmagan tizimli xatoni tashqi baholash ko'rsatishi mumkin»"
+  },
+  {
+   "q": "Qoniqarsiz nazorat natijasida sabab nimalardan izlanadi?",
+   "c": "Reaktiv, kalibrlash, asbob, xodim yoki namuna tayyorlash",
+   "w": [
+    "Nazorat kartasi, blank, ogohlantirish yoki harakat chegarasi",
+    "Sertifikat, spike, qaytarilish yoki standart og'ish",
+    "Audit, yozuvlar, o'qitish yoki nazorat chastotasi"
+   ],
+   "x": "«sabab aniqlanadi: reaktiv, kalibrlash, asbob, xodim yoki namuna tayyorlash»"
+  },
+  {
+   "q": "Qaysi nazorat vositasi eng ishonchli hisoblanadi?",
+   "c": "Sertifikatlangan standart namunalar",
+   "w": [
+    "Ichki tayyorlangan nazorat namunasi",
+    "Spike bilan boyitilgan namuna",
+    "Parallel o'lchovlar natijasi"
+   ],
+   "x": "«Sertifikatlangan standart namunalar eng ishonchli nazorat vositasi»"
+  }
+ ]
+}

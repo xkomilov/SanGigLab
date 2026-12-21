@@ -1,0 +1,542 @@
+{
+ "126": [
+  {
+   "q": "Fayl nomlash qoidasi joriy etilsa, nima osonlashadi?",
+   "c": "Ma'lumotlarni topish osonlashadi",
+   "w": [
+    "Natijalarni tasdiqlash osonlashadi",
+    "Namunalarni ro'yxatga olish osonlashadi",
+    "Asboblarni kalibrlash osonlashadi"
+   ],
+   "x": "«Laboratoriyada fayl nomlash qoidasi (sana, namuna raqami, usul) joriy etilsa, ma'lumotlarni topish osonlashadi»"
+  },
+  {
+   "q": "Laboratoriya axborot tizimi qanday afzalliklarni beradi?",
+   "c": "Izlanuvchanlikni oshiradi va xatolarni kamaytiradi",
+   "w": [
+    "Zaxira nusxalarni muntazam yaratadi va saqlaydi",
+    "Parollarni almashtiradi va antivirusni yangilaydi",
+    "Imlo xatolarini kamaytiradi va sahifalarni raqamlaydi"
+   ],
+   "x": "«U izlanuvchanlikni oshiradi, xatolarni kamaytiradi va hisobot tayyorlashni tezlashtiradi»"
+  },
+  {
+   "q": "Muhim ma'lumotlarning zaxira nusxasi qayerda saqlanishi kerak?",
+   "c": "Alohida joyda saqlanadi",
+   "w": [
+    "Bazada saqlanadi",
+    "Asbob jurnalida saqlanadi",
+    "Internetda saqlanadi"
+   ],
+   "x": "«Muhim ma'lumotlarning zaxira nusxasi muntazam yaratiladi va alohida joyda saqlanadi»"
+  },
+  {
+   "q": "Natijalarni hisoblaydigan dasturlar ishga tushirishdan oldin qanday tekshiriladi?",
+   "c": "Ma'lum qiymatlarda qo'lda hisoblash bilan solishtiriladi",
+   "w": [
+    "Antivirus yangilanib, kirish huquqlari cheklanadi",
+    "Kirish huquqlari xodimning vazifasiga qarab taqsimlanadi",
+    "Tanqidiy baholash orqali ish daftariga yoziladi"
+   ],
+   "x": "«ma'lum qiymatlarda qo'lda hisoblash bilan solishtiriladi»"
+  },
+  {
+   "q": "Elektron jadvalda kalibrlash grafigi uchun qaysi ustunlar kiritiladi?",
+   "c": "Konsentratsiya va optik zichlik ustunlari",
+   "w": [
+    "Namuna raqami va sana ustunlari",
+    "Birlik va suyultirish koeffitsienti ustunlari",
+    "Regressiya va ishonch oralig'i ustunlari"
+   ],
+   "x": "«Kalibrlash grafigi uchun konsentratsiya va optik zichlik ustunlari kiritiladi»"
+  },
+  {
+   "q": "Kompyuterda uzoq ishlaganda ekran qanday joylashtiriladi?",
+   "c": "Ekran ko'z darajasida bo'lishi kerak",
+   "w": [
+    "Ekran yoritilganlikdan balandda bo'lishi kerak",
+    "Ekran tanaffus vaqtida o'chirilishi kerak",
+    "Ekran elektromagnit maydondan uzoqda bo'lishi kerak"
+   ],
+   "x": "«ekran ko'z darajasida, yetarli yoritilganlik, tanaffuslar va ko'z uchun mashqlar»"
+  },
+  {
+   "q": "Qaysi holat kompyuterda ishlashdagi tipik xatoga kiradi?",
+   "c": "Parolni boshqalarga berish",
+   "w": [
+    "Muhim fayllarni zaxiralash",
+    "Kirish huquqlarini cheklash",
+    "Validatsiya yozuvlarini saqlash"
+   ],
+   "x": "«formula xatosi, birlikni aralashtirish, zaxira nusxa yo'qligi, parolni boshqalarga berish, versiyalarni adashtirish, dastur natijasiga ko'r-ko'rona ishonish»"
+  },
+  {
+   "q": "Yangi hisoblash dasturi bilan ishlashdan oldin nima qilinadi?",
+   "c": "Sinov ma'lumotlari kiritilib, natija kutilgan qiymat bilan solishtiriladi",
+   "w": [
+    "Real namunalar kiritilib, natija jadvalda saqlanadi va zaxiralanadi",
+    "Dastur versiyasi ish daftariga yozilib, xodimlarga taqsimlanib, tekshiriladi",
+    "Natijalar eksport qilinib, grafik ko'rinishda taqdim etiladi"
+   ],
+   "x": "«sinov ma'lumotlari kiritiladi va natija kutilgan qiymat bilan solishtiriladi»"
+  },
+  {
+   "q": "Kompyuterda ishlash qobiliyati hisobotlar tezligi, hisoblash to'g'riligi va nimaga bevosita ta'sir qiladi?",
+   "c": "Ma'lumotlar xavfsizligiga",
+   "w": [
+    "Elektron hujjat aylanishiga",
+    "Ergonomika talablariga",
+    "Asboblar kalibrlashiga"
+   ],
+   "x": "«hisobotlar tezligi, hisoblash to'g'riligi va ma'lumotlar xavfsizligiga bevosita ta'sir qiladi»"
+  },
+  {
+   "q": "Statistik dasturning avtomatik natijalari qanday baholanadi?",
+   "c": "Tanqidiy baholanadi",
+   "w": [
+    "Ko'r-ko'rona qabul qilinadi",
+    "Grafik ko'rinishda beriladi",
+    "Ish daftariga ko'chiriladi"
+   ],
+   "x": "«Dasturning avtomatik natijalari tanqidiy baholanadi»"
+  },
+  {
+   "q": "Statistik dasturlar nimalarni bajaradi?",
+   "c": "Regressiya, dispersiya tahlili va gipotezalarni tekshirishni",
+   "w": [
+    "Namuna qabuli, ro'yxatga olish, tahlil va arxivlashni",
+    "Kalibrlash, signal qayta ishlash va natijalarni eksport qilishni",
+    "Chiziqli diagramma, gistogramma va nazorat kartasini qurishni"
+   ],
+   "x": "«regressiya, dispersiya tahlili, ishonch oralig'i va gipotezalarni tekshirishni bajaradi»"
+  }
+ ],
+ "127": [
+  {
+   "q": "Organoleptik usullar nimani aniqlaydi?",
+   "c": "Hid, ta'm, rang, loyqalik va ko'rinishni",
+   "w": [
+    "Shovqin, tebranish, yoritilganlik va mikroiqlimni",
+    "Qattiqlik, ishqoriylik, xloridlar va oksidlanuvchanlikni",
+    "Dozani, radon va radionuklidlar konsentratsiyasini"
+   ],
+   "x": "«Organoleptik usullar hid, ta'm, rang, loyqalik va ko'rinishni aniqlaydi»"
+  },
+  {
+   "q": "Suv qattiqligi qanday aniqlanadi?",
+   "c": "Trilon B bilan kompleksometrik titrlash orqali",
+   "w": [
+    "Aspirator yordamida yutuvchi eritma orqali",
+    "Atom-absorbsion spektrometriya orqali",
+    "Gaz va suyuqlik xromatografiyasi orqali"
+   ],
+   "x": "«suv qattiqligi Trilon B bilan kompleksometrik titrlash orqali aniqlanadi»"
+  },
+  {
+   "q": "Ion-selektiv elektrodlar nimani talab qiladi?",
+   "c": "Muntazam kalibrlashni",
+   "w": [
+    "Steril ish va inkubatsiyani",
+    "Namuna tayyorlash va ekstraksiyani",
+    "Mo'rili shkaf va himoya vositalarini"
+   ],
+   "x": "«Ion-selektiv elektrodlar tez natija beradi, ammo muntazam kalibrlashni talab qiladi»"
+  },
+  {
+   "q": "Mikrobiologik sinovlarda nima talab qilinadi?",
+   "c": "Steril ish va inkubatsiya",
+   "w": [
+    "Mo'rili shkaf va dozimetr",
+    "Aspirator va yutuvchi eritma",
+    "Kalibrlash eritmalari va titrlash"
+   ],
+   "x": "«Steril ish va inkubatsiya talab qilinadi»"
+  },
+  {
+   "q": "Radiologik sinovlarda qaysi asboblar ishlatiladi?",
+   "c": "Dozimetr, radiometr va spektrometr",
+   "w": [
+    "Aspirator, fotometr va xromatograf",
+    "Mo'rili shkaf, aspirator va filtr",
+    "Ion-selektiv elektrod, filtr va aspirator"
+   ],
+   "x": "«Dozimetr, radiometr va spektrometr ishlatiladi»"
+  },
+  {
+   "q": "Havo tahlilida namuna qanday olinadi?",
+   "c": "Aspirator yordamida yutuvchi eritma yoki filtr orqali",
+   "w": [
+    "Namuna quritiladi, maydalanadi va ekstraksiya qilinadi",
+    "Dozimetr yordamida namuna joyida o'lchanadi",
+    "Membrana filtratsiyasi orqali oziq muhitiga ekiladi"
+   ],
+   "x": "«Havo tahlilida aspirator yordamida namuna yutuvchi eritma yoki filtr orqali o'tkaziladi»"
+  },
+  {
+   "q": "Natijaning ishonchliligi nimaga bog'liq?",
+   "c": "Namuna olishning to'g'riligiga",
+   "w": [
+    "Aniqlash chegarasining me'yordan pastligiga",
+    "Usullar guruhlarining bo'linishiga",
+    "Akkreditatsiya sohasining belgilanishiga"
+   ],
+   "x": "«Natijaning ishonchliligi namuna olishning to'g'riligiga bog'liq»"
+  },
+  {
+   "q": "Sinov usulining aniqlash chegarasi qanday bo'lishi kerak?",
+   "c": "Me'yordan past",
+   "w": [
+    "Me'yordan yuqori",
+    "Me'yorga yaqin",
+    "Noaniqlikdan yuqori"
+   ],
+   "x": "«Usul aniqlash chegarasi me'yordan past, takrorlanuvchanligi va to'g'riligi yetarli bo'lishi lozim»"
+  },
+  {
+   "q": "Usul validatsiyasi nimani tasdiqlaydi?",
+   "c": "Uning maqsadga mosligini",
+   "w": [
+    "Uning ekstraksiya tezligini",
+    "Uning xodimlar malakasini",
+    "Uning radiologik ko'rsatkichlarini"
+   ],
+   "x": "«Usul validatsiyasi uning maqsadga mosligini tasdiqlaydi»"
+  },
+  {
+   "q": "Natija chegaraga yaqin bo'lsa, nima qilinadi?",
+   "c": "Noaniqlik hisobga olinadi",
+   "w": [
+    "Namuna olish tezligi oshiriladi",
+    "Usul akkreditatsiya sohasidan chiqariladi",
+    "Xodimlar malakasi baholanadi"
+   ],
+   "x": "«Natija chegaraga yaqin bo'lsa, noaniqlik hisobga olinadi, zarur bo'lsa takroriy namuna olinadi»"
+  }
+ ],
+ "128": [
+  {
+   "q": "Namuna qabul jurnalining sahifalari qanday yuritiladi?",
+   "c": "Raqamlanadi va bo'sh joy qoldirilmaydi",
+   "w": [
+    "Chiziq bilan to'ldiriladi va imzolanadi",
+    "Tekshiriladi va arxivga topshiriladi",
+    "Tuzatiladi va mas'ul shaxs imzolaydi"
+   ],
+   "x": "«Jurnal sahifalari raqamlanadi, uzilmaydi va unda bo'sh joy qoldirilmaydi»"
+  },
+  {
+   "q": "Ish daftariga yozuvlar qanday yoziladi?",
+   "c": "Ish bajarilayotgan vaqtda, o'chmaydigan siyohda",
+   "w": [
+    "Bayonnoma tayyorlanganda, ijrochi nomidan",
+    "Hujjat tasdiqlangandan keyin, rahbar nomidan",
+    "Tahlil tugagach, chiziq bilan to'ldirib"
+   ],
+   "x": "«Yozuvlar ish bajarilayotgan vaqtda, o'chmaydigan siyoh bilan va tushunarli yoziladi»"
+  },
+  {
+   "q": "Xato yozuv qanday tuzatiladi?",
+   "c": "Bitta chiziq bilan chiziladi, to'g'ri qiymat yoziladi",
+   "w": [
+    "O'chiriladi va ustidan to'g'ri qiymat yoziladi, imzo qo'yiladi",
+    "Bo'yab chiqiladi va to'g'ri qiymat yoziladi",
+    "Yopishtirib qo'yiladi va imzo qo'yiladi"
+   ],
+   "x": "«u bitta chiziq bilan chiziladi, to'g'ri qiymat yoziladi, tuzatish sanasi va imzo qo'yiladi»"
+  },
+  {
+   "q": "Saqlash muddati tugagan hujjat bilan nima qilinadi?",
+   "c": "Dalolatnoma bilan yo'q qilinadi",
+   "w": [
+    "Ishchi joylarga yetkaziladi",
+    "Buyurtmachiga qaytarib beriladi",
+    "Boshqa bo'limga topshiriladi"
+   ],
+   "x": "«Har bir turdagi hujjat uchun saqlash muddati belgilanadi va u tugagach, hujjat dalolatnoma bilan yo'q qilinadi»"
+  },
+  {
+   "q": "Hujjat yangilanganda eskirgan tahrir bilan nima qilinadi?",
+   "c": "Eskirgani olib tashlanadi",
+   "w": [
+    "Arxivga topshirilib, ro'yxatga olinadi",
+    "Ishchi joylarga yetkaziladi",
+    "Buyurtmachiga beriladi"
+   ],
+   "x": "«yangilangan hujjat ishchi joylarga yetkaziladi, eskirgani olib tashlanadi»"
+  },
+  {
+   "q": "Elektron imzo ishlatilganda nima nazorat qilinadi?",
+   "c": "Uning haqiqiyligi",
+   "w": [
+    "Uning raqamlanishi",
+    "Uning saqlash muddati",
+    "Uning shakli va shabloni"
+   ],
+   "x": "«Elektron imzo ishlatilganda uning haqiqiyligi nazorat qilinadi»"
+  },
+  {
+   "q": "Maxfiy hujjatlar kimlarga beriladi?",
+   "c": "Faqat vakolatli shaxslarga",
+   "w": [
+    "Boshqa bo'lim xodimlariga",
+    "Buyurtmachi tashkilot xodimlariga",
+    "Ish daftari ijrochilariga"
+   ],
+   "x": "«Hujjatlar faqat vakolatli shaxslarga beriladi»"
+  },
+  {
+   "q": "Qaysi holat hujjat yuritishdagi tipik xatoga kiradi?",
+   "c": "Raqamlanmagan sahifalar",
+   "w": [
+    "Yozuvlarni o'z vaqtida kiritish",
+    "Jurnallarni uzilishsiz yuritish",
+    "Hujjatlarni arxivda saqlash"
+   ],
+   "x": "«imzosiz hujjat, raqamlanmagan sahifalar, muddati o'tgan hujjat bilan ishlash»"
+  },
+  {
+   "q": "Hujjat yuritishda xodim va rahbarning vazifasi qanday?",
+   "c": "Xodim yozuvlari uchun javobgar, rahbar tizimni nazorat qiladi",
+   "w": [
+    "Rahbar yozuvlar uchun javobgar, xodim tizimni nazorat qiladi",
+    "Xodim tizimni tashkil etadi, rahbar yozuvlarni yuritadi",
+    "Xodim hujjatlarni imzolaydi, rahbar ish daftarini yuritadi"
+   ],
+   "x": "«Har bir xodim o'z yozuvlari uchun javobgar, rahbar esa hujjat yuritish tizimini tashkil etadi va nazorat qiladi»"
+  },
+  {
+   "q": "Hujjatlarni soxtalashtirish nimaga olib keladi?",
+   "c": "Intizomiy yoki huquqiy javobgarlikka",
+   "w": [
+    "Ichki tekshiruv va qayta o'qitishga",
+    "Buyurtmachini xabardor qilishga",
+    "Hujjat shakllarini yangilashga"
+   ],
+   "x": "«Hujjatlarni soxtalashtirish yoki yashirish qat'iyan man etiladi va intizomiy yoki huquqiy javobgarlikka olib keladi»"
+  },
+  {
+   "q": "Ichki tekshiruvda jurnallar qanday tekshiriladi?",
+   "c": "Uzilishsiz yuritilgani tekshiriladi",
+   "w": [
+    "Rahbariyat yig'ilishida muhokama qilinadi",
+    "Shablonlar asosida qayta ko'rib chiqiladi",
+    "Tuzatilib, buyurtmachiga topshiriladi"
+   ],
+   "x": "«jurnallar uzilishsiz yuritilgani tekshiriladi»"
+  }
+ ],
+ "129": [
+  {
+   "q": "Qaysi holatda yangi uslubiy material zarurligi kelib chiqadi?",
+   "c": "Yangi uskuna kelishidan",
+   "w": [
+    "Eskirgan versiya arxivga olinishidan",
+    "Tahrir raqami oshirilishidan",
+    "Hisobot shakllari yangilanishidan"
+   ],
+   "x": "«xodimlar murojaatlaridan, me'yoriy hujjatlar yangilanishidan yoki yangi uskuna kelishidan kelib chiqadi»"
+  },
+  {
+   "q": "Ishlab chiqish rejasi nimalarni ko'rsatadi?",
+   "c": "Mavzu, mas'ul, muddat va resurslarni",
+   "w": [
+    "Auditoriya, tahrir, sana va mualliflarni",
+    "Maqsad, qo'llanish sohasi va atamalarni",
+    "Xavfsizlik, yozuvlar va jarayon bosqichlarini"
+   ],
+   "x": "«Ishlab chiqish rejasi mavzu, mas'ul, muddat va resurslarni ko'rsatadi»"
+  },
+  {
+   "q": "O'zaro zid talablar bo'lsa, qaysi hujjat ustuvor hisoblanadi?",
+   "c": "Yuqori kuchga ega milliy hujjat",
+   "w": [
+    "Ishlab chiqaruvchining ichki hujjati",
+    "Laboratoriyaning ichki hujjati",
+    "Amaldagi tahrirdagi hujjat"
+   ],
+   "x": "«o'zaro zid talablar bo'lsa, yuqori kuchga ega milliy hujjat ustuvor hisoblanadi»"
+  },
+  {
+   "q": "Uslubiy material matni qanday yoziladi?",
+   "c": "Aniq, qisqa va bir ma'noli",
+   "w": [
+    "Noaniq, uzun va tushunarsiz",
+    "Uzun va murakkab",
+    "Tahrir va sanasiz"
+   ],
+   "x": "«Matn aniq, qisqa va bir ma'noli yoziladi, buyruq shaklidagi jumlalar ishlatiladi»"
+  },
+  {
+   "q": "Material tayyorlashda kerak bo'lsa, kimlar ishtirok etadi?",
+   "c": "Metrolog, sifat menejeri va xavfsizlik mutaxassisi",
+   "w": [
+    "Ichki auditor, rahbar va ishchi guruh",
+    "Buyurtmachi, metrolog va xavfsizlik bo'limi rahbari",
+    "Mas'ul xodim, auditor va foydalanuvchi"
+   ],
+   "x": "«kerak bo'lsa, metrolog, sifat menejeri va xavfsizlik mutaxassisi ishtirok etadi»"
+  },
+  {
+   "q": "Uslubiy material loyihasini kim tasdiqlaydi?",
+   "c": "Laboratoriya rahbari tomonidan",
+   "w": [
+    "Metrolog tomonidan",
+    "Ishchi guruh tomonidan",
+    "Manfaatdor bo'limlar tomonidan"
+   ],
+   "x": "«so'ng laboratoriya rahbari tomonidan tasdiqlanadi»"
+  },
+  {
+   "q": "Joriy etishdan oldin material nima qilinadi?",
+   "c": "Amaliyotda sinovdan o'tkaziladi",
+   "w": [
+    "Xodimlar imzosi bilan tasdiqlanadi",
+    "Arxivga olinadi va ro'yxatga olinadi",
+    "Elektron tizimda joylashtiriladi"
+   ],
+   "x": "«Joriy etishdan oldin material amaliyotda sinovdan o'tkaziladi»"
+  },
+  {
+   "q": "Material qayta ko'rilganda nima oshiriladi?",
+   "c": "Tahrir raqami",
+   "w": [
+    "Xodimlar soni",
+    "Tafovutlar soni",
+    "Reja muddati"
+   ],
+   "x": "«O'zgartirishlar tasdiqlanadi, tahrir raqami oshiriladi, o'zgarishlar tarixi saqlanadi»"
+  },
+  {
+   "q": "Material sifati nimalar bilan baholanadi?",
+   "c": "Foydalanuvchilar fikri va tafovutlar soni",
+   "w": [
+    "Tahrir raqami va tarqatilgan nusxalar soni",
+    "Reja muddati va ishlab chiqish resurslari",
+    "Mualliflar soni va hisobot shakllari soni"
+   ],
+   "x": "«Material sifati foydalanuvchilar fikri, tafovutlar soni, o'qitish samaradorligi va ichki audit natijalari bilan baholanadi»"
+  },
+  {
+   "q": "Takomillashtirish takliflari foydali bo'lsa, nima qilinadi?",
+   "c": "Materialga kiritiladi",
+   "w": [
+    "Hisobotga kiritiladi",
+    "Arxivga olinadi",
+    "Ro'yxatga olinadi"
+   ],
+   "x": "«Takliflar yig'iladi, baholanadi va foydali bo'lsa, materialga kiritiladi»"
+  }
+ ],
+ "130": [
+  {
+   "q": "Tizimli xato qaysi omillar bilan bog'liq?",
+   "c": "Kalibrlash, reaktiv yoki asbob",
+   "w": [
+    "Mavjud sharoit o'zgarishi",
+    "Ishonch darajasi va o'lchovlar soni",
+    "Texnik sabab va ketma-ket rad etish"
+   ],
+   "x": "«Tizimli xato kalibrlash, reaktiv yoki asbob bilan bog'liq»"
+  },
+  {
+   "q": "Mediana qaysi qiymatlarga kamroq sezgir?",
+   "c": "Chetga chiqqan qiymatlarga",
+   "w": [
+    "Ishonch darajasiga",
+    "Ishonch oralig'iga",
+    "Korrelyatsiya koeffitsientiga"
+   ],
+   "x": "«Mediana chetga chiqqan qiymatlarga kamroq sezgir»"
+  },
+  {
+   "q": "Nisbiy standart og'ish nimani ko'rsatadi?",
+   "c": "Tarqoqlikni o'rtachaga nisbatan foizda",
+   "w": [
+    "Eng katta va eng kichik qiymat farqini",
+    "Qoldiqlar orqali chiziqlilikni baholashni",
+    "Ikki natija farqining ahamiyatliligini"
+   ],
+   "x": "«tarqoqlikni o'rtachaga nisbatan foizda ko'rsatadi»"
+  },
+  {
+   "q": "Ishonch oralig'i qancha tor bo'lsa, natija qanday bo'ladi?",
+   "c": "Shuncha aniq",
+   "w": [
+    "Shuncha ishonchsiz",
+    "Shuncha tarqoq",
+    "Shuncha chetga chiqqan"
+   ],
+   "x": "«Oraliq qancha tor bo'lsa, natija shuncha aniq»"
+  },
+  {
+   "q": "Taqsimot normal bo'lmasa, qanday usullar ishlatiladi?",
+   "c": "Parametrik bo'lmagan usullar",
+   "w": [
+    "Student mezoniga asoslangan usullar",
+    "Ishonch oralig'iga tayangan usullar",
+    "Eng kichik kvadratlar usullari"
+   ],
+   "x": "«Taqsimot normal bo'lmasa, parametrik bo'lmagan usullar ishlatiladi»"
+  },
+  {
+   "q": "Miqdoriy aniqlash chegarasi qanday hisoblanadi?",
+   "c": "Blank signalining 10s ga mos",
+   "w": [
+    "Blank signalining 3s ga mos",
+    "Nazorat chegarasi 2s ga mos",
+    "Ishonch darajasi 95% ga mos"
+   ],
+   "x": "«miqdoriy aniqlash chegarasi 10s ga mos hisoblanadi»"
+  },
+  {
+   "q": "Dispersiya tahlili o'zgaruvchanlikni qaysi qismlarga ajratadi?",
+   "c": "Guruhlar o'rtasidagi farqdan va tasodifiy xatodan",
+   "w": [
+    "Kalibrlash grafigidan va regressiya tenglamasidan",
+    "Qo'pol xatodan va tizimli xatodan",
+    "Aniqlash chegarasidan va ishonch oralig'idan"
+   ],
+   "x": "«U natijalar o'zgaruvchanligining qaysi qismi guruhlar o'rtasidagi farqdan, qaysi qismi tasodifiy xatodan kelishini ko'rsatadi»"
+  },
+  {
+   "q": "Nazorat kartasida chegaralar qanday o'rnatiladi?",
+   "c": "O'rtacha ±2s va ±3s bo'yicha",
+   "w": [
+    "Blank signali 3s va 10s bo'yicha",
+    "Student koeffitsienti va n−1 bo'yicha",
+    "Qamrov max−min bo'yicha"
+   ],
+   "x": "«Chegaralar o'rtacha ±2s va ±3s bo'yicha o'rnatiladi»"
+  },
+  {
+   "q": "Natijalar qaysi ko'rsatkichlar bilan taqdim etiladi?",
+   "c": "O'rtacha, standart og'ish, o'lchovlar soni va ishonch oralig'i",
+   "w": [
+    "Mediana, dispersiya, qamrov va korrelyatsiya koeffitsienti",
+    "Tizimli xato, tasodifiy xato, qo'pol xato va qamrov",
+    "Blank signali, aniqlash chegarasi, noaniqlik va kritik qiymat"
+   ],
+   "x": "«Natijalar o'rtacha, standart og'ish, o'lchovlar soni va ishonch oralig'i bilan taqdim etiladi»"
+  },
+  {
+   "q": "Qaysi holat statistik hisoblashdagi tipik xatoga kiradi?",
+   "c": "Ishonch darajasini ko'rsatmaslik",
+   "w": [
+    "Hisoblash bosqichlarini hujjatlashtirish",
+    "Dastur natijalarini qo'lda tekshirish",
+    "Chetga chiqqan qiymat sababini yozib qo'yish"
+   ],
+   "x": "«taqsimotni tekshirmaslik, korrelyatsiya koeffitsientiga haddan tashqari tayanish, ishonch darajasini ko'rsatmaslik»"
+  },
+  {
+   "q": "Shubhali qiymatlarni aniqlash uchun qaysi mezonlar qo'llanadi?",
+   "c": "Dixon yoki Grabbs mezonlari",
+   "w": [
+    "t-mezon yoki F-mezon",
+    "Student koeffitsienti va t-mezon",
+    "Korrelyatsiya va regressiya mezonlari"
+   ],
+   "x": "«Shubhali qiymatlarni aniqlash uchun Dixon yoki Grabbs mezonlari qo'llanadi»"
+  }
+ ]
+}

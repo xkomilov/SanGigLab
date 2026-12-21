@@ -1,0 +1,522 @@
+{
+  "091": [
+    {
+      "q": "Laboratoriya bo'limlari qaysi omillarga qarab tuziladi?",
+      "c": "Xizmat darajasi, aholi soni va markazlashtirish darajasiga",
+      "w": [
+        "Xavf darajasi, obyektlar soni va tekshirish davriyligiga",
+        "Ifloslanish manbalari, kasallanish ma'lumotlari va qonuniy talablarga",
+        "Namuna soni, ko'rsatkichlar, muddatlar va mas'ullarga"
+      ],
+      "x": "«Laboratoriya bo'limlari xizmat darajasi (viloyat, shahar, tuman), xizmat ko'rsatiladigan aholi soni va markazlashtirish darajasiga qarab tuziladi.»"
+    },
+    {
+      "q": "Katta markazlarda va kichik hududlarda laboratoriyalar qanday tashkil etiladi?",
+      "c": "Katta markazlarda alohida bo'limlar, kichik hududlarda bitta laboratoriya",
+      "w": [
+        "Katta markazlarda bitta laboratoriya, kichik hududlarda alohida bo'limlar",
+        "Hamma hududda bakteriologik va virusologik bo'limlar tashkil etiladi",
+        "Viloyat, shahar va tuman bo'limlari bitta laboratoriyaga birlashtiriladi"
+      ],
+      "x": "«Katta markazlarda sanitariya-gigiyena, bakteriologik, virusologik va boshqa laboratoriyalar alohida bo'limlar, kichik hududlarda esa bitta laboratoriyaga birlashtiriladi»"
+    },
+    {
+      "q": "Laboratoriya bo'limlarini tashkil etishning asosiy tamoyillariga nima kiradi?",
+      "c": "Vazifalar va huquqlar aniq belgilanishi, takrorlanishning oldini olish",
+      "w": [
+        "Obyektlarni xavf darajasiga qarab guruhlash va tekshirish davriyligi",
+        "Resurslarni bo'limlar o'rtasida tarqatib, takroriy tahlil qilish",
+        "Natijalarni yillik hisobotda rahbariyatga taqdim etish tartibi"
+      ],
+      "x": "«Asosiy tamoyillar: vazifalar va huquqlar aniq belgilanishi, bo'limlar o'rtasida takrorlanishning oldini olish, resurslarni markazlashtirish va xavfsizlikni ta'minlash.»"
+    },
+    {
+      "q": "Namuna qabul qilish bosqichida nimalar tekshiriladi?",
+      "c": "Namuna holati, hajmi, harorati va hujjatlari",
+      "w": [
+        "Obyektlar soni, xavf darajasi, tekshirish davriyligi va muddatlari",
+        "Asbob holati, eskirishi, almashtirish muddatlari va texnik topshirig'i",
+        "Xodimlar malakasi, yuklamasi, ish haqi fondi va vaqt me'yorlari"
+      ],
+      "x": "«Qabul bosqichida namuna holati, hajmi, harorati va hujjatlari tekshiriladi, yaroqsiz namuna rad etiladi yoki shartli qabul qilinadi»"
+    },
+    {
+      "q": "Rejadan tashqari ish shakliga qaysi holatlar kiradi?",
+      "c": "Shikoyat, epidemiologik tekshiruv va avariya",
+      "w": [
+        "Muntazam monitoring, davriy nazorat va hisobot",
+        "Epidemiya xavfi bo'lgan shoshilinch holatlar",
+        "Yillik, choraklik va oylik reja bo'yicha tekshiruv"
+      ],
+      "x": "«Laboratoriya ishi rejali (muntazam monitoring, davriy nazorat), rejadan tashqari (shikoyat, epidemiologik tekshiruv, avariya) va shoshilinch (epidemiya xavfi) shakllarda tashkil etiladi.»"
+    },
+    {
+      "q": "Instrumental tahlil usullariga qaysilar kiradi?",
+      "c": "Fotometriya, xromatografiya, atom-absorbsiya, elektrokimyoviy",
+      "w": [
+        "Titrimetriya, gravimetriya, mikrobiologik ekish",
+        "Test-vositalar va ekspress usullar, gravimetriya",
+        "Gravimetriya, titrimetriya, test-vositalar va mikrobiologik ekish"
+      ],
+      "x": "«instrumental (fotometriya, xromatografiya, atom-absorbsiya, elektrokimyoviy)»"
+    },
+    {
+      "q": "Laboratoriya ish rejasi nimalarga asoslanadi?",
+      "c": "Nazorat dasturiga, xavf tahliliga va oldingi yillar natijalariga",
+      "w": [
+        "Uskunalar eskirishiga, reaktivlar zahirasiga va xodimlar soniga",
+        "Yuklama kartalariga, raqamli kalendarga va navbatchilik jadvaliga",
+        "Namuna oqimi diagrammalariga, ish grafiklariga va zahira vaqtiga"
+      ],
+      "x": "«Reja nazorat dasturiga, xavf tahliliga va oldingi yillar natijalariga asoslanadi va tegishli rahbarlar bilan kelishiladi»"
+    },
+    {
+      "q": "Xavfga asoslangan yondashuv nimaga imkon beradi?",
+      "c": "Cheklangan resurslarni eng muhim joylarga yo'naltirishga",
+      "w": [
+        "Barcha obyektlarni bir xil ko'rsatkichlar bo'yicha tekshirishga",
+        "Xodimlar sonini va ish haqi fondini hisoblashga",
+        "Namunalarni qabul qilmasdan rad etishga yo'naltirishga"
+      ],
+      "x": "«Bu yondashuv cheklangan resurslarni eng muhim joylarga yo'naltirishga imkon beradi»"
+    },
+    {
+      "q": "Yuklama qanday hisoblanadi?",
+      "c": "Ko'rsatkichlar sonini har bir tahlil uchun sarflanadigan vaqtga ko'paytirish orqali",
+      "w": [
+        "Namuna sonini asbob-uskunalar sonining yig'indisiga qo'shish orqali hisoblanadi",
+        "Nazorat obyektlari sonini tekshirish davriyligiga qo'shish orqali hisoblanadi",
+        "Tahlillar sonini reaktivlar saqlash muddatiga bo'lish orqali hisoblanadi"
+      ],
+      "x": "«Yuklama ko'rsatkichlar soni va har bir tahlil uchun sarflanadigan vaqtni ko'paytirish orqali hisoblanadi.»"
+    },
+    {
+      "q": "Laboratoriya axborot tizimi (LIMS) nimalarni avtomatlashtiradi?",
+      "c": "Namunani ro'yxatga olish, natijalarni yozish, bayonnoma va hisobotni tayyorlash",
+      "w": [
+        "Reaktivlar xaridi, asbob-uskunalar kalibrlash va xodimlarni o'qitish tartibini",
+        "Namuna olish, tashish, saqlash va tahlil muddatlarini belgilash ishlarini",
+        "Yuklamani hisoblash, ish haqi fondini taqsimlash va reja tuzish ishlarini"
+      ],
+      "x": "«Zamonaviy laboratoriyalarda laboratoriya axborot tizimi (LIMS) namunani ro'yxatga olish, tahlil natijalarini yozish, bayonnomani shakllantirish va hisobotni tayyorlashni avtomatlashtiradi.»"
+    }
+  ],
+  "092": [
+    {
+      "q": "Hujjatlarni ro'yxatga olish nimaga imkon beradi?",
+      "c": "Hujjat harakatini kuzatishga",
+      "w": [
+        "Hujjatlar saqlash muddatini belgilashga",
+        "Kamomad yoki ortiqchani aniqlashga",
+        "Qiymatliklar eskirishini hisoblashga"
+      ],
+      "x": "«Ro'yxatga olish hujjat harakatini kuzatishga imkon beradi»"
+    },
+    {
+      "q": "Sinov bayonnomasi laboratoriyaning qanday hujjati hisoblanadi?",
+      "c": "Laboratoriyaning asosiy natijaviy hujjati",
+      "w": [
+        "Ma'muriy buyruqlarning asosiy hujjati",
+        "Inventarizatsiya natijalarining asosiy hujjati",
+        "Texnik jurnallarning asosiy hujjati"
+      ],
+      "x": "«Sinov bayonnomasi laboratoriyaning asosiy natijaviy hujjati»"
+    },
+    {
+      "q": "Laboratoriya jurnallarining betlari qanday bo'ladi?",
+      "c": "Raqamlangan, tikilgan va muhrlangan",
+      "w": [
+        "Raqamlangan, muhrlangan va dalolatnomaga kiritilgan",
+        "Yorliqlangan, kalibrlangan va hisobdan chiqarilgan",
+        "Muhrlangan, ro'yxatga olingan va buyurtmachiga berilgan"
+      ],
+      "x": "«Har bir jurnal betlari raqamlangan, tikilgan va muhrlangan bo'ladi»"
+    },
+    {
+      "q": "Asbob-uskunalar asosiy vosita sifatida qanday raqam bilan hisobga olinadi?",
+      "c": "Inventar raqam asosida hisobga olinadi",
+      "w": [
+        "Ro'yxat raqami va muhr asosida hisobga olinadi",
+        "Sinov bayonnomasi raqami asosida hisobga olinadi",
+        "Moddiy javobgar shaxs shartnomasi asosida hisobga olinadi"
+      ],
+      "x": "«Asbob-uskunalar (tarozilar, spektrofotometrlar, xromatograflar) asosiy vositalar sifatida inventar raqam bilan hisobga olinadi.»"
+    },
+    {
+      "q": "Inventarizatsiyada kamomad yoki ortiqcha aniqlansa nima qilinadi?",
+      "c": "Dalolatnoma tuziladi va sabablar o'rganiladi",
+      "w": [
+        "Reaktivlar hisobdan chiqarilib, shartnoma qayta tuziladi",
+        "Hujjatlar yo'q qilinib, saqlash muddati belgilanadi",
+        "Qoldiq arxivga topshirilib, muhr qo'yiladi"
+      ],
+      "x": "«Kamomad yoki ortiqcha aniqlansa, dalolatnoma tuziladi va sabablar o'rganiladi.»"
+    },
+    {
+      "q": "Zaharli va kuchli ta'sir qiluvchi moddalar qayerda saqlanadi?",
+      "c": "Alohida sejfda, kalit mas'ul shaxsda",
+      "w": [
+        "Alohida jurnalda, kalit rahbarda",
+        "Inventar kartada, kalit ijrochida",
+        "Nomenklatura papkasida, kalit buxgalteriyada"
+      ],
+      "x": "«Ular alohida sejfda saqlanadi, kalit mas'ul shaxsda bo'ladi.»"
+    },
+    {
+      "q": "Moliyaviy hisobotlar nimalarni qamrab oladi?",
+      "c": "Tushum va xarajatlarni",
+      "w": [
+        "Tahlillar soni va buzilishlarni",
+        "Kamomad va ortiqcha qoldiqlarni",
+        "Reaktivlar va asboblar eskirishini"
+      ],
+      "x": "«Moliyaviy hisobotlar esa tushum va xarajatlarni qamrab oladi»"
+    },
+    {
+      "q": "Hujjatlar nomenklaturasi nima?",
+      "c": "Hujjat papkalari ro'yxati",
+      "w": [
+        "Jurnallar betlarini raqamlash tartibi",
+        "Inventarizatsiya komissiyasi a'zolari ro'yxati",
+        "Xodimlar mehnat hisobi jadvali"
+      ],
+      "x": "«Nomenklatura laboratoriyada yuritiladigan hujjat papkalari ro'yxati bo'lib, har bir papka uchun indeks, nomi va saqlash muddati yoziladi.»"
+    },
+    {
+      "q": "Rahbar yoki xodim almashganda qaysi hujjat tuziladi?",
+      "c": "Topshirish-qabul qilish dalolatnomasi",
+      "w": [
+        "Asbobni hisobdan chiqarish dalolatnomasi",
+        "Asbobni ishga tushirish dalolatnomasi",
+        "Sarf dalolatnomasi va talabnoma"
+      ],
+      "x": "«Rahbarlar almashganda yoki xodim ishdan ketganda topshirish-qabul qilish dalolatnomasi tuziladi va inventarizatsiya o'tkaziladi.»"
+    },
+    {
+      "q": "Elektron imzo bilan tasdiqlangan hujjat qanday yuridik kuchga ega?",
+      "c": "Qog'oz hujjatga teng yuridik kuchga",
+      "w": [
+        "Faqat ichki hisobot uchun ma'muriy kuchga",
+        "Zaxira nusxa sifatida cheklangan kuchga",
+        "Arxivda saqlash uchun muddatli kuchga"
+      ],
+      "x": "«Elektron imzo bilan tasdiqlangan hujjatlar qog'oz hujjatga teng yuridik kuchga ega.»"
+    },
+    {
+      "q": "Hujjat yuritish, hisob va hisobotning to'g'riligi uchun kim umumiy javobgar?",
+      "c": "Laboratoriya mudiri",
+      "w": [
+        "Moddiy javobgar xodim",
+        "Inventarizatsiya komissiyasi",
+        "Kadrlar bo'limi boshlig'i"
+      ],
+      "x": "«Laboratoriya mudiri hujjat yuritish, hisob va hisobotning to'g'riligi uchun umumiy javobgar.»"
+    }
+  ],
+  "093": [
+    {
+      "q": "Laboratoriyaning asosiy maqsadi nima?",
+      "c": "Atrof-muhit va ish sharoitlari holatini ob'ektiv baholab, kasalliklarning oldini olish",
+      "w": [
+        "Nazorat obyektlarini xavf darajasi bo'yicha guruhlab, tahlil vaqtini hisoblash",
+        "Yangi usullarni ishlab chiqib, xodimlarni xorijda o'qitishni tashkil etish",
+        "Laboratoriya xodimlarini o'qitib, uskunalarni bosqichma-bosqich yangilash ishlari"
+      ],
+      "x": "«atrof-muhit, mahsulot va ish sharoitlarining sanitariya-gigiyena holatini ob'ektiv, ishonchli baholash va shu orqali kasalliklarning oldini olishdir»"
+    },
+    {
+      "q": "Profilaktik yo'nalish nimaga qaratilgan?",
+      "c": "Zararli omillarni kasallik paydo bo'lishidan oldin aniqlash va bartaraf etishga",
+      "w": [
+        "Sanitariya qoidalari va me'yorlariga rioya etilishini tahlillar orqali tekshirishga",
+        "Yangi ifloslantiruvchilarni aniqlash va usullarni ishlab chiqishga",
+        "Natijaning xalqaro birliklarga bog'lanishini ta'minlashga qaratilgan"
+      ],
+      "x": "«Profilaktik yo'nalish zararli omillarni kasallik paydo bo'lishidan oldin aniqlash va bartaraf etishga qaratilgan.»"
+    },
+    {
+      "q": "Natijalarning ishonchliligi uchun nimalar kerak?",
+      "c": "Tasdiqlangan usullar, ichki sifat nazorati va kalibrlangan asboblar",
+      "w": [
+        "Zamonaviy uskunalar, xalqaro hamkorlik va raqamli hujjat aylanishi",
+        "Mijozlar so'rovi, ustoz-shogird tizimi va avtomatik ma'lumot yig'ish",
+        "Ilmiy tadqiqot, mijozlar qoniqishi va strategik reja ko'rsatkichlari"
+      ],
+      "x": "«Uni ta'minlash uchun tasdiqlangan usullar, ichki sifat nazorati, tashqi taqqoslash sinovlari, kalibrlangan asboblar va malakali xodimlar kerak.»"
+    },
+    {
+      "q": "Metrologik yo'nalish nimani ta'minlaydi?",
+      "c": "O'lchash birligining yagonaligini",
+      "w": [
+        "Natijalarning tezligi va ma'lumotlar xavfsizligini",
+        "Xodimlarning vakolatlilik yozuvlari yuritilishini",
+        "Nomuvofiqliklarning sabablari tahlil qilinishini"
+      ],
+      "x": "«Metrologik yo'nalish o'lchash birligining yagonaligini ta'minlaydi»"
+    },
+    {
+      "q": "Usullarni tasdiqlashda qaysi ko'rsatkichlar baholanadi?",
+      "c": "Aniqlik, takrorlanuvchanlik, aniqlash chegarasi, chiziqlilik va tanlovchanlik",
+      "w": [
+        "Natija vaqti, hujjatlarning to'liqligi, maslahat va mijozlar qoniqishi",
+        "Xavf darajasi, nomuvofiqlik, ichki audit va rahbariyat tahlili",
+        "Malakasi, vakolatlilik yozuvlari, o'qitish va ustoz-shogird tizimi"
+      ],
+      "x": "«aniqlik, takrorlanuvchanlik, aniqlash chegarasi, chiziqlilik va tanlovchanlik baholanadi»"
+    },
+    {
+      "q": "Kadrlar yo'nalishida yosh mutaxassislar uchun qaysi tizim qo'llanadi?",
+      "c": "Ustoz-shogird tizimi",
+      "w": [
+        "Ichki audit tizimi",
+        "Tashqi taqqoslash sinovlari tizimi",
+        "Qoniqish so'rovlari tizimi"
+      ],
+      "x": "«yosh mutaxassislar uchun ustoz-shogird tizimi qo'llanadi»"
+    },
+    {
+      "q": "Raqamlashtirish laboratoriya ishiga qanday ta'sir qiladi?",
+      "c": "Xatolarni kamaytiradi va natijalar tezligini oshiradi",
+      "w": [
+        "Eski uskunalarni yangilaydi va tahlil vaqtini qisqartiradi",
+        "Usullarni tasdiqlaydi va o'lchash noaniqligini baholaydi",
+        "Xodimlarni o'qitadi va vakolatlilik yozuvlarini yuritadi"
+      ],
+      "x": "«U xatolarni kamaytiradi, natijalar tezligini oshiradi, ma'lumotlar xavfsizligi va izlanuvchanligini ta'minlaydi»"
+    },
+    {
+      "q": "Strategik reja nimalar asosida tuziladi?",
+      "c": "Ehtiyojlarni tahlil qilish, resurslarni baholash va xavflarni aniqlash",
+      "w": [
+        "Nomuvofiqliklarni aniqlash, sabablarini tahlil qilish va natijani baholash",
+        "Buyurtmachilar shikoyatlari, qoniqish so'rovlari va hujjatlar to'liqligi",
+        "Xodimlarni xorijda o'qitish, tajriba almashish va xalqaro sinovlarda ishtirok"
+      ],
+      "x": "«U ehtiyojlarni tahlil qilish, resurslarni baholash, xavflarni aniqlash va ko'rsatkichlar tizimi asosida tuziladi»"
+    },
+    {
+      "q": "Sifatga yo'naltirilgan laboratoriya madaniyati nimaga asoslanadi?",
+      "c": "Xodimlarning mas'uliyati, ochiqligi va xatolarni yashirmasdan bildirishiga",
+      "w": [
+        "Nomuvofiqliklar uchun xodimlarni jazolash va tuzatuvchi choralar ko'rishga",
+        "Tashqi taqqoslash sinovlari, ichki audit va rahbariyat tahliliga",
+        "Uskunalar kalibrlanishi, usullar tasdiqlanishi va hujjatlar to'liqligiga"
+      ],
+      "x": "«Sifatga yo'naltirilgan laboratoriya madaniyati xodimlarning mas'uliyati, ochiqligi va xatolarni yashirmasdan bildirishiga asoslanadi.»"
+    },
+    {
+      "q": "Oldindan ogohlantiruvchi tizimlar istiqbolda nima orqali yaratiladi?",
+      "c": "Xavfni baholash, ekologik monitoring va kasallanish ma'lumotlarini birlashtirish",
+      "w": [
+        "Yangi ifloslantiruvchilarni aniqlash, hududiy xavf omillarini o'rganish va statistik tahlil",
+        "Xalqaro uslublarni joriy etish, tajriba almashish va xodimlarni xorijda o'qitish",
+        "Ichki audit, rahbariyat tahlili va mijozlar qoniqishi so'rovlarini birlashtirish"
+      ],
+      "x": "«Istiqbolda xavfni baholash, ekologik monitoring va kasallanish ma'lumotlarini birlashtirish orqali oldindan ogohlantiruvchi tizimlar yaratiladi.»"
+    }
+  ],
+  "094": [
+    {
+      "q": "Atrof-muhit obyektlarini tekshirishda laboratoriya qaysi ko'rsatkichlarni aniqlaydi?",
+      "c": "Fizik-kimyoviy, mikrobiologik va radiologik ko'rsatkichlarni",
+      "w": [
+        "Yoritilganlik, mikroiqlim va shovqin ko'rsatkichlarini",
+        "Ozuqaviy qiymat va qo'shimchalar ko'rsatkichlarini",
+        "Patogen mikroorganizmlar va identifikatsiya ko'rsatkichlarini"
+      ],
+      "x": "«fizik-kimyoviy, mikrobiologik va radiologik ko'rsatkichlarni aniqlaydi»"
+    },
+    {
+      "q": "Oziq-ovqat tekshiruvlarida laboratoriya nimalarni aniqlaydi?",
+      "c": "Og'ir metallar, pestitsidlar, mikotoksinlar va qo'shimchalar",
+      "w": [
+        "Changlanish, shovqin, tebranish va mikroiqlim darajasini",
+        "Havo tarkibi, yoritilganlik va elektromagnit maydonlarni",
+        "Ichimlik suvi, tuproq, chiqindilar va ochiq suv havzalarini"
+      ],
+      "x": "«laboratoriya og'ir metallar, pestitsidlar, mikotoksinlar, qo'shimchalar, mikrobiologik ko'rsatkichlar va ozuqaviy qiymatni aniqlaydi»"
+    },
+    {
+      "q": "Mehnat gigiyenasi natijalari nimaga asos bo'ladi?",
+      "c": "Kasb kasalliklarining oldini olish va mehnat sharoitlarini yaxshilash tadbirlariga",
+      "w": [
+        "Yuqumli kasalliklar manbasini aniqlash va patogenlarni identifikatsiya qilish tadbirlariga",
+        "Shaxsiy suv manbalari va uy-joy muhiti bo'yicha tavsiyalar tayyorlash tadbirlariga",
+        "Ichki audit va akkreditatsiya baholashlarini o'tkazish va tahlil qilish tadbirlariga"
+      ],
+      "x": "«Natijalar kasb kasalliklarining oldini olish va mehnat sharoitlarini yaxshilash tadbirlariga asos bo'ladi»"
+    },
+    {
+      "q": "Yuqumli kasalliklar va zaharlanishlar chog'ida laboratoriya nima qiladi?",
+      "c": "Patogen mikroorganizmlarni ajratib, identifikatsiya qiladi",
+      "w": [
+        "Namuna olib, konservatsiya qiladi va yorliq bilan ta'minlaydi",
+        "Atmosfera havosi va tuproqni radiologik ko'rsatkichlar bo'yicha o'lchaydi",
+        "Ish joylarida shovqin va tebranishni o'lchab, tadbirlarga asos beradi"
+      ],
+      "x": "«laboratoriya patogen mikroorganizmlarni ajratadi, identifikatsiya qiladi va manbani aniqlashga yordam beradi»"
+    },
+    {
+      "q": "Namuna olish xatosi natijalarga qanday ta'sir qiladi?",
+      "c": "Keyingi natijalarni ham ishonchsiz qiladi",
+      "w": [
+        "Parallel aniqlashlar natijasini o'zgartiradi",
+        "Noaniqlikni baholash va natijani tekshirishni osonlashtiradi",
+        "Bayonnomadagi xatolar soni kamayadi"
+      ],
+      "x": "«Namuna olish xatosi keyingi natijalarni ham ishonchsiz qiladi»"
+    },
+    {
+      "q": "Ichki sifat nazorati nimalardan iborat?",
+      "c": "Nazorat namunalari va takroriy aniqlashlardan",
+      "w": [
+        "Kalibrlash yozuvlari va reaktivlar jurnallaridan",
+        "Tashqi taqqoslash sinovlari va akkreditatsiya baholashlaridan",
+        "Ichki audit va rahbariyat tahlilidan iborat"
+      ],
+      "x": "«Laboratoriya ichki sifat nazoratini yuritadi (nazorat namunalari, takroriy aniqlashlar)»"
+    },
+    {
+      "q": "Asbob-uskunalar bilan ishlashda qaysi asbob ishlatilmaydi?",
+      "c": "Buzilgan yoki muddati o'tgan asbob",
+      "w": [
+        "Kalibrlangan va qiyoslangan asbob",
+        "Ishlatishdan oldin tekshirilgan asbob",
+        "Ish jurnalida holati yozilgan asbob"
+      ],
+      "x": "«Buzilgan yoki muddati o'tgan asbob ishlatilmaydi.»"
+    },
+    {
+      "q": "Katta laboratoriyada ish yo'nalishlari qaysilar?",
+      "c": "Suv va havo tahlili, oziq-ovqat, mehnat gigiyenasi, mikrobiologiya",
+      "w": [
+        "Namuna olish, tashish, saqlash, qabul qilish va ro'yxatga olish",
+        "Epidemiologlar, gigiyenistlar, shifokorlar va nazorat inspektorlari",
+        "Sifat ta'minoti, hujjatlashtirish, xavfsizlik va kadrlar malakasi"
+      ],
+      "x": "«Katta laboratoriyada ishlar yo'nalishlar bo'yicha taqsimlanadi: suv va havo tahlili, oziq-ovqat, mehnat gigiyenasi, mikrobiologiya.»"
+    },
+    {
+      "q": "Kichik laboratoriyada mutaxassislar qanday ishlaydi?",
+      "c": "Bir necha yo'nalishda ishlaydi",
+      "w": [
+        "Bir yo'nalishda ishlaydi",
+        "Ekologiya tashkilotlari bilan birga ishlaydi",
+        "Rahbariyat tahlili asosida ishlaydi"
+      ],
+      "x": "«Kichik laboratoriyada mutaxassislar bir necha yo'nalishda ishlaydi»"
+    },
+    {
+      "q": "Faoliyat sifatini baholash uchun qaysi ko'rsatkichlar belgilanadi?",
+      "c": "O'rtacha tahlil muddati va bayonnomadagi xatolar soni",
+      "w": [
+        "Namuna sifati va uskunalarning eskirishi darajasi",
+        "Reaktivlar yetishmasligi va kadrlar tanqisligi soni",
+        "Ichki audit va akkreditatsiya baholashlari soni"
+      ],
+      "x": "«o'rtacha tahlil muddati, takroriy aniqlashlarga ehtiyoj, bayonnomadagi xatolar soni va taqqoslash sinovlari natijalari»"
+    }
+  ],
+  "095": [
+    {
+      "q": "Laboratoriyada hajm qanday o'qiladi?",
+      "c": "Meniskning pastki qirrasi bo'yicha ko'z balandligida",
+      "w": [
+        "Meniskning yuqori qirrasi bo'yicha burun balandligida",
+        "Byuretka nol belgisi bo'yicha ko'z balandligida",
+        "Shkalaning ma'lum belgisi bo'yicha idish devoriga tegmasdan"
+      ],
+      "x": "«Hajm meniskning pastki qirrasi bo'yicha ko'z balandligida o'qiladi»"
+    },
+    {
+      "q": "Tortishda kimyoviy modda qanday tortiladi?",
+      "c": "Tortish idishi yoki qog'oz ishlatiladi",
+      "w": [
+        "Tarozi pallasiga to'g'ridan-to'g'ri solinadi",
+        "Issiq idishda, eksikatorda sovitmasdan tortiladi",
+        "Filtr qog'ozi va shisha tayoqcha ishlatiladi"
+      ],
+      "x": "«Kimyoviy modda to'g'ridan-to'g'ri tarozi pallasiga solinmaydi: tortish idishi yoki qog'oz ishlatiladi.»"
+    },
+    {
+      "q": "Kislotalarni suyultirishda qanday ish tutiladi?",
+      "c": "Kislota suvga oz-ozdan quyiladi",
+      "w": [
+        "Suv kislotaga oz-ozdan quyiladi",
+        "Kislota probirkada barmoq bilan aralashtiriladi",
+        "Kislota o'lchov kolbasida qizdirib suyultiriladi"
+      ],
+      "x": "«Kislotalarni suyultirishda kislota suvga oz-ozdan quyiladi.»"
+    },
+    {
+      "q": "Titrlashda ekvivalent nuqtaga yaqinlashganda titrant qanday beriladi?",
+      "c": "Tomchilab beriladi",
+      "w": [
+        "Byuretka nol belgisigacha to'ldiriladi",
+        "Parallel aniqlash bilan almashtiriladi",
+        "Rezina nok yordamida tortiladi"
+      ],
+      "x": "«Ekvivalent nuqtaga yaqinlashganda tomchilab beriladi.»"
+    },
+    {
+      "q": "Pipetkada suyuqlik qanday tortiladi?",
+      "c": "Rezina nok, avtomatik pipetka yoki pipetkali to'ldirgich yordamida",
+      "w": [
+        "Og'iz bilan, ishlatishdan oldin distillangan suv bilan chayib",
+        "Vakuum yordamida, Byuxner voronkasi va filtr qog'ozi orqali",
+        "Magnitli aralashtirgich, shisha tayoqcha yoki idish tutqich yordamida"
+      ],
+      "x": "«Pipetkada suyuqlik og'iz bilan emas, rezina nok, avtomatik pipetka yoki pipetkali to'ldirgich yordamida tortiladi.»"
+    },
+    {
+      "q": "Sentrifugada probirkalar qanday joylashtiriladi?",
+      "c": "Muvozanatlangan holda qarama-qarshi",
+      "w": [
+        "Muvozanatsiz holda bir tomonga joylashtiriladi",
+        "Qopqoq ochiq holda, asta-sekin aylantirilib",
+        "Idish tutqich bilan ushlangan holda barmoqqa qaratib"
+      ],
+      "x": "«Sentrifugada probirkalar muvozanatlangan holda qarama-qarshi joylashtiriladi.»"
+    },
+    {
+      "q": "Idish toza bo'lganda suv uning devorlarida qanday oqadi?",
+      "c": "Tomchi hosil qilmay, yupqa parda bo'lib",
+      "w": [
+        "Tomchi hosil qilib, devor bo'ylab to'xtab",
+        "Sachrab, eritma devorini shikastlab",
+        "Tomchilab, tayoqcha bo'ylab asta-sekin"
+      ],
+      "x": "«Idish toza bo'lsa, devorlarida suv tomchi hosil qilmay, yupqa parda bo'lib oqadi.»"
+    },
+    {
+      "q": "Bo'sh (nazorat) tajriba nima maqsadda ishlatiladi?",
+      "c": "Natijani tuzatish uchun ishlatiladi",
+      "w": [
+        "Kolbani distillangan suv bilan chayish uchun ishlatiladi",
+        "Eritmani belgigacha to'ldirish uchun ishlatiladi",
+        "Qizdirish haroratini nazorat qilish uchun ishlatiladi"
+      ],
+      "x": "«Bo'sh (nazorat) tajriba namuna kabi tayyorlanadi va natijani tuzatish uchun ishlatiladi.»"
+    },
+    {
+      "q": "Zaharli, uchuvchan moddalar qayerda ishlatiladi?",
+      "c": "Mo'rili shkafda",
+      "w": [
+        "Quritish shkafida",
+        "Muflel pechida",
+        "Eksikatorda"
+      ],
+      "x": "«Zaharli, uchuvchan moddalar mo'rili shkafda ishlatiladi.»"
+    },
+    {
+      "q": "Termometr suyuqlikka qanday tushiriladi?",
+      "c": "Vertikal, idish devori va tubiga tegmasdan",
+      "w": [
+        "Gorizontal, idish devori va tubiga tegib turgan holda",
+        "Sekin, devorga tegmasdan suzishi kuzatiladigan holda",
+        "Qiya, tutqich bilan ushlab, probirka og'ziga qaratib"
+      ],
+      "x": "«Termometr suyuqlikka vertikal tushiriladi, idish devori va tubiga tegmaydi»"
+    }
+  ]
+}

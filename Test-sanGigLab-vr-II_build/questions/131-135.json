@@ -1,0 +1,552 @@
+{
+  "131": [
+    {
+      "q": "Laboratoriyalararo qiyosiy sinovlar nimani anglatadi?",
+      "c": "Bir necha laboratoriya bir xil namunani tahlil qilib, natijalarni solishtirishini",
+      "w": [
+        "Tashkilotchi namunalarni tayyorlab, ishtirokchilarga tarqatib, natijalarni qayta ishlashini",
+        "Laboratoriya natijalarini ichki nazorat bilan tekshirib, tashqi baholamasligini",
+        "Laboratoriya natijalarini etalon laboratoriya natijasi bilan solishtirishini"
+      ],
+      "x": "«Laboratoriyalararo qiyosiy sinovlar bir necha laboratoriya bir xil namunani tahlil qilib, natijalarni o'zaro solishtirishini anglatadi.»"
+    },
+    {
+      "q": "Qiyosiy sinovlarning maqsadi nima?",
+      "c": "Tizimli xatolarni aniqlash, usul va xodimlar malakasini tasdiqlash",
+      "w": [
+        "Namuna tayyorlash paytidagi qiymatni aniqlash va etalon laboratoriyani tanlash",
+        "Namunalarni tayyorlash, qadoqlash va ishtirokchilarga tarqatish",
+        "Ishtirokchilar kodlarini maxfiy saqlash va hisobot chiqarish"
+      ],
+      "x": "«tizimli xatolarni aniqlash, usul va xodimlar malakasini tasdiqlash hamda buyurtmachilar ishonchini oshirishdir.»"
+    },
+    {
+      "q": "Malaka sinovlari (proficiency testing) nimani nazarda tutadi?",
+      "c": "Tashkilotchi tarqatgan namunani ko'p laboratoriya tahlil qilishini",
+      "w": [
+        "Ikki yoki bir necha laboratoriya o'rtasida natijalarni solishtirishni",
+        "Namunani etalon laboratoriya natijasi bilan solishtirishni",
+        "Tayyorlash paytidagi qiymatni ishtirokchilarga tarqatishni"
+      ],
+      "x": "«Malaka sinovlari (proficiency testing) tashkilotchi tarqatgan namunani ko'p laboratoriya tahlil qilishini nazarda tutadi.»"
+    },
+    {
+      "q": "Sinov namunasi ishtirokchi laboratoriyada qanday tahlil qilinadi?",
+      "c": "Oddiy namuna kabi, maxsus yoki qayta tahlil qilish mumkin emas",
+      "w": [
+        "Alohida e'tibor bilan tahlil qilish, natijani almashtirish mumkin",
+        "Boshqa laboratoriya bilan kelishib, ikki marta qayta tahlil qilib",
+        "Tashkilotchi talabidan tashqari, tezda ro'yxatga olmasdan"
+      ],
+      "x": "«Namuna qabul qilinadi, ro'yxatga olinadi va oddiy namuna kabi tahlil qilinadi, maxsus yoki qayta tahlil qilish mumkin emas.»"
+    },
+    {
+      "q": "Z-ball formulasida X nimani bildiradi?",
+      "c": "Tayinlangan qiymatni",
+      "w": [
+        "Laboratoriya natijasini",
+        "Natijaning noaniqligini",
+        "Hisobot taqsimotini"
+      ],
+      "x": "«bu yerda x — laboratoriya natijasi, X — tayinlangan qiymat»"
+    },
+    {
+      "q": "Z-ball qanday bo'lganda natija qoniqarsiz hisoblanadi?",
+      "c": "|z| ≥ 3 bo'lsa",
+      "w": [
+        "|z| ≤ 2 bo'lsa",
+        "2 < |z| < 3 bo'lsa",
+        "|En| ≤ 1 bo'lsa"
+      ],
+      "x": "«|z| ≥ 3 bo'lsa, qoniqarsiz hisoblanadi.»"
+    },
+    {
+      "q": "En-ball nimani hisobga oladi?",
+      "c": "Noaniqlikni hisobga oladi",
+      "w": [
+        "Nisbiy og'ish foizini hisobga oladi",
+        "Tayinlangan qiymatni hisobga oladi",
+        "Ishtirokchilar konsensusini hisobga oladi"
+      ],
+      "x": "«Z-ballga qo'shimcha En-ball (noaniqlikni hisobga oluvchi) yoki nisbiy og'ish foizi qo'llanishi mumkin.»"
+    },
+    {
+      "q": "Tayinlangan (maqsad) qiymat qanday aniqlanishi mumkin?",
+      "c": "Etalon laboratoriya natijasi yoki ishtirokchilar konsensusi",
+      "w": [
+        "Qoniqarsiz natija, ogohlantirish yoki qoniqarli natijalar o'rtachasi",
+        "Namunaning bir jinsliligi, barqarorligi va real matritsaga yaqinligi",
+        "Laboratoriyaning oddiy usuli, uskunasi va xodimlar malakasi bo'yicha"
+      ],
+      "x": "«etalon laboratoriya natijasi, tayyorlash paytidagi qiymat yoki ishtirokchilar konsensusi (mustahkam o'rtacha)»"
+    },
+    {
+      "q": "Qoniqarsiz natijaning sababi aniqlangach nima qilinadi?",
+      "c": "Tuzatish choralari ko'riladi va ularning samaradorligi tekshiriladi",
+      "w": [
+        "Natija almashtiriladi va boshqa laboratoriya bilan kelishiladi",
+        "Namuna qayta tayyorlanib, tashkilotchiga qaytariladi",
+        "Ishtirok yozuvlari yo'q qilinib, yillik hisobot yangilanadi"
+      ],
+      "x": "«Sabab aniqlanadi, tuzatish choralari ko'riladi va ularning samaradorligi tekshiriladi.»"
+    },
+    {
+      "q": "Qiyosiy sinovlarda xolislik qaysi tamoyil bilan ta'minlanadi?",
+      "c": "Natijalarni boshqa laboratoriyalar bilan kelishmaslik, ma'lumotni almashmaslik",
+      "w": [
+        "Natijalarni boshqa laboratoriyalar bilan solishtirib, ma'lumotni almashish",
+        "Namunani alohida e'tibor bilan tahlil qilish va natijani almashtirish",
+        "Ishtirokchilar kodlarini oshkor qilib, hisobotni tarqatish"
+      ],
+      "x": "«Natijalarni boshqa laboratoriyalar bilan kelishmaslik, ma'lumotni almashmaslik tamoyili xolislikni ta'minlaydi.»"
+    },
+    {
+      "q": "Z-ballar harakatida doimiy bir tomonlama siljish nimani bildirishi mumkin?",
+      "c": "Tizimli xato belgisi bo'lishi mumkin",
+      "w": [
+        "Tayinlangan qiymat noaniqligi belgisi bo'lishi mumkin",
+        "Namuna bir jinsli emas belgisi bo'lishi mumkin",
+        "Tashkilotchi statistik rejasi o'zgargani belgisi bo'lishi mumkin"
+      ],
+      "x": "«doimiy bir tomonlama siljish tizimli xato belgisi bo'lishi mumkin»"
+    }
+  ],
+  "132": [
+    {
+      "q": "Laboratoriya faoliyatini ma'lum davr uchun tahlil qilish nimani ko'rsatadi?",
+      "c": "Ishning natijadorligi va resurslardan foydalanish samaradorligini",
+      "w": [
+        "Xodimlar yuklamasi, uskunalar ish vaqti va xarajatlar nisbatini",
+        "Rejadan chetga chiqish sabablari va kuchli tomonlarni",
+        "Tendensiyalar, mavsumiy o'zgarishlar va takliflar bajarilishini"
+      ],
+      "x": "«Laboratoriya faoliyatini ma'lum davr uchun (chorak, yarim yil, yil) tahlil qilish ishning natijadorligi, sifati va resurslardan foydalanish samaradorligini ko'rsatadi»"
+    },
+    {
+      "q": "Davriy tahlilning maqsadi nima?",
+      "c": "Samarali jihatlarni mustahkamlash va muammolarni bartaraf etish",
+      "w": [
+        "Resurslar sarfini kamaytirish va xodimlar yuklamasini oshirish",
+        "Ko'rsatkichlarni belgilash va ma'lumotlarni jurnallardan yig'ish",
+        "Tahlil hisobotini rahbariyatga taqdim etish va muhokama qilish"
+      ],
+      "x": "«Maqsad samarali jihatlarni mustahkamlash va muammolarni bartaraf etishdir»"
+    },
+    {
+      "q": "Hajm ko'rsatkichlariga qaysilar kiradi?",
+      "c": "O'tkazilgan sinovlar soni va qabul qilingan namunalar soni",
+      "w": [
+        "Uskunalar ish vaqti, xodimlar yuklamasi va xarajatlar nisbati",
+        "Qisqa muddat, buyurtmachi qoniqishi va muddatni buzish holatlari",
+        "Nolga yaqin hodisa, to'liq o'qitish va yaxshi ish madaniyati"
+      ],
+      "x": "«Hajm ko'rsatkichlariga o'tkazilgan sinovlar soni, qabul qilingan namunalar soni, ob'ektlar bo'yicha taqsimot va ko'rsatkichlar kiradi.»"
+    },
+    {
+      "q": "Laboratoriya natijalarining ishonchliligini qaysi ko'rsatkichlar baholaydi?",
+      "c": "Takroriy tahlillar ulushi, nazorat namunalari natijalari, buyurtmachi shikoyatlari",
+      "w": [
+        "Baxtsiz hodisalar soni, o'qitish qamrovi va xavfsizlik tekshiruvlari natijalari",
+        "Xodimlar yuklamasi, uskunalardan foydalanish darajasi va reaktivlar sarfi",
+        "O'tkazilgan sinovlar soni, qabul qilingan namunalar soni va ob'ektlar taqsimoti"
+      ],
+      "x": "«Sifat ko'rsatkichlariga takroriy tahlillar ulushi, nazorat namunalari natijalari, qoniqarli malaka sinovlari, buyurtmachi shikoyatlari va tuzatuvchi choralar soni kiradi.»"
+    },
+    {
+      "q": "Muddat ko'rsatkichlari tahlilida nimalar o'rganiladi?",
+      "c": "Namunani qabul qilishdan natija berishgacha o'rtacha vaqt",
+      "w": [
+        "Bir tahlilga ketadigan o'rtacha xarajat va reaktivlar sarfi, energiya xarajatlari",
+        "Nomuvofiq natijalar ulushi va buyurtmachi shikoyatlari soni, takroriy tahlillar",
+        "Baxtsiz hodisalar soni va o'qitish qamrovi, xavfsizlik tekshiruvlari natijalari"
+      ],
+      "x": "«Namunani qabul qilishdan natija berishgacha o'rtacha vaqt va muddatni buzish holatlari soni tahlil qilinadi.»"
+    },
+    {
+      "q": "Xavfsizlik tahlilida nolga yaqin hodisa va to'liq o'qitish nimani bildiradi?",
+      "c": "Yaxshi ish madaniyatini",
+      "w": [
+        "Resurslardan oqilona foydalanishni",
+        "Buyurtmachi qoniqishining muhim belgisini",
+        "Davrlararo solishtirish imkoniyatini"
+      ],
+      "x": "«Nolga yaqin hodisa va to'liq o'qitish yaxshi ish madaniyatini bildiradi»"
+    },
+    {
+      "q": "Rejadan chetga chiqish yoki past ko'rsatkichlarning sabablariga qaysilar kiradi?",
+      "c": "Xodimlar yetishmasligi, uskuna nosozligi, reaktiv yetishmasligi",
+      "w": [
+        "Ko'rsatkichlarni aniq belgilamaslik, ma'lumotni to'liq yig'maslik",
+        "Eskirgan uskuna, yuklamaning notekisligi, yuqori sifat",
+        "Kuchli tomonlar, zaif tomonlar, yuklamaning notekisligi"
+      ],
+      "x": "«xodimlar yetishmasligi, uskuna nosozligi, reaktiv yetishmasligi, tashkiliy muammolar»"
+    },
+    {
+      "q": "Baholash mezonlariga ko'ra ko'rsatkich qanday baholanadi?",
+      "c": "Maqsadga erishgan, qisman erishgan yoki erishmagan",
+      "w": [
+        "O'sish, pasayish yoki barqarorlik holatida deb",
+        "Rejalashtirilgan, bajarilgan yoki tuzatilgan deb",
+        "Kuchli, zaif yoki ustuvor jihat deb"
+      ],
+      "x": "«ko'rsatkich maqsadga erishgan, qisman erishgan yoki erishmagan deb baholanadi»"
+    },
+    {
+      "q": "Nomuvofiqlik ulushi qaysi formula bilan hisoblanadi?",
+      "c": "Nomuvofiq natijalar soni / jami natijalar soni × 100",
+      "w": [
+        "Bajarilgan ish / rejalashtirilgan ish × 100",
+        "Barcha namunalar muddati yig'indisi / namunalar soni",
+        "Jami natijalar soni / nomuvofiq natijalar soni × 100"
+      ],
+      "x": "«nomuvofiqlik ulushi = nomuvofiq natijalar soni / jami natijalar soni × 100»"
+    },
+    {
+      "q": "Tahlil asosida tayyorlanadigan takliflar qanday bo'lishi kerak?",
+      "c": "Bajariladigan, muddati va mas'uli aniq",
+      "w": [
+        "Qisqa, aniq va tushunarli, rahbariyatga taqdim etiladigan",
+        "Maxfiy hisoblanadigan va faqat vakolatli shaxslarga beriladigan",
+        "Avvaldan kelishilgan, aniq va o'lchanadigan"
+      ],
+      "x": "«Takliflar bajariladigan, muddati va mas'uli aniq bo'lishi kerak»"
+    }
+  ],
+  "133": [
+    {
+      "q": "Istiqbolli reja nimani aniqlaydi?",
+      "c": "Laboratoriyaning kelgusi davrdagi maqsadlari, vazifalari va rivojlanish yo'nalishlarini",
+      "w": [
+        "Laboratoriyaning o'tgan davrdagi ish hajmi, sifat ko'rsatkichlari va nomuvofiqliklarini",
+        "Laboratoriyaning joriy resurslari, xodimlar yuklamasi va uskunalar holatini",
+        "Laboratoriyaning tashqi omillari, me'yoriy talablari va buyurtmachilar ehtiyojini"
+      ],
+      "x": "«Istiqbolli reja laboratoriyaning kelgusi davrdagi maqsadlari, vazifalari va rivojlanish yo'nalishlarini aniqlaydi.»"
+    },
+    {
+      "q": "Istiqbolli reja nimaga asoslangani uchun real va bajariladigan bo'ladi?",
+      "c": "O'tgan davr natijalari tahliliga asoslanadi",
+      "w": [
+        "Moliyaviy imkoniyat va daromad manbalariga asoslanadi",
+        "Tashqi omillar va xavflar baholashiga asoslanadi",
+        "Xodimlar va rahbariyat o'rtasidagi kelishuvga asoslanadi"
+      ],
+      "x": "«U o'tgan davr natijalari tahliliga asoslanadi, shu sababli real, bajariladigan va resurslar bilan ta'minlangan bo'ladi.»"
+    },
+    {
+      "q": "SWOT tahlil nimani tartibli ko'rsatadi?",
+      "c": "Kuchli, zaif tomonlar, imkoniyat va xavflarni",
+      "w": [
+        "Ustuvor yo'nalishlar, resurslar va muddatlarni",
+        "Maqsadlar, vazifalar va kutilayotgan natijalarni",
+        "Xodimlar, uskunalar va moliyaviy xarajatlarni"
+      ],
+      "x": "«SWOT tahlil kuchli, zaif tomonlar, imkoniyat va xavflarni tartibli ko'rsatadi»"
+    },
+    {
+      "q": "Istiqbol maqsadlari qanday bo'ladi?",
+      "c": "Aniq, o'lchanadigan, erishiladigan va muddatli",
+      "w": [
+        "Aniq, bajariladigan, tekshiriladigan va moslashuvchan",
+        "Umumiy, resurslar bilan ta'minlangan va yillik",
+        "Real, ustuvor, moliyalashtiriladigan va xavfsiz"
+      ],
+      "x": "«Istiqbol maqsadlari aniq, o'lchanadigan, erishiladigan va muddatli bo'ladi.»"
+    },
+    {
+      "q": "Ustuvor yo'nalishlar qaysi mezonlarga qarab tartiblanadi?",
+      "c": "Aholi salomatligiga ta'siri va qonuniy talablar",
+      "w": [
+        "Uskunalar eskirishi va xodimlar yetishmasligi",
+        "Reja bandlari soni va muddatlari",
+        "Daromad manbalari va shartnomalar soni"
+      ],
+      "x": "«yo'nalishlar ahamiyatiga qarab tartiblanadi: aholi salomatligiga ta'siri, qonuniy talablar, buyurtmachilar ehtiyoji va moliyaviy imkoniyat»"
+    },
+    {
+      "q": "Istiqbolli reja qaysi bo'limlardan iborat?",
+      "c": "Maqsad va vazifalar, tadbirlar, mas'ullar, muddatlar, resurslar",
+      "w": [
+        "Kuchli tomonlar, zaif tomonlar, imkoniyatlar, xavflar va ustuvorliklar",
+        "Uskunalar, reaktivlar, o'qitish, ta'mirlash va ish haqi xarajatlari",
+        "Bajarilgan tadbirlar, kechikishlar, sabablar, hisobotlar va tuzatishlar"
+      ],
+      "x": "«maqsad va vazifalar, tadbirlar, mas'ullar, muddatlar, resurslar, kutilayotgan natijalar va baholash ko'rsatkichlaridan iborat»"
+    },
+    {
+      "q": "Moliyaviy imkoniyatsiz reja nima bo'ladi?",
+      "c": "Bajarilmay qoladi",
+      "w": [
+        "Muddatlari qisqartiriladi",
+        "Xodimlarga ma'lum qilinadi",
+        "Yangi tahrirda tasdiqlanadi"
+      ],
+      "x": "«Moliyaviy imkoniyatsiz reja bajarilmay qoladi»"
+    },
+    {
+      "q": "Reja loyihasi muhokamadan so'ng kim tomonidan tasdiqlanadi?",
+      "c": "Yuqori rahbariyat tomonidan",
+      "w": [
+        "Bo'lim rahbarlari tomonidan",
+        "Mas'ul mutaxassislar tomonidan",
+        "Ishtirokchi xodimlar tomonidan"
+      ],
+      "x": "«so'ng yuqori rahbariyat tomonidan tasdiqlanadi»"
+    },
+    {
+      "q": "Istiqbolli reja tuzishdagi tipik xato qaysi?",
+      "c": "O'tgan davr tahlilsiz reja tuzish",
+      "w": [
+        "Rejani muntazam nazorat qilish va yangilash",
+        "Resurslarni va xavflarni hisobga olish",
+        "Maqsadlarni xodimlar bilan kelishish"
+      ],
+      "x": "«o'tgan davr tahlilsiz reja tuzish»"
+    },
+    {
+      "q": "Moslashuvchan reja nimaga imkon beradi?",
+      "c": "Asosiy maqsadlarni saqlab, vositalarni o'zgartirishga",
+      "w": [
+        "Vositalarni saqlab, asosiy maqsadlarni o'zgartirishga",
+        "Moliyalashtirishni to'xtatib, xavflarni baholamaslikka",
+        "Xodimlarni almashtirib, muddatlarni qisqartirishga"
+      ],
+      "x": "«Moslashuvchan reja asosiy maqsadlarni saqlab, vositalarni o'zgartirishga imkon beradi»"
+    },
+    {
+      "q": "Istiqbolli reja xodimlarga qanday tanishtiriladi?",
+      "c": "Umumiy yig'ilishda",
+      "w": [
+        "Yillik hisobotlarda",
+        "Individual rivojlanish rejasida",
+        "Ichki o'qitishda"
+      ],
+      "x": "«Reja xodimlarga umumiy yig'ilishda tanishtiriladi»"
+    }
+  ],
+  "134": [
+    {
+      "q": "Arizani baholash nimani aniqlaydi?",
+      "c": "Talablar aniq, bajariladigan va laboratoriya imkoniyatlariga mos ekanini",
+      "w": [
+        "Usullar validatsiyalangan, uskunalar kalibrlangan va yaroqli ekanini",
+        "Buyurtmachi bilan manfaatlar to'qnashuvi yo'qligini va maxfiylikni",
+        "Xodimlar yuklamasi, muddat va bayonnoma tayyorlash real ekanini"
+      ],
+      "x": "«Baholash arizadagi talablar aniq, bajariladigan va laboratoriya imkoniyatlariga mos ekanini aniqlaydi.»"
+    },
+    {
+      "q": "Arizani baholash nimaning oldini oladi?",
+      "c": "Noto'g'ri majburiyat olinishining",
+      "w": [
+        "Namuna olish tartibi buzilishining",
+        "Buyurtmachi shikoyatlari yozilishining",
+        "Usul aniqlash chegarasi o'zgarishining"
+      ],
+      "x": "«Bu baholash noto'g'ri majburiyat olinishining oldini oladi va natija sifatini kafolatlaydi.»"
+    },
+    {
+      "q": "Arizada namuna olish bilan bog'liq qaysi ma'lumot bo'lishi kerak?",
+      "c": "Namuna olish joyi va usuli",
+      "w": [
+        "Namuna olish bo'yicha mutaxassis va tashish vositalari",
+        "Namuna olish uchun asbob-uskuna va himoya vositalari",
+        "Namuna saqlash sharoiti va tahlil muddati"
+      ],
+      "x": "«namuna olish joyi va usuli»"
+    },
+    {
+      "q": "Ob'ekt xavfsizligini baholash uchun qanday ko'rsatkichlar aniqlanadi?",
+      "c": "Organoleptik, kimyoviy, mikrobiologik, radiologik va fizik",
+      "w": [
+        "Suv, havo, tuproq, oziq-ovqat va bino ko'rsatkichlari",
+        "Usul, uskuna, reaktiv, xodim va akkreditatsiya ko'rsatkichlari",
+        "Muddat, narx, shartnoma, ish dasturi va hisobot ko'rsatkichlari"
+      ],
+      "x": "«organoleptik, kimyoviy, mikrobiologik, radiologik va fizik»"
+    },
+    {
+      "q": "Natijani qaysi me'yor bilan solishtirish kim bilan kelishiladi?",
+      "c": "Buyurtmachi bilan kelishiladi",
+      "w": [
+        "Mas'ul shaxs bilan kelishiladi",
+        "Xodimlar bilan kelishiladi",
+        "Mas'ul mutaxassis bilan kelishiladi"
+      ],
+      "x": "«Natijani qaysi me'yor bilan solishtirish buyurtmachi bilan kelishiladi»"
+    },
+    {
+      "q": "Laboratoriyada ko'rsatkich bo'yicha imkoniyat bo'lmasa, nima qilinishi mumkin?",
+      "c": "Ish boshqa akkreditatsiyalangan laboratoriyaga topshirilishi yoki ariza rad etilishi",
+      "w": [
+        "Ariza qabul qilinib, ko'rsatkichlar ro'yxati kengaytirilishi yoki qisqartirilishi",
+        "Muddat o'zgartirilib, ish buyurtmachidan qabul qilinishi yoki qaytarilishi",
+        "Xodimlar o'qitilib, yangi usul rejalashtirilishi yoki ariza qaytarilishi"
+      ],
+      "x": "«ko'rsatkich bo'yicha ish boshqa akkreditatsiyalangan laboratoriyaga topshirilishi yoki ariza rad etilishi mumkin»"
+    },
+    {
+      "q": "Qaror qabul qilishda «qisman qabul qilish» nimani bildiradi?",
+      "c": "Ayrim ko'rsatkichlar bo'yicha ariza qisman qabul qilinadi",
+      "w": [
+        "Barcha ko'rsatkichlar bo'yicha ariza aniqlashtirish uchun qaytariladi",
+        "Ish boshqa laboratoriyaga topshirilib, ariza rad etiladi",
+        "Ariza qayta baholanib, shartnoma o'zgartiriladi"
+      ],
+      "x": "«qisman qabul qilinadi (ayrim ko'rsatkichlar)»"
+    },
+    {
+      "q": "Xavfli ob'ekt bilan ishlash uchun nimalar imkoniyati baholanadi?",
+      "c": "Himoya vositalari, maxsus xonalar va chiqindilarni yo'q qilish",
+      "w": [
+        "Xodimlar malakasi, o'qitish va yuklamasi hisobga olinishi",
+        "Namuna olish bo'yicha mutaxassis va tashish vositalari",
+        "Reaktivlar mavjudligi va usullar validatsiyasi tekshirilishi"
+      ],
+      "x": "«himoya vositalari, maxsus xonalar va chiqindilarni yo'q qilish imkoniyati baholanadi»"
+    },
+    {
+      "q": "Murakkab ob'ektlar bo'yicha ariza kelganda zarur bo'lsa nima o'tkaziladi?",
+      "c": "Tajriba sinovi",
+      "w": [
+        "Qayta baholash",
+        "Baholash varag'i",
+        "Xodimlarni o'qitish"
+      ],
+      "x": "«zarur bo'lsa, tajriba sinovi o'tkaziladi»"
+    },
+    {
+      "q": "Ariza qaysi holatlarda qayta baholanadi?",
+      "c": "Ob'ekt xususiyati boshqacha chiqsa yoki qo'shimcha ko'rsatkich talab qilinsa",
+      "w": [
+        "Buyurtmachi bilan manfaatlar to'qnashuvi aniqlansa yoki xolislik buzilsa",
+        "Reaktivlar va idishlar tayyorlansa yoki mas'ul tayinlansa",
+        "Sinovlar boshlansa yoki baholash varag'i to'ldirilsa"
+      ],
+      "x": "«ob'ekt xususiyati boshqacha chiqsa, qo'shimcha ko'rsatkich talab qilinsa»"
+    },
+    {
+      "q": "Laboratoriya xolislik uchun buyurtmachi bilan nimani tekshiradi?",
+      "c": "Manfaatlar to'qnashuvi yo'qligini",
+      "w": [
+        "Xodimlar malakasi yetarli ekanini",
+        "Muddat real ekanini",
+        "Usul va uskuna bor ekanini"
+      ],
+      "x": "«Laboratoriya buyurtmachi bilan manfaatlar to'qnashuvi yo'qligini va natijalarga ta'sir qilish ehtimoli yo'qligini tekshiradi.»"
+    }
+  ],
+  "135": [
+    {
+      "q": "Noto'g'ri tanlangan usul nimaga olib keladi?",
+      "c": "Natijani yaroqsiz qiladi, vaqt va resurslarni behuda sarflaydi",
+      "w": [
+        "Usulning aniqlash chegarasini me'yordan past qiladi, uskunani kalibrlaydi",
+        "Xodimlar malakasini oshiradi, mustaqil qaror qabul qilishni talab qiladi",
+        "Xalaqitlarni kamaytiradi, uskuna mavjudligini ta'minlaydi"
+      ],
+      "x": "«Noto'g'ri tanlangan usul natijani yaroqsiz qiladi, vaqt va resurslarni behuda sarflaydi.»"
+    },
+    {
+      "q": "Usul tanlash ko'nikmasi qanday shakllantiriladi?",
+      "c": "Nazariy bilim va amaliy mashqlar orqali",
+      "w": [
+        "Ilmiy adabiyotlar va seminarlar orqali",
+        "Usullar jadvali va narx taqqoslashi orqali",
+        "Mustaqil ish va ustoz hamkorligi orqali"
+      ],
+      "x": "«ko'nikma nazariy bilim va amaliy mashqlar orqali shakllantiriladi»"
+    },
+    {
+      "q": "Usul tanlash mezonlari qatoriga qaysi javob kiradi?",
+      "c": "Aniqlash chegarasi, diapazon, aniqlik va takrorlanuvchanlik",
+      "w": [
+        "Mashqlar tahlili, mustaqil ish, ustoz maslahati va muhokama",
+        "Nazariy asoslar, tanishuv, ko'rsatma bo'yicha tanlash va asoslash",
+        "Titrimetriya, fotometriya, potensiometriya va xromatografiya"
+      ],
+      "x": "«aniqlash chegarasi, diapazon, aniqlik va takrorlanuvchanlik, tanlovchanlik, xalaqit»"
+    },
+    {
+      "q": "Vazifani tahlil qilishda o'quvchi qaysi savollarga javob berishni o'rganadi?",
+      "c": "Aniqlanadigan modda nima, me'yor qancha, namuna qanday",
+      "w": [
+        "Usul qanday validatsiyalangan, uskuna qanday kalibrlangan, reaktiv qanday",
+        "Aniqlash chegarasi qancha, xalaqit qanday, uskuna qanday",
+        "Ob'ekt qanday xavfli, chiqindi qancha, narx qanday"
+      ],
+      "x": "«aniqlanadigan modda nima, me'yor qancha, namuna qanday»"
+    },
+    {
+      "q": "Bir ko'rsatkichni aniqlash uchun bir necha usul bo'lsa, ular nimalar bo'yicha jadvalda taqqoslanadi?",
+      "c": "Sezgirlik, aniqlik, davomiylik, narx",
+      "w": [
+        "Zaharli reaktivlar, harorat, bosim, radiatsiya",
+        "Matritsa, konservatsiya, mineralizatsiya, ekstraksiya",
+        "Qo'llanish sohasi, mohiyati, sezgirligi, cheklovlar"
+      ],
+      "x": "«sezgirlik, aniqlik, davomiylik, narx»"
+    },
+    {
+      "q": "Qattiqlik qaysi usullarda aniqlanadi?",
+      "c": "Titrimetriya yoki ion-selektiv usulda",
+      "w": [
+        "Fotometriya yoki voltamperometriya usulida",
+        "Xromatografiya yoki atom-absorbsion usulda",
+        "Potensiometriya yoki mikrobiologik ekish usulida"
+      ],
+      "x": "«qattiqlik titrimetriya yoki ion-selektiv usulda aniqlanadi»"
+    },
+    {
+      "q": "Soha tashqarisidagi usul ishlatilsa, o'quvchi nima qilishni o'rganadi?",
+      "c": "Buyurtmachiga ma'lum qilishni",
+      "w": [
+        "Muqobil usullarni ko'rib chiqishni",
+        "Tajriba sinovini o'tkazib, tahlil qilishni",
+        "Mustaqil ishlab, yangi usullarni o'rganishni"
+      ],
+      "x": "«soha tashqarisidagi usulni ishlatmaslikni, aks holda buyurtmachiga ma'lum qilishni o'rganadi»"
+    },
+    {
+      "q": "Tanlangan usul laboratoriya sharoitida verifikatsiya qilinganda nimalar tekshiriladi?",
+      "c": "Nazorat namunalari, takrorlanuvchanlik, aniqlash chegarasi",
+      "w": [
+        "Matritsa, xalaqit, narx va uskuna mavjudligi",
+        "Sezgirlik, davomiylik, xavfsizlik va chiqindilar",
+        "Qo'llanish sohasi, mohiyati, sezgirligi va cheklovlar"
+      ],
+      "x": "«nazorat namunalari, takrorlanuvchanlik, aniqlash chegarasi»"
+    },
+    {
+      "q": "Vaziyatli mashqlarga qaysi topshiriq misol bo'ladi?",
+      "c": "Ichimlik suvida nitratni aniqlash",
+      "w": [
+        "Ish xonasi havosida nitratni aniqlash",
+        "Oziq-ovqatda formaldegidni o'lchash",
+        "Ichimlik suvida og'ir metallarni aniqlash"
+      ],
+      "x": "«ichimlik suvida nitratni aniqlash»"
+    },
+    {
+      "q": "Usullarni taqqoslashda xavfsizlik va chiqindilar jihatidan qaysi usulni afzal ko'rish o'rganiladi?",
+      "c": "Kamroq xavfli muqobil usulni",
+      "w": [
+        "Yuqori haroratli zaharli reaktivli usulni",
+        "Eng sezgir va tanish usulni",
+        "Sezgirlik yetarli va uskunasi mavjud usulni"
+      ],
+      "x": "«kamroq xavfli muqobil mavjud bo'lsa, uni afzal ko'rishni o'rganadi»"
+    },
+    {
+      "q": "Usul tanlashdagi tipik xato qaysi?",
+      "c": "Faqat tanish usulni tanlash",
+      "w": [
+        "Tanlov mezonlari ro'yxatini ishlatish",
+        "Aniqlash chegarasini hisobga olish",
+        "Akkreditatsiya sohasini tekshirish"
+      ],
+      "x": "«faqat tanish usulni tanlash»"
+    }
+  ]
+}
