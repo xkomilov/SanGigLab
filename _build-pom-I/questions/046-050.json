@@ -1,0 +1,562 @@
+{
+ "046": [
+  {
+   "q": "Ekologiya fani nimani o'rganadi?",
+   "c": "Organizmlarning bir-biri va yashash muhiti bilan munosabatlarini",
+   "w": [
+    "Kasallik paydo bo'lishi va salbiy oqibatlarini kamaytirish choralarini",
+    "Ommaviy hodisalar haqidagi ma'lumotlarni yig'ish va tahlil qilishni",
+    "Shaxsiy qo'l gigiyenasi va xavfsiz ovqatlanish qoidalarini"
+   ],
+   "x": "«Ekologiya tirik organizmlarning bir-biri va yashash muhiti bilan o'zaro munosabatlarini o'rganadigan fandir.»"
+  },
+  {
+   "q": "Suv havzasiga ko'p oziq moddalar tushganda organik qoldiqlarning parchalanishi nimaga olib keladi?",
+   "c": "Erigan kislorodga bo'lgan ehtiyojning ortishiga",
+   "w": [
+    "Erigan kislorodga bo'lgan talabning kamayishiga",
+    "Suv o'tlari ko'payishining kislorodsiz to'xtashiga",
+    "Suvdagi oziq moddalar miqdorining kamayishiga"
+   ],
+   "x": "«Organik qoldiqlar parchalanishi erigan kislorodga ehtiyojni oshiradi.»"
+  },
+  {
+   "q": "Faqat bitta xonadonda suvning rangi o'zgargan bo'lsa, qo'shimcha ravishda nima tekshiriladi?",
+   "c": "Bino ichidagi quvur va suvni saqlash sharoiti",
+   "w": [
+    "Turli ko'chalarning umumiy ta'minot manbai",
+    "Suv havzasidagi turlar tarkibi va organizmlar soni",
+    "Xonadondagi kishilarning profilaktik emlashlari"
+   ],
+   "x": "«Faqat bitta xonadonda muammo bo'lsa, bino ichidagi quvur va suvni saqlash sharoiti ham tekshiriladi.»"
+  },
+  {
+   "q": "Ishlab chiqarishda chang chiqishini kamaytirish profilaktikaning qaysi turiga kiradi?",
+   "c": "Kasallikdan oldingi birlamchi profilaktikaga",
+   "w": [
+    "Erta aniqlashga oid ikkilamchi profilaktikaga",
+    "Asoratlarni kamaytiruvchi uchlamchi profilaktikaga",
+    "Ijobiy natijani tasdiqlovchi skrining tekshiruviga"
+   ],
+   "x": "«Suv manbaini ifloslanishdan himoyalash, ishlab chiqarishda chang chiqishini kamaytirish va oziq-ovqatni xavfsiz saqlash kasallik yuzaga kelishidan oldin bajariladi.»"
+  },
+  {
+   "q": "Mavjud kasallikning asoratlarini kamaytirish qaysi profilaktika turiga mansub?",
+   "c": "Uchlamchi profilaktika",
+   "w": [
+    "Birlamchi profilaktika",
+    "Ikkilamchi profilaktika",
+    "Shaxsiy qo'l gigiyenasi"
+   ],
+   "x": "«Kasallikni erta aniqlash va o'z vaqtida yordam berish ikkilamchi, mavjud kasallik asoratlarini kamaytirish uchlamchi profilaktikaga kiradi»"
+  },
+  {
+   "q": "Skrining qanday vazifani bajaradi?",
+   "c": "Alomatsiz kishilardan qo'shimcha tekshiruv talab qiluvchilarni aniqlaydi",
+   "w": [
+    "Alomatli bemorlarga qo'shimcha tekshiruvsiz yakuniy tashxisni belgilaydi",
+    "Mavjud kasallik asoratlarini kamaytirish uchun davolash rejasini tuzadi",
+    "Har bir odam o'z xatti-harakatini nazorat qilishini baholaydi"
+   ],
+   "x": "«Skrining muayyan guruhdagi tashqi alomatsiz kishilar orasidan qo'shimcha tekshiruv talab qiladiganlarni aniqlashga xizmat qiladi.»"
+  },
+  {
+   "q": "Skriningdagi xato salbiy natija qanday oqibatga olib kelishi mumkin?",
+   "c": "Muammoning kech aniqlanishiga",
+   "w": [
+    "Keraksiz xavotir va tekshiruvlarga",
+    "Yakuniy tashxisning erta qo'yilishiga",
+    "Tekshiruv hajmining keraksiz ortishiga"
+   ],
+   "x": "«Xato ijobiy natijalar keraksiz xavotir va tekshiruvlarga, xato salbiy natijalar esa muammoning kech aniqlanishiga olib kelishi mumkin.»"
+  },
+  {
+   "q": "Bir kishidan uchta namuna olinib, har birida ikkita ko'rsatkich tekshirilsa, qanday hisob to'g'ri?",
+   "c": "Bitta odam, uchta namuna va oltita natija",
+   "w": [
+    "Uchta odam, bitta namuna va oltita natija",
+    "Bitta odam, oltita namuna va uchta natija",
+    "Ikkita odam, uchta namuna va uchta natija"
+   ],
+   "x": "«bir kishidan uchta namuna olinib, har birida ikkita ko'rsatkich tekshirilgan bo'lsa, bitta odam, uchta namuna va oltita natija mavjud.»"
+  },
+  {
+   "q": "200 namunadan 10 tasi va 50 namunadan 5 tasi talabga mos kelmasa, ulushlar qanday chiqadi?",
+   "c": "Birinchi hududda 5 foiz, ikkinchisida 10 foiz",
+   "w": [
+    "Birinchi hududda 10 foiz, ikkinchisida 5 foiz",
+    "Birinchi hududda 2 foiz, ikkinchisida 5 foiz",
+    "Ikkala hududda ham ulush 10 foizga teng bo'ladi"
+   ],
+   "x": "«Ulush esa birinchi hududda 5 foiz, ikkinchisida 10 foiz chiqadi.»"
+  },
+  {
+   "q": "Turli hajmdagi guruhlarni qiyoslashda qaysi ko'rsatkich ko'proq ma'lumot beradi?",
+   "c": "Umumiy songa nisbatan olingan ulush",
+   "w": [
+    "Nomuvofiq namunalarning mutlaq soni",
+    "Eng yuqori natijaning alohida qiymati",
+    "Uchta shartli o'lchovning o'rtacha soni"
+   ],
+   "x": "«Turli hajmdagi guruhlarni qiyoslashda esa umumiy songa nisbatan ulush ko'proq ma'lumot beradi.»"
+  },
+  {
+   "q": "Muhit ta'sirini baholashda eng yuqori o'lchov qiymatiga qanday yondashiladi?",
+   "c": "Sababi aniqlanmasdan chiqarib tashlanmaydi",
+   "w": [
+    "Xatoli yozuv sifatida darhol chiqarib tashlanadi",
+    "O'rtacha qiymat bilan bir xil deb hisoblanadi",
+    "Hisobga olinmay, kuzatuv vaqti o'rganiladi"
+   ],
+   "x": "«Sababi aniqlanmasdan eng yuqori qiymatni chiqarib tashlash mumkin emas»"
+  }
+ ],
+ "047": [
+  {
+   "q": "Atmosfera havosining asosiy fizik xususiyatlari qaysi qatorda to'g'ri berilgan?",
+   "c": "Harorat, bosim, namlik, zichlik va harakat",
+   "w": [
+    "Harorat, bosim, quyosh, devor va asfalt",
+    "Harorat, namlik, konveksiya, kimyoviy modda va transport",
+    "Bosim, hajm, massa, konsentratsiya va vaqt"
+   ],
+   "x": "«Atmosfera havosining asosiy fizik xususiyatlari harorat, bosim, namlik, zichlik va harakat bilan ifodalanadi.»"
+  },
+  {
+   "q": "Ochiq maydonda havo haroratini o'lchashda datchik qanday joylashtiriladi?",
+   "c": "Quyoshdan himoyalanib, havo erkin almashadigan holda",
+   "w": [
+    "Sezgir qismi to'g'ridan-to'g'ri quyosh tushadigan holda",
+    "Quyoshdan himoyalanib, atrofida havo almashmaydigan holda",
+    "Devor va asfaltning mahalliy ta'siri baholanmaydigan holda"
+   ],
+   "x": "«Ochiq maydondagi o'lchovda datchik quyosh nurlanishidan himoyalanadi, lekin uning atrofida havo erkin almashishi ta'minlanadi.»"
+  },
+  {
+   "q": "Balandlik ortishi bilan atmosfera bosimi nima sababdan pasayadi?",
+   "c": "Ustki havo massasi kamayadi",
+   "w": [
+    "Havo harorati doim ko'tariladi",
+    "Havoning to'yingan bug' bosimi ortadi",
+    "Havo harakati va shamol tezligi ortadi"
+   ],
+   "x": "«Balandlik ortishi bilan ustki havo massasi kamayadi va odatda atmosfera bosimi ham pasayadi»"
+  },
+  {
+   "q": "985 hPa bosim kilopaskalda qancha bo'ladi?",
+   "c": "98,5 kPa",
+   "w": [
+    "985 kPa",
+    "9,85 kPa",
+    "0,985 kPa"
+   ],
+   "x": "«Shunga ko'ra 985 hPa qiymat 98 500 Pa yoki 98,5 kPa bo'ladi.»"
+  },
+  {
+   "q": "Standart atmosfera bosimi qancha gektopaskalga teng?",
+   "c": "1013,25 hPa",
+   "w": [
+    "999,9 hPa",
+    "101 325 hPa",
+    "985,00 hPa"
+   ],
+   "x": "«Standart atmosfera 101 325 Pa yoki 1013,25 hPa ga teng.»"
+  },
+  {
+   "q": "Dengiz sathiga keltirilgan bosim mahalliy qiymat sifatida ishlatilsa, nima yuz beradi?",
+   "c": "Mahalliy qiymat o'rnida tizimli xato beradi",
+   "w": [
+    "Stansiyalar ma'lumotlarini qiyoslab bo'lmay qoladi",
+    "Barometr haqiqiy bosimni qayd etishdan to'xtaydi",
+    "Balandlik ta'siri hisobdan butunlay yo'qoladi"
+   ],
+   "x": "«Ob-havo ilovasidan olingan son dengiz sathiga keltirilgan bo'lsa, uni avtomatik ravishda mahalliy qiymat sifatida ishlatish tizimli xato beradi»"
+  },
+  {
+   "q": "Bosim va tarkib o'zgarmaganda harorat ortsa, havo zichligi qanday o'zgaradi?",
+   "c": "Havo kengayadi va zichligi kamayadi",
+   "w": [
+    "Havo kengayadi va zichligi ko'payadi",
+    "Havo kengayadi, ammo zichligi o'zgarmaydi",
+    "Havo hajmi va zichligi o'zgarmay qoladi"
+   ],
+   "x": "«harorat ortishi bilan havo kengayadi va uning zichligi kamayadi.»"
+  },
+  {
+   "q": "Haqiqiy bug' bosimi 1,2 kPa, to'yingan bug' bosimi 2,4 kPa bo'lsa, nisbiy namlik qancha?",
+   "c": "50 foiz",
+   "w": [
+    "20 foiz",
+    "12 foiz",
+    "36 foiz"
+   ],
+   "x": "«Demak, nisbiy namlik 50 foiz.»"
+  },
+  {
+   "q": "Meteorologiyada shamol yo'nalishi qanday nomlanadi?",
+   "c": "Havo qaysi tomondan kelayotganiga qarab",
+   "w": [
+    "Havo qaysi tomonga ketayotganiga qarab",
+    "Aholi yashaydigan hudud joylashuviga qarab",
+    "Anemometr kosachalari aylanishiga qarab"
+   ],
+   "x": "«Meteorologiyada shamol yo'nalishi havo qaysi tomondan kelayotganiga qarab nomlanadi.»"
+  },
+  {
+   "q": "Kosachali anemometr juda sust oqimda siljimasa, avval nima qilinadi?",
+   "c": "Asbobning boshlang'ich sezgirligi tekshiriladi",
+   "w": [
+    "Xonada havo mutlaqo harakatsiz degan xulosa chiqariladi",
+    "Kosachalarning botiq va qavariq tomonlari almashtiriladi",
+    "Psixrometr ko'rsatkichi bilan tezlik almashtiriladi"
+   ],
+   "x": "«Strelka yoki hisoblagich siljimaganda avval asbobning boshlang'ich sezgirligi tekshiriladi.»"
+  },
+  {
+   "q": "Harorat inversiyasida aralashmalar yerga yaqin to'planishiga nima sabab bo'ladi?",
+   "c": "Iliq qatlam vertikal aralashishni cheklaydi",
+   "w": [
+    "Yer yuzasi qizib, havo yuqoriga ko'tariladi",
+    "Kuchli shamol havo qatlamlarini aralashtiradi",
+    "Sovuq qatlam iliq havo ustiga joylashib oladi"
+   ],
+   "x": "«Harorat inversiyasida esa pastdagi sovuqroq havo ustida iliq qatlam joylashadi. Bunday barqaror qatlam vertikal aralashishni cheklab, ayrim aralashmalarning yerga yaqin to'planishiga sharoit yaratadi»"
+  }
+ ],
+ "048": [
+  {
+   "q": "Tashqi muhit omillarining gigiyenik ahamiyati nimalarga bog'liq?",
+   "c": "Ta'sir kuchi, davomiyligi, kirish yo'li va sezuvchanlikka",
+   "w": [
+    "Manba nomi, hudud aholisi soni va xona harorati darajasiga",
+    "O'lchov birligi, asbob turi va protokol raqamiga",
+    "Ish jadvali, tanaffus soni va asbob qulayligiga"
+   ],
+   "x": "«Ularning gigiyenik ahamiyati ta'sir kuchi, davomiyligi, organizmga kirish yo'li va odamning sezuvchanligiga bog'liq.»"
+  },
+  {
+   "q": "Ish yuzasiga tushayotgan yorug'lik qaysi birlikda o'lchanadi?",
+   "c": "Lyuksda",
+   "w": [
+    "Metr taqsim sekundda",
+    "Havo hajmiga nisbatan",
+    "Oziq-ovqat massasiga nisbatan"
+   ],
+   "x": "«Masalan, yorug'likning ish yuzasiga tushishi lyuksda, havo tezligi metr taqsim sekundda o'lchanadi.»"
+  },
+  {
+   "q": "Issiq sharoitda termoregulyatsiya tana haroratini qanday saqlaydi?",
+   "c": "Ter ajralishi kuchayishi orqali",
+   "w": [
+    "Issiqlik hosil bo'lishi ko'payishi orqali",
+    "Ter ajralishi keskin kamayishi orqali",
+    "Terning bug'lanishi qiyinlashishi orqali"
+   ],
+   "x": "«sovuqda issiqlik hosil bo'lishi ko'payadi, issiqda esa ter ajralishi kuchayadi»"
+  },
+  {
+   "q": "Mikroiqlimda harorat va namlik yuqori bo'lsa, qaysi holat rivojlanishi mumkin?",
+   "c": "Gipertermiya",
+   "w": [
+    "Gipotermiya",
+    "Eshitishning pasayishi",
+    "Eshitish qobiliyatiga zarar"
+   ],
+   "x": "«yuqori harorat va namlikda gipertermiya, sovuqda gipotermiya rivojlanishi mumkin.»"
+  },
+  {
+   "q": "Tebranish odamga qanday ikki yo'l bilan o'tishi mumkin?",
+   "c": "Tayanch yuzasi orqali yoki qo'l asbobi orqali",
+   "w": [
+    "Nafas yo'li orqali yoki iflos ovqat orqali",
+    "Ichimlik suvi orqali yoki bevosita aloqa orqali",
+    "Iliq havo oqimi orqali yoki nurlanish orqali"
+   ],
+   "x": "«Tebranish butun tanaga tayanch yuzasi orqali yoki mahalliy ravishda qo'l asbobi orqali o'tishi mumkin.»"
+  },
+  {
+   "q": "Kimyoviy moddaning hidi sezilmasligi nimani anglatadi?",
+   "c": "Sharoit xavfsizligi tasdiqlanmaydi",
+   "w": [
+    "Ish joyi havosi xavfsiz deb olinadi",
+    "Moddaning miqdori xavfli darajada emas",
+    "O'lchash usuli qo'llanishi shart emas"
+   ],
+   "x": "«Moddaning hidi sezilmasligi xavfsiz sharoitni tasdiqlamaydi.»"
+  },
+  {
+   "q": "Sexning uzoq burchagida olingan havo sinamasi nimani aks ettirmasligi mumkin?",
+   "c": "Ishchi nafas zonasidagi qisqa muddatli ko'tarilishni",
+   "w": [
+    "Ish kiyimini uy kiyimidan ajratish va topshirish tartibini",
+    "Havo sinamasi olingan ish vaqtining yozuvini",
+    "Qo'lqop materialining erituvchiga mosligini"
+   ],
+   "x": "«Sexning uzoq burchagida olingan natija ishchi nafas olayotgan joydagi qisqa muddatli ko'tarilishni aks ettirmasligi mumkin.»"
+  },
+  {
+   "q": "Ish kiyimini uy kiyimidan ajratish qanday foyda beradi?",
+   "c": "Iflosni boshqa joyga olib chiqish ehtimolini kamaytiradi",
+   "w": [
+    "Hamma erituvchilardan terini to'liq himoya qilishni ta'minlaydi",
+    "Ish joyi havosidagi modda miqdorini aniqlashni osonlashtiradi",
+    "Qo'lqop materialining mosligini tekshirishni keraksiz qiladi"
+   ],
+   "x": "«Ish kiyimini uy kiyimidan ajratish ifloslikni boshqa joyga olib chiqish ehtimolini kamaytiradi»"
+  },
+  {
+   "q": "Xom go'shtdan keyin qo'lini yuvmagan xodim toza taxtani ushlasa, nima bo'ladi?",
+   "c": "Yangi taxta ham ifloslanadi",
+   "w": [
+    "Yangi taxta ifloslanishni bartaraf etadi",
+    "Ifloslanish manbai bartaraf etiladi",
+    "Kasallik alomatlari yo'qoladi"
+   ],
+   "x": "«Xodim xom go'shtdan keyin qo'lini yuvmasdan toza taxtani joyiga qo'ysa, yangi taxta ham ifloslanadi.»"
+  },
+  {
+   "q": "Bir nechta kimyoviy modda birga topilganda ularning konsentratsiyalari bo'yicha qanday ish tutiladi?",
+   "c": "Birgalikda baholashga asos borligi aniqlanadi",
+   "w": [
+    "Har qanday holatda ular oddiy yig'ib chiqiladi",
+    "Eng katta qiymatli modda hisobga olinadi",
+    "Har bir moddaning natijasi birga qayd etiladi"
+   ],
+   "x": "«Moddalar ta'sirining xususiyati va tegishli gigiyenik mezon bo'yicha ularni birgalikda baholashga asos borligi aniqlanadi.»"
+  },
+  {
+   "q": "Himoya chorasi birinchi navbatda nimaga qaratiladi?",
+   "c": "Ta'sir manbaiga va odamgacha yetib boruvchi yo'lga",
+   "w": [
+    "Sezgir guruhlar soniga va hudud aholisi soniga",
+    "Xona haroratini o'lchashga va protokol tuzishga",
+    "Kasallik alomatlari bo'lgan xodim bilan aloqa yo'liga"
+   ],
+   "x": "«Himoya chorasi birinchi navbatda ta'sir manbaiga va odamgacha yetib keladigan yo'lga qaratiladi»"
+  }
+ ],
+ "049": [
+  {
+   "q": "1992-yilgi 657-XII-son Davlat sanitariya nazorati to'g'risidagi qonunning hozirgi maqomi qanday?",
+   "c": "O'z kuchini yo'qotgan hujjat hisoblanadi",
+   "w": [
+    "Joriy tekshiruvning asosiy huquqiy asosi",
+    "O'RQ-393 bilan birga amal qiluvchi qonun",
+    "Muayyan obyektga oid gigiyenik mezon hujjati"
+   ],
+   "x": "«1992-yil 3-iyuldagi 657-XII-son Davlat sanitariya nazorati to'g'risidagi qonun o'z kuchini yo'qotgan.»"
+  },
+  {
+   "q": "Davlat sanitariya nazoratini amalga oshiruvchi mansabdor shaxs vakolatlari O'RQ-393 ning qaysi moddasida belgilangan?",
+   "c": "12-moddasida",
+   "w": [
+    "40-moddasida",
+    "3-moddasida",
+    "282-moddasida"
+   ],
+   "x": "«Davlat sanitariya nazoratini amalga oshiruvchi mansabdor shaxsning vakolatlari O'RQ-393-son qonunning 12-moddasida belgilangan.»"
+  },
+  {
+   "q": "Ish joyidagi aniq omil uchun ruxsat etiladigan daraja qayerdan tanlanadi?",
+   "c": "Tegishli sanitariya hujjatidan",
+   "w": [
+    "Eski 1992-yilgi qonun moddasidan",
+    "Obyekt vakilining izohidan",
+    "Rahbarga yozilgan axborot xatidan"
+   ],
+   "x": "«Masalan, ish joyidagi aniq omil uchun ruxsat etiladigan daraja tegishli sanitariya hujjatidan tanlanadi.»"
+  },
+  {
+   "q": "Qo'mita Raisi umumiy rahbarlikni qaysi maqomda amalga oshiradi?",
+   "c": "Bosh davlat sanitariya vrachi sifatida",
+   "w": [
+    "Tuman bo'limining mansabdor shaxsi sifatida",
+    "Hududiy boshqarmaning rahbari sifatida",
+    "Laboratoriyaning mas'ul xodimi sifatida"
+   ],
+   "x": "«Rais O'zbekiston Respublikasi Bosh davlat sanitariya vrachi sifatida umumiy rahbarlikni amalga oshiradi.»"
+  },
+  {
+   "q": "Ogohlantiruvchi yo'nalishda xavf qachon aniqlanadi?",
+   "c": "Qurilish yoki yangi texnologiya joriy etilishidan oldin",
+   "w": [
+    "Obyekt faoliyati davomida nosozlik kuzatilgandan keyin",
+    "Ma'muriy bayonnoma tuzilib, ish ko'rib chiqilayotganda",
+    "Ta'mirlashdan so'ng takroriy nazorat o'tkazilayotganda"
+   ],
+   "x": "«Ogohlantiruvchi yo'nalishda xavf obyekt qurilishi, qayta qurilishi yoki yangi texnologiya joriy etilishidan oldin aniqlanadi.»"
+  },
+  {
+   "q": "Obyekt vakilining izohi dalolatnomada qanday yoziladi?",
+   "c": "Bevosita kuzatilgan faktlardan ajratilgan holda",
+   "w": [
+    "Kuzatilgan faktlar o'rniga asosiy dalil sifatida",
+    "Avtomatik yozuv bilan birlashtirilgan bitta dalil holida",
+    "Ikki ma'lumot o'rtasidagi farq yashirilgan holda"
+   ],
+   "x": "«Obyekt vakilining izohi bevosita kuzatilgan faktlardan ajratib yoziladi.»"
+  },
+  {
+   "q": "319-shakl uchun birlamchi hisob hujjatlari ro'yxatida qancha saqlash muddati belgilangan?",
+   "c": "5 yil",
+   "w": [
+    "1 yil",
+    "12 yil",
+    "40 yil"
+   ],
+   "x": "«319-shakl uchun birlamchi hisob hujjatlari ro'yxatida besh yil saqlash muddati ko'rsatilgan»"
+  },
+  {
+   "q": "Bir xonada bir nechta sovutkich bo'lsa, yozuvni nima aniqlashtiradi?",
+   "c": "Ularning inventar raqami yoki joylashuvi",
+   "w": [
+    "Obyekt nomi va tekshiruv chegarasining yozuvi",
+    "Tekshiruv boshlangan sana va vaqt",
+    "Mahsulot taqdirini baholash natijasi"
+   ],
+   "x": "«Bir xonada bir nechta sovutkich bo'lsa, ularning inventar raqami yoki joylashuvi yozuvni aniqlashtiradi»"
+  },
+  {
+   "q": "Oddiy axborot xatiga taqdimnoma deb sarlavha qo'yish unga qanday maqom beradi?",
+   "c": "Sarlavhaning o'zi majburiy ko'rsatma maqomini bermaydi",
+   "w": [
+    "Sarlavhaning o'zi unga majburiy ko'rsatma maqomini beradi",
+    "Xat ma'muriy huquqbuzarlik bayonnomasi maqomini oladi",
+    "Unga laboratoriya sinov bayoni maqomi beriladi"
+   ],
+   "x": "«Oddiy axborot xatiga taqdimnoma deb sarlavha qo'yishning o'zi unga majburiy ko'rsatma maqomini bermaydi.»"
+  },
+  {
+   "q": "Ma'muriy jazo haqidagi masala qanday hal etiladi?",
+   "c": "Vakolatli organ ishni ko'rib chiqish jarayonida",
+   "w": [
+    "Laboratoriya xodimi namuna olish jarayonida",
+    "Bayonnoma tuzish vaqti va joyi yozilayotganda",
+    "Obyekt rahbari bilan suhbat o'tkazish jarayonida"
+   ],
+   "x": "«ma'muriy jazo haqidagi masalani esa vakolatli organ ishni ko'rib chiqish jarayonida hal etadi»"
+  },
+  {
+   "q": "Suv tarmog'ining shikastlangan qismi ta'mirlangach, qanday ish bajariladi?",
+   "c": "Tegishli nuqtalarda takroriy nazorat o'tkaziladi",
+   "w": [
+    "Rasmiy xat yuborilishi bilan masala yopiladi",
+    "Ta'mirlash hujjati yakuniy dalil deb olinadi",
+    "Dastlabki ko'rsatkich bilan taqqoslash bekor qilinadi"
+   ],
+   "x": "«Masalan, suv ta'minoti tarmog'ining shikastlangan qismi ta'mirlangach, tegishli nuqtalarda takroriy nazorat o'tkaziladi.»"
+  }
+ ],
+ "050": [
+  {
+   "q": "Ogohlantiruvchi sanitariya nazorati qaysi jarayonlarda amalga oshiriladi?",
+   "c": "Obyektni joylashtirish, loyihalash, qurish va tayyorlashda",
+   "w": [
+    "Faoliyat yuritayotgan obyektning kundalik ishi davomida",
+    "Avvalgi topshiriq ijrosini tekshirish va solishtirishda",
+    "Ma'muriy chora ko'rish va bayonnoma rasmiylashtirishda"
+   ],
+   "x": "«Ogohlantiruvchi sanitariya nazorati obyektni joylashtirish, loyihalash, qurish, qayta qurish va foydalanishga tayyorlash jarayonida zararli ta'sirning oldini olishga qaratiladi.»"
+  },
+  {
+   "q": "Joriy sanitariya nazorati nimani baholaydi?",
+   "c": "Ishlab turgan obyektning haqiqiy holatini",
+   "w": [
+    "Qurilishi rejalashtirilgan yer uchastkasini",
+    "Loyiha chizmasidagi shamollatish kanalini",
+    "Hali to'liq yuklanmagan uskuna sinovini"
+   ],
+   "x": "«Joriy sanitariya nazorati ishlab turgan obyektning haqiqiy holatini baholaydi.»"
+  },
+  {
+   "q": "Davlat sanitariya nazoratini kimlar amalga oshiradi?",
+   "c": "Qonunchilikda vakolat berilgan mansabdor shaxslar",
+   "w": [
+    "Namuna olish huquqiga ega laboratoriya xodimlari",
+    "Ichki nazoratni yurituvchi korxona rahbariyati",
+    "Obyektni loyihalash va qurishni bajaruvchilar"
+   ],
+   "x": "«Davlat nazoratini qonunchilikda vakolat berilgan mansabdor shaxslar o'z vazifalari doirasida amalga oshiradi»"
+  },
+  {
+   "q": "Faoliyat yuritayotgan obyektdagi joriy sanitariya nazorati qaysi qisqartma bilan ifodalanadi?",
+   "c": "JSN",
+   "w": [
+    "OSN",
+    "KSN",
+    "SSV"
+   ],
+   "x": "«Faoliyat yuritayotgan obyektdagi kuzatuv joriy sanitariya nazorati deb yuritilib, JSN bilan ifodalanadi.»"
+  },
+  {
+   "q": "Obyekt qurilmasdan avval xavfni aniqlash qanday ehtiyojni kamaytiradi?",
+   "c": "Tayyor binoda qimmat o'zgarishlar qilish ehtiyojini",
+   "w": [
+    "Yer uchastkasining oldingi holatini o'rganish ehtiyojini",
+    "Ishlab turgan obyektda joriy kuzatuv o'tkazish ehtiyojini",
+    "Zarur sinovlar va texnik hujjatlarni o'rganish ehtiyojini"
+   ],
+   "x": "«Xavfni shu bosqichda aniqlash tayyor bino ishga tushgandan keyin qimmat o'zgarishlar qilish ehtiyojini kamaytiradi»"
+  },
+  {
+   "q": "Chizmada shamollatish kanali borligi xonada nimani o'z-o'zidan isbotlamaydi?",
+   "c": "Havo almashinuvining yetarli ekanini",
+   "w": [
+    "Kanalning loyihaga kiritilgan ekanini",
+    "Binoning turar joy maqsadida qurilganini",
+    "Deraza yo'nalishining loyihaga mosligini"
+   ],
+   "x": "«Masalan, shamollatish kanali chizmada borligi havo almashinuvi yetarli ekanini o'z-o'zidan isbotlamaydi.»"
+  },
+  {
+   "q": "Muayyan muammoga, masalan changning ish joylariga tarqalishiga qaratilgan tekshiruv qanday ataladi?",
+   "c": "Mavzuviy tekshiruv",
+   "w": [
+    "Mukammal tekshiruv",
+    "Ogohlantiruvchi nazorat",
+    "Ichki ishlab chiqarish nazorati"
+   ],
+   "x": "«Mavzuviy tekshiruv esa muayyan muammo, masalan, changning ish joylariga tarqalishi yoki yoritish holatiga qaratiladi»"
+  },
+  {
+   "q": "Shikoyat muayyan smenaga taalluqli bo'lsa, qaysi natija sharoitni aks ettirmaydi?",
+   "c": "Boshqa smenada ishlamagan uskuna yonida olingan natija",
+   "w": [
+    "Shikoyat tushgan smenada ish joyida olingan natija",
+    "Ishlab chiqarish yuklamasi yozilgan holda olingan natija",
+    "Sana, vaqt va usuli ko'rsatib rasmiylashtirilgan natija"
+   ],
+   "x": "«Shikoyat muayyan smenaga taalluqli bo'lsa, boshqa smenada ishlamagan uskunaning yonida olingan natija ushbu sharoitni aks ettirmaydi.»"
+  },
+  {
+   "q": "Avvalgi topshiriq ijrosini tekshirishda ish beruvchi ma'lumoti nima bilan solishtiriladi?",
+   "c": "Obyektdagi real holat",
+   "w": [
+    "Loyihadagi shamollatish kanali chizmasi",
+    "Xodimning lavozim nomi",
+    "Mavjud attestatsiya materiallari"
+   ],
+   "x": "«Ish beruvchi taqdim etgan ma'lumot real holat bilan solishtiriladi.»"
+  },
+  {
+   "q": "Sanitariya tekshiruvi dalolatnomasi uchun qaysi shakl ajratilgan?",
+   "c": "319-shakl",
+   "w": [
+    "399-shakl",
+    "393-shakl",
+    "48-shakl"
+   ],
+   "x": "«Sanitariya tekshiruvi dalolatnomasi uchun 319-shakl ajratilgan.»"
+  },
+  {
+   "q": "Qaysi vazifa korxona rahbariyatining doimiy ichki nazorat ishlariga kiradi?",
+   "c": "Uskuna ishlashini kundalik tekshirish",
+   "w": [
+    "Davlat nomidan majburiy ko'rsatma chiqarish",
+    "Ma'muriy huquqiy chora ko'rishni talab etish",
+    "Qurilishdan oldin davlat ekspertizasini o'tkazish"
+   ],
+   "x": "«Uskuna ishlashini kundalik tekshirish, xodimlarga yo'l-yo'riq berish va kamchiliklarni tuzatish rahbariyatning doimiy vazifalariga kiradi.»"
+  }
+ ]
+}
