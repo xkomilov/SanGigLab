@@ -1,0 +1,116 @@
+{
+ "number": 139,
+ "title": "139. Kompyuter sinflaridagi mikroiqlim va yoritilganlikni o'lchash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kompyuter sinfi bola uzoq vaqt ekranga qarab, bir holatda o'tiradigan xona bo'lgani uchun uning mikroiqlimi va yoritilganligi ko'rish, asab tizimi va ish qobiliyatiga bevosita ta'sir qiladi. Shu sababli bu ko'rsatkichlar tasodifiy sezgi bilan emas, asbob yordamida o'lchab baholanadi, shuning uchun o'lchov har bir xonada rejali va takroriy bajariladi [1, 2].",
+    "Ushbu mavzuda amaldagi sanitariya talablari, xonaning joylashuvi, havo harorati, namlik va havo harakati, tabiiy va sun'iy yoritish, o'lchash tartibi, natijalarni rasmiylashtirish va baholash ketma-ket ko'rib chiqiladi. Shuningdek, tebranish, shovqin va elektromagnit maydon kabi qo'shni omillar qisqacha yoritiladi, bu tartib o'lchovchiga ishni asosli rejalashtirish imkonini beradi [1, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Amaldagi sanitariya asosi",
+   "content": [
+    "Ta'lim tashkilotlari va bolalar sog'lomlashtirish oromgohlaridagi AKT o'quv xonalariga qo'yiladigan talablar 0063-24-son SanQvaN bilan tartibga solinadi. Ushbu qoida 2024-yil 19-yanvarda tasdiqlanib, kuchga kirgach, kompyuter sinflariga doir avvalgi 0303-12-son SanQvaN o'z kuchini yo'qotgan deb topilgan, shu bois eski talablar bo'yicha baho berish noto'g'ri hisoblanadi [1].",
+    "Qoida maktabgacha, umumiy o'rta, o'rta maxsus, professional va maktabdan tashqari ta'lim tashkilotlarini qamrab oladi. Yoritilganlik qiymatlari 2.01.05-19-son QMQ bilan bog'lanadi, maktab uchun umumiy o'quv shart-sharoitlari esa 0341-16-son SanQvaNda bayon qilingan. O'lchov natijasi shu talablar bilan solishtiriladi, shu ikki qoida o'lchov rejasi va xulosaning huquqiy asosini tashkil etadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xonaning joylashuvi va yo'nalishi",
+   "content": [
+    "AKT xonalari fizika, kimyo va mehnat darslari o'tadigan xonalardan ajratilgan bo'ladi. Maktabgacha yoshdagi bolalar uchun birinchi qavatda, maktab yoshidagi va kattalar uchun binoning ikkinchi va uchinchi qavatlarida, shimol va shimoli-sharq tomonda joylashtiriladi. Tabiiy yorug'lik bo'lmagan yerto'lalarda xona ochilmaydi, chunki ular fizik-kimyoviy omillar manbai bo'lib, kompyuter ishiga ham xalaqit beradi [1].",
+    "Derazalar bir tomonlama, shimol, shimoli-sharq yoki shimoli-g'arbga qaragan bo'ladi, asosiy yorug'lik oqimi chap tomondan tushadi. O'ng, orqa va old tomonlama yorug'lik yo'naltirilmaydi. Quyosh nuri va ko'zgudagi aks o'quvchi ko'ziga hamda monitor ekraniga tushmasligi kerak, shuning uchun himoya vositalari qo'llanadi, bu talab o'lchovdagi yoritilganlik farqini bartaraf etadi [1]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim talablari",
+   "content": [
+    "AKT xonasida optimal havo harorati 18–20 °C, ruxsat etilgan harorat 18–22 °C, nisbiy namlik 40–60 foiz, havo tezligi 0,1 m/s ni tashkil etishi kerak. Ish joyida havo aylanishi uchun yuqori zonada harakat 0,1 m/s dan oshmaydi. Xona isitish, shamollatish yoki konditsioner bilan jihozlanadi, talablar o'quvchining ish o'rnida bajarilishi kerak [1].",
+    "Mikroiqlim parametrlari xonaning ishchi maydoni havosi uchun tekshiriladi. Konditsioner quvvati xona devor, shift va derazalaridan, odamlardan hamda kompyuterlardan keladigan issiqlik yig'indisi bo'yicha hisoblanadi va hisobiy qiymatning -5 dan +15 foizgacha oralig'ida tanlanadi, bu xonaning ortiqcha qizib ketishining oldini oladi, shu tariqa kondensat yoki ortiqcha issiqlik hosil bo'lishining oldini oladi [1]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlimni o'lchashga tayyorgarlik",
+   "content": [
+    "O'lchashdan oldin xona rejasi chiziladi: derazalar, isitish asboblari, konditsioner, kompyuterlar va o'quvchi o'rinlari belgilanadi. Termogigrometr va anemometr metrologik tekshiruvdan o'tgan bo'lishi, asbobning ish oralig'i kutilayotgan qiymatga mos kelishi kerak. Dars boshlanishi oldidan va dars davomida o'lchov nuqtalari oldindan tanlanadi, shu bilan o'lchash nuqtalari keyin aniq qayta tiklanadi [1].",
+    "Nuqtalar deraza yonidagi, xona o'rtasidagi va ichki devor yonidagi ish o'rinlarida, isitish asbobidan va konditsioner oqimidan uzoqroqda olinadi. O'lchovchi asbob yaqinida uzoq turmaydi, chunki tana issiqligi ko'rsatkichni buzadi. Tashqi havo harorati, deraza holati va o'quvchilar soni dalolatnomaga yoziladi, bu ma'lumotlar natijani to'g'ri izohlash uchun zarur [1]."
+   ]
+  },
+  {
+   "heading": "Havo almashinuvi va shamollatish",
+   "content": [
+    "Xonadagi havo mashg'ulotlar boshlanishidan oldin va har bir o'quv soatidan keyin almashtiriladi. Qulay ob-havoda darslar deraza yoki uning yuqori qanoti ochiq holda o'tkazilishi mumkin. Deraza romlari ilgak yoki maxsus tayoqcha bilan mustahkam ochib qo'yiladi, bu o'quvchilar xavfsizligini ta'minlaydi, shamollatish o'quv jarayoniga xalaqit bermasligi kerak [1].",
+    "Shamollatish samarasi o'lchovlarni dars vaqtida takrorlash orqali tekshiriladi: kuzatuv harorat, namlik va havo harakati bo'yicha shamollatishdan oldin va keyin olinadi. Havo tezligi 0,1 m/s dan oshib ketsa, oqim o'quvchi tomonga yo'naltirilmagan bo'lishi, harorat esa 18–22 °C oralig'ida qolishi nazorat qilinadi, shu bilan shamollatishning haqiqiy samarasi aniq ko'rinadi [1]."
+   ]
+  },
+  {
+   "heading": "Yoritish tizimiga qo'yiladigan talablar",
+   "content": [
+    "Derazalar yorug'likni tartibga soluvchi jalyuzi yoki och rangli, nurni o'tkazuvchi qalin pardalar bilan jihozlanadi, bunda xona qorong'ulashmaydi. Pardalar derazani to'liq yopadi va kengligi oyna kengligidan ikki baravar katta bo'ladi. Qora rangdan boshqa har qanday rang ishlatiladi, rom va tokchalar oq bo'yaladi, bu tizim kun davomida quyosh holati o'zgarganda ham yorug'likni boshqarish imkonini beradi [1].",
+    "Sun'iy yoritishda lyuminestsent yoki yorug'likni xonaga bir tekis tarqatuvchi lampalar ishlatiladi, lyuminestsent lampalar uchun zaxira koeffitsiyenti 1,4, pulsatsiya koeffitsiyenti 10 foizdan oshmaydi. Yaroqsiz lampalar vaqtida almashtiriladi, yoritgich va deraza oynalari yiliga kamida ikki marta tozalanadi, zarur bo'lsa, o'quvchining ish joyida yorug'likni bir tekis tarqatuvchi, ko'zga to'g'ri tushmaydigan mahalliy yoritgich o'rnatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Yoritilganlik qiymatlari",
+   "content": [
+    "O'quv mashg'ulotlari va amaliyotda kompyuterda ishlash uchun ekranda vertikal yuzada 200–300 lyuks, klaviatura va stolda gorizontal yuzada 400 lyuks, doskada vertikal yuzada 500 lyuks talab etiladi. Ish ko'rish ishlarining uchinchi toifasiga kiradi, umumiy tizim uchun 300–500 lyuks ko'zda tutiladi, bu qiymatlar ish yuzasi turiga bog'liq ravishda alohida tekshiriladi [1].",
+    "Monitor ekraniga tabiiy yoritilganlik koeffitsiyenti umumiy va mahalliy yoritishda kamida 3 foiz, yon tomondan yoritishda kamida 1,2 foiz bo'lishi lozim. Ko'rish maydonida yorqinlik nisbati 3:1, ekran-stol yuzasi bilan devor, pol, shift va doska orasida 10:1 dan oshmaydi, bu nisbatlar ko'zning tez charchashini kamaytiradi [1]."
+   ]
+  },
+  {
+   "heading": "Yoritilganlikni o'lchash tartibi",
+   "content": [
+    "Yoritilganlik lyuksmetr bilan o'lchanadi. Ekranga tushayotgan tashqi yorug'likni aniqlash uchun fotoelement monitor markaziga vertikal joylashtiriladi. Stol va klaviatura sathida asbob gorizontal qo'yiladi, doskada vertikal. Har bir yuza uchun natija alohida yoziladi, ya'ni vertikal va gorizontal qiymatlar aralashtirilmaydi, shuning uchun har bir nuqtada yuza yo'nalishi alohida qayd etiladi [1, 3].",
+    "O'lchovchi o'z soyasi bilan fotoelementni to'smasligi uchun asbob kabeli uzun zond bilan ishlatiladi. Natija tabiiy va sun'iy yoritish alohida olinib, umumiy yoritishda va mahalliy chiroqlar bilan birga ham tekshiriladi. O'lchov chiroqlar barqaror ishlayotgan paytda, ish o'rinlari to'liq band holatda bajariladi, bu tartib tabiiy va sun'iy hissani ajratib baholashga imkon beradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yuzalar rangi va aks etish",
+   "content": [
+    "Xonaning ichki yuzalari aks ettirish koeffitsiyenti bo'yicha tanlanadi: shift uchun 0,7–0,8, devorlar uchun 0,5–0,6, pol uchun 0,3–0,4, stollar uchun 0,45–0,5, klaviatura uchun 0,4–0,6. Devorlar ko'k, yashil, binafsha va kulrang ranglarda bo'yaladi, ammo monitor qarshisidagi devor kulrang bo'lmasligi lozim, bu koeffitsiyentlar yorug'likning xona bo'ylab bir tekis taqsimlanishiga xizmat qiladi [1].",
+    "Ish stollari tabiiy yog'och, och ko'k, och yashil yoki och kulrang rangda, silliq va yaltiramaydigan bo'ladi. Monitor va displey yaltiramaydigan yuzaga ega, oq maydon yorqinligi kamida 35 kd/m². Aks va tashqi nur o'lchovda ekran yuzasidagi dog'lar ko'rinishi bilan birga qayd etiladi, bunday nuqsonlar o'quvchi ko'zini toliqtiradi [1]."
+   ]
+  },
+  {
+   "heading": "Shovqin va maydon omillari",
+   "content": [
+    "Kompyuterda ishlashda ish joyidagi shovqin 50 dBA dan oshmaydi, chop etish uskunalarining shovqini bundan yuqori bo'lsa, ular asosiy xonadan tashqariga chiqariladi. Elektrostatik maydon kuchlanishi 15 kV/m dan, monitor ekranining elektrostatik potensiali 500 V dan oshmasligi kerak, shovqin darajasi uskuna yuzasidan 60–70 sm masofada o'lchanadi [1].",
+    "Elektromagnit maydon kuchi 5 Hz–2 kHz oralig'ida 25 V/m, 2–400 kHz oralig'ida 2,5 V/m, magnit oqim zichligi mos ravishda 250 va 25 nTl bo'lishi mumkin. Xonada faol wi-fi nuqtalari o'rnatilmaydi, internet kabel orqali ulanadi. Bu omillar mikroiqlim va yoritish bilan birga baholanadi, bolalar organizmiga nurlanish ta'sirini kamaytirish uchun shu cheklovlar joriy qilingan [1]."
+   ]
+  },
+  {
+   "heading": "Maydon va jihozlarning joylashuvi",
+   "content": [
+    "Har bir foydalanuvchining ish joyi kamida 4–6 kv. m, xona balandligi kamida 2,8 m bo'lishi lozim. Yangi qurilgan xona maydoni kamida 18 kv. m va ikkita chiqish yo'liga ega. Sinfdagi o'quvchilar soni ikkiga bo'linib dars o'tkaziladi, bu havo hajmini oshiradi, bu ko'rsatkichlar xona hajmi va havo tarkibiga ham bog'liq [1].",
+    "Kompyuter stollari devordan kamida 0,7 m, korpuslarning yon yuzalari kamida 1,2 m, shaxmat tartibida joylashtirilganda stollar orasi kamida 0,8 m, isitish elementlaridan 0,5–1,0 m uzoqlikda turadi. Monitorlar bir-biriga va deraza oynalariga qarama-qarshi yo'naltirilmaydi. Ko'zdan ekrangacha optimal masofa 0,6–0,7 m, stollarning bunday joylashuvi o'lchov nuqtalarini tanlashda hisobga olinadi [1]."
+   ]
+  },
+  {
+   "heading": "Natijalarni rasmiylashtirish",
+   "content": [
+    "O'lchov natijalari yozma shaklda ro'yxatga olinadi: yorug'lik o'lchash uchun 342-shakldagi bayonnoma, fizik omillar uchun 343-shakl ishlatiladi. Birinchisi bir yil, ikkinchisi besh yil saqlanadi. Yoritilganlikni o'lchash bayonnomasi GOST 24940-2016 usuli bilan mos shaklda xona tavsifi, nuqtalar sxemasi va jadvalni qamrab oladi, shu bilan o'lchov natijasi keyingi nazoratda taqqoslanadi [3, 4].",
+    "Yozuvda asbob turi, zavod raqami, tekshiruv guvohnomasi, o'lchov sanasi va soati, tashqi harorat, parda holati, yoqilgan chiroqlar, har bir nuqtaning raqami, balandligi va yo'nalishi ko'rsatiladi. Har bir son o'z nazorat yuzasi bilan bog'lanadi. Mutaxassisning imzosi natijani tasdiqlaydi, bu yozuv keyingi tekshiruvchiga o'lchov sharoitini aniq tushunish imkonini beradi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Baholash va tavsiyalar",
+   "content": [
+    "Har bir o'lchangan qiymat tegishli talab bilan solishtiriladi: harorat 18–22 °C, namlik 40–60 foiz, havo tezligi 0,1 m/s, yoritilganlik ekranda 200–300, stolda 400, doskada 500 lyuks. Talabdan chetlangan nuqtalar xona sxemasida ajratiladi va butun xona haqidagi xulosa shu nuqtalarni hisobga olib beriladi, shuningdek, mikroiqlim va yoritilganlik natijalari bir-biri bilan bog'lab talqin qilinadi [1].",
+    "Chetlanish aniqlansa, tavsiyalar yoritgich yoki lampalarni almashtirish, jalyuzi o'rnatish, stollarni deraza yonidan qaytarish, shamollatish tartibini sozlash va konditsioner quvvatini hisoblash kabi tadbirlarni qamrab oladi. Choradan keyin o'lchov o'sha nuqtalarda takrorlanadi, shu bilan chora samarasi tasdiqlanadi va yangi dalolatnoma tuziladi, shu tariqa tavsiyalar ijrosi tekshirib boriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Kompyuter sinfidagi mikroiqlim va yoritilganlik 0063-24-son SanQvaN talablari asosida asbob bilan, tanlangan nuqtalarda, har bir yuza uchun alohida o'lchanadi. Natija rasmiylashtirilib, talab bilan solishtiriladi va chetlanishlar bo'yicha chora ko'riladi. Shunda bolalarning ko'rish a'zosi va umumiy ish qobiliyati himoyalanadi, shu tartibda nazorat doimiy bo'ladi [1, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. 2024-yil 19-yanvardagi 1-son qaror. Ta'lim tashkilotlari va bolalar sog'lomlashtirish oromgohlaridagi AKT o'quv xonalari, ularning jihozlanishi va AKTdan foydalanishga qo'yiladigan sanitariya-gigiyena talablari (0063-24-son SanQvaN). xayrullokomilov.uz/kutubxona, material ID 638, 2024.",
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. 0341-16-son SanPiN. Umumta'lim maktablarida ta'lim sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar. 22-dekabr. xayrullokomilov.uz/kutubxona, material ID 742, 2016.",
+  "GOST 24940-2016. Zdaniya i sooruzheniya. Metody izmereniya osveshchennosti. Davlatlararo standart. https://protect.gost.ru/gost/details/884289be-2f2b-44d8-ac19-5c12fa4745bc (2016).",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2025-yil 26-dekabrdagi 399-son buyrug'i. Elektron shaklda yuritiladigan birlamchi tibbiy hisob hujjatlari; 3-ilova: birlamchi tibbiy hisob hujjatlari shakllari va saqlash muddatlari ro'yxati. xayrullokomilov.uz/kutubxona, material ID 388 va 389, 2025."
+ ]
+}

@@ -1,0 +1,103 @@
+{
+  "number": 136,
+  "title": "136. Tekshiriluvchi muassasalardan suv namunasini olish va laboratoriya tahlili uchun yo'llanma yozib yuborish.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Ta'lim va bolalar muassasalarida ichimlik suvi sifatini baholash namunani to'g'ri olish, saqlash, laboratoriyaga yetkazish va uni hujjatlashtirishdan boshlanadi. Namuna olishdagi xato laboratoriya natijasini buzadi, shu sababli tekshiruvchi mutaxassis jarayonni standart talablariga muvofiq o'tkazishi va yo'llanmani to'liq rasmiylashtirishi kerak. Shu bois jarayonning har bir bosqichi yozma qayd etilib, nazorat ostida bajariladi [1, 2].",
+        "Ushbu mavzuda muassasalarning suv ta'minotiga qo'yiladigan talablar, namuna olish nuqtalarini tanlash, idish va uni tayyorlash, mikrobiologik namunani olish tartibi, tashish shartlari, yo'llanma mazmuni hamda natijalarni baholash me'yorlari ketma-ket ko'rib chiqiladi. Yakunda namuna olish bosqichlarining umumiy tartibi bayon etiladi. Har bir bo'lim aniq standart bandi bilan asoslanadi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Muassasalarning suv ta'minotiga qo'yiladigan talablar",
+      "content": [
+        "Umumta'lim maktablari gigienik talablarga javob beradigan sifatli va xavfsiz suv bilan ta'minlanishi lozim. Markazlashtirilgan suv bo'lmaganda quvurli quduqlar, himoyalangan quduqlar yoki tashib kelingan suv ishlatiladi, bunday suvning sifati ichimlik suvi standarti talablariga mos kelishi shart. Shuning uchun namuna olishdan oldin muassasaning suv manbai turi aniqlab olinadi [4].",
+        "Maktabgacha ta'lim muassasalari markazlashtirilgan sovuq va issiq suv hamda kanalizatsiya bilan ta'minlanadi, suv miqdori har bir bolaga 150 litr hisobida belgilanadi. Markazlashtirilgan ta'minot bo'lmaganda toza ichimlik suvi har bir bolaga 75 litr hisobida tashib keltiriladi va plastik idishlarda saqlanadi. Bu ko'rsatkichlar suv manbai va uni saqlash sharoitini baholashda asos bo'ladi [5]."
+      ]
+    },
+    {
+      "heading": "Ichimlik suviga qo'yiladigan sifat me'yorlari",
+      "content": [
+        "Ichimlik suvi epidemiya jihatidan xavfsiz, kimyoviy tarkibi bo'yicha zararsiz, yoqimli organoleptik xususiyatlarga ega va radiatsiya jihatidan xavfsiz bo'lishi kerak. Amaldagi O'zMSt 133:2024 standarti 2024-yilda O'zDSt 950:2011 o'rniga ishlab chiqilgan va kuchda bo'lgan tahrir hisoblanadi. Tekshiruvda har bir natija aynan shu tahrirdagi me'yorlar bilan solishtiriladi [2].",
+        "Mikrobiologik ko'rsatkichlardan umumiy mikroblar soni 1 sm3 suvda ko'pi bilan 100, ichak tayoqchalari guruhi bakteriyalari soni (koli-indeks) 1 dm3 da ko'pi bilan 3 bo'lishi belgilangan. Escherichia coli 300 sm3 suvda, kolifaglar 200 sm3 suvda bo'lmasligi talab etiladi. Bu ko'rsatkichlar umumiy ifloslanish va najas bilan ifloslanishni ajratib baholash imkonini beradi [2]."
+      ]
+    },
+    {
+      "heading": "Parazitologik ko'rsatkichlar va tahlil turlari",
+      "content": [
+        "Suvning 25 dm3 hajmida ichakning patogen protozoy sistalari, jumladan lyambliya, dizenteriya amyobasi va balantidiy sistalari, shuningdek gelmint tuxumlari va lichinkalari bo'lmasligi lozim. Bunday ko'rsatkichlar bo'yicha tekshiruv maxsus uslubiy ko'rsatmalar asosida o'tkaziladi va natijasi bayonnomaga kiritiladi. Ushbu ko'rsatkichlar tahlil uchun olinadigan namunaning hajmi va turini belgilaydi [2].",
+        "Suv sifatini nazorat qilishda qisqartirilgan tahlil umumiy mikroblar soni, koli-indeks, hid, ta'm, loyqalik va vodorod ko'rsatkichini o'z ichiga oladi. Mikrobli ifloslanish aniqlansa, shu ko'rsatkichlar bo'yicha qayta namuna olinadi, ketma-ket namunalarda koli-indeks 20 dan oshsa patogen enterobakteriyalarga tekshiriladi. Takroriy namunalar dastlabki natija bilan bir xil nuqtadan olinishi muhim [2]."
+      ]
+    },
+    {
+      "heading": "Namuna olish nuqtasini tanlash",
+      "content": [
+        "Namuna olish joyi va vaqti tahlil maqsadiga bog'liq holda suvning eng xarakterli nuqtasida belgilanadi. Muassasada namuna odatda ichimlik suvi beriladigan kran, oshxona va ichimlik qurilmasi nuqtalaridan, markazlashtirilgan tarmoqdan olinsa tarmoqning berk uchastkalaridan va eng baland nuqtalaridan tanlanadi, nuqta tanlovi esa dalolatnomada izohlanib, uning joylashuvi aniq yoziladi [1, 2].",
+        "Bir nuqtada turli maqsadlarda namuna olinganda birinchi bo'lib bakteriologik tahlil uchun namuna olinadi. Namuna olinadigan kran shlang, taqsimlash to'ri va nasadkasiz bo'lishi kerak, chunki ular ikkilamchi ifloslanish manbai bo'lishi mumkin va natijani buzadi. Shu sababli namuna olishdan oldin kran tashqi tomondan tozalanib, holati tekshiriladi [1]."
+      ]
+    },
+    {
+      "heading": "Idish va uni tayyorlash",
+      "content": [
+        "Mikrobiologik nazorat uchun hajmi kamida 500 sm3 bo'lgan, jips yopiladigan shlifli yoki burama qopqoqli shisha idishlar ishlatiladi, ular sterilizatsiyaga bardosh berishi kerak. Idish bo'g'zi alyuminiy folga yoki zich qog'oz qalpoqcha bilan himoyalanadi, steril idishni saqlash muddati 10 sutkadan oshmaydi. Idish tayyorlash sifati natijaning ishonchliligini bevosita belgilaydi [1].",
+        "Bir martalik steril idishlardan foydalanish mumkin. Namuna olishdan oldin idishni chayish mumkin emas, idish faqat namuna olish paytida ochiladi va uning bo'g'zi hamda tiqini ifloslanishdan saqlanadi, chunki chayish steril holatni buzadi va mikroblar sonini noto'g'ri ko'rsatishi mumkin. Idish yorlig'iga namuna olingan joy va vaqt yoziladi [1]."
+      ]
+    },
+    {
+      "heading": "Mikrobiologik namunani olish tartibi",
+      "content": [
+        "Namuna kran bilan to'g'ridan-to'g'ri olinadi, suv erkin oqib, idishni oqim bilan to'ldirishi kerak. Kranni oldindan tozalab, yoqish usulida dezinfeksiya qilinadi, so'ngra sterillangan kranni kamida 10 daqiqa to'liq ochiq holda oqiziladi, bosim pasaytirilishi mumkin. Kran to'liq oqizilgach, suv bosimi barqaror bo'lgan holda namuna olinadi va shu zahotiyoq idish yopiladi [1].",
+        "Suv kimyoviy moddalar bilan zararsizlantirilgan bo'lsa, qoldiq dezinfektantni neytrallash uchun sterilizatsiyadan oldin idishga 500 sm3 suvga 10 mg natriy tiosulfat solinadi. Idish to'ldirilgach steril tiqin va qalpoqcha bilan yopiladi, tiqin ho'llanmasligi uchun suv sathi bilan tiqin orasida bo'shliq qoldiriladi. Bu qo'shimcha tahlilga xlor ta'sirini bartaraf etadi va mikroblar sonini real aks ettiradi [1]."
+      ]
+    },
+    {
+      "heading": "Namunani tashish va saqlash shartlari",
+      "content": [
+        "Namunalar sovitgichli konteynerlarda 4 dan 10 °C gacha haroratda tashiladi, sovuq mavsumda esa muzlab qolishdan himoyalovchi issiqlik izolyatsiyasi qo'llanadi. Namuna olingan paytdan tahlil boshlangunga qadar vaqt 6 soatdan oshmasligi kerak. Muddat o'tib ketsa, mikroblar ko'payishi hisobiga natija ortiqcha ko'rsatilishi mumkin va tahlil qayta o'tkaziladi [1].",
+        "Namunani sovitishning iloji bo'lmasa, tahlil olingan paytdan keyin 2 soat ichida o'tkaziladi. Namunalar yorug'lik va yuqori haroratdan himoyalanadi, kimyoviy moddalar bilan birga saqlanmaydi, laboratoriyaga esa ularning butunligini saqlaydigan toza idishda tezkor va ehtiyotkorlik bilan yetkaziladi. Sovitgichli konteyner bo'lmagan hollarda tahlil laboratoriyaga eng qisqa vaqtda yetkazib beriladi [1]."
+      ]
+    },
+    {
+      "heading": "Namuna olish dalolatnomasining mazmuni",
+      "content": [
+        "Namuna olish dalolatnomasida namuna olish maqsadi, joyi va nomi, sanasi, boshlanish va tugash vaqti, havo va suv harorati hamda suvga ishlov berish bosqichi ko'rsatiladi. Joyida bajarilgan aniqlashlar, konservatsiya usuli, jihozlar, idish materiali va namuna olgan shaxsning lavozimi, ismi va imzosi ham yoziladi, shu bilan namuna manbasi aniq aniqlanadi [1].",
+        "Standartdan har qanday chekinish dalolatnomada ko'rsatilishi shart, konservatsiya qilingan namunada esa sinov bayonnomasiga konservatsiya usuli to'g'risida belgi qo'yiladi. Namuna hajmi aniqlanadigan ko'rsatkichlar soniga va sinov turiga qarab belgilanadi, hajm yetarli bo'lmasa takroriy namuna olinadi. Shu sababli dalolatnomaning nusxasi yo'llanma bilan birga laboratoriyaga topshiriladi va saqlanadi [1]."
+      ]
+    },
+    {
+      "heading": "Laboratoriya tahlili uchun yo'llanma yozish",
+      "content": [
+        "Yo'llanmada tekshiriladigan muassasa nomi va manzili, suv manbai turi, namuna olish nuqtasi, sanasi va vaqti, namuna soni, idish raqamlari, namuna olish maqsadi va so'ralayotgan ko'rsatkichlar ro'yxati yoziladi. Namuna olgan shaxsning lavozimi, ismi, imzosi va aloqa ma'lumoti ham ko'rsatiladi. Laboratoriyada namuna ro'yxatga olinib, natija tegishli bayonnomada rasmiylashtiriladi [1, 2].",
+        "Yo'llanmaning yagona shakli bo'yicha mos me'yoriy hujjat topilmadi, shuning uchun mazmun namuna olish dalolatnomasi talablari va standartdagi ko'rsatkichlar ro'yxatiga tayanadi. Maqsadga qarab qisqartirilgan yoki to'liq tahlil, parazitologik va virusologik tekshiruv belgilanadi, mikrobiologik namuna esa alohida yo'llanadi. Shu bilan birga yo'llanmada tahlil shoshilinchligi ham belgilanishi mumkin [1, 2]."
+      ]
+    },
+    {
+      "heading": "Namuna olish davriyligi",
+      "content": [
+        "Tarqatish tarmog'idan har oy olinadigan namunalarning minimal soni xizmat ko'rsatiladigan aholi soniga bog'liq: 10 ming kishigacha 2, 10 dan 20 minggacha 10, 20 dan 50 minggacha 30, 50 dan 100 minggacha 100, 100 mingdan ortiq bo'lsa 200 namuna. Bu tartib tarmoq darajasidagi nazoratni belgilaydi [2].",
+        "Alohida ta'lim muassasasi uchun namuna olish davriyligini belgilovchi mos me'yoriy hujjat topilmadi, shuning uchun muassasa nuqtalaridan namuna olish hududiy sanitariya-epidemiologiya xizmatining rejasi yoki epidemiologik ko'rsatmalar bo'yicha o'tkaziladi. Bunday nuqtada mikrobli ifloslanish aniqlanganda esa qayta namuna olish majburiy hisoblanadi, natija esa dalolatnomada alohida ko'rsatiladi va nazoratga olinadi [2]."
+      ]
+    },
+    {
+      "heading": "Natijalarni baholash va qayta tekshiruv",
+      "content": [
+        "Laboratoriya natijalari O'zMSt 133:2024 ning 1-jadvalidagi me'yorlar bilan birma-bir solishtirilib baholanadi. Mikrobli ifloslanish me'yordan oshsa, shu ko'rsatkichlar bo'yicha qayta namuna olinadi, ketma-ket ikki namunada koli-indeks 20 dan oshsa patogen enterobakteriyalar mavjudligi, kolifaglar topilsa esa enteroviruslar mavjudligi tekshiriladi. Natijalar bo'yicha yakuniy xulosa sanitariya-epidemiologiya xizmati tomonidan beriladi [2].",
+        "Ichimlik suvi me'yordan chiqqan hollarda muassasa rahbariga xabar beriladi va xavfsiz suv bilan ta'minlash chorasi ko'riladi. Maktabgacha ta'lim muassasalarida suv uchun qaynatilgan yoki qadoqlangan suv ishlatilishi, sayrga chiqqanda esa tarbiyachilar qaynatilgan yoki qadoqlangan suv olishi tavsiya etiladi. Tashqi muhit va ichimlik rejimi bo'yicha tavsiyalar rahbarga yozma ravishda yetkaziladi [3, 4]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Muassasadan suv namunasini olish va laboratoriya yo'llanmasini yozish nuqtani tanlash, steril idish, kranni tayyorlash, neytrallovchi qo'shimcha, sovitib tashish, 6 soatlik muddat va to'liq dalolatnoma bo'yicha tartibli bajariladi. Natijalar O'zMSt 133:2024 me'yorlari bilan baholanib, ta'lim muassasasida xavfsiz suv ta'minlanishi nazorat qilinadi. Shunday qilib tahlil natijasi bolalar salomatligi uchun ishonchli asos bo'ladi [1, 2]."
+      ]
+    }
+  ],
+  "references": [
+    "GOST 31862-2012. Voda pitevaya. Otbor prob (Ichimlik suvi. Namuna olish). Davlatlararo standart, Moskva: Standartinform, 2012. xayrullokomilov.uz/kutubxona, material ID 1013.",
+    "O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti, 2024 (O'zDSt 950:2011 o'rniga). xayrullokomilov.uz/kutubxona, material ID 1035.",
+    "O'zbekiston Respublikasi Bosh davlat sanitariya vrachining qarori. SanQvaN № 0016-21. O'zbekiston Respublikasi maktabgacha ta'lim tashkilotlarida tarbiyalanayotgan bolalarni xavfsiz va sifatli ovqatlanishini tashkil etilishiga oid gigienik talablar (Adliya vazirligida 2021-yil 26-iyunda 30-son bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 886. 2021.",
+    "SanPiN № 0341-16. Sanitarno-epidemiologicheskie trebovaniya k usloviyam i organizatsii obucheniya v obshcheobrazovatelnykh shkolakh (Umumta'lim maktablarida ta'lim sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar). O'zbekiston Respublikasi Bosh davlat sanitariya vrachi tomonidan 2016-yil 22-dekabrda tasdiqlangan. xayrullokomilov.uz/kutubxona, material ID 742. 2016.",
+    "SanPiN № 0355-18. Sanitarno-gigienicheskie trebovaniya k soderzhaniyu, ustroystvu i organizatsii rezhima raboty doshkolnykh obrazovatelnykh uchrezhdeniy v Respublike Uzbekistan (Maktabgacha ta'lim muassasalarining joylashuvi, tuzilishi va ishini tashkillashtirishga oid sanitariya-gigienik talablar). Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 639."
+  ]
+}

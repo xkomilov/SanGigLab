@@ -1,51 +1,106 @@
-{"number":148,"title":"148. Ovqat mahsulotlarini tekshirish uchun namuna (go'sht, kolbasa, non, sut, sut mahsuloti, konservalar) olish.",
-"sections":[
-{"heading":"Kirish","content":[
-"Ovqat mahsulotlarini laboratoriyada tekshirish natijasi namunaning partiyani qanchalik to'g'ri ifodalashiga bog'liq. Go'sht, kolbasa, non, sut, sut mahsulotlari va konservalar tarkibi, namligi va mikrob ifloslanish xavfi bilan farq qiladi, shu sababli har bir guruh uchun namuna olish usuli alohida belgilanadi [3, 7, 8].",
-"Ushbu mavzuda umumiy tamoyillar, asbob va idishni tayyorlash, mahsulotning konsistensiyasiga ko'ra namuna olish usullari hamda go'sht, kolbasa, non, sut, sut mahsulotlari va konservalar uchun xos talablar, shuningdek namunani qadoqlash va tashish tartibi ketma-ket bayon etiladi [1, 2, 3, 7]."]},
-{"heading":"Namuna olishning umumiy tamoyillari","content":[
-"Namuna bir jinsli partiyadan olinadi, partiya deb bir nomdagi, bir smenada bitta korxonada tayyorlangan va birga topshirilgan mahsulot hisoblanadi. Namuna olishdan oldin hamrohlik hujjatlari ko'rib chiqiladi, qadoq holati, markirovkaning hujjatga mosligi, tashish harorati va muddati tekshiriladi [8].",
-"Hamma qadoq birligidan teng miqdorda olingan alohida namunalar birlashtirilib aralashtiriladi va o'rtacha namuna tuziladi. Me'yoriy hujjat bo'lmagan hollarda kichik partiyada besh birlikkacha hammasi, kattaroq partiyada har ikkinchi yoki uchinchi birlik, ammo kamida beshtasi ochiladi [7]."]},
-{"heading":"Mikrobiologik namuna uchun tayyorgarlik","content":[
-"Mikrobiologik tahlil namunalari boshqa tahlillar namunalaridan oldin va aseptik usulda, mahsulotni tashqi muhitdan ifloslantirmasdan olinadi. Namuna bo'g'zi gorelka alangasida kuydirilgan sterillangan keng og'izli idishga steril asboblar yordamida joylanadi [3].",
-"Idish va asboblar to'yingan bug' bilan (121±1) °C da 30 daqiqa yoki issiq havo bilan 170–175 °C da 60 daqiqa sterillanadi. Asboblarni etil spirtiga botirib alangada kuydirish ham mumkin, shu tarzda namunaga begona mikroblar tushishining oldi olinadi [3]."]},
-{"heading":"Qattiq va bo'lakli mahsulotdan namuna olish","content":[
-"Sof massasi 1000 g gacha bo'lgan bo'lakli mahsulotdan namuna qoshiq, cho'mich yoki pinset bilan olinib, idishga yoki folgaga joylanadi. Massasi 1000 g dan oshgan mahsulot pichoq yoki arra bilan kesiladi, kesim kvadrat shaklda yoqqa perpendikulyar, uzunchoq shaklda o'qqa perpendikulyar qilinadi [3].",
-"Mahsulot bir necha joyda kesilib, kesim yuzasidan va chuqurlikdan skalpel bilan kerakli miqdordagi bo'laklar olinadi. Chuqur qatlam namunasi uchun mahsulot kamida balandligining yarmigacha teshiladi, yuza qatlami esa 0,5–1 sm qalinlikda olib tashlanadi [3]."]},
-{"heading":"Suyuq va xamirsimon mahsulotdan namuna olish","content":[
-"Hajmi 1000 sm3 gacha bo'lgan idishdagi suyuq yoki xamirsimon mahsulotdan namuna pipetka yoki metall cho'mich bilan olinadi, balandlik bo'yicha bir jinsli bo'lmasa avval yaxshilab aralashtiriladi. Idish hajmi 1000 sm3 dan ortiq bo'lsa, namuna kamida uch qatlamdan olinadi [3].",
-"Kranli idishdan namuna olishda kran avval yuviladi, spirtli paxta bilan artiladi va alangada kuydiriladi, so'ngra 1–10 sm3 suyuqlik tashlab yuboriladi. Aralash konsistensiyali mahsulotda barcha tarkibiy qismlar mahsulotdagi nisbatda namunaga kirishi yoki ular alohida olinishi mumkin [3]."]},
-{"heading":"Go'shtdan namuna olish","content":[
-"Go'sht tanasidan namuna butun bo'lak sifatida, massasi kamida 200 g qilib, kurak bo'yin umurtqalari sohasidan, kurak sohasidan va son sohasidagi qalin mushaklardan olinadi. Muzlatilgan blok va subproduktlardan ham butun bo'lak ajratiladi [1].",
-"Namuna pergament, sellofan yoki polietilen plyonkaga o'raladi, qalam bilan yozilgan yorliqda to'qima nomi va tana raqami ko'rsatiladi. Namunalar yopiladigan metall yashikka solinadi, uzoq masofaga yuborishda esa har biri alohida o'raladi, yashik muhrlanadi va plombalanadi [1]."]},
-{"heading":"Kolbasa mahsulotlaridan namuna olish va tayyorlash","content":[
-"Kolbasa mahsulotlaridan namuna olish alohida standart bo'yicha amalga oshiriladi, ammo bu standart kutubxona materiallari orasida topilmadi, shu sababli namuna miqdori to'g'risida raqam keltirilmaydi. Namunani tahlilga tayyorlashda qobiq olib tashlanadi, cho'chqa shirasi bo'lsa teri yechiladi [4].",
-"Namuna teshiklari 3–4,5 mm bo'lgan go'sht maydalagichdan ikki marta o'tkaziladi va yaxshilab aralashtiriladi. Sirli yoki xom dudlangan kolbasa yupqa kesilib maydalanadi, pashtet, studen va zelslar bir marta maydalanadi, tayyor namuna shisha idishda sovuqda saqlanadi [4]."]},
-{"heading":"Nondan namuna olish","content":[
-"Non va non mahsulotlaridan namuna olish tartibi alohida standartda belgilangan, u kutubxona materiallari orasida topilmadi, shu sababli namuna soni va massasi bo'yicha raqam yozilmaydi. Tahlilga tayyorlash tartibi esa kislotalikni aniqlash standartida bayon etilgan [5].",
-"Massasi 0,5 kg dan ortiq butun mahsulotdan taxminan 70 g kesim ajratiladi, po'stloq va po'stoldi qatlam jami taxminan 1 sm qalinlikda kesib olib tashlanadi. Qo'shimchalar olinadi, qolgani maydalanib aralashtiriladi va darhol tortiladi [5]."]},
-{"heading":"Sutdan namuna olish","content":[
-"Sisternadagi sutdan sifat nazorati uchun hajmi kamida 1,0 dm3 bo'lgan birlashtirilgan namuna olinadi. Transport qadog'idagi sutdan tanlama hajmi birliklarning 5 foizi, partiyada 20 dan kam birlik bo'lsa, bitta birlik bo'ladi [2].",
-"Organoleptik ko'rsatkichlar uchun namuna fizik-kimyoviy ko'rsatkichlar namunasidan oldin olinadi. Fizik-kimyoviy tahlildan oldin namuna idishni kamida uch marta ag'darib aralashtiriladi va (20±2) °C haroratga keltiriladi, ya'ni saqlash 2–8 °C da, tahlil esa 24 soat ichida o'tkaziladi [2]."]},
-{"heading":"Sut mahsulotlaridan namuna olish","content":[
-"Quyultirilgan va quruq sut mahsulotlarida tanlama transport qadog'ining 3 foizi qilib belgilanadi, quyultirilgan konservalar uchun kamida ikki, quruq mahsulot uchun kamida uch birlik olinadi. Iste'mol qadog'idan fizik-kimyoviy tahlil uchun bitta, organoleptik baholash uchun bitta birlik ajratiladi [2].",
-"Muzqaymoq namunasi xona haroratida to'liq erigunga qadar saqlanadi, yangi namuna esa tahlilgacha minus 2 °C dan yuqori bo'lmagan haroratda ushlanadi. Qaymoq va quyuq mahsulotlar kerak bo'lsa (32±2) °C gacha isitilib aralashtiriladi, so'ngra tahlil uchun namuna olinadi [2]."]},
-{"heading":"Konservalardan namuna olish","content":[
-"Konservalardan namuna olish va tahlilga tayyorlash alohida standartda belgilangan, u kutubxona materiallari orasida topilmadi, shu sababli miqdoriy ko'rsatkich keltirilmaydi. Tanlangan qadoq birliklari tashqi ko'rinishi bo'yicha ko'zdan kechiriladi va yorliq, shishgan qopqoq, deformatsiya, zanglash kabi nuqsonlar qayd etiladi [6].",
-"Qadoqlar tashqi ko'rinish bo'yicha normal, shubhali yoki buzilgan guruhga ajratiladi, buzilgan qadoqlarda bombaj, bijg'ish, mog'orlash va chirish kuzatiladi. Konserva germetikligi vakuum usulida aniqlanadi va oqish izlari filtr qog'ozida baholanadi [3, 6]."]},
-{"heading":"Qadoqlash, belgilash va tashish","content":[
-"Har bir namunaga mahsulot nomi, ishlab chiqaruvchi, partiya raqami, olingan sana, tahlil maqsadi va namuna olgan shaxslar imzosi yozilgan yorliq yopishtiriladi. Korxonadan tashqarida tahlil qilinadigan namunalar plombalanib, mahsulot uchun javobgar tashkilot muhri bilan muhrlanadi [3].",
-"Tez buziladigan mahsulot namunalari 5 °C haroratda 6 soatdan ortiq tashilmaydi, muzlatilgan namunalar izotermik idishda minus 15 °C dan yuqori bo'lmagan haroratda yetkaziladi. Umumiy ovqatlanish namunalari 6 soat ichida yetkaziladi, qoldig'i natija chiqquncha 4–8 °C da saqlanadi [3, 7]."]},
-{"heading":"Xulosa","content":[
-"Namuna olish usuli mahsulotning agregat holatiga, maqsadga va qadoqqa qarab tanlanadi, bunda partiya bir jinsliligi, aseptika, yetarli miqdor va to'g'ri belgilash asosiy shartlar hisoblanadi. Standartlarda topilmagan raqamlar to'qib chiqarilmaydi, tahlil natijasi esa dalolatnoma va yorliqdagi ma'lumotlar bilan bog'lab tasdiqlanadi [1, 2, 3, 7]."]}
-],
-"references":[
-"GOST 7269-79. Мясо. Методы отбора образцов и органолептические методы определения свежести. Standartinform, 2006. xayrullokomilov.uz/kutubxona, material ID 959.",
-"GOST 26809.1-2014. Молоко и молочная продукция. Правила приемки, методы отбора и подготовка проб к анализу. Часть 1. Молоко, молочные, молочные составные и молокосодержащие продукты. Standartinform, nashr 2019. xayrullokomilov.uz/kutubxona, material ID 1002.",
-"GOST 26668-85. Продукты пищевые и вкусовые. Методы отбора проб для микробиологических анализов. Qayta nashr 2010. xayrullokomilov.uz/kutubxona, material ID 999.",
-"GOST 9957-73. Колбасные изделия и продукты из свинины, баранины и говядины. Методы определения хлористого натрия. 1973. xayrullokomilov.uz/kutubxona, material ID 965.",
-"GOST 5670-96. Хлебобулочные изделия. Методы определения кислотности. 1996. xayrullokomilov.uz/kutubxona, material ID 951.",
-"GOST 8756.18-2025. Консервы. Методы определения внешнего вида, герметичности упаковки и состояния внутренней поверхности упаковки. 2025. xayrullokomilov.uz/kutubxona, material ID 2747.",
-"Методические указания по лабораторному контролю качества продукции общественного питания. 1991. xayrullokomilov.uz/kutubxona, material ID 1889.",
-"УкрНИИТОП. Методические указания по лабораторному контролю качества пищи. Часть III. Отбор проб и физико-химические методы испытаний. Министерство торговли СССР, 1983. xayrullokomilov.uz/kutubxona, material ID 1888."
-]}
+{
+ "number": 148,
+ "title": "148. Ovqat mahsulotlarini tekshirish uchun namuna (go'sht, kolbasa, non, sut, sut mahsuloti, konservalar) olish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ovqat mahsulotlarini laboratoriyada tekshirish natijasi namunaning partiyani qanchalik to'g'ri ifodalashiga bog'liq. Go'sht, kolbasa, non, sut, sut mahsulotlari va konservalar tarkibi, namligi va mikrob ifloslanish xavfi bilan farq qiladi, shu sababli har bir guruh uchun namuna olish usuli alohida belgilanadi. Shu sababli namuna olish tahlil sifatining birinchi bosqichi hisoblanadi [3, 7, 8].",
+    "Ushbu mavzuda umumiy tamoyillar, asbob va idishni tayyorlash, mahsulotning konsistensiyasiga ko'ra namuna olish usullari hamda go'sht, kolbasa, non, sut, sut mahsulotlari va konservalar uchun xos talablar, shuningdek namunani qadoqlash va tashish tartibi ketma-ket bayon etiladi. Har bir bo'limdagi talablar mahsulotning xususiyatiga mos holda ajratib ko'rsatiladi [1, 2, 3, 7]."
+   ]
+  },
+  {
+   "heading": "Namuna olishning umumiy tamoyillari",
+   "content": [
+    "Namuna bir jinsli partiyadan olinadi, partiya deb bir nomdagi, bir smenada bitta korxonada tayyorlangan va birga topshirilgan mahsulot hisoblanadi. Namuna olishdan oldin hamrohlik hujjatlari ko'rib chiqiladi, qadoq holati, markirovkaning hujjatga mosligi, tashish harorati va muddati tekshiriladi. Bu tartib namunaning butun partiya xossalarini aks ettirishiga kafolat beradi [8].",
+    "Hamma qadoq birligidan teng miqdorda olingan alohida namunalar birlashtirilib aralashtiriladi va o'rtacha namuna tuziladi. Me'yoriy hujjat bo'lmagan hollarda kichik partiyada besh birlikkacha hammasi, kattaroq partiyada har ikkinchi yoki uchinchi birlik, ammo kamida beshtasi ochiladi. Ochilgan birliklar soni oldindan rejalashtirilib, dalolatnomada qayd etiladi [7]."
+   ]
+  },
+  {
+   "heading": "Mikrobiologik namuna uchun tayyorgarlik",
+   "content": [
+    "Mikrobiologik tahlil namunalari boshqa tahlillar namunalaridan oldin va aseptik usulda, mahsulotni tashqi muhitdan ifloslantirmasdan olinadi. Namuna bo'g'zi gorelka alangasida kuydirilgan sterillangan keng og'izli idishga steril asboblar yordamida joylanadi. Ketma-ketlikka rioya qilish mikrob miqdorining sun'iy oshib ketishiga yo'l qo'ymaydi [3].",
+    "Idish va asboblar to'yingan bug' bilan (121±1) °C da 30 daqiqa yoki issiq havo bilan 170–175 °C da 60 daqiqa sterillanadi. Asboblarni etil spirtiga botirib alangada kuydirish ham mumkin, shu tarzda namunaga begona mikroblar tushishining oldi olinadi. Tayyorlangan idish va asboblar toza holda saqlanib, namuna olish paytigacha ochilmaydi [3]."
+   ]
+  },
+  {
+   "heading": "Qattiq va bo'lakli mahsulotdan namuna olish",
+   "content": [
+    "Sof massasi 1000 g gacha bo'lgan bo'lakli mahsulotdan namuna qoshiq, cho'mich yoki pinset bilan olinib, idishga yoki folgaga joylanadi. Massasi 1000 g dan oshgan mahsulot pichoq yoki arra bilan kesiladi, kesim kvadrat shaklda yoqqa perpendikulyar, uzunchoq shaklda o'qqa perpendikulyar qilinadi. Shu tariqa namuna mahsulotning tashqi va ichki qismlaridan olingan bo'laklarni o'z ichiga oladi [3].",
+    "Mahsulot bir necha joyda kesilib, kesim yuzasidan va chuqurlikdan skalpel bilan kerakli miqdordagi bo'laklar olinadi. Chuqur qatlam namunasi uchun mahsulot kamida balandligining yarmigacha teshiladi, yuza qatlami esa 0,5–1 sm qalinlikda olib tashlanadi. Qattiq yoki mo'rt mahsulotdan namuna keski yoki shunga o'xshash asbob yordamida olinadi [3]."
+   ]
+  },
+  {
+   "heading": "Suyuq va xamirsimon mahsulotdan namuna olish",
+   "content": [
+    "Hajmi 1000 sm3 gacha bo'lgan idishdagi suyuq yoki xamirsimon mahsulotdan namuna pipetka yoki metall cho'mich bilan olinadi, balandlik bo'yicha bir jinsli bo'lmasa avval yaxshilab aralashtiriladi. Idish hajmi 1000 sm3 dan ortiq bo'lsa, namuna kamida uch qatlamdan olinadi. Bunday tartib mahsulotning bir jinsli bo'lmaganida ham namunaning o'rtacha tarkibini ta'minlaydi [3].",
+    "Kranli idishdan namuna olishda kran avval yuviladi, spirtli paxta bilan artiladi va alangada kuydiriladi, so'ngra 1–10 sm3 suyuqlik tashlab yuboriladi. Aralash konsistensiyali mahsulotda barcha tarkibiy qismlar mahsulotdagi nisbatda namunaga kirishi yoki ular alohida olinishi mumkin. Namunani idishga to'g'ridan-to'g'ri oqizish tashqi ifloslanish xavfini kamaytiradi [3]."
+   ]
+  },
+  {
+   "heading": "Go'shtdan namuna olish",
+   "content": [
+    "Go'sht tanasidan namuna butun bo'lak sifatida, massasi kamida 200 g qilib, kurak bo'yin umurtqalari sohasidan, kurak sohasidan va son sohasidagi qalin mushaklardan olinadi. Muzlatilgan blok va subproduktlardan ham butun bo'lak ajratiladi. Uch nuqtadan olish tanadagi mushak guruhlari holatini bir vaqtda baholashga imkon beradi [1].",
+    "Namuna pergament, sellofan yoki polietilen plyonkaga o'raladi, qalam bilan yozilgan yorliqda to'qima nomi va tana raqami ko'rsatiladi. Namunalar yopiladigan metall yashikka solinadi, uzoq masofaga yuborishda esa har biri alohida o'raladi, yashik muhrlanadi va plombalanadi. Hamroh hujjat namunani tanaga bog'lab, kelib chiqishini isbotlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Kolbasa mahsulotlaridan namuna olish va tayyorlash",
+   "content": [
+    "Kolbasa mahsulotlaridan namuna olish bo'yicha mos me'yoriy hujjat topilmadi, shu sababli namuna miqdori to'g'risida raqam keltirilmaydi. Namunani tahlilga tayyorlashda qobiq olib tashlanadi, sho'rlangan bekon va terisi bilan tayyorlangan cho'chqa go'shti mahsulotlaridan teri yechiladi. Shu sababli mazkur hujjatsiz miqdoriy ko'rsatkichlar uchun taxmin qilinmaydi [4].",
+    "Namuna teshiklari 3–4,5 mm bo'lgan go'sht maydalagichdan ikki marta o'tkaziladi va yaxshilab aralashtiriladi. Xom dudlangan kolbasa ikki marta maydalanadi yoki 1 mm dan yupqa kesilib mayda bo'laklanadi, pashtet, studen va zelslar bir marta maydalanadi, tayyor namuna shisha idishda sovuqda saqlanadi. Maydalangan namuna bir jinsli bo'lib, tahlil natijasining takrorlanishini ta'minlaydi [4]."
+   ]
+  },
+  {
+   "heading": "Nondan namuna olish",
+   "content": [
+    "Non va non mahsulotlaridan namuna olish bo'yicha mos me'yoriy hujjat topilmadi, shu sababli namuna soni va massasi bo'yicha raqam yozilmaydi. Tahlilga tayyorlash tartibi esa kislotalikni aniqlash usuli bilan bog'liq. Shu sababli non uchun miqdoriy ko'rsatkichlar taxmin qilinmaydi [5].",
+    "Massasi 0,5 kg dan ortiq butun mahsulotdan taxminan 70 g kesim ajratiladi, po'stloq va po'stoldi qatlam jami taxminan 1 sm qalinlikda kesib olib tashlanadi. Qo'shimchalar olinadi, qolgani maydalanib aralashtiriladi va darhol tortiladi. Bunday tayyorlash natijani mahsulotning mag'ziga tegishli qiladi [5]."
+   ]
+  },
+  {
+   "heading": "Sutdan namuna olish",
+   "content": [
+    "Sisternadagi sutdan sifat nazorati uchun hajmi kamida 1,0 dm3 bo'lgan birlashtirilgan namuna olinadi. Transport qadog'idagi sutdan tanlama hajmi birliklarning 5 foizi, partiyada 20 dan kam birlik bo'lsa, bitta birlik bo'ladi. Tanlama hajmi mahsulot shakli va partiya kattaligiga bog'liq bo'ladi [2].",
+    "Organoleptik ko'rsatkichlar uchun namuna fizik-kimyoviy ko'rsatkichlar namunasidan oldin olinadi. Fizik-kimyoviy tahlildan oldin namuna idishni kamida uch marta ag'darib aralashtiriladi va (20±2) °C haroratga keltiriladi. Namuna tahlilgacha 2–8 °C da saqlanadi, tahlil esa 24 soat ichida o'tkaziladi. Bu tartib organoleptik belgilarning o'zgarishini oldini oladi [2]."
+   ]
+  },
+  {
+   "heading": "Sut mahsulotlaridan namuna olish",
+   "content": [
+    "Quyultirilgan va quruq sut mahsulotlarida tanlama transport qadog'ining 3 foizi qilib belgilanadi, quyultirilgan konservalar uchun kamida ikki, quruq mahsulot uchun kamida uch birlik olinadi. Iste'mol qadog'idan fizik-kimyoviy tahlil uchun bitta, organoleptik baholash uchun bitta birlik ajratiladi. Bunday tanlash mahsulotning bir jinsli bo'lmaganini hisobga oladi [2].",
+    "Muzqaymoq namunasi xona haroratida to'liq erigunga qadar saqlanadi, yangi namuna esa tahlilgacha minus 2 °C dan yuqori bo'lmagan haroratda ushlanadi. Qaymoq va quyuq mahsulotlar kerak bo'lsa (32±2) °C gacha isitilib aralashtiriladi, so'ngra tahlil uchun namuna olinadi. Namunani saqlash harorati mahsulot turiga qarab belgilanadi [2]."
+   ]
+  },
+  {
+   "heading": "Konservalardan namuna olish",
+   "content": [
+    "Konservalardan namuna olish va tahlilga tayyorlash bo'yicha mos me'yoriy hujjat topilmadi, shu sababli miqdoriy ko'rsatkich keltirilmaydi. Tanlangan qadoq birliklari tashqi ko'rinishi bo'yicha ko'zdan kechiriladi va yorliq, shishgan qopqoq, deformatsiya, zanglash kabi nuqsonlar qayd etiladi. Ko'rikdan keyin faqat mos qadoqlar tahlilga olinadi [6].",
+    "Qadoqlar tashqi ko'rinish bo'yicha normal, shubhali yoki buzilgan guruhga ajratiladi, buzilgan qadoqlarda bombaj, bijg'ish, mog'orlash va chirish kuzatiladi. Konserva germetikligi vakuum usulida aniqlanadi va oqish izlari filtr qog'ozida baholanadi. Shu belgilar tahlil dalolatnomasida qayd etiladi [3, 6]."
+   ]
+  },
+  {
+   "heading": "Qadoqlash, belgilash va tashish",
+   "content": [
+    "Har bir namunaga mahsulot nomi, ishlab chiqaruvchi, partiya raqami, olingan sana, tahlil maqsadi va namuna olgan shaxslar imzosi yozilgan yorliq yopishtiriladi. Korxonadan tashqarida tahlil qilinadigan namunalar plombalanib, mahsulot uchun javobgar tashkilot muhri bilan muhrlanadi. Yorliqdagi yozuv dalolatnoma ma'lumotlariga to'liq mos bo'lishi shart [3].",
+    "Tez buziladigan mahsulot namunalari 5 °C haroratda 6 soatdan ortiq tashilmaydi, muzlatilgan namunalar izotermik idishda minus 15 °C dan yuqori bo'lmagan haroratda yetkaziladi. Umumiy ovqatlanish namunalari 6 soat ichida yetkaziladi, qoldig'i natija chiqquncha 4–8 °C da saqlanadi. Harorat va muddat buzilishi namunaning tahlilga yaroqsizligiga olib keladi [3, 7]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Namuna olish usuli mahsulotning agregat holatiga, maqsadga va qadoqqa qarab tanlanadi, bunda partiya bir jinsliligi, aseptika, yetarli miqdor va to'g'ri belgilash asosiy shartlar hisoblanadi. Standartlarda topilmagan raqamlar to'qib chiqarilmaydi, tahlil natijasi esa dalolatnoma va yorliqdagi ma'lumotlar bilan bog'lab tasdiqlanadi. Shu tariqa namuna olishning ilmiy asoslangan tartibi laboratoriya xulosasining ishonchliligini belgilaydi [1, 2, 3, 7]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 7269-79. Мясо. Методы отбора образцов и органолептические методы определения свежести. Standartinform, 2006. xayrullokomilov.uz/kutubxona, material ID 959.",
+  "GOST 26809.1-2014. Молоко и молочная продукция. Правила приемки, методы отбора и подготовка проб к анализу. Часть 1. Молоко, молочные, молочные составные и молокосодержащие продукты. Standartinform, nashr 2019. xayrullokomilov.uz/kutubxona, material ID 1002.",
+  "GOST 26668-85. Продукты пищевые и вкусовые. Методы отбора проб для микробиологических анализов. Qayta nashr 2010. xayrullokomilov.uz/kutubxona, material ID 999.",
+  "GOST 9957-73. Колбасные изделия и продукты из свинины, баранины и говядины. Методы определения хлористого натрия. 1973. xayrullokomilov.uz/kutubxona, material ID 965.",
+  "GOST 5670-96. Хлебобулочные изделия. Методы определения кислотности. 1996. xayrullokomilov.uz/kutubxona, material ID 951.",
+  "GOST 8756.18-2025. Консервы. Методы определения внешнего вида, герметичности упаковки и состояния внутренней поверхности упаковки. 2025. xayrullokomilov.uz/kutubxona, material ID 2747.",
+  "Методические указания по лабораторному контролю качества продукции общественного питания. 1991. xayrullokomilov.uz/kutubxona, material ID 1889.",
+  "УкрНИИТОП. Методические указания по лабораторному контролю качества пищи. Часть III. Отбор проб и физико-химические методы испытаний. Министерство торговли СССР, 1983. xayrullokomilov.uz/kutubxona, material ID 1888."
+ ]
+}

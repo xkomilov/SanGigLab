@@ -1,0 +1,109 @@
+{
+ "number": 140,
+ "title": "140. Yozgi dam olish muassasalari uchun ajratilgan yerlarga baho berish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Yozgi dam olish va sog'lomlashtirish muassasasi uchun ajratilgan yer uchastkasi bolalar salomatligiga bevosita ta'sir qiladi, chunki bolalar uzoq vaqt ochiq havoda, tuproq, qum va suv bilan aloqada bo'ladi. Shuning uchun uchastkaga baho berish joylashuv, suv, kanalizatsiya, tuproq va hudud tuzilishini birgalikda qamrab oladi [1, 2].",
+    "Ushbu mavzuda baholash asoslari, uchastkani tanlash tamoyillari, suv ta'minoti va oqava suv, binolarning joylashuvi va maydon normalari, tuproqning kimyoviy, mikrobiologik, parazitologik va entomologik holati, namuna olish tartibi, qum maydonchalari, sport hududi hamda xulosani rasmiylashtirish ketma-ket ko'rib chiqiladi [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Baholash asoslari",
+   "content": [
+    "Bolalarni sog'lomlashtirish oromgohlariga qo'yiladigan sanitariya-gigiyenik talablar 0026-22-son SanQvaN bilan belgilanadi. Ushbu qoida 2022-yil 18-iyunda tasdiqlanib, 2022-yil 5-avgustda kuchga kirgan va shahar atrofidagi hamda kunduzgi oromgohlarga doir avvalgi 0285-10 hamda 0286-10-son qoidalarni o'rniga qo'ygan, shu sababli amaldagi qoida sifatida faqat 0026-22-son SanQvaN qo'llanadi, ya'ni tekshiruvchi qoidaning amaldagi tahririga tayanadi [1].",
+    "Tuproqning sanitariya-gigiyenik holatini baholash esa 2026-yilda tasdiqlangan 0112-26-son SanQvaN asosida olib boriladi. Uchastka bo'yicha xulosa shu ikki qoidaning talablari va laboratoriya natijalariga tayanadi. Mavsumga tayyorgarlikda hududning joylashuvi, yo'llari, o'ralganligi va obodonlashtirilishi alohida tekshiriladi, bu natijalar dalolatnomaga aniq sana bilan kiritiladi [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Uchastkani tanlash tamoyillari",
+   "content": [
+    "Oromgoh uchun ajratilgan yerning hududi to'liq o'ralgan, yo'llari talabga javob beradigan va yaxshi shamollanadigan bo'lishi kerak. Xizmat ko'rsatuvchi xodimlarning turar joy binolari oromgohning asosiy maydonidan alohida joylashtiriladi, bu talablar bolalar harakati uchun xavfsiz muhit yaratadi, shuningdek, hudud chiqindi va ifloslangan joylardan uzoqroq bo'lishi talab etiladi [1, 4].",
+    "Oromgoh hududida hayvon yetishtirish va saqlash uchun pitomnik bo'lsa, sanitariya-himoya masofasi hayvonlar turi va soniga qarab belgilanadi. Bu masofa bolalar yashash hududini hayvon chiqindilari, hid va pashsha ko'payishidan himoya qiladi. Bundan tashqari, hududda zaharli mevali, mayda urug'li va tikanli butalar ekilmaydi, shu sababli pitomnik joylashuvi tekshiruvda alohida hisobga olinadi [1]."
+   ]
+  },
+  {
+   "heading": "Suv ta'minoti",
+   "content": [
+    "Ichimlik va xo'jalik ehtiyojlari uchun suv sifati O'zDSt 950:2011 talablariga javob berishi, bir o'ringa sutkasiga 130 litr, shu jumladan 40 litr issiq suv hisoblanishi kerak. Suv olish joylarida issiq suv harorati 50 °C dan past va 75 °C dan yuqori bo'lmaydi, bu talab ichak infeksiyalarining oldini olish uchun zarur [1].",
+    "Asosiy suv manbai ochiq suv havzasi yoki buloq bo'lsa, suv yig'ish joyi hojatxona, chiqindixona, kanalizatsiya tarmoqlari, ombor va o'g'itlar hamda pestitsidlar omboridan kamida 50 metr uzoqda, baland joyda tanlanadi. Kaptaj kamerasi suv o'tkazmaydigan bo'lib, yerdan kamida 0,8 m balandlikka ko'tariladi, bu holda suv manbai ifloslanishdan ishonchli himoyalanadi [1]."
+   ]
+  },
+  {
+   "heading": "Kanalizatsiya va chiqindi",
+   "content": [
+    "Hojatxonali yashash korpuslari, oshxona, tibbiy va madaniy-maishiy binolar, dush kabinalari, kirxona va qo'l yuvish joylari oqava suv tizimiga ulanadi. Tizim bo'lmagan hududda mahalliy tozalash inshootlari quriladi. Kanalizatsiyasi yo'q oromgohda devori va poli betonlangan o'ralardan foydalanishga ruxsat etiladi, bu sharoit tuproq va suv manbalarining ifloslanishini oldini oladi [1].",
+    "Chiqindisi tuproqqa singib ketadigan o'rali hojatxona qurish taqiqlanadi. Betonli o'ra uchdan ikki qismi to'lganda assenizatsiya mashinasi bilan tozalanadi. Chiqindi yig'ish uchun hudud ichida beton maydonchalar quriladi, ularga qopqoqli metall yoki oson yuviladigan konteynerlar o'rnatiladi, hajmining 2/3 qismi to'lganda ular bo'shatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Binolarning joylashuvi",
+   "content": [
+    "Tibbiy punkt alohida binoda, yotoqxonalardan kamida 25 metr uzoqlikda joylashadi. Agar u boshqa bo'limlar bilan bir binoda bo'lsa, alohida kirish yo'li kerak. Tashqi umumiy hojatxonalar yashash joyidan 75 metrdan uzoq bo'lmagan masofada, alohida blokda quriladi, bu tartib kasal bolani sog'lom bolalardan ajratish imkonini beradi [1].",
+    "Oshxonaga kirishdan oldin har 20 bolaga 1 ta qo'l yuvgich o'rnatiladi. Oromgoh jihozlari bolalarning yoshi va bo'yiga mos bo'lishi lozim. Yotoqxonalar va oshxona derazalarining yo'nalishi quyosh nuriga nisbatan belgilanadi, xonalar tabiiy yoritilib, oshxona va madaniy xonalarda tabiiy yoritilganlik koeffitsiyenti kamida 1 foiz bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Maydon normalari",
+   "content": [
+    "Yotoqxonada bir o'ringa 4 kv. m, kunduzgi xonada har bir guruhga bitta xona hisobida 1 o'ringa 0,9 kv. m maydon ajratiladi. Tarbiyachi xonasi 9 kv. m, xodimlar yotoqxonasida bir kishiga 6 kv. m, oshxonada bir o'ringa kamida 1,0 kv. m maydon mo'ljallanadi, shunga o'xshash talablar boshqa xizmat xonalari uchun ham belgilangan [1].",
+    "Jismoniy tarbiya va sog'lomlashtirish inshootlari uchun maydon har bir o'ringa kamida 20 kv. m dan to'g'ri keladi. Hududda har 100 o'ringa bitta ichimlik suvi favvorasi o'rnatiladi. Uchastka maydoni shu talablar bo'yicha hisoblanib, ajratilgan yerning oromgoh sig'imi uchun yetarliligi aniqlanadi, shu sababli har bir ko'rsatkich o'lchov lentasi bilan tekshiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Tuproqning sanitariya holati",
+   "content": [
+    "Oromgoh uchastkasi tuprog'ining sanitariya-gigiyenik holati sanitariya-kimyoviy, sanitariya-bakteriologik, sanitariya-gelmintologik va sanitariya-entomologik ko'rsatkichlar yig'indisida baholanadi. Ko'rsatkichlarga sanitariya raqami, ammoniy va nitrat azoti, xloridlar, pH, og'ir metallar hamda pestitsidlar kiradi, yerdan foydalanish turiga qarab ko'rsatkichlarning qo'llanilishi o'zgaradi, rekreatsiya va sog'lomlashtirish yerlarida tahlil ko'lami kengroq bo'ladi, patogen mikroorganizmlar esa tuproqda aniqlanmasligi kerak [2].",
+    "Bolalar tuproq bilan to'g'ridan-to'g'ri aloqada bo'lishi, qo'l va buyumlarni og'izga olishi, tuproq changini nafas orqali olishi hisobga olinadi. Bolalar o'yin maydonchalari tuprog'ining qo'rg'oshin va boshqa zararli moddalar bilan ifloslanishiga yo'l qo'yilmaydi. Qo'rg'oshin miqdori 250 mg/kg va undan yuqori bo'lsa, uning havoga o'tishi cheklanadi [2]."
+   ]
+  },
+  {
+   "heading": "Namuna olish tartibi",
+   "content": [
+    "Tuproqni tekshirish birinchi navbatda ta'lim tashkilotlari, turar joy va rekreatsiya hududlarida o'tkaziladi va yiliga ikki marta, bahor hamda kuzda takrorlanadi. Har 15 gektargacha maydon uchun kamida bitta namuna olish uchastkasi tashkil etiladi, ichida 5×5 m maydondan konvert yoki diagonal usulida 5–10 nuqtaviy namuna olinadi [2].",
+    "Aholi punktlari va bolalar maydonchalarida yuzaki ta'sirni baholash uchun namuna 0–10 sm qatlamdan olinadi. Mikrobiologik va parazitologik tekshiruv uchun namuna steril idishga solinadi, asepsis saqlanadi, namuna ro'yxatga olinib raqamlanadi va zaxira qismi ajratiladi. Gelmint tekshiruvi uchun namuna 4–5 °C da saqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Parazitologik va entomologik baho",
+   "content": [
+    "Tuproqning parazitologik ifloslanishi ekstensivlik va intensivlik ko'rsatkichlari bilan baholanadi. Ekstensivlik parazit qo'zg'atuvchisi topilgan namunalar sonining tekshirilgan namunalar umumiy soniga nisbati bilan foizda ifodalanadi. Intensivlik esa 100 g yoki 1 kg tuproqdagi tuxum, lichinka, sista va oosistalar soniga ko'ra aniqlanadi, natija laboratoriya xulosasi bilan tasdiqlanadi [2].",
+    "Entomologik holat 20×20 sm maydondagi sinantrop pashsha lichinkalari va g'umbaklari mavjudligi bilan tekshiriladi. Bolalar maydonchasi tuprog'ida ular topilsa, holat qoniqarsiz deb baholanadi. Tuproqda chirigan organik moddalar va maishiy chiqindilar to'planishiga yo'l qo'yilmaydi, chunki ular pashsha ko'payishi uchun muhit yaratadi, shu bois tuproq yuzasi doimiy toza saqlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Qum va o'yin maydonchalari",
+   "content": [
+    "Qumdonlardagi qum oyiga kamida bir marta almashtiriladi. Qumning gijja tuxumlari bilan ifloslanishi har smenada bir marta laboratoriya usulida tekshiriladi. Oromgoh hududi har kuni ertalab bolalar sayridan 1–2 soat oldin tozalanadi, hududdagi ish tartibi bolalar chiqishidan oldin bajariladi, shunday tadbirlar gijja tuxumlarining bolalarga o'tishini kamaytiradi [1].",
+    "Bolalar o'yin maydonchalari tuprog'ida zararli moddalar, jumladan qo'rg'oshin, bo'lmasligi kerak, shuning uchun ularni yiliga ikki marta tekshirish ayniqsa muhim. Yig'ilgan chirindi va tashlandiq narsalar olib tashlanadi, yer yuzasi tekis saqlanadi. Natijalar uchastkaning umumiy bahosiga kiritiladi, bolalar o'yin joylari tuproqdagi xavfning eng yaqin manbai hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sport maydonchalari va hudud",
+   "content": [
+    "Sport maydonchalari yuzasi tekis, suv yig'ilmaydigan, changlanmaydigan va yomg'irdan keyin tez quriydigan bo'ladi. Ochiq sport maydonlari hududini tozalash uchun suv kranlari o'rnatiladi. Sport inshootlari yaqinida ichimlik suvi favvoralari, dush qurilmalari va hojatxonalar ham joylashtiriladi, bu sharoit jarohat va chang chiqishining oldini oladi [1].",
+    "Hududni obodonlashtirish ishlari mavsum oldidan bajariladi: tozalash, ko'kalamzorlashtirish, chiqindi joylarini tashkil etish, o'ra va hojatxonalarni xlorli ohak bilan ishlash. Ayniqsa, yer yuzasida suv turib qolmasligi va sinantrop pashsha ko'payish joylari bo'lmasligi tekshiriladi. Sog'lomlashtirish mavsumi oldidan natijalar muassasa rahbariga ma'lum qilinadi, bu ishlar xodimlar tomonidan muntazam bajariladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosani rasmiylashtirish",
+   "content": [
+    "Uchastka bahosi dalolatnomada joylashuv, o'ralganlik, yo'llar, suv ta'minoti, kanalizatsiya, binolar joylashuvi, maydon hisob-kitobi hamda tuproq tahlili natijalari bilan beriladi. Har bir ko'rsatkich o'z talabi bilan taqqoslanib, mos yoki mos emas deb yoziladi. Laboratoriya namunalarining raqami va olingan joyi ko'rsatiladi, bu yozuv keyingi mavsumda ham taqqoslash uchun saqlanadi [1, 2].",
+    "Agar uchastka tuprog'i ifloslangan yoki suv ta'minoti va kanalizatsiya talablari bajarilmagan bo'lsa, tavsiya sifatida yerni almashtirish, tuproqni tozalash, suv manbasini o'zgartirish yoki mavsum oldidan takroriy tekshiruv o'tkazish ko'zda tutiladi, qaror shu asosda qabul qilinadi [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Yozgi dam olish muassasasi uchun ajratilgan yer uchastkasiga baho berish joylashuv, suv ta'minoti, kanalizatsiya, maydon normalari va tuproq tahlilini birgalikda qamrab oladi. Uchastka 0026-22-son va 0112-26-son SanQvaN talablariga mos bo'lsagina bolalar sog'lig'iga xavfsiz hisoblanadi, shu sababli har bir ko'rsatkich o'lchov va laboratoriya natijasi bilan tasdiqlanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati. 2022-yil 18-iyundagi 12-son qaror. Bolalarni sog'lomlashtirish oromgohlariga qo'yiladigan sanitariya-gigiyenik talablar (0026-22-son SanQvaN). Adliya vazirligida 2022-yil 5-avgustda 101-son bilan ro'yxatga olingan. xayrullokomilov.uz/kutubxona, material ID 774, 2022.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. 2026-yil 1-iyuldagi 8-son qaror. Tuproqning sanitariya-gigiyenik holatini baholash hamda tuproqdagi ekzogen zararli moddalarning ruxsat etilgan maksimal va taxminiy konsentratsiyalariga doir sanitariya qoidalari, normalari va gigiyena normativlari (0112-26-son SanQvaN). Adliya vazirligida 2026-yil 21-iyulda 409-son bilan ro'yxatga olingan. xayrullokomilov.uz/kutubxona, material ID 2702, 2026.",
+  "GOST 17.4.4.02-2017. Okhrana prirody. Pochvy. Metody otbora i podgotovki prob dlya khimicheskogo, bakteriologicheskogo, gel'mintologicheskogo analiza. Davlatlararo standart. Moskva, Standartinform, 2018. xayrullokomilov.uz/kutubxona, material ID 1053, 2017.",
+  "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati. Yozgi bolalar sog'lomlashtirish oromgohlarida profilaktika tadbirlarini va tibbiy-sanitariya yordamni tashkil etish. Toshkent. xayrullokomilov.uz/kutubxona, material ID 1301, 2022."
+ ]
+}

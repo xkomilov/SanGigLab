@@ -1,63 +1,102 @@
 {
-"number": 132,
-"title": "132. Havoni bakteriologik tekshirishda qanday usullar qo'llaniladi.",
-"sections": [
-{"heading": "Kirish", "content": [
-"Havoni bakteriologik tekshirish yopiq xonalardagi havo muhitining mikrobli ifloslanish darajasini 1 m3 havodagi koloniya hosil qiluvchi mikroorganizmlar soni bo'yicha baholash uchun o'tkaziladi. Bunday nazorat ayniqsa operatsiya xonalari, tug'ruqxonalar, sterilizatsiya markazlari va xizmat ko'rsatish xonalarida muhim ahamiyatga ega [1, 2, 4].",
-"Ushbu mavzuda sedimentatsiya, filtrlash va havo oqimini zarb bilan urishga asoslangan aspiratsion usullar, namuna olish shartlari, oziq muhitlari, hisoblash tartibi hamda xonalar turi bo'yicha me'yoriy ko'rsatkichlar ketma-ket ko'rib chiqiladi [1, 2, 4]."
-]},
-{"heading": "Usullarning umumiy tasnifi", "content": [
-"Havodagi mikroblar sonini aniqlash uchun bir necha usul qo'llanadi: sedimentatsiya, ya'ni cho'ktirish, filtrlash va havo oqimining oziq muhitiga urilishiga asoslangan usul, bu Krotov usuli deb ataladi. Usul tanlovi tekshiruv maqsadi va natijaga qo'yilgan aniqlik talabiga bog'liq [4].",
-"Mikroorganizm turini aniqlash zarur bo'lganda ushbu usullardan biri tanlanib, tegishli tanlab o'stiruvchi muhit qo'llanadi. Sanitariya amaliyotida eng ko'p miqdoriy aspiratsion usul ishlatiladi, chunki u 1 m3 havodagi mikroblar sonini hisoblashga imkon beradi [1, 4]."
-]},
-{"heading": "Sedimentatsiya usuli", "content": [
-"Sedimentatsiya usulida oziq muhitli Petri kosachasi tekshirilayotgan joyda 3 daqiqa ochiq holda qoldiriladi, so'ngra yopiladi, ag'dariladi va 24 soatga termostatga qo'yiladi. Keyin kosachada o'sib chiqqan koloniyalar soni sanaladi [4].",
-"Bu usul 1 m3 havodagi mikroblar sonini aniqlashga imkon bermaydi, shu sababli u xona havosidagi mikroblar o'zgarishini dinamikada, masalan bir kun davomida, taqqoslab baholash uchun qo'llanadi. Namuna olish bir xil oziq muhitida, bir joyda va bir xil vaqtda o'tkazilishi shart [4]."
-]},
-{"heading": "Filtrlash usuli", "content": [
-"Filtrlash usuli havo tarkibidagi mikroblarni suyuq oziq muhitiga yig'ishni ko'zda tutadi, so'ngra suyuq muhitdan qattiq oziq muhitiga qayta ekish talab etiladi. Shu sababli tajriba muddati uzayadi va olingan natijalar aniqligi pasayadi [4].",
-"Qayta ekish bosqichi qo'shimcha ishlov va ifloslanish ehtimolini oshiradi, shuning uchun usul kundalik sanitariya nazoratida kam qo'llanadi. Havo hajmi hisobga olinadigan tekshiruvlarda aspiratsion yondashuv ishonchliroq natija beradi [4]."
-]},
-{"heading": "Aspiratsion usul va Krotov asbobi", "content": [
-"Havoning mikrobli ifloslanishini aniqlashdagi eng yaxshi usul tekshirilayotgan havo oqimini oziq muhiti yuzasiga urishga asoslangan bo'lib, buning uchun Krotov apparatidan foydalaniladi. Havo asbob qopqog'idagi ponasimon tuynuk orqali so'riladi va aylanuvchi stoldagi steril oziq muhitiga uriladi [4].",
-"Havoni tortish belgilangan tezlikda amalga oshirilgani uchun tekshirilgan havo hajmi aniq bo'ladi. Namuna olishda Krotov asbobining 818-modeli qo'llanadi va havo aspiratsion usulda olinadi [1, 4]."
-]},
-{"heading": "Namuna olish shartlari", "content": [
-"Havo namunasi toza, ishga tayyorlangan xonada, yopiq fortochka va eshiklarda, nisbiy namlik aniqlangan holda olinadi. Namuna olish sathi ish zonasiga, ya'ni poldan 1,5 m balandlikka to'g'ri keladi va nam tozalashdan kamida 30 daqiqa o'tgach amalga oshiriladi [1].",
-"Bu shartlar natijalarning takrorlanuvchanligini ta'minlaydi, chunki tozalash, shamollatish va odamlar harakati koloniyalar soniga bevosita ta'sir qiladi. Operatsiyadan oldin va keyin olingan natijalar ham aynan bir xil tartibda solishtiriladi [1, 4]."
-]},
-{"heading": "Havo hajmi va oziq muhitlari", "content": [
-"Krotov asbobida tortish tezligi 25 l/daqiqa belgilanadi: umumiy bakteriyalar soni uchun 100 l, oltin rang stafilokokk uchun 250 l, mog'or va xamirturush zamburug'lari uchun 250 l havo o'tkaziladi. Umumiy soni uchun 2 % li oziq agari ishlatiladi [1].",
-"Oltin rang stafilokokkni aniqlash uchun sariqli-tuzli agar, mog'or va xamirturush zamburug'lari uchun Saburo muhiti qo'llanadi. Streptokokklarni aniqlashda genstian ko'kli qand-qonli agar (Garro muhiti), stafilokokklar uchun tuxum sarig'li agar ham ishlatilishi mumkin [1, 4]."
-]},
-{"heading": "Inkubatsiya va koloniyalarni hisoblash", "content": [
-"Ekilgan Petri kosachalari termostatga qo'yiladi, 24 soatdan keyin o'sib chiqqan mikrob koloniyalari sanaladi. Sanalgan koloniyalar soni so'rilgan havo hajmini hisobga olib 1 m3 havoga qayta hisoblanadi [4].",
-"Hisoblash tartibi: 15 l/daqiqa tezlikda 3 daqiqa davomida 45 l havo so'rilib, 90 ta koloniya o'sgan bo'lsa, 1 m3 havoda (90 x 1000) / 45 = 2000 ta mikrob bo'ladi. Bunday natija operatsiya xonasi havosining mikrobli ifloslanishini bildiradi [4]."
-]},
-{"heading": "Operatsiya va tug'ruq xonalari uchun ko'rsatkichlar", "content": [
-"Operatsiya xonalarida havo toza hisoblanadi, agar 1 m3 havoda mikroblar soni operatsiyadan oldin 500 dan, operatsiyadan keyin 1000 dan oshmasa. Tug'ruqxona va jonlantirish xonalarida bu ko'rsatkich 1500 dan, tug'ruqdan keyingi palatalarda 2000 dan oshmasligi shart [4].",
-"Natija belgilangan chegaradan yuqori bo'lsa, sabab xonani yetarli shamollatmaslik, sifatsiz yuvish, xonaga yetarlicha dam bermaslik yoki bakteritsid lampaning yo'qligi bilan izohlanadi. Shu sababli bunday xonalarda mikrobli ifloslanish muntazam nazorat qilinadi [4]."
-]},
-{"heading": "Sterilizatsiya markazlari va xizmat ko'rsatish xonalari", "content": [
-"Tibbiy asbob-anjomlarni sterilizatsiya qilish markazlarida toza (B) steril zona havosida umumiy mikroorganizmlar soni ish boshlashdan oldin 500 KOE/m3 gacha, ish vaqtida 750 gacha bo'lishi mumkin. Bu zonada oltin rang stafilokokk va mog'or bo'lmasligi kerak [2].",
-"Shartli toza (V) zonada umumiy soni 750 gacha va ish vaqtida 1000 gacha, oltin rang stafilokokk ish vaqtida 2 gacha bo'lishi mumkin. Sartaroshxona va kosmetologik xonalarda umumiy koloniyalar soni 1 m3 havoda 1500 dan, oltin rang stafilokokk 36 dan oshmasligi kerak [1, 2]."
-]},
-{"heading": "Sport va ta'lim xonalari havosi", "content": [
-"Jismoniy tarbiya mashg'ulotlari o'tkaziladigan yopiq xonalar havosida mikroorganizmlar miqdori qishda 1 m3 havoda 4000 dan oshmasligi kerak. Bu ko'rsatkich havoning boshqa gigiyenik belgilari, jumladan CO2 va changlanish bilan birga baholanadi [3].",
-"Mikrobiologik natija xonaning shamollatilishi, tozalanishi va undagi odamlar soniga bog'liq. Natijalarni tahlil qilishda ushbu omillar va xonaning vazifasi hisobga olinadi, so'ngra mos me'yoriy ko'rsatkich bilan qiyoslanadi [3, 4]."
-]},
-{"heading": "Natijani baholash va profilaktika", "content": [
-"Natijalar xonaning turiga mos me'yoriy ko'rsatkich bilan solishtiriladi va xulosa havoning sanitariya holatini baholaydi. Chegaradan oshgan natija aniqlansa, xonani nam tozalash, dezinfeksiya, shamollatish va bakteritsid nurlatgichlardan foydalanish choralari qayta ko'riladi [1, 2, 4].",
-"Tozalashdan keyin tekshiruv takrorlanadi va yaxshilanish ko'rsatkichlar bo'yicha tasdiqlanadi. Bunday takroriy nazorat bakteriologik ko'rsatkichlarning barqaror me'yorda saqlanishini ta'minlaydi [1, 2]."
-]},
-{"heading": "Xulosa", "content": [
-"Havoni bakteriologik tekshirishda sedimentatsiya, filtrlash va aspiratsion (Krotov) usullari qo'llanadi; miqdoriy baholash uchun hajmi aniq o'lchanadigan aspiratsion usul afzal ko'riladi. Natija 1 m3 havodagi koloniya soni sifatida xona turiga mos me'yor bilan solishtiriladi [1, 2, 3, 4]."
-]}
-],
-"references": [
-"SanPiN 0305-12. Sartaroshxonalarning qurilmasi, jihozlanishi va saqlanishiga qo'yiladigan sanitariya-epidemiologik talablar. xayrullokomilov.uz/kutubxona, material ID 708, 2012.",
-"SanQvaN 0365-19-son. Tibbiy asbob-anjomlar va buyumlarni sterilizatsiya qilish markazlarini loyihalashtirish, qurish va ekspluatatsiya qilish sanitariya qoidalari. xayrullokomilov.uz/kutubxona, material ID 2776, kutubxona yozuvidagi sana 2026-yil 14-may.",
-"SanPiN 0275-09. Ta'lim muassasalarida jismoniy tarbiya, sport jihozlari va inventariga qo'yiladigan gigiyenik talablar. xayrullokomilov.uz/kutubxona, material ID 849, 2009.",
-"Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi (Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi). xayrullokomilov.uz/kutubxona, material ID 1325 [yili faylda ko'rsatilmagan]."
-]
+ "number": 132,
+ "title": "132. Havoni bakteriologik tekshirishda qanday usullar qo'llaniladi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havoni bakteriologik tekshirish yopiq xonalardagi havo muhitining mikrobli ifloslanish darajasini 1 m3 havodagi koloniya hosil qiluvchi mikroorganizmlar soni bo'yicha baholash uchun o'tkaziladi. Bunday nazorat ayniqsa operatsiya xonalari, tug'ruqxonalar, sterilizatsiya markazlari va xizmat ko'rsatish xonalarida muhim ahamiyatga ega. Natija koloniya hosil qiluvchi birliklar (KOE) soni bilan ifodalanadi [1, 2, 4].",
+    "Ushbu mavzuda sedimentatsiya, filtrlash va havo oqimini zarb bilan urishga asoslangan aspiratsion usullar, namuna olish shartlari, oziq muhitlari, hisoblash tartibi hamda xonalar turi bo'yicha me'yoriy ko'rsatkichlar ketma-ket ko'rib chiqiladi. Har bir usulning afzalligi va cheklovi alohida ko'rsatiladi. Hisoblash tartibi ham yoritiladi. Xonalar turi bo'yicha me'yoriy qiymatlar solishtiriladi [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Usullarning umumiy tasnifi",
+   "content": [
+    "Havodagi mikroblar sonini aniqlash uchun bir necha usul qo'llanadi: sedimentatsiya, ya'ni cho'ktirish, filtrlash va havo oqimining oziq muhitiga urilishiga asoslangan usul, bu Krotov usuli deb ataladi. Usul tanlovi tekshiruv maqsadi va natijaga qo'yilgan aniqlik talabiga bog'liq. Eng sodda usul Petri kosachasini ochiq qoldirishga, eng aniq usul esa havoni o'lchangan tezlikda so'rishga asoslanadi [4].",
+    "Mikroorganizm turini aniqlash zarur bo'lganda ushbu usullardan biri tanlanib, tegishli tanlab o'stiruvchi muhit qo'llanadi. Sanitariya amaliyotida eng ko'p miqdoriy aspiratsion usul ishlatiladi, chunki u 1 m3 havodagi mikroblar sonini hisoblashga imkon beradi. Usul tanlashda tekshiruv maqsadi va asbob mavjudligi hisobga olinadi. Havo hajmi o'lchanmasa, natija 1 m3 ga qayta hisoblanmaydi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Sedimentatsiya usuli",
+   "content": [
+    "Sedimentatsiya usulida oziq muhitli Petri kosachasi tekshirilayotgan joyda 3 daqiqa ochiq holda qoldiriladi, so'ngra yopiladi, ag'dariladi va 24 soatga termostatga qo'yiladi. Keyin kosachada o'sib chiqqan koloniyalar soni sanaladi. Koloniyalar soni kosachada sanalib, natija kosacha boshiga ifodalanadi. Usul oddiy, maxsus asbobni talab qilmaydi, ammo havo hajmi noma'lum bo'lib qoladi [4].",
+    "Bu usul 1 m3 havodagi mikroblar sonini aniqlashga imkon bermaydi, shu sababli u xona havosidagi mikroblar o'zgarishini dinamikada, masalan bir kun davomida, taqqoslab baholash uchun qo'llanadi. Namuna olish bir xil oziq muhitida, bir joyda va bir xil vaqtda o'tkazilishi shart. Shuning uchun natijalar faqat o'zaro solishtiriladi [4]."
+   ]
+  },
+  {
+   "heading": "Filtrlash usuli",
+   "content": [
+    "Filtrlash usuli havo tarkibidagi mikroblarni suyuq oziq muhitiga yig'ishni ko'zda tutadi, so'ngra suyuq muhitdan qattiq oziq muhitiga qayta ekish talab etiladi. Shu sababli tajriba muddati uzayadi va olingan natijalar aniqligi pasayadi. Suyuq muhitga yig'ilgan mikroblar o'sishi uchun qo'shimcha vaqt kerak bo'ladi. Natija tezkor bo'lmaydi [4].",
+    "Qayta ekish bosqichi qo'shimcha ishlov va ifloslanish ehtimolini oshiradi, shuning uchun usul kundalik sanitariya nazoratida kam qo'llanadi. Havo hajmi hisobga olinadigan tekshiruvlarda aspiratsion yondashuv ishonchliroq natija beradi. Aniq hajmli havo o'tkazish imkoni bo'lsa ham, ikki bosqichli jarayon xatolarni oshiradi. Shuning uchun sanitariya nazoratida boshqa usullar ustun qo'yiladi [4]."
+   ]
+  },
+  {
+   "heading": "Aspiratsion usul va Krotov asbobi",
+   "content": [
+    "Havoning mikrobli ifloslanishini aniqlashdagi eng yaxshi usul tekshirilayotgan havo oqimini oziq muhiti yuzasiga urishga asoslangan bo'lib, buning uchun Krotov apparatidan foydalaniladi. Havo asbob qopqog'idagi ponasimon tuynuk orqali so'riladi va aylanuvchi stoldagi steril oziq muhitiga uriladi. Usul koloniyalarni 1 m3 havoga aniq qayta hisoblash va natijalarni taqqoslash imkonini beradi [4].",
+    "Havoni tortish belgilangan tezlikda amalga oshirilgani uchun tekshirilgan havo hajmi aniq bo'ladi. Namuna olishda Krotov asbobining 818-modeli qo'llanadi va havo aspiratsion usulda olinadi. Asbobning ishlash rejimi xonaning vazifasiga qarab tanlanadi. Oziq muhiti solingan kosacha aylanuvchi stolga qo'yiladi, havo oqimi esa muhit yuzasiga bevosita uriladi, shu tufayli mikroblar muhitga yopishadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Namuna olish shartlari",
+   "content": [
+    "Havo namunasi toza, ishga tayyorlangan xonada, yopiq fortochka va eshiklarda, nisbiy namlik aniqlangan holda olinadi. Namuna olish sathi ish zonasiga, ya'ni poldan 1,5 m balandlikka to'g'ri keladi va nam tozalashdan kamida 30 daqiqa o'tgach amalga oshiriladi. Namuna olishdan oldin xona ishga tayyor bo'lishi talab qilinadi [1].",
+    "Bu shartlar natijalarning takrorlanuvchanligini ta'minlaydi, chunki tozalash, shamollatish va odamlar harakati koloniyalar soniga bevosita ta'sir qiladi. Operatsiyadan oldin va keyin olingan natijalar ham aynan bir xil tartibda solishtiriladi. Namuna olish sathi sifatida ish zonasi tanlanadi, ya'ni xodim nafas oladigan balandlik. Xona namligi ham yozib boriladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Havo hajmi va oziq muhitlari",
+   "content": [
+    "Krotov asbobida tortish tezligi 25 l/daqiqa belgilanadi: umumiy bakteriyalar soni uchun 100 l, oltin rang stafilokokk uchun 250 l, mog'or va xamirturush zamburug'lari uchun 250 l havo o'tkaziladi. Umumiy soni uchun 2 % li oziq agari ishlatiladi. Havo hajmi namuna olinayotgan mikroorganizm turiga qarab tanlanadi [1].",
+    "Oltin rang stafilokokkni aniqlash uchun sariqli-tuzli agar, mog'or va xamirturush zamburug'lari uchun Saburo muhiti qo'llanadi. Streptokokklarni aniqlashda genstian ko'kli qand-qonli agar (Garro muhiti), stafilokokklar uchun tuxum sarig'li agar ham ishlatilishi mumkin. Muhit tarkibi o'stirilayotgan mikroorganizmga mos bo'lishi kerak. Har bir kosacha namuna olishdan oldin steril holatda bo'lishi lozim [1, 4]."
+   ]
+  },
+  {
+   "heading": "Inkubatsiya va koloniyalarni hisoblash",
+   "content": [
+    "Ekilgan Petri kosachalari termostatga qo'yiladi, 24 soatdan keyin o'sib chiqqan mikrob koloniyalari sanaladi. Sanalgan koloniyalar soni so'rilgan havo hajmini hisobga olib 1 m3 havoga qayta hisoblanadi. Inkubatsiya muddati bir xil saqlanadi, natijalar esa shu muddat o'tgach sanaladi. Koloniyalar soni qaydnomaga havo hajmi bilan birga yoziladi [4].",
+    "Hisoblash tartibi: 15 l/daqiqa tezlikda 3 daqiqa davomida 45 l havo so'rilib, 90 ta koloniya o'sgan bo'lsa, 1 m3 havoda (90 x 1000) / 45 = 2000 ta mikrob bo'ladi. Bunday natija operatsiya xonasi havosining mikrobli ifloslanishini bildiradi. Umumiy formula: koloniyalar sonini 1000 ga ko'paytirib, so'rilgan havo litrlariga bo'lish kerak [4]."
+   ]
+  },
+  {
+   "heading": "Operatsiya va tug'ruq xonalari uchun ko'rsatkichlar",
+   "content": [
+    "Operatsiya xonalarida havo toza hisoblanadi, agar 1 m3 havoda mikroblar soni operatsiyadan oldin 500 dan, operatsiyadan keyin 1000 dan oshmasa. Tug'ruqxona va jonlantirish xonalarida bu ko'rsatkich 1500 dan, tug'ruqdan keyingi palatalarda 2000 dan oshmasligi shart. Bu qiymatlar operatsiya xonasining sanitariya holatini baholash uchun asos bo'ladi [4].",
+    "Natija belgilangan chegaradan yuqori bo'lsa, sabab xonani yetarli shamollatmaslik, sifatsiz yuvish, xonaga yetarlicha dam bermaslik yoki bakteritsid lampaning yo'qligi bilan izohlanadi. Shu sababli bunday xonalarda mikrobli ifloslanish muntazam nazorat qilinadi. Shamollatish tizimi, nam tozalash sifati va bakteritsid lampalar mavjudligi alohida tekshiriladi. Xona holati yaxshilanmaguncha tekshiruv davom ettiriladi [4]."
+   ]
+  },
+  {
+   "heading": "Sterilizatsiya markazlari va xizmat ko'rsatish xonalari",
+   "content": [
+    "Tibbiy asbob-anjomlarni sterilizatsiya qilish markazlarida toza (B) steril zona havosida umumiy mikroorganizmlar soni ish boshlashdan oldin 500 KOE/m3 gacha, ish vaqtida 750 gacha bo'lishi mumkin. Bu zonada oltin rang stafilokokk va mog'or bo'lmasligi kerak. Toza zonada koloniya soni ish vaqtida ham past darajada saqlanishi talab etiladi [2].",
+    "Shartli toza (V) zonada umumiy soni 750 gacha va ish vaqtida 1000 gacha, oltin rang stafilokokk ish vaqtida 2 gacha bo'lishi mumkin. Sartaroshxona va kosmetologik xonalarda umumiy koloniyalar soni 1 m3 havoda 1500 dan, oltin rang stafilokokk 36 dan oshmasligi kerak. Notoza (G) zona uchun ko'rsatkichlar me'yorlashtirilmagan [2]."
+   ]
+  },
+  {
+   "heading": "Sport va ta'lim xonalari havosi",
+   "content": [
+    "Jismoniy tarbiya mashg'ulotlari o'tkaziladigan yopiq xonalar havosida mikroorganizmlar miqdori qishda 1 m3 havoda 4000 dan oshmasligi kerak. Bu ko'rsatkich havoning boshqa gigiyenik belgilari, jumladan CO2 va changlanish bilan birga baholanadi. Ko'rsatkich qish davriga tegishli. Mashg'ulotdan keyin havo tez ifloslanadi, shu sababli zalni shamollatish zarur [3].",
+    "Mikrobiologik natija xonaning shamollatilishi, tozalanishi va undagi odamlar soniga bog'liq. Natijalarni tahlil qilishda ushbu omillar va xonaning vazifasi hisobga olinadi, so'ngra mos me'yoriy ko'rsatkich bilan qiyoslanadi. Shu sababli bir martalik natija emas, takroriy o'lchovlar tahlil qilinadi. Natija xonadagi mashg'ulot jadvali bilan birga ko'riladi. Xulosa shunga asoslanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Natijani baholash va profilaktika",
+   "content": [
+    "Natijalar xonaning turiga mos me'yoriy ko'rsatkich bilan solishtiriladi va xulosa havoning sanitariya holatini baholaydi. Chegaradan oshgan natija aniqlansa, xonani nam tozalash, dezinfeksiya, shamollatish va bakteritsid nurlatgichlardan foydalanish choralari qayta ko'riladi. Baho berishda namuna olish sharoiti va havo hajmi ham inobatga olinadi. Aks holda natijalarni to'g'ri solishtirib bo'lmaydi [1, 2, 4].",
+    "Tozalashdan keyin tekshiruv takrorlanadi va yaxshilanish ko'rsatkichlar bo'yicha tasdiqlanadi. Bunday takroriy nazorat bakteriologik ko'rsatkichlarning barqaror me'yorda saqlanishini ta'minlaydi. Takroriy tekshiruv aynan shu usul va shu joyda o'tkaziladi. Natijalar dinamikasi xonadagi sanitariya rejimining samaradorligini ko'rsatadi. Shu sababli bakteriologik nazorat davriy ravishda takrorlanadi va qaydlarda saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Havoni bakteriologik tekshirishda sedimentatsiya, filtrlash va aspiratsion (Krotov) usullari qo'llanadi; miqdoriy baholash uchun hajmi aniq o'lchanadigan aspiratsion usul afzal ko'riladi. Natija 1 m3 havodagi koloniya soni sifatida xona turiga mos me'yor bilan solishtiriladi. Shuning uchun amaliyotda usul tekshiruv maqsadi, xona turi va mavjud asbobga qarab tanlanadi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0305-12. Sartaroshxonalarning qurilmasi, jihozlanishi va saqlanishiga qo'yiladigan sanitariya-epidemiologik talablar. xayrullokomilov.uz/kutubxona, material ID 708, 2012.",
+  "SanQvaN 0365-19-son. Tibbiy asbob-anjomlar va buyumlarni sterilizatsiya qilish markazlarini loyihalashtirish, qurish va ekspluatatsiya qilish sanitariya qoidalari. xayrullokomilov.uz/kutubxona, material ID 2776, kutubxona yozuvidagi sana 2026-yil 14-may.",
+  "SanPiN 0275-09. Ta'lim muassasalarida jismoniy tarbiya, sport jihozlari va inventariga qo'yiladigan gigiyenik talablar. xayrullokomilov.uz/kutubxona, material ID 849, 2009.",
+  "Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi (Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi). xayrullokomilov.uz/kutubxona, material ID 1325 [yili faylda ko'rsatilmagan]."
+ ]
 }
