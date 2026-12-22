@@ -1,0 +1,562 @@
+{
+ "036": [
+  {
+   "q": "Kasallanishni mehnat sharoiti bilan taqqoslashda qaysi ma'lumotlar o'zaro bog'lanadi?",
+   "c": "Bir xil davr va guruhga tegishli sog'liq hamda ishlab chiqarish omillari",
+   "w": [
+    "Turli davr va guruhlarga tegishli sog'liq hamda ishlab chiqarish omillari",
+    "Bir xil davrdagi sog'liq va boshqa korxona guruhining ishlab chiqarish omillari",
+    "Faqat ishda qolganlarning sog'liq ko'rsatkichlari va attestatsiya materiallari"
+   ],
+   "x": "«Kasallanishni mehnat sharoiti bilan taqqoslashda bir xil davr va bir xil guruhga tegishli sog'liq ko'rsatkichlari hamda ishlab chiqarish omillari bog'lanadi»"
+  },
+  {
+   "q": "Gigiyenik tavsifda chang, shovqin va tebranish ta'siri uchun nimalar ko'rsatiladi?",
+   "c": "O'lchash joyi hamda o'lchash vaqti",
+   "w": [
+    "Ishga kirgan sana va ish qaydlari",
+    "Yosh tarkibi va standart vazni",
+    "Epizod soni va ish kunlari soni"
+   ],
+   "x": "«Chang, kimyoviy moddalar, shovqin, tebranish va issiqlik ta'siri uchun o'lchash joyi hamda vaqti ko'rsatiladi»"
+  },
+  {
+   "q": "Yangi ventilyatsiyadan keyin olingan past qiymat bo'yicha qanday xulosa to'g'ri?",
+   "c": "U o'tgan yillardagi ta'sirni aks ettirmaydi",
+   "w": [
+    "U o'tgan yillardagi ta'sirni to'liq tiklaydi",
+    "U avvalgi protokollar bilan solishtirishni almashtiradi",
+    "U kasallikning boshlanish sababini isbotlaydi"
+   ],
+   "x": "«Yangi ventilyatsiya ishga tushirilgach olingan past qiymat xodimning o'tgan yillardagi ta'sirini aks ettirmaydi»"
+  },
+  {
+   "q": "500 nafar xodimli korxonada yil davomida 75 epizod qayd etilsa, har 100 xodimga nechta holat to'g'ri keladi?",
+   "c": "15 holat",
+   "w": [
+    "12 holat",
+    "8 holat",
+    "10 holat"
+   ],
+   "x": "«Yillik o'rtacha xodimlar soni 500 bo'lgan korxonada 75 epizod qayd etilsa, har 100 xodimga 75 / 500 × 100 = 15 holat to'g'ri keladi»"
+  },
+  {
+   "q": "Jami 600 ish kuni va 75 epizod bo'lsa, bitta epizodning o'rtacha davomiyligi qancha?",
+   "c": "8 kun",
+   "w": [
+    "10 kun",
+    "15 kun",
+    "120 kun"
+   ],
+   "x": "«Bitta epizodning o'rtacha davomiyligi 600 / 75 = 8 kun»"
+  },
+  {
+   "q": "Davom ettirilgan kasallik hujjatini yangi epizod deb hisoblashdan oldin nima tekshiriladi?",
+   "c": "Kasallikning boshlanishi, yakunlanishi va keyingi hujjat bilan bog'liqligi",
+   "w": [
+    "Xodimning yoshi, sex nomi va smena davomiyligi bilan bog'liqligi",
+    "Texnik chora bajarilgach o'sha joyda o'lchangan takroriy qiymat",
+    "Ikki sexga qo'llangan bir xil shartli yosh taqsimotining to'g'riligi"
+   ],
+   "x": "«Avval kasallikning boshlanishi, yakunlanishi va keyingi hujjat bilan bog'liqligi tekshiriladi»"
+  },
+  {
+   "q": "A sexida 200 xodimning 30 nafari, B sexida 300 xodimning 30 nafari kasallansa, ulushlar nisbati qanday?",
+   "c": "A sexida ulush B sexidagidan 1,5 baravar yuqori",
+   "w": [
+    "Ikkala sexda ulush bir-biriga aynan teng",
+    "B sexida ulush A sexidagidan 1,5 baravar yuqori",
+    "A sexida ulush B sexidagidan 5 baravar yuqori"
+   ],
+   "x": "«Bu A sexida kuzatilgan kasallanganlar ulushi B sexidagidan bir yarim baravar yuqoriligini ko'rsatadi»"
+  },
+  {
+   "q": "Yosh bo'yicha bevosita standartlashtirishda har bir guruh ko'rsatkichi nimaga ko'paytiriladi?",
+   "c": "Umumiy standartdagi mos guruh ulushiga",
+   "w": [
+    "Korxonadagi haqiqiy kasallanganlar soniga",
+    "Guruhdagi yo'qotilgan ish kunlari soniga",
+    "Yillik o'rtacha xodimlarning umumiy soniga"
+   ],
+   "x": "«Bevosita standartlashtirishda har bir guruh ko'rsatkichi umumiy standartdagi shu guruh ulushiga ko'paytiriladi va natijalar yig'iladi»"
+  },
+  {
+   "q": "Ko'rik qamrovi turlicha bo'lganda yuqori kasallanish ko'rsatkichi yana nimani anglatishi mumkin?",
+   "c": "Kasalliklarni aniqlash yaxshilanganini",
+   "w": [
+    "Kasalliklar ish omilidan oldin boshlanganini",
+    "Yosh tarkibi ikki bo'limda bir xil ekanini",
+    "Texnik chora ta'sirni to'liq yo'qotganini"
+   ],
+   "x": "«Yuqori ko'rsatkich sog'liq yomonlashuvidan tashqari aniqlash yaxshilanganini ham anglatishi mumkin»"
+  },
+  {
+   "q": "Kuzatuvda faqat ishda qolgan xodimlarni hisoblash qanday oqibatga olib kelishi mumkin?",
+   "c": "Xavfni past ko'rsatishi mumkin",
+   "w": [
+    "Xavfni yuqori ko'rsatishi mumkin",
+    "Yosh tarkibini tenglashtirishi mumkin",
+    "Aniqlash darajasini yaxshilashi mumkin"
+   ],
+   "x": "«Faqat ishda qolganlarni hisoblash xavfni past ko'rsatishi mumkin»"
+  },
+  {
+   "q": "Yuqori ta'sirli joyda texnik chora bajarilgach, natijalar qanday baholanadi?",
+   "c": "Texnik va sog'liq natijasi ikki alohida davrda",
+   "w": [
+    "Texnik va sog'liq natijasi bitta umumiy davrda",
+    "Sog'liq natijasi chora bajarilishidan oldin",
+    "Texnik natija boshqa ish rejimidagi o'lchovda"
+   ],
+   "x": "«Shu bois texnik natija va sog'liq natijasi ikki alohida davrda baholanadi»"
+  }
+ ],
+ "037": [
+  {
+   "q": "Ishlab chiqarishda shikastlanishning oldini olish ishi nimadan boshlanadi?",
+   "c": "Jarohat yetkazishi mumkin bo'lgan holatni aniqlashdan",
+   "w": [
+    "Xodimlarga shaxsiy himoya vositalarini tarqatishdan",
+    "Baxtsiz hodisalar yozuvlarini nazoratga topshirishdan",
+    "Xavfsizlik burchaklariga yangi plakatlar osishdan"
+   ],
+   "x": "«Ishlab chiqarishda shikastlanishning oldini olish uchun avval jarohat yetkazishi mumkin bo'lgan holat aniqlanadi»"
+  },
+  {
+   "q": "Og'ir idish tokchadan tushib hech kimga tegmagan holatda nimalar tahlil qilinadi?",
+   "c": "Saqlash balandligi, tokcha himoyasi va idishga yetish usuli",
+   "w": [
+    "Smena davomiyligi, ishlovchilar soni va jarohatlar soni",
+    "Polni yuvish vaqti, suvning manbai va yo'lak yoritilishi",
+    "Qutilarni yig'ish joyi, transport vaqti va yo'lak bo'shligi"
+   ],
+   "x": "«Yuqori tokchadan tushgan og'ir idish hech kimga tegmagan bo'lsa, uni saqlash balandligi, tokcha chetidagi himoya va xodimning idishga qanday yetishi tahlil qilinadi»"
+  },
+  {
+   "q": "Xavfsizlikni ta'minlashda birinchi navbatda qanday chora qo'llanadi?",
+   "c": "Xavf manbaini yo'q qilish yoki almashtirish",
+   "w": [
+    "Shaxsiy himoya vositalarini xodimlarga berish",
+    "Tashkiliy tadbirlar va ogohlantiruvchi belgilar",
+    "Texnika xavfsizligi bo'yicha plakatlar osish"
+   ],
+   "x": "«Xavfsizlikni ta'minlashda birinchi navbatda xavf manbaini yo'q qilishga yoki almashtirishga harakat qilinadi»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri laboratoriyadagi texnik usulga misol bo'ladi?",
+   "c": "Elektr jihozlarini yerga ulash",
+   "w": [
+    "Xodimlarning bilimlarini tekshirish",
+    "Ogohlantiruvchi yozuvlar yozish",
+    "Baxtsiz hodisalarni hisobga olish"
+   ],
+   "x": "«Laboratoriyada texnik usullar mo'rili shkaflar, mahalliy so'rg'ichlar, elektr jihozlarini yerga ulash, issiq sirtlarni izolyatsiyalash va xavfli jihozlarga to'siq o'rnatishda namoyon bo'ladi»"
+  },
+  {
+   "q": "Mehnat himoyasi qonun va qoidalarining buzilmasligini qaysi tashkiliy usul kuzatadi?",
+   "c": "Davlat va ijtimoiy nazorat",
+   "w": [
+    "Mahalliy so'rg'ichlar tizimi",
+    "Iqtisodiy rag'bat va tibbiy ko'rik",
+    "Masofadan boshqarish vositalari"
+   ],
+   "x": "«Tashkiliy usullarning yana bir asosiy qismi davlat va ijtimoiy nazorat bo'lib, ular mehnat himoyasi qonun va qoidalarining buzilmasligini kuzatadi»"
+  },
+  {
+   "q": "Uskunani ta'mirlash va tozalash qaysi shartda bajariladi?",
+   "c": "Vakolatli xodim uskunaning xavfli energiyasini ajratgach",
+   "w": [
+    "Istalgan xodim himoya qopqog'i va to'siqni tekshirgach",
+    "Uskuna ishlab turganda ogohlantiruvchi belgi qo'yilgach",
+    "Smena tugagach xodim og'zaki tushuntirish olgandan keyin"
+   ],
+   "x": "«Ta'mirlash va tozalash faqat vakolatli xodim tomonidan uskunaning xavfli energiyasi belgilangan tartibda ajratilganidan so'ng bajariladi»"
+  },
+  {
+   "q": "Shisha idish siniqlarini yig'ishda qanday tartibga rioya qilinadi?",
+   "c": "Belgilangan yig'ish vositasi va chidamli idish ishlatiladi",
+   "w": [
+    "Siniqlar yalang'och qo'l bilan yorug'likda ko'rib yig'iladi",
+    "Shikastlangan buyum ajratilmay keyingi ishda ishlatiladi",
+    "Siniqlar bo'sh qutilar yig'iladigan yo'lakka chiqariladi"
+   ],
+   "x": "«Siniqlarni yalang'och qo'l bilan yig'ish o'rniga belgilangan yig'ish vositasi va chidamli idish ishlatiladi»"
+  },
+  {
+   "q": "Zarur o'quv va tekshiruvdan o'tmagan xodimga nisbatan qanday qoida amal qiladi?",
+   "c": "U mustaqil xavfli ishga qo'yilmaydi",
+   "w": [
+    "U og'zaki tushuntirishdan so'ng ishlaydi",
+    "U himoya vositalari bilan mustaqil ishlaydi",
+    "U plakatlarni o'qigach xavfli ishni boshlaydi"
+   ],
+   "x": "«Zarur o'quv va tekshiruvdan o'tmagan xodim mustaqil xavfli ishga qo'yilmaydi»"
+  },
+  {
+   "q": "Yuk tushirish yo'lagida bo'sh qutilar yig'ilganda qanday tavsiya to'g'ri yozilgan hisoblanadi?",
+   "c": "Qutilarni yig'ish joyi, chiqarish tartibi va tekshirish vaqti belgilangan",
+   "w": [
+    "Xodimlar faqat ehtiyot bo'lishga chaqirilgan va boshqa chora yo'q",
+    "Yo'lakdagi bo'sh qutilar haqida xodimlarning takliflari qayd qilinmagan",
+    "Qutilar muammosi boshqa yo'lakka ko'chirilib, qayta ko'rilmaydigan qilingan"
+   ],
+   "x": "«Masalan, yuk tushirish yo'lagida bo'sh qutilar yig'ilishi aniqlansa, mas'ul bo'linma uchun qutilarni yig'ish joyi, ularni chiqarish tartibi va yo'lak bo'shligini tekshirish vaqti belgilanadi»"
+  },
+  {
+   "q": "Mehnat muhofazasida tashqi nazoratni kim amalga oshiradi?",
+   "c": "Davlat organlari",
+   "w": [
+    "Mas'ul shaxs",
+    "Zarur o'quv o'tgan xodim",
+    "Mehnat muhofazasi kabineti"
+   ],
+   "x": "«Ichki nazoratni mas'ul shaxs, tashqi nazoratni davlat organlari amalga oshiradi»"
+  },
+  {
+   "q": "Yangi xabar tizimi joriy qilingach qaydlar ko'payishi nimani ham bildirishi mumkin?",
+   "c": "Yashirin muammolar aniqlanganini",
+   "w": [
+    "Himoya vositalari bekor qilinganini",
+    "Smena davomiyligi o'zgarmaganini",
+    "Xodimlarni o'qitish yetarli emasligini"
+   ],
+   "x": "«Yangi xabar tizimi joriy qilingach qaydlar ko'payishi yashirin muammolar aniqlanganini ham bildirishi mumkin»"
+  }
+ ],
+ "038": [
+  {
+   "q": "O'zbekistonda yagona sog'liqni saqlash tizimini nimalar tashkil etadi?",
+   "c": "Davlat, xususiy va boshqa sog'liqni saqlash tizimlari",
+   "w": [
+    "Davlat shifoxonalari va ularning statsionar bo'limlari",
+    "Sanitariya nazorati va laboratoriya tekshiruvlari tizimi",
+    "Oilaviy poliklinikalar va xususiy diagnostika markazlari"
+   ],
+   "x": "«O'zbekistonda davlat, xususiy va boshqa sog'liqni saqlash tizimlari birgalikda yagona tizimni tashkil etadi»"
+  },
+  {
+   "q": "Sog'liqni saqlash vazirligining faoliyati qaysi vazifalarni qamrab oladi?",
+   "c": "Soha boshqaruvi va tibbiy yordam sifatiga oid vazifalarni",
+   "w": [
+    "Umumdavlat darajasidagi tashkiliy masalalarning barchasini",
+    "Bemorlar tashrifi va laboratoriya tahlillarini hisoblashni",
+    "Hududdagi transport va yo'l sharoitini yaxshilash vazifalarini"
+   ],
+   "x": "«Sog'liqni saqlash vazirligining faoliyati esa soha boshqaruvi va tibbiy yordam sifatiga oid vazifalarni qamrab oladi»"
+  },
+  {
+   "q": "Birlamchi bo'g'inda oilaviy shifokor va hamshira bemorning shikoyati bilan birga nimalarni o'rganadi?",
+   "c": "Oldingi kasalliklari, xavf omillari, oilaviy va ijtimoiy sharoitini",
+   "w": [
+    "Muassasaning tashkiliy maqomi va moliyalashtirish manbalarini",
+    "Shoshilinch chaqiruvni qabul qilish va yetib borish aloqasini",
+    "Uskunaning sarf materiallari va texnik xizmat ko'rsatilishini"
+   ],
+   "x": "«Oilaviy shifokor va hamshira bemorning shikoyati bilan birga oldingi kasalliklari, xavf omillari, oilaviy va ijtimoiy sharoitini o'rganadi»"
+  },
+  {
+   "q": "Laboratoriyaga yo'llanma berilgandan keyin xizmat uzluksizligini nima ta'minlaydi?",
+   "c": "Natijani olish, tushuntirish va keyingi uchrashuvni belgilash",
+   "w": [
+    "Yo'llanmani berish bilan bemor kuzatuvini yakunlangan hisoblash",
+    "Har bir ixtisoslashgan maslahat uchun kasalxonaga yotqizish",
+    "Ro'yxatga olingan tashriflarni odamlar soni sifatida hisoblash"
+   ],
+   "x": "«Natijani olish, bemorga tushuntirish va keyingi uchrashuvni belgilash xizmatning uzluksizligini ta'minlaydi»"
+  },
+  {
+   "q": "Bemorni kasalxonaga yotqizish nimaga bog'liq?",
+   "c": "Bemorning holati, muolaja va kuzatuv ehtiyojiga",
+   "w": [
+    "Muassasaning nomi va uning tashkiliy maqomiga",
+    "Tekshiruvni moliyalashtirish manbalari soniga",
+    "Ixtisoslashgan maslahat olinganligi faktiga"
+   ],
+   "x": "«Bemorning kasalxonaga yotqizilishi esa uning holati, zarur muolaja va kuzatuv ehtiyojiga bog'liq»"
+  },
+  {
+   "q": "Shoshilinch natija bo'yicha oldindan nima belgilanishi muhim?",
+   "c": "Natijani kim qabul qilishi va qanday xabar qilinishi",
+   "w": [
+    "Natija qaysi budjet mablag'laridan moliyalashtirilishi",
+    "Bemorning yillik kuzatuv rejasi qachon tuzilishi",
+    "Namunaning eltish xarajati qancha bo'lishi"
+   ],
+   "x": "«Laboratoriya tekshiruvi zarur bo'lsa, shoshilinch natijani kim qabul qilishi va qanday xabar qilinishi oldindan belgilanishi muhim»"
+  },
+  {
+   "q": "Bir mahalladan o'xshash ichak kasalligi murojaatlari kelganda hududiy mutaxassislar nimani o'rganadi?",
+   "c": "Umumiy suv manbai, oziq-ovqat yoki boshqa omilni",
+   "w": [
+    "Har bir bemorga ko'rsatiladigan klinik yordam hajmini",
+    "Muassasaga ro'yxatga olingan tashriflar umumiy sonini",
+    "Shifoxonadan chiqqan bemorning kuzatuv rejasini"
+   ],
+   "x": "«Hududiy mutaxassislar esa umumiy suv manbai, oziq-ovqat yoki boshqa ehtimoliy omilni o'rganadi»"
+  },
+  {
+   "q": "Sanitariya-gigiyena laboratoriyasi nimalarni baholaydi?",
+   "c": "Suv, oziq-ovqat, havo, tuproq va ish joyidagi omillarni",
+   "w": [
+    "Bemordan olingan materialni tibbiy vazifa asosida natijalarni",
+    "Bemorlarning shoshilinch qabul navbati va tashriflar sonini",
+    "Muassasalar soni va xodimlar yuklamasi bo'yicha ehtiyojni"
+   ],
+   "x": "«Sanitariya-gigiyena laboratoriyasi suv, oziq-ovqat, havo, tuproq va ish joyidagi omillarni baholaydi»"
+  },
+  {
+   "q": "Muassasada ro'yxatga olingan tashriflar soni nima uchun odamlar soniga teng bo'lmasligi mumkin?",
+   "c": "Bir bemor bir necha marta murojaat qiladi",
+   "w": [
+    "Har bir tashrif kasalxonaga yotqizishga teng",
+    "Xususiy markazlarda xizmat turlari farqlanadi",
+    "Laboratoriya natijalari bemorga tushuntiriladi"
+   ],
+   "x": "«Muassasada ro'yxatga olingan tashriflar soni xizmatdan foydalangan odamlar soniga teng bo'lmasligi mumkin. Bir bemor bir necha marta murojaat qiladi»"
+  },
+  {
+   "q": "2025-yildagi 384-son qaror nimani tartibga soladi?",
+   "c": "Birlamchi yordam bo'yicha tajriba-sinov loyihasini",
+   "w": [
+    "Aholining sanitariya-epidemiologik osoyishtaligini",
+    "Fuqarolar sog'lig'ini saqlashning umumiy asoslarini",
+    "Tibbiy hisob hujjatlarini saqlash muddatlarini"
+   ],
+   "x": "«2025-yildagi 384-son qaror birlamchi yordam bo'yicha tajriba-sinov loyihasini tartibga soladi»"
+  },
+  {
+   "q": "Yangi tahlil uskunasi bor, ammo reaktiv mavjud bo'lmasa, qanday holat yuzaga keladi?",
+   "c": "Tekshiruvlar soni avtomatik ko'paymaydi",
+   "w": [
+    "Tekshiruvlar soni apparat soniga mos ko'payadi",
+    "Sifat nazorati va texnik xizmat keraksiz bo'ladi",
+    "Xodimlar tayyorgarligini rejalashtirish bekor bo'ladi"
+   ],
+   "x": "«Reaktiv mavjud bo'lmasa, apparat sonining ortishi aholiga ko'rsatilgan tekshiruvlar sonini avtomatik ko'paytirmaydi»"
+  }
+ ],
+ "039": [
+  {
+   "q": "Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi tizimining asosiy vazifasi nima?",
+   "c": "Xavfli omillarni erta aniqlash, baholash va kasalliklar oldini olish",
+   "w": [
+    "Obyektlarga majburiy ko'rsatma berish va taqdimnoma rasmiylashtirish",
+    "Sinov bayonnomasi va jurnaldagi yozuvlarni hisobga olish",
+    "Murakkab sinovni bajarishga vakolatli laboratoriyani aniqlash"
+   ],
+   "x": "«Asosiy vazifa aholiga xavf tug'diradigan omillarni erta aniqlash, baholash va kasalliklarning oldini olishdir»"
+  },
+  {
+   "q": "Ichimlik suvi muammosi bir nechta tumanni qamrab olsa, axborot qayerda muvofiqlashtiriladi?",
+   "c": "Hududiy boshqarma orqali",
+   "w": [
+    "Bitta tuman bo'limi orqali",
+    "Murojaat qilgan obyekt orqali",
+    "Bakteriologiya bo'linmasi orqali"
+   ],
+   "x": "«Muammoning ko'lami bir nechta tumanni qamrab olsa, axborot hududiy boshqarma orqali muvofiqlashtiriladi»"
+  },
+  {
+   "q": "Turli tashkilotlardan kelgan ma'lumotlar takror hisoblanmasligi uchun nima solishtiriladi?",
+   "c": "Joy va vaqt ma'lumotlari",
+   "w": [
+    "Xabar yuborgan rahbar lavozimi",
+    "Namuna turi va o'lchash chegarasi",
+    "Asbobning rusumi va sifat nazorati"
+   ],
+   "x": "«Bir xil hodisa bo'yicha turli tashkilotlardan kelgan ma'lumotlar takror hisoblanmasligi uchun joy va vaqt solishtiriladi»"
+  },
+  {
+   "q": "Oddiy axborot xatiga \"taqdimnoma\" deb sarlavha qo'yish uning maqomiga qanday ta'sir qiladi?",
+   "c": "Unga majburiy ko'rsatma maqomini bermaydi",
+   "w": [
+    "Uni majburiy ko'rsatmaga aylantirib beradi",
+    "Uni sinov bayonnomasiga tenglashtirib beradi",
+    "Unga tekshiruv dalolatnomasi maqomini beradi"
+   ],
+   "x": "«Oddiy axborot xatiga taqdimnoma deb sarlavha qo'yishning o'zi unga majburiy ko'rsatma maqomini bermaydi»"
+  },
+  {
+   "q": "Kasallik bo'yicha odatdagidan farqli o'zgarish aniqlansa, avvalo nima tekshiriladi?",
+   "c": "Qaydlar to'liqligi va takrorlanishi",
+   "w": [
+    "Ehtimoliy umumiy ta'sir va aloqalar",
+    "Tarqalishni cheklash imkoniyatlari",
+    "Laboratoriyaning o'lchash chegarasi"
+   ],
+   "x": "«Odatdagi darajadan farq qilgan o'zgarish aniqlansa, avvalo qaydlar to'liqligi va takrorlanishi tekshiriladi»"
+  },
+  {
+   "q": "Shovqin shikoyatlarini o'rganishda kunduzgi o'lchovning kamchiligi nimada?",
+   "c": "U tungi sharoitni to'liq ifodalamaydi",
+   "w": [
+    "U texnik choralarni belgilashni taqiqlaydi",
+    "U bir xil birlikdan foydalanishga xalaqit beradi",
+    "U murojaat qilingan hududni aniqlab bermaydi"
+   ],
+   "x": "«Kunduzgi o'lchov tungi sharoitni to'liq ifodalamaydi»"
+  },
+  {
+   "q": "Muayyan asbobga ega laboratoriya uchun usul bo'yicha nimalar tekshiriladi?",
+   "c": "Yaroqlilik, o'lchash chegarasi, xodim tayyorgarligi, sifat nazorati",
+   "w": [
+    "Mahsulot partiyasi, savdo obyekti, saqlash va tashish bosqichlari",
+    "Tekshiruv dalolatnomasi, jurnal yozuvi, hisobot shakli, sanasi",
+    "Hududiy bo'lim, boshqarma vakolati, obyekt va aholi guruhlari"
+   ],
+   "x": "«Usulning aynan qaysi mahsulotlar uchun yaroqliligi, o'lchash chegarasi, xodim tayyorgarligi va sifat nazorati tekshiriladi»"
+  },
+  {
+   "q": "Bir litr suv uchun hisoblangan qiymatni bir kilogramm mahsulot mezoni bilan bevosita solishtirish qanday baholanadi?",
+   "c": "Bu xato, material va birlik solishtirilishi kerak",
+   "w": [
+    "Bu to'g'ri, chunki modda miqdori bir xil ifodalanadi",
+    "Bu to'g'ri, agar o'lchash bitta asbobda bajarilsa",
+    "Bu maqbul, agar natija oldingi davr bilan mos bo'lsa"
+   ],
+   "x": "«Bir litr suv uchun hisoblangan qiymatni bevosita bir kilogramm mahsulotga belgilangan mezon bilan solishtirish xatodir. Natijani o'qiyotgan mutaxassis birinchi navbatda tekshirilgan material va birlikni solishtiradi»"
+  },
+  {
+   "q": "Deratizatsiya kimlarga qarshi choralarni anglatadi?",
+   "c": "Kemiruvchilarga qarshi",
+   "w": [
+    "Zararli bo'g'imoyoqlilarga qarshi",
+    "Infeksiya qo'zg'atuvchilariga qarshi",
+    "Parazitar kasallik aloqalariga qarshi"
+   ],
+   "x": "«deratizatsiya esa kemiruvchilarga qarshi choralarni anglatadi»"
+  },
+  {
+   "q": "Ichimlik suvini tekshirish natijalarini qayd qilish uchun qaysi shakl ajratilgan?",
+   "c": "317-shakl",
+   "w": [
+    "319-shakl",
+    "48-shakl",
+    "399-shakl"
+   ],
+   "x": "«ichimlik suvini tekshirish natijalarini qayd qilish uchun 317-shakl ajratilgan»"
+  },
+  {
+   "q": "Suv ta'minoti tarmog'ining shikastlangan qismi ta'mirlangach nima qilinadi?",
+   "c": "Tegishli nuqtalarda takroriy nazorat o'tkaziladi",
+   "w": [
+    "Rasmiy xat yuborilib, kuzatuv yakunlangan sanaladi",
+    "Dastlabki ko'rsatkichlar hisobotdan olib tashlanadi",
+    "Obyekt yangi obyekt sifatida qayta tashkil etiladi"
+   ],
+   "x": "«suv ta'minoti tarmog'ining shikastlangan qismi ta'mirlangach, tegishli nuqtalarda takroriy nazorat o'tkaziladi»"
+  }
+ ],
+ "040": [
+  {
+   "q": "Oila rejalashtirish maslahati vaqtida ayolga nisbatan qanday yondashiladi?",
+   "c": "Savollari tinglanadi va xabardor qaror uchun ma'lumot beriladi",
+   "w": [
+    "Qaror tibbiyot xodimi tomonidan rozilik so'ralmay qabul qilinadi",
+    "Shaxsiy ma'lumotlari oilaning barcha a'zolariga yetkaziladi",
+    "Ayolning savollari keyingi kuzatuvga qoldiriladi"
+   ],
+   "x": "«Maslahat vaqtida ayolning savollari tinglanadi, u xabardor qaror qabul qilishi uchun muhim ma'lumotlar beriladi»"
+  },
+  {
+   "q": "Surunkali kasalligi bor ayol homiladorlikni rejalashtirayotganda nima muhim?",
+   "c": "Davolovchi shifokor bilan maslahatlashish",
+   "w": [
+    "Dori qabul qilishni oila bilan hal qilish",
+    "Homiladorlikdan keyingi ko'rikni kutish",
+    "Transport imkoniyatini tug'ruqdan so'ng bilish"
+   ],
+   "x": "«Surunkali kasalligi bor yoki muntazam dori qabul qiladigan ayol uchun homiladorlikni rejalashtirishda davolovchi shifokor bilan maslahat muhim»"
+  },
+  {
+   "q": "Homiladorlik davridagi dastlabki murojaat nimani aniqlashga imkon beradi?",
+   "c": "Avvalgi homiladorliklar, kasalliklar va xavf omillarini",
+   "w": [
+    "Chaqaloqning emishi, tana harorati va faolligi holatini",
+    "Bolaning vazni, bo'yi va o'sish yo'nalishi ko'rsatkichini",
+    "Mahalladagi bolalar soni va xizmat qamrovi ko'rsatkichini"
+   ],
+   "x": "«Homiladorlik davrida dastlabki murojaat avvalgi homiladorliklar tarixi, mavjud kasalliklar va boshqa xavf omillarini aniqlashga imkon beradi»"
+  },
+  {
+   "q": "Homiladorlik kuzatuvida bitta o'lchov qanday talqin qilinadi?",
+   "c": "Oldingi va keyingi natijalardan ajratmasdan",
+   "w": [
+    "Boshqa natijalardan ajratilgan alohida holda",
+    "Laboratoriya tekshiruvlarini hisobga olmasdan",
+    "Ayolning umumiy holatini e'tiborga olmasdan"
+   ],
+   "x": "«Bitta o'lchov oldingi va keyingi natijalardan ajratib talqin qilinmaydi»"
+  },
+  {
+   "q": "Gemoglobin miqdorini aniqlash nimani baholashga yordam beradi?",
+   "c": "Kamqonlikni",
+   "w": [
+    "Arterial bosimni",
+    "Ichak infeksiyasini",
+    "Homilaning o'sishini"
+   ],
+   "x": "«Masalan, gemoglobin miqdorini aniqlash kamqonlikni baholashga yordam beradi»"
+  },
+  {
+   "q": "Muassasada infeksiyalar profilaktikasiga nimalarni nazorat qilish xizmat qiladi?",
+   "c": "Qo'l gigiyenasi, buyumlarni ajratish, bemorlar harakati, jihoz ishlovi",
+   "w": [
+    "Bolaning vazni, bo'yi, emlash holati, eshitishi va muloqoti qaydi",
+    "Transport vaqti, yo'l davomiyligi, tashrif sanasi, xabar berish tartibi",
+    "Arterial bosim, homila o'sishi, gemoglobin miqdori, siydik tekshiruvi"
+   ],
+   "x": "«Muassasada qo'l gigiyenasi, toza va ishlatilgan buyumlarni ajratish, bemorlar harakati va jihozlarning tegishli sanitariya ishlovini nazorat qilish infeksiyalar profilaktikasiga xizmat qiladi»"
+  },
+  {
+   "q": "Tug'ruqdan keyin onada qaysi alomatlar shoshilinch tibbiy yordamni talab qiladi?",
+   "c": "Kuchli qon ketishi yoki nafas qiyinlashishi",
+   "w": [
+    "Emizish bilan bog'liq savollarning tug'ilishi",
+    "Dam olishga oilaviy yordam zarur bo'lishi",
+    "Ovqatlanish bo'yicha maslahat so'ralishi"
+   ],
+   "x": "«Kuchli qon ketishi yoki nafas qiyinlashishi kabi xavfli alomatlarda shoshilinch tibbiy yordam zarur»"
+  },
+  {
+   "q": "Chaqaloqda qaysi holat zudlik bilan tibbiy baholashni talab qiladi?",
+   "c": "Emmay qo'yish yoki nafas olishning qiyinlashishi",
+   "w": [
+    "Vazn va bo'yning yoshga mos tarzda qayd qilinishi",
+    "Ochlik yoki to'yganlik belgilarini bildirishi",
+    "Emlash holatining milliy taqvim bo'yicha aniqlanishi"
+   ],
+   "x": "«Emmay qo'yish yoki nafas olishning qiyinlashishi zudlik bilan tibbiy baholashni talab qiladi»"
+  },
+  {
+   "q": "Umumiy tavsiyaga ko'ra bolani faqat ona suti bilan qancha muddat oziqlantirish kerak?",
+   "c": "Dastlabki olti oy davomida",
+   "w": [
+    "Dastlabki ikki oy davomida",
+    "Dastlabki bir yil davomida",
+    "Dastlabki ikki yil davomida"
+   ],
+   "x": "«Umumiy tavsiya dastlabki olti oy davomida bolani faqat ona suti bilan oziqlantirishdir»"
+  },
+  {
+   "q": "Bolaning o'sish natijasida oldingisidan keskin farq kuzatilsa, avval nima qayta tekshiriladi?",
+   "c": "O'lchash usuli, asbob va sana",
+   "w": [
+    "Ovqat miqdori, quyuqligi va turi",
+    "Emlash taqvimi va xizmat sanasi",
+    "Oiladagi vazifalar taqsimoti"
+   ],
+   "x": "«Oldingi natijadan keskin farq kuzatilsa, o'lchash usuli, asbob va sana qayta tekshiriladi»"
+  },
+  {
+   "q": "Bolalarning kuzatuvga olinishini tahlil qilishda xizmat olganlar soni nima bilan solishtiriladi?",
+   "c": "Tegishli yosh guruhidagi barcha bolalarning soni",
+   "w": [
+    "Bolalarning muassasaga qilgan tashriflarining soni",
+    "Homiladorlik kuzatuvida bo'lgan ayollarning soni",
+    "Ko'rikka yuborilgan bolalarning tavsiyalari soni"
+   ],
+   "x": "«Mahalladagi bolalarning kuzatuvga olinishi tahlil qilinganda tegishli yosh guruhidagi barcha bolalar soni bilan rejalashtirilgan xizmatni olganlar soni solishtiriladi»"
+  }
+ ]
+}
