@@ -1,0 +1,562 @@
+{
+ "076": [
+  {
+   "q": "Surunkali kasbiy zaharlanish bo'yicha yakuniy diagnoz xabaridan keyin mehnat gigiyenasi vrachining tekshiruv muddati qanday belgilangan?",
+   "c": "Aniq kunlik me'yor hujjatlarda belgilanmagan",
+   "w": [
+    "Xavf sinfiga qarab 10 kundan bir chorakkacha",
+    "Smenada uchta ketma-ket sinama olish muddati",
+    "Har yili davolanish davrida o'tkaziladigan muddat"
+   ],
+   "x": "«Surunkali kasbiy zaharlanish bo'yicha yakuniy diagnoz xabari olingandan keyin mehnat gigiyenasi vrachi tekshiruvini o'tkazish muddati sanitariya hujjatlarida aniq belgilanmagan»"
+  },
+  {
+   "q": "Kunlik muddat me'yori bo'lmaganda tekshiruv qaysi paytda boshlanishi kerak?",
+   "c": "Ish joyidagi sharoit o'zgarmasdan turgan paytda",
+   "w": [
+    "Texnologik jarayon to'liq o'zgartirilgan paytda",
+    "Uskuna to'xtatilib ta'mirlab bo'lingan paytda",
+    "Davriy tibbiy ko'rik yakunlanib bo'lgan paytda"
+   ],
+   "x": "«Muddat bo'lmaganda ham tekshiruv tezkor, asosli va ish joyidagi sharoit o'zgarmasdan turgan paytda boshlanishi kerak.»"
+  },
+  {
+   "q": "Surunkali kasbiy zaharlanish qanday sharoitda rivojlanadi?",
+   "c": "Zararli moddaning kichik miqdorlari uzoq vaqt tushganda",
+   "w": [
+    "Zararli moddaning katta miqdori bir marta tushganda",
+    "Toksik moddadan 15 daqiqalik yagona namuna olinganda",
+    "Zararli omildan holi ishga o'tkazilgan davrda"
+   ],
+   "x": "«Surunkali kasbiy zaharlanish zararli moddaning kichik miqdorlari organizmga uzoq vaqt, ko'pincha yillar davomida tushishi natijasida rivojlanadi.»"
+  },
+  {
+   "q": "Ish zonasi havosida zararli modda miqdori qayerda va qanday sharoitda o'lchanadi?",
+   "c": "Nafas olish zonasida, xarakterli ishlab chiqarish sharoitida",
+   "w": [
+    "Ventilyatsiya tizimida, uskuna to'xtatilgan sharoitda",
+    "Xavf yuqori guruhdagi xodimlarda, dinamik kuzatuv sharoitida",
+    "Texnologik jarayon o'zgartirilgan ish sharoitida"
+   ],
+   "x": "«Ish zonasi havosida zararli modda miqdori nafas olish zonasida, xarakterli ishlab chiqarish sharoitida o'lchanadi.»"
+  },
+  {
+   "q": "Toksik moddalar uchun smena davomida olinadigan ketma-ket sinamalar soni va solishtirish me'yori qaysi?",
+   "c": "Kamida uchta sinama, maksimal bir martalik PDK",
+   "w": [
+    "Kamida ikkita sinama, maksimal bir martalik PDK",
+    "Kamida uchta sinama, o'rtacha smenalik me'yor",
+    "Kamida bitta sinama, o'rtacha smenalik me'yor"
+   ],
+   "x": "«smena davomida kamida uchta ketma-ket sinama olinadi va natija maksimal bir martalik PDK bilan solishtiriladi.»"
+  },
+  {
+   "q": "I xavf sinfidagi moddalar uchun ish zonasi havosi nazorati qanday davriylikda o'tkaziladi?",
+   "c": "Kamida 10 kunda bir marta",
+   "w": [
+    "Kamida oyiga bir marta",
+    "Kamida choragiga bir marta",
+    "Kamida yiliga bir marta"
+   ],
+   "x": "«Nazorat davriyligi xavf sinfiga bog'liq: I sinfda kamida 10 kunda bir marta»"
+  },
+  {
+   "q": "Qo'rg'oshin zaharlanishida eritrotsitlarda qaysi ko'rsatkich oshadi?",
+   "c": "Erkin protoporfirin miqdori",
+   "w": [
+    "Aminolevulin kislotasi miqdori",
+    "Koproporfirin miqdori",
+    "Zararli modda hosilalari miqdori"
+   ],
+   "x": "«eritrotsitlarda erkin protoporfirin oshadi.»"
+  },
+  {
+   "q": "Kasbiy tashxis uchun majburiy bo'lgan sanitariya-gigiyenik tavsifda nimalar aks ettiriladi?",
+   "c": "Zararli omillar, konsentratsiyasi va ta'sir davomiyligi",
+   "w": [
+    "Dispanser nazorati va klinikada davolash natijalari",
+    "Xabarnoma turi, hisob yuritish va guruhlash tartibi",
+    "Aminolevulin kislotasi va koproporfirinning miqdori"
+   ],
+   "x": "«unda ish joyidagi zararli omillar, ularning konsentratsiyasi va ta'sir davomiyligi ko'rsatiladi.»"
+  },
+  {
+   "q": "Nima sababdan qo'rg'oshin ta'sirida tekshiruv umumiy ta'sir tarixini ham baholaydi?",
+   "c": "Qo'rg'oshin depodan bir necha yil davomida ajraladi",
+   "w": [
+    "Qo'rg'oshin organizmdan bir smenada chiqib ketadi",
+    "Qo'rg'oshin faqat ish zonasi havosida uzoq saqlanadi",
+    "Qo'rg'oshin kasallikni yashirin davrsiz boshlab beradi"
+   ],
+   "x": "«Qo'rg'oshin organizmdan sekin chiqib, depodan bir necha yil davomida ajralib turgani uchun tekshiruv oxirgi ta'sirni emas, balki umumiy ta'sir tarixini ham baholaydi.»"
+  },
+  {
+   "q": "Tibbiy ko'rik natijalari bo'yicha dalolatnoma necha nusxada tuziladi?",
+   "c": "4 nusxada tuzilib",
+   "w": [
+    "2 nusxada tuzilib",
+    "3 nusxada tuzilib",
+    "5 nusxada tuzilib"
+   ],
+   "x": "«Tibbiy ko'rik natijalari bo'yicha dalolatnoma to'rt nusxada tuzilib»"
+  },
+  {
+   "q": "Davriy tibbiy ko'rik natijasida xavfi yuqori guruhga kiritilgan xodimlarga qanday chora qo'llanadi?",
+   "c": "Ular dinamik kuzatuvga olinadi",
+   "w": [
+    "Ular dispanser hisobidan chiqariladi",
+    "Ular klinikada bir marta davolanadi",
+    "Ular boshqa ishga o'tkaziladi"
+   ],
+   "x": "«Xavf yuqori guruhdagi xodimlar dinamik kuzatuvga olinadi.»"
+  }
+ ],
+ "077": [
+  {
+   "q": "Korxona loyihalash va qurilishi ustidan ogohlantiruvchi sanitariya nazorati asosan qaysi hujjatlarga tayanadi?",
+   "c": "Qonun, sanitariya qoidalari va normalari, uslubiy hujjatlar",
+   "w": [
+    "Tashxis xabarnomasi, ish joyi va zararli omil ma'lumotlari",
+    "Qurilish loyihasi, uchastka relyefi va shamol guli",
+    "Texnik shartlar, tarmoq standartlari va ekspert xulosasi"
+   ],
+   "x": "«Korxona loyihalash va qurilishi ustidan ogohlantiruvchi sanitariya nazorati qonun, sanitariya qoidalari va normalari hamda mehnat gigiyenasi bo'yicha uslubiy hujjatlarga tayanadi.»"
+  },
+  {
+   "q": "Qonunning 19-moddasi sanitariya qoidalari va normalariga rioya etishni kimlar uchun majburiy qiladi?",
+   "c": "Barcha yuridik va jismoniy shaxslarga",
+   "w": [
+    "Loyiha tashkiloti va buyurtmachi tomonlarga",
+    "Sanitariya xizmati vakillari va vrachlarga",
+    "Ishchi va davlat komissiyalari vakillariga"
+   ],
+   "x": "«hamda foydalanishga topshirishda sanitariya qoidalari, normalari va gigiyena normativlariga rioya etishni barcha yuridik va jismoniy shaxslar uchun majburiy qiladi.»"
+  },
+  {
+   "q": "Ishlab chiqarish obyektlari ustidan davlat sanitariya nazorati nechta bosqichdan iborat?",
+   "c": "4 bosqichdan iborat",
+   "w": [
+    "2 bosqichdan iborat",
+    "3 bosqichdan iborat",
+    "5 bosqichdan iborat"
+   ],
+   "x": "«Ishlab chiqarish obyektlari ustidan davlat sanitariya nazorati to'rt bosqichdan iborat»"
+  },
+  {
+   "q": "Loyiha hujjatlarini rad etish va qurilishni buzilishlar bartaraf etilguncha to'xtatish vakolati kimga berilgan?",
+   "c": "Bosh davlat sanitariya vrachlari va o'rinbosarlariga",
+   "w": [
+    "Loyihalash tashkiloti rahbarlari va buyurtmachiga",
+    "Qabul qiluvchi ishchi komissiyasining raisiga",
+    "Hokimiyat bo'limlari va geodeziya xizmatiga"
+   ],
+   "x": "«Qonunning 12-moddasi bosh davlat sanitariya vrachlari va ularning o'rinbosarlariga sanitariya talablariga javob bermaydigan yer uchastkalarini ajratishni va loyiha hujjatlarini rad etish»"
+  },
+  {
+   "q": "Qurilish davridagi nazorat natijalari qaysi hujjatlarda qayd etiladi?",
+   "c": "Tekshiruv qaydnomasi va ogohlantiruvchi nazorat kartasida",
+   "w": [
+    "Yer ajratish xulosasi va suv ta'minoti loyihasida",
+    "Ekspert xulosasi va tarmoq standartlari loyihasida",
+    "O'lchash protokollari va uchastka tanlash dalolatnomasida"
+   ],
+   "x": "«Tekshiruv natijalari sanitariya-gigiyena tekshiruvi qaydnomasida va ogohlantiruvchi sanitariya nazorati kartasida qayd etiladi»"
+  },
+  {
+   "q": "Qurilish tugagan ishlab chiqarish obyektlarini qabul qilish komissiyalarida vrach ishi qaysi hujjat bilan tartibga solinadi?",
+   "c": "SanPiN № 0222-07",
+   "w": [
+    "SanPiN № 0113-01",
+    "SanPiN № 0350-17",
+    "SanPiN № 0339-16"
+   ],
+   "x": "«To'rtinchi bosqichda mehnat gigiyenasi vrachining ishi SanPiN № 0222-07 bilan tartibga solinadi.»"
+  },
+  {
+   "q": "Yangi texnologik jarayonlar, texnika va kimyoviy moddalar ustidan ogohlantiruvchi nazoratni qaysi hujjat tartibga soladi?",
+   "c": "SanPiN № 0113-01",
+   "w": [
+    "SanPiN № 0222-07",
+    "SanPiN № 0172-06",
+    "SanPiN № 0350-17"
+   ],
+   "x": "«SanPiN № 0113-01 yangi texnologik jarayonlar, texnika, asboblar va kimyoviy moddalar ustidan ogohlantiruvchi sanitariya nazoratini tartibga soladi.»"
+  },
+  {
+   "q": "Qabul qilish hujjatlariga qaysi o'lchash protokollari ilova qilinadi?",
+   "c": "Shovqin, tebranish, yoritilganlik, meteorologik omillar va havo",
+   "w": [
+    "Suv ta'minoti, oqava suvlar va kanalizatsiya yechimlari",
+    "Atmosfera havosining fon ifloslanishi, relyef va shamol yo'nalishi",
+    "Sanoat chiqindilarining tarkibi va ularni tozalash joyi"
+   ],
+   "x": "«Qabul hujjatlariga shovqin va tebranish, yoritilganlik, meteorologik omillar hamda yopiq xonalar havosini o'lchash protokollari ilova qilinadi.»"
+  },
+  {
+   "q": "Sanitariya jihatidan ahamiyatli kamchiliklar mavjud bo'lsa, qabul dalolatnomasi bilan qanday yo'l tutiladi?",
+   "c": "Dalolatnomaga imzo chekilmaydi",
+   "w": [
+    "Dalolatnomaga imzo shartli chekiladi",
+    "Dalolatnomaga xulosa kiritib qo'yiladi",
+    "Dalolatnoma maxsus jurnalda qayd etiladi"
+   ],
+   "x": "«Sanitariya jihatidan ahamiyatli kamchiliklar bo'lganda dalolatnomaga imzo chekilmaydi»"
+  },
+  {
+   "q": "Sanitariya tasnifiga ko'ra III sinf korxonasi uchun sanitariya-himoya zonasi necha metr?",
+   "c": "300 m",
+   "w": [
+    "500 m",
+    "100 m",
+    "1000 m"
+   ],
+   "x": "«III sinf uchun 300 m»"
+  },
+  {
+   "q": "Gigiyenik ekspertizaning uch bosqichiga qaysilar kiradi?",
+   "c": "Hujjat loyihasini ko'rish, dastlabki va qabul sinovlari",
+   "w": [
+    "Yer ajratish, loyiha ekspertizasi va qabul komissiyasi",
+    "Ventilyatsiya loyihasi, suv ta'minoti va kanalizatsiya",
+    "Uchastka tanlash, qurilish nazorati va foydalanishga qabul"
+   ],
+   "x": "«Gigiyenik ekspertiza uch bosqichda o'tkaziladi: me'yoriy-texnik hujjat loyihasini ko'rib chiqish, mashina va uskunalarning dastlabki sinovlarida hamda qabul sinovlarida ishtirok etish.»"
+  }
+ ],
+ "078": [
+  {
+   "q": "Vrach zavoddagi voqea haqida ma'lumot olgach, dastlab nimani tekshiradi?",
+   "c": "Ventilyatsiya va tozalash qurilmasining holatini",
+   "w": [
+    "Xodimlarning ish zonasidagi himoya vositalarini",
+    "Aholi punktigacha masofa va ko'kalamzorlashtirishni",
+    "Korxonaning chiqindilarni hisobga olish rejasini"
+   ],
+   "x": "«Voqea haqida ma'lumot olingach, vrach zavodga chiqib, ventilyatsiya tizimi va tozalash qurilmasining holatini»"
+  },
+  {
+   "q": "Konopni birlamchi ishlash korxonalari qaysi sinfga kiradi va zonasi qancha?",
+   "c": "II sinf, zonasi 500 m etib belgilangan",
+   "w": [
+    "V sinf, zonasi 50 m etib belgilangan",
+    "V sinf, zonasi 500 m etib belgilangan",
+    "II sinf, zonasi 50 m etib belgilangan"
+   ],
+   "x": "«Atmosfera havosini muhofaza qilish normalari o'simlik tolasini birlamchi ishlash korxonalarini, jumladan konopni ishlashni, II sinfga kiritadi va ularga 500 m sanitariya-himoya zonasini belgilaydi.»"
+  },
+  {
+   "q": "Bosh davlat sanitariya vrachi xo'jalik yurituvchi subyekt faoliyatini qancha muddatga cheklash huquqiga ega?",
+   "c": "O'n ish kunidan oshmaydigan muddatga",
+   "w": [
+    "O'ttiz ish kunidan oshmaydigan muddatga",
+    "Besh ish kunidan oshmaydigan muddatga",
+    "Bir chorakdan oshmaydigan muddatga"
+   ],
+   "x": "«xo'jalik yurituvchi subyektlar faoliyatini o'n ish kunidan oshmaydigan muddatga cheklash, to'xtatib turish yoki taqiqlash huquqiga ega.»"
+  },
+  {
+   "q": "Dalillarni saqlash uchun voqea joyida nimalar o'zgartirilmasligi muhim?",
+   "c": "Qurilmalarning holati va ish jurnallari",
+   "w": [
+    "Sanitariya-himoya zonasining kengligi",
+    "Chiqindilarning miqdori va tarkibi",
+    "Chegaraviy ruxsat etilgan chiqindilar"
+   ],
+   "x": "«Bu bosqichda voqea dalillari, ya'ni qurilmalarning holati va ish jurnallari o'zgartirilmasdan saqlanishi muhimdir»"
+  },
+  {
+   "q": "Chiqindi va atmosfera havosi namunalari qaysi joylarda olinadi?",
+   "c": "Zona chegarasida hamda eng yaqin turar-joy hududida",
+   "w": [
+    "Ventilyatsiya tizimi ichida hamda ish zonasida",
+    "Yig'ish bunkerlari ichida hamda mahalliy so'rg'ichda",
+    "Ta'lim muassasalarida hamda sport inshootlarida"
+   ],
+   "x": "«Chiqindi havo va atrofdagi atmosfera havosi namunalari sanitariya-himoya zonasi chegarasida hamda eng yaqin turar-joy hududida olinadi»"
+  },
+  {
+   "q": "Dam olish joylari havosida ifloslantiruvchi moddalar miqdori chegaraviy konsentratsiyaning qanchasidan oshmasligi kerak?",
+   "c": "0,8 qismidan",
+   "w": [
+    "0,5 qismidan",
+    "0,3 qismidan",
+    "0,9 qismidan"
+   ],
+   "x": "«dam olish joylarida esa uning 0,8 qismidan oshmasligini talab qiladi.»"
+  },
+  {
+   "q": "Loyihada ko'zda tutilgan tozalash qurilmasi uzib qo'yilgan bo'lsa, vrach buni qanday qayd etadi?",
+   "c": "Loyihadan chetlanish deb, bartaraf etish muddatini belgilab",
+   "w": [
+    "Sanitariya tasnifi o'zgarishi deb, zona kengligini belgilab",
+    "Rejali ta'mirlash deb, davriy tekshiruv rejasini belgilab",
+    "Sanitariya buzilishi emas deb, ish zonasi havosini tekshirib"
+   ],
+   "x": "«bu loyihadan chetlanish sifatida alohida qayd etiladi va bartaraf etish muddati belgilanadi.»"
+  },
+  {
+   "q": "Zararli moddalarning birdaniga chiqarilishida korxona rahbari nima qilishga majbur?",
+   "c": "Sanitariya-epidemiologik nazorat organlariga xabar berishga",
+   "w": [
+    "Aholini sanitariya-himoya zonasi ichiga joylashtirishga",
+    "Texnologik agregatlar unumdorligini yanada oshirishga",
+    "Tozalash qurilmasini ruxsatsiz o'chirib qo'yishga"
+   ],
+   "x": "«Rahbar shuningdek, zararli moddalarning birdaniga chiqarilishi barcha hollarida sanitariya-epidemiologik nazorat organlariga xabar berishi»"
+  },
+  {
+   "q": "Tozalash tizimi to'xtatilgan paytda ish zonasi xodimlari uchun qanday chora taklif etiladi?",
+   "c": "Xavfli ishlarni cheklash va himoya vositalari bilan ta'minlash",
+   "w": [
+    "Xavfli ishlarni davom ettirish va navbatchi xodimlarni kamaytirish",
+    "Ventilyatsiya xizmatini bekor qilish va tekshiruvni to'xtatish",
+    "Texnologik agregatlar unumdorligini gaz va changni oshirish"
+   ],
+   "x": "«tizim qayta ishga tushirilgunga qadar xavfli ishlarni cheklash va xodimlarni himoya vositalari bilan ta'minlash taklif etiladi.»"
+  },
+  {
+   "q": "Chang tutuvchi qurilmani tekshirishda mahalliy so'rg'ich ishi nima bilan bog'langanligi aniqlanadi?",
+   "c": "Uskunaning ishga tushirish mexanizmlari",
+   "w": [
+    "Sanitariya-himoya zonasining ko'kalamzorlari",
+    "Laboratoriya bayonnomasining natijalari",
+    "Ventilyatsiya xizmatining ta'mirlash rejasi"
+   ],
+   "x": "«mahalliy so'rg'ich ishi texnologik uskunaning ishga tushirish mexanizmlari bilan bog'langanligini tekshiradi.»"
+  },
+  {
+   "q": "Tozalanmagan havoning takror chiqarilishi oldini olish uchun kechki va tungi navbatlarda nima zarur?",
+   "c": "Mas'ul shaxs belgilanishi",
+   "w": [
+    "Faoliyatni cheklash takliflari",
+    "Ko'kalamzorlashtirish rejasi",
+    "Namuna olish nuqtalari"
+   ],
+   "x": "«kechki va tungi navbatlarda mas'ul shaxs belgilanishi zarur.»"
+  }
+ ],
+ "079": [
+  {
+   "q": "Sanitariya-himoya mintaqasida qaysi obyektlar guruhini qurish taqiqlanadi?",
+   "c": "Turar-joy binolari, bolalar va ta'lim muassasalari",
+   "w": [
+    "Yong'in xizmati, hammom va kir yuvish binolari",
+    "Garajlar, avtomobil to'xtash joylari va omborlar",
+    "Artezian quduqlari, aloqa va elektr uzatish liniyalari"
+   ],
+   "x": "«Zonada turar-joy binolarini, bolalar maktabgacha ta'lim muassasalarini va boshqa ta'lim muassasalarini joylashtirish ruxsat etilmaydi.»"
+  },
+  {
+   "q": "Zonada oziq-ovqat bilan bog'liq qaysi korxonani joylashtirish ruxsat etilmaydi?",
+   "c": "Oziq-ovqat uchun idish-tovoq va tara ishlab chiqaruvchi korxona",
+   "w": [
+    "Texnik suv ta'minoti inshootlariga xizmat ko'rsatuvchi korxona",
+    "Ko'kalamzorlashtirish uchun o'simlik ko'chatlari yetishtiruvchi korxona",
+    "Asosiy korxona xodimlariga xizmat ko'rsatuvchi kir yuvish korxonasi"
+   ],
+   "x": "«shuningdek, oziq-ovqat sanoati uchun idish-tovoq, tara va uskunalar ishlab chiqaruvchi korxonalarni joylashtirish taqiqlanadi.»"
+  },
+  {
+   "q": "Zonada bog'dorchilik va poliz maydonlari nima sababdan taqiqlanadi?",
+   "c": "Zararli moddalar o'simliklarda to'planib, aholiga ta'sir etadi",
+   "w": [
+    "O'simliklar chang va gazlarni ushlab, zona kengligini oshiradi",
+    "Bunday maydonlar quvur va shaxtalar hisobini murakkablashtiradi",
+    "Bunday maydonlar elektr maydon kuchlanganligini kuchaytiradi"
+   ],
+   "x": "«Bu cheklov zararli moddalarning o'simliklarda to'planishi va ular orqali aholiga ta'sir etishi mumkinligi bilan izohlanadi»"
+  },
+  {
+   "q": "Sanitariya-himoya zonasidan korxona qanday maqsadda foydalana olmaydi?",
+   "c": "Zaxira hudud sifatida, ishlab chiqarishni kengaytirishga",
+   "w": [
+    "Ko'kalamzorlashtirilgan hudud sifatida, daraxt ekishga",
+    "Transport saqlash inshootlarini joylashtirish maqsadida",
+    "Neft va gaz quvurlarini o'tkazish maqsadida"
+   ],
+   "x": "«Sanitariya-himoya zonasi yoki uning biror qismi korxonaning zaxira hududi sifatida qaralmaydi va ishlab chiqarish maydonini kengaytirish uchun foydalanilmaydi.»"
+  },
+  {
+   "q": "Paxta tozalash korxonalari zonasida ajratilgan hududdan qanday foydalanishga ruxsat etiladi?",
+   "c": "Texnik qishloq xo'jalik ekinlarini yetishtirishga",
+   "w": [
+    "Jamoaviy bog'dorchilik uchastkalarini ajratishga",
+    "Poliz va sabzavot ekiladigan maydonlar ochishga",
+    "Sog'lomlashtirish va sport inshootlari qurishga"
+   ],
+   "x": "«Bunday korxonalarda zona uchun ajratilgan hududdan texnik qishloq xo'jalik ekinlarini yetishtirishda foydalanishga ruxsat etiladi»"
+  },
+  {
+   "q": "Zonada quyidagilardan qaysi birini joylashtirishga ruxsat beriladi?",
+   "c": "Ilmiy-tadqiqot laboratoriyalarini",
+   "w": [
+    "Umumta'lim maktablarini",
+    "Bog'lar va istirohat hududlarini",
+    "Dala hovli uchastkalarini"
+   ],
+   "x": "«poliklinikalar va ilmiy-tadqiqot laboratoriyalari joylashtirilishi mumkin.»"
+  },
+  {
+   "q": "Boshqa korxonani zonaga joylashtirish qaysi holatda ruxsat etilmaydi?",
+   "c": "Uning omillari boshqa korxona xodimlari salomatligiga ta'sir qilsa",
+   "w": [
+    "Korxona asosiy va qo'shni korxonalarga xizmat ko'rsatadigan bo'lsa",
+    "Korxona kam xavfli ishlab chiqarishlarga ega bo'lsa",
+    "Korxonada navbatchi va qo'riqlovchi xodimlar xonasi bo'lsa"
+   ],
+   "x": "«bir korxonaning zararli omillari boshqa korxona xodimlari salomatligiga ta'sir qilsa»"
+  },
+  {
+   "q": "Zona chegarasigacha bo'lgan masofa qayerdan hisoblanadi?",
+   "c": "Quvurlar, shaxtalar, fonarlar va xomashyo tushirish joyidan",
+   "w": [
+    "Korxonaning boshqaruv binosi, do'konlari va garajlaridan",
+    "Avtomagistral yo'li va transport saqlash inshootlaridan",
+    "Turar-joy tomonidagi daraxt-buta ko'chatzori chetidan"
+   ],
+   "x": "«u chiqindi manbalaridan, ya'ni quvur va shaxtalardan, bino fonarlaridan hamda xomashyo tushiriladigan joylardan hisoblanadi.»"
+  },
+  {
+   "q": "IV va V sinf korxonalarining sanitariya-himoya zonasi kamida necha foiz ko'kalamzorlashtiriladi?",
+   "c": "60 foiz",
+   "w": [
+    "50 foiz",
+    "40 foiz",
+    "20 foiz"
+   ],
+   "x": "«IV va V sinf korxonalari zonasi esa kamida 60 foiz ko'kalamzorlashtiriladi.»"
+  },
+  {
+   "q": "Ishlab chiqarish hajmi vaqtincha qisqarsa, qabul qilingan zona o'lchami bilan nima qilinadi?",
+   "c": "Qayta ko'rib chiqishga asos bo'lmaydi",
+   "w": [
+    "Ikki baravar qisqartirishga asos bo'ladi",
+    "Besh baravar kengaytirishga asos bo'ladi",
+    "Zaxira maydonga o'tkazishga asos bo'ladi"
+   ],
+   "x": "«Ishlab chiqarish hajmining vaqtincha qisqarishi qabul qilingan zona o'lchamini qayta ko'rib chiqish uchun asos bo'lmaydi.»"
+  },
+  {
+   "q": "Yuqori kuchlanishli uzatish liniyasining sanitariya-himoya zonasi qaysi hudud hisoblanadi?",
+   "c": "Elektr maydon kuchlanganligi 1 kV/m dan oshadigan hudud",
+   "w": [
+    "Elektr maydon kuchlanganligi 5 kV/m dan oshadigan hudud",
+    "Elektr maydon kuchlanganligi 10 kV/m dan oshadigan hudud",
+    "Elektr maydon kuchlanganligi 20 kV/m dan oshadigan hudud"
+   ],
+   "x": "«Yuqori kuchlanishli elektr uzatish liniyalari uchun sanitariya-himoya zonasi elektr maydon kuchlanganligi 1 kV/m dan oshadigan hudud hisoblanadi.»"
+  }
+ ],
+ "080": [
+  {
+   "q": "Yer ajratish komissiyasida sanitariya vakillari asosan qaysi masala bo'yicha xulosa beradi?",
+   "c": "Obyektni maydonga gigiyenik nuqtai nazardan joylashtirish",
+   "w": [
+    "Elektr ta'minoti liniyalarini loyihalash va o'tkazish",
+    "Yer uchastkasining geodeziya o'lchovlarini bajarish",
+    "Buyurtmachining qurilish mablag'i sarfini baholash"
+   ],
+   "x": "«Sanitariya vakillari obyektni ajratilgan yer maydoniga gigiyenik nuqtai nazardan joylashtirish mumkinligi bo'yicha xulosa beradi.»"
+  },
+  {
+   "q": "Komissiyada mehnat gigiyenasi vrachi qaysi masalalarga javob beradi?",
+   "c": "Ishlab chiqarish omillariga",
+   "w": [
+    "Atmosfera havosi masalalariga",
+    "Suv ta'minoti masalalariga",
+    "Geodeziya xizmati masalalariga"
+   ],
+   "x": "«Mehnat gigiyenasi vrachi ishlab chiqarish omillariga, kommunal gigiyena vrachi esa suv va atmosfera havosi masalalariga javob beradi»"
+  },
+  {
+   "q": "Atmosfera havosini muhofaza qilish normalariga ko'ra uchastka tanlash masalasi qaysi bosqichda hal etiladi?",
+   "c": "Texnik-iqtisodiy asoslash bosqichida",
+   "w": [
+    "Qurilish-montaj ishlari bosqichida",
+    "Foydalanishga qabul qilish bosqichida",
+    "Qabul sinovlarini o'tkazish bosqichida"
+   ],
+   "x": "«Atmosfera havosini muhofaza qilish normalari qurilish uchun uchastka tanlash masalasini texnik-iqtisodiy asoslash bosqichida hal etishni belgilaydi.»"
+  },
+  {
+   "q": "Xulosa tayyorlashdan oldin vrachga uchastka bo'yicha qaysi dastlabki ma'lumotlar zarur?",
+   "c": "Avvalgi foydalanish, yer osti suvlari, shamol guli va relyef",
+   "w": [
+    "Ish zonasi havosidagi zararli moddalar va ta'sir davomiyligi",
+    "Ventilyatsiya tizimi, tozalash qurilmasi va ish jurnallari holati",
+    "Texnik shartlar loyihasi, uskunalar sinovlari va ekspert xulosasi"
+   ],
+   "x": "«Xulosa tayyorlash uchun vrachga uchastkaning avval qanday maqsadda foydalanilgani, yer osti suvlarining joylashish chuqurligi, shamol guli, relyef»"
+  },
+  {
+   "q": "Zararli moddalar chiqaradigan korxona ustun shamol yo'nalishiga nisbatan qaysi tomonga joylashtirilmaydi?",
+   "c": "Turar-joyga nisbatan shamol tushadigan tomonga",
+   "w": [
+    "Turar-joyga nisbatan shamoldan quyi tomonga",
+    "Sanoat zonasining bosh rejadagi tomoniga",
+    "Ochiq suv havzalaridan uzoqdagi tomonga"
+   ],
+   "x": "«Zararli va noxush hidli moddalar chiqaradigan yoki yuqori shovqinli korxonalar turar-joyga nisbatan ustun shamol yo'nalishining shamol tushadigan tomonida joylashtirilmaydi.»"
+  },
+  {
+   "q": "Aeroklimat sharoitlari qoniqarsiz uchastkalarda qaysi korxonalarni joylashtirish taqiqlanadi?",
+   "c": "I va II sinf korxonalarini",
+   "w": [
+    "III sinf korxonalarini",
+    "IV va V sinf korxonalarini",
+    "Shovqin chiqarmaydigan korxonalarni"
+   ],
+   "x": "«Aeroklimat sharoitlari qoniqarsiz uchastkalarda I va II sinf korxonalarini joylashtirish taqiqlanadi»"
+  },
+  {
+   "q": "Fon ifloslanishi noqulay ob-havoning qaysi holatlarida ham hisobga olinadi?",
+   "c": "Shtil, inversiya va tumanlarda",
+   "w": [
+    "Yuqori shovqinli ishlab chiqarishlarda",
+    "Qoniqarsiz relyef va tabiiy shamollatishda",
+    "Avariya va birdaniga chiqishlarda"
+   ],
+   "x": "«ifloslantiruvchi moddalar tarqalishi uchun noqulay vaqtlarda, ya'ni shtil, inversiya va tumanlarda.»"
+  },
+  {
+   "q": "Zararli modda va shovqin chiqarmaydigan, yashash hududida joylashgan IV va V sinf korxonasidan turar-joy binolarigacha kamida qancha masofa saqlanadi?",
+   "c": "Kamida 50 m masofa",
+   "w": [
+    "Kamida 100 m masofa",
+    "Kamida 300 m masofa",
+    "Kamida 500 m masofa"
+   ],
+   "x": "«maktablar, sog'liqni saqlash va dam olish muassasalarigacha kamida 50 m masofa saqlanadi.»"
+  },
+  {
+   "q": "Suv ta'minoti bo'yicha vrach uchastkada nimalarni o'rganadi?",
+   "c": "Suv manbalari tavsifi, oqava suvlar hajmi va tozalanishi",
+   "w": [
+    "Fon konsentratsiyalari, shtil, inversiya va tumanlar",
+    "Chiqindilar tarkibi, tashish yo'llari va transport oqimlari",
+    "Zona o'lchami, ko'kalamzorlashtirish ulushi va sinfi"
+   ],
+   "x": "«Vrach ichimlik va texnologik jarayon uchun zarur suv manbalarini hamda ulardan olinadigan suvning sanitariya-gigiyenik tavsifini, oqava suvlarning hajmi va tarkibini»"
+  },
+  {
+   "q": "Ajratilgan yer maydoni bo'yicha xulosa qaysi shaklda rasmiylashtiriladi?",
+   "c": "301/u shaklida",
+   "w": [
+    "302/u shaklida",
+    "301/u shaklidagi qayd jurnalida",
+    "Uchastka tanlash dalolatnomasida"
+   ],
+   "x": "«ajratilgan yer maydoni bo'yicha xulosa 301/u shaklida rasmiylashtirilib»"
+  },
+  {
+   "q": "Sanitariya-himoya zonasini ta'minlab bo'lmasa, vrach qanday qaror qabul qiladi?",
+   "c": "Ajratishga rozilik bermay, salbiy xulosa tayyorlaydi",
+   "w": [
+    "Zona o'lchamini qisqartirib, ijobiy xulosa tayyorlaydi",
+    "Masalani qurilish va qabul bosqichiga qoldirishni taklif etadi",
+    "Uchastkani ajratib, shartlarni qayd jurnaliga kiritadi"
+   ],
+   "x": "«vrach uchastkani ajratishga rozilik bermaydi va salbiy xulosa tayyorlaydi.»"
+  }
+ ]
+}
