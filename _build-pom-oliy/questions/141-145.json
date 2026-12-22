@@ -1,0 +1,562 @@
+{
+ "141": [
+  {
+   "q": "Yashash binolariga tutash hududda shovqinli o'yin maydonchalari derazalardan qanday masofada joylashtiriladi?",
+   "c": "30–40 metr masofada",
+   "w": [
+    "10–20 metr masofada",
+    "50–60 metr masofada",
+    "20–25 metr masofada"
+   ],
+   "x": "«Shovqinli o'yin maydonchalari yashash binolarining derazalaridan 30–40 metr masofada joylashtiriladi»"
+  },
+  {
+   "q": "Guruh va jismoniy tarbiya maydonchalarida insolyatsiyaga qanday talab qo'yiladi?",
+   "c": "Yuzaning kamida 50 foizida 3 soatdan kam bo'lmasligi",
+   "w": [
+    "Yuzaning kamida 30 foizida 2 soatdan kam bo'lmasligi",
+    "Yuzaning kamida 70 foizida 3 soatdan kam bo'lmasligi",
+    "Yuzaning kamida 50 foizida 5 soatdan kam bo'lmasligi"
+   ],
+   "x": "«Guruh va jismoniy tarbiya maydonchalarida insolyatsiya davomiyligi har bir maydoncha yuzasining kamida 50 foizida 3 soatdan kam bo'lmasligi kerak.»"
+  },
+  {
+   "q": "Muassasa hududining perimetri bo'ylab o'rnatiladigan to'siq balandligi qancha bo'lishi kerak?",
+   "c": "Kamida 1,6 metr balandlikda",
+   "w": [
+    "Kamida 1,0 metr balandlikda",
+    "Kamida 2,5 metr balandlikda",
+    "Kamida 3,0 metr balandlikda"
+   ],
+   "x": "«hudud perimetri bo'ylab kamida 1,6 metr balandlikdagi to'siq o'rnatiladi»"
+  },
+  {
+   "q": "Muassasa hududida asfalt qoplamadan foydalanish nima sababdan ruxsat etilmaydi?",
+   "c": "Issiqda qizib, yiqilganda jarohat xavfini oshirishi",
+   "w": [
+    "Yomg'ir suvini o'tkazib, qum havzalarini ifloslashi",
+    "Quyosh nurini to'sib, tabiiy yoritilganlikni pasaytirishi",
+    "Tuproq zarralarini yig'ib, gelmint tuxumlarini saqlashi"
+   ],
+   "x": "«asfalt issiq mavsumda qizib, bolalar yiqilganda jarohat xavfini oshiradi»"
+  },
+  {
+   "q": "O'yin maydonchalaridagi qum havzalarida qum qanday tartibda rejali almashtiriladi?",
+   "c": "Har yili bahorda to'liq almashtiriladi",
+   "w": [
+    "Har yili bahorda qisman almashtiriladi",
+    "Har chorakda to'liq almashtiriladi",
+    "Yiliga ikki marta qisman almashtiriladi"
+   ],
+   "x": "«O'yin maydonchalarida qum har yili bahorda to'liq almashtiriladi.»"
+  },
+  {
+   "q": "Qum havzalari bolalar bo'lmagan vaqtda qanday holatda saqlanadi?",
+   "c": "Qopqoq, plyonka yoki tent bilan yopilgan holda",
+   "w": [
+    "Ochiq holda, quyosh nuri bilan ta'minlangan",
+    "Zichlangan tuproq qatlami bilan qoplangan holda",
+    "Toza polietilen paketlarga solingan va tamg'alangan holda"
+   ],
+   "x": "«Bolalar bo'lmagan vaqtda qum havzalari qopqoq, polimer plyonka, tent yoki boshqa himoya vositalari bilan yopiladi.»"
+  },
+  {
+   "q": "Bolalar maydonchasida yuzaki ta'sirni baholash uchun tuproq namunasi qaysi chuqurlikdan olinadi?",
+   "c": "0–10 sm chuqurlikdagi qatlamdan",
+   "w": [
+    "10–20 sm chuqurlikdagi qatlamdan",
+    "20–40 sm chuqurlikdagi qatlamdan",
+    "40–60 sm chuqurlikdagi qatlamdan"
+   ],
+   "x": "«Bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun namunalar 0–10 sm chuqurlikdagi qatlamdan olinadi.»"
+  },
+  {
+   "q": "Og'ir metallar va radiologik tekshiruvlar uchun tuproq namunalari nimaga solinadi?",
+   "c": "Toza polietilen paketlarga",
+   "w": [
+    "Steril laboratoriya idishlariga",
+    "Toza polimer plyonka vositalariga",
+    "Qopqoqli toza qum havzalariga"
+   ],
+   "x": "«og'ir metallar va radiologik tekshiruvlar uchun esa toza polietilen paketlarga solinadi»"
+  },
+  {
+   "q": "Aholi punktlari tuprog'ini tekshirish yiliga necha marta va qaysi fasllarda o'tkaziladi?",
+   "c": "Ikki marta, bahor va kuz fasllarida",
+   "w": [
+    "Ikki marta, yoz va kuz fasllarida",
+    "Bir marta, bahor faslida o'tkaziladi",
+    "Uch marta, bahor, yoz va kuz fasllarida"
+   ],
+   "x": "«Tekshiruv yiliga ikki marta, bahor va kuz fasllarida amalga oshiriladi»"
+  },
+  {
+   "q": "Bolalar maydonchasi tuprog'ida sinantrop pashsha lichinkalari yoki g'umbaklari aniqlansa, qanday baho beriladi?",
+   "c": "Sanitariya-entomologik holati qoniqarsiz",
+   "w": [
+    "Sanitariya-entomologik holati qoniqarli",
+    "Sanitariya-gelmintologik holati qoniqarli",
+    "Sanitariya-bakteriologik holati qoniqarli"
+   ],
+   "x": "«Bolalar o'yin maydonchalari tuprog'ida sinantrop pashshalarning lichinkalari yoki g'umbaklari aniqlansa, tuproqning sanitariya-entomologik holati qoniqarsiz deb baholanadi»"
+  },
+  {
+   "q": "Sanitariya-gelmintologik ko'rsatkich tuproqda qanday birlikda aniqlanadi?",
+   "c": "Hayotiy gelmint tuxum va lichinkalari, dona/kg",
+   "w": [
+    "Termofil bakteriyalar soni, kvadrat metr hisobida",
+    "Pashsha g'umbaklari soni, 20 × 20 sm maydonda",
+    "Salmonellalar mavjudligi, 0–10 sm qatlamda"
+   ],
+   "x": "«Sanitariya-gelmintologik ko'rsatkich sifatida hayotiy qobiliyatli gelmint tuxumlari va lichinkalari soni dona/kg tuproq hisobida aniqlanadi»"
+  }
+ ],
+ "142": [
+  {
+   "q": "Bo'limning yillik ish rejasi kim tomonidan tasdiqlanadi?",
+   "c": "Bo'lim boshlig'i tomonidan",
+   "w": [
+    "Bosh davlat sanitariya shifokori tomonidan",
+    "Ovqatlanish gigiyenasi shifokori tomonidan",
+    "Viloyat boshqarmasi xodimlari tomonidan"
+   ],
+   "x": "«Yillik ish rejasi bo'lim boshlig'i tomonidan tasdiqlanadi»"
+  },
+  {
+   "q": "Yillik ish rejasida har bir tadbir uchun qaysi ma'lumotlar alohida ustunlarda ko'rsatiladi?",
+   "c": "Nomi, muddati, mas'ul shaxs va nazorat qiluvchi",
+   "w": [
+    "Nomi, bahosi, mahsulot va laboratoriya xulosasi",
+    "Nomi, maydoni, xona va jihozlar soni",
+    "Nomi, zaharlanganlar soni, vaqti va sharoiti"
+   ],
+   "x": "«Har bir tadbir uchun uning nomi, bajarilish muddati, mas'ul shaxslar va ijro ustidan nazorat qiluvchi rahbar alohida ustunlarda ko'rsatiladi»"
+  },
+  {
+   "q": "Maktabgacha ta'lim tashkilotida hamshira ertangi taomnoma taqsimotini qachon tuzadi?",
+   "c": "Har kuni soat 8:00 dan 9:00 gacha",
+   "w": [
+    "Har kuni soat 12:00 dan 13:00 gacha",
+    "Har kuni soat 15:00 dan 16:00 gacha",
+    "Har kuni soat 17:00 dan 18:00 gacha"
+   ],
+   "x": "«hamshira ertasi kuniga mo'ljallangan taomnoma taqsimotini har kuni soat 8:00 dan 9:00 gacha»"
+  },
+  {
+   "q": "Ovqatdan zaharlanishda bemordan qaysi davrda iste'mol qilingan ovqatlar so'raladi?",
+   "c": "Simptomlar boshlanishidan oldingi ikki kun davomida",
+   "w": [
+    "Simptomlar boshlanishidan oldingi yetti kun davomida",
+    "Simptomlar boshlanganidan keyingi ikki kun davomida",
+    "Kasallikning 7–10 yoki 15–18 kunlari davomida"
+   ],
+   "x": "«har bir bemordan simptomlar boshlanishidan oldingi ikki kun davomida iste'mol qilingan ovqatlarni so'raydi»"
+  },
+  {
+   "q": "Kimyoviy moddalar ta'siri gumon qilinganda mahsulot va bemor namunalari bo'yicha qanday tartib qo'llanadi?",
+   "c": "Ular bakteriologik tekshiruvga yuborilmaydi",
+   "w": [
+    "Ular sanitariya-kimyoviy tekshiruvga yuborilmaydi",
+    "Ular avval serologik reaksiyaga yuboriladi",
+    "Ular ikki marta bakteriologik tekshiruvdan o'tadi"
+   ],
+   "x": "«Kimyoviy moddalar ta'siri gumon qilinganda mahsulot va bemor namunalari bakteriologik tekshiruvga yuborilmaydi.»"
+  },
+  {
+   "q": "Salmonellyozda bemor qon zardobi bilan serologik reaksiya qaysi muddatlarda o'tkaziladi?",
+   "c": "1–3 va 7–10 yoki 15–18 kunlarda",
+   "w": [
+    "1–3 va 4–6 yoki 8–9 kunlarda",
+    "5–7 va 12–14 yoki 20–25 kunlarda",
+    "10–15 va 20–24 yoki 30 kunlarda"
+   ],
+   "x": "«kasallikning 1–3 va 7–10 yoki 15–18 kunlarida o'tkaziladi»"
+  },
+  {
+   "q": "Zaharlanish bo'yicha yakuniy ma'lumotnoma yuqori markazga qaysi muddatda yuboriladi?",
+   "c": "Tekshiruv yakunlangach 30 kundan kechikmay",
+   "w": [
+    "Tekshiruv yakunlangach 24 soatdan kechikmay",
+    "Tekshiruv boshlangach 10 kundan kechikmay",
+    "Tekshiruv yakunlangach bir chorakdan kechikmay"
+   ],
+   "x": "«Yakuniy ma'lumotnoma esa tekshiruv yakunlangach, 30 kundan kechikmay yuqori markazga yuboriladi»"
+  },
+  {
+   "q": "Ovqatdan zaharlanish holatlari yuritiladigan jurnalga qanday talab qo'yiladi?",
+   "c": "Raqamlangan, tikilgan va muhrlangan bo'lishi",
+   "w": [
+    "Raqamlangan, tikilgan, muhrlanmagan bo'lishi",
+    "Har chorakda hisobot bilan yuborilishi",
+    "Ommaviy axborot vositalarida yoritilishi"
+   ],
+   "x": "«ular markazlarda joriy etilgan, raqamlangan, tikilgan va muhrlangan maxsus jurnallarda yuritiladi»"
+  },
+  {
+   "q": "Zaharlanish holati o'z tasdig'ini topmagan taqdirda bo'lim qanday yo'l tutadi?",
+   "c": "Yuqori markazga zudlik bilan xabar beradi",
+   "w": [
+    "Holatni jurnalga kiritmasdan yakunlaydi",
+    "Obyekt faoliyatini bir chorakka to'xtatadi",
+    "Xabarni faqat yillik hisobotda aks ettiradi"
+   ],
+   "x": "«Zaharlanish holati tasdiqlanmasa ham bu haqda yuqori markazga zudlik bilan xabar beriladi»"
+  },
+  {
+   "q": "Sanitariya-gigiyena bo'limida ovqatlanish gigiyenasi bo'linmasi xonalarining maydoni qancha qabul qilinadi?",
+   "c": "12 kvadrat metr",
+   "w": [
+    "8 kvadrat metr",
+    "18 kvadrat metr",
+    "24 kvadrat metr"
+   ],
+   "x": "«bo'lim mudirlari xonalari va ovqatlanish gigiyenasi bo'linmasi xonalarining maydoni 12 kvadrat metr qilib qabul qilinadi»"
+  },
+  {
+   "q": "Gumon qilingan mahsulot qoldiqlari bilan umumiy ovqatlanish obyektida nima qilinadi?",
+   "c": "Iste'moldan olinadi va tarqatish taqiqlanadi",
+   "w": [
+    "Maxsus ishlovsiz iste'molga chiqariladi",
+    "Obyektda saqlanib, keyin tarqatiladi",
+    "Boshqa obyektlarga sotish uchun tarqatiladi"
+   ],
+   "x": "«Umumiy ovqatlanish obyektida gumon qilingan mahsulot qoldiqlari iste'moldan olinadi va ularni tarqatish taqiqlanadi»"
+  }
+ ],
+ "143": [
+  {
+   "q": "Davolovchi-profilaktik ovqatlanishni tayinlash uchun nima asos bo'ladi?",
+   "c": "Mehnat sharoitini baholash va attestatsiya natijalari",
+   "w": [
+    "Xodimlarning yoshi va ideal tana massasi ko'rsatkichlari",
+    "Korxona oshxonasining taom kartotekasi ma'lumotlari",
+    "Xodimlarning kasallik varaqalari va ta'til jadvali"
+   ],
+   "x": "«Davolovchi-profilaktik ovqatlanishni tayinlash uchun mehnat sharoitini baholash va ish joylarini attestatsiyadan o'tkazish natijalari asos bo'ladi.»"
+  },
+  {
+   "q": "Davolovchi-profilaktik ratsionlarning energetik qiymati kunlik energiya sarfining kamida qancha qismini qoplashga hisoblanadi?",
+   "c": "40 foizini",
+   "w": [
+    "20 foizini",
+    "60 foizini",
+    "70 foizini"
+   ],
+   "x": "«Ratsionlarning energetik qiymati ishchi va xizmatchilar kunlik energiya sarfining kamida 40 foizini qoplashga hisoblanadi»"
+  },
+  {
+   "q": "Radioaktiv moddalar va ionlashtiruvchi nurlanish bilan ishlovchilarga qaysi ratsion mo'ljallangan?",
+   "c": "Ratsion № 1",
+   "w": [
+    "Ratsion № 3",
+    "Ratsion № 4",
+    "Ratsion № 5"
+   ],
+   "x": "«Ratsion № 1 radioaktiv moddalar va ionlashtiruvchi nurlanish bilan ishlovchilar uchun mo'ljallangan»"
+  },
+  {
+   "q": "Qo'rg'oshin birikmalari bilan ishlovchilar ratsionida zaharlarni bog'lovchi ta'sirni nima kuchaytiradi?",
+   "c": "Oqsil, ishqoriy elementlar, vitamin va pektinli mahsulotlar",
+   "w": [
+    "Oksalatli shovul, ismaloq, rovoch va tuzlangan mahsulotlar",
+    "Qovurilgan go'sht, baliqli sho'rvalar va qaylalar",
+    "Lesitinli smetana, qaymoq va o'simlik moyi"
+   ],
+   "x": "«yuqori sifatli oqsillarga (go'sht, baliq, jigar, tvorog, tuxum), ishqoriy elementlar va vitaminlarga boy kartoshka, sabzavot va mevalar hamda pektinli mahsulotlar orqali zaharlarni bog'lovchi ta'sirni oshiradi»"
+  },
+  {
+   "q": "Asab tizimini himoya qilishga qaratilgan Ratsion № 5 qaysi moddaga boy mahsulotlarni o'z ichiga oladi?",
+   "c": "Lesitinga boy mahsulotlarni",
+   "w": [
+    "Oksalat kislotasiga boy mahsulotlarni",
+    "Pektin va kalsiyga boy mahsulotlarni",
+    "Sistin va metioninga boy mahsulotlarni"
+   ],
+   "x": "«Ratsion № 5 asab tizimini himoya qilish uchun lesitinga boy tuxum, smetana, qaymoq va tvorog»"
+  },
+  {
+   "q": "Ratsion № 4 da jigarga og'irlik soladigan qaysi mahsulotlar cheklanadi?",
+   "c": "Qovurilgan go'sht, baliqli sho'rva va qaylalar",
+   "w": [
+    "Tvorog, sut mahsulotlari va tuxum taomlari",
+    "Jigar, baliq va go'sht kabi lipotrop mahsulotlar",
+    "Pektinli lavlagi, olma, o'rik va sabzi"
+   ],
+   "x": "«jigarga og'irlik soladigan qovurilgan go'sht, baliqli sho'rvalar va qaylalar cheklanadi»"
+  },
+  {
+   "q": "Namunaviy taomnoma kamida necha kunga tuziladi?",
+   "c": "10 kunga",
+   "w": [
+    "5 kunga",
+    "3 kunga",
+    "30 kunga"
+   ],
+   "x": "«Namunaviy taomnoma yil mavsumi, ovqatlanuvchilar yoshi, kunlik energiya sarfi va asosiy oziq moddalar ehtiyojini hisobga olib, kamida 10 kunga tuziladi.»"
+  },
+  {
+   "q": "Har bir ovqat kaloriyasi belgilangan normadan qancha farq qilishi mumkin?",
+   "c": "±5 foiz",
+   "w": [
+    "±10 foiz",
+    "±15 foiz",
+    "±20 foiz"
+   ],
+   "x": "«Har bir ovqat uchun kaloriya belgilangan normadan ±5 foiz farq qilishi mumkin»"
+  },
+  {
+   "q": "Ovqat namunasida quruq qoldiq qanday rejimda quritib aniqlanadi?",
+   "c": "130 °C da 60 daqiqa",
+   "w": [
+    "130 °C da 30 daqiqa",
+    "100 °C da 60 daqiqa",
+    "150 °C da 60 daqiqa"
+   ],
+   "x": "«quruq qoldiq 130 °C da 60 daqiqa quritib aniqlanadi»"
+  },
+  {
+   "q": "Ovqat namunasidagi yog' miqdori laboratoriyada qaysi usulda topiladi?",
+   "c": "Gerber usulida",
+   "w": [
+    "Bug'latish usulida",
+    "Gomogenizatsiya usulida",
+    "Retseptlar to'plami usulida"
+   ],
+   "x": "«yog' miqdori Gerber usulida topiladi»"
+  },
+  {
+   "q": "Davolovchi-profilaktik ovqatlanish qaysi kunlarda beriladi?",
+   "c": "Faqat haqiqiy ish kunlarida",
+   "w": [
+    "Ta'til va dam olish kunlarida",
+    "Umumiy kasallik kunlarida",
+    "Xizmat safari kunlarida"
+   ],
+   "x": "«Davolovchi-profilaktik ovqatlanish faqat haqiqiy ish kunlarida beriladi»"
+  }
+ ],
+ "144": [
+  {
+   "q": "Ratsionda oqsil, yog' va uglevodlarning optimal nisbati qanday?",
+   "c": "Oqsil 1, yog' 1, uglevod 4 nisbatda",
+   "w": [
+    "Oqsil 1, yog' 2, uglevod 3 nisbatda",
+    "Oqsil 1, yog' 1, uglevod 6 nisbatda",
+    "Oqsil 2, yog' 1, uglevod 3 nisbatda"
+   ],
+   "x": "«Kunlik ratsionda oqsil, yog' va uglevodlarning optimal nisbati 1:1:4 bo'lib»"
+  },
+  {
+   "q": "Kattalarga kuniga kamida qancha meva va sabzavot iste'mol qilish tavsiya etiladi?",
+   "c": "400 g, kartoshkasiz hisoblanadi",
+   "w": [
+    "200 g, kartoshka bilan birga hisoblanadi",
+    "300 g, kartoshka bilan birga hisoblanadi",
+    "600 g, kartoshka bilan birga hisoblanadi"
+   ],
+   "x": "«Kattalar uchun kuniga kamida 400 g meva va sabzavot iste'mol qilish tavsiya etiladi, bunga kartoshka va boshqa kraxmalli ildizmevalar kirmaydi.»"
+  },
+  {
+   "q": "Aholiga tuz iste'moli bo'yicha qanday me'yor tushuntiriladi?",
+   "c": "Kuniga 5 g dan kam",
+   "w": [
+    "Kuniga 10 g dan kam",
+    "Kuniga 12 g dan kam",
+    "Kuniga 15 g dan kam"
+   ],
+   "x": "«Tuz iste'moli kuniga 5 g dan kam bo'lishi lozim»"
+  },
+  {
+   "q": "Erkin shakarlar umumiy kunlik energiyaning qancha qismidan kam bo'lishi kerak?",
+   "c": "10 foizidan",
+   "w": [
+    "20 foizidan",
+    "30 foizidan",
+    "40 foizidan"
+   ],
+   "x": "«erkin shakarlar esa umumiy kunlik energiyaning 10 foizidan kam bo'lishi kerak»"
+  },
+  {
+   "q": "Balanslashgan ovqatlanish yondashuvining mohiyati nimada?",
+   "c": "Oziq moddalar nisbatini saqlashda",
+   "w": [
+    "Ehtiyojni faqat miqdoran qondirishda",
+    "Yosh, jins va mehnatga moslashtirishda",
+    "Gipovitaminoz alomatlarining oldini olishda"
+   ],
+   "x": "«balanslashgan ovqatlanish oziq moddalar nisbatini saqlaydi»"
+  },
+  {
+   "q": "Maktabdagi nonushta o'quvchining kunlik ehtiyojining qancha qismini qoplaydi?",
+   "c": "20–25 foizini",
+   "w": [
+    "30–35 foizini",
+    "10–15 foizini",
+    "40–45 foizini"
+   ],
+   "x": "«O'quvchilar uchun maktabdagi nonushta kunlik energiya va oziq moddalar ehtiyojining 20–25 foizini»"
+  },
+  {
+   "q": "Oqsilga boy go'sht, baliq va tuxum taomlari qachon berilishi maqsadga muvofiq?",
+   "c": "Kunning birinchi yarmida",
+   "w": [
+    "Kechki ovqat vaqtida",
+    "Ikkinchi tushlik vaqtida",
+    "Kunning ikkinchi yarmida"
+   ],
+   "x": "«Oqsilga boy go'sht, baliq va tuxum taomlari kunning birinchi yarmida»"
+  },
+  {
+   "q": "2014-yilgi tadqiqotda kattalarning 67,2 foizida ovqatlanishga oid qaysi muammo aniqlangan?",
+   "c": "Meva va sabzavotni me'yordan kam iste'mol qilish",
+   "w": [
+    "Tuzi ortiqcha ovqatni muntazam iste'mol qilish",
+    "Jismoniy faollikning past darajada bo'lishi",
+    "Ortiqcha tana vaznining mavjud bo'lishi"
+   ],
+   "x": "«kattalarning 67,2 foizi meva va sabzavotni tavsiya etilgan miqdordan kam iste'mol qilgan»"
+  },
+  {
+   "q": "Sanitariya-maorif ishlarining samaradorligi qanday baholanadi?",
+   "c": "Ovqatlanish ko'rsatkichlari dinamikasi bo'yicha",
+   "w": [
+    "O'tkazilgan suhbat va ma'ruzalar soni bo'yicha",
+    "Tarqatilgan ko'rgazmali materiallar soni bo'yicha",
+    "Oshirilgan malaka kurslarining davomiyligi bo'yicha"
+   ],
+   "x": "«Sanitariya-maorif ishlarining samaradorligi aholining ovqatlanish ko'rsatkichlari dinamikasi bo'yicha baholanadi»"
+  },
+  {
+   "q": "Aholiga hayvon yog'larini o'simlik moyiga almashtirish tavsiya etilishining foydasi nimada?",
+   "c": "Xolesterin kamayadi",
+   "w": [
+    "Tuz iste'moli ko'payadi",
+    "Erkin shakar ko'payadi",
+    "Tana vazni ortib boradi"
+   ],
+   "x": "«Hayvon yog'lari o'simlik moyiga almashtirilsa, xolesterin kamayadi»"
+  },
+  {
+   "q": "Kundalik ovqatlanishni o'zgartirishda qaysi yo'l ishonarliroq natija beradi?",
+   "c": "Bosqichma-bosqich o'zgartirish",
+   "w": [
+    "Birdaniga to'liq o'zgartirish",
+    "Ovqatlar sonini birdaniga kamaytirish",
+    "Ratsiondan yog'larni birdaniga chiqarish"
+   ],
+   "x": "«ayniqsa kundalik ovqatlanishni birdaniga emas, bosqichma-bosqich o'zgartirish yo'li ishonarliroq natija beradi»"
+  }
+ ],
+ "145": [
+  {
+   "q": "Nuqtaviy namunalar to'plami qanday ataladi?",
+   "c": "Birlashtirilgan namuna",
+   "w": [
+    "Laboratoriya namunasi",
+    "Tahlil uchun namuna",
+    "Nuqtaviy qoldiq namuna"
+   ],
+   "x": "«birlashtirilgan namuna esa nuqtaviy namunalar to'plamidir»"
+  },
+  {
+   "q": "Sut tashuvchi sisternalardan sifatni tekshirish uchun olinadigan birlashtirilgan namuna hajmi kamida qancha?",
+   "c": "1,0 dm3",
+   "w": [
+    "0,1 dm3",
+    "0,5 dm3",
+    "5,0 dm3"
+   ],
+   "x": "«hajmi kamida 1,0 dm3 bo'lgan birlashtirilgan namuna olinadi»"
+  },
+  {
+   "q": "Mikrobiologik tahlil uchun namuna qaysi tartibda olinadi?",
+   "c": "Boshqa tahlillardan oldin, aseptik usulda",
+   "w": [
+    "Organoleptik baholashdan keyin, toza usulda",
+    "Fizik-kimyoviy tahlildan keyin, aseptik usulda",
+    "Konservant qo'shilganidan keyin, sovutilgan holda"
+   ],
+   "x": "«Mikrobiologik tahlil uchun namuna boshqa tahlillardan oldin va aseptik usulda olinadi»"
+  },
+  {
+   "q": "Me'yoriy hujjatda miqdor ko'rsatilmagan bo'lsa, transport idishidagi mahsulotdan qancha namuna olinadi?",
+   "c": "1000 g gacha miqdor",
+   "w": [
+    "Bitta iste'mol qadog'i miqdori",
+    "Kamida 1,0 dm3 hajmdagi miqdor",
+    "Bitta sisterna seksiyasi miqdori"
+   ],
+   "x": "«transport idishidagi mahsulotdan esa 1000 g gacha namuna olinadi»"
+  },
+  {
+   "q": "Sterillangan idishga namuna olishda idish bo'g'ziga qanday ishlov beriladi?",
+   "c": "Gorelka alangasida kuydiriladi",
+   "w": [
+    "Konservant bilan ishlov beriladi",
+    "Izotermik idishda saqlanadi",
+    "Pergament bilan o'rab plombalanadi"
+   ],
+   "x": "«idish bo'g'zi gorelka alangasida kuydiriladi»"
+  },
+  {
+   "q": "Tez buziladigan mahsulotlar 5 °C haroratda ko'pi bilan qancha vaqt tashiladi?",
+   "c": "6 soatdan ortiq emas",
+   "w": [
+    "12 soatdan ortiq emas",
+    "24 soatdan ortiq emas",
+    "48 soatdan ortiq emas"
+   ],
+   "x": "«Tez buziladigan mahsulotlar 5 °C haroratda 6 soatdan ortiq tashilmaydi»"
+  },
+  {
+   "q": "Tahlil boshlanguncha sut mahsulotlari namunalari qaysi haroratda saqlanadi?",
+   "c": "2 °C dan 8 °C gacha",
+   "w": [
+    "8 °C dan 15 °C gacha",
+    "10 °C dan 18 °C gacha",
+    "15 °C dan 20 °C gacha"
+   ],
+   "x": "«Tahlil boshlanguncha sut mahsulotlari namunalari 2 °C dan 8 °C gacha»"
+  },
+  {
+   "q": "Umumiy ovqatlanish sohasida namuna olish dalolatnomasi necha nusxada tuziladi va qanday taqsimlanadi?",
+   "c": "Ikki nusxada: korxonaga va laboratoriyaga",
+   "w": [
+    "Uch nusxada: korxona, markaz va laboratoriyaga",
+    "Bir nusxada: faqat laboratoriyaga topshiriladi",
+    "Ikki nusxada: korxonaga va mahsulot egasiga"
+   ],
+   "x": "«namuna olish dalolatnomasi ikki nusxada tuziladi: bittasi korxonada qoladi, ikkinchisi laboratoriyaga topshiriladi»"
+  },
+  {
+   "q": "Qanday mahsulot bir xil partiya hisoblanadi?",
+   "c": "Bir xil nomli, bir smenada bir korxonada chiqqani",
+   "w": [
+    "Bir xil nomdagi, turli smenada tashib kelingani",
+    "Bir jinsli bo'lmagan, birga saqlanayotgani",
+    "Bir xil qadoqli, turli korxonada ishlab chiqarilgani"
+   ],
+   "x": "«bir xil nomdagi, bir smenada bitta korxonada ishlab chiqarilgan va birga topshirilgan mahsulot bir xil partiya hisoblanadi»"
+  },
+  {
+   "q": "Korxonadan tashqarida tahlil qilinadigan namunalar qanday himoyalanadi?",
+   "c": "Plombalanadi va tashkilot muhri bilan muhrlanadi",
+   "w": [
+    "Konservant qo'shilib, izotermik idishga joylanadi",
+    "Sterillanib, gorelka alangasida kuydiriladi",
+    "Qog'ozga o'ralib, yorliqsiz yashikka solinadi"
+   ],
+   "x": "«Korxonadan tashqarida tahlil qilinadigan namunalar plombalanadi va mahsulot uchun mas'ul tashkilotning muhri bilan muhrlanadi.»"
+  },
+  {
+   "q": "Zaharlanish holatida gumon qilingan mahsulot bo'yicha shifokor dastlab qanday chora ko'radi?",
+   "c": "Markazga xabar beradi, qoldiqni iste'mol qildirmaydi",
+   "w": [
+    "Gumon qilingan qoldiqni yo'q qilib, namuna oladi",
+    "Partiyani tashqi ko'rikdan o'tkazib, sotadi",
+    "Namunaga konservant qo'shib, korxonada saqlaydi"
+   ],
+   "x": "«shifokor yoki o'rta tibbiyot xodimi hududiy sanitariya-epidemiologiya markaziga zudlik bilan xabar beradi va gumon qilingan mahsulotning qoldig'ini iste'mol qilishga yo'l qo'ymaydi»"
+  }
+ ]
+}
