@@ -1,0 +1,542 @@
+{
+  "016": [
+    {
+      "q": "Ichimlik suvida umumiy mikroblar soni bo'yicha qaysi qiymat me'yor hisoblanadi?",
+      "c": "1 sm3 suvda ko'pi bilan 100",
+      "w": [
+        "1 sm3 suvda ko'pi bilan 300",
+        "1 dm3 suvda ko'pi bilan 100",
+        "1 sm3 suvda ko'pi bilan 20"
+      ],
+      "x": "«Ichimlik suvida umumiy mikroblar soni 1 sm3 suvda ko'pi bilan 100 bo'lishi kerak»"
+    },
+    {
+      "q": "Ichimlik suvida koli-indeksning ruxsat etilgan qiymati qanday?",
+      "c": "1 dm3 suvda ko'pi bilan 3",
+      "w": [
+        "1 sm3 suvda ko'pi bilan 3",
+        "1 dm3 suvda ko'pi bilan 20",
+        "1 dm3 suvda ko'pi bilan 100"
+      ],
+      "x": "«ya'ni koli-indeks, 1 dm3 suvda ko'pi bilan 3 bo'lishi kerak»"
+    },
+    {
+      "q": "Umumiy bakteriyalar sonini aniqlashda ekmalar qaysi sharoitda inkubatsiya qilinadi?",
+      "c": "37 daraja haroratda 24 soat atrofida",
+      "w": [
+        "37 daraja haroratda 72 soat atrofida",
+        "22 daraja haroratda 24 soat atrofida",
+        "24 daraja haroratda 48 soat atrofida"
+      ],
+      "x": "«ozuqa agarida 37 daraja harorat va 24 soat atrofida inkubatsiya qilib, chiqqan koloniyalarni sanashga asoslanadi»"
+    },
+    {
+      "q": "Vodoprovod suvi tekshirilganda Petri kosachalariga ekish qanday bajariladi?",
+      "c": "ikkita kosachaga 1 sm3 dan suv ekiladi",
+      "w": [
+        "bitta kosachaga 10 sm3 suv ekiladi",
+        "ikkita kosachaga 0,1 sm3 dan suv ekiladi",
+        "uchta kosachaga 12 sm3 dan suv ekiladi"
+      ],
+      "x": "«har bir ikkita Petri kosachasiga 1 sm3 dan suv ekiladi»"
+    },
+    {
+      "q": "Ekilgan suv ustidan quyiladigan ozuqa agarining hajmi qancha?",
+      "c": "10-12 sm3 sovitilgan ozuqa agari",
+      "w": [
+        "1-2 sm3 sovitilgan ozuqa agari",
+        "25-30 sm3 sovitilgan ozuqa agari",
+        "200-300 sm3 sovitilgan ozuqa agari"
+      ],
+      "x": "«Suv ustidan 10-12 sm3 sovitilgan ozuqa agari quyilib, aralashtiriladi»"
+    },
+    {
+      "q": "Suyultirilgan namunalar natijasini baholashda nechta koloniya o'sgan kosachalar tanlanadi?",
+      "c": "30 dan 300 gacha koloniya o'sgan",
+      "w": [
+        "1 dan 30 gacha koloniya o'sgan",
+        "100 dan 1000 gacha koloniya o'sgan",
+        "300 dan 1000 gacha koloniya o'sgan"
+      ],
+      "x": "«Baholash uchun 30 dan 300 gacha koloniya o'sgan kosachalar olinadi»"
+    },
+    {
+      "q": "Sanash natijasi 101 dan 1000 gacha bo'lsa, u qanday yoziladi?",
+      "c": "o'nlikkacha yaxlitlab yoziladi",
+      "w": [
+        "o'zgarishsiz holda yoziladi",
+        "2 gacha yaxlitlab yoziladi",
+        "10 dan 12 gacha deb yoziladi"
+      ],
+      "x": "«101 dan 1000 gacha bo'lsa o'nlikkacha yaxlitlanadi»"
+    },
+    {
+      "q": "Tarqatish tarmog'idan namunalar qaysi nuqtalardan olinadi?",
+      "c": "berk ko'chalar va eng baland uchastkalardan",
+      "w": [
+        "suv manbai va rezervuarlarning oldidan",
+        "tozalash va xlorlash nuqtalarining oldidan",
+        "magistral va pastki uchastkalar tarmog'idan"
+      ],
+      "x": "«Taqsimlash tarmog'idan namunalar berk ko'chalar va tarmoqning eng baland uchastkalaridagi magistral liniyalardan ajraluvchi ko'cha suv olish tarmoqlaridan olinadi»"
+    },
+    {
+      "q": "Ketma-ket ikki namunada koli-indeks 20 dan oshsa, qanday tekshiruv o'tkaziladi?",
+      "c": "patogen enterobakteriyalar tekshiriladi",
+      "w": [
+        "enterovirus va kolifaglar tekshiriladi",
+        "gelmint tuxumi va lichinkalari tekshiriladi",
+        "sodda hayvonlar sistalari tekshiriladi"
+      ],
+      "x": "«Ketma-ket ikki namunada koli-indeks 20 dan oshsa, patogen enterobakteriyalar mavjudligi tekshiriladi»"
+    },
+    {
+      "q": "Suv erkin xlor bilan zararsizlantirilganda aloqa vaqti kamida qancha bo'lishi kerak?",
+      "c": "kamida 30 minut",
+      "w": [
+        "kamida 60 minut",
+        "kamida 15 minut",
+        "kamida 10 minut"
+      ],
+      "x": "«erkin xlor bilan suvning aloqa vaqti kamida 30 minut»"
+    },
+    {
+      "q": "Toshqin kabi ekstremal sharoitda umumiy mikroblar soni bo'yicha yilda qancha namunada chetlanishga yo'l qo'yiladi?",
+      "c": "ko'pi bilan 5 foiz namunada",
+      "w": [
+        "ko'pi bilan 20 foiz namunada",
+        "ko'pi bilan 30 foiz namunada",
+        "ko'pi bilan 50 foiz namunada"
+      ],
+      "x": "«1 sm3 dagi umumiy mikroblar soni va koli-indeks bo'yicha yilda ko'pi bilan 5 foiz namunada ruxsat etiladi»"
+    }
+  ],
+  "017": [
+    {
+      "q": "Xona havosida yoqimsiz hid paydo bo'lishi kutiladigan karbonat angidrid chegarasi qancha?",
+      "c": "0,1 foiz",
+      "w": [
+        "0,03 foiz",
+        "0,2 foiz",
+        "0,01 foiz"
+      ],
+      "x": "«Shu sababli 0,1 foiz yoqimsiz hid paydo bo'lishi kutiladigan gigiyenik chegara sifatida qabul qilinadi»"
+    },
+    {
+      "q": "Atmosfera havosida karbonat angidridning fon darajasi taxminan qancha?",
+      "c": "taxminan 0,03 foiz",
+      "w": [
+        "taxminan 0,1 foiz",
+        "taxminan 0,3 foiz",
+        "taxminan 0,003 foiz"
+      ],
+      "x": "«Atmosfera havosida karbonat angidrid taxminan 0,03 foiz atrofida bo'ladi»"
+    },
+    {
+      "q": "Gazning o'zi hidsiz bo'lsa ham, uning ko'payishi bilan xonada yoqimsiz hid nima uchun seziladi?",
+      "c": "odam ajratmalari birgalikda to'planadi",
+      "w": [
+        "gaz konsentratsiyasi oshib, hid beradi",
+        "tashqi havoning kirib turishi ko'payadi",
+        "gaz havo namligi va haroratini kamaytiradi"
+      ],
+      "x": "«Yoqimsiz hid ana shu birgalikdagi to'planishning natijasi bo'lib, gazning o'zi hid manbai emas»"
+    },
+    {
+      "q": "Shprits usulida havo tekshirilganda shpritsga qanday reaktiv olinadi?",
+      "c": "rangli kuchsiz ishqoriy eritma",
+      "w": [
+        "rangsiz kuchsiz kislotali eritma",
+        "rangli kuchli kislotali eritma",
+        "rangsiz kuchli ishqoriy eritma"
+      ],
+      "x": "«10 yoki 20 ml hajmli shpritsga 1 yoki 2 ml rangli kuchsiz ishqoriy eritma olinadi»"
+    },
+    {
+      "q": "Shpritsga havo olingandan keyin qanday harakat bajariladi?",
+      "c": "10–15 marta kuchli chayqatiladi",
+      "w": [
+        "havo chiqarilib, eritma almashtiriladi",
+        "shprits eritma bilan to'liq to'ldiriladi",
+        "havo tashqi atmosferaga darhol chiqariladi"
+      ],
+      "x": "«so'ng shprits to'liq hajmgacha tekshiriladigan havo bilan to'ldirilib, 10–15 marta kuchli chayqatiladi»"
+    },
+    {
+      "q": "Birinchi havo namunasidan so'ng eritma rangsizlanmasa, nima qilinadi?",
+      "c": "yangi namuna olib, namunalar sanaladi",
+      "w": [
+        "eritma almashtirilib, hisob boshlanadi",
+        "shpritsga yana rangli eritma qo'shiladi",
+        "natija me'yorda deb, o'lchov tugatiladi"
+      ],
+      "x": "«Eritma rangsizlanmasa, havo chiqarilib, yangi namuna olinadi va jarayon eritma to'liq rangsizlanguncha takrorlanadi, bunda namunalar soni sanaladi»"
+    },
+    {
+      "q": "Taqqoslash uchun tashqi havo namunasi qayerdan olinishi lozim?",
+      "c": "ifloslantiruvchi manbalardan chetda",
+      "w": [
+        "transport va yonish manbai yaqinidan",
+        "tekshirilayotgan xonaning havosidan",
+        "odamlar ko'p bo'lgan yig'ilish zalidan"
+      ],
+      "x": "«Tashqi havo namunasi binodan uzoqroqda, yonish va boshqa ifloslantiruvchi manbalardan chetda olinishi lozim»"
+    },
+    {
+      "q": "Poyezd kupesida yozda har bir joy uchun kamida qancha tashqi havo berilishi shart?",
+      "c": "kamida 20 m3/soat",
+      "w": [
+        "kamida 10 m3/soat",
+        "kamida 30 m3/soat",
+        "kamida 60 m3/soat"
+      ],
+      "x": "«Ventilyatsiya tizimi yozda har bir joy uchun kamida 20 m3/soat, qishda esa kamida 10 m3/soat tashqi havoni yetkazib berishi shart»"
+    },
+    {
+      "q": "Ish zonasi havosida karbonat angidridning eng yuqori bir martalik va o'rtacha smenalik ruxsat etilgan qiymatlari qanday?",
+      "c": "bir martalik 27000, smenalik 9000 mg/m3",
+      "w": [
+        "bir martalik 9000, smenalik 27000 mg/m3",
+        "bir martalik 27000, smenalik 27000 mg/m3",
+        "bir martalik 9000, smenalik 9000 mg/m3"
+      ],
+      "x": "«eng yuqori bir martalik qiymat 27000 mg/m3, o'rtacha smenalik qiymat 9000 mg/m3»"
+    },
+    {
+      "q": "Ish zonasi uchun belgilangan karbonat angidrid qiymatlarini uy-joy havosiga nima sababdan qo'llab bo'lmaydi?",
+      "c": "ular ishlab chiqarish zararliligiga asoslangan",
+      "w": [
+        "ular yoqimsiz hid sezilishiga asoslangan",
+        "ular atmosfera fon darajasiga asoslangan",
+        "ular transport yo'lovchilariga mo'ljallangan"
+      ],
+      "x": "«Bu qiymatlar yoqimsiz hidga emas, ishlab chiqarish sharoitidagi zararlilikka asoslangan»"
+    }
+  ],
+  "018": [
+    {
+      "q": "Quyidagi qaysi kasb egalarida teri changning yog' qavatiga o'tirishi sababli pioderma va follikulit rivojlanadi?",
+      "c": "qishloq xo'jaligi mashinalari haydovchilari",
+      "w": [
+        "umumiy ovqatlanish korxonalari xodimlari",
+        "jarrohlik kabinetlarida ishlovchi xodimlar",
+        "baliq qayta ishlash qadoqlash ishchilari"
+      ],
+      "x": "«Qishloq xo'jaligi mashinalari haydovchilarida chang terining yog' qavatiga o'tirib qolib, pioderma, follikulit va husnbuzar hosil bo'lishiga sabab bo'lishi mumkin»"
+    },
+    {
+      "q": "Smolali moddalar va moylar terida follikulit hamda aknega qanday yo'l bilan olib keladi?",
+      "c": "soch follikulalari og'zida o'tirib qoladi",
+      "w": [
+        "burun va halqumda tashuvchilik hosil qiladi",
+        "mahsulotga tushib, toksin hosil qiladi",
+        "teri sinamalarida pufakchalar hosil qiladi"
+      ],
+      "x": "«Smolali moddalar, moylar va boshqa uglevodorodlar teriga tushib, soch follikulalari og'zida o'tirib qoladi va follikulit hamda akne rivojlanishiga olib keladi»"
+    },
+    {
+      "q": "Ko'mir sanoati ishchilarining teri-yiringli kasalliklarini oldini olish uchun ular nima bilan ta'minlanadi?",
+      "c": "antimikrob matodan tikilgan ichki kiyim",
+      "w": [
+        "xlororganik birikma shimdirilgan qo'lqop",
+        "changni o'tkazmaydigan zich yopiq kabina",
+        "fiton eritmasi shimdirilgan maxsus poyabzal"
+      ],
+      "x": "«ularni antimikrob matodan tikilgan ichki kiyim bilan ta'minlash tartibi belgilangan»"
+    },
+    {
+      "q": "Yiringli teri kasalligi bor ishchining kiyimini xloramin-B eritmasida dezinfeksiya qilish tartibi qanday?",
+      "c": "5 foizli eritmada 1 soat",
+      "w": [
+        "1 foizli eritmada 15 daqiqa",
+        "1 foizli eritmada 1 soat",
+        "5 foizli eritmada 15 daqiqa"
+      ],
+      "x": "«5 foizli xloramin-B eritmasida 1 soat yoki 1 foizli fiton eritmasida 15 daqiqa»"
+    },
+    {
+      "q": "Umumiy ovqatlanish korxonasida xodimlarning ochiq teri yuzalari yiringli kasalliklarga qachon ko'riladi?",
+      "c": "har kuni ish boshlashdan oldin",
+      "w": [
+        "har kuni ish tugaganidan keyin",
+        "oyiga kamida ikki marta",
+        "davriy tibbiy ko'rik vaqtida"
+      ],
+      "x": "«xodimlarning ochiq teri yuzalari yiringli kasalliklar mavjudligi bo'yicha har kuni ish boshlashdan oldin tibbiy xodim tomonidan ko'riladi»"
+    },
+    {
+      "q": "Baliq qayta ishlash korxonasida qo'lida yiringchasi bor ishchiga nisbatan qanday chora ko'riladi?",
+      "c": "oziq-ovqat bilan bevosita ishdan olinadi",
+      "w": [
+        "qo'llari himoyalanib, qadoqlashda qoldiriladi",
+        "qo'llari dezinfeksiyalanib, ishga qo'yiladi",
+        "jurnalga yozilib, ishda qoldiriladi"
+      ],
+      "x": "«Qo'l terisida kesilish yoki yiringcha bo'lgan shaxs oziq-ovqat bilan bevosita aloqa qiladigan ishdan olinadi»"
+    },
+    {
+      "q": "Yiringli teri kasalligi bor xodim orqali oziq-ovqatdan ommaviy zaharlanish xavfi qaysi qo'zg'atuvchi bilan bog'liq?",
+      "c": "enterotoksigen stafilokokk shtammlari",
+      "w": [
+        "zamburug'li kasalliklar qo'zg'atuvchilari",
+        "sanoat changi va mineral moylar",
+        "xlororganik pestitsid birikmalari"
+      ],
+      "x": "«Enterotoksigen shtammlar yiringli teri kasalliklarida ajralib chiqadi va mahsulotga tushganda toksin hosil qilishi mumkin»"
+    },
+    {
+      "q": "Burun-halqum o'zgarishlari yoki yiringli kasalliklar bo'lganda enterotoksigen shtammlarni ajratib olish qanchagacha ortadi?",
+      "c": "30 foizgacha",
+      "w": [
+        "11,5 foizgacha",
+        "5 foizgacha",
+        "80 foizgacha"
+      ],
+      "x": "«burun-halqum o'zgarishlari yoki yiringli kasalliklar bo'lganda ajratib olish 30 foizgacha ortadi»"
+    },
+    {
+      "q": "Xlororganik birikma teriga tushganda birinchi navbatda nima qilinadi?",
+      "c": "joy suv va sovun bilan yaxshilab yuviladi",
+      "w": [
+        "joyga himoyalovchi surtma va kremlar qo'llanadi",
+        "joy 1 foizli fiton eritmasida dezinfeksiya qilinadi",
+        "joy kiyim bilan yopilib, tibbiy ko'rikda kuzatiladi"
+      ],
+      "x": "«Xlororganik birikma teriga tushganda joy suv va sovun bilan yaxshilab yuviladi»"
+    },
+    {
+      "q": "Teri kasalligining ish bilan bog'liqligini tasdiqlovchi omil qaysi?",
+      "c": "xuddi o'sha sharoitdagi ishchilarda ham uchrashi",
+      "w": [
+        "ish joyida boshqa omillarning mavjud emasligi",
+        "kasallikning dastlabki ko'rikdan oldin boshlanishi",
+        "ishchining boshqa ishga joylashtirilgani"
+      ],
+      "x": "«kasallik xuddi shu sharoitda ishlovchi boshqa kishilarda ham uchrashi tasdiqlovchi omil bo'ladi»"
+    }
+  ],
+  "019": [
+    {
+      "q": "Kasbiy ekzemada bemor yallig'lanish belgilarini avval qaysi sohalarda qayd etadi?",
+      "c": "terining ochiq joylarida",
+      "w": [
+        "terining kiyim bilan yopiq joylarida",
+        "zararlanmagan sog'lom teri joylarida",
+        "asosiy o'choqdan uzoqdagi teri qoplamlarida"
+      ],
+      "x": "«Kasbiy ekzemada yallig'lanish belgilari avval terining ochiq joylarida paydo bo'ladi»"
+    },
+    {
+      "q": "Allergik dermatitda bemor teridagi qaysi o'zgarishlarni asosiy shikoyat sifatida bildiradi?",
+      "c": "qizarish va shishni",
+      "w": [
+        "kimyoviy moddaga xos xususiyatlarni",
+        "mehnat layoqatining yo'qolishini",
+        "zararlanish maydonining kengayishini"
+      ],
+      "x": "«Allergik dermatitda teri o'tkir yallig'lanadi, tananing ochiq joylarida qizarish va shish bilan ifodalanadi»"
+    },
+    {
+      "q": "Teri allergik yallig'lanishida bemorning asosiy sezgi shikoyati qaysi?",
+      "c": "qichishishning kuchayishi",
+      "w": [
+        "terida sezgining susayishi",
+        "terida qizarishning kamayishi",
+        "toshmalarning joylashuvi o'zgarishi"
+      ],
+      "x": "«Teri allergik yallig'lanishida qichishish kuchayadi, ba'zan yallig'lanish joyida og'riq ham paydo bo'ladi»"
+    },
+    {
+      "q": "Ekzemaning kechishiga xos bo'lgan, shikoyatlarning uzoq saqlanishiga sabab bo'luvchi belgi qaysi?",
+      "c": "uzoq kechishi va qo'zg'alishlari",
+      "w": [
+        "o'tkir kechishi va yo'qolishi",
+        "qisqa davom etishi va susayishi",
+        "belgilarning ish joyida sezilishi"
+      ],
+      "x": "«Ekzemaning xarakterli belgisi uning uzoq kechishi va qo'zg'alishlari bo'lib»"
+    },
+    {
+      "q": "Bemor zararlanish maydoni kengayib borayotganidan shikoyat qilsa, bu nimani bildiradi?",
+      "c": "kasallikning qo'zg'alishini",
+      "w": [
+        "kasallikning susayganini",
+        "allergen ta'sirining to'xtaganini",
+        "sinamada reaksiya boshlanganini"
+      ],
+      "x": "«bemor zararlanish maydoni kengayib borayotganini qayd etadi va bu holat kasallikning qo'zg'alishini bildiradi»"
+    },
+    {
+      "q": "Allergen ta'siri davom etganda allergik dermatit qanday kechadi?",
+      "c": "qaytalanadi yoki ekzemaga o'tadi",
+      "w": [
+        "o'tkir belgilari butunlay susayadi",
+        "kontakt dermatitga qayta aylanadi",
+        "boshqa ekzemalardan farq qilmaydi"
+      ],
+      "x": "«Allergen ta'siri davom etganda allergik dermatit qaytalanadi yoki ekzemaga o'tadi»"
+    },
+    {
+      "q": "Sement bilan ishlovchilarda ekzema rivojlanishi sement changidagi qaysi modda bilan bog'liq?",
+      "c": "xromning allergik ta'siri",
+      "w": [
+        "kumushning allergik ta'siri",
+        "platinaning allergik ta'siri",
+        "oltinning allergik ta'siri"
+      ],
+      "x": "«Sement changi tarkibidagi xromning allergik va qo'zg'atuvchi ta'siri sababli sement bilan ishlovchilarda dermatit va ekzema uchrab turadi»"
+    },
+    {
+      "q": "Tomchi sinamasida natija qaysi muddatlarda baholanadi?",
+      "c": "24, 48 va 72 soatdan so'ng",
+      "w": [
+        "2, 4 va 6 soatdan so'ng",
+        "1, 2 va 3 soatdan so'ng",
+        "kuchli reaksiyalar paydo bo'lgandan so'ng"
+      ],
+      "x": "«natija 24, 48 va 72 soatdan so'ng baholanadi»"
+    },
+    {
+      "q": "Applikatsion sinamada moddaning eritmasiga botirilgan doka qayerga qo'yiladi?",
+      "c": "bilak ichki yuzasi, qorin yoki yelkaga",
+      "w": [
+        "qo'l kaftlari, boldir yoki oyoq kaftlariga",
+        "yuz, bo'yin yoki qo'l barmoqlari terisiga",
+        "toshma bor joylar va asosiy o'choqqa"
+      ],
+      "x": "«2x2 sm doka bilakning ichki yuzasi, qorin yoki yelka terisiga qo'yilib»"
+    },
+    {
+      "q": "Kasbiy allergik dermatozlarni davolashda birinchi navbatda nima qilinadi?",
+      "c": "allergen ta'siri bartaraf etiladi",
+      "w": [
+        "giposensibilizatsiyalovchi dori beriladi",
+        "yallig'lanishga qarshi dori beriladi",
+        "III guruh nogironligi rasmiylashtiriladi"
+      ],
+      "x": "«davolashda birinchi navbatda ishlab chiqarish allergeni, qo'zg'atuvchi va sensibilizatsiyalovchi moddalar ta'sirini bartaraf etish kerak»"
+    },
+    {
+      "q": "Ish joyiga qaytgan bemorning shikoyatlari bo'yicha qaysi holat ularning ishga bog'liqligini ko'rsatadi?",
+      "c": "to'xtagan belgilarning yana paydo bo'lishi",
+      "w": [
+        "susaygan belgilarning butunlay yo'qolishi",
+        "toshmalarning ishdan tashqarida kamayishi",
+        "qichishishning ta'sir to'xtagach susayishi"
+      ],
+      "x": "«Ta'sir to'xtatilgach belgilar susayadi, ammo ish joyiga qaytilganda yana paydo bo'lishi mumkin»"
+    }
+  ],
+  "020": [
+    {
+      "q": "Kasbiy bronxial astma xurujida birinchi yordamning asosiy sharti nima?",
+      "c": "bemorni allergensiz toza havoga olib chiqish",
+      "w": [
+        "bemorga spetsifik immunoterapiya boshlash",
+        "bemorda allergologik sinamalar o'tkazish",
+        "bemorni ish joyida yotqizib kuzatib turish"
+      ],
+      "x": "«Birinchi yordamning asosiy sharti bemorni ishlab chiqarish allergeni, chang yoki gaz bor joydan toza havoga olib chiqishdir»"
+    },
+    {
+      "q": "Quyidagi belgilardan qaysilari bronxial astma xurujiga xos?",
+      "c": "hushtaksimon shovqinli nafas chiqarish",
+      "w": [
+        "shovqinsiz va erkin nafas chiqarish",
+        "o'pkada xirillashlar eshitilmasligi",
+        "o'pkada nam xirillashlar eshitilishi"
+      ],
+      "x": "«Xuruj vaqtida bo'g'ilish, masofadan eshitiladigan shovqinli hushtaksimon nafas chiqarish kuzatiladi»"
+    },
+    {
+      "q": "Xuruj paytida bemorga nisbatan qanday tartibga amal qilinadi?",
+      "c": "qulay vaziyat berib, yolg'iz qoldirmaslik",
+      "w": [
+        "changli muhitda qoldirib, yolg'iz tashlash",
+        "ish joyida qoldirib, ishni davom ettirish",
+        "jismoniy zo'riqish berib, nafasni tekshirish"
+      ],
+      "x": "«nafas olish uchun qulay vaziyat tanlanishiga imkon beriladi va bemor yolg'iz qoldirilmaydi»"
+    },
+    {
+      "q": "Xuruj vaqtida bronxlarni kengaytirib, belgilarni yengillashtiradigan vosita qaysi?",
+      "c": "salbutamol",
+      "w": [
+        "kromoglikat natriy",
+        "spetsifik immunoterapiya",
+        "glyukokortikosteroid gormon"
+      ],
+      "x": "«Salbutamol kabi bronxodilatatorlar nafas yo'llarini kengaytirib, belgilarni yengillashtiradi»"
+    },
+    {
+      "q": "Bronxolitik dorilar qaysi guruhlarga mansub?",
+      "c": "adrenostimulyatorlar, antixolinergiklar, metilksantinlar",
+      "w": [
+        "glyukokortikosteroidlar, kromoglikat, metilksantinlar",
+        "adrenostimulyatorlar, glyukokortikosteroidlar, immunoterapiya",
+        "antixolinergiklar, kromoglikat, immunoterapiya"
+      ],
+      "x": "«Ular adrenoretseptorlar stimulyatorlari, antixolinergik moddalar va metilksantinlar guruhlariga mansub»"
+    },
+    {
+      "q": "Kromoglikat natriy asosan qaysi hollarda ishlatiladi?",
+      "c": "boshlang'ich va asoratsiz shakllarda",
+      "w": [
+        "og'ir va uzoq davom etuvchi xurujlarda",
+        "status astmatikus rivojlangan hollarda",
+        "yaqqol nafas yetishmovchiligi holatida"
+      ],
+      "x": "«kromoglikat natriy esa asosan boshlang'ich va asoratsiz shakllarda ishlatiladi»"
+    },
+    {
+      "q": "Xuruj bronxolitiklardan keyin ham o'tmasa, qanday yo'l tutiladi?",
+      "c": "shoshilinch tibbiy yordam chaqiriladi",
+      "w": [
+        "bemor ish joyiga qaytarib yuboriladi",
+        "pikfloumetriya bilan baholab turiladi",
+        "davriy tibbiy ko'rik belgilab qo'yiladi"
+      ],
+      "x": "«Shuning uchun xuruj bronxolitiklardan keyin ham o'tmasa, tez tibbiy yordam chaqiriladi»"
+    },
+    {
+      "q": "Og'ir darajadagi astmada tashqi nafas ko'rsatkichlari me'yorga nisbatan qanday bo'ladi?",
+      "c": "60 foizdan past",
+      "w": [
+        "o'rtacha 60–80 foiz",
+        "80 foizdan yuqori",
+        "90 foizdan yuqori"
+      ],
+      "x": "«og'ir darajada 60 foizdan past bo'ladi»"
+    },
+    {
+      "q": "Kasbiy astmada xurujning ish bilan bog'liqligini qaysi holat ko'rsatadi?",
+      "c": "ta'tilda yaxshilanib, ishda qaytalanishi",
+      "w": [
+        "ta'tilda yomonlashib, ishda yaxshilanishi",
+        "dam olish kunlari kechasi kuchayishi",
+        "ta'tilda ham ishda ham bir xil kechishi"
+      ],
+      "x": "«Bemor dam olish kunlari va ta'tilda yaxshi bo'lib, ishga qaytgach kasallik qaytalanadi»"
+    },
+    {
+      "q": "Xurujdan keyin uning qaytalanishini kamaytirish uchun bemor bo'yicha qanday chora ko'riladi?",
+      "c": "allergen ta'siri yo'q ishga o'tkaziladi",
+      "w": [
+        "noqulay mikroiqlimli ishga o'tkaziladi",
+        "og'ir jismoniy mehnatga jalb etiladi",
+        "avvalgi ish joyiga tezda qaytariladi"
+      ],
+      "x": "«Xurujdan keyin kasbiy allergenni aniqlash va bemorni o'z vaqtida boshqa ishga o'tkazish kerak. Allergen ta'siri bo'lmagan ishga ratsional joylashtirish sog'ayish imkonini beradi»"
+    },
+    {
+      "q": "Qaysi holatda bemor zudlik bilan shifoxonaga yuboriladi?",
+      "c": "bo'g'ilish xurujlari uzoq davom etganda",
+      "w": [
+        "xuruj allergen to'xtatilganda o'tib ketganda",
+        "nafas ko'rsatkichi me'yorning 80 foizidan oshganda",
+        "bemor ta'tilda va dam olishda yaxshi bo'lganda"
+      ],
+      "x": "«Og'ir kechishda bo'g'ilish xurujlari tez-tez, uzoq davom etuvchi va yaqqol ifodalangan bo'ladi, status astmatikus va o'pka giperventilyatsiyasi rivojlanishi mumkin. Bunday holatda bemor zudlik bilan shifoxonaga yuboriladi»"
+    }
+  ]
+}
