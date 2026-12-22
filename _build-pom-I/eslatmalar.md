@@ -17,6 +17,10 @@
 - 069: Yuqori tezlik 1 m/s dan, rotatsion asboblar ishonchsizligi 0,3 m/s dan kam deb berilgan; 0,3-1 m/s oralig'i uchun asbob aniq emas.
 - 070: Uzoq ta'sir etuvchi qurilma (7,5 Vt/m2, 60 mer soat/m2) va fotariy (30 mVt/m2, 600 mer soat/m2) me'yorlarining birlik/qiymatlari shubhali; SanQvaN 0014-21 asl matni bilan solishtirish kerak; savolga olinmadi.
 - 070: Fotariy joylashuvi haqidagi gap (kiyim saqlanadigan xona / alohida bino) chalkash; savolga olinmadi.
+- 076: "Sog'lom o'quvchilarga asosiy qismda o'rtacha 160-180 puls" yuqori ko'rinadi va 80-100% oshish me'yori bilan to'liq mos emas bo'lishi mumkin; savolga olinmadi.
+- 079: yangi binolarda radonning yillik o'rtacha hajmi 370 Bk/m3 dan oshmasligi shubhali (yangi binolar uchun odatda qat'iyroq me'yor); savolga olinmadi.
+- 079: "Ekologiya va atrof-muhitni muhofaza qilish davlat qo'mitasi" nomi eskirgan bo'lishi mumkin; savolga olinmadi.
+- 080: Assman psixrometrida ko'rsatishlar 7-8 daqiqadan keyin yoziladi deyilgan, odatda 4-5 daqiqa ko'rsatiladi; savolga olinmadi.
 - 082: 100 ming kishidan ortiq aholi uchun 200 ta sinama qat'iy son sifatida berilgan; [1] manbadan tekshirish kerak, savolga olinmadi.
 - 082: "Maxsus tozalashsiz suv beradigan suv quvurlari" uchun yengillashtirilgan me'yorlar asosiy me'yor bilan yonma-yon; savolda faqat asosiy qiymat so'raldi.
 - 083: Erigan kislorod me'yori ikki xil: bir joyda I toifa 6, II toifa 4 mg/dm3, boshqa joyda umumiy 4,0 mgO2/dm3; savolga olinmadi.
