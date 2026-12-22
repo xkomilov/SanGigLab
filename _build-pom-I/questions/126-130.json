@@ -1,0 +1,562 @@
+{
+ "126": [
+  {
+   "q": "Idish, asbob va materiallar avtoklavda qaysi rejimda sterilizatsiya qilinadi?",
+   "c": "(121±1) °C da 30 daqiqa",
+   "w": [
+    "170-175 °C da 60 daqiqa",
+    "180-185 °C da 15 daqiqa",
+    "160-165 °C da 120 daqiqa"
+   ],
+   "x": "«Idish, asbob va materiallar to'yingan bug' bilan avtoklavda (121±1) °C da 30 daqiqa sterilizatsiya qilinadi.»"
+  },
+  {
+   "q": "Majburiy havo aylanishi bo'lgan sterilizatorda issiq havo bilan sterilizatsiya qaysi rejimda o'tkaziladi?",
+   "c": "170-175 °C da 60 daqiqa",
+   "w": [
+    "(121±1) °C da 30 daqiqa",
+    "180-185 °C da 15 daqiqa",
+    "160-165 °C da 120 daqiqa"
+   ],
+   "x": "«Issiq havo bilan sterilizatsiya majburiy havo aylanishi bo'lgan sterilizatorda 170-175 °C da 60 daqiqa davom etadi.»"
+  },
+  {
+   "q": "Mikrobiologik tahlil uchun sinama fizik-kimyoviy va organoleptik tahlil sinamalariga nisbatan qachon olinadi?",
+   "c": "Fizik-kimyoviy va organoleptik sinamalardan oldin",
+   "w": [
+    "Fizik-kimyoviy va organoleptik sinamalardan keyin",
+    "Organoleptik sinamadan keyin, fizik-kimyoviydan oldin",
+    "Fizik-kimyoviy sinamadan keyin, organoleptikdan oldin"
+   ],
+   "x": "«Mikrobiologik tahlil uchun sinama fizik-kimyoviy va organoleptik tahlillar uchun sinamalardan oldin olinadi.»"
+  },
+  {
+   "q": "Sinama olishdan oldin steril idishning bo'g'ziga nisbatan qaysi amal bajariladi?",
+   "c": "Gorelka alangasida kuydiriladi",
+   "w": [
+    "Etil spirtiga botirib olinadi",
+    "Spirtli paxta bilan artiladi",
+    "Folgaga o'raladi va muhrlanadi"
+   ],
+   "x": "«Sinama steril idishga va steril asboblar bilan olinadi, idishning bo'g'zi sinama olishdan oldin gorelka alangasida kuydiriladi.»"
+  },
+  {
+   "q": "Massasi 1000 g dan katta bo'lgan kusakli mahsulotdan sinama qanday olinadi?",
+   "c": "Mahsulot shakliga qarab bo'lak kesib olinadi",
+   "w": [
+    "Metall cho'mich bilan uch qatlamdan olinadi",
+    "Aralashtirgich bilan aralashtirilgach olinadi",
+    "Steril pipetka yordamida idishga tortib olinadi"
+   ],
+   "x": "«Massasi 1000 g dan katta mahsulotdan bo'lak kesib olinadi, kesish yo'nalishi mahsulot shakliga qarab tanlanadi, shunda sinama mahsulotning har xil qismlarini aks ettiradi»"
+  },
+  {
+   "q": "Qattiq yoki mo'rt mahsulotdan sinama olishda qaysi asbob qo'llanadi?",
+   "c": "Iskana",
+   "w": [
+    "Pipetka",
+    "Pinset",
+    "Cho'mich"
+   ],
+   "x": "«qattiq yoki mo'rt mahsulotdan esa iskana yordamida sinama olinadi»"
+  },
+  {
+   "q": "Hajmi 1000 sm³ dan katta idishdagi suyuq mahsulotdan sinama qanday olinadi?",
+   "c": "Kamida uch qatlamdan, turli chuqurlikdan",
+   "w": [
+    "Idishning yuqori qatlamidan bir marta",
+    "Aralashtirmasdan sirtqi qatlamdan olib",
+    "Idishning chuqur qatlamidan, bir joydan"
+   ],
+   "x": "«Hajmi 1000 sm³ dan katta idishdan sinama kamida uch qatlamdan, turli chuqurlikdan olinadi.»"
+  },
+  {
+   "q": "Jo'mrakli rezervuardan sinama olishda jo'mrakka mahsulot oqizishdan oldin qanday ishlov beriladi?",
+   "c": "Yuviladi, spirtli paxta bilan artilib, kuydiriladi",
+   "w": [
+    "Yuviladi, folgaga o'ralib, quruq muzga solinadi",
+    "Spirtli paxta bilan artilib, plombalanib muhrlanadi",
+    "Alangada kuydirilib, so'ngra spirtli paxta bilan artiladi"
+   ],
+   "x": "«Jo'mrakli rezervuardan olishda jo'mrak avval yuviladi, spirtli paxta bilan artiladi va alangada kuydiriladi»"
+  },
+  {
+   "q": "Tez buziladigan mahsulot sinamalari, maxsus shartlar belgilanmagan bo'lsa, qanday sharoitda tashiladi?",
+   "c": "5 °C haroratda 6 soatdan ortiq tashilmaydi",
+   "w": [
+    "Minus 15 °C haroratda 6 soatgacha tashiladi",
+    "5 °C haroratda 60 daqiqadan ortiq tashilmaydi",
+    "15 °C haroratda 6 soatdan ortiq tashilmaydi"
+   ],
+   "x": "«Tez buziladigan mahsulot sinamalari 5 °C haroratda 6 soatdan ortiq tashilmaydi»"
+  },
+  {
+   "q": "Muzlatilgan mahsulot sinamalari izotermik idishda yoki quruq muzda tashilganda harorat qanday bo'lishi kerak?",
+   "c": "Minus 15 °C dan yuqori bo'lmasligi",
+   "w": [
+    "Minus 5 °C dan yuqori bo'lmasligi",
+    "Plyus 5 °C dan yuqori bo'lmasligi",
+    "Minus 15 °C dan past bo'lmasligi"
+   ],
+   "x": "«bunda harorat minus 15 °C dan yuqori bo'lmasligi kerak.»"
+  },
+  {
+   "q": "Botulizm gumon qilinib, sababi konserva iste'moli bo'lsa, avvalo nima tekshiriladi?",
+   "c": "Konserva qoldig'i",
+   "w": [
+    "Oshqozon yuvindisi",
+    "Qusuq massasi",
+    "Sinama olish idishi"
+   ],
+   "x": "«Konserva iste'moli botulizm gumon qilinganda avvalo konserva qoldig'i tekshiriladi»"
+  }
+ ],
+ "127": [
+  {
+   "q": "Sanitariya tekshiruv varaqasidagi savollar, asosan, qanday shaklda beriladi?",
+   "c": "Ha yoki yo'q kabi qisqa va aniq javobli shaklda",
+   "w": [
+    "Tavsiflovchi qism kabi keng bayon talab qiladigan shaklda",
+    "Band-band tavsiyalar beriladigan xat shaklida",
+    "Raqamli ro'yxat tuziladigan dalolatnoma shaklida"
+   ],
+   "x": "«Savollar qisqa va aniq javob beriladigan shaklda, ko'pincha ha yoki yo'q ko'rinishida beriladi»"
+  },
+  {
+   "q": "Davlat tekshiruvidan o'tmagan o'lchash vositasi bilan olingan natija bilan nima qilinadi?",
+   "c": "E'tiborga olinmaydi",
+   "w": [
+    "Arxivga topshiriladi",
+    "Varaqaga o'rtacha qiymat yoziladi",
+    "Imzo bilan tuzatib yoziladi"
+   ],
+   "x": "«tekshiruvdan o'tmagan vosita bilan olingan natija e'tiborga olinmaydi»"
+  },
+  {
+   "q": "Bolalar muassasasida haqiqiy sig'im loyihaviy sig'imdan oshmagan bo'lsa, to'ldirilganlik necha ball bilan baholanadi?",
+   "c": "90-100 ball",
+   "w": [
+    "70-80 ball",
+    "50-60 ball",
+    "30-40 ball"
+   ],
+   "x": "«haqiqiy sig'im loyihaviydan oshmasa, 90-100 ball»"
+  },
+  {
+   "q": "Turar joy tekshirilganda bir kishi hisobiga kamida qancha maydon to'g'ri kelishi kerak?",
+   "c": "Kamida 16 m²",
+   "w": [
+    "Kamida 6 m²",
+    "Kamida 4 m²",
+    "Kamida 20 m²"
+   ],
+   "x": "«bir kishi hisobiga kamida 16 m² maydon to'g'ri kelishi»"
+  },
+  {
+   "q": "Ballar yig'indisidan obyekt toifasini aniqlashda 80-100 ball nimani bildiradi?",
+   "c": "Farovon obyektni",
+   "w": [
+    "Shartli farovon obyektni",
+    "Nofarovon obyektni",
+    "Toifasi aniqlanmagan obyektni"
+   ],
+   "x": "«80-100 ball farovon obyektni, 50-80 ball shartli farovon obyektni»"
+  },
+  {
+   "q": "Ishlab chiqarish obyektlarida shovqin va tebranish o'lchovlari qaysi shakldagi bayonnomada yuritiladi?",
+   "c": "334-U",
+   "w": [
+    "330-U",
+    "333-U",
+    "335-U"
+   ],
+   "x": "«shovqin va tebranish uchun 334-U, yopiq xona havosi uchun 330-U»"
+  },
+  {
+   "q": "Yoritilganlik o'lchovi natijalari qaysi shakldagi bayonnomaga yoziladi?",
+   "c": "335-U",
+   "w": [
+    "336-U",
+    "333-U",
+    "330-U"
+   ],
+   "x": "«yoritilganlik uchun 335-U shakldagi bayonnomalar yuritiladi»"
+  },
+  {
+   "q": "Turar joyda yashash xonasining sovuq davrdagi havo harorati qanday bo'lishi kerak?",
+   "c": "Havo harorati 20-23 °C",
+   "w": [
+    "Havo harorati 26-28 °C",
+    "Havo harorati 16-20 °C",
+    "Havo harorati 23-26 °C"
+   ],
+   "x": "«Turar joyda yashash xonasida sovuq davrda havo harorati 20-23 °C»"
+  },
+  {
+   "q": "Namuna olish dalolatnomasi qanday holda kuchga kiradi?",
+   "c": "Namuna olgan shaxs va obyekt vakili imzolaganda",
+   "w": [
+    "Muassasa rahbariga tavsiya xati yuborilganda",
+    "Varaqa ro'yxatga olinib, arxivga topshirilganda",
+    "Laboratoriya tahlili natijasi obyektga kelganda"
+   ],
+   "x": "«Dalolatnoma ikki tomon imzosi bilan kuchga kiradi: namuna olgan shaxs va obyekt vakili imzosi bilan.»"
+  },
+  {
+   "q": "Varaqada noto'g'ri yozilgan qiymat qanday tuzatiladi?",
+   "c": "Chizilib, yoniga to'g'ri qiymat imzo bilan yoziladi",
+   "w": [
+    "O'chirilib, o'rniga to'g'ri qiymat qaytadan yoziladi",
+    "Bo'sh joy qoldirilib, keyinroq alohida to'ldiriladi",
+    "Noto'g'ri yozuv o'chirilib, imzolar alohida qatorlarga qo'yiladi"
+   ],
+   "x": "«Xatolar o'chirilmaydi, noto'g'ri yozuv chiziladi va yoniga to'g'ri qiymat imzo bilan yoziladi.»"
+  },
+  {
+   "q": "Profilaktik tavsiya xatidagi har bir band qanday tuziladi?",
+   "c": "Bitta aniq tadbirni ifodalab, muddati ko'rsatiladi",
+   "w": [
+    "Bir nechta tadbirni birlashtirib, muddatsiz beriladi",
+    "Umumiy tavsiyani ifodalab, ball bilan baholanadi",
+    "O'lchov natijasini ifodalab, jadvalda jamlanadi"
+   ],
+   "x": "«Har bir band bitta aniq tadbirni ifodalaydi va muddati ko'rsatiladi»"
+  }
+ ],
+ "128": [
+  {
+   "q": "Zararli odat deganda qanday xatti-harakat tushuniladi?",
+   "c": "Takrorlanib, irodadan mustaqil ehtiyojga aylanishi mumkin bo'lgan",
+   "w": [
+    "Salomatlikni mustahkamlashga qaratilgan gigienik ko'nikma bo'lgan",
+    "Bo'sh vaqtni sport va ijodiy mashg'ulot bilan to'ldiradigan",
+    "Sog'lig'ini o'z-o'zini nazorat qilish imkonini kengaytiradigan"
+   ],
+   "x": "«salomatlikka zarar yetkazadigan, takrorlanib borib, kishi irodasidan mustaqil ehtiyojga aylanishi mumkin bo'lgan xatti-harakatlar tushuniladi»"
+  },
+  {
+   "q": "Passiv chekishning xavfsiz darajasi haqida qaysi fikr to'g'ri?",
+   "c": "Xavfsiz darajasi mavjud emas",
+   "w": [
+    "Xavfsiz darajasi kattalarda mavjud",
+    "Xavfsiz darajasi o'smirlarda mavjud",
+    "Ochiq muhitdagi ta'siri xavfsizdir"
+   ],
+   "x": "«Passiv chekishning xavfsiz darajasi mavjud emas»"
+  },
+  {
+   "q": "Nikotin bolalar va o'smirlar uchun nima sababdan ayniqsa xavfli?",
+   "c": "Ularning miyasi hali rivojlanishda bo'ladi",
+   "w": [
+    "Ularning organizmida jigar kasalliklari ko'p bo'ladi",
+    "Ularning bo'sh vaqti yetarlicha tashkil etilmagan",
+    "Ularning alkogolga bog'liq o'limi ko'p bo'ladi"
+   ],
+   "x": "«ayniqsa xavfli, chunki ularning miyasi hali rivojlanishda»"
+  },
+  {
+   "q": "Elektron sigaretalar suyuqlikni qizdirib nima hosil qiladi?",
+   "c": "Inhalyatsiya qilinadigan aerozol",
+   "w": [
+    "Nikotin xaltachalari kabi mahsulot",
+    "Chekiladigan quruq tamaki tutuni",
+    "Sigaret tutuniga o'xshash chiqindi"
+   ],
+   "x": "«Elektron sigaretalar suyuqlikni qizdirib, inhalyatsiya qilinadigan aerozol hosil qiladi.»"
+  },
+  {
+   "q": "Alkogolga bog'liq o'limning eng katta ulushi qaysi yosh guruhida kuzatiladi?",
+   "c": "20-39 yoshdagilarda",
+   "w": [
+    "10-14 yoshdagilarda",
+    "40-59 yoshdagilarda",
+    "60 yoshdan kattalarda"
+   ],
+   "x": "«Yosh kattalar, ya'ni 20-39 yoshdagilar alkogol ta'siridan nomutanosib darajada ko'p zarar ko'radi»"
+  },
+  {
+   "q": "Maktabda profilaktik ish qaysi uch yo'nalishda olib boriladi?",
+   "c": "O'quvchilar, pedagoglar va ota-onalar o'rtasida",
+   "w": [
+    "O'quvchilar, o'smirlar va yosh kattalar o'rtasida",
+    "Ota-onalar, psixologlar va jamoat tashkilotlari o'rtasida",
+    "Pedagoglar, tibbiyot xodimlari va jamoat tashkilotlari o'rtasida"
+   ],
+   "x": "«bu ish uch yo'nalishda, ya'ni o'quvchilar, pedagoglar va ota-onalar o'rtasida olib boriladi»"
+  },
+  {
+   "q": "Ta'lim muassasalarida o'quvchilarning gigienik tarbiyasini tibbiyot xodimlari qanday davriylikda nazorat qiladi?",
+   "c": "Har kuni",
+   "w": [
+    "Gigiyena darslari vaqtida",
+    "Har bir yig'ilishda",
+    "Har bir tadbirda"
+   ],
+   "x": "«tibbiyot xodimlari o'quvchilarning gigienik tarbiyasi ustidan har kuni nazorat olib boradi»"
+  },
+  {
+   "q": "Turli mavzudagi ma'lumotni bolalar ongiga yetkazib, mavzuni vaqti-vaqti bilan almashtirishga imkon beradigan usul qaysi?",
+   "c": "Sanbyulleten orqali tarbiyalash",
+   "w": [
+    "Individual suhbat orqali tarbiyalash",
+    "Salomatlik reydlari orqali nazorat",
+    "Sport seksiyalari orqali dam olish"
+   ],
+   "x": "«Sanbyulleten orqali tarbiyalash maktabda eng asosiy usullardan biri hisoblanadi»"
+  },
+  {
+   "q": "Tamakiga qarshi xalqaro tavsiya etilgan choralar to'plamiga quyidagilardan qaysi biri kiradi?",
+   "c": "Reklama, targ'ibot va homiylikni taqiqlash",
+   "w": [
+    "Nikotin xaltachalarini zararsiz deb targ'ib qilish",
+    "Tamaki mahsulotlari soliqlarini kamaytirish",
+    "Qizdiriladigan tamakiga o'tishni tavsiya etish"
+   ],
+   "x": "«xavf haqida ogohlantirish, reklama, targ'ibot va homiylikni taqiqlash hamda soliqlarni oshirish»"
+  },
+  {
+   "q": "Zararli odatga moyil o'quvchilarni aniqlash va ular bilan individual ish olib borish kimlarning vazifasi?",
+   "c": "Tibbiyot xodimi va psixologning",
+   "w": [
+    "Pedagoglar va jamoat tashkilotlarining",
+    "Ota-onalar va o'quvchilar jamoasining",
+    "Sanitariya-epidemiologiya xizmati va pedagoglarning"
+   ],
+   "x": "«Individual ishda tibbiyot xodimi va psixolog zararli odatga moyil o'quvchilarni aniqlaydi»"
+  },
+  {
+   "q": "Profilaktika ishi samaradorligi qaysi yo'l bilan baholanadi?",
+   "c": "Tadbirlardan oldingi va keyingi so'rovnomalarni taqqoslab",
+   "w": [
+    "O'tkazilgan suhbatlar va tadbirlar shaklini belgilab",
+    "Sanbyulletenlar almashtirilgan muddatlarni taqqoslab",
+    "Pedagogik kengash yig'ilishlari sonini hisoblab chiqib"
+   ],
+   "x": "«Natijalar tadbirlar o'tkazilgunga qadar va undan keyin taqqoslanadi, o'zgarish darajasi aniqlanadi»"
+  }
+ ],
+ "129": [
+  {
+   "q": "Sanitariya-maorif ma'ruzasining maqsadi nima?",
+   "c": "Salomatlikni saqlash qoidalari bilan tanishtirib, amalda qo'llashga o'rgatish",
+   "w": [
+    "Sanitariya qoidalari asosida har bir raqam va ko'rsatmani tekshirib chiqish",
+    "Aholidan so'rov o'tkazib, kasalliklar haqidagi ma'lumotni arxivda saqlash",
+    "Tinglovchilarning yoshi, kasbi va mavjud bilimi haqida ma'lumot to'plash"
+   ],
+   "x": "«Sanitariya-maorif ma'ruzasining maqsadi odamlarni salomatlikni saqlash qoidalari bilan tanishtirish va ularni amalda qo'llashga o'rgatishdir.»"
+  },
+  {
+   "q": "Ma'ruza mavzusining hajmiga qanday talab qo'yiladi?",
+   "c": "Tor va aniq bo'lib, bitta asosiy g'oyani yoritishi",
+   "w": [
+    "Keng bo'lib, ko'p masalani bir vaqtda qamrab olishi",
+    "Barcha guruhga bir xil shaklda mos keladigan bo'lishi",
+    "Murakkab jarayonlarni bir vaqtda ko'p masala bilan berishi"
+   ],
+   "x": "«Mavzu tor va aniq bo'lishi kerak: bir ma'ruzada bitta asosiy g'oya va unga bog'liq bir necha amaliy qoida yoritiladi.»"
+  },
+  {
+   "q": "Gigienik tarbiyaning birinchi tamoyili nima?",
+   "c": "Ma'lumotning tinglovchiga yetib borishi",
+   "w": [
+    "Ma'lumotning taqiq shaklida berilishi",
+    "Matnning qog'ozdan aniq o'qib berilishi",
+    "Raqamlarning taxminan keltirib berilishi"
+   ],
+   "x": "«Gigienik tarbiyaning birinchi tamoyili ma'lumotning tinglovchiga yetib borishidir.»"
+  },
+  {
+   "q": "Ma'ruzaning kirish qismida nimalar aytiladi?",
+   "c": "Mavzuning dolzarbligi, ahamiyati va ma'ruza rejasi",
+   "w": [
+    "Tinglovchi bajarishi kerak bo'lgan amaliy harakatlar",
+    "Fikrlarning mantiqiy ketma-ketlikdagi to'liq bayoni",
+    "Ma'ruzadan keyingi so'rov javoblarining solishtiruvi"
+   ],
+   "x": "«Kirishda mavzuning dolzarbligi, tinglovchilar uchun ahamiyati va ma'ruza rejasi aytiladi»"
+  },
+  {
+   "q": "Ma'ruzadagi raqamli ko'rsatkichlar qaysi manbadan olinadi?",
+   "c": "Amaldagi sanitariya hujjatlaridan",
+   "w": [
+    "Tinglovchilarning so'rov javoblaridan",
+    "Mutaxassisning shaxsiy taxminlaridan",
+    "Plakat va bukletlardagi eski matnlardan"
+   ],
+   "x": "«Raqamli ko'rsatkichlar faqat amaldagi sanitariya hujjatlaridan olinadi»"
+  },
+  {
+   "q": "Suhbat usulining ma'ruzadan farqli xususiyati qaysi?",
+   "c": "Kichik guruhda savol-javob va muhokamaga imkon beradi",
+   "w": [
+    "Katta auditoriyaga tizimli bilim yetkazishga xizmat qiladi",
+    "Harakat ketma-ketligini ekranda aniq ko'rsatib beradi",
+    "Ma'lumotni bosma shaklda uzoq vaqt saqlashga imkon beradi"
+   ],
+   "x": "«Suhbat kichik guruhda savol-javob va muhokamaga imkon beradi, ma'ruza esa katta auditoriyaga tizimli bilim yetkazadi.»"
+  },
+  {
+   "q": "Qo'l yuvish yoki himoya vositalarini kiyish tartibini ko'rsatishda qaysi vosita samarali?",
+   "c": "Video va kinofilmlarni namoyish etish",
+   "w": [
+    "Sanitariya byulletenlarini tarqatish",
+    "Qisqa va rangli bukletlarni tarqatish",
+    "Tinglovchilardan qisqa so'rov o'tkazish"
+   ],
+   "x": "«Video va kinofilmlarni namoyish etish murakkab jarayonlarni, masalan qo'l yuvish yoki shaxsiy himoya vositalarini kiyish tartibini ko'rsatishda samarali.»"
+  },
+  {
+   "q": "Ma'ruza matni qanday bayon etilishi tavsiya etiladi?",
+   "c": "Qog'ozdan o'qilmay, reja asosida bayon etiladi",
+   "w": [
+    "Qog'ozdan to'liq o'qilib, rejasiz bayon etiladi",
+    "Murakkab atamalar bilan, izohsiz bayon etiladi",
+    "Uzun jumlalar bilan, takrorlanmay bayon etiladi"
+   ],
+   "x": "«Matn qog'ozdan o'qilmaydi, balki reja asosida bayon etiladi, bu tinglovchi bilan ko'z aloqasini saqlashga imkon beradi.»"
+  },
+  {
+   "q": "Oziq-ovqat bilan bevosita aloqada bo'ladigan ovqatlanish bo'limi xodimlari gigienik tayyorgarlikni qanday davriylikda takrorlaydi?",
+   "c": "Ikki yilda bir marta",
+   "w": [
+    "Har bir ma'ruzadan keyin",
+    "Pedagogik kengash yig'ilishlarida",
+    "Yangi qabul qilingan paytda"
+   ],
+   "x": "«Oziq-ovqat bilan bevosita aloqada bo'ladigan xodimlar gigienik tayyorgarlikni ikki yilda bir marta sinov bilan takrorlaydi»"
+  },
+  {
+   "q": "Sanoat korxonasida kasbiy xavflar bo'yicha ma'ruza matnini kim tayyorlaydi?",
+   "c": "Sex vrachi",
+   "w": [
+    "Tibbiyot akademiyasi mutaxassisi",
+    "Ta'lim muassasasi pedagogi",
+    "Ovqatlanish bo'limi xodimi"
+   ],
+   "x": "«Sanoat korxonasida sex vrachi ma'ruza matnini kasbiy xavflar, sog'lom turmush tarzi va shaxsiy himoya vositalaridan foydalanish masalalari bo'yicha tayyorlaydi»"
+  },
+  {
+   "q": "Ma'ruzaning samaradorligini qaysi ko'rsatkich belgilaydi?",
+   "c": "Bilimning oshishi va xulq-atvorning o'zgarishi",
+   "w": [
+    "Tarqatilgan plakat va bukletlarning umumiy soni",
+    "Ma'ruza matnining mantiqiy tuzilishi va tili",
+    "Video va kinofilmlarni namoyish etish soni"
+   ],
+   "x": "«Ma'ruzaning samaradorligi tinglovchilar bilimining oshishi va xulq-atvor o'zgarishi bilan baholanadi.»"
+  }
+ ],
+ "130": [
+  {
+   "q": "Ovqatdan zaharlanishlar kelib chiqish sababiga qarab qaysi guruhlarga bo'linadi?",
+   "c": "Mikrobli, mikrobsiz va etiologiyasi noma'lum",
+   "w": [
+    "O'tkir, surunkali va aralash etiologiyali",
+    "Toksikoinfeksiya, mikotoksikoz va botulizm",
+    "Kimyoviy, tabiiy va o'simlikdan kelib chiqqan"
+   ],
+   "x": "«Ovqatdan zaharlanishlar kelib chiqish sababiga qarab uchta katta guruhga bo'linadi: mikrobli, mikrobsiz va etiologiyasi noma'lum zaharlanishlar.»"
+  },
+  {
+   "q": "Toksikoinfeksiyalarda 1 g mahsulotdagi mikroorganizmlar soni qanchagacha yetadi?",
+   "c": "10 ning 6-darajasigacha",
+   "w": [
+    "10 ning 2-darajasigacha",
+    "10 ning 3-darajasigacha",
+    "10 ning 4-darajasigacha"
+   ],
+   "x": "«toksikoinfeksiyalarda 1 g mahsulotdagi mikroorganizmlar soni 10 ning 6-darajasigacha yetadi»"
+  },
+  {
+   "q": "Bacillus cereus bilan zaharlanishda inkubatsion davr qancha davom etadi?",
+   "c": "10-16 soat davom etadi",
+   "w": [
+    "2-5 soat davom etadi",
+    "4-24 soat davom etadi",
+    "6-22 soat davom etadi"
+   ],
+   "x": "«Bacillus cereus bilan esa 10-16 soat davom etadi.»"
+  },
+  {
+   "q": "Stafilokokk enterotoksini ta'sirida kasallik odatda qachon boshlanadi?",
+   "c": "2-5 soatdan keyin",
+   "w": [
+    "10-16 soatdan keyin",
+    "6-22 soatdan keyin",
+    "4-24 soatdan keyin"
+   ],
+   "x": "«Stafilokokk enterotoksini ta'sirida kasallik odatda 2-5 soatdan keyin epigastral sohadagi o'tkir og'riq, qusish va ich ketishi bilan boshlanadi.»"
+  },
+  {
+   "q": "Enterotoksinli mahsulotning tashqi ko'rinishi, hidi va ta'mi qanday bo'ladi?",
+   "c": "Yaroqli mahsulotdan farq qilmaydi",
+   "w": [
+    "Ta'mi yaroqli mahsulotdan farq qiladi",
+    "Hidi yaroqli mahsulotdan farq qiladi",
+    "Tashqi ko'rinishi yaroqli mahsulotdan farq qiladi"
+   ],
+   "x": "«enterotoksinli mahsulot esa tashqi ko'rinishi, hidi va ta'mi bilan yaroqli mahsulotdan farq qilmaydi»"
+  },
+  {
+   "q": "Aflatoksinlar qaysi zamburug' tomonidan hosil qilinadi?",
+   "c": "Aspergillus flavus",
+   "w": [
+    "Claviceps turkumi",
+    "Fusarium turkumi",
+    "Penicillium turkumi"
+   ],
+   "x": "«Aflatoksinlar Aspergillus flavus tomonidan hosil qilinadi»"
+  },
+  {
+   "q": "Donakli mevalarning danagida qaysi zaharli modda bo'ladi?",
+   "c": "Siyanogen glikozidlar",
+   "w": [
+    "Stafilokokk enterotoksini",
+    "Aspergillus aflatoksinlari",
+    "Og'ir metall tuzlari"
+   ],
+   "x": "«Donakli mevalar danagida siyanogen glikozidlar, pishmagan loviyada fitotoksin»"
+  },
+  {
+   "q": "Alimentar paroksizmal toksik mioglobinuriya nimani iste'mol qilish bilan bog'liq?",
+   "c": "Ayrim hududlardagi ko'l baliqlarini",
+   "w": [
+    "Zararlangan donli va yong'oqli xomashyoni",
+    "Nish urgan va yashil kartoshkani",
+    "Zaharli o'simlikdan yig'ilgan asalni"
+   ],
+   "x": "«Kasallik ayrim hududlardagi ko'l baliqlarini iste'mol qilish bilan bog'liq bo'lib»"
+  },
+  {
+   "q": "Botulizm gumon qilinganda toksin turini aniqlash uchun qon qachon olinadi?",
+   "c": "Davolovchi zardob berilishidan oldin",
+   "w": [
+    "Davolovchi zardob berilganidan keyin",
+    "Kasallikning o'tkir davri to'liq o'tganida",
+    "Toksin turi aniqlangandan so'ng"
+   ],
+   "x": "«Botulizm gumon qilinganda davolovchi zardob berilishidan oldin qon olinib, toksin turi neytralizatsiya reaksiyasi bilan aniqlanadi»"
+  },
+  {
+   "q": "Toksikoinfeksiyalarda bemor qon zardobi bilan serologik reaksiya necha marta qo'yiladi?",
+   "c": "Reaksiya ikki marta qo'yiladi",
+   "w": [
+    "Reaksiya bir marta qo'yiladi",
+    "Reaksiya har kuni qo'yiladi",
+    "Reaksiya har soatda qo'yiladi"
+   ],
+   "x": "«Salmonellyoz va boshqa toksikoinfeksiyalarda bemor qon zardobi bilan serologik reaksiya ikki marta qo'yiladi»"
+  },
+  {
+   "q": "Kimyoviy zaharlanish gumon qilinganda namunalar qaysi tekshiruvga yo'naltiriladi?",
+   "c": "Sanitariya-kimyoviy tahlilga",
+   "w": [
+    "Bakteriologik tahlilga",
+    "Neytralizatsiya reaksiyasiga",
+    "Serologik reaksiyaga"
+   ],
+   "x": "«Kimyoviy sabab gumon qilinsa, namunalar sanitariya-kimyoviy tahlilga yo'naltiriladi»"
+  }
+ ]
+}

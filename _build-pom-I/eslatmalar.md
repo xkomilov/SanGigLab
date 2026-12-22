@@ -98,3 +98,8 @@
 - 123: Xulosada kimyoviy idishni ikki marta chayish shartsiz berilgan; asosiy matnda faqat konservantsiz va bir martalik bo'lmagan idish uchun.
 - 124: "Sopol idishlarda qo'rg'oshin to'planib borishi" iborasi noaniq (savolga olinmadi).
 - 125: nazorat turlari va organoleptik guruh tarkibi (pH, temir, qattiqlik va h.k.) 123-mavzudagi qisqartirilgan nazorat ro'yxatidan (rangdorlik ham bor) farq qiladi.
+- 126: Majburiy havo aylanishisiz issiq havo rejimlari (180-185 °C 15 daqiqa; 160-165 °C 120 daqiqa) manba standartdan tekshirilishi kerak; to'g'ri javob sifatida olinmadi.
+- 127: Ball oraliqlari chegarada ustma-ust tushadi (80-100, 50-80, 20-50): 50 va 80 ball qaysi toifaga kirishi noaniq.
+- 129: "Ikkinchi guruh tamoyillar" deyilgan, birinchi guruh sifatida faqat "birinchi tamoyil" berilgan; izchillik tekshirilsin.
+- 130: "Baliq ikrasi va sut bezlari" iborasi shubhali (ehtimol baliqning urug' bezlari, "moloka", noto'g'ri tarjima qilingan); savolga olinmadi.
+- 130: Mikotoksikozlar kirishda "bakterial toksikozlar"dan alohida, matnda esa "mikrobli toksikozlar qatorida" berilgan; tasnif bo'yicha kichik guruhlar soni (uchta) bilan moslik tekshirilsin.
