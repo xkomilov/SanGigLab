@@ -30,3 +30,12 @@
 - 085: "G'ovaklilik yuqori bo'lsa, filtrlash pasayadi va tuproq nosog'lom" degan gap g'ovaklilik 60-65 foizda o'z-o'zini tozalash yaxshi degan gapga va fizik qonuniyatga zid; savolga olinmadi.
 - 085: Namlikni aniqlashda 100 daraja 5 soat ko'rsatilgan (amaliyotda 105 daraja); savolga olinmadi.
 - 085: Bakteriologik namuna saqlash muddati "24 soat" va ichak tayoqchalari uchun "3 sutka" o'zaro chalkash; savolga olinmadi.
+- 086: Yashash xonalarida yorug'lik tirqishlari/pol nisbati "1:10 gacha" deb berilgan — chegaraning yo'nalishi noaniq (odatda eng kam nisbat ko'rsatiladi); savolga olinmadi.
+- 086: Turar joy mikroiqlimini o'lchash bo'limida ishlab chiqarish xonalari uchun SanPiN 0324-16 ga tayanilgan; tekshirish kerak.
+- 087: Yorug'lik zallari masofalari "24 m dan, yorug'lik zaliga 36 m dan" jumlasi buzilgan/noaniq; savolga olinmadi.
+- 088: Bir o'rinli boks umumiy maydoni 17 m2, tarkibiy qismlar yig'indisi 12+4+2+2=20 m2; ikki o'rinli 24 m2, yig'indisi 14+4+2+2=22 m2; boks maydonlari savolga olinmadi.
+- 088: Koykalar orasi 0,8 m (uzun tomonlar) va to'rt koykali palatada yon orasi 1,3 m talablari o'zaro noaniq; ushbu masofalar savolga olinmadi.
+- 088: "yakka xonadan farqli ravishda ajratish darajasi bokslarda eng yuqori" jumlasi g'aliz.
+- 089: "Havo almashinuvi har 4 soatda bir marta" me'yori shubhali (odatda soatiga karralilik beriladi); savolga olinmadi.
+- 089: "Bakteriologik tahlil qoniqarsiz bo'lsa, quvurlar 14 kunda bir marta dezinfeksiya qilinadi" mantiqan shubhali; savolga olinmadi.
+- 090: Qoldiq erkin xlor 0,2-0,5 mg/l qiymatini SanPiN 0306-12 asl matni bilan solishtirish tavsiya etiladi (matndagi qiymat ishlatildi).

@@ -1,0 +1,562 @@
+{
+ "081": [
+  {
+   "q": "Atmosfera havosi va ish zonasi havosining natijalarini nima sababdan aralashtirib bo'lmaydi?",
+   "c": "Ular aholi punktlari va xodimlar uchun alohida me'yorlar bilan baholanadi",
+   "w": [
+    "Ular har xil aspiratorlarda, lekin bir umumiy me'yor bilan baholanadi",
+    "Ular bir xil me'yorga ega, lekin har xil dalolatnoma bilan rasmiylashtiriladi",
+    "Ular har xil sinama muddatiga ega, lekin yagona me'yor bilan solishtiriladi"
+   ],
+   "x": "«Atmosfera havosi aholi punktlari uchun, ish zonasi havosi esa xodimlar uchun alohida me'yorlar bilan baholanadi»"
+  },
+  {
+   "q": "Xavflilik sinfi 3 bo'lgan obyekt uchun sanitariya-himoya zonasi masofasi qancha belgilanadi?",
+   "c": "300 m masofa",
+   "w": [
+    "500 m masofa",
+    "100 m masofa",
+    "1000 m masofa"
+   ],
+   "x": "«1-sinf uchun 1000 m, 2-sinf uchun 500 m, 3-sinf uchun 300 m»"
+  },
+  {
+   "q": "1 va 2-sinf obyektlari zona masofasini qisqartirish uchun qancha muddatli laboratoriya-instrumental tahlil natijalari talab qilinadi?",
+   "c": "Kamida ellik kunlik natijalar",
+   "w": [
+    "Kamida o'ttiz kunlik natijalar",
+    "Kamida o'n kunlik natijalar",
+    "Kamida yigirma kunlik natijalar"
+   ],
+   "x": "«Bunda 1 va 2-sinf obyektlari bo'yicha kamida ellik kunlik, 3-5-sinf obyektlari bo'yicha kamida o'ttiz kunlik laboratoriya-instrumental tahlil natijalari talab qilinadi»"
+  },
+  {
+   "q": "Ifloslanish manbasi hissasini fon ifloslanishdan ajratib baholash uchun natijalar qanday yoziladi?",
+   "c": "Fon nuqtasidagi natija manba ta'siridagi natijadan alohida yoziladi",
+   "w": [
+    "Fon nuqtasidagi natija manba ta'siridagi natijaga qo'shib yoziladi",
+    "Fon nuqtasidagi va manba yonidagi natijalar o'rtachasi bitta qiymat bo'lib yoziladi",
+    "Fon nuqtasidagi natija dalolatnomaga kiritilmay, manba natijasi yoziladi"
+   ],
+   "x": "«manba hissasi fon ifloslanishdan ajratib baholanadi, fon nuqtasidagi natija esa manba ta'sirida olingan natijadan alohida yoziladi»"
+  },
+  {
+   "q": "Atmosfera havosi uchun bir martalik me'yor nimani bildiradi?",
+   "c": "20-30 daqiqalik tahlilda aniqlangan eng yuqori qiymatni",
+   "w": [
+    "Kun davomida aniqlangan qiymatlarning o'rtacha arifmetik miqdorini",
+    "Oy davomida olingan sutkalik qiymatlarning o'rtacha miqdorini",
+    "Smena davomida ketma-ket olingan uchta sinamaning eng past qiymatini"
+   ],
+   "x": "«Bir martalik me'yor yigirma-o'ttiz daqiqalik tahlilda aniqlangan eng yuqori qiymatni bildiradi»"
+  },
+  {
+   "q": "Ish zonasida asosan fibrogen ta'sirli aerozollar miqdorini aniqlashda sinamaning umumiy davomiyligi qancha bo'ladi?",
+   "c": "30 daqiqa davomida",
+   "w": [
+    "15 daqiqa davomida",
+    "10 daqiqa davomida",
+    "20 daqiqa davomida"
+   ],
+   "x": "«zaharli moddalar uchun o'n besh daqiqa, asosan fibrogen ta'sirli aerozollar uchun o'ttiz daqiqa»"
+  },
+  {
+   "q": "Aspiratorda havo sarfi sinama davomida nima uchun doimiy bo'lishi shart?",
+   "c": "Havo hajmi sarf va vaqt ko'paytmasi bilan aniqlanadi",
+   "w": [
+    "Havo hajmi harorat va bosim ko'paytmasi bilan aniqlanadi",
+    "Reaktiv qatlam rangi sarf o'zgarganda o'qilmay qoladi",
+    "Filtrda ushlangan aerozol vaqt o'tishi bilan parchalanadi"
+   ],
+   "x": "«havo hajmi esa sarf va vaqt ko'paytmasi bilan aniqlanadi, shuning uchun sarf sinama davomida doimiy bo'lishi shart»"
+  },
+  {
+   "q": "Havo sinamasi natijalari qanday standart sharoitga keltiriladi?",
+   "c": "293 K harorat va 101,3 kPa bosimga",
+   "w": [
+    "273 K harorat va 101,3 kPa bosimga",
+    "293 K harorat va 100 kPa bosimga",
+    "298 K harorat va 101,3 kPa bosimga"
+   ],
+   "x": "«Sinama natijalari 293 K harorat va 101,3 kPa bosimga keltiriladi»"
+  },
+  {
+   "q": "Indikator naycha bilan gazni ekspress aniqlashda natija qanday o'qiladi?",
+   "c": "Bo'yalgan ustun uzunligi moddaga mos shkala bo'yicha o'qiladi",
+   "w": [
+    "Filtrda ushlangan aerozol miqdori laboratoriyada tortib o'qiladi",
+    "Yutuvchi eritma miqdori havo sarfi bo'yicha hisoblab o'qiladi",
+    "Nasos tortgan havo hajmi harorat shkalasi bo'yicha o'qiladi"
+   ],
+   "x": "«reaktiv qatlam rangi o'zgaradi va bo'yalgan ustun uzunligi moddaga mos shkala bo'yicha o'qiladi»"
+  },
+  {
+   "q": "Xavflilik sinfi 1 bo'lgan zararli modda uchun ish zonasi havosi qanday davriylikda nazorat qilinadi?",
+   "c": "O'n kunda kamida bir marta",
+   "w": [
+    "Oyda kamida bir marta",
+    "Chorakda kamida bir marta",
+    "Ellik kunda kamida bir marta"
+   ],
+   "x": "«1-sinf uchun o'n kunda kamida bir marta, 2-sinf uchun oyda kamida bir marta»"
+  },
+  {
+   "q": "Dalolatnomada noto'g'ri yozuv qilinsa, u qanday tuzatiladi?",
+   "c": "Chizilib, yoniga to'g'ri qiymat sana va imzo bilan yoziladi",
+   "w": [
+    "O'chirilib, ustiga to'g'ri qiymat o'chmaydigan siyoh bilan yoziladi",
+    "Bo'sh joyga to'g'ri qiymat yozilib, eskisi o'zgarishsiz qoldiriladi",
+    "Chizilib, to'g'ri qiymat tahlil bayonnomasiga sanasiz yoziladi"
+   ],
+   "x": "«noto'g'ri yozuv o'chirilmasdan chiziladi va yoniga to'g'ri qiymat sana hamda imzo bilan yoziladi»"
+  }
+ ],
+ "082": [
+  {
+   "q": "Bir nuqtada turli maqsadlar uchun sinama olinganda birinchi navbatda qaysi namuna olinadi?",
+   "c": "Bakteriologik tahlil namunasi",
+   "w": [
+    "Kimyoviy tahlil namunasi",
+    "Organoleptik ko'rsatkichlar namunasi",
+    "Organik moddalar namunasi"
+   ],
+   "x": "«Bir nuqtada turli maqsadlar uchun sinama olinganda birinchi navbatda bakteriologik tahlil uchun suv olinadi»"
+  },
+  {
+   "q": "Mikrobiologik sinama olishdan oldin plastmassa kran qanday tayyorlanadi?",
+   "c": "70 foizli etil spirti bilan dezinfeksiya qilinadi",
+   "w": [
+    "Yonayotgan spirtli tampon bilan kuydiriladi",
+    "3 foizli kalsiy gipoxlorit eritmasi sepiladi",
+    "Tekshiriladigan suv bilan ikki marta chayiladi"
+   ],
+   "x": "«plastmassa kran esa 70 foizli etil spirti bilan dezinfeksiya qilinadi»"
+  },
+  {
+   "q": "Bakteriologik tahlil uchun mo'ljallangan sterillangan idish bilan sinama olishda qaysi harakat ruxsat etilmaydi?",
+   "c": "Idishni chayish",
+   "w": [
+    "Idishni sterillash",
+    "Idishni sovitib tashish",
+    "Idishda bo'sh joy qoldirish"
+   ],
+   "x": "«hajmi kamida 500 sm3 bo'lgan, zich yopiladigan, sterillashga chidamli shisha idishlar ishlatiladi, idishni chayish esa ruxsat etilmaydi»"
+  },
+  {
+   "q": "Bakteriologik sinamalar qanday haroratda tashiladi?",
+   "c": "4-10 darajada",
+   "w": [
+    "0-2 darajada",
+    "12-18 darajada",
+    "20-25 darajada"
+   ],
+   "x": "«Bakteriologik sinamalar sovutgichli konteynerlarda 4-10 darajada tashiladi»"
+  },
+  {
+   "q": "Taqsimlash tarmog'idan 20-50 ming aholi uchun har oyda kamida nechta sinama olinadi?",
+   "c": "30 ta sinama",
+   "w": [
+    "10 ta sinama",
+    "100 ta sinama",
+    "200 ta sinama"
+   ],
+   "x": "«Taqsimlash tarmog'idan har oyda olinadigan sinamalarning eng kam soni xizmat ko'rsatiladigan aholiga qarab belgilanadi: 10 ming kishigacha 2 ta, 10-20 ming kishiga 10 ta, 20-50 ming kishiga 30 ta»"
+  },
+  {
+   "q": "Yo'llanma varaqasi qachon va qayerda to'ldiriladi?",
+   "c": "Sinama olinayotgan joyda to'ldiriladi",
+   "w": [
+    "Laboratoriyaga topshirilgach to'ldiriladi",
+    "Tahlil bayonnomasi tayyor bo'lgach to'ldiriladi",
+    "Konservatsiya tugagach laboratoriyada to'ldiriladi"
+   ],
+   "x": "«Yo'llanma sinama olinayotgan joyda to'ldiriladi, barcha bandlar tartib bilan kiritiladi va bo'sh qatorlar qoldirilmaydi»"
+  },
+  {
+   "q": "Ichimlik suvida ta'm va hid ko'pi bilan necha balldan oshmasligi kerak?",
+   "c": "2 balldan",
+   "w": [
+    "3 balldan",
+    "4 balldan",
+    "1,5 balldan"
+   ],
+   "x": "«Ichimlik suvida ta'm va hid 2 balldan oshmasligi kerak»"
+  },
+  {
+   "q": "Ichimlik suvida rangdorlik yuqori rangli suvlar uchun ko'pi bilan necha darajagacha ruxsat etiladi?",
+   "c": "25 darajagacha",
+   "w": [
+    "20 darajagacha",
+    "30 darajagacha",
+    "35 darajagacha"
+   ],
+   "x": "«yuqori rangli suvlarda rangdorlik 25 darajagacha ruxsat etiladi»"
+  },
+  {
+   "q": "Ichimlik suvida umumiy qattiqlikning asosiy chegaraviy qiymati qancha?",
+   "c": "7 mg-ekv/dm3",
+   "w": [
+    "10 mg-ekv/dm3",
+    "6 mg-ekv/dm3",
+    "9 mg-ekv/dm3"
+   ],
+   "x": "«umumiy minerallanish 1000 mg/dm3, temir 0,3 mg/dm3, umumiy qattiqlik 7 mg-ekv/dm3 dan oshmasligi lozim»"
+  },
+  {
+   "q": "Epidemik ko'rsatkich bo'yicha quduqni dezinfeksiya qilish qanday bosqichlardan iborat?",
+   "c": "Dastlabki dezinfeksiya, tozalash va takroriy dezinfeksiya",
+   "w": [
+    "Tozalash, ta'mirlash va profilaktik yuvish bosqichlari",
+    "Tozalash, doimiy xlorlash va qoldiq xlorni aniqlash",
+    "Dastlabki xlorlash, suvni chiqarib tashlash va konservatsiya"
+   ],
+   "x": "«Epidemik ko'rsatkich bo'yicha dezinfeksiya dastlabki dezinfeksiya, tozalash va takroriy dezinfeksiyadan iborat»"
+  },
+  {
+   "q": "Quduqqa xlor dozalovchi patron bilan doimiy xlorlashda qoldiq xlor qanday darajada saqlanadi?",
+   "c": "0,5 mg/l darajasida",
+   "w": [
+    "0,3 mg/l darajasida",
+    "1,5 mg/l darajasida",
+    "100 mg/l darajasida"
+   ],
+   "x": "«patron quduqda tubidan 20-50 sm balandlikda osiladi va qoldiq xlor 0,5 mg/l darajasida saqlanadi»"
+  }
+ ],
+ "083": [
+  {
+   "q": "Oqava suvda organik ifloslikning asosiy o'lchovi qaysi ko'rsatkich hisoblanadi?",
+   "c": "Kislorodga bo'lgan biokimyoviy ehtiyoj",
+   "w": [
+    "Vodorod ionlarining konsentratsiyasi",
+    "Muallaq moddalarning umumiy miqdori",
+    "Xloridlar va sulfatlarning miqdori"
+   ],
+   "x": "«kislorodga bo'lgan biokimyoviy ehtiyoj esa organik ifloslikning asosiy o'lchovi hisoblanadi»"
+  },
+  {
+   "q": "Oqava suv harorati oshganda qanday o'zgarish kuzatiladi?",
+   "c": "Erigan kislorod kamayadi, mikroorganizmlar faolligi ortadi",
+   "w": [
+    "Erigan kislorod ortadi, mikroorganizmlar faolligi kamayadi",
+    "Erigan kislorod va mikroorganizmlar faolligi birga kamayadi",
+    "Erigan kislorod va mikroorganizmlar faolligi birga ortadi"
+   ],
+   "x": "«Harorat oshganda erigan kislorod miqdori kamayadi, mikroorganizmlar faolligi esa ortadi»"
+  },
+  {
+   "q": "Biologik tozalash inshootiga kiruvchi aralashmaning harorati qaysi oraliqda bo'lishi talab etiladi?",
+   "c": "6 °C dan 30 °C gacha",
+   "w": [
+    "3 °C dan 20 °C gacha",
+    "10 °C dan 40 °C gacha",
+    "15 °C dan 45 °C gacha"
+   ],
+   "x": "«Biologik tozalash inshootiga kiruvchi aralashmaning harorati esa 6 °C dan past va 30 °C dan yuqori bo'lmasligi talab etiladi»"
+  },
+  {
+   "q": "Suv obyektida pH qaysi oraliqda bo'lishi belgilangan?",
+   "c": "6,5-8,5 oralig'ida",
+   "w": [
+    "7,2-7,3 oralig'ida",
+    "6,0-9,5 oralig'ida",
+    "5,5-7,5 oralig'ida"
+   ],
+   "x": "«Suv obyektlarida pH 6,5-8,5 oralig'ida bo'lishi»"
+  },
+  {
+   "q": "Anaerob mikroorganizmlar organik moddalarni qanday sharoitda parchalaydi va bu jarayon asosan qayerda qo'llanadi?",
+   "c": "Kislorodsiz muhitda, asosan cho'kmalarni qayta ishlashda",
+   "w": [
+    "Kislorod ishtirokida, asosan cho'kmalarni qayta ishlashda",
+    "Kislorodsiz muhitda, asosan suvning rangini o'lchashda",
+    "Kislorod ishtirokida, asosan ammoniy tuzlarini oksidlashda"
+   ],
+   "x": "«Anaerob mikroorganizmlar kislorodsiz muhitda metan, karbonat angidrid, ammiak, vodorod sulfid va vodorod ajratadi, bu jarayon asosan cho'kmalarni qayta ishlashda ishlatiladi»"
+  },
+  {
+   "q": "Nitrifikatsiya, ya'ni ammoniy tuzlarining nitrit va nitratlargacha oksidlanishi qaysi shartda to'liq kechadi?",
+   "c": "Yetarli erigan kislorod bo'lganda",
+   "w": [
+    "Muhit kuchli kislotali bo'lganda",
+    "Harorat 6 °C dan past bo'lganda",
+    "Muhitda kislorod butunlay bo'lmaganda"
+   ],
+   "x": "«nitrifikatsiya, yetarli erigan kislorod bo'lgandagina to'liq kechadi»"
+  },
+  {
+   "q": "BPKni hisoblash formulasi L = 1000 a / n da \"a\" nimani bildiradi?",
+   "c": "Bir kishiga sutkada to'g'ri keladigan BPK miqdorini",
+   "w": [
+    "Bir kishiga sutkada to'g'ri keladigan oqava suv me'yorini",
+    "Bir litr oqava suvdagi muallaq moddalar miqdorini",
+    "Sanoat korxonasi oqovasidagi erigan kislorod miqdorini"
+   ],
+   "x": "«bunda a bir kishiga sutkada to'g'ri keladigan BPK miqdori (g/sut), n esa oqava suv me'yori (l/sut) hisoblanadi»"
+  },
+  {
+   "q": "I toifa suv obyektlarida 20 °C dan oshmaydigan haroratda BPK ko'pi bilan qancha bo'lishi kerak?",
+   "c": "3 mgO2/dm3",
+   "w": [
+    "6 mgO2/dm3",
+    "15 mgO2/dm3",
+    "30 mgO2/dm3"
+   ],
+   "x": "«I toifa uchun 3 mgO2/dm3, II toifa uchun 6 mgO2/dm3 dan ko'p bo'lmasligi kerak»"
+  },
+  {
+   "q": "Suv obyektida kimyoviy kislorod sarfi (bixromat oksidlanishi) II toifa uchun ko'pi bilan qancha bo'ladi?",
+   "c": "30 mgO2/dm3",
+   "w": [
+    "15 mgO2/dm3",
+    "50 mgO2/dm3",
+    "40 mgO2/dm3"
+   ],
+   "x": "«bixromat oksidlanishi suv obyektlarida 15 mgO2/dm3 (I toifa) va 30 mgO2/dm3 (II toifa) dan oshmasligi kerak»"
+  },
+  {
+   "q": "Biologik tozalashda har 100 mg/l to'liq BPK ga biogen elementlar kamida qancha bo'lishi shart?",
+   "c": "5 mg/l azot va 1 mg/l fosfor",
+   "w": [
+    "1 mg/l azot va 5 mg/l fosfor",
+    "10 mg/l azot va 2 mg/l fosfor",
+    "5 mg/l azot va 5 mg/l fosfor"
+   ],
+   "x": "«Biogen elementlar har 100 mg/l to'liq BPK ga kamida 5 mg/l azot va 1 mg/l fosfor miqdorida bo'lishi shart»"
+  },
+  {
+   "q": "Ochiq texnik suv ta'minoti tizimlari oqavasida dezinfeksiyalash vositasining qoldiq tarkibi qanday davriylikda aniqlanadi?",
+   "c": "Har soatda",
+   "w": [
+    "Kuniga bir marta",
+    "Haftada bir marta",
+    "Sutkada bir marta"
+   ],
+   "x": "«dezinfeksiyalash vositasining qoldiq tarkibi esa har soatda aniqlanadi»"
+  }
+ ],
+ "084": [
+  {
+   "q": "Koli-indeks qanday ko'rsatkich hisoblanadi?",
+   "c": "1 litr suvdagi ichak tayoqchasi guruhi bakteriyalari soni",
+   "w": [
+    "Bitta ichak tayoqchasi to'g'ri keladigan eng kam suv hajmi",
+    "1 sm3 suvdagi umumiy mikroblarning soni bilan ifodalangan miqdor",
+    "Ichak infeksiyasi patogenlari bo'lgan namunalarning foizi"
+   ],
+   "x": "«Koli-indeks bir litr suvdagi ichak tayoqchasi guruhi bakteriyalarining soni bilan ifodalanadi»"
+  },
+  {
+   "q": "Koli-titr koli-indeksdan qanday hisoblab topiladi?",
+   "c": "1000 ni koli-indeksga bo'lib",
+   "w": [
+    "Koli-indeksni 1000 ga bo'lib",
+    "Koli-indeksni 1000 ga ko'paytirib",
+    "300 ni koli-indeksga ko'paytirib"
+   ],
+   "x": "«koli-titr 1000 ni koli-indeksga bo'lish bilan topiladi»"
+  },
+  {
+   "q": "Ichak tayoqchasi guruhiga kiruvchi bakteriyalarga qaysi belgi majmuasi xos?",
+   "c": "Grammanfiy, spora hosil qilmaydigan, oksidaza faolligiga ega bo'lmagan",
+   "w": [
+    "Grammusbat, spora hosil qiladigan, oksidaza faolligiga ega bo'lmagan",
+    "Grammanfiy, spora hosil qiladigan, oksidaza faolligiga ega bo'lgan",
+    "Grammusbat, spora hosil qilmaydigan, oksidaza faolligiga ega bo'lgan"
+   ],
+   "x": "«Ichak tayoqchasi guruhiga grammanfiy, spora hosil qilmaydigan, laktozani 37 °C da 24-48 soat ichida kislota va gaz hosil qilib bijg'itadigan yoki glyukozani 24 soatda bijg'itadigan, oksidaza faolligiga ega bo'lmagan tayoqchalar kiradi»"
+  },
+  {
+   "q": "Ichimlik suvi uchun 1 sm3 dagi umumiy mikroblar soni ko'pi bilan qancha bo'lishi kerak?",
+   "c": "100 ta",
+   "w": [
+    "300 ta",
+    "200 ta",
+    "500 ta"
+   ],
+   "x": "«1 sm3 dagi umumiy mikroblar soni ko'pi bilan 100 bo'lishi»"
+  },
+  {
+   "q": "Ichimlik suvida esherixiyalar qanday hajmdagi suvda mavjud bo'lmasligi talab qilinadi?",
+   "c": "300 sm3 suvda",
+   "w": [
+    "200 sm3 suvda",
+    "100 sm3 suvda",
+    "500 sm3 suvda"
+   ],
+   "x": "«Esherixiyalar uchun 300 sm3 suvda mavjud emaslik talab qilinadi»"
+  },
+  {
+   "q": "Sovitish imkoni bo'lmasa, bakteriologik tahlil namuna olingandan keyin qancha vaqt ichida o'tkaziladi?",
+   "c": "2 soat ichida",
+   "w": [
+    "6 soat ichida",
+    "24 soat ichida",
+    "10 soat ichida"
+   ],
+   "x": "«sovitish imkoni bo'lmasa, tahlil namuna olingandan keyin 2 soat ichida o'tkaziladi»"
+  },
+  {
+   "q": "Membrana filtri usulida tarmoqqa beriladigan ichimlik suvidan kamida qancha hajm olinadi?",
+   "c": "333 sm3 hajm",
+   "w": [
+    "100 sm3 hajm",
+    "200 sm3 hajm",
+    "500 sm3 hajm"
+   ],
+   "x": "«Tarmoqqa beriladigan ichimlik suvi tahlilida kamida 333 sm3 hajm olinadi va u kamida ikkita filtrdan o'tkaziladi»"
+  },
+  {
+   "q": "Membrana filtri Endo muhitiga bakteriyalar yuzasi qanday holatda qo'yiladi?",
+   "c": "Yuzasi yuqoriga va havo pufakchalarisiz",
+   "w": [
+    "Yuzasi pastga va havo pufakchalari qoldirilgan",
+    "Yuzasi pastga va havo pufakchalarisiz",
+    "Yuzasi yuqoriga va havo pufakchalari qoldirilgan"
+   ],
+   "x": "«Filtr bakteriyalar yuzasi yuqoriga qaragan holda, havo pufakchalarisiz Endo muhitiga qo'yiladi»"
+  },
+  {
+   "q": "300 sm3 suvda o'sish bo'lmasa, koli-indeks qanday qayd etiladi?",
+   "c": "3 dan kam deb",
+   "w": [
+    "0 ga teng deb",
+    "1 dan kam deb",
+    "10 dan kam deb"
+   ],
+   "x": "«Agar 300 sm3 suvda o'sish bo'lmasa, koli-indeks 3 dan kam deb qayd etiladi»"
+  },
+  {
+   "q": "Tarqatish tarmog'ida ketma-ket ikki namunada koli-indeks 20 dan oshsa, namunalar nimaga tekshiriladi?",
+   "c": "Patogen enterobakteriyalar mavjudligiga",
+   "w": [
+    "Yashovchan gelmint tuxumlari mavjudligiga",
+    "Qoldiq dezinfektantning miqdoriga",
+    "Umumiy mikroblarning o'sish tezligiga"
+   ],
+   "x": "«Ketma-ket ikki namunada koli-indeks 20 dan oshsa, patogen enterobakteriyalar mavjudligiga tekshiriladi»"
+  },
+  {
+   "q": "Yer osti suv obyektida koli-indeks 100,0 dan ortiq bo'lsa, ifloslanish darajasi qanday baholanadi?",
+   "c": "Me'yordan juda yuqori",
+   "w": [
+    "Me'yordan yuqori",
+    "O'rtacha ifloslanish",
+    "Ruxsat etilgan daraja"
+   ],
+   "x": "«100,0 dan ortiq bo'lsa me'yordan juda yuqori hisoblanadi»"
+  }
+ ],
+ "085": [
+  {
+   "q": "Har qancha maydon uchun kamida bitta tuproq sinama olish uchastkasi tashkil etiladi?",
+   "c": "Har 15 gektargacha maydonga",
+   "w": [
+    "Har 5 gektargacha maydonga",
+    "Har 25 gektargacha maydonga",
+    "Har 50 gektargacha maydonga"
+   ],
+   "x": "«Tekshiriladigan hududda har 15 gektargacha maydon uchun kamida bitta sinama olish uchastkasi tashkil etiladi»"
+  },
+  {
+   "q": "Kimyoviy tahlil uchun aralash tuproq namunasining massasi kamida qancha bo'lishi talab etiladi?",
+   "c": "Kamida 1 kg",
+   "w": [
+    "Kamida 200 g",
+    "Kamida 300 g",
+    "Kamida 100 g"
+   ],
+   "x": "«aralash namunaning massasi kimyoviy tahlil uchun kamida 1 kg bo'lishi talab etiladi»"
+  },
+  {
+   "q": "Bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun namuna qaysi qatlamdan olinadi?",
+   "c": "0-10 cm qatlamdan",
+   "w": [
+    "0-25 cm qatlamdan",
+    "5-20 cm qatlamdan",
+    "25-50 cm qatlamdan"
+   ],
+   "x": "«Aholi punktlari hududlarida va bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun 0-10 cm qatlamdan»"
+  },
+  {
+   "q": "Tuproqda og'ir metallarni aniqlash uchun namuna olishda qanday asbob ishlatiladi?",
+   "c": "Metall bo'lmagan asbob",
+   "w": [
+    "Metall tuproq burg'isi",
+    "Metall pichoq yoki shpatel",
+    "Alanga bilan sterillangan metall asbob"
+   ],
+   "x": "«Og'ir metallarni aniqlash uchun metall bo'lmagan asbob ishlatiladi»"
+  },
+  {
+   "q": "Tuproqning donadorligi elash bilan aniqlanganda qancha quritilgan namuna olinadi?",
+   "c": "300 g quritilgan namuna",
+   "w": [
+    "100 g quritilgan namuna",
+    "200 g quritilgan namuna",
+    "10 g quritilgan namuna"
+   ],
+   "x": "«Quritilgan 300 g namuna elaklar to'plamining eng yuqorisiga solinib, asta-sekin elanadi»"
+  },
+  {
+   "q": "Yirik zarrachali tuproqqa qaysi xususiyat xos?",
+   "c": "Suv va havoni yaxshi o'tkazadi, ifloslantiruvchi yer osti suvlariga o'tishi mumkin",
+   "w": [
+    "Filtrlash past, tozalanish sust bo'ladi va ifloslanish tuproqda uzoq saqlanadi",
+    "Suv ushlash qobiliyati yuqori, havo o'tkazuvchanligi past va tozalanishi sust",
+    "Suv va havoni sust o'tkazadi, ifloslantiruvchi yer osti suvlariga o'tmaydi"
+   ],
+   "x": "«Yirik zarrachali tuproqda suv va havo o'tkazuvchanlik yuqori, o'z-o'zini tozalash yaxshi kechadi, ammo ifloslantiruvchilar yer osti suvlariga tez o'tishi mumkin»"
+  },
+  {
+   "q": "Gelmintologik tahlil uchun olinadigan birlashtirilgan tuproq namunasi qanday tuziladi?",
+   "c": "Har biri 20 g bo'lgan o'nta nuqtaviy namunadan",
+   "w": [
+    "Har biri 200 g bo'lgan uchta nuqtaviy namunadan",
+    "Har biri 100 g bo'lgan beshta nuqtaviy namunadan",
+    "Har biri 10 g bo'lgan yigirma nuqtaviy namunadan"
+   ],
+   "x": "«U 0-5 va 5-10 cm qatlamlardan olingan, har biri 20 g bo'lgan o'nta nuqtaviy namunadan tuziladi»"
+  },
+  {
+   "q": "Biogelmint tuxumlariga tekshirish uchun ishlov berilmagan tuproq ko'pi bilan qancha saqlanadi?",
+   "c": "Ko'pi bilan 7 sutka",
+   "w": [
+    "Ko'pi bilan 1 oy",
+    "Ko'pi bilan 3 sutka",
+    "Ko'pi bilan 24 soat"
+   ],
+   "x": "«Biogelmint tuxumlari uchun ishlov berilmagan tuproq ko'pi bilan 7 sutka, geogelmint tuxumlari uchun ko'pi bilan 1 oy saqlanadi»"
+  },
+  {
+   "q": "Tuproqning ichak tayoqchasi titri nimani bildiradi?",
+   "c": "Bitta ichak tayoqchasi aniqlanadigan eng kam tuproq massasini",
+   "w": [
+    "Bir kilogramm tuproqdagi ichak tayoqchalarining umumiy sonini",
+    "Bitta ichak tayoqchasi aniqlanadigan eng katta tuproq massasini",
+    "Bir kilogramm tuproqdagi gijja tuxumlarining umumiy sonini"
+   ],
+   "x": "«Titr bitta ichak tayoqchasi aniqlanadigan eng kam tuproq massasini (g) bildiradi»"
+  },
+  {
+   "q": "Sanitariya-muhofaza zonalarida ichak tayoqchalari (koli-indeks) bo'yicha qaysi qiymat ifloslangan tuproqni bildiradi?",
+   "c": "100 va undan yuqori",
+   "w": [
+    "10 va undan yuqori",
+    "50 va undan yuqori",
+    "5 va undan yuqori"
+   ],
+   "x": "«Sanitariya-muhofaza zonalarida esa 1-99 toza, 100 va undan yuqori ifloslangan deb baholanadi»"
+  },
+  {
+   "q": "Joriy sanitariya nazoratida tuproq qanday davriylikda tekshiriladi?",
+   "c": "Yiliga ikki marta, bahor va kuzda",
+   "w": [
+    "Yiliga bir marta, bahor faslida",
+    "Yiliga bir marta, kuz faslida",
+    "Yiliga bir marta, bahor va kuz oralig'ida"
+   ],
+   "x": "«Tekshirish yiliga ikki marta, bahor va kuz fasllarida bajariladi»"
+  }
+ ]
+}
