@@ -1,0 +1,512 @@
+{
+ "016": [
+  {
+   "q": "Radiologiya laboratoriyasi radiatsion gigiyena nazorati uchun qanday o'lchovlarni bajaradi?",
+   "c": "Dozimetrik, radiometrik va boshqa o'lchovlarni",
+   "w": [
+    "Faqat oziq-ovqat namunalarining massasini",
+    "Xodimlar va obyektlar sonining hisobotini",
+    "Qurilish materiallarining yetkazib beruvchisini"
+   ],
+   "x": "«Radiologiya laboratoriyasi shu nazorat uchun zarur dozimetrik, radiometrik va boshqa o'lchovlarni bajaradi.»"
+  },
+  {
+   "q": "Ro'yxatda eski uskuna saqlanib qolsa, qanday noto'g'ri holat yuzaga keladi?",
+   "c": "Amalda ishlayotgan uskunalar soni noto'g'ri chiqadi",
+   "w": [
+    "Uskunaning individual belgisi avtomatik o'zgaradi",
+    "Yangi xonaning doza quvvati noto'g'ri o'lchanadi",
+    "Mas'ul xodim haqidagi ma'lumot aniqlashtirilmaydi"
+   ],
+   "x": "«Ro'yxatda eski uskuna saqlanib qolsa, amalda ishlayotgan manbalar soni noto'g'ri chiqadi.»"
+  },
+  {
+   "q": "Radiatsion kuzatuv joylari hududning xususiyatlari hisobga olinib, qaysi tomon bilan kelishiladi?",
+   "c": "Yuqori turuvchi radiologiya laboratoriyasi",
+   "w": [
+    "Manbadan foydalanadigan muassasaning mas'ul xodimi",
+    "Aholi yashaydigan joylarning mas'ul xodimlari",
+    "Oziq-ovqat partiyasining yetkazib beruvchisi"
+   ],
+   "x": "«Radiatsion kuzatuv joylari hududning mahalliy xususiyatlari hisobga olinib yuqori turuvchi radiologiya laboratoriyasi bilan kelishiladi.»"
+  },
+  {
+   "q": "Binoning ichidagi va ochiq maydondagi qiymatlarni solishtirishda nimani e'tiborga olish kerak?",
+   "c": "Qurilish materiallari va himoya to'siqlari ta'sirini",
+   "w": [
+    "Ichimlik suvi manbalari va suv havzalari sonini",
+    "Namunaning mahalliy yoki import partiyasiga mansubligini",
+    "Hisobga olish yozuvidagi o'lchash tarixini"
+   ],
+   "x": "«Masalan, binoning ichidagi qiymat bilan ochiq maydondagi qiymatni solishtirishda qurilish materiallari va himoya to'siqlari ta'sirini e'tiborga olish kerak.»"
+  },
+  {
+   "q": "Quritilgan material natijasini yangi mahsulot massasiga oid natija bilan qanday qiyoslash mumkin?",
+   "c": "Ularni bevosita qiyoslab bo'lmaydi",
+   "w": [
+    "Ularni bevosita qo'shib hisoblash mumkin",
+    "Bir xil massaga tegishli natija deb bo'ladi",
+    "Faqat mahsulot nomi bo'yicha qiyoslash mumkin"
+   ],
+   "x": "«Quritilgan material bo'yicha olingan natijani yangi mahsulot massasiga tegishli natija bilan bevosita qiyoslab bo'lmaydi»"
+  },
+  {
+   "q": "Nazorat o'lchovlarida keskin chetlanish aniqlansa, avval nima qilinadi?",
+   "c": "Asbob, sharoit va yozuvlar qayta ko'riladi",
+   "w": [
+    "Yakuniy muvofiqlik xulosasi darhol beriladi",
+    "Oldingi natijalar hisobotdan alohida belgilanadi",
+    "Obyektlar va namunalar soni qo'shib yuboriladi"
+   ],
+   "x": "«Nazorat o'lchovlarida odatdagi ko'rsatkichdan keskin chetlanish aniqlansa, avval asbob, sharoit va yozuvlar qayta ko'riladi.»"
+  },
+  {
+   "q": "Oziq-ovqat namunalarining spektrometrik o'lchovlarini hisobga olish uchun qaysi shakl ko'zda tutilgan?",
+   "c": "353-shakl",
+   "w": [
+    "354-shakl",
+    "355-shakl",
+    "358-shakl"
+   ],
+   "x": "«Oziq-ovqat namunalarida spektrometrik o'lchovlarni hisobga olish uchun 353-shakl ko'zda tutilgan.»"
+  },
+  {
+   "q": "Qurilish namunalarida spektrometrik o'lchovlarni qayd etish uchun qaysi shakl ajratilgan?",
+   "c": "354-shakl ajratilgan",
+   "w": [
+    "356-shakl ajratilgan",
+    "357-shakl ajratilgan",
+    "359-shakl ajratilgan"
+   ],
+   "x": "«Qurilish namunalarida spektrometrik o'lchovlarni qayd etish uchun 354-shakl ajratilgan.»"
+  },
+  {
+   "q": "Obyektlar soniga nuqtalar sonini qo'shib yuborish qanday oqibatga olib keladi?",
+   "c": "Nazorat qamrovini sun'iy ravishda oshiradi",
+   "w": [
+    "Takroriy o'lchov sababini aniq ko'rsatadi",
+    "Birlamchi jurnalga qaytib tekshirishni ta'minlaydi",
+    "Tekshirilgan obyektlar sonini kamaytirib yuboradi"
+   ],
+   "x": "«Nuqtalar sonini obyektlar soniga qo'shib yuborish nazorat qamrovini sun'iy ravishda oshiradi»"
+  },
+  {
+   "q": "Qurilish materialining radionuklid tarkibi va tayyor xonadagi doza quvvati haqida qaysi fikr to'g'ri?",
+   "c": "Ular boshqa-boshqa kuzatuvlar hisoblanadi",
+   "w": [
+    "Ular bitta kattalikning ikki birligidir",
+    "Ular bir xil birlikda ifodalanadigan natijadir",
+    "Ulardan bitta ma'lumot loyihani baholashda kerak"
+   ],
+   "x": "«Qurilish materialining laboratoriyada aniqlangan radionuklid tarkibi va tayyor xonada o'lchangan tashqi nurlanish doza quvvati boshqa-boshqa kuzatuvlardir.»"
+  }
+ ],
+ "017": [
+  {
+   "q": "Rentgen kabinetini sanitariya jihatidan tekshirishning asosiy vazifasi nimadan iborat?",
+   "c": "To'siqlar odamlar bo'ladigan joylarda yetarli himoya berishini tekshirish",
+   "w": [
+    "Apparatning rusumi va individual raqamini hisob ro'yxatiga kiritib borish",
+    "Bemorlar kutadigan yo'lakdagi odamlarning bo'lish davomiyligi yozuvi",
+    "Muolaja xonasiga tutash xonalarning devor qalinligini o'zgartirib borish"
+   ],
+   "x": "«Asosiy vazifa rentgen apparati ishlaganda himoya to'siqlari odamlar bo'ladigan joylarda yetarli himoya ta'minlashini tekshirishdir.»"
+  },
+  {
+   "q": "Rentgen kabinetidan foydalanish huquqiga oid sanitariya pasporti qaysi shakl sifatida belgilangan?",
+   "c": "278-shakl",
+   "w": [
+    "360-shakl",
+    "356-shakl",
+    "359-shakl"
+   ],
+   "x": "«Rentgen kabinetidan foydalanish huquqiga oid sanitariya pasporti birlamchi hisob ro'yxatida 278-shakl sifatida belgilangan.»"
+  },
+  {
+   "q": "Ombor xonasi hamshiraning doimiy ish joyiga aylantirilsa, devor qalinligi o'zgarmaganda nima o'zgaradi?",
+   "c": "Nurlanish ta'sirining muddati o'zgaradi",
+   "w": [
+    "Rentgen apparatining individual raqami o'zgaradi",
+    "Devorning himoya qatlami avvalgi holatdan o'zgaradi",
+    "Dozimetrning energiya diapazoni o'zgaradi"
+   ],
+   "x": "«Ta'mirdan keyin ombor xonasi hamshiraning doimiy ish joyiga aylantirilgan bo'lsa, devorning qalinligi o'zgarmagani bilan ta'sir muddati o'zgaradi.»"
+  },
+  {
+   "q": "Impulsli maydonda uzluksiz maydon uchun mo'ljallangan asbob ishlatilsa, qanday xavf bor?",
+   "c": "Asbob to'g'ri natija bermasligi mumkin",
+   "w": [
+    "Apparat qisqa impulslarda ishlamay qolishi mumkin",
+    "Himoya to'sig'i yaxlitligini yo'qotishi mumkin",
+    "Xonaning haqiqiy vazifasi o'zgarishi mumkin"
+   ],
+   "x": "«Uzluksiz maydon uchun mo'ljallangan asbob impulsli maydonda to'g'ri natija bermasligi mumkin.»"
+  },
+  {
+   "q": "O'lchash nuqtasi qayd etilganda usulga muvofiq qaysi ko'rsatkichlar yoziladi?",
+   "c": "Balandligi, to'siqdan masofasi va detektor yo'nalishi",
+   "w": [
+    "Apparatning rusumi, texnik pasporti va xona raqami",
+    "Bemorning dozaviy yuklamasi va tekshiruv davomiyligi",
+    "Devorning qalinligi, ta'mir va ombor xonasi"
+   ],
+   "x": "«Nuqtaning balandligi, to'siqdan masofasi va detektorning yo'nalishi usulga muvofiq qayd etiladi»"
+  },
+  {
+   "q": "Bir nuqtadagi qiymat qo'shni nuqtalardan sezilarli yuqori bo'lsa, birinchi navbatda nima tekshiriladi?",
+   "c": "Joylashuv belgisi, asbob diapazoni va o'lchash sharoiti",
+   "w": [
+    "Butun devorni yaroqsiz deb rasmiylashtirish dalolatnomasi",
+    "Apparatning yillik ish soatlari va bemorlarning yozuvlari",
+    "Sanitariya pasportining amal qilishi va xona nomi"
+   ],
+   "x": "«Bir nuqtadagi qiymat qo'shni nuqtalardan sezilarli yuqori bo'lsa, avval joylashuv belgisi, asbob diapazoni va o'lchash sharoiti qayta tekshiriladi.»"
+  },
+  {
+   "q": "Qisqa sinovdagi doza quvvatini yilning barcha soatlariga ko'paytirish nima uchun xato?",
+   "c": "Apparat doimiy ishlagan degan noto'g'ri farazni keltirib chiqaradi",
+   "w": [
+    "Detektor yo'nalishi usulga muvofiq qayd etilishiga to'sqinlik qiladi",
+    "Qo'shni xonalardagi band joylar sxemaga tushmasligiga olib keladi",
+    "Xodim va bemor yozuvlarining maqsadini bir xil qilib ko'rsatadi"
+   ],
+   "x": "«Qisqa sinovda o'lchangan doza quvvatini yilning barcha soatlariga ko'paytirish apparat doimiy ishlab turgan degan noto'g'ri farazni keltirib chiqaradi.»"
+  },
+  {
+   "q": "A toifali xodimlarning individual dozimetrik nazorati natijalari qanchalik tez-tez qayd etiladi?",
+   "c": "Natijalar har chorakda qayd etiladi",
+   "w": [
+    "Natijalar har yilning oxirida qayd etiladi",
+    "Natijalar har ikki yilda yoziladi",
+    "Natijalar har tekshiruvda yoziladi"
+   ],
+   "x": "«0194-06-son sanitariya qoidalarining 128-bandida A toifali xodimlarning individual dozimetrik nazorati doimiy olib borilishi va natijalar har chorakda qayd etilishi ko'zda tutilgan.»"
+  },
+  {
+   "q": "Rentgen kabinetini foydalanishga qabul qilish dalolatnomasi uchun qaysi shakl ajratilgan?",
+   "c": "357-shakl bo'yicha",
+   "w": [
+    "356-shakl bo'yicha",
+    "359-shakl bo'yicha",
+    "360-shakl bo'yicha"
+   ],
+   "x": "«Rentgen kabinetini foydalanishga qabul qilish dalolatnomasi uchun 357-shakl»"
+  },
+  {
+   "q": "Rentgen kabinetida o'zgarishdan keyin qayta o'lchashda eski sxema bilan qanday ish tutiladi?",
+   "c": "Eski sxema saqlanib, unga yangi joylar qo'shiladi",
+   "w": [
+    "Eski sxema o'chirilib, faqat yangi joylar yoziladi",
+    "Eski sxema texnik pasport o'rniga almashtiriladi",
+    "Eski sxema oldingi natijalar bilan birga bekor qilinadi"
+   ],
+   "x": "«Qayta o'lchashda eski sxema saqlanib, unga yangi joylar qo'shiladi.»"
+  }
+ ],
+ "018": [
+  {
+   "q": "Radionuklid diagnostikasida tashqi nurlanishdan tashqari yana qaysi xavf baholanadi?",
+   "c": "Moddaning yuza, kiyim yoki buyumga o'tish xavfi",
+   "w": [
+    "Tasvirni kompyuterda saqlashning uzilish xavfi",
+    "Kutish joyi sig'imining rejadan kamayish xavfi",
+    "Ruxsat hujjati manzilining noto'g'ri yozilish xavfi"
+   ],
+   "x": "«Radionuklid diagnostikasida tashqi nurlanish bilan birga radioaktiv moddaning yuza, kiyim yoki boshqa buyumga o'tish xavfi ham baholanadi.»"
+  },
+  {
+   "q": "Ionlashtiruvchi nurlanish manbalari bilan ishlash huquqini beruvchi xulosa pasporti qaysi shaklga bog'langan?",
+   "c": "279-shakldagi xulosa pasporti",
+   "w": [
+    "356-shakldagi bayonnoma",
+    "358-shakldagi bayonnoma",
+    "356 va 358-shakldagi bayonnoma"
+   ],
+   "x": "«Ionlashtiruvchi nurlanish manbalari bilan ishlash huquqini beruvchi sanitariya-epidemiologik xulosa pasporti 279-shakl bilan bog'langan.»"
+  },
+  {
+   "q": "Bemor yo'lini baholashda preparat yuborilgan bemorga nisbatan qaysi holat o'rganiladi?",
+   "c": "Tekshiruvga kirmagan odamlar bilan qayerda uchrashishi",
+   "w": [
+    "Bemorning shaxsiy ma'lumotlari qayerda qayd etilishi",
+    "Oddiy rentgen apparati bilan ishlash farqi qayerdaligi",
+    "Laboratoriyada biologik namuna qachon tekshirilishi"
+   ],
+   "x": "«Radiofarmatsevtik preparat yuborilgan bemor bilan hali tekshiruvga kirmagan odamlar qayerda uchrashishi mumkinligi baholanadi.»"
+  },
+  {
+   "q": "Toza inventar va ishlatilgan material yo'nalishlarini nazorat qilishdan maqsad nima?",
+   "c": "Radioaktiv ifloslanishning xonalararo ko'chish ehtimolini kamaytirish",
+   "w": [
+    "Bemorlarning tasvir olish xonasida kutish davomiyligini uzaytirish",
+    "Xodimlarning kiyim almashtirish xonasidan chiqish yo'lini qisqartirish",
+    "Toza inventar olib kiriladigan yo'nalishni bemorlar yo'liga qo'shish"
+   ],
+   "x": "«Nazoratning maqsadi radioaktiv ifloslanishning bir xonadan boshqasiga ko'chish ehtimolini kamaytirishdir»"
+  },
+  {
+   "q": "Ish yuzasidagi qaysi nuqson radioaktiv moddani ushlab qolib, nazoratni qiyinlashtirishi mumkin?",
+   "c": "Yoriq, ochilgan chok yoki namlik shimadigan qoplama",
+   "w": [
+    "Yorliqlangan idish va vaqtincha saqlanadigan joy",
+    "Bino rejasidagi kutish joyi va chiqish yo'li",
+    "Yangi tekshiruv uchun tuzilgan xonalar sxemasi"
+   ],
+   "x": "«Yoriq, ochilgan chok yoki namlikni shimadigan qoplama radioaktiv moddani ushlab qolishi va nazoratni qiyinlashtirishi mumkin.»"
+  },
+  {
+   "q": "Yuzani odatdagi ko'zdan kechirish haqida qaysi fikr to'g'ri?",
+   "c": "U radioaktiv ifloslanish yo'qligini tasdiqlamaydi",
+   "w": [
+    "U surtmada aniqlangan faollikni to'liq o'lchaydi",
+    "U yuzaga mos o'lchov natijasi bilan tenglashtiriladi",
+    "U ko'chuvchan faollik va tekshirilgan maydon birligini aniqlaydi"
+   ],
+   "x": "«Odatdagi ko'zdan kechirish radioaktiv ifloslanish yo'qligini tasdiqlamaydi.»"
+  },
+  {
+   "q": "Pozitron-emission tomografiya kompyuter tomografiyasi bilan birlashganda rentgen qismi ishlamasa, nima kuzatilishi mumkin?",
+   "c": "Bemordagi radionuklid tufayli nurlanish",
+   "w": [
+    "Xonada nurlanishning butunlay yo'qligi",
+    "Ishlamayotgan rentgen qismidan tarqoq nurlanish",
+    "Toza inventar yuzasidagi radionuklid faolligi"
+   ],
+   "x": "«Rentgen qismi ishlamayotgan vaqtda ham bemordagi radionuklid tufayli nurlanish kuzatilishi mumkin.»"
+  },
+  {
+   "q": "Radioaktiv materialni nazoratdan chiqarishda qaysi yondashuvga yo'l qo'yilmaydi?",
+   "c": "Faqat vaqt o'tganligiga qarab chiqarishga",
+   "w": [
+    "Chiqindining kelib chiqishini yozuv bilan bog'lashga",
+    "Vaqtincha saqlash joyiga kirishni tartibga solishga",
+    "Yorliqlangan chiqindini vakolatli shaxs nazoratida tutishga"
+   ],
+   "x": "«Faqat vaqt o'tganligiga qarab materialni nazoratdan chiqarish mumkin emas»"
+  },
+  {
+   "q": "Radioaktiv ifloslanishga shubha tug'ilganda maxsus ishlovni kim bajaradi?",
+   "c": "Faqat vakolatli guruh",
+   "w": [
+    "Shubhani sezgan har qanday xodim",
+    "Kutish joyidagi preparat yuborilgan bemor",
+    "Toza inventarni olib kiradigan xodim"
+   ],
+   "x": "«Maxsus ishlov faqat vakolatli guruh tomonidan bajariladi»"
+  },
+  {
+   "q": "Radiodiagnostika laboratoriyasida oldin bo'sh bo'lgan kutish joyida yangi tekshiruvda bemorlar bo'lsa, qiymatlar farqi nimani anglatadi?",
+   "c": "Himoya devori buzilganligini o'z-o'zidan isbotlamaydi",
+   "w": [
+    "Himoya devori buzilganligini o'z-o'zidan isbotlaydi",
+    "Oldingi va yangi natijalar solishtirilmasligi kerak",
+    "Kuzatuv sharoiti o'zgarmaganligini aniq ko'rsatadi"
+   ],
+   "x": "«yangi tekshiruv paytida bir necha bemor bo'lgan bo'lsa, qiymatlar farqi himoya devorining buzilganligini o'z-o'zidan isbotlamaydi»"
+  }
+ ],
+ "019": [
+  {
+   "q": "Tashqi nurlanish dozasini kamaytirishning uchta asosiy chorasi qaysi qatorda berilgan?",
+   "c": "Vaqtni qisqartirish, masofani oshirish va to'siq qo'llash",
+   "w": [
+    "Vaqtni uzaytirish, masofani kamaytirish va belgi qo'yish",
+    "Nazoratni tashlab ketish, dozimetrni taqish va ishni o'tkazish",
+    "Energiyani oshirish, to'siqni olib tashlash va hisob yuritish"
+   ],
+   "x": "«Tashqi nurlanish dozasini kamaytirish uchun nurlanish maydonida bo'lish vaqti qisqartiriladi, manba bilan odam orasidagi masofa imkon qadar oshiriladi va mos himoya to'sig'i qo'llanadi.»"
+  },
+  {
+   "q": "Doza quvvati o'zgarmas bo'lgan davrda to'plangan doza qanday hisoblanadi?",
+   "c": "Doza quvvati bilan vaqtning ko'paytmasi",
+   "w": [
+    "Doza quvvatini vaqtga bo'lish natijasi",
+    "Vaqt bilan masofa kvadratining ko'paytmasi",
+    "Doza quvvati bilan vaqtning yig'indisi"
+   ],
+   "x": "«Doza quvvati o'zgarmas bo'lgan davr uchun to'plangan doza tegishli doza quvvati bilan vaqtning ko'paytmasiga teng.»"
+  },
+  {
+   "q": "Doza quvvati 12 µSv/soat bo'lgan shartli maydonda o'n daqiqada qancha doza yig'iladi?",
+   "c": "2 µSv doza yig'iladi",
+   "w": [
+    "1 µSv doza yig'iladi",
+    "6 µSv doza yig'iladi",
+    "12 µSv doza yig'iladi"
+   ],
+   "x": "«O'n daqiqa soatning oltidan biriga teng, shuning uchun shu vaqt ichida 2 µSv yig'iladi.»"
+  },
+  {
+   "q": "Nuqtaviy izotrop manbagacha masofa ikki marta ortsa, hisoblangan qiymat qanday o'zgaradi?",
+   "c": "Dastlabki qiymatning to'rtdan biriga tushadi",
+   "w": [
+    "Dastlabki qiymatning ikkidan biriga tushadi",
+    "Dastlabki qiymatning oltidan biriga tushadi",
+    "Dastlabki qiymatdan ikki marta yuqori bo'ladi"
+   ],
+   "x": "«Masofa ikki marta ortganda hisoblangan qiymat dastlabki qiymatning to'rtdan biriga tushadi.»"
+  },
+  {
+   "q": "Rentgen muolajasida xodimning xavfsiz o'rni nima uchun faqat trubkagacha masofa bilan belgilanmaydi?",
+   "c": "Bemor ham tarqoq nurlanish manbai bo'ladi",
+   "w": [
+    "Trubka nurlanish manbai hisoblanmaydi",
+    "Masofa ortganda doza quvvati o'zgarmas bo'ladi",
+    "Ko'chma ekran tarqoq nurlanishni kuchaytiradi"
+   ],
+   "x": "«Rentgen muolajasida bemor ham tarqoq nurlanish manbai bo'ladi.»"
+  },
+  {
+   "q": "Ko'chma ekranning balandligi va kengligi nimaga qarab baholanadi?",
+   "c": "Xodimning vazifa paytidagi tana holatiga",
+   "w": [
+    "Apparat ish rejimi va sinov obyektiga",
+    "Bemorning tekshiruvdan chiqish yo'liga",
+    "Oldingi davrdagi dozimetr ko'rsatkichiga"
+   ],
+   "x": "«Ko'chma ekranning balandligi va kengligi xodimning vazifa paytidagi tana holatiga qarab baholanadi»"
+  },
+  {
+   "q": "Tasvirni qaytadan olish noto'g'ri joylashtirishga bog'liq bo'lsa, takroriy nurlanishni nima kamaytirishi mumkin?",
+   "c": "Ish usulini yaxshilash",
+   "w": [
+    "Zarur nazoratni tashlab ketish",
+    "Signal tizimini tekshirmaslik",
+    "Dozimetrni ish paytida yechish"
+   ],
+   "x": "«Masalan, tasvirni qaytadan olish zarurati noto'g'ri joylashtirish bilan bog'liq bo'lsa, ish usulini yaxshilash takroriy nurlanishni kamaytirishi mumkin»"
+  },
+  {
+   "q": "Dozimetr ish vaqtida taqilmagan bo'lsa, past ko'rsatkich qanday baholanadi?",
+   "c": "Himoya samaradorligini isbotlamaydi",
+   "w": [
+    "Himoya samaradorligini to'liq tasdiqlaydi",
+    "Jamoa bo'yicha nurlanish kamayganini ko'rsatadi",
+    "Qayta o'lchov zaruratini butunlay yo'qotadi"
+   ],
+   "x": "«Past ko'rsatkich dozimetr ish vaqtida taqilmagan bo'lsa, himoya samaradorligini isbotlamaydi.»"
+  },
+  {
+   "q": "Bir xodimning ishini boshqasiga o'tkazish yig'indi dozaga qanday ta'sir qilishi mumkin?",
+   "c": "Barcha xodimlarning yig'indi dozasi kamaymasligi mumkin",
+   "w": [
+    "Barcha xodimlar olgan yig'indi doza ikki marta kamayadi",
+    "Birinchi xodim dozasi oldingi davr bilan bir xil qoladi",
+    "Xodimlarning individual nazorati keraksiz bo'lib qolishi mumkin"
+   ],
+   "x": "«Bir xodimning ishini boshqasiga o'tkazish birinchi xodim dozasini tushirishi mumkin, ammo barcha xodimlar olgan yig'indi doza kamaymasligi mumkin.»"
+  },
+  {
+   "q": "Ko'chma to'siq o'rni o'zgartirilgach, doza quvvati pasayishida nima tekshiriladi?",
+   "c": "Boshqa ish joyiga nurlanish yo'li ochilmaganligi",
+   "w": [
+    "Tekshiruv nuqtasi va ish rejimi almashtirilganligi",
+    "Oldingi ko'rsatkichlar jadvaldan olib tashlanganligi",
+    "Xodimning hujjat to'ldirish vaqti uzaytirilganligi"
+   ],
+   "x": "«Doza quvvati pasayishi boshqa ish joyiga nurlanish yo'li ochilishi hisobiga erishilmaganligi tekshiriladi.»"
+  }
+ ],
+ "020": [
+  {
+   "q": "Individual dozimetrning vazifasi to'g'ri ifodalangan qator qaysi?",
+   "c": "Xodim olgan dozani nazorat qiladi, lekin nurlanishni to'smaydi",
+   "w": [
+    "Nurlanishni to'sadi, lekin xodim olgan dozani nazorat qilmaydi",
+    "Radioaktiv moddaning qo'lga va kiyimga o'tishini to'liq cheklaydi",
+    "Rentgen fotonlarini susaytirib, ko'chma ekran vazifasini bajaradi"
+   ],
+   "x": "«Individual dozimetr xodim olgan dozani nazorat qiladi, lekin nurlanishni to'smaydi»"
+  },
+  {
+   "q": "Ochiq radionuklidlar bilan ishlaganda tashqi nurlanishdan tashqari nimani cheklash kerak?",
+   "c": "Moddaning qo'lga, kiyimga yoki nafas yo'liga o'tishini",
+   "w": [
+    "Ko'chma ekranning xodim tana holatiga moslashtirilishini",
+    "Inventar belgisining bayonnoma raqami bilan solishtirilishini",
+    "Himoya kiyimining ishlab chiqaruvchi tayanchida saqlanishini"
+   ],
+   "x": "«Ochiq radionuklidlar bilan ishlaganda radioaktiv moddaning qo'lga, kiyimga yoki nafas yo'liga o'tishini cheklash ham kerak bo'ladi.»"
+  },
+  {
+   "q": "Oddiy himoya qo'lqopi yuqori energiyali fotonlarga nisbatan qanday vazifa bajaradi?",
+   "c": "Yetarli ekran vazifasini bajarmaydi",
+   "w": [
+    "Statsionar to'siq vazifasini to'liq bajaradi",
+    "Xodim olgan dozani aniq o'lchab beradi",
+    "Fotonlarni qo'rg'oshin fartuk kabi to'sib qoladi"
+   ],
+   "x": "«ammo u yuqori energiyali fotonlarga qarshi yetarli ekran vazifasini bajarmaydi.»"
+  },
+  {
+   "q": "Rentgen himoyasida qo'rg'oshin ekvivalenti nimani ifodalaydi?",
+   "c": "Teng susayish beradigan qo'rg'oshin qatlami qalinligini",
+   "w": [
+    "Himoya buyumining haqiqiy geometrik qalinligini",
+    "Xodim olgan doza miqdorini nazorat davrida",
+    "Ko'chma ekranning balandligi va kengligi nisbatini"
+   ],
+   "x": "«Rentgen nurlanishiga qarshi himoya samarasi muayyan sinov sharoitida shunga teng susayish beradigan qo'rg'oshin qatlami qalinligi orqali ifodalanishi mumkin.»"
+  },
+  {
+   "q": "Himoya kiyimini ko'zdan kechirish natijasini texnik sinov bilan tenglashtirish nima uchun mumkin emas?",
+   "c": "Ichki qatlamdagi uzilish tashqaridan bilinmasligi mumkin",
+   "w": [
+    "Tashqi qoplama va choklarni ko'zdan kechirib bo'lmaydi",
+    "Bir xil rusumli fartuklar inventar belgisisiz saqlanadi",
+    "Tozalash vositasi qoplamaning qalinligini oshirishi mumkin"
+   ],
+   "x": "«Ichki himoya qatlamidagi uzilish tashqaridan bilinmasligi mumkin.»"
+  },
+  {
+   "q": "Himoya qatlami shubhali bo'lgan buyum bilan qanday ish tutiladi?",
+   "c": "Foydalanishdan ajratilib, mutaxassisga topshiriladi",
+   "w": [
+    "Keskin buklanib, og'ir yuk ostida saqlab qo'yiladi",
+    "Tozalanib quritilgach, darhol xodimga qaytariladi",
+    "Umumiy nom bilan yozilib, ish davomida ishlatiladi"
+   ],
+   "x": "«Shubhali buyum foydalanishdan ajratilib, tegishli mutaxassisga topshiriladi»"
+  },
+  {
+   "q": "0194-06-son qoidalarning 80-bandiga ko'ra himoya samaradorligini akkreditatsiyalangan tashkilot qancha muddatda tekshiradi?",
+   "c": "Kamida yiliga bir marta",
+   "w": [
+    "Kamida ikki yilda bir marta",
+    "Kamida har chorakda bir marta",
+    "Kamida besh yilda bir marta"
+   ],
+   "x": "«0194-06-son sanitariya qoidalarining 80-bandida himoya samaradorligi va boshqa foydalanish parametrlarini akkreditatsiyalangan tashkilot kamida yiliga bir marta tekshirishi ko'rsatilgan.»"
+  },
+  {
+   "q": "128-band bo'yicha ko'chma va individual himoya vositalari radiatsion nazorat tarkibida qancha muddatda tekshiriladi?",
+   "c": "Ikki yilda kamida bir marta",
+   "w": [
+    "Uch yilda kamida bir marta",
+    "Har chorakda kamida bir marta",
+    "Har ikki yilda uch marta"
+   ],
+   "x": "«texnik holati hamda himoya samarasini kamida ikki yilda bir marta tekshirishni ham nazarda tutadi»"
+  },
+  {
+   "q": "Rentgen kabinetida bir xil rusumli ikkita fartukni bir-biridan farqlash uchun nima ishlatiladi?",
+   "c": "Individual inventar belgisi",
+   "w": [
+    "Umumiy nom bilan yozuv",
+    "Fartukning tashqi qoplamasi",
+    "Kabinet turiga mos to'plam"
+   ],
+   "x": "«Bir xil rusumdagi ikkita fartukni farqlash uchun individual inventar belgisi ishlatiladi.»"
+  },
+  {
+   "q": "Xodimga xatosi tushuntirilgach, amaliy tayyorgarlikni tekshirishda keyin nima qilinadi?",
+   "c": "Xodim vazifani qayta bajarib ko'rsatadi",
+   "w": [
+    "Xodim o'qitish qaydining mavjudligini tekshiradi",
+    "Xodim boshqa ish joyiga o'tkazib yuboriladi",
+    "Xodim himoya kiyimini omborga topshiradi"
+   ],
+   "x": "«Kuzatilgan xato bo'yicha tushuntirish berilgach, xodim vazifani qayta bajarib ko'rsatadi»"
+  }
+ ]
+}
