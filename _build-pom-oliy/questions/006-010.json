@@ -1,0 +1,562 @@
+{
+  "006": [
+    {
+      "q": "Katta yoshli odam organizmidagi barcha suv molekulalari taxminan qancha muddatda yangilanadi?",
+      "c": "Taxminan 15 kun mobaynida",
+      "w": [
+        "Taxminan 3-5 kun mobaynida",
+        "Taxminan 28 kun mobaynida",
+        "Taxminan 10 kun mobaynida"
+      ],
+      "x": "«Katta yoshli odamda organizmdagi barcha suv molekulalari taxminan 15 kun mobaynida yangilanadi.»"
+    },
+    {
+      "q": "Bolalar organizmida suvning to'liq yangilanish muddati qancha?",
+      "c": "3-5 kun ichida",
+      "w": [
+        "10-15 kun ichida",
+        "15-20 kun ichida",
+        "1-2 kun ichida"
+      ],
+      "x": "«Bolalarda organizmdagi barcha suv molekulalari 3-5 kun ichida yangilanadi, ya'ni jarayon kattalarga nisbatan bir necha barobar tez kechadi.»"
+    },
+    {
+      "q": "Yangi tug'ilgan chaqaloqlarda har kuni tana suvining taxminan qancha qismi almashinadi?",
+      "c": "Taxminan 28 foizi",
+      "w": [
+        "Taxminan 15 foizi",
+        "Taxminan 10 foizi",
+        "Taxminan 48 foizi"
+      ],
+      "x": "«Yangi tug'ilgan chaqaloqlarda har kuni tana suvining taxminan 28 foizi almashinadi, besh yoshda bu ko'rsatkich 15 foizga yaqin, balog'at davridan boshlab esa taxminan 10 foizga tushadi.»"
+    },
+    {
+      "q": "Nima sababdan bolalarda suv kirishi yoki chiqishi o'zgarganda balans tezroq buziladi?",
+      "c": "Kunda almashinadigan suvning tana suviga nisbati yuqori",
+      "w": [
+        "Hujayralardan tashqaridagi suvning tana suviga nisbati past",
+        "Oksidlanishda hosil bo'ladigan suvning kunlik ulushi yuqori",
+        "Buyraklar orqali sutkasiga ajraladigan suvning hajmi doimiy"
+      ],
+      "x": "«Bir kunda almashinadigan suvning tana suviga nisbati bolalarda ancha yuqori bo'lgani sababli suv kirishi yoki chiqishi o'zgarganda balans tezroq o'zgaradi [1, 3].»"
+    },
+    {
+      "q": "Kattalar uchun namunaviy kunlik suv balansida umumiy suv kirishi qancha deb qabul qilingan?",
+      "c": "Kuniga 2500 ml",
+      "w": [
+        "Kuniga 3000 ml",
+        "Kuniga 1400 ml",
+        "Kuniga 1200 ml"
+      ],
+      "x": "«Kattalar uchun mo'ljallangan namunaviy balansda umumiy suv kirishi kuniga 2500 ml deb qabul qilingan: qattiq ovqat bilan 1000, suyuq ovqat va ichimliklar bilan 1200, oksidlanish suvi sifatida 300 ml.»"
+    },
+    {
+      "q": "Namunaviy suv balansida organizmdan kuniga chiqariladigan suvning eng katta qismi qaysi yo'l bilan ajraladi?",
+      "c": "Siydik bilan 1400 ml",
+      "w": [
+        "Ter bilan 600 ml",
+        "Nafas havosi bilan 300 ml",
+        "Najas bilan 200 ml"
+      ],
+      "x": "«Namunaviy balansda kuniga 2500 ml suv chiqariladi: siydik bilan 1400, ter bilan 600, nafas havosi bilan 300 va najas bilan 200 ml.»"
+    },
+    {
+      "q": "Me'da-ichak yo'li bir kecha-kunduzda qancha hazm shirasi ajratadi?",
+      "c": "8 litr atrofida",
+      "w": [
+        "2 litr atrofida",
+        "4 litr atrofida",
+        "15 litr atrofida"
+      ],
+      "x": "«Suv-tuz almashinuvida me'da-ichak yo'li eng faol a'zolardan biri hisoblanadi: u bir kecha-kunduzda 8 litr atrofida hazm shirasi ajratadi.»"
+    },
+    {
+      "q": "Issiq sharoitda nima uchun faqat suv miqdorini ko'paytirish yetarli emas?",
+      "c": "Ter bilan tuzlar va vitaminlar ham yo'qoladi",
+      "w": [
+        "Nafas bilan oksidlanish suvi to'liq yo'qoladi",
+        "Ichakda hazm shirasi qayta so'rilmay qoladi",
+        "Buyraklar orqali suv ajralishi to'liq susayadi"
+      ],
+      "x": "«Issiq sharoitda suv bilan birga ter orqali osh tuzi, mineral tuzlar va suvda eriydigan vitaminlar ham yo'qoladi.»"
+    },
+    {
+      "q": "Havo harorati 30 darajadan yuqori bo'lganda qancha suv yo'qotish o'limga olib kelishi mumkin?",
+      "c": "15-20 foiz suv yo'qotilishi",
+      "w": [
+        "5-8 foiz suv yo'qotilishi",
+        "8-10 foiz suv yo'qotilishi",
+        "2-4 foiz suv yo'qotilishi"
+      ],
+      "x": "«Havo harorati 30 darajadan yuqori bo'lganda 15-20 foiz suv yo'qotilishi o'limga olib kelishi mumkin.»"
+    },
+    {
+      "q": "Chanqoqlik belgilari qanday mexanizm natijasida paydo bo'ladi?",
+      "c": "Markaziy asab tizimidagi chanqov markazining qo'zg'alishi",
+      "w": [
+        "Ter bezlari orqali suvning bug'lanib tana haroratini pasaytirishi",
+        "Buyraklar orqali sutkasiga ajraladigan suv hajmining ko'payishi",
+        "Me'da-ichak yo'lida hazm shirasining qayta so'rilishining susayishi"
+      ],
+      "x": "«Chanqoqlik belgilari markaziy asab tizimidagi chanqov markazining qo'zg'alishi natijasida paydo bo'ladi.»"
+    },
+    {
+      "q": "Yangilanish jarayonida organizmga tushadigan ichimlik suvi qaysi talablarga javob berishi shart?",
+      "c": "Epidemik xavfsiz, kimyoviy zararsiz, organoleptik yoqimli",
+      "w": [
+        "Osmotik faol, azot chiqindili, harorati tanaga yaqin bo'lgan",
+        "Mineral tuzlar va vitaminlar ko'p, harorati yuqori bo'lgan",
+        "Hujayra ichida so'riladigan, ter bilan chiqib ketadigan"
+      ],
+      "x": "«Shu bois ichimlik suvi epidemik jihatdan xavfsiz, kimyoviy tarkibi zararsiz va organoleptik xususiyatlari yoqimli bo'lishi shart [1, 4].»"
+    }
+  ],
+  "007": [
+    {
+      "q": "Mehnat sharoitlarining gigiyenik tasnifi kasbiy zararlarni necha asosiy guruhga ajratadi?",
+      "c": "To'rt asosiy guruhga",
+      "w": [
+        "Ikki asosiy guruhga",
+        "Uch asosiy guruhga",
+        "Besh asosiy guruhga"
+      ],
+      "x": "«Ishlab chiqarish muhiti omillarining zararliligi va xavfliligi hamda mehnat jarayonining og'irligi va tig'izligi bo'yicha mehnat sharoitlarining gigiyenik tasnifi kasbiy zararlarni to'rt asosiy guruhga ajratadi.»"
+    },
+    {
+      "q": "Zararli va xavfli ishlab chiqarish omillarining asosiy farqi nimada namoyon bo'ladi?",
+      "c": "Oqibatning xarakterida: kasallik yoki jarohat",
+      "w": [
+        "Ish o'rnining turida: doimiy yoki vaqtincha",
+        "Baholash usulida: jismoniy yoki asab yuklamasi",
+        "Ta'sir manbasida: texnologiya yoki asbob-uskuna"
+      ],
+      "x": "«Zararli omil esa surunkali yoki o'tkir kasallik rivojlanishiga olib keladi, ya'ni ularning asosiy farqi oqibatning xarakterida namoyon bo'ladi.»"
+    },
+    {
+      "q": "Kimyoviy omillarning zararlilik darajasi qaysi ko'rsatkich bilan belgilanadi?",
+      "c": "Haqiqiy miqdorning ruxsat etilgan konsentratsiyadan oshishi",
+      "w": [
+        "Ekvivalent darajaning ish kuni davomida o'lchangan qiymati",
+        "Mikroorganizmlarning hayot faoliyati mahsulotlari va turi",
+        "Tayanch-harakat apparatiga tushadigan statik yuklama miqdori"
+      ],
+      "x": "«Ularning zararlilik darajasi havodagi haqiqiy miqdorning ruxsat etilgan konsentratsiyadan oshish ko'rsatkichi bilan belgilanadi.»"
+    },
+    {
+      "q": "Bir xil ta'sirli bir necha modda mavjud bo'lganda, miqdorlarning ruxsat etilgan konsentratsiyalarga nisbatlari yig'indisi qanday bo'lishi kerak?",
+      "c": "Birdan oshmasligi kerak",
+      "w": [
+        "Birdan kam bo'lmasligi kerak",
+        "Uch yoki undan ortiq bo'lishi kerak",
+        "Ikki yoki undan ortiq bo'lishi kerak"
+      ],
+      "x": "«Bir vaqtda bir xil ta'sirli bir necha modda mavjud bo'lsa, ularning haqiqiy miqdorlarining ruxsat etilgan konsentratsiyalarga nisbatlari yig'indisi birdan oshmasligi kerak.»"
+    },
+    {
+      "q": "Doimiy bo'lmagan shovqin va tebranishlarni baholashda qanday daraja o'lchanadi?",
+      "c": "Ekvivalent daraja o'lchanadi",
+      "w": [
+        "Impulsli shovqinning haqiqiy miqdori o'lchanadi",
+        "WBGT-indeks darajasi o'lchanadi",
+        "Smenali o'rtacha konsentratsiya o'lchanadi"
+      ],
+      "x": "«Doimiy bo'lmagan shovqin va tebranishlar uchun ekvivalent daraja o'lchanadi, impulsli va tonal shovqinning o'lchangan darajasi 5 dBA ga oshiriladi.»"
+    },
+    {
+      "q": "Ish o'rnida issiqlik yuklamasi qaysi ko'rsatkich bilan baholanadi?",
+      "c": "Issiqlik yuklamasining WBGT-indeksi",
+      "w": [
+        "Ish o'rni havosidagi chang miqdori",
+        "Shovqinning dBA bo'yicha darajasi",
+        "Mehnat jarayonining xronometraj natijasi"
+      ],
+      "x": "«Issiqlik yuklamasi WBGT-indeks bilan baholanadi, issiqlik nurlanishi 1000 Vt/m² dan oshganda sharoit indeksga qaramasdan zararli va xavfli hisoblanadi.»"
+    },
+    {
+      "q": "Mehnat jarayonining tig'izligini baholash uchun mehnat faoliyati qanday usulda o'rganiladi?",
+      "c": "Xronometraj kuzatuvlari orqali",
+      "w": [
+        "Jismoniy yuklamani o'lchash orqali",
+        "Havo namunasini olish orqali",
+        "WBGT-indeksni o'lchash orqali"
+      ],
+      "x": "«Tig'izlikni baholash uchun mehnat faoliyati va uning tuzilishi ish kuni va haftalar davomida xronometraj kuzatuvlari orqali o'rganiladi.»"
+    },
+    {
+      "q": "Uch yoki undan ortiq omil 3.1-sinfga mansub bo'lsa, mehnat sharoiti qaysi sinfga mos keladi?",
+      "c": "3.2-sinfga mos keladi",
+      "w": [
+        "3.4-sinfga mos keladi",
+        "4-sinfga mos keladi",
+        "2-sinfga mos keladi"
+      ],
+      "x": "«Uch yoki undan ortiq omil 3.1-sinfga mansub bo'lsa, sharoit 3.2-sinfga mos keladi.»"
+    },
+    {
+      "q": "Mehnat sharoitlari zararlilik va xavflilik darajasi bo'yicha qaysi sinflarga bo'linadi?",
+      "c": "Maqbul, ruxsat etilgan, zararli, o'ta xavfli",
+      "w": [
+        "Kimyoviy, biologik, fizik, asab-psixik yuklamali",
+        "Maqbul, spetsifik, nospetsifik, allergik, zararli",
+        "Fizik, statik, jismoniy, asab, ko'rish, eshitish"
+      ],
+      "x": "«Mehnat sharoitlari zararlilik va xavflilik darajasi bo'yicha to'rt sinfga bo'linadi: maqbul, ruxsat etilgan, zararli va o'ta xavfli.»"
+    },
+    {
+      "q": "Quyidagi kasalliklardan qaysilari nospetsifik kasalliklarga kiradi?",
+      "c": "Surunkali bronxit va bronxial astma",
+      "w": [
+        "Pnevmokonioz va tebranish kasalligi",
+        "Qo'rg'oshin va simobdan zaharlanishlar",
+        "Benzol va pestitsidlardan zaharlanishlar"
+      ],
+      "x": "«Surunkali bronxit va bronxial astma esa nospetsifik kasalliklarga kiradi.»"
+    },
+    {
+      "q": "Kasb kasalliklari sababiga ko'ra necha etiologik guruhga bo'linadi?",
+      "c": "Besh guruhga bo'linadi",
+      "w": [
+        "Ikki guruhga bo'linadi",
+        "Uch guruhga bo'linadi",
+        "To'rt guruhga bo'linadi"
+      ],
+      "x": "«Kasb kasalliklari sababiga ko'ra besh guruhga bo'linadi: kimyoviy omillar ta'siridan, ishlab chiqarish aerozollari ta'siridan, fizik omillar ta'siridan, jismoniy zo'riqishdan va biologik omillar ta'siridan rivojlanadigan kasalliklar.»"
+    }
+  ],
+  "008": [
+    {
+      "q": "Koli-titr deb nimaga aytiladi?",
+      "c": "Bitta ichak tayoqchasiga to'g'ri keladigan suv hajmiga",
+      "w": [
+        "Bir litr suvdagi ichak tayoqchalari guruhi bakteriyalariga",
+        "Bir kub santimetr suvdagi mikroblarning umumiy soniga",
+        "Tarqatish tarmog'idagi suvning qoldiq xlor miqdoriga"
+      ],
+      "x": "«Koli-titr deb suvning bitta ichak tayoqchasiga to'g'ri keladigan hajmiga aytiladi va millilitrlarda ifodalanadi.»"
+    },
+    {
+      "q": "Ichimlik suvida koli-titrning me'yoriy qiymati qancha?",
+      "c": "Kamida taxminan 333 ml",
+      "w": [
+        "Ko'pi bilan taxminan 3 ml",
+        "Kamida taxminan 100 ml",
+        "Ko'pi bilan taxminan 200 ml"
+      ],
+      "x": "«Shunga mos ravishda koli-titr kamida taxminan 333 ml ni, ya'ni 1000 ni 3 ga bo'lganda chiqadigan qiymatni tashkil etadi.»"
+    },
+    {
+      "q": "Koli-indeks ma'lum bo'lsa, koli-titr qanday hisoblanadi?",
+      "c": "1000 ni indeksga bo'lish orqali",
+      "w": [
+        "Indeksni 1000 ga bo'lish orqali",
+        "Indeksni 333 ga ko'paytirish orqali",
+        "100 ni indeksga ko'paytirish orqali"
+      ],
+      "x": "«Koli-titr va koli-indeks bir xil hodisaning ikki ifodasi bo'lib, ular o'zaro teskari proporsionaldir: titr millilitrlarda 1000 ni indeksga bo'lish orqali hisoblanadi.»"
+    },
+    {
+      "q": "Ichimlik suvida koli-indeks 1 dm³ da ko'pi bilan qancha bo'lishi kerak?",
+      "c": "Ko'pi bilan 3",
+      "w": [
+        "Ko'pi bilan 20",
+        "Ko'pi bilan 45",
+        "Ko'pi bilan 100"
+      ],
+      "x": "«Ichimlik suvida ichak tayoqchalari guruhidagi bakteriyalar soni, ya'ni koli-indeks, 1 dm³ suvda ko'pi bilan 3 bo'lishi kerak.»"
+    },
+    {
+      "q": "Ichimlik suvining umumiy mikroblar soni 1 cm³ suvda ko'pi bilan qancha bo'lishi belgilangan?",
+      "c": "1 cm³ suvda 100",
+      "w": [
+        "1 cm³ suvda 200",
+        "1 cm³ suvda 300",
+        "1 cm³ suvda 1000"
+      ],
+      "x": "«Koli-indeks bilan bir qatorda ichimlik suvining umumiy mikroblar soni 1 cm³ suvda ko'pi bilan 100 bo'lishi belgilangan.»"
+    },
+    {
+      "q": "Yangi najasli ifloslanishning ko'rsatkichi bo'lgan esherixiyalar qancha suvda mavjud bo'lmasligi kerak?",
+      "c": "300 cm³ suvda",
+      "w": [
+        "200 cm³ suvda",
+        "100 cm³ suvda",
+        "25 dm³ suvda"
+      ],
+      "x": "«Esherixiyalar yangi najasli ifloslanishning ko'rsatkichi hisoblanib, 300 cm³ suvda mavjud bo'lmasligi kerak.»"
+    },
+    {
+      "q": "Ichimlik suvida kolifaglarning aniqlanishi qaysi tekshiruvga asos bo'ladi?",
+      "c": "Enteroviruslarga tekshirishga",
+      "w": [
+        "Lyambliya sistalariga tekshirishga",
+        "Gelmint tuxumlariga tekshirishga",
+        "Azotli mineral moddalarga tekshirishga"
+      ],
+      "x": "«Kolifaglar aniqlanishi enteroviruslarga tekshirishga asos bo'ladi, tekshirish esa Sog'liqni saqlash vazirligida tasdiqlangan uslubiy ko'rsatmalar bo'yicha o'tkaziladi.»"
+    },
+    {
+      "q": "Ketma-ket ikkita namunada koli-indeks 20 dan oshsa, suv nimaga tekshiriladi?",
+      "c": "Patogen enterobakteriyalarga",
+      "w": [
+        "Dizenteriya amyobasi sistalariga",
+        "Gelmint tuxumlari va lichinkalariga",
+        "Azotli mineral moddalar va xloridlarga"
+      ],
+      "x": "«Ketma-ket olingan ikkita namunada koli-indeks 20 dan oshsa, suv patogen enterobakteriyalarga tekshiriladi.»"
+    },
+    {
+      "q": "Tarqatish tarmog'ida suv sifatini nazorat qilish uchun namunalar qayerlardan olinadi?",
+      "c": "Berk ko'chalar va eng baland uchastkalardan",
+      "w": [
+        "Suv olish joylari va aralashtirish kamerasidan",
+        "Suv olish joylari va zararsizlantirish kamerasidan",
+        "Aholi ko'p yashaydigan eng past uchastkalardan"
+      ],
+      "x": "«Namunalar tarmoqning berk ko'chalaridan va eng baland uchastkalaridan olinadi, oylik namunalar soni xizmat ko'rsatiladigan aholi soniga bog'liq.»"
+    },
+    {
+      "q": "Erkin xlor bilan zararsizlantirishda suv bilan aloqa vaqti kamida qancha bo'lishi kerak?",
+      "c": "Kamida 30 minut",
+      "w": [
+        "Kamida 12 minut",
+        "Kamida 60 minut",
+        "Kamida 20 minut"
+      ],
+      "x": "«Erkin xlor bilan zararsizlantirishda suv bilan aloqa vaqti kamida 30 minut, bog'langan xlor bilan esa kamida 60 minut bo'lishi kerak, aks holda koli-titr talab darajasiga yetmasligi mumkin.»"
+    },
+    {
+      "q": "Toshqin vaqtida koli-indeks bo'yicha yiliga namunalarning ko'pi bilan qancha qismida chetlanishga yo'l qo'yiladi?",
+      "c": "5 foizida",
+      "w": [
+        "10 foizida",
+        "20 foizida",
+        "25 foizida"
+      ],
+      "x": "«Biroq 1 cm³ dagi umumiy mikroblar soni va koli-indeks bo'yicha yiliga namunalarning ko'pi bilan 5 foizida chetlanish mumkin, bundan ortiq chetlanish me'yor buzilishi hisoblanadi.»"
+    }
+  ],
+  "009": [
+    {
+      "q": "Oyoq venalarining varikoz kengayishi rivojlanishida asosiy kasbiy omil qaysi?",
+      "c": "Oyoqda tik vaziyatda uzoq vaqt turib ishlash",
+      "w": [
+        "Egilgan holatda o'tirib uzoq vaqt ish bajarish",
+        "Changli havoda uzoq vaqt nafas olib ishlash",
+        "Ovoz boylamlarini uzoq vaqt zo'riqtirib ishlash"
+      ],
+      "x": "«Varikoz kengayishining kasbiy rivojlanishida asosiy omil oyoqda tik vaziyatda uzoq vaqt turib ishlashdir.»"
+    },
+    {
+      "q": "Mehnat gigiyenasida uzoq tik turib ishlashning qon aylanishiga ta'siri qaysi kasb egalari misolida ko'rsatiladi?",
+      "c": "To'quvchilar misolida",
+      "w": [
+        "Xirurglar misolida",
+        "Og'ir yuk ko'taruvchilar misolida",
+        "Issiq mikroiqlimda ishlovchilar misolida"
+      ],
+      "x": "«Mehnat gigiyenasida uzoq vaqt turib ish bajarishning qon aylanishiga ta'siri to'quvchilar misolida ko'rsatiladi.»"
+    },
+    {
+      "q": "Statik yuklama davomida venoz qonning yurakka qaytishi nima uchun qiyinlashadi?",
+      "c": "Mushaklar kam qisqaradi",
+      "w": [
+        "Qon tomirlar kuchli kengayadi",
+        "Mushaklar juda ko'p qisqaradi",
+        "Oyoqlarga yuklama kamayadi"
+      ],
+      "x": "«Statik yuklama davomida mushaklar kam qisqaradi va venalardan qonning yurakka qaytishi qiyinlashadi [1, 2].»"
+    },
+    {
+      "q": "Varikoz kengayishi kasbiy kasalliklar tasnifida qaysi guruhga kiritiladi?",
+      "c": "Organ va tizimlarning zo'riqishi bilan bog'liq",
+      "w": [
+        "Ishlab chiqarish aerozollari ta'siri bilan bog'liq",
+        "Kimyoviy omillar ta'siri bilan bog'liq",
+        "Biologik omillar ta'siri bilan bog'liq"
+      ],
+      "x": "«Oyoqlarda venalarning varikoz kengayishi jismoniy zo'riqishlar, ya'ni organ va tizimlarning zo'riqishi bilan bog'liq kasalliklar qatoriga kiritiladi [1].»"
+    },
+    {
+      "q": "Tik turib ishlovchi ayollarda oyoq va umurtqaga tushadigan yuklamalar qanday stajda ayniqsa sezilarli bo'ladi?",
+      "c": "10 yil va undan ortiq stajda",
+      "w": [
+        "1 yil va undan kam ish stajida",
+        "2 yil va undan kam stajda",
+        "3 yil va undan kam stajda"
+      ],
+      "x": "«Oyoq va umurtqa pog'onasiga tushadigan statik hamda dinamik yuklamalar, ayniqsa 10 yil va undan ortiq stajda, sezilarli darajaga yetadi [2].»"
+    },
+    {
+      "q": "Ish holatining eng ko'p tavsiya etiladigan varianti qaysi?",
+      "c": "O'tirib-turib, holatni almashtirib ishlash",
+      "w": [
+        "Egilgan holatda o'tirib doimiy ishlash",
+        "Bir joyda tik turib doimiy ishlash",
+        "Yuk ko'tarib va ko'chirib doimiy ishlash"
+      ],
+      "x": "«Eng ko'p tavsiya etiladigan variant ish holatini almashtirib turish, ya'ni o'tirib-turib ishlashdir.»"
+    },
+    {
+      "q": "Egilgan holatda o'tirib ishlash nima uchun noqulay holat hisoblanadi?",
+      "c": "Kichik tos sohasining qonga to'linishini oshiradi",
+      "w": [
+        "Ovoz boylamlarining zo'riqishini keskin oshiradi",
+        "Oyoqlardagi statik va dinamik yuklamani oshiradi",
+        "Pastki oyoq venalaridagi qon dimlanishini yo'qotadi"
+      ],
+      "x": "«Egilgan holatda o'tirib bajariladigan ish esa kichik tos sohasining qonga to'linishini oshirib, noqulay holat hisoblanadi [2].»"
+    },
+    {
+      "q": "Varikoz kengayishi xavfini oshiruvchi qo'shimcha omillar qaysilar?",
+      "c": "Og'ir yuk ko'tarish va issiq mikroiqlim",
+      "w": [
+        "Qisqa tanaffuslar va oyoqlarga dam berish",
+        "Qulay o'rindiq va tayanch yuzalardan foydalanish",
+        "Ishlab chiqarish gimnastikasi va jismoniy mashqlar"
+      ],
+      "x": "«Varikoz kengayishi xavfini oshiruvchi qo'shimcha omillarga og'ir yuk ko'tarish va ko'chirish, yuk bilan uzoq yurish hamda issiq mikroiqlim kiradi.»"
+    },
+    {
+      "q": "Tik turib ishlash bilan bog'liq kasblarda davriy tibbiy ko'rikning asosiy bosqichlaridan biri qaysi?",
+      "c": "Xirurg tekshiruvi",
+      "w": [
+        "Ish holati tekshiruvi",
+        "Ish stajining tekshiruvi",
+        "Gimnastika mashqlari tekshiruvi"
+      ],
+      "x": "«Tik turib ishlash bilan bog'liq kasblarda xodimlar davriy tibbiy ko'rikdan o'tadi va xirurg tekshiruvi bu ko'rikning asosiy bosqichlaridan hisoblanadi.»"
+    },
+    {
+      "q": "Varikoz kengayishining asoratlariga nimalar kiradi?",
+      "c": "Tromboflebit va trofik o'zgarishlar",
+      "w": [
+        "Gemorroy va bachadonning pastga siljishi",
+        "Periferik nerv tizimi kasalliklari",
+        "Ovoz boylamlarining zo'riqish kasalligi"
+      ],
+      "x": "«Varikoz kengayishining asoratlariga venalar yallig'lanishi, ya'ni tromboflebit va trofik o'zgarishlar kiradi.»"
+    },
+    {
+      "q": "Ish joyida statik yuklamani kamaytirish uchun nima bilan ta'minlash tavsiya etiladi?",
+      "c": "Qulay o'rindiq va tayanch yuzalar",
+      "w": [
+        "Isitilgan xona va issiq mikroiqlim",
+        "To'quv stanogi yonida ishlash joyi",
+        "Og'ir yuk va uzoq yurish marshruti"
+      ],
+      "x": "«Ish joyida qulay o'rindiq va tayanch yuzalar bilan ta'minlash statik yuklamani kamaytiradi [2].»"
+    }
+  ],
+  "010": [
+    {
+      "q": "Pnevmokoniozning dastlabki bosqichida bemorlar asosan nimalardan shikoyat qiladi?",
+      "c": "Hansirash, ko'krak og'rig'i va quruq yo'taldan",
+      "w": [
+        "Isitma, tunda ko'p terlash va ozib ketishdan",
+        "Kuchli darmonsizlik va nam yostiq belgisidan",
+        "Quvvatsizlik, charchash va tana haroratidan"
+      ],
+      "x": "«Kasallikning dastlabki bosqichlarida bemorlar jismoniy zo'riqishda hansirash, ko'krakdagi og'riq va quruq yo'taldan shikoyat qiladi.»"
+    },
+    {
+      "q": "Chang ta'siri boshlanganidan pnevmokonioz rivojlanguncha o'rtacha qancha vaqt o'tadi?",
+      "c": "10-15 yil",
+      "w": [
+        "1-3 yil",
+        "3-5 yil",
+        "30-40 yil"
+      ],
+      "x": "«Chang ta'siri boshlanganidan kasallik rivojlanguncha o'rtacha 10-15 yil o'tadi, shu sababli klinik manzara asta-sekin shakllanadi [2].»"
+    },
+    {
+      "q": "Quyidagi belgilardan qaysilari silga xos bo'lib, pnevmokoniozning ilk bosqichiga xos emas?",
+      "c": "Terlash, harorat ko'tarilishi va ozib ketish",
+      "w": [
+        "Jismoniy zo'riqishda hansirash va quruq yo'tal",
+        "Ko'krakdagi og'riq va bronxitga o'xshash belgilar",
+        "Tashqi nafas ko'rsatkichlarining uzoq saqlanishi"
+      ],
+      "x": "«Silga xos klinik belgilar yaqqol ifodalanadi: quvvatsizlik, tez charchash, terlash, tana haroratining ko'tarilishi va bemorning ozib ketishi.»"
+    },
+    {
+      "q": "Pnevmokoniozda o'pkadagi o'zgarishlarning silga nisbatan farqlovchi joylashuvi qanday?",
+      "c": "Ikkala o'pkada simmetrik joylashadi",
+      "w": [
+        "Bitta o'pkada lokal assimetrik joylashadi",
+        "Ko'pincha o'pkaning yuqori qismida joylashadi",
+        "Ichki ko'krak limfa tugunlarida joylashadi"
+      ],
+      "x": "«Pnevmokoniozda esa o'zgarishlar ikkala o'pkada simmetrik joylashadi, shu sababli jarayonning tarqalish xususiyati farqlashda hal qiluvchi ahamiyatga ega [2].»"
+    },
+    {
+      "q": "Sil faol kechganda qonda qanday o'zgarishlar kuzatiladi?",
+      "c": "Eritrotsitlar cho'kishi tezlashadi va monotsitoz bo'ladi",
+      "w": [
+        "Leykopeniya bo'ladi va tuberkulinga sezuvchanlik yo'qoladi",
+        "Yallig'lanish o'zgarishlari uzoq vaqt umuman topilmaydi",
+        "Qoldiq havo hajmi ortadi va tiriklik sig'imi kamayadi"
+      ],
+      "x": "«Sil faol kechganda qonda eritrotsitlar cho'kish tezligining oshishi va monotsitoz kuzatiladi.»"
+    },
+    {
+      "q": "Pnevmokoniozda rentgenogrammada o'pka ildizlari qanday ko'rinadi?",
+      "c": "Kengaygan, zichlashgan va chopilgan ko'rinishda",
+      "w": [
+        "Tepaga ko'tarilgan, o'zgarmagan kenglikda",
+        "O'zgarmagan, mayda o'choqli dog'lar holatida",
+        "Bir tomonda assimetrik kattalashgan holatda"
+      ],
+      "x": "«Pnevmokoniozda rentgenogrammada o'pka ildizlarining kengayishi va zichlashishi, ildizlarning o'ziga xos chopilgan ko'rinishi hamda ikkala o'pkaning o'rta va pastki qismida to'rsimon fibroz kuzatiladi.»"
+    },
+    {
+      "q": "Silda rentgenda aniqlanadigan o'choqlar uchun nima xos?",
+      "c": "Polimorf, chetlari aniq emas, yuqori qismda",
+      "w": [
+        "Tekis chetli, asosan o'pkaning kortikal bo'limida",
+        "Simmetrik, o'rta va pastki qismda to'rsimon shaklda",
+        "Bir xil zichlikda, diametri 1-2 mm tugunchalar"
+      ],
+      "x": "«Silda o'choqlar polimorf, chetlari aniq emas, kattaligi va zichligi turlicha bo'lib, ko'pincha o'pkaning yuqori qismida joylashadi.»"
+    },
+    {
+      "q": "Sarkoidozni pnevmokoniozdan farqlashda sarkoidozga qaysi belgi xos?",
+      "c": "Tuberkulinga sezuvchanlik bo'lmaydi",
+      "w": [
+        "Bakteriyalar mavjudligi sinamasi musbat",
+        "Changli ish anamnezi majburiy bo'ladi",
+        "Yuqori darajali leykotsitoz aniqlanadi"
+      ],
+      "x": "«Sarkoidozda tuberkulinga sezuvchanlik bo'lmaydi, qonda leykopeniya va monotsitoz aniqlanadi, glyukokortikoidlar yaxshi natija beradi.»"
+    },
+    {
+      "q": "Tarkibida 70 foizdan ortiq kristall kremniy dioksidi bo'lgan chang uchun ruxsat etilgan konsentratsiya qancha?",
+      "c": "Konsentratsiya 3/1 mg/m3",
+      "w": [
+        "Konsentratsiya 6/2 mg/m3",
+        "Konsentratsiya 10/6 mg/m3",
+        "Konsentratsiya 70/10 mg/m3"
+      ],
+      "x": "«Ish zonasi havosida tarkibida 70 foizdan ortiq kristall kremniy dioksidi bo'lgan chang uchun ruxsat etilgan konsentratsiya 3/1 mg/m3 (maksimal bir martalik va smenali o'rtacha), 10 dan 70 foizgacha bo'lganda esa 6/2 mg/m3 ga teng [1, 2].»"
+    },
+    {
+      "q": "Pnevmokoniozning tuberkulyoz bilan birga kechishi qanday nomlanadi?",
+      "c": "Koniotuberkulyoz",
+      "w": [
+        "Sarkoidoz",
+        "Karbokonioz",
+        "Organik chang pnevmokoniozi"
+      ],
+      "x": "«Pnevmokoniozning tuberkulyoz bilan birga kechishi koniotuberkulyoz deyiladi va chang turiga qarab silikotuberkulyoz, siderosilikotuberkulyoz, antrakosilikotuberkulyoz farqlanadi [2].»"
+    },
+    {
+      "q": "Hozirgi paytda pnevmokoniozning asosiy natijasi nima hisoblanadi?",
+      "c": "Surunkali o'pka-yurak",
+      "w": [
+        "O'tkir disseminatsiyalangan sil",
+        "Mediastinal o'pka sarkoidozi",
+        "Pnevmokoniozning regressiv rivojlanuvchi turi"
+      ],
+      "x": "«Hozirgi paytda pnevmokoniozning asosiy natijasi surunkali o'pka-yurakdir [2].»"
+    }
+  ]
+}
