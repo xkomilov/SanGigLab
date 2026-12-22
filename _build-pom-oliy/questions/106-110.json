@@ -1,0 +1,562 @@
+{
+ "106": [
+  {
+   "q": "Aspiratsion usulda chang namunasi havodan qanday ajratib olinadi?",
+   "c": "Aspirator yordamida filtr orqali so'rib o'tkazib",
+   "w": [
+    "Aspirator yordamida havoni reometr orqali o'tkazib",
+    "Predmet oynasiga chang cho'ktirib mikroskopda ko'rib",
+    "Aseton bug'i ustida filtr sirtini eritib"
+   ],
+   "x": "«Aspiratsion usul chang ajratib olish uchun havoni aspirator yordamida filtr orqali so'rib o'tkazishga asoslanadi.»"
+  },
+  {
+   "q": "Chang uchun havoni filtr orqali o'tkazishning tavsiya etilgan tezligi qanday?",
+   "c": "10 l/min dan kam bo'lmagan",
+   "w": [
+    "10 l/min dan ko'p bo'lmagan",
+    "30 l/min dan kam bo'lmagan",
+    "5 l/min dan ko'p bo'lmagan"
+   ],
+   "x": "«Havoni filtr orqali o'tkazish tezligi chang uchun 10 l/min dan kam bo'lmasligi tavsiya etiladi, o'tgan havo hajmi esa reometr bo'yicha aniqlanadi.»"
+  },
+  {
+   "q": "Fibrogen ta'sirli aerozollar uchun bitta nuqtada namuna olish davomiyligi qancha?",
+   "c": "30 daqiqa davomida olinadi",
+   "w": [
+    "15 daqiqa davomida olinadi",
+    "Ikki soat davomida olinadi",
+    "Sakkiz soat davomida olinadi"
+   ],
+   "x": "«Fibrogen ta'sirli aerozollar uchun bitta nuqtadagi namuna olish davomiyligi 30 daqiqa bo'lib, shu vaqt davomida bir yoki bir necha ketma-ket namuna olinishi mumkin.»"
+  },
+  {
+   "q": "Tortishdan oldin filtrlarni bir xil namlikka keltirmaslik qanday oqibatga olib keladi?",
+   "c": "Namlik o'zgarishi massa farqiga qo'shilib ketadi",
+   "w": [
+    "Filtr sirtidagi zarrachalar o'lchami kattalashib ketadi",
+    "Aspirator havo sarfi o'zgarib, hajm kamayib ketadi",
+    "Zarrachalar tashish paytida idishga to'kilib ketadi"
+   ],
+   "x": "«Tortish uchun filtr xona sharoitida bir xil namlikka keltiriladi, aks holda namlik o'zgarishi massa farqiga qo'shilib, chang miqdorini noto'g'ri ko'rsatadi.»"
+  },
+  {
+   "q": "Namuna olingan filtr qanday holatda saqlanadi?",
+   "c": "Chang tushgan tomoni ichkariga qaratilgan holda",
+   "w": [
+    "Chang tushgan tomoni tashqariga qaratilgan holda",
+    "Chang tushgan tomoni predmet oynasiga yopilgan holda",
+    "Filtr sirti aseton bug'i ustida eritilgan holda"
+   ],
+   "x": "«Namuna olingandan keyin filtr ehtiyotkorlik bilan olinib, chang tushgan tomoni ichkariga qaratilgan holda saqlanadi va qayta tortiladi.»"
+  },
+  {
+   "q": "O'lchash natijalari qanday normal sharoitga keltiriladi?",
+   "c": "293 K harorat va 101,3 kPa bosimga",
+   "w": [
+    "273 K harorat va 101,3 kPa bosimga",
+    "293 K harorat va 100 kPa bosimga",
+    "298 K harorat va 101,3 kPa bosimga"
+   ],
+   "x": "«O'lchash natijalari 293 K (20 °C) harorat va 101,3 kPa bosimga keltiriladi, shuning uchun namuna olish paytidagi harorat va atmosfera bosimi albatta qayd etiladi.»"
+  },
+  {
+   "q": "Aspiratsion tortish usulining asosiy kamchiligi nimada?",
+   "c": "Zarrachalar soni va o'lchamini ko'rsatmasligi",
+   "w": [
+    "Umumiy massaviy konsentratsiyani ko'rsatmasligi",
+    "Me'yor bilan bevosita solishtirib bo'lmasligi",
+    "Havo hajmini normal sharoitga keltira olmasligi"
+   ],
+   "x": "«Kamchiligi esa filtr sirtidagi zarrachalar sonini va ularning o'lchamini ko'rsatmasligi hisoblanadi, shuning uchun qo'shimcha dispersiya tahlili o'tkaziladi.»"
+  },
+  {
+   "q": "Dispersiya tahlili uchun chang preparati qanday tayyorlanadi?",
+   "c": "Filtr predmet oynasiga yopilib, aseton bug'ida eritiladi",
+   "w": [
+    "Filtr analitik tarozida tortilib, xona sharoitida saqlanadi",
+    "Filtr yopiq konvertga solinib, xona sharoitida saqlanadi",
+    "Filtr ushlagichga joylanib, havo so'rib o'tkaziladi"
+   ],
+   "x": "«Dispersiya darajasini aniqlash uchun namuna olingan filtrdan chang preparati tayyorlanadi: filtrning chang tushgan tomoni predmet oynasiga yopilib, aseton bug'i ustida eritiladi.»"
+  },
+  {
+   "q": "Mikroskopda dispersiyani aniqlashda zarrachalar o'lchami qanday belgilanadi?",
+   "c": "Okulyar chizg'ich bilan yuzta zarracha o'lchanadi",
+   "w": [
+    "Okulyar chizg'ich bilan o'nta zarracha o'lchanadi",
+    "Analitik tarozida yuzta zarracha massasi tortiladi",
+    "Reometr yordamida yuzta zarracha hajmi topiladi"
+   ],
+   "x": "«Tayyor preparat mikroskop stoliga qo'yiladi va okulyar chizg'ich yordamida yuzta zarrachaning o'lchami aniqlanadi.»"
+  },
+  {
+   "q": "Chang konsentratsiyasini hisoblashda filtr massalari farqi qanday ishlatiladi?",
+   "c": "1000 ga ko'paytirib, normal havo hajmiga bo'linadi",
+   "w": [
+    "1000 ga bo'lib, normal havo hajmiga ko'paytiriladi",
+    "Namuna olish vaqtiga ko'paytirib, havo sarfiga bo'linadi",
+    "Tuzatish koeffitsiyentiga ko'paytirib, vaqtga bo'linadi"
+   ],
+   "x": "«Chang konsentratsiyasi X filtrning namuna olingandan keyingi va oldingi massalari farqini 1000 ga ko'paytirib, normal sharoitga o'tkazilgan havo hajmiga bo'lish yo'li bilan mg/m³ da topiladi.»"
+  },
+  {
+   "q": "Birinchi xavf sinfidagi moddalar nazorati qanday davriylikda o'tkaziladi?",
+   "c": "Kamida o'n kunda bir marta o'tkaziladi",
+   "w": [
+    "Kamida oyda bir marta o'tkazib boriladi",
+    "Choraklikda bir marta o'tkazib boriladi",
+    "Yiliga bir marta o'tkazib boriladi"
+   ],
+   "x": "«Nazorat davriyligi moddaning xavf sinfiga bog'liq: birinchi sinf uchun kamida o'n kunda bir marta, ikkinchi sinf uchun oyda bir marta, uchinchi va to'rtinchi sinflar uchun choraklikda bir marta o'tkaziladi.»"
+  }
+ ],
+ "107": [
+  {
+   "q": "Doimiy ish joylari uchun maxsus toifalarga kirmaydigan ishlarda tovush darajasining chegarasi qancha?",
+   "c": "80 dB(A) bilan chegaralanadi",
+   "w": [
+    "75 dB(A) bilan chegaralanadi",
+    "110 dB(A) bilan chegaralanadi",
+    "65 dB(A) bilan chegaralanadi"
+   ],
+   "x": "«Ishlab chiqarish binolari va korxona hududidagi doimiy ish joylari uchun, maxsus toifalarga kirmaydigan ishlarda, tovush yoki ekvivalent tovush darajasi 80 dB(A) bilan chegaralanadi.»"
+  },
+  {
+   "q": "Qisqa muddatli maksimal tovush darajasi sekin rejimda qaysi qiymatdan oshmasligi kerak?",
+   "c": "Sekin rejimda 110 dB(A) qiymatidan",
+   "w": [
+    "Sekin rejimda 125 dB(A) qiymatidan",
+    "Sekin rejimda 137 dB(C) qiymatidan",
+    "Sekin rejimda 135 dB qiymatidan"
+   ],
+   "x": "«Qisqa muddatli maksimal daraja sekin rejimda 110 dB(A), impuls rejimida 125 dB(A) dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Tonal yoki impulsli shovqinda jadvaldagi darajalarga qanday tuzatma qo'llanadi?",
+   "c": "Jadvaldagi darajadan 5 dB past qiymat olinadi",
+   "w": [
+    "Jadvaldagi darajadan 5 dB yuqori qiymat olinadi",
+    "Jadvaldagi darajadan 10 dB past qiymat olinadi",
+    "Maksimal ko'rsatkichlardan 5 dB past qiymat olinadi"
+   ],
+   "x": "«Tonal va impulsli shovqin uchun jadvaldagi tovush bosimi, tovush va ekvivalent tovush darajalaridan 5 dB past qiymat olinadi.»"
+  },
+  {
+   "q": "Ish joylarida shovqinni o'lchash uchun qanday asbob qo'llanadi?",
+   "c": "Birinchi yoki ikkinchi sinfli integrallovchi shovqin o'lchagich",
+   "w": [
+    "Uchinchi yoki to'rtinchi sinfli oddiy shovqin o'lchagich",
+    "Oktava filtrlarisiz ishlaydigan shaxsiy shovqin dozimetri",
+    "Akustik signal beruvchi, mikrofonga mos akustik tovush kalibratori"
+   ],
+   "x": "«Ish joylarida birinchi yoki ikkinchi aniqlik sinfidagi integrallovchi yoxud integrallovchi-o'rtachalovchi shovqin o'lchagich qo'llanadi.»"
+  },
+  {
+   "q": "O'lchashdan oldin va keyin akustik kalibrator yordamida tekshirishning maqsadi nima?",
+   "c": "Tizim sezgirligi o'zgarmaganini tasdiqlash",
+   "w": [
+    "Fon darajasini alohida o'lchash va baholash",
+    "Asbobning davriy metrologik qiyoslashini almashtirish",
+    "Shovqin spektridagi tonallikni yaqqol ajratib olish"
+   ],
+   "x": "«Ish tugagach tekshiruv takrorlanadi, shu orqali kuzatuv davomida tizim sezgirligi sezilarli o'zgarmaganligi tasdiqlanadi.»"
+  },
+  {
+   "q": "O'zbekistonda shovqin va tebranishni o'lchash vositalarining qiyoslashlararo muddati qancha?",
+   "c": "12 oylik muddat belgilangan",
+   "w": [
+    "6 oylik muddat belgilangan",
+    "24 oylik muddat belgilangan",
+    "36 oylik muddat belgilangan"
+   ],
+   "x": "«O'zbekistonda shovqin va tebranishni o'lchash vositalari uchun 12 oylik qiyoslashlararo muddat belgilangan.»"
+  },
+  {
+   "q": "Ochiq joyda yoki ventilyator oqimida o'lchashda nima qo'llanadi?",
+   "c": "Mikrofonda shamol himoyasi qo'llanadi",
+   "w": [
+    "Mikrofonda akustik kalibrator qoldiriladi",
+    "Mikrofon oldiga akustik ekran o'rnatiladi",
+    "Mikrofon kiyimga ishqalanadigan joyda qoladi"
+   ],
+   "x": "«Ochiq joyda yoki ventilyator oqimida shamol himoyasi qo'llanadi, chunki oqim membranada qo'shimcha signal hosil qiladi.»"
+  },
+  {
+   "q": "Shovqinning A chastotaviy tavsifi nimani hisobga oladi?",
+   "c": "Eshitishning chastotaga bog'liq sezgirligini",
+   "w": [
+    "Qisqa hodisaga beriladigan boshqacha javobni",
+    "Tebranadigan ko'rsatkichning tekislanishini",
+    "Qo'shni liniya va transport tovushining fonini"
+   ],
+   "x": "«A tavsif inson eshitishining chastotaga bog'liq sezgirligini hisobga oladi, shu sababli ekvivalent daraja dB(A) da beriladi.»"
+  },
+  {
+   "q": "Ekvivalent daraja nima uchun arifmetik o'rtacha bilan hisoblanmaydi?",
+   "c": "Detsibel logarifmik kattalik hisoblangani sababli",
+   "w": [
+    "Detsibel oddiy arifmetik kattalik bo'lgani sababli",
+    "Mikrofon sezgirligi yo'nalishga bog'liqligi sababli",
+    "Fon darajasi alohida o'lchanadigan bo'lgani sababli"
+   ],
+   "x": "«Shovqin darajasi detsibelda logarifmik kattalik bo'lgani uchun turli davrlardagi ko'rsatkichlarning oddiy arifmetik o'rtachasi haqiqiy yuklamani bermaydi.»"
+  },
+  {
+   "q": "Teng vaqtli 70 va 80 dB(A) davrlar butun smenani egallasa, ekvivalent daraja taxminan qancha bo'ladi?",
+   "c": "Taxminan 77,4 dB(A) daraja chiqadi",
+   "w": [
+    "Taxminan 75 dB(A) daraja chiqadi",
+    "Taxminan 80 dB(A) daraja chiqadi",
+    "Taxminan 70 dB(A) daraja chiqadi"
+   ],
+   "x": "«Teng vaqt davomida 70 va 80 dB(A) qayd etilgan ikki davr butun smenani egallasa, energiya bo'yicha o'rtacha daraja taxminan 77,4 dB(A) chiqadi, arifmetik o'rtacha esa 75 dB(A) bo'lar edi.»"
+  },
+  {
+   "q": "Yuqori diqqat talab qiladigan laboratoriya o'lchovlari va tahlil ishlari uchun chegara qancha?",
+   "c": "60 dB(A) chegarasi belgilangan",
+   "w": [
+    "50 dB(A) chegarasi belgilangan",
+    "65 dB(A) chegarasi belgilangan",
+    "75 dB(A) chegarasi belgilangan"
+   ],
+   "x": "«Ilmiy, o'qituvchilik, shifokorlik va dasturchilik ishlari hamda ma'lumotlarni qayta ishlash laboratoriyalari uchun 50 dB(A), yuqori diqqat talab qiladigan laboratoriya o'lchovlari va tahlil ishlari uchun 60 dB(A) belgilangan.»"
+  }
+ ],
+ "108": [
+  {
+   "q": "Ekspress usul nimaga imkon beradi?",
+   "c": "Moddani ish joyida qisqa vaqtda taxminan aniqlashga",
+   "w": [
+    "Moddani laboratoriyada aniq usul bilan tekshirishga",
+    "Modda miqdorining yuqori qiymatini aniqlashga",
+    "Ish joyida moddaning xavf sinfini aniq belgilashga"
+   ],
+   "x": "«Ekspress usul havodagi zararli moddaning mavjudligini yoki taxminiy miqdorini ish joyining o'zida, qisqa vaqt ichida aniqlashga imkon beradi.»"
+  },
+  {
+   "q": "Tezkor usullarning asosiy cheklovi nimadan iborat?",
+   "c": "Sezgirligi yetarli darajada yuqori emasligi",
+   "w": [
+    "Natijani ish joyining o'zida olib bo'lmasligi",
+    "Avariya sharoitida rang o'zgarishi bo'lmasligi",
+    "Rang o'zgarishi umuman kuzatilmasligi"
+   ],
+   "x": "«Tezkor usullarning sezgirligi yetarli darajada yuqori emas, shu sababli ular tezlik va modda miqdori haqida taxminiy ma'lumot kerak bo'lgan hollarda ishlatiladi.»"
+  },
+  {
+   "q": "Indikator naychalarda modda miqdori haqidagi tahliliy belgi nima?",
+   "c": "Bo'yalgan qatlam uzunligi yoki rang intensivligi",
+   "w": [
+    "Qurilma quvvat holati yoki nol ko'rsatkichi",
+    "Elektrod yuzasida hosil bo'lgan elektr signali",
+    "Indikator partiyasi yoki asbob modeli yozuvi"
+   ],
+   "x": "«Ayrim naychalarda bo'yalgan qatlam uzunligi, boshqalarida rang intensivligi tahliliy belgi hisoblanadi.»"
+  },
+  {
+   "q": "Standart shkala usulida modda havodan qayerda ushlab qolinadi?",
+   "c": "Havo o'tkazilgan yutuvchi eritmada",
+   "w": [
+    "Reaktiv shimdirilgan qog'oz sirtida",
+    "Naycha ichidagi indikator kukunida",
+    "Elektrokimyoviy datchik elektrodida"
+   ],
+   "x": "«Havo yutuvchi eritmadan o'tkazilib, modda eritmada ushlanadi, so'ngra paydo bo'lgan rang standart eritmalar qatori bilan taqqoslanadi.»"
+  },
+  {
+   "q": "Indikator naychalar bilan ishlashda qaysi qurilmalardan foydalaniladi?",
+   "c": "UG-1 asbobi yoki AM-5 aspiratori",
+   "w": [
+    "Generatorli APV aspiratori yoki filtr",
+    "Elektrokimyoviy datchik yoki elektrod",
+    "Reaktiv qog'oz yoki rang shkalasi"
+   ],
+   "x": "«Indikator naychalar bilan ishlash uchun UG-1 asbobi yoki AM-5 aspiratoridan foydalaniladi.»"
+  },
+  {
+   "q": "Tavsiya qilingan nasosni mosligi tekshirilmagan boshqa nasosga almashtirish nimaga olib keladi?",
+   "c": "Konsentratsiya hisobida muntazam xatoga",
+   "w": [
+    "Naychaning yaroqlilik muddati uzayishiga",
+    "Datchikning o'zaro sezgirligi kamayishiga",
+    "Asbob yuzasida kondensat paydo bo'lishiga"
+   ],
+   "x": "«Boshqa nasos bir yurishda turlicha hajm o'tkazishi mumkin, shu sababli tashqi ko'rinishi o'xshash jihozni mosligi tekshirilmasdan almashtirish konsentratsiya hisobida muntazam xatoga olib keladi.»"
+  },
+  {
+   "q": "Elektrokimyoviy datchikda boshqa gazlar aralashgan joyda nima o'rganiladi?",
+   "c": "Ishlab chiqaruvchining o'zaro sezgirlik jadvali",
+   "w": [
+    "Indikator naychasining saqlash va yaroqlilik muddati",
+    "Standart eritmalar qatorining rang zichligi shkalasi",
+    "Reaktiv qog'ozdagi rangli dog'ning taxminiy tavsifi"
+   ],
+   "x": "«Shu sababli bir necha chiqindi aralashgan joyda ishlab chiqaruvchi ko'rsatgan o'zaro sezgirlik jadvali o'rganiladi.»"
+  },
+  {
+   "q": "Havo naycha ulanish joyidan sizib kirsa, natija qanday bo'ladi?",
+   "c": "Konsentratsiya kamaytirib ko'rsatiladi",
+   "w": [
+    "Konsentratsiya o'zgarmasdan ko'rsatiladi",
+    "Rang chegarasi keskin aniqlashadi",
+    "Naychadan o'tgan hajm ortadi"
+   ],
+   "x": "«Havo ulanish joyidan sizib kirsa, naychadan o'tgan haqiqiy hajm kamayadi va natija kamaytirib ko'rsatiladi.»"
+  },
+  {
+   "q": "Sovuq joydan issiq va nam xonaga olib kirilgan asbob ko'rsatkichi qachon yakuniy natija sifatida rasmiylashtiriladi?",
+   "c": "Qurilma barqaror ish holatiga kelgandan keyin",
+   "w": [
+    "Asbob yuzasida kondensat paydo bo'lgan zahoti",
+    "Quvvat manbai xonada almashtirilgandan keyin",
+    "Indikator partiyasi jurnalga yozilishidan oldin"
+   ],
+   "x": "«Sovuq joydan issiq va nam xonaga olib kirilgan asbob yuzasida kondensat paydo bo'lishi mumkin, shuning uchun qurilma barqaror ish holatiga kelmaguncha olingan ko'rsatkich yakuniy natija sifatida rasmiylashtirilmaydi.»"
+  },
+  {
+   "q": "Ekspress usul natijasi me'yordan oshsa yoki shubhali bo'lsa, nima qilinadi?",
+   "c": "Alohida namuna laboratoriyada aniq usulda tekshiriladi",
+   "w": [
+    "Ayni naycha bilan havo qayta so'rilib, natija tasdiqlanadi",
+    "Indikator naychaning rang ustuni yakuniy natija deb yoziladi",
+    "Nazorat davriyligi yiliga bir martaga o'zgartirib qo'yiladi"
+   ],
+   "x": "«Ekspress usul natijasi me'yordan oshsa yoki shubhali bo'lsa, tasdiqlash uchun alohida namuna aspirator orqali yutuvchi eritma yoki filtrga olinib, laboratoriyada aniq usul bilan tekshiriladi.»"
+  },
+  {
+   "q": "O'tkir ta'sir mexanizmli moddalar uchun qanday nazorat talab etiladi?",
+   "c": "Uzluksiz nazorat va oshganda signalizatsiya",
+   "w": [
+    "Oyda bir marta tanlama nazorat va tekshiruv",
+    "Choraklikda bir marta nazorat va signalizatsiya",
+    "Yiliga bir marta davriy nazorat va tekshiruv"
+   ],
+   "x": "«O'tkir ta'sir mexanizmli moddalar uchun uzluksiz nazorat va ruxsat etilgan konsentratsiya oshganda signalizatsiya talab etiladi.»"
+  }
+ ],
+ "109": [
+  {
+   "q": "Nefelometriya qanday fizik hodisani o'lchashga asoslanadi?",
+   "c": "Zarrachalar sochgan nur intensivligini",
+   "w": [
+    "Eritmaning rang zichligi darajasini",
+    "Filtrda ushlangan chang massasini",
+    "Havo namunasining normal hajmini"
+   ],
+   "x": "«Nefelometriya yoritilgan muhitdagi zarrachalar sochgan nur intensivligini o'lchashga asoslanadi.»"
+  },
+  {
+   "q": "Nefelometrda detektor qanday joylashtiriladi?",
+   "c": "Tushayotgan nur o'qiga nisbatan burchak ostida",
+   "w": [
+    "Tushayotgan nur o'qida manbaning qarshisida",
+    "Nur manbai bilan suspenziya idishi orasida",
+    "Filtr allonji ichida reometr yonida"
+   ],
+   "x": "«Nefelometrda detektor tushayotgan nur o'qida emas, unga nisbatan burchak ostida joylashadi, shu sababli o'tgan nur qayd etilmaydi.»"
+  },
+  {
+   "q": "Sochilgan nur intensivligi Is = ks × I0 × C munosabatida ks nimani bildiradi?",
+   "c": "Tizimni kalibrlash orqali topiladigan doimiyni",
+   "w": [
+    "Tushayotgan nur manbaining intensivligini",
+    "Suspenziyadagi zarrachalar konsentratsiyasini",
+    "Detektor o'rnatilgan burchak qiymatini"
+   ],
+   "x": "«Sochilgan nur intensivligi Is = ks × I0 × C munosabati bilan ifodalanadi, bunda I0 manba intensivligi, C zarracha konsentratsiyasi, ks esa tizimni kalibrlash orqali topiladigan doimiy.»"
+  },
+  {
+   "q": "Nefelometriya uchun zarrachalarning eng qulay o'lchami qancha?",
+   "c": "Taxminan 0,1 mkm dan 1 mkm gacha",
+   "w": [
+    "Taxminan 2 mkm dan 5 mkm gacha",
+    "Taxminan 10 mkm dan 30 mkm gacha",
+    "Taxminan 30 mkm dan 90 mkm gacha"
+   ],
+   "x": "«Nefelometriya uchun zarrachalarning eng qulay o'lchami taxminan 0,1 mkm dan 1 mkm gacha.»"
+  },
+  {
+   "q": "Nefelometrik loyqalik birligi qaysi suspenziya bilan sozlangan asbobda belgilanadi?",
+   "c": "Formazin suspenziyasida sozlangan asbobda",
+   "w": [
+    "Reagentli nol namunada sozlangan asbobda",
+    "Standart metall eritmasida sozlangan asbobda",
+    "Yutgich eritma namunasida sozlangan asbobda"
+   ],
+   "x": "«Nefelometrik loyqalik birligi formazin suspenziyasi bilan sozlangan asbobda belgilanadi.»"
+  },
+  {
+   "q": "Nefelometrik tahlilda nol namuna nimadan iborat?",
+   "c": "Reagentlar bilan tayyorlangan metalsiz eritmadan",
+   "w": [
+    "Formazin qo'shib tayyorlangan loyqa suspenziyadan",
+    "Metall konsentratsiyasi eng yuqori standartdan",
+    "Havo o'tkazilmagan quruq AFA filtridan"
+   ],
+   "x": "«Nol namuna sifatida reagentlar bilan tayyorlangan, metall qo'shilmagan eritma olinadi va uning signali ayriladi.»"
+  },
+  {
+   "q": "Kalibrlash grafigining chiziqli qismidan tashqarida qolgan namuna bilan nima qilinadi?",
+   "c": "Suyultirilib, qayta o'lchanadi",
+   "w": [
+    "Grafik qayta tuzilmay hisoblanadi",
+    "Nol namuna signali qo'shiladi",
+    "Natija jurnalga yozilmaydi"
+   ],
+   "x": "«Grafikning chiziqli qismidan tashqarida qolgan namunalar suyultirilib, qayta o'lchanadi»"
+  },
+  {
+   "q": "Aniqlash usulining sezgirligi PDK ga nisbatan qanday bo'lishi shart?",
+   "c": "PDK ning kamida yarmini aniqlay olishi",
+   "w": [
+    "PDK ning kamida ikki baravarini aniqlashi",
+    "PDK ning faqat o'ziga teng qiymatni aniqlashi",
+    "PDK ning kamida 75 foizini aniqlay olishi"
+   ],
+   "x": "«Aniqlash usuli aynan shu moddani aniqlashga yaroqli bo'lishi va PDK ning kamida yarmini aniqlay oladigan sezgirlikka ega bo'lishi shart.»"
+  },
+  {
+   "q": "Aniqlash usulining umumiy xatosi qaysi chegaradan oshmasligi lozim?",
+   "c": "25 foizdan oshmasligi",
+   "w": [
+    "10 foizdan oshmasligi",
+    "50 foizdan oshmasligi",
+    "75 foizdan oshmasligi"
+   ],
+   "x": "«Aniqlashning umumiy xatosi 25 foizdan oshmasligi lozim.»"
+  },
+  {
+   "q": "Zaharli moddalar uchun bitta nuqtadagi namuna olish muddati qancha?",
+   "c": "Jami 15 daqiqa davomida",
+   "w": [
+    "Jami 30 daqiqa davomida",
+    "Jami ikki soat davomida",
+    "Jami butun smena davomida"
+   ],
+   "x": "«Bitta nuqtadagi konsentratsiya zaharli moddalar uchun jami 15 daqiqa, asosan fibrogen ta'sirli aerozollar uchun 30 daqiqa davomida olingan namuna bilan tavsiflanadi.»"
+  },
+  {
+   "q": "Bir yo'nalishda ta'sir etuvchi bir nechta metall bo'lsa, natija qanday baholanadi?",
+   "c": "PDK ga nisbatlar yig'indisi birdan oshmasligi tekshiriladi",
+   "w": [
+    "Har bir modda konsentratsiyalari qo'shilib, PDK bilan solishtiriladi",
+    "Faqat eng yuqori konsentratsiyali metall PDK bilan solishtiriladi",
+    "Konsentratsiyalarning arifmetik o'rtachasi bitta PDK ga olinadi"
+   ],
+   "x": "«Bir yo'nalishda ta'sir etuvchi bir nechta modda bo'lsa, ularning haqiqiy konsentratsiyalari PDK ga nisbatan olinadi va nisbatlar yig'indisi birdan oshmasligi talab etiladi.»"
+  }
+ ],
+ "110": [
+  {
+   "q": "Yorug'lik koeffitsiyenti qanday nisbat bilan ifodalanadi?",
+   "c": "Deraza oynalangan yuzasining pol yuzasiga nisbati",
+   "w": [
+    "Deraza oynalangan yuzasining devor yuzasiga nisbati",
+    "Ichki yoritilganlikning tashqi yoritilganlikka nisbati",
+    "Deraza romi va ustunchalari maydonining shiftga nisbati"
+   ],
+   "x": "«Yorug'lik koeffitsiyenti xonaning tabiiy yoritilishini geometrik jihatdan tavsiflaydi va deraza oynalangan yuzasining pol yuzasiga nisbati bilan ifodalanadi.»"
+  },
+  {
+   "q": "Yorug'lik koeffitsiyentini hisoblashda oynalangan yuza qanday o'lchanadi?",
+   "c": "Rom va ustunchalarsiz, shaffof qism bo'yicha",
+   "w": [
+    "Deraza romi bilan birga, tashqi o'lcham bo'yicha",
+    "Devordagi deraza o'rni maydoni bo'yicha",
+    "Oynaning faqat balandligi va soni bo'yicha"
+   ],
+   "x": "«Oynalangan yuza faqat shaffof qism bo'yicha olinadi, ya'ni deraza romi va ustunchalar maydoni hisobga kiritilmaydi.»"
+  },
+  {
+   "q": "Uzunligi 12 m, eni 8 m bo'lgan xonada jami 12 m² oyna bo'lsa, koeffitsiyent qancha bo'ladi?",
+   "c": "1:8 ga teng",
+   "w": [
+    "1:6 ga teng",
+    "1:12 ga teng",
+    "1:96 ga teng"
+   ],
+   "x": "«Har birida 2 m² oyna bor oltita deraza jami 12 m² beradi va koeffitsiyent 12/96 = 0,125 yoki 1:8 ga teng chiqadi.»"
+  },
+  {
+   "q": "O'quv xonalari uchun yorug'lik koeffitsiyentining belgilangan qiymati qanday?",
+   "c": "Kamida 1:6 nisbatda bo'lishi",
+   "w": [
+    "Kamida 1:8 nisbatda bo'lishi",
+    "Kamida 1:10 nisbatda bo'lishi",
+    "Kamida 1:12 nisbatda bo'lishi"
+   ],
+   "x": "«O'quv xonalari uchun yorug'lik koeffitsiyenti, ya'ni oynalangan yuzaning pol yuzasiga nisbati, kamida 1:6 bo'lishi belgilangan.»"
+  },
+  {
+   "q": "Tabiiy yoritilganlik koeffitsiyenti qaysi birlikda ifodalanadi?",
+   "c": "Foizda ifodalanadi",
+   "w": [
+    "Lyuksda ifodalanadi",
+    "Kvadrat metrda ifodalanadi",
+    "Nisbat ko'rinishida ifodalanadi"
+   ],
+   "x": "«U foizda ifodalanadi va ichki yoritilganlikning tashqi yoritilganlikka bog'liq ulushini ko'rsatadi.»"
+  },
+  {
+   "q": "Shartli ish yuzasi poldan qanday balandlikdagi gorizontal tekislik hisoblanadi?",
+   "c": "0,8 m balandlikdagi",
+   "w": [
+    "0,5 m balandlikdagi",
+    "1 m balandlikdagi",
+    "2 m balandlikdagi"
+   ],
+   "x": "«Shartli ish yuzasi poldan 0,8 m balandlikdagi gorizontal tekislikdir.»"
+  },
+  {
+   "q": "Nazorat nuqtalari soni kamida nechta bo'lishi kerak?",
+   "c": "Kamida beshta nuqta olinadi",
+   "w": [
+    "Kamida uchta nuqta olinadi",
+    "Kamida oltita nuqta olinadi",
+    "Kamida o'nta nuqta olinadi"
+   ],
+   "x": "«Nazorat nuqtalari soni kamida beshta bo'lishi, ular orasida yoritilganlik me'yorlanadigan nuqta ham bo'lishi shart.»"
+  },
+  {
+   "q": "Tabiiy yoritilganlikni o'lchash uchun qanday kunlar tanlanadi?",
+   "c": "Osmonni sidirg'a bulut qoplagan kunlar",
+   "w": [
+    "Osmon to'liq ochiq va quyoshli kunlar",
+    "Osmonda bulut tarqoq bo'lgan kunlar",
+    "Osmon yorug'ligi kun davomida o'zgaradigan kunlar"
+   ],
+   "x": "«O'lchash uchun osmonning hammasini qoplagan sidirg'a bulutli kunlar tanlanadi.»"
+  },
+  {
+   "q": "Ichki va tashqi yoritilganlik nima uchun bir vaqtda o'lchanadi?",
+   "c": "Tashqi yoritilganlik kun davomida o'zgarib turishi sababli",
+   "w": [
+    "Fotoelement filtrlari yorug'likni susaytirib turishi sababli",
+    "Devor va shiftning nur qaytarishi o'zgarmasligi sababli",
+    "Deraza oynalari yuzasi xonada turlicha bo'lishi sababli"
+   ],
+   "x": "«Xona ichidagi nuqtada va tashqarida yoritilganlik bir vaqtda o'lchanadi, chunki kun davomida tashqi yoritilganlik o'zgarib turadi.»"
+  },
+  {
+   "q": "Nazorat nuqtasida 240 lx, tashqarida 12 000 lx bo'lsa, tabiiy yoritilganlik koeffitsiyenti qancha?",
+   "c": "2 foizga teng bo'ladi",
+   "w": [
+    "5 foizga teng bo'ladi",
+    "0,5 foizga teng bo'ladi",
+    "20 foizga teng bo'ladi"
+   ],
+   "x": "«Agar nazorat nuqtasida 240 lx, tashqarida 12 000 lx o'lchansa, koeffitsiyent 2 foizga teng bo'ladi.»"
+  },
+  {
+   "q": "Bir tomonlama yon yoritiladigan o'quv xonasida eng chekka stoldagi koeffitsiyent kamida qancha bo'lishi kerak?",
+   "c": "Kamida 1,5 foiz bo'lishi",
+   "w": [
+    "Kamida 0,1 foiz bo'lishi",
+    "Kamida 0,5 foiz bo'lishi",
+    "Kamida 10 foiz bo'lishi"
+   ],
+   "x": "«O'quv xonalarida bir tomonlama yon yoritishda eng chekka stol yuzasidagi koeffitsiyent kamida 1,5 foiz bo'lishi belgilangan, ikki tomonlama yon yoritishda ko'rsatkich o'rta qatorlarda hisoblanadi.»"
+  }
+ ]
+}
