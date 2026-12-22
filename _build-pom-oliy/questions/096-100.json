@@ -1,0 +1,562 @@
+{
+ "100": [
+  {
+   "q": "Bir nuqtada turli maqsadlar uchun suv sinamasi olinganda birinchi navbatda qaysi tahlil sinamasi olinadi?",
+   "c": "bakteriologik tahlil sinamasi",
+   "w": [
+    "kimyoviy-analitik tahlil sinamasi",
+    "radiologik tahlil sinamasi",
+    "parazitologik tahlil sinamasi"
+   ],
+   "x": "«Bir nuqtada turli maqsadlar uchun sinama olinganda birinchi navbatda bakteriologik tahlil uchun suv olinadi.»"
+  },
+  {
+   "q": "Mikrobiologik sinama olishdan oldin plastmassa kran qanday ishlanadi?",
+   "c": "70 foizli etil spirti bilan dezinfeksiyalanadi",
+   "w": [
+    "yonayotgan spirtli tampon bilan kuydiriladi",
+    "tekshiriladigan suv bilan ikki marta chayiladi",
+    "natriy tiosulfat eritmasi bilan ishlov beriladi"
+   ],
+   "x": "«plastmassa kran 70 foizli etil spirti bilan dezinfeksiya qilinadi»"
+  },
+  {
+   "q": "Bakteriologik tahlil uchun shisha idishning hajmi kamida qancha bo'lishi kerak?",
+   "c": "500 sm3",
+   "w": [
+    "100 sm3",
+    "1000 sm3",
+    "5000 sm3"
+   ],
+   "x": "«Bakteriologik tahlil uchun hajmi kamida 500 sm3 bo'lgan, zich yopiladigan sterillashga chidamli shisha idishlar qo'llaniladi»"
+  },
+  {
+   "q": "Kimyoviy moddalar bilan zararsizlantirilgan suv uchun sterillashdan oldin idishga nima kiritiladi?",
+   "c": "natriy tiosulfat",
+   "w": [
+    "etil spirti",
+    "qoldiq xlor",
+    "yonayotgan spirtli tampon"
+   ],
+   "x": "«Suv kimyoviy moddalar bilan zararsizlantirilgan bo'lsa, idishga sterillashdan oldin 500 sm3 suvga 10 mg natriy tiosulfat kiritiladi»"
+  },
+  {
+   "q": "Parazitologik nazorat uchun kamida qancha hajmda suv olinadi?",
+   "c": "50 dm3",
+   "w": [
+    "10 dm3",
+    "25 dm3",
+    "5 dm3"
+   ],
+   "x": "«Parazitologik nazorat zarur bo'lganda kamida 50 dm3 suv olinadi.»"
+  },
+  {
+   "q": "Bakteriologik sinamalar qanday haroratda sovutgichli konteynerlarda tashiladi?",
+   "c": "4–10 darajada",
+   "w": [
+    "0–2 darajada",
+    "10–20 darajada",
+    "20–25 darajada"
+   ],
+   "x": "«Bakteriologik sinamalar sovutgichli konteynerlarda 4–10 darajada tashiladi»"
+  },
+  {
+   "q": "Xizmat ko'rsatiladigan aholi 20–50 ming kishi bo'lsa, taqsimlash tarmog'idan oyiga kamida nechta sinama olinadi?",
+   "c": "30 ta sinama",
+   "w": [
+    "10 ta sinama",
+    "100 ta sinama",
+    "200 ta sinama"
+   ],
+   "x": "«Taqsimlash tarmog'idan har oyda olinadigan sinamalarning eng kam soni xizmat ko'rsatiladigan aholiga qarab tanlanadi: 10 ming kishigacha 2 ta, 10–20 ming kishiga 10 ta, 20–50 ming kishiga 30 ta, 50–100 ming kishiga 100 ta, 100 ming kishidan ortiq bo'lsa 200 ta.»"
+  },
+  {
+   "q": "Suvning organoleptik ko'rsatkichlariga qaysi ko'rsatkichlar guruhi kiradi?",
+   "c": "ta'm, hid, rangdorlik va loyqalik",
+   "w": [
+    "pH, temir, qattiqlik va minerallanish",
+    "harorat, qoldiq xlor, pH va temir",
+    "viruslar, parazitlar, temir va qattiqlik"
+   ],
+   "x": "«Suvning organoleptik ko'rsatkichlariga ta'm, hid, rangdorlik va loyqalik kiradi»"
+  },
+  {
+   "q": "Ichimlik suvida rangdorlik odatda qaysi qiymatdan oshmaydi?",
+   "c": "20 darajadan",
+   "w": [
+    "25 darajadan",
+    "10 darajadan",
+    "35 darajadan"
+   ],
+   "x": "«Loyqalik 1,5 mg/dm3 dan, rangdorlik esa 20 darajadan oshmaydi»"
+  },
+  {
+   "q": "Ichimlik suvida ta'm va hidning me'yoriy chegarasi necha ball?",
+   "c": "2 balldan oshmasligi kerak",
+   "w": [
+    "3 balldan oshmasligi kerak",
+    "4 balldan oshmasligi kerak",
+    "5 balldan oshmasligi kerak"
+   ],
+   "x": "«Ichimlik suvida ta'm va hid 2 balldan oshmasligi kerak.»"
+  },
+  {
+   "q": "Nima uchun hid, ta'm va loyqalik sinama olingandan keyin imkon qadar tez aniqlanadi?",
+   "c": "saqlashda organoleptik xossalar o'zgarishi mumkin",
+   "w": [
+    "aks holda me'yordan vaqtincha chetlanishga yo'l qo'yiladi",
+    "saqlashda o'lchov birliklari almashtirilishi mumkin",
+    "aks holda dalolatnomada bo'sh qatorlar qoldiriladi"
+   ],
+   "x": "«Hid, ta'm va loyqalik sinama olingandan keyin imkon qadar tez aniqlanadi, chunki saqlash davomida suvning organoleptik xossalari o'zgarishi mumkin.»"
+  }
+ ],
+ "096": [
+  {
+   "q": "Vaqt davomida havo haroratining o'zgarishini aniqlash uchun qaysi asbob qo'llanadi?",
+   "c": "yozib boruvchi termograf",
+   "w": [
+    "yozib boruvchi gigrograf",
+    "kosachali anemometr",
+    "sharsimon katatermometr"
+   ],
+   "x": "«Havo harorati simobli va spirtli termometrlar bilan o'lchanadi, vaqt davomidagi o'zgarishni aniqlash uchun esa yozib boruvchi asbob termograf qo'llanadi.»"
+  },
+  {
+   "q": "Vertikal bo'yicha harorat farqini aniqlashda o'lchash qaysi balandliklarda o'tkaziladi?",
+   "c": "poldan 0,1, 1,0 va 1,7 m",
+   "w": [
+    "poldan 0,5, 1,0 va 2,0 m",
+    "poldan 0,1, 1,5 va 2,5 m",
+    "poldan 1,0, 1,5 va 2,5 m"
+   ],
+   "x": "«Vertikal bo'yicha harorat farqini aniqlash uchun o'lchash poldan 0,1, 1,0 va 1,7 m balandliklarda o'tkaziladi.»"
+  },
+  {
+   "q": "Mikroiqlimni baholashda vertikal harorat gradientiga qanday talab qo'yiladi?",
+   "c": "2,5 °C dan oshmasligi kerak",
+   "w": [
+    "1,5 °C dan oshmasligi kerak",
+    "3 °C dan oshmasligi kerak",
+    "5 °C dan oshmasligi kerak"
+   ],
+   "x": "«Vertikal gradient 2,5 °C dan, gorizontal gradient 1,5 °C dan oshmasligi kerak, aks holda oyoqlarning sovishi va shamollash xavfi ortadi.»"
+  },
+  {
+   "q": "Sanitariya amaliyotida nisbiy namlikni aniqlashning asosiy asbobi qaysi?",
+   "c": "Assman aspiratsion psixrometri",
+   "w": [
+    "yozib boruvchi haftalik termograf",
+    "parrakli ventilyatsiya anemometri",
+    "silindrsimon katatermometr"
+   ],
+   "x": "«Nisbiy namlik psixrometr yoki gigrometr bilan aniqlanadi, sanitariya amaliyotida esa Assman aspiratsion psixrometri asosiy asbob hisoblanadi.»"
+  },
+  {
+   "q": "Mutlaq namlik formulasidagi B kattaligi nimani bildiradi?",
+   "c": "o'lchash paytidagi barometrik bosimni",
+   "w": [
+    "quruq termometr bo'yicha maksimal taranglikni",
+    "ho'l termometr bo'yicha maksimal taranglikni",
+    "havoning sovitish qobiliyatini"
+   ],
+   "x": "«Bunda M(ho'l) jadvaldan ho'l termometr harorati bo'yicha olinadigan suv bug'ining maksimal tarangligi, 0,5 psixrometrik koeffitsiyent, B esa o'lchash paytidagi barometrik bosim hisoblanadi»"
+  },
+  {
+   "q": "Nisbiy namlikni hisoblash formulasi qaysi qatorda to'g'ri keltirilgan?",
+   "c": "R = (A : M(quruq)) · 100 foiz",
+   "w": [
+    "R = (M(quruq) : A) · 100 foiz",
+    "R = (A : M(ho'l)) · 100 foiz",
+    "R = (M(ho'l) : A) · 100 foiz"
+   ],
+   "x": "«Nisbiy namlik R = (A : M(quruq)) · 100 foiz formulasi bilan topiladi»"
+  },
+  {
+   "q": "Anemometr bilan o'lchashda sanagich qachon ishga tushiriladi?",
+   "c": "parrak to'liq aylana boshlagach",
+   "w": [
+    "spirt idishning yarmiga ko'tarilgach",
+    "asbob quruq artilib osilgach",
+    "ho'l doka suv bilan ho'llangach"
+   ],
+   "x": "«Anemometr ko'rsatkichi yozib olinadi, asbob o'lchash joyiga o'rnatiladi, parrak to'liq aylana boshlagach sanagich va sekundomer birga ishga tushiriladi»"
+  },
+  {
+   "q": "Havoning 0,3 m/s dan kam tezligini, ayniqsa turli yo'nalishli oqimlarda, qaysi asboblar bilan o'lchash lozim?",
+   "c": "elektr anemometrlar yoki katatermometrlar",
+   "w": [
+    "kosachali va parrakli anemometr asboblari",
+    "aspiratsion psixrometr yoki gigrometr",
+    "simobli va spirtli termometrlar"
+   ],
+   "x": "«Havoning juda kichik tezligi (0,3 m/s dan kam), ayniqsa turli yo'nalishdagi oqimlar mavjud bo'lsa, elektr anemometrlar yoki sharsimon va silindrsimon katatermometrlar bilan o'lchanadi.»"
+  },
+  {
+   "q": "Katatermometr bilan o'lchashda qaysi vaqt sekundomer yordamida aniqlanadi?",
+   "c": "spirtning 38 dan 35 gacha tushish vaqti",
+   "w": [
+    "spirtning idish yarmigacha ko'tarilish vaqti",
+    "parrakning to'liq aylana boshlash vaqti",
+    "ho'l termometr ko'rsatishi yoziladigan vaqt"
+   ],
+   "x": "«Spirtning shkaladagi 38 dan 35 gacha belgidan tushishiga ketgan vaqt a soniya bilan o'lchanadi»"
+  },
+  {
+   "q": "Nima uchun atmosfera bosimi mikroiqlimning boshqariladigan omillariga kirmaydi?",
+   "c": "germetik bo'lmagan xonada tashqi bosimga teng",
+   "w": [
+    "uni barometr bilan o'lchashning imkoni yo'q",
+    "namlik hisobida tuzatma sifatida ishlatilmaydi",
+    "xona havosi harorati va namligiga ta'sir qiladi"
+   ],
+   "x": "«Germetik yopilmaydigan xonalarda bosim tashqaridagi bosim bilan bir xil bo'ladi va uni boshqarib bo'lmaydi, shuning uchun u mikroiqlimning boshqariladigan omillari qatoriga kirmaydi»"
+  },
+  {
+   "q": "Maydoni 101-400 m² bo'lgan ishlab chiqarish xonasida kamida nechta o'lchash maydonchasi tanlanadi?",
+   "c": "kamida 8 ta maydoncha",
+   "w": [
+    "kamida 4 ta maydoncha",
+    "kamida 6 ta maydoncha",
+    "kamida 10 ta maydoncha"
+   ],
+   "x": "«Maydoni 100 m² gacha bo'lgan xonada kamida 4 ta, 101-400 m² da kamida 8 ta o'lchash maydonchasi tanlanadi»"
+  }
+ ],
+ "097": [
+  {
+   "q": "Havo namligining qaysi ko'rsatkichi bir kub metr havodagi suv bug'lari miqdorini bildiradi?",
+   "c": "absolyut namlik",
+   "w": [
+    "maksimal namlik",
+    "nisbiy namlik",
+    "to'yinish bosimi"
+   ],
+   "x": "«Absolyut namlik bir kub metr havodagi suv bug'lari miqdorini bildiradi»"
+  },
+  {
+   "q": "Nisbiy namlikni aniqlashning psixrometrik usuli nimaga asoslanadi?",
+   "c": "ikki termometr ko'rsatishlari orasidagi farq",
+   "w": [
+    "gigrograf diagramma lentasidagi qiymatlar",
+    "ventilyator tezligining pasayish darajasi",
+    "matoda tuz qatlami hosil bo'lish tezligi"
+   ],
+   "x": "«Nisbiy namlikni aniqlashning psixrometrik usuli ikkita termometr ko'rsatishlari orasidagi farqqa asoslanadi.»"
+  },
+  {
+   "q": "Nima uchun Assman psixrometri nurlanish manbalari bor joyda ham ishonchliroq natija beradi?",
+   "c": "termometr uchlari maxsus qoplama bilan yopilgan",
+   "w": [
+    "termometrlar ikkitasi yonma-yon ochiq joylashgan",
+    "havo harakati unda tabiiy ravishda kechadi",
+    "ko'rsatishlar uzoqroq vaqt davomida yoziladi"
+   ],
+   "x": "«Termometr uchlari maxsus qoplama bilan yopilgani sababli infraqizil nurlanish ta'siri kamayadi»"
+  },
+  {
+   "q": "Nam termometr sharchasini ho'llashda distillangan suv ishlatilishining sababi nima?",
+   "c": "matoda tuz qatlami hosil bo'lishining oldini olish",
+   "w": [
+    "termometrlarga infraqizil nurlanishni kamaytirish",
+    "ventilyator tezligining pasayishiga yo'l qo'ymaslik",
+    "o'lchovchining nafasi ta'sirini kamaytirish"
+   ],
+   "x": "«Distillangan suv ishlatilishi mato yuzasida tuz qatlami hosil bo'lishining oldini oladi va bug'lanish tezligini barqaror saqlaydi»"
+  },
+  {
+   "q": "Avgust psixrometrida ko'rsatishlar qancha vaqtdan so'ng o'qiladi?",
+   "c": "15–20 daqiqadan so'ng",
+   "w": [
+    "3–4 daqiqadan so'ng",
+    "7–8 daqiqadan so'ng",
+    "30–40 daqiqadan so'ng"
+   ],
+   "x": "«Avgust psixrometrida o'qish 15–20 daqiqadan so'ng»"
+  },
+  {
+   "q": "Psixrometrik jadvalda nisbiy namlikni topishda qator qaysi qiymat bo'yicha tanlanadi?",
+   "c": "quruq termometr harorati bo'yicha",
+   "w": [
+    "nam termometr harorati bo'yicha",
+    "ikki termometr farqi bo'yicha",
+    "o'lchash balandligi bo'yicha"
+   ],
+   "x": "«Quruq va nam termometr ko'rsatishlari yozib olingach, psixrometrik jadvalda quruq termometr harorati bo'yicha qator, ikki termometr orasidagi farq bo'yicha ustun tanlanadi.»"
+  },
+  {
+   "q": "Jadvaldagi oraliq qiymatlar uchun nisbiy namlik qanday aniqlanadi?",
+   "c": "kataklar orasida chiziqli interpolyatsiya qilinadi",
+   "w": [
+    "psixrometrik koeffitsient asbob pasportidan olinadi",
+    "eng katta va eng kichik qiymatlar o'rtachasi olinadi",
+    "sutkalik gigrograf diagrammasidagi qiymat olinadi"
+   ],
+   "x": "«Oraliq qiymatlar uchun qo'shni kataklar orasida chiziqli interpolyatsiya qo'llanadi»"
+  },
+  {
+   "q": "Psixrometrik jadval bo'lmaganda ishlatiladigan psixrometrik koeffitsient qayerdan olinadi?",
+   "c": "asbob pasportidan",
+   "w": [
+    "psixrometrik jadvaldan",
+    "bayonnoma yozuvlaridan",
+    "gigrograf lentasidan"
+   ],
+   "x": "«Psixrometrik koeffitsientning aniq qiymati bo'yicha mos me'yoriy hujjat topilmadi, shu sababli u asbob pasportidan olinadi»"
+  },
+  {
+   "q": "Ish zonasida sovuq davrda nisbiy namlikning ruxsat etilgan eng yuqori qiymati qancha?",
+   "c": "75 % ni tashkil etadi",
+   "w": [
+    "60 % ni tashkil etadi",
+    "65 % ni tashkil etadi",
+    "85 % ni tashkil etadi"
+   ],
+   "x": "«Ishlab chiqarish xonalari ish zonasida nisbiy namlikning optimal qiymati 40–60 % oralig'ida bo'ladi, sovuq davrda ruxsat etilgan eng yuqori qiymat 75 % ni tashkil etadi.»"
+  },
+  {
+   "q": "Havo harorati 31 daraja bo'lganda nisbiy namlikka qanday talab qo'yiladi?",
+   "c": "35 % dan oshmasligi kerak",
+   "w": [
+    "30 % dan oshmasligi kerak",
+    "40 % dan oshmasligi kerak",
+    "60 % dan oshmasligi kerak"
+   ],
+   "x": "«Havo harorati 32 daraja bo'lganda nisbiy namlik 30 % dan, 31 darajada 35 % dan, 30 darajada 40 % dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Termograf va gigrograf yozuvlari qaysi asbob natijalari bilan majburiy solishtiriladi?",
+   "c": "aspiratsion psixrometr",
+   "w": [
+    "Avgust psixrometri asbobi",
+    "psixrometrik jadval",
+    "sekundomer va soat"
+   ],
+   "x": "«Bunda yozuv asboblarining ko'rsatishlari aspiratsion psixrometr natijalari bilan majburiy ravishda solishtiriladi»"
+  }
+ ],
+ "098": [
+  {
+   "q": "Korxonaning ifloslantiruvchi manbalarini tekshirishda chiqindi manbalari bo'yicha nimalar yoziladi?",
+   "c": "soni, joylashuvi va chiqarish balandligi",
+   "w": [
+    "havo sarfi, yutuvchi muhit va asbob turi",
+    "sinama belgisi va uni saqlash shartlari",
+    "ishga tushirish sanasi va tahlil muddati"
+   ],
+   "x": "«chiqindi manbalarining soni, joylashuvi va chiqarish balandligi yoziladi»"
+  },
+  {
+   "q": "II xavflilik sinfiga mansub obyektning sanitariya-himoya zonasi kengligi qancha?",
+   "c": "500 m",
+   "w": [
+    "300 m",
+    "1000 m",
+    "100 m"
+   ],
+   "x": "«I sinf uchun 1000 m, II sinf uchun 500 m, III sinf uchun 300 m, IV sinf uchun 100 m, V sinf uchun 50 m.»"
+  },
+  {
+   "q": "Sanitariya-himoya zonasini kamaytirish uchun I va II sinf obyektlarida har bir ingredient bo'yicha kamida necha kunlik tekshiruv o'tkaziladi?",
+   "c": "kamida ellik kunlik",
+   "w": [
+    "kamida o'ttiz kunlik",
+    "kamida o'n kunlik",
+    "kamida o'n besh kunlik"
+   ],
+   "x": "«I va II sinf obyektlarida har bir ingredient bo'yicha alohida nuqtada kamida ellik kunlik»"
+  },
+  {
+   "q": "Atmosfera havosida bir martalik eng yuqori konsentratsiya qancha davomlilikdagi sinama bilan aniqlanadi?",
+   "c": "yigirma-o'ttiz daqiqalik",
+   "w": [
+    "o'n besh daqiqalik",
+    "yigirma to'rt soatlik",
+    "o'n-o'n besh daqiqalik"
+   ],
+   "x": "«Bir martalik eng yuqori konsentratsiya yigirma-o'ttiz daqiqalik sinama olishda aniqlangan eng katta qiymatni bildiradi»"
+  },
+  {
+   "q": "Ish zonasi pol yoki maydoncha sathidan qaysi balandlikkacha bo'lgan bo'shliq hisoblanadi?",
+   "c": "ikki metrgacha",
+   "w": [
+    "bir metrgacha",
+    "o'n metrgacha",
+    "besh metrgacha"
+   ],
+   "x": "«Ish zonasi deb pol yoki maydoncha sathidan ikki metrgacha bo'lgan, doimiy yoki vaqtincha ish joylari joylashgan bo'shliq tushuniladi»"
+  },
+  {
+   "q": "Ish zonasida asosan fibrogen ta'sirli aerozollar uchun sinama olishning umumiy davomiyligi qancha?",
+   "c": "o'ttiz daqiqa",
+   "w": [
+    "o'n besh daqiqa",
+    "yigirma daqiqa",
+    "ellik daqiqa"
+   ],
+   "x": "«zaharli moddalar uchun o'n besh daqiqa, asosan fibrogen ta'sirli aerozollar uchun o'ttiz daqiqa»"
+  },
+  {
+   "q": "II xavflilik sinfiga mansub modda bo'lganda ish zonasi havosi qanday davriylikda nazorat qilinadi?",
+   "c": "oyda kamida bir marta",
+   "w": [
+    "o'n kunda kamida bir marta",
+    "chorakda kamida bir marta",
+    "yilda kamida bir marta"
+   ],
+   "x": "«I sinf uchun o'n kunda kamida bir marta, II sinf uchun oyda kamida bir marta, III va IV sinflar uchun chorakda kamida bir marta.»"
+  },
+  {
+   "q": "Keskin yo'naltirilgan ta'sir mexanizmiga ega moddalar havoga tushishi mumkin bo'lsa, qanday nazorat ta'minlanadi?",
+   "c": "signal beruvchi uzluksiz nazorat",
+   "w": [
+    "chorakda bir marta davriy nazorat",
+    "bir martalik qisqa muddatli sinama",
+    "smena boshida ketma-ket uchta sinama"
+   ],
+   "x": "«Keskin yo'naltirilgan ta'sir mexanizmiga ega moddalar havoga tushishi mumkin bo'lsa, ruxsat etilgan konsentratsiyadan oshganda signal beradigan uzluksiz nazorat ta'minlanadi.»"
+  },
+  {
+   "q": "Sinama olish dalolatnomasini to'ldirish qachon yakunlanadi?",
+   "c": "sinama olish tugagandan so'ng darhol",
+   "w": [
+    "laboratoriya tahlili natijasi olingach",
+    "nusxalar tashkilotga topshirilgandan keyin",
+    "keyingi tekshiruv boshlanishidan oldin"
+   ],
+   "x": "«Dalolatnoma sinama olish joyida, jarayon boshlanishidan oldin boshlanib, tugagandan so'ng darhol yakunlanadi.»"
+  },
+  {
+   "q": "Namuna olish rejadan chetga chiqqan bo'lsa, dalolatnomada nima qilinadi?",
+   "c": "o'zgarish sababi izohlanadi",
+   "w": [
+    "natija yagona birlikda yoziladi",
+    "sinama belgisi qayta yoziladi",
+    "chiqindilarni kamaytirish rejasi tuziladi"
+   ],
+   "x": "«Namuna olish rejadan chetga chiqqan bo'lsa, o'zgarish sababi izohlanadi»"
+  },
+  {
+   "q": "Yangi obyektni sinovdan o'tkazishda loyihadan chetga chiqish yoki nuqsonlar aniqlansa, sanitariya nazorati organlari qanday xulosa tuzadi?",
+   "c": "obyektni ishga tushirish mumkin emasligi haqida",
+   "w": [
+    "sanitariya-himoya zonasini kamaytirish haqida",
+    "laboratoriya kuzatuvini o'ttiz kunga qisqartirish haqida",
+    "tozalash qurilmalari uzluksiz ishlayotgani haqida"
+   ],
+   "x": "«Loyihadan chetga chiqish yoki nuqsonlar bo'lsa, sanitariya nazorati organlari obyektni ishga tushirishning mumkin emasligi haqida xulosa tuzadi»"
+  }
+ ],
+ "099": [
+  {
+   "q": "Bir mahsulotdan bir necha maqsadda namuna olinsa, birinchi bo'lib qaysi tahlil namunasi olinadi?",
+   "c": "mikrobiologik tahlil namunasi",
+   "w": [
+    "fizik-kimyoviy tahlil namunasi",
+    "organoleptik tahlil namunasi",
+    "kaloriyani aniqlash namunasi"
+   ],
+   "x": "«Bir mahsulotdan bir necha maqsadda namuna olinadigan bo'lsa, mikrobiologik tahlil uchun namuna fizik-kimyoviy va organoleptik tahlil namunalaridan oldin olinadi.»"
+  },
+  {
+   "q": "Idish va asboblarni avtoklavda bug' bilan sterillash qaysi tartibda bajariladi?",
+   "c": "121 darajada 30 daqiqa",
+   "w": [
+    "130 darajada 60 daqiqa",
+    "170–175 darajada 60 daqiqa",
+    "121 darajada 10 daqiqa"
+   ],
+   "x": "«Idish va asboblar bug' bilan avtoklavda 121 darajada 30 daqiqa»"
+  },
+  {
+   "q": "Iste'mol qadog'idagi mahsulot uchun namuna miqdori belgilanmagan bo'lsa, kamida qancha olinadi?",
+   "c": "kamida bitta dona",
+   "w": [
+    "1000 g gacha",
+    "kamida 100 g",
+    "kamida besh porsiya"
+   ],
+   "x": "«Belgilanmagan hollarda iste'mol qadog'idagi mahsulotdan kamida bitta dona, transport qadog'idagi mahsulotdan esa 1000 g yoki 1000 sm3 gacha olinadi»"
+  },
+  {
+   "q": "Birinchi taomdan namuna olishdan oldin qozon mazmuni bilan nima qilinadi?",
+   "c": "yaxshilab aralashtiriladi",
+   "w": [
+    "quyuqlashguncha bug'latiladi",
+    "izotermik idishga solinadi",
+    "45–50 darajagacha isitiladi"
+   ],
+   "x": "«Birinchi taom namunasi olishdan oldin qozon mazmuni yaxshilab aralashtiriladi»"
+  },
+  {
+   "q": "Ta'lim muassasalari oshxonasida salat va garnirlardan sutkalik namuna kamida qancha olinadi?",
+   "c": "kamida 100 g",
+   "w": [
+    "kamida 5 g",
+    "to'liq hajmda",
+    "kamida 1000 g"
+   ],
+   "x": "«salat, birinchi va uchinchi taomlar hamda garnirlardan esa kamida 100 g olinadi»"
+  },
+  {
+   "q": "Sutkalik namunalar muzlatkichda qanday haroratda saqlanadi?",
+   "c": "+2 dan +6 darajagacha",
+   "w": [
+    "0 dan +2 darajagacha",
+    "+8 dan +12 darajagacha",
+    "minus 15 darajagacha"
+   ],
+   "x": "«+2 dan +6 darajagacha haroratda saqlanadi»"
+  },
+  {
+   "q": "Qiyin pishadigan mahsulotlardan tayyorlangan taom kaloriya tahliliga qanday tayyorlanadi?",
+   "c": "isitilib, suyuq va quyuq qismlarga bo'linadi",
+   "w": [
+    "sovitilib, go'shtsiz va smetanasiz olinadi",
+    "muzlatilib, izotermik idishda saqlanadi",
+    "qum bilan aralashtirilib quritib olinadi"
+   ],
+   "x": "«Qiyin pishadigan mahsulotlardan tayyorlangan taomlar 45–50 darajagacha isitilib, suyuq va quyuq qismlarga bo'linadi»"
+  },
+  {
+   "q": "Kaloriya tahlilida taomdagi oqsil qaysi usulda aniqlanadi?",
+   "c": "kyeldal usulida",
+   "w": [
+    "Gerber usulida",
+    "quritish usulida",
+    "organoleptik usulda"
+   ],
+   "x": "«yog' Gerber usuli bilan, oqsil esa kyeldal usuli bilan aniqlanadi»"
+  },
+  {
+   "q": "Tayyor taomlarni mikrobiologik tekshirish kamida qanday davriylikda o'tkaziladi?",
+   "c": "chorakda bir marta",
+   "w": [
+    "yiliga ikki marta",
+    "yiliga bir marta",
+    "o'n kunda bir marta"
+   ],
+   "x": "«Mikrobiologik tekshirish kamida chorakda bir marta o'tkaziladi.»"
+  },
+  {
+   "q": "Uchinchi taomlar vitaminlashtirilganda qaysi harakat taqiqlanadi?",
+   "c": "vitaminlashtirilgan taomni qayta isitish",
+   "w": [
+    "premiksni retsept bo'yicha tortish",
+    "porsiyalarga bir tekis taqsimlash",
+    "sana va vaqtni maxsus jurnalda qayd etish"
+   ],
+   "x": "«vitaminlashtirilgan taomni qayta isitish mumkin emas»"
+  },
+  {
+   "q": "Vitaminlashtirish sifatini laboratoriyada nazorat qilish uchun uchinchi taomdan namuna qanday davriylikda olinadi?",
+   "c": "yiliga ikki marta",
+   "w": [
+    "yiliga bir marta",
+    "chorakda bir marta",
+    "har kuni bir marta"
+   ],
+   "x": "«Sifat laboratoriya nazorati uchun uchinchi taomdan yiliga ikki marta bitta namuna olinadi»"
+  }
+ ]
+}
