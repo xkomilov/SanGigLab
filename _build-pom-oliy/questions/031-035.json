@@ -1,0 +1,562 @@
+{
+ "031": [
+  {
+   "q": "Ish zonasi havosiga o'tkir yo'nalishli moddalar tushish ehtimoli bo'lganda namuna olish qanday tashkil etiladi?",
+   "c": "Uzluksiz nazorat qilinib, ogohlantiruvchi signal beriladi",
+   "w": [
+    "Har 15 daqiqalik oraliqda bitta nuqtada tanlab o'lchanadi",
+    "Kamida 10 kunda bir marta xarakterli ish o'rnida olinadi",
+    "Smenada ketma-ket kamida uchta namuna bitta nuqtada olinadi"
+   ],
+   "x": "«namuna olish muayyan oraliqda emas, balki uzluksiz nazorat shaklida amalga oshiriladi. Bunda ruxsat etilgan konsentratsiya oshganda ogohlantiruvchi signal beriladi»"
+  },
+  {
+   "q": "Ish zonasi balandligi pol yoki maydon sathidan necha metrgacha hisoblanadi?",
+   "c": "2 metr balandlikkacha",
+   "w": [
+    "1,5 metr balandlikkacha",
+    "2,5 metr balandlikkacha",
+    "3 metr balandlikkacha"
+   ],
+   "x": "«pol yoki maydon sathidan 2 metr balandlikkacha bo'lgan bo'shliqqa aytiladi»"
+  },
+  {
+   "q": "Qaysi joy doimiy ish o'rni hisoblanadi?",
+   "c": "Xodim ish vaqtining yarmidan ko'pini yoki uzluksiz 2 soatdan ortiq bo'ladigan joy",
+   "w": [
+    "Xodim ish vaqtining 75 foizidan ko'pini yoki uzluksiz 8 soatdan ortiq bo'ladigan joy",
+    "Xodim ish vaqtining chorak qismini yoki uzluksiz 30 daqiqadan ortiq bo'ladigan joy",
+    "Xodim ish vaqtining 25 foizini yoki uzluksiz 15 daqiqadan ortiq bo'ladigan joy"
+   ],
+   "x": "«Doimiy ish o'rni deb xodim ish vaqtining yarmidan ko'pini yoki uzluksiz 2 soatdan ortiq bo'ladigan joy hisoblanadi.»"
+  },
+  {
+   "q": "Asosan fibrogen ta'sirli bo'lmagan zaharli moddalar uchun muayyan nuqtada namuna olishning umumiy vaqti qancha?",
+   "c": "Umumiy vaqti 15 daqiqa",
+   "w": [
+    "Umumiy vaqti 30 daqiqa",
+    "Umumiy vaqti 10 daqiqa",
+    "Umumiy vaqti 45 daqiqa"
+   ],
+   "x": "«Boshqa zaharli moddalar uchun ish zonasidagi muayyan nuqtada namuna olishning umumiy vaqti 15 daqiqa»"
+  },
+  {
+   "q": "Smena davomida bitta nuqtada ketma-ket kamida nechta namuna olinishi kerak?",
+   "c": "Kamida uchta namuna",
+   "w": [
+    "Kamida bitta namuna",
+    "Kamida to'rtta namuna",
+    "Kamida besh marta namuna"
+   ],
+   "x": "«bitta nuqtada ketma-ket kamida uchta namuna olinishi kerak»"
+  },
+  {
+   "q": "Namuna natijalari qanday harorat va bosim sharoitiga keltiriladi?",
+   "c": "20 daraja Selsiy va 101,3 kPa",
+   "w": [
+    "0 daraja Selsiy va 101,3 kPa",
+    "25 daraja Selsiy va 100 kPa",
+    "18 daraja Selsiy va 133 kPa"
+   ],
+   "x": "«Natijalar 20 daraja Selsiy harorat va 101,3 kPa bosim sharoitiga keltiriladi»"
+  },
+  {
+   "q": "Birinchi xavflilik sinfiga mansub, o'tkir yo'nalishli bo'lmagan moddalar qanday davriylikda nazorat qilinadi?",
+   "c": "Kamida 10 kunda bir marta",
+   "w": [
+    "Kamida oyda bir marta",
+    "Kamida chorakda bir marta",
+    "Kamida yilda bir marta"
+   ],
+   "x": "«Birinchi sinf moddalar kamida 10 kunda bir marta, ikkinchi sinf oyda bir marta»"
+  },
+  {
+   "q": "Uzluksiz nazorat uchun tez ishlaydigan gaz analizatorlariga yana qanday xususiyat talab etiladi?",
+   "c": "Kam inersiyali bo'lishi",
+   "w": [
+    "Yuqori inersiyali bo'lishi",
+    "Davriy ishlaydigan bo'lishi",
+    "Tanlab nazorat qiladigan bo'lishi"
+   ],
+   "x": "«Avtomatik uzluksiz nazorat uchun tez ishlaydigan va kam inersiyali gaz analizatorlari»"
+  },
+  {
+   "q": "O'lchash usullari ruxsat etilgan konsentratsiyaning qaysi darajasida ishlashi va jami xato qanchadan oshmasligi lozim?",
+   "c": "0,5 PDK darajasi, xato 25 foizdan oshmaydi",
+   "w": [
+    "1 PDK darajasi, xato 50 foizdan oshmaydi",
+    "0,1 PDK darajasi, xato 75 foizdan oshmaydi",
+    "2 PDK darajasi, xato 10 foizdan oshmaydi"
+   ],
+   "x": "«0,5 ruxsat etilgan konsentratsiya darajasida ishlashi lozim. Jami o'lchash xatosi 25 foizdan oshmasligi talab qilinadi»"
+  },
+  {
+   "q": "Havoda bir yo'nalishli ta'sirga ega bir nechta modda bo'lganda qanday shart bajarilishi kerak?",
+   "c": "Konsentratsiyalarning PDKga nisbatlari yig'indisi birdan oshmasligi",
+   "w": [
+    "Har bir moddaning konsentratsiyasi alohida ta'sirdagi qiymatda qolishi",
+    "Konsentratsiyalar yig'indisi 25 mg/m3 qiymatdan oshib ketmasligi",
+    "Eng zaharli moddaning konsentratsiyasi PDKga teng bo'lishi"
+   ],
+   "x": "«ularning haqiqiy konsentratsiyalarining ruxsat etilgan qiymatlarga nisbati yig'indisi birdan oshmasligi kerak»"
+  },
+  {
+   "q": "Nima sababli o'tkir yo'nalishli moddalar uchun davriy tanlab o'lchash yetarli hisoblanmaydi?",
+   "c": "Avariya yoki to'satdan chiqishda xodimni vaqtida ogohlantirish kerak",
+   "w": [
+    "Yuqori kumulyativ moddalar uchun smena o'rtacha qiymati kerak bo'ladi",
+    "Fibrogen aerozollar uchun bitta namuna olishga ruxsat etilgan bo'ladi",
+    "Nazorat davriyligi sanitariya organlari bilan kelishib o'zgartiriladi"
+   ],
+   "x": "«Uzluksiz nazorat ehtimoliy avariya yoki to'satdan chiqib ketish holatida xodimni vaqtida ogohlantirishni ta'minlaydi.»"
+  }
+ ],
+ "032": [
+  {
+   "q": "Metallokoniozni keltirib chiqaruvchi asosiy omil qaysi?",
+   "c": "Havodagi metall yoki uning oksidi changining kimyoviy tarkibi",
+   "w": [
+    "Havodagi organik changning allergik va immunologik xususiyati",
+    "Ish xonasidagi noqulay meteorologik omillarning uzoq ta'siri",
+    "Xodimning yuqori nafas yo'llari holati va genetik moyilligi"
+   ],
+   "x": "«Metallokoniozni keltirib chiqaruvchi asosiy omil ishlab chiqarish havosidagi metall yoki uning oksidi changining kimyoviy tarkibidir.»"
+  },
+  {
+   "q": "Metallokoniozlar guruhiga qaysi kasalliklar kiradi?",
+   "c": "Sideroz, alyuminoz va baritoz",
+   "w": [
+    "Silikoz, silikatoz va antrakoz",
+    "Antrakosilikoz, silikoz va berillioz",
+    "Bronxit, alveolit va silikatoz"
+   ],
+   "x": "«Bu guruhga sideroz, alyuminoz va baritoz kiradi.»"
+  },
+  {
+   "q": "Metall changida ozod kremniy dioksidi aralashmasi bo'lsa, qanday oqibat kuzatiladi?",
+   "c": "Klinik kechish og'irlashib, siderosilikoz kabi aralash shakl rivojlanadi",
+   "w": [
+    "Fibroz sekinlashib, o'pkadagi o'zgarishlar namoyon bo'lmaydi",
+    "Kasallik regressiv kechib, o'pkadagi chang butunlay chiqariladi",
+    "Faqat surunkali bronxit rivojlanib, o'pkada fibroz hosil bo'lmaydi"
+   ],
+   "x": "«Changda ozod kremniy dioksidining aralashmasi bo'lsa, kasallikning klinik kechishi og'irlashadi va aralash changli pnevmokoniozlar, masalan siderosilikoz shakllanadi.»"
+  },
+  {
+   "q": "Qaysi o'lchamdagi chang zarrachalari eng yuqori patogenlikka ega?",
+   "c": "Diametri 5 mkm dan kichik",
+   "w": [
+    "Diametri 10 mkm dan katta",
+    "Diametri 25 mkm dan katta",
+    "Diametri 50 mkm dan katta"
+   ],
+   "x": "«Diametri 5 mkm dan kichik mayda zarrachalar eng yuqori patogenlikka ega»"
+  },
+  {
+   "q": "Metallokoniozlarda kasallikning rivojlanish tezligi nimalarga bog'liq?",
+   "c": "Chang tarkibi, miqdori, dispersligi va organizm reaktivligiga",
+   "w": [
+    "Xodimning kasbi, ishlab chiqarish turi va smena davomiyligiga",
+    "Rentgenogrammadagi soyalar va kasallikning I-III darajasiga",
+    "Tibbiy ko'rik davriyligi va dispanser nazorati muddatiga"
+   ],
+   "x": "«Metallokoniozlarda kasallikning rivojlanish tezligi chang tarkibi va miqdoriga, uning dispersligiga hamda organizm reaktivligiga bog'liq bo'ladi»"
+  },
+  {
+   "q": "Nikel va kobalt kabi metall-allergenli changlar ta'sirida dastlab nima rivojlanadi?",
+   "c": "Surunkali bronxobronxiolit va alveolit",
+   "w": [
+    "Epitelioid granulemalar va siderosilikoz",
+    "Surunkali o'pka-yurak va antrakosilikoz",
+    "Rentgenkontrast baritoz va sideroz"
+   ],
+   "x": "«Bunday holatda dastlab surunkali bronxobronxiolit va alveolit rivojlanadi»"
+  },
+  {
+   "q": "Berilliy va uning birikmalari uchun eng yuqori bir martalik va smena o'rtacha PDK qancha?",
+   "c": "Bir martalik 0,003 va o'rtacha 0,001 mg/m3",
+   "w": [
+    "Bir martalik 0,01 va o'rtacha 0,005 mg/m3",
+    "Bir martalik 0,2 va o'rtacha 0,05 mg/m3",
+    "Bir martalik 6 va o'rtacha 2 mg/m3"
+   ],
+   "x": "«eng yuqori bir martalik 0,003 mg/m3, smena bo'yicha o'rtacha 0,001 mg/m3»"
+  },
+  {
+   "q": "Alyuminiy va uning qotishmalari aerozoli uchun eng yuqori bir martalik va smena o'rtacha PDK qanday?",
+   "c": "Bir martalik 6 va o'rtacha 2 mg/m3",
+   "w": [
+    "Bir martalik 10 va o'rtacha 6 mg/m3",
+    "Bir martalik 4 va o'rtacha 1 mg/m3",
+    "Bir martalik 10 va o'rtacha 2 mg/m3"
+   ],
+   "x": "«Alyuminiy va uning qotishmalari uchun u 6 mg/m3 (eng yuqori bir martalik) va 2 mg/m3 (smena bo'yicha o'rtacha)»"
+  },
+  {
+   "q": "Temir uch oksidi aerozoli qaysi xavflilik sinfiga mansub va smena o'rtacha PDKsi qancha?",
+   "c": "To'rtinchi xavflilik sinfi, o'rtacha 6 mg/m3",
+   "w": [
+    "Uchinchi xavflilik sinfi, o'rtacha 2 mg/m3",
+    "Ikkinchi xavflilik sinfi, o'rtacha 10 mg/m3",
+    "Birinchi xavflilik sinfi, o'rtacha 4 mg/m3"
+   ],
+   "x": "«Temir uch oksidi aerozoli uchun smena bo'yicha o'rtacha ruxsat etilgan konsentratsiya 6 mg/m3, xavflilik sinfi to'rtinchi.»"
+  },
+  {
+   "q": "Fibrogen ta'sirli aerozollar uchun namuna olishning umumiy vaqti qancha va nechta namunaga ruxsat etiladi?",
+   "c": "30 daqiqa, bitta namuna",
+   "w": [
+    "15 daqiqa, bir necha namuna",
+    "10 daqiqa, to'rt xil namuna",
+    "45 daqiqa, to'rt marta namuna"
+   ],
+   "x": "«Fibrogen ta'sirli aerozollar uchun namuna olishning umumiy vaqti 30 daqiqa, bitta namuna olishga ruxsat etiladi.»"
+  },
+  {
+   "q": "Metallokoniozlar profilaktikasi nimalarga asoslanadi?",
+   "c": "Yopiq tizim, mahalliy so'rish, namlash va shaxsiy himoya vositalari",
+   "w": [
+    "Dispanser nazorati, har yili davolash va ekspert komissiyasi",
+    "Rentgen tekshiruvi, o'pka funksiyasi va kasbiy anamnez yig'ish",
+    "Konsentratsiyani oshirish va namuna olish vaqtini qisqartirish"
+   ],
+   "x": "«Metallokoniozlar profilaktikasi texnologik jarayonlarni yopiq tizimga o'tkazish, mahalliy so'rish ventilyatsiyasi, changni namlash va shaxsiy himoya vositalaridan foydalanishga asoslanadi.»"
+  }
+ ],
+ "033": [
+  {
+   "q": "Kimyoviy moddaning kumulyatsiyasi deb nimaga aytiladi?",
+   "c": "Takroran tushganda modda yoki ta'sir oqibatlarining to'planishiga",
+   "w": [
+    "Bir marta tushganda moddaning teri orqali qonga kirib borishiga",
+    "Organizmdan moddaning buyrak va ichaklar orqali ajralishiga",
+    "Aralashmadagi moddalarning birgalikdagi ta'sirining yig'indisiga"
+   ],
+   "x": "«Kumulyatsiya kimyoviy moddaning organizmga takroran tushishi natijasida uning o'zi yoki ta'sir oqibatlarining asta-sekin to'planishidir.»"
+  },
+  {
+   "q": "Material kumulyatsiyada organizmda nima to'planadi?",
+   "c": "Ta'sir etuvchi moddaning o'zi yoki uning metabolitlari",
+   "w": [
+    "Zaharning o'zisiz takroriy ta'sirlarning oqibatlari",
+    "Ekskretda aniqlanadigan zaharning ajralish belgilari",
+    "Depodan chiqib ketgan zaharning klinik belgilari"
+   ],
+   "x": "«Material kumulyatsiyada organizmda ta'sir etuvchi moddaning o'zi yoki uning metabolitlari to'planadi.»"
+  },
+  {
+   "q": "Funksional kumulyatsiyaning o'ziga xos belgisi qaysi?",
+   "c": "Zahar to'planmaydi, ammo uning ta'siri yig'ilib boradi",
+   "w": [
+    "Zahar suyaklarda qiyin eriydigan shaklda to'planib boradi",
+    "Zahar jigar va buyrakda metabolit holida o'rnashib qoladi",
+    "Zahar depodan chiqib, ekskretda ko'p miqdorda aniqlanadi"
+   ],
+   "x": "«Funksional kumulyatsiyada zaharning o'zi to'planmaydi, biroq uning organizmga ta'siri yig'ilib boradi.»"
+  },
+  {
+   "q": "Pestitsidlar uchun kumulyatsiya koeffitsienti qanday hisoblanadi?",
+   "c": "Takroriy o'rtacha o'lim dozalari yig'indisining bir martalik dozaga nisbati",
+   "w": [
+    "Teri orqali o'rtacha o'lim dozasining og'iz orqali yuborilgan dozaga nisbati",
+    "Havodagi haqiqiy konsentratsiyaning ruxsat etilgan chegaraviy qiymatga nisbati",
+    "Bir martalik o'rtacha o'lim dozasining smenadagi o'rtacha konsentratsiyaga nisbati"
+   ],
+   "x": "«takroran yuborishda aniqlangan o'rtacha o'lim dozalari yig'indisining bir marta yuborilgandagi o'rtacha o'lim dozasiga nisbati sifatida hisoblanadi»"
+  },
+  {
+   "q": "Kumulyatsiya koeffitsientini aniqlash tajribasi qanday tartibda o'tkaziladi?",
+   "c": "Ikki oy davomida haftasiga besh marta yuboriladi",
+   "w": [
+    "Ikki oy davomida haftasiga bir marta yuboriladi",
+    "Besh oy davomida haftasiga ikki marta yuboriladi",
+    "Bir marta yuborilib, ikki oy davomida kuzatiladi"
+   ],
+   "x": "«Tajriba ikki oy davomida haftasiga besh marta yuborish bilan o'tkaziladi»"
+  },
+  {
+   "q": "Depoda yig'ilgan zaharning qayta safarbar bo'lishiga qaysi omillar sabab bo'lishi mumkin?",
+   "c": "Charchash, isitma yoki spirtli ichimlikni ko'p iste'mol qilish",
+   "w": [
+    "Ventilyatsiya, germetizatsiya yoki shaxsiy himoya vositalari",
+    "Vitaminlar, tibbiy ko'rik yoki ish joyi havosini nazorat qilish",
+    "Moddani kam zaharli moddaga almashtirish yoki mexanizatsiya"
+   ],
+   "x": "«Charchash, isitma yoki spirtli ichimliklarni ko'p iste'mol qilish kabi noqulay omillar ta'sirida zahar depodan chiqib, zaharlanishga olib kelishi mumkin.»"
+  },
+  {
+   "q": "Zaharli moddalar organizmga kirishining eng xavfli yo'li qaysi va nima uchun?",
+   "c": "Ingalyatsiya, chunki zahar jigarga o'tmasdan qonga tushadi",
+   "w": [
+    "Og'iz orqali, chunki zahar ichaklarda to'liq zararsizlanadi",
+    "Teri orqali, chunki teri yuzasi taxminan 100 m2 ni tashkil etadi",
+    "So'lak bezlari orqali, chunki og'ir metallar ular orqali kiradi"
+   ],
+   "x": "«Eng xavflisi ingalyatsiya yo'li hisoblanadi, chunki alveolalar yuzasi taxminan 100 m2 ni tashkil etadi va zahar jigarga o'tmasdan to'g'ridan-to'g'ri qonga tushadi»"
+  },
+  {
+   "q": "Teri orqali zaharlanish xavfini baholaydigan teri-og'iz koeffitsienti nimaga teng?",
+   "c": "Teri va og'iz orqali o'rtacha o'lim dozalarining nisbatiga",
+   "w": [
+    "Takroriy va bir martalik o'rtacha o'lim dozalarining farqiga",
+    "Havodagi haqiqiy konsentratsiyalar va PDK nisbatlari yig'indisiga",
+    "Alveolalar yuzasining teri yuzasiga bo'lgan nisbatiga"
+   ],
+   "x": "«bu koeffitsient teri orqali va og'iz orqali yuborilgandagi o'rtacha o'lim dozalarining nisbatiga teng»"
+  },
+  {
+   "q": "Organik erituvchilar aralashmasining asab tizimiga birgalikdagi ta'siri qanday effekt hosil qilishi mumkin?",
+   "c": "Additiv effekt",
+   "w": [
+    "Mahalliy ta'sir effekti",
+    "Teratogen ta'sir effekti",
+    "Allergik ta'sir effekti"
+   ],
+   "x": "«birgalikdagi ta'siri additiv effekt hosil qilishi mumkin»"
+  },
+  {
+   "q": "Yuqori kumulyativ moddalar uchun maksimal PDKdan tashqari qaysi me'yor belgilanadi?",
+   "c": "O'rtacha smenali PDK",
+   "w": [
+    "Teri-og'iz koeffitsienti",
+    "O'rtacha o'lim dozasi",
+    "Haftalik ish soati me'yori"
+   ],
+   "x": "«Yuqori kumulyativ moddalar uchun maksimal PDK bilan birga o'rtacha smenali PDK ham belgilanadi.»"
+  },
+  {
+   "q": "Ekskretda zahar aniqlanib, klinik belgilar bo'lmasa, bu holat nima deb ataladi?",
+   "c": "Zahar tashish",
+   "w": [
+    "Funksional kumulyatsiya",
+    "Surunkali zaharlanish",
+    "Summatsion effekt"
+   ],
+   "x": "«Ajralayotgan zaharning ekskretda aniqlanishi, klinik belgilar bo'lmasa, zaharlanish tashxisini qo'yishga asos bo'lmaydi.»"
+  }
+ ],
+ "034": [
+  {
+   "q": "Polinevrotik sindromda birinchi navbatda qaysi asab tolalari zararlanadi?",
+   "c": "Sezgi va vegetativ tolalar",
+   "w": [
+    "Harakat va tayanch apparati tolalari",
+    "Markaziy asab tizimi yo'llari",
+    "Bosh miya qon tomir tolalari"
+   ],
+   "x": "«birinchi navbatda sezgi va vegetativ tolalarning zararlanishi bilan kechadi»"
+  },
+  {
+   "q": "Polinevrotik sindromda etiologik terapiya nimani nazarda tutadi?",
+   "c": "Zararli omil ta'sirini to'xtatib, bemorni boshqa ishga o'tkazishni",
+   "w": [
+    "Qon tomirlarni kengaytiruvchi dorilarni kurs tarzida tayinlashni",
+    "Asab to'qimasi metabolizmini vitaminlar bilan qo'llab-quvvatlashni",
+    "Og'riq sindromida ganglioblokatorlarni nazorat ostida qo'llashni"
+   ],
+   "x": "«Etiologik terapiya zararli omil ta'sirini to'xtatishni nazarda tutadi, shuning uchun bemor kasallikka sabab bo'lgan omil ta'sir qilmaydigan ishga o'z vaqtida o'tkaziladi.»"
+  },
+  {
+   "q": "Uglerod sulfid bilan zaharlanishda B guruhi vitaminlarini berish nima bilan asoslanadi?",
+   "c": "Uglerod sulfid piridoksaminni bog'lab, B6 tanqisligiga olib keladi",
+   "w": [
+    "Uglerod sulfid leykopoezni susaytirib, qonda o'zgarish chaqiradi",
+    "Uglerod sulfid metallarning turg'un komplekslarini hosil qiladi",
+    "Uglerod sulfid askorbin kislotani chiqarib, anemiya chaqiradi"
+   ],
+   "x": "«Uglerod sulfid piridoksaminni bog'lab, vitamin B6 tanqisligiga olib keladi»"
+  },
+  {
+   "q": "Miya qon bilan ta'minlanishi va asab to'qimasi metabolizmini yaxshilash uchun qaysi preparatlar qo'llaniladi?",
+   "c": "Piratsetam va stugeron",
+   "w": [
+    "Paxikarpin va difatsil",
+    "Nazepam va relanium",
+    "Leykogen va pentoksil"
+   ],
+   "x": "«Asab to'qimasi metabolizmini va miyaning qon bilan ta'minlanishini yaxshilash uchun piratsetam va stugeron qo'llaniladi.»"
+  },
+  {
+   "q": "Barmoq tomirlari angiospazmi bilan kechuvchi periferik angiodistoniyada qaysi dorilar tayinlanadi?",
+   "c": "Galidor, no-shpa va trental",
+   "w": [
+    "Unitiol, suksimer va pentatsin",
+    "Nazepam, rudatel va relanium",
+    "Leykogen, pentoksil va brom"
+   ],
+   "x": "«Ularga galidor, no-shpa, nikotin kislota, trental, sermion va aktovegin kiradi.»"
+  },
+  {
+   "q": "Yaqqol og'riq sindromi bilan kechadigan polinevropatiyada tavsiya etiladigan ganglioblokatorlar qaysi?",
+   "c": "Paxikarpin va benzogeksoniy",
+   "w": [
+    "Piratsetam va sinnarizin",
+    "Trental va aktovegin",
+    "Tetatsin-kalsiy va unitiol"
+   ],
+   "x": "«ganglioblokatorlar tavsiya etiladi: paxikarpin, benzogeksoniy va difatsil shular jumlasidandir»"
+  },
+  {
+   "q": "Metallar bilan zaharlanishda kompleksonlar va antidotlar qanday ta'sir qiladi?",
+   "c": "Turg'un va zaharsiz komplekslar hosil qilib, metallarni chiqaradi",
+   "w": [
+    "Periferik tomirlarni kengaytirib, mikrotsirkulyatsiyani yaxshilaydi",
+    "Markaziy asab tizimini tinchlantirib, og'riq sindromini kamaytiradi",
+    "Leykopoezni qo'llab-quvvatlab, qondagi o'zgarishlarni tiklaydi"
+   ],
+   "x": "«Bu vositalar metallarning turg'un va zaharsiz komplekslarini hosil qilib, ularni organizmdan tezda chiqaradi»"
+  },
+  {
+   "q": "Simob bilan zaharlanishda qaysi vositalar qo'llanadi?",
+   "c": "Unitiol, suksimer va natriy tiosulfat",
+   "w": [
+    "Natriy nukleinat, leykogen va pentoksil",
+    "Paxikarpin, benzogeksoniy va difatsil",
+    "Nazepam, rudatel va relanium preparatlari"
+   ],
+   "x": "«simob bilan zaharlanishda esa unitiol, suksimer va natriy tiosulfat qo'llanadi»"
+  },
+  {
+   "q": "Benzol bilan surunkali zaharlanishda qonda yaqqol o'zgarishlar bo'lsa, davoga qaysi vositalar qo'shiladi?",
+   "c": "Natriy nukleinat, leykogen va pentoksil",
+   "w": [
+    "Galidor, sermion va nikotin kislotasi",
+    "Tetatsin-kalsiy, pentatsin va unitiol",
+    "Antigistamin preparatlar va oksigenoterapiya"
+   ],
+   "x": "«qonda yaqqol o'zgarishlar bo'lganda esa leykopoezni qo'llab-quvvatlovchi natriy nukleinat, leykogen va pentoksilni o'z ichiga oladi»"
+  },
+  {
+   "q": "D-penitsillamin uzoq qabul qilinganda qaysi nojo'ya holatlar kuzatilishi mumkin?",
+   "c": "Allergiya, trombotsitopeniya, agranulotsitoz va anemiya",
+   "w": [
+    "Toksik ensefalopatiya va vegetativ-sensor polinevrit",
+    "Angiospazm, paresteziya va teri harorati o'zgarishi",
+    "Serebral angiodistoniya va periferik angiodistoniya"
+   ],
+   "x": "«D-penitsillamin uzoq qabul qilinganda allergik reaksiyalar, oshqozon-ichak faoliyatining buzilishi, trombotsitopeniya, agranulotsitoz va anemiya kuzatilishi mumkin»"
+  },
+  {
+   "q": "Kasallikning boshlang'ich va yengil shakllarida bemor mehnatga qanday joylashtiriladi?",
+   "c": "Bir-ikki oyga zararli omil ta'sir qilmaydigan ishga o'tkaziladi",
+   "w": [
+    "Mehnat layoqatini aniqlash uchun ekspert komissiyasiga yuboriladi",
+    "Zararli omil bilan ishda qoldirilib, sedativ vositalar beriladi",
+    "Uglerod sulfid bilan ishlashdan butunlay ozod qilinadi"
+   ],
+   "x": "«Kasallikning boshlang'ich va yengil shakllarida bemor bir-ikki oy muddatga zararli omil ta'sir qilmaydigan ishga o'tkaziladi»"
+  }
+ ],
+ "035": [
+  {
+   "q": "Ish zonasi havosida metall simob bug'larining maksimal bir martalik va o'rtacha smenali PDKsi qancha?",
+   "c": "Bir martalik 0,01, smenali 0,005 mg/m3",
+   "w": [
+    "Bir martalik 0,2, smenali 0,05 mg/m3",
+    "Bir martalik 0,05, smenali 0,01 mg/m3",
+    "Bir martalik 0,005, smenali 0,001 mg/m3"
+   ],
+   "x": "«maksimal bir martalik qiymat bo'yicha 0,01 mg/m3, o'rtacha smenali qiymat bo'yicha 0,005 mg/m3 etib belgilangan»"
+  },
+  {
+   "q": "Simobning anorganik birikmalari uchun ish zonasi havosidagi me'yor qanday?",
+   "c": "Me'yor 0,2/0,05 mg/m3",
+   "w": [
+    "Me'yor 0,01/0,005 mg/m3",
+    "Me'yor 0,5/0,1 mg/m3",
+    "Me'yor 0,02/0,01 mg/m3"
+   ],
+   "x": "«Simobning anorganik birikmalari uchun me'yor 0,2/0,05 mg/m3 ni tashkil etadi»"
+  },
+  {
+   "q": "Metall simob qaysi xavflilik sinfiga mansub?",
+   "c": "Birinchi, o'ta xavfli",
+   "w": [
+    "Ikkinchi, yuqori xavfli",
+    "Uchinchi, xavfli",
+    "To'rtinchi, o'rtacha xavfli"
+   ],
+   "x": "«Modda birinchi, ya'ni o'ta xavfli sinfga kiradi»"
+  },
+  {
+   "q": "Maksimal bir martalik PDKga muvofiqlik qanday tekshiriladi?",
+   "c": "Aniq nuqtada jami 15 daqiqa namuna olish orqali",
+   "w": [
+    "Uchta smenada vaqt bo'yicha o'rtacha topish orqali",
+    "Smenaning 75 foizida shaxsiy asbob bilan o'lchab",
+    "Siydikda simob miqdorini 3-5 kun aniqlash orqali"
+   ],
+   "x": "«ish joyidagi aniq nuqtada jami 15 daqiqa davomida namuna olish orqali tekshiriladi»"
+  },
+  {
+   "q": "O'rtacha smenali konsentratsiyani aniqlashda tekshiruv kamida nimani qamrab olishi kerak?",
+   "c": "Smenaning 75 foizini va kamida uchta smenani",
+   "w": [
+    "Smenaning 50 foizini va kamida ikkita smenani",
+    "Smenaning 25 foizini va kamida bitta smenani",
+    "Smenaning 90 foizini va kamida o'nta smenani"
+   ],
+   "x": "«Tekshiruv smena davomiyligining kamida 75 foizini va kamida uchta smenani qamrab oladi»"
+  },
+  {
+   "q": "Birinchi xavf sinfiga mansub moddalar uchun havo kamida qanday davriylikda tekshiriladi?",
+   "c": "Kamida 10 kunda bir marta",
+   "w": [
+    "Kamida oyda bir marta",
+    "Kamida chorakda bir marta",
+    "Kamida smenada bir marta"
+   ],
+   "x": "«birinchi sinf moddalar uchun havo kamida 10 kunda bir marta»"
+  },
+  {
+   "q": "Simob bug'lari xonaning qaysi qismida ko'proq to'planadi va nima uchun?",
+   "c": "Pastki qavatlarida, chunki havodan yetti marta og'ir",
+   "w": [
+    "Yuqori qavatlarida, chunki havodan yetti marta yengil",
+    "Devorlarning yuqorisida, chunki xona haroratida bug'lanadi",
+    "Havoda teng tarqaladi, chunki nol darajada bug'lanmaydi"
+   ],
+   "x": "«Bug'lari havodan yetti marta og'ir bo'lgani uchun xonaning pastki qavatlarida to'planadi»"
+  },
+  {
+   "q": "Ishlab chiqarish sharoitida simob organizmga asosan qaysi yo'l bilan kiradi?",
+   "c": "Nafas yo'llari orqali",
+   "w": [
+    "Ovqat hazm qilish yo'li orqali",
+    "Teri va zararlangan yuzalar orqali",
+    "Jigar, buyrak va taloq orqali"
+   ],
+   "x": "«Ishlab chiqarishda simob organizmga asosan nafas yo'llari orqali kiradi»"
+  },
+  {
+   "q": "Simobning to'qimalardagi toksik ta'sir mexanizmi qaysi?",
+   "c": "Sulfgidril guruhli fermentlarni bloklaydi",
+   "w": [
+    "Organizmda vitaminlar almashinuvini bloklaydi",
+    "Nafas yo'llarida kam zaharli birikma hosil qiladi",
+    "Jigar va buyrakda zaharsiz birikmalar to'planadi"
+   ],
+   "x": "«Simob to'qima oqsillaridagi sulfgidril guruhli fermentlarni bloklaydi»"
+  },
+  {
+   "q": "Surunkali simob zaharlanishining xos belgisi qaysi?",
+   "c": "Cho'zilgan qo'l va barmoqlarning mayda amplitudali titrashi",
+   "w": [
+    "Og'izda metall ta'mi, qusish va ich ketishi bilan boshlanishi",
+    "Siydikda simobning ma'lum miqdorda aniqlanishining o'zi",
+    "Bosh og'rig'i va ich ketishi bilan avariyada boshlanishi"
+   ],
+   "x": "«Cho'zilgan qo'l va barmoqlarning mayda amplitudali titrashi xos belgi hisoblanadi»"
+  },
+  {
+   "q": "Simobning depodan ajralishini qayta baholash uchun nima qilinadi?",
+   "c": "3-5 kun natriy giposulfat yoki unitiol berib, ekskretsiya tekshiriladi",
+   "w": [
+    "3-5 kun davomida ish joyidagi havodan namuna olinib, tekshiriladi",
+    "Smena davomida kamida uchta namuna olinib, tekshiriladi",
+    "Siydikda simob bir marta aniqlanib, zaharlanish tashxisi qo'yiladi"
+   ],
+   "x": "«Ekskretsiyani qayta tekshirish uchun 3-5 kun davomida natriy giposulfat yoki unitiol berilib, simobning depodan ajralishi baholanadi»"
+  }
+ ]
+}
