@@ -1,0 +1,512 @@
+{
+ "116": [
+  {
+   "q": "Sanitariya-ma'rifat ishining maqsadi nimadan iborat?",
+   "c": "Sog'lom turmush tarzi qoidalariga rioya zarurligiga ishontirish",
+   "w": [
+    "Ishchilarni tibbiy ko'rikdan o'z vaqtida o'tishi bilan ta'minlash",
+    "Kasalliklar bo'yicha aholidan so'rovnomalar muntazam yig'ish",
+    "Bolalar muassasalarida tibbiyot xodimlari faoliyatini tashkil etish"
+   ],
+   "x": "«Sanitariya-ma'rifat ishining maqsadi aholida sog'lom turmush tarzi qoidalariga rioya qilish zaruriyatiga ishonch hosil qilishdir»"
+  },
+  {
+   "q": "Sanitariya-ma'rifat ishida targ'ibot va tashviqot vazifalari qanday farqlanadi?",
+   "c": "Targ'ibot bilim beradi, tashviqot esa uni amaliy harakatga aylantiradi",
+   "w": [
+    "Targ'ibot amaliy harakatga aylantiradi, tashviqot esa bilim beradi",
+    "Targ'ibot bilimni baholaydi, tashviqot esa takroriy tushuntirish beradi",
+    "Targ'ibot bolalar bilan, tashviqot esa mehnat jamoalari bilan olib boriladi"
+   ],
+   "x": "«Targ'ibot bilim beradi, tashviqot esa uni amaliy xatti-harakatga aylantiradi, shu sababli ikkalasi birgalikda qo'llaniladi.»"
+  },
+  {
+   "q": "Sanitariya maorifining sust usullariga xos belgi qaysi?",
+   "c": "Axborot tibbiyot xodimining shaxsan ishtirokisiz tarqatiladi",
+   "w": [
+    "Tibbiyot xodimi aholi bilan bevosita muloqotda bo'ladi",
+    "Mutaxassis tinglovchilarning savollariga darhol javob beradi",
+    "Tinglovchilarning yakka xususiyatlari muloqotda hisobga olinadi"
+   ],
+   "x": "«sust usullar esa uning shaxsan ishtirokisiz tarqatiladigan axborotga asoslanadi»"
+  },
+  {
+   "q": "Sust usullarning asosiy kamchiligi nima?",
+   "c": "Auditoriyaning qanday tushunganini bilib bo'lmasligi",
+   "w": [
+    "Axborotning cheklangan auditoriyaga yetib borishi",
+    "Materialning uzoq vaqt ta'sir etish imkoni yo'qligi",
+    "Tibbiyot xodimining doimiy ishtiroki talab etilishi"
+   ],
+   "x": "«Sust usullarning kamchiligi tinglovchilar bilan teskari aloqaning yo'qligidir, ya'ni auditoriya qanday tushunganini bilib bo'lmaydi.»"
+  },
+  {
+   "q": "Ota-onalar bilan suhbat yoki nutqning davomiyligi qancha bo'lishi tavsiya etiladi?",
+   "c": "15–20 daqiqadan oshmasligi kerak",
+   "w": [
+    "45 daqiqadan oshmasligi kerak",
+    "10 soatdan oshmasligi kerak",
+    "2–4 daqiqadan oshmasligi kerak"
+   ],
+   "x": "«Ota-onalar bilan suhbat yoki nutq 15–20 daqiqadan oshmasligi, shuncha vaqt esa savollarga javobga qoldirilishi tavsiya etiladi.»"
+  },
+  {
+   "q": "Maktabgacha yoshdagi bolalar bilan mashg'ulot qanday shaklda o'tkaziladi?",
+   "c": "O'yin shaklida, hissiy sohaga ta'sir etib",
+   "w": [
+    "Ma'ruza shaklida, o'rgatuvchi ohangda",
+    "So'rovnoma shaklida, o'zlashtirishni aniqlab",
+    "Sog'liq darsi shaklida, 45 daqiqa davomida"
+   ],
+   "x": "«mashg'ulotlar o'yin shaklida, hissiy sohaga ta'sir etib o'tkaziladi va o'rgatuvchi ohangdan qochiladi»"
+  },
+  {
+   "q": "Ota-onalar yig'ilishida bir necha sinf ota-onalarini birlashtirish nega tavsiya etilmaydi?",
+   "c": "Katta auditoriya ishning samarasini kamaytiradi",
+   "w": [
+    "Tashkil etilmagan aholida ishtirok kamayadi",
+    "Tarqatma varaqa topshirish imkoni kamayadi",
+    "Pedagoglar jamoasi bilan suhbat uzoq davom etadi"
+   ],
+   "x": "«bir necha sinf yoki guruh ota-onalarini birlashtirish tavsiya etilmaydi, chunki katta auditoriya samarani kamaytiradi»"
+  },
+  {
+   "q": "Mehnat jamoalarida sanitariya maorifi ishini kim olib boradi?",
+   "c": "Mehnat gigiyenasi shifokori",
+   "w": [
+    "Maktab pedagoglari jamoasi",
+    "Bolalar kasalliklari mutaxassisi",
+    "Kir yuvish korxonasi xodimlari"
+   ],
+   "x": "«Mehnat jamoalarida sanitariya maorifi ishini mehnat gigiyenasi shifokori olib boradi»"
+  },
+  {
+   "q": "Hammom va kir yuvish korxonalari xodimlari uchun o'quv dasturi qanday tuzilgan?",
+   "c": "Jami 10 soat, besh mashg'ulotdan iborat",
+   "w": [
+    "Jami 45 soat, ikki mashg'ulotdan iborat",
+    "Jami 20 soat, to'rt mashg'ulotdan iborat",
+    "Jami 15 soat, o'n mashg'ulotdan iborat"
+   ],
+   "x": "«jami 10 soatdan iborat bo'lib, besh mashg'ulotni o'z ichiga oladi»"
+  },
+  {
+   "q": "O'quv dasturining so'nggi mashg'ulotida o'zlashtirish darajasi qaysi usulda aniqlanadi?",
+   "c": "So'rovnoma orqali",
+   "w": [
+    "Tibbiy ko'rik orqali",
+    "Tarqatma varaqa orqali",
+    "Ma'ruza-hisobot orqali"
+   ],
+   "x": "«Dasturning so'nggi mashg'ulotida o'zlashtirish darajasi so'rovnoma orqali aniqlanadi»"
+  }
+ ],
+ "117": [
+  {
+   "q": "Zararli ishlab chiqarish omili deb qanday omilga aytiladi?",
+   "c": "Ta'siri kasb kasalligiga olib kelishi mumkin bo'lgan omil",
+   "w": [
+    "Ta'siri ishchining jarohat olishiga sabab bo'ladigan omil",
+    "Ta'siri dam olishdan keyin qaytar bo'ladigan jismoniy omil",
+    "Ta'siri ish o'rnida o'lchab bo'lmaydigan asab-psixik omil"
+   ],
+   "x": "«Zararli ishlab chiqarish omili deb ta'siri ishchining kasb kasalligiga chalinishiga olib kelishi mumkin bo'lgan omilga aytiladi.»"
+  },
+  {
+   "q": "Zararli va xavfli omillarning asosiy farqi nimada namoyon bo'ladi?",
+   "c": "Oqibatning xarakterida",
+   "w": [
+    "Ta'sir qiluvchi omil nomida",
+    "Ish o'rni havosida",
+    "Ish kuni davomiyligida"
+   ],
+   "x": "«ularning asosiy farqi oqibatning xarakterida namoyon bo'ladi»"
+  },
+  {
+   "q": "Bir xil ta'sirli bir necha modda bo'lsa, ularning REKga nisbatlari yig'indisi qanday bo'lishi kerak?",
+   "c": "Yig'indi birdan oshmasligi kerak",
+   "w": [
+    "Yig'indi birga teng yoki yuqori bo'lishi kerak",
+    "Har bir nisbat alohida birdan oshishi mumkin",
+    "Yig'indi eng yuqori sinf bo'yicha belgilanadi"
+   ],
+   "x": "«ularning haqiqiy miqdorlarining ruxsat etilgan konsentratsiyalarga nisbatlari yig'indisi birdan oshmasligi kerak»"
+  },
+  {
+   "q": "Kanserogen yoki fibrogen ta'sirli modda mavjud bo'lganda mehnat sharoiti qanday baholanadi?",
+   "c": "Bir pog'ona yuqori sinfga o'tkaziladi",
+   "w": [
+    "Bir pog'ona quyi sinfga o'tkaziladi",
+    "Ruxsat etilgan sinfda qoldiriladi",
+    "Maqbul sharoit sifatida rasmiylashtiriladi"
+   ],
+   "x": "«Kanserogen, mutagen, allergen, qo'zg'atuvchi yoki fibrogen ta'sirli moddalar mavjud bo'lganda mehnat sharoiti bir pog'ona yuqori sinfga o'tkaziladi.»"
+  },
+  {
+   "q": "Impulsli va tonal shovqinning o'lchangan darajasi qanday tuzatiladi?",
+   "c": "5 dBA ga oshiriladi",
+   "w": [
+    "5 dBA ga kamaytiriladi",
+    "10 dBA ga oshiriladi",
+    "3 dBA ga kamaytiriladi"
+   ],
+   "x": "«impulsli va tonal shovqinning o'lchangan darajasi 5 dBA ga oshiriladi»"
+  },
+  {
+   "q": "Issiqlik yuklamasi qaysi ko'rsatkich bilan baholanadi?",
+   "c": "WBGT-indeks",
+   "w": [
+    "Ekvivalent daraja",
+    "Xronometraj kuzatuvi",
+    "Ruxsat etilgan konsentratsiya"
+   ],
+   "x": "«Issiqlik yuklamasi WBGT-indeks bilan baholanadi»"
+  },
+  {
+   "q": "Mehnat jarayonining tig'izligi qaysi yuklamani ifodalaydi?",
+   "c": "Asab tizimi va analizatorlarga tushadigan yuklamani",
+   "w": [
+    "Tayanch-harakat apparatiga tushadigan jismoniy yuklamani",
+    "Yuk ko'tarish va majburiy ish holatidagi statik zo'riqishni",
+    "Ish o'rni havosidagi mikroorganizmlar va aerozollar miqdorini"
+   ],
+   "x": "«Mehnat jarayonining tig'izligi asab tizimi, ko'rish va eshitish analizatorlariga tushadigan yuklamani, diqqat talabi va ish tempini ifodalaydi.»"
+  },
+  {
+   "q": "Uch yoki undan ortiq omil 3.1-sinfga mansub bo'lsa, sharoit qaysi sinfga mos keladi?",
+   "c": "3.2-sinfga",
+   "w": [
+    "3.1-sinfga",
+    "3.4-sinfga",
+    "4-sinfga"
+   ],
+   "x": "«Uch yoki undan ortiq omil 3.1-sinfga mansub bo'lsa, sharoit 3.2-sinfga mos keladi.»"
+  },
+  {
+   "q": "Kasb kasalliklaridan qaysi biri nospetsifik hisoblanadi?",
+   "c": "Surunkali bronxit",
+   "w": [
+    "Pnevmokonioz",
+    "Tebranish kasalligi",
+    "Qo'rg'oshindan zaharlanish"
+   ],
+   "x": "«Surunkali bronxit va bronxial astma esa nospetsifik kasalliklarga kiradi.»"
+  },
+  {
+   "q": "Kasb kasalliklari sababiga ko'ra nechta etiologik guruhga bo'linadi?",
+   "c": "Besh guruhga",
+   "w": [
+    "To'rt guruhga",
+    "Uch guruhga",
+    "Ikki guruhga"
+   ],
+   "x": "«Kasb kasalliklari sababiga ko'ra besh guruhga bo'linadi»"
+  }
+ ],
+ "118": [
+  {
+   "q": "Muayyan faoliyatga nisbatan ish qobiliyatining oshishi nima deyiladi?",
+   "c": "Mashq",
+   "w": [
+    "Ko'nikish",
+    "Charchash",
+    "Tiklanish"
+   ],
+   "x": "«Muayyan faoliyatga nisbatan ish qobiliyatining oshishi esa mashq deyiladi.»"
+  },
+  {
+   "q": "Aqliy mehnatda asosiy zo'riqish qaysi tizimlarga tushadi?",
+   "c": "Markaziy asab va ikkinchi signal tizimiga",
+   "w": [
+    "Mushak, qon-tomir va tayanch tizimiga",
+    "Nafas tizimi va gaz almashinuvi organlariga",
+    "Suv-tuz almashinuvi va ter bezlariga"
+   ],
+   "x": "«aqliy mehnatda esa markaziy asab tizimi va ikkinchi signal tizimiga tushadi»"
+  },
+  {
+   "q": "Mushak qisqarishining anaerob bosqichida asosiy energiya manbai nima?",
+   "c": "ATF",
+   "w": [
+    "ADF",
+    "Sut kislotasi",
+    "Fosfat kislota"
+   ],
+   "x": "«Anaerob bosqichda asosiy manba ATF bo'lib»"
+  },
+  {
+   "q": "Daqiqasiga 0,5-1 litr kislorod sarfi ishning qaysi og'irligini bildiradi?",
+   "c": "O'rtacha og'irlikdagi ishni",
+   "w": [
+    "Yengil og'irlikdagi dinamik ishni",
+    "Og'ir va uzoq davom etgan ishni",
+    "Tinch holatdagi insonning holatini"
+   ],
+   "x": "«0,5-1 litr o'rtacha og'irlikdagi»"
+  },
+  {
+   "q": "Kislorod qarzi deb nimaga aytiladi?",
+   "c": "Talab bilan eng ko'p qabul miqdori orasidagi farqqa",
+   "w": [
+    "Tinch holatda bir daqiqada iste'mol qilinadigan hajmga",
+    "Ishdan keyin qonda to'planadigan sut kislotasi miqdoriga",
+    "Nafas olishda o'pkadan o'tadigan havoning umumiy hajmiga"
+   ],
+   "x": "«Kislorodga talab bilan organizmning eng ko'p qabul qila oladigan miqdori orasidagi farq kislorod qarzi deyiladi.»"
+  },
+  {
+   "q": "Ish davomida o'pkada havo almashinuvi qancha hajmgacha ortadi?",
+   "c": "Daqiqasiga 40-60 litrgacha",
+   "w": [
+    "Daqiqasiga 6-8 litrgacha",
+    "Daqiqasiga 12-20 litrgacha",
+    "Daqiqasiga 120-140 litrgacha"
+   ],
+   "x": "«Ish davomida bu hajm daqiqasiga 40-60 litrgacha ortadi»"
+  },
+  {
+   "q": "Charchagan xodimda nafas qanday o'zgaradi?",
+   "c": "Tezlashadi va yuzaki bo'lib qoladi",
+   "w": [
+    "Sekinlashadi va chuqur bo'lib qoladi",
+    "Tekislashadi va ritmik bo'lib qoladi",
+    "Kamayadi va o'zgarmas bo'lib qoladi"
+   ],
+   "x": "«Charchaganda nafas tezlashadi va yuzaki bo'lib qoladi»"
+  },
+  {
+   "q": "Odatdagi, ammo uzoq davom etuvchi ishda charchashning qaysi turi paydo bo'ladi?",
+   "c": "Sekin rivojlanuvchi ikkilamchi turi",
+   "w": [
+    "Birlamchi o'tkir turi",
+    "Statik ishdagi birlamchi turi",
+    "Mashq darajasidagi sub'ektiv turi"
+   ],
+   "x": "«Charchash tez rivojlanuvchi birlamchi o'tkir va sekin rivojlanuvchi ikkilamchi turlarga bo'linadi.»"
+  },
+  {
+   "q": "Ish kunidagi zo'riqishni qanday taqsimlash maqsadga muvofiq?",
+   "c": "Katta qismi birinchi yarmiga, kami ikkinchi yarmiga",
+   "w": [
+    "Katta qismi ikkinchi yarmiga, kami birinchi yarmiga",
+    "Teng qismlarga, ish kuni davomida bir xil ritmda",
+    "Asosiy qismi navbatchilikning to'rtinchi kuniga"
+   ],
+   "x": "«zo'riqishning katta qismi ish kunining birinchi yarmiga, kamroq qismi ikkinchi yarmiga to'g'ri keladigan tarzda taqsimlanadi»"
+  },
+  {
+   "q": "Mexanizatsiya va avtomatlashtirish natijasida qaysi zo'riqish omillari kuchayadi?",
+   "c": "Gipokineziya va monotoniya",
+   "w": [
+    "Ish og'irligi va energiya sarfi",
+    "Yuk ko'tarish va statik zo'riqish",
+    "Mushak ishi va kislorod qarzi"
+   ],
+   "x": "«asab tizimi va ikkinchi signal tizimi ishtirokidagi ishlar, gipokineziya va monotoniya ortadi»"
+  }
+ ],
+ "119": [
+  {
+   "q": "Tana haroratini saqlovchi asosiy termoregulyatsiya markazlari qayerda joylashgan?",
+   "c": "Gipotalamusda",
+   "w": [
+    "Miya o'zagida",
+    "Bosh miya po'stlog'ida",
+    "Teri retseptorlarida"
+   ],
+   "x": "«Tana haroratini saqlovchi asosiy markazlar gipotalamusda joylashgan.»"
+  },
+  {
+   "q": "Qulay mikroiqlimda nurlanish yo'li bilan issiqlik berish ulushi taxminan qancha?",
+   "c": "45 foiz",
+   "w": [
+    "30 foiz",
+    "25 foiz",
+    "50 foiz"
+   ],
+   "x": "«konveksiya va konduksiya taxminan 30 foiz, nurlanish 45 foiz, ter bug'lanishi 25 foiz atrofida ishtirok etadi»"
+  },
+  {
+   "q": "Isituvchi mikroiqlimda qon bosimi qanday o'zgaradi?",
+   "c": "Sistolik bosim ortadi, diastolik pasayadi",
+   "w": [
+    "Sistolik bosim pasayadi, diastolik ortadi",
+    "Sistolik va diastolik bosim birga pasayadi",
+    "Sistolik va diastolik bosim o'zgarishsiz qoladi"
+   ],
+   "x": "«Sistolik qon bosimi ortadi, diastolik bosim esa pasayadi.»"
+  },
+  {
+   "q": "Uzun to'lqinli infraqizil nurlar asosan qayerda yutiladi?",
+   "c": "Asosan terida",
+   "w": [
+    "Asosan ko'z gavharida",
+    "Asosan mushak paylarida",
+    "Asosan bosh miya to'qimasida"
+   ],
+   "x": "«Uzun to'lqinli nurlar asosan terida yutilib, termik ta'sir ko'rsatadi»"
+  },
+  {
+   "q": "Infraqizil nurlanishning ko'z gavhariga uzoq ta'siri qaysi asoratga olib keladi?",
+   "c": "Kataraktaga",
+   "w": [
+    "Gipertermiyaga",
+    "Mushaklarda tirishishga",
+    "Harakat koordinatsiyasining buzilishiga"
+   ],
+   "x": "«Nurlanishning uzoq ta'siri ko'z gavharining xiralashishiga, ya'ni kataraktaga olib keladi»"
+  },
+  {
+   "q": "Yilning iliq davrida yengil Ia toifadagi ishda maqbul havo harorati qancha?",
+   "c": "Havo harorati 25-27 °C",
+   "w": [
+    "Havo harorati 21-23 °C",
+    "Havo harorati 31-32 °C",
+    "Havo harorati 18-25 °C"
+   ],
+   "x": "«Yilning iliq davrida maqbul havo harorati yengil Ia toifadagi ishda 25-27 °C»"
+  },
+  {
+   "q": "Tana yuzasining 50 foiz va ko'p qismi nurlanganda issiqlik nurlanishi intensivligi qanchadan oshmasligi kerak?",
+   "c": "35 Vt/m² dan oshmasligi",
+   "w": [
+    "70 Vt/m² dan oshmasligi",
+    "100 Vt/m² dan oshmasligi",
+    "140 Vt/m² dan oshmasligi"
+   ],
+   "x": "«tana yuzasining 50 foiz va undan ko'p qismi nurlanganda 35 Vt/m², 25 dan 50 foizgacha qismi nurlanganda 70 Vt/m², 25 foizgacha qismi nurlanganda 100 Vt/m² dan oshmasligi kerak»"
+  },
+  {
+   "q": "Tik turib bajariladigan ishda havo harorati qaysi balandlikda o'lchanadi?",
+   "c": "1,5 m balandlikda",
+   "w": [
+    "1,0 m balandlikda",
+    "0,1 m balandlikda",
+    "2,5 m balandlikda"
+   ],
+   "x": "«tik turib bajariladigan ishda 1,5 m balandlikda aniqlanadi»"
+  },
+  {
+   "q": "0,3 m/s dan kichik havo harakati tezligi qaysi asbob bilan o'lchanadi?",
+   "c": "Elektroanemometr yoki kata-termometr",
+   "w": [
+    "Parrakli anemometr yoki termograf",
+    "Aspiratsion psixrometr yoki termograf",
+    "Parrakli anemometr yoki psixrometr"
+   ],
+   "x": "«0,3 m/s dan kichik tezliklar esa elektroanemometr yoki kata-termometr bilan o'lchanadi»"
+  },
+  {
+   "q": "Issiqlik ta'sirining oldini olishda qaysi tadbirlar eng samarali hisoblanadi?",
+   "c": "Omilni kamaytiruvchi texnik tadbirlar",
+   "w": [
+    "Ishchilarga shaxsiy himoya vositalarini tarqatish",
+    "Ish va dam olish vaqtini qat'iy reglamentlash",
+    "Xodimlarning suyuqlik ichish tartibini nazorat qilish"
+   ],
+   "x": "«Bunday texnik va texnologik tadbirlar eng samarali hisoblanadi, chunki zararli omilni to'g'ridan-to'g'ri manbada yo'qotadi yoki keskin kamaytiradi»"
+  }
+ ],
+ "120": [
+  {
+   "q": "Yashash xonasida sovuq davrda havo harorati qaysi oraliqda bo'lishi talab etiladi?",
+   "c": "Havo harorati 20–23 °C",
+   "w": [
+    "Havo harorati 26–28 °C",
+    "Havo harorati 18–25 °C",
+    "Havo harorati 35–40 °C"
+   ],
+   "x": "«Yashash xonasida sovuq davrda havo harorati 20–23 °C»"
+  },
+  {
+   "q": "Sovuq davrda vanna va aralash sanitariya uzeli uchun qaysi havo harorati qabul qilingan?",
+   "c": "Sanitariya uzelida 25 °C",
+   "w": [
+    "Sanitariya uzelida 18 °C",
+    "Sanitariya uzelida 15 °C",
+    "Sanitariya uzelida 12 °C"
+   ],
+   "x": "«vanna va aralash sanitariya uzelida 25 °C»"
+  },
+  {
+   "q": "Burchak xonalarda sovuq mavsumda havo harorati jadvaldagi qiymatdan qanday farqlanishi zarur?",
+   "c": "2 °C yuqori bo'lishi",
+   "w": [
+    "2 °C dan oshmasligi",
+    "3 °C yuqori bo'lishi",
+    "5 °C yuqori bo'lishi"
+   ],
+   "x": "«burchak xonalarida sovuq mavsumda havo harorati jadvaldagi qiymatdan 2 °C yuqori bo'lishi»"
+  },
+  {
+   "q": "Doimiy odam turadigan xonalarda isitish elementli polning o'rtacha yuza harorati qanchadan oshmasligi kerak?",
+   "c": "Poli uchun 24 °C",
+   "w": [
+    "Poli uchun 28 °C",
+    "Poli uchun 30 °C",
+    "Poli uchun 90 °C"
+   ],
+   "x": "«doimiy odam turadigan xonalar poli uchun 24 °C dan»"
+  },
+  {
+   "q": "Davriy yoqiladigan xonalarda havo haroratining sutkalik o'zgarishi qanchadan oshmasligi kerak?",
+   "c": "±3 °C dan oshmasligi",
+   "w": [
+    "±0,2 °C dan oshmasligi",
+    "±0,5 °C dan oshmasligi",
+    "±5 °C dan oshmasligi"
+   ],
+   "x": "«havo haroratining sutka davomidagi o'zgarishi ±3 °C dan oshishi mumkin emas»"
+  },
+  {
+   "q": "Psixrometrda havo namligi nimaga asoslanib aniqlanadi?",
+   "c": "Quruq va namlangan termometr ko'rsatkichlari farqiga",
+   "w": [
+    "Quruq termometr va sirt harorati ko'rsatkichlari farqiga",
+    "Sutkalik va haftalik termograf ko'rsatkichlari farqiga",
+    "Turli balandlikdagi quruq termometrlar ko'rsatkichlari farqiga"
+   ],
+   "x": "«Psixrometrda quruq va namlangan termometr ko'rsatkichlari farqi namlikni aniqlashga imkon beradi»"
+  },
+  {
+   "q": "Vertikal harorat farqini aniqlash uchun qaysi balandliklarda ham o'lchov o'tkaziladi?",
+   "c": "0,1; 1,0 va 1,7 m balandliklarda",
+   "w": [
+    "0,5; 1,5 va 2,5 m balandliklarda",
+    "1,0; 1,5 va 2,8 m balandliklarda",
+    "0,1; 1,8 va 3,0 m balandliklarda"
+   ],
+   "x": "«Vertikal farqni aniqlash uchun tanlab 0,1; 1,0 va 1,7 m balandliklarda ham o'lchanadi»"
+  },
+  {
+   "q": "Ishlab chiqarish xonalari uchun qabul qilingan usulda maydoni 101–400 m2 xonada kamida nechta nuqtada o'lchanadi?",
+   "c": "8 ta nuqtada",
+   "w": [
+    "4 ta nuqtada",
+    "2 ta nuqtada",
+    "6 ta nuqtada"
+   ],
+   "x": "«101–400 m2 xonada kamida 8 ta nuqtada o'lchanadi»"
+  },
+  {
+   "q": "Quruq termometr uchun ruxsat etilgan o'lchash xatoligi qancha?",
+   "c": "±0,2 °C xatolik",
+   "w": [
+    "±0,5 °C xatolik",
+    "±1,0 °C xatolik",
+    "±2,0 °C xatolik"
+   ],
+   "x": "«Quruq termometr uchun o'lchash diapazoni –30 dan 50 °C gacha, ruxsat etilgan xatolik ±0,2 °C»"
+  },
+  {
+   "q": "Chegaraviy qiymatlar yaqinida o'lchash xulosasi qanday shakllantiriladi?",
+   "c": "Asbob xatoligini inobatga olgan holda",
+   "w": [
+    "Eng yuqori qiymatli nuqtani olgan holda",
+    "Sutkalik termograf natijasini olgan holda",
+    "Bitta nuqtadagi natijani olgan holda"
+   ],
+   "x": "«chegaraviy qiymatlar yaqinida esa xulosa asbob xatoligi inobatga olingan holda shakllantiriladi»"
+  }
+ ]
+}

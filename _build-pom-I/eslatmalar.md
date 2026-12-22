@@ -83,3 +83,11 @@
 - 113: "g'ovaklari berilganda" - imlo xatosi ("berkilganda").
 - 114: "oyoqlarini esa maxsus oqava suvda yuvishi" - "oqava suv" (chiqindi suv) xato, "oqar suv" yoki oyoq vannasi bo'lishi kerak; savolga olinmadi.
 - 115: Statik elektrlanishga moyillik "mutlaqo istisno etiladi" deyilgan, lekin 15 kV/m gacha ruxsat berilgan.
+- 116: "Maktabgacha yoshdagi bolalar bilan 2–4 yoshda" jumlasi noaniq (maktabgacha yosh oralig'i bundan keng); yosh chegarasi savolga olinmadi.
+- 117: Xulosadagi "besh guruhga ajratiladi Shu bois" jumlasida nuqta tushib qolgan.
+- 118: "Aerob bosqichda sut kislotasi kislorod bilan birikib CO2, suv hosil qiladi" va energiya manbalari bayoni soddalashtirilgan; savolga olinmadi.
+- 119: "35-40 °C da ... organizm zo'riqishsiz ishlaydi" shubhali (ziddiyatli: konveksiya/nurlanish yopilgan sharoitda zo'riqish bo'ladi); savolga olinmadi.
+- 119: "bunday holatda zudlik bilan sovuq joyga o'tkazish" iborasi katarakta jumlasiga ulangan, mantiqan quyosh urishiga tegishli; savolga olinmadi.
+- 120: Iliq davrda chiqindi yig'gich, zinapoya kabi barcha yordamchi xonalar uchun 26–28 °C deyilgani shubhali; savolga olinmadi.
+- 120: Nuqtalar soni (100 m2 gacha 4 ta, 101–400 m2 8 ta) ishlab chiqarish xonalari usuli, turar joyga qo'llanishi aniq emas; savolda shunday deb belgilandi.
+- 120: Tashqi havo kirishi 80 m3 va so'rilishi 80–100 m3 vaqt birligisiz berilgan; savolga olinmadi.
