@@ -1,0 +1,562 @@
+{
+ "056": [
+  {
+   "q": "Qaysi moddalar azot birikmalariga mansub qo'zg'atuvchilar guruhini tashkil etadi?",
+   "c": "Azot oksidlari, ammiak va gidrazin",
+   "w": [
+    "Xlorli vodorod, xlorpikrin va fosgen",
+    "Oltingugurt gazi va dimetilsulfat",
+    "Nikel karbonili va temir pentakarbonili"
+   ],
+   "x": "«azot birikmalari (azot oksidlari, ammiak, gidrazin)»"
+  },
+  {
+   "q": "Ish zonasi havosida xlor uchun chegaraviy ruxsat etilgan konsentratsiya qancha?",
+   "c": "PDK 1 mg/m3",
+   "w": [
+    "PDK 2 mg/m3",
+    "PDK 20 mg/m3",
+    "PDK 0,5 mg/m3"
+   ],
+   "x": "«Xlor uchun PDK 1 mg/m3»"
+  },
+  {
+   "q": "Eng yuqori bir martalik konsentratsiya ta'siri smenada qanday cheklanishi kerak?",
+   "c": "15 daqiqadan oshmasligi, 4 martadan ko'p bo'lmasligi",
+   "w": [
+    "12 soatdan oshmasligi, 2 martadan ko'p bo'lmasligi",
+    "24 soatdan oshmasligi, 5 martadan ko'p bo'lmasligi",
+    "8 soatdan oshmasligi, 40 martadan ko'p bo'lmasligi"
+   ],
+   "x": "«Eng yuqori bir martalik konsentratsiya ta'siri smenada 15 daqiqadan oshmasligi va 4 martadan ko'p takrorlanmasligi kerak»"
+  },
+  {
+   "q": "Suvda yaxshi eriydigan qo'zg'atuvchi moddalar ta'sirining xususiyati qanday?",
+   "c": "Yuqori nafas yo'llariga darhol ta'sir qiladi",
+   "w": [
+    "O'pkaning chuqur bo'limlarini latent davrdan so'ng zararlaydi",
+    "Alveolalarning fibrinsiz suyuqlik bilan to'lishiga olib keladi",
+    "Belgilarni har xil muddatli yashirin davrdan keyin beradi"
+   ],
+   "x": "«Suvda yaxshi eriydigan moddalar (xlor, oltingugurt gazi, ammiak) yuqori nafas yo'llari, traxeya va yirik bronxlar shilliq qavatiga ta'sir etadi, ta'siri kontaktdan so'ng darhol bilinadi»"
+  },
+  {
+   "q": "O'pkaning toksik shishida yashirin davr ko'pincha qancha davom etadi?",
+   "c": "6-12 soat",
+   "w": [
+    "10-12 kun",
+    "3-5 hafta",
+    "10-15 daqiqa"
+   ],
+   "x": "«Yashirin davr bir necha daqiqadan 24 soatgacha, ko'pincha 6-12 soat davom etadi»"
+  },
+  {
+   "q": "O'pka shishida alveolyar-kapillyar membrana o'tkazuvchanligi nima sababdan oshadi?",
+   "c": "Alveolyar epiteliy va endoteliy zararlanishi",
+   "w": [
+    "Ovoz yoriqlarining reflektor spazmi va stridoz",
+    "Bronx devorining chuqur zararlanishi va sklerozi",
+    "Yuqori nafas yo'llarining giperemiyasi va kuyishi"
+   ],
+   "x": "«O'pka shishida alveolyar epiteliy va endoteliy zararlanishi tufayli alveolyar-kapillyar membrana o'tkazuvchanligi oshadi»"
+  },
+  {
+   "q": "O'tkir toksik bronxiolit qanday asoratlarga olib kelishi mumkin?",
+   "c": "Emfizema va spontan pnevmotoraksga",
+   "w": [
+    "Kollaps va kulrang gipoksemiyaga",
+    "Bronxoektazlar va o'pka yuragiga",
+    "Ovoz yorig'i spazmi va asfiksiyaga"
+   ],
+   "x": "«Bronxiolitda bo'g'ilish xurujlari, sianoz va hansirash (daqiqada 22-24) bo'lib, jarayon emfizema va spontan pnevmotoraksga olib kelishi mumkin»"
+  },
+  {
+   "q": "Toksik shishga shubha tug'ilgan bemorga birinchi navbatda qanday tartib belgilanadi?",
+   "c": "Mutlaq tinchlik, yotqizish va 12 soat kuzatuv",
+   "w": [
+    "Nafas gimnastikasi, massaj va fizioterapiya",
+    "Iliq-nam ingalyatsiya va ishga qaytarish",
+    "Antibiotik berib, bir necha kunda ishga chiqarish"
+   ],
+   "x": "«Toksik shishga shubha tug'ilganda mutlaq tinchlik yaratiladi, bemor zudlik bilan yotqiziladi va 12 soat statsionarda kuzatiladi»"
+  },
+  {
+   "q": "Zaharlanganning ko'zi qaysi eritma bilan yuviladi?",
+   "c": "2 foizli natriy bikarbonat",
+   "w": [
+    "Keng spektrli antibiotik",
+    "Ko'pik so'ndiruvchi modda",
+    "Xlorid kislota eritmasi"
+   ],
+   "x": "«ko'z 2 foizli natriy bikarbonat eritmasi bilan yuviladi»"
+  },
+  {
+   "q": "Qaysi belgi toksik zararlanishni kasb bilan bog'liq bo'lmagan yallig'lanishdan ajratadi?",
+   "c": "Harorat va qon o'zgarishlarining kam ifodalanishi",
+   "w": [
+    "Infeksiya qo'shilib, shilliq qavatning buzilishi",
+    "Ko'z zararlanmasdan yuqori isitma kuzatilishi",
+    "Harorat va qondagi o'zgarishlar ko'tarilishi"
+   ],
+   "x": "«Kasb bilan bog'liq bo'lmagan yallig'lanishdan farqli, haroratning ko'tarilishi va qondagi o'zgarishlar kam ifodalanadi»"
+  },
+  {
+   "q": "O'rtacha og'irlikdagi o'tkir zaharlanishdan so'ng ishchi qanday ishga o'tkaziladi?",
+   "c": "2 oyga zaharli moddasiz boshqa ishga",
+   "w": [
+    "Doimiy ravishda toksik moddali ishga",
+    "3 kunga changli boshqa bo'limdagi ishga",
+    "3-5 haftaga changli va noqulay ishga"
+   ],
+   "x": "«so'ng 2 oyga zaharli moddasiz boshqa ishga o'tkaziladi»"
+  }
+ ],
+ "057": [
+  {
+   "q": "Suvning tiniqligi qanday ko'rsatkich bilan ifodalanadi?",
+   "c": "Shrift aniq o'qiladigan suv ustunining balandligi",
+   "w": [
+    "Suv tarkibidagi mikroorganizmlarning soni",
+    "Oq gil suspenziyasidan tayyorlangan namuna",
+    "Namuna olish nuqtalarining soni va davriyligi"
+   ],
+   "x": "«Suvning tiniqligi tubi tekis silindrga solingan suv ustunining shunday balandligi bilan ifodalanadiki, uning tagiga qo'yilgan shrift aniq o'qiladi.»"
+  },
+  {
+   "q": "Loyqalik ortganda tiniqlik qanday o'zgaradi va nima sababdan?",
+   "c": "Kamayadi, chunki yorug'lik nurining o'tishi susayadi",
+   "w": [
+    "Ortadi, chunki muallaq zarrachalar cho'kishi kuzatiladi",
+    "O'zgarmaydi, chunki shrift o'lchami bir xil qoladi",
+    "Ortadi, chunki suv ustunining balandligi oshadi"
+   ],
+   "x": "«Loyqalik ortgan sari tiniqlik kamayadi, chunki zarrachalar ko'paygan sari yorug'lik nurining suv orqali o'tishi susayadi»"
+  },
+  {
+   "q": "Ichimlik suvida loyqalikning ruxsat etilgan chegarasi odatdagi sharoitda qancha?",
+   "c": "1,5 mg/dm3",
+   "w": [
+    "2,5 mg/dm3",
+    "5 mg/dm3",
+    "10 mg/dm3"
+   ],
+   "x": "«Ichimlik suvida loyqalik 1,5 mg/dm3 dan oshmasligi»"
+  },
+  {
+   "q": "Suv taqsimlash tarmog'idan namuna olishdan oldin jumrak bilan nima qilinadi?",
+   "c": "Taxminan 10 daqiqa ochiq qoldirilib, suv oqiziladi",
+   "w": [
+    "Idish mahkam yopilib, ikki soat saqlanadi",
+    "Distillangan suv bilan chayilib, darhol yopiladi",
+    "Ochilishi bilan birinchi suv idishga to'ldiriladi"
+   ],
+   "x": "«Suv taqsimlash tarmog'idan namuna olishdan oldin jumrak taxminan 10 daqiqa ochiq qoldirilib, suv oqizib yuboriladi»"
+  },
+  {
+   "q": "Suv manbaidan namuna qanday joydan olinadi?",
+   "c": "Qirg'oqdan 5-10 m ichkaridan, 0,5-1 m chuqurlikdan",
+   "w": [
+    "Suv yuzasidagi plyonka yoki cho'kma qatlamidan",
+    "Manba tubidagi cho'kma qatlamidan olinadi",
+    "Qirg'oqdan 2,5-4 sm ichkaridan, yuza qatlamdan"
+   ],
+   "x": "«Suv manbaidan namuna qirg'oqdan 5-10 metr ichkarida va 0,5-1 metr chuqurlikdan olinadi»"
+  },
+  {
+   "q": "Namunani tekshirishga qancha muddat ichida topshirish tavsiya etiladi?",
+   "c": "Ikki soat ichida tekshirishga",
+   "w": [
+    "Olti soat ichida tekshirishga",
+    "O'n soat ichida tekshirishga",
+    "Ikki kun ichida tekshirishga"
+   ],
+   "x": "«Namunani imkon qadar tez, odatda ikki soat ichida tekshirishga topshirish tavsiya etiladi»"
+  },
+  {
+   "q": "Snellen silindrida shrift qayerga joylashtiriladi?",
+   "c": "Silindr tubidan 2,5-4 santimetr pastga",
+   "w": [
+    "Silindr tubidan 5-10 santimetr yuqoriga",
+    "Silindr devoriga, suv jumragi yoniga",
+    "Silindrdagi qolgan suv ustunining yuzasiga"
+   ],
+   "x": "«Silindr tubidan 2,5-4 santimetr pastda mashinkada aniq yozilgan harf yoki raqamlardan iborat shrift joylashtiriladi.»"
+  },
+  {
+   "q": "Silindr ustidan qaralganda harflar ko'rinmasa, qanday harakat qilinadi?",
+   "c": "Jumrak orqali suv asta-sekin to'kib boriladi",
+   "w": [
+    "Silindr bevosita quyosh nuri tushadigan joyga olinadi",
+    "Silindrga yana tekshiriladigan suv qo'shib boriladi",
+    "Namuna chayqatilib, shrift qayta o'qiladi"
+   ],
+   "x": "«Harflar yoki raqamlar ko'rinmasa, jumrak orqali suv asta-sekin to'kiladi va shrift aniq o'qila boshlagan lahza qayd etiladi»"
+  },
+  {
+   "q": "Tasodifiy xatoni kamaytirish uchun tiniqlikni o'lchash qanday bajariladi?",
+   "c": "Ikki-uch marta takrorlab, bir kuzatuvchi tomonidan",
+   "w": [
+    "Bir marta o'lchab, turli yorug'likda baholab",
+    "Har safar boshqa kuzatuvchi va asbob tanlab",
+    "Namunani uzoq saqlab, cho'kmadan so'ng o'lchab"
+   ],
+   "x": "«o'lchash ikki-uch marta takrorlanadi, kuzatuv esa bir xil yorug'likda va bir kuzatuvchi tomonidan bajariladi»"
+  },
+  {
+   "q": "Chayqatilgan namunada tiniqlik haqiqatdan past ko'rinishiga nima sabab bo'ladi?",
+   "c": "Havo pufakchalari paydo bo'lib, suv xiralashadi",
+   "w": [
+    "Zarrachalar cho'kib, suvning yuqori qatlami tiniqlashadi",
+    "Silindr devori distillangan suv bilan chayilgan bo'ladi",
+    "Shriftning bosma sifati va o'lchami o'zgaradi"
+   ],
+   "x": "«namuna chayqatilganda havo pufakchalari paydo bo'lib, suv vaqtincha xiralashadi va tiniqlik haqiqatdan past ko'rinadi»"
+  },
+  {
+   "q": "Loyqalikni fotometrik asbobsiz aniqlashda qanday usul qo'llanadi?",
+   "c": "Oq gil suspenziyali shkala namunalari bilan vizual taqqoslash",
+   "w": [
+    "Snellen silindrida shriftni o'qib, santimetrda qayd etish",
+    "Suvni ikki soat tindirib, cho'kma qalinligini o'lchash",
+    "Namunani chayqatib, havo pufakchalari miqdorini sanash"
+   ],
+   "x": "«Usul tekshiriladigan suvni oq gil suspenziyasidan tayyorlangan standart namunalar bilan fotometrik yoki vizual solishtirishga asoslanadi»"
+  }
+ ],
+ "058": [
+  {
+   "q": "Majburiy ish holati nimani bildiradi?",
+   "c": "Tanani noqulay, o'zgartirib bo'lmaydigan vaziyatda ushlash",
+   "w": [
+    "Bir maromda takrorlanadigan harakatlarni ko'p bajarish",
+    "Umumiy tebranish va sovuq mikroiqlimda uzoq ishlash",
+    "Ish joyida mehnat va dam olishni almashtirib turish"
+   ],
+   "x": "«Majburiy ish holati ishchining mehnat jarayoni davomida tananing yoki uning qismlarini noqulay, o'zgartirib bo'lmaydigan vaziyatda ushlab turishini bildiradi.»"
+  },
+  {
+   "q": "Kasbiy bel-dumg'aza radikulopatiyasida ko'proq qaysi ildizlar zararlanadi?",
+   "c": "L5 va S1 ildizlari",
+   "w": [
+    "Bel va yelka ildizlari",
+    "Yelka kamari ildizlari",
+    "Tirsak bo'g'imi ildizlari"
+   ],
+   "x": "«ko'proq L5 va S1 ildizlari zararlanib, og'riq oyoqqa tarqaladi»"
+  },
+  {
+   "q": "Bel-dumg'aza radikulopatiyasini kasbiy deb tan olish uchun zararli sharoitda ish staji kamida qancha bo'lishi kerak?",
+   "c": "10 yil",
+   "w": [
+    "2 yil",
+    "3 yil",
+    "35 yil"
+   ],
+   "x": "«umumiy tebranish sharoitida kamida 10 yil ishlash va boshqa sabablarning yo'qligi kasallikni kasbiy deb tan olish uchun asos bo'ladi»"
+  },
+  {
+   "q": "Yelka bo'g'imi periartriti qanday yuklanish natijasida paydo bo'ladi?",
+   "c": "Qo'lni tanadan uzoqlashtirib, ko'tarib ishlashda",
+   "w": [
+    "Nozik harakatlarni barmoqlar bilan uzoq bajarishda",
+    "Uzoq vaqt oyoqda turib, og'ir buyum tashiganda",
+    "Bilakni bir maromda bukish va yozish harakatida"
+   ],
+   "x": "«Yelka bo'g'imi periartriti yelka kamari mushaklarining uzoq zo'riqishi va qo'lni tanadan uzoqlashtirib, ko'tarib ishlash natijasida paydo bo'ladi.»"
+  },
+  {
+   "q": "Epikondilit tashxisida qaysi ko'rsatkichlar muhim hisoblanadi?",
+   "c": "Tomson va Velsh simptomlari hamda dinamometriya",
+   "w": [
+    "Lyumbago belgilari hamda elektroneyromiografiya",
+    "Barmoqlar tremori hamda yozuv paytidagi spazm",
+    "Bo'g'imdagi tuz qoplamlari va qisirlash ovozi"
+   ],
+   "x": "«Tomson va Velsh simptomlari hamda dinamometriya ko'rsatkichlarining pasayishi tashxisda muhim»"
+  },
+  {
+   "q": "Bilak tendovaginitining asosiy belgilari qaysilar?",
+   "c": "Bilak sohasida og'riq, shish va krepitatsiya",
+   "w": [
+    "Barmoqlarda tremor va yozuv paytida spazm",
+    "Belda og'riq va harakatning chegaralanishi",
+    "Yelkada tuz qoplamlari va qisirlash ovozi"
+   ],
+   "x": "«Kasallikning asosiy belgilari bilak sohasidagi og'riq, shish va krepitatsiya hisoblanadi»"
+  },
+  {
+   "q": "Bilak tendovaginitini davolashda asosiy chora nima?",
+   "c": "Qo'lga tinchlik berish va gipsli langet qo'yish",
+   "w": [
+    "Bo'g'imga balchiq va parafin applikatsiyasi",
+    "Miorelaksant va shishga qarshi preparatlar",
+    "Mehnat rejimini o'zgartirmay fizioterapiya"
+   ],
+   "x": "«asosiy davo esa qo'lga tinchlik berish va gipsli langet qo'yishdan iborat»"
+  },
+  {
+   "q": "Koordinator nevroz asosan qaysi xodimlarda uchraydi?",
+   "c": "Aqliy mehnat xodimlari va idora xizmatchilarida",
+   "w": [
+    "Temirchilar, yuk tashuvchilar va parmalovchilarda",
+    "Chilangar, tokar va sayqallovchi ishchilarda",
+    "O'qituvchilar, diktorlar va ekskursovodlarda"
+   ],
+   "x": "«Koordinator nevroz, ya'ni kasb diskineziyasi yoki yozuv spazmi, asosan aqliy mehnat xodimlari va idora xizmatchilarida uchraydi.»"
+  },
+  {
+   "q": "Surunkali kasbiy laringit rivojlanishini nima kuchaytiradi?",
+   "c": "Xonaning yomon akustikasi va noqulay mikroiqlim",
+   "w": [
+    "Mayda obyektlar bilan uzoq vaqt ishlash va astenopiya",
+    "Umumiy tebranish bilan birga og'irlik ko'tarish",
+    "Qo'lni uzoq vaqt yuqorida ushlab turib ishlash"
+   ],
+   "x": "«xonaning yomon akustikasi, ovoz kuchaytiruvchi texnikaning yo'qligi hamda noqulay mikroiqlim bilan kuchayadi»"
+  },
+  {
+   "q": "Mexanik sexlarda tanani 30 darajadan ko'proq egib ishlash ish vaqtining qancha qismidan oshmasligi kerak?",
+   "c": "25 foizidan",
+   "w": [
+    "50 foizidan",
+    "60 foizidan",
+    "70 foizidan"
+   ],
+   "x": "«ish vaqtining 25 foizidan ortig'ida tanani 30 darajadan ko'proq egib, majburiy holatda ishlashni istisno etishi kerak»"
+  },
+  {
+   "q": "Kasbiy ish qobiliyatini yo'qotish darajasini foizlarda qaysi organ aniqlaydi?",
+   "c": "Vrachlik mehnat-ekspert komissiyasi",
+   "w": [
+    "Vrachlik konsultativ komissiyasi",
+    "Ish joyidagi davriy ko'rik xodimi",
+    "Sanitariya-gigiyenik nazorat bo'limi"
+   ],
+   "x": "«Kasbiy ish qobiliyati yo'qolganda vrachlik mehnat-ekspert komissiyasi yo'qotish darajasini foizlarda aniqlaydi»"
+  }
+ ],
+ "059": [
+  {
+   "q": "Suvni ozonlashda ozon qanday usulda hosil qilinadi?",
+   "c": "Quritilgan havoga tinch elektr razryadi ta'sir ettirib",
+   "w": [
+    "Suvga ultrabinafsha nurlar ta'sir ettirib",
+    "Faollashtirilgan ko'mirli filtrlardan havo o'tkazib",
+    "Xlorlangan suvni aralashtirish kamerasida tindirib"
+   ],
+   "x": "«Ozon quritilgan va sovitilgan havoga tinch elektr razryadi ta'sir ettirish orqali hosil qilinadi»"
+  },
+  {
+   "q": "Ozonlash qurilmasida reaksiyaga kirishmagan ozonning atmosferaga chiqishini qaysi qism oldini oladi?",
+   "c": "Dezgazator",
+   "w": [
+    "Ozon generatori",
+    "Xlorator",
+    "Aralashtirish kamerasi"
+   ],
+   "x": "«Dezgazator ozonning atmosferaga chiqarilishini oldini oladi»"
+  },
+  {
+   "q": "Ichimlik suvida aralashtirish kamerasidan keyin qoldiq ozon qancha bo'lishi kerak?",
+   "c": "0,1-0,3 mg/dm3",
+   "w": [
+    "0,3-0,5 mg/dm3",
+    "0,5-1,5 mg/dm3",
+    "1,5-2 mg/dm3"
+   ],
+   "x": "«aralashtirish kamerasidan keyin qoldiq ozon konsentratsiyasi 0,1-0,3 mg/dm3 oralig'ida bo'lishi kerak»"
+  },
+  {
+   "q": "Ozonning suv bilan aloqa vaqti kamida qancha ta'minlanishi lozim?",
+   "c": "12 daqiqa",
+   "w": [
+    "10 daqiqa",
+    "15 daqiqa",
+    "30 daqiqa"
+   ],
+   "x": "«Ozonning suv bilan aloqa vaqti kamida 12 daqiqa ta'minlanadi»"
+  },
+  {
+   "q": "Qoldiq ozonning konsentratsiyasi qanday davriylikda nazorat qilinadi?",
+   "c": "Kamida har soatda bir marta",
+   "w": [
+    "Kamida sutkada ikki marta",
+    "Kamida haftada bir marta",
+    "Kamida smenada bir marta"
+   ],
+   "x": "«qoldiq ozonning konsentratsiyasi kamida har soatda bir marta aniqlanadi»"
+  },
+  {
+   "q": "Qadoqlangan ichimlik suvida qoldiq ozon konsentratsiyasining chegarasi qancha?",
+   "c": "0,1 mg/dm3 dan oshmasligi",
+   "w": [
+    "0,3 mg/dm3 dan oshmasligi",
+    "0,5 mg/dm3 dan oshmasligi",
+    "1,5 mg/dm3 dan oshmasligi"
+   ],
+   "x": "«Bunda qoldiq ozon konsentratsiyasi 0,1 mg/dm3 dan oshmasligi kerak»"
+  },
+  {
+   "q": "Ozonlanadigan hovuzda har bir tashrif buyuruvchiga sutkasiga kamida qancha toza suv qo'shiladi?",
+   "c": "30 litr toza suv",
+   "w": [
+    "12 litr toza suv",
+    "50 litr toza suv",
+    "10 litr toza suv"
+   ],
+   "x": "«har bir tashrif buyuruvchiga sutkasiga kamida 30 litr toza suv qo'shiladi»"
+  },
+  {
+   "q": "Ozonning tarqatish tarmog'ida uzoq muddatli ta'sir ko'rsatmasligiga nima sabab?",
+   "c": "Beqarorligi va suvda parchalanib ketishi",
+   "w": [
+    "Qurilmaning energiya sarfi yuqoriligi",
+    "Suvning rangi va hidini yaxshilashi",
+    "Malakali xodimlarni talab qilishi"
+   ],
+   "x": "«Ozon beqaror, suvda tez parchalanadi, shu sababli tarqatish tarmog'ida uzoq muddatli zararsizlantiruvchi ta'sir ko'rsatmaydi»"
+  },
+  {
+   "q": "Hovuz suvida ozonlash natijasida hosil bo'ladigan qaysi yon mahsulot nazorat qilinadi?",
+   "c": "Formaldegid",
+   "w": [
+    "Erkin kislorod",
+    "Faollashtirilgan ko'mir",
+    "Qoldiq ozon"
+   ],
+   "x": "«ozonlash natijasida hosil bo'ladigan formaldegid miqdori 0,1 mg/l dan oshmasligi kerak»"
+  },
+  {
+   "q": "Zararsizlantirishdan oldin muallaq zarrachalarni kamaytirish nima uchun zarur?",
+   "c": "Zarrachalar ozonning ta'sirini kamaytiradi",
+   "w": [
+    "Zarrachalar ozon generatorini ishga tushiradi",
+    "Zarrachalar aloqa vaqtini keskin qisqartiradi",
+    "Zarrachalar shamollatish tizimini buzadi"
+   ],
+   "x": "«chunki muallaq zarrachalar ozonning ta'sirini kamaytiradi»"
+  },
+  {
+   "q": "Ozonator xonasida shamollatishni yoqish pultlari qayerda joylashtiriladi?",
+   "c": "Xonadan tashqarida",
+   "w": [
+    "Aralashtirish kamerasi ichida",
+    "Ozonator xonasi ichida",
+    "Dezgazator ichida"
+   ],
+   "x": "«shamollatishni yoqish pultlari esa xonadan tashqarida joylashadi»"
+  }
+ ],
+ "060": [
+  {
+   "q": "Oqava suvlarni mexanik tozalash nimaga asoslangan?",
+   "c": "Erimagan ifloslikni suvdan ajratib olishga",
+   "w": [
+    "Organik moddalarni mikroorganizmlar bilan parchalashga",
+    "Organik moddalarni oksidlab cho'ktirishga",
+    "Suvni ozon bilan zararsizlantirib tashlashga"
+   ],
+   "x": "«Oqava suvlarni mexanik tozalash suv tarkibidagi erimagan ifloslikni ajratib olishga asoslangan»"
+  },
+  {
+   "q": "Panjara sterjenlari orasidagi masofa ko'pi bilan qancha bo'lishi kerak?",
+   "c": "16 mm dan oshmasligi",
+   "w": [
+    "60 mm dan oshmasligi",
+    "80 mm dan oshmasligi",
+    "10 mm dan oshmasligi"
+   ],
+   "x": "«oraliqlari 16 mm dan oshmaydigan, to'g'ri to'rtburchak kesimli sterjenli panjaralar»"
+  },
+  {
+   "q": "Panjaralarni chiqindidan mexanik tozalash qaysi holatda ko'zda tutiladi?",
+   "c": "Chiqindi sutkasiga 0,1 m3 va undan ortiq bo'lsa",
+   "w": [
+    "Unumdorlik sutkasiga 100 m3 dan kam bo'lsa",
+    "Muallaq moddalar 40 mg/l dan oshmagan bo'lsa",
+    "Chiqindi sutkasiga 0,1 m3 dan kamroq bo'lsa"
+   ],
+   "x": "«Chiqindi miqdori sutkasiga 0,1 m3 va undan ortiq bo'lsa, panjaralarni chiqindidan mexanik tozalash va uni maydalagichga tashish ko'zda tutiladi»"
+  },
+  {
+   "q": "Qum tutgichlar asosan qaysi ifloslikni ushlab qolish uchun xizmat qiladi?",
+   "c": "Mineral ifloslikni, asosan qum zarrachalarini",
+   "w": [
+    "Suv yuzasiga suzib chiqadigan yog' va smolalarni",
+    "Erigan organik moddalar va smolalarni",
+    "Uchuvchan zaharli moddalar bug'larini"
+   ],
+   "x": "«Qum tutgichlar oqava suv tarkibidagi mineral ifloslikni, asosan qum zarrachalarini ushlab qolish uchun xizmat qiladi.»"
+  },
+  {
+   "q": "Birlamchi va ikkilamchi tindirgichlarning eng kam soni qanday?",
+   "c": "Birlamchi ikkita, ikkilamchi uchta",
+   "w": [
+    "Birlamchi uchta, ikkilamchi ikkita",
+    "Birlamchi bitta, ikkilamchi ikkita",
+    "Birlamchi ikkita, ikkilamchi bitta"
+   ],
+   "x": "«Birlamchi tindirgichlar soni kamida ikkita, ikkilamchilari esa kamida uchta bo'lib»"
+  },
+  {
+   "q": "Biologik tozalashga beriladigan tindirilgan suvda muallaq moddalar konsentratsiyasi qanchadan oshmasligi kerak?",
+   "c": "150 mg/l",
+   "w": [
+    "250 mg/l",
+    "300 mg/l",
+    "500 mg/l"
+   ],
+   "x": "«Biologik tozalash inshootlariga beriladigan tindirilgan oqava suvdagi muallaq moddalar konsentratsiyasi 150 mg/l dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Ishlab chiqarish oqava suvlarining tarkibi va sarfi o'zgarib tursa, qaysi qurilma ko'zda tutiladi?",
+   "c": "O'rtalashtirgich",
+   "w": [
+    "Gidrotsiklon",
+    "Panjara-maydalagich",
+    "Mikrofiltr"
+   ],
+   "x": "«Ishlab chiqarish oqava suvlarining tarkibi va sarfi o'zgarib turganda, ularni bir me'yorga keltirish uchun o'rtalashtirgichlar ko'zda tutiladi.»"
+  },
+  {
+   "q": "Bosimli gidrotsiklonlar asosan qanday aralashmalarni ajratadi?",
+   "c": "Mineral dag'al aralashmalarni",
+   "w": [
+    "Suzuvchi organik aralashmalarni",
+    "Yog' va neft mahsulotlarini",
+    "Uchuvchan zaharli moddalarni"
+   ],
+   "x": "«Bosimli gidrotsiklonlar asosan mineral dag'al aralashmalarni ajratish uchun xizmat qiladi.»"
+  },
+  {
+   "q": "Mikrofiltrlarda muallaq moddalar bo'yicha tozalash samaradorligi qancha?",
+   "c": "50-60 foiz",
+   "w": [
+    "20-25 foiz",
+    "25-30 foiz",
+    "5-10 foiz"
+   ],
+   "x": "«muallaq moddalar bo'yicha tozalash samaradorligi mikrofiltrlarda 50-60 foiz»"
+  },
+  {
+   "q": "Flotatorda suvning turish vaqti qancha qabul qilinadi?",
+   "c": "0,7-1,0 soat",
+   "w": [
+    "1,2-1,3 soat",
+    "1,5-2,0 soat",
+    "6-12 soat"
+   ],
+   "x": "«flotatorda suvning turish vaqti 0,7-1,0 soat qabul qilinadi»"
+  },
+  {
+   "q": "Suv yuzasiga suzib chiqadigan yog' va neft mahsulotlari qaysi qurilmalarda ajratiladi?",
+   "c": "Yog', neft va smola tutgichlarda",
+   "w": [
+    "Panjara va panjara-maydalagichlarda",
+    "Gorizontal va tangensial qum tutgichlarda",
+    "Metantenk va cho'kma maydonlarida"
+   ],
+   "x": "«Yog' tutgichlar, neft tutgichlar va smola tutgichlar suv yuzasiga suzib chiqadigan va yig'iladigan moddalarni ajratish uchun qo'llanadi.»"
+  }
+ ]
+}
