@@ -103,3 +103,25 @@
 - 129: "Ikkinchi guruh tamoyillar" deyilgan, birinchi guruh sifatida faqat "birinchi tamoyil" berilgan; izchillik tekshirilsin.
 - 130: "Baliq ikrasi va sut bezlari" iborasi shubhali (ehtimol baliqning urug' bezlari, "moloka", noto'g'ri tarjima qilingan); savolga olinmadi.
 - 130: Mikotoksikozlar kirishda "bakterial toksikozlar"dan alohida, matnda esa "mikrobli toksikozlar qatorida" berilgan; tasnif bo'yicha kichik guruhlar soni (uchta) bilan moslik tekshirilsin.
+- 132: model muhit bo'limida mayin to'ldirilgan va yog'och o'yinchoqlar (3 yoshdan katta) uchun havo muhiti ko'rsatilgan, ayni jumlada distillangan suv majburiy muhit deyilgan; qo'llanish doirasi aniq emas.
+- 133: issiq faslda har kuni, sovuq faslda uch kunda olib chiqish talabi chuqurlarni yarim yilda kamida bir marta tozalash talabiga mos emas (qattiq chiqindi me'yori bo'lishi mumkin); savolga olinmadi.
+- 133: "Hovli hojatxonasi yer usti qismi va chuqurdan, ya'ni chuqurdan iborat" jumlasida takror xato bor.
+- 133 / 134: hojatxonadan quduqgacha masofa 133 da kamida 50 m, 134 da 10-20 m (ziddiyat); 134 da bu masofa savolga olinmadi.
+- 134: "nishablikning optimal qiymati 1,5-10 foizdan oshmasligi" va "g'arb-sharq yo'nalishida 45 daraja burchak" ifodalari noaniq; savolga olinmadi.
+- 134: yorug'lik tirqishlari maydonining pol maydoniga nisbati "1:10 gacha" va burchak xonada harorat "2 °C dan yuqori" ifodalari shubhali; savolga olinmadi.
+- 134: yangi turar joylarda radon 370 Bk/m3 shubhali (yangi binolar uchun odatda ancha past me'yor qo'llanadi); savolga olinmadi.
+- 136: tabiiy yoritilganlik nisbati "1:10 gacha" deb noaniq berilgan (quyi yoki yuqori chegara tushunarsiz); savolga olinmadi.
+- 136: moddalar "konsentratsiyalari yig'indisi birlikdan oshmasligi" deyilgan, REM ga nisbatlar yig'indisi ekani tushirib qoldirilgan; savolga olinmadi.
+- 136: yarim yertola oqova tizimi "kanalizatsiya sathidan yuqori joylashishi" va qaytaruvchi klapan talabi mantiqan shubhali; faqat klapan so'raldi.
+- 137: yashil maydon sig'imi iqlim noqulay bo'lgan sari kamayishi (cho'llarda 1-2 m2) tekshirishga muhtoj; savolga olinmadi.
+- 138: derazalar uchun taqiqlangan yo'nalish bir joyda "200-290 daraja", boshqasida "90 darajadan 290 darajagacha" (ziddiyat).
+- 138: binolarni "g'arb-sharq yo'nalishida 45 daraja burchak ostida" joylashtirish ifodasi tushunarsiz; savolga olinmadi.
+- 138: radon EHF 370 Bk/m3 yangi binolar uchun shubhali yuqori (odatda 100-200 Bk/m3); savolga olinmadi.
+- 138: radiochastota diapazoni "3000 GGts gacha" shubhali (odatda 300 GGts); savolga olinmadi.
+- 138: 50 Gts elektr maydon uchun 0,5 kV/m va 1 kV/m ikki xil chegara, farqi (xona/hudud) aniq tushuntirilmagan.
+- 140: ta'mni aniqlashda suvni og'izda "2-3 soniya" ushlash GOST 3351-74 dagi 3-5 soniyaga mos emasligi mumkin; savolga olinmadi.
+- 146: "ter bug'latish ... tananing sovishini deyarli to'liq to'xtatib qo'yadi" jumlasi mantiqan noto'g'ri (ter bug'lanishi tanani sovitadi); savolga olinmadi.
+- 146: "Modda almashinuvi har bir daraja pasayishida taxminan 10 foizga ortadi" me'yori shubhali; savolga olinmadi.
+- 147: mis "yaxshi eriydigan zaharli chang" qatorida berilgan (metall mis suvda deyarli erimaydi); bissinoz pnevmokonioz guruhiga kiritilgani ham bahsli; savolga olinmadi.
+- 148: tonal shovqin mezoni ziddiyatli (uchinchi oktavali asbob, ammo "oktava polosalarida 10 dB" farq); savolga olinmadi.
+- 148: "137 dBS" birligi shubhali (odatda dBC); infratovush uchun "2 Gts chastotali I sinf shovqin o'lchagich" ifodasi noaniq; savolga olinmadi.

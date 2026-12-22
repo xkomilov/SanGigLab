@@ -1,0 +1,562 @@
+{
+ "136": [
+  {
+   "q": "Turar joylarni loyihalashda bir kishi hisobiga eng kam maydon qancha belgilangan?",
+   "c": "Kamida 16 kvadrat metr",
+   "w": [
+    "Kamida 23 kvadrat metr",
+    "Kamida 12 kvadrat metr",
+    "Kamida 18 kvadrat metr"
+   ],
+   "x": "«Turar joy obyektlarini loyihalashda maydon bir kishi hisobiga kamida 16 kvadrat metr, kreslo-aravachada harakatlanadigan nogironligi bo'lgan shaxslar uchun esa kamida 23 kvadrat metr bo'lishi belgilangan.»"
+  },
+  {
+   "q": "Derazalarni ufqning qaysi oralig'iga yo'naltirish xonalarning ortiqcha qizishi sababli mumkin emas?",
+   "c": "Ufqning g'arbiy tomoni, 200-290 daraja oralig'i",
+   "w": [
+    "Ufqning janubiy tomoni, 150-180 daraja oralig'i",
+    "Ufqning sharqiy tomoni, 70-100 daraja oralig'i",
+    "Ufqning janubiy-sharqiy tomoni, 110-140 daraja oralig'i"
+   ],
+   "x": "«Derazalarni ufqning g'arbiy tomoniga 200-290 daraja oralig'ida yo'naltirish mumkin emas, chunki bu xonalarning ortiqcha qizishiga olib keladi»"
+  },
+  {
+   "q": "Ikki qavatli kvartirada dushxona va hojatxona qanday joylashtirilishi kerak?",
+   "c": "Dushxona ikkinchi qavatda, hojatxona ikkala qavatda",
+   "w": [
+    "Dushxona birinchi qavatda, hojatxona ikkinchi qavatda",
+    "Dushxona ikkala qavatda, hojatxona birinchi qavatda",
+    "Dushxona va hojatxona birgalikda dahliz yonida"
+   ],
+   "x": "«ikki qavatli kvartirada dushxona ikkinchi qavatda, hojatxona esa ikkala qavatda joylashtirilishi kerak»"
+  },
+  {
+   "q": "Ikki va undan ortiq xonali kvartirada oshxonaning quyi o'lchami qancha?",
+   "c": "Oshxona uchun 8 m2",
+   "w": [
+    "Oshxona uchun 6 m2",
+    "Oshxona uchun 4 m2",
+    "Oshxona uchun 3,5 m2"
+   ],
+   "x": "«oshxona uchun 6 m2, ikki va undan ortiq xonali kvartirada 8 m2»"
+  },
+  {
+   "q": "Yarim yertola qavatidagi oshxona va sanitariya xonalarining oqova tizimida oqova suvning qaytib chiqishiga qarshi nima o'rnatilishi shart?",
+   "c": "Qaytaruvchi klapan",
+   "w": [
+    "Tortuvchi teshik",
+    "Framugali derazalar",
+    "Qo'l yuvgich"
+   ],
+   "x": "«qaytaruvchi klapan bilan jihozlanishi shart»"
+  },
+  {
+   "q": "Sovuq davrda vanna xonasi va aralash sanitariya uzelida havo harorati necha daraja bo'lishi belgilangan?",
+   "c": "25 daraja Selsiy",
+   "w": [
+    "18 daraja Selsiy",
+    "15 daraja Selsiy",
+    "12 daraja Selsiy"
+   ],
+   "x": "«Sovuq davrda yashash xonasida havo harorati 20-23 daraja, oshxonada va alohida hojatxonada 18, vanna xonasida hamda aralash sanitariya uzelida 25, zinapoya maydonchasida 12, kir yuvish xonasida 15, chiqindi yig'gichda 5 daraja Selsiy bo'lishi belgilangan»"
+  },
+  {
+   "q": "Davriy isitiladigan xonalarda havo haroratining sutkalik o'zgarishi qanchadan oshmasligi lozim?",
+   "c": "3 darajadan",
+   "w": [
+    "5 darajadan",
+    "8 darajadan",
+    "12 darajadan"
+   ],
+   "x": "«Davriy isitiladigan xonalarda havo haroratining sutkalik o'zgarishi 3 darajadan oshmasligi»"
+  },
+  {
+   "q": "Turar joy xonalarida sovuq davrda nisbiy namlik qaysi oraliqda bo'lishi kerak?",
+   "c": "30-45 foiz",
+   "w": [
+    "30-65 foiz",
+    "50-75 foiz",
+    "20-25 foiz"
+   ],
+   "x": "«nisbiy namlik iliq davrda 30-65 foiz, sovuq davrda esa 30-45 foiz oraliqda bo'lishi kerak»"
+  },
+  {
+   "q": "Barcha yoritgichlar ishlaganda xonalarda yoritilganlikning o'rtacha darajasi kamida qancha bo'ladi?",
+   "c": "100 lyuks",
+   "w": [
+    "50 lyuks",
+    "25 lyuks",
+    "35 lyuks"
+   ],
+   "x": "«Xonalarda yoritilganlikning o'rtacha darajasi barcha yoritgichlar ishlaganda kamida 100 lyuks bo'ladi»"
+  },
+  {
+   "q": "Yarim yertola qavatida yashash xonalarini joylashtirish shartlaridan biri yer osti suvlari sathiga qanday talab qo'yadi?",
+   "c": "Yer sathidan 3 metr va undan pastda bo'lishi",
+   "w": [
+    "Yer sathidan 1 metr va undan yuqorida bo'lishi",
+    "Yer sathidan 2 metr va undan yuqorida bo'lishi",
+    "Yer sathidan 2,7 metr va undan yuqorida bo'lishi"
+   ],
+   "x": "«yer osti suvlari yer sathidan 3 metr va undan pastda bo'lganda joylashtiriladi»"
+  },
+  {
+   "q": "Oshxona, hammom va hojatxonalarning ventilyatsiyasiga qanday talab qo'yiladi?",
+   "c": "Tizimi yashash xonalaridan alohida bo'ladi",
+   "w": [
+    "Tizimi yashash xonalari bilan umumiy bo'ladi",
+    "Faqat derazalar orqali tabiiy bo'ladi",
+    "Tizimi zinapoya maydonchasi orqali bo'ladi"
+   ],
+   "x": "«ularning ventilyatsiya tizimi yashash xonalaridan alohida bo'ladi»"
+  }
+ ],
+ "137": [
+  {
+   "q": "Istiqomat zichligi qanday gigiyenik tushunchani ifodalaydi?",
+   "c": "Birlik maydonga to'g'ri keladigan aholi soni va qurilish to'yinganligi",
+   "w": [
+    "Birlik xonaga to'g'ri keladigan havo almashinuvi va insolyatsiya davomiyligi",
+    "Hududdagi yashil maydonlarning uchastka umumiy maydoniga bo'lgan nisbati",
+    "Turar joy mavzesidagi maktabgacha muassasa va xizmat obyektlari soni"
+   ],
+   "x": "«Istiqomat zichligi aholi yashash joyining birlik maydoniga to'g'ri keladigan aholi soni va turar joy qurilishining to'yinganligini ifodalovchi gigiyenik tushunchadir.»"
+  },
+  {
+   "q": "Qurilish zichligi qaysi nisbat bilan aniqlanadi?",
+   "c": "Qurilgan maydonning uchastka umumiy maydoniga nisbati",
+   "w": [
+    "Aholi sonining yashash hududi umumiy maydoniga nisbati",
+    "Yashil maydonning turar joy binolari maydoniga nisbati",
+    "Qurilish zichligining bir kishiga to'g'ri keladigan maydonga nisbati"
+   ],
+   "x": "«u qurilgan hudud maydonining yer uchastkasi umumiy maydoniga nisbatidir»"
+  },
+  {
+   "q": "Shahar turar joy qurilishining birlamchi birligi nima?",
+   "c": "Turar joy mavzesi",
+   "w": [
+    "Magistral ko'cha",
+    "Kichik daha bog'lari",
+    "Mahalla markazlari"
+   ],
+   "x": "«Turar joy mavzesi magistral ko'chalarga tutash, turar joy binolari va maishiy xizmat ko'rsatish korxonalari majmuasidan iborat bo'lgan shahar turar joy qurilishining birlamchi birligi hisoblanadi.»"
+  },
+  {
+   "q": "Qavatlilik tasnifiga ko'ra o'rta qavatli binolarga nechanchi qavatli binolar kiradi?",
+   "c": "4-9 qavatli",
+   "w": [
+    "1-3 qavatli",
+    "10-16 qavatli",
+    "3-5 qavatli"
+   ],
+   "x": "«o'rta qavatli binolar 4-9 qavatli»"
+  },
+  {
+   "q": "Qayta quriladigan ko'p qavatli binolar hududlari uchun qurilish koeffitsienti nechaga teng?",
+   "c": "Koeffitsient 1,6 ga teng",
+   "w": [
+    "Koeffitsient 1,2 ga teng",
+    "Koeffitsient 0,8 ga teng",
+    "Koeffitsient 0,4 ga teng"
+   ],
+   "x": "«Turar joy binolarini qurish, qayta qurish va zichlashtirishda qurilish turiga qarab koeffitsientlardan foydalanishga yo'l qo'yiladi: yangidan quriladigan ko'p qavatli binolar hududlari uchun 1,2, qayta quriladigan ko'p qavatli binolar hududlari uchun 1,6»"
+  },
+  {
+   "q": "Tomorqali yakka tartibdagi uy-joylar hududlari uchun koeffitsient qancha?",
+   "c": "Koeffitsient 0,4 ga teng bo'ladi",
+   "w": [
+    "Koeffitsient 0,8 ga teng bo'ladi",
+    "Koeffitsient 1,2 ga teng bo'ladi",
+    "Koeffitsient 1,6 ga teng bo'ladi"
+   ],
+   "x": "«Kam va o'rta qavatli turar joy binolari hududlari uchun koeffitsient 0,8 ga, tomorqali yakka tartibdagi uy-joylar hududlari uchun 0,4 ga teng.»"
+  },
+  {
+   "q": "Tabiiy havo almashinuvini pasaytirgani uchun qanday turar joy obyektlarini loyihalashga yo'l qo'yilmaydi?",
+   "c": "Xochsimon, G-simon, P-simon va 100 metrdan uzun binolarni",
+   "w": [
+    "Kam qavatli, o'rta qavatli va tomorqali yakka tartibdagi uylarni",
+    "Yopiq, tarqalgan va yagona hajmda birlashtirilgan mavzelarni",
+    "Magistral ko'chalarga tutash va xizmat korxonali majmualarni"
+   ],
+   "x": "«Tabiiy havo almashinuvini pasaytiradigan xochsimon, G-simon va P-simon hamda uzunligi 100 metrdan ortiq turar joy obyektlarini loyihalashga yo'l qo'yilmaydi.»"
+  },
+  {
+   "q": "Jismoniy tarbiya va sport maydonchalari uchun barcha oilalarda bir kishiga qancha maydon talab etiladi?",
+   "c": "2,0 kvadrat metr",
+   "w": [
+    "0,25 kvadrat metr",
+    "0,20 kvadrat metr",
+    "0,14 kvadrat metr"
+   ],
+   "x": "«jismoniy tarbiya va sport maydonchalari uchun barcha oilalarda 2,0 kvadrat metr talab etiladi»"
+  },
+  {
+   "q": "Shovqinli maydonchalar derazalardan qancha uzoqlikda bo'lishi kerak?",
+   "c": "30-40 metr",
+   "w": [
+    "10-20 metr",
+    "5-15 metr",
+    "3-4 metr"
+   ],
+   "x": "«Shovqinli maydonchalar derazalardan 30-40 metr uzoqda bo'lishi kerak»"
+  },
+  {
+   "q": "Turar joy mavzelarida dam olish joylari va yashil hududlar o'rniga nimalarni loyihalashga yo'l qo'yilmaydi?",
+   "c": "Turar joy binolari yoki avtoturargohlarni",
+   "w": [
+    "Bolalar o'yin va tinch dam olish joylarini",
+    "Daha bog'lari va piyodalar xiyobonlarini",
+    "Jismoniy tarbiya va sport maydonchalarini"
+   ],
+   "x": "«Dam olish joylari, xo'jalik maydonlari va yashil hududlar o'rnida turar joy binolari yoki avtoturargohlar loyihalashga yo'l qo'yilmaydi»"
+  },
+  {
+   "q": "Yashil maydonlar havo va mikroiqlimga qanday gigiyenik ta'sir ko'rsatadi?",
+   "c": "Haroratni pasaytiradi, changni ushlaydi va shovqinni yutadi",
+   "w": [
+    "Haroratni oshiradi, namlikni to'playdi va shamolni to'sadi",
+    "Soya zonasini kengaytiradi va insolyatsiyani kuchaytiradi",
+    "Binolar orasidagi masofani kamaytiradi va zichlikni oshiradi"
+   ],
+   "x": "«Ular havo haroratini pasaytiradi, changni ushlaydi va shovqinni yutadi»"
+  }
+ ],
+ "138": [
+  {
+   "q": "Turar joy obyektlarini qurish uchun qanday yer maydonlaridan foydalanishga yo'l qo'yiladi?",
+   "c": "Qishloq xo'jaligiga mo'ljallanmagan yer maydonlaridan",
+   "w": [
+    "Qishloq xo'jaligi ekin maydonlari yerlaridan",
+    "Sanitariya-muhofaza zonalaridagi yer maydonlaridan",
+    "Muhofaza etiladigan tabiiy hududlar yerlaridan"
+   ],
+   "x": "«Turar joy obyektlarini qishloq xo'jaligiga mo'ljallanmagan yer maydonlariga qurishga yo'l qo'yiladi.»"
+  },
+  {
+   "q": "Qurilish uchun tanlangan nishab hududda nishablikning maqbul qiymati qanday?",
+   "c": "1,5-10 foizdan oshmasligi",
+   "w": [
+    "10-20 foizdan oshmasligi",
+    "20-25 foizdan oshmasligi",
+    "30-45 foizdan oshmasligi"
+   ],
+   "x": "«uning maqbul qiymati 1,5-10 foizdan oshmasligi kerak»"
+  },
+  {
+   "q": "Nishabligi 10-20 foiz bo'lgan hududlardan qaysi maqsadda foydalanishga yo'l qo'yiladi?",
+   "c": "Ko'kalamzorlashtirish va sun'iy suv havzalari qurish",
+   "w": [
+    "Turar joy binolari va bolalar maydonchalari qurish",
+    "Mahalliy quduq qazish va nasos o'rnatish ishlari",
+    "Oqova suvlar uchun filtr quduqli drenaj joylashtirish"
+   ],
+   "x": "«Relyefi bo'yicha nishabligi 10-20 foiz bo'lgan hududlardan ko'kalamzorlashtirish, sun'iy suv havzalarini qurish va chuqurlashtirilgan transport yo'llarini o'tkazish maqsadida foydalanishga yo'l qo'yiladi.»"
+  },
+  {
+   "q": "Shamollar guli nimani ifodalaydi?",
+   "c": "Hukmron shamol yo'nalishining dunyo tomonlariga nisbatan qaytalanishini",
+   "w": [
+    "Sanoat chiqindilari va chang bilan atmosfera havosining ifloslanishini",
+    "Quyosh nurining binolarga tushish davomiyligini ufq tomonlari bo'yicha",
+    "Tuproqning sanitariya holati va uning suv o'tkazuvchanligini"
+   ],
+   "x": "«Shamollar guli muayyan vaqt davomida hukmron shamol yo'nalishining dunyo tomonlariga nisbatan qaytalanishini ifodalaydi»"
+  },
+  {
+   "q": "Shamollar guli nechta rumb bo'yicha tuziladi?",
+   "c": "8 ta rumb",
+   "w": [
+    "4 ta rumb",
+    "12 ta rumb",
+    "10 ta rumb"
+   ],
+   "x": "«8 ta rumb bo'yicha gidrometeorologiya ma'lumotlaridan tuziladi»"
+  },
+  {
+   "q": "Gigiyenik jihatdan qanday tuproqda o'z-o'zidan tozalanish qulay kechadi?",
+   "c": "Suv va havo o'tkazuvchanligi yaxshi bo'lgan yirik zarrachali",
+   "w": [
+    "Doim nam bo'lib turadigan mayda zarrachali tuproqda",
+    "Organik va radioaktiv chiqindilar bilan ifloslangan tuproqda",
+    "Yer osti suvlari yuqori turadigan botiqdagi tuproqda"
+   ],
+   "x": "«Yirik zarrachali tuproqda suv va havo o'tkazuvchanligi yaxshi bo'lib, o'z-o'zidan tozalanish qulay kechadi»"
+  },
+  {
+   "q": "Turar joy hududida 50 Gts chastotali elektr maydon kuchlanganligi qaysi balandlikda 1 kV/m dan oshmasligi belgilangan?",
+   "c": "Yer yuzasidan 1,8 metr balandlikda",
+   "w": [
+    "Yer yuzasidan 0,5 metr balandlikda",
+    "Yer yuzasidan 3 metr balandlikda",
+    "Yer yuzasidan 10 metr balandlikda"
+   ],
+   "x": "«elektr maydon kuchi yer yuzasidan 1,8 metr balandlikda 1 kV/m dan oshmaydi»"
+  },
+  {
+   "q": "Markazlashtirilgan oqova tizimi bo'lmaganda oqova suvlar uchun nimadan foydalaniladi?",
+   "c": "Chuqur o'ra yoki filtr quduqli septik drenajdan",
+   "w": [
+    "Yomg'ir va qor suvlarini ketkazish tizimidan",
+    "Sun'iy suv havzasi yoki mahalliy suv qudug'idan",
+    "Ichimlik suvi quvurining sanitariya zonasidan"
+   ],
+   "x": "«Markazlashtirilgan oqova suvlarni chiqarib yuborish tizimi bo'lmaganda oqova suvlar uchun chuqur o'ralar yoki filtr quduqli septik drenajdan foydalaniladi.»"
+  },
+  {
+   "q": "Mahalliy suv ta'minotida yer osti suv manbai hojatxonalardan kamida qancha masofada bo'lishi kerak?",
+   "c": "Kamida 10-20 metr",
+   "w": [
+    "Kamida 5-7 metr",
+    "Kamida 2-3 metr",
+    "Kamida 30-40 metr"
+   ],
+   "x": "«hojatxonalardan kamida 10-20 metr masofada joylashgan yer osti suv manbalaridan ta'minlash kerak»"
+  },
+  {
+   "q": "Baland shoxli daraxtlar tabiiy yorug'likni kamaytirmasligi uchun binolardan kamida qancha masofada ekiladi?",
+   "c": "10 metr",
+   "w": [
+    "2 metr",
+    "3 metr",
+    "1,8 metr"
+   ],
+   "x": "«Baland shoxli daraxtlar tabiiy yorug'likni kamaytirmasligi uchun binolardan kamida 10 metr masofada ekiladi.»"
+  },
+  {
+   "q": "Quyidagi joylashtirishlarning qaysi biri sanoat chiqindilari sababli taqiqlanadi?",
+   "c": "Zararli korxona bilan bir botiqda turar joy joylashtirish",
+   "w": [
+    "Tekis relyefli hududda turar joy binolarini joylashtirish",
+    "Qishloq xo'jaligiga mo'ljallanmagan yerda turar joy qurish",
+    "Turar joy hududiga yashil maydon va bolalar maydonchasi qo'yish"
+   ],
+   "x": "«Zararli chiqindi chiqaradigan korxonalar bilan bir botiqda yoki shamolga teskari tomonda turar joy joylashtirish ham mumkin emas»"
+  }
+ ],
+ "139": [
+  {
+   "q": "Sanitariya normativlari shaxsiy gigiyena vositalarini qanday buyumlar sifatida belgilaydi?",
+   "c": "Inson tanasini yaxshi holatda va toza saqlash uchun mo'ljallangan",
+   "w": [
+    "Jamoat muassasalarida sanitariya nazoratini olib borish uchun mo'ljallangan",
+    "Yuqumli kasalliklarni davolash muassasalarida qo'llash uchun mo'ljallangan",
+    "Kiyim-bosh tikishda matolarning xossalarini yaxshilashga mo'ljallangan"
+   ],
+   "x": "«Sanitariya normativlari shaxsiy gigiyena vositalarini inson tanasini yaxshi holatda va toza saqlash uchun mo'ljallangan buyumlar sifatida belgilaydi»"
+  },
+  {
+   "q": "Kattalar ayollar uchun yiliga qancha hammom sovuni ta'minlanishi belgilangan?",
+   "c": "2600 gramm",
+   "w": [
+    "1200 gramm",
+    "400 gramm",
+    "1500 gramm"
+   ],
+   "x": "«Kattalar ayollar uchun yiliga 2600 gramm hammom sovuni ta'minlanishi belgilangan.»"
+  },
+  {
+   "q": "Og'iz bo'shlig'i gigiyenasida tishlarni ftorli pasta bilan tozalash qanday tartibda tavsiya etiladi?",
+   "c": "Kuniga ikki marta, 1000-1500 ppm ftorli tish pastasi",
+   "w": [
+    "Kuniga bir marta, 1000-1500 ppm ftorli tish pastasi",
+    "Haftada ikki marta, 2600 ppm ftorli tish pastasi",
+    "Har ovqatdan keyin, 400 ppm ftorli tish pastasi"
+   ],
+   "x": "«Kuniga ikki marta ftorli tish pastasi (1000-1500 ppm) bilan tishlarni tozalash tavsiya etiladi»"
+  },
+  {
+   "q": "Shaxsiy taroq, ustara va sochiqdan bir kishining foydalanishi nimaning oldini oladi?",
+   "c": "Bit va teri infeksiyalarining o'tishini",
+   "w": [
+    "Tish kariesi va milk kasalliklari paydo bo'lishini",
+    "Ichak infeksiyalari va gelmintozlar tarqalishini",
+    "Qon aylanishining qiyinlashishi va sovqotishni"
+   ],
+   "x": "«Shaxsiy taroq, ustara va sochiqdan faqat bir kishi foydalanishi bit va teri infeksiyalarining o'tishini oldini oladi»"
+  },
+  {
+   "q": "Gigiyenik talabga ko'ra kiyimning massasi qanday bo'lishi lozim?",
+   "c": "Tana massasining 10 foizidan oshmasligi",
+   "w": [
+    "Tana massasining 25 foizidan oshmasligi",
+    "Tana massasining 18 foizidan kam bo'lmasligi",
+    "Tana massasining 30 foizidan kam bo'lmasligi"
+   ],
+   "x": "«massasi tana massasining 10 foizidan oshmasligi»"
+  },
+  {
+   "q": "Ichki va yozgi kiyimlar uchun qaysi gazlama tavsiya etiladi?",
+   "c": "Yupqa paxta gazlama",
+   "w": [
+    "Ustki jun mato",
+    "Sintetik tolali gazlama",
+    "Qalin ipak mato"
+   ],
+   "x": "«Yupqa paxta gazlama ichki va yozgi kiyimlar, jun mato esa ustki kiyimlar uchun tavsiya etiladi»"
+  },
+  {
+   "q": "Matolarning massasi, qalinligi va zichligi ularning qaysi gigiyenik xossalarini belgilaydi?",
+   "c": "Havo o'tkazuvchanligi, suv ushlashi, gigroskopikligi va kapilyarligini",
+   "w": [
+    "Antiseptik ta'siri, mikroblarni yo'qotishi va teri parvarishini",
+    "Kiyimning mavsumga va vazifasiga mosligi hamda yillik miqdorini",
+    "Matoning narxi, ta'minot normasi va almashtirish davriyligini"
+   ],
+   "x": "«ularning havo o'tkazuvchanligi, suv ushlashi, gigroskopikligi va kapilyarligini belgilaydi»"
+  },
+  {
+   "q": "Hojatxona gigiyenasi asosan qaysi kasalliklar tarqalishini oldini olishda ahamiyatli?",
+   "c": "Ichak infeksiyalari va gelmintozlar",
+   "w": [
+    "Tish kariesi va milk kasalliklari",
+    "Pustulyoz va qoraqo'tir kasalliklari",
+    "Shamollash va sovqotish kasalliklari"
+   ],
+   "x": "«Hojatxona gigiyenasi ichak infeksiyalari va gelmintozlar tarqalishini oldini olishda muhim ahamiyatga ega.»"
+  },
+  {
+   "q": "Hojatxona qog'ozining bir o'rami necha metr bo'lishi kerak?",
+   "c": "50 metr",
+   "w": [
+    "18 metr",
+    "24 metr",
+    "12 metr"
+   ],
+   "x": "«Hojatxona qog'ozining bir o'rami 50 metr bo'lishi kerak»"
+  },
+  {
+   "q": "Aholining sanitariya-gigiyena vositalariga ehtiyoji qaysi hujjat bilan me'yorlashtirilgan?",
+   "c": "0088-25-son SanQvaN hujjati",
+   "w": [
+    "0102-25-son SanQvaN hujjati",
+    "0346-son SanQvaN hujjati",
+    "0006-son SanQvaN hujjati"
+   ],
+   "x": "«Aholining sanitariya-gigiyena vositalariga ehtiyoji 0088-25-son SanQvaN bilan me'yorlashtirilgan.»"
+  },
+  {
+   "q": "Hojatxonalarda qo'l antiseptigi qayerga o'rnatilishi kerak?",
+   "c": "Chiqish joylariga",
+   "w": [
+    "Dushxona ichiga",
+    "Qo'l yuvish joylari yaqiniga",
+    "Yashash muhitiga"
+   ],
+   "x": "«Hojatxonalarda qo'l antiseptigi chiqish joylarida o'rnatilishi»"
+  }
+ ],
+ "140": [
+  {
+   "q": "Sanitariya laboratoriyasida namuna qabul qilingach tiniqlik va ta'm nima sababdan birinchi navbatda tekshiriladi?",
+   "c": "Ular iste'molchi suvni qabul qilishi yoki rad etishini belgilaydi",
+   "w": [
+    "Ular suvdagi zaharli moddaning turini to'g'ridan-to'g'ri ko'rsatadi",
+    "Ular mikrobiologik tekshiruvni butunlay keraksiz qilib qo'yadi",
+    "Ular faqat murakkab fotometrik asbob yordamida aniq o'lchanadi"
+   ],
+   "x": "«chunki ular iste'molchi qabul qilishi yoki rad etishini belgilaydi»"
+  },
+  {
+   "q": "Tiniqlikni aniqlashda ishlatiladigan Snellen silindrining pastki qismida nima bo'ladi?",
+   "c": "Suv to'kish jumragi",
+   "w": [
+    "Kaolin suspenziyasi",
+    "Fotometrik asbob",
+    "Harorat o'lchagich"
+   ],
+   "x": "«Tiniqlikni aniqlash uchun pastki qismida suv to'kish jumragi bo'lgan maxsus Snellen silindridan foydalaniladi.»"
+  },
+  {
+   "q": "Snellen usulida shrift silindr tubiga nisbatan qayerda joylashtiriladi?",
+   "c": "Tubidan 2,5-4 santimetr pastda",
+   "w": [
+    "Tubidan 10 santimetr pastda",
+    "Suv sathidan 2,5-4 santimetr yuqorida",
+    "Silindr devorining yon tomonida"
+   ],
+   "x": "«Silindr tubidan 2,5-4 santimetr pastda mashinkada aniq bosilgan harf yoki raqamlardan iborat shrift joylashtiriladi.»"
+  },
+  {
+   "q": "Silindr ustidan qaralganda shrift ko'rinmasa, qanday harakat qilinadi?",
+   "c": "Jumrak orqali suv shrift o'qilguncha asta-sekin to'kiladi",
+   "w": [
+    "Silindr distillangan suv bilan shrift o'qilguncha to'ldiriladi",
+    "Namuna havo pufakchalari chiqquncha qattiq chayqatiladi",
+    "Shrift silindrning yon tomonidan qarab o'qishga o'tkaziladi"
+   ],
+   "x": "«Harf yoki raqamlar ko'rinmasa, jumrak orqali suv asta-sekin to'kiladi va shrift aniq o'qila boshlagan lahza qayd etiladi»"
+  },
+  {
+   "q": "Namunani chayqatganda hosil bo'lgan havo pufakchalari tiniqlik natijasiga qanday ta'sir qiladi?",
+   "c": "Tiniqlik haqiqatdan past ko'rinadi",
+   "w": [
+    "Tiniqlik haqiqatdan yuqori ko'rinadi",
+    "Rangdorlik haqiqatdan past ko'rinadi",
+    "Ta'm haqiqatdan kuchsiz seziladi"
+   ],
+   "x": "«havo pufakchalari suvni vaqtincha xiralashtiradi va tiniqlik haqiqatdan past ko'rinadi»"
+  },
+  {
+   "q": "Loyqalikning aniq qiymati qaysi usulda topiladi?",
+   "c": "Fotometrik usulda, kaolin yoki formazin bilan solishtirib",
+   "w": [
+    "Shrift usulida, chizg'ich bilan suv ustunini o'lchab",
+    "Ichib ko'rish usulida, besh ballik tizim bo'yicha",
+    "Hidlash usulida, iste'molchi sezgisiga tayanib baholab"
+   ],
+   "x": "«loyqalikning aniq qiymati esa fotometrik usulda, kaolin yoki formazin suspenziyalari bilan solishtirib topiladi»"
+  },
+  {
+   "q": "Suvning ta'mini ichib ko'rish orqali baholashga qaysi holatda yo'l qo'yiladi?",
+   "c": "Suv sifatiga shubha bo'lmagandagina",
+   "w": [
+    "Suv bakteriologik jihatdan xavfli bo'lganda",
+    "Loyqalik chegaradan chiqqan namuna bo'lganda",
+    "Quvur shikastlanib bosim pasaygan holatda"
+   ],
+   "x": "«Suvning ta'mi faqat sifatiga shubha bo'lmagandagina ichib ko'rish orqali baholanadi.»"
+  },
+  {
+   "q": "Besh ballik tizimda ikki ball qanday ta'm sezgisini bildiradi?",
+   "c": "Kuchsiz, e'tibor berilgandagina seziladigan",
+   "w": [
+    "Sezilarli, iste'molchi oson payqab qoladigan",
+    "Juda kuchsiz, laboratoriyadagina aniqlanadigan",
+    "Aniq, suv ichishdan tiyilishga undaydigan"
+   ],
+   "x": "«ikki ball kuchsiz, ya'ni e'tibor berilgandagina seziladigan sezgini ifodalaydi»"
+  },
+  {
+   "q": "Ichimlik suvida ta'm va hid necha balldan oshmasligi lozim?",
+   "c": "2 balldan",
+   "w": [
+    "3 balldan",
+    "4 balldan",
+    "5 balldan"
+   ],
+   "x": "«Ichimlik suvida ta'm va hid 2 balldan, loyqalik 1,5 mg/dm3 dan, rangdorlik esa 20 darajadan oshmasligi lozim.»"
+  },
+  {
+   "q": "Ta'm va hid uchun olingan namuna qaysi muddatda tekshiriladi?",
+   "c": "Konservatsiyasiz, ikki soatdan kechikmay",
+   "w": [
+    "Konservatsiya qilib, 24 soatdan kechikmay",
+    "Maxsus ishlov berib, 24 soatgacha saqlab",
+    "Distillangan suv qo'shib, ish haftasida"
+   ],
+   "x": "«Ta'm va hid uchun olingan namuna konservatsiya qilinmaydi va olingandan keyin ikki soatdan kechikmay tekshiriladi.»"
+  },
+  {
+   "q": "Tarmoqdan namuna olishdan oldin jumrak taxminan qancha vaqt ochiq qoldirilib suv oqiziladi?",
+   "c": "Taxminan 10 daqiqa",
+   "w": [
+    "Taxminan 1 daqiqa",
+    "Taxminan 30 daqiqa",
+    "Taxminan 2 soniya"
+   ],
+   "x": "«Suv taqsimlash tarmog'idan namuna olishdan oldin jumrak taxminan 10 daqiqa ochiq qoldirilib suv oqiziladi»"
+  }
+ ]
+}
