@@ -1,0 +1,338 @@
+{
+ "146": [
+  {
+   "q": "Yopiq ishlab chiqarish xonalarida meteorologik sharoitni qaysi ko'rsatkichlar belgilaydi?",
+   "c": "Harorat, nisbiy namlik, havo tezligi, issiqlik nurlanishi",
+   "w": [
+    "Harorat, nisbiy namlik, ter ajralishi, yurak urishi",
+    "Harorat, suv muvozanati, teri harorati, havo tezligi",
+    "Teri harorati, nisbiy namlik, tuz miqdori, issiqlik nurlanishi"
+   ],
+   "x": "«Yopiq ishlab chiqarish xonalaridagi meteorologik sharoitni havoning harorati, nisbiy namligi, harakat tezligi va issiqlik nurlanishi shiddati belgilaydi.»"
+  },
+  {
+   "q": "Amalda noqulay mikroiqlimning uch asosiy turi qaysilar?",
+   "c": "Isituvchi, sovituvchi va o'zgaruvchan",
+   "w": [
+    "Qulay, isituvchi va namligi yuqori",
+    "Sovituvchi, qulay va nurlanish ta'siridagi",
+    "O'zgaruvchan, komfort va namligi yuqori"
+   ],
+   "x": "«Amalda noqulay mikroiqlimning uch asosiy turi farqlanadi: isituvchi (issiq sexlar, quyish va qizdirish bo'limlari), sovituvchi (sovuq sexlar, ochiq havodagi ishlar) va o'zgaruvchan mikroiqlim.»"
+  },
+  {
+   "q": "Qulay sharoitda organizmdan issiqlikning nurlanish yo'li bilan chiqadigan ulushi qancha?",
+   "c": "45 foiz",
+   "w": [
+    "30 foiz",
+    "25 foiz",
+    "50 foiz"
+   ],
+   "x": "«Qulay sharoitda organizmdan issiqlik konduksiya va konveksiya yo'li bilan 30 foiz, nurlanish yo'li bilan 45 foiz, ter bug'lanishi orqali 25 foiz chiqadi.»"
+  },
+  {
+   "q": "Havo harorati tana haroratidan oshganda organizm issiqlikni asosan qanday chiqaradi?",
+   "c": "Ter bug'latish orqali",
+   "w": [
+    "Konveksiya orqali tashqi muhitga",
+    "Konduksiya orqali sirtlarga",
+    "Nurlanish orqali muhitga"
+   ],
+   "x": "«Natijada organizm issiqlikni asosan ter bug'latish orqali chiqaradi»"
+  },
+  {
+   "q": "Isituvchi mikroiqlimda ter bilan sutkasiga qancha natriy xlorid chiqib ketishi mumkin?",
+   "c": "20-50 grammgacha",
+   "w": [
+    "5-8 grammgacha",
+    "2-2,5 grammgacha",
+    "100-180 grammgacha"
+   ],
+   "x": "«ter bilan tuzlar, ayniqsa natriy xlorid sutkasiga 20-50 grammgacha, chiqib ketadi.»"
+  },
+  {
+   "q": "Tana yuzasining kamida yarmi nurlanganda issiqlik nurlanishi shiddati qaysi qiymatdan oshmasligi kerak?",
+   "c": "35 Vt/m2 dan oshmasligi",
+   "w": [
+    "70 Vt/m2 dan oshmasligi",
+    "100 Vt/m2 dan oshmasligi",
+    "140 Vt/m2 dan oshmasligi"
+   ],
+   "x": "«tana yuzasining kamida 50 foizi nurlanganda 35 Vt/m2, 25-50 foizi nurlanganda 70 Vt/m2, 25 foizigacha nurlanganda 100 Vt/m2 dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Infraqizil nurlanishning qisqa to'lqinli nurlari to'qimalarga qanday ta'sir qiladi?",
+   "c": "Bir necha santimetr chuqurlikka kiradi",
+   "w": [
+    "Asosan teri yuzasida yutilib qoladi",
+    "Terining kengaygan tomirlarida yutiladi",
+    "Ochiq teri qismlarini keskin sovitadi"
+   ],
+   "x": "«qisqa to'lqinlilari esa to'qimalarga bir necha santimetr chuqurlikka kirib, qon aylanishi sust to'qimalarda, masalan ko'z gavharida ko'proq yutiladi.»"
+  },
+  {
+   "q": "Sovituvchi mikroiqlim ta'sirining dastlabki bosqichida periferik tomirlarda nima yuz beradi?",
+   "c": "Torayib, issiqlik chiqishini kamaytiradi",
+   "w": [
+    "Kengayib, qonni teriga ko'proq yo'naltiradi",
+    "Kengayib, ter ajralishini keskin oshiradi",
+    "Torayib, issiqlik hosil bo'lishini pasaytiradi"
+   ],
+   "x": "«Dastlab simpatik nerv tizimi qo'zg'alib, issiqlik chiqishi kamayadi va issiqlik hosil bo'lishi kuchayadi, chunki periferik tomirlar, ayniqsa qo'l va oyoqlarniki, torayadi.»"
+  },
+  {
+   "q": "Ish joyida issiqlik nurlanishi qaysi asboblar bilan aniqlanadi?",
+   "c": "Aktinometr va bolometr asboblari",
+   "w": [
+    "Aspiratsion psixrometr asbobi",
+    "Parrakli anemometr asbobi",
+    "Termoelektrik anemometr asbobi"
+   ],
+   "x": "«issiqlik nurlanishi esa termoelektrik asboblar (aktinometr, bolometr) bilan aniqlanadi»"
+  },
+  {
+   "q": "Ish zonasi balandligi bo'yicha mikroiqlim o'lchovlari qaysi balandliklarda olinadi?",
+   "c": "0,1; 1,0 va 1,7 m balandlikda",
+   "w": [
+    "0,1; 0,5 va 1,0 m balandlikda",
+    "0,5; 1,0 va 1,5 m balandlikda",
+    "1,0; 1,5 va 1,7 m balandlikda"
+   ],
+   "x": "«ish zonasi balandligi bo'yicha o'lchovlar 0,1; 1,0 va 1,7 m da olinadi»"
+  },
+  {
+   "q": "Issiqlikdan shikastlanishning oldini olish uchun to'suvchi sirtlar harorati qanday chegarada bo'lishi kerak?",
+   "c": "45 °C dan oshmasligi",
+   "w": [
+    "38 °C dan oshmasligi",
+    "40 °C dan oshmasligi",
+    "55 °C dan oshmasligi"
+   ],
+   "x": "«Issiqlikdan shikastlanishning oldini olish uchun to'suvchi sirtlar harorati 45 °C dan oshmasligi kerak»"
+  }
+ ],
+ "147": [
+  {
+   "q": "Ishlab chiqarish changi tarkibi va kelib chiqishiga ko'ra qaysi turlarga bo'linadi?",
+   "c": "Noorganik, organik va aralash",
+   "w": [
+    "Mineral, metall va abrazivli",
+    "Tabiiy, sun'iy va radioaktiv",
+    "Ko'rinadigan, mikroskopik va aralash"
+   ],
+   "x": "«Chang tarkibi va kelib chiqishiga ko'ra uch turga bo'linadi: noorganik, organik va aralash changlar.»"
+  },
+  {
+   "q": "Quyidagi changlarning qaysi guruhi metall changlariga kiradi?",
+   "c": "Rux, mis, temir va xrom",
+   "w": [
+    "Kvars, korund, asbest va sement",
+    "Yog'och, don, paxta va jun",
+    "Ko'mir, shakar, un va kraxmal"
+   ],
+   "x": "«metall changlar (rux, mis, temir, xrom va boshqalar)»"
+  },
+  {
+   "q": "Noorganik changlar orasida eng agressiv fibrogen chang qaysi?",
+   "c": "Erkin kristall kremniy oksidli chang",
+   "w": [
+    "Rux va mis tutgan metall changi",
+    "Korund va sement tutgan mineral chang",
+    "Uglerod tutgan ko'mir va grafit changi"
+   ],
+   "x": "«Noorganik changlar orasida erkin kristall kremniy (II) oksidi tutgan, ya'ni kvars changi eng agressiv fibrogen chang hisoblanadi.»"
+  },
+  {
+   "q": "Sun'iy organik chang qaysi ishlab chiqarishlarda hosil bo'ladi?",
+   "c": "Plastmassa, rezina va bo'yoq ishlab chiqarishda",
+   "w": [
+    "Paxta tozalash va un qayta ishlash korxonalarida",
+    "Tog'-kon va metallurgiya ishlab chiqarishida",
+    "Qurilish materiallari va mashinasozlik sohasida"
+   ],
+   "x": "«sun'iy organik chang esa plastmassa, rezina va bo'yoqlar ishlab chiqarishda hosil bo'ladi.»"
+  },
+  {
+   "q": "Donli chang uchun belgilangan ruxsat etilgan konsentratsiya va xavf sinfi qanday?",
+   "c": "4 mg/m3, III sinf",
+   "w": [
+    "6 mg/m3, IV sinf",
+    "4 mg/m3, II sinf",
+    "6 mg/m3, III sinf"
+   ],
+   "x": "«Donli chang uchun ruxsat etilgan konsentratsiya 4 mg/m3 (III xavf sinfi)»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri aralash changlar qatoriga kiradi?",
+   "c": "Rezina va teri changi",
+   "w": [
+    "Asbest va sement changi",
+    "Temir va xrom changi",
+    "Yog'och va don changi"
+   ],
+   "x": "«Ruda changi, metall va abrazivlar changi, rezina va teri changi, paxta va tuproq changi shu turga kiradi»"
+  },
+  {
+   "q": "Kondensatsiya aerozollari qanday jarayonlar natijasida hosil bo'ladi?",
+   "c": "Metall bug'larining sovib kondensatsiyalanishida",
+   "w": [
+    "Qattiq moddalarni maydalash va kukun qilishda",
+    "Yuklarni ortish, tushirish va qirqish ishlarida",
+    "Qattiq moddalarga sayqal berish jarayonlarida"
+   ],
+   "x": "«Kondensatsiya aerozollari eritish, payvandlash kabi termik jarayonlarda metall bug'larining sovishi va kondensatsiyasi natijasida hosil bo'ladi.»"
+  },
+  {
+   "q": "Dispersligi bo'yicha mikroskopik changga zarrachalarining qaysi o'lchami xos?",
+   "c": "0,1 dan 10 mkm gacha",
+   "w": [
+    "10 mkm dan ortiq",
+    "0,1 mkm dan kam",
+    "100 mkm dan yirik"
+   ],
+   "x": "«mikroskopik (0,1 dan 10 mkm gacha)»"
+  },
+  {
+   "q": "O'lchami 0,1 dan 100 mkm gacha bo'lgan chang zarrachalari havoda qanday harakatlanadi?",
+   "c": "Stoks qonuniga ko'ra sekin cho'kadi",
+   "w": [
+    "Broun harakatida uzoq aylanib yuradi",
+    "Stoks qonunisiz bevosita yerga tushadi",
+    "Broun harakatida o'pkada to'planib qoladi"
+   ],
+   "x": "«0,1 dan 100 mkm gacha zarrachalar Stoks qonuniga ko'ra sekin cho'kadi»"
+  },
+  {
+   "q": "Silikatozning rivojlanishiga qaysi chang sabab bo'ladi?",
+   "c": "Kremniy kislotasi tuzlari changi",
+   "w": [
+    "Erkin kremniy (II) oksidi changi",
+    "Uglerod tutgan ko'mir va grafit changi",
+    "Un, tamaki va paxtaning organik changi"
+   ],
+   "x": "«silikatoz kremniy kislotasi tuzlari changi ta'sirida»"
+  },
+  {
+   "q": "I xavf sinfidagi moddalar uchun havo holati qanday davriylikda nazorat qilinadi?",
+   "c": "Kamida 10 kunda bir marta",
+   "w": [
+    "Kamida oyda bir marta",
+    "Har chorakda bir marta",
+    "Smenada 4 marta"
+   ],
+   "x": "«I sinf uchun kamida 10 kunda bir marta»"
+  }
+ ],
+ "148": [
+  {
+   "q": "Ish joylarida shovqin darajasini aniqlovchi asosiy gigiyenik asbob qaysi?",
+   "c": "Shovqin o'lchagich (shumomer)",
+   "w": [
+    "Ossillograf va magnitofon",
+    "Shovqin dozimetri",
+    "Tovush darajasini o'zi yozuvchi asbob"
+   ],
+   "x": "«Shovqin darajasini aniqlovchi asosiy apparat shovqin o'lchagich bo'lib, u amaliyotda shumomer yoki tovush darajasi o'lchagich deb ham yuritiladi.»"
+  },
+  {
+   "q": "Ish joylaridagi shovqinni o'lchashda qaysi aniqlik sinfidagi integrallovchi asboblar qo'llanadi?",
+   "c": "1- yoki 2-sinf",
+   "w": [
+    "2- yoki 3-sinf",
+    "3- yoki 4-sinf",
+    "0- yoki 3-sinf"
+   ],
+   "x": "«Ish joylaridagi shovqin darajasini o'lchash 1- yoki 2-sinf aniqlikdagi integrallovchi»"
+  },
+  {
+   "q": "Shovqin o'lchagichdagi oktava filtrlarining vazifasi nima?",
+   "c": "Tovushni chastota polosalariga ajratish",
+   "w": [
+    "Tovushni ma'lum vaqt oralig'ida yig'ish",
+    "Ko'rsatkichning javob tezligini belgilash",
+    "Shovqinni magnitofonga yozib saqlash"
+   ],
+   "x": "«Filtrlar tovushni chastota polosalariga ajratadi»"
+  },
+  {
+   "q": "Shovqin o'lchagichda vaqt tuzatishi rejimi nimani belgilaydi?",
+   "c": "Ko'rsatkichning o'zgarishga javob tezligini",
+   "w": [
+    "Tovushning chastota polosalariga ajralishini",
+    "Tovush darajasining vaqt bo'yicha yig'indisini",
+    "Asbobning o'lchov xatoligi chegarasini"
+   ],
+   "x": "«chunki rejim asbob ko'rsatkichining shovqin o'zgarishiga javob berish tezligini belgilaydi.»"
+  },
+  {
+   "q": "8 soatlik ish kunida qaysi holatda shovqin doimiy hisoblanadi?",
+   "c": "Daraja 5 dB(A) dan ortiq o'zgarmasa",
+   "w": [
+    "Daraja 10 dB(A) dan ortiq o'zgarmasa",
+    "Daraja 3 dB(A) dan ortiq o'zgarmasa",
+    "Daraja 8 dB(A) dan ortiq o'zgarmasa"
+   ],
+   "x": "«Shovqin 8 soatlik ish kuni davomida tovush darajasi 5 dB(A) dan ortiq o'zgarmasa doimiy»"
+  },
+  {
+   "q": "Ish joylarida hatto qisqa vaqt bo'lishga ham yo'l qo'yilmaydigan oktava tovush bosimi darajasi qanday?",
+   "c": "135 dB va undan yuqori",
+   "w": [
+    "80 dB va undan yuqori",
+    "110 dB va undan yuqori",
+    "125 dB va undan yuqori"
+   ],
+   "x": "«Har qanday oktava diapazonida oktava tovush bosimi darajasi 135 dB va undan yuqori bo'lgan ish o'rinlarida ishlash yoki qisqa vaqt bo'lishga ham yo'l qo'yilmaydi.»"
+  },
+  {
+   "q": "Doimiy ish joyida shovqin o'lchashda mikrofon qaysi balandlikda o'rnatiladi?",
+   "c": "1,5 m balandlikda",
+   "w": [
+    "0,5 m balandlikda",
+    "1,0 m balandlikda",
+    "1,7 m balandlikda"
+   ],
+   "x": "«Mikrofon 1,5 m balandlikda, mashinalardan 0,5-1 m masofada»"
+  },
+  {
+   "q": "Shovqin o'lchashda mikrofon o'lchayotgan kishidan qanday masofada bo'lishi kerak?",
+   "c": "Kamida 0,5 m uzoqda",
+   "w": [
+    "Kamida 5 sm uzoqda",
+    "Kamida 1,5 m uzoqda",
+    "Kamida 2,0 m uzoqda"
+   ],
+   "x": "«o'lchayotgan kishidan kamida 0,5 m uzoqda bo'ladi.»"
+  },
+  {
+   "q": "Ish smenasi davomida xodimga ta'sir etuvchi o'rtacha tovush darajasi nima deb ataladi?",
+   "c": "Ekvivalent daraja",
+   "w": [
+    "Fon shovqin darajasi",
+    "Maksimal tovush darajasi",
+    "Eshitish bo'sag'asi"
+   ],
+   "x": "«Ekvivalent daraja xodimga ish smenasi davomida ta'sir etuvchi o'rtacha tovush darajasi bo'lib»"
+  },
+  {
+   "q": "Havo ultratovushini o'lchashda mikrofon ishchining qulog'idan qanday masofada joylashtiriladi?",
+   "c": "5 sm masofada",
+   "w": [
+    "50 sm masofada",
+    "15 sm masofada",
+    "1,5 m masofada"
+   ],
+   "x": "«mikrofon ishchining qulog'idan 5 sm masofada»"
+  },
+  {
+   "q": "Qanday shovqin ta'sirida ishlovchi xodimlar davriy tibbiy ko'rikdan o'tkaziladi?",
+   "c": "80 dB dan yuqori",
+   "w": [
+    "60 dB dan yuqori",
+    "110 dB dan yuqori",
+    "135 dB dan yuqori"
+   ],
+   "x": "«80 dB dan yuqori shovqin ta'sirida ishlovchi xodimlar davriy tibbiy ko'rikdan o'tkaziladi»"
+  }
+ ]
+}

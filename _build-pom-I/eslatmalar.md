@@ -120,6 +120,10 @@
 - 138: radiochastota diapazoni "3000 GGts gacha" shubhali (odatda 300 GGts); savolga olinmadi.
 - 138: 50 Gts elektr maydon uchun 0,5 kV/m va 1 kV/m ikki xil chegara, farqi (xona/hudud) aniq tushuntirilmagan.
 - 140: ta'mni aniqlashda suvni og'izda "2-3 soniya" ushlash GOST 3351-74 dagi 3-5 soniyaga mos emasligi mumkin; savolga olinmadi.
+- 141: [3] adabiyot "Dorixona gigiyenasi" mavzuga mos manba emasdek; olimlar ro'yxati shu manbaga tayangan.
+- 143: "Monitordagi nur trubkasi ishlatilmaydigan yumshoq rentgen nurlanishi manbasi" gapi buzilgan/ma'nosiz; savolga olinmadi.
+- 143: Videomonitor magnit komponenti "5-400 Gts da 5 A/m" me'yori shubhali (birlik/qiymat tekshirilsin); savolga olinmadi.
+- 142: Ko'kalamzorlashtirish izohi ("sinf pasaygan sari ... yashil maydon ulushi ortadi") sinf raqami va xavflilik darajasini aralashtiradi.
 - 146: "ter bug'latish ... tananing sovishini deyarli to'liq to'xtatib qo'yadi" jumlasi mantiqan noto'g'ri (ter bug'lanishi tanani sovitadi); savolga olinmadi.
 - 146: "Modda almashinuvi har bir daraja pasayishida taxminan 10 foizga ortadi" me'yori shubhali; savolga olinmadi.
 - 147: mis "yaxshi eriydigan zaharli chang" qatorida berilgan (metall mis suvda deyarli erimaydi); bissinoz pnevmokonioz guruhiga kiritilgani ham bahsli; savolga olinmadi.
