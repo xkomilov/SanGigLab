@@ -1,0 +1,562 @@
+{
+ "026": [
+  {
+   "q": "Havodagi muallaq radioaktiv zarrachalarning hajmiy faolligi qaysi yo'l bilan baholanadi?",
+   "c": "Ma'lum hajmdagi havoni filtrdan o'tkazib",
+   "w": [
+    "Ma'lum maydonga tushgan materialni yig'ib",
+    "Ochiq idishdagi suv hajmini o'lchab",
+    "Ishlatilmagan filtrni detektorda sanab"
+   ],
+   "x": "«Atmosfera havosida muallaq radioaktiv zarrachalarni baholash uchun ma'lum hajmdagi havo filtrdan o'tkaziladi.»"
+  },
+  {
+   "q": "Radiatsion kuzatuv joylari qanday tartibda belgilanadi?",
+   "c": "Yuqori turuvchi radiologiya laboratoriyasi bilan kelishib",
+   "w": [
+    "Filtrning butunligi va asbobning texnik holatiga qarab",
+    "Oqim o'lchagich aniqlagan havo hajmiga qarab",
+    "Ochiq suv havzalari va ichimlik suvi manbasiga qarab"
+   ],
+   "x": "«Radiatsion kuzatuv joylari hududning mahalliy xususiyatlari hisobga olinib yuqori turuvchi radiologiya laboratoriyasi bilan kelishiladi.»"
+  },
+  {
+   "q": "Xodim nafas oladigan havoni baholashda nimalar hisobga olinadi?",
+   "c": "Ish davri, joy almashtirishi va nafas zonasidagi sharoit",
+   "w": [
+    "Doimiy postning joylashuvi va kuzatuvlarning taqqoslanuvchanligi",
+    "Bino tomidagi postda olingan natija va uning o'rtachasi",
+    "Yig'gich maydoni va yog'in bilan tushgan material"
+   ],
+   "x": "«Ikkinchisida xodimning ish davri, joy almashtirishi va nafas zonasidagi sharoit hisobga olinadi»"
+  },
+  {
+   "q": "Aspiratsiya paytida filtr chetidan havo o'tib ketishi nimaga olib keladi?",
+   "c": "Hisoblangan hajm bilan haqiqiy yig'ilish o'rtasida tafovutga",
+   "w": [
+    "Detektorning tabiiy foni bilan namuna kodi o'rtasida farqqa",
+    "Yorliqdagi sana bilan dala jurnali o'rtasida nomuvofiqlikka",
+    "Gaz holatidagi radionuklidlarning filtrda to'liq ushlanishiga"
+   ],
+   "x": "«Filtr chetidan havo o'tib ketishi hisoblangan hajm bilan haqiqiy yig'ilish o'rtasida tafovut keltirib chiqaradi»"
+  },
+  {
+   "q": "Aspirator daqiqasiga 40 litrdan 150 daqiqa ishlashi rejalangan, biroq 10 daqiqa elektr uzilgan. Havo hajmi qancha?",
+   "c": "Hajm 5,6 m³",
+   "w": [
+    "Hajm 6,0 m³",
+    "Hajm 6,4 m³",
+    "Hajm 4,8 m³"
+   ],
+   "x": "«Elektr uzilishi sababli shu davrning o'n daqiqasida nasos ishlamagan bo'lsa, haqiqiy ish vaqti 140 daqiqa va hajm 5,6 m³ chiqadi»"
+  },
+  {
+   "q": "Turli vaqt bo'laklarida oqim tezligi o'zgarganda jami havo hajmi qanday topiladi?",
+   "c": "Har bir bo'lak hajmi alohida topilib, keyin yig'iladi",
+   "w": [
+    "Ikki tezlikning oddiy o'rtachasi olinib, hajm topiladi",
+    "Boshlang'ich oqim butun kuzatuv davomiga ko'paytiriladi",
+    "Oqim litr taqsim daqiqada olinib, mingga ko'paytiriladi"
+   ],
+   "x": "«Turli vaqt bo'laklarida oqim o'zgarganda har bir bo'lakning hajmi alohida topilib, keyin yig'iladi.»"
+  },
+  {
+   "q": "Asbob tayanch sharoitga keltirilgan hajmni avtomatik bergan bo'lsa, unga takror tuzatish kiritish qanday oqibat beradi?",
+   "c": "Natijani og'diradi",
+   "w": [
+    "Natijani tushunishga yordam beradi",
+    "Natijani vakilligi yuqori qiladi",
+    "Natijani tayanch sharoitga keltiradi"
+   ],
+   "x": "«Avtomatik tuzatish ustidan qayta hisoblash natijani og'diradi»"
+  },
+  {
+   "q": "Sedimentatsion kuzatuvda yig'gich bo'yicha qaysi ma'lumotlar yoziladi?",
+   "c": "Ochiq maydoni, joylashgan nuqtasi va ochiq turgan vaqti",
+   "w": [
+    "Oqim tezligi, nasos ishlagan vaqti va filtrning turi",
+    "Havo hajmi, tayanch harorati va atmosfera bosimi",
+    "Ichidagi suv hajmi va o'tgan havoning umumiy hajmi"
+   ],
+   "x": "«Yig'gichning ochiq maydoni, joylashgan nuqtasi va ochiq turgan vaqt oralig'i yoziladi.»"
+  },
+  {
+   "q": "Tekshiriladigan radionuklid gaz holatida bo'lsa, namuna qanday olinadi?",
+   "c": "Uning fizik-kimyoviy holatiga mos maxsus usul tanlanadi",
+   "w": [
+    "Oddiy zarracha filtri orqali uzoqroq aspiratsiya qilinadi",
+    "Ochiq yig'gichga besh sutka davomida cho'kma yig'iladi",
+    "Ishlatilmagan nazorat filtri orqali havo o'tkaziladi"
+   ],
+   "x": "«shu moddaning fizik va kimyoviy holatiga mos maxsus yig'ish yoki to'g'ridan-to'g'ri o'lchash usuli tanlanadi»"
+  },
+  {
+   "q": "Ishlatilmagan nazorat filtri nimani baholashga yordam beradi?",
+   "c": "Tashish va saqlashdagi qo'shimcha ifloslanishni",
+   "w": [
+    "Detektorning tabiiy fonini va qayd samaradorligini",
+    "Filtrning zarracha ushlab qolish xususiyatini",
+    "Aspirator orqali o'tgan haqiqiy havo hajmini"
+   ],
+   "x": "«Ishlatilmagan nazorat filtri tashish va saqlash jarayonidagi qo'shimcha ifloslanishni baholashga yordam beradi.»"
+  },
+  {
+   "q": "Filtr yorlig'i va dala jurnalida namuna sanasi har xil bo'lsa, birinchi navbatda nima qilinadi?",
+   "c": "Joydagi vaqt qaydi va avtomatik oqim yozuvi solishtiriladi",
+   "w": [
+    "Yorliqdagi sana asos qilinib oylik kuzatuv qatoriga kiritiladi",
+    "Ikki turdagi natija birlashtirilib oylik qatorga yoziladi",
+    "Ishlatilmagan nazorat filtri asosida namuna davri belgilanadi"
+   ],
+   "x": "«joydagi vaqt qaydi va avtomatik oqim yozuvi solishtiriladi»"
+  }
+ ],
+ "027": [
+  {
+   "q": "Aspiratsion filtrdagi sof faollik yig'ish samaradorligi hisobga olingach nimaga keltiriladi?",
+   "c": "Filtr orqali o'tgan havo hajmiga",
+   "w": [
+    "Yig'gichning ochiq yuza maydoniga",
+    "Filtr materialining zichligiga",
+    "Kalibrlash namunasi geometriyasiga"
+   ],
+   "x": "«Aspiratsion filtrdan aniqlangan sof faollik yig'ish samaradorligi hisobga olingach filtr orqali o'tgan havo hajmiga keltiriladi.»"
+  },
+  {
+   "q": "Alohida radionuklid bo'yicha xulosa berish uchun nima ta'minlanishi lozim?",
+   "c": "Uni ajrata oladigan tasdiqlangan usul va kerakli sezgirlik",
+   "w": [
+    "Yalpi alfa yoki beta hisobi va uzoqroq sanash davomiyligi",
+    "Bitta samaradorlikni barcha filtr va cho'kmalarga qo'llash",
+    "Ishlatilmagan nazorat filtri va aspiratorning oqim yozuvi"
+   ],
+   "x": "«Alohida radionuklidga xulosa berish uchun uni ajrata oladigan tasdiqlangan usul va kerakli sezgirlik ta'minlanishi lozim»"
+  },
+  {
+   "q": "Kalibrlash namunasi bilan haqiqiy material geometriyasi mos kelmasa, nima o'zgaradi?",
+   "c": "Nurlanishning yutilishi va detektorga yetadigan ulushi",
+   "w": [
+    "Radionuklidning yarim yemirilish davri va uning turi",
+    "Aspirator orqali o'tgan havo hajmi va oqimning tezligi",
+    "Yig'gichning ochiq maydoni va kuzatuv davomiyligi"
+   ],
+   "x": "«nurlanishning namuna ichida yutilishi va detektorga yetib boradigan ulushi o'zgaradi»"
+  },
+  {
+   "q": "Namuna 600 sekundda 420 ta, fon 300 sekundda 90 ta impuls bergan. Sof sanash tezligi qancha?",
+   "c": "0,40 impuls/s",
+   "w": [
+    "0,55 impuls/s",
+    "0,70 impuls/s",
+    "0,30 impuls/s"
+   ],
+   "x": "«Yalpi tezlik 0,70 impuls/s, fon tezligi 0,30 impuls/s va sof tezlik 0,40 impuls/s bo'ladi.»"
+  },
+  {
+   "q": "Sof sanash tezligi 0,40 impuls/s, umumiy samaradorlik 20 foiz bo'lsa, o'lchangan materialning faolligi qancha?",
+   "c": "2 Bq topiladi",
+   "w": [
+    "0,08 Bq topiladi",
+    "8 Bq topiladi",
+    "0,02 Bq topiladi"
+   ],
+   "x": "«sof tezlik 0,40 impuls/s va umumiy samaradorlik 20 foiz bo'lganda 0,40 / 0,20 = 2 Bq topiladi»"
+  },
+  {
+   "q": "Filtrdagi 2 Bq faollik, 5,6 m³ havo va 0,80 yig'ish samaradorligida hajmiy faollik taxminan qancha?",
+   "c": "Natija 0,45 Bq/m³",
+   "w": [
+    "Natija 0,36 Bq/m³",
+    "Natija 0,29 Bq/m³",
+    "Natija 1,60 Bq/m³"
+   ],
+   "x": "«Natija taxminan 0,45 Bq/m³ chiqadi.»"
+  },
+  {
+   "q": "Ochiq maydoni 0,25 m² yig'gichda besh sutkada 2 Bq yig'ilgan. Sutkalik o'rtacha tushish qancha?",
+   "c": "1,6 Bq/(m²·sutka)",
+   "w": [
+    "8,0 Bq/(m²·sutka)",
+    "0,4 Bq/(m²·sutka)",
+    "0,1 Bq/(m²·sutka)"
+   ],
+   "x": "«Sutkalik o'rtacha tushish esa 8 / 5 = 1,6 Bq/(m²·sutka) bo'ladi»"
+  },
+  {
+   "q": "Nima sababdan sedimentatsion natijani qo'shimcha ma'lumotsiz hajmiy faollikka aylantirib bo'lmaydi?",
+   "c": "Yig'gich orqali qancha havo o'tgani o'lchanmagan",
+   "w": [
+    "Yig'gichning ochiq maydoni oldindan noma'lum bo'ladi",
+    "Cho'kmaning faolligi Bq birligida ifodalanmaydi",
+    "Kuzatuv davomiyligi sutkalarda hisoblab bo'lmaydi"
+   ],
+   "x": "«Sedimentatsion yig'gichdan qancha havo o'tgani o'lchanmagan.»"
+  },
+  {
+   "q": "Qisqa yashovchi radionuklid natijasini belgilangan vaqtga keltirish uchun nima kerak?",
+   "c": "Yarim yemirilish davri va usulning hisoblash tartibi",
+   "w": [
+    "Yig'gichning maydoni va namuna olingan nuqta belgisi",
+    "Fon impulslari soni va detektorning tanlangan javobi",
+    "Filtrning zichligi va namuna olingan asbob raqami"
+   ],
+   "x": "«Natijani belgilangan vaqtga keltirish uchun radionuklidning yarim yemirilish davri va tanlangan usulning hisoblash tartibi kerak»"
+  },
+  {
+   "q": "Fon va namuna tezligi yaqin bo'lganda kichik manfiy sof qiymat chiqishi nima bilan izohlanadi?",
+   "c": "Tasodifiy tebranish ta'sirida yuzaga kelgan farq",
+   "w": [
+    "Namunada manfiy radioaktivlik mavjud bo'lishi",
+    "Fon impulslarining hisobda ikki marta ayirilishi",
+    "Qisqa yashovchi radionuklid faolligining ortishi"
+   ],
+   "x": "«ularning farqi tasodifiy tebranish ta'sirida kichik manfiy qiymat ham berishi mumkin»"
+  },
+  {
+   "q": "Radiometrik o'lchovlar qaysi shaklda qayd qilinadi va bayonnoma qaysi shaklda bog'lanadi?",
+   "c": "O'lchov 355-shaklda, bayonnoma 358-shaklda",
+   "w": [
+    "O'lchov 358-shaklda, bayonnoma 355-shaklda",
+    "O'lchov 353-shaklda, bayonnoma 355-shaklda",
+    "O'lchov 355-shaklda, bayonnoma 399-shaklda"
+   ],
+   "x": "«Radiometrik o'lchovlar 355-shaklda qayd qilinib, 358-shakldagi bayonnoma bilan bog'lanadi.»"
+  }
+ ],
+ "028": [
+  {
+   "q": "Oziq-ovqat mahsulotini radiometrik tekshirishda faollik ko'pincha nimaga nisbatan aniqlanadi?",
+   "c": "Mahsulot massasiga",
+   "w": [
+    "Namuna hajmiga",
+    "Idishning shakliga",
+    "Namuna balandligiga"
+   ],
+   "x": "«oziq-ovqat mahsulotini tekshirishda esa ko'pincha mahsulot massasiga nisbatan faollik aniqlanadi»"
+  },
+  {
+   "q": "Muayyan radionuklid uchun belgilangan talabni tekshirishda nima talab qilinadi?",
+   "c": "Radionuklidning o'ziga mos sinov usuli",
+   "w": [
+    "Yalpi alfa va beta faollikni o'lchash usuli",
+    "Tabiiy kaliy signalini qidirish usuli",
+    "Suvni filtrlab cho'kmani sanash usuli"
+   ],
+   "x": "«Muayyan radionuklid uchun belgilangan talabni tekshirishda aynan shu radionuklidga mos sinov usuli talab qilinadi»"
+  },
+  {
+   "q": "Suv olish joyi, tozalashdan keyingi nuqta va tarmoqdagi kran natijalari bo'yicha qaysi fikr to'g'ri?",
+   "c": "Ular suv ta'minotining turli bosqichlarini tavsiflaydi",
+   "w": [
+    "Bir tizimga kirgani uchun bir xil qiymatni ifodalaydi",
+    "Bitta krandagi natija butun tarmoqqa tatbiq etiladi",
+    "Faqat manbadagi natija suv sifatini tavsiflay oladi"
+   ],
+   "x": "«ularning natijalari turli bosqichlarni tavsiflaydi»"
+  },
+  {
+   "q": "Idish tubiga cho'kma tushgan suvdan faqat yuqori qatlam olinsa, qanday xavf bor?",
+   "c": "Ulush dastlabki namunani to'liq ifodalamasligi mumkin",
+   "w": [
+    "Detektorning tabiiy foni ham namunaga qo'shilishi mumkin",
+    "Radionuklidning yarim yemirilish davri o'zgarishi mumkin",
+    "Gazsimon tarkibiy qismlar idishda ko'payishi mumkin"
+   ],
+   "x": "«yuqori qatlamdan ajratilgan ulush dastlabki namunani to'liq ifodalamasligi mumkin»"
+  },
+  {
+   "q": "Don yoki meva to'plamidan qaysi qadoqlar tanlanishini nima belgilaydi?",
+   "c": "Namuna olish rejasi",
+   "w": [
+    "Detektor geometriyasi",
+    "Radiometrik bayonnoma",
+    "Fonni kuzatish vaqti"
+   ],
+   "x": "«Namuna olish rejasi qaysi qadoqlar tanlanishi va yakuniy namunaga qaysi qismlar kirishini belgilaydi»"
+  },
+  {
+   "q": "Suv uchun aniqlangan samaradorlik koeffitsiyentini zich kulga to'g'ridan-to'g'ri qo'llash nega xato bo'lishi mumkin?",
+   "c": "Idish shakli, namuna balandligi va zichligi natijaga ta'sir qiladi",
+   "w": [
+    "Qisqa yashovchi radionuklid faolligi kulda ko'payishi mumkin",
+    "Kul massasi hisoblashda ishlatiladigan massa bo'la olmaydi",
+    "Fonni hisobga olish faqat suv namunasida talab qilinadi"
+   ],
+   "x": "«Detektor atrofidagi idish shakli, namuna balandligi va zichligi o'lchash samaradorligiga ta'sir qiladi.»"
+  },
+  {
+   "q": "2 litr suvning jami faolligi 0,60 Bq bo'lsa, hajmiy faollik qancha?",
+   "c": "Hajmiy faollik 0,30 Bq/l",
+   "w": [
+    "Hajmiy faollik 1,20 Bq/l",
+    "Hajmiy faollik 0,60 Bq/l",
+    "Hajmiy faollik 0,15 Bq/l"
+   ],
+   "x": "«Hajmiy faollik 0,60 / 2 = 0,30 Bq/l ga teng.»"
+  },
+  {
+   "q": "Ikki litrli idishdan yarim litr o'lchanib, natija butun hajmga bo'linsa, hajmiy faollik qanday o'zgaradi?",
+   "c": "Faollik to'rt marta kamayadi",
+   "w": [
+    "Faollik ikki marta kamayadi",
+    "Faollik to'rt marta ko'payadi",
+    "Faollik ikki marta ko'payadi"
+   ],
+   "x": "«ikki litrli idishdan yarim litr ajratilganida butun ikki litrga bo'lish hajmiy faollikni to'rt marta kamaytiradi»"
+  },
+  {
+   "q": "Mahsulotning 400 g qismida 8 Bq faollik aniqlansa, solishtirma faollik qancha?",
+   "c": "Solishtirma faollik 20 Bq/kg",
+   "w": [
+    "Solishtirma faollik 32 Bq/kg",
+    "Solishtirma faollik 3,2 Bq/kg",
+    "Solishtirma faollik 50 Bq/kg"
+   ],
+   "x": "«Solishtirma faollik 8 / 0,400 = 20 Bq/kg.»"
+  },
+  {
+   "q": "Oziq-ovqat bo'yicha spektrometrik hisob qaysi shakl bilan bog'lanadi?",
+   "c": "353-shakl",
+   "w": [
+    "355-shakl",
+    "358-shakl",
+    "399-shakl"
+   ],
+   "x": "«Oziq-ovqat bo'yicha spektrometrik hisob 353-shakl bilan, radiometrik o'lchovlar 355-shakl bilan bog'lanadi.»"
+  },
+  {
+   "q": "Mahsulotda faqat tabiiy kaliyga tegishli signal topilishi nimani anglatadi?",
+   "c": "Sun'iy radionuklid borligini bildirmaydi",
+   "w": [
+    "Sun'iy radionuklid borligini tasdiqlaydi",
+    "Mahsulot partiyasi me'yorga mos emas",
+    "Fon impulslari noto'g'ri hisoblangan"
+   ],
+   "x": "«Faqat tabiiy kaliyga tegishli signal topilganligi sun'iy radionuklid borligini bildirmaydi.»"
+  }
+ ],
+ "029": [
+  {
+   "q": "Bevosita radiometrik o'lchov qaysi turdagi ifloslanishga javob berishi mumkin?",
+   "c": "Mahkam bog'langan va ko'chuvchan moddalarning nurlanishiga",
+   "w": [
+    "Surtma materialiga o'tgan moddaning nurlanishiga",
+    "Havodagi radioaktiv material va uning faolligiga",
+    "Detektor oynasidagi radioaktiv moddaning nurlanishiga"
+   ],
+   "x": "«Bevosita o'lchov bir vaqtning o'zida mahkam bog'langan va ko'chuvchan moddalardan kelayotgan nurlanishga javob berishi mumkin»"
+  },
+  {
+   "q": "Nazorat qilinadigan xonada miqdoriy o'lchovdan oldin dastlab nima qilinadi?",
+   "c": "Kuzatuv bilan xavfli joylar aniqlanadi",
+   "w": [
+    "Hamma joyning o'rtacha qiymati olinadi",
+    "Yuzalardan namlangan surtma olinadi",
+    "Joydan foydalanish darhol cheklanadi"
+   ],
+   "x": "«Shu sababli dastlab kuzatuv bilan xavfli joylar aniqlanadi»"
+  },
+  {
+   "q": "Yuzadagi namlik, chang yoki himoya qoplamasi qaysi nurlanishni qayd etishga ta'sir qilishi mumkin?",
+   "c": "Alfa nurlanishini",
+   "w": [
+    "Gamma nurlanishini",
+    "Beta nurlanishini",
+    "Tashqi maydon nurlanishini"
+   ],
+   "x": "«Yuzadagi namlik, chang yoki himoya qoplamasi alfa nurlanishini qayd etishga ta'sir qilishi mumkin.»"
+  },
+  {
+   "q": "Nazorat o'lchovida ko'rsatkich keskin chetlansa, avvalo nima qilinadi?",
+   "c": "Asbob, sharoit va yozuvlar qayta ko'riladi",
+   "w": [
+    "Yakuniy muvofiqlik xulosasi darhol beriladi",
+    "Boshqa detektor koeffitsiyenti qo'llanadi",
+    "Fon uzoq joyda bir marta o'lchab olinadi"
+   ],
+   "x": "«avval asbob, sharoit va yozuvlar qayta ko'riladi»"
+  },
+  {
+   "q": "Ketma-ket tekshirilgan turli joylarning hammasida yuqori ko'rsatkich chiqishi nimadan dalolat berishi mumkin?",
+   "c": "Detektorning o'zi ifloslanganidan",
+   "w": [
+    "Detektorning harakati javob vaqtiga mosligidan",
+    "Fon qo'lda yana ayirilganidan",
+    "Detektor yuzaga yaqin joylashtirilganidan"
+   ],
+   "x": "«Detektorning o'zi ifloslangan bo'lsa, ketma-ket tekshirilgan turli joylarning hammasida yuqori ko'rsatkich olinishi mumkin.»"
+  },
+  {
+   "q": "Qidiruv vaqtida detektor juda tez siljitilsa, qanday oqibat bo'lishi mumkin?",
+   "c": "Kichik ifloslangan joydan kelgan signal sezilmay qoladi",
+   "w": [
+    "Detektorning sezgir oynasi albatta shikastlanib qoladi",
+    "Fon tezligi ortib, yuqori ko'rsatkich qayd etiladi",
+    "Detektor koeffitsiyenti boshqa detektorga tatbiq etiladi"
+   ],
+   "x": "«Juda tez siljitish kichik ifloslangan joydan kelgan signalni sezmay o'tishga sabab bo'ladi.»"
+  },
+  {
+   "q": "Yuza ustida 60 sekundda 180 ta, fonda 120 sekundda 120 ta impuls qayd etilsa, sof sanash tezligi qancha?",
+   "c": "Sof tezlik 2 impuls/s",
+   "w": [
+    "Sof tezlik 1 impuls/s",
+    "Sof tezlik 3 impuls/s",
+    "Sof tezlik 4 impuls/s"
+   ],
+   "x": "«Sof sanash tezligi 2 impuls/s chiqadi.»"
+  },
+  {
+   "q": "a = r / (ε × S) bog'lanishi qanday soha uchun qo'llanadi?",
+   "c": "Bir tekis ifloslanib, detektor yuzasini to'la qoplaydigan tekis soha",
+   "w": [
+    "Detektor yuzasidan ancha kichik va nuqtaviy ifloslangan egri soha",
+    "Chuqurchali va qiyshiq bo'lib, masofasi o'zgarib turadigan soha",
+    "Surtma orqali materiali ajratib olingan murakkab shaklli buyum"
+   ],
+   "x": "«Bir tekis ifloslangan va detektorning ishchi yuzasini to'la qoplaydigan tekis soha uchun»"
+  },
+  {
+   "q": "Sof tezlik 2 impuls/s, S = 100 cm² va ε = 0,25 bo'lsa, yuza faolligi qancha?",
+   "c": "0,08 Bq/cm² olinadi",
+   "w": [
+    "0,50 Bq/cm² olinadi",
+    "0,02 Bq/cm² olinadi",
+    "0,80 Bq/cm² olinadi"
+   ],
+   "x": "«Shartli ravishda S = 100 cm² va ε = 0,25 bo'lganda 2 / (0,25 × 100) = 0,08 Bq/cm² olinadi.»"
+  },
+  {
+   "q": "Sirtning qiyshiq yoki chuqurchali joyida ko'chuvchan ifloslanishni baholash uchun qaysi qo'shimcha usul kerak bo'lishi mumkin?",
+   "c": "Surtma usuli",
+   "w": [
+    "Qidiruv usuli",
+    "Fonni ayirish",
+    "Detektorni tekkizish"
+   ],
+   "x": "«Bunday joylarda ko'chuvchan ifloslanishni baholash uchun qo'shimcha surtma usuli kerak bo'lishi mumkin.»"
+  },
+  {
+   "q": "Yuqori ko'rsatkich tasdiqlanganda qanday chora ko'riladi?",
+   "c": "Joydan foydalanishni cheklash masalasi mas'ul shaxsga yetkaziladi",
+   "w": [
+    "Natija bayonnomaga kiritilmay, keyingi nazoratgacha saqlanadi",
+    "Boshqa qism o'lchanib, pasaygan natija bayonnomaga yoziladi",
+    "Fon qiymati qo'lda yana bir marta natijadan ayirib tashlanadi"
+   ],
+   "x": "«Yuqori ko'rsatkich tasdiqlanganda joydan foydalanishni cheklash va keyingi tekshiruv masalasi radiatsiyaviy xavfsizlik uchun mas'ul shaxsga yetkaziladi»"
+  }
+ ],
+ "030": [
+  {
+   "q": "Surtma usuli ifloslanishning qaysi turini baholaydi?",
+   "c": "Ko'chuvchan ifloslanishni",
+   "w": [
+    "Mahkam bog'langan ifloslanishni",
+    "Tashqi nurlanish foni ifloslanishini",
+    "Ikkilamchi nurlanish foni ifloslanishini"
+   ],
+   "x": "«Bu bilvosita usul ko'chuvchan ifloslanishni baholaydi.»"
+  },
+  {
+   "q": "Surtma usuli qaysi holatda ayniqsa foydali?",
+   "c": "Buyum shakli murakkab bo'lib, detektor bilan tekshirish noqulay bo'lganda",
+   "w": [
+    "Modda yuzaga mahkam bog'langan va materialga o'tmaydigan bo'lganda",
+    "Tekis yuzaning maydoni tomonlarini ko'paytirib topiladigan bo'lganda",
+    "Ko'chish ulushi noma'lum bo'lib, qulay son tanlanadigan bo'lganda"
+   ],
+   "x": "«Uskunaning egri tutqichi, tor burchak yoki boshqa murakkab shaklli buyum bevosita detektor bilan bir xil masofada tekshirishga noqulay bo'lishi mumkin.»"
+  },
+  {
+   "q": "To'g'ri to'rtburchak shaklidagi tekis yuzaning maydoni qanday topiladi?",
+   "c": "Tomonlarini ko'paytirib",
+   "w": [
+    "Tomonlarini 100 ga bo'lib",
+    "Sof tezlikni maydonga bo'lib",
+    "Faollikni maydonga bo'lib"
+   ],
+   "x": "«To'g'ri to'rtburchak maydon tomonlarini ko'paytirib topiladi»"
+  },
+  {
+   "q": "Kichik tutqich maydonini ishonchli aniqlash mumkin bo'lmasa, natija qanday beriladi?",
+   "c": "Butun buyumdan olingan surtmadagi faollik alohida ko'rsatiladi",
+   "w": [
+    "Surtmadagi faollik 100 cm² maydonga bo'linib beriladi",
+    "Tutqich maydoni ish stoli maydoniga tenglashtirib olinadi",
+    "Natija ko'chish koeffitsiyentisiz maydon birligida beriladi"
+   ],
+   "x": "«usulga muvofiq butun buyumdan olingan surtmadagi faollik alohida beriladi»"
+  },
+  {
+   "q": "Surtma olishda material bilan ishlashning to'g'ri tartibi qaysi?",
+   "c": "Har bir nuqta uchun alohida material ishlatiladi",
+   "w": [
+    "Bitta material ketma-ket nuqtalarda ishlatiladi",
+    "Surtmalar bir-biriga tegadigan qilib joylanadi",
+    "Belgilangan sohadan tashqariga ham chiqiladi"
+   ],
+   "x": "«Har bir nuqta uchun alohida material ishlatiladi.»"
+  },
+  {
+   "q": "Tashish va saqlash sharoitidan keladigan hissa nima yordamida aniqlanadi?",
+   "c": "Ishlatilmagan, bir xil turdagi material",
+   "w": [
+    "Namlangan va yuzadan olingan material",
+    "Detektor uchun kalibrlash manbasi",
+    "Boshqa turdagi ishlatilgan material"
+   ],
+   "x": "«Ishlatilmagan xuddi shu turdagi material tashish va saqlash sharoitidan keladigan hissani aniqlashga yordam beradi.»"
+  },
+  {
+   "q": "Sof sanash tezligi 2 impuls/s va umumiy qayd samaradorligi 0,20 bo'lsa, surtmadagi faollik qancha?",
+   "c": "Faollik 10 Bq",
+   "w": [
+    "Faollik 0,4 Bq",
+    "Faollik 4 Bq",
+    "Faollik 100 Bq"
+   ],
+   "x": "«materialdagi faollik 2 / 0,20 = 10 Bq chiqadi»"
+  },
+  {
+   "q": "Surtmada 10 Bq, maydon 100 cm² va ko'chish koeffitsiyenti 0,50 bo'lsa, ko'chuvchan faollik qancha?",
+   "c": "0,20 Bq/cm² topiladi",
+   "w": [
+    "0,10 Bq/cm² topiladi",
+    "0,05 Bq/cm² topiladi",
+    "0,50 Bq/cm² topiladi"
+   ],
+   "x": "«Shartli qiymatlar bilan 10 / (100 × 0,50) = 0,20 Bq/cm² topiladi.»"
+  },
+  {
+   "q": "Haqiqiy ko'chish ulushi nimalarga bog'liq?",
+   "c": "Sirt g'ovakligi, moddaning holati va surtma olish usuliga",
+   "w": [
+    "Detektor turi, fon impulslari soni va kuzatuvning davomiyligiga",
+    "Idishdagi belgi, tekshiruv sxemasi va ajratilgan nazorat holatiga",
+    "Bayonnoma shakli, natija birligi va qayta nazorat o'tkazilgan vaqtga"
+   ],
+   "x": "«Haqiqiy ko'chish ulushi sirtning g'ovakligi, moddaning holati va surtma olish usuliga bog'liq.»"
+  },
+  {
+   "q": "Bevosita signal yuqori, surtma natijasi past bo'lsa, qaysi sabablar tekshiriladi?",
+   "c": "Mahkam bog'langan ifloslanish, tashqi fon yoki past ko'chish ulushi",
+   "w": [
+    "Surtmalarning alohida idishlarga joylanishi va belgilanishi",
+    "Tekshiriladigan joylarning sxemada alohida belgilanmagan bo'lishi",
+    "Surtma materialining yuzani buzmasligi va nam bo'lishi"
+   ],
+   "x": "«yuzaga mahkam bog'langan ifloslanish, tashqi nurlanish foni yoki past ko'chish ulushi tekshiriladi»"
+  },
+  {
+   "q": "Har bir surtma idishidagi belgi nimaga bog'lanadi?",
+   "c": "Tekshiruv sxemasiga",
+   "w": [
+    "Asbob xotirasidagi natijaga",
+    "Ko'chish koeffitsiyentiga",
+    "Detektorda o'lchangan surtmaga"
+   ],
+   "x": "«idishdagi belgi tekshiruv sxemasiga bog'lanadi»"
+  }
+ ]
+}
