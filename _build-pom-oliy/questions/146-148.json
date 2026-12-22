@@ -1,0 +1,338 @@
+{
+ "146": [
+  {
+   "q": "Go'shtning kesim namligi qaysi usulda aniqlanadi?",
+   "c": "Kesimga filtr qog'ozi bo'lagini qo'yish orqali",
+   "w": [
+    "Kesimga barmoq bilan yengil bosib ko'rish orqali",
+    "Kesimni yoritilgan joyda ko'z bilan ko'rish orqali",
+    "Kesimni toza pichoq bilan qayta kesish orqali"
+   ],
+   "x": "«kesim namligi esa unga filtr qog'ozi bo'lagini qo'yish orqali aniqlanadi.»"
+  },
+  {
+   "q": "Shubhali yangilikdagi go'shtda barmoq bosilgan chuqurcha qanday tekislanadi?",
+   "c": "Taxminan bir daqiqa ichida sekin tekislanadi",
+   "w": [
+    "Kesim zich bo'lib, chuqurcha darhol tekislanadi",
+    "Yog' kabi yoyilib, chuqurcha tekislanmay qoladi",
+    "Taxminan 30 soniya ichida to'liq tekislanadi"
+   ],
+   "x": "«shubhali yangilikda esa u taxminan bir daqiqa ichida sekin tekislanadi.»"
+  },
+  {
+   "q": "Bulyon tayyorlash uchun qiyma va distillangan suv qanday nisbatda olinadi?",
+   "c": "20 g qiyma va 60 sm3 distillangan suv",
+   "w": [
+    "20 g qiyma va 100 sm3 distillangan suv",
+    "25 g qiyma va 60 sm3 distillangan suv",
+    "70 g qiyma va 20 sm3 distillangan suv"
+   ],
+   "x": "«20 g qiyma tarozida tortiladi, 100 sm3 hajmli konussimon kolbaga solinadi va 60 sm3 distillangan suv bilan aralashtiriladi.»"
+  },
+  {
+   "q": "Bulyonning hidi qaysi paytda aniqlanadi?",
+   "c": "80–85 °C gacha isitishda bug' chiqayotganda",
+   "w": [
+    "(20±2) °C gacha keltirilib, aralashtirilgandan keyin",
+    "(32±2) °C gacha suv hammomida isitilganda",
+    "2–8 °C da saqlangan namuna sovuq holatida"
+   ],
+   "x": "«Bulyon hidi 80–85 °C gacha isitish jarayonida, kolba og'zidan bug' chiqayotgan paytda aniqlanadi.»"
+  },
+  {
+   "q": "Bitta belgisi bo'yicha shubhali yangilikka tushgan go'sht bilan nima qilinadi?",
+   "c": "Kimyoviy va mikroskopik tahlilga yuboriladi",
+   "w": [
+    "Yangi bo'lmagan guruhga darhol ajratiladi",
+    "Organoleptik baho bilan yakuniy xulosa beriladi",
+    "Boshqa namunalar bilan aralashtirib baholanadi"
+   ],
+   "x": "«Hech bo'lmaganda bitta belgisi bo'yicha shubhali yangilikka tushgan go'sht yoki subprodukt kimyoviy va mikroskopik tahlilga yuboriladi.»"
+  },
+  {
+   "q": "Sut kislotaligini aniqlashda nizo chiqsa, qaysi usul qo'llaniladi?",
+   "c": "pH 8,9 gacha potensiometrik titrlash usuli",
+   "w": [
+    "Kaliy xromat ishtirokidagi Mor usuli",
+    "Oqsillardan ozod qilingan Folgard usuli",
+    "Kamerada siyraklantiriladigan vakuum usuli"
+   ],
+   "x": "«Nizo paydo bo'lganda potensiometrik usul qo'llaniladi: titrlash pH 8,9 qiymatigacha avtomatik bajariladi»"
+  },
+  {
+   "q": "Fenolftalein bilan sut titrlanganda titrlash qachongacha davom ettiriladi?",
+   "c": "Bir daqiqa yo'qolmaydigan pushti rang chiqquncha",
+   "w": [
+    "Ekvivalent nuqtadan keyin 120 soniya o'tguncha",
+    "Qizil rang qoraygan tusga to'liq o'tib bo'lguncha",
+    "Filtr qog'ozida nam dog' izlari paydo bo'lguncha"
+   ],
+   "x": "«titrlash esa kamida bir daqiqa yo'qolmaydigan kuchsiz pushti rang paydo bo'lguncha davom ettiriladi.»"
+  },
+  {
+   "q": "Non kislotaligi qanday ko'rsatkich sifatida aniqlanadi?",
+   "c": "100 g mahsulotga ketgan 1 mol/dm3 ishqor hajmi",
+   "w": [
+    "70 g kesimga ketgan 0,1 mol/dm3 ishqor hajmi",
+    "20 g mahsulotga ketgan 1 mol/dm3 kislota hajmi",
+    "250 g mahsulotdagi xloridning massa miqdori"
+   ],
+   "x": "«Non va non mahsulotlarida kislotalik darajasi 100 g mahsulotdagi kislotalarni neytrallash uchun sarflangan 1 mol/dm3 konsentratsiyali natriy yoki kaliy gidroksid eritmasining sm3 dagi hajmi sifatida aniqlanadi.»"
+  },
+  {
+   "q": "Kolbasada xlorid miqdori bahsli holatlarda qaysi usulda aniqlanadi?",
+   "c": "Folgard usuli, oqsildan ozod qilingan namunada",
+   "w": [
+    "Mor usuli, kaliy xromat bilan neytral muhitda",
+    "Potensiometrik usul, pH 8,9 gacha titrlab",
+    "Titrimetrik usul, fenolftalein indikatorida titrlab"
+   ],
+   "x": "«Bahsli holatlarda xlorid miqdori Folgard usuli bilan aniqlanadi, bunda namuna oqsil moddalardan ozod qilinadi.»"
+  },
+  {
+   "q": "Metall qadoqli konservaning germetikligi qanday siyraklanishda tekshiriladi?",
+   "c": "0,06–0,07 MPa siyraklanishda, vakuum kamerada",
+   "w": [
+    "0,03–0,04 MPa siyraklanishda, vakuum kamerada",
+    "0,06–0,07 MPa siyraklanishda, suv hammomida",
+    "0,03–0,04 MPa siyraklanishda, suv hammomida"
+   ],
+   "x": "«metall qadoqda siyraklanish 0,06–0,07 MPa, shisha qadoqda 0,03–0,04 MPa bo'lib, qadoqlar kamerada 120 soniya saqlanadi.»"
+  },
+  {
+   "q": "Bitta taom massasining chiqimdan chetlanishi ko'pi bilan qancha bo'lishi mumkin?",
+   "c": "Chiqimdan ±3 % gacha chetlanishi mumkin",
+   "w": [
+    "Chiqimdan ±5 % gacha chetlanishi mumkin",
+    "Chiqimdan ±1 % gacha chetlanishi mumkin",
+    "Chiqimdan ±2,5 % gacha chetlanishi mumkin"
+   ],
+   "x": "«Bitta taom yoki mahsulot massasining chiqimdan chetlanishi ±3 % dan oshmasligi kerak»"
+  }
+ ],
+ "147": [
+  {
+   "q": "Organoleptik va mikrobiologik namunalarga konservant qo'shish nega taqiqlanadi?",
+   "c": "Chunki konservant hid va ta'mni o'zgartiradi",
+   "w": [
+    "Chunki konservant mahsulot massasi va hajmini oshiradi",
+    "Chunki konservant yorliqdagi yozuvni o'zgartiradi",
+    "Chunki konservant mahsulot rangi va ko'rinishini buzadi"
+   ],
+   "x": "«Organoleptik va mikrobiologik tekshiruvga mo'ljallangan namunalarga konservant qo'shish mumkin emas, chunki u hid va ta'mni o'zgartiradi.»"
+  },
+  {
+   "q": "Go'sht tanasidan olinadigan butun bo'lak namunaning massasi kamida qancha bo'lishi kerak?",
+   "c": "Massasi kamida 200 g bo'lishi kerak",
+   "w": [
+    "Massasi kamida 100 g bo'lishi kerak",
+    "Massasi kamida 250 g bo'lishi kerak",
+    "Massasi kamida 70 g bo'lishi kerak"
+   ],
+   "x": "«Go'sht tanasidan namuna butun bo'lak sifatida olinadi va uning massasi kamida 200 g bo'lishi kerak.»"
+  },
+  {
+   "q": "Go'sht namunasi yorlig'idagi yozuv nima bilan va nimani ko'rsatib yoziladi?",
+   "c": "Oddiy qalamda to'qima nomi va tana raqami",
+   "w": [
+    "Oddiy qalamda mahsulot nomi va partiya raqami",
+    "Oddiy qalamda chorva turi va tashish harorati",
+    "Oddiy qalamda olingan sana va yuboruvchi imzosi"
+   ],
+   "x": "«yorliqqa to'qima yoki a'zo nomi hamda qabul qilishda berilgan tana raqami oddiy qalam bilan yoziladi.»"
+  },
+  {
+   "q": "Laboratoriya olis joyda bo'lsa, go'sht namunalari solingan yashik bilan nima qilinadi?",
+   "c": "Yashik muhrlanadi va plombalanadi",
+   "w": [
+    "Yashik quruq muzsiz ochiq qoldiriladi",
+    "Yashik suv hammomida isitib yuboriladi",
+    "Yashik qog'oz paketga o'rab yuboriladi"
+   ],
+   "x": "«Laboratoriya olis joyda bo'lsa, namunalar alohida o'raladi, yashik muhrlanadi va plombalanadi»"
+  },
+  {
+   "q": "Transport qadog'idagi sut va qaymoq partiyasida tanlama hajmi qancha bo'ladi?",
+   "c": "Transport birliklarining 5 foizi",
+   "w": [
+    "Transport birliklarining 3 foizi",
+    "Transport birliklarining 10 foizi",
+    "Transport birliklarining 20 foizi"
+   ],
+   "x": "«Transport qadog'idagi sut, qaymoq va muzqaymoq uchun tanlama hajmi transport birliklarining 5 foizini tashkil etadi»"
+  },
+  {
+   "q": "250 g gacha mahsulotli iste'mol qadog'ida har bir transport birligidan nechta qadoq olinadi?",
+   "c": "Ikkita iste'mol qadog'i olinadi",
+   "w": [
+    "Bitta iste'mol qadog'i olinadi",
+    "Uchta iste'mol qadog'i olinadi",
+    "Beshta iste'mol qadog'i olinadi"
+   ],
+   "x": "«har bir transport birligidan 250 g gacha mahsulotda ikkita, 250 g va undan ortiq mahsulotda bitta iste'mol qadog'i olinadi.»"
+  },
+  {
+   "q": "Sisternadagi sutdan tuziladigan birlashtirilgan namuna hajmi kamida qancha bo'lishi kerak?",
+   "c": "Kamida 1,0 dm3",
+   "w": [
+    "Kamida 0,1 dm3",
+    "Kamida 0,25 dm3",
+    "Kamida 5,0 dm3"
+   ],
+   "x": "«Sisternadagi sifatni tekshirish uchun birlashtirilgan namunaning hajmi kamida 1,0 dm3 bo'lishi kerak.»"
+  },
+  {
+   "q": "Yog' ajralgan sutdan namuna olishdan oldin u qanday tayyorlanadi?",
+   "c": "Suv hammomida (32±2) °C gacha isitib aralashtiriladi",
+   "w": [
+    "Suv hammomida 80–85 °C gacha isitib qaynatiladi",
+    "Muzlatgichda minus 15 °C gacha sovitib saqlanadi",
+    "Laboratoriyaga zudlik bilan yetkazib, 2–8 °C da saqlanadi"
+   ],
+   "x": "«Yog' ajralgan sut yoki qaymoq (32±2) °C gacha suv hammomida isitilib aralashtiriladi, shundan keyin namuna olinadi.»"
+  },
+  {
+   "q": "Iste'mol idishidagi konservada mog'or yoki begona modda topilsa, partiya bilan nima qilinadi?",
+   "c": "Partiya qabul qilinmaydi",
+   "w": [
+    "Har ikkinchi birlik ochiladi",
+    "Partiya qismlarga ajratiladi",
+    "Bitta birlik qayta olinadi"
+   ],
+   "x": "«iste'mol idishida esa partiya qabul qilinmaydi.»"
+  },
+  {
+   "q": "Hajmi 1000 sm3 dan ortiq idishdagi alkogolsiz ichimlikdan namuna qanday olinadi?",
+   "c": "Kamida uch qatlamdan, turli chuqurlikdan",
+   "w": [
+    "Bitta qatlamdan, idishning yuza qismidan",
+    "Kamida ikki qatlamdan, idish tubidan",
+    "Har bir idishning yuza qatlamidan"
+   ],
+   "x": "«Hajmi 1000 sm3 dan ortiq idishdan namuna kamida uch qatlamdan, turli chuqurlikdan olinadi.»"
+  },
+  {
+   "q": "Muzlatilgan mahsulot namunalari laboratoriyaga qanday sharoitda yetkaziladi?",
+   "c": "Minus 15 °C dan yuqori bo'lmagan haroratda",
+   "w": [
+    "4–8 °C haroratdagi yopiladigan metall yashikda",
+    "5 °C haroratda, 6 soatdan ortiq tashib",
+    "2–8 °C haroratdagi qog'oz paket ichida"
+   ],
+   "x": "«muzlatilgan namunalar izotermik idishda yoki quruq muz bilan minus 15 °C dan yuqori bo'lmagan haroratda yetkaziladi.»"
+  }
+ ],
+ "148": [
+  {
+   "q": "Me'yoriy hujjat bo'lmaganda katta partiyada qancha qadoq birligi ochiladi?",
+   "c": "Har ikkinchi yoki uchinchisi, kamida beshtasi",
+   "w": [
+    "Har ikkinchi yoki uchinchisi, kamida ikkitasi",
+    "Har bir qadoq birligi, kamida ikkitasi",
+    "Besh birlikkacha hammasi, ammo kamida bittasi"
+   ],
+   "x": "«kattaroq partiyada har ikkinchi yoki uchinchi birlik, ammo kamida beshtasi ochiladi.»"
+  },
+  {
+   "q": "Idish va asboblar to'yingan bug' bilan qaysi rejimda sterillanadi?",
+   "c": "(121±1) °C da 30 daqiqa sterillanadi",
+   "w": [
+    "(121±1) °C da 60 daqiqa sterillanadi",
+    "170–175 °C da 30 daqiqa sterillanadi",
+    "170–175 °C da 60 daqiqa sterillanadi"
+   ],
+   "x": "«Idish va asboblar to'yingan bug' bilan (121±1) °C da 30 daqiqa yoki issiq havo bilan 170–175 °C da 60 daqiqa sterillanadi.»"
+  },
+  {
+   "q": "Chuqur qatlam namunasini olish uchun mahsulot qanday teshiladi?",
+   "c": "Kamida balandligining yarmigacha teshiladi",
+   "w": [
+    "Yuza qatlami 0,5–1 sm qalinlikda teshiladi",
+    "Taxminan 1 sm qalinlikkacha teshib olinadi",
+    "Kamida uch qatlamidan kvadrat shaklda teshiladi"
+   ],
+   "x": "«Chuqur qatlam namunasi uchun mahsulot kamida balandligining yarmigacha teshiladi»"
+  },
+  {
+   "q": "Kranli idishdan namuna olishdan oldin kran qanday tayyorlanadi?",
+   "c": "Yuvilib, spirtda artiladi va alangada kuydiriladi",
+   "w": [
+    "Yuvilib, steril folgaga joylanib yopiladi",
+    "Yuvilib, spirtli paxta bilan artiladi va yopiladi",
+    "Pergamentga o'ralib, plombalanadi va muhrlanadi"
+   ],
+   "x": "«Kranli idishdan namuna olishda kran avval yuviladi, spirtli paxta bilan artiladi va alangada kuydiriladi»"
+  },
+  {
+   "q": "Kolbasa namunasi qanday teshikli go'sht maydalagichdan necha marta o'tkaziladi?",
+   "c": "3–4,5 mm teshiklidan ikki marta",
+   "w": [
+    "3–4,5 mm teshiklidan bir marta",
+    "1 mm dan mayda teshiklidan ikki marta",
+    "10 mm li yirik teshiklidan uch marta"
+   ],
+   "x": "«Namuna teshiklari 3–4,5 mm bo'lgan go'sht maydalagichdan ikki marta o'tkaziladi va yaxshilab aralashtiriladi.»"
+  },
+  {
+   "q": "Qaysi mahsulotlar tahlilga tayyorlashda bir marta maydalanadi?",
+   "c": "Pashtet, studen va zelslar",
+   "w": [
+    "Xom dudlangan kolbasa turlari",
+    "Sho'rlangan bekon va teri",
+    "Muzlatilgan blok va subproduktlar"
+   ],
+   "x": "«pashtet, studen va zelslar bir marta maydalanadi»"
+  },
+  {
+   "q": "Massasi 0,5 kg dan ortiq nondan kesim tayyorlashda po'stloq bilan nima qilinadi?",
+   "c": "Po'stoldi qatlam bilan taxminan 1 sm kesib tashlanadi",
+   "w": [
+    "Mag'iz bilan birga maydalanib, namunaga qo'shiladi",
+    "Alohida tortilib, taxminan 70 g namuna qilinadi",
+    "Yuza qatlami saqlanib, ichki qismi kesib tashlanadi"
+   ],
+   "x": "«po'stloq va po'stoldi qatlam jami taxminan 1 sm qalinlikda kesib olib tashlanadi.»"
+  },
+  {
+   "q": "Quruq sut mahsulotida transport qadog'idan 3 foizlik tanlamada kamida nechta birlik olinadi?",
+   "c": "Kamida uch birlik",
+   "w": [
+    "Kamida ikki birlik",
+    "Kamida besh birlik",
+    "Kamida bitta birlik"
+   ],
+   "x": "«quyultirilgan konservalar uchun kamida ikki, quruq mahsulot uchun kamida uch birlik olinadi.»"
+  },
+  {
+   "q": "Tanlangan konserva qadoqlarida tahlildan oldin birinchi navbatda nima qilinadi?",
+   "c": "Tashqi ko'rinishi bo'yicha ko'zdan kechiriladi",
+   "w": [
+    "Gorelka alangasida kuydirilib sterillanadi",
+    "Kerak bo'lsa (32±2) °C gacha isitib aralashtiriladi",
+    "Bir necha joyidan kesilib, chuqurligi teshiladi"
+   ],
+   "x": "«Tanlangan qadoq birliklari tashqi ko'rinishi bo'yicha ko'zdan kechiriladi»"
+  },
+  {
+   "q": "Namuna yorlig'ida tahlil maqsadidan tashqari yana qaysi ma'lumot bo'lishi shart?",
+   "c": "Namuna olgan shaxslarning imzosi",
+   "w": [
+    "Mahsulotning tashqi muhit harorati",
+    "Mahsulotning organoleptik ko'rsatkichlari",
+    "Qadoq birligining massasi yoki hajmi"
+   ],
+   "x": "«olingan sana, tahlil maqsadi va namuna olgan shaxslar imzosi yozilgan yorliq yopishtiriladi.»"
+  },
+  {
+   "q": "Tez buziladigan mahsulot namunasini tashishda qaysi shartga rioya qilinadi?",
+   "c": "5 °C da 6 soatdan ortiq tashilmaydi",
+   "w": [
+    "8 °C da 24 soatdan ortiq tashilmaydi",
+    "15 °C da 6 soatdan ortiq tashilmaydi",
+    "5 °C da 30 soatdan ortiq tashilmaydi"
+   ],
+   "x": "«Tez buziladigan mahsulot namunalari 5 °C haroratda 6 soatdan ortiq tashilmaydi»"
+  }
+ ]
+}
