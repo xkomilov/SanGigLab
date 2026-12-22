@@ -1,0 +1,562 @@
+{
+ "131": [
+  {
+   "q": "Sanitariya soni tuproqning qanday ifloslanish darajasini aniqlash uchun qo'llanadi?",
+   "c": "Organik moddalar bilan ifloslanish darajasini",
+   "w": [
+    "Og'ir metallar bilan ifloslanish darajasini",
+    "Gelmint tuxumlari bilan ifloslanish darajasini",
+    "Neft uglevodorodlari bilan ifloslanish darajasini"
+   ],
+   "x": "«Sanitariya soni tuproqning organik moddalar bilan ifloslanish darajasini baholashda qo'llanadigan asosiy sanitariya-kimyoviy ko'rsatkichdir.»"
+  },
+  {
+   "q": "Sanitariya soni qanday nisbat sifatida aniqlanadi?",
+   "c": "Oqsil azotining umumiy organik azotga nisbati",
+   "w": [
+    "Umumiy organik azotning oqsil azotiga nisbati",
+    "Ammoniy azotining umumiy organik azotga nisbati",
+    "Nitrat azotining tabiiy chirindi azotiga nisbati"
+   ],
+   "x": "«Sanitariya soni oqsil azotining umumiy organik azotga nisbati sifatida aniqlanadi va nisbiy birlikda ifodalanadi.»"
+  },
+  {
+   "q": "C = A / B formulasidagi A va B qiymatlari qanday birlikda ifodalanadi?",
+   "c": "100 g mutlaq quruq tuproqda milligramm",
+   "w": [
+    "1 kg tabiiy nam tuproqda milligramm",
+    "100 g tabiiy nam tuproqda milligramm",
+    "1 kg mutlaq quruq tuproqda donalar soni"
+   ],
+   "x": "«ikkala qiymat ham mutlaq quruq tuproqning 100 grammiga nisbatan milligrammlarda ifodalanadi.»"
+  },
+  {
+   "q": "Sanitariya soni qaysi qiymatda bo'lsa, tuproq amalda toza hisoblanadi?",
+   "c": "0,98 va undan yuqori",
+   "w": [
+    "0,85 va undan yuqori",
+    "0,70 va undan yuqori",
+    "0,70 va undan past"
+   ],
+   "x": "«Sanitariya soni 0,98 va undan yuqori bo'lsa, tuproq amalda toza hisoblanadi.»"
+  },
+  {
+   "q": "Sanitariya soni 0,85 dan 0,98 gacha chiqqanda tuproq qanday baholanadi?",
+   "c": "Kuchsiz ifloslangan tuproq",
+   "w": [
+    "Amalda toza tuproq",
+    "Ifloslangan tuproq",
+    "Kuchli ifloslangan tuproq"
+   ],
+   "x": "«Sanitariya soni 0,85 dan 0,98 gacha bo'lsa, tuproq kuchsiz ifloslangan hisoblanadi.»"
+  },
+  {
+   "q": "Ifloslangan deb baholanadigan tuproq uchun sanitariya sonining oralig'i qaysi?",
+   "c": "0,70 dan 0,85 gacha",
+   "w": [
+    "0,85 dan 0,98 gacha",
+    "0,98 va undan yuqori",
+    "0,70 dan past qiymat"
+   ],
+   "x": "«Sanitariya soni 0,70 dan 0,85 gacha bo'lgan tuproq ifloslangan deb baholanadi.»"
+  },
+  {
+   "q": "Kuchli ifloslangan tuproqda epidemik xavf nima bilan bog'liq bo'lishi mumkin?",
+   "c": "Ichak qo'zg'atuvchilari va gelmint tuxumlari saqlanishi",
+   "w": [
+    "Tabiiy chirindi azoti ulushining ustun bo'lib qolishi",
+    "Tuproqning o'zini tozalash qobiliyati saqlanib qolishi",
+    "Sanitariya sonining birga juda yaqin bo'lib chiqishi"
+   ],
+   "x": "«Kuchli ifloslangan tuproq epidemik xavf manbai bo'lishi mumkin, chunki unda ichak infeksiyalari qo'zg'atuvchilari va gelmint tuxumlari saqlanib qoladi.»"
+  },
+  {
+   "q": "Dinamik kuzatuvda sanitariya sonining pasayishi nimani ko'rsatadi?",
+   "c": "Ifloslanishning kuchayayotganini",
+   "w": [
+    "Tuproqning tozalanayotganini",
+    "Chirindi ulushi keskin kamayganini",
+    "Ifloslanish manbasi bartaraf etilganini"
+   ],
+   "x": "«Dinamik kuzatuvda sanitariya sonining pasayishi ifloslanishning kuchayayotganini, ortishi esa tuproq tozalanayotganini ko'rsatadi»"
+  },
+  {
+   "q": "Aholi punktlari yerlari uchun sanitariya soni bilan birga qaysi ko'rsatkichlarni aniqlash majburiy?",
+   "c": "Ammoniy va nitrat azotini",
+   "w": [
+    "Xloridlar va pH qiymatini",
+    "Og'ir metallar va fenollarni",
+    "Pestitsidlar va neft uglevodorodlarini"
+   ],
+   "x": "«Aholi punktlari yerlari uchun ammoniy va nitrat azotini aniqlash majburiy, xloridlar va pH esa ifloslanishning aniq manbai bo'lganda tekshiriladi.»"
+  },
+  {
+   "q": "Bolalar o'yin maydonchalarida tuproq namunasi qaysi qatlamdan olinadi?",
+   "c": "0-10 sm qatlamdan",
+   "w": [
+    "10-30 sm qatlamdan",
+    "30-50 sm qatlamdan",
+    "50-100 sm qatlamdan"
+   ],
+   "x": "«Aholi punktlari hududlari va bolalar o'yin maydonchalarida namunalar yuzaki ta'sirni baholash uchun 0-10 sm qatlamdan olinadi.»"
+  },
+  {
+   "q": "Aralash tuproq namunasi 5 × 5 m maydondan qanday tayyorlanadi?",
+   "c": "Konvert yoki diagonal usulda 5-10 nuqtadan",
+   "w": [
+    "Bitta nuqtadan yuzaki qatlam namunasi",
+    "Maydonning to'rt nuqtasidan alohida tahlil",
+    "Shamol yo'nalishidagi ikki nuqtadan olib"
+   ],
+   "x": "«uchastkada 5 × 5 m maydondan konvert yoki diagonal usulda 5-10 ta nuqtaviy namuna olinib, bitta aralash namuna tayyorlanadi»"
+  }
+ ],
+ "132": [
+  {
+   "q": "Sanitariya talablariga ko'ra o'yinchoq deb necha yoshgacha bo'lgan bolalar uchun mo'ljallangan buyum tushuniladi?",
+   "c": "18 yoshgacha",
+   "w": [
+    "14 yoshgacha",
+    "10 yoshgacha",
+    "6 yoshgacha"
+   ],
+   "x": "«O'yinchoq deb 18 yoshgacha bo'lgan bola yoki bolalar o'yini uchun mo'ljallangan buyum yoki material tushuniladi.»"
+  },
+  {
+   "q": "Quyidagi buyumlardan qaysi biri o'yinchoqlar uchun talablar qamroviga kirmaydi?",
+   "c": "Bolalar o'yin maydonchalari uskunalari",
+   "w": [
+    "Mayin to'ldirilgan yumshoq o'yinchoqlar",
+    "Suvda o'ynaladigan suzish o'yinchoqlari",
+    "Stol-bosma va konstruktor to'plamlari"
+   ],
+   "x": "«Musiqa asboblari, sport jihozlari, bolalar o'yin maydonchalari uskunalari, o'yin avtomatlari va yakka tartibdagi buyurtma bo'yicha tayyorlangan o'yinchoqlar bu talablar qamroviga kirmaydi»"
+  },
+  {
+   "q": "Uch yoshgacha bolalar o'yinchog'ida qaysi materialni ishlatish taqiqlanadi?",
+   "c": "Tabiiy mo'yna va shisha",
+   "w": [
+    "Nam ishlovga chidamli qoplama",
+    "Izolyatsiyalangan kabel va simlar",
+    "Mustahkam choklangan yumshoq to'ldiruvchi"
+   ],
+   "x": "«Uch yoshgacha bolalar o'yinchog'ida tabiiy mo'yna, tabiiy teri, shisha, chinni, tukli rezina, karton va qog'oz ishlatilmaydi.»"
+  },
+  {
+   "q": "O'yinchoqning himoya-bezak qoplamasi nimalarga chidamli bo'lishi shart?",
+   "c": "Nam ishlov, so'lak va terga",
+   "w": [
+    "Ochiq alanga va yuqori haroratga",
+    "Xlorid kislota va model muhitga",
+    "Elektr toki va radio maydonga"
+   ],
+   "x": "«O'yinchoqning himoya-bezak qoplamasi nam ishlovga, so'lak va terga chidamli bo'lishi shart.»"
+  },
+  {
+   "q": "Elektr o'yinchoqda nominal kuchlanish qaysi qiymatdan oshmasligi kerak?",
+   "c": "24 V nominal kuchlanish",
+   "w": [
+    "36 V nominal kuchlanish",
+    "50 V nominal kuchlanish",
+    "100 V nominal kuchlanish"
+   ],
+   "x": "«Elektr o'yinchoqda va uning birorta tarkibiy qismida nominal kuchlanish 24 V dan oshmasligi kerak.»"
+  },
+  {
+   "q": "1 yoshgacha bolalar o'yinchog'ida hid intensivligi me'yori qaysi?",
+   "c": "1 balldan oshmaydi",
+   "w": [
+    "2 balldan oshmaydi",
+    "3 balldan oshmaydi",
+    "5 balldan oshmaydi"
+   ],
+   "x": "«O'yinchoq hidining intensivligi tabiiy sharoitda va suvli ajratmada 1 yoshgacha bolalar uchun 1 balldan, 1 yoshdan kattalar uchun 2 balldan oshmasligi kerak.»"
+  },
+  {
+   "q": "Uch yoshgacha bolalar uchun ovozli o'yinchoqda tovushning ekvivalent darajasi qancha bilan cheklanadi?",
+   "c": "60 dBA",
+   "w": [
+    "65 dBA",
+    "70 dBA",
+    "75 dBA"
+   ],
+   "x": "«Ovozli o'yinchoqlarda tovushning ekvivalent darajasi uch yoshgacha bolalar uchun 60 dBA»"
+  },
+  {
+   "q": "Kimyoviy migratsiya tekshirilganda qaysi model muhit majburiy hisoblanadi?",
+   "c": "Distillangan suv",
+   "w": [
+    "Xlorid kislota ajratmasi",
+    "Havo muhiti",
+    "Tabiiy sharoit muhiti"
+   ],
+   "x": "«Zararli kimyoviy moddalarning model muhitga migratsiyasi tekshirilganda majburiy model muhit distillangan suv hisoblanadi»"
+  },
+  {
+   "q": "Suv muhitida o'yinchoqning toksiklik indeksi qaysi oraliqda bo'lishi shart?",
+   "c": "70-120 foiz",
+   "w": [
+    "80-120 foiz",
+    "30-65 foiz",
+    "50-70 foiz"
+   ],
+   "x": "«toksiklik indeksi suv muhitida 70-120 foiz, havo muhitida 80-120 foiz oralig'ida bo'lishi shart.»"
+  },
+  {
+   "q": "Uch yoshgacha bolalar o'yinchog'ining olinadigan qismlari o'lchamiga qanday talab qo'yiladi?",
+   "c": "Yuqori nafas yo'llariga tushib qolmasligi",
+   "w": [
+    "Bola massasini ko'tarib, turg'un turishi",
+    "Ichiga bola sig'ib, oson ochilishi",
+    "Zanjirli uzatmasi qalqon bilan yopilishi"
+   ],
+   "x": "«yuqori nafas yo'llariga tushib qolmaydigan o'lchamda bo'lishi kerak.»"
+  },
+  {
+   "q": "Birorta gigiyenik ko'rsatkich bo'yicha nomuvofiqlik topilsa, qanday tartib qo'llanadi?",
+   "c": "Mos emas deb topilib, tadqiqotlar to'xtatiladi",
+   "w": [
+    "Boshqa ko'rsatkichlar bo'yicha tadqiqotlar o'tkaziladi",
+    "Katta yoshdagi bolalar o'yinchog'i deb belgilanadi",
+    "Qoplama va material o'zgartirilmasdan qabul qilinadi"
+   ],
+   "x": "«Birorta ko'rsatkich bo'yicha nomuvofiqlik topilsa, o'yinchoq mos kelmaydigan deb topiladi va keyingi tadqiqotlar to'xtatiladi»"
+  }
+ ],
+ "133": [
+  {
+   "q": "Suyuq chiqindilardan tozalash usulini tanlash asosan nimaga bog'liq?",
+   "c": "Binolarning kanalizatsiya bilan ta'minlanganligiga",
+   "w": [
+    "Chiqindi tashiladigan transportning turiga",
+    "Quyish stansiyasi xonalarining ventilyatsiyasiga",
+    "Hojatxona yer usti qismining materialiga"
+   ],
+   "x": "«Tozalash usuli binolarning kanalizatsiya bilan ta'minlanganligiga bog'liq bo'lib, markazlashgan va markazlashmagan yo'llarga bo'linadi.»"
+  },
+  {
+   "q": "Kanalizatsiyalanmagan uylardan suyuq chiqindilar qanday transportda olib chiqiladi?",
+   "c": "Assenizatsiya vakuum transportida",
+   "w": [
+    "Qattiq chiqindi tashiydigan mashinada",
+    "Qattiq chiqindi tashiydigan ochiq transportda",
+    "Ichimlik suvi tashiydigan transportda"
+   ],
+   "x": "«Kanalizatsiyalanmagan uy-joylardan suyuq chiqindilar assenizatsiya vakuum transporti bilan olib chiqiladi»"
+  },
+  {
+   "q": "Pomoynitsa deb ataladigan chuqur qanday tuzilishga ega bo'lishi kerak?",
+   "c": "Suv o'tkazmas chuqur, qopqoq va panjarali yer usti",
+   "w": [
+    "Sizdiruvchi chuqur va panjarasiz yer usti",
+    "Suv o'tkazmaydigan chuqur va ventilyatsiya xonasi",
+    "Suv o'tkazmas chuqur va panjarasiz yer usti"
+   ],
+   "x": "«Ular suv o'tkazmaydigan chuqurga hamda qopqoq va qattiq qismlarni ajratish uchun panjarasi bo'lgan yer usti qismiga ega bo'lishi kerak.»"
+  },
+  {
+   "q": "Hovli hojatxonasi turar-joy binolaridan qanday masofada joylashtiriladi?",
+   "c": "Kamida 20, ko'pi bilan 100 metr",
+   "w": [
+    "Kamida 5, ko'pi bilan 15 metr",
+    "Kamida 100, ko'pi bilan 500 metr",
+    "Kamida 500, ko'pi bilan 1000 metr"
+   ],
+   "x": "«aholi dam olish joylaridan kamida 20 va ko'pi bilan 100 metr masofada joylashtiriladi.»"
+  },
+  {
+   "q": "Markazlashmagan suv ta'minotida hovli hojatxonasi quduqlardan kamida qancha uzoqlikda bo'lishi shart?",
+   "c": "50 metr",
+   "w": [
+    "20 metr",
+    "10 metr",
+    "8 metr"
+   ],
+   "x": "«hovli hojatxonalari quduqlar va buloq kaptajlaridan kamida 50 metr uzoqlikda bo'lishi shart.»"
+  },
+  {
+   "q": "Hojatxona chuqurining chuqurligi ko'pi bilan qancha bo'lishi mumkin?",
+   "c": "3 metrdan oshmasligi",
+   "w": [
+    "5 metrdan oshmasligi",
+    "8 metrdan oshmasligi",
+    "10 metrdan oshmasligi"
+   ],
+   "x": "«Chuqurning chuqurligi yer osti suvlari sathiga bog'liq bo'ladi, ammo 3 metrdan oshmasligi lozim.»"
+  },
+  {
+   "q": "Hovli hojatxonasi chuquri kamida qanday davriylikda tozalanishi shart?",
+   "c": "Yarim yilda bir marta",
+   "w": [
+    "Besh yilda bir marta",
+    "Ikki yilda bir marta",
+    "Uch yilda bir marta"
+   ],
+   "x": "«Chuqur to'lib borgan sari tozalanadi, ammo yarim yilda kamida bir marta bo'lishi shart.»"
+  },
+  {
+   "q": "Chiqindi chuqurlarini dezinfeksiyalashda xlorli ohakning necha foizli eritmasi qo'llanadi?",
+   "c": "10 foizli eritmasi",
+   "w": [
+    "3 foizli eritmasi",
+    "5 foizli eritmasi",
+    "1 foizli eritmasi"
+   ],
+   "x": "«dezinfeksiya uchun xlorli ohakning 10 foizli, natriy gipoxloridning 3-5 foizli»"
+  },
+  {
+   "q": "Suyuq maishiy chiqindilar zararsizlantirish uchun qayerga olib chiqiladi?",
+   "c": "Quyish stansiyasi yoki assenizatsiya maydoniga",
+   "w": [
+    "Qishloq xo'jaligi dalalari yoki tomorqalarga",
+    "Suv manbasining ikkinchi muhofaza mintaqasiga",
+    "Aholi dam olish va sog'lomlashtirish joylariga"
+   ],
+   "x": "«ya'ni quyish stansiyalariga yoki assenizatsiya maydonlariga olib chiqiladi.»"
+  },
+  {
+   "q": "Assenizatsiya maydonlari uchun sanitariya himoya zonasi qancha masofani tashkil etadi?",
+   "c": "1000 metr masofa",
+   "w": [
+    "100 metr masofa",
+    "50 metr masofa",
+    "20 metr masofa"
+   ],
+   "x": "«Assenizatsiya va shudgorlash maydonlari birinchi sinf sanitariya himoya zonasiga, ya'ni 1000 metr masofaga kiradigan obyektlar qatoriga kiritilgan.»"
+  },
+  {
+   "q": "Oqova suv quvurlarini suvga to'yingan gruntlarda yotqizish nima uchun cheklanadi?",
+   "c": "Yer osti suvlarining ifloslanish xavfini kamaytirish",
+   "w": [
+    "Quvurlarda qattiq qismlarning to'planishini oldini olish",
+    "Yomg'ir suvining tarmoqqa tushishini ta'minlash",
+    "Aholining suv iste'molini hisobga olib borish"
+   ],
+   "x": "«bunday cheklov quvurdan oqova suv sizib chiqib, yer osti suvlarini ifloslantirish xavfini kamaytiradi.»"
+  }
+ ],
+ "134": [
+  {
+   "q": "Turar joyda bir kishi hisobiga maydon kamida qancha bo'lishi kerak?",
+   "c": "16 m2 turar joy maydoni",
+   "w": [
+    "6 m2 turar joy maydoni",
+    "8 m2 turar joy maydoni",
+    "4 m2 turar joy maydoni"
+   ],
+   "x": "«Bir kishi hisobiga turar joy maydoni kamida 16 m2 bo'lishi»"
+  },
+  {
+   "q": "Sovuq davrda yashash xonasida havo harorati qanday bo'lishi kerak?",
+   "c": "20-23 °C havo harorati",
+   "w": [
+    "26-28 °C havo harorati",
+    "12-18 °C havo harorati",
+    "24-25 °C havo harorati"
+   ],
+   "x": "«Yashash xonasida sovuq davrda havo harorati 20-23 °C, iliq davrda 26-28 °C bo'lishi kerak.»"
+  },
+  {
+   "q": "Sovuq davrda yashash xonasida nisbiy namlik me'yori qaysi?",
+   "c": "30-45 foiz",
+   "w": [
+    "30-65 foiz",
+    "60-75 foiz",
+    "75-85 foiz"
+   ],
+   "x": "«Nisbiy namlik iliq davrda 30-65 foiz, sovuq davrda 30-45 foiz»"
+  },
+  {
+   "q": "Iliq davrda xonada havo harakati tezligi qancha bo'lishi kerak?",
+   "c": "0,2-0,25 m/s tezlik",
+   "w": [
+    "0,1-0,15 m/s tezlik",
+    "0,5-1 m/s tezlik",
+    "1,5-2 m/s tezlik"
+   ],
+   "x": "«havo harakati tezligi esa iliq davrda 0,2-0,25 m/s, sovuq davrda 0,1-0,15 m/s bo'lishi kerak.»"
+  },
+  {
+   "q": "Turar joy xonalari va oshxonada sun'iy yoritilganlikning o'rtacha darajasi kamida qancha?",
+   "c": "100 lk yoritilganlik",
+   "w": [
+    "50 lk yoritilganlik",
+    "30 lk yoritilganlik",
+    "20 lk yoritilganlik"
+   ],
+   "x": "«xonada o'rnatilgan barcha yoritgichlar birgalikda ishlaganda kamida 100 lk bo'lishi kerak.»"
+  },
+  {
+   "q": "Turar joyda yoritilganlik darajasini o'lchash uchun nima qo'llanadi?",
+   "c": "Lyuksmetr bilan o'lchash",
+   "w": [
+    "Shamollar guli bilan o'lchash",
+    "Radiator yuzasini o'lchash",
+    "Deraza tuynugi orqali baholash"
+   ],
+   "x": "«O'lchash lyuksmetr bilan bajariladi, natijalar ruxsat etilgan darajalar bilan solishtiriladi»"
+  },
+  {
+   "q": "22-martdan 22-sentabrgacha xonada uzluksiz insolyatsiya kamida necha soat bo'lishi kerak?",
+   "c": "2 soat",
+   "w": [
+    "0,5 soat",
+    "1 soat",
+    "6 soat"
+   ],
+   "x": "«Insolyatsiya 22-martdan 22-sentabrgacha bo'lgan davrda xonada kamida 2 soat»"
+  },
+  {
+   "q": "Derazalarni ufqning qaysi oralig'iga yo'naltirishga yo'l qo'yilmaydi?",
+   "c": "G'arbiy tomonda 200-290 daraja oralig'ida",
+   "w": [
+    "Sharqiy tomonda 45 daraja oralig'ida",
+    "G'arbiy tomonda 45 daraja oralig'ida",
+    "G'arbiy tomonda 70-120 daraja oralig'ida"
+   ],
+   "x": "«Derazalarni ufqning g'arbiy tomoniga 200-290 daraja oralig'ida yo'naltirishga yo'l qo'yilmaydi.»"
+  },
+  {
+   "q": "Turar joylarda qaysi materialni qurilish va pardozda ishlatishga yo'l qo'yilmaydi?",
+   "c": "Asosi asbest va asbestsementli material",
+   "w": [
+    "Salomatlikka zarar yetkazmaydigan qurilish materiali",
+    "Elektrostatik maydoni me'yordagi materiallar",
+    "Radioaktivligi ruxsat etilgan chegaradagi material"
+   ],
+   "x": "«asosi asbest va asbestsementdan iborat materiallardan foydalanishga yo'l qo'yilmaydi»"
+  },
+  {
+   "q": "Ichimlik suvida pH ko'rsatkichi qaysi oraliqda bo'lishi kerak?",
+   "c": "pH 6-9 oralig'ida",
+   "w": [
+    "pH 2-5 oralig'ida",
+    "pH 4-6 oralig'ida",
+    "pH 9-11 oralig'ida"
+   ],
+   "x": "«ta'm va hid 2 balldan oshmaydi, pH 6-9 oralig'ida bo'ladi.»"
+  },
+  {
+   "q": "Sanitariya tekshiruvi bayonnomasining pasport qismiga nima kiritiladi?",
+   "c": "Obyekt nomi, o'rni, sana va qatnashchilar",
+   "w": [
+    "Harorat, namlik va havo harakati o'lchovlari",
+    "Kamchiliklarni bartaraf etish muddatlari",
+    "Yashovchilar shikoyati va kasalliklar tahlili"
+   ],
+   "x": "«Unga pasport qismi, ya'ni obyekt nomi, joylashgan o'rni va tekshiruv sanasi, kim tekshirgani va kimlar qatnashgani»"
+  }
+ ],
+ "135": [
+  {
+   "q": "Ekologiya fanining predmeti nima?",
+   "c": "Tirik tabiat va muhit bog'liqlik qonuniyatlari",
+   "w": [
+    "Sanoat korxonalarini qurish va qayta qurish",
+    "Aholi salomatligini tekshirish usullari va vositalari",
+    "Turar joylarni rejalashtirishda derazalarni yo'naltirish"
+   ],
+   "x": "«Ekologiyaning predmeti tirik tabiat bilan uning yashash muhiti o'rtasidagi o'zaro bog'liqlik qonuniyatlaridir.»"
+  },
+  {
+   "q": "Ekologiyaning birinchi vazifasi nimadan iborat?",
+   "c": "Tabiiy tizimlar barqarorligini ta'minlash",
+   "w": [
+    "Ruxsat etilgan ta'sir me'yorlarini tasdiqlash",
+    "Fuqarolar jamoat birlashmalarini tuzish",
+    "Sanitar tavsifiy sxemani rasmiylashtirish"
+   ],
+   "x": "«Ekologiyaning birinchi vazifasi tabiiy tizimlarning barqarorligini ta'minlash, ya'ni ekologik muvozanatni saqlashdir.»"
+  },
+  {
+   "q": "Ekologiyaning gigiyena bilan eng yaqin tutashgan vazifasi qaysi?",
+   "c": "Aholi salomatligini zararli ta'sirdan muhofaza qilish",
+   "w": [
+    "Tabiiy resurslarni hisobga olish va ularni taqsimlash",
+    "Noyob moddiy madaniy meros obyektlarini asrash",
+    "Korxonalarning iqtisodiy samaradorligini baholash"
+   ],
+   "x": "«Ekologiyaning gigiyena bilan eng yaqin tutashgan vazifasi aholi salomatligini atrof-muhitning zararli ta'siridan muhofaza qilishdir.»"
+  },
+  {
+   "q": "Atrof-muhit omillarini baholashning eng dastlabki vositalaridan biri qaysi?",
+   "c": "Obyektni sanitar tavsiflash usuli",
+   "w": [
+    "Jamoatchilik asosidagi ekspertiza",
+    "Huquqbuzarlik uchun javobgarlik",
+    "Ekologik ta'lim va tarbiya tizimi"
+   ],
+   "x": "«Tekshiriladigan obyektni sanitar tavsiflash usuli omillarni baholashning eng dastlabki va hozirgacha o'z ahamiyatini yo'qotmagan vositalaridan biridir.»"
+  },
+  {
+   "q": "Xo'jalik faoliyatining atrof tabiiy muhitga zararli ta'sirini nima cheklaydi?",
+   "c": "Atrof muhit sifati normativlari",
+   "w": [
+    "Jamoat birlashmalarining huquqlari",
+    "Ishlab chiqarish majmualarining hajmi",
+    "Aholining ekologik ma'lumot huquqi"
+   ],
+   "x": "«Xo'jalik faoliyatining atrof tabiiy muhitga zararli ta'siri atrof tabiiy muhit sifati normativlari va standartlari bilan cheklanadi.»"
+  },
+  {
+   "q": "Davlat ekologiya ekspertizasi qachon o'tkazilishi shart?",
+   "c": "Xo'jalik qarori qabul qilinishidan oldin",
+   "w": [
+    "Loyiha amalga oshirilgandan keyin",
+    "Ifloslanish manbasi aniqlangandan keyin",
+    "Aholi kasallanishi aniqlangandan keyin"
+   ],
+   "x": "«Davlat ekologiya ekspertizasi xo'jalik qarori qabul qilinishidan oldin o'tkazilishi shart bo'lgan atrof tabiiy muhitni muhofaza qilish tadbiridir.»"
+  },
+  {
+   "q": "Davlat monitoringi tizimining vazifasiga nima kiradi?",
+   "c": "Muhit holatini kuzatish, baholash va istiqbolini belgilash",
+   "w": [
+    "Loyiha hujjatlarini tasdiqlash va qurilishga ruxsat berish",
+    "Fuqarolarni jamoat birlashmalariga uyushtirish va o'qitish",
+    "Turar joy uchun yer maydonlarini ajratish va obodonlashtirish"
+   ],
+   "x": "«atrof tabiiy muhit holati va uning resurslarini kuzatish, hisobga olish, ularga baho berish va istiqbolini belgilash uchun atrof-muhitning davlat monitoringi tizimi tashkil etiladi.»"
+  },
+  {
+   "q": "Sanitariya-gigiyena nuqtai nazaridan monitoring nimani o'z ichiga oladi?",
+   "c": "Havo, suv va tuproqni muntazam tekshirishni",
+   "w": [
+    "Ekologik jamoat birlashmalarini tuzishni",
+    "Aholining tibbiy davolanishini tashkil etishni",
+    "Xo'jalik loyihalarini ekspertizadan o'tkazishni"
+   ],
+   "x": "«Sanitariya-gigiyena nuqtai nazaridan monitoring atmosfera havosi, suv va tuproq ko'rsatkichlarini muntazam laboratoriya-instrumental tekshirishni o'z ichiga oladi.»"
+  },
+  {
+   "q": "Turlar xilma-xilligining kamayishi ekotizimlarga qanday ta'sir qiladi?",
+   "c": "Ekotizimlarning chidamliligini pasaytiradi",
+   "w": [
+    "Ekotizimlarning barqarorligini ta'minlaydi",
+    "Tabiiy resurslarning tiklanishini kafolatlaydi",
+    "Ifloslanishning oldini olishga xizmat qiladi"
+   ],
+   "x": "«Turlar xilma-xilligining kamayishi ekotizimlarning chidamliligini pasaytiradi»"
+  },
+  {
+   "q": "Quyidagi yerlarning qaysi birida turar joy obyektlarini qurishga yo'l qo'yilmaydi?",
+   "c": "Xavfli chiqindi bilan ifloslangan yerlarda",
+   "w": [
+    "Turar joy qurilishi uchun tekis hududlarda",
+    "Chang va shovqindan himoyalangan hududlarda",
+    "Ustun shamol yo'nalishidan tashqaridagi yerlarda"
+   ],
+   "x": "«xavfli chiqindilar bilan ifloslangan yerlarda turar joy obyektlarini qurishga yo'l qo'yilmaydi.»"
+  },
+  {
+   "q": "Chiqindi chiqaruvchi obyektlarni joylashtirishda turar joyni himoyalash uchun nima hisobga olinadi?",
+   "c": "Shamollar guli",
+   "w": [
+    "Turlar xilma-xilligi",
+    "Tabiiy resurslardan foydalanish huquqi",
+    "Ekologik jamoat birlashmalari"
+   ],
+   "x": "«turar joylarga salbiy ta'sir ko'rsatmasligi uchun shamollar guli hisobga olinadi.»"
+  }
+ ]
+}
