@@ -1,0 +1,562 @@
+{
+  "021": [
+    {
+      "q": "O'tkir nurlanish sindromining prodromal davrida qaysi belgilar asosiy hisoblanadi?",
+      "c": "Ko'ngil aynishi, qusish va ishtahaning yo'qolishi",
+      "w": [
+        "Soch to'kilishi, pufakchalar va yara hosil bo'lishi",
+        "Ongning chalkashishi, talvasa va koma holati",
+        "Suvsizlanish va elektrolitlar muvozanatining buzilishi"
+      ],
+      "x": "«Prodromal davrning asosiy belgilari ko'ngil aynishi, qusish, ishtahaning yo'qolishi va dozaga qarab ich ketishidir.»"
+    },
+    {
+      "q": "Nur kasalligining yashirin davrida bemorning holati qanday bo'ladi?",
+      "c": "Tashqi ko'rinishdan sog'lom bo'lib ko'rinadi",
+      "w": [
+        "Isitma va qon ketishlar bilan og'ir ahvolda bo'ladi",
+        "Ongi chalkashib, talvasa va koma kuzatiladi",
+        "Ko'ngil aynishi va qusish to'xtovsiz davom etadi"
+      ],
+      "x": "«Yashirin davrda bemor tashqi ko'rinishdan va o'zini his qilishi bo'yicha sog'lom bo'lib ko'rinadi.»"
+    },
+    {
+      "q": "Suyak ko'migi sindromi qaysi doza oralig'ida to'liq rivojlanadi?",
+      "c": "Taxminan 0,7 dan 10 Gy gacha",
+      "w": [
+        "Taxminan 20 dan 50 Gy gacha",
+        "Taxminan 50 Gy va undan yuqori",
+        "Taxminan 10 Gy va undan yuqori"
+      ],
+      "x": "«Suyak ko'migi (gemopoetik) sindromi taxminan 0,7 dan 10 Gy gacha bo'lgan dozalarda to'liq rivojlanadi»"
+    },
+    {
+      "q": "Oshqozon-ichak sindromining asosiy klinik belgilari qaysilar?",
+      "c": "Og'ir ich ketishi, isitma va suvsizlanish",
+      "w": [
+        "Talvasa, koma va ongning chalkashishi",
+        "Holsizlik va qon hujayralari sonining pasayishi",
+        "Sochning to'kilishi, qizarish va pufakchalar"
+      ],
+      "x": "«Og'ir ich ketishi, isitma, suvsizlanish va elektrolitlar muvozanatining buzilishi bu sindromning asosiy klinik belgilaridir»"
+    },
+    {
+      "q": "50 Gy va undan yuqori dozada rivojlanadigan sindromda o'lim odatda qancha muddatda yuz beradi?",
+      "c": "Odatda uch kun ichida",
+      "w": [
+        "Odatda ikki hafta ichida",
+        "Bir necha oy ichida",
+        "Ikki haftadan ikki yilgacha"
+      ],
+      "x": "«O'lim odatda uch kun ichida yuz beradi, shuning uchun bu shaklda davolash asosan simptomatik yordamdan iborat bo'ladi»"
+    },
+    {
+      "q": "Quyidagi a'zo va to'qimalardan qaysilari ionlashtiruvchi nurlanishga eng kam sezgir hisoblanadi?",
+      "c": "Teri va suyak to'qimasi",
+      "w": [
+        "Qizil suyak ko'migi",
+        "Jinsiy a'zolar va taloq",
+        "Ichak epiteliysi to'qimasi"
+      ],
+      "x": "«Eng yuqori radiosezgirlik qizil suyak ko'migi, jinsiy a'zolar va taloqqa xos, teri va suyak to'qimasi esa eng kam sezgirdir»"
+    },
+    {
+      "q": "Gumon qilingan nurlanishdan keyin tashxis uchun qaysi ko'rsatkichga alohida e'tibor berib qon tahlili takrorlanadi?",
+      "c": "Limfotsitlar soniga",
+      "w": [
+        "Trombotsitlar shakliga",
+        "Elektrolitlar muvozanatiga",
+        "Oqsillarning denaturatsiyasiga"
+      ],
+      "x": "«Gumon qilingan nurlanishdan keyin limfotsitlar soniga e'tibor qaratgan holda umumiy qon tahlili takroran o'tkaziladi»"
+    },
+    {
+      "q": "Teri zararlanishida nurlanishdan bir necha soat o'tgach qanday o'zgarish paydo bo'ladi?",
+      "c": "Vaqtinchalik qizarish",
+      "w": [
+        "Chuqur yara hosil bo'lishi",
+        "Sochning butunlay to'kilishi",
+        "Ko'z gavharining xiralashuvi"
+      ],
+      "x": "«Nurlanishdan bir necha soat o'tgach vaqtinchalik qizarish paydo bo'ladi»"
+    },
+    {
+      "q": "Surunkali nurlanishda har qanday dozada qaysi oqibatlar xavfi saqlanadi?",
+      "c": "Leykoz va xavfli o'smalar",
+      "w": [
+        "Teri zararlanishi va yara",
+        "Suvsizlanish va ich ketishi",
+        "Teri qizarishi va soch to'kilishi"
+      ],
+      "x": "«har qanday dozada somatik-stoxastik oqibatlar, ya'ni leykoz va xavfli o'smalar xavfi saqlanadi»"
+    },
+    {
+      "q": "Xodimlar (A guruhi) uchun samarali dozaning ketma-ket besh yillik o'rtacha yillik chegarasi qancha?",
+      "c": "Yiliga o'rtacha 20 mSv",
+      "w": [
+        "Yiliga o'rtacha 1 mSv",
+        "Yiliga o'rtacha 5 mSv",
+        "Yiliga o'rtacha 150 mSv"
+      ],
+      "x": "«Xodimlar (A guruhi) uchun samarali doza ketma-ket har besh yilda o'rtacha yiliga 20 mSv bo'lishi»"
+    },
+    {
+      "q": "Xodimlarda ko'z gavhari uchun yillik ekvivalent doza chegarasi qancha?",
+      "c": "Yiliga 150 mSv",
+      "w": [
+        "Yiliga 15 mSv",
+        "Yiliga 50 mSv",
+        "Yiliga 20 mSv"
+      ],
+      "x": "«Ko'z gavhari uchun yillik ekvivalent doza chegarasi xodimlarda 150 mSv, aholida 15 mSv.»"
+    }
+  ],
+  "022": [
+    {
+      "q": "Yuqori chastotali generatorlar bilan ishlaganda ko'zda qanday kasbiy zararlanish rivojlanishi mumkin?",
+      "c": "Ko'z gavharining xiralashishi, ya'ni katarakta",
+      "w": [
+        "Ko'z to'qimalarining isishi va sinaps o'zgarishi",
+        "Ko'zning kimyoviy zahar bilan zararlanishi",
+        "Ko'zga neytron va proton nurlarining tushishi"
+      ],
+      "x": "«Yuqori chastotali generatorlar bilan ishlaganda ko'z gavhari xiralashib, kasbiy katarakta rivojlanishi mumkin»"
+    },
+    {
+      "q": "300 MHz dan 300 GHz gacha chastota oralig'ida elektromagnit maydon qaysi ko'rsatkich bo'yicha baholanadi?",
+      "c": "Sirt energiya oqimining zichligi bo'yicha",
+      "w": [
+        "Elektr komponentining intensivligi bo'yicha",
+        "Magnit komponentining intensivligi bo'yicha",
+        "Chastota diapazoni va ish vaqti bo'yicha"
+      ],
+      "x": "«300 MHz dan 300 GHz gacha esa sirt energiya oqimining zichligi hamda u hosil qiladigan energiya ta'siri baholanadi»"
+    },
+    {
+      "q": "Elektromagnit nurlanishning surunkali ta'sirida elektrokardiogrammada qanday o'zgarish qayd etiladi?",
+      "c": "Sinusli bradikardiya va aritmiya",
+      "w": [
+        "Yurak sohasida o'zgarishlar bo'lmasligi",
+        "Arterial gipotoniya va uyquchanlik",
+        "Nisbiy limfotsitoz va neytropeniya"
+      ],
+      "x": "«elektrokardiogrammada sinusli bradikardiya va aritmiya qayd etiladi»"
+    },
+    {
+      "q": "Radio to'lqinlar ta'siridagi kasallikning boshlang'ich bosqichiga qaysi sindromlar xos?",
+      "c": "Vegetativ va astenik sindromlar",
+      "w": [
+        "Angiodistonik va diensefal sindromlar",
+        "Angiodistonik va astenik sindromlar",
+        "Diensefal va vegetativ sindromlar"
+      ],
+      "x": "«Vegetativ va astenik sindromlar jarayonning boshlang'ich bosqichiga xos bo'lib»"
+    },
+    {
+      "q": "Yillik tibbiy ko'rik komissiyasida ko'z gavhari xiralashuvini aniqlash uchun qaysi mutaxassis majburiy a'zo hisoblanadi?",
+      "c": "Oftalmolog",
+      "w": [
+        "Terapevt",
+        "Nevropatolog",
+        "Kasb kasalliklari bo'yicha terapevt"
+      ],
+      "x": "«oftalmolog yillik ko'rik komissiyasining majburiy a'zosi hisoblanadi»"
+    },
+    {
+      "q": "Ish kuni davomida 30 MHz dan 300 MHz gacha chastotalarda elektr maydon kuchlanganligi qanchadan oshmasligi kerak?",
+      "c": "10 V/m dan oshmasligi",
+      "w": [
+        "30 V/m dan oshmasligi",
+        "50 V/m dan oshmasligi",
+        "200 V/m dan oshmasligi"
+      ],
+      "x": "«30 dan 300 MHz gacha 10 V/m dan oshmasligi kerak»"
+    },
+    {
+      "q": "Elektromagnit maydon darajalarini o'lchash polidan qaysi balandliklarda olib boriladi?",
+      "c": "Polidan 0,5 m, 1 m va 1,7 m balandlikda",
+      "w": [
+        "Polidan 0,1 m, 1 m va 1,5 m balandlikda",
+        "Polidan 0,5 m, 1,5 m va 2 m balandlikda",
+        "Polidan 1 m, 1,7 m va 2,5 m balandlikda"
+      ],
+      "x": "«O'lchovlar polidan 0,5 m, 1 m va 1,7 m balandliklarda olib boriladi»"
+    },
+    {
+      "q": "Har bir nazorat nuqtasida bajarilgan uchta mustaqil o'lchovdan qaysi qiymat hisobga olinadi?",
+      "c": "Eng yuqori qiymat",
+      "w": [
+        "Uchta o'lchovning o'rtachasi",
+        "Uchta o'lchovning eng past qiymati",
+        "Jadvaldagi chegaraviy qiymat"
+      ],
+      "x": "«Har bir nazorat nuqtasida uchta mustaqil o'lchov bajariladi va ularning eng yuqori qiymati hisobga olinadi.»"
+    },
+    {
+      "q": "Ishchilarning yillik tibbiy ko'rigida qaysi qon ko'rsatkichlari aniqlanadi?",
+      "c": "Gemoglobin, leykotsitlar soni va eritrotsitlar cho'kish tezligi",
+      "w": [
+        "Gistamin miqdori, umumiy oqsil va jinsiy bezlar faoliyati",
+        "Nisbiy limfotsitoz, neytropeniya va trombositopeniya darajasi",
+        "Qalqonsimon bez funksiyasi va jinsiy bezlar faoliyati"
+      ],
+      "x": "«gemoglobin, leykotsitlar soni va eritrotsitlar cho'kish tezligi aniqlanadi»"
+    },
+    {
+      "q": "Kataraktasi bo'lgan kishilar haqida qaysi tartib to'g'ri?",
+      "c": "Radio to'lqinlar ta'sir qiladigan ishga qo'yilmaydi",
+      "w": [
+        "Ko'zoynak kabi himoya vositalari bilan ishlaydi",
+        "Statsionarda davolanib, avvalgi ishga qaytariladi",
+        "Vaqtincha davolanib, o'sha ishga o'tkaziladi"
+      ],
+      "x": "«Kataraktasi bo'lgan kishilar radio to'lqinlar ta'sir qiladigan ishga umuman qo'yilmaydi»"
+    },
+    {
+      "q": "Elektromagnit maydon darajalari kamida qanday davriylikda o'lchanadi?",
+      "c": "Yiliga kamida bir marta",
+      "w": [
+        "Har oyda kamida bir marta",
+        "Ikki yilda kamida bir marta",
+        "Besh yilda kamida bir marta"
+      ],
+      "x": "«Elektromagnit maydon darajalarini o'lchash yiliga kamida bir marta»"
+    }
+  ],
+  "023": [
+    {
+      "q": "Bitsinozning eng ko'p uchraydigan asorati qaysi?",
+      "c": "Surunkali bronxit",
+      "w": [
+        "Ekzogen allergik alveolit",
+        "Surunkali o'pka yuragi",
+        "Kasbiy bronxial astma"
+      ],
+      "x": "«Surunkali bronxit bitsinozning eng ko'p uchraydigan asorati bo'lib»"
+    },
+    {
+      "q": "Bitsinozning dastlabki belgilari qachon paydo bo'ladi?",
+      "c": "Dam olishdan keyingi birinchi ish kunida",
+      "w": [
+        "Ish kunlari davom etgan davrda",
+        "Ta'til paytida chang bilan aloqa bo'lmaganda",
+        "Chang bilan aloqa butunlay to'xtatilgandan keyin"
+      ],
+      "x": "«ular dam olish kunlari yoki ta'tildan keyingi birinchi ish kunida paydo bo'ladi»"
+    },
+    {
+      "q": "Astma va surunkali obstruktiv o'pka kasalligi belgilarini birlashtirgan patologiya odatda qancha muddatli ta'sirdan keyin rivojlanadi?",
+      "c": "Besh-o'n yil va undan ko'proq",
+      "w": [
+        "Bir hafta davomidagi ish kunlari",
+        "Dam olish kunlari va ta'til davomida",
+        "Besh yildan kam bo'lgan ta'sir"
+      ],
+      "x": "«Surunkali ta'sir odatda besh-o'n yil va undan ko'proq davom etsa»"
+    },
+    {
+      "q": "Surunkali bronxitda yo'tal va balg'amning qaysi xususiyati kuzatiladi?",
+      "c": "Yo'tal doimiy bo'lib, ertalab kuchayadi",
+      "w": [
+        "Yo'tal xurujli bo'lib, kechqurun yo'qoladi",
+        "Yo'tal dam olish kunlari kuchayib boradi",
+        "Yo'tal quruq bo'lib, balg'am ajralmaydi"
+      ],
+      "x": "«Bronxitda yo'tal doimiy bo'lib, ertalabki vaqtda kuchayadi»"
+    },
+    {
+      "q": "Surunkali obstruktiv bronxit qanday holatlar bilan asoratlanadi?",
+      "c": "Nafas yetishmovchiligi va surunkali o'pka yuragi",
+      "w": [
+        "Allergik granulemalar va o'pka interstitsial shishi",
+        "Bronxial astma va ekzogen allergik alveolit",
+        "Pnevmokonioz va o'pkaning diffuz fibrozi"
+      ],
+      "x": "«Surunkali obstruktiv bronxit nafas yetishmovchiligi va surunkali o'pka yuragi bilan asoratlanadi.»"
+    },
+    {
+      "q": "Surunkali obstruktiv bronxitda hansirash qanday xususiyatga ega?",
+      "c": "Zo'riqish yoki yo'taldan keyin kuchayadi, xurujli emas",
+      "w": [
+        "Xurujli kechib, dam olish paytida butunlay yo'qoladi",
+        "Ta'tildan keyin paydo bo'lib, ish haftasida yo'qoladi",
+        "Ertalab kuchayib, yo'tal bo'lmaganda butunlay yo'qoladi"
+      ],
+      "x": "«Hansirash jismoniy zo'riqish yoki yo'taldan keyin kuchayadi va xuruj xarakteriga ega bo'lmaydi»"
+    },
+    {
+      "q": "Kasbiy bronxial astmaning asosida qaysi jarayon yotadi?",
+      "c": "Nafas yo'llaridagi surunkali persistent yallig'lanish",
+      "w": [
+        "O'pka alveolalarining diffuz fibrozli zararlanishi",
+        "Alveolalarda allergik granulemalar rivojlanishi",
+        "Bronxlar torayishining doimo qaytar bo'lishi"
+      ],
+      "x": "«Kasbiy bronxial astmaning asosida nafas yo'llaridagi surunkali persistent yallig'lanish yotadi.»"
+    },
+    {
+      "q": "Ekzogen allergik alveolitning patogenezi nimaga asoslanadi?",
+      "c": "Spetsifik antitelalar va immun komplekslar hosil bo'lishiga",
+      "w": [
+        "Paxta changining mahalliy qitiqlovchi ta'sirining o'ziga",
+        "Bakterial endotoksinning bronxlarni bir zumda toraytirishiga",
+        "Nafas yo'llaridagi surunkali persistent yallig'lanishga"
+      ],
+      "x": "«Kasallikning patogenezi spetsifik antitelalar va immun komplekslar hosil bo'lishiga asoslanadi»"
+    },
+    {
+      "q": "Bitsinoz tashxisi nimaga asoslanib qo'yiladi?",
+      "c": "Chang bilan aloqa anamnezi va spirometriya natijasiga",
+      "w": [
+        "Immun komplekslar va spetsifik antitelalar tahliliga",
+        "Irsiy moyillik va ferment tizimining holatiga",
+        "Bronxitdagi doimiy yo'tal va balg'am miqdoriga"
+      ],
+      "x": "«Tashxis chang bilan aloqa anamnezi va spirometriyada aniqlanadigan havo oqimi obstruksiyasi asosida qo'yiladi»"
+    },
+    {
+      "q": "Spirometriyada sezilarli obstruksiya aniqlangan xodimga nisbatan qaysi chora qo'llanadi?",
+      "c": "Chang ta'siri kam bo'lgan ish joyiga o'tkaziladi",
+      "w": [
+        "Bronxolitiklar bilan statsionarda davolanadi",
+        "Ta'tildan keyin avvalgi ish joyiga o'tkaziladi",
+        "Spirometriya orqali muntazam kuzatuvda qoladi"
+      ],
+      "x": "«Barqaror simptomlar yoki spirometriyada sezilarli obstruksiya aniqlangan xodimlar chang ta'siri kam bo'lgan ish joyiga o'tkaziladi.»"
+    },
+    {
+      "q": "Changga qarshi kurashda qaysi choralar birinchi o'rinda turadi?",
+      "c": "Texnologik choralar",
+      "w": [
+        "Tibbiy-profilaktik choralar",
+        "Nafas yo'llarini himoya qilish choralari",
+        "Dori bilan davolash choralari"
+      ],
+      "x": "«texnologik choralar birinchi o'rinda turadi»"
+    }
+  ],
+  "024": [
+    {
+      "q": "Pestitsid ko'zga tushganda ko'z yuvilgandan keyin qaysi eritmalar tomiziladi?",
+      "c": "0,1-0,2 foizli dikain va 30 foizli natriy sulfatsil eritmalari",
+      "w": [
+        "2 foizli ichimlik sodasi va 0,5 foizli sintomitsin eritmalari",
+        "3-5 foizli sodali suv va 10 foizli sulfatsil natriy eritmalari",
+        "30 foizli dikain va 0,1-0,2 foizli natriy sulfatsil eritmalari"
+      ],
+      "x": "«Ko'z yuvilgandan keyin unga 0,1-0,2 foizli dikain eritmasi va 30 foizli natriy sulfatsil eritmasi tomiziladi.»"
+    },
+    {
+      "q": "Toksik modda ko'zga tushganda ko'z qaysi eritma bilan yuviladi?",
+      "c": "Natriy bikarbonatning 2 foizli eritmasi",
+      "w": [
+        "Natriy sulfatsilning 30 foizli eritmasi",
+        "Sodali suvning 3-5 foizli eritmasi",
+        "Dikainning 0,1-0,2 foizli eritmasi"
+      ],
+      "x": "«Toksik modda ko'zga tushganda ko'z suv yoki natriy bikarbonatning 2 foizli eritmasi bilan yuviladi.»"
+    },
+    {
+      "q": "Ko'z eritmalari tomizilgandan keyin ko'z qovoqlariga qaysi malham qo'yiladi?",
+      "c": "0,5 foizli sintomitsin yoki 10 foizli sulfatsil malhami",
+      "w": [
+        "30 foizli sintomitsin yoki 2 foizli sulfatsil malhami",
+        "0,1-0,2 foizli dikain yoki 30 foizli sulfatsil malhami",
+        "3-5 foizli sodali yoki 2 foizli bor kislotasi malhami"
+      ],
+      "x": "«Buning uchun 0,5 foizli sintomitsin malhami yoki 10 foizli sulfatsil malhami ishlatiladi»"
+    },
+    {
+      "q": "Fosfororganik pestitsidlar bilan zaharlanishda ko'zda qanday belgilar kuzatiladi?",
+      "c": "Qorachiqlarning torayishi va akkomodatsiya buzilishi",
+      "w": [
+        "Ko'z shox pardasi va shilliq qavatining kuyishi",
+        "Ko'rishning yomonlashuvi bilan birga ataksiya",
+        "Ko'z qovoqlari terisida toksik dermatit paydo bo'lishi"
+      ],
+      "x": "«Fosfororganik pestitsidlar bilan zaharlanishda ko'z qorachiqlarining torayishi va akkomodatsiyaning buzilishi kuzatiladi.»"
+    },
+    {
+      "q": "Qorachiq torayishi aniqlanganda qondagi qaysi ko'rsatkich tekshiriladi?",
+      "c": "Xolinesteraza faolligi",
+      "w": [
+        "Xlororganik birikmalar miqdori",
+        "Zaharli moddaning toksiklik guruhi",
+        "Natriy bikarbonat miqdori"
+      ],
+      "x": "«qondagi xolinesteraza faolligi va nafas holati tekshiriladi»"
+    },
+    {
+      "q": "Fosfororganik pestitsidlarning xolinesterazani ingibirlashi nimaga olib keladi?",
+      "c": "Atsetilxolinning organizmda to'planishiga",
+      "w": [
+        "Atsetilxolin miqdorining keskin kamayishiga",
+        "Atropinning organizmda to'planib qolishiga",
+        "Bezlar sekretsiyasining keskin kamayishiga"
+      ],
+      "x": "«xolinesteraza fermentini tanlab ingibirlaydi, natijada atsetilxolin organizmda to'planadi»"
+    },
+    {
+      "q": "N-xolinoretseptorlar qo'zg'alganda qanday belgilar kuzatiladi?",
+      "c": "Mushaklar fibrillyar tortishishi, titrash va taxikardiya",
+      "w": [
+        "Qorachiq torayishi, bronxospazm va bradikardiya",
+        "Ko'z shox pardasi kuyishi va shilliq qavat yallig'lanishi",
+        "Ataksiya, ko'rishning yomonlashuvi va toksik dermatit"
+      ],
+      "x": "«N-xolinoretseptorlar qo'zg'alganda esa mushaklar fibrillyar tortishishi, titrash va taxikardiya kuzatiladi»"
+    },
+    {
+      "q": "Fosfororganik birikmalardan zaharlanishda xolinolitik sifatida qaysi dori ishlatiladi?",
+      "c": "Atropin",
+      "w": [
+        "Dikain",
+        "Sintomitsin",
+        "Natriy sulfatsil"
+      ],
+      "x": "«Xolinolitik sifatida atropin ishlatiladi»"
+    },
+    {
+      "q": "Pestitsidlardan himoya qilish uchun qaysi vositadan foydalaniladi?",
+      "c": "A toifali gazga qarshi germetik ko'zoynakli vosita",
+      "w": [
+        "Individual himoya kiyimi va oddiy ish kiyimi",
+        "Oddiy ko'zoynak va ish kiyimidan iborat yengil himoya",
+        "Sovunli suvda yuviladigan maxsus matodan kiyim"
+      ],
+      "x": "«A toifali gazga qarshi germetik ko'zoynakli himoya vositasidan foydalanish kerak»"
+    },
+    {
+      "q": "Ish smenasi oxirida shaxsiy himoya vositalari qanday zararsizlantiriladi?",
+      "c": "3-5 foizli sodali eritmada yoki ohak sutida",
+      "w": [
+        "2 foizli bor kislotasi eritmasida yoki spirtda",
+        "30 foizli natriy sulfatsil eritmasida",
+        "0,1-0,2 foizli dikain eritmasida"
+      ],
+      "x": "«shaxsiy himoya vositalari 3-5 foizli sodali suv eritmasida yoki ohak sutida zararsizlantiriladi»"
+    },
+    {
+      "q": "Pestitsid terini jiddiy zararlagan xodim o'simliklarni qayta ishlash vazifalaridan qancha muddatga chetlashtiriladi?",
+      "c": "Ikki haftagacha",
+      "w": [
+        "Bitta ish smenasi davomida",
+        "Davriy tibbiy ko'rikkacha",
+        "Bir necha oy davomida"
+      ],
+      "x": "«o'simliklarni qayta ishlash bilan bog'liq vazifalardan ikki haftagacha chetlashtiriladi»"
+    }
+  ],
+  "025": [
+    {
+      "q": "Me'da-ichak sindromining eng og'ir shakli qaysi?",
+      "c": "Ichak (qo'rg'oshin) kolikasi",
+      "w": [
+        "Ichak diskineziyasi",
+        "Ichakda qabziyatga moyillik",
+        "Me'da sekretsiyasining pasayishi"
+      ],
+      "x": "«Ichak (qo'rg'oshin) kolikasi me'da-ichak sindromining eng og'ir ko'rinishi bo'lib»"
+    },
+    {
+      "q": "Ish zonasi havosida qo'rg'oshin va noorganik birikmalarining o'rtacha smenali ruxsat etilgan konsentratsiyasi qancha?",
+      "c": "0,05 mg/m3 etib belgilangan",
+      "w": [
+        "0,5 mg/m3 etib belgilangan",
+        "1,7 mg/m3 etib belgilangan",
+        "5 mg/m3 etib belgilangan"
+      ],
+      "x": "«o'rtacha smenali ruxsat etilgan konsentratsiyasi qo'rg'oshin hisobida 0,05 mg/m3 etib belgilangan»"
+    },
+    {
+      "q": "Qo'rg'oshin ichlab chiqarish sharoitida organizmga asosan qaysi yo'l bilan kiradi?",
+      "c": "Nafas yo'llari orqali",
+      "w": [
+        "Sog'lom teri orqali",
+        "Me'da-ichak yo'li orqali",
+        "Ichakning limfatik yo'llari orqali"
+      ],
+      "x": "«qo'rg'oshin organizmga asosan nafas yo'llari orqali kiradi»"
+    },
+    {
+      "q": "Ovqat ratsionida qaysi moddalar yetishmasa qo'rg'oshinning ichakda so'rilishi kuchayadi?",
+      "c": "Kalsiy, temir va oqsil",
+      "w": [
+        "Pektin, yog' va C vitamini",
+        "Oltingugurt, pektin va yog'",
+        "Ho'l mevalar va C vitamini"
+      ],
+      "x": "«Ishlovchilar ovqatlanish ratsionida kalsiy, temir va oqsil yetishmasa, qo'rg'oshinning me'da-ichak yo'li orqali so'rilishi kuchayadi.»"
+    },
+    {
+      "q": "Qo'rg'oshinli sanchiqda qabziyat, puls va qon bosimi qanday bo'ladi?",
+      "c": "Turg'un qabziyat, bradikardiya fonida bosim oshadi",
+      "w": [
+        "Ichak diskineziyasi, sekretsiyaning pasayishi",
+        "Turg'un qabziyat, taxikardiya fonida bosim pasayadi",
+        "Qorin devori tarangligi, peritonit belgisi musbat"
+      ],
+      "x": "«yumshatuvchi vositalar kor qilmaydigan turg'un qabziyat, bradikardiya fonida qon bosimining oshishi»"
+    },
+    {
+      "q": "Sanchiq paytida qorinni paypaslaganda og'riq qanday o'zgaradi?",
+      "c": "Og'riq biroz kamayadi",
+      "w": [
+        "Og'riq kuchli bo'lib ortadi",
+        "Og'riq epigastriyaga yig'iladi",
+        "Qorin pardasi belgisi musbat bo'ladi"
+      ],
+      "x": "«og'riq qorinning barcha qismlarida seziladi, ammo paypaslaganda og'riq biroz kamayadi»"
+    },
+    {
+      "q": "Sanchiq davrida siydikning to'q qizil tusga kirishiga nima sabab bo'ladi?",
+      "c": "Koproporfirinning juda ko'payishi",
+      "w": [
+        "Retikulotsitlarning juda ko'payishi",
+        "Siydik yo'lida qon ketishi (gematuriya)",
+        "Kompleksonlarning buyrakdan ajralishi"
+      ],
+      "x": "«Siydikda koproporfirin juda ko'p bo'lgani uchun siydik to'q qizil tusga kiradi»"
+    },
+    {
+      "q": "Intoksikatsiyaning boshlang'ich davrida klinik belgilarsiz ham retikulotsitlar qaysi darajagacha oshadi (me'yor 12 ‰)?",
+      "c": "25 ‰ gacha",
+      "w": [
+        "15 ‰ gacha",
+        "40 ‰ gacha",
+        "120 ‰ gacha"
+      ],
+      "x": "«retikulotsitlar 25 ‰ gacha (me'yor 12 ‰)»"
+    },
+    {
+      "q": "Qo'rg'oshinni organizmdan chiqarish uchun birinchi navbatda qaysi vositalar qo'llaniladi?",
+      "c": "Tetatsin kalsiy va pentatsin kompleksonlari",
+      "w": [
+        "Spazmolitik va tinchlantiruvchi vositalar",
+        "Yumshatuvchi vositalar va iliq grelka",
+        "C vitamini va pektinli davolash ratsioni"
+      ],
+      "x": "«kompleksonlar, birinchi navbatda tetatsin kalsiy va pentatsin qo'llaniladi»"
+    },
+    {
+      "q": "Qo'rg'oshin bilan ishlovchilar qo'llarini qanday eritmada yuvishi tavsiya etiladi?",
+      "c": "Uksus kislotasining sust eritmasida",
+      "w": [
+        "Ishqoriy elementlarga boy sust eritmada",
+        "Bor kislotasining kuchli eritmasida",
+        "Xlorid kislotasining sust eritmasida"
+      ],
+      "x": "«qo'llarni uksus kislotasining sust eritmasida yuvish tavsiya etiladi»"
+    },
+    {
+      "q": "Qo'rg'oshindan zaharlanishdagi kamqonlik va qorin og'rig'i qaysi kasalliklar bilan solishtiriladi?",
+      "c": "Temir yetishmovchiligi kamqonligi va me'da-ichak o'smalari",
+      "w": [
+        "Jigarning og'ir shikastlanishi va polinevropatiya",
+        "Astenovegetativ sindrom va qo'rg'oshin ensefalopatiyasi",
+        "Ichak diskineziyasi va me'da sekretsiyasi buzilishi"
+      ],
+      "x": "«temir yetishmovchiligi kamqonligi hamda me'da va ichakning xavfli o'smalari bilan solishtiriladi»"
+    }
+  ]
+}
