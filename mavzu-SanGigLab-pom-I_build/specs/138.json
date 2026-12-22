@@ -1,0 +1,101 @@
+{
+ "number": 138,
+ "title": "138. Turar joylarni qurishdan oldin yer uchastkasiga qo'yiladigan gigiyenik talablar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Turar joy qurilishi uchun yer uchastkasini tanlash aholining kelajakdagi salomatligini belgilaydigan birinchi gigiyenik qaror hisoblanadi. Noto'g'ri tanlangan hudud havo, tuproq va suv ifloslanishi, shovqin, nurlanish hamda noqulay mikroiqlim tufayli yashovchilarga uzoq muddat zarar yetkazishi mumkin, shu sababli qurilishdan oldingi sanitariya baholash eng dastlabki va majburiy bosqich hisoblanadi [1, 3].",
+    "Ushbu mavzuda yer maydonini tanlashning umumiy tamoyillari, qurilishi taqiqlangan hududlar, relyef va nishablik, joylashtirish yo'nalishi, shamollar guli, tuproq sifati, ishlab chiqarish ta'siri, elektromagnit va ionlashtiruvchi nurlanish hamda suv ta'minoti bo'yicha amaldagi sanitariya talablari ko'rib chiqiladi, shuningdek qurilishdan keyingi instrumental tekshiruvlar va hududni obodonlashtirish talablari ham yoritiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yer maydonini tanlashning umumiy tamoyillari",
+   "content": [
+    "Turar joy obyektlarini qishloq xo'jaligiga mo'ljallanmagan yer maydonlariga qurishga yo'l qo'yiladi. Yer maydonlarini tanlash aholi punktlari hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirishga oid shaharsozlik normalari va qoidalari talablariga muvofiq amalga oshirilishi lozim, chunki qishloq xo'jaligi yerlari ekin maydonlari bo'lib qolishi, shahar qurilishi esa unumsiz yerlarda olib borilishi maqsadga muvofiq [1].",
+    "Sanitariya nuqtai nazaridan tanlov insolyatsiya, yoritilganlik, mikroiqlim, chang, shamollar guli va shovqindan himoyalanishni birgalikda hisobga olishi kerak. Bu omillar asosiy yashash xonalari derazalarining maqbul yo'nalishini ham belgilab beradi, ya'ni tanlov yagona omilga emas, balki iqlim, havo muhiti, shovqin va yorug'lik sharoitlarining uyg'unligiga tayanadi, shundagina qulay va xavfsiz yashash muhiti shakllanadi [1]."
+   ]
+  },
+  {
+   "heading": "Qurilishi taqiqlangan hududlar",
+   "content": [
+    "Turar joy obyektlarini muhofaza etiladigan tabiiy hududlarda, sanitariya-muhofaza zonalarida va aholi dam olish joylarida, shuningdek xizmat qilish va zararsizlantirish muddatlari o'tmagan organik hamda radioaktiv chiqindilar bilan ifloslangan yerlarda qurishga yo'l qo'yilmaydi, chunki bunday hududlarda aholi uzoq muddat zararli omillar ta'sirida qoladi va kasalliklar rivojlanish xavfi yuqori bo'ladi [1].",
+    "Suv ta'minoti manbalari va suv quvurlari inshootlarining sanitariya-muhofaza zonasi birinchi va ikkinchi poyasida hamda sanoat korxonalarining sanitariya-muhofaza zonalarida qurilish taqiqlanadi. Zararli chiqindi chiqaradigan korxonalar bilan bir botiqda yoki shamolga teskari tomonda turar joy joylashtirish ham mumkin emas, chunki bunday joylashuv chiqindilarning turar joylarga to'planishini kuchaytiradi va tozalanishni qiyinlashtiradi [1]."
+   ]
+  },
+  {
+   "heading": "Relyef va nishablik",
+   "content": [
+    "Turar joy obyektlari qurilishi uchun tekis relyefli hudud tanlab olinadi. Agar tanlangan hudud nishablikda joylashgan bo'lsa, uning maqbul qiymati 1,5-10 foizdan oshmasligi kerak, chunki ortiqcha nishablik yomg'ir suvlarining oqimini, tuproq yuvilishini va qurilish xavfsizligini murakkablashtiradi, shuning uchun nishablik chegarasi saqlanishi lozim, shuningdek tekis relyef kommunikatsiyalarni joylashtirishni va hududni obodonlashtirishni osonlashtiradi [1].",
+    "Relyefi bo'yicha nishabligi 10-20 foiz bo'lgan hududlardan ko'kalamzorlashtirish, sun'iy suv havzalarini qurish va chuqurlashtirilgan transport yo'llarini o'tkazish maqsadida foydalanishga yo'l qo'yiladi. Turar joy qurilishi uchun bunday yerlar gigiyenik jihatdan maqbul hisoblanmaydi, chunki tik yonbag'irlarda sel, surilish va eroziya xavfi ortadi hamda yo'l va binolar qurilishi murakkablashadi [1]."
+   ]
+  },
+  {
+   "heading": "Obyektlarni quyosh va ufq tomonlariga nisbatan joylashtirish",
+   "content": [
+    "O'zbekiston iqlim sharoitida turar joy obyektlarini janubiy, janubiy-sharqiy, sharqiy va shimoliy-sharqiy yo'nalishda joylashtirishga yo'l qo'yiladi. Turar joy obyektlari g'arb-sharq yo'nalishida 45 daraja burchak ostida joylashtirilishi kerak, bu insolyatsiya va shamollatish uchun qulay hisoblanadi, shu tariqa binolar quyosh nuridan yetarli foydalanib, ortiqcha issiqlikdan esa himoyalanadi hamda tabiiy shamollatish yaxshilanadi [1].",
+    "Xonalar derazalarini ufqning g'arbiy tomoniga 200-290 daraja oralig'ida yo'naltirishga yo'l qo'yilmaydi. Insolyatsiyaning ortiqcha issiqlik ta'sirini cheklash uchun yashash xonalari va yotoqxonalar yorug'lik darchalari 90 darajadan 290 darajagacha bo'lgan yo'nalishlarga qaratilmasligi lozim, bu cheklov yozning issiq oylarida xonalarning haddan tashqari qizishi va ichki muhit sharoitining yomonlashuvining oldini oladi [1]."
+   ]
+  },
+  {
+   "heading": "Shamollar guli va uning ahamiyati",
+   "content": [
+    "Aholining yashash sharoiti ko'p jihatdan obyektlarning joylashuviga va hukmron shamol yo'nalishiga bog'liq. Shamollar guli muayyan vaqt davomida hukmron shamol yo'nalishining dunyo tomonlariga nisbatan qaytalanishini ifodalaydi va 8 ta rumb bo'yicha gidrometeorologiya ma'lumotlaridan tuziladi, shuning uchun muayyan joy uchun tuzilgan shamollar guli aholi yashash joyini rejalashtirishda doimiy hisobga olinadigan ko'rsatkich hisoblanadi [3].",
+    "Grafikning eng cho'ziq tomoni eng ko'p shamol esadigan yo'nalishni ko'rsatadi, shu tomonda atmosfera havosiga chiqindi chiqaruvchi obyektlarni rejalashtirish va qurish lozim emas. Turar joy hududi sanoat korxonalariga nisbatan shamolga teskari tomonda joylashmasligi kerak, chunki aks holda sanoat chiqindilari, chang va hidlar ustun shamol bilan turar joy mavzelariga yetib borib, atmosfera havosini ifloslantiradi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tuproq sifati va sanitariya holati",
+   "content": [
+    "Tuproq tashqi muhitning asosiy elementlaridan biri bo'lib, inson hayot faoliyati davomida u bilan doimo aloqada bo'ladi. Tuproq tarkibida kasallik qo'zg'atuvchi mikroblar va gelmintlar uchrashi mumkin, shu sababli qurilish uchun tanlangan maydonda uning sanitariya holati dastlab baholanadi, bu nafaqat tuproqning tozaligini, balki uning sanitariya-epidemiologik xavfsizligini ham baholashni taqozo etadi [3].",
+    "Tuproqning fizik-mexanik xususiyati qurilish uchun joy tanlashda muhim ahamiyatga ega. Yirik zarrachali tuproqda suv va havo o'tkazuvchanligi yaxshi bo'lib, o'z-o'zidan tozalanish qulay kechadi, mayda zarrachali tuproq esa doim nam bo'ladi va o'z-o'zidan tozalanishi yomon, shu bois qurilish maydonini tanlashda tuproq turi va uning suv o'tkazuvchanligi hisobga olinishi gigiyenik jihatdan zarurdir [3]."
+   ]
+  },
+  {
+   "heading": "Ishlab chiqarish va transport ta'siri",
+   "content": [
+    "Turar joylarni zararli chiqindi chiqaradigan sanoat korxonalari bilan bir hududda yoki havo turg'un bo'ladigan, yomon shamollatiladigan botiqda joylashtirish mumkin emas. Maydonchalar va avtoturargohlardan noturar joy obyektlarining derazalarigacha bo'lgan masofalar shaharsozlik normalari bo'yicha belgilanadi, shuningdek avtomagistral va temir yo'l yaqinida ham shovqin va chiqindi gazlar ta'sirini hisobga olish talab etiladi [1].",
+    "Tanlangan hududda shovqin, infratovush, ultratovush ta'siri hisobga olinishi, ularning ruxsat etilgan darajalari tegishli oktava polosalarida tekshirilishi kerak. Yashil maydonlarni, dam olish joylari va bolalar o'yingohlarini yo'q qilmaslik ham yer maydonini zichlashtirishda talab etiladi, shuningdek maydonni zichlashtirishda aholining dam olish uchun zarur bo'lgan ochiq joylarini qisqartirish qat'iyan mumkin emas [1, 2]."
+   ]
+  },
+  {
+   "heading": "Elektromagnit maydonlar",
+   "content": [
+    "Radiochastota diapazonidagi elektromagnit nurlanishning ruxsat etilgan darajalari turar joy hududida 30 kGts dan 3000 GGts gacha oraliqda aniqlanadi. Sanoat korxonalari atrofida rejalashtirilayotgan turar joylarda 50 Gts chastotali elektr maydon kuchlanganligi 0,5 kV/m dan oshmasligi lozim, shuning uchun yer uchastkasi tanlashdan oldin elektromagnit maydonlar darajasini o'lchash maqsadga muvofiq hisoblanadi [1].",
+    "Turar joy hududida 50 Gts chastotadagi elektr uzatish liniyalari va boshqa manbalardan keladigan elektr maydon kuchi yer yuzasidan 1,8 metr balandlikda 1 kV/m dan oshmaydi. Bu cheklov yer uchastkasini yuqori kuchlanishli liniyalar yaqinida tanlashni tartibga soladi, shuningdek bu qiymatlarga amal qilish elektromagnit nurlanishning inson organizmiga zararli ta'sirini cheklashga xizmat qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Radiatsiya va radon",
+   "content": [
+    "Turar joy obyektlari ichidagi ekvivalent nurlanish dozasining quvvati ochiq joylar uchun ruxsat etilgan doza quvvatidan 0,3 mkZv/soat dan ortiq bo'lmasligi kerak. Shuning uchun maydonni tanlashda tabiiy gamma-fon dastlab o'lchanadi, shu sababli yangi turar joy qurilishi rejalashtirilgan har bir hududda radiatsion fon ko'rsatkichlarini oldindan o'lchash va baholash lozim bo'ladi [1].",
+    "Yangi quriladigan turar joy obyektlari xonalari havosida radonning o'rtacha yillik ekvivalent hajmiy faolligi 370 Bk/m3 dan oshmasligi lozim. Radon asosan tuproq va qurilish materiallaridan ajraladi, binolar qurib bitkazilgach gamma-nurlanish va boshqa omillar instrumental o'lchanadi, shuning uchun qurilish tugagach instrumental o'lchovlar o'tkazilib, turar joy obyektining radiatsion xavfsizligi tasdiqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Suv ta'minoti manbalari va oqova suvlar",
+   "content": [
+    "Markazlashtirilgan suv ta'minoti bo'lmaganda mahalliy quduq qazishga va nasos o'rnatishga yo'l qo'yiladi. Turar joy obyektlarini binodan kamida 5-15 metr, hojatxonalardan kamida 10-20 metr masofada joylashgan yer osti suv manbalaridan ta'minlash kerak, chunki ichimlik suvi sifati va uning sanitariya jihatidan xavfsizligi aholi salomatligining muhim sharti hisoblanadi, shu bois manba joyi alohida e'tiborga loyiq [1].",
+    "Markazlashtirilgan oqova suvlarni chiqarib yuborish tizimi bo'lmaganda oqova suvlar uchun chuqur o'ralar yoki filtr quduqli septik drenajdan foydalaniladi. Qurilish tugagach ichimlik suvi sifati laboratoriya usulida aniqlanishi lozim, shuningdek oqova suvlar tuproq va yer osti suvlarini ifloslantirmasligi uchun chuqur va septiklar manbalardan yetarli masofada joylashtirilishi lozim bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Hududni obodonlashtirish",
+   "content": [
+    "Turar joy obyektiga tutash hududlar obodonlashtirilgan, ko'kalamzorlashtirilgan va toza saqlanishi, yomg'ir va qor suvlarini ketkazish tizimi, yoritish, dam olish va bolalar maydonchalari bilan ta'minlanishi kerak. Yo'llar va piyodalar yo'laklari qattiq qoplamali bo'ladi, shu bilan hudud nafaqat qulay, balki sanitariya jihatidan xavfsiz yashash muhitiga aylanadi va aholi salomatligi muhofaza qilinadi [1].",
+    "Baland shoxli daraxtlar tabiiy yorug'likni kamaytirmasligi uchun binolardan kamida 10 metr masofada ekiladi. Yangi turar joy binolariga tutash hududda kamida tinch dam olish, bolalar o'yin, sport va xo'jalik maydonchalari bo'lishi hamda ularning sig'imi sanitariya talabiga mos kelishi shart, shuningdek maydonchalar to'g'ri joylashtirilsa, bolalar uchun xavfsiz va tinch dam olish sharoitlari yaratiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Yer uchastkasiga qo'yiladigan gigiyenik talablar qishloq xo'jaligiga mo'ljallanmagan, tekis, sanitariya-muhofaza zonalaridan tashqaridagi, ifloslanmagan hududni tanlashni, qulay yo'nalish va shamollar gulini hisobga olishni, shuningdek nurlanish, shovqin va suv ta'minoti ko'rsatkichlarini oldindan baholashni nazarda tutadi, shu tariqa qurilishdan oldin aholi salomatligiga xavf tug'diruvchi omillar dastlabki bosqichdayoq bartaraf etiladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 04.08.2025 yildagi 22-son qarori bilan tasdiqlangan Turar joy obyektlarini loyihalashtirish va qurishga doir sanitariya qoidalari, normalari va gigiyena normativlari (0102-25-son SanQvaN), 2025 (kuchga kirish sanasi 16.12.2025). xayrullokomilov.uz/kutubxona, material ID 674.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 01.08.2025 yildagi 21-son qarori bilan tasdiqlangan O'zbekiston hududlarida turar joy mavzelarini rivojlantirishning maqbul va ruxsat etilgan zichligi bo'yicha sanitariya qoidalari, normalari va gigiyena normativlari (0101-25-son SanQvaN), 2025 (kuchga kirish sanasi 03.12.2025). xayrullokomilov.uz/kutubxona, material ID 673.",
+  "Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi. Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325."
+ ]
+}

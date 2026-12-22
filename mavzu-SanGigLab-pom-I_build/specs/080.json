@@ -1,0 +1,110 @@
+{
+ "number": 80,
+ "title": "80. Havo harorati, namligi, harakat tezligi, atmosfera bosimini zamonaviy asboblar yordamida aniqlash, ishlash prinsiplarini o'rganish va hisoblab tahlil qilish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havoning harorati, namligi, harakat tezligi va atmosfera bosimi muhitning asosiy fizik ko'rsatkichlari bo'lib, organizmning issiqlik almashinuviga va ish qobiliyatiga bevosita ta'sir qiladi. Bu ko'rsatkichlarni asboblar yordamida to'g'ri o'lchash va hisoblab tahlil qilish xonaning gigiyenik holatini baholashning boshlang'ich bosqichi hisoblanadi. Shu sababli usullarni bilish laboratoriya uchun zarur. [1, 3].",
+    "Ushbu mavzuda har bir ko'rsatkichni o'lchaydigan asboblarning ishlash prinsiplari, o'lchash balandligi va nuqtalari, hisoblash formulalari hamda natijalarni ruxsat etilgan chegaralar bilan solishtirish tartibi bayon etiladi. Ishlab chiqarish xonalari va turar joylar uchun talablar alohida ko'rib chiqiladi, asboblar xatoligi va tekshiruvi ham yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim tushunchasi",
+   "content": [
+    "Yopiq xonalarda havoning harorati, nisbiy namligi, harakat tezligi va issiqlik nurlanishi mikroiqlimni tavsiflaydi. Mikroiqlim ichki muhitning meteorologik sharoiti bo'lib, atrof konstruksiyalar va jihozlar harorati bilan birga inson organizmiga ta'sir qiluvchi omillar majmuasini tashkil etadi, shu sababli ko'rsatkichlar birgalikda va bir vaqtda o'lchanadi. Bunday yondashuv baholashning ishonchliligini oshiradi. [1].",
+    "Harorat, namlik va havo harakati yopiq xonalarda boshqarish mumkin bo'lgan omillar sanaladi. Ularning noqulay majmuasi yurak-qon tomir, markaziy asab, ovqat hazm qilish va endokrin tizimlar faoliyatini o'zgartiradi. Kasal organizm bunday ta'sirga ayniqsa sezgir bo'ladi, shuning uchun ko'rsatkichlar muntazam nazorat qilinadi va natijalar yozib boriladi [3]."
+   ]
+  },
+  {
+   "heading": "Havo haroratini o'lchash asboblari",
+   "content": [
+    "Havo harorati simobli va spirtli termometrlar bilan o'lchanadi, ularning ishlash prinsipi suyuqlikning isish natijasida kengayishiga asoslangan. Vaqt davomidagi o'zgarishni aniqlash uchun yozib boruvchi asbob termograf qo'llanadi. O'tirib ishlanadigan joyda o'lchash poldan 1,0 m, tik turib ishlanadigan joyda 1,5 m balandlikda bajariladi. Asboblar sertifikatlangan va kalibrlangan bo'lishi kerak. [1, 3].",
+    "Vertikal bo'yicha harorat farqini aniqlash uchun o'lchash poldan 0,1, 1,0 va 1,7 m balandliklarda o'tkaziladi. Vertikal gradient 2,5 °C dan, gorizontal gradient 1,5 °C dan oshmasligi kerak, aks holda oyoqlarning sovishi va shamollash xavfi ortadi. Quruq termometrning o'lchash xatoligi ±0,2 °C dan oshmaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Havo namligini aniqlash",
+   "content": [
+    "Nisbiy namlik psixrometr yoki gigrometr bilan aniqlanadi, sanitariya amaliyotida esa Assman aspiratsion psixrometri asosiy asbob hisoblanadi. Uning ishlash prinsipi quruq va ho'llangan termometr ko'rsatishlari farqiga asoslangan: bug'lanish jadalligi namlikka teskari bog'liq bo'lgani uchun ho'l termometr quruq termometrdan pastroq harorat ko'rsatadi. Shu bois psixrometr namlikni aniqlashning asosiy vositasi sanaladi. [1, 3].",
+    "Ho'l termometr sharchasiga o'ralgan doka distillangan suv bilan ho'llanadi, asbob ventilyatori buralib, xona o'rtasida shtativga osiladi. Ko'rsatishlar 7-8 daqiqadan keyin yoziladi va jadval yoki formula bilan qayta hisoblanadi. Asbobning o'lchash diapazoni 10-90 foiz, xatoligi ±5 foizdan oshmaydi, nurlanish manbalaridan esa himoyalanadi. Asbob nurli issiqlik manbalaridan uzoqroqqa joylashtiriladi. [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namlikni hisoblash",
+   "content": [
+    "Mutlaq namlik A = M(ho'l) - 0,5 (t(quruq) - t(ho'l)) · (B/755) formulasi bilan hisoblanadi. Bunda M(ho'l) jadvaldan ho'l termometr harorati bo'yicha olinadigan suv bug'ining maksimal tarangligi, 0,5 psixrometrik koeffitsiyent, B esa o'lchash paytidagi barometrik bosim hisoblanadi, shuning uchun hisoblashdan oldin barometr ko'rsatishi yoziladi [3].",
+    "Nisbiy namlik R = (A : M(quruq)) · 100 foiz formulasi bilan topiladi, bu yerda M(quruq) quruq termometr harorati bo'yicha jadvaldan olinadigan maksimal tarangligi. Ikkala qiymatni psixrometrik jadval yordamida ham topish mumkin. Natija foizda yoziladi va ruxsat etilgan oraliq bilan solishtiriladi. Hisoblash natijasi tekshiruv jurnaliga kiritiladi va keyingi o'lchashlar bilan taqqoslanadi. [3]."
+   ]
+  },
+  {
+   "heading": "Havo harakati tezligini o'lchash",
+   "content": [
+    "Havo harakati tezligi kosachali va parrakli anemometrlar bilan o'lchanadi. Havo oqimi kosacha yoki parrakni aylantiradi, aylanish soni esa oqim tezligiga mutanosib bo'ladi. Bu asboblar 1 m/s dan yuqori tezliklar va ventilyatsiya kanallari uchun qulay, asbob tanlashda kutilayotgan tezlik oldindan baholanadi. Parrakli asbob ventilyatsiya chiqish teshiklarida ham qo'llanadi. [1, 3].",
+    "Anemometr o'lchash joyiga o'rnatiladi, parrak to'liq aylana boshlagach sanagich va sekundomer birga ishga tushiriladi, 3-5 daqiqadan keyin o'chiriladi. Ikki ko'rsatkich farqi o'lchash vaqtiga bo'linib, soniyadagi aylanish soni topiladi va tezlik grafik bo'yicha aniqlanadi. Xatolik 0,5 m/s gacha ±0,05 m/s, undan yuqorida ±0,1 m/s dan oshmaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Past tezlikni katatermometr bilan o'lchash",
+   "content": [
+    "Havoning juda kichik tezligi (0,3 m/s dan kam), ayniqsa turli yo'nalishdagi oqimlar mavjud bo'lsa, sharsimon va silindrsimon katatermometrlar bilan o'lchanadi. Asbobning ishlash prinsipi isitilgan spirtli sharchaning sovish tezligiga asoslangan: havo harakati qancha tez bo'lsa, sharcha shuncha tez soviydi. O'lchash shamolsiz va barqaror sharoitda bajariladi [1, 3].",
+    "Katatermometr sharchasi qaynoq suvda isitiladi, quruq artilib shtativga osiladi, spirtning shkaladagi 38 dan 35 gacha belgidan tushishiga ketgan vaqt a soniya bilan o'lchanadi. Sovitish qobiliyati H = F : a formulasi bilan topiladi, tezlik V = ((H : Q - 0,2) : 0,4)² m/s ga teng, Q esa 36,5 °C bilan xona harorati farqidir [3]."
+   ]
+  },
+  {
+   "heading": "Atmosfera bosimini aniqlash",
+   "content": [
+    "Atmosfera bosimi simobli barometr, aneroid barometr va yozib boruvchi barograf bilan o'lchanadi. Simobli asbobda bosim simob ustunining og'irligi bilan muvozanatlanadi, aneroid barometrda esa havosi so'rib olingan metall quticha siljishi richag orqali strelkaga uzatiladi. Standart bosim 1013,25 gPa yoki taxminan 760 mm simob ustuniga mos keladi [4].",
+    "Germetik yopilmaydigan xonalarda bosim tashqaridagi bosim bilan bir xil bo'ladi va boshqarib bo'lmaydi, shuning uchun u mikroiqlimning boshqariladigan omillari qatoriga kirmaydi. Barometr ko'rsatishi o'lchash jurnaliga yoziladi va mutlaq namlikni hisoblashda ishlatiladi, bosim 755 qiymatidan farq qilsa tuzatma kiritiladi. Bosim o'lchash vaqti va joyi ham yozib qo'yiladi, shuningdek ob-havoga sezgir shaxslar uchun baholashda hisobga olinadi. [3, 4]."
+   ]
+  },
+  {
+   "heading": "Zamonaviy asboblar va ularning imkoniyatlari",
+   "content": [
+    "Sanitariya-gigiyena laboratoriyalarini jihozlash ro'yxatiga meteometr va meteoskop kabi ko'p vazifali asboblar kiritilgan. Ular elektron datchiklar yordamida harorat, namlik va havo harakati tezligini bir vaqtda o'lchaydi hamda natijani raqamli ko'rsatkichda beradi, shuning uchun mikroiqlimni baholash vaqti qisqaradi. Ularning ishlash prinsipi sezgir elementning elektr signalini o'lchanayotgan kattalikka aylantirishga asoslanadi, signal esa ko'rsatkichga uzatiladi. [5].",
+    "Elektron asboblar ham sertifikatlangan va kalibrlangan bo'lishi, o'lchash diapazoni va xatoligi pasportga mos kelishi shart. Datchik tashqi nurlanishdan himoyalanadi, ko'rsatkich barqarorlashgach o'qiladi, natija esa anemometr, psixrometr va barometr ko'rsatishlari bilan vaqti-vaqti solishtirib turiladi. Shunday tekshiruv elektron asbob ko'rsatkichining ishonchliligini saqlaydi va xatoliklarni o'z vaqtida aniqlashga imkon beradi. [3, 4, 5]."
+   ]
+  },
+  {
+   "heading": "O'lchash nuqtalari va vaqti",
+   "content": [
+    "Ishlab chiqarish xonalarida o'lchash yilning issiq va sovuq fasllarida bir kun davomida smena boshida va o'rtasida o'tkaziladi. Doimiy va doimiy bo'lmagan ish joylarida o'lchash issiqlik, sovuqlik yoki namlik manbalaridan eng yaqin va eng uzoq masofada bir marta bajariladi, balandlik esa ish holatiga qarab tanlanadi [1].",
+    "Maydoni 100 m² gacha bo'lgan xonada kamida 4 ta, 101-400 m² da kamida 8 ta o'lchash maydonchasi tanlanadi, 400 m² dan katta xonada maydonchalar orasidagi masofa 10 m dan oshmaydi. O'lchash nuqtalari xona sxemasida belgilanadi, barcha parametrlar normadagi chegarada bo'lsa gigiyenik talab bajarilgan hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Ishlab chiqarish xonalari uchun chegaralar",
+   "content": [
+    "Ishlab chiqarish xonalarida maqbul harorat ishning og'irligi va yil fasliga bog'liq. Sovuq davrda yengil Ia toifada 22-24 °C, Ib toifada 21-23 °C, IIa toifada 18-20 °C, IIb toifada 17-19 °C, og'ir III toifada 16-18 °C bo'lib, nisbiy namlik 40-60 foiz oralig'ida saqlanadi. Yoz va qish uchun ko'rsatkichlar alohida beriladi. [1].",
+    "Iliq davrda maqbul harorat Ia toifada 25-27 °C, Ib da 24-26 °C, IIa da 23-25 °C, IIb da 22-24 °C, III da 21-23 °C. Sovuq davrda Ia toifada havo harakati 0,1 m/s dan, IIa toifada 0,2 m/s dan oshmasligi lozim. Atrof sirtlar harorati 45 °C dan oshmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Turar joy xonalari uchun chegaralar",
+   "content": [
+    "Turar joylarda yashash xonasining havo harorati sovuq davrda 20-23 °C, iliq davrda 26-28 °C bo'lishi kerak. Oshxona va alohida hojatxonada sovuq davrda 18 °C, vannada va aralash sanitariya uzelida 25 °C, zinapoya maydonchasida 12 °C. Bu qiymatlar xonaning vazifasiga bog'liq. Shuning uchun o'lchash xona turini inobatga olib bajariladi. [2].",
+    "Nisbiy namlik iliq davrda 30-65 foiz, sovuq davrda 30-45 foiz, havo harakati tezligi iliq davrda 0,2-0,25 m/s, sovuq davrda 0,1-0,15 m/s bo'lishi lozim. Isitiladigan xonalarda sutka davomida harorat o'zgarishi ±3 °C dan oshmaydi. O'lchash natijalari shu chegaralar bilan solishtiriladi. Burchak xonalarda sovuq davrda qo'shimcha isitish ham talab etiladi. [2]."
+   ]
+  },
+  {
+   "heading": "Natijalarni hisoblab tahlil qilish",
+   "content": [
+    "O'lchangan harorat, namlik va havo harakati qiymatlari xonaning vazifasiga mos chegara bilan solishtiriladi, barchasi ruxsat etilgan oraliqda bo'lsa sharoit qoniqarli deb baholanadi. Biror ko'rsatkich chetga chiqsa, sababi aniqlanadi, masalan isitishning noto'g'ri ishlashi yoki ventilyatsiyaning yetishmasligi, so'ng tuzatish choralari va takroriy o'lchash muddati belgilanadi [1, 2].",
+    "Natija o'lchash sanasi, joyi, balandligi, asbob turi va sharoit bilan birga yoziladi. Nurli issiqlik manbalari yaqinida namlik va harorat faqat asbob himoyalanganligi tekshirilgandan keyin baholanadi, xulosa chiqarishda esa asbobning ruxsat etilgan xatoligi, bosim va tashqi harorat ham hisobga olinadi. Hujjat imzolanib, ro'yxatga olinadi. [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Havo harorati, namligi, harakat tezligi va atmosfera bosimini aniqlash tegishli asboblarning ishlash prinsiplarini bilish, to'g'ri o'lchash balandligi, yetarli nuqtalar soni va hisoblash formulalariga asoslanadi. Olingan qiymatlar ishlab chiqarish xonalari va turar joylar uchun ruxsat etilgan chegaralar bilan solishtirilganda xonaning gigiyenik holati ishonchli baholanadi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Bosh davlat sanitariya shifokori tomonidan 2016-yil 1-fevralda tasdiqlangan SanQvaN № 0324-16. Ishlab chiqarish xonalari mikroiqlimini sanitar-gigiyenik normativlari. Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 648.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 4-avgustdagi 22-son qarori bilan tasdiqlangan 0102-25-son SanQvaN. Turar joy obyektlarini loyihalashtirish va qurishga doir sanitariya qoidalari, normalari va gigiyena normativlari. 2025. xayrullokomilov.uz/kutubxona, material ID 674.",
+  "Ponomareva L.A., Kazakov E.K., Abdukodirova L.K. va boshq. Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. Toshkent tibbiyot akademiyasi, Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325.",
+  "World Meteorological Organization. Guide to Meteorological Instruments and Methods of Observation. WMO-No. 8. Seventh edition. I qism, 3-bob. Geneva: WMO, 2008. https://www.weather.gov/media/epz/mesonet/CWOP-WMO8.pdf",
+  "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati sinov laboratoriyalarini zarur jihozlar, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari. 2022-yil 20-dekabrda tasdiqlangan. 2022. xayrullokomilov.uz/kutubxona, material ID 1886."
+ ]
+}

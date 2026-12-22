@@ -1,0 +1,107 @@
+{
+ "number": 71,
+ "title": "71. Monitor bilan ishlash tartibi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Monitor bilan ishlash ko'rish a'zosi, markaziy asab tizimi va tayanch-harakat apparatiga bir vaqtda yuklama tushiradigan mehnat turidir. Uzluksiz ish davomiyligi, tanaffuslar, ish joyining jihozlanishi va xona sharoitlari belgilangan tartibda saqlanmasa, ko'rish charchog'i, umumiy toliqish va mushak-skelet og'riqlari rivojlanadi. Shu sababli tartib sanitariya qoidalari bilan tartibga solinadi [1, 2].",
+    "Ushbu mavzuda kompyuter bilan ishlashning zararli omillari, ish turlari, uzluksiz ish va tanaffus muddatlari, ish joyini tashkil etish, yoritilganlik, mikroiqlim, shovqin, elektromagnit maydon, ko'z va jismoniy mashqlar, tibbiy ko'rik hamda bolalar uchun tartib ketma-ket ko'rib chiqiladi. Ko'rsatkichlar amaldagi sanitariya qoidalaridan olinadi, shuningdek tartibni nazorat qilish usullari bayon etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Zararli omillar",
+   "content": [
+    "Kompyuter texnikasi bilan ishlovchilarga elektromagnit maydonlar, elektrostatik maydon kuchlanganligi, havoning ionlashuvi, ozon va toner changi, shovqin hamda mikroiqlim o'zgarishlari ta'sir etadi. Ular bilan birga jiddiy psixoemotsional zo'riqish, ko'rish analizatori va diqqat funksiyasining zo'riqishi, qo'l mushaklarining takroriy harakatlari ham zararli omil hisoblanadi, shu sababli ularning har biri alohida baholanadi [2].",
+    "Gipokineziya, majburiy ish holati va monotoniya mehnatning alohida noqulay tomonlari sanaladi. Ularning barchasi birgalikda ta'sir qilgani uchun tartib faqat ekrandan masofa bilan emas, balki ish va dam olish rejimi, xona sharoiti va tibbiy nazoratning to'liq majmuasi bilan belgilanadi, shu sababli ularning ta'siri tanaffus va mashqlar bilan kamaytiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Ish turlari",
+   "content": [
+    "Kompyuterdagi ish uch guruhga bo'linadi: A guruhi ekrandan axborotni oldindan so'rov bilan o'qish, B guruhi axborotni kiritish, V guruhi esa kompyuter bilan muloqot rejimidagi ijodiy ish. Bundan tashqari texnikaning aniq va uzluksiz ishlashini ta'minlash, ya'ni sozlash va xatolarni izlash ham ish turiga kiradi, shuning uchun ish turi avval aniqlanadi [2].",
+    "Ofis texnikasi bilan ishlash nusxa ko'chirish apparatlari va printerlarni sozlash, ularga toner solish, nusxa sifatini tuzatish, profilaktik va ta'mirlash ishlarini o'z ichiga oladi. Ish turi ish tartibini belgilaydi, chunki tanaffuslar soni va davomiyligi mehnatning og'irligi, zo'riqishi va smena uzunligiga qarab belgilanadi, shu bois xodim ish turiga mos tartibda ishlaydi [2]."
+   ]
+  },
+  {
+   "heading": "Uzluksiz ish va umumiy davomiylik",
+   "content": [
+    "Kompyuter texnikasida tartibli tanaffussiz uzluksiz ish 2 soatdan oshmasligi kerak. Texnikada ishlashning umumiy kunlik davomiyligi esa 4 soatdan ortmasligi talab qilinadi. Bu chegara ko'rish va asab tizimi zo'riqishining to'planib ketishini oldini oladi va ish qobiliyatini saqlaydi, shuning uchun ish vaqti oldindan rejalashtiriladi va jadvalga kiritiladi [2].",
+    "Ish rejimi bir yoki ikki smenada, haftasiga 36 soatlik ish haftasi bilan tashkil etilishi mumkin. Tanaffuslar soni va davomiyligi mehnat og'irligi, zo'riqishi va smena uzunligiga qarab belgilanadi. Zararli omillar ta'siri eng kam bo'lgani uchun bir smenali ish afzal hisoblanadi, shu bois xodimlarni bir smenaga joylashtirish maqsadga muvofiq [2]."
+   ]
+  },
+  {
+   "heading": "Tanaffus tartibi",
+   "content": [
+    "Tartibli tanaffuslar ish boshlanganidan 2 soat o'tgach 15 daqiqa davomida beriladi, tushlikdan keyin esa har bir soat ishdan so'ng takrorlanadi. Tushlik tanaffusi davomiyligi korxonaning ichki tartib qoidalari bilan belgilanadi. Kechki smenada tartibli tanaffuslarning umumiy davomiyligi 60 daqiqaga oshiriladi, shu tariqa ish jarayonida charchoq to'planishining oldi olinadi [2].",
+    "Tanaffuslar ish xonasidan tashqarida o'tkazilishi tavsiya etiladi, chunki bunda ko'z va mushaklar to'liq dam oladi, havo almashadi va ekran qarshisidagi majburiy holat o'zgaradi. Monotoniyani kamaytirish uchun imkon qadar ish turlari almashtiriladi. Bu tartib mehnat unumdorligini ham saqlaydi, shuning uchun tanaffus ish stolidan uzoqda o'tkaziladi [2]."
+   ]
+  },
+  {
+   "heading": "Ko'z mashqlari",
+   "content": [
+    "Tanaffuslarda ko'z uchun mashqlar majmuasi bajariladi: ko'z mushaklarini zo'riqtirib yumib, 1 dan 4 gacha sanash, so'ng ko'zni ochib, 1 dan 6 gacha uzoqqa qarash. Mashq 4-5 marta takrorlanadi, ko'z charchaguncha zo'riqtirilmaydi. Burun ko'prigiga qarash va diagonal bo'yicha ko'z harakatlari ham majmuaga kiradi, shu bilan ko'z mushaklari dam oladi [2].",
+    "Bosh qimirlatmay ko'zni aylantirish va 30 sm gacha masofadagi buyumga qarab, so'ng uzoqqa qarash mashqlari ham mavjud. Oltita mashqdan istalgan uchtasi tanlab olinadi va har biri 4-5 marta bajariladi. Bunday mashqlar yaqin masofada ishlash tufayli zo'riqqan ko'z mushaklarini bo'shashtiradi, shu sababli mashqlar har tanaffusda takrorlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Jismoniy mashqlar va psixofiziologik yuklamani tushirish",
+   "content": [
+    "Tartibli tanaffuslarda jismoniy mashqlar va o'z-o'zini massaj qilish majmuasi bajariladi. Mashqlar qo'l, yelka va gavdaning aylana harakatlarini, oldinga egilish va bosh harakatlarini o'z ichiga oladi, ularning tanlovi va davomiyligi charchoq darajasiga qarab belgilanadi. Miya qon aylanishini yaxshilovchi o'tirgan holdagi mashqlar ham tavsiya etiladi, shu bilan umumiy toliqish kamayadi [2].",
+    "Juda zo'riqishli yoki ikki smenali ishda tanaffus vaqtida yoki ish oxirida maxsus jihozlangan psixologik yuklamani tushirish xonasida seans o'tkaziladi. Seansda sokin musiqa, tabiat tasvirlari va avtogen mashq elementlaridan foydalaniladi, natijada charchoq hissi kamayadi, kayfiyat ko'tariladi va umumiy holat yaxshilanadi, shu bilan xodimlarning ish qobiliyati tez tiklanadi [2]."
+   ]
+  },
+  {
+   "heading": "Ish joyini tashkil etish",
+   "content": [
+    "Har bir foydalanuvchi ish joyiga kamida 6,0 m2 maydon va 20,0 m3 hajm to'g'ri kelishi kerak. Ish stoli va stul ko'tariladigan, buriladigan va qiyalik burchagi sozlanadigan bo'lib, o'rindiq va suyanchiq yarim yumshoq, sirpanmaydigan va antistatik qoplamali bo'ladi. Ekran ko'zdan kamida 500 mm, optimal 600-700 mm masofada joylashadi [2].",
+    "Qo'shni ish joylarini himoyalash uchun bir ekranning orqa yuzasi bilan ikkinchisining ekrani orasidagi masofa kamida 2 m, korpuslarning yon yuzalari orasi kamida 1,2 m bo'ladi. Tabiiy yorug'lik yon tomondan, asosan chap tomondan tushishi, ish joylari yertola va tabiiy yorug'liksiz xonalarda joylashmasligi talab qilinadi, shuning uchun stollar oldindan rejaga muvofiq joylashtiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Yoritish va shovqin",
+   "content": [
+    "Kompyuterdagi ish ko'rish ishining III razryadiga kiradi: umumiy sun'iy yoritishda yoritilganlik 200-500 lk, birlashtirilgan yoritishda 400-2000 lk, aralash yoritishda tabiiy yoritilganlik koeffitsienti yuqori va birlashtirilgan yoritishda kamida 3, yon yoritishda kamida 1,2 foiz bo'lishi lozim. Chiroq va oynalar kamida yiliga 2 marta tozalanadi, ish joyida yoritilganlik tekshiruvi ham muntazam o'tkaziladi [2].",
+    "Shovqin darajasi kompyuter operatorlari, injener-dasturchilar uchun 50 dBA dan, laboratoriya yoki o'lchash nazoratini olib boruvchi muhandis-texnik xodimlar uchun 60 dBA dan oshmasligi kerak. Shovqinli printerlar bo'lgan ish joylarida bu daraja 75 dBA dan oshmaydi, shovqin manbasi tovushni yutuvchi sirtga alohida o'rnatiladi, shu sababli shovqin manbalari ish joyidan uzoqlashtiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim va ventilyatsiya",
+   "content": [
+    "Doimiy ish joylarida mikroiqlim yengil ish toifalari uchun optimal ko'rsatkichlarga mos bo'lishi kerak: sovuq davrda harorat 21-24 °C, namlik 40-60 foiz, havo harakati 0,1-0,2 m/s, issiq davrda 24-27 °C, 40-60 foiz va 0,3-0,6 m/s. Optimal qiymatga erishilmasa, ruxsat etilgan chegara qo'llanadi, shuning uchun mikroiqlim ko'rsatkichlari muntazam o'lchanadi [2].",
+    "Xonalarda mexanik umumiy ventilyatsiya yoki konditsionerlash, ozon va toner changi hosil bo'ladigan joylarda esa mahalliy so'rish qo'shiladi. Har bir ishlovchiga kamida 30 m3/soat tashqi havo beriladi, derazasiz xonalarda esa 60 m3/soat. Isitish uchun elektr isitgichlardan foydalanish man etiladi, xonada har kuni nam tozalash o'tkaziladi [2]."
+   ]
+  },
+  {
+   "heading": "Elektromagnit maydon nazorati",
+   "content": [
+    "Videomonitor sirtidan 50 sm masofada elektr maydon kuchlanganligi 5 Gts-2 kGts diapazonida 25 V/m dan, 2-400 kGts diapazonida 2,5 V/m dan, magnit maydon esa 5-400 Gts diapazonida 5 A/m dan oshmasligi kerak. Maydonlarni kamaytirish uchun ekran filtri zich o'rnatiladi, yerga ulanadi va kundalik changdan tozalanadi [2].",
+    "Elektromagnit maydon darajasi kamida yiliga bir marta, shuningdek ta'mirlashdan so'ng va yangi ish joylari ishga tushirilganda nazorat qilinadi. Elektrostatik maydon 20 kV/m dan oshmasligi, undan yuqori bo'lsa esa maydonda bo'lish vaqti alohida hisoblanishi kerak. Metall konstruksiyalar yerga ulanadi, shu bois nazorat natijalari jurnalda yuritiladi [2]."
+   ]
+  },
+  {
+   "heading": "Tibbiy ko'rik va profilaktika",
+   "content": [
+    "Kompyuter bilan ishlovchilar ishga qabul qilinganda dastlabki tibbiy ko'rikdan, so'ng yiliga bir marta terapevt, nevropatolog va okulist ishtirokida davriy ko'rikdan o'tadi. Zarur laboratoriya va asbobiy tekshiruvlar o'tkaziladi, ish joylaridagi zararli omillar daraja va ta'sirini sanitariya-epidemiologik xizmat asboblar bilan nazorat qiladi, natijalar jurnalga yoziladi [2].",
+    "Homiladorlik aniqlanganidan boshlab va emizish davrida ayollarni kompyuter bilan ishlashga qo'ymaslik tavsiya etiladi. Yiliga ikki marta, bahor va kech kuzda, bir oy davomida polivitamin kursi, dam olish kunlari va ta'tilda faol dam olish, shuningdek chekishdan voz kechish tavsiya qilinadi, ish joyida chekish qat'iy man etiladi [2]."
+   ]
+  },
+  {
+   "heading": "Bolalar uchun tartib",
+   "content": [
+    "Maktabgacha ta'lim tashkilotlarida 5 yoshgacha bolalar bilan axborot texnologiyalari vositalarida mashg'ulot o'tkazilmaydi, 5 yoshlilar uchun uzluksiz ish 10 daqiqadan, 6 yoshlilar uchun 15 daqiqadan oshmasligi kerak. Mashg'ulotlar tarbiyachi yoki o'qituvchi nazoratida o'tadi, uxlashdan oldin kompyuterdan foydalanilmaydi, bu talablar bolalar ko'rish a'zosi va asab tizimini saqlashga qaratilgan [1].",
+    "Maktab o'quvchilari uchun uzluksiz ish I-IV sinflarda 10 daqiqa, V-IX sinflarda 15 daqiqa, X-XI sinflarda 20 daqiqa bilan chegaralanadi. Kompyuterdagi darsning umumiy davomiyligi I-II sinflar uchun 20 daqiqa, V-IX sinflar uchun 30 daqiqa, X-XI sinflar uchun 35 daqiqadan oshmaydi, darslar orasidagi tanaffus 10-20 daqiqa [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Monitor bilan ishlash tartibi uzluksiz ishning 2 soatdan, kunlik umumiy vaqtning 4 soatdan oshmasligini, 15 daqiqalik tartibli tanaffuslarni, ko'z va jismoniy mashqlarni, ekranga 500 mm dan yaqin bo'lmagan masofani, mos yoritish va mikroiqlimni hamda yillik tibbiy ko'rikni o'z ichiga oladi. Bolalar uchun muddatlar yoshga qarab qat'iy cheklanadi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN 0063-24. Ta'lim tashkilotlari va bolalar sog'lomlashtirish oromgohlaridagi axborot-kommunikatsiya texnologiyalari o'quv xonalari, ularning jihozlanishi va axborot-kommunikatsiyalardan foydalanish tartibiga qo'yiladigan sanitariya-gigiyena talablari. xayrullokomilov.uz/kutubxona, material ID 638, 2024.",
+  "SanPiN 0224-07. Shaxsiy kompyuterlar, videodispley terminallari va ofis texnikasida ishlashda sanitariya qoidalari va normalari (29.03.2007). xayrullokomilov.uz/kutubxona, material ID 805, 2007."
+ ]
+}

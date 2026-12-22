@@ -1,0 +1,107 @@
+{
+ "number": 91,
+ "title": "91. Ichimlik suvidan sinama olish usullari, yo'llanma varaqasini to'ldirish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ichimlik suvi sifatini baholash sinamani to'g'ri olish, saqlash, laboratoriyaga yetkazish va hujjatlashtirishdan boshlanadi. Sinama olishdagi xato laboratoriya natijasini buzadi, shu sababli jarayonning har bir bosqichi amaldagi tartibga muvofiq o'tkaziladi, yozma qayd etiladi va nazorat ostida bajariladi, yo'llanma varaqasi esa to'liq rasmiylashtiriladi hamda natijalar ishonchli bo'lishi ta'minlanadi [1, 2].",
+    "Ushbu mavzuda sinama olish nuqtalarini tanlash, idish va jihozlarni tayyorlash, kimyoviy, mikrobiologik, parazitologik va virusologik tahlil uchun sinama olish usullari, tashish va saqlash shartlari, dalolatnoma hamda yo'llanma varaqasining mazmuni ketma-ket ko'rib chiqiladi. Yakunda natijalarni baholash ko'rsatkichlari va ularning chegaraviy qiymatlari yoritiladi, shuningdek yo'llanmaning to'g'ri yozilishi izohlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sinama olish nuqtasi va vaqtini tanlash",
+   "content": [
+    "Sinama olish joyi va vaqti tahlil maqsadiga qarab suv ta'minoti tizimining eng xarakterli nuqtalarida belgilanadi: taqsimlash tarmog'iga kirishdan oldin, nasos stansiyasidan eng uzoq, baland va berk uchastkalarda hamda suv sifati shubhali nuqtalarda. Tarmoq sinamalari suv sarfi eng yuqori davrlarda olinadi, shu tariqa tarmoqning eng xavfli uchastkalari aniqlanadi [1].",
+    "Sinama nuqtasi dalolatnomada aniq yoziladi, chunki takroriy sinama dastlabki natija bilan bir xil nuqtadan olinishi shart. Bir nuqtada turli maqsadlarda sinama olinsa, birinchi navbatda bakteriologik tahlil uchun sinama olinadi, so'ng boshqa tahlillar uchun suv yig'iladi, shu tariqa natijalarni dinamikada solishtirish va ifloslanish manbasini topish mumkin bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Suv rezervuari va tarmog'idan sinama olish",
+   "content": [
+    "Taqsimlash tarmog'iga kirishdan oldin rezervuardan sinama maxsus namuna olgich kranlar orqali, rezervuarga imkon qadar yaqin joydan olinadi. Sinama olishdan oldin turib qolgan suv kamida 10 daqiqa oqizib yuboriladi, texnik jihatdan asoslangan hollarda esa oqizish vaqti hajmning oqib chiqish vaqtidan besh baravar uzun qilib olinadi va bu vaqt sinamadan oldin aniq belgilanadi [1].",
+    "Magistral tarmoqdan sinama suv tozalash inshootlari chiqishidan, ko'cha suv olish joylaridan, baland va berk uchastkalardan hamda saqlash rezervuarlaridan so'ng olinadi. Gidrantdan olishda suv bilan tegib turadigan yuzalar tozalanib, dezinfeksiya qilinadi va tekshiriladigan suv bilan ko'p marta chayiladi, shu sababli sinamaga yuza ifloslanishi tushmaydi va natija buzilmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Uy ichidagi tarmoq va iste'molchi kranidan sinama olish",
+   "content": [
+    "Uy ichidagi suv tarmog'ida sinama kran chiqishidan olinadi. Suv oqizib yuborish davomiyligi maqsadga bog'liq: materiallarning suv sifatiga ta'sirini baholashda sinama oldindan oqizmasdan, boshqa maqsadlarda 2-3 daqiqa oqizib olinadi, mikrobiologik tahlil uchun esa kran sterillanib, kamida 10 daqiqa to'liq ochiq holda oqiziladi va keyin sinama kran to'liq ochiq holda olinadi [1].",
+    "Metall kranlar 96 foizli etil spirtiga namlangan tampon bilan yoqib, plastmassa kranlar 70 foizli spirt bilan dezinfeksiya qilinadi. Yuqumli kasalliklar avj olganda iste'molchi kranidan sinama olishda kran va unga ulangan moslamalar dezinfeksiya qilinmaydi va oldindan suv oqizilmaydi, chunki ifloslanish manbasi aniqlanadi hamda sinama kran tashqi yuzasini hisobga olgan holda yig'iladi [1]."
+   ]
+  },
+  {
+   "heading": "Kimyoviy tahlil uchun sinama olish",
+   "content": [
+    "Kimyoviy va radiologik nazorat uchun sinama kimyoviy chidamli shisha idishlarga yoki suv bilan aloqa qilishga ruxsat etilgan polimer idishlarga olinadi, organik moddalarni aniqlashda esa faqat shisha idishlar qo'llaniladi. Idish sinama suvi bilan kamida ikki marta chayiladi va to'ldiriladi, bu idish devoriga yopishgan begona moddalarni yo'qotishga yordam beradi [1].",
+    "Saqlanadigan sinamada tiqin ostida havo qatlami qoldiriladi, tahlil sinama olingan kunning o'zida o'tkazilishi, imkon bo'lmasa sinama sovitilishi yoki konservatsiya qilinishi kerak. Kislorod va erigan gazlarni aniqlash uchun suv idish tubiga yetadigan shlang orqali sekin quyiladi, hava bilan aloqa istisno etiladi, natijada sinama tarkibi o'zgarmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Mikrobiologik tahlil uchun sinama olish",
+   "content": [
+    "Sinama bevosita namuna olgich kranidan olinadi, shlang, tarqatgich to'r va nasadkalar ishlatilmaydi, suv erkin oqib idishni oqim bilan to'ldirishi kerak. Kran tozalanib, yoqish usulida dezinfeksiya qilinadi, so'ngra kamida 10 daqiqa to'liq ochiq holda suv oqiziladi, bosim kamaytirilishi mumkin, shu bilan ikkilamchi ifloslanishning oldi olinadi va oqim barqaror saqlanadi [1].",
+    "Idish steril holda to'ldiriladi, ochilganda tiqin qalpoqcha bilan birga olinadi, bo'g'iz va tiqin ifloslanishdan saqlanadi, idishni chayish mumkin emas. To'ldirilgach idish steril tiqin va qalpoq bilan yopiladi, tiqin ho'llanmasligi uchun suv sathi bilan tiqin orasida bo'shliq qoldiriladi, shu tariqa sinamaning steril holati saqlanib qoladi va tashishda tiqin ho'llanmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Mikrobiologik sinama idishlari va zararsizlantiruvchi qo'shimcha",
+   "content": [
+    "Mikrobiologik nazorat uchun hajmi kamida 500 sm3 bo'lgan, shlifli yoki burama qopqoqli sterilizatsiyaga bardosh beradigan shisha idishlar yoki bir martalik steril idishlar qo'llanadi. Idish bo'g'zi alyuminiy folga yoki zich qog'oz qalpoq bilan himoyalanadi, steril idishni saqlash muddati 10 sutkadan oshmaydi, bunday idishlar sterilizatsiyadan keyin muddatdan oldin ishlatiladi [1].",
+    "Suv kimyoviy dezinfeksiya qilingan bo'lsa, qoldiq dezinfektantni neytrallash uchun idishga sterilizatsiyadan oldin 500 sm3 suvga 10 mg kristall natriy tiosulfat yoki 18 mg/dm3 konsentratsiyali eritma solinadi. Bu qo'shimcha xlor ta'sirini bartaraf etib, mikroblar sonini haqiqiy ko'rsatadi. Bunday qo'shimcha dezinfektant tahlilga ta'sir qilishining oldini oladi va natija ishonchliligini oshiradi [1]."
+   ]
+  },
+  {
+   "heading": "Parazitologik va virusologik tahlil uchun sinama",
+   "content": [
+    "Parazitologik nazorat uchun kamida 50 dm3 suv olinadi, toza (imkon qadar steril) zich yopiladigan idishlarga solinadi, katta idishlar ichki yuzasini yoqish orqali sterilizatsiya qilinadi. Sinama joyida yoki suv stansiyasi laboratoriyasida konsentratsiyalanishi mumkin, tahlil iloji boricha shu kunning o'zida o'tkaziladi va yorliqda sana, joy hamda filtrlangan suv hajmi qayd etiladi [1].",
+    "Konsentratsiyalanmagan sinama 15-20 gradus haroratda 2 sutkadan ko'p saqlanmaydi, konsentrat 4 gradusda bir sutkagacha turadi. Sanitariya-virusologik tahlil uchun 5000-10000 sm3 hajmli maxsus idishlar ishlatiladi, tashish 6 soatdan oshmaydi, konsentrat 4-10 gradusda 24 soatgacha tashiladi, sistalarning hayotchanligi kerak bo'lmasa, sinama formalin qo'shilib 4 sutkagacha saqlanadi, bunda formalin konsentratsiyasi 2 foiz bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Sinamani tashish va saqlash",
+   "content": [
+    "Mikrobiologik sinama sovutgichli konteynerlarda 4-10 gradus haroratda tashiladi, sovuq mavsumda esa konteynerlar muzlashdan saqlovchi issiqlik izolyatsiyasi bilan jihozlanadi. Sinama olingandan tahlil boshlanguncha 6 soatdan oshmasligi kerak. Muddat oshib ketsa, mikroblar ko'payishi hisobiga natija ortiqcha chiqishi mumkin, shuning uchun bunday sinama qayta olinadi va tahlil takrorlanadi hamda sovutish zanjiri uzilmasligi kerak [1].",
+    "Sinamani sovutish imkoni bo'lmasa, tahlil 2 soat ichida boshlanadi. Sinamalar yorug'lik va yuqori haroratdan himoya qilinadi, kimyoviy moddalar bilan birga saqlanmaydi, laboratoriyaga toza, butunligini saqlaydigan tarada yetkaziladi, konservatsiya qilingan bo'lsa sinov bayonnomasiga bu yoziladi. Sinama bilan birga chiqarilgan yorliq va hujjatlar ham yo'qolmasligi, tashish vaqti yozib qo'yilishi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Sinama olish dalolatnomasi",
+   "content": [
+    "Dalolatnomada sinama olish maqsadi, joyi va nomi, sanasi, boshlanish va tugash vaqti, atrof-muhit va suv harorati, suvga ishlov berish bosqichi (zararsizlantirish, oksidlash, yumshatish va boshqalar) ko'rsatiladi. Joyida bajarilgan aniqlashlar, konservatsiya usuli va sinama olish xususiyatlari ham yoziladi, shuningdek sinama olish vaqtidagi o'ziga xos holatlar qayd etiladi [1].",
+    "Dalolatnomaga sinama olishda foydalanilgan jihozlar, idish materiali, sinama olgan shaxsning lavozimi, ismi, sharifi va imzosi kiritiladi. Amaldagi tartibdan har qanday chetga chiqish ham dalolatnomaga yoziladi, uning nusxasi yo'llanma bilan birga laboratoriyaga topshiriladi, bu sinama manbasi va olish sharoitini keyinchalik tekshirish imkonini beradi, shuningdek tahlil natijasini asoslaydi [1]."
+   ]
+  },
+  {
+   "heading": "Yo'llanma varaqasini to'ldirish",
+   "content": [
+    "Yo'llanma varaqasida tekshiriladigan obyektning nomi va manzili, suv manbai turi, sinama olingan nuqta, sana va vaqt, sinama soni, idish raqamlari, sinama olish maqsadi va so'ralayotgan ko'rsatkichlar ro'yxati, shuningdek sinama olgan shaxsning ma'lumotlari ko'rsatiladi. Har bir idish yorlig'idagi yozuvlar varaqadagi ma'lumotlarga mos kelishi shart va ularda xatolik bo'lmasligi lozim [1, 2].",
+    "Tahlil turi (qisqartirilgan yoki to'liq nazorat, parazitologik va virusologik tekshiruv) maqsadga qarab tanlanadi, mikrobiologik sinama alohida yo'llanadi. Yo'llanma shaklining yagona namunasi bo'yicha mos me'yoriy hujjat topilmadi, shu sababli varaqa mazmuni dalolatnoma va ko'rsatkichlar ro'yxatiga tayanadi, shuning uchun yo'llanmaning mazmuni to'liq yozilib, dalolatnoma bilan tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Suv sifati ko'rsatkichlari va sinama hajmi",
+   "content": [
+    "Sinama hajmi aniqlanadigan ko'rsatkichlar soniga va tahlil turiga qarab belgilanadi. Ichimlik suvida umumiy mikroblar soni 1 sm3 da ko'pi bilan 100, koli-indeks 1 dm3 da ko'pi bilan 3 bo'lishi, 300 sm3 da esherixiyalar va 200 sm3 da kolifaglar bo'lmasligi kerak hamda bu ko'rsatkichlar tahlil hajmini belgilashda hisobga olinadi [2].",
+    "Organoleptik ko'rsatkichlar bo'yicha ta'm va hid 2 balldan, loyqalik 1,5 (2,0) mg/dm3 dan, rangdorlik 20 (25) darajadan oshmasligi, vodorod ko'rsatkichi 6-9 oralig'ida bo'lishi talab etiladi. Parazitologik jihatdan 25 dm3 suvda lyambliya, amyoba, balantidiy sistalari va gelmint tuxumlari bo'lmasligi lozim, shu sababli parazitologik tahlil uchun katta hajm olinadi [2]."
+   ]
+  },
+  {
+   "heading": "Sinama olish davriyligi va qayta tekshiruv",
+   "content": [
+    "Tarqatish tarmog'idan oyiga olinadigan sinamalarning minimal soni xizmat ko'rsatiladigan aholiga bog'liq: 10 ming kishigacha 2, 10-20 mingda 10, 20-50 mingda 30, 50-100 mingda 100, 100 mingdan ortiq bo'lsa 200 ta. Tahlil turi nazorat darajasiga qarab qisqartirilgan yoki to'liq bo'ladi, shuningdek mikrobli ifloslanish aniqlanganda ularning soni oshiriladi [2].",
+    "Mikrobli ifloslanish topilganda shu ko'rsatkichlar bo'yicha sinama qayta olinadi, ketma-ket ikki sinamada koli-indeks 20 dan oshsa patogen enterobakteriyalar, kolifaglar topilsa enteroviruslar mavjudligi tekshiriladi. Epidemiologik ko'rsatma bo'lsa, gepatit A virusi antigeniga ham tekshiriladi, shuningdek tarmoqdagi mineral azotli moddalar va xloridlar aniqlanishi ham tavsiya etilishi mumkin [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ichimlik suvidan sinama olish nuqtani to'g'ri tanlash, kran va idishni tayyorlash, kerakli hajm va tahlil turiga mos idishdan foydalanish, sovutib 6 soat ichida tashish hamda dalolatnoma va yo'llanmani to'liq to'ldirishga asoslanadi. Natijalar amaldagi milliy standartning ko'rsatkichlari bilan baholanadi, chetlanish bo'lsa takroriy sinama olinadi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 31862-2012. Voda pitevaya. Otbor prob (Ichimlik suvi. Sinama olish). Davlatlararo standart, Moskva: Standartinform, 2012. xayrullokomilov.uz/kutubxona, material ID 1013.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti, 2024 (O'zDSt 950:2011 o'rniga). xayrullokomilov.uz/kutubxona, material ID 1035."
+ ]
+}

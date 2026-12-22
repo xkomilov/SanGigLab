@@ -1,0 +1,115 @@
+{
+ "number": 133,
+ "title": "133. Aholini yashaydigan joylarini suyuq chiqindilardan tozalash yo'llari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Aholi yashaydigan joylarni suyuq chiqindilardan tozalash tuproq, yer osti suvlari va atmosfera havosining ifloslanishini, pashshalar ko'payishini hamda ichak infeksiyalari tarqalishini oldini oluvchi sanitariya tadbirlari majmuasidir. Tozalash usuli binolarning kanalizatsiya bilan ta'minlanganligiga bog'liq bo'lib, markazlashgan va markazlashmagan yo'llarga bo'linadi. Bunday yondashuv aholi salomatligini muhofaza qilishning asosiy sharti hisoblanadi [1, 2, 3].",
+    "Ushbu mavzuda suyuq chiqindi tushunchasi, markazlashgan kanalizatsiya orqali oqova suvlarni chiqarish talablari, kanalizatsiyasiz uy-joylarda hovli chuqurlari va hojatxonalarni joylashtirish, tozalash davriyligi, tashish, zararsizlantirish va sanitariya himoya zonasi masalalari ketma-ket ko'rib chiqiladi. Har bir talab raqamli chegaralar bilan yoritiladi. Shu tariqa har bir yo'lning sanitariya jihatidan xavfsizligi baholanadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Suyuq chiqindi tushunchasi",
+   "content": [
+    "Suyuq maishiy chiqindilar deb markazlashmagan kanalizatsiyaning najas chiqindilariga aytiladi, ular kanalizatsiyalanmagan uylardan hosil bo'ladi. Ichida patogen mikroorganizmlar, gelmint tuxumlari va organik moddalar bo'lgani uchun ular qattiq chiqindilardan ajratilgan holda yig'iladi va alohida ishlov talab qiladi. Bunday chiqindilar tuproqqa singib ketish xususiyatiga ega bo'lgani uchun faqat suv o'tkazmaydigan inshootlarda to'planadi [1].",
+    "Oqova suvlar esa suvni iste'mol qilish yoki undan foydalanish natijasida hosil bo'ladigan va oqova suvlarni chiqarib yuborish tarmoqlari orqali oqiziladigan suvdir. Shu sababli suyuq chiqindilarni tozalash yo'li ularning hosil bo'lish manbasiga, ya'ni kanalizatsiya tarmog'i mavjudligiga qarab tanlanadi. Kanalizatsiyalanmagan binolarda bu masala pomoynitsa, hojatxona chuqurlari va assenizatsiya transporti orqali hal etiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Sanitariya tozalash tizimining vazifalari",
+   "content": [
+    "Aholi yashaydigan joylarni sanitariya jihatidan tozalash tizimi maishiy chiqindilarni oqilona yig'ishni, tez olib chiqishni, ishonchli zararsizlantirishni va iqtisodiy jihatdan maqsadga muvofiq utilizatsiya qilishni nazarda tutadi. Bu tizimga kanalizatsiyalanmagan binolardan hosil bo'ladigan suyuq chiqindilar ham kiradi. Shu tariqa tizim chiqindi hosil bo'lgan paytdan to uni zararsizlantirishgacha bo'lgan barcha bosqichlarni qamrab oladi [1].",
+    "Tizimning har bir bo'g'ini, ya'ni yig'ish, vaqtincha saqlash, olib chiqish va zararsizlantirish sanitariya talablariga javob berishi shart. Yangi qurilayotgan mikrorayonlarda markazlashgan rejali-muntazam tozalash binolar foydalanishga topshirilgunga qadar tashkil etilgan bo'lishi kerak, shu bilan sanitariya xavfsizligi boshidan ta'minlanadi. Bunday tartib qurilishning dastlabki kunlaridanoq aholini ifloslanish va infeksiya xavfidan himoya qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Tozalash yo'llarining tasnifi",
+   "content": [
+    "Suyuq chiqindilarni tozalashning ikki asosiy yo'li mavjud: kanalizatsiya tarmog'i orqali oqizish va kanalizatsiyalanmagan uylardan assenizatsiya transporti bilan olib chiqish. Birinchi yo'l tozalash inshootlari bilan bog'liq, ikkinchisi esa hovli chuqurlari, yig'gich inshootlar va quyish stansiyalariga tayanadi. Tanlov binolarning kanalizatsiyalanganligi va hududning obodonlik darajasiga bog'liq bo'ladi [1, 3].",
+    "Har bir yo'lning sanitariya jihatidan xavfsizligi inshootning suv o'tkazmasligi, o'z vaqtida tozalanishi va zararsizlantirish joyining to'g'ri tanlanishiga bog'liq. Shu sababli kanalizatsiyalanmagan hududlarda ham, kanalizatsiyalangan hududlarda ham sanitariya nazoratining asosiy yo'nalishi chiqindi oqimining ifloslantirmasdan boshqariladigan bo'lishidir. Shu tariqa inshootning ishonchli ishlashi sanitariya nazoratining asosiy mezoniga aylanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Markazlashgan kanalizatsiya orqali tozalash",
+   "content": [
+    "Markazlashgan kanalizatsiyada oqova suvlar quvurlar tarmog'i orqali tozalash inshootiga yo'naltiriladi. Oqova suv quvurlarini suvga to'yingan, maydalangan grunt-tuproqlarda hamda tektonik buzilishlar mavjud joylarda yotqizishga yo'l qo'yilmaydi, bunday cheklov quvurdan oqova suv sizib chiqib, yer osti suvlarini ifloslantirish xavfini kamaytiradi. Bu talab oqova suv tarmog'ining uzoq muddat ishonchli ishlashini ham ta'minlaydi [3].",
+    "Oqova suv inshootida chiqindilarni ushlab qolish uchun uchi egilib boshqariladigan harakatlanuvchi yoki maydalovchi panjaralar qo'llanadi. Aholi punktlaridan oqova suv inshootlarigacha bo'lgan masofa atmosfera havosini muhofaza qilishga oid sanitariya normalariga muvofiq bo'lishi lozim, shu bilan hid va infeksiya xavfi aholi yashaydigan joydan uzoqlashtiriladi va atrof-muhit muhofaza qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Oqova suvlarni oqizishdagi cheklovlar",
+   "content": [
+    "Aholi punktlaridagi oqova suvlarni, shuningdek yomg'ir suvlarini ichimlik va kommunal-maishiy suv ta'minoti manbalarining birinchi va ikkinchi sanitariya muhofaza mintaqalariga, dam olish, turizm, sport va sog'lomlashtirish joylariga oqizishga yo'l qo'yilmaydi. Bu cheklov suv manbalarining toza saqlanishini kafolatlaydi. Shu sababli oqova suvni tashlash joyi aholi iste'mol qiladigan suv manbalaridan ajratilgan bo'lishi kerak [3].",
+    "Oqova suvlarni suv obyektlariga oqizishda ularni turar joylarning ichimlik va kommunal-maishiy suv obyektlaridagi suv bilan aralashtirish mumkin emas. Oqizish joyi tanlanganda sanitariya, gidrologiya va iqlim sharoitlari hisobga olinadi, shunday qilib oqova suvning aholi salomatligiga ta'siri oldindan baholanadi. Bu talab oqova suvning ichimlik suviga aralashib ketishini to'liq istisno qiladi [3]."
+   ]
+  },
+  {
+   "heading": "Hovli chuqurlari qurilishi",
+   "content": [
+    "Kanalizatsiyalanmagan uy-joylarda suyuq chiqindilarni yig'ish uchun hovlida pomoynitsa deb ataladigan chuqurlar quriladi. Ular suv o'tkazmaydigan chuqurga hamda qopqoq va qattiq qismlarni ajratish uchun panjarasi bo'lgan yer usti qismiga ega bo'lishi kerak. Bunday qurilma suyuq va qattiq qismlarni ajratib, tozalashni osonlashtiradi hamda sanitariya nazoratini qulay qiladi [1].",
+    "Panjarani tozalash qulay bo'lishi uchun pomoynitsaning old devori olinadigan yoki ochiladigan qilib yasaladi. Hovli hojatxonasi mavjud bo'lsa, chuqur umumiy bo'lishi mumkin, shunda inshootlar soni kamayadi va ularni sanitariya nazorati ostida ushlashni osonlashtiradi. Shu sababli inshootning tuzilishi xizmat ko'rsatishga qulay bo'lishi va doimiy sanitariya nazoratiga imkon yaratishi talab etiladi [1]."
+   ]
+  },
+  {
+   "heading": "Hovli hojatxonalarini joylashtirish masofalari",
+   "content": [
+    "Hovli hojatxonalari turar-joy binolari, bolalar muassasalari, maktablar, bolalar o'yin maydonchalari va aholi dam olish joylaridan kamida 20 va ko'pi bilan 100 metr masofada joylashtiriladi. Xususiy uy-joylarda masofani uy egalari belgilaydi va uni 8-10 metrgacha qisqartirish mumkin. Bu talab bolalar muassasalari va aholi gavjum joylarni hid hamda infeksiya xavfidan himoya qilishga qaratilgan [1].",
+    "Markazlashmagan suv ta'minoti sharoitida hovli hojatxonalari quduqlar va buloq kaptajlaridan kamida 50 metr uzoqlikda bo'lishi shart. Bu masofa najas tarkibidagi mikroorganizmlarning ichimlik suviga tushishining oldini oladi va suv manbasining epidemik xavfsizligini saqlaydi. Shu bilan ichimlik suvi manbalarining sifati saqlanadi va aholi uchun xavfsiz muhit yaratiladi, uy egalari ham bu uchun mas'ul bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Chuqurga qo'yiladigan talablar",
+   "content": [
+    "Hovli hojatxonasi yer usti qismi va chuqurdan, ya'ni chuqurdan iborat bo'ladi. Yer usti xonasi zich birlashtirilgan taxta, g'isht yoki blok kabi materiallardan quriladi, chuqur esa suv o'tkazmaydigan bo'lib, uning hajmi hojatxonadan foydalanuvchi aholi soniga qarab hisoblanadi. Bunday qoidalar inshootning uzoq vaqt davomida xavfsiz xizmat qilishini ta'minlaydi [1].",
+    "Chuqurning chuqurligi yer osti suvlari sathiga bog'liq bo'ladi, ammo 3 metrdan oshmasligi lozim. Chuqurning suv o'tkazmasligi najasning tuproqqa va yer osti suvlariga singishining oldini oladi, shu sababli inshootni qurishdan oldin yer osti suvlari sathi aniqlanadi. Bu talab suv manbalarini muhofaza qilishning asosiy shartlaridan biri hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Tozalash va dezinfeksiya",
+   "content": [
+    "Chuqur to'lib borgan sari tozalanadi, ammo yarim yilda kamida bir marta bo'lishi shart. Hojatxona xonasi toza saqlanib, har kuni yig'ishtiriladi va haftasiga kamida bir marta suv bilan dezinfeksiyalovchi vositalar qo'shilib yuviladi. Pomoynitsa va hojatxonalarning yer usti qismi kemiruvchilar va hasharotlarni o'tkazmasligi lozim, chunki bu hasharotlar ko'payishiga yo'l qo'ymaydi [1].",
+    "Kanalizatsiyalanmagan hojatxonalar va chiqindi chuqurlari dezinfeksiya uchun xlorli ohakning 10 foizli, natriy gipoxloridning 3-5 foizli, lizolning 5 foizli, naftalizolning 10 foizli, kreolinning 5 foizli yoki natriy metasilikatning 10 foizli eritmalari bilan ishlanadi. Eritmaning tegib turish vaqti kamida 2 daqiqa bo'ladi. Shu bilan inshoot pashsha va kemiruvchilar uchun yaroqsiz muhitga aylantiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Yig'ilish me'yori va olib chiqish davriyligi",
+   "content": [
+    "Suyuq chiqindilarning yig'ilish me'yori kanalizatsiyalanmagan uylarda yashovchi aholi soniga qarab aniqlanadi. U chuqurlarning suv o'tkazuvchanlik darajasiga va aholining jon boshiga suv iste'molini hisobga olgan holda belgilanadi, sanitariya tozalash tashkilotlari esa me'yorni xronometraj tadqiqotlari asosida ishlab chiqishi mumkin. Yig'ilish me'yori o'zgaruvchan qiymat bo'lgani uchun uni kamida besh yilda bir marta qayta ko'rib chiqish lozim [1].",
+    "Chiqindilarni olib chiqish davriyligi mahalliy iqlim sharoitlarini hisobga olib, kasallik qo'zg'atuvchi bakteriyalar rivojlanishining oldini oladigan qilib belgilanadi va saqlashning chegaraviy muddatidan oshmaydi. Issiq faslda chiqindilar har kuni, sovuq faslda esa uch kunda bir marta olib chiqiladi. Issiq iqlimda najas tez bijg'ishi tufayli yozgi tozalash eng muhim hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Tashish transporti va hisobga olish",
+   "content": [
+    "Kanalizatsiyalanmagan uy-joylardan suyuq chiqindilar assenizatsiya vakuum transporti bilan olib chiqiladi, qattiq chiqindilar esa alohida mashinalarda tashiladi. Shu sababli ikki turdagi chiqindi aralashmaydi va suyuq chiqindi tashiladigan transport muntazam yuvilib, zararsizlantirilib turiladi. Shunday qilib, transport vositasi sanitariya talablariga mos ravishda saqlanadi va infeksiya tarqatuvchi manbaga aylanmaydi [1].",
+    "Chiqindilarni olib chiqishning har bir bosqichida ularning harakati hisobga olinishi va nazorat qilinishi lozim. Bunday hisob chiqindining qayerdan olingani va qayerga topshirilganini aniqlash hamda ruxsatsiz to'kilishining oldini olish imkonini beradi, mas'uliyat esa aniq belgilanadi. Shu bilan har bir bosqich nazorat ostida bo'ladi va chiqindi bilan bog'liq barcha harakatlar hujjatlashtiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Zararsizlantirish joylari",
+   "content": [
+    "Suyuq maishiy chiqindilar zararsizlantirish uchun maxsus ajratilgan joylarga, ya'ni quyish stansiyalariga yoki assenizatsiya maydonlariga olib chiqiladi. Chiqindilarni bu maqsadga mo'ljallanmagan boshqa joylarga olib chiqish yoki qishloq xo'jaligi dalalarida ko'mish taqiqlanadi. Shu tariqa chiqindilar atrof-muhitni ifloslantirmasdan tegishli joyda ishlov oladi va ularning ta'siri bartaraf etiladi [1].",
+    "Quyish stansiyalarining barcha xonalari ta'minot-so'rish ventilyatsiyasi bilan jihozlanadi, ishlab chiqarish xonalarining polli suv o'tkazmaydigan va suyuqlikning chuqurchaga oqishini ta'minlaydigan nishabli bo'ladi. Pollar muntazam suv bilan yuviladi, maishiy va ma'muriy xonalar esa alohida kirishga ega bo'lishi kerak. Bu choralar hududning ifloslanishi va xodimlarning kasallanish xavfini kamaytiradi [1]."
+   ]
+  },
+  {
+   "heading": "Taqiqlangan harakatlar va sanitariya himoya zonasi",
+   "content": [
+    "Qattiq va suyuq maishiy chiqindilarni to'g'ridan-to'g'ri dalalar va tomorqalarga olib chiqish taqiqlanadi. Zararsizlantirilmagan najas tuproqqa tushsa, patogen mikroorganizmlar va gelmint tuxumlari ekinlarga o'tib, aholi salomatligiga bevosita xavf tug'diradi. Shu sababli suyuq chiqindi hech qachon ekin maydoniga to'kilmaydi, bu qoidaga rioya qilish esa chiqindini olib chiqishni tashkil etgan korxonalar va uy egalari uchun majburiy hisoblanadi [1].",
+    "Assenizatsiya va shudgorlash maydonlari birinchi sinf sanitariya himoya zonasiga, ya'ni 1000 metr masofaga kiradigan obyektlar qatoriga kiritilgan. Bunday masofa hid, pashshalar va infeksiya tarqalishidan aholi yashaydigan hududlarni himoya qilish uchun belgilangan. Shu sababli suyuq chiqindilarni zararsizlantirish maydonlari turar joylardan uzoqda joylashtiriladi va masofaga rioya qilish sanitariya talabi hisoblanadi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Suyuq chiqindilardan tozalash kanalizatsiyalangan hududlarda oqova suvlarni yopiq tarmoq orqali tozalash inshootiga yo'naltirishga tayanadi. Kanalizatsiyalanmagan uy-joylarda suv o'tkazmaydigan chuqurlar yarim yilda kamida bir marta tozalanadi, najas assenizatsiya transportida quyish stansiyalari yoki assenizatsiya maydonlariga olib chiqiladi, dalalar va tomorqalarga to'kish esa taqiqlanadi Shu bilan aholi punktining sanitariya holati saqlanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. СанПиН № 0329-16. Санитарные правила и нормы содержания и благоустройства территорий населенных мест в условиях Республики Узбекистан. Ташкент, 2016-yil 6-mayda tasdiqlangan. 2016. xayrullokomilov.uz/kutubxona, material ID 730.",
+  "O'zbekiston Respublikasi. Санитарные нормы и правила по охране атмосферного воздуха населенных мест Республики Узбекистан (СанПиН № 0350-17). Ташкент, 2017-yil 14-noyabr. 2017. xayrullokomilov.uz/kutubxona, material ID 748.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 22-noyabrdagi 26-son qarori bilan tasdiqlangan 0083-24-son SanQvaN. Yer osti va yer usti suv obyektlarini muhofaza qilish bo'yicha sanitariya qoidalari, normalari va gigiyena normativlari (kuchga kirish sanasi 13.12.2024). 2024. xayrullokomilov.uz/kutubxona, material ID 656."
+ ]
+}

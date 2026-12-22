@@ -1,0 +1,101 @@
+{
+ "number": 69,
+ "title": "69. Yuqori havo harakati tezligi qaysi asboblarda o'lchanadi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havo harakati tezligi ishlab chiqarish xonalari mikroiqlimining, shamollatish kanallari samaradorligining va havo almashinuvining asosiy ko'rsatkichidir. Katta tezliklar ventilyatsiya tizimlarida, aerasiya oqimlarida va ochiq maydonlarda uchraydi, shuning uchun ularni o'lchash uchun mexanik aylanuvchi qismli asboblar ishlatiladi. Asbobning to'g'ri tanlanishi o'lchash natijasining ishonchliligini belgilaydi, shu sababli o'lchash qat'iy tartibda bajariladi [1, 3].",
+    "Ushbu mavzuda yuqori tezlik tushunchasi, rotatsion anemometrlarning turlari, ularning o'lchash oralig'i, ishlash tartibi, ruxsat etilgan xatolik, o'lchash nuqtalari va natijani baholash masalalari ketma-ket ko'rib chiqiladi. Ko'rsatkichlar amaldagi sanitariya normalari va qurilish qoidalari asosida bayon etiladi. Mavzu asbob tanlashga alohida e'tibor qaratadi, shuningdek o'lchash xatoligi masalalari ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Yuqori tezlik tushunchasi",
+   "content": [
+    "Havoning harakat tezligi 1 m/s dan yuqori bo'lganda uni o'lchash uchun kosachali va parrakli anemometrlardan foydalanish mumkin. Bunday tezliklar odatda ventilyatsiya kanallarida, havo yo'llarida va kuchli oqim paydo bo'ladigan ishlab chiqarish uchastkalarida kuzatiladi. Shu chegaradan past qiymatlar uchun boshqa asboblar qo'llanadi, shu sababli yuqori tezlik uchun alohida asboblar qo'llanadi [3].",
+    "Ishlab chiqarish xonalarida havo harakati tezligini rotatsion harakatli anemometrlar, ya'ni parrakli anemometrlar bilan o'lchash talab etiladi. Asbobning aylanuvchi qismi oqim ta'sirida harakatlanadi va aylanish soni tezlikka mutanosib bo'ladi. Shu sababli bunday asboblar kuchli oqimlarda ishonchli natija beradi, bunday asboblar ishlab chiqarish xonalarida ko'p qo'llanadi [1]."
+   ]
+  },
+  {
+   "heading": "Rotatsion anemometrlar",
+   "content": [
+    "Rotatsion anemometr havo oqimi ta'sirida aylanadigan qismi bo'lgan mexanik asbobdir va uning aylanish soni sanagich orqali qayd etiladi. Asbob oqimga to'g'ri yo'naltirilganda aylanish tezligi havo tezligiga bog'liq holda o'zgaradi. Ikki asosiy turi mavjud: parrakli va kosachali anemometr, shu bilan asbob uzoq muddat ishlatishga mos keladi [1, 3].",
+    "Rotatsion asbob tuzilishi sodda, shu sababli dala va ishlab chiqarish sharoitida keng qo'llanadi. Elektr manbasi talab qilinmaydi va ko'rsatkich sanagichdan o'qiladi. Biroq rotor inersiyaga ega bo'lgani uchun juda kuchsiz oqimlarni sezmaydi, shuning uchun yuqori tezlik oralig'ida qo'llanadi, shu sababli yuqori tezlik uchun aynan rotatsion asboblar tanlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Parrakli anemometr",
+   "content": [
+    "Parrakli anemometr rotori oqim yo'nalishiga o'q bo'ylab joylashtiriladigan bir necha qanotli parrakdan iborat. Parrak to'liq aylana boshlagandan so'ng sanagich va sekundomer birga ishga tushiriladi. Qurilish xavfsizligi qoidalarida parrakli anemometrning o'lchash oralig'i 1 dan 10 m/s gacha ko'rsatilgan, shu diapazon xonadagi kuchli oqimlarni o'lchashga mos keladi [2].",
+    "Bu asbob mo'tadil tezlikdagi oqimlar, masalan xonadagi shamollatish oqimlari va havo kirish teshiklari uchun mos keladi. Parrakli anemometrni oqimga to'g'ri yo'naltirmasa, tezlik kam ko'rsatiladi. Shu sababli asbob o'qi oqim yo'nalishiga parallel qilib o'rnatiladi va holati o'lchash davomida o'zgarmaydi, bu natijaning to'g'riligini oshiradi, shu bilan o'lchash aniqligi saqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kosachali anemometr",
+   "content": [
+    "Kosachali anemometrda rotor vertikal o'qqa o'rnatilgan yarim sharsimon kosachalardan iborat bo'lib, u oqim yo'nalishidan qat'i nazar aylanadi. Qurilish xavfsizligi qoidalarida kosachali anemometrning o'lchash oralig'i 1 dan 30 m/s gacha belgilangan. Bu parrakli asbobga qaraganda ancha keng diapazondir, shu sababli kosachali asbob kuchli oqimlar uchun mos keladi [2].",
+    "Kosachali anemometr kuchli shamol va katta tezlikdagi oqimlarni, masalan ochiq maydonlar va havo olish shaxtalarini o'lchashda qulay hisoblanadi. Uning shkalasi yuqori tezliklarga mo'ljallangan, shuning uchun katta oqimda ham mexanik buzilish xavfi kamroq bo'ladi. Natija sanagich ko'rsatkichi bo'yicha hisoblanadi, bu asbobning mexanik ishonchliligini oshiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "O'lchash tartibi",
+   "content": [
+    "O'lchashdan oldin anemometr ko'rsatkichi yozib olinadi, asbob o'lchash uchun belgilangan joyga o'rnatiladi va parrak yoki kosacha to'liq aylana boshlagach, hisoblagich va sekundomer bir vaqtda ishga tushiriladi. Bu tartib har ikki turdagi anemometr uchun taxminan bir xil. Boshlang'ich ko'rsatkich keyingi hisob uchun asos bo'ladi, shu tartib asboblar ishining bir xilligini ta'minlaydi [3].",
+    "Uch-besh daqiqadan keyin hisoblagich o'chiriladi va yangi ko'rsatkich yozib olinadi. Ikkala ko'rsatkich orasidagi farq o'lchash vaqtiga, ya'ni soniyalarga bo'linadi va soniyadagi aylanishlar soni topiladi. Tezlik asbob bilan birga berilgan grafik bo'yicha shu aylanishlar soniga qarab aniqlanadi, shu qiymat bo'yicha havo oqimining o'rtacha tezligi aniqlanadi [3]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan xatolik",
+   "content": [
+    "Havo harakati tezligini o'lchash asboblarining ruxsat etilgan xatoligi 0,5 m/s dan yuqori tezliklarda ±0,1 m/s dan oshmasligi kerak, 0 dan 0,5 m/s gacha bo'lgan oraliqda esa ±0,05 m/s. Yuqori tezlikda nisbiy xatolik kam bo'ladi, shu sababli rotatsion asbob bunday oqimlar uchun yetarli aniqlikni ta'minlaydi. Shu tufayli rotatsion asbob yuqori tezlikda ishonchli natija beradi [1].",
+    "Anemometrlar gostlashtirilgan va kalibrlangan bo'lishi, zarur bo'lganda issiqlik nurlanishidan himoyalangan bo'lishi kerak. Muddati o'tgan yoki tekshirilmagan asbob bilan olingan natija me'yor bilan solishtirish uchun yaroqsiz hisoblanadi. Kalibrlash guvohnomasi asbob bilan birga saqlanadi, shu bilan o'lchash natijasi yuridik jihatdan ham ishonchli bo'ladi, shuning uchun tekshiruv muddati kuzatib boriladi [1]."
+   ]
+  },
+  {
+   "heading": "O'lchash nuqtalari",
+   "content": [
+    "Havo harakati tezligini o'lchash uchastkalari soni xona maydoniga bog'liq: maydoni 100 m2 gacha bo'lgan xonada kamida 4 ta, 101-400 m2 xonada kamida 8 ta nuqta olinadi. Maydoni 400 m2 dan katta xonalarda nuqtalar orasidagi masofa 10 m dan oshmasligi lozim. Nuqtalar xona bo'ylab bir tekis taqsimlanadi [1].",
+    "Tezlikdagi vertikal farqlarni aniqlash zarur bo'lsa, o'lchash poldan yoki ish maydonchasidan 0,1; 1,0 va 1,7 m balandliklarda o'tkaziladi. Mahalliy issiqlik, sovuqlik yoki namlik manbalari bo'lsa, o'lchash ularga eng yaqin va eng uzoq nuqtalarda bir martadan bajariladi. Bu oqimlarning real taqsimotini ko'rsatadi, bu tartib sanitariya nazoratida qat'iy bajariladi [1]."
+   ]
+  },
+  {
+   "heading": "Ventilyatsiya kanallarida qo'llanilishi",
+   "content": [
+    "Katta tezlikdagi havo harakatini o'lchash ventilyatsiya tizimi kanallarida ayniqsa ko'p uchraydi. Kanaldagi tezlik tizimning ish samaradorligini, ya'ni xonaga kiradigan va chiqariladigan havo miqdorini aniqlash uchun zarur. Shu maqsadda kosachali va parrakli anemometrlar kanal kesimida qo'llanadi, shu sababli kanallardagi o'lchash muntazam bajariladi, shu bois asbob kanal ichida to'g'ri joylashtiriladi [3].",
+    "Kanal kesimida tezlik notekis taqsimlanadi, shu sababli bir nechta nuqtada o'lchash o'tkaziladi va o'rtacha qiymat hisoblanadi. Tezlik va kanal kesimi ma'lum bo'lsa, havo sarfi topiladi. Natija loyihaviy ko'rsatkich bilan solishtirilib, tizim holati baholanadi, bu havo almashinuvining haqiqiy miqdorini aniqlashga imkon beradi, shuningdek natijalar loyihaviy ko'rsatkichlar bilan solishtiriladi [3]."
+   ]
+  },
+  {
+   "heading": "Past tezlikdagi asboblardan farqi",
+   "content": [
+    "Rotatsion anemometrlar 0,3 m/s dan kam tezliklarda va turli yo'nalishli oqimlar mavjud bo'lganda ishonchli natija bermaydi. Bunday sharoitda elektroanemometrlar hamda silindrsimon yoki sharsimon katatermometrlar qo'llanadi. Asbob tanlovi kutilayotgan tezlik oralig'iga qarab oldindan belgilanadi, shu sababli asbob turi o'lchashdan oldin aniq belgilanadi, shu sababli parrakli asbob bunday sharoitda qo'llanmaydi [1].",
+    "Elektroanemometrning oralig'i 0 dan 5 m/s gacha, termoanemometr EA-2M esa 0,003 dan 5 m/s gacha bo'lsa, parrakli va kosachali anemometrlar 1 m/s dan boshlanadi. Shu sababli kutilayotgan tezlik oldindan baholanadi va mos asbob tanlanadi. Noto'g'ri tanlov o'lchash xatoligining oshishiga olib keladi, shu tariqa o'lchash natijasi ishonchli bo'ladi [2]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash va qayd etish",
+   "content": [
+    "O'lchangan tezlik xona yoki ish joyi turi va yil davri uchun belgilangan chegara bilan solishtiriladi. Barcha mikroiqlim parametrlari me'yorlangan chegarada bo'lgan taqdirdagina gigiyenik talab bajarilgan hisoblanadi. Tezlik chegaradan oshsa, shamollash va sovuq his etish xavfi ortadi, shu asosda xonaning gigiyenik holati baholanadi, shu sababli har bir nuqtadagi qiymat alohida baholanadi [1].",
+    "Bayonnomaga o'lchash sanasi, joyi, balandligi, asbob turi, raqami va kalibrlash holati yoziladi, tezlik m/s birligida beriladi. Bu yozuv takroriy o'lchash va tuzatish choralari samarasini tekshirish uchun asos bo'ladi. Natijalar asbob xatoligi hisobga olingan holda talqin qilinadi, natijalar asbob xatoligini hisobga olib talqin qilinadi, asbob xatoligi esa alohida ko'rsatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Boshqa mikroiqlim ko'rsatkichlari bilan birga o'lchash",
+   "content": [
+    "Havo harakati tezligi boshqa mikroiqlim ko'rsatkichlari bilan bir vaqtda baholanadi. Havoning harorati va nisbiy namligi aspiratsion psixrometr kabi psixrometrik asboblar bilan, issiqlik nurlanishi esa aktinometr va elektrotermometr kabi asboblar bilan o'lchanadi, tezlik uchun esa mos anemometr tanlanadi, ya'ni barcha parametrlar birgalikda tahlil qilinadi [1, 2].",
+    "Barcha ko'rsatkichlar bir xil nuqtalarda va bir xil balandlikda aniqlansa, ular o'zaro solishtirishga yaroqli bo'ladi. Ish joyidagi mikroiqlimning umumiy bahosi harorat, namlik, tezlik va nurlanishning birgalikdagi qiymatlariga asoslanadi. Termoanemometr EA-2M harorat va tezlikni bitta asbobda beradi, shu sababli o'lchash jurnalida ularning hammasi qayd etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Yuqori havo harakati tezligi, ya'ni 1 m/s dan yuqori qiymatlar, rotatsion harakatli anemometrlar bilan, ya'ni parrakli (1-10 m/s) va kosachali (1-30 m/s) anemometrlar yordamida o'lchanadi. Asbob kalibrlangan bo'lishi, xatolik 0,5 m/s dan yuqori tezlikda ±0,1 m/s dan oshmasligi va nuqtalar soni xona maydoniga mos bo'lishi kerak [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN № 0324-16. Ishlab chiqarish xonalari mikroiqlimini sanitar-gigiyenik normativlari. O'zbekiston Respublikasi Bosh davlat sanitariya shifokori, 2016. xayrullokomilov.uz/kutubxona, material ID 648.",
+  "QMQ 3.01.02-00. Qurilishda havfsizlik texnikasi (9-ilova). O'zbekiston Respublikasi Davlat arxitektura va qurilish qo'mitasi, 2000. xayrullokomilov.uz/kutubxona, material ID 1077.",
+  "Ponomareva L.A., Kazakov E.K., Abdukodirova L.K. va boshq. Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. Toshkent tibbiyot akademiyasi, Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325."
+ ]
+}

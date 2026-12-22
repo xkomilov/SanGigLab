@@ -1,0 +1,113 @@
+{
+ "number": 132,
+ "title": "132. O'yinchoqlar va ularga qo'yiladigan gigiyenik talablar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "O'yinchoq bolaning rivojlanishi, o'yin faoliyati va ijodiy ko'nikmalarini shakllantirishda muhim o'rin tutadi, shu bilan birga u bola organizmi bilan bevosita va uzoq muddat aloqada bo'ladi. Shu sababli o'yinchoqning konstruksiyasi, materiali va ishlatilishi bolaning hayoti hamda sog'lig'iga xavf tug'dirmasligi kerak, shuning uchun gigienik talablar majburiy hisoblanadi [1].",
+    "Ushbu mavzuda o'yinchoq tushunchasi, xavfsizlikning umumiy tamoyili, xom ashyo va qoplamaga qo'yiladigan talablar, mexanik, elektr va yong'in xavfsizligi, organoleptik, fizik, sanitariya-kimyoviy va mikrobiologik ko'rsatkichlar hamda gigiyenik nazorat tartibi ketma-ket ko'rib chiqiladi. Har bir bo'limda amaldagi sanitariya qoidalarining talablari keltiriladi, shuningdek ularning amaliy ahamiyati ochib beriladi [1]."
+   ]
+  },
+  {
+   "heading": "O'yinchoq tushunchasi va qamrov",
+   "content": [
+    "O'yinchoq deb 18 yoshgacha bo'lgan bola yoki bolalar o'yini uchun mo'ljallangan buyum yoki material tushuniladi. O'yinchoqlar orasida o'yin to'plamlari, konstruktor to'plamlari, model-nusxalar, funksional, elektr, mayin to'ldirilgan, optik, suvda o'ynaladigan va stol-bosma o'yinchoqlar alohida guruh sifatida ajratiladi. Bunday tasnif har bir o'yinchoq turiga xos xavfni aniqlash va talablarni to'g'ri qo'llash uchun zarur [1].",
+    "Talablar o'yinchoqlarni ishlab chiqarish, olib kirish va sotishda majburiy hisoblanadi, ularning bajarilishi davlat sanitariya-epidemiologik nazorati organlari va muassasalariga yuklatilgan. Musiqa asboblari, sport jihozlari, bolalar o'yin maydonchalari uskunalari, o'yin avtomatlari va yakka tartibdagi buyurtma bo'yicha tayyorlangan o'yinchoqlar bu talablar qamroviga kirmaydi, shuningdek ko'rgazma namunalariga ham qo'llanmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Xavfsizlikning umumiy tamoyili",
+   "content": [
+    "O'yinchoq maqsadiga muvofiq ishlatilganda bolalarning va ularni kuzatuvchi shaxslarning hayoti hamda sog'lig'iga xavf tug'dirmasligi kerak. Xavf uch yo'nalish bo'yicha bartaraf etiladi: konstruksiya, qo'llanilgan materiallar va o'yinchoqdan foydalanish bilan bog'liq holatlar. Uchala yo'nalish ham alohida baholanadi, ya'ni xavfsizlik bir yo'nalish bo'yicha emas, balki majmuada ta'minlanadi [1].",
+    "Shuningdek o'yinchoq funksiyasi va asosiy xususiyatlarini o'zgartirmasdan, konstruksiyani yoki materialni almashtirish bilan bartaraf etib bo'lmaydigan xavf ham hisobga olinadi. Foydalanishdagi xavf darajasi bolalarning yoshga xos xususiyatlariga mos bo'lishi shart, shuning uchun kichik bolaga katta yoshdagi bola o'yinchog'i berilmaydi. Shunday yondashuv har bir yosh guruhi uchun mos xavfsizlik darajasini belgilaydi [1]."
+   ]
+  },
+  {
+   "heading": "Xom ashyo va materiallar",
+   "content": [
+    "O'yinchoq tayyorlanadigan materiallar toza, ya'ni ifloslanmagan va infeksiyalanmagan bo'lishi, ikkilamchi qayta ishlangan xom ashyodan olinmagan bo'lishi kerak. Faqat ishlab chiqarishning o'z chiqindilaridan foydalanishga yo'l qo'yiladi. Shu tariqa ifloslangan yoki sifatsiz material o'yinchoq tarkibiga o'tmaydi va bola organizmiga zarar yetkazmaydi, shuning uchun xom ashyoni qabul qilishda uning tozaligi tekshiriladi [1].",
+    "Uch yoshgacha bolalar o'yinchog'ida tabiiy mo'yna, tabiiy teri, shisha, chinni, tukli rezina, karton va qog'oz ishlatilmaydi. Ichki g'ilofsiz hajmi 3 mm va undan kichik to'ldiruvchi donachalar, shuningdek namlikda hajmi 5 foizdan ortiq kattalashadigan to'ldiruvchilar ham taqiqlanadi, 1-xavfli sinf moddalarining migratsiyasi yo'l qo'yilmaydi, bu cheklovlar kichik bolalarning o'yinchoqni og'ziga olish odatini inobatga oladi [1]."
+   ]
+  },
+  {
+   "heading": "Himoya-bezak qoplamasi va bo'yoqlar",
+   "content": [
+    "O'yinchoqning himoya-bezak qoplamasi nam ishlovga, so'lak va terga chidamli bo'lishi shart. Qoplama ho'l tozalash vaqtida va og'iz bo'shlig'i bilan aloqada ko'chib ketsa, zararli moddalar bolaning organizmiga tushadi, shuning uchun bunday talab o'yinchoq xavfsizligining muhim sharti hisoblanadi, chunki bola o'yinchoqni og'ziga olib, qoplama bilan bevosita aloqada bo'ladi [1].",
+    "Shaqildoq va og'iz bilan aloqada bo'ladigan o'yinchoqlarning sirtini bo'yash yoki rasm bilan bezash taqiqlanadi. Stol-bosma o'yinchoqlarda matn va rasmlar aniq hamda asosiy fonga nisbatan kontrastli bo'lishi, qog'oz va kartonda bo'yoqning ko'chishiga yo'l qo'yilmasligi kerak, chunki ko'chgan bo'yoq bolaning teri va og'iz bo'shlig'iga tushishi mumkin [1]."
+   ]
+  },
+  {
+   "heading": "Mexanik mustahkamlik va jarohat xavfi",
+   "content": [
+    "O'yinchoq va uning qismlari, mahkamlovchi detallar bilan birga, foydalanishda paydo bo'ladigan mexanik yuklamalarga bardosh berishi, buzilmasligi va iste'molchilik xususiyatlarini saqlashi lozim. Suyuq to'ldiruvchining oqib chiqishiga, yumshoq o'yinchoq to'ldiruvchisida qattiq yoki o'tkir begona jismlar bo'lishiga yo'l qo'yilmaydi, choklar esa mustahkam bo'lishi kerak, shunda o'yinchoq sinib, o'tkir parcha hosil qilmaydi [1].",
+    "Bolaga tegishi mumkin bo'lgan qirralar, o'tkir uchlar, qattiq detallar, prujinalar, tirqishlar, burchaklar, chiqib turgan qismlar, shnurlar va arqonlar jarohat xavfini istisno etishi shart. Harakatlanuvchi qismlar bolani jarohatlamasligi, yuritma mexanizmlari esa bola qo'li yetmaydigan joyda joylashishi kerak, shu bilan chimchilash, qisish va kesish xavfi oldi olinadi [1]."
+   ]
+  },
+  {
+   "heading": "Nafas yo'llariga tushish va bo'g'ilish xavfi",
+   "content": [
+    "Uch yoshgacha bolalar uchun mo'ljallangan o'yinchoq va uning olinadigan qismlari, shuningdek oziq-ovqat mahsulotiga bevosita mahkamlanadigan o'yinchoqlar yuqori nafas yo'llariga tushib qolmaydigan o'lchamda bo'lishi kerak. Mayda qism bola og'ziga tushsa, bo'g'ilish xavfi tug'iladi, shuning uchun o'lcham talabi qat'iy qo'yiladi, shuning uchun kichik bolalar uchun detallar o'zaro mustahkam birlashtiriladi [1].",
+    "Oziq-ovqat bilan birga sotiladigan o'yinchoq o'z qadog'iga ega bo'lishi, qadoq o'lchami esa bolani bo'g'ish xavfini tug'dirmasligi kerak. Boshni to'liq yopadigan, havo o'tkazmaydigan niqoblar va dubulg'alar yetarli shamollatishni ta'minlashi, ichiga bola sig'adigan o'yinchoqda esa ichkaridan oson ochiladigan chiqish va shamollatish teshiklari bo'lishi lozim, shunda bola ichkarida qolib ketmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Minib yuriladigan va suvda o'ynaladigan o'yinchoqlar",
+   "content": [
+    "Bola massasini ko'taradigan, minish uchun mo'ljallangan o'yinchoq mustahkam va turg'un bo'lishi kerak. Erkin yurish mexanizmli yoki neytral uzatmali, mexanik hamda elektr yuritmali o'yinchoqlar tormoz qurilmasi bilan jihozlanadi, zanjirli uzatmalar esa himoya qalqonlari bilan yopiladi, tayanch sirtlarda sirpanishning oldini oluvchi elementlar bo'ladi, bu bolaning ag'darilishi va jarohat olishining oldini oladi [1].",
+    "Bolani suv yuzasida ushlab turishga mo'ljallangan o'yinchoq germetik va mustahkam tayyorlanadi, aks holda u o'z vazifasini bajarmaydi. Snaryad otuvchi o'yinchoqlarda ishga tushirish mexanizmi va kinetik energiyali snaryad bola yoki uni kuzatuvchi shaxsni jarohatlash xavfini minimal darajaga keltirishi kerak, bu talab o'yinchoq tashqi ko'rinishidan qat'i nazar bajarilishi shart [1]."
+   ]
+  },
+  {
+   "heading": "Elektr va issiqlik xavfsizligi",
+   "content": [
+    "Elektr o'yinchoqda va uning birorta tarkibiy qismida nominal kuchlanish 24 V dan oshmasligi kerak. Elektr manbasi bilan tegib turadigan detallar, kabellar va simlar izolyatsiyalangan hamda mexanik himoyalangan bo'ladi, uchuvchi o'yinchoqlarning shnurlari esa nometall materialdan tayyorlanadi. Shu bilan bolaning elektr toki urish xavfi bartaraf etiladi [1].",
+    "Qizdiruvchi elementli o'yinchoqning tegish mumkin bo'lgan barcha sirtlari kuyishga sabab bo'lmaydigan haroratda, infraqizil nurlanish integral oqimi esa 100 Vt/m2 dan oshmasligi kerak. 10 yoshgacha bolalar yig'adigan konstruktor va modellarda lehimlash qo'llanilmaydi, har qanday lazer nurlanish tizimlarini ishlatish esa man etiladi, shuningdek issiq bug' va gaz kuyish keltirmaydigan harorat hamda bosimda bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Yonuvchanlik va portlash xavfi",
+   "content": [
+    "Mayin to'ldirilgan o'yinchoqlar, karnaval kostyumlari va buyumlari, ya'ni soqol, mo'ylov, parik, niqob va toj, shuningdek ichiga bola sig'adigan o'yinchoqlar yong'inga xavfsiz bo'lishi kerak. Tez alangalanadigan material bolaga og'ir kuyish keltirishi mumkin, shu sababli bu talab qat'iy qo'yiladi, ayniqsa bola kostyum ichida bo'lganda alanga tez tarqalishi katta xavf tug'diradi [1].",
+    "O'yinchoq portlovchi bo'lmasligi va foydalanishda portlovchiga aylanadigan qismlarni o'zida saqlamasligi shart. Kimyoviy moddali o'yin to'plamlarida aralashtirilganda alangalanadigan, zararli bug' yoki gaz hosil qiladigan, havo bilan portlovchi aralashma beradigan modda va reaktivlar bo'lishi mumkin emas. Shu sababli bunday to'plamlar tarkibi alohida nazoratda bo'ladi va xavfli aralashmalar chiqarib tashlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Organoleptik va fizik omillar",
+   "content": [
+    "O'yinchoq hidining intensivligi tabiiy sharoitda va suvli ajratmada 1 yoshgacha bolalar uchun 1 balldan, 1 yoshdan kattalar uchun 2 balldan oshmasligi kerak. Uch yoshgacha bolalar o'yinchog'i va og'iz bo'shlig'i bilan aloqada bo'ladigan o'yinchoqlar 1 balldan kuchli ta'm bermasligi lozim, bu bolalarning hid va ta'mga sezgirligini hisobga oladi [1].",
+    "Ovozli o'yinchoqlarda tovushning ekvivalent darajasi uch yoshgacha bolalar uchun 60 dBA, 3-6 yoshdagilar uchun 65 dBA, 6 yoshdan kattalar uchun 70 dBA dan, ochiq havoda o'ynaladigan o'yinchoqlar uchun 75 dBA dan oshmasligi kerak. Lokal tebranishning tuzatilgan darajasi esa 66 dB bilan cheklanadi, bu bolalarning eshitish a'zosini himoyalaydi [1]."
+   ]
+  },
+  {
+   "heading": "Sanitariya-kimyoviy, toksikologik va mikrobiologik ko'rsatkichlar",
+   "content": [
+    "Zararli kimyoviy moddalarning model muhitga migratsiyasi tekshirilganda majburiy model muhit distillangan suv hisoblanadi, mayin to'ldirilgan va yog'ochdan yasalgan, 3 yoshdan katta bolalar o'yinchoqlarida esa havo muhiti ishlatiladi. Xlorid kislota ajratmasida 1 kg materialga to'g'ri keladigan qo'rg'oshin 90 mg, mishyak 25 mg dan oshmasligi kerak [1].",
+    "Toksikologik jihatdan o'yinchoq shilliq qavatga va teriga tirnash ta'siri ko'rsatmasligi, toksiklik indeksi suv muhitida 70-120 foiz, havo muhitida 80-120 foiz oralig'ida bo'lishi shart. Bir yoshgacha bolalar uchun to'ldiruvchili o'yinchoqlarda mezofil aerob va fakultativ anaerob bakteriyalar soni 1 g da 100 KOE dan oshmasligi, Enterobacteriaceae, patogen stafilokokklar, pseudomonas va zamburug'lar bo'lmasligi lozim [1]."
+   ]
+  },
+  {
+   "heading": "Elektr maydon va radiatsion xavfsizlik",
+   "content": [
+    "O'yinchoq sirtida elektrostatik maydon kuchlanganligi 15 kV/m dan, sanoat chastotasi 50 Gts bo'lgan elektr maydon kuchlanganligi 0,5 kV/m dan oshmasligi kerak. Radio bilan boshqariladigan, elektron va elektrotexnik o'yinchoqlar elektromagnit maydoni chastota diapazoniga qarab 25, 15, 10 va 3 V/m hamda 10 mkVt/sm2 chegaralari bilan cheklanadi [1].",
+    "Tabiiy materiallardan tayyorlangan, o'yin va bolalar ijodi to'plamlariga kiruvchi buyumlarda tabiiy radionuklidlarning solishtirma samarali faolligi 370 Bk/kg dan oshmasligi kerak. Bu talab tabiiy xom ashyodan yasalgan buyumlarning radiatsion xavfsizligini ta'minlaydi, bola bilan uzoq aloqada bo'lganda esa u ayniqsa muhim bo'ladi, shu sababli bunday buyumlar alohida tekshiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Nazorat va muvofiqlikni tasdiqlash",
+   "content": [
+    "O'yinchoqning umumiy xavfsizlik talablariga muvofiqligi gigiyenik xavfsizlik ko'rsatkichlari va texnik talablarni ta'minlovchi standartlarga rioya etilishi orqali tasdiqlanadi. Sinov usullari va namuna olish tartibi tegishli standartlarda belgilanadi, nazorat esa davlat sanitariya-epidemiologik nazorati organlari va muassasalari zimmasiga yuklanadi, shu bilan xavfsizlik talablarining bajarilishi doimiy nazoratda bo'ladi [1].",
+    "Gigiyenik xavfsizlikni tasdiqlashda organoleptik, fizik omillar, sanitariya-kimyoviy, toksikologik va mikrobiologik ko'rsatkichlar tekshiriladi. Birorta ko'rsatkich bo'yicha nomuvofiqlik topilsa, o'yinchoq mos kelmaydigan deb topiladi va keyingi tadqiqotlar to'xtatiladi, shu tariqa xavfli buyum bolalarga yetib bormaydi. Bunday tartib vaqt va mablag'ni tejaydi hamda bolalar salomatligini birinchi o'ringa qo'yadi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "O'yinchoqlar bolaning hayoti va sog'lig'iga xavf tug'dirmasligi uchun konstruksiya, material, qoplama, elektr va yong'in xavfsizligi, organoleptik, fizik, kimyoviy, toksikologik va mikrobiologik ko'rsatkichlar bo'yicha belgilangan talablarga javob berishi shart. Birorta ko'rsatkichdan chetga chiqish o'yinchoqni mos kelmaydigan qiladi. Shu sababli talablar yaxlit tizim sifatida bajarilib, bolalar salomatligi muhofaza qilinadi [1]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN № 0354-18. Bolalar uchun o'yinchoqlar (o'yinlar) xavfsizligiga qo'yiladigan gigienik talablar. Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 752."
+ ]
+}

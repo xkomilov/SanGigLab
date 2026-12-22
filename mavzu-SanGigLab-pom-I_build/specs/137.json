@@ -1,0 +1,101 @@
+{
+ "number": 137,
+ "title": "137. Aholi yashash joylaridagi istiqomat zichligi nima.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Istiqomat zichligi aholi yashash joyining birlik maydoniga to'g'ri keladigan aholi soni va turar joy qurilishining to'yinganligini ifodalovchi gigiyenik tushunchadir. U aholining yashash sharoitlari, havo almashinuvi, insolyatsiya, dam olish maydonlari bilan ta'minlanish darajasiga bevosita ta'sir qiladi, shu sababli uni baholash sanitariya nazoratining muhim yo'nalishi hisoblanadi va qurilishni rejalashtirish bilan chambarchas bog'liq [1, 3].",
+    "Ushbu mavzuda istiqomat zichligining mohiyati, uning qurilish zichligidan farqi, turar joy mavzesi va qavatlilik bo'yicha tasnif, zichlik koeffitsientlari, yuqori zichlikning gigiyenik oqibatlari hamda dam olish va yashil maydonlar sig'imi bo'yicha amaldagi sanitariya talablari bayon etiladi, shuningdek bir kishiga to'g'ri keladigan turar joy maydoni va sanitariya-gigiyenik oqibatlar tahlil qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tushunchaning mohiyati",
+   "content": [
+    "Istiqomat zichligi odatda aholi sonining yashash hududi maydoniga nisbati sifatida baholanadi. Ko'rsatkich qancha yuqori bo'lsa, bir kishiga to'g'ri keladigan hudud, ochiq maydon va yashil zona shuncha kamayadi, shu bois zichlik gigiyenik me'yorlashtirishning muhim obyekti hisoblanadi, shu sababli rejalashtirishda zichlikni iqtisodiy va gigiyenik jihatdan, ya'ni aholi salomatligini inobatga olgan holda muvozanatlash lozim [1, 3].",
+    "Aholining yashash sharoiti ko'p jihatdan obyektlarning aholi punkti ichida qanday joylashtirilganiga bog'liq. Rejalashtirishda zichlikni oshirish iqtisodiy jihatdan foydali bo'lsa-da, uni sanitariya talablari bilan cheklash aholi salomatligini saqlashning zaruriy shartidir, chunki gavjum hududda havo almashinuvi, yoritilganlik va dam olish sharoitlari birinchi bo'lib yomonlashadi va aholining sog'lig'i uchun xavf ortadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aholi zichligi va qurilish zichligi",
+   "content": [
+    "Gigiyenik tartibga solinadigan asosiy tushuncha qurilish zichligi bo'lib, u qurilgan hudud maydonining yer uchastkasi umumiy maydoniga nisbatidir. Qurilish zichligi quriladigan hudud maydonining uchastka umumiy maydoniga nisbatidan kelib chiqib belgilanadi, shuning uchun aynan shu ko'rsatkich amaliyotda nazorat qilinadigan asosiy gigiyenik mezon hisoblanadi va hududning to'yinganligini aniq ko'rsatadi [1].",
+    "Aholi zichligi esa qurilish zichligi, qavatlilik va bir kishiga to'g'ri keladigan turar joy maydoniga bog'liq holda shakllanadi. Shu sababli sanitariya-gigiyenik nazoratda zichlik miqdoriy jihatdan qurilish zichligi koeffitsientlari va maydonchalar sig'imi orqali tartibga solinadi, shuningdek zich joylashgan hududlarda maydonchalar va yashil zonalar yetishmasligining oldini olish ham hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Turar joy mavzesi",
+   "content": [
+    "Turar joy mavzesi magistral ko'chalarga tutash, turar joy binolari va maishiy xizmat ko'rsatish korxonalari majmuasidan iborat bo'lgan shahar turar joy qurilishining birlamchi birligi hisoblanadi. Zichlik aynan shu birlik doirasida rejalashtiriladi va baholanadi, shu sababli mavze doirasida ko'cha, bog', maktabgacha muassasa va xizmat obyektlari mutanosib joylashtiriladi [1].",
+    "Aholi punktlaridagi turar joy mavzelarini loyihalash va qayta qurishda shovqin yutuvchi hamda mikroiqlimni mo'tadillashtiruvchi yashil maydonlarni saqlash talab etiladi. Dam olish joylari, xo'jalik maydonlari va yashil hududlar o'rnida turar joy binolari yoki avtoturargohlar loyihalashga yo'l qo'yilmaydi, aholining dam olish va jismoniy faolligi uchun zarur sharoitlarni saqlashga xizmat qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Qavatlilik bo'yicha tasnif",
+   "content": [
+    "Zichlikka qavatlilik kuchli ta'sir ko'rsatadi, shuning uchun turar joy binolari mansarda qavatini ham hisoblaganda uch guruhga bo'linadi: kam qavatli binolar 1-3 qavatli, o'rta qavatli binolar 4-9 qavatli, ko'p qavatli binolar 10-16 qavatli hisoblanadi, bu tasnif zichlik va qurilish turini aniqlashda umumiy asos bo'lib xizmat qiladi hamda keyingi hisob-kitoblar uchun muhim hisoblanadi [1].",
+    "Yuqori qavatlilik bir hududda ko'proq aholini joylashtirishga imkon beradi, biroq soya tushishi, shamollatish va maydonchalar yetishmovchiligi xavfini oshiradi. Shu sababli har bir qavatlilik guruhi uchun alohida zichlik koeffitsienti belgilanadi, shuningdek binolar orasidagi masofa kamayib, yoritilganlik pasayishi, havo almashinuvi yomonlashishi mumkin, bu hol yashash qulayligini kamaytiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Zichlik koeffitsientlari",
+   "content": [
+    "Turar joy binolarini qurish, qayta qurish va zichlashtirishda qurilish turiga qarab koeffitsientlardan foydalanishga yo'l qo'yiladi: yangidan quriladigan ko'p qavatli binolar hududlari uchun 1,2, qayta quriladigan ko'p qavatli binolar hududlari uchun 1,6, shu bilan hududning yangidan o'zlashtirilishi va mavjud qurilishni zichlashtirish turlicha tartibga solinadi va nazorat qilish osonlashadi [1].",
+    "Kam va o'rta qavatli turar joy binolari hududlari uchun koeffitsient 0,8 ga, tomorqali yakka tartibdagi uy-joylar hududlari uchun 0,4 ga teng. Eng past qiymat yakka tartibdagi uylarga tegishli bo'lib, ular uchun ochiq maydon va tomorqa nisbati yuqori saqlanadi, shuningdek bunday tafovut har bir turdagi hududda sanitariya sharoitlarini saqlash zarurligini ko'rsatadi [1]."
+   ]
+  },
+  {
+   "heading": "Yuqori zichlikning gigiyenik oqibatlari",
+   "content": [
+    "Haddan tashqari zich qurilish tabiiy havo almashinuvini yomonlashtiradi, insolyatsiya davomiyligini qisqartiradi va binolar o'rtasidagi masofalarni kamaytiradi. Bunday sharoitda xonalarning yoritilganligi pasayadi, changlanish va shovqin ta'siri kuchayadi, qavatlar ko'payishi bilan binolar orasidagi soya zonasi kengayib, ochiq maydonlarning quyoshdan foydalanishi kamayadi, natijada yashash qulayligi va sanitariya sharoiti pasayadi [1, 2].",
+    "Tabiiy havo almashinuvini pasaytiradigan xochsimon, G-simon va P-simon hamda uzunligi 100 metrdan ortiq turar joy obyektlarini loyihalashga yo'l qo'yilmaydi. Bu talab zich qurilishda ham binolar atrofida havo harakati va insolyatsiyaning saqlanishini kafolatlaydi, natijada ifloslangan havo to'planishi, chang va gaz konsentratsiyasi oshishi hamda aholining nafas yo'llari kasalliklari xavfi ortishi mumkin, shu bois zichlik nazorati zarur [2]."
+   ]
+  },
+  {
+   "heading": "Dam olish va o'yin maydonchalarining sig'imi",
+   "content": [
+    "Yangi qurilayotgan turar joy binolariga tutash hududda tinch dam olish, bolalar o'yin, shovqinli o'yin, jismoniy tarbiya va sport, suv qurilmalari hamda xo'jalik maydonchalari joylashtirilishi shart. Sig'im oilalar soniga qarab belgilanadi va bir kishiga kvadrat metrlarda ifodalanadi, bu maydonchalar turli yoshdagi aholining harakat faolligini va bolalar o'yin ehtiyojini qondiradi [1].",
+    "Masalan, tinch dam olish maydonchalari uchun katta oilalarda bir kishiga kamida 0,25, o'rta oilalarda 0,20, kichik oilalarda 0,14 kvadrat metr, jismoniy tarbiya va sport maydonchalari uchun barcha oilalarda 2,0 kvadrat metr talab etiladi. Shovqinli maydonchalar derazalardan 30-40 metr uzoqda bo'lishi kerak, bu masofa aholining tinch dam olishiga shovqin xalaqit bermasligini ta'minlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Yashil maydonlar sig'imi",
+   "content": [
+    "Umumiy foydalanish uchun yashil maydonlarning bir kishiga to'g'ri keladigan sig'imi iqlim sharoitiga bog'liq: qulay hududlarda (tog' etaklaridagi vohalar) 3-4, cheklangan hududlarda (cho'ldagi vohalar) 2-3, noqulay hududlarda (cho'llar) 1-2 kvadrat metr, ya'ni iqlim qanchalik noqulay bo'lsa, ko'rsatkich shunchalik past qabul qilinadi, biroq yashil zona baribir saqlanadi va sanitariya jihatidan foydali bo'lib qoladi [1].",
+    "Yashil maydonlar kichik daha bog'laridan, mahalla markazlari va turar joy binolari guruhidagi bog'lardan hamda asosiy piyodalar yo'llaridagi xiyobonlardan tashkil topadi. Ular havo haroratini pasaytiradi, changni ushlaydi va shovqinni yutadi, shuning uchun zichlik oshganda ularni qisqartirish mumkin emas hamda havoni tozalashga yordam beradi va shahar iqlimini yumshatadi [1]."
+   ]
+  },
+  {
+   "heading": "Hajmiy-rejaviy yechimlarning turlari",
+   "content": [
+    "Turar joy mavzelarini rivojlantirish uchun turli xil hajmli rejalashtirish yechimlari uch asosiy turga bo'linadi: yopiq va yarim yopiq, tarqalgan hamda yagona hajmda birlashtirilgan. Tur tanlash zichlik darajasini va hududning shamollanishini belgilaydi, chunki hajmiy yechim binolar orasidagi ochiq maydonlar nisbatini hamda shamolning kirib kelishini belgilaydi va ularni to'g'ri tanlash muhim [1].",
+    "Qurilish zichligiga erishishda aholi punktining bosh rejasini o'rganish va jamoatchilik fikrini aniqlash bo'yicha sotsiologik tadqiqotlar o'tkazish zarur. Bu tadbirlar zichlashtirish qarorlari faqat texnik emas, balki aholining sanitariya-gigiyenik manfaatlariga ham mos kelishini ta'minlaydi, shuningdek tanlangan hajmiy yechim aholining yashash sharoiti, shamollanish va mikroiqlim qulayligiga mos kelishi tekshiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Bir kishiga to'g'ri keladigan turar joy maydoni",
+   "content": [
+    "Turar joy obyektlarini loyihalashtirishda maydon bir kishi hisobiga kamida 16 kvadrat metr, kreslo-aravachada harakatlanadigan nogironligi bo'lgan shaxslar uchun esa kamida 23 kvadrat metr bo'lishi belgilangan. Bu ko'rsatkich istiqomat zichligining individual gigiyenik chegarasini ifodalaydi, shu bois xonalardagi gavjumlik aholining yashash sharoitini baholashda asosiy ko'rsatkich sifatida qaraladi hamda sanitariya nazoratida bunga alohida e'tibor qaratiladi [2].",
+    "Xonalarda haddan tashqari gavjumlik havo muhitining ifloslanishiga, namlik va karbonat angidrid to'planishiga hamda yuqumli kasalliklar tarqalish xavfining ortishiga sabab bo'ladi. Shu bois maydon me'yori bajarilishi sanitariya nazoratining doimiy vazifasidir, chunki bir xonada ko'p kishi yashashi havoning tez ifloslanishiga va kasallanish xavfining ortishiga olib keladi va xonalardagi sharoit yomonlashadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Me'yoriy asos",
+   "content": [
+    "O'zbekiston hududlarida turar joy mavzelarini rivojlantirishning maqbul va ruxsat etilgan zichligi 0101-25-son SanQvaN bilan tartibga solinadi. U 2025-yil 1-avgustdagi 21-son qaror bilan tasdiqlangan va 2003-yilgi 0144-03-son SanQvaMning o'rniga kuchga kirgan, shu bilan eski tartib o'z kuchini yo'qotgan va yangi talablar amalga kiritilgan va yangi talablar amalda qo'llanila boshlagan [1].",
+    "Turar joy obyektlarini loyihalash va qurishga doir talablar esa 0102-25-son SanQvaNda bayon etilgan. Ikkala hujjat bir-birini to'ldiradi: birinchisi zichlik va maydonchalar sig'imini, ikkinchisi yer maydonini tanlash va xonalar gigiyenasini belgilaydi, shuningdek ikkala hujjat sanitariya-epidemiologik osoyishtalik organlari nazoratida qo'llaniladi, ularning bajarilishi esa sanitariya-epidemiologik nazorat orqali tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Istiqomat zichligi aholi yashash joyining birlik maydoniga to'g'ri keladigan aholi soni va qurilish to'yinganligini ifodalaydi hamda sanitariya qoidalarida qurilish zichligi koeffitsientlari, maydonchalar va yashil zonalar sig'imi, bir kishiga to'g'ri keladigan maydon orqali me'yorlashtiriladi. Me'yorlarga rioya qilish aholining qulay yashash sharoitini ta'minlaydi va aholi salomatligini saqlashga xizmat qiladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 01.08.2025 yildagi 21-son qarori bilan tasdiqlangan O'zbekiston hududlarida turar joy mavzelarini rivojlantirishning maqbul va ruxsat etilgan zichligi bo'yicha sanitariya qoidalari, normalari va gigiyena normativlari (0101-25-son SanQvaN), 2025 (kuchga kirish sanasi 03.12.2025). xayrullokomilov.uz/kutubxona, material ID 673.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 04.08.2025 yildagi 22-son qarori bilan tasdiqlangan Turar joy obyektlarini loyihalashtirish va qurishga doir sanitariya qoidalari, normalari va gigiyena normativlari (0102-25-son SanQvaN), 2025 (kuchga kirish sanasi 16.12.2025). xayrullokomilov.uz/kutubxona, material ID 674.",
+  "Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi. Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325."
+ ]
+}

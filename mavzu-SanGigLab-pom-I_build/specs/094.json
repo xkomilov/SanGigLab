@@ -1,0 +1,110 @@
+{
+ "number": 94,
+ "title": "94. Ichimlik suvi sifatiga baho berish va iste'molga yaroqliligini aniqlash, xulosa yozish. Suv manbalarini sanitariya jihatdan tekshirib, dalolatnoma tuzish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ichimlik suvi epidemik jihatdan xavfsiz, kimyoviy tarkibi bo'yicha zararsiz, yoqimli organoleptik xususiyatlarga ega va radiatsion jihatdan xavfsiz bo'lishi kerak. Suv sifatini baholash va iste'molga yaroqliligini aniqlash shu to'rt talabning bajarilishini mikrobiologik, parazitologik, toksikologik, organoleptik va radiatsion ko'rsatkichlar bo'yicha tekshirishdan iborat bo'lib, bunga suv ta'minoti tashkilotlari qonun bo'yicha javobgardir [1, 3].",
+    "Ushbu mavzuda suv sifatining ko'rsatkichlar guruhlari, ularning ruxsat etilgan qiymatlari, zararsizlantirishni nazorat qilish va tahlil davriyligi ketma-ket ko'rib chiqiladi. Shuningdek, suv ta'minoti obyektlarini sanitariya jihatdan tekshirish, namuna olish dalolatnomasini rasmiylashtirish va sanitariya xulosasini yozish tartibi bayon etiladi, shuningdek suvni iste'molga ruxsat berish yoki taqiqlash mezonlari yoritiladi [1, 2, 3, 4, 5]."
+   ]
+  },
+  {
+   "heading": "Sifatni baholashning asosiy talablari",
+   "content": [
+    "Ichimlik suvining sifati 1-jadvalda berilgan ruxsat etilgan qiymatlarga muvofiqligi bilan baholanadi va tekshirish ruxsat etilgan uslubiyatlar asosida o'tkaziladi. Agar suv manbaida jadvalga kiritilmagan, odam salomatligi uchun xavfli moddalar bilan ifloslanish ehtimoli bo'lsa, ularning konsentratsiyasi qo'shimcha aniqlanib, zararsizligi chegaraviy ruxsat etilgan qiymat bilan baholanadi va nazorat dasturiga kiritiladi [1].",
+    "Organoleptik xususiyatlarga ta'sir etuvchi ko'rsatkichlar bo'yicha tabiiy sharoit yoki avariya sababli vaqtinchalik og'ish yo'l qo'yilishi mumkin, agar bu aholi salomatligiga zarar yetkazmasa. Bunday holatda og'ishlar haqidagi ma'lumot hudud aholisiga yetkazilishi shart, shuning uchun baholashda aholini xabardor qilish tartibiga ham rioya etilishi zarur va bu qonuniy talab hisoblanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Mikrobiologik ko'rsatkichlar",
+   "content": [
+    "Ichimlik suvida umumiy mikroblar soni 1 sm3 da ko'pi bilan 100 bo'lishi kerak, ichak tayoqchalari guruhi bakteriyalari (koli-indeks) esa 1 dm3 suvda ko'pi bilan 3 bo'lishi lozim. Yangi najasli ifloslanish ko'rsatkichi bo'lgan esherixiyalar 300 sm3 suvda, kolifaglar esa 200 sm3 suvda mavjud bo'lmasligi shart [1].",
+    "Koli-indeks 3 dan ko'p bo'lganda o'sgan koloniyalar identifikatsiyasida esherixiyalar ham tekshiriladi, 20 dan ko'p bo'lganda esa esherixiyalar topilishidan qat'i nazar takroriy namunalar olinadi. Yangi najasli ifloslanish topilsa, ichak tayoqchalari guruhi va esherixiyalar bo'yicha qayta tahlil o'tkaziladi, shu tariqa ifloslanish davomiyligi va xavf darajasi tez aniqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Parazitologik ko'rsatkichlar",
+   "content": [
+    "Ichimlik suvining parazitologik xavfsizligi 25 dm3 suvda ichakning patogen protozoalari, ya'ni lyambliya sistalari, dizenteriya amyobalari va balantidiylar sistalari hamda gelmintlar tuxumi va lichinkalari mavjud emasligi bilan tasdiqlanadi. Bu ko'rsatkichlar suv orqali tarqaladigan protozoy va gelmint invaziyalarining oldini olish uchun nazorat qilinadi, chunki ularni oddiy bakteriologik tahlil aniqlay olmaydi [1].",
+    "Parazitologik nazorat epidemiologik ko'rsatmalar bo'yicha, ochiq suv manbalaridan oziqlanadigan suv quvurlarida o'tkaziladi. Bunday tahlil uchun suv hajmi katta, ya'ni namuna 25 dm3 bo'lishi kerak, uni konsentratlash esa maxsus tartibda bajariladi. Konsentrat 4 darajada ko'pi bilan 1 sutka saqlanadi, shuning uchun laboratoriyaga tez yetkazish talab etiladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Organoleptik ko'rsatkichlar",
+   "content": [
+    "Suvning ta'mi va hidi 2 balldan oshmasligi kerak, loyqaligi 1,5 mg/dm3 dan (suv zararsizlantirilishi kafolatlanganda 2,0 mg/dm3 gacha), rangdorligi 20 darajadan (yuqori rangli suvlarga ishlov berilganda 25 darajagacha) oshmasligi lozim. Bu ko'rsatkichlar suvning iste'mol qilinishga tayyorligini bevosita ko'rsatadi va iste'molchi ularni sezgi organlari orqali birinchi bo'lib baholaydi [1, 5].",
+    "Vodorod ko'rsatkichi (pH) 6 dan 9 gacha oraliqda bo'lishi talab etiladi. Organoleptik ko'rsatkichlar tez va oddiy aniqlanadigani sababli ular qisqartirilgan nazoratga kiradi, shu bois ularning o'zgarishi suv sifati yomonlashgani haqida birinchi signal bo'ladi va qo'shimcha tekshiruv zaruratini tug'diradi, ayniqsa pH ning keskin og'ishi suvni tozalash jarayonidagi nosozlikni ko'rsatishi mumkin [1]."
+   ]
+  },
+  {
+   "heading": "Umumiy mineralizatsiya va tuz tarkibi",
+   "content": [
+    "Ichimlik suvida quruq qoldiq 1000 mg/dm3 (maxsus tozalashsiz quvurlar uchun 1500), umumiy qattiqlik 7 mg-ekv/dm3 (10 gacha), sulfatlar 400 mg/dm3 (500 gacha), xloridlar 250 mg/dm3 (350 gacha) dan oshmasligi kerak. Temir miqdori 0,3, marganes 0,1, mis 1,0, rux 3,0 mg/dm3 bilan cheklanadi, bu qiymatlar suvning ta'mi va rangiga ta'sir etuvchi tuzlar uchun belgilanadi [1].",
+    "Permanganat oksidlanuvchanligi 5,0 mg/dm3 dan, polifosfatlar 3,5 mg/dm3 dan, neft mahsulotlari esa 0,1 mg/dm3 dan oshmasligi lozim. Bu ko'rsatkichlar umumiy fizik-kimyoviy nazorat tarkibiga kirib, suvning ta'mi, tashqi ko'rinishi va quvurlar holatiga ta'sirini baholashda hisobga olinadi. Ularni tekshirish davriyligi xizmat ko'rsatiladigan aholi soniga bog'liq [1, 5]."
+   ]
+  },
+  {
+   "heading": "Toksikologik ko'rsatkichlar",
+   "content": [
+    "Toksikologik ko'rsatkichlar bo'yicha nitratlar 45,0, nitritlar 3,0, ammiak 2,0, ftor 0,7, mishyak 0,05, qo'rg'oshin 0,03, kadmiy 0,001, simob 0,0005 mg/dm3 dan oshmasligi kerak. Bu qiymatlar inson organizmiga butun hayot davomida zarar yetkazmaydigan chegaraviy konsentratsiyalarni ifodalaydi va toksikologik zararlilik belgisi bo'yicha me'yorlanadi, shuning uchun nazorat maxsus toksikologik tahlil bilan kengaytiriladi [1].",
+    "Suvda bir necha toksik modda aniqlansa, ularning haqiqiy konsentratsiyalarining chegaraviy qiymatlarga nisbatlari yig'indisi birdan oshmasligi kerak. Manba suvi jadvalda yo'q xavfli moddalar bilan ifloslangan bo'lsa, ularning chegaraviy qiymati bo'yicha qo'shimcha nazorat kiritiladi, shu bois to'liq baholash hajmi ortadi va tahlil usullari sezgirligi chegaraviy qiymatning 0,3 qismidan yomon bo'lmasligi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Radiatsion ko'rsatkichlar",
+   "content": [
+    "Ichimlik suvining radiatsion xavfsizligi umumiy alfa-radioaktivlik 0,1 Bk/dm3 dan, umumiy beta-radioaktivlik 1,0 Bk/dm3 dan oshmasligi bilan baholanadi. Bu ko'rsatkichlar maxsus radiatsion nazoratda aniqlanadi va tahlil davriyligi radiatsion holatni hisobga olib belgilanadi, ammo yiliga kamida bir marta o'tkaziladi. Umumiy hajmiy alfa va beta faollik hamda radionuklid tarkibi shu nazorat doirasida baholanadi [1].",
+    "Ushbu qiymatlardan oshganda ifloslanishning radionuklid tarkibi uran-238, radiy-226, radon-222 va stronsiy-90 bo'yicha qo'shimcha nazorat qilinadi. Shu sababli radiatsion ko'rsatkichlar sanitariya xulosasida mustaqil bo'lim sifatida alohida ko'rib chiqilishi lozim va boshqa ko'rsatkichlar bilan aralashtirilmaydi, chunki ularni aniqlash maxsus asbob-uskuna va malakali mutaxassislar talab etadi, shuningdek tahlil yiliga kamida bir marta takrorlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Zararsizlantirishni nazorat qilish",
+   "content": [
+    "Xlor va ozon bilan zararsizlantirishda qoldiq xlor va qoldiq ozon konsentratsiyasi kamida har soatda bir marta aniqlanadi. Toza suv rezervuaridan keyin erkin qoldiq xlor 0,2-0,5 mg/dm3 bo'lib, suv bilan kamida 30 daqiqa, bog'langan qoldiq xlor 0,8-1,2 mg/dm3 bo'lib, kamida 60 daqiqa tutashishi kerak, shu sababli tutashuv vaqti texnologik jarayonda ta'minlanadi [1].",
+    "Qoldiq ozon aralashtirish kamerasidan keyin 0,1-0,3 mg/dm3 bo'lishi, tutashuv vaqti esa kamida 12 daqiqa bo'lishi lozim. Suv aminlanganda zararsizlantirish ishonchliligi erkin emas, balki bog'langan xlor konsentratsiyasi bo'yicha nazorat qilinadi, shuning uchun tahlil usuli suvga ishlov turiga mos tanlanadi va tahlil natijalari nazorat grafigi bo'yicha tekshiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Nazorat turlari va tahlil davriyligi",
+   "content": [
+    "Suv sifatini nazorat qilish qisqartirilgan, umumiy fizik-kimyoviy, parazitologik, virusologik, toksikologik va radiatsion turlarga bo'linadi. Qisqartirilgan nazorat umumiy mikroblar soni, koli-indeks, hid, ta'm, rang, loyqalik va pH ni o'z ichiga oladi; taqsimlash tarmog'idagi suv ham aynan shu ko'rsatkichlar bo'yicha tekshiriladi, sinash nuqtalari esa berk ko'chalar va tarmoqning eng baland qismlaridan tanlanadi [1].",
+    "Taqsimlash tarmog'idan oyiga olinadigan namunalarning eng kam soni xizmat ko'rsatiladigan aholiga bog'liq: 10 mingdan kam bo'lsa 2, 10-20 ming bo'lsa 10, 20-50 ming bo'lsa 30, 50-100 ming bo'lsa 100, 100 mingdan ortiq bo'lsa 200 ta. Ikki ketma-ket namunada koli-indeks 20 dan oshsa, patogen enterobakteriyalar mavjudligi tekshiriladi, kolifaglar topilsa enteroviruslar ham izlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Suv manbalarini sanitariya jihatdan tekshirish",
+   "content": [
+    "Yer usti suv manbalarida namuna suvdan foydalanish joyining eng yaqin nuqtasidan 500 m yuqoridan, oqmaydigan suv obyektlarida esa ikki yo'nalishda 500 m masofadan olinadi. Manbaga tushayotgan oqova suvlardagi moddalar, ruxsat etilgan konsentratsiyadan oshish darajasi va kanserogenlik xususiyati ham o'rganiladi, chunki bu omillar suv manbasining sanitariya holatini aniqlaydi va nazorat nuqtalarini tanlashga ta'sir qiladi [2].",
+    "Markazlashtirilgan xo'jalik-ichimlik suvi beriladigan suv quvurlari va ularning manbalari uchun maxsus tartibli sanitariya muhofazasi zonalari belgilanib, mahalliy ijro etuvchi hokimiyat organlari tomonidan tasdiqlanadi. Suv ta'minoti bilan shug'ullanuvchi yuridik shaxslar yetkazilayotgan suv sifati sanitariya qoidalariga muvofiqligini ta'minlashi shart, nazorat esa ularning laboratoriyalari va davlat sanitariya xizmati tomonidan o'tkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Dalolatnoma tuzish",
+   "content": [
+    "Namuna olish dalolatnomasida olishdan maqsad, joy nomi va manzili, sana, boshlanish va tugash vaqti, havo va suv harorati, suvga ishlov bosqichi (zararsizlantirish, oksidlash, yumshatish), joyida bajarilgan aniqlashlar, konservatsiya usuli, jihoz va idish materiali hamda namuna olgan shaxsning lavozimi, ismi va imzosi ko'rsatiladi. Bu axborot tahlil natijasini aniq joy va sharoitga bog'lash uchun zarur [4].",
+    "Birinchi navbatda bakteriologik tahlil uchun namuna olinadi, so'ng boshqa ko'rsatkichlar uchun olinadi. Sanitariya nazoratini amalga oshiruvchi mansabdor shaxs namunalarni laboratoriya tekshiruvi uchun olish va qoidabuzarlikni bartaraf etish bo'yicha ko'rsatma berish huquqiga ega, shu sababli dalolatnoma huquqiy asos hisoblanadi va keyingi nazorat qarorlari shu asosda qabul qilinadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Sanitariya xulosasini yozish",
+   "content": [
+    "Xulosada topilgan har bir ko'rsatkich ruxsat etilgan qiymat bilan solishtirilib, suv ichimlik uchun yaroqli yoki yaroqsiz deb baholanadi. Mikrobiologik, parazitologik va toksikologik ko'rsatkichlardan birining oshishi suvni epidemik yoki toksik jihatdan xavfli deb hisoblash uchun yetarli, organoleptik ko'rsatkichlar esa vaqtincha og'ish bilan baholanishi mumkin, bu holat aholiga ma'lum qilinadi [1].",
+    "Xulosa qayta namuna olish, qo'shimcha maxsus nazorat va zararsizlantirishni kuchaytirish kabi choralarni o'z ichiga oladi. Suv ta'minoti tashkiloti ruxsat etilgan qiymatdan oshish sabablarini bartaraf etadi, natijalar esa aholiga yetkaziladi va tegishli sanitariya organi bilan kelishilgan grafik asosida takroriy nazoratdan o'tkaziladi, shuning uchun xulosa aniq muddat va mas'ul shaxsni o'z ichiga olishi zarur [1, 3, 5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ichimlik suvi sifatiga baho berish mikrobiologik, parazitologik, toksikologik, organoleptik va radiatsion ko'rsatkichlarni ruxsat etilgan qiymatlar bilan solishtirish, zararsizlantirish samaradorligini va tahlil davriyligini nazorat qilishdan iborat. Manbani sanitariya jihatdan tekshirish va dalolatnoma rasmiylashtirish suvning iste'molga yaroqliligi haqida asosli xulosa chiqarish imkonini beradi [1, 2, 3, 4, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston milliy standarti, 2024. xayrullokomilov.uz/kutubxona, material ID 1035.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 22-noyabrdagi 26-son qarori bilan tasdiqlangan 0083-24-son SanQvaN. Yer osti va yer usti suv obyektlarini muhofaza qilish bo'yicha sanitariya qoidalari, normalari va gigiyena normativlari. 2024. xayrullokomilov.uz/kutubxona, material ID 656.",
+  "O'zbekiston Respublikasining «Aholining sanitariya-epidemiologik osoyishtaligi to'g'risida»gi O'RQ-393-son Qonuni, 2015-yil 26-avgust (amaldagi tahrir). lex.uz/uz/docs/-2732587.",
+  "GOST 31862-2012. Ichimlik suvi. Namuna olish. Davlatlararo standart, 2012. xayrullokomilov.uz/kutubxona, material ID 1013.",
+  "Ponomareva L.A., Kazakov E.K., Abdukodirova L.K. va boshq. Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. Toshkent tibbiyot akademiyasi, Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325."
+ ]
+}

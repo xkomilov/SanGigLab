@@ -1,0 +1,108 @@
+{
+ "number": 82,
+ "title": "82. Suvdan sinama olish, yo'llanma varaqasini to'ldirish, suvning fizik, organoleptik, kimyoviy ko'rsatkichlarini aniqlash, quduq suvlarini xlorlash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Suv sifatini baholash namunani to'g'ri olishdan boshlanadi, chunki laboratoriyaga yetkazilgan sinama suvning joyidagi tarkibi va xossalarini saqlab qolishi shart. Sinama olish, tayyorlash, tashish va saqlash tartibi namuna olingan paytdan tahlilgacha uning tarkibi o'zgarmasligini ta'minlashi va hujjatlashtirilishi lozim. Shu sababli sinama olish usuli oldindan belgilanadi. [1, 2].",
+    "Ushbu mavzuda sinama olish joylari, idish va kranni tayyorlash, kimyoviy va bakteriologik tahlil uchun namuna olish, yo'llanma varaqasini to'ldirish, suvning organoleptik, fizik va kimyoviy ko'rsatkichlari hamda quduq suvlarini dezinfeksiya qilish va xlorlash masalalari ketma-ket yoritiladi, ko'rsatkichlar amaldagi milliy standart bo'yicha keltiriladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Sinama olish joylari va ketma-ketligi",
+   "content": [
+    "Sinama olish joyi va vaqti tahlil maqsadiga qarab suv ta'minoti tizimining eng xarakterli nuqtalarida belgilanadi: taqsimlash tarmog'iga kirishdan oldin, nasos stansiyasidan eng uzoq nuqtalarda, tarmoqning baland va berk uchastkalarida hamda suv sifati shubha uyg'otgan joylarda. Sinama suv sarfi eng katta davrda olinadi. Joy sxemada belgilanadi. [2].",
+    "Bir nuqtada turli maqsadlar uchun sinama olinganda birinchi navbatda bakteriologik tahlil uchun suv olinadi. Mikrobiologik ko'rsatkichlar uchun metall kran yonayotgan spirtli tampon bilan kuydirilib, plastmassa kran esa 70 foizli etil spirti bilan dezinfeksiya qilinadi, so'ngra suv kamida 10 daqiqa oqiziladi, bu muddat yo'llanmaga yoziladi [2]."
+   ]
+  },
+  {
+   "heading": "Kimyoviy va bakteriologik tahlil uchun sinama",
+   "content": [
+    "Kimyoviy tahlil uchun sinama kimyoviy chidamli shisha yoki suv bilan aloqa qilishga ruxsat etilgan polimer idishlarga olinadi, organik moddalar uchun esa faqat shisha idish qo'llanadi. Bir martalik bo'lmagan idish sinama olishdan oldin tekshiriladigan suv bilan kamida ikki marta chayiladi va yuqorigacha to'ldiriladi. Idish toza bo'lishi shart. [2].",
+    "Bakteriologik tahlil uchun hajmi kamida 500 sm3 bo'lgan, zich yopiladigan, sterillashga chidamli shisha idishlar ishlatiladi, idishni chayish esa ruxsat etilmaydi. Suv kimyoviy moddalar bilan zararsizlantirilgan bo'lsa, idishga sterillashdan oldin 500 sm3 suvga 10 mg natriy tiosulfat kiritiladi, tiqin va suv sathi orasida bo'sh joy qoldiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Sinamani tashish va saqlash",
+   "content": [
+    "Tahlil sinama olingan kuni o'tkazilishi kerak, imkon bo'lmasa sinama sovitiladi yoki konservatsiya qilinadi. Bakteriologik sinamalar sovutgichli konteynerlarda 4-10 darajada tashiladi, sinama olingan paytdan tahlil boshlanishigacha o'tgan vaqt olti soatdan oshmasligi lozim, sovuq davrda esa muzlab qolishdan himoya qilinadi. Harorat tashish davomida kuzatib boriladi. Idishlar toza va mahkam yopilgan holda yetkaziladi. [2].",
+    "Saqlash sharoiti yorug'lik va yuqori harorat ta'sirini istisno etishi kerak, sinamalarni kimyoviy moddalar bilan birga saqlash taqiqlanadi. Konservatsiya usuli ko'rsatilgan yo'llanma sinama bilan birga laboratoriyaga topshiriladi, sinama qabul qilinishi bilan esa uning kelgan vaqti va holati yozib qo'yiladi. Bu talab natija ishonchliligini saqlaydi. Bunda sinamalar yetkazish vaqti ham qayd etiladi. [2]."
+   ]
+  },
+  {
+   "heading": "Sinama olish davriyligi va soni",
+   "content": [
+    "Sinama olish davriyligi va soni xizmat ko'rsatilayotgan iste'molchilar soniga, tarqatiladigan suv hajmiga, xom suv sifatiga, tozalash usuliga va tarmoqning murakkabligiga bog'liq. Shu omillar hisobga olinib, sinama olish dasturi tuziladi, tarmoq murakkab bo'lsa nuqtalar soni ko'paytiriladi. Shuningdek aniqlanadigan ko'rsatkichlarning xususiyati ham hisobga olinadi, chunki ular tekshiruv hajmini belgilaydi. [2].",
+    "Taqsimlash tarmog'idan har oyda olinadigan sinamalarning eng kam soni xizmat ko'rsatiladigan aholiga qarab belgilanadi: 10 ming kishigacha 2 ta, 10-20 ming kishiga 10 ta, 20-50 ming kishiga 30 ta, 50-100 ming kishiga 100 ta, 100 ming kishidan ortiq bo'lsa 200 ta. Sinamalar oy davomida tekis taqsimlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Yo'llanma varaqasi mazmuni",
+   "content": [
+    "Sinama bilan birga laboratoriyaga yo'llanma varaqasi topshiriladi. Unda sinama olish maqsadi, sinama olingan joyning nomi va joylashuvi, sana, boshlanish va tugash vaqti, havo va suv harorati, suvni tayyorlash bosqichi, ya'ni zararsizlantirish, oksidlanish yoki yumshatish kabi ishlov turlari ko'rsatiladi. Bu ma'lumotlar xarakterli sharoitni tasdiqlaydi. Ma'lumotlar to'liq bo'lishi shart. [2].",
+    "Yo'llanmada sinama olish usuli, konservatsiya usuli, ishlatilgan uskuna va idish materiali, joyida aniqlangan ko'rsatkichlar yoziladi. Hujjat sinamani olgan shaxsning lavozimi, ismi-sharifi va imzosi bilan yakunlanadi, shu ma'lumotlar tahlil natijasini aniq sinamaga bog'lash imkonini beradi. Yo'llanma shaklining aniq raqami bu ko'rsatkich bo'yicha hujjatda topilmadi. Imzolar o'qiladigan shaklda qo'yiladi. [2]."
+   ]
+  },
+  {
+   "heading": "Yo'llanma varaqasini to'ldirish tartibi",
+   "content": [
+    "Yo'llanma sinama olinayotgan joyda to'ldiriladi, barcha bandlar tartib bilan kiritiladi va bo'sh qatorlar qoldirilmaydi. Joyida o'lchanadigan ko'rsatkichlar, masalan suv harorati, hid va qoldiq xlor, aniqlangan vaqt va usul bilan birga yoziladi, yozuvlar to'liq, aniq va o'qiladigan bo'lishi talab etiladi. Bunday tartib kechiktirib to'ldirishdan kelib chiqadigan xatolarning oldini oladi. [2].",
+    "Sinama olish jarayonidagi har qanday chetlanish, masalan oqizish muddatining qisqartirilishi yoki idish turining almashtirilishi, hujjatda ko'rsatilishi shart. Yo'llanma tahlil bayonnomasi bilan birga saqlanadi, shu tartib natijaning kelib chiqishini kuzatib borish va keyinchalik tekshirish imkonini beradi. Yo'llanma saqlanadi va tekshiruv uchun taqdim etiladi. Yozuvlar o'chirilmaydi, tuzatish imzo bilan tasdiqlanadi. [2]."
+   ]
+  },
+  {
+   "heading": "Organoleptik ko'rsatkichlar",
+   "content": [
+    "Suvning organoleptik ko'rsatkichlariga ta'm, hid, rangdorlik va loyqalik kiradi, ular odam sezgi a'zolari yoki oddiy asboblar bilan baholanadi. Ichimlik suvi epidemik jihatdan xavfsiz, kimyoviy tarkibi bo'yicha zararsiz bo'lishi bilan birga yoqimli organoleptik xususiyatlarga ega bo'lishi kerak. Shu sababli ularni baholash sanitariya nazoratining tarkibiy qismi hisoblanadi. [1].",
+    "Hid, ta'm, rangdorlik va loyqalik standartlashtirilgan usullar bilan aniqlanadi. Hid va ta'm ballarda, loyqalik mg/dm3 da, rangdorlik daraja shkalasida ifodalanadi. Bu ko'rsatkichlar sinama olingandan keyin imkon qadar tez aniqlanadi, chunki saqlash davomida suvning organoleptik xossalari o'zgarishi mumkin. Natijalar bayonnomaga kiritiladi va saqlanadi. Shu bois ularni tezkor tekshirish talab etiladi. [1]."
+   ]
+  },
+  {
+   "heading": "Organoleptik ko'rsatkichlar me'yori",
+   "content": [
+    "Ichimlik suvida ta'm va hid 2 balldan oshmasligi kerak. Loyqalik 1,5 mg/dm3 dan, rangdorlik esa 20 darajadan oshmaydi. Suv zararsizlantirilishining kafolatlangan ishonchliligida loyqalik 2,0 mg/dm3 gacha, yuqori rangli suvlarda rangdorlik 25 darajagacha ruxsat etiladi. Shuning uchun baholashda natijalar aynan shu chegaraviy qiymatlar bilan taqqoslanadi va xulosa shunga qarab yoziladi. [1].",
+    "Organoleptik me'yordan vaqtincha chetlanishga faqat ob'ektiv tabiiy sharoit yoki avariya holatida, aholi salomatligiga zarar yetkazmagan taqdirda yo'l qo'yiladi. Me'yordan oshish aniqlansa, takroriy sinama olinadi va ifloslanish sababi, jumladan zararsizlantirish jarayoni yoki tarmoq holati tekshiriladi, aholi esa o'z vaqtida xabardor qilinadi. Bu talab xavfsizlikni ta'minlaydi. [1, 2]."
+   ]
+  },
+  {
+   "heading": "Fizik va kimyoviy ko'rsatkichlar",
+   "content": [
+    "Suvning fizik va umumiy kimyoviy ko'rsatkichlariga vodorod ko'rsatkichi, umumiy minerallanish, temir va umumiy qattiqlik kiradi. Ichimlik suvida pH 6-9 oralig'ida, umumiy minerallanish 1000 mg/dm3, temir 0,3 mg/dm3, umumiy qattiqlik 7 mg-ekv/dm3 dan oshmasligi lozim. Bu qiymatlar suv turi va tozalash usuliga qarab belgilanadi, shuning uchun suv manbasi ham aniq ko'rsatiladi. [1].",
+    "Maxsus tozalashsiz suv beradigan suv quvurlari uchun minerallanish 1500 mg/dm3 gacha, qattiqlik 10 mg-ekv/dm3 gacha ruxsat etiladi. Ko'rsatkichlar standartlashtirilgan usullar bilan aniqlanadi, natijalar bayonnomaga kiritiladi va suv turi hamda tozalash usuliga mos chegara bilan solishtirilib, xulosa chiqariladi. Ko'rsatkichlar bo'yicha o'lchash birligi har bir qiymatga mos tanlanadi. [1]."
+   ]
+  },
+  {
+   "heading": "Quduq suvlarining sanitariya holati",
+   "content": [
+    "Markazlashmagan suv ta'minotida eng ko'p tarqalgan suv olish inshootlari shaxta va quvurli quduqlar hisoblanadi. Shaxta quduq ifloslanishdan himoyalanishi uchun uning boshi yer yuzasidan kamida 0,7-0,8 m yuqorida bo'lishi va qopqoq bilan yopilishi kerak. Bunday tuzilma quduqni ifloslanishdan va begona narsalar tushishidan saqlaydi. Qopqoq quduqni begona narsalar tushishidan saqlaydi. [3].",
+    "Quduq suvining sifati joyning sanitariya-epidemiologik holatiga mos nazorat qilinadi. Umumiy foydalanishdagi quduqlar suvi tizimli tekshiriladi, me'yordan chetlanish aniqlansa tozalash, yuvish va kerak bo'lsa profilaktik dezinfeksiya o'tkaziladi, natijasi esa dalolatnoma bilan rasmiylashtiriladi. Tadbirlar bajarilishi yozib boriladi. Aniqlangan buzilishlar bo'yicha takroriy tekshiruv belgilanadi va sababi aniqlanadi. [3]."
+   ]
+  },
+  {
+   "heading": "Quduqni dezinfeksiya qilish",
+   "content": [
+    "Quduqni dezinfeksiya qilish zarurati sanitariya-epidemiologiya markazlari tomonidan belgilanadi: ichak infeksiyalari tarqalganda yoki quduqqa oqova va najas tushganda, shuningdek yangi quduq qurilgach yoki tozalash va ta'mirlashdan keyin profilaktik maqsadda. Ko'pincha xlorli ohak yoki kalsiy gipoxlorit tuzi ishlatiladi. Boshqa ruxsat etilgan dezinfeksiya vositalari ham qo'llanishi mumkin. [3].",
+    "Epidemik ko'rsatkich bo'yicha dezinfeksiya dastlabki dezinfeksiya, tozalash va takroriy dezinfeksiyadan iborat. Shaxta devori 5 foizli xlorli ohak yoki 3 foizli kalsiy gipoxlorit eritmasi bilan 1 m2 ga 0,5 l hisobida sepiladi, suvga esa 1 litrga 100-150 mg faol xlor solinib, quduq 1,5-2 soatga yopiladi [3]."
+   ]
+  },
+  {
+   "heading": "Quduq suvini xlorlash va nazorat",
+   "content": [
+    "Takroriy dezinfeksiyada eritma kiritilgach suv 10 daqiqa aralashtiriladi, quduq yopiladi va keyin qoldiq xlor sifat jihatdan hid bo'yicha yoki yodometrik usulda aniqlanadi. Qoldiq xlor bo'lmasa, dastlabki miqdorning 0,25-0,3 qismi qo'shilib 3-4 soat ushlab turiladi, so'ng o'tkir hid yo'qolguncha suv chiqarib tashlanadi. Natija jurnalga yoziladi. [3].",
+    "Suvni doimiy xlorlash dozalovchi patron yordamida amalga oshiriladi, patron quduqda tubidan 20-50 sm balandlikda osiladi va qoldiq xlor 0,5 mg/l darajasida saqlanadi. Taxminan 30 kundan keyin xlor tugaydi, patron bo'shatilib, yuviladi va qayta to'ldiriladi, samaradorlik qoldiq xlor miqdori bo'yicha baholanadi. Natijalar yozib boriladi. Yozuvlar keyingi nazorat uchun saqlanadi. [3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Suvdan sinama olish tahlil maqsadiga mos joyda, tayyorlangan kran va idishlarda, belgilangan muddatda tashish bilan o'tkazilib, yo'llanma varaqasida to'liq rasmiylashtiriladi. Organoleptik, fizik va kimyoviy ko'rsatkichlar standart me'yorlar bilan solishtiriladi, quduq suvlari esa xlorli preparatlar bilan dezinfeksiya qilinib, qoldiq xlor bo'yicha nazorat qilinadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish (O'zDSt 950:2011 o'rniga ishlab chiqilgan; 09.04.2024 yildagi 9/MSt-son buyruq bilan tasdiqlangan). xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "GOST 31862-2012. Ichimlik suvi. Namuna olish. xayrullokomilov.uz/kutubxona, material ID 1013, 2012.",
+  "SanPiN RUz № 0182-05. Markazlashmagan suv ta'minoti suvi sifatiga gigiyenik talablar va manbalarni sanitariya muhofazasi (1-ilova: shaxta quduqlarini dezinfeksiya qilish va ulardagi suvni zararsizlantirish talablari). 2005. xayrullokomilov.uz/kutubxona, material ID 942."
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "number": 143,
+ "title": "143. Qanday moslama inson salomatligiga xavfli ta'sir ko'rsatadi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Inson salomatligiga xavfli ta'sir ko'rsatadigan texnik moslamalar qatoriga ish va maishiy muhitda elektromagnit maydon hosil qiluvchi radioqurilmalar, shaxsiy kompyuterlar, videodispley terminallari va ofis texnikasi kiradi. Ularning zararli ta'siri ko'rinmaydi va sezilmaydi, shu sababli sanitariya me'yorlari bu omillarni o'lchash va cheklash orqali nazorat qiladi, shuning uchun ularni baholash profilaktikaning birinchi bosqichi hisoblanadi [1, 2].",
+    "Ushbu mavzuda xavfli moslamalarning turlari, radiochastotali elektromagnit maydon manbalarining ruxsat etilgan darajalari, ularni o'lchash tartibi, kompyuter va ofis texnikasining zararli omillari, monitor atrofidagi maydon va rentgen nurlanishi cheklovlari hamda himoya choralari ketma-ket ko'rib chiqiladi. Yakunda profilaktika yo'nalishlari ko'rsatiladi va ularning amaliy ahamiyati bayon etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xavfli moslamalar tushunchasi",
+   "content": [
+    "Xavfli moslama deganda ishlash jarayonida inson organizmiga zararli fizikaviy yoki kimyoviy omil chiqaradigan qurilma tushuniladi. Sanitariya qoidalari bunday omillarni radiochastotali elektromagnit maydon, elektrostatik maydon, past quvvatli rentgen nurlanishi, ultrabinafsha va infraqizil nurlanish, havo ionlanishi va ozon bilan bog'laydi, shu sababli ularning xavfi sanitariya talablari bilan cheklanadi [1, 2].",
+    "Moslamaning xavfi uning quvvatiga, ish rejimiga, inson bilan masofasiga va ta'sir davomiyligiga bog'liq. Shu sababli sanitariya nazoratida moslamaning o'zi emas, balki ish joyidagi ta'sir darajasi o'lchanadi va belgilangan ruxsat etilgan maksimal darajalar bilan solishtiriladi, natija esa baholash uchun asos bo'ladi, shu bois ta'sir darajasi muntazam kuzatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Radiochastotali elektromagnit maydon manbalari",
+   "content": [
+    "Radiochastotalar deganda 30 kHz dan 300 GHz gacha bo'lgan chastotalar diapazoni tushuniladi. Bu diapazonda ishlaydigan radiouzatuvchi qurilmalar, antennalar va boshqa nurlanuvchi radiouskunalar elektromagnit maydon hosil qiladi, ularning ta'siri ishchi o'rinlarda ruxsat etilgan maksimal darajalar bilan cheklanadi, shu sababli bunday manbalar sanitariya nazoratining alohida obyekti hisoblanadi [1].",
+    "Elektromagnit maydon zaryadlangan zarralar orasidagi o'zaro ta'sir amalga oshiriladigan modda maxsus shakli sifatida ta'riflanadi, elektr maydon esa uning o'ziga xos ko'rinishidir. Ruxsat etilgan maksimal daraja deb ishchilarga muayyan vaqt yoki butun umr davomida ta'sir qilganda kasallik va avlodga zarar keltirmaydigan eng yuqori daraja aytiladi, shu sababli sanitariya normalari uzoq muddatli ta'sirni ham hisobga oladi [1]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan darajalarning chastotaga bog'liqligi",
+   "content": [
+    "30 kHz-300 MHz chastotalarda maydon elektr va magnit komponentlari intensivligi bilan, 300 MHz-300 GHz chastotalarda esa energiya oqimining zichligi bilan baholanadi. Ish kuni davomida elektr komponentining intensivligi 30 kHz-3 MHz uchun 50 V/m, 3-30 MHz uchun 30 V/m va 30-300 MHz uchun 10 V/m dan oshmasligi kerak, shuning uchun chastotani aniqlash baholashning birinchi bosqichi hisoblanadi [1].",
+    "Magnit komponent 30 kHz-3 MHz chastotalarda 5 A/m dan oshmasligi lozim. Energiya oqimining zichligi 300 MHz-300 GHz diapazonda mikrovatt/sm2 birligida o'lchanadi, ish kuni davomidagi energiya ta'siri esa soat ko'paytmasi bilan hisoblanadi, shuning uchun ta'sir vaqti qisqargan sari ruxsat etilgan daraja oshadi, ya'ni ish vaqti bilan nurlanish darajasi bir-biriga bog'langan [1]."
+   ]
+  },
+  {
+   "heading": "Energiya yuki va mahalliy nurlanish",
+   "content": [
+    "Ish kuni uchun energiya ta'sirining ruxsat etilgan yig'indisi 300 MHz-300 GHz diapazonida 200 mikrovatt/sm2·soat dan oshmasligi kerak. Agar xodim ish kuni davomida turli kuchlanishdagi maydon ta'siriga tushsa, umumiy energiya ta'siri har bir ishchi zonada o'lchangan zichlikni shu zonada o'tkazilgan vaqtga ko'paytirib qo'shish orqali hisoblanadi, va yig'indi belgilangan chegaradan oshmasligi tekshiriladi [1].",
+    "Aylanuvchi yoki skanerlovchi antennalar nurlanishida biologik faollikni kamaytirish koeffitsiyenti 10 ga, qo'llarning mahalliy nurlanishida esa 12 ga teng olinadi. Maydon faqat qo'llarga ta'sir qilsa, energiya oqimining zichligi 5000 mikrovatt/sm2 dan oshmasligi lozim, umumiy hollarda esa chegara 1000 mikrovatt/sm2 ni tashkil etadi, chunki bunday nurlanish uzluksiz nurlanishga qaraganda kamroq biologik ta'sir ko'rsatadi [1]."
+   ]
+  },
+  {
+   "heading": "Maydon darajasini o'lchash tartibi",
+   "content": [
+    "Elektromagnit maydon darajalari nazorati nurlanuvchi radioqurilmalar joylashgan joylarda o'tkaziladi va yiliga kamida bir marta, shuningdek yangi qurilma ishga tushirilganda, ish rejimi o'zgartirilganda, ta'mirdan keyin, ish o'rinlari attestatsiyasida, mahsulot sertifikatlashda va sanitariya-epidemiologik xulosa berishda qaytariladi, shu yo'l bilan har bir o'zgarishdan keyin xavfsizlik qayta tasdiqlanadi [1].",
+    "Ishlab chiqarish xonalarida har bir nazorat nuqtasida o'lchash polidan 0,5 m, 1 m va 1,7 m balandliklarda, operator o'tirib ishlasa 0,5 m, 1 m va 1,2 m balandliklarda bajariladi. Har bir nuqtada uchta mustaqil o'lchash olib boriladi va ularning eng yuqori qiymati natija sifatida qabul qilinadi, bu usul maydon notekisligini hisobga olishga imkon beradi [1]."
+   ]
+  },
+  {
+   "heading": "Nazoratdan ozod qilinadigan qurilmalar",
+   "content": [
+    "Ish sharoitida ishlatiladigan elektromagnit maydon hosil qiluvchi qurilmalar ochiq to'lqin o'tkazgich, antenna yoki fazoga nurlanish uchun mo'ljallangan boshqa element orqali ishlamasa va pasport bo'yicha maksimal quvvati chegaradan oshmasa, o'lchov nazoratiga olinmaydi. Bu miqdorlar chastotaga qarab farqlanadi, bunday istisno kichik quvvatli qurilmalarni ortiqcha tekshiruvdan ozod qiladi [1].",
+    "Quvvat chegarasi 30 kHz-3 MHz chastotada 5,0 W, 3-30 MHz da 2,0 W va 30 MHz-300 GHz da 0,2 W ni tashkil etadi. Shu sababli kichik quvvatli maishiy va ofis qurilmalari uchun alohida o'lchash talab qilinmaydi, yuqori quvvatli radiouskunalar esa majburiy nazoratga tortiladi, shu bilan nazorat resurslarini xavfi yuqori obyektlarga yo'naltirish imkonini beradi [1]."
+   ]
+  },
+  {
+   "heading": "Ishchilarni elektromagnit maydondan himoya qilish",
+   "content": [
+    "Xodimlarni radiochastotalar elektromagnit maydonining salbiy ta'siridan himoya qilish tashkiliy, muhandislik, texnik, davolash va profilaktika choralari bilan ta'minlanadi. O'lchash natijalari asosida elektromagnit maydon kuchlanishini o'lchash bayonnomasi tuziladi va ruxsat etilgan darajadan oshgan joylar aniqlanadi, himoya choralari ish joyi sharoitiga qarab tanlanadi [1].",
+    "O'lchash oldidan nurlanish manbasining turi, ishlash chastotalari, quvvati, antennalar parametrlari va fazoviy joylashuvi o'rganiladi, shaxsiy himoya vositalari zarurati aniqlanadi. Ochiq maydonda sanitariya-muhofaza zonasi va qurilish cheklangan maydonlar 3, 6 va 9 m balandliklarda o'lchash asosida belgilanadi, natijada o'lchash rejasi aniq va xavfsiz tuziladi [1]."
+   ]
+  },
+  {
+   "heading": "Kompyuter va ofis texnikasining zararli omillari",
+   "content": [
+    "Kompyuter, videodispley terminali va ofis texnikasi bilan ishlovchilar elektromagnit maydon, past quvvatli rentgen, ultrabinafsha va infraqizil nurlanish, elektrostatik maydon kuchlanishi, havoning ionlanishi, ozon va lazerli printerlarda toner changi ta'siriga uchraydi. Bunga shovqin, elektr toki xavfi va ko'z zo'riqishi ham qo'shiladi, shuning uchun ularning har biri alohida nazoratga muhtoj [2].",
+    "Bu omillarga psixoemotsional zo'riqish, kaft va barmoq mushaklarining tez takrorlanuvchi harakatlari, gipokineziya, majburiy ish holati va monotoniya ham kiradi. Shu sababli kompyuter bilan ishlash bir omilli emas, balki kompleks xavfli ish sifatida baholanadi va sanitariya qoidalari mikroiqlim, yoritilganlik va ish tartibini ham belgilaydi, shu bois ish tartibi va ish joyini to'g'ri tashkil etish muhim [2]."
+   ]
+  },
+  {
+   "heading": "Monitor atrofidagi maydon darajalari",
+   "content": [
+    "Videomonitor sirtidan 50 sm masofada elektr maydon kuchlanishi 5 Gts-2 kGts chastotalarda 25 V/m dan, 2-400 kGts chastotalarda esa 2,5 V/m dan oshmasligi kerak. Magnit komponent bo'yicha 5-400 Gts chastotalarda chegara 5 A/m ni tashkil etadi, bu qiymatlar monitor turidan qat'i nazar tekshiriladi [2].",
+    "Elektr va elektrostatik maydonlarni kamaytirish uchun maxsus himoya ekran filtrlari qo'llanadi, ular displey ekraniga zich o'rnatilishi, ishonchli erga ulanishi va har kuni ekran kabi changdan tozalanishi lozim. Shu tariqa foydalanuvchining monitorga yaqin masofadagi maydon ta'siri sezilarli kamayadi, ya'ni himoya vositasining holati ham tekshiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Past quvvatli rentgen nurlanishi",
+   "content": [
+    "Monitordagi nur trubkasi ishlatilmaydigan yumshoq rentgen nurlanishi manbasi hisoblanadi. Himoya samaradorligi va rentgen xavfsizligi nazorati uchun ish o'rinlarida hamda qurilma korpusining bir necha nuqtasida o'lchash o'tkaziladi, bunda ekran sirti va undan 10 sm masofadagi nurlanish quvvati cheklanadi, shu tariqa foydalanuvchi nurlanishdan himoyalanganligi tekshiriladi [2].",
+    "O'lchashlar kompyuter texnikasi yoqilganda hamda 30 va 60 daqiqadan keyin bajariladi, ish o'rinlarida ekspozitsion doza quvvati nazorati esa yiliga kamida ikki marta o'tkaziladi. Shuningdek binolardagi radon va toronning o'rtacha yillik ekvivalent muvozanat konsentratsiyasi ham belgilangan chegaradan oshmasligi kerak, shu bois nazorat muntazam o'tkaziladi [2]."
+   ]
+  },
+  {
+   "heading": "Ish tartibi va ko'rish masofasi",
+   "content": [
+    "Videomonitor ekrani ishlovchi ko'zidan optimal masofada, ya'ni 600-700 mm da, ammo 500 mm dan yaqin bo'lmagan joyda turishi kerak. Kompyuter ventilyatori issiq havo va polimer materiallar parchalanish mahsulotlari bilan changni tashqariga chiqaradi, bu havo oqimi yonida o'tirgan xodimning nafas zonasiga tushmasligi lozim, shuningdek ishchi o'rinlar o'zaro belgilangan masofada joylashtiriladi [2].",
+    "Kompyuter texnikasida tanaffussiz uzluksiz ishlash 2 soatdan oshmasligi kerak, tanaffuslar ish boshlangandan 2 soat o'tgach 15 daqiqa, tushlikdan keyin esa har bir soat ishdan so'ng belgilanadi. Tanaffusda ko'z mashqlari va jismoniy harakatlar tavsiya etiladi, bu zo'riqish va gipokineziya ta'sirini kamaytiradi, shu tarzda umumiy ish vaqti ham cheklanadi [2]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim va havo sifati",
+   "content": [
+    "Kompyuter xonalarida sovuq davrda harorat 21-24 °C, nisbiy namlik 40-60 foiz, havo harakati 0,1-0,2 m/s, issiq davrda esa 24-27 °C, 40-60 foiz va 0,3-0,6 m/s bo'lishi talab etiladi. Bu qiymatlarga erishish uchun ishlab chiqarish ventilyatsiyasi va isitish tizimi o'rnatiladi, bu kompyuter xonalarida umumiy komfortni ta'minlaydi [2].",
+    "Kompyuter va ofis texnikasi bilan ishlash joylarida xonalar har kuni ho'l usulda tozalanadi, zararli moddalar miqdori ish zonasi havosi uchun belgilangan ruxsat etilgan miqdordan oshmasligi kerak. Shu bilan toner changi, ozon va issiq havo oqimining zararli ta'siri chegaralanadi, va zararli omillar ta'siri sezilarli kamayadi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Inson salomatligiga xavfli ta'sir ko'rsatadigan moslamalarga radiochastotali elektromagnit maydon manbalari, kompyuter, videodispley terminali va ofis texnikasi kiradi. Ularning xavfi ish joyidagi ta'sir darajasini o'lchash, ruxsat etilgan maksimal darajalar bilan solishtirish, himoya vositalari, ish va dam olish tartibi hamda mikroiqlim nazorati orqali kamaytiriladi, shuning uchun ularni baholash profilaktikaning birinchi bosqichi hisoblanadi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2023-yil 5-dekabrdagi 27-son qarori bilan tasdiqlangan 0060-23-son SanQvaN. Radiochastotalarning elektromagnit maydonlari manbalari bilan ishlashning sanitariya qoidalari va normalari. 2023. (xayrullokomilov.uz/kutubxona, material ID 637)",
+  "SanPiN № 0224-07. Shaxsiy kompyuterlar, videodispley terminallari va orgtexnika bilan ishlashda sanitariya qoidalari va normalari. O'zbekiston Respublikasi, 29.03.2007. (lex.uz/docs/1886332; xayrullokomilov.uz/kutubxona, material ID 805)"
+ ]
+}

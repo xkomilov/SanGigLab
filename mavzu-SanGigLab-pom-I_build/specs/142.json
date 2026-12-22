@@ -1,0 +1,116 @@
+{
+ "number": 142,
+ "title": "142. Atmosfera havosining sanitariya muhofazasiga oid chora-tadbirlar tizimi qanday.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Atmosfera havosining sanitariya muhofazasi aholi yashash joylarida havoni ifloslantiruvchi kimyoviy, biologik va fizikaviy omillarning zararli ta'siridan odamlarni asrashga qaratilgan huquqiy, rejalashtirish, texnologik va nazorat chora-tadbirlari majmuasidir. Bu tizim obyektlar loyihalanishidan to ularning ishlashigacha bo'lgan barcha bosqichlarni qamrab oladi va aholi salomatligini oldindan himoya qiladi, shu sababli u har bir yangi obyekt uchun majburiy hisoblanadi [1, 4].",
+    "Ushbu mavzuda chora-tadbirlar tizimining huquqiy asosi, ruxsat etilgan miqdorlar, obyektlarni joylashtirish tartibi, sanitariya-muhofaza zonalarining o'lchamlari, ularni qisqartirish va kengaytirish shartlari, ko'kalamzorlashtirish talablari, yuqori kuchlanishli tarmoqlar va shovqin bo'yicha cheklovlar hamda laboratoriya nazorati ketma-ket ko'rib chiqiladi, shuningdek tizimning amaliy ahamiyati bayon etiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Sanitariya muhofazasi tushunchasi va maqsadi",
+   "content": [
+    "Atmosfera havosini muhofaza qilishning sanitariya jihati aholi turar joylarini ifloslantiruvchi kimyoviy va biologik moddalardan hamda fizikaviy omillarning zararli ta'siridan himoya qilishni nazarda tutadi. Bu yo'nalishda muhofaza choralari ifloslanish manbasini cheklash, manba bilan turar joy orasida masofa saqlash va ta'sir darajasini nazorat qilishga asoslanadi, ya'ni bu chora-tadbirlar hududiy rejalashtirish bilan uzviy bog'langan [1].",
+    "Tizimning asosiy maqsadi aholi yashash hududlarida havo sifatini belgilangan ruxsat etilgan miqdor darajasida ushlab turish va yangi obyektlar sababli bu darajaning buzilishiga yo'l qo'ymaslikdir. Shu sababli sanitariya muhofazasi alohida bir tadbir emas, balki obyektni joylashtirishdan boshlanadigan uzluksiz jarayon sifatida tashkil etiladi, bu jarayon nazorat bilan uzviy bog'langan [1, 4]."
+   ]
+  },
+  {
+   "heading": "Huquqiy asos",
+   "content": [
+    "Aholining sanitariya-epidemiologik osoyishtaligi to'g'risidagi qonun sanitariya-gigiyena va epidemiyaga qarshi tadbirlarni tashkiliy, ma'muriy, muhandislik-texnik va tibbiy-sanitariya choralari majmuasi sifatida belgilaydi va hududlarning sanitariya muhofazasini alohida modda bilan tartibga soladi. Shu qonun asosida sanitariya qoidalari, normalari va gigiyena normativlari tasdiqlanadi, ya'ni muhofaza tizimi qonun darajasida mustahkamlangan [4].",
+    "Sanitariya-muhofaza zonasiga doir sanitariya qoidalari, normalari va gigiyena normativlari 2025-yil 15-avgustdagi 24-son qaror bilan tasdiqlangan bo'lib, 29.09.2025 dan kuchga kirgan va avvalgi tahrirdagi hujjatlarning kuchini yo'qotgan deb topgan. Ular atmosfera havosiga ifloslantiruvchi moddalar chiqaradigan va fizikaviy zararli ta'sir ko'rsatadigan korxonalarga nisbatan qo'llaniladi, shu bois yangi obyektlar loyihasi ana shu talablarga muvofiq tuziladi [1]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan miqdorlar",
+   "content": [
+    "Atmosfera havosini muhofaza qilishda asosiy mezon ruxsat etilgan miqdordir, ya'ni aholi turar joylarida havodagi kimyoviy va biologik omillarning ruxsat etilgan darajasi. Obyektlarni loyihalash, qurish, rekonstruksiya qilish va foydalanishga qabul qilishda ifloslantiruvchi moddalar bir martalik, o'rtacha sutkalik va yillik ruxsat etilgan miqdordan oshmasligi kerak, shu mezon har bir obyekt uchun alohida tekshiriladi [1, 2].",
+    "Bu miqdorlar aholi yashash punktlarining atmosfera havosidagi zararli va zaharli moddalar, produtsent mikroorganizmlar, bakterial preparatlar va aeroionlar bo'yicha alohida sanitariya normasida berilgan. Shu sababli chiqindilarni loyihalashda ularning havoda tarqalishi hisoblab chiqiladi va olingan natija belgilangan miqdorlar bilan solishtirilib baholanadi, shu bilan loyihaviy qarorlarni xavfsiz tanlashga imkon beradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Omillarning birgalikdagi ta'siri",
+   "content": [
+    "Aholi turar joylari havosida ifloslantiruvchi moddalar va fizikaviy omillarning bir nechtasi bir vaqtda mavjud bo'lsa, ularning birgalikdagi ruxsat etilgan miqdor yig'indisi 0,8 dan oshmasligi kerak. Bu talab kimyoviy, biologik va fizikaviy omillarning har birining laboratoriya ko'rsatkichini tegishli ruxsat etilgan miqdorga nisbatan hisoblash orqali tekshiriladi, shu tarzda umumiy sanitariya xavfi aniqlanadi [1].",
+    "Birgalikdagi ta'sirni hisobga olish muhim, chunki alohida olingan har bir omil me'yor doirasida bo'lsa ham, ular yig'indisi organizmga ko'proq yuklama berishi mumkin. Shu bois sanitariya muhofazasida yagona ko'rsatkichga emas, balki barcha omillarning umumiy ta'siriga qarab xulosa chiqariladi, bu yondashuv aholini ehtiyotkorlik bilan himoya qilishga yordam beradi [1]."
+   ]
+  },
+  {
+   "heading": "Obyekt uchun maydon tanlash",
+   "content": [
+    "Obyektlarni loyihalash, qurish va rekonstruksiya qilish uchun maydon tanlanganda hududdagi havo oqimi va ob-havo sharoitlarining obyektga ta'siri hisobga olinadi. Havo oqimi va ob-havo sharoiti, xususan tumanli ob-havo noqulay bo'lgan hududda 1 va 2-xavflilik sinfiga kiruvchi obyektlarni joylashtirishga yo'l qo'yilmaydi, bu holat loyihalash bosqichidayoq inobatga olinadi [1].",
+    "Sanitariya-muhofaza zonasining masofasini aniqlashda havoga chiqariladigan moddalar va ularning tarqalishi natijasidagi ifloslanish hamda hududdagi atmosfera havosining ifloslanish darajasi bo'yicha laboratoriya-instrumental tekshiruvlar natijalari inobatga olinadi. Masofa shuningdek hududda ustun turuvchi shamol yo'nalishlarini hisobga olib belgilanadi, shunda turar joylar ifloslanishdan ehtiyot qilinadi, shu tarzda zona o'lchami asoslanadi [1]."
+   ]
+  },
+  {
+   "heading": "Sanitariya-muhofaza zonasi masofalari",
+   "content": [
+    "Sanitariya-muhofaza zonasi atmosfera havosini ifloslantiruvchi moddalar va fizikaviy omillar aholi turar joylari uchun belgilangan ruxsat etilgan miqdorgacha kamaytirilishi zarur bo'lgan hududdir. Uning masofasi obyektning xavflilik sinfiga bog'liq: 1-sinf uchun 1000 m, 2-sinf uchun 500 m, 3-sinf uchun 300 m, 4-sinf uchun 100 m va 5-sinf uchun 50 m, qiymat obyektning ifloslantirish darajasiga mos keladi [1].",
+    "Obyektlarning ishlab chiqarish jarayonidagi ifloslantiruvchi omillar maxsus jihozlangan manbalarga, ya'ni quvur, gaz yo'naltiruvchi va ventilyatsiya shaxtasiga hamda bevosita chiqadigan manbalarga, ya'ni deraza va tuynuklarga ajratiladi. Xavflilik sinfi ishlab chiqarish turiga qarab belgilanadi, kimyo, metallurgiya va boshqa tarmoqlar ro'yxati sanitariya qoidalariga ilova qilingan [1]."
+   ]
+  },
+  {
+   "heading": "Zona masofasini qisqartirish shartlari",
+   "content": [
+    "Zona masofasini qisqartirishga ifloslantiruvchi moddalar bir martalik, o'rtacha sutkalik va yillik ruxsat etilgan miqdordan, shovqin esa ruxsat etilgan darajadan yuqori bo'lmaganda yo'l qo'yiladi. Laboratoriya-instrumental tahlil 1 va 2-sinf obyektlarida kamida ellik kun, 3-5-sinf obyektlarida kamida o'ttiz kun davomida o'tkazilgan bo'lishi kerak, o'lchash natijalari esa yozma rasmiylashtiriladi [1, 3].",
+    "Qisqartirish obyektning ixtisosligi va tarkibi o'zgartirilishi hamda ishlab chiqarish quvvati kamaytirilishi natijasida xavflilik sinfi pasayganda, shuningdek ifloslantiruvchi omillarni kamaytirishga qaratilgan texnologik jarayonlar qo'llanganda ham mumkin. Demak, zona o'lchami o'zgarmas emas, balki obyekt faoliyati va o'lchash natijalariga bog'liq, masofa qisqartirilgandan keyin ham nazorat to'xtatilmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Zonani kengaytirish holatlari",
+   "content": [
+    "Zonani 10 barobargacha kengaytirishga turar joylarni shamol yo'nalishiga teskari tomonda joylashtirish imkoni bo'lmaganda yo'l qo'yiladi. Shuningdek ruxsat etilgan miqdor yoki shovqin darajasi oshib ketganda, aholi salomatligiga xavfi yetarlicha o'rganilmagan yangi turdagi ifloslantiruvchi moddalar bilan ishlab chiqarish boshlanganda ham zona kengaytiriladi, shu tarzda zona o'lchami xavfga mutanosib belgilanadi [1, 3].",
+    "Kengaytirish obyekt hududida tumanli ob-havo kabi sharoit tufayli moddalar shamol orqali tez tarqalmasa, hamda havoga chiqariladigan turli zararli moddalarni tozalash usullari bo'lmasa yoki samarasiz bo'lsa ham qo'llanadi. Bunday cheklov noaniq xavfli vaziyatlarda aholini ehtiyot choralari bilan himoya qilishga xizmat qiladi, masofa shu hollarda 10 barobargacha ortishi mumkin [1]."
+   ]
+  },
+  {
+   "heading": "Zonada joylashtirish cheklovlari",
+   "content": [
+    "Sanitariya-muhofaza zonasida aholi turar joylari, oziq-ovqat ishlab chiqaruvchi korxonalar, oziq-ovqat omborxonalari va ichimlik suvi inshootlari joylashtirilishi mumkin emas. Shuningdek maktabgacha ta'lim tashkilotlari, ta'lim va sog'liqni saqlash muassasalari, aholi dam olish joylari hamda sport inshootlarini ham zonada qurish taqiqlanadi, chunki bu obyektlar ifloslangan havodan himoya qilinishi zarur [1].",
+    "Zonaga boshqa obyektlarda mehnat qiladigan xodimlar sog'lig'iga zarar yetkazadigan obyektlar ham joylashtirilmaydi. Joylashtirishga esa xavflilik sinfi past obyektlar, shuningdek obyekt tarkibiga kiruvchi o'quv binolari, ishlab chiqarishga tegishli savdo va umumiy ovqatlanish shoxobchalari, poliklinika va ilmiy-tadqiqot laboratoriyalari ruxsat etiladi, bu istisnolar zona maqsadiga zid kelmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Zonani ko'kalamzorlashtirish",
+   "content": [
+    "Obyekt qurilishi yoki rekonstruksiyasi bilan bir vaqtda zonani ko'kalamzorlashtirish va obodonlashtirish rejasi ishlab chiqilishi shart. Rejaga zonani obodonlashtirish ishlari ham kiritiladi, shu sababli ko'kalamzorlashtirish sanitariya muhofazasining zonadagi doimiy talabi hisoblanadi, va bu talab loyihaning ajralmas qismidir [1].",
+    "Ko'kalamzorlashtirish ulushi xavflilik sinfiga qarab belgilangan: 1-sinf obyektlarida zonaning 40 foizi, 2 va 3-sinflarda 50 foizi, 4 va 5-sinflarda esa 60 foizi ko'kalamzorlashtirilishi va obodonlashtirilishi kerak. Sinf pasaygan sari sanitariya muhofazasi yuklamasi kamayadi, yashil maydon ulushi esa ortadi, bu talab zonaning sanitariya vazifasini kuchaytiradi [1]."
+   ]
+  },
+  {
+   "heading": "Yuqori kuchlanishli elektr tarmoqlari",
+   "content": [
+    "Yuqori kuchlanishli elektr uzatish tarmoqlari yaqinida yashovchi aholini elektr maydoni ta'siridan muhofaza qilish uchun tarmoq radiusi bo'ylab sanitariya-muhofaza zonasi belgilanadi: 1 kV gacha 2 m, 20 kV gacha 10 m, 35 kV gacha 15 m, 110 kV gacha 20 m, 220 kV gacha 25 m, 500 kV gacha 30 m, 750 kV gacha 40 m, 1150 kV gacha 55 m [1].",
+    "Kuchlanishi 500 kV gacha bo'lgan tarmoqdan hosil bo'ladigan elektr maydoni turar joy binolari ichida 0,5 kV/m, turar joy hududida 1 kV/m, avtomobil yo'llarini kesib o'tadigan joylarda 10 kV/m va aholi yashamaydigan hududlarda 20 kV/m dan oshmasligi kerak, magnit maydon esa 80 A/m (100 mkTl) dan yuqori bo'lmasligi lozim [1]."
+   ]
+  },
+  {
+   "heading": "Shovqin va boshqa fizikaviy omillardan muhofaza",
+   "content": [
+    "Atmosfera havosining sanitariya muhofazasi faqat kimyoviy ifloslanishni emas, fizikaviy omillarni ham qamrab oladi. Obyektlarni loyihalash va foydalanishga qabul qilishda ruxsat etilgan shovqin darajasi turar joylar, jamoat binolari, aholi yashash hududlari va dam olish zonalari uchun belgilangan sanitariya qoidalaridan yuqori bo'lmasligi ta'minlanadi, shu sababli ikkala omil bo'yicha ham nazorat o'tkaziladi [1, 3].",
+    "Ruxsat etilgan shovqin darajasi odam organizmining shovqinga sezgir bo'lgan funksional tizimlari va analizatorlarini o'zgartirmaydigan daraja sifatida ta'riflanadi. Shu sababli shovqin manbalari bo'lgan korxonalar uchun zona masofasi shovqin o'lchash natijalari bilan ham tekshiriladi va talab buzilsa, zona kengaytiriladi yoki chora ko'riladi, bu jarayon shovqin o'lchash natijalariga asoslanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya-instrumental nazorat",
+   "content": [
+    "Chora-tadbirlar tizimining ajralmas qismi havo ifloslanish darajasini laboratoriya-instrumental o'lchash orqali tekshirishdir. Zona masofasi hisoblash natijalari va o'lchash ma'lumotlari asosida belgilanadi, aholi turar joylari hududida qo'shimcha ishlab chiqarish obyekti qurish zarur bo'lsa, undan chiqadigan moddalar miqdorini aniqlash uchun tadqiqot o'tkazish majburiydir, shunda zona o'lchami haqiqiy holatga asoslanadi [1].",
+    "Tadqiqot natijalariga qarab zona kengaytirilishi yoki o'zgartirilmasdan qoldirilishi mumkin. Shuningdek ifloslantiruvchi moddalar uchun bir martalik, o'rtacha sutkalik va yillik ruxsat etilgan miqdorlar bo'yicha o'lchash natijalari yig'ilib, aholi turar joylari uchun belgilangan miqdorlar bilan solishtiriladi, natijalar tizimli nazorat uchun asos bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Atmosfera havosining sanitariya muhofazasi tizimi ruxsat etilgan miqdorlarga rioya etish, birgalikdagi ta'sirni 0,8 dan oshirmaslik, obyektni qulay joyda joylashtirish, xavflilik sinfiga mos 1000, 500, 300, 100 va 50 metrli sanitariya-muhofaza zonasini saqlash, uni ko'kalamzorlashtirish va laboratoriya nazorati orqali tasdiqlashga asoslanadi, bu chora-tadbirlar aholi salomatligini oldindan himoya qiladi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 15-avgustdagi 24-son qarori bilan tasdiqlangan 0103-25-son SanQvaN. Sanitariya-muhofaza zonasiga doir sanitariya qoidalari, normalari va gigiyena normativlari. 2025. (xayrullokomilov.uz/kutubxona, material ID 675)",
+  "SanQvaN 0053-23. Aholi yashash punktlarining atmosfera havosidagi zararli va zaharli moddalar, produtsent mikroorganizmlar, bakterial preparatlar va aeroionlarning ruxsat etilgan gigiyenik me'yorlari. Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi, 2023. (xayrullokomilov.uz/kutubxona, material ID 628)",
+  "SanQvaN 0008-20. Turar joylarda, jamoat binolarida, aholi yashash hududlarida va dam olish zonalarida ruxsat etilgan shovqin darajasining sanitariya qoidalari va me'yorlari. O'zbekiston Respublikasi, 2020. (xayrullokomilov.uz/kutubxona, material ID 879)",
+  "O'zbekiston Respublikasining «Aholining sanitariya-epidemiologik osoyishtaligi to'g'risida»gi O'RQ-393-son Qonuni, 2015-yil 26-avgust. lex.uz/docs/-2732587, 2015."
+ ]
+}

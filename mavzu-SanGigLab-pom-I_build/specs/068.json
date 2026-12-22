@@ -1,0 +1,102 @@
+{
+ "number": 68,
+ "title": "68. Past havo harakati tezligi qaysi asboblarda o'lchanadi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havo harakati tezligi mikroiqlimning asosiy ko'rsatkichlaridan biri bo'lib, inson tanasining konvektiv issiqlik yo'qotishini va sovuqni his etishini belgilaydi. Yopiq xonalarda bu tezlik juda kichik bo'ladi, shu sababli oddiy parrakli asboblar ishlamaydi va sezgir maxsus o'lchash vositalari qo'llanadi. O'lchash asbobining to'g'ri tanlanishi natijaning ishonchliligini ta'minlaydi [1, 3].",
+    "Ushbu mavzuda past tezlikning chegarasi, elektroanemometr, termoanemometr va katatermometrning tuzilishi hamda ishlash tamoyili, hisoblash formulalari, ruxsat etilgan xatolik, o'lchash nuqtalari va natijani baholash tartibi ketma-ket ko'rib chiqiladi. Ko'rsatkichlar amaldagi sanitariya normalari va qurilish qoidalari asosida bayon etiladi. Bunda o'lchash usullari ham alohida yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Past tezlik chegarasi",
+   "content": [
+    "Havo harakatining 0,3 m/s dan kam tezliklari, ayniqsa xonada turli yo'nalishdagi oqimlar mavjud bo'lganda, past tezlik hisoblanadi. Bunday sharoitda parrakli anemometrning rotori oqim kuchi yetmagani sababli aylanmaydi yoki noto'g'ri qiymat beradi. Shuning uchun alohida turdagi asboblar tanlanadi, bunday sharoit xonalarda keng uchraydi va alohida e'tibor talab qiladi [1].",
+    "Past tezliklarni o'lchash uchun elektroanemometrlar hamda silindrsimon yoki sharsimon katatermometrlar qo'llanadi. Ishlab chiqarish xonalarida tezlik ko'pincha shu oraliqda bo'lgani uchun aynan shu asboblar sanitariya amaliyotida asosiy hisoblanadi. Parrakli anemometrlar esa kattaroq tezliklar uchun ajratilgan va bu masala alohida ko'riladi, shu asboblar past tezlikni o'lchashda eng ko'p qo'llanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Elektroanemometr",
+   "content": [
+    "Elektroanemometr havo oqimi ta'sirida qizdirilgan datchikning sovishiga asoslangan elektr o'lchash asbobidir. Oqim tezligi oshganda datchik harorati va uning elektr qarshiligi o'zgaradi, bu o'zgarish shkalada tezlik birligida ko'rsatiladi. Asbob rotorli qismlarga ega bo'lmagani uchun kuchsiz oqimlarni ham sezadi, shu sababli u xonalardagi sust oqimlarni o'lchashga qulaydir [1].",
+    "Qurilish xavfsizligi qoidalarida elektroanemometrning o'lchash oralig'i 0 dan 5 m/s gacha ko'rsatilgan. Shu diapazon yopiq xonalardagi havo harakatini baholash uchun yetarli bo'ladi, chunki xonalarda tezlik odatda bir necha desimetr sekundga teng. Asbob shkalasi kalibrlangan bo'lishi sharti bilan natija ishonchli hisoblanadi, bu ko'rsatkich asbobning ishlash diapazonini belgilaydi [2]."
+   ]
+  },
+  {
+   "heading": "Termoanemometr EA-2M",
+   "content": [
+    "Termoanemometr EA-2M havo oqimi tezligini ham, haroratini ham o'lchaydigan universal asbob sifatida sanitariya-gigiyenik baholashda ishlatiladi. Uning harorat bo'yicha o'lchash oralig'i 10 dan 60 °C gacha ko'rsatilgan, shu sababli asbob xona mikroiqlimini bir vaqtda baholashga mos keladi. Bir asbobda ikki ko'rsatkich olinadi, bu tezlik va haroratni birga kuzatishga qulaylik yaratadi [2].",
+    "Qurilish xavfsizligi qoidalarida termoanemometrning tezlik bo'yicha o'lchash oralig'i 0,003 dan 5 m/s gacha belgilangan. Bu oraliq oddiy parrakli asbob sezmaydigan juda sust oqimlarni qayd etishga imkon beradi. Yuqori sezgirlik tufayli termoanemometr past tezlikni aniqlashda eng qulay vositalardan biri hisoblanadi, natijalar xona haroratini hisobga olib talqin qilinadi [2]."
+   ]
+  },
+  {
+   "heading": "Katatermometr turlari",
+   "content": [
+    "Katatermometr spirtli shisha termometr bo'lib, uning pastki qismi shar yoki silindr shaklida tayyorlanadi. Shu sababli asbob sharsimon va silindrsimon turlarga bo'linadi. Katatermometr havoning sovituvchi qobiliyatini aniqlaydi va shu orqali havoning juda kichik harakat tezligi baholanadi, shkala belgilari orasida spirt ustuni tushish vaqti o'lchanadi [1, 3].",
+    "Sanitariya amaliyotida katatermometrdan elektr manbasi bo'lmagan yoki elektr asbob qo'llash noqulay bo'lgan sharoitlarda foydalaniladi. Asbob xonadagi harorat, namlik va havo harakati ta'sirida asta sovib, ko'rsatkichni o'zgartiradi. Tezlik bevosita shkaladan emas, sovish vaqtini o'lchab, hisoblash yo'li bilan topiladi, shu tufayli katatermometr sanitariya laboratoriyalarida keng qo'llanadi [3]."
+   ]
+  },
+  {
+   "heading": "Katatermometr bilan o'lchash tartibi",
+   "content": [
+    "Ishdan oldin katatermometr sharchasi qaynoq suvga tushiriladi va yuqoridagi bo'sh idishda spirt yarmigacha ko'tarilgunicha ushlab turiladi. Keyin asbob quruq artiladi va o'lchanadigan nuqtada shtativga osiladi. Bunday tayyorgarlik asbobni boshlang'ich haroratgacha qizdirib, sovish jarayonini bir xil sharoitda boshlashni ta'minlaydi, bu tartib o'lchashning takrorlanuvchanligini ta'minlaydi, shu tariqa o'lchash sharti bir xil bo'ladi [3].",
+    "Asbob sekin sovib borganda spirt ustuni asta pastga tushadi va shkaladagi 38 dan 35 gacha bo'lgan belgilar orasida o'tgan vaqt sekundomer bilan o'lchanadi. Ko'rsatkich barqaror bo'lishi uchun o'lchash shamolsiz va o'zgarmas sharoitda bajariladi. Natija bir necha marta takrorlanib, o'rtacha qiymat olinadi, bunday takrorlash tasodifiy xatolikni kamaytiradi [3]."
+   ]
+  },
+  {
+   "heading": "Hisoblash formulalari",
+   "content": [
+    "Havoning sovitish qobiliyati H = F : a formulasi bilan topiladi, bunda F asbob omili, a esa spirtning tushish vaqti. Bu qiymat havo bilan issiqlik almashinuvining jadalligini ko'rsatadi va tezlikni topish uchun dastlabki miqdor bo'ladi. Bu hisob sovish vaqti qancha qisqa bo'lsa, havo harakati shuncha kuchli ekanini ko'rsatadi [3].",
+    "Havo harakati tezligi V = ((H : Q - 0,2) : 0,4)2 m/s formulasi bilan aniqlanadi, bunda Q katatermometrning o'rtacha harorati 36,5 °C bilan xona havosi harorati orasidagi farq. Shu sababli tezlikni hisoblash uchun xona harorati ham o'lchanadi va jurnalga yoziladi. Hisoblangan natija m/s birligida yoziladi [3]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan xatolik",
+   "content": [
+    "Havo harakati tezligini o'lchash asboblarining ruxsat etilgan xatoligi 0 dan 0,5 m/s gacha oraliqda ±0,05 m/s, 0,5 m/s dan yuqori tezliklarda ±0,1 m/s dan oshmasligi kerak. Past tezliklarda xatolik natijaning nisbiy qiymatiga kuchli ta'sir qiladi, shu sababli sezgir asboblar tanlanadi. Shuning uchun asbob xatoligi har doim e'tiborga olinadi [1].",
+    "Ishlatiladigan asboblar gostlashtirilgan va kalibrlangan bo'lishi, zarur bo'lganda issiqlik nurlanishidan himoyalangan bo'lishi lozim. Tekshiruvdan o'tmagan asbob bilan olingan ko'rsatkich me'yor bilan solishtirish uchun yaroqsiz hisoblanadi. Kalibrlash natijalari asbob bilan birga saqlanadi va muddati kuzatib boriladi, shu bilan o'lchash natijalari rasmiy baholash uchun yaroqli bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "O'lchash nuqtalari va balandliklar",
+   "content": [
+    "Havo harakati tezligi maydoni 100 m2 gacha bo'lgan xonada kamida 4 nuqtada, 101-400 m2 xonada kamida 8 nuqtada o'lchanadi. Maydoni 400 m2 dan katta xonalarda nuqtalar orasidagi masofa 10 m dan oshmasligi kerak. Nuqtalar xona bo'ylab bir tekis taqsimlanadi, nuqtalarning bunday soni xonadagi tezlik taqsimotini to'liq aks ettiradi [1].",
+    "Ishchi zonaning vertikal bo'yicha farqini aniqlash uchun tezlik poldan yoki ish maydonchasidan 0,1; 1,0 va 1,7 m balandliklarda tanlab o'lchanadi. Har bir balandlikdagi qiymat ruxsat etilgan chegaraga mos kelishi shart. Asbob ish joyida xodimning tanasi oqimni to'smaydigan tarzda joylashtiriladi, bu tartib xona balandligi bo'yicha tezlik farqini aniqlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Ofis va kompyuter xonalaridagi qiymatlar",
+   "content": [
+    "Kompyuter va ofis texnikasi bilan ishlaydigan xonalarda sovuq davrda havo harakati tezligi 0,1-0,2 m/s, issiq davrda 0,3-0,6 m/s bo'lishi belgilangan. Bunday qiymatlar aynan past tezlik oralig'iga to'g'ri keladi, shuning uchun nazorat uchun elektroanemometr yoki termoanemometr qo'llash zarur. Shu sababli nuqtalarda o'lchash natijalari ko'rsatilgan chegara bilan taqqoslanadi [4].",
+    "Sovuq davrda tezlikning oshishi shamollash va sovuq his etish xavfini oshiradi, past tezlik esa havoning turib qolishiga olib keladi. Shu bois o'lchash natijalari davr va ish toifasiga mos oraliq bilan taqqoslanadi. Chetga chiqish aniqlansa, ventilyatsiya va isitish tizimlari sozlanadi, shu tariqa xonada qulay sharoit saqlanadi [4]."
+   ]
+  },
+  {
+   "heading": "Xonadagi oqimlarni baholash",
+   "content": [
+    "Xonada turli yo'nalishdagi oqimlar bo'lsa, yo'nalishni sezmaydigan katatermometr o'rtacha sovituvchi ta'sirni beradi, elektr datchikli asbob esa nuqtadagi tezlikni ko'rsatadi. Shu sababli bir xil nuqtada ikki turdagi asbob qo'llash natijani solishtirish va tekshirish imkonini beradi. Bunday yondashuv oqimlarning murakkab taqsimotini aniqlashga yordam beradi, bu tarzda oqim xarakteri aniqlanadi [1, 3].",
+    "Oqimlar ko'pincha deraza, eshik, isitish asboblari va ventilyatsiya teshiklari yaqinida paydo bo'ladi. Bunday manbalardan eng yaqin va eng uzoq nuqtalarda o'lchash o'tkaziladi. Natijada tezlik taqsimoti to'liq ko'rinadi va gigiyenik baho asosli bo'ladi, bunday nuqtalar eng noqulay sharoitni ko'rsatadi, shuning uchun o'lchash ular atrofida ham o'tkaziladi va oqimning haqiqiy ko'rinishi aniqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Natijalarni qayd etish",
+   "content": [
+    "O'lchash bayonnomasiga sana, joy, o'lchash balandligi, asbob turi va raqami, kalibrlash holati, havo harorati hamda topilgan tezlik yoziladi. Shu ma'lumotlar tufayli o'lchashni qayta takrorlash va boshqa o'lchash bilan solishtirish mumkin bo'ladi. Natija m/s birligida beriladi, bayonnoma ish joyi sharoitini baholash uchun asos bo'ladi, shu sababli natija birligi doim ko'rsatiladi [1].",
+    "Barcha o'lchangan mikroiqlim parametrlari me'yorlangan chegarada bo'lgan taqdirdagina gigiyenik talab bajarilgan hisoblanadi. Biror ko'rsatkich chetga chiqsa, sabab aniqlanadi va tuzatish choralari belgilanadi. Tuzatishdan keyin takroriy o'lchash o'tkaziladi va natija xulosaga kiritiladi, bu tartib mehnat sharoitini bosqichma-bosqich yaxshilashga imkon beradi, shuningdek natijalar keyingi nazorat uchun saqlab qo'yiladi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Past havo harakati tezligi, ya'ni 0,3 m/s dan kam tezliklar, elektroanemometrlar, termoanemometrlar (EA-2M) hamda sharsimon va silindrsimon katatermometrlar yordamida o'lchanadi. Asbob kalibrlangan bo'lishi, xatolik 0,5 m/s gacha ±0,05 m/s dan oshmasligi va nuqtalar soni xona maydoniga mos bo'lishi shart. Shunda natija me'yor bilan ishonchli solishtiriladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN № 0324-16. Ishlab chiqarish xonalari mikroiqlimini sanitar-gigiyenik normativlari. O'zbekiston Respublikasi Bosh davlat sanitariya shifokori, 2016. xayrullokomilov.uz/kutubxona, material ID 648.",
+  "QMQ 3.01.02-00. Qurilishda havfsizlik texnikasi (9-ilova). O'zbekiston Respublikasi Davlat arxitektura va qurilish qo'mitasi, 2000. xayrullokomilov.uz/kutubxona, material ID 1077.",
+  "Ponomareva L.A., Kazakov E.K., Abdukodirova L.K. va boshq. Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. Toshkent tibbiyot akademiyasi, Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325.",
+  "SanPiN 0224-07. Shaxsiy kompyuterlar, videodispley terminallari va ofis texnikasida ishlashda sanitariya qoidalari va normalari (29.03.2007). xayrullokomilov.uz/kutubxona, material ID 805, 2007."
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "number": 93,
+ "title": "93. Suvning kimyoviy tarkibini aniqlash: ishqoriyligi, qattiqligi, oksidlanishi, xloridlar, sulfatlar, azot birikmalarini aniqlash, suvda erigan kislorod miqdoriga baho berish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Suvning kimyoviy tarkibi uning ichimlik va xo'jalik maqsadlariga yaroqliligini, organoleptik xususiyatlarini hamda aholi salomatligiga ta'sirini belgilaydi. Ishqoriylik, qattiqlik, oksidlanuvchanlik, xloridlar, sulfatlar, azot birikmalari va erigan kislorod miqdori suv sifatining asosiy sanitariya-kimyoviy ko'rsatkichlari hisoblanib, laboratoriya nazoratida muntazam aniqlanadi. Ularning o'zgarishi suv manbasidagi ifloslanishning birinchi belgisi bo'lishi mumkin [1, 2, 6].",
+    "Ushbu mavzuda har bir ko'rsatkichning gigiyenik ahamiyati, ruxsat etilgan qiymati va laboratoriyada aniqlash usuli ketma-ket bayon etiladi. Shuningdek, namuna olish tartibi, ko'rsatkichlar o'rtasidagi o'zaro bog'liqlik va sanitariya xulosasi uchun natijalarning majmuaviy talqin qilinishi hamda xulosa rasmiylashtirilishi ko'rib chiqiladi [1, 2, 3, 4, 5, 6, 7]."
+   ]
+  },
+  {
+   "heading": "Kimyoviy tahlilning maqsadi",
+   "content": [
+    "Suvning kimyoviy tahlili ichimlik suvining toksikologik jihatdan zararsizligini, yoqimli organoleptik xususiyatlarga egaligini va organik ifloslanish belgilari yo'qligini tasdiqlashga qaratilgan, shuning uchun u har bir manba bo'yicha alohida bajariladi. Topilgan qiymatlar ruxsat etilgan qiymatlar bilan solishtirilib, suv iste'molga yaroqli yoki yaroqsiz deb baholanadi va keyingi sanitariya choralari aniqlanadi [2, 6].",
+    "Yer usti va yer osti suv obyektlarini baholashda ham aynan shu ko'rsatkichlar qo'llanadi, chunki mineralizatsiya, sulfat, xlorid, oksidlanuvchanlik va ammoniy azoti ifloslanish darajasini aks ettiradi. Ularning ortishi oqova suv, go'ng yoki sanoat chiqindilari ta'sirida yuz berishi mumkin, shuning uchun nazorat bahor va kuz mavsumlarida hamda ifloslanish xavfi oshganda muntazam o'tkaziladi [1, 6]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va saqlash",
+   "content": [
+    "Kimyoviy tahlil uchun namuna toza shisha yoki ruxsat etilgan polimer idishga olinadi, idish oldindan tahlil qilinadigan suv bilan chayiladi. Qattiqlik va xloridlarni aniqlash uchun kamida 250 sm3, sulfatlar uchun kamida 500 sm3 suv zarur bo'lib, bu ko'rsatkichlar uchun namuna konservatsiya qilinmaydi [3, 4, 5, 7].",
+    "Namuna olinganda idish to'ldirilib, qopqog'i zich yopiladi va tegishli akt rasmiylashtiriladi. Aktda olish maqsadi, joyi, sanasi, vaqti, suvga ishlov bosqichi hamda namuna olgan shaxsning imzosi qayd etiladi. Shu sababli natijani aniq joy va vaqtga bog'lash hamda tahlil sharoitini keyinchalik tiklash hamda takroriy tekshiruvlar bilan solishtirish mumkin bo'ladi [7]."
+   ]
+  },
+  {
+   "heading": "Ishqoriylik",
+   "content": [
+    "Suvning ishqoriyligi undagi gidrokarbonat, karbonat va gidroksid ionlarining umumiy miqdorini ifodalaydi va mg-ekv/dm3 hisobida o'lchanadi. Tabiiy suvlarda uni asosan kalsiy va magniy gidrokarbonatlari belgilaydi, shu sababli ko'rsatkich qattiqlik hamda pH bilan bog'liq. Ichimlik suvi uchun alohida chegara yo'q, pH esa 6 dan 9 gacha bo'lishi kerak [2, 6].",
+    "Gidrokarbonat ishqoriylik 100 ml suvga 2-3 tomchi metiloranj qo'shib, 0,1 n xlorid kislota bilan och pushti rang paydo bo'lguncha titrlash yo'li bilan aniqlanadi. Sarflangan kislota hajmi millilitrda mg-ekv/dm3 dagi ishqoriylikka son jihatidan teng bo'lib, titr koeffitsienti birdan farq qilsa, natija unga ko'paytiriladi. Ishqoriylik va qattiqlikni solishtirish doimiy qattiqlikni baholashga imkon beradi [3, 6]."
+   ]
+  },
+  {
+   "heading": "Umumiy qattiqlik",
+   "content": [
+    "Suv qattiqligi kalsiy va magniy tuzlarining miqdori bilan aniqlanadi va mg-ekv/dm3 da ifodalanadi. Ichimlik suvida umumiy qattiqlik 7 mg-ekv/dm3 dan oshmasligi kerak, maxsus tozalashsiz beriladigan quvurlar uchun 10 mg-ekv/dm3 gacha qiymat ruxsat etiladi. Qattiq suv kir yuvish va pishirish sifatini pasaytiradi, qozon va quvurlarda qatlam hosil qiladi [2, 6].",
+    "Qattiqlik kompleksonometrik usulda aniqlanadi: trilon B kalsiy va magniy ionlari bilan mustahkam kompleks hosil qiladi. 100 ml suvga 5 ml ammiakli bufer (pH 10) va 5-7 tomchi qora erioxrom reaktivi qo'shilib, 0,05 n trilon B bilan qizil-vino rangdan ko'k ranggacha titrlanadi, namuna hajmi kamida 250 sm3 [3, 6]."
+   ]
+  },
+  {
+   "heading": "Xloridlar",
+   "content": [
+    "Tabiiy suvlarda xloridlar asosan natriy xlorid ko'rinishida uchraydi va yuqori miqdorda suvga sho'r ta'm beradi. Ichimlik suvida xlorid 250 mg/dm3 dan oshmasligi kerak, maxsus tozalashsiz beriladigan quvurlar uchun 350 mg/dm3 gacha ruxsat etiladi. Manba suvida xloridlarning keskin ko'payishi siydik, go'ng yoki oqova suv bilan ifloslanishdan darak beradi [1, 2, 6].",
+    "Xlorid miqdori 10 mg/dm3 va undan ko'p bo'lganda xlor ioni kumush nitrat eritmasi bilan kaliy xromat indikatori ishtirokida titrlanadi. Taxminiy baholash uchun 5 ml suvga azot kislotasi va kumush nitrat qo'shiladi: kuchsiz oqarish 1-10 mg/dm3, oq cho'kma esa 100 mg/dm3 dan ortiq xloridni ko'rsatadi [4, 6]."
+   ]
+  },
+  {
+   "heading": "Sulfatlar",
+   "content": [
+    "Sulfatlar suvga yer jinslarining erishi va sanoat oqovalari orqali tushadi, yuqori miqdorda achchiq ta'm beradi va ich surish holatlarini keltirib chiqarishi mumkin. Ichimlik suvida sulfat 400 mg/dm3 dan oshmasligi kerak, maxsus tozalashsiz beriladigan quvurlar uchun 500 mg/dm3 gacha ruxsat etiladi. Yer osti suvida 700 mg/dm3 dan yuqori qiymat o'ta kuchli ifloslanishni bildiradi [1, 2, 6].",
+    "Sulfatlarni aniqlashning hakamlik usuli vazn usuli bo'lib, kislotali muhitda sulfat ionlari bariy xlorid bilan bariy sulfat shaklida cho'ktiriladi. Cho'kma filtrlanib, yuviladi, kuydirilib, o'zgarmas massagacha tortiladi. Usul aniqligi plus-minus 2 mg/dm3 bo'lib, boshqa usullar bahsli bo'lganda aynan shu usul qo'llanadi; namuna hajmi kamida 500 sm3 bo'lishi va konservatsiya qilinmasligi shart [5]."
+   ]
+  },
+  {
+   "heading": "Permanganat oksidlanuvchanligi",
+   "content": [
+    "Suvning oksidlanuvchanligi undagi organik moddalarni oksidlash uchun sarflanadigan kislorod miqdori bo'lib, organik ifloslanishning asosiy ko'rsatkichi hisoblanadi. Ichimlik suvida permanganat oksidlanuvchanligi 5,0 mg/dm3 dan oshmasligi kerak, yer usti suv obyektlarida maqbul qiymat 2,0 mg O2/dm3 ga teng. Yer osti suvida 2,0 dan yuqori qiymat ifloslanishni bildiradi [1, 2].",
+    "Permanganat usulida 100 ml suvga 5 ml 25 foizli sulfat kislota va 10 ml kaliy permanganat qo'shilib, qaynagandan keyin 10 daqiqa qaynatiladi. So'ng 10 ml 0,01 n oksalat kislota qo'shilib, issiq eritma permanganat bilan och pushti ranggacha titrlanadi, natija permanganat sarfi va 0,08 omili yordamida mg O2/dm3 da hisoblanadi [6]."
+   ]
+  },
+  {
+   "heading": "Azot birikmalarining ahamiyati",
+   "content": [
+    "Organik moddalar, birinchi navbatda oqsillar parchalanganda dastlab ammiak, so'ng nitritlar va oxirida nitratlar hosil bo'ladi, bu biokimyoviy parchalanish zanjirini aks ettiradi. Shu sababli ammoniy, nitrit va nitrat uchligi suvning organik ifloslanishi va o'z-o'zini tozalash bosqichini ko'rsatuvchi muhim sanitariya-kimyoviy ko'rsatkich hisoblanadi va birgalikda talqin qilinadi, ya'ni bir shaklning o'zi emas, uchala shaklning nisbati baholanadi [1, 6].",
+    "Suvda faqat ammoniy topilsa yangi ifloslanish, nitrit mavjudligi yaqinda sodir bo'lgan ifloslanish, faqat nitratlar esa ilgari bo'lgan ifloslanish belgisidir. Uchala shaklning bir vaqtda uchrashi manbaning doimiy ifloslanishini bildiradi, nitratlar esa azotli o'g'itlar hisobiga ham ko'payishi mumkin, shu sababli nitrat topilganda uning manbasi alohida aniqlanadi [6]."
+   ]
+  },
+  {
+   "heading": "Azot birikmalarining ruxsat etilgan miqdori",
+   "content": [
+    "Ichimlik suvida ammiak (ammoniy) 2,0 mg/dm3, nitritlar 3,0 mg/dm3, nitratlar esa 45,0 mg/dm3 dan oshmasligi kerak. Bu qiymatlar toksikologik ko'rsatkichlar qatoriga kiradi va ularning har biri uchun alohida chegara mavjud, shuning uchun azot birikmalari ichimlik suvining majburiy nazorat ko'rsatkichlari qatorida turadi. Chegaradan oshgan holatda qayta namuna olinib, takroriy tahlil o'tkaziladi [2].",
+    "Yer osti suv obyektlarining sifatini o'rganishda ammoniy azoti ingredientlari, suvning oksidlanuvchanligi, hidi va loyqaligi, umumiy mikroblar hamda laktoza-musbat ichak tayoqchalari soni birga hisobga olinadi. Bunday majmuaviy yondashuv ifloslanish manbasi va davrini aniqroq baholashga imkon beradi, shuningdek yer osti suvidan foydalanish yoki uni zararsizlantirish zarurligini asoslaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Azot birikmalarini aniqlash",
+   "content": [
+    "Aniqlash sifat reaksiyalaridan boshlanadi, so'ng miqdoriy o'lchovga o'tiladi. Nitritlar Gris reaktivi bilan pushti rang beradi, nitritlar ko'p bo'lganda rang qizilga o'tadi, shu sababli rang intensivligi miqdorni taxminan ko'rsatadi. Ammoniy esa fotokolorimetrik usulda ammoniy xlorid eritmalarining kalibrlash qatori yordamida o'lchanadi, bunda har bir bosqich sifat tekshiruvidan so'ng bajariladi [2, 6].",
+    "Kalibrlash grafigi ammiaksiz distillangan suvda tayyorlangan eritmalar asosida tuziladi, namunaning optik zichligi o'lchanib, konsentratsiya grafikdan topiladi, so'ngra natija ruxsat etilgan qiymat bilan solishtiriladi. Nitrat va nitritlar uchun ham namuna rangini standart qator bilan solishtirish qo'llanadi, shu tariqa azot birikmalarining har bir shakli alohida baholanadi [2, 6]."
+   ]
+  },
+  {
+   "heading": "Erigan kislorod",
+   "content": [
+    "Erigan kislorod suvdagi biologik jarayonlar va o'z-o'zini tozalash qobiliyatining ko'rsatkichi bo'lib, organik ifloslanish ortganda kamayadi. Yer usti suv obyektlarida u 4,0 mg O2/dm3 dan kam bo'lmasligi lozim. Baholashda 4,0 dan yuqori qiymat ruxsat etilgan, 3,9-3,0 o'rtacha, 2,9-1,0 normadan yuqori, 1,0 dan past esa normadan juda yuqori ifloslanish hisoblanadi [1].",
+    "Suvdagi kislorod miqdori yodometrik usulda aniqlanadi, namuna havo bilan aralashmasligi uchun idish to'liq to'ldirilib olinadi. Biokimyoviy kislorod sarfi 20 darajada 5 yoki 20 sutka inkubatsiyadan oldingi va keyingi kislorod miqdorlari farqi sifatida topiladi, ifloslanish qancha kuchli bo'lsa, shuncha yuqori bo'ladi. Shu sababli erigan kislorod va biokimyoviy sarf birga baholanadi [1, 6]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Har bir ko'rsatkich bo'yicha topilgan qiymat ruxsat etilgan qiymat bilan solishtiriladi va chegaradan oshgan ko'rsatkichlar ajratib yoziladi, shuningdek ularning oshish ko'lami ko'rsatiladi. Bir nechta zararli modda mavjud bo'lganda ularning haqiqiy konsentratsiyalarining ruxsat etilgan qiymatlarga nisbatlari yig'indisi birdan oshmasligi kerak, aks holda suv sifati normadan past hisoblanadi [1, 2].",
+    "Past erigan kislorod, yuqori oksidlanuvchanlik, ammoniy va nitritlar birgalikda topilsa, suv obyekti ifloslangan hisoblanadi va ichimlik maqsadida ishlatilishi uchun tozalash va zararsizlantirish ishlovi shart bo'ladi. Xulosada suvning yaroqliligi, ifloslanish xarakteri, qo'shimcha nazorat zarurati va keyingi sanitariya choralari ko'rsatiladi, namuna olish akti unga ilova qilinadi [2, 7]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Suvning kimyoviy tarkibi ishqoriylik, qattiqlik, xloridlar, sulfatlar, oksidlanuvchanlik, azot birikmalari va erigan kislorod bo'yicha tegishli usullar bilan baholanadi, natijalar ruxsat etilgan qiymatlar bilan solishtiriladi. Ko'rsatkichlar majmuasi suvning yaroqliligi va ifloslanish darajasi haqida asosli sanitariya xulosasini beradi va suv ta'minoti xavfsizligini nazorat qilish uchun asos bo'ladi [1, 2, 3, 4, 5, 6, 7]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 22-noyabrdagi 26-son qarori bilan tasdiqlangan 0083-24-son SanQvaN. Yer osti va yer usti suv obyektlarini muhofaza qilish bo'yicha sanitariya qoidalari, normalari va gigiyena normativlari. 2024. xayrullokomilov.uz/kutubxona, material ID 656.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston milliy standarti, 2024. xayrullokomilov.uz/kutubxona, material ID 1035.",
+  "GOST 4151-72. Ichimlik suvi. Umumiy qattiqlikni aniqlash usuli. Standartlar nashriyoti, 1972. xayrullokomilov.uz/kutubxona, material ID 944.",
+  "GOST 4245-72. Ichimlik suvi. Xloridlar miqdorini aniqlash usullari. Davlatlararo standart, 1972. xayrullokomilov.uz/kutubxona, material ID 945.",
+  "GOST 4389-72. Ichimlik suvi. Sulfatlar miqdorini aniqlash usullari. Davlatlararo standart, 1972. xayrullokomilov.uz/kutubxona, material ID 948.",
+  "Ponomareva L.A., Kazakov E.K., Abdukodirova L.K. va boshq. Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. Toshkent tibbiyot akademiyasi, Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325.",
+  "GOST 31862-2012. Ichimlik suvi. Namuna olish. Davlatlararo standart, 2012. xayrullokomilov.uz/kutubxona, material ID 1013."
+ ]
+}

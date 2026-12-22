@@ -1,0 +1,109 @@
+{
+  "number": 111,
+  "title": "111. O'simliklarni himoya qilishda ishlatiladigan kimyoviy vositalar, ularning inson salomatligiga ta'siri. O'tkir va surunkali zaharlanishlar va ularning profilaktikasi. Pestitsidlar.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "O'simliklarni zararkunanda, kasallik va begona o'tlardan himoya qilishda ishlatiladigan kimyoviy vositalar, ya'ni pestitsidlar hosildorlikni saqlashning muhim omili hisoblanadi. Ayni paytda ular biologik faol moddalar bo'lgani uchun ishchilar, aholi va atrof-muhit salomatligiga xavf tug'dirishi mumkin, shu sababli ulardan foydalanish qat'iy sanitariya nazoratini talab qiladi [2, 3].",
+        "Ushbu mavzuda pestitsidlarning tasnifi, inson organizmiga ta'sir mexanizmi, o'tkir va surunkali zaharlanishlarning klinik belgilari, birinchi yordam hamda profilaktika choralari ketma-ket yoritiladi. Shuningdek ishlash sharoitlari, saqlash, tashish va tuproq holatini nazorat qilish masalalari ham ko'rib chiqiladi, shuningdek mutaxassislar uchun xavfsiz ishlash qoidalari batafsil tahlil qilinadi [1, 2, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Pestitsidlarning tasnifi",
+      "content": [
+        "Pestitsidlar kelib chiqishi bo'yicha fosfororganik, xlororganik, karbamatlar, triazinlar, piretroidlar, o'simlik asosidagi, noorganik va biologik preparatlarga ajratiladi. Qo'llanishi bo'yicha insektitsidlar, akaritsidlar, nematitsidlar, rodentitsidlar, limatsidlar, fungitsidlar, bakteritsidlar, gerbitsidlar, defoliantlar, desikantlar, repellentlar, attraktantlar va xemosterilizatorlar mavjud. Tasnif preparatni to'g'ri tanlash, uning xavfini oldindan baholash va nazorat choralarini aniqlashga yordam beradi [3].",
+        "O'zbekistonda ikki yuzdan ortiq turdagi pestitsid ishlatiladi. Barqarorlik bo'yicha ular uzoq saqlanadigan (ikki yildan ortiq), barqaror (olti oydan bir yilgacha), o'rtacha barqaror (bir oydan olti oygacha) va kam barqaror (bir oydan kam) guruhlarga bo'linadi. Barqaror moddalar tashqi muhitda ko'proq to'planadi, shu sababli ularni saqlash va qo'llashda qat'iy tartib talab etiladi [3]."
+      ]
+    },
+    {
+      "heading": "Zaharlilik va xavflilik bo'yicha guruhlash",
+      "content": [
+        "Sanitariya qoidalari pestitsidlarni zaharliligi va xavfliligiga qarab to'rt guruhga ajratadi: o'ta zaharli, zaharli, o'rtacha zaharli va kam zaharli. Qattiq preparatlarda ichga qabul qilishdagi LD50 birinchi guruhda 10 mg/kg gacha, ikkinchisida 11-100, uchinchisida 101-1000 va to'rtinchisida 1000 mg/kg dan yuqori bo'ladi, ya'ni 1-guruhga eng xavfli, 4-guruhga eng kam xavfli moddalar kiradi [2].",
+        "Teriga ta'sir qilganda qattiq pestitsidlar uchun LD50 100, 101-500, 501-2500 va 2500 mg/kg dan yuqori. Nafas yo'llari orqali LC50 500, 501-5000, 5001-50000 va 50000 mg/m3 dan yuqori. Kumulyatsiya koeffitsienti birinchi guruhda 1 dan past, to'rtinchisida 5 dan yuqori bo'ladi, bu ko'rsatkichlar preparatning xavfini bir necha yo'nalishda baholashga imkon beradi [2]."
+      ]
+    },
+    {
+      "heading": "Organizmga kirish yo'llari va ta'sir omillari",
+      "content": [
+        "Pestitsidlar organizmga nafas yo'llari, teri va ovqat hazm qilish trakti orqali tushadi. Ishchilarda asosiy xavf purkash, aralashtirish va tayyorlash vaqtida teri hamda nafas orqali kirishdir, aholida esa ifloslangan mahsulot va suv orqali tushish muhim. Bu yo'llarning har biri uchun alohida himoya choralari talab qilinadi [3].",
+        "Respublikada paxtachilikda pestitsidlarning ko'p ishlatilishi, dalalarning turar joylarga yaqinligi, sug'orma dehqonchilik va issiq iqlim zaharlanish xavfini oshiradi. Kumulyativ moddalar organizmda to'planib, funksional kumulyatsiya esa ta'sirning yig'ilishi orqali surunkali kasallikka olib kelishi mumkin, shu sababli yashash joyi va ish joyi uchun alohida profilaktik choralar kerak bo'ladi [3]."
+      ]
+    },
+    {
+      "heading": "Fosfororganik birikmalarning ta'siri",
+      "content": [
+        "Fosfororganik birikmalar xolinesterazani bloklab, asetilxolinning to'planishiga olib keladi. Muskarinsimon belgilar ko'z qorachig'ining torayishi, bronxospazm, bradikardiya, shilimshiq ajralmasining ko'payishi va ich ketishi bilan namoyon bo'ladi. Nikotinsimon belgilarga mushaklarning fibrillyar tortishishi, taxikardiya va qon bosimining ko'tarilishi kiradi, ayrim hollarda esa tirishish va koma kuzatilishi ham mumkin [3].",
+        "O'tkir zaharlanish yengil, o'rtacha va og'ir darajada kechadi. Og'ir shaklda ong yo'qoladi, nafas yetishmovchiligi, aspiratsion pnevmoniya va o'pka shishi rivojlanishi mumkin. Markaziy asab tizimi belgilari bosh og'rig'i, bosh aylanishi, qo'zg'alish, tirishish va komani o'z ichiga oladi, shuning uchun bunday bemorlar doimiy tibbiy nazoratni talab qiladi [3]."
+      ]
+    },
+    {
+      "heading": "Xlororganik birikmalar ta'siri",
+      "content": [
+        "Xlororganik birikmalar (aldrin, geptaxlor, geksaxloran va boshqalar) yog'da eruvchan bo'lgani uchun yog' to'qimasida to'planadi va uzoq saqlanadi, shuning uchun uzoq vaqt ta'sir qilishi mumkin. O'tkir zaharlanishda nafas yo'llarining qo'zg'alishi, oshqozon-ichak yallig'lanishi, dermatit va markaziy asab tizimi belgilari, toksik ensefalit kuzatiladi, ularning tarqalishi hamda to'planishi atrof-muhit ifloslanishiga sabab bo'ladi [3].",
+        "Surunkali ta'sirda astenovegetativ sindrom, polinevrit, gepatit, miokardiodistrofiya va kamqonlik rivojlanadi. Ayniqsa fosfororganik va xlororganik moddalar birgalikda ta'sir qilganda aralash intoksikatsiya yuzaga kelib, vegetovaskulyar distoniya, diensefal sindrom, ensefalopatiya, jigar zararlanishi va toksik anemiya qayd etiladi, uzoq muddatda esa bu jigar va asab tizimi kasalliklariga olib kelishi mumkin [3]."
+      ]
+    },
+    {
+      "heading": "O'tkir zaharlanishda birinchi yordam",
+      "content": [
+        "Zaharlanganni zararlangan joydan darhol olib chiqiladi, ifloslangan kiyim va himoya vositalari yechiladi, teri sovun va oqar suv bilan yuviladi. Ko'z va shilliq qavatlar 2 foizli soda yoki borat kislota eritmasi bilan chayiladi. Ichga tushganda bir necha stakan iliq suv beriladi, oshqozon yuviladi, tuzli surgi qo'llanadi [2, 3].",
+        "Fosfororganik zaharlanishda atropin yengil darajada 2 mg mushak ichiga, keyin har 30-60 daqiqada 1-2 mg, o'rtacha darajada dastlab 4-6 mg yuboriladi, xolinesteraza reaktivatorlari ham qo'llanadi. Majburiy diurez o'tkaziladi. Davolash tibbiyot muassasasida bajariladi, shuning uchun bemor zudlik bilan shifoxonaga yuboriladi, davolashni mutaxassislar o'z vaqtida boshlashi bemor hayotini saqlab qolishning asosiy sharti hisoblanadi [3]."
+      ]
+    },
+    {
+      "heading": "Surunkali zaharlanishlar va ularning oqibatlari",
+      "content": [
+        "Surunkali zaharlanish kichik dozalarning uzoq muddatli takroriy ta'sirida astenovegetativ sindrom, vegetovaskulyar distoniya, jigar va asab tizimi shikastlanishi, qon o'zgarishlari bilan namoyon bo'ladi. Aralash intoksikatsiyaning og'irlik darajasini baholash uchun Katsenovich jadvali ishlatiladi, u bemor holatining og'irligini aniqlashga yordam beradi, yig'ilib qolgan kichik miqdorlar yillar davomida kasallik rivojlanishiga sabab bo'ladi [3].",
+        "Pestitsidlarning uzoq muddatli maxsus ta'siri teratogen, mutagen, embriotrop, gonadotoksik, blastomogen va allergik oqibatlar bilan bog'liq. Sanitariya qoidalari ham ularning ta'sirini baholashni talab qiladi: ta'sir qo'zg'atuvchi, allergen, mutagen, kantserogen, teratogen va reproduktiv zaharli xususiyatlar bo'yicha o'rganiladi, shuning uchun ularning oldini olish choralari ayniqsa muhim hisoblanadi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Pestitsidlar bilan ishlovchilar uchun sanitariya talablari",
+      "content": [
+        "Faqat tibbiy-gigiyenik sertifikatga ega, Idoralararo kimyo komissiyasida ro'yxatdan o'tgan pestitsidlar ishlatiladi. Ishga qabul qilishda tibbiy ko'rikdan o'tish shart, 18 yoshgacha bo'lganlar, homilador va emizikli ayollar, 55 yoshdan oshgan erkaklar va 50 yoshdan oshgan ayollar bunday ishga jalb qilinmaydi, bu cheklovlar xodimlar salomatligini himoya qilishga qaratilgan [1].",
+        "Zaharli pestitsidlar bilan ish kuniga 4 soatgacha, kam zaharli (III-IV guruh) preparatlar bilan 6 soatgacha ishlashga ruxsat etiladi. Ish paytida spirtli ichimlik ichish, ovqatlanish, suv ichish va chekish taqiqlanadi. Teri shikastlangan xodim ikki haftagacha bunday ishdan chetlashtiriladi, bu cheklovlar ularning organizmga ta'sirini kamaytirishga xizmat qiladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Purkash, saqlash va tashish qoidalari",
+      "content": [
+        "Purkash shamol tezligi 3 m/s dan oshmaganda bajariladi, gerbitsidlarning suvli eritmalari uchun 4 m/s gacha ruxsat etiladi. Aholi punktlari va fermalardan purkash joyigacha kamida 500 m sanitariya-himoya zonasi qoldiriladi, aralashtirish maydonining sanitariya zonasi esa 200 m dan kam bo'lmaydi, shu bilan ularning aholi punktlariga tarqalishi kamayadi [1].",
+        "Ombor sanitariya pasportiga ega bo'lishi kerak, samolyot bilan ishlov berilganda esa ishlangan yer atrofida 300 m gacha ogohlantiruvchi belgilar o'rnatiladi. Ishlov berilgan urug' qizil rangga bo'yaladi, ish kuni oxirida himoya vositalari tozalanadi va zararsizlantiriladi, yuklash va tushirish ishlari esa himoya vositalarida bajariladi, bu ombor xodimlarini himoya qiladi [1]."
+      ]
+    },
+    {
+      "heading": "Shaxsiy himoya vositalari va zararsizlantirish",
+      "content": [
+        "Birinchi va ikkinchi guruh pestitsidlari bilan ishlaganda maxsus kiyim, fartuk va respirator ishlatiladi. Ishlatilgan himoya vositalari 3-5 foizli soda eritmasi yoki ohak suti bilan zararsizlantiriladi, ish kiyimi uy kiyimidan alohida saqlanadi. Ishchilar uchun alohida ovqatlanish xonalari, dush va kiyim almashtirish joylari tashkil etiladi, ularning holati har kuni tekshiriladi [2].",
+        "Xodimlarning gigiyenik tayyorgarligi ham muhim: sanitariya minimumidan o'tish va davriy tibbiy ko'riklarni o'z muddatida bajarish talab qilinadi. Tibbiy ko'riklar tartibi tegishli nizomda yoritilgan va ro'yxatdan o'tgan. Ishlov berish davrida xodimlarning salomatlik holati doimiy kuzatilib, zaruratda ular shifokorga yo'naltiriladi, shu tariqa kasallikning erta bosqichi aniqlanadi [2]."
+      ]
+    },
+    {
+      "heading": "Pestitsidlarning tuproqdagi miqdorini nazorat qilish",
+      "content": [
+        "Pestitsidlarning tuproqdagi taxminiy ruxsat etilgan konsentratsiyasi alohida ro'yxat shaklida berilgan. Masalan, DDT uchun 0,5 mg/kg, geptaxlor uchun 0,1, malation uchun 0,15, xlorpirifos uchun 0,2, dimetoat va deltametrin uchun 1,15, sipermetrin uchun 0,92, imidakloprid uchun 1,15, trifluralin uchun 0,1 va fenitrotion uchun 1,0 mg/kg, bu qiymatlar tuproq sifatini baholashda asosiy mezon bo'ladi [4].",
+        "Tuproq namunalari bolalar muassasalari, turar joylar, dam olish zonalari va suv muhofazasi hududlari, shuningdek qishloq xo'jaligi yerlaridan ustuvor tartibda olinadi. Tekshirish yiliga ikki marta, bahor va kuzda o'tkaziladi. Aholi punktlarida namuna chuqurligi 0-10 sm, haydaladigan yerda 0-25 sm bo'ladi, shu bilan hududning sanitariya holati nazorat qilinadi [4]."
+      ]
+    },
+    {
+      "heading": "Profilaktika choralari",
+      "content": [
+        "Profilaktika kimyoviy vositalarni xavfsizroq turlar bilan almashtirish, biologik preparatlarni qo'llash, ishlov texnologiyasini mexanizatsiyalash, germetizatsiya va ishchilarni himoya vositalari bilan ta'minlashni o'z ichiga oladi. Dastlabki hamda davriy tibbiy ko'riklar zaharlanishni erta aniqlashga, shuningdek xavfli guruhdagi shaxslarni ishdan chetlashtirishga imkon beradi, shu bilan zaharlanish xavfi kamayadi [1, 2, 3].",
+        "Aholini ogohlantirish, ishlov berilgan maydon atrofida belgilar o'rnatish, ombor tartibiga rioya qilish va purkash uchun yaroqli ob-havoni tanlash ham zaharlanishning oldini oladi. Gigiyenik tayyorgarlik, sanitariya minimumi va ish tartibiga rioya qilish xavfsiz mehnatning asosiy sharti hisoblanadi, bu ishchilar va aholi salomatligini asrash uchun zarur shartdir [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Pestitsidlar o'simliklarni himoya qilishda foydali bo'lsa-da, ular o'tkir va surunkali zaharlanish, uzoq muddatli oqibatlar xavfini tug'diradi. Tasnif, ishlash tartibi, saqlash qoidalari, himoya vositalari, tibbiy nazorat va tuproq sifatini tekshirish birgalikda qo'llanilganda zaharlanishning oldi olinadi, shu tariqa ishchilar va aholi salomatligi ishonchli himoya qilinadi [1, 2, 3, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "SanQM № 0150-04. O'zbekiston xalq xo'jaligida pestitsidlar ishlatilishi, saqlanishi va tashish jarayonidagi sanitariya qoidalari va gigiyena me'yorlari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi, 2004. (xayrullokomilov.uz/kutubxona, material ID 635)",
+    "SanQvaN № 0067-24. Pestitsidlarni zaharliligi va xavfliligiga ko'ra tasniflarga ajratishga doir gigiyenik talablar. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi qarori, 2024; Adliya vazirligida 2024-yil 11-martda 239-son bilan ro'yxatdan o'tgan. (xayrullokomilov.uz/kutubxona, material ID 642)",
+    "Mahmudova Sh.K. Kasb kasalliklari. Tibbiyot oliy o'quv yurtlari uchun darslik. Toshkent: Yangi asr avlodi, 2011. (xayrullokomilov.uz/kutubxona, material ID 2777)",
+    "SanQvaN № 0112-26. Tuproqning sanitariya-gigiyenik holatini baholash hamda tuproqdagi ekzogen zararli moddalarning ruxsat etilgan maksimal va taxminiy konsentratsiyalariga doir sanitariya qoidalari, normalari va gigiyena normativlari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi qarori, 2026. (xayrullokomilov.uz/kutubxona, material ID 2702)"
+  ]
+}

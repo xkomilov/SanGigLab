@@ -1,0 +1,95 @@
+{
+ "number": 120,
+ "title": "120. Turar joylarning havo haroratini o'lchash va tahlil qilish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Turar joylarning havo harorati yashovchilarning issiqlik almashinuvini, uyqu va dam olish sharoitini hamda umumiy sog'liq holatini belgilovchi asosiy mikroiqlim ko'rsatkichidir. Harorat xonaning vazifasiga va yil davriga qarab normalanadi, shu sababli uni o'lchash va tahlil qilish sanitariya laboratoriyasining muntazam vazifalaridan biri hisoblanadi va natijalar yozuvda rasmiylashtiriladi [1, 2].",
+    "Ushbu mavzuda havo haroratining gigiyenik ahamiyati, yashash va yordamchi xonalar uchun qabul qilingan qiymatlar, burchak xonalar, sirt harorati, sutkalik tebranish, o'lchash asboblari, nuqtalarni tanlash, natijalarni baholash hamda asbob xatoligi va rasmiylashtirish masalalari ketma-ket ko'rib chiqiladi. Har bir bo'lim xonadagi real sharoitni aniq tavsiflashga va laboratoriya amaliyotida qo'llashga yo'naltirilgan [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Havo haroratining gigiyenik ahamiyati",
+   "content": [
+    "Havo harorati konveksiya orqali tanadan issiqlik chiqishini belgilaydi va nisbiy namlik hamda havo harakati tezligi bilan birga issiqlik hissini shakllantiradi. Haroratning norma oralig'idan chetga chiqishi organizmning issiqlik tartibini zo'riqtiradi, shuning uchun turar joy loyihasi mikroiqlim qulayligini ta'minlashi lozim. Shu bois xona haroratining barqaror saqlanishi yashovchilar sog'lig'i uchun muhim hisoblanadi [1].",
+    "Turar joy obyektlarini loyihalashda insolyatsiya, havo harakati tezligi, tabiiy shamollatish hamda havo haroratining vertikal va gorizontal yo'nalishdagi taqsimoti birga inobatga olinadi. Shu sababli harorat alohida emas, mikroiqlimning boshqa ko'rsatkichlari bilan majmuada o'lchanadi va baholanadi, shu tariqa xulosaning ishonchliligi oshadi. Shu tartib xonadagi haqiqiy sharoitni to'liq aks ettiradi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Yashash xonasi uchun havo harorati",
+   "content": [
+    "Yashash xonasida sovuq davrda havo harorati 20–23 °C, iliq davrda 26–28 °C oralig'ida bo'lishi talab etiladi. Bu qiymatlar xonada doimiy bo'ladigan odamlarning issiqlik jihatidan qulayligini ta'minlashga mo'ljallangan, shu sababli o'lchash natijalari aynan shu oraliq bilan solishtiriladi va baholanadi. Norma oralig'idan chetga chiqish holatlari alohida yozib qo'yiladi va sabablari aniqlanadi [1].",
+    "Iliq davr uchun yuqori qiymat sovutish yoki konditsionerlash yordamida erishiladigan sharoitni nazarda tutadi. Sovuq davrda esa isitish tizimi xona havosini bir tekis isitishi zarur, shu sababli bitta nuqtadagi qulay ko'rsatkich butun xona haroratini to'liq tavsiflamaydi va bir necha nuqtada o'lchash talab qilinadi. Shu usul haqiqiy issiqlik sharoitini to'g'ri baholashga imkon beradi [1]."
+   ]
+  },
+  {
+   "heading": "Yordamchi xonalardagi harorat",
+   "content": [
+    "Turar joydagi yordamchi xonalar uchun harorat vazifasiga qarab farqlanadi. Sovuq davrda kvartira va yotoqxonalardagi oshxonada 18 °C, hojatxonada 18 °C, vanna va aralash sanitariya uzelida 25 °C, kir yuvish xonasida 15 °C, zinapoya maydonchasida 12 °C, chiqindi yig'gichda 5 °C qabul qilingan. Har bir xona turi uchun qiymat alohida taqqoslanadi [1].",
+    "Iliq davrda sanab o'tilgan xonalarning barchasi uchun harorat 26–28 °C deb qabul qilingan. Bunday tabaqalashtirish xonada bo'lish davomiyligi, namlik ajralishi va kiyim holatiga bog'liq, shu sababli o'lchash natijalari baholanganda har bir xona o'z vazifasiga mos qiymat bilan taqqoslanadi. Xonalar o'rtasidagi bu farq issiqlik taqsimotini to'g'ri baholashda e'tiborga olinadi [1]."
+   ]
+  },
+  {
+   "heading": "Burchak xonalar va isitish tizimi",
+   "content": [
+    "Turar joy obyektining burchak xonalarida sovuq mavsumda havo harorati jadvaldagi qiymatdan 2 °C yuqori bo'lishi, shuningdek tashqi devorga qo'shimcha isitish moslamasi o'rnatilishi zarur. Burchak xonalar ikki tomondan sovuq devor bilan chegaralangani uchun issiqlikni tezroq yo'qotadi. Shu sababli bunday xonalardagi natija o'rtadagi xonalar natijasidan alohida baholanadi va hisobotda ko'rsatiladi [1].",
+    "Isitish tizimlari xona havosini bir tekis isitadigan va issiqlik oqimini boshqarishga imkon beradigan qilib loyihalanadi. Burchak xonada o'lchov o'tkazilganda nuqtaning tashqi devor va isitish moslamasiga nisbatan joylashuvi yozib qo'yiladi, chunki natija shu holatga bevosita bog'liq bo'ladi va uni to'g'ri talqin qilishga yordam beradi, shuningdek tashqi harorat ham yoziladi [1]."
+   ]
+  },
+  {
+   "heading": "Sirt va isitish jihozlarining harorati",
+   "content": [
+    "Ichiga isitish elementlari o'rnatilgan konstruksiyalar yuzasining o'rtacha harorati doimiy odam turadigan xonalar poli uchun 24 °C dan, balandligi 2,5–2,8 m xonalar shifti uchun 28 °C dan, balandligi 1,8–3,0 m xonalar shifti uchun 30 °C dan oshmasligi kerak. Pol yuzasi isitish elementlari o'qi bo'ylab 35 °C dan yuqori bo'lmaydi. Ushbu chegaralar o'lchovda alohida tekshiriladi [1].",
+    "Suvli isitish jihozlarining yuzasi oson tozalanadigan silliq bo'lishi va harorati 90 °C dan yuqori bo'lmasligi kerak. Sirt haroratini baholashda havo harorati bilan birga nurlanish ta'siri ham hisobga olinadi, chunki issiq sirt odamga issiqlikni nurlanish yo'li bilan ham uzatadi va qulaylik hissini o'zgartiradi, shu bois sirt harorati alohida o'lchanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sutkalik tebranish va haroratlar farqi",
+   "content": [
+    "Davriy yoqiladigan xonalarda havo haroratining sutka davomidagi o'zgarishi ±3 °C dan oshishi mumkin emas. Bunday cheklov xonaning sovib ketishi va qayta qizishi natijasida yuz beradigan keskin o'zgarishlarni oldini oladi hamda yashovchilar uchun barqaror va qulay issiqlik sharoitini saqlashga yordam beradi. Shu sababli o'lchov sutkaning turli vaqtlarida takrorlanadi [1].",
+    "Havo haroratining vertikal va gorizontal yo'nalishdagi taqsimoti loyihalashda inobatga olinadi. Shu sababli o'lchash bir necha balandlik va nuqtada bajariladi, olingan qiymatlar orasidagi farq tahlil etiladi va isitish hamda shamollatish tizimining xona havosini qanchalik bir tekis isitayotgani aniqlanadi. Natijalar jadvalda nuqtalar va balandliklar bo'yicha yoziladi hamda o'zaro solishtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Haroratni o'lchash asboblari",
+   "content": [
+    "Havo harorati va nisbiy namligi psixrometrik tamoyilga asoslangan asboblar, ya'ni aspiratsion psixrometr bilan o'lchanadi. Nurlanuvchi issiqlik tarqatuvchi jihozlar bo'lmasa, harorat sutkalik yoki haftalik termograflar bilan ham yozib boriladi, biroq ularning ko'rsatkichi aspiratsion psixrometr natijasi bilan solishtiriladi. Asbobni tanlashda o'lchash diapazoni, aniqligi va nurlanishdan himoyalanganligi hisobga olinadi [2].",
+    "Psixrometrda quruq va namlangan termometr ko'rsatkichlari farqi namlikni aniqlashga imkon beradi, quruq termometr esa havo haroratini beradi. Termometrlar gostlangan va kalibrlangan bo'lishi, kerak bo'lganda esa issiqlik nurlanishidan himoyalangan holda ishlatilishi lozim, aks holda ko'rsatkich haqiqiy haroratdan farq qiladi. Asbob ko'rsatkichi o'qishdan oldin barqarorlashishi uchun yetarli vaqt kutiladi [2, 4]."
+   ]
+  },
+  {
+   "heading": "O'lchash nuqtalari va balandliklari",
+   "content": [
+    "Mikroiqlim o'lchovlarida harorat o'tirib bajariladigan holatlar uchun polidan 1,0 m, tik turib bajariladigan holatlar uchun 1,5 m balandlikda olinadi. Vertikal farqni aniqlash uchun tanlab 0,1; 1,0 va 1,7 m balandliklarda ham o'lchanadi, har bir qiymat alohida baholanadi. Natija har bir balandlik uchun alohida yozib boriladi va keyin umumlashtiriladi [2].",
+    "Maydoni 100 m2 gacha bo'lgan xonada kamida 4 ta, 101–400 m2 xonada kamida 8 ta nuqtada o'lchanadi. Nuqtalar xona bo'ylab bir tekis taqsimlanadi, isitish jihozlari va derazalarga eng yaqin hamda eng uzoq joylar ham qamrab olinadi; bu usul ishlab chiqarish xonalari uchun qabul qilingan [2]."
+   ]
+  },
+  {
+   "heading": "O'lchash davri va natijalarni baholash",
+   "content": [
+    "Norma qiymatlari sovuq va iliq davrlar uchun alohida o'rnatilgani sababli o'lchov har ikki davrda takrorlanadi. Natija tegishli xona turi va yil davri uchun qabul qilingan chegara bilan solishtiriladi, mos kelmagan nuqtalar va ularning xonadagi joylashuvi yozib qo'yiladi. Shu tartib mavsumiy farqlarni to'liq baholashga imkon beradi va xulosani asoslaydi [1, 2].",
+    "Chetga chiqish aniqlanganda sabab tahlil qilinadi: isitish quvvatining yetishmasligi, devor va derazalarning issiqlik himoyasi, shamollatish rejimi yoki quyosh nurlanishi. Yashash xonasi uchun tashqi havo kirishi 80 m3, so'rilishi 80–100 m3 hajmda qabul qilingan, shamollatish buzilishi ham haroratga sezilarli ta'sir qiladi. Bunday tahlil chora ko'rishning to'g'ri yo'nalishini tanlashga yordam beradi [1]."
+   ]
+  },
+  {
+   "heading": "Asbob xatoligi va natijalarni rasmiylashtirish",
+   "content": [
+    "Quruq termometr uchun o'lchash diapazoni –30 dan 50 °C gacha, ruxsat etilgan xatolik ±0,2 °C; namlangan termometr uchun 0 dan 50 °C gacha, ±0,2 °C; sirt harorati uchun 0 dan 50 °C gacha, ±0,5 °C. Asboblar o'z vaqtida kalibrlanib, etalon asbob bilan solishtiriladi. Asbob ko'rsatkichlari tekshiruv guvohnomasi bilan taqqoslanib turiladi [2, 3].",
+    "Yozuvga o'lchash sanasi, vaqti, xona turi, nuqtaning balandligi, asbob turi va raqami hamda natija °C birligida kiritiladi. Sinov laboratoriyasi o'lchash noaniqligini hisobga oladi, chegaraviy qiymatlar yaqinida esa xulosa asbob xatoligi inobatga olingan holda shakllantiriladi va rasmiy yozuvga tushiriladi. Yozuv keyingi tekshiruvlar bilan taqqoslash uchun saqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Turar joylarda havo harorati xonaning vazifasi va yil davriga mos oraliq bilan baholanadi: yashash xonasida sovuq davrda 20–23 °C, iliq davrda 26–28 °C. Ishonchli natija aspiratsion psixrometr yoki kalibrlangan termometr, to'g'ri tanlangan balandlik va nuqtalar hamda sirt harorati, sutkalik tebranish va burchak xonalarni hisobga olish orqali olinadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. Turar joy obyektlarini loyihalashtirish va qurishga doir sanitariya qoidalari, normalari va gigiyena normativlari (0102-25-son SanQvaN). 2025-yil 4-avgustdagi 22-son qaror bilan tasdiqlangan, 16.12.2025 dan kuchga kirgan. xayrullokomilov.uz/kutubxona, material ID 674, 2025.",
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. SanPiN № 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitariya-gigiyenik normalari. xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "World Meteorological Organization. Guide to Meteorological Instruments and Methods of Observation. WMO-No. 8. Seventh edition. I qism, 2 va 4-boblar. Geneva: WMO, 2008. https://www.weather.gov/media/epz/mesonet/CWOP-WMO8.pdf"
+ ]
+}

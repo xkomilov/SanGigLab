@@ -1,0 +1,110 @@
+{
+ "number": 84,
+ "title": "84. Suvning koli-titr va koli-indeksini aniqlash, suv havzalari ustidan davlat sanitariya nazoratini o'tkazish, hujjatini to'ldirish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Koli-indeks va koli-titr suvning najas bilan ifloslanganligini bakteriologik jihatdan baholovchi asosiy ko'rsatkichlardir. Ichak tayoqchasi guruhi bakteriyalarining topilishi suvga odam yoki hayvon chiqindilari tushganini bildiradi, ularning miqdori esa ifloslanish darajasi va epidemiologik xavf kattaligini ko'rsatadi, shu sababli ko'rsatkichlar suv sifatini nazorat qilishda doimiy qo'llaniladi. Shu sababli ular sanitariya laboratoriyasi ishining asosiy ko'rsatkichlari qatoriga kiradi [2, 3].",
+    "Ushbu mavzuda ko'rsatkichlarning mohiyati, ruxsat etilgan qiymati, namuna olish tartibi, membrana filtri va bijg'ish usullari, hisoblash qoidalari hamda suv havzalari ustidan davlat sanitariya nazoratini o'tkazish va nazorat hujjatlarini to'ldirish tartibi ketma-ket ko'rib chiqiladi. Har bir bosqichning amaliy bajarilishiga alohida e'tibor qaratiladi. Tahlilning natijasi qayd etilgach xulosa shakllantiriladi [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Koli-indeks va koli-titr ta'riflari",
+   "content": [
+    "Koli-indeks bir litr suvdagi ichak tayoqchasi guruhi bakteriyalarining soni bilan ifodalanadi. Natija 1 dm3 suvga nisbatan hisoblanadi, ifloslanish qancha kuchli bo'lsa, ko'rsatkich shuncha yuqori chiqadi va suvning sanitariya holati shuncha yomon baholanadi, shu sababli u asosiy nazorat ko'rsatkichi sanaladi. Hisoblash natijalari bir xil birlikda ifodalanishi muhim [3, 5].",
+    "Koli-titr esa bitta ichak tayoqchasi to'g'ri keladigan eng kam suv hajmidir va millilitrlarda ifodalanadi. Ikkala ko'rsatkich teskari proporsional bog'liq: koli-titr 1000 ni koli-indeksga bo'lish bilan topiladi, shu sababli koli-indeksi 3 bo'lgan suvda koli-titr taxminan 333 ml ga teng bo'ladi. Bu bog'liqlik natijalarni bir ko'rsatkichdan ikkinchisiga o'tkazishga imkon beradi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Ichak tayoqchasi guruhining sanitariya ahamiyati",
+   "content": [
+    "Ichak tayoqchasi guruhiga grammanfiy, spora hosil qilmaydigan, laktozani 37 °C da 24-48 soat ichida kislota va gaz hosil qilib bijg'itadigan yoki glyukozani 24 soatda bijg'itadigan, oksidaza faolligiga ega bo'lmagan tayoqchalar kiradi. Bu belgilar guruhni suvdagi boshqa mikroblardan aniq ajratishga imkon beradi. Laboratoriyada guruhni ajratishda aynan shu mezonlar asosiy hisoblanadi [3].",
+    "Guruh bakteriyalari odam va issiqqonli hayvonlar ichagida doimiy yashaydi, shu sababli suvda topilishi najasli ifloslanish ko'rsatkichi hisoblanadi. Ularni aniqlash qo'zg'atuvchisi ichak infeksiyalari bo'lgan patogen mikroblarni bevosita izlashga qaraganda ancha oddiy va tezkor, shu tufayli ular suv xavfsizligini baholashda eng ishonchli ko'rsatkichlardan biri hisoblanadi. Bu yondashuv nazoratni iqtisodiy jihatdan ham qulay qiladi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Ichimlik suvi uchun belgilangan ko'rsatkichlar",
+   "content": [
+    "Ichimlik suvining mikrobiologik ko'rsatkichlari orasida 1 sm3 dagi umumiy mikroblar soni ko'pi bilan 100 bo'lishi, 1 dm3 dagi ichak tayoqchasi guruhi bakteriyalari soni (koli-indeks) esa ko'pi bilan 3 bo'lishi belgilangan. Ikkala ko'rsatkich tarmoq suvi uchun majburiy bo'lib, GOST 18963 bo'yicha aniqlanadi. Shuning uchun tarmoq suvini tekshirishda qiymatlar doimiy nazoratda turadi [2, 3].",
+    "Esherixiyalar uchun 300 sm3 suvda mavjud emaslik talab qilinadi, kolifaglar uchun esa 200 sm3 suvda mavjud emaslik belgilangan. Shu sababli faqat koli-indeksning 3 dan oshmasligi yetarli emas, yangi najasli ifloslanish belgilari ham alohida va doimiy nazorat qilinadi, bu talablar suv ta'minoti tizimining barcha nuqtalari uchun amal qiladi [2]."
+   ]
+  },
+  {
+   "heading": "Namuna olish tartibi",
+   "content": [
+    "Bakteriologik tahlil uchun suv steril idishga olinadi, xlor bilan zararsizlantirilgan suvda qoldiq dezinfektantni neytrallash maqsadida sterilizatsiyadan oldin natriy tiosulfat solinadi: 500 sm3 suvga 10 mg kristall yoki 18 mg/dm3 konsentratsiyali eritma hisobida. Idish steril tiqin va qalpoq bilan yopiladi. Bu tartib namunadagi mikroblar sonining tashish davomida o'zgarmasligini ta'minlaydi [4].",
+    "Tiqin tashishda namlanmasligi uchun idishda suv sathi bilan tiqin orasida bo'shliq qoldiriladi. Namunalar 4-10 °C haroratdagi konteynerlarda tashiladi va tekshiruv boshlanguncha 6 soatdan oshmasligi kerak; sovitish imkoni bo'lmasa, tahlil namuna olingandan keyin 2 soat ichida o'tkaziladi, aks holda natija buziladi. Bunday cheklovlar namuna sifati va natija ishonchliligini saqlaydi [4]."
+   ]
+  },
+  {
+   "heading": "Membrana filtri usuli",
+   "content": [
+    "Tarmoqqa beriladigan ichimlik suvi tahlilida kamida 333 sm3 hajm olinadi va u kamida ikkita filtrdan o'tkaziladi. Filtrlash steril apparatda vakuum ostida bajariladi, avval kichik, keyin katta hajmlar o'tkaziladi, har safar filtr almashtiriladi va apparat har ishdan oldin alanga bilan sterillanadi. Bu tartib mikrob miqdorini yetarli aniqlik bilan hisoblashga zamin yaratadi [3].",
+    "Filtr bakteriyalar yuzasi yuqoriga qaragan holda, havo pufakchalarisiz Endo muhitiga qo'yiladi. Idish termostatda 37 ± 0,5 °C da inkubatsiya qilinadi, so'ng qizil, metall yaltiroqli va yaltiroqsiz koloniyalar tanlanib, mikroskopiya hamda oksidaza sinovi yordamida tasdiqlanadi va hisobga olinadi. Shu bosqichlar ekmaning tozaligini saqlab, begona mikroblar tushishining oldini oladi [3]."
+   ]
+  },
+  {
+   "heading": "Bijg'ish usuli",
+   "content": [
+    "Tarmoqqa chiqishda uchta 100 sm3, uchta 10 sm3 va uchta 1 sm3 hajm ekiladi, tozalash bosqichlarida esa 100, 10, 1 va 0,1 sm3 hajmlar ishlatiladi. Ekmalar glyukozapepton yoki laktozapepton muhitida, suzgich bilan, 24 soat davomida 37 ± 0,5 °C haroratda saqlanadi, so'ng natija ko'riladi. Bu eng kam miqdordagi bakteriyalarni ham aniqlashga imkon beradi [3].",
+    "Loyqalanish, kislota va gaz hosil bo'lmagan idishlar manfiy natija beradi va tahlil 24 soatda tugaydi. Musbat idishlardan Endo muhitiga ekiladi, so'ng gramm bo'yog'i va oksidaza sinovi o'tkaziladi; yakuniy javob 44-48 soatgacha cho'zilishi mumkin, shuning uchun muddat oldindan rejalashtiriladi. Bu tartib manfiy natijalarni tezkor qayd etishga yordam beradi [3]."
+   ]
+  },
+  {
+   "heading": "Koli-indeksni hisoblash",
+   "content": [
+    "Membrana filtri usulida o'sgan koloniyalar soni 1000 sm3 ga ko'paytirilib, tekshirilgan suv hajmiga bo'linadi. Agar 300 sm3 suvda o'sish bo'lmasa, koli-indeks 3 dan kam deb qayd etiladi, chunki bitta hujayra topilganda ham ko'rsatkich 3 ga teng bo'lar edi, shuning uchun aniq son yozilmaydi. Bunday yondashuv barcha hisoblash holatlarida bir xil tartibni saqlaydi [3].",
+    "Uchta 100 sm3 hajmda uchta koloniya o'sgan bo'lsa, hisob (3 x 1000) : 300 formulasi bilan 10 ni beradi. Bijg'ish usulida natija eng ehtimol sonni ifodalaydi va GOST 18963 jadvallaridan topiladi; tarmoq uchun 1-2 jadvallar, tozalash bosqichlari uchun 3-jadval ishlatiladi. Natija hajmlar kombinatsiyasiga mos qiymat sifatida jadvaldan olinadi [3]."
+   ]
+  },
+  {
+   "heading": "Natijani baholash",
+   "content": [
+    "Ichimlik suvi koli-indeksi 3 dan oshmasa mikrobiologik talabga javob beradi. Koli-indeks 3 dan ko'p bo'lgan hollarda o'sgan koloniyalar identifikatsiya bosqichida esherixiyalar uchun ham qo'shimcha tekshiriladi, chunki ular yangi najasli ifloslanishning ishonchli belgisi hisoblanadi va suvni iste'molga yaroqsiz qiladi. Shu sababli suvdagi mikrob ifloslanishi to'liq tavsiflanadi va xulosa asoslanadi [2, 3].",
+    "Tarqatish tarmog'ida ko'rsatkich oshganda namunalar takroran olinadi. Ketma-ket ikki namunada koli-indeks 20 dan oshsa, patogen enterobakteriyalar mavjudligiga tekshiriladi; kolifaglar topilsa enteroviruslarga tekshirish o'tkaziladi, epidemiologik ko'rsatma bo'lsa gepatit A virusi antigeniga ham tahlil o'tkaziladi. Natijalar ifloslanish manbasini aniqlash va iste'molchilar salomatligini himoya qilish uchun asos bo'ladi [2]."
+   ]
+  },
+  {
+   "heading": "Suv havzalari ustidan davlat sanitariya nazorati",
+   "content": [
+    "Yer usti va yer osti suv obyektlarining sifati sanitariya qoidalariga muvofiq nazorat qilinadi, suv sifatini nazorat qilish esa ichimlik suvi bo'yicha milliy standart talablari asosida amalga oshiriladi. Yer usti suv obyektlarida namuna suvdan foydalanish joyining eng yaqin nuqtalaridan 500 m masofada olinadi. Shu tartib suv sifatini nazorat qilishning yagona asosini yaratadi [1, 2].",
+    "Oqmaydigan suv obyektlarida namuna suvdan foydalanish joyining har ikki yo'nalishdagi nuqtasidan 500 m masofada olinadi. Sifat ko'rsatkichlarini aniqlashda oqova suvlar kimyoviy tarkibi, ruxsat etilgan konsentratsiyadan oshish darajasi va ifloslanish tendensiyasi o'rganiladi, bakteriologik ifloslanishda esa ichak infeksiyasi patogenlari bo'lgan namunalar foizi hisoblanadi. Ushbu ma'lumotlar nazorat natijalarini talqin qilishda hisobga olinadi [1]."
+   ]
+  },
+  {
+   "heading": "Suv obyektlarida ruxsat etilgan ifloslanish darajasi",
+   "content": [
+    "Yer osti suv obyektlarining ifloslanish darajasi koli-indeks bo'yicha baholanadi: 3,0 dan kam bo'lsa ruxsat etilgan, 3,1-50,0 oralig'ida o'rtacha, 51,0-100,0 oralig'ida me'yordan yuqori, 100,0 dan ortiq bo'lsa me'yordan juda yuqori hisoblanadi. Bu gradatsiya nazorat natijalarini bir xil mezonda solishtirishga imkon beradi. Bu gradatsiya natijalarni baholashda aniq mezon beradi [1].",
+    "Sug'orish uchun ishlatiladigan oqova suvlarda laktoza-musbat ichak tayoqchalari soni 1 dm3 da 10 000 dan kam bo'lishi, ichak protozoalarining yashovchan kistalari va yashovchan gelmint tuxumlari esa 1 dan kam bo'lishi kerak. Patogen mikroorganizmlar aniqlanmasligi lozim, tekshirish epidemiologik ko'rsatmaga muvofiq o'tkaziladi. Ko'rsatkichlar suv obyektidan foydalanish maqsadiga qarab qo'llanadi [1]."
+   ]
+  },
+  {
+   "heading": "Nazorat hujjatini to'ldirish",
+   "content": [
+    "Yakuniy natija tahlil jurnaliga va bayonnomaga namunaning hamrohlik hujjatidagi ma'lumotlar bilan birga yoziladi: namuna olingan joy, sana, vaqt, usul va aniqlangan koli-indeks hamda koli-titr. Namunani saqlash muddati oshgani, inkubatsiya harorati yoki vaqti o'zgargani kabi og'ishlar alohida qayd etiladi. Bu qaydlar har bir tahlilning kuzatuvchanligini va qayta tekshirish imkoniyatini saqlaydi [3, 4].",
+    "Olingan natija ruxsat etilgan qiymat bilan solishtirilib, xulosa yoziladi va yozuv mas'ul shaxs tomonidan imzolanadi. Suv havzalari nazorati yozuvining alohida rekvizitlari bo'yicha mos huquqiy asos topilmadi, shu sababli faqat umumiy tarkibiy qismlar yoritiladi, rasmiy shakl esa alohida tasdiqlanishi lozim. Hujjat tahlil natijalarini keyingi nazorat bilan solishtirishga xizmat qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Amaliy ahamiyati",
+   "content": [
+    "Koli-indeks suvni tozalash va xlorlash samaradorligini baholashga imkon beradi: tozalash bosqichlarining kirish va chiqish nuqtalarida ko'rsatkichlarni solishtirish zararsizlantirish yetarli bo'lganini ko'rsatadi. Ko'rsatkichning oshishi tarmoqdagi avariya yoki quvur shikastlanishi haqida signal beradi va zudlik bilan choralar ko'rishni talab qiladi. Shu tariqa mikrobiologik nazorat suv ta'minotining ajralmas bosqichiga aylanadi [2, 3].",
+    "Oqova suvlar sifatini baholashda ham ichak tayoqchalari soni asosiy bakteriologik ifloslik ko'rsatkichi sifatida qo'llanadi. Shu sababli koli-titr va koli-indeks tushunchalarini bilish suv sifatini baholashning zaruriy qismi bo'lib, kundalik nazoratda muntazam qo'llaniladi va suv havzalari holatini ishonchli tavsiflaydi. Natijalar suvni ishonchli baholashning asosiy tayanchi hisoblanadi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Koli-indeks 1 dm3 suvdagi ichak tayoqchasi guruhi bakteriyalari sonini, koli-titr esa bitta bakteriya to'g'ri keladigan suv hajmini bildiradi; ichimlik suvi uchun koli-indeks 3 dan oshmasligi kerak. Natija namuna to'g'ri olinib, o'z vaqtida tahlil qilinganda, nazorat yozuvi to'g'ri to'ldirilganda ishonchli bo'ladi. Shundagina suv sifati bo'yicha chiqarilgan xulosa asosli bo'ladi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. Yer osti va yer usti suv obyektlarini muhofaza qilish bo'yicha sanitariya qoidalari, normalari va gigiyena normativlari (0083-24-son SanQvaN). 2024-yil 22-noyabrdagi 26-son qaror, 13.12.2024 dan kuchga kirgan. xayrullokomilov.uz/kutubxona, material ID 656, 2024.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston milliy standarti, 2024. xayrullokomilov.uz/kutubxona, material ID 1035.",
+  "GOST 18963-73. Вода питьевая. Методы санитарно-бактериологического анализа. Москва: Стандартинформ, 2008. xayrullokomilov.uz/kutubxona, material ID 991.",
+  "GOST 31862-2012. Вода питьевая. Отбор проб. Москва: Стандартинформ, 2013. xayrullokomilov.uz/kutubxona, material ID 1013.",
+  "Tabiiy va oqova suv sifatini baxolash va tozalash asoslari. [yili faylda ko'rsatilmagan]. xayrullokomilov.uz/kutubxona, material ID 1335."
+ ]
+}

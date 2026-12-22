@@ -1,0 +1,100 @@
+{
+ "number": 67,
+ "title": "67. Monitor bilan ko'z orasidagi minimal masofa qancha.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Monitor bilan ko'z orasidagi masofa ko'rish a'zosining zo'riqishini, bosh og'rig'ini va bo'yin-yelka mushaklarining charchashini belgilovchi asosiy ergonomik ko'rsatkichlardan biridir. Ekranga haddan tashqari yaqin o'tirish ko'z mushaklariga yuklamani oshiradi. Masofa uzoq bo'lsa, belgilar qiyin ajraladi va foydalanuvchi tanasini oldinga egadi, shu sababli bu ko'rsatkich sanitariya qoidalarida aniq qiymat bilan belgilangan [1, 2].",
+    "Ushbu mavzuda monitorgacha bo'lgan minimal va optimal masofa, ish joyining o'lchamlari, yoritilganlik, mikroiqlim, elektromagnit maydon darajalari, ish va tanaffus tartibi hamda bolalar uchun alohida talablar ketma-ket ko'rib chiqiladi. Har bir bo'limda ko'rsatkichlar amaldagi sanitariya qoidalari asosida bayon etiladi. Bolalar uchun alohida talablar ham ko'rib chiqiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Minimal masofa ko'rsatkichi",
+   "content": [
+    "Kompyuter va videodispley terminallarida ishlovchilar uchun ekran ko'zdan 500 mm dan yaqin bo'lmagan masofada joylashtirilishi shart. Ekranni bundan yaqin qo'yish ko'zning yaqinga moslashish zo'riqishini keskin oshiradi va ish qobiliyatini pasaytiradi. Shu sababli 500 mm qiymati minimal chegara hisoblanadi, bu talab barcha kompyuter va videodispley terminallari uchun bir xil qo'llanadi [2].",
+    "Ta'lim tashkilotlarida o'quvchilarning ko'zidan kompyuter ekrani va klaviaturagacha bo'lgan masofa kamida 0,5 m bo'lishi belgilangan. Bu qiymat ruxsat etilgan alifbo-raqam belgilar hajmi hisobga olinganda qo'llanadigan quyi chegara hisoblanadi. Undan yaqin o'tirishga yo'l qo'yilmaydi va nazorat vaqtida alohida tekshiriladi, shu bilan birga ekrangacha masofa ish davomida o'zgarmay saqlanishi zarur [1]."
+   ]
+  },
+  {
+   "heading": "Optimal masofa",
+   "content": [
+    "Ekranning ko'z uchun optimal masofasi 600-700 mm oralig'ida belgilangan. Shu oraliqda belgilar aniq ajraladi, ko'z mushaklari tinch holatga yaqin ishlaydi, bosh va bo'yin tabiiy vaziyatni saqlaydi. Shuning uchun minimal 500 mm chegara faqat chekka holat sifatida qaraladi, odatdagi ish masofasi sifatida emas, foydalanuvchi shu masofani saqlasa, ko'rish charchog'i sekinroq rivojlanadi [2].",
+    "Maktab va kollejlardagi axborot-kommunikatsiya texnologiyalari xonalarida ham optimal masofa 0,6-0,7 m deb ko'rsatilgan. Masofa belgilar o'lchamiga qarab sozlanadi, ya'ni mayda shriftda ishlaganda foydalanuvchi ekranga intilmasligi uchun belgilar kattalashtiriladi. Shu tariqa masofa o'zgarmaydi va ko'z yuklamasi me'yorda qoladi, bu qoida o'quvchilarning ko'rish a'zosini zo'riqishdan saqlashga xizmat qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Masofaning fiziologik asosi",
+   "content": [
+    "Ko'z yaqinga qaraganda ciliar mushak qisqaradi va gavhar qavariqligi oshadi. Bunday holat uzoq davom etsa, ko'rish charchog'i, ko'z qurishi va yaqinni ko'rishning vaqtincha buzilishi paydo bo'ladi. Ekran bilan ko'z orasidagi masofaning kamayishi mushak yuklamasini to'g'ridan-to'g'ri oshiradi, shuning uchun ekranga yaqin ishlaydigan odamlarda ko'z toliqishi tezroq paydo bo'ladi [2].",
+    "Kompyuter bilan ishlovchilarda ko'rish a'zosi va diqqat faoliyatining zo'riqishi, gipokineziya hamda majburiy ish holati asosiy zararli omillar qatoriga kiradi. Shu sababli masofa alohida belgilanadi va tanaffuslar hamda ko'z mashqlari bilan birga qo'llanadi. Bunday majmua ko'rish charchog'ining rivojlanishini sekinlashtiradi, shu bilan ko'z toliqishining oldi olinadi [2]."
+   ]
+  },
+  {
+   "heading": "Ish joyining maydoni va joylashuvi",
+   "content": [
+    "Foydalanuvchining bitta ish joyiga kamida 6,0 m2 maydon va kamida 20,0 m3 hajm to'g'ri kelishi kerak. Qo'shni stollarda bir ekranning orqa yuzasi bilan ikkinchisining ekrani orasidagi masofa kamida 2 m, korpuslarning yon yuzalari orasidagi masofa esa kamida 1,2 m bo'lishi talab qilinadi. Bunday talab ish joylari zich joylashtirilishining oldini oladi [2].",
+    "Axborot-kommunikatsiya xonalarida devor va kompyuter stollari orasidagi masofa kamida 0,7 m, stollar orasidagi masofa shaxmat tartibida joylashganda kamida 0,8 m, stollar bilan isitish elementlari orasidagi masofa 0,5-1,0 m bo'lishi lozim. Bunday joylashuv ekranga to'g'ri masofani saqlashga va qulay ish holatiga imkon beradi. Bu masofalar ko'p ish joyli xonalarda ham saqlanishi shart [1]."
+   ]
+  },
+  {
+   "heading": "Stol va ish holati",
+   "content": [
+    "Kompyuter stolining konstruksiyasi monitor va klaviatura uchun alohida yuzalarni nazarda tutadi: monitor yuzasi 520-760 mm balandlikda joylashadi, klaviatura yuzasi esa 0 dan 15 darajagacha egilish burchagiga ega bo'ladi. Yuzalar kengligi kamida 750 mm, chuqurligi kamida 550 mm bo'lishi ekranni kerakli masofaga qo'yishga imkon beradi [1].",
+    "Ish stoli va stulning tuzilishi ko'tariladigan, buriladigan, qiyalik burchagi bo'yicha sozlanadigan va mahkamlanadigan bo'lishi kerak. Sozlash foydalanuvchining individual ish holatini saqlaydi. Ekran ko'z darajasiga nisbatan mos balandlikka qo'yilganda ko'rish masofasi o'zgarmaydi va bo'yin mushaklari zo'riqmaydi, shu tarzda foydalanuvchi uzoq vaqt qulay holatda ishlay oladi [2]."
+   ]
+  },
+  {
+   "heading": "Yoritilganlik va yaltirash",
+   "content": [
+    "Kompyuterda bajariladigan ishlar ko'rish ishining III razryadiga kiradi. Sun'iy yoritishda umumiy tizim bilan 200-500 lk, birlashtirilgan tizim bilan 400-2000 lk yoritilganlik ta'minlanadi, tabiiy yorug'lik esa yon tomondan, asosan chap tomondan tushishi lozim. Bunday yo'nalish ekranda soya va yaltirashni kamaytiradi, yoritilganlik ko'rsatkichlari ish joyi sathida o'lchanadi [2].",
+    "Ekranlarni bir-biriga qarama-qarshi joylashtirish yorug'lik oqimining o'zaro qaytishi sababli man etiladi, aks holda stollar orasiga to'siq qo'yiladi. Ekranda yaltirash bo'lsa, ko'z uzoq vaqt moslashishga urinadi va zo'riqadi. Shuning uchun chiroq va oynalar yaltirash hosil qilmaydigan holatda tanlanadi, yaltirash ishchining ish qobiliyatini ham pasaytiradi, shuning uchun ekran holati ham tekshiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim va havo almashinuvi",
+   "content": [
+    "Kompyuter xonalarida mikroiqlim yengil ish toifalari uchun optimal ko'rsatkichlarga mos bo'lishi kerak. Sovuq davrda harorat 21-24 °C, nisbiy namlik 40-60 foiz, havo harakati 0,1-0,2 m/s, issiq davrda harorat 24-27 °C, namlik 40-60 foiz, havo harakati tezligi esa 0,3-0,6 m/s deb belgilangan. Optimal qiymatga erishib bo'lmasa, ruxsat etilgan chegaradan foydalaniladi [2].",
+    "Xonalarda umumiy mexanik ventilyatsiya yoki konditsionerlash bo'lishi shart, ozon va toner changi hosil bo'ladigan joylarda mahalliy so'rish ham qo'shiladi. Har bir ishlovchiga kamida 30 m3/soat tashqi havo kirishi, derazasiz xonalarda esa 60 m3/soat hajm belgilangan. Toza havo ko'z charchog'ini ham kamaytiradi, xonaning har kuni nam usulda tozalanishi ham talab qilinadi [2]."
+   ]
+  },
+  {
+   "heading": "Elektromagnit maydon va ekran filtri",
+   "content": [
+    "Videomonitor sirtidan 50 sm masofada elektr maydon kuchlanganligi 5 Gts-2 kGts diapazonida 25 V/m dan, 2-400 kGts diapazonida 2,5 V/m dan oshmasligi kerak. Magnit maydon 5-400 Gts diapazonida 5 A/m dan oshmasligi zarur. Shu sababli ekran foydalanuvchidan uzoqroq turishi afzal, ko'rsatkichlar maxsus asboblar bilan o'lchanadi [2].",
+    "Elektr va elektrostatik maydonlarni kamaytirish uchun himoya ekran filtrlaridan foydalaniladi, filtr ekranga zich o'rnatiladi, ishonchli yerga ulanadi va har kuni changdan tozalanadi. Yon va orqa devorlarga yaqinlik nurlanishni oshiradi, shuning uchun ekranning yon va orqa yuzalaridan 500 mm ichida odam bo'lmasligi lozim. Maydon darajasi kamida yiliga bir marta tekshiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Ish va tanaffus tartibi",
+   "content": [
+    "Kompyuterda uzluksiz ishlash 2 soatdan oshmasligi, umumiy ish vaqti esa 4 soatdan ortmasligi kerak. Ish boshlanganidan 2 soat o'tgach 15 daqiqalik tartibli tanaffus beriladi, tushlikdan keyin har bir soatda tanaffus qilinadi. Tungi smenada tanaffuslarning umumiy davomiyligi 60 daqiqaga oshiriladi, bunday tartib ko'rish va asab tizimi zo'riqishining to'planishini oldini oladi [2].",
+    "Tanaffuslar ish xonasidan tashqarida o'tkazilishi, jismoniy mashqlar va ko'z gimnastikasi bilan to'ldirilishi tavsiya etiladi. Ko'z mashqlarida 30 sm gacha masofadagi buyumga qarab, so'ng uzoqqa qarash ham bor. Bu mashq ekranga yaqin masofada ishlash natijasidagi moslashish zo'riqishini kamaytiradi, tanaffus davomiyligi ish turiga va smena uzunligiga qarab belgilanadi [2]."
+   ]
+  },
+  {
+   "heading": "Bolalar va o'quvchilar uchun talablar",
+   "content": [
+    "5 yoshgacha bo'lgan bolalar bilan axborot-kommunikatsiya vositalarida mashg'ulot o'tkazilmaydi, 5 yoshdagilar uchun uzluksiz ish 10 daqiqadan, 6 yoshlilar uchun 15 daqiqadan oshmasligi kerak. I-IV sinflarda uzluksiz ish 10 daqiqa, V-IX sinflarda 15 daqiqa, X-XI sinflarda 20 daqiqa bilan chegaralanadi. Mashg'ulotlar tarbiyachi yoki o'qituvchi nazoratida o'tkaziladi [1].",
+    "Kompyuterda mashg'ulotning umumiy davomiyligi I-II sinflar uchun 20, III-IV sinflar uchun 25, V-IX sinflar uchun 30 va X-XI sinflar uchun 35 daqiqadan oshmaydi. Darslar orasidagi tanaffus 10-20 daqiqa bo'ladi. Uxlashdan oldin kompyuterdan foydalanilmasligi ham talab qilinadi, bu cheklovlar bolalar ko'rish a'zosi va asab tizimini asrashga qaratilgan [1]."
+   ]
+  },
+  {
+   "heading": "Nazorat va tibbiy ko'rik",
+   "content": [
+    "Kompyuter bilan ishlovchilar ishga kirishda dastlabki tibbiy ko'rikdan, so'ng yiliga bir marta terapevt, nevropatolog va okulist ishtirokidagi davriy ko'rikdan o'tadi. Ish joylarida shovqin, elektromagnit nurlanish, mikroiqlim va yoritilganlik ko'rsatkichlari sanitariya-epidemiologik xizmat tomonidan asboblar bilan o'lchanib nazorat qilinadi. Tekshiruv natijalari rasmiy ravishda qayd etiladi [2].",
+    "Homiladorlik aniqlangan paytdan boshlab va emizish davrida ayollarni kompyuter bilan ishlashga yo'l qo'ymaslik tavsiya etiladi. Ko'rish a'zosi holatini yilda bir marta tekshirish ko'rish masofasi noto'g'ri tanlanganligi sabab bo'lgan o'zgarishlarni erta aniqlashga imkon beradi. Shu bilan profilaktika choralari o'z vaqtida belgilanadi, bunday choralar ko'rish buzilishlarining oldini olishga xizmat qiladi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Monitor bilan ko'z orasidagi minimal masofa 500 mm (0,5 m), optimal masofa esa 600-700 mm deb belgilangan. Bu ko'rsatkich ish joyi o'lchamlari, yoritilganlik, mikroiqlim, elektromagnit maydon darajalari va tanaffus tartibi bilan birga bajarilganda ko'rish a'zosi va tayanch-harakat tizimining zo'riqishi kamayadi., shu sababli bu ko'rsatkich sanitariya qoidalarida aniq qiymat bilan belgilangan [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN 0063-24. Ta'lim tashkilotlari va bolalar sog'lomlashtirish oromgohlaridagi axborot-kommunikatsiya texnologiyalari o'quv xonalari, ularning jihozlanishi va axborot-kommunikatsiyalardan foydalanish tartibiga qo'yiladigan sanitariya-gigiyena talablari. xayrullokomilov.uz/kutubxona, material ID 638, 2024.",
+  "SanPiN 0224-07. Shaxsiy kompyuterlar, videodispley terminallari va ofis texnikasida ishlashda sanitariya qoidalari va normalari (29.03.2007). xayrullokomilov.uz/kutubxona, material ID 805, 2007."
+ ]
+}

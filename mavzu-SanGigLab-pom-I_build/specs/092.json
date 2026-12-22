@@ -1,0 +1,101 @@
+{
+ "number": 92,
+ "title": "92. Suvning fizik xususiyatlari: suvni rangi, mazasi, hidi, tiniqligi, harorati, loyqaligini aniqlash usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Suvning fizik xususiyatlari uning iste'mol qilishga yaroqliligini birinchi navbatda belgilaydigan va aholi tomonidan darhol sezilib, suv sifatiga bo'lgan ishonchni shakllantiradigan ko'rsatkichlardir. Rang, maza, hid, tiniqlik, loyqalik va harorat suvning ifloslanishi, tozalash jarayonining buzilishi yoki suv manbaining o'zgarishi haqida dastlabki ma'lumot beradi hamda tahlil rejasini belgilaydi [1, 2].",
+    "Ushbu mavzuda fizik ko'rsatkichlar uchun sinama olish va saqlash shartlari, hid, maza, rang va loyqalikni aniqlash usullari, tiniqlik hamda haroratni baholash, ichimlik suvi uchun belgilangan chegaraviy qiymatlar va natijalarni sanitariya jihatdan baholash tartibi ketma-ket ko'rib chiqiladi, shuningdek ularni baholashning amaliy ahamiyati yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Fizik ko'rsatkichlarning gigiyenik ahamiyati",
+   "content": [
+    "Ichimlik suvi epidemiya jihatidan xavfsiz, kimyoviy tarkibi bo'yicha zararsiz va yoqimli organoleptik xususiyatlarga ega bo'lishi kerak. Rang, hid, maza va loyqalik ko'rsatkichlari oddiy usullar bilan tezkor aniqlanadi, shu sababli ular suv sifatining qisqartirilgan nazoratiga kiritilgan, chunki ularning bahosi uzoq tayyorgarlik va murakkab jihozlarni talab qilmaydi [1].",
+    "Organoleptik xususiyatlarning yomonlashuvi suv manbasining organik moddalar, temir, marganes yoki mikroorganizmlar bilan ifloslanishidan, shuningdek xlorlash va koagulyatsiya jarayonlarining buzilishidan dalolat beradi. Aholi bunday suvdan voz kechib, xavfsizligi noma'lum manbalarga murojaat qilishi mumkin, shu sababli ko'rsatkichlar muntazam nazorat qilinadi va tarmoq holati kuzatiladi va suv ta'minoti tizimining holati kuzatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sinama olish va saqlash shartlari",
+   "content": [
+    "Fizik ko'rsatkichlarni aniqlash uchun suv sinamasi kamida 500 sm3 hajmda, toza shisha idishga olinadi. Hid, maza va rangdorlik uchun sinama konservatsiya qilinmaydi va olingan paytdan boshlab 2 soatdan kechiktirmay tekshiriladi, loyqalik esa 24 soat ichida aniqlanishi kerak. Bu muddatlarga rioya qilish natija aniqligini saqlaydi, chunki vaqt o'tishi bilan hid va rang o'zgaradi [2, 3].",
+    "Sinama olinishidan oldin kran suvi vaqt davomida oqizilib, suv tizimining turib qolgan qismi chiqarib yuboriladi. Joyida aniqlanadigan ko'rsatkichlar, jumladan suv harorati va havo harorati, sinama olish dalolatnomasida ko'rsatiladi, chunki harorat laboratoriyaga yetkazilgunga qadar o'zgarib ketadi va shu sababli o'lchov joyida bajariladi va shu sababli o'lchov aynan sinama olingan joyda bajariladi [3]."
+   ]
+  },
+  {
+   "heading": "Hidni aniqlash usuli",
+   "content": [
+    "Hid 20 gradus va 60 gradus haroratda aniqlanadi. 20 gradusda 250-350 sm3 hajmli tiqinli kolbaga 100 sm3 suv solinadi, tiqin yopilib suv aralashtiriladi, so'ngra kolba ochilib, hidning xarakteri (tuproqli, xlorli, neft mahsulotlari kabi) va intensivligi baholanadi, natija esa jurnalga yoziladi hamda ish natijasi laboratoriya jurnaliga kiritiladi [2].",
+    "60 gradusda hidni aniqlash uchun kolbaning bo'g'zi soat oynasi bilan yopilib, suv hammomida 50-60 gradusgacha isitiladi, aralashtiriladi va oyna surilib hid tezda baholanadi. Isitish suvdagi uchuvchan moddalarning chiqishini kuchaytiradi va sovuq suvda sezilmaydigan hidlarni aniqlashga imkon beradi hamda bu bosqich sezgi a'zolarining ishonchli bahosi uchun muhim [2]."
+   ]
+  },
+  {
+   "heading": "Hid va mazaning intensivlik bahosi",
+   "content": [
+    "Hid va maza intensivligi besh ballik shkala bo'yicha baholanadi: 0 ball hid sezilmasligini, 1 ball juda kuchsiz hidni (faqat tajribali laborant sezadi), 2 ball kuchsiz hidni (iste'molchi e'tibor qaratgandagina sezadi), 3 ball sezilarli hidni bildiradi. 4 ball aniq hidni, 5 ball esa suvni ichishga yaroqsiz qiladigan juda kuchli hidni ifodalaydi [2].",
+    "Ichimlik suvi uchun hid va maza 20 gradusda 2 balldan oshmasligi kerak. Mazani aniqlashda kichik hajmli suv og'izga olinib, yutilmasdan 3-5 soniya ushlab turiladi, shundan so'ng maza va ta'm qoldig'i xuddi hid kabi ballarda baholanadi, shuningdek baholovchi shaxs sinov davomida ovqat, tamaki va o'tkir hidli moddalardan saqlanishi kerak [1, 2]."
+   ]
+  },
+  {
+   "heading": "Rangdorlikni vizual aniqlash",
+   "content": [
+    "Rangdorlik xrom-kobalt shkalasi bilan taqqoslash orqali aniqlanadi. Shkala uchun kaliy bixromat, kobalt sulfat va sulfat kislotadan tayyorlangan 500 darajali asosiy eritmadan 0 dan 70 darajagacha bo'lgan eritmalar Nessler silindrlarida tayyorlanadi va qorong'ida saqlanib, 2-3 oyda almashtiriladi, shuning uchun shkalani muntazam yangilab turish zarur, bu eritmalar muntazam yangilanib turadi [2].",
+    "Tekshiriladigan sinamadan 100 sm3 membrana filtridan o'tkaziladi va silindrdagi shkala bilan yuqoridan oq fonda solishtiriladi. Rangdorlik 70 darajadan yuqori bo'lsa, sinama distillangan suv bilan suyultiriladi va natija suyultirish koeffitsiyentiga ko'paytiriladi, chunki suyultirilgan sinamada o'lchash chegarasidagi xatolik kamayadi, natija esa darajalarda ifodalanadi va aniqroq o'lchash imkoni yaratiladi [2]."
+   ]
+  },
+  {
+   "heading": "Rangdorlikni fotometrik aniqlash",
+   "content": [
+    "Fotoelektrokolorimetrik usulda ko'k filtr (to'lqin uzunligi 413 nm) va yorug'lik yo'li 5-10 sm bo'lgan kyuvetalardan foydalaniladi. Sinama membrana filtridan o'tkaziladi, nazorat eritmasi sifatida filtrlangan distillangan suv ishlatiladi. Asbob oldindan distillangan suv bilan nolga sozlanadi, kyuveta devorlari tozalanadi, sinamadagi havo pufakchalari chiqarib yuboriladi, shu tariqa o'lchov aniqligi ta'minlanadi [2].",
+    "Optik zichlik 413 nm da o'lchanib, rangdorlik daraja bilan kalibrovka grafigidan topiladi. Fotometrik usul kuzatuvchining sub'ektiv bahosiga bog'liq xatoni kamaytiradi va suyultirish talab qilmaydigan oraliqda aniq natija beradi, shu bilan har xil laboratoriyalar natijasini solishtirish imkonini beradi, ayniqsa yuqori sezgirlik talab qilinadigan nazoratda va talabchan nazorat sharoitida [2]."
+   ]
+  },
+  {
+   "heading": "Loyqalikni aniqlash usuli",
+   "content": [
+    "Loyqalik fotometrik usul bilan aniqlanadi: natija kaolin standarti bo'yicha mg/dm3 yoki formazin standarti bo'yicha EM/dm3 ko'rinishida ifodalanadi, 1,5 mg/dm3 kaolin taxminan 2,6 EM/dm3 formazinga teng. Asbobda yashil filtr (530 nm) va yorug'lik yo'li 50 hamda 100 mm bo'lgan kyuvetalar ishlatiladi, ya'ni o'lchov oralig'i standart eritmalar yordamida tekshiriladi [2].",
+    "Standart eritmalar 0,5 dan 5,0 mg/dm3 gacha ikki marta distillangan suvda tayyorlanadi va bir kun ichida ishlatiladi. Sinama aralashtirilib, 100 mm li kyuvetada optik zichligi o'lchanadi, rangdorlik 10 darajadan yuqori bo'lsa nazorat uchun sinamaning o'zi sentrifuga yoki filtrdan o'tkazilgan holda olinadi, ya'ni tindirish yoki sentrifuga zarrachalarni olib tashlaydi [2]."
+   ]
+  },
+  {
+   "heading": "Tiniqlikni baholash",
+   "content": [
+    "Tiniqlik suv qatlamidan yorug'lik o'tish darajasini bildiradi va loyqalik hamda rangdorlikka teskari bog'liq: suv qanchalik loyqa va rangli bo'lsa, tiniqligi shunchalik past bo'ladi. Shu sababli suvning ko'rinishi dastlab ko'z bilan, shaffof shisha idishda yorug' fonda baholanadi va loyqalik bilan birgalikda laboratoriyada o'lchab ko'riladi [1, 2].",
+    "Tiniqlikni aniqlash usullari va uning chegaraviy qiymati bo'yicha ichimlik suvi uchun mos me'yoriy hujjat topilmadi, shu sababli tiniqlik loyqalik ko'rsatkichi orqali baholanadi. Loyqalik me'yor chegarasida bo'lgan suv amalda tiniq hisoblanadi, shuningdek tiniqlik bo'yicha qo'shimcha kuzatuv o'tkazilsa, uning natijasi dalolatnomaga izoh sifatida yoziladi va suv ko'rinishi izohlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Suv haroratini o'lchash",
+   "content": [
+    "Suv harorati sinama olingan joyning o'zida, sinama olish dalolatnomasida ko'rsatiladigan ko'rsatkichlar qatorida o'lchanadi. Harorat suvning tashqi muhit bilan issiqlik almashishi tufayli tez o'zgargani sababli sinama laboratoriyaga yetkazilishini kutmasdan, kran suvi oqib turgan holatda termometr bilan aniqlanadi, o'lchash vaqti va termometr turi esa dalolatnomada qayd etiladi [3].",
+    "Ichimlik suvi haroratining chegaraviy qiymati uchun mos me'yoriy hujjat topilmadi, shu sababli harorat dalolatnomaga yozilib, suvning ta'mi va hidini aniqlashda hisobga olinadi. Yuqori harorat hidni kuchaytiradi, mikroorganizmlar ko'payishiga imkon beradi va xlorning ta'sirini o'zgartiradi, shuning uchun harorat boshqa organoleptik ko'rsatkichlar bilan birga izohlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ichimlik suvi uchun chegaraviy qiymatlar",
+   "content": [
+    "Ichimlik suvida maza va hid 2 balldan, loyqalik 1,5 (2,0) mg/dm3 dan, rangdorlik 20 (25) darajadan oshmasligi kerak. Qavs ichidagi qiymatlar aluminiy saqlovchi reagentlar bilan ishlov berilgan yoki yuqori rangli suvlar xlor bilan zararsizlantirilgan alohida holatlarda ruxsat etiladi, bu chegaralar odatiy suv uchun qat'iy qo'llanadi [1].",
+    "Vodorod ko'rsatkichi 6-9 oralig'ida bo'ladi, umumiy minerallanish 1000 (1500) mg/dm3 gacha, temir 0,3 mg/dm3 gacha, umumiy qattiqlik 7 (10) mg-ekv/dm3 gacha ruxsat etiladi. Bu ko'rsatkichlar suvning organoleptik xususiyatlariga ta'sir etuvchi komponentlar bo'yicha belgilangan, sanitariya ko'rsatkichlari bilan birga ular ham suv sifatini yaxlit baholash imkonini beradi [1]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash va sanitariya xulosasi",
+   "content": [
+    "Aniqlangan qiymatlar ichimlik suvi uchun qabul qilingan chegaraviy qiymatlar bilan solishtiriladi. Qisqartirilgan nazoratda hid, maza, rangdorlik, loyqalik va vodorod ko'rsatkichi bakteriologik ko'rsatkichlar bilan birga tekshiriladi va bir ko'rsatkichning chetlanishi to'liq tahlilni o'tkazish uchun asos bo'ladi, ya'ni organoleptik o'zgarish ko'pincha ifloslanishning dastlabki belgisi bo'ladi va qayta tekshiriladi [1].",
+    "Ko'rsatkichlar me'yordan oshganda sinama qayta olinadi va sabab aniqlanadi: suv manbai holati, tozalash inshootlarining ishlashi, tarmoq korroziyasi yoki ifloslanish. Natijalar suv ta'minoti tashkilotiga yetkaziladi va tegishli tuzatish choralari ko'rilishi nazoratga olinadi hamda takroriy tekshiruvlar suv sifati tiklangunga qadar davom ettiriladi hamda ish natijalari jurnalda saqlanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Suvning rangi, mazasi, hidi, loyqaligi va harorati sinamani to'g'ri olish va 2 soat ichida tekshirish orqali aniqlanadi: hid va maza ballar bo'yicha, rangdorlik xrom-kobalt shkalasi yoki fotometr bilan, loyqalik fotometrik usulda. Natijalar ichimlik suvi uchun belgilangan chegaraviy qiymatlar bilan baholanadi va sanitariya xulosasiga kiritiladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti, 2024 (O'zDSt 950:2011 o'rniga). xayrullokomilov.uz/kutubxona, material ID 1035.",
+  "GOST 3351-74. Voda pitevaya. Metody opredeleniya vkusa, zapakha, tsvetnosti i mutnosti (Ichimlik suvi. Maza, hid, rangdorlik va loyqalikni aniqlash usullari). Hujjat belgisidagi yil: 1974. Matn: meganorm.ru/Data2/1/4294850/4294850608.htm.",
+  "GOST 31862-2012. Voda pitevaya. Otbor prob (Ichimlik suvi. Sinama olish). Davlatlararo standart, Moskva: Standartinform, 2012. xayrullokomilov.uz/kutubxona, material ID 1013."
+ ]
+}

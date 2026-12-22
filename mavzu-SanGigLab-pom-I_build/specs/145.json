@@ -1,0 +1,110 @@
+{
+ "number": 145,
+ "title": "145. Sog'lomlashtirish haqida tushuncha.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sog'lomlashtirish ishlab chiqarish va yashash muhitida aniqlangan zararli omillarni bartaraf etishga yoki kamaytirishga, aholi va ishchilar salomatligini mustahkamlashga qaratilgan tashkiliy, texnik, sanitariya-texnik hamda tibbiy-profilaktik tadbirlar majmuasidir. Mehnat gigiyenasida u sanitariya nazoratining yakuniy maqsadi hisoblanadi, chunki barcha tekshiruvlar shu tadbirlarni asoslash uchun o'tkaziladi [1, 3, 4].",
+    "Ushbu mavzuda sog'lomlashtirish tushunchasining mohiyati, huquqiy asosi, mukammal sanitariya tekshiruvi bilan aloqasi, tadbirlarning asosiy yo'nalishlari, mikroiqlim va bolalar oromgohlaridagi qo'llanilishi hamda reja-topshiriq orqali nazorat tartibi ketma-ket ko'rib chiqiladi. Har bir bo'limda tushuncha amaldagi sanitariya hujjatlariga bog'lab izohlanadi va amaliy mazmuni ochiladi [1, 2, 3, 4, 5]."
+   ]
+  },
+  {
+   "heading": "Tushunchaning mohiyati",
+   "content": [
+    "Sog'lomlashtirish tadbirlari tekshiruv davomida aniqlangan salbiy omilning darajasini gigiyenik me'yorgacha pasaytirish uchun ishlab chiqiladi. Zararli va xavfli omillarni gigiyenik tartibga solish ishlab chiqarishda ham, atrof muhitda ham sog'lomlashtirishning samarali yo'li hisoblanadi, shu sababli har bir tadbir aniq me'yoriy asosga tayanadi va tekshirib borilishi mumkin bo'ladi [3, 4].",
+    "Tushunchaning ikki jihati ajratiladi: birinchisi omilning o'zini yo'qotish yoki kamaytirish, ikkinchisi odamni omil ta'siridan himoya qilish. Birinchi jihat texnologik va muhandislik choralari orqali, ikkinchisi shaxsiy himoya vositalari va tibbiy kuzatuv orqali amalga oshiriladi, natijada ishchilar o'rtasida charchash va funksional o'zgarishlar kamayadi, ish qobiliyati esa saqlanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Maqsad va vazifalar",
+   "content": [
+    "Sanitariya shifokorlari ishlab chiqarish korxonalarida ikki asosiy vazifani bajaradi: mehnat sharoitlarini yaxshilash, kasb kasalliklarining oldini olish va ish qobiliyatini oshirishga qaratilgan tadbirlar ustidan davlat sanitariya nazoratini yuritish hamda ob'ektlarning sanitariya holatini tahlil qilib, sog'lomlashtirish tadbirlarini tuzish va ijrosini kuzatish, shu sababli ikkala vazifa bir-biri bilan uzviy bog'liq holda bajariladi [3].",
+    "Shu vazifalar doirasida tadbirlar ishchilarning charchashini va funksional holatdagi o'zgarishlarni me'yorgacha kamaytirishga, ularni shaxsiy himoya vositalari bilan ta'minlashga hamda ish qobiliyatini saqlashga yo'naltiriladi. Maqsad tekshiruvda aniqlangan har bir nuqsonga mos, bajarilishi real, natijasi esa o'lchanadigan chorani belgilashdan iborat bo'ladi. Shunday yondashuv tadbirlarning umumiy tavsiyalar ko'rinishida qolib ketishining oldini oladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Huquqiy asos",
+   "content": [
+    "Aholining sanitariya-epidemiologik osoyishtaligi to'g'risidagi qonun sanitariya nazorati yuritiladigan ob'ektlarda sanitariya qoidalari, me'yorlari va gigiyenik normativlarga rioya etilishini majburiy qiladi. Nazoratchi mutaxassislar xizmat guvohnomasini ko'rsatib, ob'ektda tekshiruv o'tkazadi va aniqlangan buzilishlar bo'yicha choralar ko'rilishini talab qilish huquqiga ega bo'ladi. Bunday vakolat tadbirlarning bajarilishini majburiy tartibda talab qilish imkonini beradi [1, 4].",
+    "Sanitariya qonunchiligini buzganlik uchun intizomiy va ma'muriy javobgarlik belgilangan, shu sababli sog'lomlashtirish tadbirlari ixtiyoriy tavsiya emas, huquqiy asosga ega ko'rsatma sifatida qaraladi. Sog'lomlashtirish chorasi tanlanganda tegishli sanitariya qoidasi, gigiyenik norma va standart talablari albatta hisobga olinadi, shunda tadbir asosli bo'ladi. Natijada tadbirlarning mazmuni va muddati hujjatlar bilan tasdiqlanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Mukammal sanitariya tekshiruvi",
+   "content": [
+    "Sog'lomlashtirish tadbirlari mukammal sanitariya tekshiruvi natijalariga asoslanadi. Sanitariya tekshiruvi uch xil bo'ladi: rejali (mukammal), mavzuviy va nazorat tekshiruvi, ular ichida ish sharoitini, ishning tashkil etilishini va mazmunini eng chuqur o'rganadigani mukammal tekshiruv hisoblanadi, uning natijasi esa tadbirlar ro'yxatini belgilaydi. Shu bois tadbirlar rejasi tekshiruvdan keyin tuziladi [3].",
+    "Mukammal tekshiruv odatda yilning uchinchi choragi oxirida va to'rtinchi chorak boshida o'tkaziladi, undagi barcha ma'lumotlar laboratoriya va asbobiy o'lchovlarga tayanadi. Texnologik jarayonni o'rganish, ish xonasi eskizini chizish, omillarni o'lchash, yozma tavsif va gigiyenik baho berish bosqichlaridan keyin tadbirlar ishlab chiqiladi. Shu tariqa har bir tadbir o'lchangan ko'rsatkichga bog'lanadi [3]."
+   ]
+  },
+  {
+   "heading": "Texnik-texnologik yo'nalish",
+   "content": [
+    "Texnik-texnologik tadbirlar zararli omilni bevosita manbada yo'qotishga yoki keskin kamaytirishga qaratilgani uchun eng samarali hisoblanadi. Ishlab chiqarish jarayonlarini mexanizatsiyalash, avtomatlashtirish va robototexnikadan foydalanish, shuningdek zamonaviy texnologik jarayonlarga o'tish shu yo'nalishning asosiy usullari bo'lib, ish joyidagi zararli ta'sirni to'liq chetlatishga imkon beradi, shu bois ustuvor tadbir sifatida birinchi navbatda ko'riladi [4].",
+    "Metallarni oddiy usulda qizdirish o'rniga yuqori chastotali tok vositasida qizdirishga o'tish texnologik yechimning amaliy ko'rinishi hisoblanadi. Issiqlik manbalari sirtini issiqlik sig'imi katta materiallar bilan qoplash konvektiv issiqlik va infraqizil nurlanishni kamaytiradi, shu sababli ish joyidagi sharoit yaxshilanadi va xodimlarning issiqlik yuklamasi pasayadi. Yangi texnologiyalar odatda ishchining zararli muhitda bo'lish vaqtini ham qisqartiradi [4]."
+   ]
+  },
+  {
+   "heading": "Sanitariya-texnik yo'nalish",
+   "content": [
+    "Sanitariya-texnik tadbirlar ventilyatsiya, isitish, yoritish, suv ta'minoti va kanalizatsiya tizimlarini gigiyenik talablarga moslashtirishni o'z ichiga oladi. Ish joyi havosining fizik holatini me'yorda saqlash uchun ventilyatsiya asosiy vosita bo'lib, ortiqcha issiqlik bilan kurashda tabiiy shamollatish, ya'ni aeratsiya yaxshi natija beradi, ammo uni tashkil etish ma'lum talablarga bog'liq [4].",
+    "Aeratsiya ko'p shartlarni talab qilgani sababli har doim qo'llanavermaydi, bunday hollarda sun'iy umumiy kirituvchi va chiqaruvchi ventilyatsiya ishlatiladi. Bunda xonaga beriladigan havo haroratini kerakli darajada ta'minlashga alohida e'tibor qaratiladi, chunki noto'g'ri harorat tizimning samarasini kamaytirib, ishchilarning sog'lig'iga yana ta'sir qilishi mumkin va tadbir amalda to'liq ishlaydi [4]."
+   ]
+  },
+  {
+   "heading": "Tibbiy-profilaktik yo'nalish",
+   "content": [
+    "Tibbiy-profilaktik tadbirlar xodimlarni ishga qabul qilishdan oldingi va davriy tibbiy ko'riklardan o'tkazishni, salomatlik holatini kuzatishni va kasb kasalliklarining erta aniqlanishini ta'minlaydi. Mikroiqlim kabi omillar ustidan muntazam nazorat o'tkazish ham tibbiy-profilaktik chora-tadbirlar ichida muhim o'rin egallaydi va sanitariya hujjatlari talablariga mos bo'lishi shart. Shu tariqa kasallik belgilari oldindan aniqlanib, o'z vaqtida chora ko'riladi [4].",
+    "Ishlovchilarning issiqlik holatini yaxshilashda ish va dam olishni to'g'ri tashkil etish katta ahamiyatga ega. Issiq sexlarda dam olish xonalari havosi konditsionerlar yordamida boshqariladi, issiq iqlim sharoitida ishlovchilarning suv-tuz almashinuvidagi o'zgarishlari esa alohida nazoratda bo'lishi lozim, chunki bu o'zgarishlar sog'liqqa jiddiy ta'sir ko'rsatadi. Dam olish tartibi issiqlik holatini tiklashga xizmat qiladi [4]."
+   ]
+  },
+  {
+   "heading": "Omilni manbada kamaytirish tamoyili",
+   "content": [
+    "Sog'lomlashtirish choralarini tanlashda ustuvorlik manbada bartaraf etishga beriladi, undan keyingi o'rinda omilning tarqalish yo'llarini to'sish, eng oxirida esa yakka himoya vositalari turadi. Bunday tartib omil ta'siri to'liq yo'qotilishini ta'minlaydi, himoya vositalari esa faqat qo'shimcha to'siq vazifasini bajaradi va asosiy chora o'rnini bosmaydi, shu bois ularni asosiy emas, yordamchi chora sifatida baholash to'g'ri [3, 4].",
+    "Infraqizil nurlanish manbasi bilan ish joyi oralig'iga issiqlik sig'imi yuqori ekran o'rnatish, qizdirish pechlarining ochiq qismini suv pardasi bilan to'sish shu tamoyilning amaliy ko'rinishlari hisoblanadi. Ish joyidagi nurlanish darajasi 350 Vt/m2 dan oshgan hollarda ishlovchining issiqlik holatini yaxshilash uchun havo dushlaridan qo'shimcha foydalaniladi. Ushbu usullar nurlanishning ishchiga yetib borishini sezilarli kamaytiradi [4]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim bo'yicha tadbirlar",
+   "content": [
+    "Ishlab chiqarish mikroiqlimining maqbul darajasini texnologik talablar yoki iqtisodiy sabablar tufayli ta'minlab bo'lmaganda, xodimlarni qizib ketish va sovuqqotishdan himoyalash uchun maxsus tadbirlar nazarda tutiladi. Ular qatoriga havoni mahalliy sovutish, havo dushlari, dam olish va isinish xonalari kiradi. Bunday tadbirlar ishlovchining issiqlik holatini me'yorda ushlab turishga yordam beradi, shu sababli ular rejaga kiritiladi [5].",
+    "Bundan tashqari, maxsus kiyim, shaxsiy himoya vositalari hamda ish va dam olish vaqtini tartibga solish tadbirlari qo'llanadi. Issiqlikdan shikastlanishning oldini olish uchun to'suvchi sirtlar harorati 45 °C dan oshmasligi kerak, shuning uchun issiq sirtlar issiqlik izolyatsiyasi bilan qoplanadi va ishchilardan uzoqlashtiriladi. Tadbirlar ishchining ish qobiliyati pasayishining oldini oladi [5]."
+   ]
+  },
+  {
+   "heading": "Bolalar sog'lomlashtirish oromgohlari",
+   "content": [
+    "Sog'lomlashtirish tushunchasi bolalarning dam olishi va salomatligini mustahkamlashni tashkil etuvchi oromgohlarga nisbatan ham qo'llanadi. Bu muassasalar uchun sanitariya-gigiyenik talablar 0026-22-son SanQvaN bilan tartibga solinadi, u 2022-yil 5-avgustdan kuchga kirgan va oromgoh faoliyati shu talablar asosida baholanadi. Shu tariqa bolalar uchun xavfsiz va sog'lom dam olish muhiti shakllantiriladi, uning har bir bandi nazoratga olinadi [2].",
+    "Oromgohda jismoniy tarbiya va sog'lomlashtirish inshootlari uchun maydon har bir o'ringa kamida 20 kv metrdan to'g'ri kelishi lozim. Tibbiy punkt alohida binoda, yotoqxonalardan kamida 25 metr uzoqlikda joylashtiriladi, chunki bolalar salomatligini muhofaza qilish va yuqumli kasalliklarning tarqalishini cheklash shu muassasaning asosiy vazifasi hisoblanadi. Bunday sanitariya talablari bolalar uchun xavfsiz muhitni ta'minlaydi [2]."
+   ]
+  },
+  {
+   "heading": "Reja-topshiriq va ijro nazorati",
+   "content": [
+    "Sog'lomlashtirish choralarining bajarilish muddatlari korxona ma'muriyati bilan reja-topshiriq tuzish orqali kelishiladi. Reja-topshiriq katta mablag' talab qiladigan sog'lomlashtirish tadbirlari majmuasi bo'lib, mukammal sanitariya tekshiruvi natijalari bo'yicha mehnat gigiyenasi shifokori tomonidan tuziladi va ma'muriyatga ijro uchun topshiriladi. Hujjatda har bir tadbir uchun ijro muddati va mas'ul shaxs aniq ko'rsatiladi va nazoratni osonlashtiradi [3].",
+    "Tekshiruv qaydnomasi ikki nusxada yoziladi va ko'rsatmalarning bajarilishi ustidan nazorat o'rnatiladi. Ko'rsatmalar bajarilmasa, sanitariya qonunchiligini buzish haqida protokol rasmiylashtiriladi va qonunda nazarda tutilgan choralar ko'riladi, shu tariqa tadbirlar ijrosi huquqiy jihatdan ham ta'minlanadi. Takroriy tekshiruvlarda reja bandlarining bajarilishi qayta baholanadi va yangi muddatlar belgilanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Samaradorlikni baholash",
+   "content": [
+    "Joriy etilgan sog'lomlashtirish tadbirlarining samaradorligi mehnat gigiyenasi shifokori tomonidan omillarni qayta o'lchash orqali baholanadi. Yangi qurilgan yoki ta'mirlangan korxonalarni ishga tushirishda ogohlantiruvchi sanitariya nazorati davomida ham sexlardagi tadbirlar natijasi shu usulda tekshiriladi va ularning yetarliligi aniqlanadi. Baholash o'lchov asboblari yordamida o'tkaziladi, shu sababli natijalar ob'ektiv hisoblanadi va hujjatlashtiriladi [4].",
+    "Baholash natijalari omilning me'yorga mosligini, ishchilar salomatligi ko'rsatkichlari va kasallanishdagi o'zgarishlarni aks ettiradi. Samara yetarli bo'lmasa, tadbirlar qayta ko'rib chiqiladi va qo'shimcha choralar belgilanadi, shu bilan sog'lomlashtirish uzluksiz jarayon sifatida davom etadi va ish sharoiti izchil yaxshilanadi. Natijalar keyingi yil rejasiga ham asos bo'ladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Sog'lomlashtirish zararli omillarni manbada kamaytirish, ularning tarqalishini to'sish va xodimlarni himoya qilishni birlashtiruvchi texnik-texnologik, sanitariya-texnik va tibbiy-profilaktik tadbirlar tizimidir. U mukammal sanitariya tekshiruviga asoslanadi, reja-topshiriq orqali muddat va mas'ul bilan belgilanadi hamda qayta o'lchash yo'li bilan baholanadi. Bu tizim ish sharoitini izchil yaxshilashga va kasb kasalliklarining oldini olishga xizmat qiladi [1, 3, 4, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasining «Aholining sanitariya-epidemiologik osoyishtaligi to'g'risida»gi O'RQ-393-son Qonuni, 2015-yil 26-avgust. lex.uz/uz/docs/2732587.",
+  "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining 2022-yil 18-iyundagi 12-son qarori bilan tasdiqlangan 0026-22-son SanQvaN. Bolalarni sog'lomlashtirish oromgohlariga qo'yiladigan sanitariya-gigiyenik talablar. xayrullokomilov.uz/kutubxona, material ID 774, 2022.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [yili faylda ko'rsatilmagan].",
+  "Mehnat gigiyenasi. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
+  "SanQvaN 0324-16. Ishlab chiqarish xonalari mikroiqlimini sanitar-gigiyenik normativlari. Toshkent: O'zR SSV SGKKITI, 2016. xayrullokomilov.uz/kutubxona, material ID 648."
+ ]
+}

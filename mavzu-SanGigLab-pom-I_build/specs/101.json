@@ -1,0 +1,115 @@
+{
+ "number": 101,
+ "title": "101. Shahar shovqiniga qarshi sanitariya nazorati o'rnatish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Shahar shovqini transport oqimlari, qurilish ishlari, muhandislik uskunalari, savdo va ko'ngilochar obyektlar hamda ishlab chiqarish manbalaridan hosil bo'ladigan va aholi yashash muhitining sifatini pasaytiradigan fizik omildir. Shovqinga qarshi sanitariya nazorati uning ruxsat etilgan darajalardan oshishini o'z vaqtida aniqlash va bartaraf etishga qaratilgan, davlat sanitariya xizmatining muntazam faoliyatidir [1, 2].",
+    "Ushbu mavzuda shovqinning ruxsat etilgan darajalari, o'lchash usullari va asboblari, nazoratni o'tkazish asoslari, shahar rejalashtirish, muhandislik va tashkiliy himoya choralari ketma-ket ko'rib chiqiladi. Shuningdek, ko'ngilochar tadbirlar shovqinini cheklash talablari bayon etiladi. Har bir masala alohida bo'limda izchil tahlil qilinadi va amaliy xulosalar beriladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan shovqin darajasi tushunchasi",
+   "content": [
+    "Ruxsat etilgan shovqin darajasi deb inson organizmining shovqinga sezgir funksional tizimlari va analizatorlarida o'zgarish chaqirmaydigan hamda insonda bezovtalik keltirib chiqarmaydigan daraja tushuniladi. Me'yorlar turar-joy va jamoat binolari, aholi yashaydigan hududlar hamda dam olish zonalarida tashqi va ichki manbalardan hosil bo'ladigan shovqinga nisbatan qo'llanadi. Shu sababli me'yor aholi uchun xavfsiz va qulay akustik muhitni belgilaydi [1].",
+    "Me'yor maxsus binolar, ya'ni radio va telestudiyalar, teatr va kinoteatr, konsert hamda sport zallarida, shuningdek samolyot va vertolyotlarning uchish, qo'nish va dvigatellarni sinash vaqtidagi shovqiniga tatbiq etilmaydi. Texnologik, muhandislik va transport uskunalarini loyihalash va sertifikatlashda shu talablar inobatga olinishi lozim, shu sababli nazorat manbaning o'zidan boshlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Shahar shovqini manbalari",
+   "content": [
+    "Shaharda shovqinning asosiy qismini avtomobil va temir yo'l transporti oqimlari, yuk harakati, aviatsiya hamda turar-joy yaqinidagi ishlab chiqarish va maishiy xizmat obyektlari hosil qiladi. Magistral ko'chalar va tezkor avtomobil yo'llari atrofida shovqin darajasi ayniqsa yuqori bo'ladi va bu turar-joy qurilishining joylashuviga to'g'ridan-to'g'ri ta'sir etadi. Shu sababli sanitariya nazorati manbalar bo'yicha tizimli yuritiladi [2].",
+    "Binolar ichida shovqin ventilyatsiya va konditsionerlash tarmoqlari, sanitariya-texnik uskunalar, ko'ngilochar obyektlardagi ovoz kuchaytirgichlar hamda qo'shni xonalarda olib borilayotgan faoliyatdan paydo bo'ladi. Shu sababli sanitariya nazorati tashqi va ichki manbalarni alohida baholaydi hamda har bir manba uchun himoya chorasini belgilaydi. Har bir manba sanitariya nazoratida alohida hisobga olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Me'yorlashtiriladigan ko'rsatkichlar",
+   "content": [
+    "Doimiy bo'lmagan shovqin uchun tovushning ekvivalent darajasi LAekv va maksimal darajasi LAmaks dBA da me'yorlashtiriladi, ruxsat etilgan darajaga muvofiqlik bir vaqtda ikkala ko'rsatkich bilan baholanadi. Ulardan biri yuqori bo'lsa, bu holat me'yorga javob bermaydi deb hisoblanadi, ya'ni ko'rsatkichlardan birining me'yorga mosligi yetarli emas. Shuning uchun faqat bitta ko'rsatkichni o'lchash sanitariya xulosasi uchun yetarli hisoblanmaydi [1].",
+    "Doimiy shovqinning me'yoriy darajasi esa 31,5; 63; 125; 250; 500; 1000; 2000; 4000 va 8000 Hz o'rtacha geometrik chastotali oktava polosalaridagi tovush bosimi daraja bilan, shuningdek umumiy tovush darajasi bilan belgilanadi. Vaqt davomida 5 dBA dan ko'p bo'lmagan darajada uzluksiz o'zgaradigan shovqin doimiy bo'lmagan shovqin hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Turar-joy va jamoat xonalari uchun me'yorlar",
+   "content": [
+    "Xonadonlarning yashash xonalarida, dam olish uylari, pansionatlar, qariyalar va nogironlar uylari hamda maktabgacha ta'lim muassasalarining yotoqxonalarida kunduzi soat 7 dan 23 gacha ekvivalent daraja 40 dBA, kechasi 23 dan 7 gacha 30 dBA, maksimal daraja esa mos ravishda 55 va 45 dBA dan oshmasligi kerak [1].",
+    "Shifoxona, klinika va sanatoriy palatalarida ekvivalent daraja kunduzi 35, kechasi 25 dBA, maksimal daraja 50 va 40 dBA ga teng. Sinf va o'quv xonalarida, kutubxona o'qish zallarida ekvivalent daraja 40, maksimal daraja 55 dBA, mehmonxona xonalarida kunduzi 45 va 60, kechasi 35 va 50 dBA bo'lishi talab etiladi [1]."
+   ]
+  },
+  {
+   "heading": "Turar-joyga tutash hududlar uchun me'yorlar",
+   "content": [
+    "Aholi yashaydigan uylar, poliklinikalar, ambulatoriyalar, dam olish uylari, maktabgacha ta'lim muassasalari, maktablar va kutubxonalar bilan bevosita tutash hududlarda ekvivalent daraja kunduzi 55 dBA, kechasi 45 dBA, maksimal daraja esa 70 va 60 dBA dan oshmasligi kerak. Bu me'yor shahar ko'chalarini baholashda eng ko'p qo'llanadi. Bu qiymatlar kechki va tungi dam olish vaqtini muhofaza qilishga qaratilgan [1, 3].",
+    "Shifoxona, klinika va sanatoriylarga tutash hududlarda ekvivalent daraja kunduzi 45 va kechasi 35 dBA, mehmonxona, kemping hamda yotoqxonalarga tutash hududlarda kunduzi 60 va kechasi 50 dBA. Bozorlar, savdo zallari va vokzal zallarida ekvivalent daraja 60, maksimal daraja 75 dBA ni tashkil etadi. Bu chegaralar hududni baholashda yagona taqqoslash asosi bo'lib xizmat qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Tonal va impulsli shovqin",
+   "content": [
+    "Tonal shovqin spektrida yaqqol ajralib turuvchi alohida tovushlar bo'lib, 1/3 oktava polosalarida o'lchaganda qo'shni polosadan 10 dBA ga ortiq bo'lgan shovqindir. Impulsli shovqin esa har biri 1 soniyadan kam davom etadigan bir yoki bir necha tovush signalidan iborat, impuls va sekin tavsiflarda o'lchangan darajalar kamida 7 dBA farq qiladi [1].",
+    "Tashqi yoki ichki manbadan hosil bo'ladigan shovqin impulsli yoki tonal xususiyatga ega bo'lsa, ruxsat etilgan darajalar jadvaldagiga qaraganda 5 dBA past qabul qilinadi. Shu sababli bunday shovqin ham o'lchashda, ham sanitariya xulosasida alohida baholanadi va ko'proq cheklanadi. Shu bois tonal va impulsli shovqin sanitariya nazorati uchun yanada qat'iy talablar bilan belgilanadi [1]."
+   ]
+  },
+  {
+   "heading": "O'lchash usullari va asboblar",
+   "content": [
+    "Tovush bosimining oktava darajalari, ekvivalent va maksimal darajalar turar-joy, jamoat binolari va aholi yashash hududlarida shovqinni o'lchash usullari bo'yicha davlatlararo standartga muvofiq o'lchanadi. Transport magistrallarida akustik rejim transport oqimlari shovqinini o'lchash standarti bo'yicha, aviatsiya shovqini esa alohida standart bo'yicha baholanadi. Shu bilan natijalarning qiyoslanuvchanligi va rasmiy sanitariya xulosasi uchun yaroqliligi ta'minlanadi [1].",
+    "O'lchash uchun 1 yoki 2-sinfdagi oktava filtrli shovqino'lchagichlar ishlatiladi, zarurat bo'lsa daraja yozgichlar, statistik analizatorlar va kalibrlovchi etalonlar qo'shiladi. Barcha asboblar har yili «O'zstandart» agentligining metrologik nazoratidan o'tkazilishi shart, bu o'lchash natijalarining ishonchliligini ta'minlaydi. Asboblarning har yili tekshirilishi nazorat natijalarining huquqiy ahamiyatini ham oshiradi [1]."
+   ]
+  },
+  {
+   "heading": "Nazoratni o'tkazish asoslari",
+   "content": [
+    "Shovqin darajasini o'lchash amaldagi me'yorlar bo'yicha ruxsat etilgan darajani aniqlash, shovqinni kamaytirish tadbirlarini ishlab chiqish va ularning samaradorligini baholash, yo'l tarmoqlarining shovqin xaritasini tuzish hamda aholining murojaatlari asosida o'tkaziladi. Natijalar me'yor bilan bir vaqtda ikkala ko'rsatkich bo'yicha solishtiriladi. Bu usul shovqin xaritasini tuzish va nazorat nuqtalarini ustuvorlashtirishga imkon beradi [1].",
+    "Turar-joylarda individual yoki jamoat mehnat faoliyati olib borilganda qo'shni yashash xonalariga kirib boradigan shovqin kunduzi ham, kechasi ham shu xonalar uchun belgilangan oktava va ekvivalent darajalardan oshmasligi kerak. Shu sababli murojaatlar bo'yicha nazorat aynan qo'shni xonada o'lchash orqali amalga oshiriladi. Nazorat nuqtasi aynan shovqin eshitiladigan xonada tanlanadi, shu bilan haqiqiy ta'sir baholanadi [1]."
+   ]
+  },
+  {
+   "heading": "Rejalashtirish choralari",
+   "content": [
+    "Shahar rejalashtirish bosqichida shovqin ta'sirini kamaytirish uchun hudud funksional zonalarga ajratiladi: rekreatsion zonalar sanoat, kommunal-omborxona zonalaridan va asosiy transport kommunikatsiyalaridan ajratiladi. Tezkor va yuk transporti harakatlanadigan magistrallar turar-joy tumanlari va dam olish zonalarini aylanib o'tadigan qilib trassalanadi. Bunday zonalashtirish shovqinning hosil bo'lish manbasini aholidan ajratadi va keyingi choralarni kamaytiradi [2].",
+    "Ko'cha-yo'l tarmog'i transport oqimlarining tarkibiga ko'ra ixtisoslashgan magistrallarga bo'linadi, asosiy oqimlar turar-joy zonalaridan tashqarida o'tadigan kam sonli yuqori o'tkazuvchanlikka ega ko'chalarga to'planadi. Qurilish massivlarini ajratish uchun magistrallar orasidagi hududlar kattalashtiriladi, turar-joy chegaralarida avtoturargohlar tizimi yaratiladi. Shu tariqa shahar bo'ylab transport shovqinini keskin kamaytirishga erishiladi va aholi uchun tinch hududlar saqlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Transport shovqinidan himoya",
+   "content": [
+    "Turar-joy binolarini magistral yoki temir yo'l bo'ylab shovqin pasayishini ta'minlamaydigan masofada joylashtirishda relyefning tabiiy yoki sun'iy elementlari, vertikal yoki egilgan devorlar va galereyalar kabi shovqindan himoyalovchi ekranlar qo'llanadi. Bunday ekranlar faqat uch qavatdan oshmagan past qavatli qurilishda yetarli samara beradi. Yuqori qavatli binolarda esa ekranlar yetarli bo'lmaydi, shuning uchun boshqa choralar ham birga qo'llaniladi [2].",
+    "Magistralga qaragan fasadlarda shovqin so'ndirgichli konstruksiyalar, binolarning yordamchi xonalari va zinapoyalari magistral tomonga joylashtirilgan maxsus turar-joy turlari, savdo kabi noturar-joy binolaridan ekran sifatida foydalanish tavsiya etiladi. Magistral chetidan turar-joy guruhlari va tinch dam olish joylarigacha 50–100 m masofa qoldiriladi. Bunday rejalashtirish aholining kundalik shovqin ta'sirini sezilarli darajada kamaytiradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yashil yo'laklar va ekranlar",
+   "content": [
+    "Yashil yo'laklar shovqinni pasaytiradi: shaxmat tartibida ekilgan bir qatorli, kengligi 10–15 m yo'lak 4–5 dBA, qatorlar oralig'i 3–5 m bo'lgan ikki qatorli, kengligi 21–25 m yo'lak 8–10 dBA, ikki yoki uch qatorli, kengligi 26–30 m yo'lak 10–12 dBA ga kamaytiradi. Yaxshi rivojlangan daraxtlar shovqinni 17–23 dB gacha pasaytirishi mumkin [3].",
+    "Eng yaxshi natija yashil ko'chatlar shovqin manbaiga yoki himoyalanayotgan obyektga imkon qadar yaqin, alohida yo'laklar shaklida ekilganda olinadi. Barg yuzasi qancha katta va tojlar qancha zich bo'lsa, ovoz yutish shunchalik yaxshi bo'ladi, shu sababli shahar ko'chalarida butalar va daraxtlar birga ekiladi. Bu choralar ko'cha shovqiniga qarshi qo'shimcha hamda tejamkor himoya vositasi hisoblanadi [3]."
+   ]
+  },
+  {
+   "heading": "Tashkiliy choralar",
+   "content": [
+    "Tashkiliy chora sifatida kunduzgi vaqtda 80 dBA dan yuqori shovqin hosil qiladigan shovqinli transport vositalari va reaktiv samolyotlarning harakatini cheklash zarur. Aholi yashaydigan hududlarda radiofikatsiya maksimal darajada cheklanadi va ruxsat etilgan darajadan oshmaslik sharti bilan, turar-joy binolaridan 2 m masofada joylashtiriladi. Bu choralar shovqinning eng baland darajalarini cheklaydi va tungi dam olish sifatini saqlaydi [1].",
+    "Yuk transportining turar-joy tumanlari orqali harakati cheklanadi, transport vositalari turar-joy, rekreatsiya va davolash hududlaridan o'tganda tezligini pasaytirishi kerak. Shu bilan birga, sanitariya xizmati shovqin manbalarini hisobga oladi, takroriy buzilishlar uchun choralar ko'radi va natijalarni tahlil qiladi. Bu tadbirlar yuqori darajadagi shovqin takrorlanishining oldini oladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ko'ngilochar tadbirlar shovqinini cheklash",
+   "content": [
+    "Yopiq konsert zallari, diskotekalar, restoranlar, kafe va ochiq konsert maydonlarida ovoz kuchaytirgichlar o'rnatilganda ruxsat etilgan darajalar quyidagicha: konsertlarda partyerning dastlabki besh qator o'rindig'i oldida 85 dBA, diskotekada manbadan 2 m masofada 85 dBA, restoranda manbaga yaqin stollar oldida 65 dBA, maksimal daraja esa 90, 90 va 70 dBA [1].",
+    "Tantanalarda ovoz kuchaytirish qurilmalaridan foydalanuvchi musiqa guruhlarining shovqin darajasi soat 23.00 dan keyin tadbir o'tkaziladigan obyektlar uchun ruxsat etilgan darajadan oshmasligi lozim. Ochiq maydonlarda kolonkalar turar-joy binolariga qarama-qarshi tomonga o'rnatiladi, shu bilan aholi yashash hududlariga ta'sir kamaytiriladi. Bu talablar aholining kechki dam olishini muhofaza qilish va tadbir tashkilotchilari mas'uliyatini aniq belgilashga xizmat qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Shahar shovqiniga qarshi sanitariya nazorati ruxsat etilgan darajalarni o'lchash, ularni turar-joy, jamoat binolari va tutash hududlar bo'yicha baholash hamda rejalashtirish, muhandislik va tashkiliy himoya choralarini joriy etishni o'z ichiga oladi, shu bilan aholining tinch va xavfsiz yashash sharoitini muhofaza qiladi. Shu bilan uzluksiz nazorat shahar muhitining sifatini barqaror saqlaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachining qarori bilan tasdiqlangan SanQvaM 0008-20. Turar joylarda, jamoat binolarida, aholi yashash hududlarida va dam olish zonalarida ruxsat etilgan shovqin darajasining sanitariya qoidalari va me'yorlari. Texnikaviy shartlar. Adliya vazirligida 2020-yil 29-dekabrda 5-son bilan ro'yxatga olingan. 2020. lex.uz/docs/5192581; xayrullokomilov.uz/kutubxona, material ID 879.",
+  "QMQ 2.01.08-19. Shovqindan himoya. O'zbekiston Respublikasi Qurilish vazirligi. Toshkent, 2019. xayrullokomilov.uz/kutubxona, material ID 1132.",
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. СанПиН РУз № 0339-16. Санитарные правила и нормы планировки и застройки населенных мест Узбекистана. Toshkent, 2016-yil 21-dekabrda tasdiqlangan. 2016. xayrullokomilov.uz/kutubxona, material ID 739."
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "number": 106,
+ "title": "106. Yuqumli kasalliklar shifoxonalarini epidemiologik rejimiga rioya qilishni nazorat etish. Bemorlarning yotoq joylari va ularning shaxsiy gigiyenasiga qo'yiladigan gigiyenik talablar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Yuqumli kasalliklar shifoxonasi bemorlarni ishonchli izolyatsiya qilish, shifoxona ichida yangi infeksiya paydo bo'lishining oldini olish va kasallikni muassasa tashqarisiga chiqarmaslik vazifasini bajaradi. Shu sababli bunday muassasalarda epidemiologik rejim alohida qat'iylik bilan tashkil etiladi, uning bajarilishi esa muntazam nazoratni talab qiladi. Bunday yondashuv bemorlar va xodimlarni birdek himoya qiladi. [1, 2].",
+    "Ushbu mavzuda epidemiologik rejimning me'yoriy asosi, shifoxona tuzilmasi, bemorlarni gospitalizatsiya qilish va qabul bo'limi tartibi, xodimlar rejimi, dezinfeksiya, bemorlarning yotoq joylari va shaxsiy gigiyenasiga qo'yiladigan talablar hamda nazorat tizimi ketma-ket ko'rib chiqiladi. Barcha qiymatlar kuchdagi sanitariya hujjatlaridan olingan. [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik rejimning me'yoriy asosi",
+   "content": [
+    "Kasalxona ichi infeksiyalarining oldini olish qoidalari 2017-yil 10-yanvarda tasdiqlangan 0342-17-son SanPiN bilan belgilanadi, u 0304-12-son hujjat o'rniga kiritilgan. Kasalxona ichi infeksiyasi deb bemorning shifoxonaga murojaati natijasida paydo bo'lgan va uning chiqarilgandan keyin yuzaga chiqqan kasalliklar, shuningdek xodimning ish jarayonida yuqtirgan kasalligi ham hisoblanadi. Shuningdek, hujjat yuqumli bemorlarni davolashga mo'ljallangan muassasalarga ham tatbiq etiladi. [1].",
+    "Shifoxonada infeksiya nazorati komissiyasi har yili bosh shifokor buyrug'i bilan tuziladi va uni davolash ishlari bo'yicha o'rinbosar boshqaradi. 200 dan ortiq o'rinli, ayniqsa jarrohlik, akusherlik va bolalar bo'limlariga ega shifoxonalarda shifokor-epidemiolog shtati ajratilishi kerak. Komissiya hamda epidemiolog faoliyati shifoxonadagi barcha bo'limlarning o'zaro hamkorligini ta'minlaydi. [1]."
+   ]
+  },
+  {
+   "heading": "Shifoxona joylashuvi va tuzilmasi",
+   "content": [
+    "Yuqumli kasalliklar shifoxonalari (bo'limlari) alohida binoda joylashtiriladi, ularda o'rinlarning 20 foizi boksda, 40 foizi yarim boksda, qolgan 40 foizi palatada bo'ladi va har bir palatada dush hamda hojatxona ko'zda tutiladi. Boks yoki yarim boksdagi o'rinlar soni 2 tadan oshmasligi kerak. Bunday taqsimot bemorlarning yuqumlilik darajasi va parvarish talabiga qarab izolyatsiyani ta'minlaydi. [2].",
+    "Palatalardan yo'laklarga infeksiya tarqalish imkoniyati istisno etilishi lozim, yarim boksda palata va yo'lak o'rtasida shlyuz, boksda esa tashqariga chiqadigan tamburlar bo'ladi. Shifoxonaga alohida kirish yo'li va avtotransportni dezinfeksiya qilish uchun suv bilan ta'minlangan, betonlangan yopiq maydon ajratiladi. Shu tarzda infeksiya shifoxona hududidan tashqariga chiqmasligi kafolatlanadi. [2]."
+   ]
+  },
+  {
+   "heading": "Yuqumli bemorlarni evakuatsiya va gospitalizatsiya qilish",
+   "content": [
+    "Yuqumli kasallikka chalingan yoki gumon qilingan bemorlarni evakuatsiya va gospitalizatsiya qilish shaharlarda gospitalizatsiya zarurligi haqidagi signal olingandan keyin 3 soatdan, qishloq joylarda 6 soatdan kechiktirilmasligi lozim. Muddat xabar olingan paytdan bemor o'choqdan olib chiqilgunga qadar hisoblanadi. Shu sababli bemor haqida xabar berish va transportni tayyorlash vaqtincha kechiktirilmaydi. [3].",
+    "Bemor o'z-o'zidan kelib tushsa, yakuniy dezinfeksiyaga buyurtmani qabul bo'limi xodimi bemor yotqizilgandan keyin bir soatdan kechiktirmay beradi. Evakuatsiya qiluvchi xodimlar o'choqqa chiqishdan oldin dezinfeksionist yoki epidemiolog tomonidan yo'riqnomadan o'tkaziladi, transport esa har safar ishlov oladi. Bu tartib o'choqdagi odamlarning xavfini kamaytiradi va epidemiyaga qarshi tadbirlarning o'z vaqtida o'tishini ta'minlaydi. [3]."
+   ]
+  },
+  {
+   "heading": "Qabul bo'limining epidemiologik rejimi",
+   "content": [
+    "Yuqumli kasalliklar shifoxonasida kamida ikkita ko'rik xonasiga ega qabul bo'limi bo'lishi shart, yuqumli bemorlarni ko'p tarmoqli shifoxonaning qabul bo'limi orqali qabul qilish taqiqlanadi. Har bir ko'rik xonasi tashqariga mustaqil kirish va chiqishga ega, bemorlar qat'iy yakka tartibda qabul qilinadi. Bunday tartib qabul bo'limining shifoxona oldidagi birinchi epidemiyaga qarshi to'siq vazifasini bajarishini ta'minlaydi. [1].",
+    "Ko'rik xonalarida laboratoriya namunalari davolashdan oldin olinadi, bemor pedikulyozga tekshiriladi va topilgan holat hududiy markazga xabar qilinadi, buyumlar zich xaltalarda kamera dezinfeksiyasiga yuboriladi. Bemorni olib kelgan transport shifoxona hududidagi maxsus maydonda zararsizlantiriladi va bu jurnalda qayd etiladi. Bo'lim xodimlari ish tugagach, albatta sanitariya ishlovidan o'tadi. [1]."
+   ]
+  },
+  {
+   "heading": "Bemorlarni bo'limlarga taqsimlash",
+   "content": [
+    "Yuqumli bemorlar profil bo'yicha bo'limlarga yotqiziladi, gumon qilinganlar va tashxisi tasdiqlanganlar esa alohida bo'limlarda saqlanadi. Har bir bo'lim boshqa bo'limlardan qat'iy ajratilgan bo'lishi, tashxisi shubhali bemorlar uchun diagnostik bo'lim yoki alohida palata yoki boks ajratilishi kerak. Shu sababli diagnostik palata uchun alohida xodim, inventar va parvarish buyumlari biriktiriladi. [1].",
+    "Nafas yo'llari infeksiyasi bo'lgan bemorlar boks yoki mustaqil kirishli palatalarga joylashtiriladi, ularni to'ldirish va chiqarish reinfeksiyaning oldini olish uchun 1-2 kun ichida o'tkaziladi. Aralash infeksiyali yoki boshqa bemorlar bilan aloqada bo'lgan bemor uchun alohida izolyator ko'zda tutiladi. Ularga doir barcha maslahat va muolajalar faqat shu palataning o'zida o'tkaziladi. [1]."
+   ]
+  },
+  {
+   "heading": "Xodimlar uchun epidemiologik rejim",
+   "content": [
+    "Har bir bo'limda faqat xodimlar uchun maishiy xonalar to'plami bo'lishi, shaxsiy kiyim va maxsus kiyim alohida saqlanishi lozim. Bir bo'lim xodimi xalat, tapochka va niqobni almashtirmasdan boshqa bo'limga kira olmaydi, xalat va qalpoqchalar haftada kamida ikki marta va ifloslanganda darhol almashtiriladi. Bunday tashkil etish xodimlar orqali infeksiya tashilishining oldini oladi. [1].",
+    "Har bir bemorni ko'rgandan va ajratmalar yoki iflos choyshab bilan aloqadan keyin qo'l sovun bilan yuvilib, antiseptik bilan ishlanadi. Nafas yo'llari infeksiyalarida to'rt qavatli niqob taqiladi va u har 4 soatda almashtiriladi, xodimlar palata va yo'lakda ovqatlanishi taqiqlanadi. Mas'ul shaxs bo'lim bo'yicha buyruq bilan tayinlanadi va nazorat bo'lim mudiri zimmasida bo'ladi. [1]."
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya va tozalash tartibi",
+   "content": [
+    "Qabul bo'limi va bo'limlarda nam tozalash dezinfeksiyalovchi vositalar bilan o'tkaziladi, qabul bo'limida har bir bemordan keyin yoki zarur bo'lganda. Tozalash inventari palata, yo'lak, hojatxona va muolaja xonalari uchun alohida belgilanadi, har bir foydalanishdan keyin zararsizlantirilib, quruq holda saqlanadi. Shuning uchun dezinfeksiya jurnallari va tayyorlangan eritmalar sanasi ham doimiy tekshiriladi. [1].",
+    "Yakuniy dezinfeksiya palatadan bemorlar bir vaqtda chiqarilgandan keyin, bo'lim ta'mirlashdan oldin yoki qayta profillashtirilganda o'tkaziladi. Iflos choyshab palatada kleyonka yoki paxta xaltalarga yig'ilib, alohida xonada vaqtincha saqlanadi, parvarish buyumlari har gal ishlatilgandan keyin zararsizlantiriladi. Tibbiy chiqindilar esa amaldagi me'yoriy hujjat bo'yicha zararsizlantiriladi. [1]."
+   ]
+  },
+  {
+   "heading": "Tashrif, uzatmalar va bemorlarni chiqarish",
+   "content": [
+    "Yuqumli kasalliklar shifoxonasida bemorlarni qarindoshlar tashrifi taqiqlanadi, bemorning ahvoli haqida ma'lumotni davolovchi shifokor belgilangan vaqtda alohida xonada beradi. Bolalar parvarishiga onalar faqat bosh shifokor yoki bo'lim mudiri ruxsati bilan, yo'riqnoma va sanitariya ishlovidan keyin qo'yiladi. Bunday cheklov bo'limdan tashqariga infeksiya tashilishining oldini olishga xizmat qiladi. [1].",
+    "Uzatmalar shifokor ruxsat etgan assortimentda va dezinfeksiya qilinadigan idishda qabul qilinadi. Har bir bo'lim uchun alohida chiqarish xonasi bo'ladi, bemorning dezinfeksiyalangan shaxsiy buyumlari chiqarish kuni olib kelinadi, xonadan chiqish esa stasionarning toza zonasiga ochiladi. Shu bilan bemor chiqayotgan paytda ham toza va iflos zonalar kesishmaydi. [1]."
+   ]
+  },
+  {
+   "heading": "Bemorlarning yotoq joylariga qo'yiladigan talablar",
+   "content": [
+    "Yotoq joyi maydoni palata turiga qarab belgilanadi: yuqumli kasalliklar palatasida bir o'ringa 9 m², har bir qo'shimcha o'ringa 7 m², bir o'rinli boksda 22 m² ajratiladi, boks maydoni bir koykaga 17 m², ikki koykaga 24 m². Loyihada ko'rsatilgandan ortiq o'rin tashkil qilish man etiladi [2].",
+    "Bemor tushishdan oldin karavot toza to'plam bilan, ya'ni matras, choyshab, yostiq, yostiq jildi, ko'rpa va ko'rpa jildi bilan tayyorlanadi. Chiqarilgandan keyin karavot va tumba dezinfeksiyalovchi eritma bilan ishlanadi, matras, yostiq va ko'rpalar kamera dezinfeksiyasidan o'tkaziladi, namlik o'tkazmaydigan g'ilofli matraslar esa eritma bilan artiladi. [1]."
+   ]
+  },
+  {
+   "heading": "Bemorlarning shaxsiy gigiyenasi",
+   "content": [
+    "Har bir bemor bo'limda gigiyenik dushni kamida haftada bir marta (qarshi ko'rsatma bo'lmasa), issiq mavsumda tez-tez qabul qiladi, ichki va yotoq kiyimlari ham kamida 7 kunda bir marta hamda ifloslanganda almashtiriladi. Ajratmalar bilan ifloslangan choyshab darhol almashtirilishi shart. Bunday talab bemorning kiyim va yotoq jihozlari orqali infeksiya tarqalishini kamaytiradi. [1].",
+    "Bemorga shaxsiy gigiyena buyumlari olib kirish ruxsat etiladi, kiyim erkin va paxta yoki trikotaj bo'lishi, poyabzal yuvish mumkin bo'lgan materialdan bo'lishi kerak, tapochka esa yuvish va dezinfeksiya qilishga yaroqli bo'lishi lozim. Ichak infeksiyali bemorlar raqamiga mos belgilangan shaxsiy idish (tuvak) bilan ta'minlanadi, idish belgisi karavot raqamiga mos bo'ladi. [1]."
+   ]
+  },
+  {
+   "heading": "Palata mikroiqlimi va jihozlari",
+   "content": [
+    "Katta yoshdagi bemorlar palatalarida havo harorati qishda 20-22 °C, yozda 25-27 °C, bir o'ringa havo almashinuvi 80 m³/soat bo'lishi belgilangan. Havo almashinuvi va harorat yuqumli bemorlar xonalarida infeksiyaning tarqalishi va bemorning qulayligi uchun muhim ahamiyatga ega. Shu sababli palata mikroiqlimi epidemiologik rejimning ajralmas qismi sifatida baholanadi. [2].",
+    "Palatalar issiq va sovuq suv bilan ta'minlangan sanuzel, dush va chig'anoq bilan jihozlanadi, bolalar bo'limlarida bolalarni yuvish uchun maxsus chig'anoqlar o'rnatiladi. Mebel va jihozlar tez-tez tozalanadigan va dezinfeksiya qilinadigan silliq yuzali bo'lishi, o'yinchoqlar esa yangi va yuvish mumkin bo'lgan bo'lishi kerak. Bu choralar bemor va xodimlarning shaxsiy gigiyenasini doimiy ta'minlashga xizmat qiladi. [1, 2]."
+   ]
+  },
+  {
+   "heading": "Epidemiologik rejimni nazorat qilish",
+   "content": [
+    "Nazorat shifokor-epidemiolog, infeksiya nazorati komissiyasi va bo'lim mudirlari tomonidan olib boriladi, nazorat rejasi har yili tasdiqlanadi. Shifokor-epidemiolog kasalxona ichi infeksiyalarini hisobga olish, sanitariya-gigiyenik va laboratoriya nazorati asosida tahlil qilish va tadbirlarni ishlab chiqishga javob beradi. Bunday yondashuv rejim buzilishini erta aniqlash va o'z vaqtida tuzatishga imkon beradi. [1].",
+    "Nazorat vaqtida kiyim va niqoblarni almashtirish, qo'l gigiyenasi, tozalash inventarining belgilanishi, dezinfektantlarning tayyorlangan sanasi va yotoq joylari holati tekshiriladi, natijalar hujjatlashtiriladi. Aniqlangan kamchiliklar bo'yicha bartaraf etish muddati belgilanadi va takroriy tekshiruv o'tkaziladi. Shu bilan nazoratning izchilligi va natijalarning hujjatda aks etishi ta'minlanadi. [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Yuqumli kasalliklar shifoxonalarida epidemiologik rejim shifoxonaning izolyatsiyalangan tuzilmasi, qabul bo'limining qat'iy tartibi, xodimlar rejimi va muntazam dezinfeksiyaga tayanadi. Yotoq joylari maydoni, ularni tayyorlash va bemorlarning shaxsiy gigiyenasi me'yorga mos bo'lsa, kasalxona ichi infeksiyalari xavfi sezilarli kamayadi. Shu sababli mazkur me'yorlarni muntazam nazorat qilish yuqumli kasalliklar shifoxonasi xavfsizligining asosiy sharti hisoblanadi. [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Sanitariya qoidalari, normalari va gigiyena normativlari. 0342-17-son SanPiN. Kasalxona ichi infeksiyalari profilaktikasi (0304-12-son SanPiN o'rniga; O'zbekiston Respublikasi Bosh davlat sanitariya vrachi tomonidan 2017-yil 10-yanvarda tasdiqlangan). 2017. xayrullokomilov.uz/kutubxona, material ID 2729.",
+  "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining 2022-yil 21-yanvardagi qarori bilan tasdiqlangan 0020-22-son SanQvaN. Davolash-profilaktika muassasalarini loyihalashtirish, qurish va ekspluatatsiya qilishning sanitariya qoidalari, normalari va gigiyena normativlari (Adliya vazirligida 2022-yil 4-martda 70-son bilan ro'yxatga olingan; keyingi o'zgartirishlar bilan). 2022. xayrullokomilov.uz/kutubxona, material ID 678.",
+  "0279-09-son SanPiN. Yuqumli bemorlarni evakuatsiya va gospitalizatsiya qilishni tashkil etish bo'yicha sanitariya qoidalari va normativlari (0043-95-son SanPiN o'rniga) [yili faylda ko'rsatilmagan]. xayrullokomilov.uz/kutubxona, material ID 599."
+ ]
+}

@@ -1,0 +1,106 @@
+{
+  "number": 109,
+  "title": "109. Cho'milish hovuzlari (basseyn)ning ish tartibini, sanitariya rejimini nazorat qilish. Me'yoriy hujjatlarni to'ldirish.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Cho'milish hovuzi suv, namlik va ko'p sonli tashrif buyuruvchilar bir joyda uchrashadigan murakkab sanitariya ob'ektidir. Suv sifati buzilsa, ichak, teri, ko'z va nafas yo'llari infeksiyalari tez tarqaladi. Shu sababli hovuzning kundalik ish tartibi, sanitariya rejimi va hujjatlarini muntazam nazorat qilish jamoat salomatligining muhim vazifasidir [1].",
+        "Ushbu mavzuda hovuzning ish tartibi, tashrif buyuruvchilar va xodimlar gigiyenasi, suv hamda havo sifatini laboratoriya nazorati, tozalash va dezinfeksiya, sanitariya-epidemiologiya xizmati tekshiruvi va yuritiladigan jurnallarni to'ldirish tartibi bosqichma-bosqich ko'rib chiqiladi. Qoidalar Toshkentda 2012-yilda tasdiqlangan sanitariya talablariga asoslanadi, har bir bosqich uchun javobgar shaxslar va tekshirish davriyligi alohida yoritiladi [1]."
+      ]
+    },
+    {
+      "heading": "Ish tartibi va tashrif buyuruvchilar oqimi",
+      "content": [
+        "Hovuzning kundalik ish tartibi tashrif buyuruvchi garderob, yechinish xonasi, dush, oyoq vannasi va vannaga ketma-ket o'tadigan gigiyenik oqim tamoyiliga asoslanadi. Tashrif buyuruvchi dushni chetlab hovuzga kira olmaydi. Oqim tamoyiliga rioya qilinishi tekshiruvda birinchi navbatda baholanadigan ko'rsatkichlardan biridir, chunki buzilgan oqim toza va ifloslangan hududlarning aralashib ketishiga olib keladi [1].",
+        "Hovuzdagi odamlar soni vanna maydoniga mos bo'lishi shart: sport hovuzida bir kishiga 8 m2, sog'lomlashtirish hovuzida 5 m2, 7 yoshgacha bo'lgan bolalar hovuzida 3 m2 suv yuzasi to'g'ri keladi. Haqiqiy tashrif buyuruvchilar soni bu ko'rsatkichlardan oshib ketsa, organik ifloslanish ko'payib, suv sifati tez yomonlashadi va zararsizlantiruvchi reagent sarfi ortadi [1]."
+      ]
+    },
+    {
+      "heading": "Tashrif buyuruvchilar gigiyenasi va foydalanish qoidalari",
+      "content": [
+        "Hovuzdan foydalanishdan oldin sovunli yuvinish bilan dush qabul qilish, ya'ni tanani to'liq yuvish majburiydir. Shisha idish olib kirish va terisiga krem yoki malham surtib suvga tushish taqiqlanadi. Hovuzdan foydalanish qoidalari tashrif buyuruvchilarga yaxshi ko'rinadigan joyga osib qo'yiladi, xodimlar esa ularning bajarilishini kuzatib, qoidabuzarlik aniqlansa, ma'muriyatga xabar beradi [1].",
+        "Maktabgacha va kichik maktab yoshidagi bolalar uchun enterobioz hamda lyamblioz bo'yicha parazitologik tekshiruv ma'lumotnomasi talab etiladi. U bolalar suzish guruhiga qabul qilinishidan oldin, keyin esa kamida uch oyda bir marta taqdim etiladi. Bir martalik tashrifda ma'lumotnoma har gal olinadi, agar tashriflar orasi ikki oydan oshsa [1]."
+      ]
+    },
+    {
+      "heading": "Xodimlar salomatligi va gigiyenik tayyorgarlik",
+      "content": [
+        "Hovuz xodimlari, ya'ni tibbiyot xodimlari, murabbiylar va suzish bo'yicha instruktorlar ishga kirishda dastlabki, keyin esa davriy tibbiy ko'rikdan o'tadi. Xodimlar shaxsiy tibbiy kitobchaga ega bo'ladi, unga ko'rik natijalari yoziladi. Shuningdek ular sanitariya minimumi bo'yicha kasbiy gigiyenik tayyorgarlikdan o'tadi va attestatsiyadan o'tkaziladi, buning muddatlarini esa ma'muriyat kuzatib boradi [1].",
+        "Xizmat ko'rsatuvchi xodimlarning dush, hovuz zali va dastlabki o'rgatish zaliga maxsus poyabzalsiz kirishi mumkin emas. Ushbu qoida oyoq orqali infeksiya olib kirilishining oldini oladi va tashrif buyuruvchilar uchun ham namuna bo'ladi. Xodimlar tashrif buyuruvchilarning dush qabul qilishini kuzatib, qoidabuzarlarni ogohlantiradi, shu bilan zaldagi tartib doimiy saqlanadi [1]."
+      ]
+    },
+    {
+      "heading": "Suv sifati ko'rsatkichlari",
+      "content": [
+        "Vannadagi suv sifati organoleptik, fizik-kimyoviy, mikrobiologik va parazitologik ko'rsatkichlar bilan baholanadi. Loyqalik 2 mg/dm3, rang 20 daraja, hid 2 balldan oshmaydi, pH 6-9 oralig'ida bo'ladi. Qoldiq erkin xlor 0,2-0,5 mg/l, bromda 0,8-1,2 mg/l, ozonda 0,1-0,3 mg/l saqlanadi, xloroform va formaldegid 0,1 mg/l dan oshmaydi [1].",
+        "Mikrobiologik jihatdan 100 ml suvda umumiy koliform bakteriyalar bittadan oshmaydi, termotolerant koliformlar, kolifaglar va oltin stafilokokk topilmaydi. Qo'shimcha tekshiruvda ichak infeksiyalari qo'zg'atuvchilari va ko'k yiring tayoqchasi bo'lmasligi lozim. 50 l suvda lyamblia kistalari, 25 l suvda gijja tuxumlari aniqlanmasligi kerak, ko'rsatkichlardan birining noqulay natijasi esa suvni qayta ishlash zaruratini bildiradi [1]."
+      ]
+    },
+    {
+      "heading": "Suvni zararsizlantirish rejimi",
+      "content": [
+        "Suv xlor, brom, ozon yoki ultrabinafsha nur yordamida zararsizlantiriladi. Xlorlash va bromlashda konsentrlangan eritma oqar tizimda ta'minot quvuriga, aylanma tizimda filtrlardan oldin yoki keyin qo'shiladi, ozon va ultrabinafsha nurlatish esa filtrlardan keyin qo'llanadi. Ish dozasi qoldiq konsentratsiyani tajribada aniqlanadi, xlorlash zararli yon mahsulotlar hosil qilgani sababli muqobil usullar afzal ko'riladi [1].",
+        "Hovuz ikki soatdan ortiq ishlamay turganda vannadagi xlor miqdori 1,5 mg/l gacha, bog'langan xlor 2,0 mg/l gacha, brom 2,0 mg/l gacha, ozon 0,5 mg/l gacha oshirilishi mumkin. Tashrif buyuruvchilar kelgunga qadar qoldiq miqdor odatdagi darajaga tushirilishi shart. Uzoq, bir oy va undan ortiq tanaffusda filtrlar, balans rezervuari va quvurlar konservatsiya qilinadi [1]."
+      ]
+    },
+    {
+      "heading": "Mikroiqlim, havo va yoritilganlik nazorati",
+      "content": [
+        "Yopiq hovuz zalida havo harorati suv haroratidan 1-2 daraja yuqori, nisbiy namlik 50-55 foizgacha, havo tezligi 0,2 m/s dan oshmaydi, havo almashinuvi har bir mashq qiluvchiga soatiga kamida 80 m3 bo'ladi. Yechinish xonalari va dushxonalarda harorat 25 daraja, nisbiy namlik 60 foizgacha saqlanadi, ventilyatsiya esa dushxonalarning havosini chiqarib tashlaydi [1].",
+        "Suv ustidagi havoda erkin xlor 0,1 mg/m3 dan, ozon 0,16 mg/m3 dan oshmasligi kerak. Suv yuzasida yoritilganlik kamida 100 lk, avariya yoritilishi kamida 5 lk bo'ladi, zalda shovqin 60 dBA dan oshmaydi. Mikroiqlim va yoritilganlik yiliga kamida ikki marta o'lchanadi, havo almashinuvining samaradorligi esa mutaxassis tashkilot tomonidan yiliga bir marta tekshiriladi [1]."
+      ]
+    },
+    {
+      "heading": "Laboratoriya nazoratining jadvali",
+      "content": [
+        "Suvning organoleptik ko'rsatkichlari kuniga bir marta, qoldiq zararsizlantiruvchi reagent, suv va havo harorati hovuz ochilishidan oldin hamda keyin har 2 soatda aniqlanadi. Asosiy mikrobiologik ko'rsatkichlar oyiga ikki marta, parazitologik ko'rsatkichlar chorakda bir marta tekshiriladi. Xloroform yoki formaldegid miqdori oyiga bir marta o'lchanadi, natijalar esa ruxsat etilgan chegara bilan solishtiriladi [1].",
+        "Suv namunasi uch nuqtadan, kamida ikki sathdan olinadi: suv yuzasidagi 0,5-1,0 sm qatlamdan va yuzadan 25-30 sm chuqurlikdan. Aylanma tizimda suv filtrlardan oldin va keyin, zararsizlantirishdan so'ng ham tekshiriladi. Akkreditatsiyalangan laboratoriya bo'lmasa, tekshiruv tashqi laboratoriyaga topshiriladi, bunda laboratoriya mikrobiologik tekshiruvga attestatsiyadan o'tgan bo'lishi kerak [1]."
+      ]
+    },
+    {
+      "heading": "Tozalash va dezinfeksiya rejimi",
+      "content": [
+        "Kundalik tozalash ish kuni oxirida o'tkaziladi, hojatxona, dush, yechinish xonasi, aylana yo'lakchalar, o'rindiqlar, eshik tutqichlari va panjaralar har kuni dezinfeksiya qilinadi. Tozalash va dezinfeksiya jadvalini hovuz ma'muriyati tasdiqlaydi. Umumiy tozalash profilaktik ta'mir va keyingi dezinfeksiya bilan oyiga kamida bir marta bajariladi, hovuz zali va yordamchi xonalar toza saqlanadi [1].",
+        "Vannani sanitariya ishlovidan o'tkazish suvni to'liq to'kish, mexanik tozalash va dezinfeksiyani o'z ichiga oladi. Dezinfeksiya ikki marta purkash yo'li bilan, 100 mg/l faol xlorli eritmaning 0,6-0,8 l/m2 sarfida bajariladi. Eritma bir soatdan keyingina iliq suv bilan yuviladi, mis kuporosi 1-5 mg/l miqdorda suvga qo'shilsa, devorlarning o'tlashi kamayadi [1]."
+      ]
+    },
+    {
+      "heading": "Noqulay natijalar va tuzatish choralari",
+      "content": [
+        "Asosiy mikrobiologik yoki parazitologik ko'rsatkichlar bo'yicha noqulay natija olinganda filtrlar, balans rezervuari va quvurlar yuviladi, toza suv hajmi ko'paytiriladi, reagent dozasi oshiriladi, xonalarning umumiy tozalash ishi o'tkaziladi. So'ngra suv qo'shimcha ko'rsatkichlar bo'yicha qayta tekshiriladi. Kolifag aniqlansa, suv viruslarga ham tekshiriladi, qayta olingan namunalar natijasi esa jurnalga yoziladi [1].",
+        "Oqar tizimli hovuzlarda, shu jumladan maydoni 100 m2 gacha bo'lgan kichik hovuzlarda hamda daryo suvli hovuzlarda noqulay natija suvni to'liq almashtirishga sabab bo'ladi. Ichak infeksiyalari yoki parazitar kasalliklar qo'zg'atuvchilari yoxud ko'k yiring tayoqchasi topilsa, suv har qanday tizimda to'liq almashtiriladi va vanna tozalanib dezinfeksiya qilinadi [1]."
+      ]
+    },
+    {
+      "heading": "Sanitariya-epidemiologiya xizmati tekshiruvi",
+      "content": [
+        "Hovuzni tekshirish rejali tartibda, epidemiologik ko'rsatmalar bo'yicha yoki tashrif buyuruvchilar shikoyatlari tushganda o'tkaziladi. Tekshiruvda oldingi kamchiliklarni bartaraf etish, laboratoriya jurnali, oqim tamoyiliga rioya, tashrif buyuruvchilar soni, foydalanish qoidalarining mavjudligi, mikroiqlim va dush hamda oyoq vannalari holati baholanadi, ularning har biri dalolatnomada alohida qayd etiladi [1].",
+        "Tekshiruvchi vanna to'ldirilganligini, shamollatish tizimining samaradorligi to'g'risidagi dalolatnoma bo'lishini, aylanma tizimda filtrlar yuvilganining qayd etilishini, tibbiy kitobchalar mavjudligini aniqlaydi. Suv, havo va yuzalardan tanlab namuna olinadi, natijalar ishlab chiqarish nazorati ma'lumotlari bilan solishtiriladi. Aniqlangan kamchiliklar bo'yicha ma'muriyatga ko'rsatma beriladi va bartaraf etish muddati qayd etiladi [1]."
+      ]
+    },
+    {
+      "heading": "Jurnallarni yuritish va to'ldirish tartibi",
+      "content": [
+        "Hovuz ma'muriyati ikkita asosiy jurnalni yuritadi, birinchisida sanitariya xizmati tekshiruvi dalolatnomalari xulosa va kamchiliklarni bartaraf etish takliflari bilan qayd etiladi. Ikkinchisida laboratoriya nazorati natijalari yoziladi, aylanma tizim va daryo suvli hovuzlarda filtrlar yuvilgan sana ham ko'rsatiladi. Ikkala jurnal sanitariya xizmati so'rovi bilan darhol taqdim etiladi [1].",
+        "Qo'shimcha ravishda tozalash va dezinfeksiya jadvali, ishlab chiqarish nazorati rejasi, shamollatish tizimi dalolatnomasi, xodimlarning tibbiy kitobchalari va sanitariya minimumi yozuvlari saqlanadi. Ishlab chiqarish nazorati rejasi namuna olish nuqtalari va davriyligini ko'rsatadi hamda sanitariya xizmati bilan kelishiladi. Yozuvlar sana, vaqt, o'lchangan qiymat va mas'ul shaxs imzosini o'z ichiga oladi [1]."
+      ]
+    },
+    {
+      "heading": "Yuqumli kasalliklar xavfi va profilaktika",
+      "content": [
+        "Hovuz suvi orqali adenovirusli faringokonyunktival isitma, suzuvchilar qichishi (epidermofitiya), virusli gepatit A, dizenteriya, lyamblioz, enterobioz, kriptosporidioz va boshqa kasalliklar yuqishi mumkin. Bog'liqlik darajasi epidermofitiya va adenovirus uchun yuqori, gepatit A va dizenteriya uchun muhim hisoblanadi. Quloq, burun-halqum va ko'z yallig'lanishlari ham suv omiliga bog'liq bo'lishi mumkin [1].",
+        "Profilaktika suv sifatini nazorat qilish, dush qabul qilishni majburiy qilish, bolalar ma'lumotnomalarini tekshirish va xodimlar salomatligini kuzatishni birlashtiradi. Noqulay epidemik vaziyatda sanitariya markazi ma'lumotnomasiz tashrif buyuruvchilarni qabul qilishni to'xtatish haqida ma'muriyatga ko'rsatma beradi. Bu choralar infeksiyaning hovuz orqali tarqalishini oldindan to'xtatadi va kasallanishni kamaytiradi [1]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Hovuz ish tartibi, suv va havo sifati, tozalash hamda dezinfeksiya rejimi, xodimlar va tashrif buyuruvchilar gigiyenasi o'zaro bog'liq bo'lib, yaxlit nazorat qilinadi. Jurnallar va dalolatnomalarning o'z vaqtida, to'liq to'ldirilishi nazoratning isboti bo'lib, kamchiliklarni tezkor bartaraf etishga imkon beradi. Shu bilan hovuz tashrif buyuruvchilar uchun xavfsiz va sog'lomlashtiruvchi muhitga aylanadi [1]."
+      ]
+    }
+  ],
+  "references": [
+    "SanPiN № 0306-12. Suzish hovuzlarini loyihalash, qurish va ishlatishga oid sanitariya qoidalari va normalari (Санитарные правила и нормы по проектированию, устройству и эксплуатации плавательных бассейнов). O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. Toshkent, 2012. (xayrullokomilov.uz/kutubxona, material ID 710)"
+  ]
+}

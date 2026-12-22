@@ -1,0 +1,115 @@
+{
+  "number": 110,
+  "title": "110. Zaharli kimyoviy moddalar tasnifi. Tuproqda zaharli moddalarning ruxsat etiladigan konsentratsiyasi SanQvaM bo'yicha o'rganish.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Hozirgi paytda dunyoda 5-6 million kimyoviy modda ma'lum bo'lib, ularning 50-60 ming turi keng ishlatiladi, har yili esa yana taxminan ming yangi birikma sintezlanadi. Kimyoviy moddalarning bir qismi ishlab chiqarish va qishloq xo'jaligi orqali tuproqqa tushib, odam salomatligi uchun xavf tug'diradi, shu sababli ularning tuproqdagi xatti-harakati gigiyenik jihatdan o'rganiladi [3].",
+        "Ushbu mavzuda zaharli moddalarning zaharlilik va xavflilik mezonlari, tasnif asoslari hamda tuproqdagi ruxsat etilgan va taxminiy ruxsat etilgan konsentratsiyalarni o'rganish tartibi ko'rib chiqiladi. Tuproq me'yorlari 2026-yilda qabul qilingan 0112-26-son sanitariya qoidalari bilan tartibga solinadi, ularning mazmuni, qo'llanish doirasi va amaliy ahamiyati ham tahlil qilinadi [1, 3]."
+      ]
+    },
+    {
+      "heading": "Zaharlilik va xavflilik tushunchalari",
+      "content": [
+        "Zaharlilik zaharli moddaning organizmga tushganda rivojlantiradigan biologik samarasi hisoblanadi, xavflilik esa moddaning organizmga tushish ehtimolini bildiradi. Juda zaharli, ammo organizmga kam tushadigan modda kam xavfli bo'lishi, kam zaharli, lekin keng tarqalgan modda esa muhim xavf manbaiga aylanishi mumkin. Zaharlilik moddaning o'z xususiyati, xavflilik esa u bilan aloqa sharoitiga bog'liq [3].",
+        "Zaharlilikni ifodalash uchun moddaning kumulativ xususiyatlari, mahalliy ta'siri va zararlanmagan teri orqali kirish qobiliyati aniqlanadi. Kumulyatsiya zaharning organ va to'qimalarda asta-sekin to'planishidir. Organizmda va tashqi muhitda to'planadigan moddalar gigiyenik jihatdan ko'proq xavfli hisoblanadi, chunki to'plangan modda uzoq vaqt o'tgach ham organizmga zarar yetkazishi mumkin [3]."
+      ]
+    },
+    {
+      "heading": "Maxsus ta'sirlar bo'yicha baholash",
+      "content": [
+        "Zaharli moddalarning uzoq muddatli maxsus ta'sirlari, ya'ni teratogen, mutagen, gonadotoksik, embriotrop, blastomogen va allergik xususiyatlari ham o'rganiladi. Bunday ta'sirlar kichik miqdorlarda uzoq davom etgan ta'sirdan keyin namoyon bo'lishi mumkin va o'tkir zaharlanishdan farqli ravishda uzoq yillar o'tib seziladi, ularning ba'zilari kichik doza ta'sirida ham uzoq muddatli oqibat qoldiradi [3].",
+        "Individual sezgirlik sog'liq holati bilan aniqlanadi: homiladorlik, qon va asab tizimi kasalliklari sezgirlikni oshiradi. Ishlab chiqarish toksikologiyasi eksperimental, gigiyenik, klinik, fiziologik, patomorfologik va immunologik usullardan foydalanib, yangi moddaning zaharlilik darajasini va gigiyenik reglamentini aniqlaydi, bu usullar birgalikda qo'llanib, moddaning xavfsiz darajasini ishonchli belgilashga imkon beradi [3]."
+      ]
+    },
+    {
+      "heading": "Zaharli moddalarning tasnif asoslari",
+      "content": [
+        "Kimyoviy moddalar ishlab chiqarishda xomashyo, oraliq mahsulot, tayyor mahsulot yoki nostandart xomashyodan hosil bo'ladigan tasodifiy aralashma shaklida uchraydi. Ular bug', gaz, chang, tuman va tutun ko'rinishida bo'lishi mumkin. Shu sababli tasnif manba, agregat holat, ta'sir yo'nalishi va xavflilik sinfini hisobga oladi, ayniqsa tuproq va suvga tushadigan qoldiqlarda bu belgilar muhim ahamiyat kasb etadi [3].",
+        "Xavflilik bo'yicha birinchi guruhdagi moddalarni almashtirish, ikkinchi guruh moddalarning ishlatilishini cheklash lozim. Ish havosidagi moddalar nazorati xavflilik guruhiga bog'liq: birinchi guruhda 10 kunda bir marta, ikkinchisida oyda bir marta, uchinchi va to'rtinchisida chorakda bir marta o'lchanadi, bu davriylik nazoratning jiddiyligini ko'rsatadi va xavfli moddalar bilan ishlaydigan ish joylarida tez-tez tekshirish zarurligini bildiradi [3]."
+      ]
+    },
+    {
+      "heading": "Tuproqdagi kimyoviy moddalarning xavflilik sinflari",
+      "content": [
+        "Tuproqdagi kimyoviy moddalar xavflilik bo'yicha uch sinfga bo'linadi. Birinchi sinfga mishyak, kadmiy, simob, qo'rg'oshin, selen, rux, ftor va benz(a)piren kiradi. Ikkinchi sinfda bor, kobalt, nikel, molibden, mis, surma va xrom, uchinchi sinfda bariy, vanadiy, volfram, marganes, stronsiy va asetofenon joylashgan, ular tuproqdagi chegaraviy miqdorlarni belgilashda asos bo'lib xizmat qiladi [1].",
+        "Tuproqning ifloslanishi kimyoviy ifloslanish va epidemik xavf nuqtai nazaridan baholanadi. Aholi punktlarida tuproqda qo'rg'oshin 250 mg/kg va undan ko'p yoki mis 1500 mg/kg va undan ko'p bo'lsa, havodagi ruxsat etilgan konsentratsiyaning oshib ketishi xavfi tug'iladi, shuning uchun bunday hududlar alohida e'tibor talab qiladi, bunday joylar tuproqni qo'shimcha tekshirishni talab qiladi [1]."
+      ]
+    },
+    {
+      "heading": "Pestitsidlarning xavflilik guruhlari",
+      "content": [
+        "Pestitsidlar zaharliligi bo'yicha to'rt guruhga ajratiladi: o'ta zaharli, zaharli, o'rtacha zaharli va kam zaharli. Tasnifda ichga qabul qilganda yarim o'ldiruvchi doza, teriga ta'sir qilganda yarim o'ldiruvchi doza va ingalyatsiyada yarim o'ldiruvchi konsentratsiya ko'rsatkichlari, shuningdek kumulyatsiya koeffitsienti hisobga olinadi, tasnif natijasi moddani qo'llash, saqlash va tashish talablarini aniqlaydi [2].",
+        "Qattiq pestitsidlar uchun ichga qabul qilishdagi LD50 birinchi guruhda 10 mg/kg dan oshmaydi, ikkinchisida 11-100, uchinchisida 101-1000 va to'rtinchisida 1000 mg/kg dan yuqori bo'ladi. Suyuq pestitsidlarda chegaralar 30, 31-300, 301-3000 va 3000 mg/kg dan yuqori, guruh raqami qanchalik past bo'lsa, modda shunchalik xavfli hisoblanadi [2]."
+      ]
+    },
+    {
+      "heading": "Teri va nafas yo'llari orqali zaharlilik ko'rsatkichlari",
+      "content": [
+        "Teri orqali ta'sir qilganda qattiq pestitsidlar uchun yarim o'ldiruvchi doza guruhlar bo'yicha 100, 101-500, 501-2500 va 2500 mg/kg dan yuqori bo'ladi. Suyuq pestitsidlarda bu chegaralar 200, 201-1000, 1001-5000 va 5000 mg/kg dan yuqori qiymatlarni tashkil etadi, guruhning to'rtinchisi eng kam xavfli ekanini bildiradi va mezonlar teri orqali kirish xavfini ham hisobga oladi [2].",
+        "Nafas yo'llari orqali yarim o'ldiruvchi konsentratsiya 500, 501-5000, 5001-50000 va 50000 mg/m3 dan yuqori bo'lib, ingalyatsion zaharlanish ehtimoli koeffitsienti guruhlarda 300 dan yuqori, 299-30, 29-3 va 3 dan past bo'ladi. Kumulyatsiya koeffitsienti birinchi guruhda 1 dan past, to'rtinchisida 5 dan yuqori bo'lib, ushbu qiymatlar ishchilarni himoya qilish choralarini tanlashga yordam beradi [2]."
+      ]
+    },
+    {
+      "heading": "Maxsus xavfni baholash va suvdagi turg'unlik",
+      "content": [
+        "Pestitsidlarning xavfi qo'zg'atuvchi ta'sir, allergenlik, organotroplik, mutagenlik, kantserogenlik, teratogenlik, embriotoksiklik va reproduktiv zaharlilik bo'yicha ham baholanadi. Bu ko'rsatkichlar uzoq muddatli oqibatlarni oldindan bilish uchun zarur, chunki ular o'tkir zaharlik ko'rsatkichlarida namoyon bo'lmaydi, shuning uchun uzoq muddatli xavfni bilishda ular alohida o'rin tutadi va yangi pestitsidni ro'yxatdan o'tkazishda albatta hisobga olinadi [2].",
+        "Tuproqdagi barqarorlik ham tasnif belgisi: pestitsid tuproqda 60 kundan ortiq saqlansa birinchi guruhga, 21-60 kunda ikkinchi, 7-20 kunda uchinchi, 7 kundan kam bo'lsa to'rtinchi guruhga kiradi. Suvdagi turg'unlik birinchi guruhda 30 kundan ko'p, to'rtinchisida 5 kundan kam, tuproqdagi pestitsidlarning ekotizimga tarqalish xavfini baholashda chuqur qatlamlarga o'tish ham hisobga olinadi [2]."
+      ]
+    },
+    {
+      "heading": "Chiqindilarning xavflilik sinflari",
+      "content": [
+        "Sanoat chiqindilari tuproqqa tushib, uni ifloslantirishi mumkin, shu bois ular xavflilik bo'yicha to'rt sinfga bo'linadi: o'ta xavfli, yuqori xavfli, o'rtacha xavfli va kam xavfli. Birinchi sinf uchun yarim o'ldiruvchi doza 15 mg/kg gacha, ikkinchisida 15-150, uchinchisida 150-5000, to'rtinchisida 5000 mg/kg dan yuqori bo'ladi, bu tasnif tuproqni boshqarish choralarini tanlashda asos bo'ladi [1].",
+        "Tuproqning ifloslanish darajasi qishloq xo'jaligida foydalanish imkoniyatini aniqlaydi. Yer ruxsat etilgan, o'rtacha, yuqori yoki juda yuqori ifloslangan guruhga kiritiladi, juda yuqori ifloslangan yer esa faqat texnik ekinlar uchun yaroqli hisoblanadi. Tuproq qanchalik ko'p ifloslangan bo'lsa, undan foydalanish shunchalik cheklanadi, shu bois ifloslanish darajasini dastlab aniq baholash zarur [1]."
+      ]
+    },
+    {
+      "heading": "REMK va TREK tushunchalari",
+      "content": [
+        "Tuproqdagi ekzogen kimyoviy moddalarning ruxsat etilgan maksimal konsentratsiyasi (REMK) va taxminiy ruxsat etilgan konsentratsiyasi (TREK) mg/kg hisobida qabul qilinadi. REMK ammoniy-atsetatli buferda, 1 N azot kislotasi eritmasida ajratilgan shakl uchun, TREK esa yalpi miqdor uchun qabul qilinadi, shu bois laboratoriya natijasi ajratib olish usuliga qarab har xil bo'lishi mumkin [1].",
+        "Har bir modda uchun cheklovchi zararlilik ko'rsatkichi aniqlanadi: umumsanitariya, havo orqali tarqalish, suv orqali tarqalish yoki o'simlikka o'tish. Masalan, mishyak, simob, surma va toluol o'simlikka o'tishni cheklovchi ko'rsatkich bo'yicha, benzol va formaldegid esa havo orqali tarqalish bo'yicha baholanadi, shuning uchun baholashda faqat bitta ko'rsatkich emas, balki barcha cheklovchi ko'rsatkichlar birgalikda inobatga olinadi [1]."
+      ]
+    },
+    {
+      "heading": "Og'ir metallar va benz(a)piren konsentratsiyalari",
+      "content": [
+        "Benz(a)piren uchun REMK 0,02 mg/kg. Qo'rg'oshin bufer eritmasida 6, nitrat kislotada 10, yalpi miqdorda 32 mg/kg ni, nikel 4, 25 va 35 mg/kg ni, xrom (III) 6 va 100 mg/kg ni tashkil qiladi. Mis uchun bufer eritmasida 3 mg/kg, yalpi miqdorda 55 mg/kg qabul qilingan [1].",
+        "Mishyak va simob uchun o'simlikka o'tish bo'yicha 2,0 hamda 2,1 mg/kg, qo'rg'oshin va simob birgalikda 20 + 1 mg/kg, surma uchun 4,5 mg/kg, ftor uchun 10 mg/kg qabul qilingan. Ruxning miqdori bufer eritmada 23 mg/kg, nitrat kislotada 85-100 mg/kg va yalpi shaklda 100-220 mg/kg gacha bo'ladi [1]."
+      ]
+    },
+    {
+      "heading": "Pestitsidlarning tuproqdagi TREK qiymatlari",
+      "content": [
+        "Pestitsidlarning tuproqdagi taxminiy ruxsat etilgan konsentratsiyalari alohida ilovada keltiriladi. Masalan, piriproksifen uchun 1,15 mg/kg, molinat uchun 0,9, siprokonazol uchun 0,15, buprofezin uchun 0,39, triadimefon uchun 1,91, bentazon uchun 1,15 mg/kg qabul qilingan. Bu qiymatlar moddaning tuproqdagi xavfini tartibga soladi, bu qiymatlar tuproq sifatini nazorat qilishda amaliy mezon vazifasini bajaradi [1].",
+        "Yana bir qator qiymatlar ishlatilgan pestitsidlarning amaliy ahamiyatini ko'rsatadi: DDT uchun 0,5 mg/kg, geptaxlor uchun 0,1, malation uchun 0,15, xlorpirifos uchun 0,2, deltametrin uchun 1,15, sipermetrin uchun 0,92, imidakloprid uchun 1,15, trifluralin uchun 0,1 va fenitrotion uchun 1,0 mg/kg. Bu ro'yxat tekshiruvda amaliy mezon bo'lib xizmat qiladi [1]."
+      ]
+    },
+    {
+      "heading": "Tuproq namunalarini olish",
+      "content": [
+        "Namuna olish nuqtalari yirik manbalardan shamol yo'nalishi bo'yicha 100-5000 m masofada tanlanadi, avtomobil yo'llari bo'ylab asfalt chetidan 0-10, 10-50 va 50-100 m da, kesma uzunligi 200-500 m. Kamida 15 gektarga bitta uchastka olinadi, uchastka 5 x 5 m bo'lib, konvert yoki diagonal usulida namuna olinadi [1].",
+        "Uchastkadan 5-10 ta nuqtaviy namuna (20 tagacha) olinib, birlashtirilgan namuna tayyorlanadi. Aholi punktlari va bolalar maydonchalarida chuqurlik 0-10 sm, haydaladigan yerda 0-25 sm bo'ladi. Mikrobiologik va parazitologik tekshiruv uchun steril idish, uchuvchan moddalar uchun germetik idish ishlatiladi, namuna olingandan keyin zaxira namuna ham saqlanib, takroriy tekshiruv imkonini beradi [1]."
+      ]
+    },
+    {
+      "heading": "Sanitariya-epidemiologik baholash",
+      "content": [
+        "Tuproq kimyoviy ko'rsatkichlardan tashqari parazitologik, entomologik va biologik faolligi bo'yicha ham baholanadi. Parazitologik tekshiruvda gijja tuxumlari, lichinkalar va kistalar miqdori 100 g yoki 1 kg tuproqda hisoblanadi. Entomologik baholashda 20 x 20 sm maydondagi pashsha lichinkalari yoki g'umbaklari hisoblanadi, bu ko'rsatkichlar tuproqning epidemik xavfini aniqlashda kimyoviy tahlilni to'ldiradi [1].",
+        "Aholi punkti yoki bolalar maydonchasi tuprog'ida pashsha lichinkasi yoki g'umbagi topilishi qoniqarsiz natija hisoblanadi. Mikrobiologik ko'rsatkichlar fon qiymatidan 50 foiz, biokimyoviy ko'rsatkichlar 25 foiz doirasida farq qilsa, tuproq ifloslanmagan deb baholanadi. Tekshirish bahor va kuzda o'tkaziladi, bu ko'rsatkichlar tuproqning tirik organizmlarga ta'sirini baholashda muhimdir [1]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Zaharli kimyoviy moddalar zaharlilik, xavflilik, kumulyatsiya va maxsus ta'sirlar asosida tasniflanadi, tuproqdagi miqdori esa REMK va TREK bilan baholanadi. Tuproqni o'rganishda namuna olishning to'g'riligi, cheklovchi zararlilik ko'rsatkichi va parazitologik hamda entomologik natijalarni birga tahlil qilish muhimdir, shu tariqa tuproq salomatlik uchun xavfsizligi bo'yicha asosli baholanadi [1, 2, 3]."
+      ]
+    }
+  ],
+  "references": [
+    "SanQvaN № 0112-26. Tuproqning sanitariya-gigiyenik holatini baholash hamda tuproqdagi ekzogen zararli moddalarning ruxsat etilgan maksimal va taxminiy konsentratsiyalariga doir sanitariya qoidalari, normalari va gigiyena normativlari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi qarori, 2026. (xayrullokomilov.uz/kutubxona, material ID 2702)",
+    "SanQvaN № 0067-24. Pestitsidlarni zaharliligi va xavfliligiga ko'ra tasniflarga ajratishga doir gigiyenik talablar. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi qarori, 2024; Adliya vazirligida 2024-yil 11-martda 239-son bilan ro'yxatdan o'tgan. (xayrullokomilov.uz/kutubxona, material ID 642)",
+    "Mahmudova Sh.K. Kasb kasalliklari. Tibbiyot oliy o'quv yurtlari uchun darslik. Toshkent: Yangi asr avlodi, 2011. (xayrullokomilov.uz/kutubxona, material ID 2777)"
+  ]
+}

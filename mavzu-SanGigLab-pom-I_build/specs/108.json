@@ -1,0 +1,117 @@
+{
+  "number": 108,
+  "title": "108. Hammomlar, kirxonalar, cho'milish hovuzlari (basseyn), sartaroshxonalarni sanitariya-gigiyenik jihatdan tekshirish.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Hammomlar, kirxonalar, cho'milish hovuzlari va sartaroshxonalar aholiga kundalik gigiyenik xizmat ko'rsatadigan ob'ektlardir. Ularda suv, nam muhit, umumiy foydalaniladigan buyumlar va yaqin jismoniy aloqa mavjud bo'lgani sababli teri, ichak va parazitar kasalliklar tarqalish xavfi yuqori bo'ladi. Shu bois bunday ob'ektlar ustidan muntazam sanitariya nazorati o'tkaziladi [1, 2, 3].",
+        "Ushbu mavzuda har bir ob'ektning joylashuvi, xonalar tarkibi, jihozlari, suv va havo ko'rsatkichlari, tozalash hamda dezinfeksiya tartibi, xodimlar va tashrif buyuruvchilar gigiyenasi ketma-ket ko'rib chiqiladi. Tekshiruv paytida aniqlanadigan ko'rsatkichlar ob'ekt turiga mos sanitariya talablari bilan solishtiriladi. Natijalar asosida kamchiliklarni bartaraf etish choralari belgilanadi [1, 2, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Tekshirish asoslari va ob'ektlar doirasi",
+      "content": [
+        "Yangi qurilgan, ta'mirlangan yoki qayta jihozlangan hammom sanitariya-epidemiologiya xizmatining ruxsatisiz ishga tushirilmaydi. Talablar mulkchilik shaklidan qat'i nazar barcha hammomlarga tatbiq etiladi, ularning bajarilishi uchun hammom rahbari javob beradi. Shu sababli tekshiruvda avvalo ishga tushirish tartibi va mas'ul shaxs aniqlanadi, so'ngra ro'yxatga olingan sanitariya jurnali va tibbiy jurnal mavjudligi tekshiriladi [1].",
+        "Hovuzlarga oid talablar sport va sog'lomlashtirish maqsadidagi, shu jumladan maktab hamda bolalar muassasalaridagi ochiq hovuzlarni qamrab oladi, davolash hovuzlari va uy hovuzlariga esa tatbiq etilmaydi. Sartaroshxona talablari kosmetik, manikyur, pedikyur va massaj xonalariga ham taalluqlidir. Har uch turdagi ob'ekt uchun javobgar rahbar sanitariya talablarining bajarilishini ta'minlaydi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Hammomning joylashuvi va xonalar tarkibi",
+      "content": [
+        "Hammom ikki smenali ish tartibiga mo'ljallab loyihalanadi, bino qizil chiziqdan kamida 10 m uzoqlikda joylashadi, qavatlar soni beshtadan oshmaydi, 4-5 qavatli binoda yo'lovchi lifti ko'zda tutiladi. Garderobli vestibyul, kutish, yechinish, yuvinish va bug' xonalari sig'imga mos ravishda ajratiladi. Yuvinish va dush xonalariga kirish tambur orqali tashkil etiladi [1].",
+        "Yechinish, yuvinish va bug' xonalari o'rinlarining nisbati 100:70:20 deb qabul qilinadi, 50 o'rinli va undan kichik hammomlarda esa 100:85:20. Bitta bug' xonasining sig'imi 10 o'rindan oshmaydi, 20 va undan ko'p o'rinli hammomlarda erkaklar va ayollar bo'limlari alohida tashkil etiladi. Bu tartib hammomning yuklamasini hisobga olib belgilanadi [1]."
+      ]
+    },
+    {
+      "heading": "Hammom jihozlari va ichki qoplama",
+      "content": [
+        "Yechinish xonasida har bir tashrif buyuruvchi uchun alohida o'rindiq, har 72 o'ringa bitta qo'l yuvgich va har 25 o'ringa bitta oyoq dushi o'rnatiladi. Yuvinish xonasida skameykalar 0,5 x 1 m o'lchamda bo'lib, bir qatorda oltitadan ko'p joylashtirilmaydi. Yechinish xonasida ko'zgu, tarozi va fen ham bo'ladi, yumshoq mebel qo'yilishiga esa yo'l qo'yilmaydi [1].",
+        "Namlik yuqori xonalarning devorlari plitka bilan qoplanadi, pollar suv o'tkazmaydigan, g'adir-budir yuzali va drenaj tomon nishabli bo'ladi, ochiq dush kabinalari 0,9 x 0,9 m o'lchamda bo'ladi. Vannalar emalli bo'lishi shart, emali shikastlangan vannadan hamda yog'och tog'oradan foydalanish taqiqlanadi. Hammomga beriladigan suv ichimlik suvining sifat talablariga javob beradi [1]."
+      ]
+    },
+    {
+      "heading": "Hammomning sanitariya rejimi",
+      "content": [
+        "Hammom xonalari har kuni ochilishdan oldin, yopilgandan keyin va tozalash paytida shamollatiladi, ish tugagach barcha xona, inventar va jihozlar sinchiklab yig'ishtiriladi. Umumiy tozalash haftasiga bir marta, ajratilgan sanitariya kunida o'tkaziladi. Yuvinish xonasidagi metall tog'oralar sovunli-kerosinli emulsiya bilan tozalanib, suv bilan yuviladi, yechinish xonasi hamda yuvinish xonasi esa ish kunining har bosqichida tartibda saqlanadi [1].",
+        "Yechinish xonasidagi mebel va tibbiy tarozilar 0,5 foizli xlorli ohak yoki xloramin eritmasi bilan artiladi, nam kimyoviy dezinfeksiya oyiga kamida bir marta bajariladi. Yakka foydalanish uchun choyshab va sochiq plombalangan qog'oz paketlarda beriladi, sovun, mochalka va taroqlarni umumiy foydalanishga topshirish qat'iyan taqiqlanadi. Hammomda tikilgan va ro'yxatga olingan sanitariya jurnali hamda tibbiy jurnal yuritiladi [1]."
+      ]
+    },
+    {
+      "heading": "Kirxonaning tuzilishi va ish jarayoni",
+      "content": [
+        "Kirxona va kimyoviy tozalash shaxobchalarida ifloslangan va toza mahsulot oqimlari kesishmasligi kerak, kiyim qabul qilish va topshirish joylari bir-biridan ajratilib, ammo qulay bog'langan holda joylashtiriladi. Kimyoviy tozalash sexlarida bir ishchiga kamida 15 m3 hajm va 4,5 m2 maydon to'g'ri keladi. Tayyor buyumlar iste'molchiga qadoqlangan holda topshiriladi [4].",
+        "Poldan oqava suv kanalizatsiyaga yopiq tarzda tushirilishi, ochiq novlar o'rnatilmasligi, devor, shift va pollar namlik va yuvish vositalariga chidamli materialdan bajarilishi lozim. Devor, shift va pollar zararli kimyoviy moddalarni o'ziga singdirmaydigan, sanitariya sertifikatiga ega materiallardan bajariladi, dezinsektsiya va deratizatsiya muntazam o'tkaziladi. Tozalash eritmalari mahalliy so'ruvchi ventilyatsiyali ish joylarida tayyorlanadi [4]."
+      ]
+    },
+    {
+      "heading": "Kirxona xodimlarining gigiyenasi",
+      "content": [
+        "Kir yuvish xonasi xodimlari uchun har bir ishchiga bitta bir bo'linmali shkaf, har besh ishchiga bitta dush to'ri va har yigirma ishchiga bitta qo'l yuvish moslamasi ajratiladi. Nam ish kiyimi uchun quritish uskunasi ham ko'zda tutiladi. Xodimlar ishga qabul qilinishda hamda davriy ravishda tibbiy ko'rikdan o'tadi [4].",
+        "Xodimlar uchun o'n soatlik gigiyenik o'qitish dasturi besh mashg'ulotdan iborat bo'lib, unda ichki kiyim ishlovining sanitariya rejimi, mikroblar va yuqumli kasalliklar, toshmali terlamada bitlarning roli, ichak infeksiyalari, gijja kasalliklari, sil va teri kasalliklaridan saqlanish yoritiladi. Sanitariya minimumi va tibbiy ko'rik ahamiyati ham o'rgatiladi [4, 5]."
+      ]
+    },
+    {
+      "heading": "Ochiq hovuzlarning joylashuvi",
+      "content": [
+        "Ochiq hovuz uchastkasining kamida 35 foizi ko'kalamzorlashtiriladi, perimetr bo'ylab shamol va changdan himoyalovchi daraxt-buta polosasi mahalliy yo'llar tomonida kamida 5 m, katta transport yo'llari tomonida kamida 20 m kenglikda ekiladi. Hovuz vannasi qizil chiziqdan kamida 15 m, avtoturargohdan kamida 100 m masofada bo'ladi. Bunday polosa suvning changlanishini va shamol ta'sirini kamaytiradi [2].",
+        "Vannadan shifoxona, maktab va bolalar muassasalari hamda turar joy binolarigacha masofa kamida 50 m bo'lishi talab etiladi. Vanna chetida ifloslangan yuza qatlamni chiqarish uchun oqim novlari, ko'zgu maydoni 100 m2 gacha bo'lsa skimmerlar o'rnatiladi, suv yuzasi doimiy tozalanadi [2]. ifloslangan yuza qatlamni chiqarish uchun oqim novlari, ko'zgu 100 m2 gacha bo'lsa skimmerlar o'rnatiladi [2]."
+      ]
+    },
+    {
+      "heading": "Hovuzning ichki rejalashtirilishi va yordamchi xonalar",
+      "content": [
+        "Hovuz ichki rejalashtirilishi gigiyenik oqim tamoyiliga mos bo'ladi: tashrif buyuruvchi garderob, yechinish xonasi, dush, oyoq vannasi va hovuz vannasi tartibida harakatlanadi, dushni chetlab o'ta olmaydi. Dushlar har uch kishiga bitta to'r hisobida, hojatxonalar ayollar uchun 30 kishiga, erkaklar uchun 45 kishiga bitta unitaz bilan jihozlanadi [2].",
+        "Dushdan hovuzga o'tish yo'lida joylashgan oyoq vannasi yo'lakning butun kengligini egallaydi, uzunligi kamida 1,8 m, chuqurligi 0,1-0,15 m bo'lib, unga tozalangan va zararsizlantirilgan suv beriladi, suv har kuni almashtiriladi. Sport va sog'lomlashtirish hovuzlarida tibbiy xona hamda maydoni kamida 12 m2 bo'lgan ishlab chiqarish laboratoriyasi bo'lishi shart [2]."
+      ]
+    },
+    {
+      "heading": "Hovuz suvining sifat ko'rsatkichlari",
+      "content": [
+        "Vanna suvida pH 7,2-7,6 oralig'ida saqlanadi va 7,8 dan oshirilmaydi. Qoldiq erkin xlor 0,2-0,5 mg/l, brom 0,8-1,2 mg/l, ozon (vannaga kirishdan oldin) 0,1-0,3 mg/l bo'ladi, loyqalik 2 mg/dm3, rang 20 daraja, hid 2 balldan oshmaydi, xloroform 0,1 mg/l gacha bo'lishi mumkin. Bolalar hovuzida erkin xlor 0,1-0,3 mg/l bo'lishi mumkin [2].",
+        "Mikrobiologik jihatdan 100 ml suvda umumiy koliform bakteriyalar bittadan ko'p bo'lmaydi, termotolerant koliformlar, kolifaglar, oltin stafilokokk, ichak infeksiyalari qo'zg'atuvchilari va ko'k yiring tayoqchasi aniqlanmaydi. Parazitologik jihatdan 50 l suvda lyamblia kistalari, 25 l suvda gijja tuxumlari va lichinkalari bo'lmasligi shart. Noqulay natijalar suvni almashtirishga asos bo'ladi [2]."
+      ]
+    },
+    {
+      "heading": "Suv almashinuvi, zararsizlantirish va mikroiqlim",
+      "content": [
+        "Aylanma tizimda har bir tashrif buyuruvchiga sutkasiga kamida 50 l, ozonlashda kamida 30 l toza suv qo'shiladi; aylanma oqim xlor va bromda soatiga kamida 2 m3, ultrabinafsha nurlatishda 1,8 m3, ozonda 1,6 m3 bo'ladi. Ultrabinafsha dozasi kamida 16 mJ/sm2 bo'lishi kerak. Qishda sport hovuzida suv harorati 28-30 daraja, bolalar hovuzida 29-32 daraja saqlanadi [2].",
+        "Yopiq hovuz zalida havo harorati suv haroratidan 1-2 daraja yuqori, nisbiy namlik 50-55 foizgacha bo'lib, har bir mashq qiluvchiga soatiga kamida 80 m3 havo almashinuvi ta'minlanadi. Suv yuzasida yoritilganlik kamida 100 lk, zal shovqini 60 dBA dan, havodagi erkin xlor 0,1 mg/m3 dan oshmaydi [2]."
+      ]
+    },
+    {
+      "heading": "Hovuzning sanitariya rejimi va laboratoriya nazorati",
+      "content": [
+        "Kundalik tozalash ish kuni oxirida o'tkaziladi; hojatxona, dush, yechinish xonasi, aylana yo'laklar, o'rindiqlar, eshik tutqichlari va panjaralar har kuni dezinfeksiya qilinadi. Umumiy tozalash va profilaktik ta'mir oyiga kamida bir marta bajariladi. Vanna dezinfeksiyasida 100 mg/l faol xlorli eritma 0,6-0,8 l/m2 miqdorda ikki marta purkaladi [2].",
+        "Laboratoriya nazoratida organoleptik ko'rsatkichlar kuniga bir marta, qoldiq reagent va harorat ish boshlanishidan oldin hamda har 2 soatda, asosiy mikrobiologik ko'rsatkichlar oyiga ikki marta, parazitologik ko'rsatkichlar chorakda bir marta tekshiriladi. Yuvindi namunalari kamida chorakda bir marta olinadi. Mikroiqlim va yoritilganlik ko'rsatkichlari yiliga ikki marta o'lchanadi [2]."
+      ]
+    },
+    {
+      "heading": "Sartaroshxonaning joylashuvi va mikroiqlimi",
+      "content": [
+        "Sartaroshxonani yerto'la qavatiga joylashtirish mumkin emas, shuningdek ishchi xonalar balandligi kamida 2,8 m, maishiy xonalar kamida 2,4 m bo'ladi. Ish o'rinlari orasidagi masofa 1,8 m, chetki kursidan devorgacha 0,7 m, universal ish o'rniga 4,5-6 m2 maydon to'g'ri keladi. Zalda bakteritsid ultrabinafsha lampalar o'rnatilishi shart, har bir lampa uchun jurnal yuritiladi [3].",
+        "Sovuq davrda zal havosi harorati 21-23 daraja, nisbiy namligi 40-60 foiz, havo tezligi 0,1 m/s, issiq davrda esa 25-27 daraja va 0,25 m/s bo'ladi. Tabiiy yorug'lik koeffitsienti, ya'ni yorug'likning tashqi muhitga nisbati, sartaroshxona zallarida kamida 1 foiz, manikyur, pedikyur va kosmetik xonalarda kamida 1,5 foiz bo'lishi lozim [3]."
+      ]
+    },
+    {
+      "heading": "Sartaroshxonaning sanitariya rejimi",
+      "content": [
+        "Nam yig'ishtirish kuniga kamida ikki marta yuvish vositalari bilan, ish tugagach dezinfeksiyalovchi vositalar bilan bajariladi, haftasiga bir marta umumiy tozalash o'tkaziladi. Har bir mijoz uchun toza choyshab, sochiq va salfetka ishlatiladi, kesilgan sochlar yopiladigan idishda yig'ilib, germetik paketda saqlanadi, bit topilganda sochlar yoqib yuboriladi [3].",
+        "Teri butunligi buzilishi mumkin bo'lgan jarayonlarda (manikyur, pedikyur, yuz tozalash) asboblar har bir mijozdan keyin dezinfeksiya, sterilizatsiyadan oldingi tozalash va sterilizatsiyadan o'tkaziladi. Qon bilan ifloslanish xavfida rezina qo'lqop kiyiladi, bakteritsid nurlatgichlar ish jurnali bilan yuritiladi, xodimlar shaxsiy tibbiy kitobchaga ega bo'ladi. Pedikyur xonasida issiq va sovuq suvli kamida ikkita oyoq vannasi bo'ladi [3]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Hammom, kirxona, hovuz va sartaroshxonalarni sanitariya-gigiyenik tekshirishda joylashuv va rejalashtirish, jihozlash, suv va havo ko'rsatkichlari, tozalash hamda dezinfeksiya tartibi va xodimlar sog'lig'i yaxlit baholanadi. Raqamli ko'rsatkichlar ob'ekt turiga mos sanitariya qoidalari bilan solishtiriladi, og'ishlar esa tuzatish choralarini va takroriy tekshiruvni talab qiladi [1, 2, 3, 4, 5]."
+      ]
+    }
+  ],
+  "references": [
+    "SanPiN № 0154-04. Hammomlarning qurilishi, jihozlanishi va ishlatilishi (Устройства, оборудования и эксплуатация бань). O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Toshkent, 2004. (xayrullokomilov.uz/kutubxona, material ID 770)",
+    "SanPiN № 0306-12. Suzish hovuzlarini loyihalash, qurish va ishlatishga oid sanitariya qoidalari va normalari (Санитарные правила и нормы по проектированию, устройству и эксплуатации плавательных бассейнов). O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. Toshkent, 2012. (xayrullokomilov.uz/kutubxona, material ID 710)",
+    "SanPiN № 0305-12. Sartaroshxonalarning qurilishi, jihozlanishi va saqlanishiga qo'yiladigan sanitariya-epidemiologik talablar (Санитарно-эпидемиологические требования к устройству, оборудованию и содержанию парикмахерских). O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. Toshkent, 2012. (xayrullokomilov.uz/kutubxona, material ID 708)",
+    "Kirxona va kimyoviy tozalash shaxobchalari xodimlarining gigiyenik savodxonligini oshirish bo'yicha uslubiy qo'llanma. Buxoro shahar sanitariya-epidemiologik osoyishtalik va jamoat salomatligi bo'limi. Buxoro, 2022. (xayrullokomilov.uz/kutubxona, material ID 1782)",
+    "Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining 2021-yil 28-sentabrdagi 122-son buyrug'iga 1-ilova. Fuqarolarni gigiyenik o'qitish va tarbiyalash bo'yicha o'quv dasturi: hammom va kir yuvish korxonalari xodimlari uchun (jami 10 soat). 2021. (xayrullokomilov.uz/kutubxona, material ID 1854)"
+  ]
+}

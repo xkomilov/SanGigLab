@@ -1,0 +1,100 @@
+{
+ "number": 136,
+ "title": "136. Turar joylarning asosiy, qo'shimcha xonalari va ularga qo'yiladigan gigiyenik talablar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Turar joy xonalarining tarkibi va jihozlanishi aholining kun davomidagi hayot faoliyati, dam olishi va shaxsiy gigiyenasini ta'minlaydi. Xonalar vazifasiga ko'ra asosiy va qo'shimcha guruhlarga bo'linadi, ularning har biriga mikroiqlim, yoritilganlik, ventilyatsiya va maydon bo'yicha sanitariya talablari qo'yiladi, chunki ular aholining sog'lig'iga, ayniqsa bolalar va keksalar salomatligiga bevosita ta'sir qiladi [1, 2].",
+    "Ushbu mavzuda turar joy obyektlarining tasnifi, asosiy yashash xonalari, qo'shimcha xonalarning tarkibi va o'lchamlari, harorat, namlik, havo almashinuvi, tabiiy hamda sun'iy yoritilish va yertola qavatlarni ishlatish bo'yicha gigiyenik talablar ketma-ket bayon etiladi, shuningdek xonalarning o'zaro joylashuvi va ularning sanitariya holatiga qo'yiladigan umumiy shartlar tahlil qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Turar joy obyektlari va xonalar tasnifi",
+   "content": [
+    "Sanitariya qoidalarida turar joy obyektlari odamlar yashashi uchun mo'ljallangan binolar sifatida ta'riflanadi: doimiy yashash uchun xonadonlar, shuningdek vaqtincha yashash uchun yotoqxonalar, mehmonxonalar, maktab-internatlar va qariyalar uylari shu guruhga kiradi, ya'ni binolar faqat doimiy emas, balki vaqtincha yashash uchun ham mo'ljallanishi mumkin va ularning barchasiga sanitariya talablari tatbiq etiladi [1].",
+    "Xonalar vazifasiga ko'ra yashash xonalari va ularning yordamchi xonalariga ajratiladi. Yordamchi xonalarga dahliz, dushli hojatxona, oshxona yoki taxmonsimon oshxona kiradi, ular yashash guruhiga jamlanishi kerak. Bunday yondashuv xonalar o'rtasidagi funksional bog'liqlikni va qulay foydalanishni ta'minlaydi, shu orqali xonadon ichidagi harakat yo'nalishlari qisqaradi va toza hamda iflos zonalar bir-biridan ajraladi [1]."
+   ]
+  },
+  {
+   "heading": "Asosiy yashash xonalari",
+   "content": [
+    "Asosiy xonalar kishilarning doimiy bo'ladigan, uxlaydigan, dam oladigan, o'qiydigan va mehmon qabul qiladigan yashash xonalaridir. Ularda mikroiqlimning qulayligi, quyosh nuri va toza havo eng yuqori darajada ta'minlanishi lozim, chunki aholi vaqtining katta qismini aynan shu xonalarda o'tkazadi, shuning uchun ularning yo'nalishi, maydoni va jihozlanishi alohida e'tibor talab qiladi [1, 2].",
+    "Turar joy obyektlarini loyihalashda maydon bir kishi hisobiga kamida 16 kvadrat metr, kreslo-aravachada harakatlanadigan nogironligi bo'lgan shaxslar uchun esa kamida 23 kvadrat metr bo'lishi belgilangan. Yashash xonalari tabiiy yoritilgan bo'lishi hamda yertola qavatlarda joylashtirilmasligi lozim, shuningdek xonalarning tabiiy yoritilganligi va shamollatilishi doimiy ta'minlanishi muhim shart hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Asosiy xonalarning joylashuvi va insolyatsiyasi",
+   "content": [
+    "Xonalar derazalarining yo'nalishi insolyatsiya, yoritilganlik, mikroiqlim, chang, shamollar guli va shovqindan himoyalanishni hisobga olgan holda tanlanadi. Derazalarni ufqning g'arbiy tomoniga 200-290 daraja oralig'ida yo'naltirish mumkin emas, chunki bu xonalarning ortiqcha qizishiga olib keladi, ayniqsa yoz oylarida bunday xonalarda yashash va dam olish sharoiti keskin yomonlashadi [1].",
+    "Ikki xonali kvartiraning bitta xonasi, uch xonali kvartiraning ikkita xonasi, yotoqxonalarda esa xonalarning 25 foizi ufqning janubiy, janubiy-sharqiy yoki sharqiy tomoniga qaratilishi talab etiladi. Bahor-kuz mavsumida 1-3 xonali kvartiraning kamida bitta xonasiga quyosh nuri davomiy tushishi kerak, bu yo'nalish yoz oylarida ortiqcha issiqdan, qish oylarida esa sovuqdan saqlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Qo'shimcha xonalarning tarkibi",
+   "content": [
+    "Qo'shimcha xonalarga dahliz, yo'lak, oshxona, vanna xonasi, hojatxona, aralash sanitariya uzeli, kir yuvish xonasi, zinapoya maydonchasi va chiqindi yig'gich kiradi. Bu xonalar gigiyenik jihatdan alohida rejim talab qiladi, ya'ni ular uchun harorat va havo almashinuvi yashash xonalaridan farqli belgilanadi, ularning har biri uchun mikroiqlim darajasi alohida belgilanadi [1].",
+    "Dahliz va kirish qismi yashash xonalaridan yo'lak orqali ajratilishi, ikki qavatli kvartirada dushxona ikkinchi qavatda, hojatxona esa ikkala qavatda joylashtirilishi kerak. Bu tartib tashqaridan keladigan chang va hidlarning yashash xonalariga o'tishini cheklaydi, bu qoidalar yashash xonalarini namlik, hid va ifloslanishdan himoya qiladi hamda tozalikni saqlashni osonlashtiradi [1]."
+   ]
+  },
+  {
+   "heading": "Yordamchi xonalarning o'lchamlari",
+   "content": [
+    "Yordamchi xonalarning quyi o'lchamlari belgilangan: oshxona uchun 6 m2, ikki va undan ortiq xonali kvartirada 8 m2, dahliz va yo'lak uchun 4 m2, birlashtirilgan hojatxona uchun 4 m2, qo'l yuvgich o'rnatilgan hojatxona uchun 3,5 m2, chunki xonaning kichik o'lchami havo almashinuvi va tozalash sharoitlarini yomonlashtiradi va jihozlashni qiyinlashtiradi [1].",
+    "Bu ko'rsatkichlar oshxonada ovqat tayyorlash, sanitariya xonalarida shaxsiy gigiyena amallarini bajarish uchun yetarli ish maydonini ta'minlaydi. Aniq minimal maydonlar shaharsozlik normalari va qoidalarida ham tartibga solingan bo'lib, ular sanitariya talablari bilan uyg'unlashtiriladi, shuningdek oila a'zolari soniga mos kelishi va ko'p odam bo'lganda gavjumlikning oldini olishi hisobga olinadi [1]."
+   ]
+  },
+  {
+   "heading": "Oshxona va sanitariya xonalari",
+   "content": [
+    "Sanuzel dushxonadan alohida joylashtirilganda hamda ikkita hojatxona mavjud bo'lganda barcha hojatxonalar qo'l yuvgichlar bilan jihozlanishi kerak. Oshxona, hammom va hojatxonalarda ventilyatsiya kanallarining tortuvchi teshiklari o'rnatiladi, ularning ventilyatsiya tizimi yashash xonalaridan alohida bo'ladi, shu tariqa hid, namlik va oshxona bug'lari yashash xonalariga o'tmaydi, havo sifati esa yaxshi saqlanadi [1].",
+    "Yarim yertola qavatidagi oshxona va sanitariya xonalarining oqova suvlarni chiqarib yuborish tizimi binoning umumiy kanalizatsiya sathidan yuqori joylashishi hamda qaytaruvchi klapan bilan jihozlanishi shart. Bu qoida oqova suvlarning xonaga qaytib chiqishi xavfini bartaraf etadi, shu tariqa yuqumli kasalliklar tarqalish xavfi kamayadi va xonalar sanitariya jihatidan toza saqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Havo harorati",
+   "content": [
+    "Sovuq davrda yashash xonasida havo harorati 20-23 daraja, oshxonada va alohida hojatxonada 18, vanna xonasida hamda aralash sanitariya uzelida 25, zinapoya maydonchasida 12, kir yuvish xonasida 15, chiqindi yig'gichda 5 daraja Selsiy bo'lishi belgilangan, chunki xona vazifasiga qarab odam harakati va issiqlik chiqishi har xil bo'ladi [1].",
+    "Iliq davrda barcha xonalar uchun 26-28 daraja ko'rsatkichi qabul qilingan. Davriy isitiladigan xonalarda havo haroratining sutkalik o'zgarishi 3 darajadan oshmasligi, pol yuzasi harorati isitish elementlari o'qi bo'ylab 35 darajadan yuqori bo'lmasligi lozim. Bu fiziologik qulaylikni saqlashga xizmat qiladi, shuningdek haroratning keskin o'zgarishi shamollash va boshqa kasalliklarga zamin yaratadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namlik va havo harakati tezligi",
+   "content": [
+    "Turar joy xonalarida nisbiy namlik iliq davrda 30-65 foiz, sovuq davrda esa 30-45 foiz oraliqda bo'lishi kerak. Haddan tashqari yuqori namlik devorlarda mog'or va mikroflora rivojlanishiga, past namlik esa shilliq pardalarning qurishiga sharoit yaratadi, chunki namlik oshganda devor va mebel yuzasida mikroorganizmlar ko'payadi va havo sifati yomonlashadi [1].",
+    "Havoning harakat tezligi iliq davrda 0,2-0,25 m/s, sovuq davrda 0,1-0,15 m/s ni tashkil etadi. Mikroiqlim omillari organizmga kompleks ta'sir ko'rsatgani sababli, ularning har birini alohida emas, balki majmuada baholash gigiyenik jihatdan to'g'ri hisoblanadi, shu bois havo harakati yetarli bo'lib, ammo sovuq oqim hosil qilmasligi kerak, aks holda organizm sovqotadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ventilyatsiya va havo muhiti",
+   "content": [
+    "Turar joy obyektlari mahalliy va umumiy ventilyatsiya bilan ta'minlanadi. Xonalarning tabiiy shamollatilishi framugalar yoki derazalar orqali amalga oshiriladi, shuning uchun turar va noturar joy obyektlarida framugali derazalar o'rnatish lozim, bu tizimlar xonalardagi havo almashinuvini ta'minlab, ortiqcha namlik, hid va karbonat angidrid yig'ilishini oldini oladi va yashovchilarning qulayligi oshadi [1].",
+    "Xonalar havo muhitini baholashda ifloslantiruvchi, gigiyenik jihatdan ahamiyatli moddalar hisobga olinadi, bir nechta moddaning konsentratsiyalari yig'indisi birlikdan oshmasligi kerak. Qurilish materiallari uchuvchan moddalar ajratmasligi, asbest asosli materiallardan foydalanilmasligi ham havo toza bo'lishini ta'minlaydi, shuningdek zararli moddalarning birgalikdagi ta'sirini baholash yashovchilar salomatligini muhofaza qilishda zarur va ularni nazorat qilish muhim [1]."
+   ]
+  },
+  {
+   "heading": "Tabiiy va sun'iy yoritilish",
+   "content": [
+    "Yashash xonalari va oshxonada yorug'lik o'tkazuvchi tirqishlar maydonining pol maydoniga nisbati 1:10 gacha bo'lishi, bir tomonlama yoritilgan xonaning chuqurligi 6 metrdan oshmasligi kerak. Xonalarda yoritilganlikning o'rtacha darajasi barcha yoritgichlar ishlaganda kamida 100 lyuks bo'ladi, shu bois xona chuqur bo'lsa, tabiiy yorug'lik yetishmaydi va ko'z charchog'i hamda ko'rish buzilishi xavfi oshadi [1].",
+    "Yo'laklarda, hammom va hojatxonalarda pol sathidagi yoritilganlik 50 lyuks bo'lishi, zinapoya pog'onalarida va lift maydonlarida esa 50 lyuksdan kam bo'lmasligi talab etiladi. Insolyatsiya uchun xona 22-martdan 22-sentabrgacha 2 soat davomida uzluksiz quyosh nuri ostida bo'lishi lozim, chunki insolyatsiya mikroblarni yo'qotuvchi ta'sirga ega bo'lib, xonalarning sanitariya holatini yaxshilaydi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yertola va yarim yertola qavatlarni ishlatish",
+   "content": [
+    "Yashash xonalarini yertola qavatlarda joylashtirishga yo'l qo'yilmaydi. Ko'p kvartirali uylarning yarim yertola (sokol) qavatlarida yashash xonalari faqat belgilangan shartlar bajarilganda, jumladan yer osti suvlari yer sathidan 3 metr va undan pastda bo'lganda joylashtiriladi, chunki yer ostidagi sharoit namlikka, qorong'ilikka va yomon shamollanishga moyil bo'ladi hamda aholi salomatligiga zarar yetkazadi [1].",
+    "Shuningdek yarim yertola qavatining kamida uchdan bir qismi yer sathidan yuqorida bo'lishi, xonalar balandligi 2,7 metrdan kam bo'lmasligi, tabiiy yorug'lik va insolyatsiya 2 soatdan kam bo'lmasligi hamda mexanik ventilyatsiya ta'minlanishi talab qilinadi. Bunday cheklovlar namlik va havo turg'unligining zararli ta'sirini oldini oladi hamda muhandislik tarmoqlari yashash xonalarini inobatga olib joylashtirilishi lozim [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Turar joyning asosiy xonalari yashash uchun mo'ljallangan bo'lib, ularga yuqori mikroiqlim va yoritilganlik talablari qo'yiladi, qo'shimcha xonalar esa o'z vazifasiga mos harorat, ventilyatsiya va o'lcham ko'rsatkichlariga bo'ysunadi. Ushbu talablar 0102-25-son SanQvaN asosida aholi salomatligini muhofaza qilishga qaratilgan, shuning uchun ularni loyihalash va ishlatishda qat'iy rioya etish zarur [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 04.08.2025 yildagi 22-son qarori bilan tasdiqlangan Turar joy obyektlarini loyihalashtirish va qurishga doir sanitariya qoidalari, normalari va gigiyena normativlari (0102-25-son SanQvaN), 2025 (kuchga kirish sanasi 16.12.2025). xayrullokomilov.uz/kutubxona, material ID 674.",
+  "Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi. Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325."
+ ]
+}

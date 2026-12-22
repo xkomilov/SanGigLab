@@ -1,0 +1,116 @@
+{
+ "number": 87,
+ "title": "87. Shifoxonalarda, poliklinikalarda yorug'lik koeffitsiyentini aniqlash va uni gigiyenik baholash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Shifoxonalar va poliklinikalarning tabiiy yoritilishi bemorlarning ruhiy holatiga, tibbiyot xodimlarining ko'rish ishiga va xonalarning sanitariya holatiga ta'sir qiladi. Tabiiy yoritilish ikki ko'rsatkich bilan baholanadi: oynalangan yuzaning pol yuzasiga nisbati bo'lgan yorug'lik koeffitsiyenti va lyuksmetr o'lchovi asosidagi tabiiy yoritilganlik koeffitsiyenti. Ikkala ko'rsatkich bir-birini to'ldirib, xonaning yorug'lik sharoitini to'liq tavsiflaydi [1, 2, 4].",
+    "Ushbu mavzuda yorug'lik koeffitsiyentining mohiyati, hisoblash tartibi, davolash-profilaktika muassasalari xonalari uchun talablar, tabiiy yoritilganlik koeffitsiyentini o'lchash va hisoblash, ruxsat etilgan qiymatlar hamda natijalarni gigiyenik baholash ketma-ket ko'rib chiqiladi. Har bir bosqich amaldagi sanitariya va qurilish hujjatlariga tayanadi. Natijalar bayonnomada rasmiylashtirilib, me'yordan chetlanish alohida ko'rsatiladi [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Yorug'lik koeffitsiyentining ta'rifi",
+   "content": [
+    "Yorug'lik koeffitsiyenti xonadagi deraza oynalarining oynalangan yuzasi maydonining pol maydoniga nisbatidir. Ko'rsatkich xona o'lchamiga nisbatan qancha yorug'lik o'tkazuvchi sirt ajratilganini bildiradi va tabiiy yoritishning dastlabki bahosi hisoblanadi, shu sababli u loyihalashda ham, tezkor sanitariya tekshiruvida ham qo'llanadi. Bu usul lyuksmetrsiz ham xonaning yorug'lik imkoniyatini tezda baholashga yordam beradi [4].",
+    "Koeffitsiyent o'lchamsiz miqdor bo'lib, surat va maxraj bir xil birlikda, kvadrat metrda olinadi. Oyna maydoni birga teng deb qabul qilinadi, shuning uchun natija 1:n ko'rinishida yoziladi, maxraj esa bitta kvadrat metr oynaga necha kvadrat metr pol to'g'ri kelishini ko'rsatadi. Bunday ifoda turli xonalarni o'zaro solishtirishga ham imkon beradi [4]."
+   ]
+  },
+  {
+   "heading": "Hisoblash formulasi va yuzalarni o'lchash",
+   "content": [
+    "Hisoblash YOK = 1 : (S pol / S oyna) formulasi bilan bajariladi, bunda S pol xona poli yuzasi, S oyna esa deraza oynalangan qismining jami yuzasi. Masalan, uzunligi 12 m, eni 8 m bo'lgan xonaning pol yuzasi 96 m2, oltita derazaning jami oynasi 12 m2 bo'lsa, koeffitsiyent 1:8 ga teng chiqadi. [4].",
+    "Oynalangan yuza faqat shaffof qism bo'yicha olinadi, deraza romi va ustunchalar maydoni hisobga kiritilmaydi. Pol yuzasi xonaning ichki o'lchamlaridan hisoblanadi, o'lchamlar xona rejasiga kiritiladi, natija esa nisbat va o'nli kasr shaklida yoziladi, shunda takroriy tekshiruvda hisobni qayta solishtirish mumkin bo'ladi va hisoblashdagi xatoni tezda topish osonlashadi [4]."
+   ]
+  },
+  {
+   "heading": "Davolash muassasalarida koeffitsiyent talabi",
+   "content": [
+    "Davolash-profilaktika muassasalari bino va xonalari tabiiy yorug'lik bilan ta'minlangan bo'lishi kerak. Sil kasalliklari bo'limlarida xona deraza ramlarining maydoni pol maydonining 20 foizidan kam bo'lmasligi, ya'ni nisbat kamida 1:5 bo'lishi, deraza va eshiklarning joylashuvi esa xonaning to'g'ridan-to'g'ri shamollatilishiga imkon berishi belgilangan. Bu talab xonaning yorug'lik va havo almashinuvi sharoitini birgalikda ta'minlashga qaratilgan [1].",
+    "Boshqa xonalar uchun geometrik nisbat alohida chegara bilan belgilanmagan, shu sababli ularning tabiiy yoritilishi tabiiy yoritilganlik koeffitsiyenti bo'yicha baholanadi. Bu koeffitsiyent har bir xona turi uchun alohida me'yorlangan, geometrik nisbat esa faqat loyihada va dastlabki tekshiruvda yordamchi ko'rsatkich bo'lib qoladi. Shu sababli yakuniy xulosa uchun asbob bilan o'lchash zarur bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Geometrik nisbatning cheklovi",
+   "content": [
+    "Xonaning tabiiy yoritilishi yo'nalish, kun vaqti, ob-havo, xona o'lchami, derazalar soni va kattaligi, soya soluvchi jismlar, oynalarning tozaligi hamda yuzalarning nur qaytarishi kabi ko'p omilga bog'liq. Yorug'lik koeffitsiyenti shu omillarning faqat bir qismini, ya'ni maydonlar nisbatini hisobga oladi. Shu bois ko'rsatkichning ishonchliligi cheklangan hisoblanadi va yakuniy xulosa uchun yetarli emas [4].",
+    "Shu sababli bir xil yorug'lik koeffitsiyentiga ega ikki xonada ish yuzasidagi yorug'lik turlicha bo'lishi mumkin. Haqiqiy yoritilganlikni baholash uchun tabiiy yoritilganlik koeffitsiyenti aniqlanadi va me'yor bilan solishtiriladi, chunki me'yorlash aynan yoritilganlik asosida olib boriladi. Geometrik nisbat esa tezkor baholashda yordamchi ko'rsatkich bo'lib qoladi va loyiha ekspertizasida qo'llanadi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Tabiiy yoritilganlik koeffitsiyentining mohiyati",
+   "content": [
+    "Tabiiy yoritilganlik koeffitsiyenti (TYK) xona ichidagi berilgan tekislikning biror nuqtasida osmon yorug'ligi hosil qilgan yoritilganlikning shu vaqtdagi to'liq ochiq osmon ostidagi tashqi gorizontal yoritilganlikka nisbatidir. U foizda ifodalanadi va ichki yoritilganlikning tashqi yoritilganlikka bog'liq ulushini ko'rsatadi. Shu sababli u tabiiy yoritilishning asosiy gigiyenik bahosi hisoblanadi va me'yorlash shu koeffitsiyent asosida olib boriladi [2, 4].",
+    "Xona ichidagi nuqtada va tashqarida yoritilganlik bir vaqtda o'lchanadi, chunki kun davomida tashqi yoritilganlik o'zgarib turadi. Koeffitsiyenti 0,1 foizdan kam bo'lgan xona tabiiy yorug'lik tushmaydigan xona hisoblanadi, shuning uchun o'lchash vaqti nazorat yozuvlarida albatta ko'rsatiladi. Yozuvga sana va soat ham kiritiladi, shunda takroriy tekshiruvlarda natijalarni solishtirish mumkin bo'ladi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Tabiiy yorug'liksiz xonalar va yo'nalish",
+   "content": [
+    "Optimal iqlim sharoitlari yaratilganda tabiiy yorug'liksiz yoki faqat sun'iy yoritilgan holda operatsiya bloki, ultratovush xonasi, fizioterapiya va nur diagnostikasi xonalari, markazlashtirilgan sterilizatsiya, kirxona, omborxonalar, ma'muriy va xodimlar xonalari, muhandislik xonalari ham ruxsat etiladi. Qolgan xonalar tabiiy yorug'lik bilan ta'minlanadi. Bu istisnolar xonaning vazifasi tabiiy yorug'lik talab qilmaganda qo'llanadi [1].",
+    "Tabiiy yoritish bilan loyihalanadigan operatsiya xonalari shimoliy ufqlarga, ya'ni shimoliy-g'arb, shimol yoki shimoliy-sharqqa qaratilishi kerak. Binolarning joylashuvi 22 martdan 22 sentabrgacha insolyatsiyaning uzluksiz 3 soatlik davomiyligini ta'minlashi, yozgi quyoshdan ko'zni qamashtiruvchi ta'sir esa himoya moslamalari bilan cheklanishi lozim. Bunday tartib yoz oylarida xonalarning haddan tashqari qizishini ham kamaytiradi [1]."
+   ]
+  },
+  {
+   "heading": "Koridor va ma'muriy xonalarda tabiiy yoritilish",
+   "content": [
+    "Davolash bo'limlarining koridorlari bino yon devorlaridagi derazadan tushadigan hamda maydoni 24 m2 bo'lgan yorug'lik zallari orqali tabiiy yoritilishi kerak. Yorug'lik zallari orasidagi masofa 24 m dan, yorug'lik zaliga 36 m dan oshmasligi belgilangan. Bu talab bino rejasini tuzishda hisobga olinib, uzun koridorlarda ham yorug'lik yetarli bo'lishini ta'minlaydi, shu sababli loyiha bosqichida tekshiriladi [1].",
+    "Davolash-diagnostika va yordamchi bo'linmalar koridorlari chekka yoki yon tomondan tabiiy yoritilishi kerak. Bunday tartib uzun yo'laklarda ham yorug'lik yetarli bo'lishini ta'minlaydi, shuningdek xodimlar hamda bemorlar harakati xavfsizligiga xizmat qiladi va bo'linmalar ichidagi yorug'lik sharoitini yaxshilaydi, shuning uchun koridorlarda ham yoritilganlik tekshiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Tabiiy yoritilganlik koeffitsiyentining qiymatlari",
+   "content": [
+    "Davolash-profilaktika muassasalari xonalarida yon tomondan yoritilganda tabiiy yoritilganlik koeffitsiyenti quyidagicha belgilangan: muolaja xonasi 1,5 foiz, bog'lov xonasi 1,2 foiz, jarroh, akusher-ginekolog, travmatolog, pediatr va stomatologlarning qabul xonalari 1,5 foiz, boshqa mutaxassislarning qabul xonalari 1,0 foiz. Qiymatlar xona turiga bog'liq holda alohida qo'llanadi va o'lchov natijasi aynan shu xona turi qiymati bilan solishtiriladi [1].",
+    "Operatsiya oldi xonasi, tibbiy hamshiralar xonasi uchun 1,0 foiz, fizioterapiya va davolash vannalari xonalari uchun 0,7 foiz, kunduzgi palatalar uchun 0,5 foiz belgilangan. Ko'rish ishi razryadi yuqori bo'lgan xonalarda ham koeffitsiyent talabi yuqori bo'ladi, shuning uchun o'lchangan qiymat aynan shu xona turining qiymati bilan solishtiriladi. Natija ushbu qiymatlar bilan nuqtalar bo'yicha solishtiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Nazorat nuqtalari va o'lchash sharoitlari",
+   "content": [
+    "Nazorat nuqtalari xonaning xarakterli vertikal kesimi bilan shartli ish yuzasi, ya'ni poldan 0,8 m balandlikdagi gorizontal tekislik kesishgan chiziqda joylashtiriladi. Nuqtalar soni kamida beshta bo'ladi, birinchi va oxirgi nuqtalar tashqi devor va ichki to'siqdan 1 m masofada olinadi. Nuqtalar oldindan xona rejasiga tushiriladi va o'lchash rejadagi raqamlar tartibida bajariladi [3].",
+    "O'lchash uchun osmonni to'liq qoplagan sidirg'a bulutli kunlar tanlanadi, sun'iy yoritish o'chiriladi, xona mebel va jihozlardan bo'shatiladi, oynalar toza va butun bo'lishi lozim. Yon tomondan yoritilganda eng kichik qiymat xonaning chuqur tomonidagi devordan 1 m masofadagi nuqtada aniqlanadi. Bu shartlar bajarilmasa, natijani talqin qilish o'zgaradi [3]."
+   ]
+  },
+  {
+   "heading": "Aniqlash uchun asbob",
+   "content": [
+    "Tabiiy yoritilganlik lyuksmetr bilan o'lchanadi. Asbobning qabul qiluvchi qismi fotoelement bo'lib, unga tushgan yorug'lik energiyasi elektr energiyasiga aylanadi, yoritilganlik esa lyuksda ifodalanadi, shuning uchun ichki va tashqi qiymatlar bir xil birlikda olinadi. Asbob ko'rsatkichi yoritilganlikni to'g'ridan-to'g'ri lyuksda beradi va ko'rsatish filtr koeffitsiyentiga ko'paytirilib, natija qayd etiladi [3, 4].",
+    "Lyuksmetrning nisbiy xatolik chegarasi spektral tuzatishni hisobga olganda 10 foizdan oshmasligi, asbobda amaldagi qiyoslash guvohnomasi bo'lishi kerak. Fotoelementga qo'yiladigan filtrlar yorug'likni 10, 100 va 1000 marta susaytiradi va ko'rsatish filtr koeffitsiyentiga ko'paytiriladi, asbob pasporti o'lchashdan oldin tekshiriladi. Ichki o'lchashda odatda 10 va 100 karrali, tashqarida 1000 karrali susaytirgich ishlatiladi [3]."
+   ]
+  },
+  {
+   "heading": "Koeffitsiyentni hisoblash",
+   "content": [
+    "Tabiiy yoritilganlik koeffitsiyenti e = (E ichki / E tashqi) x 100 formulasi bilan foizda hisoblanadi. Bunda E ichki xona ichidagi nuqtadagi, E tashqi esa tashqi gorizontal maydondagi yoritilganlik, ikkalasi bir vaqtda o'lchanib, lyuksda ifodalanadi, natija har bir nazorat nuqtasi uchun alohida topiladi. Hisoblash natijalari jadvalga kiritiladi va xona rejasidagi nuqtalarga bog'lanadi [3, 4].",
+    "Agar nazorat nuqtasida 240 lx, tashqarida 12 000 lx o'lchansa, koeffitsiyent 2 foizga teng bo'ladi. Ichki o'lchashda fotoelement shartli ish yuzasi tekisligiga qo'yiladi va unga o'lchovchi yoki jihoz soyasi tushmasligi kerak, har bir nuqtada ko'rsatish takroran olinadi. Tasodifiy tebranish natijaga ta'sir qilmasligi uchun qiymat asbob barqarorlashgach yoziladi [3]."
+   ]
+  },
+  {
+   "heading": "Gigiyenik baholash",
+   "content": [
+    "Hisoblangan koeffitsiyent amaldagi me'yoriy qiymat bilan solishtiriladi. Nazorat nuqtasidagi qiymat talab etilgan chegaradan kam bo'lmasa, xonaning tabiiy yoritilishi sanitariya talabiga mos hisoblanadi, ruxsat etilgandan past nuqtalar esa alohida yoziladi va yoritilishni yaxshilash choralari rejalashtiriladi. Shu tartib xonaning yorug'lik sharoiti sanitariya talabiga mosligini aniq belgilaydi, natija esa nuqtalar bo'yicha yoziladi [1, 2].",
+    "Baholashda xonaning vazifasi, deraza yo'nalishi, oynalar tozaligi va soya soluvchi jismlar ham hisobga olinadi. Tabiiy yoritilish yetarli bo'lmagan xonalarda sun'iy yoritish talablari bajarilishi alohida tekshiriladi, masalan muolaja va qabul xonalarida umumiy yoritishdan tashqari mahalliy yoritgichlar ham o'rnatiladi. Shu sababli yoritish tizimining umumiy holati ham bir vaqtda tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijani rasmiylashtirish",
+   "content": [
+    "Bayonnomada muassasa nomi, xona turi, o'lchash sanasi va vaqti, tashqi sharoit, asbob turi va qiyoslash muddati, nazorat nuqtalari joylashuvi va har bir nuqta bo'yicha ichki, tashqi yoritilganlik hamda koeffitsiyent qiymati ko'rsatiladi. Hisobda foydalanilgan o'lchamlar xona rejasiga kiritiladi. Bu ma'lumotlar keyingi tekshiruvlarda natijalarni solishtirishga imkon beradi [3].",
+    "Natijalar me'yoriy qiymat bilan solishtirilib, xulosa yoziladi va mas'ul shaxs imzosi bilan rasmiylashtiriladi. Shifoxona va poliklinikalar uchun yagona shaklning rasmiy namunasi bo'yicha mos huquqiy asos topilmadi, shu sababli faqat mazmunan zarur qismlar yoritiladi. Hujjat yozuvlari tekshiruvni takrorlash va keyingi natijalar bilan solishtirish imkonini saqlaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Yorug'lik koeffitsiyenti oynalangan yuzaning pol yuzasiga nisbati sifatida hisoblanadi, shifoxona va poliklinikalarda esa tabiiy yoritilish tabiiy yoritilganlik koeffitsiyenti orqali baholanadi. U lyuksmetr bilan nazorat nuqtalarida o'lchanib, xona turi uchun talab etilgan qiymat bilan solishtiriladi va natija bayonnomaga yoziladi. Bu tartib yorug'lik sharoitini ob'ektiv baholashga asos yaratadi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati. Davolash-profilaktika muassasalarini loyihalashtirish, qurish va ekspluatatsiya qilishning sanitariya qoidalari, normalari va gigiyena normativlari (0020-22-son SanQvaN). 2022-yil 22-yanvardagi qaror, 04.03.2022 dan kuchga kirgan. https://lex.uz/docs/5908387; xayrullokomilov.uz/kutubxona, material ID 678, 2022.",
+  "O'zbekiston Respublikasi Qurilish va uy-joy kommunal xo'jaligi vazirligi. SHNQ 2.01.05-24 «Tabiiy va sun'iy yoritish». 26-sentabrdagi 1/2-68-son buyruq. https://lex.uz/uz/mact/-7218587 (2024).",
+  "GOST 24940-2016. Zdaniya i sooruzheniya. Metody izmereniya osveshchennosti. Davlatlararo standart. https://protect.gost.ru/gost/details/884289be-2f2b-44d8-ac19-5c12fa4745bc (2016).",
+  "Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. [yili faylda ko'rsatilmagan]. xayrullokomilov.uz/kutubxona, material ID 1325."
+ ]
+}

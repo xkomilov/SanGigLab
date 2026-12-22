@@ -1,0 +1,107 @@
+{
+ "number": 148,
+ "title": "148. Shovqin darajasini aniqlovchi apparat.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Shovqin darajasini aniqlovchi asosiy apparat shovqin o'lchagich bo'lib, u amaliyotda shumomer yoki tovush darajasi o'lchagich deb ham yuritiladi. Ish joylaridagi shovqinni ob'ektiv baholash faqat tegishli aniqlik sinfidagi, filtr va vaqt tuzatishlari bilan jihozlangan asbob yordamida mumkin bo'ladi, shu sababli asbob tanlashda aniqlik sinfi va jihozlanish talablari birinchi o'ringa qo'yiladi [1, 2].",
+    "Ushbu mavzuda shovqin o'lchagichning vazifasi va aniqlik sinflari, uning filtrlari hamda vaqt tuzatishlari, shovqin turiga qarab o'lchash rejimini tanlash, ovoz analizatorlari va qo'shimcha asboblar, o'lchash nuqtalari, me'yoriy ko'rsatkichlar va infratovush hamda ultratovush o'lchash talablari ketma-ket ko'rib chiqiladi. Har bir bo'limda ko'rsatkichlar amaldagi sanitariya qoidalari asosida keltiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shovqin o'lchagich",
+   "content": [
+    "Shovqin o'lchagich ish joylarida tovush bosimi va tovush darajasini o'lchaydigan asosiy gigiyenik asbobdir. Uning yordamida shovqinning umumiy darajasi, chastota tarkibi va vaqt bo'yicha o'zgarishi aniqlanadi, natijalar esa ruxsat etilgan darajalar bilan solishtirilib, ish joyining sanitariya holati baholanadi. Shu sababli u shovqin ustidan sanitariya nazoratining asosiy vositasi hisoblanadi [1, 2].",
+    "Shovqin intensivligini va spektr tarkibini tekshirish shovqin o'lchagichlar va tovush analizatorlari yordamida o'tkaziladi. Shovqinning chastota tarkibisiz faqat umumiy darajasini aniqlash uchun ham shovqin o'lchagichlar, masalan nemis va daniya ishlab chiqarishidagi asboblar qo'llanadi, ularning ko'rsatkichlari sanitariya me'yorlari bilan solishtiriladi, shu bois o'lchash natijalari turli korxonalarda solishtirma bo'ladi [2]."
+   ]
+  },
+  {
+   "heading": "Aniqlik sinfi va filtrlar",
+   "content": [
+    "Ish joylaridagi shovqin darajasini o'lchash 1- yoki 2-sinf aniqlikdagi integrallovchi yoki integrallovchi-o'rtalashtiruvchi shovqin o'lchagichlar bilan amalga oshiriladi. Integrallovchi asbob tovush darajasini ma'lum vaqt oralig'ida yig'ib, ekvivalent daraja qiymatini hisoblab chiqaradi, shu sababli smena davomidagi ta'sirni baholash mumkin bo'ladi. Asbobning sinfi tanlangan o'lchov xatoligi chegarasini ham belgilaydi [1].",
+    "Shovqin o'lchagichlar oktava va uchinchi oktava filtrlari bilan jihozlangan bo'lishi shart. Filtrlar tovushni chastota polosalariga ajratadi, natijada oktava polosalaridagi tovush bosimi darajasini o'lchab, uni ruxsat etilgan qiymatlar bilan solishtirish va shovqinning tonal xususiyatini aniqlash mumkin bo'ladi. Filtrsiz asbob faqat umumiy darajani beradi va spektr tahlili uchun yetarli emas [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchov birliklari",
+   "content": [
+    "Ishlab chiqarishdagi shovqin jadalligi desibel (dB) birligida, A shkalasida o'lchanganda esa dBA birligida ifodalanadi. Gigiyenik amaliyotda aniqroq o'lchash uchun belning o'ninchi ulushi bo'lgan desibel qulay hisoblanadi, sanitariya me'yoriy hujjatlarida ham, o'lchash asboblarida ham shu birliklar qo'llanadi. Bu birlik logarifmik bo'lgani uchun juda keng tovush bosimi diapazonini ixcham ifodalaydi [2].",
+    "Eshitish bo'sag'asi 2·10-5 Pa tovush bosimiga to'g'ri keladi, og'riq bo'sag'asi esa ancha yuqori. Inson qulog'i 1000 Gts chastotali tovushni eng yaxshi eshitadi, shu sababli bu chastota standart ton sifatida qabul qilingan, shovqin o'lchagichlarda esa chastotaga bog'liq tuzatish shkalalari qo'llanadi, ya'ni quloq sezgirligiga mos bo'lgan o'lchov tanlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Vaqt tuzatishlari",
+   "content": [
+    "Shovqin o'lchagichda «sekin» (S) va «impuls» (I) vaqt tuzatishlari mavjud. Doimiy shovqin darajasi asbobning «sekin» rejimida o'lchanadi, impulsli shovqin esa «impuls» rejimida, chunki rejim asbob ko'rsatkichining shovqin o'zgarishiga javob berish tezligini belgilaydi. Shu sababli o'lchash oldidan kerakli vaqt tuzatishi to'g'ri tanlanadi va natija jurnalga yoziladi [1, 2].",
+    "Ish joylarida «S» va «I» tuzatishlari bilan o'lchangan A vaznli tovushning maksimal darajalari mos ravishda 110 dB(A) va 125 dB(A) dan oshmasligi kerak. Vaznlangan tovush bosimining eng yuqori darajasi esa 137 dBS dan oshmasligi zarur, shuning uchun asbobda bu maksimal ko'rsatkichlarni qayd etish imkoniyati ham nazarda tutiladi [1]."
+   ]
+  },
+  {
+   "heading": "Shovqin turiga mos rejim",
+   "content": [
+    "Shovqin 8 soatlik ish kuni davomida tovush darajasi 5 dB(A) dan ortiq o'zgarmasa doimiy, o'zgarsa doimiy bo'lmagan hisoblanadi. Doimiy shovqin darajasi «sekin» rejimda o'lchanadi, doimiy bo'lmagan shovqinning ekvivalent darajasi esa integrallovchi asbobda aniqlanadi, shuning uchun asbob turi shovqin xarakteriga qarab tanlanadi va natija yoziladi [1, 2].",
+    "Spektr bo'yicha shovqin keng polosali yoki tonal bo'ladi. Shovqinning tonal tarkibga ega ekani uchinchi oktavali shovqin o'lchagich yordamida aniqlanadi: turli oktava polosalarida darajalar bir-biridan 10 dB dan ortiq farq qilsa, shovqin tonal deb tan olinadi, shu sababli ruxsat etilgan daraja bilan solishtirish ham shu polosalar bo'yicha olib boriladi [2]."
+   ]
+  },
+  {
+   "heading": "Oktava polosalari",
+   "content": [
+    "Ish joylaridagi doimiy shovqin darajasi 31,5; 63; 125; 250; 500; 1000; 2000; 4000 va 8000 Gts markaziy chastotali oktava polosalaridagi tovush bosimi darajasidan oshmasligi lozim. Shu sababli asbob aynan shu polosalarda alohida o'lchash imkoniyatiga ega bo'lishi talab etiladi. Har bir polosa uchun ruxsat etilgan qiymat alohida belgilanadi [1].",
+    "Oktava polosalaridagi tovush bosimi darajalari, tovush va ekvivalent tovush darajalari sanitariya qoidalarining ilovasiga muvofiq bo'lishi kerak. Har qanday oktava diapazonida oktava tovush bosimi darajasi 135 dB va undan yuqori bo'lgan ish o'rinlarida ishlash yoki qisqa vaqt bo'lishga ham yo'l qo'yilmaydi. Bu talab yuqori shovqinli sharoitda ishlovchilarning eshitishini muhofaza qilishga xizmat qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Ovoz analizatorlari",
+   "content": [
+    "Shovqin o'lchagichlarga tovush analizatorlari o'rnatilgan bo'lsa, ish joyining o'zida shovqinning ikkala ko'rsatkichi, ya'ni intensivligi va spektr tarkibi o'lchanadi. Bunday vazifani ISHV-1, SHVK-1, VSHV-003 va shunga o'xshash asboblar bajaradi, spektr esa chastotaga bog'liq tovush bosimi grafigi ko'rinishida beriladi. Shu tariqa bitta asbob bilan o'lchash vaqti qisqaradi [2].",
+    "Shovqinning turli ko'rsatkichlarini batafsil o'rganish zarur bo'lsa, ishlab chiqarishdagi shovqin magnitofonga yozib olinadi va laboratoriya sharoitida qo'shimcha asboblar bilan tahlil qilinadi. Shu usul bilan shovqinning xususiyatlarini ish joyidan tashqarida ham takroran o'rganish mumkin bo'ladi. Laboratoriya tahlili kuchli shovqinli ob'ektlarda ayniqsa foydali hisoblanadi va shu bilan natijalar to'liqroq bo'ladi [2]."
+   ]
+  },
+  {
+   "heading": "Qo'shimcha asboblar",
+   "content": [
+    "Laboratoriya tahlilida ossillograf, tovush darajasini o'zi yozuvchi asbob, dozimetr va statistik taqsimlanish analizatori kabi yordamchi asboblar ishlatiladi. Ular shovqinning vaqt bo'yicha o'zgarishini va uning statistik taqsimotini aniqlashga xizmat qiladi, shu sababli shovqinni to'liq baholashda asosiy asbobni to'ldiradi. Ular alohida o'lchash natijalarini ham tekshirish imkonini beradi [2].",
+    "Doimiy bo'lmagan shovqinning ekvivalent darajasi alohida turdagi shovqin o'lchagichda aniqlanadi. Ekvivalent daraja xodimga ish smenasi davomida ta'sir etuvchi o'rtacha tovush darajasi bo'lib, shovqin yuklamasini hisoblashning asosiy ko'rsatkichidir. Shuning uchun ekvivalent daraja o'lchash natijalarini ish smenasining haqiqiy davomiyligi va shovqin ta'sir etgan vaqtga moslab hisoblash zarur bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash nuqtalari",
+   "content": [
+    "O'lchashlar doimiy ish joylarida, ya'ni mashinalarni boshqarish organlari va pultlari yonida, kabinalar ichida yoki mashinalarga xizmat ko'rsatish xonalarida, ish zonasining kamida uchta nuqtasida o'tkaziladi. Bunday joylashuv ishchi tovush maydonining haqiqiy ta'sirini aks ettirishini ta'minlaydi. Nuqtalar soni va joyi o'lchash jurnalida qayd etiladi va ularning soni kamaytirilmaydi [2].",
+    "Mikrofon 1,5 m balandlikda, mashinalardan 0,5-1 m masofada, kabinalarda esa ularning markazida o'rnatiladi va o'lchayotgan kishidan kamida 0,5 m uzoqda bo'ladi. Natijalar maxsus qayd varaqasiga yoziladi, shu bilan o'lchash sharoiti va joylashuvi hujjatlashtirilib, keyingi baholash uchun asos yaratiladi. Ishlab chiqarishda shovqinni o'lchash tartibi shu tarzda bir xil saqlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Ekvivalent daraja va me'yorlash",
+   "content": [
+    "Ish joylarida shovqin darajasini aniqlashda smena davomida ta'sir qiluvchi ekvivalent tovush darajasi, ta'sir vaqti, fon shovqin darajasi va mehnat faoliyati turi hisobga olinadi. Mehnat jarayonining og'irligiga qarab ruxsat etilgan shovqin darajalari sanitariya qoidalarining tegishli ilovasidagi jadvalga muvofiq belgilanadi. Shuningdek ish joyida bo'lish vaqti va mehnat turi o'zgarishi ham e'tiborga olinadi [1].",
+    "Shovqin yuklamasining oshib ketish ko'rsatkichi aniqlanganda ekvivalent daraja haqiqiy ruxsat etilgan daraja bilan taqqoslanadi. Xodimlar shovqinga qarshi qistirma, quloqchin yoki shlem ishlatsa, ushbu himoya vositalarining samaradorligini hisobga olib ko'rsatkichni kamaytirib baholash mumkin. Shu bilan birga me'yorlashda mehnat og'irligi va kuchlanishi ham hisobga olinadi va xulosa asosli bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Infratovush va ultratovush",
+   "content": [
+    "Infratovushni o'lchashda 2 Gts chastotali I sinf shovqin o'lchagich va oktava filtrlari ishlatiladi. Taxminiy baholashda 2 Gts gacha kuchaytirgich va 5 Gts gacha mikrofonli I sinf shovqin o'lchagichning «Lin» va «A» shkalalari bo'yicha o'lchovlardan foydalanishga ruxsat beriladi. Bu talablar odatdagi shovqin o'lchagichdan ko'ra yuqoriroq texnik imkoniyatni talab qiladi [1].",
+    "Havo ultratovushini o'lchash uchun 1-sinf aniqlikdagi uch oktavali shovqin o'lchagich-analizator qo'llanadi. O'lchash nuqtasi ishchi tik turganda 1,5 m balandlikda bo'ladi, mikrofon ishchining qulog'idan 5 sm masofada, o'lchovni bajaruvchi shaxsdan esa kamida 50 sm uzoqlikda joylashtiriladi. Havo ultratovushi ultratovush manbai odatdagi rejimda ishlayotganda o'lchanadi va natija hujjatlashtiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Natijalarni qayd etish",
+   "content": [
+    "Shovqin darajasini o'lchash natijalari sanitariya qoidalarida ko'rsatilgan shaklga muvofiq jadvalga kiritiladi: ish joyi, oktava polosalaridagi darajalar, ekvivalent va maksimal daraja hamda shovqin yuklamasining oshib ketish ko'rsatkichi yoziladi. Bu ma'lumotlar ruxsat etilgan daraja bilan solishtirilib, ish joyining me'yorga mosligi aniqlanadi va rasmiy hujjatga kiritiladi [1, 2].",
+    "Shovqin darajasi me'yordan yuqori bo'lgan hududlarda ogohlantiruvchi belgilar va to'siqlar qo'llanadi, kam shovqin chiqaradigan uskunalar tanlanadi. Eshitish sezgirligi yo'qolishining dastlabki belgilarini o'z vaqtida aniqlash uchun 80 dB dan yuqori shovqin ta'sirida ishlovchi xodimlar davriy tibbiy ko'rikdan o'tkaziladi, shu bilan birga ularga shaxsiy himoya vositalari beriladi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Shovqin darajasini aniqlovchi asosiy apparat oktava va uchinchi oktava filtrlari bilan jihozlangan 1- yoki 2-sinf aniqlikdagi integrallovchi shovqin o'lchagichdir. Chastota tarkibini chuqur tahlil qilish uchun tovush analizatorlari, qo'shimcha tahlil uchun esa ossillograf va dozimetr kabi yordamchi asboblar qo'llanadi. Asbobning to'g'ri tanlanishi o'lchash natijasining ishonchliligini belgilaydi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2026-yil 24-martdagi 5-son qarori bilan tasdiqlangan 0111-26-son SanQvaN. Ish joylaridagi shovqin, tebranish, infratovush va ultratovush darajalariga doir sanitariya qoidalari, normalari va gigiyena normativlari (kuchga kirish sanasi 29.07.2026). lex.uz/docs/-8163034; xayrullokomilov.uz/kutubxona, material ID 683, 2026.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [yili faylda ko'rsatilmagan]."
+ ]
+}

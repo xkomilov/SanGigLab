@@ -1,0 +1,116 @@
+{
+ "number": 95,
+ "title": "95. Tozalash inshootlarida chiqindi suvlarini zararsizlantirish usullari bilan tanishish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Chiqindi suvlarni zararsizlantirish tozalash inshootlarida mexanik va biologik ishlovdan keyin patogen mikroorganizmlarni yo'qotish, shu orqali suv havzalarining epidemik xavfsizligini ta'minlash jarayonidir. Tozalangan oqova suv hovuzga tushishidan oldin zararsizlantirilmasa, ichak infeksiyalari qo'zg'atuvchilari suv orqali odamlarga o'tishi mumkin, shuning uchun bu bosqich tozalash texnologiyasining majburiy yakuniy qismi hisoblanadi [1, 2, 3].",
+    "Ushbu mavzuda zararsizlantirish usullari, xlorlashning kimyoviy asoslari va hisobiy ko'rsatkichlari, kontakt rezervuarlari, elektroliz, ultrabinafsha nur va ozonlash ketma-ket ko'rib chiqiladi. Shuningdek, cho'kindilarni zararsizlantirish va zararsizlantirishning sanitariya nazorati bayon etiladi, har bir usulning afzalligi va cheklovi gigiyenik jihatdan tahlil qilinadi, shuningdek ularni tanlash mezonlari ko'rib chiqiladi [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Zararsizlantirish zarurati",
+   "content": [
+    "Sun'iy biologik tozalashda, masalan biofiltr va aerotenkda, kasallik qo'zg'atuvchi bakteriyalar to'liq halok bo'lmaydi. Shu sababli oqova suvni daryoga yoki boshqa suv obyektiga tashlashdan oldin uni albatta dezinfeksiya qilish kerak, aks holda suv havzasi mikrob jihatidan ifloslanadi va undan foydalanuvchilar epidemik xavf ostida qoladi, chunki bakteriyalar biologik tozalashdan keyin ham saqlanadi [2].",
+    "Tabiiy biologik tozalashda, ya'ni sug'orish va filtratsiya dalalarida, bakteriyalarning 99 foizigacha nobud bo'ladi, shuning uchun bunday tozalashdan keyin zararsizlantirish shart emas. Sanoat obyektlaridan chiqqan tozalanmagan yoki yetarli darajada tozalanmagan oqova suvlarni suv obyektlariga tashlashga esa umuman yo'l qo'yilmaydi. Bunday oqovalar avval tozalanib, keyin zararsizlantirilishi lozim [2, 3]."
+   ]
+  },
+  {
+   "heading": "Zararsizlantirish usullari",
+   "content": [
+    "Oqova suvlarni zararsizlantirish xlorlash, ultrabinafsha nurlar yordamida ishlov berish, elektroliz, ozonlash va ultratovush usullari bilan amalga oshiriladi. Hozirgi kunda eng keng tarqalgani suyuq yoki gazsimon xlor, natriy gipoxlorid hamda xlor ohagi bilan ishlov berishdir, chunki bu usul sodda, arzon va amaliyotda sinalgan, shuningdek usul tanlash mahalliy sharoitga bog'liq [2].",
+    "Qurilish normalarida bu maqsadda suyuq xlor, natriy gipoxlorid, xlor ohagi yoki oqova suvni bevosita elektroliz qilish hamda ultrabinafsha nurlardan foydalanish nazarda tutiladi. Maishiy oqovalar va ularning sanoat oqovalari bilan aralashmasi tozalangandan keyin, suv havzasiga tashlashdan oldin zararsizlantiriladi. Zararsizlantirish tozalash jarayonining oxirgi bosqichi hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xlorlashning kimyoviy asoslari",
+   "content": [
+    "Gazsimon xlor suv bilan reaksiyaga kirishib, xlorid kislota va gipoxlorit kislota hosil qiladi: Cl2 + H2O = HCl + HOCl. Gipoxlorit kislota hujayra protoplazmasi tarkibidagi moddalarni oksidlab, mikroblarni halok qiladi, xlor ohagi yoki natriy gipoxlorid ishlatilganda ham shu faol modda hosil bo'ladi, ya'ni xlorning bakteritsid ta'siri aynan shu birikma bilan bog'liq [2].",
+    "Xlor ohagi bilan zararsizlantirilganda reaksiya 2CaCl2O + 2H2O = Ca(OH)2 + 2HOCl + CaCl2 tenglamasi bo'yicha boradi. Tozalanmagan oqova suvni xlorlash maqsadga muvofiq emas, chunki ifloslik zarrachalari ichidagi bakteriyalarga xlorning dezinfeksiyalovchi ta'siri yetib bormaydi va zararsizlantirish samarasi past bo'ladi. Shu sababli xlorlashdan oldin suv mexanik va biologik tozalanadi [2]."
+   ]
+  },
+  {
+   "heading": "Faol xlor dozasi",
+   "content": [
+    "Faol xlorning hisobiy dozasi oqova suvning oldingi tozalash darajasiga bog'liq: mexanik tozalashdan keyin 10 g/m3, mexanik-kimyoviy tozalash (cho'ktirish samaradorligi 70 foizdan yuqori) va to'liq bo'lmagan biologik tozalashdan keyin 5 g/m3, biologik, fizik-kimyoviy va chuqur tozalashdan keyin 3 g/m3 qabul qilinadi. Tozalash qanchalik chuqur bo'lsa, doza shunchalik kam bo'ladi [1].",
+    "Doza ekspluatatsiya jarayonida aniqlashtiriladi, bunda tutashuvdan keyin zararsizlangan suvdagi qoldiq xlor miqdori kamida 1,5 g/m3 bo'lishi kerak. Xlor xo'jaligi hisobiy dozani 1,5 baravar oshirish imkonini berishi, ya'ni reagent omborlarining sig'imini o'zgartirmasdan ishlashi lozim, shuning uchun zaxira ko'zda tutiladi. Bu zaxira suv sarfi ortgan yoki ifloslanish kuchaygan davrlarda zarur [1]."
+   ]
+  },
+  {
+   "heading": "Kontakt vaqti va rezervuarlar",
+   "content": [
+    "Xlor yoki gipoxloritning oqova suv bilan tutashish davomiyligi rezervuarda, olib ketuvchi novlarda va quvurlarda 30 daqiqa qabul qilinadi. Xlorni suv bilan aralashtirish uchun istalgan turdagi aralashtirgichlardan foydalanish mumkin, kontakt vaqtini ta'minlash esa tutashuv rezervuarining asosiy vazifasi hisoblanadi, ya'ni tutashuv rezervuari shu vaqtga hisoblanadi [1, 2].",
+    "Kontakt rezervuarlari qirg'ichsiz birlamchi cho'ktirgich sifatida loyihalanadi, ularning soni ikkitadan kam bo'lmasligi kerak, ruxsat etilsa soatiga 0,5 m3/m2 intensivlikda siqilgan havo bilan barbotaj qilinadi. Rezervuarda hosil bo'ladigan cho'kma 1 m3 suvga mexanik tozalashdan keyin 1,5 litr, biologik tozalashdan keyin 0,5 litr hisoblanadi, shuningdek ularning tubida cho'kma yig'iladi [1]."
+   ]
+  },
+  {
+   "heading": "Xlorlash qurilmasining tarkibi",
+   "content": [
+    "Xlorlash inshooti xlor moslamasi, aralashtirgich va kontakt rezervuaridan iborat bo'ladi. Xlor moslamasining sarfi X = a x Q formulasi bilan hisoblanadi, bunda a faol xlor dozasi, Q oqova suvning maksimal sarfi (m3/soat), natija esa g/soat da ifodalanadi, shu bois qurilma eng yuqori yuklamaga moslab tanlanadi [2].",
+    "Tozalash inshootlaridagi xlor xo'jaligi va elektroliz qurilmalari tegishli qurilish normalariga muvofiq loyihalanadi. Elektr jihozlari va boshqaruv shkafi isitiladigan xonada joylashtirilishi lozim, bu xona tozalash inshootining boshqa xonalari bilan birlashtirilishi mumkin, shuning uchun qurilmaning ishlash ishonchliligi va xavfsizligi oshadi. Shu bilan xlor xo'jaligining xavfsizligi ta'minlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Suyuq xlor bilan ishlash",
+   "content": [
+    "Oddiy harorat va normal bosimda xlor sariq-yashil rangli, zaharli, bo'g'uvchi gaz bo'lib, havodan 2,45 marta og'ir. Uni suyultirish ikki yo'l bilan amalga oshiriladi: normal bosimda minus 34 darajagacha sovitish yoki 15-20 darajada bosimni 5-7 atmosferagacha siqish, suyultirilgan xlor maxsus ballon va sisternalarda tashiladi, shu sababli ularga alohida xavfsizlik talablari qo'yiladi [2].",
+    "Quvvati kichik inshootlarda xlor ohagi ham ishlatiladi, ammo gazsimon xlor bilan ishlashda xavfsizlik choralariga qat'iy rioya etilishi shart. Ballondan gaz chiqib ketganda uni xomut yoki ho'l mato bilan to'xtatish, chiqish joyiga suv oqimini yo'naltirish mumkin, shu sababli ish joyi himoya vositalari va suv bilan ta'minlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Bevosita elektroliz",
+   "content": [
+    "Bevosita elektroliz qurilmalari oqova suvning o'zidan faol xlor hosil qilib, uni zararsizlantirish uchun asoslangan hollarda ishlatiladi. Ular faqat biologik yoki fizik-kimyoviy tozalashdan keyingi suvga qo'llanishi mumkin, chunki oldingi tozalash darajasi past bo'lsa, ifloslik faol xlorning katta qismini sarflab yuboradi, shuning uchun usul tozalashning oxirgi bosqichida qo'llanadi [1].",
+    "Elektroliz sxemasi suyuq xlor, gipoxlorit yoki xlor ohagi omborini va ularni tashishni talab qilmaydi, shu sababli ishlash xavfi kamayadi. Biroq elektr jihozlari va elektroliz qurilmalari xlor xo'jaligi talablariga muvofiq loyihalanishi, jihozlar esa isitiladigan xonada saqlanishi kerak. Bu usulda xlor tashish va saqlash zarurati bo'lmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Ultrabinafsha nurlar bilan ishlov berish",
+   "content": [
+    "Bakteriyalarni ultrabinafsha nurlar yordamida ham yo'qotish mumkin: buning uchun bakteritsid ta'sirga ega, to'lqin uzunligi 2200-2800 angstrem bo'lgan nurlar ishlatiladi. Nur manbai sifatida simob-kvarts yoki argon-simob lampalari qo'llanadi, suv esa lampa atrofida yupqa qatlam bo'lib o'tadi va nurlanadi, suvning tiniqligi esa nurlar o'tishi uchun hal qiluvchi [1, 2].",
+    "Nurlantirishni qo'llash uchun suv tiniq bo'lishi shart, shu sababli usul oqova suvni oldindan chuqur tozalashdan keyin ishonchli ishlaydi. Afzalligi ekspluatatsiyaning soddaligi, reagent kiritish va chiqarish zarurati yo'qligi hamda suv ta'mi o'zgarmasligidir, chunki xlor ishlatilmaydi va qo'shimcha moddalar hosil bo'lmaydi, shuning uchun ta'sir faqat nur bilan ta'minlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Ozonlash va oksidlash",
+   "content": [
+    "Ozonlash sovitilgan va quritilgan havoga jimjit elektr razryadini berish yo'li bilan olinadigan ozon bilan suvga ishlov berishga asoslangan. Ozon suv ta'mini buzmaydi, rang va hidni yo'qotadi, shu bois kelajakda oqova suvlarni chuqur tozalashda va zararsizlantirishda istiqbolli usul hisoblanadi, shuningdek ozonlash qurilmasi alohida ozon ishlab chiqaruvchi blokni talab qiladi [2].",
+    "Sanoat oqovalaridagi zaharli moddalarni yo'qotishda oksidlash usuli qo'llanadi: faol xlor sianidlarni sianatga, so'ng ammoniy va karbonatga aylantiradi. Bunday sanoat oqovalari suv havzasiga yoki shahar kanalizatsiyasiga tushishidan oldin zararsizlantirilgan va neytral bo'lishi lozim, ya'ni ularning faol reaksiyasi pH 6,5-8,5 oralig'ida bo'lishi kerak, chunki kislotali va ishqoriy oqovalar korroziyaga olib keladi [2]."
+   ]
+  },
+  {
+   "heading": "Dexlorlash va zararsizlantirish bosqichi",
+   "content": [
+    "Maishiy oqova suvlarni va ularning sanoat oqovalari bilan aralashmasini zararsizlantirish ular tozalangandan keyin, suv havzasiga tashlashdan oldin amalga oshiriladi. Bitta umumiy biologik tozalash va alohida mexanik tozalash bo'lsa, asoslangan holda faqat maishiy oqovalarni mexanik tozalashdan keyin joyida dexlorlash bilan zararsizlantirishga yo'l qo'yiladi, shuning uchun bu tartib istisno hisoblanadi [1].",
+    "Septikdan chiqadigan oqova suvni zararsizlantirish zarur bo'lsa, rejada o'lchami kamida 0,75 x 1 m bo'lgan kontakt kamerasi nazarda tutiladi. Biologik hovuzlardan keyin zararsizlantirishda esa xlor suv bilan aloqa qiladigan alohida bo'lim ajratiladi, shuning uchun reagent tarqalishi nazorat qilinadi. Shu tariqa kichik hajmdagi oqovalar ham zararsizlantiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Cho'kindilarni zararsizlantirish",
+   "content": [
+    "Oqova suvlarni tozalash jarayonida hosil bo'ladigan cho'kindi suyuq holda yoki balchiq maydonlarida qurigandan keyin, yoxud mexanik suvsizlantirilgandan so'ng zararsizlantirilishi kerak. Xom, mezofil bijg'igan va aerob barqarorlashtirilgan cho'kindilar 60 darajagacha qizdirilib, hisobiy haroratda kamida 20 daqiqa ushlab turiladi. Cho'kindi aynan shu jarayonlarda hosil bo'lgani uchun uni alohida ishlov kutadi [1].",
+    "Suvsizlantirilgan cho'kindilarni dala sharoitida biotermik ishlov, ya'ni kompostlash orqali ham zararsizlantirish mumkin. Og'ir metallar va toksik organik moddalar yuqori bo'lmaganda tiazon qo'llanadi: uning dozasi 0,25 foiz, aralashtirish 5-20 daqiqa, so'ngra maydonchada 6-8 sutka ushlab turiladi, namlik 60-82 foiz bo'lishi lozim, chunki bunda gelmint tuxumlari ham yo'qotilishi kutiladi [1]."
+   ]
+  },
+  {
+   "heading": "Sanitariya nazorati",
+   "content": [
+    "Texnik suv ta'minotining yopiq tizimlaridagi oqova suvlarda dezinfeksiya vositasining qoldiq tarkibi har soatda, koli-indeks va qattiq moddalar kuniga bir marta aniqlanadi. Biokimyoviy va kimyoviy kislorod sarfi haftada bir marta, ochiq tizimlarda esa hid va rang intensivligi kuniga bir marta o'lchanadi. Bu ko'rsatkichlar zararsizlantirish samaradorligini bevosita ko'rsatadi [3].",
+    "Tozalanmagan yoki yetarli tozalanmagan oqova suvlarni suv obyektlariga tashlash, ularni ichimlik va kommunal-maishiy suv bilan aralashtirish mumkin emas. Oqova suvlar tozalanganidan keyin ularni tushirib yuborish shartlarini davlat sanitariya nazoratini amalga oshiruvchi mansabdor shaxslar aniqlaydi, shuningdek ularning bajarilishi tekshiriladi, bunda tozalash va zararsizlantirish sifati hududiy laboratoriyalar tomonidan baholanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Chiqindi suvlarni zararsizlantirish xlorlash, bevosita elektroliz, ultrabinafsha nurlar va ozonlash usullari bilan o'tkaziladi, eng keng tarqalgani xlorlash bo'lib, faol xlor dozasi tozalash darajasiga qarab 10, 5 yoki 3 g/m3, tutashuv vaqti 30 daqiqa qabul qilinadi. Cho'kindilarni ham zararsizlantirish shart, nazorat qoldiq xlor va koli-indeksni muntazam aniqlashga tayanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "QMQ 2.04.03-19. Kanalizatsiya. Tashqi tarmoqlar va inshootlar. Qurilish me'yorlari va qoidalari, 2019. xayrullokomilov.uz/kutubxona, material ID 1139.",
+  "Mahmudova I.M., Ahmedova T.A. Tabiiy va oqova suvlar sifatini baholash va tozalash asoslari. O'quv qo'llanma. Toshkent irrigatsiya va melioratsiya instituti, 2007. xayrullokomilov.uz/kutubxona, material ID 1335.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 22-noyabrdagi 26-son qarori bilan tasdiqlangan 0083-24-son SanQvaN. Yer osti va yer usti suv obyektlarini muhofaza qilish bo'yicha sanitariya qoidalari, normalari va gigiyena normativlari. 2024. xayrullokomilov.uz/kutubxona, material ID 656.",
+  "O'zbekiston Respublikasining «Aholining sanitariya-epidemiologik osoyishtaligi to'g'risida»gi O'RQ-393-son Qonuni, 2015-yil 26-avgust (amaldagi tahrir). lex.uz/uz/docs/-2732587."
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "number": 86,
+ "title": "86. Turar-joy binolarida mikroiqlim omillarini, shovqin darajasini, tabiiy yorug'lik koeffitsiyentini aniqlash va bayonnoma to'ldirish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Turar joy binolaridagi mikroiqlim, shovqin va tabiiy yoritilish yashovchilarning issiqlik qulayligini, uyqu va dam olish sharoitini hamda ko'rish va asab tizimi holatini belgilaydi. Shu sababli bu omillar sanitariya laboratoriyasida o'lchanadi, ruxsat etilgan qiymatlar bilan solishtiriladi va natijalar bayonnomada rasmiylashtiriladi. Bu ko'rsatkichlar xonaning sanitariya holatini to'liq tavsiflaydi [1, 2, 3].",
+    "Ushbu mavzuda havo harorati, nisbiy namlik va havo harakati tezligi, shovqin darajasi, yorug'lik koeffitsiyenti va tabiiy yoritilganlik koeffitsiyentini aniqlash tartibi, asboblar, nazorat nuqtalari, ruxsat etilgan qiymatlar hamda bayonnomani to'ldirish ketma-ket ko'rib chiqiladi. Har bir ko'rsatkich amaldagi sanitariya hujjatlari bo'yicha baholanadi. Natijalarning izchil rasmiylashtirilishi takroriy tekshiruvlarda solishtirishga imkon beradi [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim ko'rsatkichlari",
+   "content": [
+    "Turar joy xonalaridagi mikroiqlim havo harorati, nisbiy namlik va havo harakati tezligi bilan tavsiflanadi. Bu ko'rsatkichlar birgalikda issiqlik hissini shakllantiradi, shu sababli ularning har biri xonaning vazifasi va yil davriga qarab alohida me'yorlanadi, tekshiruv esa sovuq va iliq davrlarda takrorlanadi. Bu omillar yashovchilar salomatligiga bevosita ta'sir qiladi [1].",
+    "Burchak xonalarda sovuq mavsumda havo harorati jadvaldagi qiymatdan kamida 2 °C yuqori bo'lishi hamda tashqi devorga qo'shimcha isitish moslamasi o'rnatilgan bo'lishi zarur. Davriy yoqiladigan xonalarda havo haroratining sutkalik o'zgarishi ±3 °C dan oshmasligi kerak, shuning uchun o'lchov sutkaning turli vaqtlarida takrorlanadi. Shu tartib xonaning issiqlik rejimini to'liq baholashga imkon beradi [1]."
+   ]
+  },
+  {
+   "heading": "Havo haroratining qiymatlari",
+   "content": [
+    "Yashash xonasida sovuq davrda havo harorati 20-23 °C, iliq davrda 26-28 °C bo'lishi belgilangan. Kvartira va yotoqxonalardagi oshxonada sovuq davrda 18 °C, vannada 25 °C, alohida hojatxonada 18 °C, aralash sanitariya uzelida 25 °C, zinapoya maydonchasida 12 °C, kir yuvish xonasida 15 °C qabul qilingan [1].",
+    "Isitish elementlari o'rnatilgan konstruksiyalar yuzasining o'rtacha harorati doimiy odam turadigan xonalar poli uchun 24 °C dan oshmasligi kerak. Pol yuzasi harorati isitish elementlari o'qi bo'ylab 35 °C dan yuqori bo'lmasligi lozim, shuning uchun sirt harorati ham havo haroratiga qo'shimcha ravishda o'lchanadi. Har bir xona turi uchun qiymat alohida solishtiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Nisbiy namlik va havo harakati tezligi",
+   "content": [
+    "Turar joy xonalarida nisbiy namlik iliq davrda 30-65 foiz, sovuq davrda 30-45 foiz oralig'ida bo'lishi kerak. Namlik haddan oshganda yashash sharoiti yomonlashadi, past namlik esa shilliq pardalarni quritadi, shu sababli o'lchov natijalari yil davriga mos chegara bilan solishtiriladi. Namlikni aniqlash harorat o'lchovi bilan bir vaqtda bajariladi [1].",
+    "Havoning harakat tezligi iliq davrda 0,2-0,25 m/s, sovuq davrda 0,1-0,15 m/s bo'lishi belgilangan. Past tezliklar maxsus sezgir asboblar bilan o'lchanadi; sovuq davrda chegaradan oshgan qiymat shamollash oqimi hissini keltirib chiqaradi va xonada noqulaylik yuzaga keladi. Natijalar nuqtalar bo'yicha alohida yoziladi va keyin umumlashtirilib, xona bo'yicha o'rtacha qiymat chiqariladi [1]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlimni o'lchash asboblari va nuqtalari",
+   "content": [
+    "Havo harorati va nisbiy namligi psixrometrik tamoyilga asoslangan asboblar, ya'ni aspiratsion psixrometr bilan o'lchanadi. Nurlanuvchi issiqlik tarqatuvchi jihozlar bo'lmasa, harorat sutkalik yoki haftalik termograflar bilan ham yozib boriladi, biroq ularning ko'rsatkichi aspiratsion psixrometr natijasi bilan solishtiriladi. Asbobni tanlashda o'lchash diapazoni, aniqligi va nurlanishdan himoyalanganligi hisobga olinadi [5].",
+    "Harorat o'tirib bajariladigan holatlar uchun polidan 1,0 m, tik turib bajariladigan holatlar uchun 1,5 m balandlikda olinadi. Vertikal farqni aniqlash uchun tanlab 0,1; 1,0 va 1,7 m balandliklarda ham o'lchanadi, har bir qiymat alohida yoziladi va keyin umumlashtiriladi. Shu tartib xonadagi haqiqiy issiqlik sharoitini ob'ektiv aks ettiradi [5]."
+   ]
+  },
+  {
+   "heading": "Shovqinning gigiyenik ahamiyati",
+   "content": [
+    "Shovqin uyqu, ish qobiliyati va asab tizimi holatiga ta'sir qiluvchi fizik omil hisoblanadi. Turar joylarda shovqin tashqi manbalardan, ya'ni transportdan va qo'shni hududlardan, ichki manbalardan esa muhandislik jihozlari va qo'shni xonalardan hosil bo'ladi, shu sababli uni baholash me'yoriy chegaralar bilan solishtirishga asoslanadi. Ortiqcha shovqin uzoq muddatda charchoq va uyqu buzilishiga olib keladi [2].",
+    "Shovqinni aniqlash amaldagi me'yor bo'yicha ruxsat etilgan darajani tekshirish, shovqinni kamaytirish tadbirlarini ishlab chiqish va ularning samaradorligini baholash hamda aholi murojaatlari asosida o'tkaziladi. Shovqindan himoya injenerlik-texnik tadbirlar, ya'ni tovush izolyatsiyasi, akustik loyihalash va yashil belbog'lar orqali ta'minlanadi. Olingan natijalar shovqin darajasini baholash va tadbirlar tanlash uchun asos bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shovqinning ruxsat etilgan darajalari",
+   "content": [
+    "Kvartiralarning yashash xonalarida kunduzi (7 dan 23 gacha) tovush darajasi 40 dBA, tunda (23 dan 7 gacha) 30 dBA dan oshmasligi kerak. Yotoqxonalarning yashash xonalarida kunduzi 45 dBA, tunda 35 dBA, turar joy binolariga tutash hududlarda esa kunduzi 55 dBA, tunda 45 dBA belgilangan [1].",
+    "Doimiy bo'lmagan shovqin uchun ekvivalent va maksimal tovush darajasi bir vaqtda baholanadi, ulardan birining yuqori bo'lishi me'yorga javob bermaslik hisoblanadi. Shovqin xususiyatiga va tashqi manbalar joylashuviga qarab tuzatmalar qo'llanadi: shakllangan qurilish tumanida 0, kurort va dam olish zonalarida -5 dB. Tuzatma yangi qurilayotgan obyektlar uchun alohida qo'llanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shovqinni o'lchash tartibi",
+   "content": [
+    "Shovqin darajasi turar joylarda, jamoat binolarida va aholi yashaydigan hududlarda shovqinni o'lchash usullari bo'yicha davlatlararo standartga muvofiq o'lchanadi. Tovush bosimining oktava darajalari, ekvivalent va maksimal tovush darajalari aniqlanadi, natijalar esa xona va kun vaqti uchun belgilangan chegara bilan solishtiriladi. Bu tartib turli obyektlarda natijalarni taqqoslash imkonini beradi [2].",
+    "O'lchash uchun 1 yoki 2 sinfdagi oktava filtrli shovqinmetrlar ishlatiladi, zarurat bo'lganda darajani yozib boruvchi asbob, statistik taqsimot analizatori va kalibrlovchi etalon (pistonfon) qo'llanadi. Barcha asboblar har yili metrologik nazoratdan o'tkazilishi kerak, shuning uchun o'lchashdan oldin asbobning tekshiruv muddati tekshiriladi. Asbob ko'rsatkichlari o'lchov jurnaliga yoziladi [2]."
+   ]
+  },
+  {
+   "heading": "Yorug'lik koeffitsiyenti",
+   "content": [
+    "Yorug'lik koeffitsiyenti xonadagi deraza oynalangan yuzasi maydonining pol maydoniga nisbati bo'lib, YOK = 1 : (S pol / S oyna) formulasi bilan hisoblanadi. Masalan, pol yuzasi 96 m2 va oyna maydoni 12 m2 bo'lgan xonada koeffitsiyent 12/96 = 0,125, ya'ni 1:8 ga teng bo'ladi [5].",
+    "Yashash xonalari va oshxonada yorug'lik o'tkazuvchi tirqishlar maydonining pol maydoniga nisbati 1:10 gacha bo'lishi lozim. Oynalangan yuza faqat shaffof qism bo'yicha olinadi, deraza romi va ustunchalar maydoni hisobga kiritilmaydi, natija esa nisbat hamda o'nli kasr shaklida hujjatga yoziladi. Geometrik nisbat tezkor baholash vositasi bo'lib, yakuniy xulosa uchun tabiiy yoritilganlik koeffitsiyenti ham aniqlanadi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Tabiiy yoritilganlik koeffitsiyentini o'lchash",
+   "content": [
+    "Tabiiy yoritilganlik koeffitsiyenti xona ichidagi nuqtada osmon yorug'ligi hosil qilgan yoritilganlikning tashqi gorizontal yoritilganlikka nisbati bo'lib, foizda ifodalanadi. Nuqtalar xonaning xarakterli vertikal kesimi bilan shartli ish yuzasi, ya'ni poldan 0,8 m balandlikdagi tekislik kesishgan chiziqda joylashtiriladi, nuqtalar kamida beshta bo'ladi. Birinchi va oxirgi nuqtalar tashqi devor va ichki to'siqdan 1 m masofada olinadi [3, 4].",
+    "O'lchash uchun osmonni to'liq qoplagan sidirg'a bulutli kunlar tanlanadi, sun'iy yoritish o'chiriladi, oynalar toza va butun bo'lishi lozim. Ichki va tashqi yoritilganlik lyuksmetr bilan bir vaqtda o'lchanadi, asbobning nisbiy xatosi 10 foizdan oshmasligi va amaldagi qiyoslash guvohnomasi bo'lishi kerak. Shartlar bajarilmasa, talqin o'zgaradi, shuning uchun haqiqiy holat bayonnomaga yoziladi [4]."
+   ]
+  },
+  {
+   "heading": "Koeffitsiyentni hisoblash va baholash",
+   "content": [
+    "Tabiiy yoritilganlik koeffitsiyenti e = (E ichki / E tashqi) x 100 formulasi bilan foizda hisoblanadi, bunda ikkala yoritilganlik ham lyuksda ifodalanadi. Agar nazorat nuqtasida 240 lx, tashqarida 12 000 lx o'lchansa, koeffitsiyent 2 foizga teng bo'ladi, har bir nuqta uchun natija alohida topiladi [3, 4].",
+    "Me'yoriy qiymat xonaning vazifasiga va ko'rish ishiga bog'liq bo'lib, joyning yorug'lik iqlimi koeffitsiyenti hisobga olinadi. O'lchangan qiymat me'yoriy qiymatdan kam bo'lmasa, tabiiy yoritilish talabga mos hisoblanadi, koeffitsiyenti 0,1 foizdan kam xona esa tabiiy yorug'lik tushmaydigan xona sanaladi. Me'yordan past nuqtalar raqami va ularning xonadagi joylashuvi bayonnomada ko'rsatiladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Yoritilganlik va insolyatsiya talablari",
+   "content": [
+    "Turar joy obyektlarida tabiiy va sun'iy yoritish shaharsozlik normalari va qoidalariga muvofiq bo'lishi kerak. Xonalarda va oshxonalarda yoritilganlikning o'rtacha darajasi barcha yoritgichlar birgalikda ishlaganda kamida 100 lx, yo'laklarda, hammom va hojatxonalarda pol sathida 50 lx bo'lishi talab etiladi. Bu talablar xonaning sanitariya holatini ko'rishga qulay sharoit bilan bog'laydi [1, 3].",
+    "Yilning bahor-kuz mavsumida 1-3 xonali kvartiralarning kamida bitta xonasiga, 4-5 xonali kvartiralarda esa kamida ikkita xonasiga quyosh nurining davomiy tushishi ta'minlanishi kerak. Turar joy obyektlari g'arb-sharq yo'nalishida joylashtirilishi insolyatsiya samaradorligini oshiradi. Insolyatsiya xonaning yorug'ligiga ijobiy ta'sir qiladi va nurlanish sharoitini yaxshilaydi, shuning uchun u loyihada hisobga olinadi [1]."
+   ]
+  },
+  {
+   "heading": "Bayonnomani to'ldirish",
+   "content": [
+    "Bayonnomada obyekt manzili, xona turi, o'lchash sanasi va vaqti, tashqi sharoit, asbob turi, raqami va qiyoslash muddati ko'rsatiladi. Har bir nazorat nuqtasi bo'yicha harorat, nisbiy namlik, havo tezligi, tovush darajasi va tabiiy yoritilganlik koeffitsiyenti jadvalga yoziladi. Jadvalda xona rejasi va nuqtalar raqamlari ham keltiriladi [2, 4].",
+    "Natijalar xonaning vazifasi va yil davriga mos chegara bilan solishtirilib, ruxsat etilgandan oshgan nuqtalar raqami va ularni bartaraf etish choralari xulosada yoziladi. Bayonnoma o'lchovni bajargan va tekshiruvni o'tkazgan mas'ul shaxslar imzosi bilan rasmiylashtirilib, nusxasi laboratoriya arxivida saqlanadi. Shu tariqa bayonnoma takroriy tekshiruvlarda solishtirish uchun ishonchli asos bo'ladi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Turar joy binosida mikroiqlim harorat, nisbiy namlik va havo harakati tezligi bo'yicha, shovqin tovush darajasi bo'yicha, tabiiy yoritilish esa yorug'lik va tabiiy yoritilganlik koeffitsiyentlari bo'yicha baholanadi. Natijalar sovuq va iliq davr chegaralari, kun va tun darajalari bilan solishtirilib, bayonnomada nuqtalar bo'yicha yoziladi. Bu tartib turar joyning sanitariya holatiga ob'ektiv baho beradi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. Turar joy obyektlarini loyihalashtirish va qurishga doir sanitariya qoidalari, normalari va gigiyena normativlari (0102-25-son SanQvaN). 2025-yil 4-avgustdagi 22-son qaror bilan tasdiqlangan, 16.12.2025 dan kuchga kirgan. xayrullokomilov.uz/kutubxona, material ID 674, 2025.",
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. Turar joylarda, jamoat binolarida, aholi yashash hududlarida va dam olish zonalarida ruxsat etilgan shovqin darajasining sanitariya qoidalari va me'yorlari (SanQvaM 0008-20). Texnikaviy shartlar. 2020-yil 29-dekabrda Adliya vazirligida 5-son bilan hisobga olingan. xayrullokomilov.uz/kutubxona, material ID 879, 2020.",
+  "O'zbekiston Respublikasi Qurilish va uy-joy kommunal xo'jaligi vazirligi. SHNQ 2.01.05-24 «Tabiiy va sun'iy yoritish». 26-sentabrdagi 1/2-68-son buyruq. https://lex.uz/uz/mact/-7218587 (2024).",
+  "GOST 24940-2016. Zdaniya i sooruzheniya. Metody izmereniya osveshchennosti. Davlatlararo standart. https://protect.gost.ru/gost/details/884289be-2f2b-44d8-ac19-5c12fa4745bc (2016).",
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. SanPiN № 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitariya-gigiyenik normalari. xayrullokomilov.uz/kutubxona, material ID 726, 2016."
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "number": 96,
+ "title": "96. Tozalash inshootlarida chiqindi suvlarini rangsizlantirish, dexlorlash, ozonlash, dezodoratsiya qilish. Suv havzalari ustidan Davlat sanitariya nazoratini o'rnatish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Oqova suvlarni chuqur tozalash va zararsizlantirishda rangsizlantirish, dexlorlash, ozonlash va dezodoratsiya jarayonlari suvning rangi, hidi, qoldiq xlori va organik ifloslanishini kamaytirish uchun qo'llanadi. Bu jarayonlar mexanik va biologik tozalashdan keyin suv havzasiga tushadigan oqova sifatini oshirib, havza suvining sanitariya holatini saqlashga xizmat qiladi [1, 2, 3].",
+    "Ushbu mavzuda har bir jarayonning mohiyati va qo'llanish sharti ketma-ket bayon etiladi, shuningdek suv havzalari ustidan davlat sanitariya nazoratini o'rnatish tartibi, namuna olish joylari, ifloslanish darajasi baholari va sanitariya-muhofaza zonalari talablari ko'rib chiqiladi. Nazorat ishlari qonun hamda sanitariya qoidalari asosida o'tkaziladi [1, 2, 3, 4, 5]."
+   ]
+  },
+  {
+   "heading": "Rangsizlantirish tushunchasi",
+   "content": [
+    "Rangsizlantirish suvga rang beruvchi moddalarni yo'qotish jarayoni bo'lib, suvni tozalashning asosiy vazifalaridan biri hisoblanadi, qolgan vazifalar loyqalikni yo'qotish va zararsizlantirishdir. Kimyoviy tozalash usullari oqova suvlarni oxirigacha tozalashda, rangsizlantirishda va dezinfeksiyalashda qo'llanadi, shuningdek ular mustaqil yoki boshqa usullar bilan birga ishlatilishi mumkin, ya'ni rangsizlantirish ham shu usullar doirasida hal qilinadi [2].",
+    "Ichimlik suvida rang 20 darajadan oshmasligi kerak, yuqori rangli suvlarga ishlov berilganda va suvni xlor bilan zararsizlantirishda trigalometanlar nazorati ta'minlansa 25 darajagacha ruxsat etiladi. Yer osti suv obyektlarining sifati baholanganda rang darajasi yassi burchak ostida o'lchanib, 20 dan oshmasligi talab etiladi, shu sababli rang ko'rsatkichi sanitariya baholashida doimiy hisobga olinadi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Koagulyatsiya va cho'ktirish",
+   "content": [
+    "Mexanik usulda 10 mkm dan yirik zarrachalar yaxshi ajratiladi, ammo undan mayda ezilgan va kolloid zarrachalarni ajratib bo'lmaydi. Shu sababli ularni oqova suvdan chiqarish uchun koagulyatsiya qo'llanadi, bunda reagentlar kolloidlarning agregativ turg'unligini buzadi va yirik zarrachalar hosil bo'lib, cho'kish tezlashadi, shuning uchun usul ayniqsa rangli va loyqali sanoat oqovalarida samarali [2].",
+    "Koagulyant sifatida alyuminiy sulfat, temir xlorid va temir kuporosi ishlatiladi, ohak va flokulyantlar ham qo'llanishi mumkin. Koagulyantlar bilan ishlov berishda suvni kislotalash yoki ishqorlash nazarda tutiladi, reagent miqdori esa tegishli hisob va sinov orqali tanlanadi, shu bilan rangsizlantirish samaradorligi ta'minlanadi va suv keyingi tozalash bosqichlariga tayyorlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Adsorbsiya usuli",
+   "content": [
+    "Oqova suvlarni erigan organik ifloslantiruvchi moddalardan chuqurroq tozalash uchun adsorbsiya usuli qo'llanadi va sorbent sifatida faol ko'mirdan foydalaniladi. Faol ko'mir suvdan yuvib olingan to'kma yoki qatlam shaklida ishlatilib, erigan organik birikmalar uning yuzasida ushlanadi. Adsorbsiya fizik-kimyoviy usullarga kiradi va biologik tozalashdan keyingi suvni chuqur tozalashda qo'l keladi [1, 2].",
+    "Adsorberlar sifatida yirikligi 0,8-5 mm bo'lgan donador ko'mirning zich qatlamli bosimsiz ochiq yoki bosimli filtrlari qo'llanadi. Adsorberga keladigan oqovadagi muallaq moddalar 5 mg/l dan oshmasligi kerak, shu sababli adsorbsiyadan oldin muallaq moddalar cho'ktirish yoki filtrlash orqali ajratib olinadi. Qatlam balandligi va filtr yuzasi sorbsiyalanuvchi modda konsentratsiyasi bo'yicha hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Ozonlash",
+   "content": [
+    "Ozonlash suv orqali uch atomli kislorod, ya'ni ozon bo'lgan havoni o'tkazishga asoslangan. Ozon quritilgan va sovitilgan havoga jimjit elektr razryadi berish yo'li bilan olinadi, ozonlash qurilmasi esa shu maqsadga xizmat qiladi. Usul suvning rangi va hidiga qarshi ishlatiladi hamda zararsizlantirishni ham ta'minlaydi va bu jarayon odatda suvni tozalashning yakuniy bosqichida qo'llanadi [2].",
+    "Ozonlashning afzalligi suv ta'mining buzilmasligidir, oqova suvlarni kimyoviy tozalashning kelajakdagi usuli va uni oxirigacha tozalash usuli hisoblanadi. Ichimlik suvi tayyorlashda ozon dozasi yer osti suvi uchun 0,75-1 mg/l, tindirilgan yer usti suvi uchun 1-3 mg/l, suvning ozon bilan aloqa vaqti esa kamida 5-10 daqiqa bo'lishi kerak [2]."
+   ]
+  },
+  {
+   "heading": "Qoldiq ozonni nazorat qilish",
+   "content": [
+    "Ozonlash bilan zararsizlantirilganda qoldiq ozon konsentratsiyasi kamida soatiga bir marta aniqlanadi, shu bois nazorat doimiy va uzluksiz olib boriladi. Aralashtirish kamerasidan keyin qoldiq ozon miqdori 0,1-0,3 mg/dm3 bo'lishi, reagentning suv bilan aloqa vaqti esa kamida 12 daqiqa bo'lishi kerak, bu ko'rsatkichlar suvga ishlov samaradorligini ko'rsatadi va reagent sarfini sozlashga imkon beradi [5].",
+    "Qoldiq ozon nazorati kamida 12 daqiqalik aloqa vaqtiga ega aralashtirish kamerasidan keyin amalga oshiriladi, shuning uchun namuna aynan shu nuqtadan olinadi. Natija ozonlash dozasini sozlash uchun asos bo'ladi, shuningdek suvga ishlovning sanitariya talablariga muvofiqligini tasdiqlaydi, bunda tahlil natijalari reagent sarfini sozlash uchun ishlatiladi, shu tariqa ozonlashning sanitariya samarasi nazoratda turadi [5]."
+   ]
+  },
+  {
+   "heading": "Dezodoratsiya",
+   "content": [
+    "Dezodoratsiya suvdagi hidlarni yo'qotish jarayoni bo'lib, fizik-kimyoviy tozalash usullariga kiradi va havo berish, xlorlash yoki ozonlash yo'li bilan amalga oshiriladi. Sanoat oqovalarida hid manbalari ko'p bo'ladi, shu sababli bu jarayon boshqa tozalash usullari, masalan sorbsiya va oksidlash bilan birga qo'llanadi. Bunday ishlov hid va ta'm ko'rsatkichlarini ruxsat etilgan darajaga tushirishga qaratilgan [2].",
+    "Suv obyektlarida hid va ta'm 2 balldan oshmasligi kerak, yer usti suvlari baholanganda 2,0 balldan yuqori hid ifloslanish darajasi oshganini bildiradi. Shu bois oqovalarni dezodoratsiya qilish suv havzasining organoleptik holatini saqlash va foydalanuvchilar uchun noqulaylikni kamaytirish maqsadiga xizmat qiladi, chunki hid suv sifatining eng sezuvchan belgisidir [2, 3]."
+   ]
+  },
+  {
+   "heading": "Dexlorlash",
+   "content": [
+    "Dexlorlash zararsizlantirishdan so'ng suvdagi ortiqcha faol xlorni kamaytirishdir. Amalda u tutashuvdan keyin joyida bajariladigan jarayon hisoblanadi: biologik tozalash umumiy, mexanik tozalash esa alohida bo'lganda, faqat maishiy oqovalar mexanik tozalashdan so'ng dexlorlanib, biologik tozalashga yuboriladi. Shu sababli qoldiq xlor miqdori har soatda nazorat qilinadi, chunki bu zararsizlantirish ishonchliligining ko'rsatkichi [1].",
+    "Zararsizlantirishdan keyin oqovada qoldiq xlor kamida 1,5 g/m3 bo'lishi kerak, shuning uchun dexlorlash zararsizlantirish samarasini yo'qotmaydigan joyda va vaqtda, tutashuv tugagandan so'ng o'tkaziladi. Dexlorlash reagentlari va dozasi bo'yicha mos hujjat topilmadi, shu sababli aniq raqamlar yozilmaydi. Xlorlash ishlovidan keyin ortiqcha xlorning suv havzasiga tushishi nazorat qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Kimyoviy oksidlash va neytrallash",
+   "content": [
+    "Oksidlash usuli zaharli moddalarni kislorod bilan reaksiyaga kiritishga asoslangan va boshqa usullar maqsadga muvofiq bo'lmaganda qo'llanadi. Zaharli sianidlarni faol xlor bilan oksidlash keng tarqalgan: pH 11-11,5 sharoitida sianid sianatga, so'ng ammoniy va karbonatga aylanadi, tutashuv vaqti 5 daqiqa, kompleks sianidlar uchun 15 daqiqa [1, 2].",
+    "Faol xlor bilan ishlovdan keyin oqovaning pH qiymati 8-8,5 gacha kamaytiriladi. Kislotali va ishqoriy oqovalar neytrallashtirilib, pH 6,5-8,5 ga keltirilishi kerak, buning uchun oqovalar bir-biri bilan aralashtiriladi, ohak, soda yoki ishqor ishlatiladi, shuningdek ohaktosh, dolomit yoki magnezit orqali filtrlanadi. Bu usullar suv obyektlari va kanalizatsiya tarmoqlarini korroziyadan himoya qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Davlat sanitariya nazoratining huquqiy asosi",
+   "content": [
+    "Davlat sanitariya nazorati aholining sanitariya-epidemiologik osoyishtaligi to'g'risidagi qonunchilik buzilishlarining oldini olish, ularni aniqlash va bartaraf etishga doir faoliyatdir. Uni sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati, Qoraqalpog'iston Respublikasi, viloyatlar va Toshkent shahar boshqarmalari hamda tuman va shahar bo'limlari amalga oshiradi, ya'ni nazorat tizimli xarakterga ega [4].",
+    "Mansabdor shaxslar qoidabuzarliklarni bartaraf etish bo'yicha ko'rsatma berish, sanitariya qoidalariga rioya etilishini nazorat qilish uchun obyektlarga kirish, laboratoriya tekshiruvlari uchun namuna olish huquqiga ega. Xo'jalik va maishiy suvdan foydalanish joylarini hamda oqova suvlarni tozalangandan keyin tushirish shartlarini ham aniqlaydilar. Bu vakolatlar suv havzalarini ifloslanishdan himoya qilishning huquqiy asosini tashkil etadi [4]."
+   ]
+  },
+  {
+   "heading": "Suv obyektlarida namuna olish va baholash",
+   "content": [
+    "Yer usti suv obyektlarida namuna suvdan foydalanish joyining eng yaqin nuqtasidan 500 m yuqoridan, oqmaydigan obyektlarda esa ikki yo'nalishda 500 m masofadan olinadi. Suv sifatini nazorat qilish ichimlik suvi uchun belgilangan usullarga muvofiq o'tkaziladi, ruxsat etilgan konsentratsiyadan oshgan moddalar alohida baholanadi. Namuna olish nuqtalari suvdan foydalanish joylarini inobatga olib tanlanadi [3].",
+    "Yer usti suvlarida erigan kislorod 4,0 mg/dm3 dan kam bo'lmasligi, permanganat oksidlanishi 2,0 mg O2/dm3, quruq qoldiq 1000 mg/dm3, hid va ta'm 2 ball bo'lishi kerak. Suv obyektlarining ifloslanishi ruxsat etilgan, o'rtacha, normadan yuqori va normadan juda yuqori darajalarga ajratiladi, bunda organoleptik va sanitariya-toksikologik ko'rsatkichlar, biokimyoviy kislorod sarfi va koli-indeks hisobga olinadi [3]."
+   ]
+  },
+  {
+   "heading": "Sanitariya muhofazasi va taqiqlar",
+   "content": [
+    "Suv obyektlari va ularning sanitariya-muhofaza zonalarida qurilish, portlatish, kon qazish va kommunikatsiyalarni yotqizish ishlari taqiqlanadi, chunki bu faoliyat suv sifatiga bevosita ta'sir qiladi. Zonalar Vazirlar Mahkamasining 2019-yil 11-dekabrdagi 981-son qarori asosida belgilanadi, ichimlik suvi quvurlari uchun maxsus tartibli muhofaza zonalarini mahalliy ijro etuvchi hokimiyat organlari tasdiqlaydi [3, 4].",
+    "Suv obyektlariga tozalanmagan yoki yetarlicha tozalanmagan sanoat oqovalarini, aholi punktlari oqovalarini ichimlik suv manbalarining birinchi va ikkinchi sanitariya muhofaza mintaqalariga hamda dam olish joylariga oqizish mumkin emas. Chiqindi poligonlari hududidagi yer osti suv obyektlari yiliga ikki marta, bahor va kuz mavsumlarida laboratoriya tahlilidan o'tkaziladi [3]."
+   ]
+  },
+  {
+   "heading": "Nazorat natijalari va choralar",
+   "content": [
+    "Nazorat natijalari ruxsat etilgan qiymatlar bilan solishtirilib, xulosa shakllantiriladi. Qoidabuzarlik aniqlansa, mansabdor shaxs uni bartaraf etish bo'yicha ko'rsatma beradi, suv ta'minoti va oqova suvlar bilan shug'ullanuvchi yuridik shaxslar esa suv sifati sanitariya qoidalariga muvofiqligini ta'minlashi shart, chunki sifat uchun mas'uliyat ularning zimmasida, shuningdek takroriy tekshiruvlar o'tkaziladi [3, 4].",
+    "Yer osti suv obyektlarining sifatini baholashda suvning oksidlanishi, ammoniy azoti, hid, loyqalik, umumiy mikroblar va laktoza-musbat ichak tayoqchalari soni hisobga olinadi. Ifloslanish ortganda tozalash va zararsizlantirishni kuchaytirish, qayta tahlil o'tkazish va oqovani tushirishni cheklash choralari ko'riladi, shuning uchun nazorat muntazam davom etadi, shu bilan suv havzasi sifati tiklanadi [3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Chiqindi suvlarni rangsizlantirish koagulyatsiya va adsorbsiya, dezodoratsiya havo berish, xlorlash yoki ozonlash, ozonlash esa rang va hidga qarshi qo'llanadi, dexlorlash qoldiq xlorni nazorat qilishni talab qiladi. Suv havzalari ustidan davlat sanitariya nazorati namuna olish, ruxsat etilgan qiymatlar bilan solishtirish va muhofaza zonalarini ta'minlash orqali amalga oshiriladi [1, 2, 3, 4, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "QMQ 2.04.03-19. Kanalizatsiya. Tashqi tarmoqlar va inshootlar. Qurilish me'yorlari va qoidalari, 2019. xayrullokomilov.uz/kutubxona, material ID 1139.",
+  "Mahmudova I.M., Ahmedova T.A. Tabiiy va oqova suvlar sifatini baholash va tozalash asoslari. O'quv qo'llanma. Toshkent irrigatsiya va melioratsiya instituti, 2007. xayrullokomilov.uz/kutubxona, material ID 1335.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 22-noyabrdagi 26-son qarori bilan tasdiqlangan 0083-24-son SanQvaN. Yer osti va yer usti suv obyektlarini muhofaza qilish bo'yicha sanitariya qoidalari, normalari va gigiyena normativlari. 2024. xayrullokomilov.uz/kutubxona, material ID 656.",
+  "O'zbekiston Respublikasining «Aholining sanitariya-epidemiologik osoyishtaligi to'g'risida»gi O'RQ-393-son Qonuni, 2015-yil 26-avgust (amaldagi tahrir). lex.uz/uz/docs/-2732587.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston milliy standarti, 2024. xayrullokomilov.uz/kutubxona, material ID 1035."
+ ]
+}
