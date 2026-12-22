@@ -1,0 +1,562 @@
+{
+ "001": [
+  {
+   "q": "Saqlash sanitariya qoidalariga rioya etilganini baholashda tekshiruvchi yorliq ma'lumotini nima bilan solishtiradi?",
+   "c": "O'lchangan harorat, qadoq holati, mahsulot joylashuvi",
+   "w": [
+    "Omborning eng band vaqtidagi yuklamasi, kamera sig'imi",
+    "Yetkazib berish jadvali, partiyalar umumiy hajmi",
+    "Kirim daftaridagi sana, ombordan chiqim yozuvlari"
+   ],
+   "x": "«Tekshiruvchi yorliqdagi ma'lumotni amalda o'lchangan harorat, qadoq holati va mahsulotning boshqa tovarlarga nisbatan joylashuvi bilan solishtiradi»"
+  },
+  {
+   "q": "Qaysi holatda paketlarning yaroqlilik muddatini ishonchli hisoblash qiyinlashadi?",
+   "c": "Paketlar qaysi qutidan olingani noma'lum bo'lganda",
+   "w": [
+    "Tayyorlash va jo'natish vaqtlari alohida ajratilganda",
+    "Har bir partiya belgisi qabul qaydi bilan bog'langanda",
+    "Eski zaxira yangi qutilardan oldinga joylashtirilganda"
+   ],
+   "x": "«Tashqi qutida sana saqlanib, ichki paketlarning qaysi qutidan olingani noma'lum bo'lsa, muddatni ishonchli hisoblash qiyinlashadi»"
+  },
+  {
+   "q": "Tez buziladigan mahsulotga qabul sanasidan yangi muddat belgilash nega xato hisoblanadi?",
+   "c": "Mahsulotning haqiqiy yoshi yashirinib qoladi",
+   "w": [
+    "Sovutkichda havo aylanishi cheklanib qoladi",
+    "Mahsulot tarkibining baholash mezoni o'zgaradi",
+    "Ichki paketlarning partiya belgisi noma'lum bo'ladi"
+   ],
+   "x": "«Qabul sanasidan yangi muddat belgilash mahsulotning haqiqiy yoshini yashiradi»"
+  },
+  {
+   "q": "Muddati soatlarda ifodalangan, yorlig'ida bir xil kun yozilgan ikki partiya uchun qaysi xulosa to'g'ri?",
+   "c": "Ishlatishning oxirgi vaqti ular uchun farq qiladi",
+   "w": [
+    "Ikkalasi uchun bitta kalendar sanasi yetarli bo'ladi",
+    "Muddat ikkalasiga qabul qilingan paytdan hisoblanadi",
+    "Kechki partiyaning muddati ertalabkisidan oldin tugaydi"
+   ],
+   "x": "«Masalan, ertalab va kechqurun tayyorlangan ikki partiyaning yorlig'ida bir kun ko'rsatilgan bo'lsa ham, ularni ishlatishning oxirgi vaqti farq qiladi»"
+  },
+  {
+   "q": "Sovutkichdagi go'sht mahsuloti uchun mos saqlash muddati satrini tanlashda nimalar aniqlanadi?",
+   "c": "Retseptura, ishlov berish usuli va qadoqlash sharoiti",
+   "w": [
+    "Kameraning sig'imi, javonlar soni va havo aylanishi",
+    "Eshik holati, zichlagich va sovitish tizimining ishi",
+    "Qabul sanasi, kirim daftari va chiqim yozuvlari tartibi"
+   ],
+   "x": "«Retseptura, ishlov berish usuli va qadoqlash sharoiti aniqlanib, aynan tekshirilayotgan mahsulotga mos satr tanlanadi»"
+  },
+  {
+   "q": "Takroriy tekshiruvda harorat natijasini avvalgisi bilan qiyoslash uchun nima qayd etiladi?",
+   "c": "Haroratni o'lchash nuqtasi",
+   "w": [
+    "Qutilarning umumiy massasi",
+    "Yetkazib beruvchining nomi",
+    "Javonlarga qo'yilgan qutilar soni"
+   ],
+   "x": "«O'lchash nuqtasi qayd etilsa, takroriy tekshiruvda avvalgi natija bilan qiyoslash mumkin bo'ladi»"
+  },
+  {
+   "q": "Sovutkich eshigi ochilganda haroratning o'zgarishi to'g'risida qaysi fikr to'g'ri?",
+   "c": "Mahsulot markazi harorati havonikidan sekinroq o'zgaradi",
+   "w": [
+    "Mahsulot markazidagi harorat havo bilan bir vaqtda isiydi",
+    "Qadoq yuzasi harorati butun partiyaning tarixini ko'rsatadi",
+    "Kamera havosi mahsulot markazidan keyinroq isiy boshlaydi"
+   ],
+   "x": "«Eshik ochilganda havo tez isiydi, mahsulot markazidagi harorat sekinroq o'zgaradi»"
+  },
+  {
+   "q": "Javonlar to'lib, navbatdagi partiya sig'may qolganda qaysi chora tekshiriladi?",
+   "c": "Partiya hajmini kamaytirish yoki qo'shimcha kamera ajratish",
+   "w": [
+    "Partiyani vaqtincha yo'lakka qo'yib, eshikni ochiq qoldirish",
+    "Ortiqcha qutilarni sovuq havo chiqadigan joyga qo'yish",
+    "Xomashyo va tayyor salatni bitta javonga birga joylashtirish"
+   ],
+   "x": "«Yetkazib berish jadvalini o'zgartirish, partiyalar hajmini kamaytirish yoki ishga yaroqli qo'shimcha kamera ajratish imkoniyati tekshiriladi»"
+  },
+  {
+   "q": "Xom go'sht qadog'idan sizgan suyuqlik tayyor salatga tushishi nima uchun ayniqsa xavfli?",
+   "c": "Salat tarqatilishidan oldin issiqlik ishlovidan o'tmaydi",
+   "w": [
+    "Salat idishi quruq ombordagi qoplar bilan birga turadi",
+    "Salatning yaroqlilik sanasi kirim daftariga yozilmaydi",
+    "Salatning rangi va hidi tekshiruvni imkonsiz qilib qo'yadi"
+   ],
+   "x": "«Salat tarqatilishidan oldin yana issiqlik ishlovidan o'tmaydi»"
+  },
+  {
+   "q": "Un va yorma omborida zararlangan qop olib chiqilgach, yana qaysi ish bajariladi?",
+   "c": "Namlik kelayotgan joyni tuzatish",
+   "w": [
+    "Yonidagi qoplarni tatib baholash",
+    "Qoplarga yangi muddat belgilash",
+    "Devor yonidagi qoplarni belgilash"
+   ],
+   "x": "«Zararlangan qopni olib chiqish bilan birga namlik kelayotgan joy tuzatiladi»"
+  },
+  {
+   "q": "Ombordan sarflash navbatini faqat kirim daftaridagi sanaga qarab belgilash nega xatoga olib keladi?",
+   "c": "Keyin kelgan yuk avvalgisidan oldin ishlab chiqarilgan bo'lishi mumkin",
+   "w": [
+    "Chiqim yozuvlari oshxonaga berilgan partiyalar sonini ko'rsata olmaydi",
+    "Orqa qatordagi qadoqlarni tekshiruv uchun tanlab olishning iloji yo'q",
+    "Kirim daftariga mahsulotning nomi va ishlab chiqaruvchisi yozilmaydi"
+   ],
+   "x": "«Omborga keyinroq kelgan yuk avvalgi partiyadan oldin ishlab chiqarilgan bo'lishi ham mumkin»"
+  }
+ ],
+ "002": [
+  {
+   "q": "Transportni sanitariya jihatidan tekshirish qaysi ma'lumotlarni aniqlashdan boshlanadi?",
+   "c": "Avtomobil raqami, jo'natuvchi, qabul qiluvchi va mahsulot nomi",
+   "w": [
+    "Kuzov harorati, o'lchash vaqti, asbob holati va qutilar joyi",
+    "Yon devorlar, pol, shift va rezina zichlagichlarning holati",
+    "Tozalash qaydi, oldingi yuk turi va kuzovdagi begona hid"
+   ],
+   "x": "«Tekshiruv avtomobil raqami, yuk jo'natuvchi tashkilot, qabul qiluvchi obyekt va mahsulot nomini aniqlashdan boshlanadi»"
+  },
+  {
+   "q": "Sifat va xavfsizlikni tasdiqlovchi hujjati yo'q oziq-ovqat mahsulotiga nisbatan qanday talab qo'yilgan?",
+   "c": "Ombor yoki korxonaga yetkazib berishga yo'l qo'yilmaydi",
+   "w": [
+    "Qabul qilinib, hujjat bilan keyin solishtirishga ruxsat etiladi",
+    "Izotermik transportda alohida tashishga ruxsat beriladi",
+    "Qadog'i butun bo'lsa, ovqatlanish korxonasiga yetkaziladi"
+   ],
+   "x": "«Sifat va xavfsizlikni tasdiqlovchi hujjatlari mavjud bo'lmagan oziq-ovqat mahsulotlarini saqlash omborlariga, savdo yoki umumiy ovqatlanish korxonalariga yetkazib berishga yo'l qo'yilmaydi»"
+  },
+  {
+   "q": "Bo'sh kuzov ko'rilganda avvalgi yukdan qolgan suyuqlik va yog' ko'proq qayerda to'planishi mumkin?",
+   "c": "Pol bilan devor tutashgan burchaklarda",
+   "w": [
+    "Boshqaruv paneli o'rnatilgan joylarda",
+    "Eshikning tashqi yuzasi va tutqichida",
+    "Shiftning havo chiqadigan qismlarida"
+   ],
+   "x": "«Pol bilan devor tutashgan burchaklarda avvalgi yukdan qolgan suyuqlik, yog' yoki mayda oziq qoldiqlari to'planishi mumkin»"
+  },
+  {
+   "q": "Yuvilgan deb qayd qilingan mashinada o'tkir begona hid saqlansa, qanday yondashuv to'g'ri?",
+   "c": "Hid manbai aniqlanmaguncha mahsulot ortilmaydi",
+   "w": [
+    "Tozalash qaydiga tayanib mahsulot ortiladi",
+    "Mahsulot zich yopiq qutilarda darhol ortiladi",
+    "Sovitish qurilmasi ishlatilib, mahsulot ortiladi"
+   ],
+   "x": "«Yuvilgan deb qayd qilingan mashinada o'tkir begona hid saqlansa, hidning manbai aniqlanmasdan turib mahsulot ortish xavf tug'diradi»"
+  },
+  {
+   "q": "Yuvishdan keyin pol chuqurchalarida suv qolsa, qog'oz qutilar bilan qanday xavf yuzaga keladi?",
+   "c": "Tagi namlanib, tushirishda yirtilishi mumkin",
+   "w": [
+    "Og'ir yashik bilan pastki qatlam eziladi",
+    "Partiya belgisi mos kelmay, tafovut chiqadi",
+    "Havo chiqish yo'li qutilar bilan berkiladi"
+   ],
+   "x": "«Qadoq yumshaganda mahsulotni tushirish paytida quti yirtilishi mumkin»"
+  },
+  {
+   "q": "Izotermik kuzovning asosiy vazifasi nimadan iborat?",
+   "c": "Tashqi muhit bilan issiqlik almashinuvini sekinlashtirish",
+   "w": [
+    "Yuk haroratini boshqaruv panelidagi qiymatga tushirish",
+    "Kuzov ichidagi haroratni yozib, qayd sifatida saqlash",
+    "Xomashyo va tayyor mahsulotni birga tashishni ta'minlash"
+   ],
+   "x": "«Izotermik kuzov tashqi muhit bilan issiqlik almashinuvini sekinlashtiradi»"
+  },
+  {
+   "q": "Faol sovitish qurilmali mashinada tekshiruvchi qaysi ikki ko'rsatkichni alohida yozadi?",
+   "c": "Panelda o'rnatilgan va amalda o'lchangan harorat",
+   "w": [
+    "Ombordan chiqish va manzilga kelish vaqtlari",
+    "Tashqi havo harorati va yo'lning davomiyligi",
+    "Yukning massasi va qutilar orasidagi bo'sh joy"
+   ],
+   "x": "«Faol sovitish qurilmasida esa boshqaruv panelida o'rnatilgan qiymat bilan amalda o'lchangan harorat farqlanishi mumkin»"
+  },
+  {
+   "q": "Tayyor mahsulotlar va xomashyoni tashishda qaysi talabga amal qilinadi?",
+   "c": "Tayyor mahsulot alohida tashiladi",
+   "w": [
+    "Qutilar butun bo'lsa, birga tashiladi",
+    "Qopqog'i zich yopilsa, birga tashiladi",
+    "Orasida bo'sh joy qoldirib birga tashiladi"
+   ],
+   "x": "«Tayyor mahsulotlar xomashyo va yarim tayyor mahsulotlardan alohida tashiladi»"
+  },
+  {
+   "q": "Davolash muassasasiga tayyor taom tashiydigan avtomobildan qaysi maqsadda foydalanish taqiqlangan?",
+   "c": "Bemorlar va kir choyshablarni tashishda",
+   "w": [
+    "Oshxonadan bo'limlarga taom yetkazishda",
+    "Yopiq idishlarda oziq-ovqat tashishda",
+    "Sovutilgan mahsulotni omborga keltirishda"
+   ],
+   "x": "«Davolash muassasasida oziq-ovqat va tayyor taom tashishga mo'ljallangan avtomobildan bemorlar, boshqa odamlar, kir choyshablar, jihozlar yoki qurilish materiallarini tashishda foydalanilmaydi»"
+  },
+  {
+   "q": "Shifoxonaga oziq-ovqat tashiydigan avtomobil qanday tartibda yuviladi?",
+   "c": "Har kuni, ifloslanganda har bir tashishdan keyin",
+   "w": [
+    "Har bir qatnovda, ombordan ortish maydonida",
+    "Har kuni, ombordan yuk ortishdan bir soat oldin",
+    "Qabul qiluvchi obyektdan tafovut bildirilganda"
+   ],
+   "x": "«Avtomobil har kuni, ifloslangan hollarda esa har bir tashishdan so'ng maxsus ajratilgan maydonda yaxshilab yuviladi»"
+  },
+  {
+   "q": "Harorat yozuvida bir necha bekat davomida bir tekis yuqori qiymat saqlansa, avvalo nima tekshiriladi?",
+   "c": "Sovitish quvvatining yetishmasligi",
+   "w": [
+    "Bir bekatda eshikning ochilishi",
+    "Qutilarning yirtilib zararlanishi",
+    "Yo'l varaqasidagi manzillar soni"
+   ],
+   "x": "«Birinchi holatda eshik ochilishi, ikkinchisida sovitish quvvati yetishmasligi tekshiriladi»"
+  }
+ ],
+ "003": [
+  {
+   "q": "Davolash muassasasi bo'limlariga tayyor mahsulot tashiydigan avtomobil uchun sanitariya pasportini kim beradi?",
+   "c": "Hududiy sanitariya nazorati organi",
+   "w": [
+    "Avtomobil egasi bo'lgan tashkilot",
+    "Yukni jo'natuvchi korxona rahbari",
+    "Shifoxonaning markaziy oshxonasi"
+   ],
+   "x": "«Davolash muassasasi bo'limlariga oziq-ovqat va tayyor mahsulot tashiydigan avtomobil uchun hududiy sanitariya nazorati organi bergan sanitariya pasporti talab etiladi»"
+  },
+  {
+   "q": "Bir avtomobilning ko'rik natijasini tashqi ko'rinishi bir xil ikkinchisiga ko'chirish nega mumkin emas?",
+   "c": "Ichki qoplama, sovitish uskunasi va tarix farqlanishi mumkin",
+   "w": [
+    "Pasport satrlari tashkilot nomi bo'yicha to'ldirilishi shart",
+    "Haydovchining familiyasi vaqt o'tishi bilan o'zgarishi mumkin",
+    "Partiya hujjatlari har bir yetkazib berishda alohida ko'riladi"
+   ],
+   "x": "«Bir tashkilotga qarashli avtomobillarning kuzovlari tashqaridan bir xil ko'rinsa ham, ichki qoplamasi, sovitish uskunasi va foydalanish tarixi farqlanishi mumkin»"
+  },
+  {
+   "q": "Avtomobilning sanitariya pasporti asosida qaysi ma'lumotni aniqlab bo'lmaydi?",
+   "c": "Sutning ishlab chiqarilgan sanasini",
+   "w": [
+    "Ko'rikdan o'tgan transport vositasini",
+    "Avtomobilning davlat raqami va rusumini",
+    "Transport egasi bo'lgan tashkilot nomini"
+   ],
+   "x": "«Shu sababli mashina hujjatidan sutning ishlab chiqarilgan sanasini yoki go'shtning qaysi korxonadan kelganini aniqlab bo'lmaydi»"
+  },
+  {
+   "q": "Rasmiy blankda nazarda tutilmagan qo'shimcha kuzatuvni qayerda bayon qilish qulay?",
+   "c": "Ko'rik hujjatida alohida holda",
+   "w": [
+    "Pasportning davlat raqami satrida",
+    "Yuk turi ko'rsatiladigan satrda",
+    "Transport egasining nomi yozilgan joyda"
+   ],
+   "x": "«Shaklda nazarda tutilmagan qo'shimcha kuzatuvni ko'rik hujjatida alohida bayon qilish qulay»"
+  },
+  {
+   "q": "Transport egasining nomi so'ralgan satrga qaysi nom yoziladi?",
+   "c": "Ro'yxatga olish hujjatidagi nom",
+   "w": [
+    "Yukni jo'natuvchi korxona nomi",
+    "Oshxonaning qisqa muomala nomi",
+    "Haydovchi og'zaki aytgan tashkilot nomi"
+   ],
+   "x": "«Transport egasining nomi so'ralgan joyga ro'yxatga olish hujjatidagi nom yoziladi»"
+  },
+  {
+   "q": "Davlat raqami pasportga yozilishidan oldin qanday tekshiriladi?",
+   "c": "Mashinada ko'rilib, hujjat bilan belgima-belgi solishtiriladi",
+   "w": [
+    "Haydovchidan so'ralib, ish varag'ida og'zaki qayd etiladi",
+    "Korxonaning ichki garaj raqami bilan almashtirib yoziladi",
+    "Qatnov hujjatlari va oshxona buyurtmalari bilan solishtiriladi"
+   ],
+   "x": "«Davlat raqami mashinaning o'zida ko'rilib, ro'yxatga olish hujjatidagi harf va raqamlar bilan belgima-belgi taqqoslanadi»"
+  },
+  {
+   "q": "Nega haydovchining familiyasi avtomobilni ajratish uchun yetarli belgi bo'la olmaydi?",
+   "c": "Haydovchi o'zgarishi mumkin",
+   "w": [
+    "U qisqartirib yoziladi",
+    "U ichki garaj raqami",
+    "Familiya imzo uchun yoziladi"
+   ],
+   "x": "«Haydovchining familiyasi o'zgarishi mumkinligi sababli u avtomobilni ajratish uchun yetarli belgi bo'la olmaydi»"
+  },
+  {
+   "q": "Ko'rik vaqtida aniqlanib, keyin bartaraf etilgan nuqson hujjatda qanday aks ettiriladi?",
+   "c": "Ikkala holat va ikkala sana saqlanadi",
+   "w": [
+    "Yakunda bartaraf etilgan holat yozib qoldiriladi",
+    "Dastlabki yozuv o'rniga keyingi holat yoziladi",
+    "Haydovchining izohiga qarab qayd o'zgartiriladi"
+   ],
+   "x": "«Nuqson tekshiruv vaqtida mavjud bo'lgan, keyin bartaraf etilgan bo'lsa, ikkala holat ham saqlanadi»"
+  },
+  {
+   "q": "Tekshiruv bo'sh kuzovda o'tkazilgan bo'lsa, uning natijasi haqida qaysi fikr to'g'ri?",
+   "c": "Natija aynan bo'sh kuzov sharoitiga tegishli bo'ladi",
+   "w": [
+    "Natija to'liq yuklangan uzoq yo'lga ham tatbiq etiladi",
+    "Natija boshqa bir xil rusumli mashinaga ko'chiriladi",
+    "Natija faol sovitish qurilmasi ishlashini isbotlaydi"
+   ],
+   "x": "«Tekshiruv bo'sh kuzovda o'tkazilsa, natija aynan shu sharoitga tegishli bo'ladi»"
+  },
+  {
+   "q": "Pasportda amal qilish muddati uchun rasmiy tartibda aniq asos bo'lmasa, qanday yo'l tutiladi?",
+   "c": "Taxminiy sana yozilmaydi",
+   "w": [
+    "Ko'rik sanasi takrorlanadi",
+    "Bir yillik muddat yoziladi",
+    "Yuvish sanasi asos qilinadi"
+   ],
+   "x": "«Amal qilish muddati uchun shakl yoki rasmiy tartibda aniq asos bo'lmasa, taxminiy sana yozilmaydi»"
+  },
+  {
+   "q": "Pasportdagi davlat raqamining bitta belgisi mashinadagidan farq qilsa, avvalo nima qilinadi?",
+   "c": "Ro'yxatga olish hujjati tekshiriladi",
+   "w": [
+    "Haydovchi og'zaki izohi olinadi",
+    "Pasportga yangi sana qo'yib beriladi",
+    "Ichki garaj raqami bilan almashtiriladi"
+   ],
+   "x": "«Agar ko'rsatilgan davlat raqamining bitta belgisi mashinadagi belgidan farq qilsa, avval ro'yxatga olish hujjati tekshiriladi»"
+  }
+ ],
+ "004": [
+  {
+   "q": "Ho'l un qopi, suyuqlik sizayotgan go'sht o'rami yoki singan tuxum aniqlansa, avvalo nima qilinadi?",
+   "c": "Ular butun qadoqlardan ajratiladi",
+   "w": [
+    "Ular bezash joyiga o'tkaziladi",
+    "Ularga yangi muddat belgilanadi",
+    "Ular sovitish vitrinasiga qo'yiladi"
+   ],
+   "x": "«Ho'l bo'lib qolgan un qopi, suyuqlik sizayotgan go'sht o'rami yoki singan tuxumlar aniqlansa, ular butun qadoqlardan ajratiladi»"
+  },
+  {
+   "q": "Nima uchun tashqi transport qutisini krem bezatiladigan stol ustida ochish mumkin emas?",
+   "c": "Quti tagidagi iflos ish yuzasiga o'tishi mumkin",
+   "w": [
+    "Krem partiyasining tayyorlash vaqti o'zgaradi",
+    "Qiymalagich ichida avvalgi qoldiq yig'iladi",
+    "Muzdan tushirish suyuqligi stolga oqib boradi"
+   ],
+   "x": "«Tashqi transport qutisini krem bezatiladigan stol ustida ochish qutining tagidagi ifloslikni ish yuzasiga olib kiradi»"
+  },
+  {
+   "q": "Tayyor salatga qo'shiladigan ko'katni qaysi taxtada kesish ifloslanish o'tishiga olib keladi?",
+   "c": "Go'sht maydalangan taxtada",
+   "w": [
+    "Sabzavot yuvilgan idishda",
+    "Biskvit bezatiladigan patnisda",
+    "Alohida ajratilgan toza yuzada"
+   ],
+   "x": "«Salatga qo'shiladigan ko'katni go'sht maydalangan taxtada kesish mahsulotlar o'rtasida ifloslanish o'tishiga olib keladi»"
+  },
+  {
+   "q": "Go'sht qiymalagichning ichki qismlarida oldingi partiya qoldig'i qolmasligi nima uchun muhim?",
+   "c": "Maydalashda ifloslik massa bo'ylab tarqalishi mumkin",
+   "w": [
+    "Qoldiq xamirning saqlash muddatini qisqartirib yuboradi",
+    "Yaroqlilik muddati tuxum po'chog'idan boshlab hisoblanadi",
+    "Muzdan tushirishda suyuqlik idishning chetidan oqib chiqadi"
+   ],
+   "x": "«Maydalash natijasida tashqi yuzadagi ifloslanish massa bo'ylab tarqalishi mumkin»"
+  },
+  {
+   "q": "Qaynatishdan boshqa maqsadga mo'ljallangan tuxum dastlab qanday eritmada ishlanadi?",
+   "c": "Iliq 1–2 foizli soda eritmasida",
+   "w": [
+    "Sovuq 1–2 foizli soda eritmasida",
+    "Iliq 5–6 foizli soda eritmasida",
+    "Iliq suv va sovun bilan idishda"
+   ],
+   "x": "«Qaynatishdan boshqa maqsadga mo'ljallangan tuxumlar dastlab iliq 1–2 foizli soda eritmasida»"
+  },
+  {
+   "q": "Qaynatiladigan tuxumga qanday tartibda ishlov beriladi?",
+   "c": "Birinchi idishda ishlanib, so'ng suv bilan yuviladi",
+   "w": [
+    "Ishlov berilmay, sexdagi idishlarda saqlanadi",
+    "Soda eritmasidan keyin dezinfeksiyalovchi eritmaga solinadi",
+    "Pishirilgandan keyin bezash joyida yuvib olinadi"
+   ],
+   "x": "«Qaynatiladigan tuxumga birinchi idishda ishlov berilib, keyin suv bilan yuviladi»"
+  },
+  {
+   "q": "+2 dan +4 °C haroratda qatlamali xamir qancha muddat saqlanadi?",
+   "c": "24 soat",
+   "w": [
+    "18 soat",
+    "36 soat",
+    "48 soat"
+   ],
+   "x": "«+2 dan +4 °C gacha sharoitda qatlamali xamirga 24 soat»"
+  },
+  {
+   "q": "Ertalab tayyorlangan qatlamali xamir kechqurun bo'laklanib yangi idishga solinsa, muddat qanday hisoblanadi?",
+   "c": "Hisobning boshlanish vaqti o'zgarmaydi",
+   "w": [
+    "Muddat yangi idishga joylashdan boshlanadi",
+    "Ikkinchi smena boshidan muddat sanaladi",
+    "Bo'laklash vaqtidan yangi hisob boshlanadi"
+   ],
+   "x": "«Xamirni kechqurun kichik bo'laklarga ajratib, yangi idishga joylash ushbu hisobning boshlanish vaqtini o'zgartirmaydi»"
+  },
+  {
+   "q": "Ko'rinishidan toza bo'lsa ham, tor krem uchligida nima alohida ko'zdan kechiriladi?",
+   "c": "Uchlikning ichki yuzasi",
+   "w": [
+    "Uchlikning tashqi tomoni",
+    "Krem qopining tashqi yuzasi",
+    "Uchlik turadigan patnis"
+   ],
+   "x": "«Tor uchlik ichidagi qoldiq tashqi tomondan ko'rinmasligi sababli uning ichki yuzasi ham ko'zdan kechiriladi»"
+  },
+  {
+   "q": "Krem dushanba soat 8 da tayyorlanib, tort soat 10 da bezatilsa, tortning 18 soatlik muddati qachon tugaydi?",
+   "c": "Seshanba kuni soat to'rtda",
+   "w": [
+    "Seshanba kuni soat sakkizda",
+    "Seshanba kuni soat o'nda",
+    "Dushanba kuni soat sakkizda"
+   ],
+   "x": "«Krem uchun 24 soat seshanba kuni soat sakkizda, tort uchun 18 soat esa seshanba kuni soat to'rtda tugaydi»"
+  },
+  {
+   "q": "Ko'p tarkibli qandolat mahsulotining saqlash muddatini baholashda qaysi yondashuv to'g'ri?",
+   "c": "Tarkibiy qismlar sharoiti tekshirilib, mahsulot muddati mustaqil hisoblanadi",
+   "w": [
+    "Kremning qolgan barcha vaqti tayyor tortning saqlash muddati qilib olinadi",
+    "Muddat sovitish vitrinasiga qo'yilgan vaqtdan boshlab yangidan hisoblanadi",
+    "Partiya belgisi olib tashlanib, bir xil tortlarga umumiy muddat yoziladi"
+   ],
+   "x": "«Ko'p tarkibli qandolat mahsulotida har bir tarkibiy qismning avvalgi saqlash sharoiti tekshiriladi va tayyor mahsulotga tegishli muddat ham mustaqil hisoblanadi»"
+  }
+ ],
+ "005": [
+  {
+   "q": "Epidemik xavfni aniqlashda ifloslanish manbai va yuqish yo'lidan tashqari nima o'rganiladi?",
+   "c": "Taomni iste'mol qilishi mumkin bo'lgan odamlar guruhi",
+   "w": [
+    "Oshxona xonalarining ro'yxati va ularning maydoni",
+    "Xodimlarning ish jadvali va smenalar almashinuvi",
+    "Iflos idishlar qaytariladigan joyning umumiy sig'imi"
+   ],
+   "x": "«ifloslanish manbai, uning taomga o'tish yo'li va taomni iste'mol qilishi mumkin bo'lgan odamlar guruhi o'rganiladi»"
+  },
+  {
+   "q": "Oshxona ishini kuzatish uchun menyudan bir taom tanlanganda nima aniqlanadi?",
+   "c": "Barcha tarkibiy qismlarining qayerdan kelgani",
+   "w": [
+    "Porsiyalarini qaysi mijozlar iste'mol qilgani",
+    "Tayyorlanadigan xonaning umumiy sig'imi",
+    "Xodimlarning tibbiy ko'rikdan o'tgan sanasi"
+   ],
+   "x": "«Oshxona ishini baholashda menyudan bir taom tanlanib, uning barcha tarkibiy qismlari qayerdan kelgani aniqlanadi»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri ifloslanishni taomga o'tkazuvchi omil sifatida qaraladi?",
+   "c": "Iflos sochiq va oshxona anjomi",
+   "w": [
+    "Kasallik alomatlari bor xodim",
+    "Taomni iste'mol qiluvchi guruh",
+    "Vakolatli sanitariya xizmati"
+   ],
+   "x": "«Iflos qo'l, sochiq, suv yoki oshxona anjomi esa ifloslanishni taomga o'tkazishi mumkin»"
+  },
+  {
+   "q": "Ish vaqtida isitma yoki oshqozon-ichak kasalligi belgisi paydo bo'lgan xodim nima qilishi kerak?",
+   "c": "Ma'muriyatga darhol xabar berib, tibbiy yordamga murojaat qilishi",
+   "w": [
+    "Smena tugaguncha ishlab, keyin ma'muriyatga xabar berib qo'yishi",
+    "Qo'lqop kiyib, tayyor taomni porsiyalagan holda ishlashi",
+    "Iflos idishlarni yig'ish bilan shug'ullanib, smenada qolishi"
+   ],
+   "x": "«Ish vaqtida oshqozon-ichak kasalligi belgilari, isitma yoki boshqa kasallik alomatlari paydo bo'lgan xodim ma'muriyatga darhol xabar berishi va tibbiy yordam uchun murojaat qilishi kerak»"
+  },
+  {
+   "q": "Qo'lqop kiygan xodim pul olib, o'sha qo'lqopda nonni uzatishining oldini nima oladi?",
+   "c": "Vazifalarni ajratish va qo'l gigiyenasini bajarish",
+   "w": [
+    "Rakovina va sovunning mavjudligini qayd etish",
+    "Qo'lqop ustidan sochiqda artib olishni joriy etish",
+    "Kuzatuvni mijozlar kam keladigan paytda o'tkazish"
+   ],
+   "x": "«Vazifalarni ajratish va iflos ish tugagach qo'l gigiyenasini bajarish amaliyotini yo'lga qo'yish bunday aloqani uzadi»"
+  },
+  {
+   "q": "Tiniq ko'rinadigan suv haqida qaysi fikr to'g'ri?",
+   "c": "Tiniqlik mikrobiologik xavfsizlikni tasdiqlamaydi",
+   "w": [
+    "Tiniqlik mikrobiologik jihatdan xavfsizlik belgisidir",
+    "Tiniq suvni idish chayishda tekshirmasa ham bo'ladi",
+    "Tiniq suvdan olingan muz taomlarga xavf tug'dirmaydi"
+   ],
+   "x": "«Suvning tashqi ko'rinishi tiniq bo'lishi uning mikrobiologik jihatdan xavfsizligini tasdiqlamaydi»"
+  },
+  {
+   "q": "Katta hajmdagi pishirilgan taom sovitilayotganda qaysi qismi sekinroq sovishi mumkin?",
+   "c": "Taomning markaziy qismi",
+   "w": [
+    "Taomning chetlari",
+    "Taomning xona havosi",
+    "Taomning bo'laklangan porsiyalari"
+   ],
+   "x": "«Katta hajmdagi taomning markazi chetlariga qaraganda sekin sovishi mumkin»"
+  },
+  {
+   "q": "Idishda qolgan salat ustidan yangi salat solinsa, qanday muammo yuzaga keladi?",
+   "c": "Ikki partiyaning saqlanish tarixi aralashib ketadi",
+   "w": [
+    "Suv tarmog'idagi muammo boshqa taomlarga o'tadi",
+    "Iflos idishlar toza likopchalarga yaqinlashadi",
+    "Sovutkich havosi harorati taom markazini ko'rsatadi"
+   ],
+   "x": "«Tushlikka tayyorlangan salatning bir qismi idishda qolib, ustidan yangi salat solinsa, ikkala partiyaning saqlanish tarixi aralashadi»"
+  },
+  {
+   "q": "Tozalash inventari qaysi vazifa uchun ajratilganini nimadan bilish kerak?",
+   "c": "Belgisi va saqlash joyidan",
+   "w": [
+    "Xona ro'yxati va menyudan",
+    "Xodimning javobi va smenasidan",
+    "Partiya yozuvi va menyu ro'yxatidan"
+   ],
+   "x": "«Tozalash inventari qaysi vazifa uchun ajratilgani belgisi va saqlash joyidan bilinishi kerak»"
+  },
+  {
+   "q": "Bir guruh iste'molchi bir xil ovqatdan keyin bezovtalik bildirsa, shubhali partiyaga nisbatan qanday chora ko'riladi?",
+   "c": "Tarqatish to'xtatilib, muhim ma'lumotlar saqlanadi",
+   "w": [
+    "Qayta ishlov berilib, iste'molchilarga tarqatish davom etadi",
+    "Tashqi ko'rinishi tekshirilib, keyingi smenaga qoldiriladi",
+    "Idishlari yuvilib, partiya yozuvlari yangidan tuziladi"
+   ],
+   "x": "«Shubhali partiyani tarqatish to'xtatilib, tekshiruv uchun muhim ma'lumotlar saqlanadi»"
+  },
+  {
+   "q": "Kasallanish sababini tahlil qilishda faqat bemorlar ko'p tilga olgan taomni tanlash nega yetarli emas?",
+   "c": "Kasallanmagan kishilarning qaysi taomni yegani ham muhim",
+   "w": [
+    "Bemorlarning alomat boshlanish vaqti qayd etilishi shart emas",
+    "Vakolatli sanitariya xizmatiga xabar berish talab etilmaydi",
+    "Laboratoriya xulosasi taom tarkibidan alohida ko'rib chiqiladi"
+   ],
+   "x": "«Bir dasturxonda ovqatlangan, ammo kasallanmagan kishilarning qaysi taomni yegani ham muhim»"
+  }
+ ]
+}

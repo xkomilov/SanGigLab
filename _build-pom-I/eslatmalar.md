@@ -1,0 +1,1 @@
+- 001: "non qo'shilgan tegishli mahsulot uchun 36 soat" me'yori shubhali (manba SanQvaN jadvali bilan solishtirish kerak: panirovka qilingan yarim tayyor mahsulot va non qo'shilgan qiyma kotlet aralashgan bo'lishi mumkin); 48/36 soat raqamlari savolga olinmadi.
