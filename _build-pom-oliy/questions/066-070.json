@@ -1,0 +1,562 @@
+{
+ "066": [
+  {
+   "q": "Paxta tozalash zavodi uchun sanitariya-muhofaza zonasining xavflilik sinfi va o'lchami qanday?",
+   "c": "2-xavflilik sinfi, zona o'lchami 500 metr",
+   "w": [
+    "1-xavflilik sinfi, zona o'lchami 1000 metr",
+    "3-xavflilik sinfi, zona o'lchami 300 metr",
+    "4-xavflilik sinfi, zona o'lchami 100 metr"
+   ],
+   "x": "«Paxta tozalash sanitariya-muhofaza zonasi bo'yicha 2-xavflilik sinfiga kiradi va uning o'lchami 500 metr bo'lishi talab etiladi.»"
+  },
+  {
+   "q": "Paxta changining aholi yashash joyi atmosfera havosidagi eng ko'p bir martalik ruxsat etilgan miqdori qancha?",
+   "c": "0,5 mg/m3 ga teng bo'lgan miqdor",
+   "w": [
+    "2 mg/m3 ga teng bo'lgan miqdor",
+    "4 mg/m3 ga teng bo'lgan miqdor",
+    "6 mg/m3 ga teng bo'lgan miqdor"
+   ],
+   "x": "«Paxta changining aholi yashash joyi atmosfera havosidagi eng ko'p bir martalik ruxsat etilgan miqdori 0,5 mg/m3 ga teng.»"
+  },
+  {
+   "q": "Ish zonasi havosida paxta changining ruxsat etilgan miqdori changdagi qaysi ko'rsatkichga qarab belgilanadi?",
+   "c": "Erkin kremniy dioksidining foiz ulushiga",
+   "w": [
+    "Paxta changidagi zamburug'lar turiga",
+    "Pestitsid qoldiqlarining miqdoriga",
+    "Shamollatish tizimiga kiruvchi havo tezligiga"
+   ],
+   "x": "«Changning miqdori bilan birga undagi erkin kremniy dioksidi ulushi aniqlanadi, chunki ish joyidagi ruxsat etilgan miqdor shu ulushga bog'liq»"
+  },
+  {
+   "q": "Paxta changida kremniy dioksidi 2 dan 10 foizgacha bo'lsa, ish zonasi havosida ruxsat etilgan miqdor qancha?",
+   "c": "4 mg/m3 ga teng miqdor",
+   "w": [
+    "6 mg/m3 ga teng miqdor",
+    "2 mg/m3 ga teng miqdor",
+    "0,5 mg/m3 ga teng miqdor"
+   ],
+   "x": "«Ish zonasi havosida paxta changining ruxsat etilgan miqdori kremniy dioksidi 2 foizdan kam bo'lganda 6 mg/m3, 2 dan 10 foizgacha bo'lganda 4 mg/m3, 10 foizdan ko'p bo'lganda 2 mg/m3 ga teng.»"
+  },
+  {
+   "q": "Paxta va boshqa o'simlik changlarining uzoq ta'siridan qaysi kasallik rivojlanishi mumkin?",
+   "c": "Bronxospastik sindrom bilan kechuvchi bissinoz",
+   "w": [
+    "Allergik reaksiyasiz kechuvchi o'pka tuberkulyozi",
+    "Zamburug'lar keltirib chiqaradigan o'pka infeksiyasi",
+    "Pestitsid qoldiqlaridan kelib chiqadigan zaharlanish"
+   ],
+   "x": "«Paxta, kanop va boshqa o'simlik changlarining uzoq ta'siridan bissinoz, ya'ni bronxospastik sindrom bilan kechadigan kasallik rivojlanishi mumkin»"
+  },
+  {
+   "q": "Paxta zavodida tashkil etilmagan chang manbalariga nima kiradi?",
+   "c": "Ochiq maydonda bajariladigan ishlar",
+   "w": [
+    "Aspiratsiya tizimidan chiqadigan havo",
+    "Pnevmotransport tizimidan chiqadigan havo",
+    "Quritish agentining chiqindi oqimi"
+   ],
+   "x": "«tashkil etilmaganlarga esa ochiq maydondagi ishlar kiradi»"
+  },
+  {
+   "q": "Chang tutgich ishlamay qolganda chang ajratuvchi uskuna bo'yicha qanday talab qo'yiladi?",
+   "c": "Uskuna avtomatik o'chib, tutgich ishga tushguncha boshlanmaydi",
+   "w": [
+    "Uskuna ishlayveradi, chang esa siqilgan havo bilan puflab tozalanadi",
+    "Uskuna ishlayveradi, ishchilarga yopiq ko'zoynaklar berib turiladi",
+    "Uskuna qisqa vaqt to'xtatilib, so'ng tutgichsiz ishga tushiriladi"
+   ],
+   "x": "«chang tutgich ishlamay qolsa uskuna avtomatik o'chadi, tutgich ishga tushirilmaguncha jarayon boshlanmaydi»"
+  },
+  {
+   "q": "Paxta tozalash sexlarining havo quvurlarida changni ishonchli tashish uchun havo tezligi qancha bo'lishi kerak?",
+   "c": "Havo tezligi 20 m/s ga teng bo'lishi",
+   "w": [
+    "Havo tezligi 10 m/s ga teng bo'lishi",
+    "Havo tezligi 12 m/s ga teng bo'lishi",
+    "Havo tezligi 30 m/s ga teng bo'lishi"
+   ],
+   "x": "«Havo quvurlarida changni ishonchli tashish uchun havo tezligi tozalash sexlarida 20 m/s, boshqa sexlarda kamida 18 m/s bo'ladi.»"
+  },
+  {
+   "q": "Paxta zavodida ish joylarini changdan qaysi usulda tozalash lozim?",
+   "c": "Vakuum yordamida yoki nam usulda",
+   "w": [
+    "Siqilgan havo oqimi bilan puflab",
+    "Aspiratsiya havosi bilan puflab",
+    "Pnevmotransport havosi bilan puflab"
+   ],
+   "x": "«Ish joylarini changdan tozalash siqilgan havo bilan puflab emas, vakuum yoki nam usul bilan bajariladi»"
+  },
+  {
+   "q": "Xomashyo bunti va chigit ombori eng yaqin ochiladigan binolardan kamida qancha uzoqlikda joylashtiriladi?",
+   "c": "Kamida 50 metr masofada joylashtiriladi",
+   "w": [
+    "Kamida 10 metr masofada joylashtiriladi",
+    "Kamida 25 metr masofada joylashtiriladi",
+    "Kamida 500 metr masofada joylashtiriladi"
+   ],
+   "x": "«Xomashyo bunti va chigit ombori eng yaqin ochiladigan binolardan kamida 50 metr uzoqlikda joylashtiriladi»"
+  },
+  {
+   "q": "Paxta zavodi yo'llarida issiq va quruq vaqtda changning ikkilamchi ko'tarilishini kamaytirish uchun nima qilinadi?",
+   "c": "Yo'llarga muntazam suv sepiladi",
+   "w": [
+    "Yo'llar siqilgan havo bilan puflanadi",
+    "Yo'llarda xomashyo bunti saqlanadi",
+    "Yo'llarga aspiratsiya havosi beriladi"
+   ],
+   "x": "«Zavod territoriyasidagi yo'llar paxta changidan muntazam tozalanadi, issiq va quruq vaqtda suv sepiladi.»"
+  }
+ ],
+ "067": [
+  {
+   "q": "Ishlab chiqarish ob'ektiga yer ajratish komissiyasida DSENMning qaysi mutaxassislari ishtirok etadi?",
+   "c": "Mehnat gigiyenasi va kommunal gigiyena vrachlari",
+   "w": [
+    "Atmosfera havosi va suv ta'minoti mutaxassislari",
+    "Buyurtmachi va loyihalash tashkiloti mutaxassislari",
+    "Tabiatni muhofaza qilish qo'mitasi mutaxassislari"
+   ],
+   "x": "«Komissiyada DSENMning mehnat gigiyenasi va kommunal gigiyena mutaxassislari ishtirok etadi.»"
+  },
+  {
+   "q": "Ob'ektni loyihalash, qurish va foydalanishga topshirishda yer maydonini tanlash davlat sanitariya nazoratining qaysi bosqichiga tegishli?",
+   "c": "Birinchi, ya'ni yer ajratish bosqichiga",
+   "w": [
+    "Ikkinchi, ya'ni loyiha ekspertizasi bosqichiga",
+    "Uchinchi, ya'ni qurilish jarayonidagi bosqichga",
+    "To'rtinchi, ya'ni davlat qabul komissiyasi bosqichiga"
+   ],
+   "x": "«Yer maydonini tanlash birinchi bosqichga tegishli bo'lib»"
+  },
+  {
+   "q": "Komissiyada mehnat gigiyenasi vrachi nimani gigiyenik jihatdan baholaydi?",
+   "c": "Ishlab chiqarish omillari va mehnat sharoitini",
+   "w": [
+    "Aholi yashash muhitining himoyalanganligini",
+    "Yer osti suvlarining chuqurligi va relyefini",
+    "Muhandislik ta'minoti va loyiha masalalarini"
+   ],
+   "x": "«Birinchisi ishlab chiqarish omillari va ishchilar mehnat sharoitini»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri kommunal gigiyena vrachining vakolatiga kiradi?",
+   "c": "Oqova suvlar hajmi, tarkibi va ularni tozalash",
+   "w": [
+    "Sexdagi shovqin va changning ishchilarga ta'siri",
+    "Ob'ektda ishchilar uchun suv ta'minotini ko'rish",
+    "Ishlab chiqarish quvvati va texnologiyasi tanlovi"
+   ],
+   "x": "«Oqova suvlarning hajmi, tarkibi va ularni tozalash, aholi uchun ichimlik suvi manbalarini muhofaza qilish masalalari ham uning vakolatiga kiradi»"
+  },
+  {
+   "q": "Yer maydonini baholashda yer osti suvlarining chuqurligi qaysi manbadan olinadi?",
+   "c": "Gidrogeologik xizmat ma'lumotlaridan",
+   "w": [
+    "Geodeziya xizmati ma'lumotlaridan",
+    "Meteorologik xizmat ma'lumotlaridan",
+    "Hokimiyat bo'limlari ma'lumotlaridan"
+   ],
+   "x": "«Yer osti suvlarining chuqurligi gidrogeologik xizmatdan»"
+  },
+  {
+   "q": "Sanitariya-muhofaza zonasi 3-xavflilik sinfidagi ob'ekt uchun necha metr bo'ladi?",
+   "c": "3-sinf uchun 300 m",
+   "w": [
+    "3-sinf uchun 500 m",
+    "3-sinf uchun 100 m",
+    "3-sinf uchun 1000 m"
+   ],
+   "x": "«sanitariya-muhofaza zonasi 1-sinf uchun 1000 m, 2-sinf uchun 500 m, 3-sinf uchun 300 m»"
+  },
+  {
+   "q": "Noqulay havo oqimi va ob-havo sharoitida qaysi sinf ob'ektlari joylashtirilmaydi?",
+   "c": "1 va 2-sinfga kiruvchi ob'ektlar",
+   "w": [
+    "3 va 4-sinfga kiruvchi ob'ektlar",
+    "4 va 5-sinfga kiruvchi ob'ektlar",
+    "3 va 5-sinfga kiruvchi ob'ektlar"
+   ],
+   "x": "«noqulay sharoitda 1 va 2-sinfga kiruvchi ob'ektlar joylashtirilmaydi»"
+  },
+  {
+   "q": "Zonani qisqartirish uchun 1 va 2-sinf ob'ektlarida tahlillar kamida qancha muddat o'tkaziladi?",
+   "c": "Kamida ellik kun davomida o'tkaziladi",
+   "w": [
+    "Kamida o'ttiz kun davomida o'tkaziladi",
+    "Kamida o'n kun davomida o'tkaziladi",
+    "Kamida yigirma kun davomida o'tkaziladi"
+   ],
+   "x": "«Tahlillar 1 va 2-sinf uchun kamida ellik kun»"
+  },
+  {
+   "q": "Qaysi holatda sanitariya-muhofaza zonasi kengaytiriladi?",
+   "c": "Tozalash usuli samarasiz bo'lib qolganda",
+   "w": [
+    "Xavflilik sinfi o'zgarishi laboratoriya bilan tasdiqlansa",
+    "Ifloslanishni kamaytiruvchi texnologiya qo'llanganda",
+    "Shovqin ruxsat etilgan miqdordan oshmasligi tasdiqlansa"
+   ],
+   "x": "«yangi turdagi moddalar chiqarilsa yoki tozalash usuli samarasiz bo'lsa zona 10 barobargacha kengaytiriladi»"
+  },
+  {
+   "q": "Sanitariya-muhofaza zonasining qancha foizi xavflilik sinfiga qarab ko'kalamzorlashtiriladi?",
+   "c": "Zonaning 40-60 foizi",
+   "w": [
+    "Zonaning 10-20 foizi",
+    "Zonaning 20-30 foizi",
+    "Zonaning 70-90 foizi"
+   ],
+   "x": "«Zonaning 40-60 foizi xavflilik sinfiga qarab ko'kalamzorlashtiriladi»"
+  },
+  {
+   "q": "Tayyor ob'ektni qabul qiluvchi davlat qabul komissiyasi tarkibiga DSENMdan kim kiritiladi?",
+   "c": "Hududiy bosh vrach yoki uning o'rinbosari",
+   "w": [
+    "Mehnat gigiyenasi vrachining yordamchisi",
+    "Loyihalash tashkilotining vakili yoki rahbari",
+    "Tabiatni muhofaza qilish qo'mitasining vakili"
+   ],
+   "x": "«Qabul komissiyasi tarkibiga hududiy DSENMning bosh vrachi yoki uning o'rinbosari kiritiladi»"
+  }
+ ],
+ "068": [
+  {
+   "q": "Radioelektron korxona ishchilarida uyqu buzilishi, gipotoniya, bradikardiya va ko'rish pasayishining birga uchrashi nimani ko'rsatadi?",
+   "c": "Radiochastotali elektromagnit maydonning surunkali ta'sirini",
+   "w": [
+    "Ultrabinafsha nurlanishning ko'z gavhariga surunkali ta'sirini",
+    "Ish joyidagi doimiy bo'lmagan issiqlik ta'sirini",
+    "Noqulay maishiy sharoit va infeksiyaning ta'sirini"
+   ],
+   "x": "«radiochastotali elektromagnit maydonning surunkali ta'siridan kelib chiqqan kasbiy zararlanishni ko'rsatadi»"
+  },
+  {
+   "q": "Radiochastotalar qaysi chastotalar diapazonini qamrab oladi?",
+   "c": "30 kHz dan 300 GHz gacha diapazonni",
+   "w": [
+    "31,5 Hz dan 8000 Hz gacha diapazonni",
+    "3 Hz dan 30 kHz gacha diapazonni",
+    "300 GHz dan yuqori diapazonni"
+   ],
+   "x": "«Radiochastotalar 30 kHz dan 300 GHz gacha bo'lgan chastotalar diapazonini qamrab oladi.»"
+  },
+  {
+   "q": "Radio to'lqinlarning past darajadagi surunkali ta'siri dastlab qaysi tuzilmalarda o'zgarish hosil qiladi?",
+   "c": "Asab sinapslari va parasimpatik asab tizimida",
+   "w": [
+    "Ko'z gavhari va ko'rish a'zosida",
+    "Qon hujayralari va eritrotsitlar cho'kish tezligida",
+    "Yurak chegaralari va tonlarining eshitilishida"
+   ],
+   "x": "«past darajadagi surunkali ta'sir esa asab sinapslari, parasimpatik asab tizimi va asab hujayralarida o'zgarish hosil qiladi»"
+  },
+  {
+   "q": "Radio to'lqinlar ta'siridagi ishchining elektrokardiogrammasida qanday o'zgarish xos?",
+   "c": "Sinusli bradikardiya va T tishchasining pasayishi",
+   "w": [
+    "Sinusli taxikardiya va T tishchasining balandlashishi",
+    "Yurak urishining tezlashishi va T tishchasining kengayishi",
+    "O'tkazuvchanlikning kuchayishi va T tishchasining oshishi"
+   ],
+   "x": "«Elektrokardiogrammada sinusli bradikardiya, aritmiya, o'tkazuvchanlikning susayishi va T tishchasi amplitudasining pasayishi qayd qilinadi.»"
+  },
+  {
+   "q": "Mikroto'lqinlarning noqulay mehnat sharoitida ko'zga ta'siri natijasida nima rivojlanadi?",
+   "c": "Ko'z gavhari xiralashib, katarakta rivojlanadi",
+   "w": [
+    "Ko'z gavhari sog'lom qolib, o'rtacha asteniya rivojlanadi",
+    "Ko'z gavharida o'zgarish bo'lmay, yengil asteniya rivojlanadi",
+    "Ko'z gavharida o'zgarishsiz vegetativ disfunksiya rivojlanadi"
+   ],
+   "x": "«mikroto'lqinlar ko'zga zarar yetkazuvchi ta'sir ko'rsatadi, ko'z gavhari xiralashadi va katarakta rivojlanadi»"
+  },
+  {
+   "q": "Kasallikning boshlang'ich bosqichi qanday belgilar bilan tavsiflanadi?",
+   "c": "Yengil asteniya yoki o'rtacha vegetativ belgilar",
+   "w": [
+    "Angiodistonik yoki diensefal buzilishlarning ustunligi",
+    "Astenik sindrom va yaqqol vegetativ disfunksiya",
+    "Leykopeniya va trombotsitopeniyaning yaqqol ko'rinishi"
+   ],
+   "x": "«boshlang'ich bosqichda yengil asteniya yoki o'rtacha vegetativ belgilar»"
+  },
+  {
+   "q": "300 MHz-300 GHz diapazonida ish kuni davomidagi energiya ekspozitsiyasining ruxsat etilgan darajasi qancha?",
+   "c": "200 µW/cm2·soatdan oshmasligi kerak",
+   "w": [
+    "1000 µW/cm2·soatdan oshmasligi kerak",
+    "5000 µW/cm2·soatdan oshmasligi kerak",
+    "500 µW/cm2·soatdan oshmasligi kerak"
+   ],
+   "x": "«ish kuni davomidagi energiya ekspozitsiyasi esa 200 µW/cm2·soatdan oshmaydi»"
+  },
+  {
+   "q": "Elektromagnit maydon darajasi o'lchanganda har bir nuqtada o'lchov qanday olib boriladi va baholanadi?",
+   "c": "Uchta mustaqil o'lchovdan eng yuqorisi olinadi",
+   "w": [
+    "Uchta mustaqil o'lchovdan eng pasti olinadi",
+    "Uchta mustaqil o'lchovdan birinchi qiymat olinadi",
+    "Bitta mustaqil o'lchov qiymati hisobga olinadi"
+   ],
+   "x": "«Har bir nuqtada uchta mustaqil o'lchov olinadi va eng yuqori qiymat hisobga olinadi»"
+  },
+  {
+   "q": "O'tirib ishlaydigan operator uchun maydon poldan qaysi balandliklarda o'lchanadi?",
+   "c": "0,5, 1 va 1,2 metr balandliklarda",
+   "w": [
+    "0,5, 1 va 1,7 metr balandliklarda",
+    "0,5, 1 va 1,5 metr balandliklarda",
+    "0,2, 1 va 2 metr balandliklarda"
+   ],
+   "x": "«O'lchov poldan 0,5, 1 va 1,7 metr balandlikda bajariladi, o'tirib ishlaydigan operator uchun 0,5, 1 va 1,2 metrda.»"
+  },
+  {
+   "q": "Radiochastota manbasi bor ish joyida muhandislik-texnik himoyaning asosiy usuli qaysi?",
+   "c": "Nurlanish manbasini ekranlash va to'siq o'rnatish",
+   "w": [
+    "Ishchilarga sedativ va uxlatuvchi dorilar berish",
+    "Ishchilarga vitaminlar va biogen stimulyatorlar berish",
+    "Ishchilarni yiliga bir marta tibbiy ko'rikdan o'tkazish"
+   ],
+   "x": "«Amalda nurlanish manbasini ekranlash, himoya to'siqlari o'rnatish»"
+  },
+  {
+   "q": "Radiochastotali maydon bilan ishlovchilarning davriy tibbiy ko'rigi qanday tartibda o'tkaziladi?",
+   "c": "Yiliga bir marta, terapevt, nevropatolog va okulist ishtirokida",
+   "w": [
+    "Yiliga bir marta, faqat terapevt vrachi ko'rigi ishtirokida",
+    "Ish joylari attestatsiyasida, nevropatolog vrachi ishtirokida",
+    "Ishga qabul qilishda bir marta, okulist vrachi ishtirokida"
+   ],
+   "x": "«Radiochastotali maydon bilan bog'liq ishchilar yiliga bir marta tibbiy ko'rikdan o'tadi va ko'rikda terapevt, nevropatolog hamda okulist qatnashishi shart.»"
+  }
+ ],
+ "069": [
+  {
+   "q": "Elektr payvandlashdan so'ng ikki ishchida ko'z og'rig'i, yoshlanish va qizarish paydo bo'lishi qaysi kasallikni ko'rsatadi?",
+   "c": "Ultrabinafsha ta'siridan kelgan elektroftalmiyani",
+   "w": [
+    "Infraqizil ta'siridan kelgan kataraktani",
+    "Ultrabinafsha ta'siridan kelgan teri zararlanishini",
+    "Ko'rinadigan nurlanishdan kelgan ko'rish pasayishini"
+   ],
+   "x": "«ultrabinafsha nurlanishning ko'zning yuza qatlamlariga ta'siri, ya'ni elektroftalmiyadir»"
+  },
+  {
+   "q": "Elektroftalmiyada ko'zning qaysi qismlari shikastlanadi?",
+   "c": "Shox parda va kon'yunktiva qatlamlari",
+   "w": [
+    "Ko'z gavhari va uning chuqur qatlamlari",
+    "Himoyasiz yuz va qo'lning teri qatlamlari",
+    "Ko'z atrofi va yuzning teri qatlamlari"
+   ],
+   "x": "«Ultrabinafsha nurlanish ko'zning yuza qatlamlarini, ya'ni shox parda va kon'yunktivani shikastlaydi.»"
+  },
+  {
+   "q": "Elektroftalmiya belgilari ta'sirdan keyin odatda qachon paydo bo'ladi?",
+   "c": "Ta'sirdan bir necha soat o'tgach",
+   "w": [
+    "Ta'sirdan bir necha hafta o'tgach",
+    "Ta'sirdan bir necha oy o'tgach",
+    "Ta'sirdan bir necha yil o'tgach"
+   ],
+   "x": "«Belgilar ko'pincha ta'sirdan bir necha soat o'tgach paydo bo'ladi.»"
+  },
+  {
+   "q": "Ultrabinafsha nurlanishning UB-B sohasi qaysi to'lqin uzunligiga to'g'ri keladi?",
+   "c": "UB-B sohasi 280-315 nm oralig'ida",
+   "w": [
+    "UB-B sohasi 200-280 nm oralig'ida",
+    "UB-B sohasi 315-400 nm oralig'ida",
+    "UB-B sohasi 200-400 nm oralig'ida"
+   ],
+   "x": "«UB-A (315-400 nm), UB-B (280-315 nm) va UB-C (200-280 nm) sohalarga bo'linadi»"
+  },
+  {
+   "q": "Elektr yoyining nurlanish intensivligi nimaga qarab o'zgaradi?",
+   "c": "Tok kuchi, yoy uzunligi va metall turiga",
+   "w": [
+    "Ishchining yoshi va avvalgi ko'z kasalliklariga",
+    "Smena davomiyligi va tanaffus vaqtining soniga",
+    "O'lchash balandligi va asbobning turiga"
+   ],
+   "x": "«Nurlanish intensivligi tok kuchi, yoy uzunligi va payvandlanadigan metall turiga qarab o'zgaradi.»"
+  },
+  {
+   "q": "Nurlanish 5 daqiqadan uzoq davom etganda UB-C sohasi bo'yicha qanday talab qo'yiladi?",
+   "c": "Bunday ta'sirga umuman yo'l qo'yilmaydi",
+   "w": [
+    "UB-A kabi 10,0 Vt/m2 gacha ruxsat etiladi",
+    "UB-B kabi 0,01 Vt/m2 gacha ruxsat etiladi",
+    "Qisqa muddatdagi 0,001 Vt/m2 qabul qilinadi"
+   ],
+   "x": "«UB-C sohasida esa bunday ta'sirga yo'l qo'yilmaydi.»"
+  },
+  {
+   "q": "Ish joylarida ultrabinafsha nurlanish intensivligi qanchalik tez-tez nazoratdan o'tkaziladi?",
+   "c": "Yilda kamida bir marta o'tkaziladi",
+   "w": [
+    "Ikki yilda bir marta o'tkaziladi",
+    "Besh yilda bir marta o'tkaziladi",
+    "Uch yilda bir marta o'tkaziladi"
+   ],
+   "x": "«ultrabinafsha nurlanish intensivligi yilda kamida bir marta nazoratdan o'tkaziladi»"
+  },
+  {
+   "q": "Ultrabinafsha nurlanishni o'lchashda qabul qiluvchi qanday joylashtiriladi?",
+   "c": "Nurlanish manbaiga perpendikulyar holda",
+   "w": [
+    "Nurlanish manbaiga parallel holda",
+    "Nurlanish manbaiga teskari holda",
+    "Ish joyining pol sathiga yopishgan holda"
+   ],
+   "x": "«qabul qiluvchi nurlanish manbaiga perpendikulyar qo'yilgan holda bajariladi»"
+  },
+  {
+   "q": "Ultrabinafsha nurlanishning intensivligini o'lchash uchun qaysi asbob qo'llanadi?",
+   "c": "Ko'chma raqamli radiometr qo'llanadi",
+   "w": [
+    "Ko'chma raqamli dozimetr qo'llanadi",
+    "Integrallovchi nurlanish o'lchagich qo'llanadi",
+    "Metrologik tekshirilmagan radiometr qo'llanadi"
+   ],
+   "x": "«Intensivlikni o'lchash uchun ko'chma raqamli radiometr»"
+  },
+  {
+   "q": "Alyuminiy yoki zanglamaydigan po'latni payvandlashda yaqin atrofdagi ishchilar uchun qo'shimcha chora nima?",
+   "c": "Ekran qo'yish va payvandlanadigan buyum yuzasini yopish",
+   "w": [
+    "Tok kuchini va yoy uzunligini oshirib payvandlash",
+    "Yoyni ochiq holatda yondirib, tok kuchini o'zgartirish",
+    "Yaqin atrofdagi ishchilarni tibbiy punktda ro'yxatga qo'yish"
+   ],
+   "x": "«ko'chma yoki o'rnatilgan ekran qo'yiladi va payvandlanadigan buyum yuzasi yopiladi»"
+  },
+  {
+   "q": "Payvandlash uchun maxsus jihozlangan bitta ish joyiga kamida qancha maydon ajratiladi?",
+   "c": "Kamida 3 m2 maydon ajratiladi",
+   "w": [
+    "Kamida 1 m2 maydon ajratiladi",
+    "Kamida 2 m2 maydon ajratiladi",
+    "Kamida 25 m2 maydon ajratiladi"
+   ],
+   "x": "«bitta payvandlash joyiga esa kamida 3 m2 maydon ajratiladi»"
+  }
+ ],
+ "070": [
+  {
+   "q": "Ish smenasida tovush darajasi 5 dBA gacha o'zgarib tursa, bunday shovqin qanday ataladi?",
+   "c": "Vaqt bo'yicha doimiy shovqin deb ataladi",
+   "w": [
+    "Vaqt bo'yicha doimiy bo'lmagan shovqin deb ataladi",
+    "Spektr bo'yicha keng polosali shovqin deb ataladi",
+    "Alohida baholanadigan impulsli shovqin deb ataladi"
+   ],
+   "x": "«bunday shovqin doimiy shovqin deb ataladi»"
+  },
+  {
+   "q": "Ish joyidagi shovqinni doimiy va doimiy bo'lmagan turlarga ajratishning asosiy mezoni nima?",
+   "c": "Ish kuni davomida tovush darajasining o'zgarish miqdori",
+   "w": [
+    "Tovush chastotalarining oktava polosalaridagi kengligi",
+    "Shovqinning tonal yoki impulsli xususiyatga egaligi",
+    "Fon shovqinidan yuqori bo'lgan darajaning ta'sir vaqti"
+   ],
+   "x": "«Tasnifning asosiy mezoni sifatida ish kuni davomida tovush darajasining o'zgarish miqdori olinadi»"
+  },
+  {
+   "q": "Doimiy bo'lmagan shovqin qaysi ko'rsatkich orqali ifodalanadi?",
+   "c": "Ish kuni davomidagi ekvivalent daraja orqali",
+   "w": [
+    "Bitta lahzadagi o'lchangan daraja orqali",
+    "Vaznlangan tovushning maksimal darajasi orqali",
+    "8000 Hz polosadagi tovush bosimi orqali"
+   ],
+   "x": "«ish kuni davomidagi ekvivalent daraja orqali ifodalanadi»"
+  },
+  {
+   "q": "Keng polosali shovqinning ta'rifi qaysi?",
+   "c": "Chastotalari bir oktavadan kengroq oraliqdagi uzluksiz shovqin",
+   "w": [
+    "Darajasi 5 dBA dan ortiq uzluksiz o'zgaruvchi shovqin",
+    "Davriy ishlaydigan jihozlar atrofida uchraydigan shovqin",
+    "Maksimal darajasi alohida baholanadigan impulsli xususiyatli shovqin"
+   ],
+   "x": "«Keng polosali shovqin tovush chastotalari bir oktavadan kengroq oraliqda tarqalgan uzluksiz shovqin hisoblanadi.»"
+  },
+  {
+   "q": "Shovqin darajasi qaysi asbob bilan o'lchanadi?",
+   "c": "1 yoki 2-sinf aniqlikdagi integrallovchi shovqin o'lchagich",
+   "w": [
+    "3 yoki 4-sinf aniqlikdagi integrallovchi shovqin o'lchagich",
+    "Filtrlar bilan jihozlanmagan oddiy tovush o'lchagich",
+    "Bitta lahzadagi ko'rsatkichni o'lchaydigan asbob"
+   ],
+   "x": "«Shovqin darajasi 1 yoki 2-sinf aniqlikdagi integrallovchi yoki integrallovchi-o'rtalashtiruvchi shovqin o'lchagichlar bilan o'lchanadi.»"
+  },
+  {
+   "q": "Shovqinning spektral tarkibini aniqlash uchun asbob nima bilan jihozlanadi?",
+   "c": "Oktava hamda uchdan bir oktava filtrlari",
+   "w": [
+    "Tonal hamda impulsli tovush datchiklari",
+    "Ekvivalent hamda maksimal daraja jadvallari",
+    "Fon shovqini hamda ta'sir vaqti qaydnomalari"
+   ],
+   "x": "«Asboblar oktava va uchdan bir oktava filtrlari bilan jihozlangan bo'lishi kerak»"
+  },
+  {
+   "q": "Laboratoriya tahlili va operatorlik ishlari uchun ruxsat etilgan ekvivalent tovush darajasi qancha?",
+   "c": "60 dBA ga teng ekvivalent daraja",
+   "w": [
+    "50 dBA ga teng ekvivalent daraja",
+    "80 dBA ga teng ekvivalent daraja",
+    "110 dBA ga teng ekvivalent daraja"
+   ],
+   "x": "«Ijodiy, ilmiy va o'qituvchilik ishlari uchun ekvivalent daraja 50 dBA, laboratoriya tahlili va operatorlik ishlari uchun 60 dBA hisoblanadi»"
+  },
+  {
+   "q": "Korxonalarning doimiy ish joylari uchun ruxsat etilgan ekvivalent tovush darajasi qancha?",
+   "c": "80 dBA dan oshmaydigan daraja",
+   "w": [
+    "69 dBA dan oshmaydigan daraja",
+    "125 dBA dan oshmaydigan daraja",
+    "50 dBA dan oshmaydigan daraja"
+   ],
+   "x": "«doimiy ish joylari uchun ruxsat etilgan ekvivalent daraja 80 dBA»"
+  },
+  {
+   "q": "Impulsli shovqinda vaznlangan tovush bosimining eng yuqori darajasi qanchadan oshmasligi kerak?",
+   "c": "137 dBC dan oshmasligi kerak",
+   "w": [
+    "110 dBC dan oshmasligi kerak",
+    "125 dBC dan oshmasligi kerak",
+    "80 dBC dan oshmasligi kerak"
+   ],
+   "x": "«vaznlangan tovush bosimining eng yuqori darajasi esa 137 dBC dan oshmasligi kerak»"
+  },
+  {
+   "q": "Shovqinning tonal yoki impulsli xususiyati tasdiqlansa, jadvaldagi ruxsat etilgan darajalarga qanday tuzatma kiritiladi?",
+   "c": "Darajalar 5 dB ga past qabul qilinadi",
+   "w": [
+    "Darajalar 5 dB ga yuqori qabul qilinadi",
+    "Darajalar 10 dB ga yuqori qabul qilinadi",
+    "Darajalar 10 dB ga past qabul qilinadi"
+   ],
+   "x": "«Tonal yoki impulsli xususiyat tasdiqlansa, jadvaldagi tovush bosimi, tovush va ekvivalent darajalar 5 dB ga past qabul qilinadi.»"
+  },
+  {
+   "q": "Shovqin normadan oshgan hududlarga nisbatan qanday chora ko'riladi?",
+   "c": "Kirish cheklanib, belgilar o'rnatiladi va himoya vositalari beriladi",
+   "w": [
+    "Kirish erkin qoldirilib, o'lchash vaqti texnologik siklga moslanadi",
+    "Ekvivalent daraja o'rniga bitta lahzadagi o'lchov qabul qilinadi",
+    "Ruxsat etilgan darajalar 5 dB ga yuqori qilib qayta belgilanadi"
+   ],
+   "x": "«Shovqin normadan oshgan hududlarga xodimlarning kirishiga yo'l qo'yilmaydi, ogohlantiruvchi belgilar o'rnatiladi va shaxsiy himoya vositalari beriladi.»"
+  }
+ ]
+}
