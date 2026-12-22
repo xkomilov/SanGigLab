@@ -1,0 +1,118 @@
+{
+ "number": 118,
+ "title": "118. Havodan sinama olish, suvli aspirator, elektroaspirator bilan ishlash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havodan sinama olishda aspirator havoni yutuvchi muhit, filtr yoki sorbent orqali ma'lum tezlikda o'tkazuvchi qurilma vazifasini bajaradi. Aspirator turi namuna olish sharoitiga, aniqlanayotgan modda xususiyatiga va xonaning xavfsizlik toifasiga qarab tanlanadi, shu sababli qurilmalar bilan ishlash tartibini bilish natija ishonchliligini belgilaydi, tanlangan qurilma esa aniqlash usulining talablariga mos kelishi kerak [3, 4].",
+    "Ushbu mavzuda aspirator vazifasi, namuna olish tizimining tarkibi, suvli va elektr aspiratorning tuzilishi hamda ishlash tamoyili, changli va gazsimon namunalar olish hamda tezkor usullar ketma-ket bayon etiladi. Shuningdek sarfni nazorat qilish, hajmni normal sharoitga keltirish va natijalarni baholash tartibi yoritiladi hamda har bir bosqichning ahamiyati ko'rsatiladi [1, 3, 4, 5]."
+   ]
+  },
+  {
+   "heading": "Aspirator vazifasi",
+   "content": [
+    "Ish joyi havosidagi kimyoviy moddalarni aniqlashda aspiratsion usul qo'llanadi, unda maxsus yutuvchi muhitdan havo aspirator yordamida o'tkaziladi. Aspirator havoni tortuvchi qurilma hisoblanadi, uning ishi bilan namunadan o'tgan havo hajmi va moddaning yutilish to'liqligi bevosita bog'liq bo'ladi va shu sababli qurilmaning holati namuna olishdan oldin tekshiriladi [3].",
+    "Qurilma sinama olinadigan nuqtada barqaror ishlashi, kerakli sarfni ushlab turishi va havoni noto'g'ri sizdirmasligi kerak. Aks holda hisoblangan konsentratsiya haqiqiy qiymatdan farq qiladi, bunday sinamaning gigiyenik xulosa uchun ahamiyati kamayadi va natijani chegaraviy qiymat bilan to'g'ri solishtirib bo'lmaydi, shu sababli namuna olishdan oldin qurilma va ulanishlar ko'zdan kechiriladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Namuna olish tizimining tarkibi",
+   "content": [
+    "Tizim aspiratordan, havo sarfini ko'rsatuvchi reometrdan, yutuvchi muhit joylangan idish yoki allonjdan, filtr yoki sorbentdan hamda rezina naychalardan iborat bo'ladi. Elektr aspiratori bilan changli havoni tekshirishda reometrli aspirator, allonj, rezina naycha va AFA filtri yig'iladi, barcha qismlar esa o'zaro zich ulanib, havo faqat yutuvchi muhit orqali o'tishi ta'minlanadi [4].",
+    "Qattiq yutuvchi muhitlar allonj va ushlagichlarga, suyuq muhitlar esa Petri, Polejayev, Drexsel yoki Zaytsev kabi maxsus yutish idishlariga joylanadi. Havo bu qurilmalar orqali aspirator yordamida tortiladi, o'tayotgan havo tezligi esa reometr bilan belgilanadi, shu sababli ulanishlarning zichligi tekshiriladi va yutuvchi qatlamni chetlab o'tadigan havo oqimi bo'lmasligi nazorat qilinadi [3]."
+   ]
+  },
+  {
+   "heading": "Suvli aspiratorning tuzilishi va ishlash tamoyili",
+   "content": [
+    "Suvli aspirator elektr energiyasisiz ishlaydigan qurilma bo'lib, unda suv bir idishdan ikkinchisiga oqib o'tganda hosil bo'ladigan siyraklanish havoni yutuvchi idish orqali tortadi. Idishlar sig'imi aniq belgilangan va kalibrlangan bo'lishi lozim, qurilma esa ishga tushirishdan oldin tekshirib ko'riladi, shuningdek idishlarni ulovchi rezina naychalar butun va zich bo'lishi shart [6].",
+    "Qurilma yutuvchi idishga rezina naycha orqali ulanadi va ish davomida suv sathining pasayishi sarf tezligiga ta'sir qilishi mumkinligi hisobga olinadi. Shu sababli suvli aspirator ishlatilganda oqim doimiyligi nazorat qilib boriladi, tizimda sizish yo'qligiga ishonch hosil qilinadi va shunda namunaning vakilligi saqlanadi va o'tgan havo hajmi ishonchli aniqlanadi [6]."
+   ]
+  },
+  {
+   "heading": "Suvli aspirator bilan havo hajmini aniqlash",
+   "content": [
+    "Suvli aspiratorda yutuvchi muhit orqali o'tgan havo hajmi idishdan oqib chiqqan suv hajmiga teng deb qabul qilinadi. Shu sababli o'lchov uchun idishning kalibrlangan sig'imi muhim bo'ladi, oqib chiqqan suv miqdori esa o'lchov silindrida yoki idish shkalasida aniq belgilanadi bu qiymat esa hisoblashning asosiy kattaligi bo'ladi [6].",
+    "Elektr aspiratorida hajm reometr va sekundomer yordamida hisoblanadi, suvli aspiratorda esa oqib chiqqan suv hajmi bo'yicha aniqlanadi. Ikkala holatda ham olingan hajm namuna olish sharoitidagi harorat va bosimga qarab normal holatga keltiriladi va keyin tahlil hisobiga kiritiladi, bunda namuna olishdagi harorat va atmosfera bosimi albatta qayd etiladi [3, 6]."
+   ]
+  },
+  {
+   "heading": "Suvli aspiratorning qo'llanish sohasi",
+   "content": [
+    "Suvli aspirator elektr energiyasidan foydalanmagani sababli portlash xavfi bo'lgan ishlab chiqarish sharoitlarida namuna olish uchun mos keladi. Bunday xonalarda suvli aspirator apparaturasi qo'llanadi, chunki unda uchqun hosil qiluvchi elektr qismlari yo'q va yong'in xavfi kamayadi. Elektr aspiratorlar esa portlash xavfi bo'lmagan xonalarda ishlatiladi, shuning uchun qurilmani tanlash xonaning toifasiga bog'liq [6].",
+    "Namuna olish uchun mo'ljallangan qurilmada havo sarfi butun namuna olish vaqti davomida doimiy bo'lishi talab qilinadi. Suvli aspiratorda namuna hajmi idish sig'imi bilan cheklanadi, shuning uchun katta hajmli yoki uzoq davom etadigan namunalarda elektr aspiratori qulayroq hisoblanadi va aspirator ishlashi davomida suv sathi nazorat qilinadi [3, 6]."
+   ]
+  },
+  {
+   "heading": "Elektroaspiratorning tuzilishi",
+   "content": [
+    "Elektroaspirator elektr yuritkichli nasosdan iborat bo'lib, tarmoqqa ulanganda havoni tortadi. Reometr o'tayotgan havo tezligini ko'rsatadi, reometr tiqini yordamida sarf kerakli qiymatga sozlanadi. Asbob namuna olish tizimiga rezina naychalar bilan ulanadi, ish davomida esa qurilmaning bir tekis sarf bilan ishlashi reometr ko'rsatkichi bo'yicha nazorat qilinadi va ulanishlar zich ekanligi tekshiriladi [4].",
+    "Elektroaspirator changli havodan namuna olishda, suyuq yutuvchi muhitlar va qattiq sorbentlar bilan ishlashda keng qo'llanadi. U ish joyi havosidagi chang va gazsimon zararli moddalarni aniqlash uchun mo'ljallangan, shuning uchun asbobning pasporti va kalibrlash holati namuna olishdan oldin tekshiriladi hamda tarmoqqa ulanish ishonchliligi ko'zdan kechiriladi hamda reometr tozaligi nazorat qilinadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Elektroaspirator bilan ishlash tartibi",
+   "content": [
+    "Avval tizim yig'iladi va filtr yoki yutuvchi muhitli allonj tekshirish nuqtasiga, ishchining nafas olish zonasiga o'rnatiladi. Keyin reometr tiqini yordamida aspirator orqali so'riladigan havo tezligi sozlanadi. Shundan so'ng asbob elektr manbaiga ulanadi va yoqiladi, bunda asbob xodimning ishiga xalaqit bermasligi kerak, reometr ko'rsatkichi esa ish davomida kuzatib boriladi [4].",
+    "Namuna olish boshlanish vaqti qayd etiladi, belgilangan vaqt davomida havo tortiladi, so'ng aspirator o'chiriladi va yutuvchi qism ehtiyotkorlik bilan ajratiladi. Namuna olish sharoitlari maxsus shakldagi hisobot varaqasiga yoziladi, shu bilan namunaning kelib chiqishi va hisob uchun zarur ma'lumotlar rasmiylashtiriladi, shuningdek nuqta joylashuvi va namuna olish vaqti ham yoziladi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Changli havodan namuna olish",
+   "content": [
+    "Ish joyi havosidagi chang gravimetrik usulda aniqlanadi. Buning uchun elektroaspirator va oldindan tortilgan AFA-V turidagi aerozol filtri ishlatiladi, namuna olish vaqti kamida o'n daqiqa, havo aspiratsiyasi esa daqiqasiga kamida yigirma litr bo'lishi tavsiya etiladi, shu bilan filtrda tarozida tortishga yetarli massa to'planadi va o'lchash xatosi kamayadi [5].",
+    "Filtr namuna olishdan oldin va keyin analitik tarozida tortiladi, massalar farqi o'tgan havo hajmiga bo'linib, chang konsentratsiyasi mg/m3 hisobida topiladi. Natija chang turi uchun belgilangan chegaraviy qiymat bilan solishtiriladi, tarkibida kremniy ikki oksidi bor chang esa fibrogen sifatida baholanadi va natijalar sana, nuqta va asbob yozib qo'yilgan hisobotga kiritiladi [2, 3, 4, 5]."
+   ]
+  },
+  {
+   "heading": "Gaz va bug'larning sinamalarini olish",
+   "content": [
+    "Bug' va gazlar suyuq yutuvchi muhitga o'tkaziladi, buning uchun yutish idishi aniqlanayotgan modda uslubida ko'rsatilgan eritma bilan to'ldiriladi. Masalan, anilin bug'i kislotali eritmali Polejayev yutgichi orqali aspirator yordamida o'tkazilib, namunadagi miqdori keyinchalik fotokolorimetrik usulda aniqlanadi, bunda eritma hajmi, havo o'tkazish tezligi va namuna olish vaqti oldindan belgilanib, tajriba davomida o'zgartirilmaydi [3].",
+    "Namuna hajmi va havo o'tish tezligi aniqlanayotgan kimyoviy moddani aniqlash uslubiy tavsiyasida belgilanadi, tezlik reometr yordamida o'rnatiladi. Yutuvchi muhitdagi moddani aniqlash usuli esa moddaning ruxsat etilgan darajasining yarmini aniqlay oladigan darajada sezgir bo'lishi shart va tahlil jarayonida hisoblash uchun zarur barcha ma'lumotlar tartib bilan yozib boriladi [3, 1]."
+   ]
+  },
+  {
+   "heading": "Tezkor usullar",
+   "content": [
+    "Tezkor usullar aniqlash sezgirligi yetarli bo'lmagani sababli, tezkor ma'lumot kerak bo'lgan hollarda qo'llanadi, ya'ni o'tkir kasbiy zaharlanish sababini aniqlashda yoki moddaning havoda bor-yo'qligini bilishda. Ular maxsus reaktiv qog'ozlar, eritma rangi shkalasi yoki indikator naychalar asosida ishlaydi, indikator naychalar bilan ishlashda esa havo UG-1 asbobi yoki AM-5 aspiratori yordamida tortiladi [3].",
+    "Indikator naychalar bilan ishlaganda naychaning ikkala payvandlangan uchi sindiriladi, u UG-1 asbobiga yoki AM-5 mikroaspiratoriga o'rnatiladi va kerakli hajmdagi havo naychadan o'tkaziladi. Rangi o'zgargan qismning uzunligi naychalar qutisidagi shkalaga solishtirilib, modda miqdori aniqlanadi, natijada qisqa vaqt ichida taxminiy konsentratsiya haqida ma'lumot olinadi va u keyingi aniq o'lchashlarni rejalashtirishga xizmat qiladi [3]."
+   ]
+  },
+  {
+   "heading": "Sarfni nazorat qilish va kalibrlash",
+   "content": [
+    "Namuna olishda havo sarfi butun vaqt davomida doimiy bo'lishi kerak, shuning uchun reometr ko'rsatkichlari boshida, jarayonda va oxirida tekshiriladi. Suvli aspirator idishlari va reometr oldindan kalibrlangan bo'lishi, o'lchov vositalari esa sinovdan o'tgan bo'lishi kerak, nazorat natijalari esa jurnalda saqlanadi va keyingi ishlar uchun asos bo'ladi [3, 6].",
+    "Hajmni noto'g'ri baholash xatosi rezina naychalardagi sizish, reometrdagi ifloslanish va o'tgan havo tezligining o'zgarishi tufayli yuzaga keladi. Natijaning umumiy xatosi ± 25 foizdan oshmasligi kerakligi sababli, qurilma holati muntazam nazorat qilinadi, nosoz qurilma bilan olingan namuna esa ishonchsiz hisoblanib, ta'mirlangandan so'ng qayta olinadi, sarfni esa yangi namunadan oldin qayta sozlash lozim [1, 3]."
+   ]
+  },
+  {
+   "heading": "Hajmni normal sharoitga keltirish",
+   "content": [
+    "Kimyoviy moddalarning havodagi ruxsat etilgan miqdori harorat yigirma daraja va bosim 760 mm simob ustuni bo'lgan sharoit uchun belgilangan. Shu sababli boshqa sharoitda olingan namuna hajmi tuzatish koeffitsientiga ko'paytirilib, normal sharoitga keltiriladi, natijada o'lchangan konsentratsiyani chegaraviy qiymat bilan to'g'ri solishtirish mumkin bo'ladi va bu hisob doimo bayonnomada aks ettiriladi [3, 5].",
+    "Hisoblashda namunaning normal sharoitdagi hajmi sarf, namuna olish vaqti va tuzatish koeffitsienti ko'paytmasidan topiladi. Namuna olish vaqtida harorat va atmosfera bosimini qayd etib borish zarur, chunki ular yo'q bo'lsa, tuzatishni to'g'ri hisoblab bo'lmaydi, ayniqsa issiq faslda va yuqori balandlikdagi joylarda bu farq muhim ahamiyatga ega [3, 4]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Natija eng yuqori bir martalik va smena bo'yicha o'rtacha ruxsat etilgan chegaraviy konsentratsiya bilan solishtiriladi va xulosa bayonnomaga kiritiladi. Namuna zaharli moddalar uchun o'n besh daqiqa, fibrogen aerozollar uchun o'ttiz daqiqa davomida olinadi, smena davomida kamida uchta namuna yig'iladi, o'lchash sharoitlari esa alohida qayd etiladi [1, 2].",
+    "Namuna olish tugagach aspirator o'chiriladi, yutuvchi idish ajratiladi va uning ichidagi suyuqlik probirkaga solinadi. Tekshiruv natijalari asosida havo holatini yaxshilash chora-tadbirlari ishlab chiqiladi, natijalar esa nuqtalar va sharoitlar to'g'risidagi ma'lumotlar bilan birga hisobotga kiritilib, ish beruvchiga rasmiy ravishda yetkaziladi, bu ma'lumotlar keyingi nazorat bilan solishtirish uchun ham saqlanadi [3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Havodan sinama olishda suvli aspirator elektr jihozi ishlatib bo'lmaydigan joylarda va hajmni suv bo'yicha o'lchash uchun, elektroaspirator esa reometr nazoratida changli va gazsimon sinamalarni olish uchun qo'llanadi. Ishonchli natija barqaror sarf, aniq hajm, normal sharoitga keltirish va tasdiqlangan usul bilan ta'minlanadi va natijalar bayonnomada rasmiylashtiriladi [1, 3, 4, 5, 6]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 12.1.005-88. Mehnat xavfsizligi standartlari tizimi. Ish zonasi havosiga qo'yiladigan umumiy sanitariya-gigiyena talablari. Moskva: Standartinform, 2005. xayrullokomilov.uz/kutubxona, material ID 1032.",
+  "SanPiN RUz № 0294-11. Ish zonasi havosidagi zararli moddalarning ruxsat etilgan chegaraviy konsentratsiyalari (PDK) gigiyenik normativlari. Toshkent, 2011. xayrullokomilov.uz/kutubxona, material ID 697.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. Toshkent, 2009. xayrullokomilov.uz/kutubxona, material ID 1309.",
+  "Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi (L.A. Ponomareva umumiy tahririda). Toshkent tibbiyot akademiyasi, Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325.",
+  "SanQvaN № 0029-22. Ipak yigirish korxonalari uchun sanitariya-gigiyena talablari. 2022. xayrullokomilov.uz/kutubxona, material ID 776.",
+  "SSSR Bosh davlat sanitariya vrachi tasdiqlagan (12.01.1976). 1401-76-son uslubiy ko'rsatmalar. Sanoat korxonalarida sanitariya-kimyoviy tekshiruvlar. 1976. meganorm.ru/Data2/1/4293754/4293754639.htm."
+ ]
+}

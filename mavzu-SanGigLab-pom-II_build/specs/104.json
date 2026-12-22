@@ -1,0 +1,103 @@
+{
+  "number": 104,
+  "title": "104. Go'sht va go'sht mahsulotlarini organoleptik, kimyoviy jihatdan tekshirish.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Go'sht va go'sht mahsulotlarini tekshirish ularning yangiligi va iste'molga yaroqliligini aniqlashga qaratilgan bo'lib, organoleptik baholash va kimyoviy tahlilni o'z ichiga oladi. Go'sht oqsilga boy tez buziladigan mahsulot bo'lgani uchun uni sifatsiz yoki yangiligi shubhali holda iste'molga chiqarish ovqatdan zaharlanish xavfini oshiradi, shu sababli tekshiruv qat'iy ketma-ketlikda va yagona usullar bilan bajariladi [1, 2, 5].",
+        "Ushbu mavzuda organoleptik tekshiruvning tartibi va ko'rsatkichlari, bulyonni baholash, yangilik darajasini aniqlash, kimyoviy tahlilning ammiak, peroksidaza va uchuvchan yog' kislotalari bo'yicha usullari, kolbasa mahsulotlarida osh tuzi va nitritni aniqlash hamda sanitariya nazorati masalalari ketma-ket ko'rib chiqiladi, shuningdek natijalarni sanitariya jihatidan baholash tartibi yoritiladi [1, 2, 3, 4, 5]."
+      ]
+    },
+    {
+      "heading": "Tekshiruvning bosqichlari",
+      "content": [
+        "Go'sht yangiligi avval organoleptik usul bilan, ya'ni sezgi a'zolari yordamida baholanadi, bunda har bir olingan sinama alohida tahlil qilinadi. Natija shubhali bo'lsa, go'shtga kimyoviy va mikroskopik tahlil o'tkaziladi, chunki faqat tashqi belgilar chuqur o'zgarishlarni to'liq aks ettirmasligi mumkin, bu tartib tez va arzon bo'lib, ommaviy nazoratda birinchi bosqich vazifasini bajaradi [1].",
+        "Organoleptik ko'rsatkichlarning biror bittasi bo'yicha ham yangilik shubhali deb topilgan go'sht kimyoviy va mikroskopik tekshiruvga yuboriladi. Organoleptik va kimyoviy natijalar bir-biriga zid kelsa, yangi olingan sinamalarda takroriy kimyoviy tahlil o'tkaziladi va uning natijasi yakuniy hisoblanadi, bunda laboratoriya xulosasi mahsulotning iste'molga yaroqliligi haqida yakuniy qaror uchun asos bo'ladi [1]."
+      ]
+    },
+    {
+      "heading": "Organoleptik tekshiruv ko'rsatkichlari",
+      "content": [
+        "Organoleptik tekshiruv tashqi ko'rinish va rangni, konsistensiyani, hidni, yog' va paylarning holatini hamda bulyonning tiniqligi va xushbo'yligini aniqlashni nazarda tutadi. Bu ko'rsatkichlar birgalikda baholanadi, chunki alohida olingan belgi yangilikni to'liq tavsiflamaydi va xato xulosaga olib kelishi mumkin, shuning uchun tekshiruvchi barcha ko'rsatkichlarni ketma-ket va bir xil sharoitda baholaydi [1].",
+        "Tekshiruv uchun laboratoriya tarozisi, go'sht qiymalagich, elektr suv hammomi, qaychi, o'lchov silindri, soat oynasi, shisha tayoqchalar, konussimon kolba, filtr qog'ozi va distillangan suv kerak bo'ladi. Qiymalagich teshiklarining diametri 2 mm bo'lishi talab etiladi, bu bulyon uchun bir jinsli sinama olish imkonini beradi, bundan tashqari bulyon uchun qaynayotgan suv hammomi va o'lchov idishlari ham ishlatiladi [1]."
+      ]
+    },
+    {
+      "heading": "Tashqi ko'rinish va rang",
+      "content": [
+        "Tushaning tashqi ko'rinishi va rangi tashqi ko'rik bilan, mushaklarning rangi esa chuqur qatlamlardagi yangi kesimda aniqlanadi. Yangi go'shtda och pushti yoki och qizil rangli quruq qobiq bo'ladi, mushak kesimi esa biroz nam bo'lib, filtr qog'ozida nam dog' qoldirmaydi, shu tariqa sirt va chuqur qatlamlardagi o'zgarishlar alohida baholanadi [1].",
+        "Mushak rangi turga bog'liq: mol go'shtida och qizildan to'q qizilgacha, cho'chqa go'shtida och pushtidan qizilgacha, qo'y go'shtida qizildan olcha qizilgacha, qo'zi go'shtida pushti rangda bo'ladi. Shubhali go'sht ba'zi joylarda nam, biroz yopishqoq va qoraygan, yangi bo'lmagan go'sht esa shilimshiq yoki mog'or bilan qoplangan bo'ladi, muzdan eritilgan go'shtdan kesim yuzasiga mushak suyuqligi oqib chiqishi mumkin [1]."
+      ]
+    },
+    {
+      "heading": "Konsistensiyani aniqlash",
+      "content": [
+        "Konsistensiya tushaning yangi kesimida barmoq bilan yengil bosib hosil qilingan chuqurchaning tekislanish tezligi bo'yicha baholanadi. Yangi go'shtda kesim zich va elastik bo'lib, chuqurcha tezda tekislanadi, bu mushak tolalari tuzilishining saqlanganini bildiradi, mushak tolalari esa zich va elastik holatda qoladi, shu sababli baholash tez va aniq o'tadi [1].",
+        "Yangiligi shubhali go'shtda kesim kamroq zich va elastik bo'ladi, chuqurcha sekin, ya'ni bir daqiqa ichida tekislanadi. Yangi bo'lmagan go'sht shalpang bo'lib, barmoq izidan hosil bo'lgan chuqurcha umuman tekislanmaydi, muzdan eritilgan go'shtda esa yog' yumshoq va bo'shashgan bo'ladi, bunday belgilar chuqur o'zgarishlar boshlanganini bildiradi va qo'shimcha tahlilni talab qiladi [1]."
+      ]
+    },
+    {
+      "heading": "Hidni aniqlash",
+      "content": [
+        "Hid avval tusha yoki sinamaning sirt qatlamida, so'ngra toza pichoq bilan kesilgandan keyin darhol chuqur qatlamlarda aniqlanadi. Bunda ayniqsa suyakka tegib turgan mushak to'qimasining hidiga e'tibor beriladi, chunki buzilish aynan shu joydan boshlanadi, hid baholash eng sezgir belgi bo'lgani sababli sinama ochilgach darhol o'tkaziladi [1].",
+        "Yangi go'sht o'ziga xos, har bir turga mos hidga ega bo'ladi. Yangiligi shubhali go'shtda sal nordon yoki eskirgan hid sezilsa, yangi bo'lmagan go'shtda nordon, qo'lansa yoki chirigan hid seziladi va bunday mahsulot iste'molga yaroqsiz hisoblanadi, bunday go'sht sotuvga chiqarilmaydi, chunki bu belgilar chuqur parchalanish jarayonini ko'rsatadi [1]."
+      ]
+    },
+    {
+      "heading": "Yog' va paylarning holati",
+      "content": [
+        "Yog'ning holati tushada sinama olish paytida aniqlanadi: uning rangi, hidi va konsistensiyasi baholanadi. Mol yog'i oq, sarg'ish yoki sariq, qattiq bo'lib, ezilganda uvalanadi; cho'chqa yog'i oq yoki och pushti, yumshoq va elastik; qo'y yog'i oq va zich bo'ladi, yog' holati yangilikni baholashda qo'shimcha belgi bo'lib xizmat qiladi [1].",
+        "Yangi go'shtning yog'ida sassiq yoki taxir hid bo'lmaydi, shubhali go'shtda esa kulrang-xira tus, yengil sassiqlik va barmoqqa yopishish kuzatiladi. Paylar yangi go'shtda elastik va zich, bo'g'im yuzalari silliq va yaltiroq, yangi bo'lmagan go'shtda esa yumshagan, kulrang va shilimshiq bilan qoplangan bo'ladi, paylarning holati esa bo'g'imlardagi o'zgarishlarni aniqroq ko'rsatadi [1]."
+      ]
+    },
+    {
+      "heading": "Bulyonni tekshirish",
+      "content": [
+        "Bulyon uchun sinama 2 mm teshikli qiymalagichdan o'tkaziladi, 20 g qiyma konussimon kolbaga solinib, 60 sm3 distillangan suv quyiladi, aralashtiriladi, soat oynasi bilan yopilib, qaynayotgan suv hammomiga qo'yiladi. Bu usul go'sht parchalanish mahsulotlarini suvga o'tkazib, ularni sezish imkonini beradi, sinama massasi tarozida 0,2 g dan oshmaydigan xatolik bilan tortiladi [1].",
+        "Bulyonning hidi 80-85 darajagacha qizdirish paytida kolbadan chiqayotgan bug'dan aniqlanadi. Tiniqlikni baholash uchun 20 sm3 bulyon diametri 20 mm bo'lgan 25 sm3 li silindrga quyilib, ko'z bilan qaraladi: yangi go'shtda bulyon tiniq va xushbo'y, shubhali go'shtda tiniq yoki xira, yangi bo'lmaganda xira, ko'p parchali va o'tkir sassiq bo'ladi, natija belgilar majmuasi bo'yicha baholanadi [1]."
+      ]
+    },
+    {
+      "heading": "Ammiak va ammoniy tuzlarini aniqlash",
+      "content": [
+        "Parranda go'shtining kimyoviy tahlilida ammiak va ammoniy tuzlari Nessler reaktivi bilan aniqlanadi: ammiak bu reaktiv bilan sariq-qo'ng'ir rangli merkuramoniy yodid hosil qiladi. Sinamadan 5 g qiyma 20 sm3 suvga solinib, 15 daqiqa uch marta chayqatilgan holda saqlanadi va filtrlanadi, reaktiv tayyorlash uchun kaliy yodid, simob xlorid va kaliy gidroksid ishlatiladi [2].",
+        "Probirkadagi 1 sm3 so'rimga 10 tomchi reaktiv qo'shiladi va rang hamda tiniqlik o'zgarishi kuzatiladi. So'rim yashil-sariq tusga kirib tiniqligini saqlasa yoki sal xiralashsa, go'sht yangi; to'q sariq tus va ko'p cho'kma shubhali yangilikni, tez katta parchalar cho'kishi esa yangi emasligini bildiradi, reaksiya natijasi jami o'zgarishlarga qarab baholanadi va taqqoslash uchun nazorat sinamasi olinadi [2]."
+      ]
+    },
+    {
+      "heading": "Peroksidaza va uchuvchan yog' kislotalari",
+      "content": [
+        "Parranda go'shtida peroksidaza reaksiyasi benzidin bilan o'tkaziladi: ferment vodorod peroksid ishtirokida benzidinni oksidlab, ko'k-yashil rang beradi. Probirkadagi 2 sm3 so'rimga 5 tomchi benzidinning spirtli eritmasi va 2 tomchi vodorod peroksid qo'shiladi; yangi go'shtda ko'k-yashil rang 1-2 daqiqada to'q jigarrangga o'tadi, ferment faolligi go'sht yangi bo'lganda saqlanadi, buzilishda esa pasayadi [2].",
+        "Ko'k-yashil rang paydo bo'lmasa yoki darhol jigarrang tus hosil bo'lsa, go'sht yangi emas. Bu sinama suvda suzuvchi parrandalar va jo'jalarda o'tkazilmaydi. Uchuvchan yog' kislotalari suv bug'i bilan haydab olinib, kaliy gidroksid eritmasi bilan titrlanadi va nisbatan yog'siz parranda go'shtida aniqlanadi, bu tahlillar ammiak sinamasi bilan birga yangilik haqidagi xulosani mustahkamlaydi [2]."
+      ]
+    },
+    {
+      "heading": "Kolbasa mahsulotlarida osh tuzi",
+      "content": [
+        "Pishirilgan, yarim dudlangan, xom dudlangan va boshqa kolbasalarda, sosiska, jigarli kolbasa va dudlangan mol, qo'y hamda cho'chqa go'shti mahsulotlarida osh tuzi Mor yoki Folgard usuli bilan aniqlanadi. Munozarali holatlarda Folgard usuli qo'llanadi, sinama esa qobiqdan tozalanib, qiymalagichdan ikki marta o'tkaziladi, bu usullar oziq-ovqat sanoati laboratoriyalarida va davlat nazorati laboratoriyalarida keng qo'llanadi [3].",
+        "Mor usulida 5 g qiyma 100 sm3 distillangan suvda 40 daqiqa aralashtirib turilib so'rim olinadi, filtrat esa kaliy xromat ishtirokida kumush nitrat eritmasi bilan to'q sariq rang paydo bo'lguncha titrlanadi. Tayyorlangan qiyma shisha bankada sovuq joyda saqlanadi, titrlash natijasidan osh tuzining massa ulushi foizda hisoblanadi [3]."
+      ]
+    },
+    {
+      "heading": "Nitritni aniqlash va sanitariya nazorati",
+      "content": [
+        "Nitrit go'sht mahsulotlarida N-(1-naftil)-etilendiamin va sulfanilamid bilan fotokolorimetrik yoki ko'z bilan, shuningdek Gris reaksiyasi asosida aniqlanadi. Birinchi usul munozarali baholashda ishlatiladi, sinama kolbasa mahsulotlari, mol, qo'y, cho'chqa va parranda go'shti, konservalar hamda tuzlama eritmalardan olinadi, nitritni aniqlash mahsulot xavfsizligini nazorat qilishda muhim ahamiyatga ega [4].",
+        "Sanitariya qoidalariga muvofiq tayyor go'sht mahsulotida natriy nitrit miqdori 100 g mahsulotga 3-5 mg bo'lishi, go'shtni tuzlashda esa eritma 2,5 foizdan oshmasligi lozim. Quruq nitritni mahsulotga to'g'ridan-to'g'ri qo'shish mumkin emas, u qulflangan holda alohida saqlanadi va laboratoriyada eritma tayyorlanadi, nitrit eritmasini ishlatish va sarflash maxsus jurnallarda hisobga olib boriladi [5]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Go'sht va go'sht mahsulotlarini tekshirish organoleptik baholashdan boshlanadi, shubhali natijada ammiak, peroksidaza va uchuvchan yog' kislotalari bo'yicha kimyoviy hamda mikroskopik tahlil o'tkaziladi. Kolbasa mahsulotlarida osh tuzi va nitrit miqdori aniqlanib, natijalar sanitariya qoidalari bilan solishtiriladi va yangilik hamda xavfsizlik haqida xulosa chiqariladi, shu sababli tekshiruv qat'iy ketma-ketlikda va yagona usullar bilan bajariladi [1, 2, 3, 4, 5]."
+      ]
+    }
+  ],
+  "references": [
+    "GOST 7269-79. Go'sht. Namuna olish usullari va yangilikni aniqlashning organoleptik usullari. Standartinform, 2006. xayrullokomilov.uz/kutubxona, material ID 959.",
+    "GOST 7702.1-74. Parranda go'shti. Go'sht yangiligini kimyoviy va mikroskopik tahlil qilish usullari. [nashr yili faylda ko'rsatilmagan]. xayrullokomilov.uz/kutubxona, material ID 961.",
+    "GOST 9957-73. Kolbasa mahsulotlari va cho'chqa, qo'y, mol go'shtidan mahsulotlar. Osh tuzini aniqlash usullari. Standartinform, 2009. xayrullokomilov.uz/kutubxona, material ID 965.",
+    "GOST 8558.1-78. Go'sht mahsulotlari. Nitritni aniqlash usullari. Standartinform, 2010. xayrullokomilov.uz/kutubxona, material ID 962.",
+    "SanQvaN 0036-22. Go'sht va go'sht mahsulotlarini qayta ishlash korxonalariga qo'yiladigan sanitariya-gigiyena talablari. Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining 2022-yil 18-noyabrdagi 31-sonli qarori bilan tasdiqlangan. lex.uz/docs/6309222; xayrullokomilov.uz/kutubxona, material ID 896, 2022."
+  ]
+}

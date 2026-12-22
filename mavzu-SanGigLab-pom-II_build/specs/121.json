@@ -1,0 +1,122 @@
+{
+ "number": 121,
+ "title": "121. Biologik moddalarga sarf bo'lgan kislorodni (BPK) ni aniqlash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Biokimyoviy kislorod sarfi, ya'ni BPK suvdagi organik moddalarning mikroorganizmlar ta'sirida oksidlanishi uchun sarflanadigan kislorod miqdorini ifodalaydi va suv obyektlari hamda oqova suvlarning organik ifloslanish darajasini baholashda eng ko'p qo'llanadigan sanitariya ko'rsatkichlaridan biri hisoblanadi. Uning qiymati suv sifati va tozalash samaradorligi haqida to'g'ri xulosa chiqarishga imkon beradi [1, 3].",
+    "Ushbu mavzuda BPK tushunchasi, uning gigiyenik ahamiyati, aniqlash prinsipi, suyultirish suvi va namunani tayyorlash, titrimetrik hamda amperometrik usullar, natijani hisoblash va tekshirish shartlari, suv obyektlari uchun ruxsat etilgan qiymatlar va oqova suvlarni tozalashda BPKning o'rni ketma-ket bayon etiladi. Har bir bo'limda amaliy talablar izchil yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "BPK tushunchasi",
+   "content": [
+    "Muayyan vaqt birligi ichida suyuqlikning birlik hajmidagi organik ifloslantiruvchilarni biokimyoviy oksidlash uchun sarf bo'ladigan kislorod miqdori kislorodga bo'lgan biokimyoviy talab, ya'ni BPK deb ataladi. U mg/l yoki mgO2/dm3 birligida o'lchanadi, qiymat qancha katta bo'lsa, suv organik moddalar bilan shuncha ko'p ifloslangan hisoblanadi, shuningdek u organik ifloslanishning bevosita o'lchovi hisoblanadi [3].",
+    "Oqova suvlarning organik moddalar bilan ifloslanish darajasi aerob mikroorganizmlar ta'sirida organik ifloslantiruvchilarning oksidlanishi uchun zarur bo'lgan kislorod miqdoriga bog'liq. Shu sababli BPK suvning o'z-o'zini tozalash qobiliyatini va suv havzasidagi kislorod rejimiga tushadigan yukni ifodalovchi umumlashtirilgan ko'rsatkich sifatida qo'llanadi, shuningdek u tozalash inshootlariga tushadigan yukni hisoblashda ham ishlatiladi [3]."
+   ]
+  },
+  {
+   "heading": "Gigiyenik ahamiyati",
+   "content": [
+    "Suv obyektlarining ifloslanish darajasi organoleptik va sanitar-toksikologik ko'rsatkichlar bilan birga kislorodga bo'lgan biokimyoviy va kimyoviy ehtiyoj, erigan kislorod va permanganat oksidlanish bo'yicha baholanadi. BPK ning yuqori qiymati suvda organik moddalar ko'pligini, erigan kislorod esa kamayishini bildiradi, shuningdek ularning birgalikdagi tahlili suv obyektining sanitariya holatini to'liq ko'rsatadi, shu sababli ko'rsatkichlar alohida emas, majmua sifatida baholanadi [1].",
+    "Organik ifloslanish suvda mikroorganizmlar ko'payishiga, kislorod tanqisligiga va suvning hidi hamda ta'mi yomonlashishiga olib keladi. Shu bois BPK suv obyektlariga oqova suv tashlashni sanitariya nazoratiga olishda, suvdan foydalanish toifasini belgilashda va tozalash inshootlari samaradorligini baholashda doimiy ko'rsatkich sifatida aniqlanadi, shuningdek natijalar dalolatnomaga kiritiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Aerob jarayonlar va oksidlanish",
+   "content": [
+    "Oqova suvlar tarkibidagi organik moddalar aerob mikroorganizmlar ta'sirida biokimyoviy oksidlanadi va bu jarayonda erigan kislorod sarflanadi. Azotli birikmalar esa kislorod yetarli bo'lganda nitrifikatsiyaga uchrab, ammoniy tuzlari avval nitritlarga, so'ngra nitratlarga oksidlanadi, kislorod kam bo'lsa teskari jarayon, ya'ni denitrifikatsiya boshlanadi, shuning uchun BPK oqova suvdagi ifloslantiruvchi moddalarning biologik tozalanish imkoniyatini ham ko'rsatadi [3].",
+    "BPK asosan organik moddalarning oksidlanishiga sarflangan kislorodni tavsiflaydi, shuning uchun aniqlash sharoitida mikroorganizmlar faolligi saqlanishi va suvda kislorod yetarli bo'lishi shart. Suvda kislorod tugab qolsa, o'lchov haqiqiy organik yukni aks ettirmaydi, shu sababli suyultirish darajasi to'g'ri tanlanadi va tahlil sharoiti jurnalga yozib boriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Aniqlash prinsipi",
+   "content": [
+    "Besh sutkalik BPK, ya'ni BPK5 suv namunasining 20 plus-minus 1 daraja haroratda besh sutka davomida qorong'ida va havo kirishisiz inkubatsiya qilinishi paytida sarflangan kislorod miqdoriga teng. U inkubatsiyadan oldingi va keyingi erigan kislorod konsentratsiyalarining farqi sifatida hisoblanadi, shuning uchun besh sutkalik qiymat xalqaro amaliyotda ham keng qo'llaniladi [2].",
+    "Erigan kislorod inkubatsiyadan oldin va keyin ikki usulning biri bilan o'lchanadi: Vinkler bo'yicha yodometrik titrlash yoki erigan kislorod analizatori yordamida amperometrik o'lchash. Qorong'ida saqlash suvdagi suv o'tlari fotosinteziga yo'l qo'ymaydi va natijani kislorod ajralishi buzmaydi, shu sababli sharoit qat'iy saqlanadi, shuningdek namuna idishlari toza va zich yopiladigan bo'lishi lozim [2]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va tayyorlash",
+   "content": [
+    "Suv obyektlarida erigan kislorod ko'rsatkichi uchun yilning istalgan davrida soat 12 dan oldin olingan namuna ishlatiladi, chunki kunduzgi fotosintez kislorod miqdorini oshiradi. Namuna olishda havo pufakchalari qolmasligi, idish to'liq to'ldirilishi va namuna iloji boricha tez tahlilga topshirilishi kerak, shuningdek namuna idishi zich yopiladi [1, 2].",
+    "Inkubatsiya oldidan namuna aerlangan suyultirish suvi bilan aralashtiriladi, bir qismida erigan kislorod darhol o'lchanadi, ikkinchi qismi esa havo kirmaydigan idishda 20 darajada qorong'ida saqlanadi. Namunaning olingan joyi, vaqti va tashqi ko'rinishi haqidagi dastlabki ma'lumotlar tahlil jurnaliga yoziladi, shuning uchun natija aniq namunaga bog'lanadi, shuningdek tahlil sanasi va ijrochi ham yoziladi [2]."
+   ]
+  },
+  {
+   "heading": "Suyultirish suvi",
+   "content": [
+    "BPK5 qiymati taxminan 5-6 mg/dm3 dan yuqori bo'lishi kutilsa, namuna aerlangan suyultirish suvi bilan suyultiriladi. Suyultirish suvi tarkibida fosfat buferi, magniy sulfat, kalsiy xlorid va temir xlorid bo'ladi, bu mikroorganizmlar uchun zarur oziq elementlarni va barqaror muhitni ta'minlaydi, shuningdek suyultirish suvining o'zida ham kislorod sarfi nazorat qilinadi [2].",
+    "Suyultirish darajasi kutilayotgan BPK ga qarab tanlanadi: 2, 5, 10 yoki 20 baravar suyultirish qo'llanadi. Namunalar bir necha suyultirishda parallel qo'yiladi, shu bilan kamida bittasida kislorod sarfi va qoldig'i tekshirish shartlariga javob beradi, natija esa suyultirish koeffitsientini hisobga olib hisoblanadi, shuningdek parallel tajribalar natijaning takrorlanuvchanligini tekshirishga imkon beradi [2]."
+   ]
+  },
+  {
+   "heading": "Titrimetrik usul",
+   "content": [
+    "Titrimetrik usul Vinkler bo'yicha yodometrik aniqlashga asoslangan: erigan kislorod marganets tuzi va ishqoriy yodid yordamida bog'lanadi, so'ng muhit kislotalanib, ajralgan yod natriy tiosulfat eritmasi bilan titrlanadi. Titrlash sarfi erigan kislorod miqdoriga to'g'ri proporsional bo'ladi, shuningdek reaktivlar toza va sifatli bo'lishi shart, chunki ular titrlash natijasini belgilaydi, shuning uchun reaktivlar muddati tekshiriladi [2].",
+    "Birinchi o'lchash namuna tayyorlangandan so'ng darhol, ikkinchisi besh sutkalik inkubatsiyadan keyin bajariladi, ikkala qiymat farqi BPK5 ni beradi. Titrimetrik usulda aniqlash chegarasi 0,5 mg/dm3 atrofida bo'lib, uning afzalligi oddiy laboratoriya jihozlari bilan bajarilishi va natijaning ishonchliligidir, shuningdek natijalar parallel tahlillarning o'rtachasi sifatida beriladi va tahlil jurnalida saqlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Amperometrik usul",
+   "content": [
+    "Amperometrik usulda erigan kislorod maxsus analizator yordamida to'g'ridan-to'g'ri o'lchanadi, bunda namuna inkubatsiyadan oldin va keyin tekshiriladi. Bu usul tez bajariladi, ko'p miqdordagi namunalarni ketma-ket tahlil qilish imkonini beradi va titrlash reagentlarini talab etmaydi, shuningdek usul inkubatsiya shishalarining ichida o'lchashga imkon beradi va ishlarni tezlashtiradi [2].",
+    "Analizator elektrodining to'g'ri ishlashi uchun uni muntazam kalibrlash va membranani tekshirish zarur, aks holda kislorod ko'rsatkichlari buziladi. Ikkala usulda ham o'lchash davomida namuna harorati bir xil bo'lishi va havo bilan aralashmasligi lozim, chunki harorat kislorod eruvchanligini o'zgartiradi, shuningdek asbobning ko'rsatkichi titrimetrik usul bilan vaqti-vaqti bilan solishtiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Hisoblash va tekshirish shartlari",
+   "content": [
+    "BPK5 inkubatsiyadan oldingi va keyingi erigan kislorod konsentratsiyalari farqi sifatida mgO2/dm3 birligida hisoblanadi, suyultirilgan namunalarda esa suyultirish darajasi hisobga olinadi. Natija to'g'ri deb hisoblanishi uchun besh sutkadan keyin suvda kamida 3 mg/dm3 kislorod qolishi kerak, shuningdek ikkala o'lchash bir xil usulda bajarilishi lozim, shunda xato kelib chiqishining oldi olinadi [2].",
+    "Bundan tashqari, inkubatsiya davomida kislorod sarfi kamida 2 mg/dm3 bo'lishi talab etiladi, aks holda suyultirish darajasi o'zgartirilib, tahlil qaytariladi. Bunday shartlar juda yuqori suyultirishdan kelib chiqadigan xatoni va kislorod butunlay sarflanib qolishini oldini oladi, shuning uchun natijani tanlashda ular tekshiriladi, shuningdek tahlil jurnalida bu shartlarning bajarilgani yoziladi [2]."
+   ]
+  },
+  {
+   "heading": "O'lchash diapazoni",
+   "content": [
+    "Amaldagi usul BPK5 ning 1,00 dan 120 mg/dm3 gacha qiymatlarini aniqlashga imkon beradi. Past qiymatlarda, ya'ni toza suv obyektlarida suyultirish talab etilmaydi, yuqori qiymatlarda, masalan, ishlab chiqarish oqova suvlarida esa suyultirish bosqichma-bosqich o'tkaziladi, shuningdek diapazon laboratoriya aniqlash chegarasi bilan belgilanadi, shu sababli juda past qiymatlar ehtiyotkorlik bilan baholanadi [2].",
+    "Diapazondan tashqari natijalar uchun tahlil boshqa suyultirish bilan takrorlanadi. Hisobotda natija mgO2/dm3 birligida, inkubatsiya muddati va harorati bilan birga ko'rsatiladi, chunki muddat boshqacha bo'lsa, qiymatlar o'zaro solishtirilmaydi va noto'g'ri xulosaga sabab bo'ladi, shuningdek natija uchun o'lchash xatosi ham ko'rsatilishi mumkin, shuning uchun hisobotda barcha parametrlar to'liq beriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Suv obyektlari uchun ruxsat etilgan qiymatlar",
+   "content": [
+    "Yer usti suv obyektlarida BPK ning ruxsat etilgan qiymati harorat 20 darajadan oshmaganda suvdan foydalanishning birinchi kategoriyasi uchun 3 mgO2/dm3, ikkinchi kategoriyasi uchun 6 mgO2/dm3 dan oshmasligi kerak. Bu qiymatlar oqova suvlarni tashlashda suv obyektidagi sifatni saqlashning asosiy chegarasi hisoblanadi, shuningdek boshqa kategoriya ko'rsatkichlari alohida qo'llanadi [1].",
+    "Erigan kislorod yilning istalgan davrida soat 12 dan oldin olingan namunada birinchi kategoriya uchun kamida 6, ikkinchi kategoriya uchun kamida 4 mg/dm3 bo'lishi lozim, kislorodning kimyoviy sarfi esa 15 va 30 mgO2/dm3 dan oshmaydi. Shu sababli BPK erigan kislorod va kimyoviy sarf bilan birgalikda baholanadi [1]."
+   ]
+  },
+  {
+   "heading": "Ifloslanish darajasini baholash",
+   "content": [
+    "Yer usti suv obyektlarining ifloslanish darajasi BPK bo'yicha toifalarga bo'linadi: birinchi guruh obyektlarda 3,0 gacha qiymat ruxsat etilgan, 3,1-5,0 o'rtacha ruxsat etilgan, 5,1-7,0 me'yordan yuqori, 7,0 dan yuqori esa me'yordan juda yuqori ifloslanishni bildiradi, shuning uchun BPK boshqa ko'rsatkichlar bilan bog'lab ko'riladi va xulosa kompleks chiqariladi [1].",
+    "Ikkinchi guruh obyektlar uchun mos oraliqlar 6,0 gacha, 6,1-8,0, 8,1-10,0 va 10,0 dan yuqori qiymatlardir. Bu baholash BPK ni boshqa ko'rsatkichlar, ya'ni kimyoviy ehtiyoj, erigan kislorod va koli-indeks bilan birga talqin qilishni talab etadi, shu sababli yakuniy xulosa kompleks chiqariladi, shuningdek natija dalolatnomaga kiritiladi [1]."
+   ]
+  },
+  {
+   "heading": "Oqova suvlar va tozalash samaradorligi",
+   "content": [
+    "Oqova suvlarda BPK laboratoriyada aniqlanadi, hisob-kitobda esa kanalizatsiyadan foydalanuvchi bir kishi hisobiga sutkada taxminan 40 g BPK to'g'ri keladi deb olinadi. Konsentratsiya bir kishiga to'g'ri keladigan miqdorning 1000 ga ko'paytmasini suv sarfiga, ya'ni sutkada litr hisobidagi me'yorga bo'lish bilan topiladi, shuningdek bu hisob tozalash inshootining kerakli samaradorligini aniqlash uchun asos bo'ladi [3].",
+    "Mexanik tozalash natijasida oqova suvdagi erimagan ifloslantiruvchilar taxminan 60 foizga, BPK esa 20 foizga kamayadi, kimyoviy usulda BPK 80 foizgacha kamayishi mumkin. Tozalangan suvning BPK qiymati suv obyektiga tashlashda ruxsat etilgan darajadan oshmasligi kerak, shuning uchun nazorat muntazam o'tkaziladi, shuningdek tozalash samaradorligi kirish va chiqishdagi BPK farqi bilan baholanadi [3]."
+   ]
+  },
+  {
+   "heading": "Amaliy ahamiyati",
+   "content": [
+    "BPK ni muntazam aniqlash suv obyektlariga tushayotgan organik yukni nazorat qilish, tozalash inshootlarining ishini baholash va ifloslanish manbasini topish imkonini beradi. Natija vaqt bo'yicha solishtirilganda ifloslanish dinamikasi ko'rinadi va profilaktik tadbirlar o'z vaqtida rejalashtiriladi, shuningdek tozalash inshootlari ishining buzilishi erta aniqlanadi, shu bilan aholi salomatligiga xavf oldindan kamayadi [1, 3].",
+    "Aniq natija olish uchun namuna to'g'ri olinishi, aniqlash sharoiti saqlanishi va tekshirish shartlari bajarilishi zarur. Laboratoriya tajribasi natijaning kislorod rejimi va suv sifati bo'yicha boshqa ko'rsatkichlar bilan birga baholanishini, shu bilan sanitariya xulosasi asosli bo'lishini ko'rsatadi, shuning uchun natijalar tahlil jurnalida saqlanadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Biologik moddalarga sarf bo'lgan kislorod, ya'ni BPK suvdagi organik moddalarning oksidlanishiga ketadigan kislorod miqdori bo'lib, besh sutka davomida 20 darajada qorong'ida inkubatsiyadan oldingi va keyingi erigan kislorod farqi bilan titrimetrik yoki amperometrik usulda aniqlanadi. Natija suv obyektlari uchun 3 va 6 mgO2/dm3 ruxsat etilgan qiymatlar bilan solishtiriladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 22-noyabrdagi 26-son qarori. 0083-24-son SanQvaN. Yer osti va yer usti suv obyektlarini muhofaza qilish bo'yicha sanitariya qoidalari, normalari va gigiyena normativlari. 2024. xayrullokomilov.uz/kutubxona, material ID 656.",
+  "RD 52.24.420-2019. Suvlarda biokimyoviy kislorod sarfi. Titrimetrik va amperometrik usullar bilan o'lchash metodikasi. Rosgidromet, 2019. meganorm.ru/mega_doc/norm/metodika/1/rd_52_24_420-2019_rukovodyashchiy_dokument_biokhimicheskoe.html",
+  "Tabiiy va oqova suv sifatini baxolash va tozalash asoslari. O'quv qo'llanma. [yili faylda ko'rsatilmagan]. xayrullokomilov.uz/kutubxona, material ID 1335."
+ ]
+}

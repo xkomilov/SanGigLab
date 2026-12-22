@@ -1,0 +1,108 @@
+{
+  "number": 102,
+  "title": "102. Changni miqdoriy aniqlash.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Changni miqdoriy aniqlash ishchi zonasi havosining changlanganligini mg/m3 birligida baholash imkonini beradi va mehnat gigiyenasi nazoratining asosiy amallaridan biri hisoblanadi. Chang tog'-kon, metallurgiya, un sanoati, qurilish va qishloq xo'jaligida uchraydi, shu sababli uning konsentratsiyasi kasbiy pnevmokoniozlarning oldini olishda belgilovchi ko'rsatkich bo'ladi, bunda natija ish joyining gigiyenik bahosiga asos bo'ladi [1, 2, 3].",
+        "Ushbu mavzuda ishlab chiqarish changining ta'rifi va gigiyenik xususiyatlari, organizmga ta'siri, tortish (gravimetrik) usulining jihozlari va bajarilish tartibi, natijani hisoblash, ruxsat etilgan konsentratsiyalar bilan taqqoslash, nazorat davriyligi, dispersligini aniqlash hamda profilaktika choralari ketma-ket ko'rib chiqiladi, shuningdek natijalarni sanitariya jihatdan baholash va xulosa chiqarish tartibi ham yoritiladi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Ishlab chiqarish changi tushunchasi",
+      "content": [
+        "Ishlab chiqarish changi texnologik jarayonda qattiq jismlarning maydalanishidan hosil bo'ladigan va ma'lum vaqt havoda muallaq turadigan mayda qattiq zarrachalardir. Chang aerodinamik tizim bo'lib, dispersion muhit havo, dispers faza esa qattiq zarrachalardan iborat bo'lgani uchun uni aerozol deb ham yuritiladi, bu tushuncha changni gigiyenik nazorat qilishning asosini tashkil etadi [3].",
+        "Changlanganlik texnologik uskunalarning tez eskirishiga, mahsulot sifatining pasayishiga va qimmatbaho xomashyoning behuda sarflanishiga olib keladi. Havoga tarqalgan chang deraza va yoritgich armaturalarini ifloslantirib, yorug'likni kamaytiradi va ishlab chiqarish muhitining umumiy sanitariya holatini yomonlashtiradi, shu sababli changga qarshi kurash gigiyenik va iqtisodiy ahamiyatga ega, bu holat ishchilar salomatligiga ham salbiy ta'sir ko'rsatadi [3]."
+      ]
+    },
+    {
+      "heading": "Changning gigiyenik xususiyatlari",
+      "content": [
+        "Changning gigiyenik jihatdan muhim xususiyatlariga zarrachalar kattaligi, solishtirma og'irligi, shakli, kimyoviy tarkibi, eruvchanligi, elektr zaryadlanganligi, portlash xavfi, radioaktivligi va allergenligi kiradi. Zarrachalar o'lchami changning havoda uzoq muallaq turishini va o'pka yuzasiga yetib borishini belgilaydi, kimyoviy tarkib esa biologik faollikni aniqlaydi, shu sababli baholashda bu xususiyatlar majmuasi birgalikda hisobga olinadi [3].",
+        "Eng xavfli changlar tarkibida kremniy ikki oksidi (SiO2) bo'lganlaridir, erkin kristall kremniy oksidi va kvars changi esa eng agressiv fibrogen chang hisoblanadi. Suvda va to'qima suyuqliklarida eriydigan zararsiz chang o'pkadan tez chiqib ketadi, zaharli eruvchan chang esa qonga tez so'rilib, organizmga umumiy ta'sir ko'rsatadi [1, 3]."
+      ]
+    },
+    {
+      "heading": "Changning organizmga ta'siri",
+      "content": [
+        "Chang nafas yo'llariga tushib, o'pkada to'planadi va tarkibiga qarab nafas a'zolarining xos va noxos kasalliklarini keltirib chiqaradi. Xos kasalliklarga silikoz, silikatozlar, metallokoniozlar, aralash va organik chang pnevmokoniozlari kiradi, ularning kelib chiqishi ish joyi havosidagi chang miqdoriga bevosita bog'liq bo'ladi, shu sababli ish joyi havosidagi chang tarkibi doimiy nazorat qilinadi [3].",
+        "Nafas a'zolaridan tashqari chang teri va ko'zga ham ta'sir qiladi: so'gallar, follikulitlar, konyunktivitlar va shox parda yallig'lanishi kuzatiladi. Bronxit, traxeit, pnevmoniya, sil va o'pka saratoni xavfi ortadi, shu sababli changni baholashda faqat massa emas, kimyoviy tarkib va zarracha o'lchami ham hisobga olinadi, shu tufayli kasbiy xavf darajasini oldindan aniqlash mumkin [3]."
+      ]
+    },
+    {
+      "heading": "Miqdoriy aniqlash usullari",
+      "content": [
+        "Gigiyenik tadqiqotlarda changning miqdori asosan mg/m3 birligida aniqlanadi, chunki ruxsat etilgan konsentratsiyalar aynan shu birlikda belgilangan. Asosiy usul tortish (gravimetrik) usuli bo'lib, u ma'lum hajmdagi changli havoni massasi oldindan aniq o'lchangan filtr orqali o'tkazib, filtrda ushlangan chang massasini hisoblashga asoslanadi, shu sababli turli korxonalar va turli vaqtdagi natijalarni o'zaro taqqoslash mumkin bo'ladi [1, 3].",
+        "Qo'shimcha sanash usuli bir sm3 havodagi zarrachalar sonini maxsus kameralar yoki A3-5 asbobi yordamida aniqlaydi. Natijani baholash uchun tasdiqlangan me'yor mavjud emasligi sababli bu usul amalda juda kam qo'llanadi, shu bois chang nazorati asosan tortish usuli bilan olib boriladi, bu ko'rsatkich changning dispersligi haqida ham ma'lumot beradi [3]."
+      ]
+    },
+    {
+      "heading": "Kerakli asbob va jihozlar",
+      "content": [
+        "Chang ushlash uchun turli filtrlar ishlatiladi: elektr zaryadlangan matodan tayyorlangan AFA filtrlari keng qo'llanadi, oddiy filtr qog'ozi va yog'sizlantirilgan paxtadan ham foydalanish mumkin. Filtr allonj deb ataluvchi moslamada ushlab turiladi, havo esa aspirator yordamida filtr orqali tortiladi, filtr turini tanlashda uning ushlab qolish xususiyatlari va tozaligiga e'tibor beriladi [3].",
+        "Tahlil uchun filtrni ushlab turuvchi allonj, havo tortuvchi elektr aspirator, o'tayotgan havo hajmini ko'rsatuvchi reometr va analitik tarozi zarur bo'ladi. Uskunalar ishdan oldin tekshiriladi, shu tufayli tortish usulining xatoligi kamayadi va natijalar turli vaqt hamda turli korxonalar o'rtasida taqqoslanadigan bo'ladi, shuningdek aspiratorning havo o'tkazish tezligi aniqlanib, sozligiga ishonch hosil qilinadi [3]."
+      ]
+    },
+    {
+      "heading": "Namuna olish joyi va davomiyligi",
+      "content": [
+        "Namuna ishchining nafas olish zonasida, eng xarakterli ish joylarida olinadi; bir xil uskuna yoki bir xil amallar bajariladigan joyda nazorat tanlab, xona markazida va chetida joylashgan ayrim ish joylarida o'tkaziladi. Ish zonasi pol yoki maydondan ikki metr balandlikkacha bo'lgan fazo hisoblanadi, doimiy ish joyi esa ishchi vaqtining yarmidan ko'pini o'tkazadigan joydir [1, 2].",
+        "Fibrogen ta'sirli aerozollar uchun bir nuqtadagi namuna olishning jami vaqti 30 daqiqani tashkil etadi. Smena davomida yoki texnologik jarayonning ayrim bosqichlarida bir nuqtada kamida uchta namuna ketma-ket olinadi, fibrogen aerozollarda esa bitta namuna ham yetarli, ko'p sonli namuna esa tasodifiy tebranishlarni kamaytirib, natijani ishonchli qiladi [2]."
+      ]
+    },
+    {
+      "heading": "Aniqlash tartibi",
+      "content": [
+        "Avval toza filtr analitik tarozida tortilib, massasi yozib qo'yiladi. So'ng aspirator, allonj va rezina naydan tizim yig'iladi, filtrli allonj nazorat nuqtasida ishchining nafas olish zonasiga o'rnatiladi va aspirator elektr manbaiga ulanadi; havo o'tkazish tezligi reometr yordamida belgilanadi va bu hajmni to'g'ri hisoblash uchun zarur [3].",
+        "Chang uchun filtr orqali o'tayotgan havo tezligi 10 l/min dan kam bo'lmasligi tavsiya etiladi. Namuna olingach, changli filtr qayta tortiladi va massalar farqi aniqlanadi; bu farq o'tkazilgan havodagi chang massasini ko'rsatadi va keyingi hisoblash uchun asos bo'lib, natijaning ishonchliligini belgilaydi, tizim germetikligi va tezlikning barqarorligi esa nazorat qilinadi [3]."
+      ]
+    },
+    {
+      "heading": "Changlanganlikni hisoblash",
+      "content": [
+        "Changlanganlik X = (m2 - m1) x 1000 / V20 formulasi bilan mg/m3 da hisoblanadi. Hisoblashda m1 namuna olinishidan oldingi toza filtr massasi, m2 namuna olingandan keyingi changli filtr massasi (mg), V20 esa filtrdan o'tkazilgan havoning normal sharoitga moslangan hajmi bo'lib, litrlarda ifodalanadi, natija esa kub metrga qayta hisoblanadi [3].",
+        "Havoning moslangan hajmi V20 aspirator tezligini namuna olish vaqtiga ko'paytirib, so'ng harorat va bosim bo'yicha tuzatma koeffitsiyentiga ko'paytirish yo'li bilan topiladi. Olingan natija ruxsat etilgan konsentratsiya bilan solishtirilib, ish joyi havosining changlanganligi bo'yicha gigiyenik xulosa tuziladi va ish sharoiti baholanadi, hajmni normal sharoitga keltirish natijaning to'g'riligi uchun muhimdir [3]."
+      ]
+    },
+    {
+      "heading": "Ruxsat etilgan konsentratsiyalar",
+      "content": [
+        "Chang kimyoviy tarkibiga qarab me'yorlanadi va bir necha moddadan iborat changda eng zararli qism bo'yicha norma olinadi. Tarkibida erkin kristall kremniy oksidi bo'lgan changlar fibrogen deb ataladi: 70 foizdan ortiq SiO2 bo'lsa, eng yuqori bir martalik konsentratsiya 3, smenalik o'rtacha 1 mg/m3 ni tashkil etadi [1].",
+        "SiO2 miqdori 10 dan 70 foizgacha bo'lganda eng yuqori bir martalik konsentratsiya 6, smenalik o'rtacha 2 mg/m3 ni, 2 dan 10 foizgacha bo'lganda smenalik o'rtacha 4 mg/m3 ni tashkil etadi. Kremniy oksidi 2 foizdan kam bo'lgan un va yog'och changi uchun smenalik o'rtacha 6 mg/m3 belgilangan [1]."
+      ]
+    },
+    {
+      "heading": "Smenalik o'rtacha konsentratsiya va nazorat davriyligi",
+      "content": [
+        "Fibrogen ta'sirli aerozollar uchun ruxsat etilgan konsentratsiya smenalik o'rtacha qiymat sifatida qo'llanadi. Smenalik o'rtacha konsentratsiya shaxsiy nazorat asboblari yoki alohida o'lchashlarning vaqt bo'yicha o'rtacha qiymati asosida aniqlanadi, tekshiruv smena davomiyligining kamida 75 foizini va kamida uch smenani qamrab oladi, shu tariqa o'rtacha qiymat smena davomidagi haqiqiy ta'sirni aks ettiradi [1, 2].",
+        "Nazorat davriyligi zararli moddaning xavflilik sinfiga bog'liq: I sinf uchun 10 kunda kamida bir marta, II sinf uchun oyda bir marta, III va IV sinflar uchun har chorakda bir marta o'tkaziladi. Ruxsat etilgan darajaga muvofiqlik aniqlangan bo'lsa, III va IV sinflar uchun yilda bir marta nazorat qilish ham mumkin [2]."
+      ]
+    },
+    {
+      "heading": "Chang dispersligini aniqlash",
+      "content": [
+        "Dispersligini aniqlash uchun changli filtrdan chang preparati tayyorlanadi: filtrning chang o'tirgan tomoni predmet oynasiga qo'yilib, qaynayotgan aseton bug'iga tutiladi, filtr eriydi va zarrachalar oynaga yopishib qoladi. Hosil bo'lgan preparat mikroskop stolchasiga qo'yilib, okulyarga o'rnatilgan o'lchagich yordamida ko'riladi, bu preparat chang zarrachalarini mikroskop ostida sanash imkonini beradi [3].",
+        "Okulyar o'lchagich yordamida 100 ta chang zarrachasining o'lchami aniqlanadi. Zarrachalar 5 mikrongacha, 5-10 mikron va 10 mikrondan yirik uch guruhga bo'linib, har bir guruhning ulushi foizda hisoblanadi va xulosa yoziladi, shu tufayli zarrachalarning o'pkaga yetib borish ehtimolini baholash mumkin bo'ladi, bunday ulush changning nafas yo'llarida o'tishi haqida fikr yuritishga yordam beradi [3]."
+      ]
+    },
+    {
+      "heading": "Profilaktika choralari",
+      "content": [
+        "Chang omilining salbiy ta'sirini kamaytirish uchun texnologik jarayonni takomillashtirish, uskunalar germetikligini ta'minlash, jarayonlarni mexanizatsiyalash va avtomatlashtirish kabi texnikaviy choralar qo'llanadi. Sanitariya-texnik choralar chang hosil bo'lishini kamaytirish, sanitariya himoya zonasini belgilash va samarador ventilyatsiya o'rnatishni o'z ichiga oladi, bu choralar changning manbasini cheklashga va ish joyiga tushishining oldini olishga qaratilgan [3].",
+        "Tibbiy-profilaktik tadbirlar havo holatini nazorat qilish, ishga olishdan oldin va ish davomida tibbiy ko'riklar o'tkazish, maxsus ingalyatoriyalar tashkil etish va to'g'ri ovqatlanishdan iborat. Bu choralar majmua holida qo'llanganda changga oid kasalliklarning oldini olish samarasi sezilarli darajada oshadi, ishchilar salomatligi shu tariqa to'liqroq muhofaza qilinadi [3]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Ishchi zonasi havosidagi chang filtrga yig'ilib, tortish usuli bilan mg/m3 birligida aniqlanadi va kremniy oksidi miqdoriga qarab belgilangan ruxsat etilgan konsentratsiya bilan taqqoslanadi. Namunani nafas olish zonasida to'g'ri olish, yetarli havo hajmini o'tkazish va dispersligini aniqlash changli omilni to'liq baholash imkonini beradi [1, 2, 3]."
+      ]
+    }
+  ],
+  "references": [
+    "SanPiN RUz № 0294-11. Ish zonasi havosidagi zararli moddalarning chegaraviy ruxsat etilgan konsentratsiyalari (PDK) gigiyenik normativlari. Toshkent, 2011. xayrullokomilov.uz/kutubxona, material ID 697.",
+    "GOST 12.1.005-88. Mehnat xavfsizligi standartlari tizimi. Ish zonasi havosiga qo'yiladigan umumiy sanitariya-gigiyena talablari. Moskva: Standartinform, 2005. xayrullokomilov.uz/kutubxona, material ID 1032.",
+    "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. [yili faylda ko'rsatilmagan]. xayrullokomilov.uz/kutubxona, material ID 1309."
+  ]
+}

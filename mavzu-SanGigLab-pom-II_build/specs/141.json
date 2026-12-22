@@ -1,0 +1,106 @@
+{
+ "number": 141,
+ "title": "141. Demografik ko'rsatkichlarni hisoblash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Demografik ko'rsatkichlar aholining soni, tarkibi va tabiiy harakatini miqdoriy ifodalaydi, shu sababli sog'liqni saqlashni rejalashtirishda va aholi salomatligini baholashda asosiy hisoblanadi. Tug'ilish, o'lim va tabiiy o'sish kabi ko'rsatkichlar tibbiyot statistikasining birinchi vazifasi bo'lgan aholi salomatligini o'rganish doirasiga kiradi. Ularsiz sog'liqni saqlash tizimini rejalashtirish uchun yetarli asos bo'lmaydi [1].",
+    "Ushbu mavzuda ko'rsatkich asosi, o'rtacha aholi sonini aniqlash, tug'ilish va o'lim ma'lumotlarining manbalari, tabiiy o'sish, migratsiya, yosh tarkibi, bir yoshgacha bolalar o'limi va o'rtacha umr ko'rsatkichlarini hisoblash tartibi ketma-ket ko'rib chiqiladi. Har bir bo'limda hisoblash qoidasi va natijani talqin qilish yo'li bayon etiladi. Formulalar va natijalarning talqini alohida ko'rsatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Demografik ko'rsatkichlar tushunchasi",
+   "content": [
+    "Demografik jarayonlar, ya'ni tug'ilish va o'lim, aholi orasida kuzatiladigan hodisa hisoblanadi, ularning mutlaq soni esa aholi kattaligiga bog'liq bo'ladi. Shu sababli hodisaning intensivligini baholash uchun uni kelib chiqqan muhitga, ya'ni aholi soniga nisbatan solishtirish talab etiladi. Hodisaning mutlaq soni esa uning katta yoki kichik ekanini ko'rsatmaydi [1].",
+    "Bunday nisbat demografik ko'rsatkich deb ataladi va intensiv ko'rsatkichlar guruhiga kiradi. Intensiv ko'rsatkich hodisaning tarqalish darajasini va uning vaqt oralig'idagi o'zgarishini ko'rsatadi, shuning uchun u turli tumanlar, shaharlar va viloyatlar o'rtasida tug'ilish yoki o'lim darajasini taqqoslashga imkon beradi. Bunday taqqoslash hududlarning sanitariya holatini baholashda qo'llaniladi [1]."
+   ]
+  },
+  {
+   "heading": "Ko'rsatkich asosi",
+   "content": [
+    "Intensiv ko'rsatkich hisoblanganda hodisalar soni tanlangan asosga ko'paytirilib, muhit kattaligiga bo'linadi. Asos sifatida odatda 100, 1000, 10000 yoki 100000 olinadi, natija esa mos ravishda foiz, promille, prodetsimille va prosantimille birliklarida ifodalanadi. Asos tanlanganda hodisaning kam yoki ko'p uchrashi hisobga olinib, ko'rsatkich qulay butun songa yaqin qiymat berishi ta'minlanadi, natijada ma'lumotni o'qish va taqqoslash osonlashadi [1].",
+    "Tug'ilish, umumiy o'lim va umumiy kasallanish ko'rsatkichlari aholining har 1000 nafariga hisoblanadi. Vaqtincha mehnat qobiliyatini yo'qotish har 100 ishchiga, statsionarda o'lim esa har 100 davolangan bemorga nisbatan topiladi, shu bois asosni to'g'ri tanlash natijaning talqiniga bevosita ta'sir qiladi. Natijani o'qishda qo'llangan asos doim ko'rsatiladi [1]."
+   ]
+  },
+  {
+   "heading": "O'rtacha yillik aholi soni",
+   "content": [
+    "Demografik hodisalar bir yoki bir oy kabi muayyan davrga to'g'ri keladi, aholi soni esa davr boshiga yoki oxiriga olinadi. Shuning uchun ko'rsatkichlarni solishtirish imkoniga ega bo'lish uchun avvalo o'rtacha aholi soni aniqlanishi lozim. Aks holda yil davomida aholi sonining o'zgarishi natijaga noto'g'ri ta'sir qiladi va hududlararo taqqoslash noaniq bo'ladi [1].",
+    "O'rtacha yillik aholi soni sifatida odatda yil boshidagi, ya'ni 1 yanvardagi va yil oxiridagi, ya'ni 31 dekabrdagi sonlar yig'indisining yarmi olinadi. Ushbu kattalik aniqlangandan keyingina tuman, viloyat, shahar va respublika bo'yicha aholining tabiiy harakatini ifodalovchi tibbiy-demografik ko'rsatkichlar hisoblanadi. Hisoblash tartibi barcha hududlar uchun bir xil qo'llanadi [1]."
+   ]
+  },
+  {
+   "heading": "Tug'ilish va o'lim ma'lumotlarining manbalari",
+   "content": [
+    "Tug'ilish va o'lim haqidagi ma'lumotlar tuman va shahar organlarining fuqarolik holati yozuvlarini qayd etish bo'limlarida ro'yxatga olinadi. Chaqaloq bir oy ichida doimiy yashash joyida qayd etilishi kerak, asos sifatida esa tug'ruqxonada beriladigan tug'ruq to'g'risidagi tibbiy guvohnoma xizmat qiladi. Bu hujjatlar demografik hisobning birlamchi asosi hisoblanadi [1].",
+    "O'lim bo'yicha asosiy ma'lumot poliklinika, statsionar, patologoanatomiya va sud-tibbiy ekspertiza shifokorlari to'ldiradigan o'lim haqidagi tibbiy guvohnomaga, shuningdek feldsher guvohnomasiga tayanadi. Viloyat statistika boshqarmalari tug'ilganlar va o'lganlar bo'yicha oylik va yillik hisobotlar tayyorlaydi, o'lim sabablarini shifrlash aniqligi esa tibbiy bilimga bog'liq. Shu sababli ma'lumotlar sifati shifokorlarning hujjatlarni to'g'ri to'ldirishiga bog'liq [1]."
+   ]
+  },
+  {
+   "heading": "Tabiiy o'sish ko'rsatkichi",
+   "content": [
+    "Aholining tabiiy harakati deganda tug'ilish va o'lim natijasida ma'lum hududda aholi sonining o'zgarishi tushuniladi. Tug'ilish va o'lim koeffitsientlari yillik o'rtacha aholi soniga nisbatan har 1000 nafarga hisoblanadi, ular aholi harakatining asosiy tibbiy-demografik ko'rsatkichlari sanaladi. Bu ko'rsatkichlar bir-biriga bog'liq holda talqin etiladi va hududning rivojlanish yo'nalishini ko'rsatadi [1].",
+    "Aholining tabiiy o'sish ko'rsatkichi umumiy tug'ilish ko'rsatkichidan umumiy o'lim ko'rsatkichini ayirish yo'li bilan topiladi. Natija musbat bo'lsa, aholi tabiiy yo'l bilan ko'payadi, manfiy bo'lsa kamayadi, shuning uchun bu ayirma hududning demografik holatini baholashda hal qiluvchi mezonlardan biri hisoblanadi. Ko'rsatkich promillelarda ifodalanadi va hududlarni solishtirishni qulaylashtiradi [1]."
+   ]
+  },
+  {
+   "heading": "Aholining mexanik harakati",
+   "content": [
+    "Tabiiy harakatdan tashqari aholining mexanik harakati, ya'ni migratsiya ham farqlanadi. Migratsiya aholining bir davlat ichida yoki bir davlatdan boshqasiga ko'chishini bildiradi va tashqi hamda ichki shakllarga bo'linadi, ichki migratsiya esa doimiy yashash joyini o'zgartirish va mavsumiy ko'chish ko'rinishida kuzatiladi. Migratsiya demografik hisob-kitoblarga tuzatish kiritishni talab qiladi [1].",
+    "Migratsiya jarayonlari ijtimoiy-gigiyenik va epidemiologik ahamiyatga ega. Mexanik harakat bir hududda aholi sonini oshirib, boshqasida kamaytiradi, yosh, jins va kasb tarkibini o'zgartiradi, shu sababli sog'liqni saqlash muassasalari faoliyatini qayta ko'rib chiqishni talab etadi, davlatlararo ko'chish esa yuqumli kasalliklar kirib kelishiga olib kelishi mumkin. Shu bois sog'liqni saqlash rejalari ko'chish yo'nalishlariga moslashtiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Aholining yosh tarkibi",
+   "content": [
+    "Aholidagi demografik o'zgarishlarni baholashda bola tug'ish yoshidagi guruhni, ya'ni 15-49 yoshdagilarni alohida o'rganish katta ahamiyatga ega. Bu guruh odatda umumiy aholining taxminan yarmini tashkil qiladi, shu asosda aholining yosh bo'yicha uch xil tarkibi farqlanadi. Har bir tarkib turi aholining kelajakdagi dinamikasini oldindan ko'rsatadi va rejalashtirishda e'tiborga olinadi [1].",
+    "Progressiv tarkibda 0-14 yoshdagilar 30 foiz, 15-49 yoshdagilar 50 foiz, 50 yosh va undan kattalar 20 foizni tashkil etadi va aholi soni o'sadi. Statsionar tarkibda bu ulushlar 25, 50 va 25 foiz bo'lib, son turg'un qoladi, regressiv tarkibda esa 20, 50 va 30 foiz bo'lib, aholi soni kamayadi [1]."
+   ]
+  },
+  {
+   "heading": "Bir yoshgacha bolalar o'limining ahamiyati",
+   "content": [
+    "Bir yoshgacha bolalar o'limi aholi salomatligining asosiy ko'rsatkichlaridan biri bo'lib, mamlakatning ijtimoiy-iqtisodiy taraqqiyotini, sanitariya-demografik holatini va tibbiy xizmat sifatini ifodalovchi o'ziga xos barometr hisoblanadi. U profilaktika va davolash ishlarining samaradorligini ham ko'rsatadi. Shuning uchun ko'rsatkich sog'liqni saqlash faoliyatining umumiy bahosi sifatida keng qo'llaniladi va alohida e'tibor bilan tahlil qilinadi [1].",
+    "Bu ko'rsatkich aholining umumiy o'lim ko'rsatkichidan 4-5 baravar yuqori bo'lgani uchun alohida ijtimoiy-gigiyenik ahamiyatga ega. Uni kamaytirish umumiy o'limni pasaytirishga, aholi sonining ko'payishiga va umr ko'rish darajasining oshishiga olib keladi, ma'lumotlar esa o'lim va tug'ruq guvohnomalarini o'z vaqtida qayd etishga tayanadi. Ko'rsatkich aniqligi hujjatlarni to'liq va o'z vaqtida rasmiylashtirishga bog'liq bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Bir yoshgacha o'lim ko'rsatkichini hisoblash usullari",
+   "content": [
+    "Eng oddiy usulda joriy yilda bir yoshgacha o'lgan bolalar soni 1000 ga ko'paytirilib, joriy yilda tirik tug'ilganlar soniga bo'linadi. Tirik tug'ilganlar soni 1150, bir yoshgacha o'lganlar 42 bo'lsa, ko'rsatkich 36,5 promilleni tashkil etadi, bu usul ikki yil davomida tug'ilganlar soni deyarli bir xil bo'lganda tavsiya etiladi [1].",
+    "Aniqroq natija Ratts usuli bilan olinadi: maxrajga joriy yilda tug'ilganlarning 2/3 qismi va o'tgan yilda tug'ilganlarning 1/3 qismi qo'shiladi. O'tgan yil 1300 tirik tug'ilish bo'lsa, ko'rsatkich 35,0 promille bo'ladi. Xalqaro darajada eng aniq usul Bek usuli, biroq murakkabligi sababli amaliyotda kam qo'llanadi. Shu sababli ko'rsatkichlar yillar bo'yicha solishtiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Neonatal va postneonatal o'lim",
+   "content": [
+    "Bir yoshgacha o'lim hayot davrlari bo'yicha ham o'rganiladi. Neonatal o'lim birinchi 28 kunlik davrdagi, ya'ni 0-27 kunlik o'limni bildiradi va shu davrda o'lgan chaqaloqlar sonini 1000 ga ko'paytirib, tirik tug'ilganlar soniga bo'lish bilan topiladi: 1150 tug'ilishda 25 o'lim 21,7 promilleni beradi. Bunday hisob erta davr xavfini aniqlashga yordam beradi [1].",
+    "Neonatal davr erta, ya'ni 0-6 kunlik, va kech, ya'ni 2-4 haftalik bosqichlarga ajratiladi. Postneonatal o'lim bir oylikdan bir yoshgacha bo'lgan o'limni qamrab oladi va bir yoshgacha o'lim ko'rsatkichidan neonatal ko'rsatkichni ayirib, natijani 1000 minus neonatal ko'rsatkichga bo'lish yo'li bilan hisoblanadi, bunda 13,6 promille chiqadi [1]."
+   ]
+  },
+  {
+   "heading": "O'rtacha umr va o'lim jadvali",
+   "content": [
+    "Demografik tadqiqotlarning asosiy vazifalaridan biri aholining o'rtacha umr ko'rish darajasini aniqlashdir. Umrning o'rtacha uzunligi deganda joriy yilda tug'ilgan avlodning, turli yoshdagi o'lim darajasi o'zgarmas qolgan sharoitda, yashashi mumkin bo'lgan o'rtacha yosh soni tushuniladi, u aholi salomatligining asosiy ko'rsatkichlaridan biri sanaladi. Natijada umr ko'rish davomiyligini hududlar va jinslar bo'yicha taqqoslash mumkin bo'ladi [1].",
+    "Bu ko'rsatkich o'lim jadvali, ya'ni hayot jadvali asosida topiladi. Jadval aholisi kamida 100000 bo'lgan hududlarda, shahar va qishloqda erkak va ayollar uchun alohida tuziladi, to'liq jadval 0 dan 100 yoshgacha bir yillik oraliqda, qisqartirilgan jadval esa 5 yoki 10 yillik yosh guruhlarida beriladi. Jadval ma'lumotlari aholini ro'yxatga olish natijalariga asoslanadi [1]."
+   ]
+  },
+  {
+   "heading": "Natijalarni tahlil qilish",
+   "content": [
+    "Hisoblangan ko'rsatkichlar bir joyning o'zida dinamikada va turli hududlar o'rtasida solishtiriladi. Bir yoshgacha o'lim bo'yicha ishonchli xulosa uchun kamida uch yil davomida bir xil pasayish kuzatilishi kerak, shuning uchun tumanlarda uch yillik o'rtacha ko'rsatkichni hisoblash tavsiya etiladi. Kuzatilgan o'zgarish tasodifiy tebranish bo'lishi ham mumkin, shu sababli uzoqroq davr tahlil qilinadi [1].",
+    "Bir yoshgacha o'lim bir yil ichida keskin kamaygan bo'lsa, bu bolalar o'limining oldini olish choralari yaxshi yo'lga qo'yilganini isbotlamaydi. Ko'rsatkich tug'ilish darajasi va tug'ilgan chaqaloqlar soni bilan birga o'rganiladi, shundagina sog'liqni saqlash muassasalari uchun asosli qarorlar qabul qilinadi. Tahlil tadbirlar samaradorligini baholashga yordam beradi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Demografik ko'rsatkichlarni hisoblash hodisalar sonini o'rtacha yillik aholi soniga nisbatan tegishli asosda ifodalashga, tug'ilish, o'lim va tabiiy o'sishni aniqlashga, yosh tarkibi turini baholashga hamda bir yoshgacha o'lim va o'rtacha umrni maxsus usullar bilan topishga asoslanadi. Natijalar aholi salomatligini baholash va rejalashtirishda qo'llaniladi. Bunday yondashuv sog'liqni saqlash muassasalari ishini rejalashtirishga asos bo'ladi [1]."
+   ]
+  }
+ ],
+ "references": [
+  "Iskandarov T.I., Mamatqulov B. Sanitariya-statistik va ijtimoiy-gigiyenik tadqiqot uslublari. Toshkent, 1994. xayrullokomilov.uz/kutubxona, material ID 2347."
+ ]
+}

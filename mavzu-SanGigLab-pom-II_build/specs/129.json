@@ -1,0 +1,117 @@
+{
+ "number": 129,
+ "title": "129. Do'kon, mayda chakana savdo do'konlari, dehqon bozorlarini tekshirish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Oziq-ovqat mahsulotlarini sotadigan do'konlar, mayda chakana savdo do'konlari va dehqon bozorlari aholiga sifatli mahsulot yetkazishning so'nggi bo'g'ini hisoblanadi. Shu bosqichda saqlash, tashish va sotish qoidalarining buzilishi mahsulotning ifloslanishiga, oziq-ovqat bilan bog'liq kasalliklar kelib chiqishiga olib kelishi mumkin, shuning uchun obyektlarning sanitariya holati muntazam tekshiriladi [1, 2, 4].",
+    "Ushbu mavzuda tekshiruvning me'yoriy asoslari, obyektning joylashuvi va hududi, xonalar, suv ta'minoti, yoritish va ventilyatsiya, jihozlar, tozalash va dezinfeksiya tadbirlari ketma-ket ko'rib chiqiladi. Shuningdek mahsulotni saqlash va tashish talablari hamda xodimlar gigiyenasi bayon etiladi. Tekshiruv natijalari aniqlangan kamchiliklarni bartaraf etish choralarini belgilashga asos bo'ladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Tekshirish obyektlari va me'yoriy asos",
+   "content": [
+    "Oziq-ovqat savdosi bilan shug'ullanuvchi savdo korxonalariga qo'yiladigan sanitariya-gigiyena talablari mulkchilik shaklidan qat'i nazar qurilayotgan, qayta qurilayotgan va faoliyat yuritayotgan barcha korxonalarning joylashuvi, jihozlanishi, sanitariya-gigiyenik holati va xodimlar shaxsiy gigiyenasini belgilaydi. Bu talablar 0068-24-son SanQvaN bilan tasdiqlangan. Ular do'konlar, mayda chakana savdo shoxobchalari va boshqa oziq-ovqat savdo obyektlariga tatbiq etiladi [1].",
+    "Dehqon bozorlarining sanitariya-gigiyenik holati, ulardagi mahsulotlarni saqlash, tashish va sotishga qo'yiladigan talablar 0035-22-son SanQvaN bilan belgilangan. Mahsulotning yaroqlilik muddati, saqlash va tashish haroratlari 0054-23-son SanQvaN, oziq-ovqat xavfsizligining umumiy talablari esa 0079-24-son SanQvaN asosida baholanadi. Har bir obyekt uchun tegishli hujjat talablari tekshiruv mezoni bo'lib xizmat qiladi [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Joylashuv va hudud talablari",
+   "content": [
+    "Savdo korxonalari oziq-ovqat mahsulotlarining ifloslanishiga olib kelish ehtimoli yuqori bo'lgan ekologik ifloslangan hududlarda, chiqindi to'planadigan joylarda hamda cho'chqachilik va chorvachilik majmualari, teri va suyakni qayta ishlash korxonalari yaqinida joylashtirilmasligi kerak. Korxona atrofidagi yo'laklar qattiq qoplamli bo'lishi va toza saqlanishi zarur. Bunday cheklov mahsulotning chang, hid va kimyoviy ifloslanishining oldini olishga qaratilgan [1].",
+    "Xonalar, jihozlar va inshootlarni joylashtirishda atrof-muhit ifloslanishining oldini olish, xom ashyo va mahsulotni olib kirish hamda chiqarishda ikkilamchi ifloslanishni bartaraf etish, jihozlarga texnik xizmat ko'rsatish va tozalash qulayligi, zararkunandalarning kirib kelishiga yo'l qo'ymaslik ko'zda tutiladi. Bu jihatlar tekshiruvda alohida baholanadi. Joylashuv xatolari keyinchalik tuzatish qiyin bo'lgan sanitariya muammolariga sabab bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Bozor hududining tuzilmasi va chiqindilar",
+   "content": [
+    "Dehqon bozorining hududi savdo-sotiq rastasi, ma'muriy-omborxona qismi, xaridorlar uchun obodonlashtirilgan ichki yo'laklar, transport vositalari turar joyi hamda xo'jalik va chiqindi yig'ish maydoniga bo'linadi. Hudud savdo boshlanishidan oldin va tugagandan keyin tozalanadi, qish mavsumida kirish yo'llari qor va muzdan tozalanadi. Hududning bunday bo'linishi epidemiologik xavfsizlikni ta'minlashga xizmat qiladi [2].",
+    "Chiqindilar qopqoqli konteynerlarga yig'iladi, ularning maydoni savdo hududidan kamida 25 metr uzoqda bo'lishi, har 250 kvadrat metr maydonga bitta konteyner o'rnatilishi va konteynerlar sutkada kamida bir marta olib ketilishi kerak. Chiqindilarni bozor hududida yoqib yuborishga yo'l qo'yilmaydi. Konteynerlar qattiq qoplamli, atrofi to'silgan maydonchaga joylashtiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Xonalar va ichki pardozlashga qo'yiladigan talablar",
+   "content": [
+    "Savdo korxonasining devor va pollari namlikka chidamli hamda toksik bo'lmagan materiallardan bo'lishi, polda suv to'planmasligi, shift va devorlarda mog'or paydo bo'lmasligi kerak. Derazalar hasharotlardan himoya qiluvchi oson tozalanadigan to'rlar bilan jihozlanadi, eshiklar oson yuviladigan va dezinfeksiyalanadigan materialdan tayyorlanadi. Bu talablar xonalarni to'liq tozalash va dezinfeksiya qilish imkonini beradi [1].",
+    "Javonlar, shkaflar va mahsulot saqlanadigan ishchi yuzalar poldan kamida 45 santimetr balandlikda bo'lishi lozim, dehqon bozorida esa panjaralar, javonlar va tagliklarning balandligi pol sathidan 15 santimetrdan kam bo'lmaydi. Bozor xonalarining ichki devorlari suvga yoki yuvuvchi vositalarga chidamli qoplama bilan qoplanadi. Mahsulotni poldan ko'tarib joylashtirish uni namlik va changdan himoya qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Suv ta'minoti, kanalizatsiya va hojatxonalar",
+   "content": [
+    "Savdo korxonalari markazlashtirilgan maishiy va ichimlik suv ta'minotiga ulangan bo'lishi, bunday tizim bo'lmasa, mustaqil suv ta'minoti qurilishi zarur. Texnologik, maishiy-xo'jalik va ichimlik uchun ishlatiladigan suv xo'jalik-ichimlik suv ta'minoti tizimi suvining gigiyenik mezonlariga mos bo'lishi talab etiladi. Suv ta'minoti va kanalizatsiya tizimlari jamoat binolari uchun qurilish normalariga ham mos bo'lishi kerak [1, 2].",
+    "Hojatxonalarda qo'l yuvish rakovinasi, qo'l quritish uchun elektr moslama yoki bir martalik sochiq bo'lishi, devorlarning 1,5 metr balandlikdagi qismi yuvishga chidamli materialdan qoplanishi va har kuni uch mahal yuvish hamda dezinfeksiya o'tkazilishi kerak. Kamida 50 ta savdo o'rni bor bozorda bitta qo'l yuvish rakovinasi bo'lishi shart [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ventilyatsiya, isitish va yoritish",
+   "content": [
+    "Savdo korxonalari issiqlik tarmog'iga ulangan bo'lishi, shuningdek mexanik ventilyatsiya tizimi bilan ta'minlanishi lozim. Bozordagi turg'un obyektlar ham shahar issiqlik tarmog'iga ulanadi va mexanik ventilyatsiyaga ega bo'ladi, sabzavot hamda mevalar uchun mo'ljallangan muzlatkich kameralari esa alohida ventilyatsiya tizimi bilan jihozlanadi. Mikroiqlim, shovqin va tebranish ish joylari uchun amaldagi sanitariya normalariga mos bo'lishi kerak [1, 2].",
+    "Xonalarni yoritish tabiiy va sun'iy yoritish bo'yicha qurilish normalariga mos bo'lishi, mahsulot saqlanadigan xonalarda shisha parchalari mahsulotga tushishining oldini oluvchi plafonlar yoki metall to'rli himoya o'rnatilishi kerak. Haroratni va nisbiy namlikni o'lchaydigan termometrlar mavjudligi tekshiriladi. Yopiq inshootda yorug'lik tirqishlarini idish yoki mahsulot bilan to'sish ham mumkin emas [1, 2]."
+   ]
+  },
+  {
+   "heading": "Jihozlar, idish-tovoqlar va savdo anjomlari",
+   "content": [
+    "Savdo uskunalari, jihozlar, idish-tovoq va qadoqlar oson yuviladigan va dezinfeksiyalanadigan materiallardan (plastik, keramika, shisha) tayyorlanishi, ularning yuzasi butun bo'lishi, yoriq, teshik va sinish bo'lmasligi zarur. Zanglagan, nuqsonli, shikastlangan va yoriqli idishdan foydalanish mumkin emas. Bunday materiallar yuzalarni ishonchli tozalash va ifloslanishning oldini olish imkonini beradi [1].",
+    "Barcha uskunalar har ish yakunidan keyin yuvish vositalari bilan iliq suvda yuviladi va 50–60 °C qaynoq suv bilan 30 soniya zararsizlantiriladi. Bozorda ishlov taxtalari va pichoqlar mahsulot turiga qarab belgilanib, alohida saqlanadi, sovutish uskunalari esa saqlash haroratini nazorat qiluvchi termometrlar bilan jihozlanadi. Tozalash anjomlari maqsadiga qarab belgilanadi va alohida xonalarda saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tozalash, dezinfeksiya, dezinseksiya va deratizatsiya",
+   "content": [
+    "Savdo korxonasining xonalari va jihozlari har kuni kamida ikki marta tozalanadi, yuviladi va zararsizlantiriladi. Zararkunandalarga qarshi deratizatsiya va dezinseksiya oyiga kamida bir marta o'tkaziladi, deraza, devor, shift va pol birikmalari germetik yopiq bo'ladi, oziq-ovqat qoldiqlari ochiq holda saqlanmaydi. Bunday tadbirlar korxona rejasiga muvofiq amalga oshiriladi va kimyoviy vositalar mahsulot xavfsizligiga zarar yetkazmasligi kerak [1].",
+    "Bozorda hudud haftada bir marta yuvish va dezinfeksiya vositalarini qo'llab mukammal tozalanadi, oyiga bir marta sanitariya kuni belgilanadi va savdo zali mahsulotlardan bo'shatiladi. Hojatxonalarni dezinfeksiyalash uchun faolligi 500 mg/l bo'lgan xlor eritmasi ishlatiladi, tozalash anjomlari esa alohida saqlanadi. Sanitariya kuni haqida xaridorlar bozor ma'muriyati tomonidan oldindan xabardor qilinadi [2]."
+   ]
+  },
+  {
+   "heading": "Mahsulotni saqlash va harorat rejimi",
+   "content": [
+    "Xom va qayta ishlanmagan mahsulotlar tayyor mahsulotlardan alohida saqlanadi va sotiladi, ular joylashgan joylar kuniga kamida uch marta tozalanib, zararsizlantiriladi. Tez buziladigan mahsulotlar ifloslanish manbai bo'lgan boshqa mahsulotlardan ajratib joylashtiriladi, oziq-ovqat va kimyoviy moddalar alohida xonalarda saqlanadi. Bunday tartib xom mahsulotdan tayyor mahsulotga mikroorganizmlar o'tishining oldini oladi [1, 4].",
+    "Sovutgich va muzlatgichlarda mahsulot zich joylashtirilmaydi, harorat –18 va +4 °C dan oshmasligi kerak, savdo rastalaridagi harorat qayd etuvchi termometr xaridorga ko'rinadigan joyda o'rnatiladi va 12 oyda kamida bir marta qiyoslanadi. Tayyor mahsulotni uzoq sotishda belgilangan saqlash haroratlariga rioya qilinadi. Bu tekshiruvda saqlash harorati va uskunalar holatini nazorat qilishning asosiy ko'rsatkichi hisoblanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Bozorda mahsulot turlari bo'yicha saqlash tartibi",
+   "content": [
+    "Sovutilgan go'sht (tana, yarimtana) ilgakka osilgan, bir-biriga, pol va devorga tegmagan holda 0–4 °C haroratda 72 soatgacha saqlanadi, shartli yaroqli go'sht uchun esa sovutish kamera-izolyatori bo'lishi lozim. Karaxt qilingan baliq –2 °C da 48 soatdan ko'p saqlanmaydi. Muzlatilgan go'sht esa stellaj yoki taglikda saqlanishi mumkin [2].",
+    "Yangi meva va sabzavotlar qadoqlangan holda, maxsus shamollatiladigan xonalarda, nisbiy namlik 70–90 foiz va harorat +3 dan +12 °C gacha bo'lganda saqlanadi. Sut mahsulotlari toza va zich yopiladigan idishlarda qabul qilinadi, idishga quyilgan mahsulot xaridor idishidan qayta umumiy idishga quyilmaydi. Mevalar, sabzavotlar va tuzlamalar bir-biridan alohida joylashtirilib sotiladi [2]."
+   ]
+  },
+  {
+   "heading": "Mahsulotni tashishga qo'yiladigan talablar",
+   "content": [
+    "Oziq-ovqat mahsulotlarini tashish uchun yopiladigan toza taralar va toza, tashishga yaroqli transport vositalari ishlatiladi, ularni xom mahsulot, hayvonlar, zaharli moddalar va ifloslanish manbai bo'lishi mumkin bo'lgan materiallar bilan birga tashish taqiqlanadi. Tez buziladigan mahsulotlar sovutgichli yoki izotermik transportda tashiladi. Transport vositasi turli yuklar uchun ishlatilsa, yuklar oralig'ida tozalanadi va dezinfeksiya eritmasi bilan artiladi [1, 3].",
+    "Issiq faslda tez buziladigan mahsulot va sut sovutgichli yuk mashinasida 6 soatdan ko'p bo'lmagan muddatda yetkaziladi. Bozorlarda transport vositalarida har kuni sanitariya tozalash va o'n kunda bir marta dezinfeksiya o'tkaziladi, haydovchilar toza maxsus kiyimda bo'ladi, tashish davomida mahsulotning sanitariya holati ta'minlanadi. Bunday cheklov mahsulotning bakterial ko'payish xavfini kamaytiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xodimlarning shaxsiy gigiyenasi va tibbiy ko'rigi",
+   "content": [
+    "Xodimlar ishga kirishda dastlabki, keyinchalik davriy tibbiy ko'rikdan o'tadi, ko'rikning maqsadi yuqumli va parazitar kasalliklarning kelib chiqishi va tarqalishiga yo'l qo'ymaslikdir. Ochiq yara, tirnalgan yoki kesilgan joy plastir bilan berkitiladi, maxsus kiyim, bosh kiyim va poyabzal kiyiladi, kiyim ustidan ustki kiyim kiyish taqiqlanadi [1, 5].",
+    "Qo'llar ish boshlashdan oldin, har tanaffusdan keyin, bir jarayondan ikkinchisiga o'tganda, ifloslangan narsaga tegilgandan keyin suyuq sovun bilan yuviladi va dezinfeksiya qilinadi. Qadoqlanmagan mahsulot toza qisqich yoki bir martalik qo'lqop bilan beriladi, qog'oz pulni ushlagan xodim mahsulotga tegmasligi lozim. Savdo hududidan chiqishda va mahsulotga aloqador bo'lmagan xonalarga kirishda maxsus kiyim yechiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yaroqlilik muddati va veterinariya-sanitariya nazorati",
+   "content": [
+    "Realizatsiyadan oldin idish yorlig'idagi yaroqlilik muddati xodimlar tomonidan tekshiriladi, muddati o'tgan mahsulotni sotish yoki iste'mol uchun ishlatish taqiqlanadi. Yaroqlilik muddatini o'zgartirishga yo'l qo'yilmaydi, sifati va xavfsizligini tasdiqlovchi hujjati bo'lmagan mahsulot savdo korxonasiga yetkazilmaydi. Tez buziladigan mahsulot yaroqlilik muddati o'tganda yoki qadog'i buzilganda iste'mol qilinmaydi [1, 3].",
+    "Dehqon bozorlarida veterinariya-sanitariya ekspertiza laboratoriyasi go'sht va sut mahsulotlari sotiladigan usti yopiq inshootlarga yaqin, yashash uylari va kuchli ta'sir etuvchi moddalar saqlanadigan omborxonalar bo'lmagan hududda joylashtiriladi. Laboratoriya go'sht, baliq va oziq-ovqat mahsulotlarini tekshirish uchun alohida xonalarga ega bo'ladi. Bu joylashuv mahsulot sifatini tezkor tekshirish va ifloslanish xavfini kamaytirishga imkon beradi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Do'kon, mayda chakana savdo do'konlari va dehqon bozorlarini tekshirish joylashuv, hudud, xonalar, suv ta'minoti, yoritish, jihozlar, tozalash tartibi, saqlash va tashish sharoitlari hamda xodimlar gigiyenasining amaldagi sanitariya qoidalariga mosligini baholashdan iborat. Muvofiqlik oziq-ovqat xavfsizligini ta'minlaydi va oziq-ovqat bilan bog'liq kasalliklarning oldini oladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN № 0068-24. Oziq-ovqat savdosi bilan shug'ullanuvchi savdo korxonalariga qo'yiladigan sanitariya-gigiyena talablari. Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 13-fevraldagi 4-son qarori (Adliya vazirligida 2024-yil 9-martda 237-son bilan ro'yxatga olingan). 2024. xayrullokomilov.uz/kutubxona, material ID 643.",
+  "SanQvaN № 0035-22. Dehqon bozorlariga qo'yiladigan sanitariya-gigiyena talablari. Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining 2022-yil 17-noyabrdagi 30-son qarori (Adliya vazirligida 2022-yil 7-dekabrda 120 raqam bilan ro'yxatga olingan). 2022. xayrullokomilov.uz/kutubxona, material ID 895.",
+  "SanQvaN № 0054-23. Oziq-ovqat mahsulotlarining yaroqlilik muddati, ularni saqlash va tashishga qo'yiladigan gigiyenik talablar. Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2023-yil 9-avgustdagi 19-son qarori (Adliya vazirligida 2023-yil 18-sentabrda 211 raqam bilan ro'yxatga olingan; 2025-yil 4-apreldagi 3-son qaror bilan o'zgartirishlar kiritilgan). 2023. xayrullokomilov.uz/kutubxona, material ID 631, 654.",
+  "SanQvaN № 0079-24. Oziq-ovqat mahsuloti xavfsizligining umumiy sanitariya qoidalari, normalari va gigiyena normativlari. Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 14-noyabrdagi 22-son qarori (Adliya vazirligida 2024-yil 16-dekabrda 322 raqam bilan ro'yxatga olingan). 2024. xayrullokomilov.uz/kutubxona, material ID 650.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Xodimlarni tibbiy ko'rikdan o'tkazish tartibi to'g'risidagi nizomni tasdiqlash haqida, 2012-yil 10-iyuldagi 200-son buyruq (Adliya vazirligida 2012-yil 29-avgustda 2387 raqam bilan ro'yxatga olingan). 2012. xayrullokomilov.uz/kutubxona, material ID 2745."
+ ]
+}

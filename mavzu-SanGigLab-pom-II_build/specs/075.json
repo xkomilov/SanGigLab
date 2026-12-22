@@ -1,0 +1,103 @@
+{
+  "number": 75,
+  "title": "75. Qaysi yoshdagi shaxslarni ionlantiruvchi nurlanishlar bilan ishlashiga ruxsat berilmaydi.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Ionlantiruvchi nurlanish manbalari bilan ishlash organizmga zararli ta'sir xavfi bilan bog'liq bo'lgani uchun xodimlarga yosh, sog'liq holati, tayyorgarlik va dozalar bo'yicha qat'iy talablar qo'yiladi. Eng muhim cheklovlardan biri yoshga oid bo'lib, 18 yoshga to'lmagan shaxslar nurlanish manbalari bilan personal sifatida ishlashga qo'yilmaydi. Bunday cheklov nurlanish xavfidan himoya qilishning asosiy shartlaridan hisoblanadi [1, 2, 3].",
+        "Ushbu mavzuda yosh cheklovining mazmuni, personal toifalari, rentgen va nur terapiyasi obyektlaridagi talablar, talaba va o'quvchilarning ishtiroki, tibbiy ko'rik, ayollar uchun qo'shimcha cheklovlar, dozalar chegarasi hamda radiobiologik asoslar ketma-ket ko'rib chiqiladi. Shuningdek ma'muriyat va davlat sanitariya nazoratining vazifalari bayon etiladi. Har bir bo'lim sanitariya hujjatlaridagi talablarga tayanadi [1, 2, 3, 4, 5]."
+      ]
+    },
+    {
+      "heading": "Yosh cheklovining mazmuni",
+      "content": [
+        "Amaldagi sanitariya qoidalari nurlanish manbalari bilan ishlashga 18 yoshga to'lgan, tibbiy qarshi ko'rsatmalari bo'lmagan, tegishli tayyorgarlikdan o'tgan va bilimi tekshirilgan shaxslarni qo'yishni talab qiladi. Demak, 18 yoshga to'lmagan, ya'ni voyaga yetmagan shaxslarga bunday ishga ruxsat berilmaydi. Bu talab nurlanish bilan bog'liq sanitariya hujjatlarining har birida takrorlanadi va kuchda turadi [1, 2, 3].",
+        "Cheklov alohida ish turlari uchun ham belgilangan: rentgen apparatida, stomatologik rentgen qurilmasida, kontakt va ichki bo'shliq nur terapiyasi apparatlarida hamda geotexnologik rudniklarda ishlash 18 yoshdan kichik bo'lmagan shaxslarga ruxsat etiladi. Stomatologik apparat uchun 18 yoshdan oshgan shaxslar tanlanadi. Bu talab ish boshlashdan oldin tekshiriladi va yo'riqnoma bilan birga rasmiylashtiriladi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Personal toifalari",
+      "content": [
+        "Nurlanish manbalari bilan ishlovchilar A va B toifalariga ajratiladi: A toifasiga asosiy texnologik jarayonlarda nurlanish ta'sirida yoki uning xavfi ostida ishlaydigan xodimlar kiradi, B toifasi esa aholining cheklangan qismi hisoblanadi. Ushbu toifalar bo'yicha dozalar va nazorat tartibi bir-biridan farq qiladi. Shu sababli xodimning toifasi ishga qabul qilishda aniqlanadi [1, 3].",
+        "Asosiy texnologik jarayonlarda nurlanish omili ta'sirida bo'lgan shaxslar A toifasi personaliga kiritiladi, asosiy jarayonlar bilan bog'liq bo'lmagan xodimlar, masalan uran qazib olishga aloqasi yo'q rudnik xodimlari esa B toifasiga mansub bo'ladi. Yoshga oid talab A toifasi personali uchun qat'iy belgilangan. Shu tariqa yosh talabi aniq belgilangan va ma'muriyat uchun majburiy hisoblanadi [3]."
+      ]
+    },
+    {
+      "heading": "Rentgen kabinetlaridagi talablar",
+      "content": [
+        "Rentgen apparatini ishlatishga 18 yoshdan kichik bo'lmagan, tegishli tayyorgarlik hujjatiga ega, yo'riqnoma va xavfsizlik qoidalari bo'yicha bilimi tekshirilgan shaxslar qo'yiladi. Xodimlar tayyorgarligi radiatsion xavfsizlik bo'limini o'z ichiga olgan dasturlar bo'yicha o'tkaziladi va besh yilda bir marta takrorlanadi, o'qitish muassasasi esa ta'lim faoliyatiga litsenziyaga ega bo'lishi kerak [1].",
+        "Stomatologik rentgen apparatida ishlash uchun 18 yoshdan oshgan, tibbiy qarshi ko'rsatmalari yo'q, o'qitilgan va yo'riqnoma olgan shaxslar tanlanadi. Ular muassasa ma'muriyatining buyrug'i bilan A toifasi personaliga kiritiladi, ma'muriyat esa ular uchun doimiy individual dozimetrik nazoratni ta'minlaydi. Bu tartib stomatologik muassasalarning ma'muriyati tomonidan har bir xodim bo'yicha bajariladi [1]."
+      ]
+    },
+    {
+      "heading": "Nur terapiyasi va boshqa obyektlar",
+      "content": [
+        "Kontakt va ichki bo'shliq nur terapiyasi apparatlarini ishlatishga 18 yoshdan kichik bo'lmagan, muassasa ma'muriyati tomonidan A toifasi personaliga kiritilgan, tegishli tayyorgarlik hujjatiga ega, yo'riqnoma olgan va xavfsizlik qoidalari bo'yicha bilimi tekshirilgan shaxslar ruxsat etiladi. Voyaga yetmaganlar bunday ishga qo'yilmaydi. Tayyorgarlik hujjati va yo'riqnoma ma'muriyatda saqlanadi [2].",
+        "Geotexnologik rudniklarda ishlarga 18 yoshdan kichik bo'lmagan, tibbiy qarshi ko'rsatmalari yo'q, o'qitilgan, yo'riqnoma olgan va xavfsiz ish qoidalari bo'yicha bilimi komissiya tomonidan tekshirilgan shaxslar qo'yiladi. Nurlanish omili ta'sirida bo'lgan asosiy jarayonlarda band shaxslar A toifasi personali hisoblanadi. Yoshga oid talab bu sohada ham aynan shunday belgilangan [3]."
+      ]
+    },
+    {
+      "heading": "Talaba va o'quvchilarning ishtiroki",
+      "content": [
+        "Tibbiy profildagi oliy va o'rta maxsus o'quv yurtlarining talabalari va o'quvchilari nurlanish manbalari bilan ishlashga faqat kirish va birlamchi yo'riqnomadan keyin qo'yiladi. Ular uchun yillik dozalar B toifasi uchun belgilangan qiymatlardan oshmasligi kerak, bu dozalar alohida nazorat qilinadi. Bu cheklov o'quv jarayonida ishtirok etuvchi yoshlar xavfsizligini ta'minlaydi [1].",
+        "Pozitron emission tomografiya markazlarida nurlanish bilan ishlashni o'rganadigan talabalar va o'quvchilar 18 yoshdan katta bo'lishi talab etiladi, ularning yillik dozalari B toifasi uchun ruxsat etilgan qiymatdan oshmasligi lozim. Amaliyotchi va ixtisoslashuvchilar esa nurlanish manbalari bilan ishlashga tibbiy ruxsatnomaga ega bo'lgandagina qo'yiladi. Shu talab tibbiy o'quv yurtlari amaliyoti uchun ham muhim hisoblanadi [4]."
+      ]
+    },
+    {
+      "heading": "Tibbiy ko'rik va qarshi ko'rsatmalar",
+      "content": [
+        "Ishga qabul qilishda va keyinchalik har yili A toifasi xodimlari uchun dastlabki hamda davriy tibbiy ko'riklar tashkil etiladi. Ionlantiruvchi manbalar bilan ishlash uchun tibbiy qarshi ko'rsatmalari bo'lmagan shaxslargina qo'yiladi, bu talab shunday xodimlarni tayyorlaydigan kurslarga kiruvchilarga ham tegishli. Natijalar ishga yaroqlilik haqidagi qarorga asos bo'ladi [1, 2].",
+        "Sog'liqda ishni davom ettirishga to'sqinlik qiladigan o'zgarishlar aniqlansa, xodim nurlanish bilan aloqasi bo'lmagan ishga vaqtincha yoki doimiy o'tkaziladi. Masalani muassasa ma'muriyati har bir holatda alohida hal qiladi, ko'rik hajmi va davriyligi esa sanitariya nazorati ostida bo'ladi. Bu tartib xodimlar sog'lig'ini saqlashga va kasbiy xavfni kamaytirishga xizmat qiladi [1, 2, 5]."
+      ]
+    },
+    {
+      "heading": "Ayollar uchun qo'shimcha cheklovlar",
+      "content": [
+        "Rentgen xodimlari uchun yoshdan tashqari jinsga oid talab ham belgilangan: 45 yoshgacha bo'lgan ayollarda qorin pastki qismi sathidagi ekvivalent doza bir oyda 1 mZv dan oshmasligi kerak. Bunday cheklov xodimlar uchun umumiy dozalar chegarasiga qo'shimcha qo'llanadi. Cheklov homila va jinsiy a'zolarni nurlanishdan himoya qilishga qaratilgan [1].",
+        "Bemor sifatida homilador ayollar rentgenologik tekshiruvga faqat klinik ko'rsatma bo'lganda yo'naltiriladi, bola tug'ish yoshidagi ayollarda esa tekshiruv vaqti hayz siklining birinchi o'n kunligiga rejalashtiriladi. Pozitron emission tomografiya homiladorlik davrida faqat jiddiy klinik ko'rsatma bo'lsa o'tkaziladi. Bunday holatlarda nurlanish dozasi imkon qadar kamaytirilishi va tekshiruv asoslanishi lozim [1, 4]."
+      ]
+    },
+    {
+      "heading": "Dozalar chegarasi",
+      "content": [
+        "Xodimlar uchun o'rtacha yillik samarali doza 20 mZv, mehnat faoliyati davri uchun (50 yil) 1000 mZv belgilangan. Alohida yilda 50 mZv gacha nurlanishga ruxsat beriladi, ammo ketma-ket besh yil davomida o'rtacha yillik doza 20 mZv dan oshmasligi sharti bilan; shu sababli dozalar uzoq muddat davomida nazorat qilinadi [1].",
+        "Amaliy sog'lom shaxslar uchun profilaktik tibbiy rentgenologik tekshiruvlar va ilmiy tadqiqotlar paytida yillik samarali doza 1 mZv dan oshmasligi lozim. Shu tariqa nurlanish bilan bog'liq har qanday faoliyatda dozalar belgilangan chegaradan oshmasligi talabi saqlanadi. Bu qiymat dozimetrik nazorat va tekshiruvlar rejasini tuzish uchun asos bo'ladi [1]."
+      ]
+    },
+    {
+      "heading": "Radiobiologik asoslar",
+      "content": [
+        "Ionlantiruvchi nurlar ta'siriga barcha a'zolar bir xil sezgir emas: eng yuqori radiosezgirlik hujayralari doimiy yangilanadigan qizil suyak ko'migi, jinsiy a'zolar va taloqda kuzatiladi. A'zolarning turlicha radiosezgirligi nurlanish miqdorlarini gigiyenik me'yorlashtirishda hisobga olinadi. Shu sababli jinsiy a'zolar va qizil ko'mik sohasi alohida himoya qilinadi va nazorat ostida bo'ladi [5].",
+        "Surunkali nurlanishda har qanday miqdorda ham stoxastik ta'sir, ya'ni o'smalar xavfi mavjud deb qabul qilingan, shu sababli har qanday ortiqcha nurlanish cheklanadi. Nurlanish manbalari bilan ishlovchi shaxslarning tayyorgarligi, nazorati va ularga qo'yiladigan talablar shu xavfni kamaytirishga qaratilgan. Bu xavf dozalarni chegaralash va yoshga oid talablarning asosiy sababidir [5]."
+      ]
+    },
+    {
+      "heading": "Radiatsion xavfsizlikning asosiy qoidalari",
+      "content": [
+        "Nurlanish manbalaridan foydalanish uch asosiy qoidaga amal qiladi: foydasidan zarari ko'p bo'lgan faoliyat bajarilmaydi, shaxsiy doza va nurlangan shaxslar soni imkon qadar kam bo'lishi kerak, nurlanish esa yo'l qo'yiladigan miqdordan oshmasligi kerak. Bu qoidalar normalash, asoslash va optimallashtirish nomi bilan ham yuritiladi va barcha faoliyat turlariga qo'llanadi [1, 5].",
+        "Yosh cheklovi shu qoidalarning amaliy ifodasi bo'lib, tavakkalni kamaytirish, individual dozani nazorat qilish va faqat tayyorgarlikdan o'tgan shaxslarni qo'yish bilan birga amalga oshiriladi. Personalning hammasi bo'yicha yo'riqnoma o'tkazish va dozimetrik nazorat ham majburiy hisoblanadi. Bu choralar nurlanish xavfini oldindan va izchil va tizimli kamaytiradi, shuningdek ularning bajarilishi yozib boriladi [1, 5]."
+      ]
+    },
+    {
+      "heading": "Boshqaruv va nazorat",
+      "content": [
+        "Muassasa ma'muriyati xodimlarni A toifasiga buyruq bilan kiritadi, yo'riqnoma va bilim tekshiruvini tashkil etadi hamda ularni maxsus jurnallarda qayd etadi. Tibbiy ko'riklar ham ma'muriyat tomonidan tashkil etiladi, shu sababli voyaga yetmaganlarni bunday ishga qabul qilmaslik ma'muriyatning bevosita vazifasi hisoblanadi. Bu hujjatlar tekshiruv vaqtida taqdim etiladi [1, 2].",
+        "Davlat sanitariya nazorati radiologik obyektlarni ro'yxatga olish, nurlanish oluvchi shaxslar sonini va ularning davriy tibbiy ko'rikdan o'tishini nazorat qilish vazifalarini bajaradi. Shuningdek ogohlantiruvchi nazorat obyektlarni qurish va qayta ta'mirlash bosqichlarida o'tkaziladi, nurlanish manbalarini saqlash va tashish shartlari ham tekshiriladi. Natijalar maxsus yozuvlarda qayd etilib, saqlanadi [5]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Ionlantiruvchi nurlanish manbalari bilan personal sifatida ishlashga 18 yoshga to'lmagan shaxslarga ruxsat berilmaydi: A toifasi xodimlari 18 yoshdan kichik bo'lmasligi, tibbiy qarshi ko'rsatmalari bo'lmasligi va o'qitilgan bo'lishi shart. Talabalar uchun dozalar B toifasi darajasida cheklanadi, ayollar uchun esa qo'shimcha doza chegarasi belgilangan. Bunday talablar xodimlar sog'lig'ini saqlashga qaratilgan [1, 2, 3, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "Sanitariya qoidalari va normalari SanPiN № 0194-06. Rentgen kabinetlari, apparatlari va rentgenologik tekshiruvlar o'tkazish uchun gigiyenik talablar. 2006-yil 25-yanvarda tasdiqlangan. Toshkent, 2006. xayrullokomilov.uz/kutubxona, material ID 785.",
+    "SanPiN № 0195-06. Kontakt va ichki bo'shliq nur terapiyasi bo'limlarini loyihalash va ishlatishning sanitariya normalari va qoidalari. Toshkent, 2006. xayrullokomilov.uz/kutubxona, material ID 612.",
+    "SanPiN № 0360-18. Geotexnologik rudniklarni ishlatishning sanitariya qoidalari (SPEGTR-2018). Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 755.",
+    "SanPiN № 0336-16. Pozitron emission tomografiyaga tayyorgarlik ko'rish va uni o'tkazishda radiatsion xavfsizlikni ta'minlashga qo'yiladigan gigiyenik talablar. 2016-yil 6-dekabr. xayrullokomilov.uz/kutubxona, material ID 735.",
+    "Duschanov B.A., Yusupova O.B., Nuraliyeva X.O., Aminov U.A. Radiatsion va harbiy gigiyena. Toshkent: Yangi asr avlodi, 2008. xayrullokomilov.uz/kutubxona, material ID 2362."
+  ]
+}

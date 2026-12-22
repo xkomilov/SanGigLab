@@ -1,0 +1,116 @@
+{
+ "number": 143,
+ "title": "143. Tez tibbiy yordam, dispanserlar va stomatologik xizmat ko'rsatish ishini tashkillashtirish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Tez tibbiy yordam, dispanserlar va stomatologik xizmat aholiga ko'rsatiladigan tibbiy yordamning o'zaro bog'liq bo'g'inlari bo'lib, har birining tashkil etilishi o'ziga xos tarkib, joylashuv va sanitariya-qurilish talablariga tayanadi. Xizmatlarning to'g'ri tashkil etilishi shoshilinch yordamning o'z vaqtida ko'rsatilishini, kasalliklarning nazoratini va og'iz bo'shlig'i salomatligini ta'minlaydi [1, 2, 3, 4].",
+    "Ushbu mavzuda tez tibbiy yordam stansiyasining vazifalari, tashkil etish mezoni, tarkibi va xonalari maydoni, dispanserlarning o'rni, hisobga olish va kuzatuv tartibi, shuningdek stomatologik xizmatning vazifalari hamda xonalarga qo'yiladigan talablar ketma-ket ko'rib chiqiladi. Har bir bo'limda amaldagi shaharsozlik normalari va ilmiy ma'lumotlar bayon etiladi [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Tez tibbiy yordamning vazifalari",
+   "content": [
+    "Tez tibbiy yordam sohasidagi xodimlar jarohatlangan, kasal yoki zaif bemorlarga tibbiyot muassasasiga tashishdan oldin va tashish vaqtida shoshilinch tibbiy yordam ko'rsatadi. Ular baxtsiz hodisalar va favqulodda vaziyatlar qurbonlarining ahvolini baholab, shoshilinch hamda ixtisoslashtirilgan yordamga ehtiyojni aniqlaydi. Bunday yordam bemorni tibbiyot muassasasiga yetkazishgacha hayotiy funksiyalarni saqlab qolishga qaratiladi [2].",
+    "Xodimlarning majburiyatlariga tibbiy muolajalarni bajarish, dori vositalarini yuborish, defibrillyator yordamida reanimatsiya qilish va tashish davomida bemor ahvolini kuzatish kiradi. Ular aholini va birinchi yordam ko'rsatuvchilarni dastlabki yordamga o'rgatadi, ommaviy tadbirlarda ishtirok etadi hamda bemor ahvoli to'g'risidagi ma'lumotlarni hujjatlarda qayd etadi. Shu bilan xizmat aholining birinchi yordam savodxonligini oshirishga ham xizmat qiladi [2]."
+   ]
+  },
+  {
+   "heading": "Stansiyani tashkil etish mezoni",
+   "content": [
+    "Tez tibbiy yordam stansiyasi aholisi 50 ming kishidan ortiq bo'lgan aholi punktida tashkil etiladi. Mazkur mezon mustaqil stansiya faqat yirik aholi punktlarida tashkil etilishini nazarda tutadi. Aholisi bundan kam bo'lgan punktlarda stansiya o'rniga boshqa tashkiliy shakl qo'llanadi, shu sababli hududning aholi soni tashkil etish shaklini tanlashda asosiy ko'rsatkich bo'lib xizmat qiladi [1].",
+    "Aholisi 50 ming kishigacha bo'lgan aholi punktlarida tibbiyot tashkilotlari tarkibida tez tibbiy yordam bo'limlarini tashkil etishga yo'l qo'yiladi. Respublika tez tibbiy yordam markazining hududiy filiallari, stansiyalari va podstansiyalari uchun alohida sanitariya-qurilish talablari belgilangan bo'lib, ular loyihalashda bir xil qo'llanadi. Bunday yondashuv kichik aholi punktlarida ham tez yordamdan foydalanish imkonini saqlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Stansiyaning tarkibiy bo'limlari",
+   "content": [
+    "Tez tibbiy yordam stansiyasi tarkibida operativ bo'lim, ya'ni chaqiruvlarni qabul qiluvchi dispetcher xonasi, davolash bo'limi va aloqa bo'limi ko'zda tutiladi. Aloqa bo'limi stansiya hamda tezkor tibbiy yordam brigadalari o'rtasida o'zaro aloqani ta'minlaydi. Operativ bo'lim stansiyaning markaziy bo'g'ini hisoblanadi va barcha chaqiruvlar shu yerda qayd etilib, brigadalarga uzatiladi [1].",
+    "Bundan tashqari arxiv bilan tibbiy statistika bo'linmasi, dorixona, podstansiyalar va ma'muriy-xo'jalik bo'limi bo'lishi lozim. Tibbiy statistika bo'linmasi chaqiruvlar hisobini yuritadi, dorixona esa brigadalarning dori vositalari va tibbiy to'plamlar bilan uzluksiz ta'minlanishiga javob beradi. Podstansiyalar xizmat ko'rsatish hududini kengaytirib, brigadalarning chaqiruv joyiga yetib borish masofasini qisqartirishga imkon beradi [1]."
+   ]
+  },
+  {
+   "heading": "Xonalar tarkibi va maydoni",
+   "content": [
+    "Stansiya xonalarining tarkibi va maydoni shaharsozlik normalaridagi tegishli jadvalga muvofiq bo'lishi kerak. Dispetcher xonasida bitta ish joyi uchun 6 kvadrat metr ajratiladi, biroq xonaning umumiy maydoni 12 kvadrat metrdan kam bo'lmasligi lozim, ambulator bemorlarni qabul qilish xonasi 12 kvadrat metr etib belgilangan. Bu talablar loyihalashda majburiy hisoblanadi [1].",
+    "Brigadalarning tibbiy jihozlarini saqlash va tibbiy to'plamlarni tayyorlash uchun ham 12 kvadrat metrli xona ko'zda tutiladi. Avtotransport uchun usti yopiq turargohlar, ya'ni bokslar har bir avtotransportga 15 kvadrat metr hisobida loyihalanadi, medikamentlar zaxirasi xonasi esa yong'in va qo'riqlash signalizatsiyasi bilan jihozlanadi. Xonalar tarkibi filial va stansiya uchun jadvalda alohida ko'rsatilgan [1]."
+   ]
+  },
+  {
+   "heading": "Xodimlar uchun xonalar",
+   "content": [
+    "Tibbiy xodimlar dam olish xonasida bitta ish joyi uchun 4 kvadrat metr ajratiladi, ammo xonaning umumiy maydoni 12 kvadrat metrdan kam bo'lmaydi. Tez tibbiy yordam avtotransporti haydovchilari xonasiga ham aynan shu talab qo'yiladi, shu bois smenalararo dam olish va tayyorgarlik uchun sharoit yaratiladi. Bu xonalar smena almashinuvi uchun zarur [1].",
+    "Navbatchi xodimlarning ovqatlanish xonasi 10 kvadrat metr, dush bitta dush uchun 6 kvadrat metr, hojatxona esa bitta hojatxona uchun 3 kvadrat metr maydonda loyihalanadi. Tibbiy chiqindilarni vaqtincha saqlash uchun alohida xona ajratiladi. Dush xonasi kiyinish xonasi bilan erkaklar va ayollar uchun alohida loyihalanadi, hojatxonalar ham jins bo'yicha ajratiladi, shuning uchun gigiyenik sharoit saqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Dispanserlarning o'rni",
+   "content": [
+    "Dispanserlar ayrim kasalliklar bo'yicha ixtisoslashgan muassasalar bo'lib, bemorlarni aniqlash, hisobga olish va dinamik kuzatish vazifasini bajaradi. Og'ir kechishi, atrofdagilar va kelajak avlod uchun xavfi bilan ahamiyatli bo'lgan noepidemik kasalliklarga sil, yuqumli tanosil kasalliklari, zamburug'li kasalliklar, traxoma va xavfli o'smalar kiradi. Shu bois dispanser xizmati profilaktikaning muhim bo'g'ini hisoblanadi [4].",
+    "Har qanday davolash-profilaktika muassasasi shifokori bunday kasallikni aniqlasa, ixtisoslashgan dispanserga tegishli shakl orqali axborot beradi. Tashxis aniqlangach dispanser bemorni ro'yxatga oladi va kuzatib boradi, bu tizim kasallikning keyingi tarqalishi hamda asoratlar rivojlanishining oldini olishga yordam beradi. Ro'yxatga olish kasallik holatlarini to'liq hisobga olish imkonini beradi [4]."
+   ]
+  },
+  {
+   "heading": "Dispanser hisoboti",
+   "content": [
+    "Dispanserlarda kasallik tasdiqlangandan keyin bemor haqidagi xabar tegishli viloyat dispanserlariga yuboriladi. Viloyat dispanserlari ayrim kasalliklar bo'yicha olti oyda, boshqalari bo'yicha yilda bir marta hisobot shakllarini tayyorlaydi, shu tariqa ma'lumotlar markazlashtirilgan holda umumlashtiriladi. Shu tariqa yuqori darajadagi dispanserlar hududdagi vaziyat haqida to'liq axborotga ega bo'ladi va tegishli xulosalar chiqaradi [4].",
+    "Hisobot shakllaridagi ma'lumotlar asosida viloyatlar bo'yicha kasallanish ko'rsatkichi har 100000 aholiga hisoblanadi. Shu ko'rsatkich muhim noepidemik kasalliklarning hududiy tarqalishini baholash, ixtisoslashgan xizmat ehtiyojini aniqlash va profilaktik tadbirlarni rejalashtirish uchun asos bo'lib xizmat qiladi. Natijalar dinamikada taqqoslanib, tadbirlarning samaradorligi baholanadi, yangi rejalar tuziladi va xizmat resurslari taqsimlanadi [4]."
+   ]
+  },
+  {
+   "heading": "Dispanser nazorati guruhlari",
+   "content": [
+    "Davriy tibbiy ko'rik o'tkazilgandan keyin yakuniy dalolatnoma tuzishda differensiallangan dispanser nazoratini olib borish uchun uch guruh ajratiladi. D1 guruhiga zararli omillar va noxush ish sharoitlari ta'siri bo'lmagan shaxslar, D2 guruhiga kasb kasalliklari rivojlanish ehtimoli bor shaxslar kiritiladi. Guruhlarga bo'lish kuzatuv chastotasi va profilaktik choralarni farqlashga imkon beradi [3].",
+    "D3 guruhiga kasb kasalliklari bilan kasallangan bemorlar kiradi va ularning dispanser nazorati Sog'liqni saqlash vazirligining maxsus buyrug'iga asosan olib boriladi. Kasb kasalliklari rivojlanish xavfi bo'lgan guruhni o'z vaqtida aniqlash va ularga davolash-sog'lomlashtirish majmuasini o'tkazish ishchi aholi salomatligini saqlashda katta ahamiyatga ega. Bunday yondashuv xavfli ishchilarni erta aniqlashga yordam beradi [3]."
+   ]
+  },
+  {
+   "heading": "Dispanser kuzatuvi tamoyillari",
+   "content": [
+    "Kasb kasalligi aniqlanishi bilanoq, kasallikning boshlang'ich klinikasi kam namoyon bo'lgan holatlarda ham, bemor dispanser nazoratiga olinadi. Bemorlar mehnat qilishi yoki nafaqada bo'lishidan qat'i nazar, doimo davolash va dispanser nazoratida turishi shart, kuzatish tamoyillari esa kasallikning shakli va kechish xususiyatlariga bog'liq bo'ladi. Bu talab erta aniqlashning ahamiyatini ko'rsatadi [3].",
+    "Yaqqol ifodalangan shakllar bilan kasallangan barcha bemorlar har yili kasb kasalliklari klinikasida davolanishi zarur. Reabilitatsiyaning tarkibiy qismi sifatida bemorlarni mehnatga to'g'ri joylashtirish alohida ahamiyatga ega, profilaktika va davolashning fizik usullari esa sog'lomlashtirish punkti, poliklinika, kunduzgi shifoxona, sanatoriy va statsionarda qo'llanishi mumkin. Bu choralar bemorning mehnat layoqatini saqlashga qaratiladi [3]."
+   ]
+  },
+  {
+   "heading": "Dispanser binolariga qo'yiladigan talablar",
+   "content": [
+    "Barcha turdagi davolash va ambulatoriya-poliklinika muassasalari, dispanserlar va shifoxona-statsionarlar binolari kamida II daraja olovbardoshlilik va SO konstruktiv yong'in xavfi sinfi bilan loyihalanishi kerak. Qishloq aholi punktlarida III daraja olovbardoshlikka ega ambulatoriya-poliklinika binolarini loyihalashga yo'l qo'yiladi. Bunday tasnif binoning olovga chidamliligini va yong'in tarqalishining oldini olishni ta'minlaydi [1].",
+    "Binolar orasidagi o'tish joylari to'suvchi konstruksiyalari davolash-profilaktika muassasasining asosiy binosiga mos olovbardoshlik chegaralariga ega bo'lishi lozim. Qishloq joylarda III daraja olovbardoshlikka yo'l qo'yilishi faqat ambulatoriya-poliklinika binolari uchun qo'llanadigan istisno hisoblanadi. Binolarni gaz bilan ta'minlash tizimlari ShNQ 2.04.08-22 talablariga muvofiq loyihalanadi, yerto'la va tomda joylashgan qozonxonalarni gazlashtirishga esa yo'l qo'yilmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Stomatologik xizmatning vazifalari",
+   "content": [
+    "Shifokor-stomatologlar tishlar, og'iz bo'shlig'i, jag'lar va tegishli to'qimalarning kasalliklari, shikastlanishlari va nuqsonlarini tashxislaydi, davolaydi hamda oldini oladi. Ularning vazifalariga rentgenografiya va kasallik tarixi asosida tashxis qo'yish, profilaktik stomatologik yordam, ftorid bilan ishlov va tiklovchi davolash kiradi. Bu ishlar og'iz bo'shlig'i kasalliklarining oldini olishga va erta davolashga qaratilgan [2].",
+    "Tish feldsherlari asosiy stomatologik xizmatlarni ko'rsatadi: ovqatlanish va og'iz gigiyenasi bo'yicha maslahat beradi, og'iz bo'shlig'ini tekshiradi, tishlarni ftorlaydi va tozalaydi, plomba qo'yadi. Ular stomatologik asboblarni tayyorlash, tozalash va sterilizatsiya qilishda ham ishtirok etadi, bu infeksiya xavfini kamaytiradi. Shu orqali stomatolog shifokorga murakkab muolajalarda yordam beriladi [2]."
+   ]
+  },
+  {
+   "heading": "Stomatologiya xonalarining maydoni",
+   "content": [
+    "Shaharsozlik normalari bo'yicha terapevtik stomatologiya xonasi bitta kreslo uchun 12 kvadrat metr, har bir qo'shimcha kreslo uchun 10 kvadrat metr maydonda loyihalanadi. Xirurgik stomatologiya xonasida bitta kreslo uchun 12 kvadrat metr ajratilib, qo'shimcha kreslo bo'yicha talab ko'rsatilmaydi. Maydon kreslolar soniga qarab hisoblanadi, shuning uchun loyihalashda kreslolar soni oldindan aniqlanadi [1].",
+    "Ortopedik, ortodontik va bolalar stomatologi xonalari ham bitta kreslo uchun 12 kvadrat metr, har bir qo'shimcha kreslo uchun 10 kvadrat metr hisobida belgilanadi. Poliklinikada stomatolog xonasi bitta kreslo uchun 12 kvadrat metr bo'lishi talab etilib, kreslolar soni bilan maydon mutanosib oshadi. Bu ko'rsatkichlar loyihalash uchun asos bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Stomatologiya binolariga texnik talablar",
+   "content": [
+    "Stomatologiya va jarrohlik amaliyoti xonalari devorlarini ichki pardozlashda yuqori bosim ostida tayyorlangan laminat panellardan (HPL) foydalanishga yo'l qo'yiladi, bunda ular tegishli milliy standart talablariga javob berishi kerak. Panellar ishlatilganda tibbiyot tashkilotlarining ichki pardozlashga oid umumiy talablari ham saqlanadi. Shu tariqa xonalarning ichki pardozi bo'yicha ham normativ talablar bajariladi [1].",
+    "Texnologik maqsadlar uchun markazlashtirilgan gaz ta'minoti asosiy binoda yoki unga taqab qurilgan qismida joylashgan stomatologiya poliklinikalarida yo'l qo'yilmaydi. Bu talab portlash va yong'in xavfini kamaytirishga qaratilgan bo'lib, bemorlar va xodimlar xavfsizligini ta'minlaydi. Mazkur talab asosiy binoga taqab qurilgan qismlarga ham tatbiq etiladi va stomatologiya poliklinikasini loyihalashda dastlabki bosqichdayoq hisobga olinadi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tez tibbiy yordam, dispanserlar va stomatologik xizmat ishini tashkil etish xizmatning vazifasini, tashkil etish mezonini, tarkibini, xonalar maydonini, hisobga olish va kuzatuv tartibini hamda binolarga qo'yiladigan texnik talablarni aniq belgilashga asoslanadi. Bu talablarga rioya qilish aholiga o'z vaqtida va xavfsiz tibbiy yordam ko'rsatilishini ta'minlaydi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Qurilish va uy-joy kommunal xo'jaligi vazirining buyrug'i. ShNQ 2.08.05-23 «Tibbiyot tashkilotlari. Loyihalash talablari» shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida (Adliya vazirligida 2024-yil 20-noyabrda 315 raqam bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 2756, 2024.",
+  "O'zMSt 641:2025. O'zbekiston milliy standarti. Mashg'ulotlarning milliy klassifikatori (MMK-2025). xayrullokomilov.uz/kutubxona, material ID 1041, 2025.",
+  "Mahmudova Sh.K. Kasb kasalliklari. Tibbiyot oliy o'quv yurtlari uchun darslik. Toshkent: Yangi asr avlodi, 2011. xayrullokomilov.uz/kutubxona, material ID 2777.",
+  "Iskandarov T.I., Mamatqulov B. Sanitariya-statistik va ijtimoiy-gigiyenik tadqiqot uslublari. Toshkent, 1994. xayrullokomilov.uz/kutubxona, material ID 2347."
+ ]
+}

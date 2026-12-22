@@ -1,0 +1,103 @@
+{
+ "number": 90,
+ "title": "90. Sanitariya statistika va dinamik kuzatish usullarini qo'llash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sanitariya statistikasi va dinamik kuzatish gigiyenada atrof-muhit omillarining odam salomatligiga ta'sirini aniqlashda qo'llanadigan asosiy usullar qatoriga kiradi. Birinchisi kasallanish va rivojlanish ko'rsatkichlarini sanab tahlil qiladi, ikkinchisi esa bir guruhni vaqt davomida qayta-qayta tekshirib, o'zgarishlarni kuzatadi. Ikkala usul profilaktik tadbirlarni asoslash va ularning samarasini baholash uchun zarur. [1, 2].",
+    "Ushbu mavzuda usullarning gigiyena tizimidagi o'rni, sanitariya statistikasining vazifasi va ma'lumot manbalari, dinamik kuzatishning ishchilar va bolalar salomatligini o'rganishdagi qo'llanishi, guruhlarga ajratish va natijalarni tahlil qilish tartibi ko'rib chiqiladi. Har bir bo'lim ketma-ket bayon etiladi, ma'lumotlar esa gigiyena fanida qo'llanadigan umumiy tasnifga bog'lanadi, shu bilan usullarning o'zaro bog'liqligi ko'rsatiladi. [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Gigiyena usullarining tasnifi",
+   "content": [
+    "Gigiyena amaliyotidagi usullar shartli ravishda ikki guruhga bo'linadi. Birinchisi tashqi muhit omillarining ta'sir yo'llarini o'rganadi: sanitariya kuzatuvi va tavsifiy usul, laboratoriya va instrumental usul. Bu tasnif sanitariya shifokori ishida qaysi usul qachon qo'llanishini belgilaydi va tekshiruv rejasini tuzishda yordam beradi, shuningdek usullar bir-birini to'ldiradi va birgalikda qo'llanadi. [1].",
+    "Ikkinchi guruh omillarning organizmga ta'sirini baholaydi: eksperimental, fiziologik kuzatuv, klinik kuzatuv va sanitariya statistikasi usullari. Shu tizimda statistik va dinamik usullar profilaktik tadbirlarni ilmiy asoslash uchun asosiy dalil beradi. Statistik usul aholi yoki uning guruhlari bo'yicha olingan yig'ma ma'lumotlarga asoslanadi, laboratoriya va instrumental o'lchovlar esa omilning o'zini ifodalaydi, natijada ikkala ma'lumot taqqoslanadi. [1]."
+   ]
+  },
+  {
+   "heading": "Sanitariya statistikasi usulining mohiyati",
+   "content": [
+    "Sanitariya statistikasi usuli tashqi muhit omillarining umumiy aholi yoki uning ayrim guruhlari, masalan bolalar va muayyan sex ishchilari organizmiga ta'sirini aniqlaydi. Shuningdek u taklif etilgan tadbirlarning amaliyotga joriy etilishi natijalarini sinab ko'rishga imkon beradi. Bunday baholash omilning ta'sir darajasini umumlashtirilgan ko'rsatkichlar bilan tasdiqlaydi, shuning uchun usul keng ko'lamli tekshiruvlarda, jumladan bolalar va ishchilar guruhlarida qo'llanadi. [1].",
+    "Usul natijasi sifatida korxonada kasallanish darajasining pasayishi yoki bolalar jismoniy rivojlanishi ko'rsatkichlarining yaxshilanishi baholanadi. Shu tariqa gigiyenik tavsiya samarasi son bilan tasdiqlanadi, qaror qabul qilishda muhim hisoblanadi. Statistik ma'lumotlar tadbirdan oldin va keyin solishtirilganda tavsiya samarasi ko'rinadi, shu tariqa tadbirlar zarurligi va samaradorligi isbotlanadi, keyingi rejalashtirish asoslanadi. [1]."
+   ]
+  },
+  {
+   "heading": "Statistik ma'lumot manbalari",
+   "content": [
+    "Davlat sanitariya-epidemiologik nazorati markazlari atrof-muhit omillari, aholining yashash va xo'jalik-sanitariya sharoiti, yuqumli va yuqumsiz kasalliklar hamda aholi demografiyasi ma'lumotlarini ishlab chiqish va o'rganishga asoslangan statistik usuldan foydalanadi. Bu ma'lumotlar gigiyena shifokori tomonidan tahlil qilinadi, ular asosida nazorat qilinayotgan ob'ektlar bo'yicha chora-tadbirlar rejalashtiriladi va muhit omillari aholi holati bilan bog'lanadi. [3].",
+    "Ishchilar kasallanishi bo'yicha ma'lumotlar korxonaning hisoboti, shaxsiy hisob varaqasi, davriy tibbiy ko'rik natijalari va o'lim sabablari to'g'risidagi statistik hujjatlardan olinadi. Hisobotda kasallik guruhlari bo'yicha holatlar va mehnatga layoqatsizlik kunlari mutlaq ko'rsatkichda keltiriladi. Ushbu ma'lumotlar manbalari bir-birini to'ldiradi, chunki umumkorxona ko'rsatkichlari sex va kasb bo'yicha tafsilotni bermaydi, shuning uchun shaxsiy hisob ma'lumotlari ham olinadi. [3]."
+   ]
+  },
+  {
+   "heading": "Kasallanish ko'rsatkichlarini tahlil qilish",
+   "content": [
+    "Kasallanishni o'rganishda ko'pincha sex, uchastka, kasb, yosh va jins bo'yicha taqsimlash zarur bo'ladi, chunki umumkorxona ko'rsatkichlari xavf guruhlarini yashirishi mumkin. Bunday ma'lumotlar tibbiy yordam muassasasidagi shaxsiy hisob varaqasidan olinadi. Bunday taqsimlash muayyan sex, kasb yoki yosh guruhida kasallanish yuqori ekanini aniqlashga va xavf guruhini ajratib olishga imkon beradi, natijada profilaktika maqsadli qo'llanadi. [3].",
+    "Kasb kasalliklari kasallanish ko'rsatkichlari tizimida alohida o'rin egallaydi. Gigiyena shifokori har bir qayd etilgan holatning sababini aniqlaydi va uni bartaraf etish choralarini ko'radi, sabab ish sharoiti bilan bog'liq bo'lsa, ishlab chiqarish muhitini yaxshilash tadbirlari belgilanadi. Kasb kasalligining sababi ish sharoiti bilan bog'liq bo'lsa, ishlab chiqarish muhitini yaxshilash bo'yicha aniq tadbirlar belgilanadi. [3]."
+   ]
+  },
+  {
+   "heading": "Dinamik kuzatish usulining mohiyati",
+   "content": [
+    "Dinamik kuzatish bir guruh odamlar salomatligini yoki muhit ko'rsatkichini muntazam va uzoq muddat davomida takroran tekshirishga asoslanadi. Bir martalik kesim o'zgarish yo'nalishini ko'rsatmaydi, shu sababli takroriy o'lchovlar tendensiyani aniqlashga imkon beradi. Shu bois dinamik kuzatish tashqi muhit omillarining kuchayishi yoki kamayishi va organizmdagi o'zgarishlar o'rtasidagi bog'lanishni aniqlashga imkon beradi, tadbirlar samarasi vaqt bo'yicha baholanadi. [2, 4].",
+    "Usul muhitdagi o'zgarishlarni ham, organizmning javob reaksiyalarini ham kuzatishga yaroqli. Xonadagi harorat va mikroblar miqdorining dinamikada o'zgarishi hamda sutka va hafta davomida ishchilar mehnat qobiliyatining o'zgarishi shu usul bilan o'rganiladi. Bunday kuzatuv muhitdagi o'zgarishlarni va organizm javobini bir vaqtning o'zida solishtirishga imkon beradi, shuning uchun u gigiyenik tadqiqotlarda va kundalik amaliyotda keng qo'llanadi. [4]."
+   ]
+  },
+  {
+   "heading": "Ishchilar salomatligini dinamik kuzatish",
+   "content": [
+    "Davriy tibbiy ko'rikdan maqsad ishchi salomatligining bajariladigan ishga mosligini aniqlash, kasbiy zararlar sharoitida salomatlikni dinamik kuzatish, kasb kasalliklarining boshlang'ich belgilarini o'z vaqtida topish va baxtsiz hodisalarning oldini olishdir. Bu maqsadlar ishchi salomatligini muntazam nazorat qilish, kasbiy zararlar ta'sirini erta aniqlash va xodimni o'z vaqtida boshqa ishga o'tkazish imkonini beradi, shuningdek umumiy kasalliklar ham aniqlanadi. [2, 3].",
+    "Zararli va xavfli ishlab chiqarish omillari ta'siridagi xodimlar dinamik kuzatish maqsadida uch guruhga ajratiladi: D1 zararli omil belgilari bo'lmaganlar, D2 kasb kasalligi rivojlanish xavfi yuqori bo'lganlar, D3 kasb kasalligi aniqlangan bemorlar. Ushbu guruhlash xodimning salomatlik holatini tizimli kuzatish va tibbiy-profilaktik choralarni belgilash uchun asos bo'ladi, shu bois har bir xodim uchun guruh qayd etiladi. [5]."
+   ]
+  },
+  {
+   "heading": "Dinamik kuzatishda guruhlarga ajratish",
+   "content": [
+    "Guruhlar davriy tibbiy ko'rik natijalari asosida belgilanadi. Ko'rik laboratoriya tadqiqotlarini va tor mutaxassis shifokorlar xulosasini o'z ichiga oladi, natijalar yakuniy qaydnomada aks ettiriladi, unda birinchi marta aniqlangan va surunkali kasalliklar ko'rsatiladi. Natijalar asosida ayrim xodimlarga davolash va sog'lomlashtirish choralari tavsiya etiladi, bu sog'liq holatidagi o'zgarishlarni o'z vaqtida aniqlashga va kasallikning rivojlanishini to'xtatishga qaratilgan. [3, 5].",
+    "Tibbiy komissiya davriy ko'rik natijalari bo'yicha dalolatnoma tuzadi. Gigiyena shifokori qaydnomadagi ma'lumotlarni chuqur tahlil etib, har bir holat sababini aniqlaydi va uni bartaraf etish choralarini ko'radi. Bu ma'lumotlar xavf guruhlarini aniqlash, davolash-profilaktika tadbirlarini rejalashtirish va ish sharoitini o'zgartirish uchun asos bo'ladi, shuningdek mehnat gigiyenasi bo'yicha qarorlar qabul qilishda ishlatiladi. [3, 5]."
+   ]
+  },
+  {
+   "heading": "Bolalar rivojlanishini dinamik kuzatish",
+   "content": [
+    "Bolalar va o'smirlarning jismoniy rivojlanishi variatsion-statistik usul bilan baholanadi, bunda umumlashtirilgan usul bilan bir qatorda individual dinamik kuzatish ham qo'llanadi. Qisqa yoki uzoq muddatli kuzatish ijtimoiy sharoit ta'sirida rivojlanishdagi siljishlarni o'rganishga imkon beradi. Kuzatish vaqtida bolalar rivojlanishi bo'yicha o'zgarishlar baholanadi va ular jamoadagi o'rtacha ko'rsatkichlar bilan solishtiriladi, shu bilan rivojlanishdagi ortda qolish erta aniqlanadi. [4].",
+    "Bolalar va o'smirlar gigiyenasi shifokorining vazifasi uyushgan jamoadagi bolalar jismoniy rivojlanishini tekshirish ustidan nazorat qilish va ma'lumot yig'ishdir. Bunday ma'lumotlar profilaktik tadbirlarni rejalashtirish uchun asos bo'ladi. Shu bois bolalar jamoalarida jismoniy rivojlanish dinamikasi sanitariya tadbirlari samarasini ko'rsatuvchi muhim ko'rsatkich hisoblanadi, ayniqsa uzoq muddatli kuzatuvda ijtimoiy ta'sirlar ko'rinadi. [4]."
+   ]
+  },
+  {
+   "heading": "Usullarning birgalikda qo'llanishi",
+   "content": [
+    "Sanitariya statistikasi va dinamik kuzatish sanitariya tavsifiy va instrumental usullar bilan birga ishlatiladi. Sanitariya tavsifi gigiyena fanida eng qadimiy usul bo'lib, hozir ham ob'ektni tekshirishning birinchi qismi hisoblanadi, keyin instrumental tekshiruv o'tkaziladi. Tavsifiy usul avval ob'ektning ahvolini ko'rsatadi, instrumental usul uni aniq sonlarda ifodalaydi, statistik va dinamik usullar esa ta'sirning organizmga ta'sir etganligini isbotlaydi. [1].",
+    "Kompleks tekshiruv natijasida gigiyenik tavsiyalar majmuasi ishlab chiqiladi. Aholini yoki ishchilar jamoasini ommaviy tekshirishda anketa-so'rov usuli qo'llanadi, shikoyatlar esa instrumental va klinik tekshiruvga asos bo'lib xizmat qiladi. Shu tariqa har bir usulning natijasi boshqasi bilan tasdiqlanadi va yakuniy gigiyenik xulosa yetarli asosga ega bo'ladi, bunda ma'lumotlar bir-biriga qarama-qarshi bo'lmasligi lozim. [1]."
+   ]
+  },
+  {
+   "heading": "Natijalarni hujjatlashtirish",
+   "content": [
+    "Tekshiruv natijalari tekshiruv dalolatnomasi, sanitariya qoidalari buzilganligi to'g'risidagi bayonnoma, jarima qarori yoki to'xtatish va ruxsat bermaslik to'g'risidagi qaror ko'rinishida rasmiylashtiriladi. Ob'ektning sanitariya holati qoniqarsiz bo'lsa, zarur tadbirlar o'tkazish talab qilinadi. Natijalar sanitariya qonunchiligi talablari bilan solishtiriladi, tekshiruvda qoidabuzarlik aniqlansa, tegishli hujjat tuziladi va tuzatish muddati belgilanadi, shundan so'ng takroriy tekshiruv o'tkaziladi. [3].",
+    "Statistik ma'lumotlar tahlili mutlaq va nisbiy ko'rsatkichlar bo'yicha bajariladi, natijalar vaqt, guruh va omil kesimida solishtiriladi. Tahlil asosida xulosa chiqariladi va tadbirlar samarasi keyingi kuzatuv davrida qayta baholanadi. Tahlil natijalari davrlar va guruhlar bo'yicha taqqoslanib, o'zgarish tendensiyasi aniqlanadi, shu asosda keyingi profilaktik tadbirlarning hajmi, yo'nalishi va muddatlari rejalashtiriladi. [1, 3]."
+   ]
+  },
+  {
+   "heading": "Qo'llash chegaralari va ishonchlilik",
+   "content": [
+    "Statistik tahlil ma'lumotlar to'liq va bir xil usulda yig'ilgandagina ishonchli bo'ladi: kichik korxonada o'lim sabablari soni oz bo'lgani uchun bu manba ko'pincha yetarli bo'lmaydi, ammo e'tibordan chetda qolmasligi kerak. Ayrim hollarda ma'lumotlar yetarli bo'lmaydi, shuning uchun usul boshqa manbalar bilan to'ldiriladi, shu tariqa gigiyenik xulosa kengroq asosga ega bo'ladi va xatolik xavfi kamayadi. [3].",
+    "Dinamik kuzatishda takroriy tekshiruvlar bir xil usul va bir xil sharoitda o'tkazilishi shart, aks holda farq muhit o'zgarishini emas, o'lchov xatosini aks ettiradi. Natija ruxsat etilgan me'yorlar bilan solishtiriladi. Bunday tartib vaqt bo'yicha solishtirish ishonchli bo'lishini ta'minlaydi, natijalar esa har bir kuzatuv bosqichi uchun hujjatlashtirilib, keyingi tahlil uchun saqlanadi. [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Sanitariya statistikasi muhit omillarining aholi va ishchilar salomatligiga ta'sirini kasallanish va rivojlanish ko'rsatkichlari orqali aniqlaydi, dinamik kuzatish esa muntazam takroriy tekshiruv bilan o'zgarishlarni va xavf guruhlarini ko'rsatadi. Ikkala usul tavsifiy va instrumental tekshiruv bilan birga qo'llanib, tadbirlar samarasini baholashga imkon beradi. Bu usullar profilaktikani asoslaydi. [1, 2, 3, 4, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi. Umumiy gigiyena bilan ekologiya bo'yicha amaliy mashg'ulotlarga tayyorlanish uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1325 [yili faylda ko'rsatilmagan].",
+  "Mahmudova Sh.K. Kasb kasalliklari. Tibbiyot oliy o'quv yurtlari uchun darslik. xayrullokomilov.uz/kutubxona, material ID 2777 [yili faylda ko'rsatilmagan].",
+  "Mehnat gigiyenasi. O'quv qo'llanma, 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
+  "Shayxova G.I., Ermatov N.J., Salomova F.I., Azizova F.L., Alimuxamedov D.Sh. Tibbiyot instituti talabalari uchun amaliy mashg'ulotlar o'quv darsligi, 2004. xayrullokomilov.uz/kutubxona, material ID 2778, 2004.",
+  "Mehnat muhofazasi. O'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1284 [yili faylda ko'rsatilmagan]."
+ ]
+}

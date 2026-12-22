@@ -1,0 +1,117 @@
+{
+ "number": 114,
+ "title": "114. Laboratoriya analizi uchun havo sinamalarini olish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya analizi uchun havo sinamasi ish joyi yoki atrof-muhit havosining kimyoviy tarkibi to'g'risida ishonchli xulosa chiqarish imkonini beradigan namunadir. Sinama noto'g'ri olinsa, eng aniq tahlil usuli ham haqiqiy konsentratsiyani aks ettirmaydi. Shu sababli namuna olish tartibi sanitariya-gigiyena nazoratining ajralmas va birinchi bosqichi hisoblanadi hamda laboratoriya natijalarining asosi sanaladi [1, 4].",
+    "Ushbu mavzuda sinama olishning maqsadi, tayyorgarlik bosqichi, nuqtalarni tanlash, namuna olish davomiyligi va soni, aspiratsion hamda bir martalik usullar, yutuvchi muhitlar, hajmni hisoblash, tahlil usuliga qo'yiladigan talablar va natijalarni baholash tartibi ketma-ket ko'rib chiqiladi. Shuningdek nazorat davriyligi hamda ishlab chiqarish nazoratining tashkiliy jihatlari bayon etiladi [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Sinama olishdan maqsad",
+   "content": [
+    "Ish joyi havosining kimyoviy holatini o'rganish mehnat sharoitlarini gigiyenik baholash, kasbiy zaharlanishlar sababini aniqlash va sanitariya-texnik vositalarning samaradorligini tekshirish uchun zarur hisoblanadi. Har bir maqsad uchun namuna olish rejasi alohida tuziladi, chunki nuqtalar soni va vaqti masalaning mazmuniga bevosita bog'liq bo'ladi hamda tahlil natijalarining gigiyenik talqini ham shunga muvofiq o'zgaradi [4].",
+    "Korxonalarda ishlab chiqarish muhitining holati ishga tushirishdan oldin ham, faoliyat davomida ham nazorat qilinadi. Davriy tekshiruv texnologik jarayon o'zgarganda, uskuna ta'mirlanganda yoki yangi xom ashyo qo'llanganda qayta o'tkaziladi. Olingan natijalar esa belgilangan chegaraviy qiymatlar bilan solishtiriladi, shuning uchun o'zgargan sharoitda xodimlarga ta'sir qiluvchi kimyoviy omillarning yangi darajasi o'z vaqtida aniqlanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Ish zonasi va doimiy ish joyi",
+   "content": [
+    "Ish zonasi deb pol yoki maydonchadan ikki metr balandlikkacha bo'lgan, xodim doimiy yoki vaqtincha turadigan bo'shliqqa aytiladi. Doimiy ish joyida xodim ish vaqtining yarmidan ortig'ini yoki ikki soatdan ko'proq uzluksiz vaqtini o'tkazadi. Ish bir necha nuqtada bajarilsa, butun zona doimiy ish joyi sanaladi, shuning uchun nuqtalar xonaning barcha ishchi qismlarida ko'zda tutiladi [2].",
+    "Namuna olish nuqtasini aniqlashda aynan shu tushunchalar asos bo'ladi. Xodimning nafas olish zonasi, ya'ni uning yuzi atrofidagi havo qatlami namunaga tushishi lozim, chunki kimyoviy moddaning organizmga ta'siri shu havo orqali belgilanadi. Shu tariqa natija mehnat sharoitini to'g'ri ifodalaydi, shuning uchun nuqta xodim turadigan joyga imkon qadar yaqin tanlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tayyorgarlik bosqichi",
+   "content": [
+    "Namuna olishdan oldin texnologik jarayon, ishlayotgan dastgohlar, xom ashyo, oraliq va yakuniy mahsulotlar hamda kimyoviy reaksiyalar o'rganiladi. Shu asosda havo ifloslanishining vaqti va sabablari aniqlanadi. Keyin xona eskizida namuna olinadigan nuqtalar belgilab chiqiladi, o'lchash rejasi sanitariya xizmati bilan kelishiladi va kerakli asbob-uskunalar tayyorlanadi hamda yutuvchi muhitlar oldindan tayyorlanadi [4].",
+    "Har bir ishlab chiqarish uchastkasi uchun havoga ajralishi mumkin bo'lgan moddalar ro'yxati tuziladi. Havoda bir nechta zararli modda mavjud bo'lsa, nazorat sanitariya nazorati organlari belgilagan eng xavfli va eng xarakterli moddalar bo'yicha olib borilishi mumkin. Qolgan moddalar tanlab tekshiriladi, bunda tanlov texnologik jarayonning xususiyatlari va moddalarning xavflilik sinfiga asoslanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Namuna olish nuqtalarini tanlash",
+   "content": [
+    "Moddaning miqdori eng xarakterli ish joylarida aniqlanadi, namuna esa har doim nafas olish zonasidan va odatdagi ishlab chiqarish sharoitida olinadi. Shovqinli, changli yoki juda issiq nuqtani tasodifan tanlash natijani buzadi. Natijada gigiyenik xulosa ishonchsiz bo'lib qoladi, nazorat samarasiz o'tadi, tahlilga sarflangan mehnat hamda reaktivlar behuda ketadi [1].",
+    "Bir xil uskuna o'rnatilgan yoki bir xil operatsiyalar bajariladigan joylarda nazorat tanlab o'tkaziladi. Bunda namuna xonaning markazida va chetida joylashgan ish joylaridan olinadi, shunda havo almashinuvining notekisligi hisobga olinadi. Natijalar butun xonaning holatini yetarlicha aks ettiradi, solishtirishga yaroqli bo'ladi va ish joylari orasidagi farqlarni baholashga imkon beradi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Namuna olish davomiyligi va soni",
+   "content": [
+    "Bir nuqtada moddaning miqdorini baholash uchun yig'ish vaqti zaharli moddalar bo'yicha o'n besh daqiqani, asosan fibrogen ta'sirli aerozollar bo'yicha esa o'ttiz daqiqani tashkil etadi. Shu vaqt ichida bir yoki bir necha ketma-ket namuna teng oraliqlarda olinishi mumkin. Olingan qiymatlar keyin o'rtacha hisoblanadi va ular orasidagi tafovut ham bahoga kiritiladi [1, 2].",
+    "Smena davomida yoki texnologik jarayonning alohida bosqichlarida bir nuqtada kamida uchta namuna ketma-ket olinadi. Fibrogen aerozollar uchun bitta namuna yetarli hisoblanadi. O'rtacha smenalik konsentratsiya esa smena davomiyligining kamida yetmish besh foizini qamrab oladigan o'lchashlar asosida aniqlanadi va kamida uch smena davomida takrorlanadi, shunda natijalarning ishonchliligi oshadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Aspiratsion va bir martalik usullar",
+   "content": [
+    "Havo namunalari ikki usulda olinadi. Aspiratsion usulda ma'lum hajmdagi havo maxsus yutuvchi muhit orqali o'tkaziladi va aniqlanayotgan modda shu muhitda to'planadi. Bir martalik usulda esa ma'lum hajmli idish tahlil qilinadigan havo bilan bir yo'la to'ldiriladi, so'ngra idish laboratoriyaga yuboriladi, bunda idishning hajmi va to'ldirish usuli oldindan tahlil usuliga muvofiq tanlanadi [4].",
+    "Idishga olish usuli yuqori sezgir tahlil bilan qo'shilganda va moddaning havodagi miqdori ko'p bo'lgan sharoitda qo'llanadi. Past konsentratsiyalarda esa aspiratsion usul afzal, chunki yutuvchi muhit moddani to'plab, uni tahlil usulining aniqlash chegarasigacha yetkazadi. Bu usul aniqlash chegarasini pasaytiradi, shu sababli kam konsentratsiyali moddalarning miqdori ishonchli aniqlanadi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Yutuvchi muhitlar va jihozlar",
+   "content": [
+    "Yutuvchi muhit suyuq yoki qattiq bo'lishi mumkin. Qattiq muhitlar, ya'ni AFA filtri, silikagel va faollashtirilgan ko'mir moddani sirtida mexanik ushlab qoladi, suyuq muhitlar esa uni reaksiyaga kirishtirib bog'laydi. Qattiq muhitlar maxsus allonj va ushlagichlarga joylanadi, shu sababli ulanish zich bo'lishi kerak, aks holda havo yutuvchi qatlamni chetlab o'tib, miqdorni kamaytirib ko'rsatadi [4].",
+    "Suyuq muhitlar Petri, Polejayev, Drexsel, Zaytsev kabi yutish idishlariga quyiladi. Havo ular orqali aspirator yordamida tortiladi, o'tayotgan havo tezligi esa reometr bilan belgilanadi. Kerakli hajm va tezlik aniqlanayotgan modda uchun tasdiqlangan uslubiy ko'rsatmada keltiriladi va unga to'liq amal qilinadi, sarf esa namuna olish davomida o'zgarmasligi uchun reometr ko'rsatkichi vaqti-vaqti bilan nazorat qilinadi [4]."
+   ]
+  },
+  {
+   "heading": "Elektroaspirator bilan changli havodan namuna olish",
+   "content": [
+    "Ish joyi havosidagi chang gravimetrik usulda aniqlanadi. Buning uchun elektroaspirator va oldindan tortilgan AFA-V turidagi aerozol filtri ishlatiladi. Namuna olish vaqti kamida o'n daqiqa, havo oqimi esa daqiqasiga kamida yigirma litr bo'lishi tavsiya etiladi, shunda filtrda tortish uchun yetarli massa to'planadi va u tarozida aniq o'lchanadi [5].",
+    "Filtrning namuna olishdan oldingi va keyingi massalari farqi o'tgan havo hajmiga bo'linib, chang konsentratsiyasi mg/m3 hisobida topiladi. Hajm yigirma daraja harorat va 760 mm simob ustuni bosimiga keltirilishi shart. Aks holda natijani chegaraviy qiymat bilan solishtirish noto'g'ri bo'ladi, chunki chegaraviy qiymatlar aynan shu sharoit uchun belgilangan va boshqa sharoitda olingan hajm tuzatiladi [5, 4]."
+   ]
+  },
+  {
+   "heading": "Havo hajmini hisoblash",
+   "content": [
+    "O'tgan havo hajmi aspirator sarfi bilan namuna olish vaqtining ko'paytmasidan topiladi. Kimyoviy moddalarning ruxsat etilgan miqdori normal sharoit uchun belgilangani sababli, boshqa sharoitda olingan hajm tuzatish koeffitsienti yordamida normal holatga keltiriladi. Aks holda hisoblangan konsentratsiya haqiqiy qiymatdan farq qiladi va noto'g'ri gigiyenik xulosaga olib keladi [4].",
+    "Tuzatish uchun harorat va atmosfera bosimi namuna olish vaqtida qayd etiladi. Bu qiymatlar yozilmasa, hisoblangan konsentratsiyani ishonchli deb bo'lmaydi, chunki havo hajmi harorat va bosim o'zgarishi bilan sezilarli farq qiladi. Natijada ruxsat etilgan darajaga nisbatan baho noto'g'ri chiqishi mumkin, shu bois bayonnomaga o'lchash sharoitlari to'liq kiritiladi va tuzatish koeffitsienti hisobda ko'rsatiladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Tahlil usuliga qo'yiladigan talablar",
+   "content": [
+    "O'lchash usullari faqat aniqlanayotgan moddaga mo'ljallangan, hamroh komponentlar ishtirokida ham tanlab o'lchaydigan va ruxsat etilgan konsentratsiyaning yarmigacha bo'lgan darajada sezgir bo'lishi kerak. Natijaning umumiy xatosi ± 25 foizdan oshmasligi talab etiladi, xatosi bundan katta usul gigiyenik nazoratda qo'llanmaydi va boshqasi bilan almashtiriladi va uning o'rniga tegishli sezgirlikka ega usul tanlanadi [1, 4].",
+    "Yangi yoki qayta ko'rib chiqilgan usullar sog'liqni saqlash organi tomonidan tasdiqlanadi va metrologik jihatdan attestatsiyadan o'tkaziladi. Natijalarning taqqoslanishi uchun qo'llangan usul, asbob turi va namuna olish sharoitlari maxsus rasmiy shaklda qayd etib boriladi, shu tariqa tekshiruvni takrorlash va laboratoriyalar natijalarini taqqoslash imkoni yaratiladi va natijalarni qayta ko'rib chiqishda ularga tayanish mumkin bo'ladi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Nazorat davriyligi",
+   "content": [
+    "Zararli moddalar miqdorini nazorat qilish davriyligi xavflilik sinfiga bog'liq. Birinchi sinf moddalari uchun kamida o'n kunda bir marta, ikkinchi sinf uchun oyiga bir marta, uchinchi va to'rtinchi sinflar uchun esa choragiga kamida bir marta namuna olinadi. Muddatlar sanitariya nazorati organi bilan kelishilib o'zgartirilishi mumkin, o'zgargan muddat keyingi nazorat uchun ham amal qiladi [1, 4].",
+    "O'tkir yo'nalishli ta'sirga ega moddalar havoga tushish ehtimoli bo'lsa, ruxsat etilgan daraja oshganda signal beradigan uzluksiz nazorat tashkil etiladi. Uchinchi va to'rtinchi sinf moddalari doimiy ravishda chegaraviy qiymatga mos kelsa, nazorat yilda kamida bir marta o'tkazilishi mumkin, shunda nazoratga ketadigan xarajat kamayadi, agar mos kelish ishonchli tasdiqlangan bo'lsa [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Olingan konsentratsiya eng yuqori bir martalik va o'rtacha smenalik ruxsat etilgan chegaraviy konsentratsiya bilan solishtiriladi. Eng yuqori bir martalik daraja ta'siri smena davomida o'n besh daqiqadan, fibrogen aerozollar uchun o'ttiz daqiqadan oshmasligi va to'rt martadan ko'p takrorlanmasligi kerak. Aks holda mehnat sharoiti nomuvofiq deb topiladi [2].",
+    "Havoda bir yo'nalishli ta'sirga ega bir necha modda bo'lsa, ularning haqiqiy konsentratsiyasini mos chegaraviy qiymatga nisbati yig'indisi birdan oshmasligi talab etiladi. Aerozollarning umumiy darajasi esa o'n mg/m3 dan oshmasligi lozim. Shu mezonlar asosida laboratoriya xulosasi shakllantiriladi, bunda sinama olish sharoitlari, asbob turi va hisoblash natijalari bayonnomaga kiritilib, tegishli muassasa rahbariga topshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ishlab chiqarish nazoratini tashkil etish",
+   "content": [
+    "Korxonalarda ishga tushirishdan oldin va keyin havo muhiti, shovqin, yoritilganlik, mikroiqlim va boshqa omillar bo'yicha davriy nazorat o'tkaziladi. O'lchashlar ish joylarida bajariladi. Ish joyi bir necha uchastkadan iborat bo'lsa, ularning har birida alohida o'lchash o'tkaziladi va natijalar umumlashtiriladi hamda ish sharoitlari bo'yicha umumiy xulosa chiqariladi [3].",
+    "Davriylik ish sharoitlarining xususiyatiga qarab belgilanadi, umumiy qoidalar esa xavflilik sinfiga asoslanadi. Shu tariqa laboratoriyaga yuboriladigan sinamalar rejali va takrorlanadigan bo'lib, solishtirish mumkin bo'lgan ma'lumotlarni beradi. Bu kasbiy xavfni o'z vaqtida aniqlashga ham imkon yaratadi, natijada ish beruvchi zarur profilaktik tadbirlarni vaqtida rejalashtiradi va xodimlar salomatligini himoya qilishga erishadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya tahlili uchun havo sinamasi ish zonasining nafas olish qatlamidan, xarakterli nuqtalarda, belgilangan davomiylik va sonda, tasdiqlangan usul va kalibrlangan aspirator yordamida olinishi lozim. Hajm normal sharoitga keltiriladi, natija esa chegaraviy konsentratsiya bilan solishtirilib, gigiyenik xulosa shakllantiriladi hamda keyingi nazorat muddatlari belgilanadi va havoning holati bo'yicha tegishli profilaktik tavsiyalar beriladi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 12.1.005-88. Mehnat xavfsizligi standartlari tizimi. Ish zonasi havosiga qo'yiladigan umumiy sanitariya-gigiyena talablari. Moskva: Standartinform, 2005. xayrullokomilov.uz/kutubxona, material ID 1032.",
+  "SanPiN RUz № 0294-11. Ish zonasi havosidagi zararli moddalarning ruxsat etilgan chegaraviy konsentratsiyalari (PDK) gigiyenik normativlari. Toshkent, 2011. xayrullokomilov.uz/kutubxona, material ID 697.",
+  "SanPiN № 0346-17. Nodavlat mulk shaklidagi korxonalar va ishlab chiqarishlar hamda individual mehnat faoliyati uchun sanitariya qoidalari va normalari. Toshkent, 2017. xayrullokomilov.uz/kutubxona, material ID 745.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. Toshkent, 2009. xayrullokomilov.uz/kutubxona, material ID 1309.",
+  "SanQvaN № 0029-22. Ipak yigirish korxonalari uchun sanitariya-gigiyena talablari. 2022. xayrullokomilov.uz/kutubxona, material ID 776."
+ ]
+}

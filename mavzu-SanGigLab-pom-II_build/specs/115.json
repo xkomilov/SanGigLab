@@ -1,0 +1,111 @@
+{
+ "number": 115,
+ "title": "115. Kuchli ta'sir qiladigan moddalarni ishlatishda va saqlashda nazorat o'tkazish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kuchli ta'sir qiluvchi moddalar kichik miqdorda ham organizmda og'ir zaharlanish yoki salomatlikning izchil buzilishini keltirib chiqarishi mumkin bo'lgan birikmalardir. Ularning muomalasi qonun hujjatlari bilan qat'iy tartibga solingan, chunki yo'qolish, noto'g'ri saqlash yoki ortiqcha zaxira jiddiy xavf tug'diradi, shu sababli nazorat laboratoriyalarda ham, ishlab chiqarishda ham tizimli tashkil etiladi [1, 3].",
+    "Ushbu mavzuda moddalarning tasnifi, huquqiy asoslari, saqlash joyiga qo'yiladigan talablar, miqdoriy-buyum hisobi, ish zonasi havosi nazorati, mahalliy ventilyatsiya, shaxsiy himoya va tibbiy ko'riklar hamda yo'q qilish tartibi ketma-ket ko'rib chiqiladi. Nazorat bosqichlari ham yoritiladi va har bir bosqichda mas'ul shaxslar hamda hujjatlashtirish tartibi alohida ko'rsatiladi [1, 2, 4, 5]."
+   ]
+  },
+  {
+   "heading": "Tushuncha va xavflilik sinflari",
+   "content": [
+    "Kuchli ta'sir qiluvchi moddalar tibbiy va ilmiy maqsadlarda qo'llanilganda alohida toifadagi modda sifatida hisobga olinadi va ular bilan muomala miqdoriy-buyum hisobini talab qiladi. Vakolatli organ vazifasini Sog'liqni saqlash vazirligi bajaradi, yangi moddalar esa dori vositalari to'g'risidagi qonunga muvofiq ro'yxatdan o'tkaziladi va bu tartib dori vositalari bilan birga laboratoriya reaktivlariga ham tadbiq etiladi [1].",
+    "Ish zonasi havosidagi zararli moddalar xavflilik darajasiga ko'ra to'rt sinfga bo'linadi. Birinchi sinf o'ta xavfli, ikkinchi sinf yuqori xavfli, uchinchi sinf xavfli, to'rtinchi sinf esa o'rtacha xavfli moddalarni o'z ichiga oladi, shuning uchun nazorat shiddati sinfga qarab belgilanadi hamda ish joyi havosi uchun tegishli nazorat davriyligi belgilanadi [4]."
+   ]
+  },
+  {
+   "heading": "Huquqiy asos va vakolatli organ",
+   "content": [
+    "Alohida toifadagi kuchli ta'sir qiluvchi moddalarni olish, jo'natish, hisobga olish, saqlash, sotish, yo'q qilish, olib kirish va olib chiqish tartibi Vazirlar Mahkamasining nizomi bilan belgilangan. Nizom tibbiy va ilmiy maqsadda foydalanuvchi litsenziyali yuridik shaxslarga hamda shaxsiy ehtiyoj uchun jismoniy shaxslarga tatbiq etiladi hamda ular nizomda belgilangan hisob va hisobot talablariga rioya etishi shart [1].",
+    "Muassasa rahbarlari moddalar muomalasi tartibining bajarilishi uchun javobgar hisoblanadi, buzilish holatlarida qonun hujjatlariga muvofiq javobgarlik nazarda tutilgan. Shu sababli har bir muassasada mas'ul shaxs tayinlanadi, ichki yo'riqnoma ishlab chiqiladi va xodimlar bu tartib bilan tanishtiriladi, shuningdek mas'uliyat taqsimoti rahbarning ichki buyrug'i bilan rasmiylashtiriladi va doimiy nazorat ostida bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Saqlash joyiga qo'yiladigan talablar",
+   "content": [
+    "Kuchli ta'sir qiluvchi va zaharli dori vositalari narkotik va psixotrop vositalar uchun mo'ljallangan kabi muhandislik va texnik qo'riqlash vositalari bilan jihozlangan xonalarda saqlanadi. Ularni bir mustahkamlangan xonada narkotik va psixotrop vositalar bilan birga saqlashga ruxsat etiladi, bunda xonaning eshigi, derazasi va signalizatsiyasi ruxsatsiz kirishning oldini olishi kerak [2].",
+    "Hajmga qarab bunday vositalar seyfning yoki metall shkafning turli javonlarida yoxud alohida seyflarda joylanadi. Qadoqlanmagan o'simlik xom ashyosi ro'yxatga kiritilgan bo'lsa, u alohida xonada yoki qulflangan shkafda saqlanadi, shu tariqa omborda aralashib ketish xavfi kamayadi va har bir qadoqda nomi, miqdori hamda yaroqlilik muddati ko'rsatilgan yorliq bo'lishi talab qilinadi [2]."
+   ]
+  },
+  {
+   "heading": "Ishlab chiqarish xonalarida saqlash chegarasi",
+   "content": [
+    "Ishlab chiqarish xonalarida kuchli ta'sir qiluvchi va zaharli moddalarni bir ish smenasining ehtiyojidan ortiq miqdorda saqlash taqiqlanadi. Bu talab ish joyida to'planadigan zaxirani cheklaydi va avariya, to'kilish yoki o'g'irlik hollarida xavfni kamaytiradi, ayniqsa xodimlar ko'p bo'lgan va havo almashinuvi cheklangan xonalarda moddaning zaxirasi odatdagi sharoitda ham ortiqcha bo'lmaydi [3].",
+    "Ortiqcha zaxira markaziy omborda saqlanib, ish joyiga faqat navbatdagi smena uchun zarur miqdor olib kelinadi va qoldiq ish tugagach qaytariladi. Bunday tartib moddaning har bir hisobli birligini kuzatishga imkon beradi hamda ish zonasi havosidagi yuklamani ham kamaytiradi va olib kelingan hamda qaytarilgan miqdor har smenada jurnalda qayd etilib, solishtirib turiladi [3]."
+   ]
+  },
+  {
+   "heading": "Miqdoriy-buyum hisobi",
+   "content": [
+    "Hisob tikilgan va raqamlangan kitoblarda yuritiladi, har bir shakl uchun alohida sahifa ochiladi. Kitobni yuritish va saqlash mas'ul shaxsga yuklanadi, uni yuridik shaxs rahbari tayinlaydi. Hisobga olish kitobi qulflanadigan temir javonda saqlanadi, uning kaliti mas'ul shaxsda bo'ladi va bu yozuvlarni keyinchalik o'zgartirib bo'lmasligini hamda saqlash joyiga ruxsatsiz kirish imkoni yo'qligini ta'minlaydi [1].",
+    "Bo'limlar va navbatchi xodimlar zaxirasi maxsus tikilgan, raqamlangan va rahbar muhri bilan tasdiqlangan kitoblarda qayd etiladi. Moddalarni bo'limlarga berish alohida talabnoma asosida amalga oshiriladi, shu tariqa har bir birlikning harakati hujjatlashtiriladi va keyinroq tekshirilishi mumkin bo'ladi, chunki talabnoma, qabul qilish va sarflash yozuvlari bir-biriga mos kelishi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Zaxira chegaralari va solishtirish",
+   "content": [
+    "Dorixonadagi zaxira uch oylik ehtiyojdan, belgilangan bo'limlardagi zaxira esa o'n to'rt kunlik ehtiyojdan oshmasligi kerak. Chegaralar moddaning muddati o'tib qolishi va qo'riqlash xavfini kamaytirishga xizmat qiladi, ortiqcha miqdor esa ehtiyojni qayta hisoblashni talab qiladi, bunday cheklov ortiqcha to'planishning, yaroqlilik muddati o'tishining va ruxsatsiz foydalanishning oldini oladi [1].",
+    "Kitobdagi qoldiq haqiqiy qoldiq bilan har oyning uchinchi sanasigacha solishtiriladi. Nomuvofiqlik aniqlansa, mas'ul shaxs rahbarni darhol xabardor qiladi, rahbar esa uch ish kuni ichida ichki ishlar organiga xabar berishi shart va nomuvofiqlik sabablari aniqlanib, topilmalar hujjatlarda aks ettiriladi, tuzatuvchi choralar ko'rilib, ularning bajarilishi rahbar tomonidan nazorat qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Ehtiyojni rejalash va hisobot",
+   "content": [
+    "Muassasalar keyingi yil uchun ehtiyojni hisoblab, uni har yili birinchi iyungacha vakolatli organga taqdim etadi. Rejalashtirish moddalar zaxirasini ehtiyojga yaqinlashtiradi, ortiqcha saqlash xavfini kamaytiradi va yangi yil boshlanishidan oldin ta'minot uzilishlarining oldini oladi, shu bois ehtiyoj o'tgan davr sarfiga, mavjud zaxiraga va muassasaning faoliyat hajmiga qarab asoslanadi [1].",
+    "Yuridik shaxslar choraklik hisobotni chorakdan keyingi oyning yigirma beshinchi sanasigacha, yillik hisobotni esa keyingi yilning yigirma beshinchi yanvarigacha topshiradi. Hisobotlarning nusxalari hududiy sog'liqni saqlash boshqarmalariga ham yuboriladi, shu orqali moddalarning harakati davlat nazoratida bo'ladi va xabar pochta orqali yuborilsa, pochta tamg'asidagi sana topshirilgan sana deb hisoblanadi, bu muddatlarni nazorat qilishni osonlashtiradi [1]."
+   ]
+  },
+  {
+   "heading": "Ish zonasi havosining nazorati",
+   "content": [
+    "Kuchli ta'sir qiluvchi moddalar bug' yoki aerozol holida havoga tushsa, ularning miqdori ruxsat etilgan chegaraviy konsentratsiya bilan solishtiriladi. Namuna nafas olish zonasidan olinadi, sinf va agregat holat esa chegaraviy qiymatlar jadvalida ko'rsatilgan, shuning uchun baholash shu jadvalga tayanadi hamda sinf va xavfning ortishi bilan nazorat tez-tez o'tkaziladi [4, 5].",
+    "Ayrim birikmalar bilan ishlaganda teri va nafas organlari bilan aloqa butunlay istisno etilishi, havo esa tasdiqlangan usul bilan kamida 0,001 mg/m3 darajadagi sezgirlikda nazorat qilinishi shart. Bunday moddalar uchun chegaraviy qiymat berilmay, faqat xavflilik sinfi va agregat holati ko'rsatiladi va ish xonasidagi kuzatuvlar tegishli jurnalda saqlanadi [4]."
+   ]
+  },
+  {
+   "heading": "Nazorat davriyligi va uzluksiz nazorat",
+   "content": [
+    "O'tkir yo'nalishli ta'sirga ega moddalar havoga chiqishi mumkin bo'lsa, ruxsat etilgan darajadan oshganda signal beradigan uzluksiz nazorat tashkil etiladi. Bunday moddalar chegaraviy qiymatlar jadvalida alohida belgi bilan ajratilgan va avtomatik nazoratni talab qiladi, shuningdek signal berilganda ish to'xtatilib, ventilyatsiya kuchaytiriladi va xodimlar xavfsiz joyga o'tkaziladi [4, 5].",
+    "Qolgan hollarda davriylik xavflilik sinfiga bog'liq. Birinchi sinf uchun kamida o'n kunda bir marta, ikkinchi sinf uchun oyiga bir marta, uchinchi va to'rtinchi sinflar uchun choragiga bir marta o'lchash o'tkaziladi, davriylik sanitariya nazorati organi bilan kelishib o'zgartirilishi mumkin va natijalar bayonnomaga kiritilib, mas'ul shaxsga topshiriladi [5]."
+   ]
+  },
+  {
+   "heading": "Mahalliy so'rish ventilyatsiyasi",
+   "content": [
+    "Bir vaqtda turli zararli kimyoviy moddalar, bug' va chang ajraladigan uchastkalarda mahalliy so'rish tizimlari alohida-alohida ko'zda tutiladi. Mahalliy so'rishning ishlashi texnologik uskunani ishga tushirish mexanizmi bilan bog'lanadi, shunda ventilyatsiya o'chiq holda ish boshlanmaydi, shuning uchun o'chirish tugmalari bir-biri bilan bog'langan va nosozlik signalga chiqariladigan tarzda sozlanadi [3, 6].",
+    "Birinchi va ikkinchi xavflilik sinfidagi moddalarni so'ruvchi har bir tizim uchun zaxira ventilyator nazarda tutiladi, agar to'xtash paytida konsentratsiya o'sib ketishi mumkin bo'lsa. Mahalliy so'rish tizimlaridan havoni qayta ishlatish ruxsat etilmaydi, chunki zararli modda xonaga qaytib tushadi va tizim ishlamay qolgan paytda xonadagi konsentratsiya darajasi qo'shimcha nazorat qilib boriladi [6]."
+   ]
+  },
+  {
+   "heading": "Shaxsiy himoya va tibbiy ko'riklar",
+   "content": [
+    "Xodimlar shaxsiy himoya vositalari bilan ish xarakteri va aniq mehnat sharoitiga mos ravishda bepul ta'minlanadi. Ishga kiruvchi shaxslar sog'liqni saqlash vazirligi belgilagan tartib va muddatlarda dastlabki hamda davriy tibbiy ko'rikdan o'tadi, bu ko'riklar kasbiy xavfni erta aniqlashga yordam beradi hamda ko'rik natijalari asosida ish bilan bog'liq cheklovlar belgilanadi [3].",
+    "Chang va gaz ajraladigan ishlab chiqarish xonalarida ovqatlanish, ishlab chiqarish gimnastikasi va chekish mumkin emas. Maxsus kiyim kamida oyda bir marta yuviladi va ta'mirlanadi, shu tariqa kiyimdagi qoldiq modda tarqalishining oldi olinadi va ikkilamchi ta'sir kamayadi va kiyimning toza saqlanishi ish joyidagi ifloslanishni kamaytirishga xizmat qiladi [3]."
+   ]
+  },
+  {
+   "heading": "Muddati o'tgan moddalarni yo'q qilish",
+   "content": [
+    "Muddati o'tgan, kimyoviy yoki jismoniy ta'sir tufayli yaroqsiz bo'lgan yoki moddasi aniqlanmagan vositalar yo'q qilinadi. Yo'q qilishni narkotik va psixotrop moddalarni yo'q qilish huquqiga ega litsenziyali tashkilot amalga oshiradi, ishda sog'liqni saqlash, ichki ishlar va ekologiya vakillari qatnashadi va moddaning nomi hamda miqdori hujjatlar bilan solishtiriladi [1].",
+    "Komissiya tuziladi, jarayon foto yoki video orqali qayd etiladi va dalolatnoma rasmiylashtiriladi. Dalolatnomada sana, vaqt, joy, moddalarning nomi, miqdori va seriyasi, mas'ul shaxs, usul hamda komissiya a'zolari ko'rsatiladi, shu tariqa moddalarning qonuniy chiqib ketishi tasdiqlanadi hamda yo'q qilinishi lozim bo'lgan moddalar kitobdan chiqariladi, shu bilan hisobda ularning qoldig'i qolmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Kuchli ta'sir qiladigan moddalarni ishlatishda va saqlashda nazorat saqlash joyi talablarini, ishlab chiqarish xonasida bir smenalik zaxira chegarasini, miqdoriy-buyum hisobini, oylik solishtirishni, ish zonasi havosining davriy va uzluksiz nazoratini, ishonchli mahalliy so'rishni va qonuniy yo'q qilishni birlashtiradi. Barcha bosqichlar hujjatlashtiriladi, mas'ul shaxs hamda rahbariyat tomonidan esa muntazam tekshiriladi [1, 2, 3, 4, 5, 6]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Vazirlar Mahkamasining 632-son qarori, 04.10.2024. Alohida toifadagi kuchli ta'sir qiluvchi moddalar muomalasini tartibga solish to'g'risidagi nizomni tasdiqlash haqida. lex.uz/uz/docs/-7132128. 2024.",
+  "SanPiN RUz № 0319-15. Dori vositalari va tibbiy buyumlarni saqlash omborxonalarini qurish, jihozlash va ulardan foydalanishning sanitariya qoidalari va normalari. 2015. xayrullokomilov.uz/kutubxona, material ID 601.",
+  "SanPiN № 0346-17. Nodavlat mulk shaklidagi korxonalar va ishlab chiqarishlar hamda individual mehnat faoliyati uchun sanitariya qoidalari va normalari. Toshkent, 2017. xayrullokomilov.uz/kutubxona, material ID 745.",
+  "SanPiN RUz № 0294-11. Ish zonasi havosidagi zararli moddalarning ruxsat etilgan chegaraviy konsentratsiyalari (PDK) gigiyenik normativlari. Toshkent, 2011. xayrullokomilov.uz/kutubxona, material ID 697.",
+  "GOST 12.1.005-88. Mehnat xavfsizligi standartlari tizimi. Ish zonasi havosiga qo'yiladigan umumiy sanitariya-gigiyena talablari. Moskva: Standartinform, 2005. xayrullokomilov.uz/kutubxona, material ID 1032.",
+  "QMQ 2.04.05-97*. Isitish, ventilyatsiya va konditsionerlash (2011-yil avgustga qadar o'zgartirishlar bilan qayta nashr). xayrullokomilov.uz/kutubxona, material ID 1140."
+ ]
+}

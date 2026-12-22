@@ -1,0 +1,110 @@
+{
+  "number": 103,
+  "title": "103. Oziq-ovqat mahsulotlaridan sinamalar olish va hujjatlarni rasmiylashtirish.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Oziq-ovqat mahsulotlaridan sinama olish laboratoriya tekshiruvining birinchi va eng mas'uliyatli bosqichi bo'lib, tahlil natijasining ishonchliligi sinamaning butun partiyani qanchalik to'g'ri ifodalashiga bog'liq. Sinama olingach, uning kelib chiqishi va olish shartlarini tasdiqlovchi hujjatlar rasmiylashtiriladi, shu tufayli natijani keyinchalik tekshirish va huquqiy baholash mumkin bo'ladi, shu sababli bu bosqich qat'iy qoidalar asosida bajariladi [1, 2, 3].",
+        "Ushbu mavzuda sinama olishning umumiy tamoyillari, sinama turlari, mikrobiologik va organoleptik tekshiruv uchun olish tartibi, asbob va idishlarga qo'yiladigan talablar, go'sht hamda sut mahsulotlaridan sinama olish xususiyatlari, qadoqlash, dalolatnoma mazmuni, tashish va saqlash shartlari ketma-ket ko'rib chiqiladi, shuningdek konservalash va sinamani sinovga tayyorlash masalalari ham yoritiladi [1, 2, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Sinama olishning umumiy tamoyillari",
+      "content": [
+        "Sinama bir xil partiyadan olinadi: partiya deb bir korxonada, bir texnologik jarayonda, bir sanada ishlab chiqarilgan va bitta hamroh hujjat bilan rasmiylashtirilgan bir nomdagi mahsulotlar majmuasi hisoblanadi. Sinama olishdan oldin partiya tashqi ko'rikdan o'tkaziladi, idish holati va yorliq mazmuni tekshiriladi, bu partiya mahsulotning sifat ko'rsatkichlarini baholash birligi bo'lib xizmat qiladi [1, 5].",
+        "Laboratoriya vakili avval yuk xatlari va sifat guvohnomalari bilan tanishadi, so'ng idishning butunligi, ifloslanishi, o'ramning yorliqdagi ma'lumotlarga mosligi hamda tashish harorati va muddatiga rioya etilganligini aniqlaydi. Bir jinsli bo'lmagan partiya alohida qismlarga ajratilib, har bir qismdan sinama alohida olinadi, natijada partiyaning yagona sifat ko'rsatkichlariga ega ekanligi tasdiqlanadi [5]."
+      ]
+    },
+    {
+      "heading": "Sinama turlari",
+      "content": [
+        "Sinama nuqtali, birlashtirilgan, laboratoriya va tahlil uchun mo'ljallangan turlarga bo'linadi. Nuqtali sinama mahsulotning ma'lum joyidan bir vaqtda olinadi, birlashtirilgan sinama esa bir necha nuqtali sinamani bitta idishga qo'shish orqali hosil qilinadi va butun partiyaning o'rtacha tarkibini aks ettiradi, nuqtali sinamaning joyi va hajmi mahsulot turiga mos tanlanadi [1].",
+        "Laboratoriyaga yuboriladigan sinama sinovga mo'ljallangan bo'lib, undan bevosita tahlil uchun kerakli miqdor ajratib olinadi. Birlashtirilgan sinamani tuzishda har bir o'ramdan olinadigan nuqtali sinamalar soni bir xil bo'lishi shart, aks holda o'rtacha tarkib buziladi va natija noto'g'ri chiqadi, shu bois sinama olish bosqichida aniqlik talab etiladi [1]."
+      ]
+    },
+    {
+      "heading": "Mikrobiologik tekshiruv uchun sinama",
+      "content": [
+        "Mikrobiologik tahlil uchun sinama boshqa tekshiruvlardan oldin olinadi, chunki fizik-kimyoviy va organoleptik sinash uchun ochilgan o'ram mahsulotni ifloslantirishi mumkin. Sinama aseptik usulda, ya'ni muhit mikroblari tushishini istisno etadigan tarzda, sterillangan idish va asboblar yordamida olinadi, bu tartib tahlil natijasini tashqi ifloslanishdan himoya qiladi [1, 3].",
+        "Idishning bo'g'zi alanga ustida kuydiriladi, asbob va idishlar to'yingan bug' bilan 121 darajada 30 daqiqa yoki issiq havo bilan sterillanadi. Tashqi ko'rinishi bo'yicha mahsulot normal, shubhali va yaroqsiz guruhlarga ajratiladi: shishgan banka, ko'pirish, mog'orlash va chirish yaroqsizlik belgisi hisoblanadi, bunday mahsulotdan sinama olish alohida yozuv bilan rasmiylashtiriladi [3]."
+      ]
+    },
+    {
+      "heading": "Asbob va idishlarga qo'yiladigan talablar",
+      "content": [
+        "Suyuq va quyuq mahsulotlardan sinama sig'imi 0,10, 0,25 yoki 0,50 dm3 bo'lgan idish-kovsh yoki ichki diametri taxminan 9 mm bo'lgan naycha bilan olinadi. Yarim qattiq va sochiluvchan mahsulotlar uchun shpatel, pichoq yoki maxsus zond ishlatiladi, bunday asboblar zanglamaydigan po'lat, alyuminiy yoki ruxsat etilgan polimerdan tayyorlanadi, asbobning hajmi esa olinadigan sinama miqdoriga mos bo'lishi kerak [1].",
+        "Sinama olish idishi quruq, toza, begona hidsiz bo'lishi, mos hajm va qulay shaklga ega bo'lishi lozim, uni po'kak, plastmassa yoki folga bilan o'ralgan rezina tiqin bilan yopish kerak. Nosoz, ifloslangan yoki zanglagan asboblardan foydalanish mutlaqo mumkin emas, chunki ular mahsulot tarkibini o'zgartiradi, shuning uchun idish va asboblar har safar ishlatishdan oldin ko'zdan kechiriladi [1, 3]."
+      ]
+    },
+    {
+      "heading": "Go'shtdan sinama olish",
+      "content": [
+        "Go'sht sinamasi har bir tekshiriladigan tushadan yoki uning qismidan butun bo'lak holida, massasi kamida 200 g qilib olinadi. Joylar: bo'yin umurtqalarining to'rtinchi va beshinchisi qarshisidagi so'yilgan joy, kurak sohasi va son sohasining qalin mushaklari; tana a'zolari uchun ham kamida 200 g olinadi, bu joylar mushak to'qimasining holatini eng to'liq aks ettiradi [2].",
+        "Muzlatilgan blokdan ham butun bo'lak, kamida 200 g massada kesib olinadi. Har bir sinama alohida tahlil qilinadi, chunki bir tushaning turli joylaridagi holat bir xil bo'lmasligi mumkin, shu sababli sinamalarni aralashtirish yoki bir idishga birga solish yangilik darajasini baholashni qiyinlashtiradi, shu tufayli tahlil natijalari har bir tushaga aniq bog'lanadi [2]."
+      ]
+    },
+    {
+      "heading": "Sut va sut mahsulotlaridan sinama olish",
+      "content": [
+        "Sut sinama olishdan oldin sistern va flyagada aralashtiriladi, bunda ko'pik hosil bo'lishi va chekkadan oshib ketishiga yo'l qo'yilmaydi. Nuqtali sinamalar turli joydan idish tubigacha tushirilgan naycha bilan olinadi, birlashtirilgan sinama hajmi kamida 1,0 dm3, tahlil uchun ajratiladigan qismi esa kamida 0,5 dm3 bo'ladi, bunday aralashtirish tarkibning bir xil bo'lishini ta'minlaydi [1].",
+        "Tvorog, smetana va muzqaymoqdan sinama zond yoki shpatel bilan olinadi: tvorogning har bir o'ramidan uch nuqtali sinama, ya'ni markazdan va devordan 3-5 sm masofadan, birlashtirilgan massa esa kamida 500 g bo'ladi. Quruq mahsulotlar uchun birlashtirilgan sinama kamida 1,2 kg tashkil etadi, muzqaymoqdan esa isitilgan zond bilan qatlam ajratib olinadi va eritilib aralashtiriladi [1]."
+      ]
+    },
+    {
+      "heading": "Sinama miqdori va tanlama hajmi",
+      "content": [
+        "Sinama miqdori mahsulot turiga bog'liq: sut va qaymoq uchun tashish idishidagi birliklarning 5 foizi, smetana va tvorog uchun 10 foizi, quyuqlashtirilgan va quruq sut konservalari uchun 3 foizi, lekin kamida ikki yoki uch birlik tanlanadi. Partiyada 20 dan kam birlik bo'lsa, bittasi olinadi, shu tariqa tanlama partiyaning o'rtacha sifatini yetarli aniqlikda aks ettiradi [1].",
+        "Mikrobiologik tahlil uchun partiyadan bittadan o'ram, sterillangan quyuqlashtirilgan sut uchun beshta iste'mol o'rami ajratiladi. Sinama massasi me'yoriy asosda belgilanmagan bo'lsa, iste'mol idishidagi mahsulotdan kamida bir dona, tashish idishidagi kesak, suyuq, xamirsimon yoki sochiluvchan mahsulotdan 1000 g (sm3) gacha olinadi, kam hajmli idishlarda sinama bir necha birlikdan tuziladi, konservalar bundan mustasno [1, 3]."
+      ]
+    },
+    {
+      "heading": "Qadoqlash, muhrlash va yorliqlash",
+      "content": [
+        "Olingan har bir go'sht sinamasi pergament, sellyuloza plyonka yoki oziq-ovqat polietilen plyonkasiga o'raladi, pergamentga yoki plyonka ostiga qo'yilgan yorliqqa to'qima yoki a'zo nomi va tushaga berilgan raqam oddiy qalamda yoziladi. Bir tushadan olingan sinamalar qog'oz xaltaga birga solinadi, bu usul sinamani qurib qolishdan va begona hid o'tishidan asraydi [2].",
+        "Laboratoriya boshqa joyda bo'lsa, har bir sinama alohida o'ralib, o'rov qog'ozga solinadi, quti muhrlanadi va plombalanadi. Sut mahsulotlari idishlarining bo'yni mustahkam ip bilan bog'lanib, ip uchlari tiqin ustiga tashlanadi va plombalanadi, bunday muhr sinamaning almashtirilmaganini kafolatlaydi, muhr buzilgan bo'lsa, sinama tahlilga qabul qilinmaydi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Dalolatnomada aks ettiriladigan ma'lumotlar",
+      "content": [
+        "Zavod laboratoriyasidan tashqariga yuboriladigan sinamaga yorliq va sinama olish dalolatnomasi ilova qilinadi. Dalolatnomaga olish joyi, ishlab chiqaruvchi nomi, mahsulot nomi, navi va ishlab chiqarilgan sana, partiya raqami va hajmi, sinama olingan paytdagi mahsulot harorati, sana va soat yoziladi, bu hujjat sinamaning qayerdan va qanday olinganini isbotlaydi [1].",
+        "Shuningdek sinamani olgan shaxslarning lavozimi va imzosi, aniqlanishi kerak bo'lgan ko'rsatkichlar, topshiruvchi va qabul qiluvchi nomi, transport hujjatining raqami va sanasi hamda mahsulot uchun amaldagi me'yoriy asosning belgisi kiritiladi. Bunday to'liq yozuv sinamani partiyaga aniq bog'lash imkonini beradi, dalolatnoma ikki nusxada tuzilib, ishtirokchilar imzolaydi [1]."
+      ]
+    },
+    {
+      "heading": "Go'sht sinamasiga hamroh hujjat va ish yozuvlari",
+      "content": [
+        "Laboratoriyaga yuboriladigan go'sht sinamalari hamroh hujjat bilan yuboriladi: unda sinama olingan sana va joy, chorva turi, qabul paytida tushaga berilgan raqam, tekshiruvning sababi va maqsadi hamda yuboruvchining imzosi qayd qilinadi. Qutidagi yozuvlar hujjat bilan mos kelishi lozim, hujjat va sinama bir-biriga mos kelmasa, tahlil to'xtatiladi [2].",
+        "Umumiy ovqatlanish korxonasida tayyor taom va yarim tayyor mahsulot sinamalarining tortilgan massasi, organoleptik baho va shubhali bo'lgan mahsulotlar sinama olish dalolatnomasiga yoziladi, organoleptik baho esa alohida jurnalda yuritiladi. Laboratoriyaga faqat yangilik yoki retsepturaga rioya etilishida shubha tug'diradigan namunalar yuboriladi, sinama olish vaqtida mahsulot haroratini o'lchash ham rasmiylashtiriladi [5]."
+      ]
+    },
+    {
+      "heading": "Tashish va saqlash shartlari",
+      "content": [
+        "Sinamalar olingandan so'ng iloji boricha tezroq laboratoriyaga yetkaziladi, tahlilga qadar 2 dan 8 darajagacha haroratda saqlanadi, muzqaymoq sinamalari esa minus 2 darajadan yuqori bo'lmagan haroratda turadi. Tahlil laboratoriyaga yetkazilgandan keyin darhol, olinganidan 24 soatdan kechiktirmay o'tkaziladi, bu muddatlar mikroblar ko'payishi va tarkib o'zgarishini cheklash uchun zarur [1].",
+        "Mikrobiologik va organoleptik tekshiruv uchun mo'ljallangan sinamalarni konservalash mumkin emas. Boshqa tahlillar uchun konservant faqat laboratoriyada tegishli ko'rsatma ishlab chiqilgan, mahsulot sifatiga ta'sir qilmasligi isbotlangan va uning turi va miqdori dalolatnoma va yorliqda yozilgan taqdirda qo'shiladi, konservant qo'shilgan sinama tahlil natijasi shu qayd bilan birga baholanadi [1]."
+      ]
+    },
+    {
+      "heading": "Ovqatdan zaharlanish holatida sinama olish",
+      "content": [
+        "Ovqatdan zaharlanish haqida xabar kelgach, sanitariya vrachi zudlik bilan tekshiruv o'tkazadi, gumon qilingan mahsulot qoldiqlari va boshqa taomlar iste'moldan olinib, tarqatilishi to'xtatiladi. Sinamalar vrach yoki laboratoriya xodimi tomonidan olinib, attestatsiyadan o'tgan sanitariya-bakteriologiya laboratoriyasiga yuboriladi, shu bilan birga ovqatlanish menyusi va yetkazib berilgan mahsulotlar hujjatlari ham o'rganiladi [4].",
+        "Mikrob sababli zaharlanish gumon qilinsa, sinama kimyoviy tahlilga yuborilmaydi, tuz va shakar kabi mikrob o'smaydigan mahsulot esa bakteriologik tahlilga berilmaydi. Tekshiruv yakunida dalolatnoma tuziladi va ma'lumotlar ro'yxatga olinadi, so'ngra xulosa yoziladi, shu tufayli zaharlanish sababini isbotlash mumkin bo'ladi, dalolatnoma hamda laboratoriya bayonnomalari yagona hisobotga asos bo'ladi [4]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Oziq-ovqat mahsulotlaridan sinama bir jinsli partiyadan, mos asbob va idishlarda, aseptika qoidalariga rioya qilib olinadi, qadoqlanib muhrlanadi va yorliq hamda dalolatnoma bilan 2-8 darajada laboratoriyaga yetkaziladi. Hujjatlarning to'liqligi tahlil natijasining ishonchliligini va uni huquqiy baholash imkonini ta'minlaydi [1, 2, 3, 4, 5]."
+      ]
+    }
+  ],
+  "references": [
+    "GOST 26809.1-2014. Sut va sut mahsulotlari. Qabul qilish qoidalari, namuna olish usullari va tahlilga tayyorlash. 1-qism. Sut, sut, sut tarkibli va sut saqlovchi mahsulotlar. Standartinform, nashr 2019. xayrullokomilov.uz/kutubxona, material ID 1002.",
+    "GOST 7269-79. Go'sht. Namuna olish usullari va yangilikni aniqlashning organoleptik usullari. Standartinform, 2006. xayrullokomilov.uz/kutubxona, material ID 959.",
+    "GOST 26668-85. Oziq-ovqat va ta'm beruvchi mahsulotlar. Mikrobiologik tahlil uchun namuna olish usullari. Qayta nashr 2010. xayrullokomilov.uz/kutubxona, material ID 999.",
+    "Respublika Davlat sanitariya-epidemiologiya nazorati markazi. Ovqatdan zaharlanish holatlarini tekshirish, hisobga olish va laboratoriya tekshiruvlariga namunalar olish bo'yicha qo'llanma. Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 1330.",
+    "UkrNIITOP. Ovqat sifatini laboratoriya nazorati bo'yicha uslubiy ko'rsatmalar. III qism. Namuna olish va fizik-kimyoviy sinash usullari. SSSR Savdo vazirligi, 1983. xayrullokomilov.uz/kutubxona, material ID 1888."
+  ]
+}

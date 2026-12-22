@@ -1,0 +1,111 @@
+{
+ "number": 116,
+ "title": "116. Ventilyatsion qurilmalarni sanitariya jihatdan tekshirish va ventilyatsiya sistemasi ustidan sanitariya nazorati o'rnatish va uning samaradorligiga baho berish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ventilyatsiya ishlab chiqarish muhitida havoning fizik holati va kimyoviy tarkibini sanitariya-gigiyena talablariga mos holatga keltiruvchi maxsus tashkil etilgan, boshqariladigan havo almashinuvidir. Texnologik, mexanizatsiya va germetizatsiya tadbirlari yetarli bo'lmagan hollarda ventilyatsiya zararli omillarga qarshi asosiy himoya choralaridan biri hisoblanadi va uning ishlashi mehnat sharoitlarining sog'lomligini bevosita belgilaydi [5].",
+    "Ushbu mavzuda ventilyatsiya turlari, sanitariya nazoratining ko'rinishlari, tekshiruv tartibi, havo olish va chiqarish joylari, havo balansi, rekirkulyatsiya, mahalliy so'rish tizimlari, unumdorlikni o'lchash, mikroiqlim hamda ish zonasi havosi bo'yicha samaradorlikni baholash va nazorat davriyligi ketma-ket ko'rib chiqiladi. Shuningdek tekshiruv natijalarini rasmiylashtirish va bayonnomaga kiritish tartibi yoritiladi [3, 4, 5]."
+   ]
+  },
+  {
+   "heading": "Ventilyatsiya turlari",
+   "content": [
+    "Havo almashinuvi tabiiy yoki sun'iy kuchlar yordamida tashkil etiladi, shunga ko'ra ventilyatsiya aeratsiya va mexanik turlarga bo'linadi. Havo yo'nalishiga qarab u kiruvchi va chiquvchi, ta'sir joyiga qarab esa butun xonaga ta'sir etuvchi umumiy va zararli omil ajralgan joyga ta'sir etuvchi mahalliy turlarga ajraladi va tanlov texnologik jarayon xususiyatlariga muvofiq amalga oshiriladi [5].",
+    "Ishlab chiqarishda mexanik ventilyatsiya ko'proq qo'llanadi, chunki u issiqlik, chang, gaz, bug' va namlikka qarshi kurashishga, xona havosini kerakli holatga keltirishga imkon beradi. Tabiiy havo almashinuvi esa asosan ortiqcha issiqlikka qarshi samarali, shu sababli majburiy ventilyatsiya uzluksiz ishlash zarur bo'lgan hollarda ko'zda tutiladi va xizmat ko'rsatish uchun mutaxassislar jalb qilinadi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Sanitariya nazoratining turlari",
+   "content": [
+    "Ventilyatsiya ustidan sanitariya nazorati ogohlantiruvchi va joriy turlarda olib boriladi. Ogohlantiruvchi nazorat loyihaning sanitariya talablariga muvofiqligini, ventilyatsiyaning tasdiqlangan loyiha bo'yicha o'z vaqtida qurilganini va foydalanishga topshirilayotgan korxonada mehnat sharoitlarini baholashni o'z ichiga oladi, shuningdek loyihada ko'zda tutilgan ventilyatsiya zararli omillarga qarshi kurashishga yetarli ekanligi aniqlanadi [5].",
+    "Joriy nazorat rejali tekshiruvlarda, kasbiy zaharlanish sababini aniqlashda, ventilyatsiya ta'mirlangandan yoki qayta qurilgandan so'ng, texnologik jarayon o'zgarganda hamda xodimlar arizalari ko'rib chiqilganda o'tkaziladi. Maqsad ventilyatsiyaning samaradorligini gigiyenik jihatdan baholashdan iborat, bunda ish joyidagi havoning fizik holati va kimyoviy tarkibi tegishli sanitariya talablariga mos kelishi asosiy mezon bo'ladi, mos kelmaslik esa tizimni takomillashtirishni talab qiladi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Tekshiruvga tayyorgarlik va hujjatlar",
+   "content": [
+    "Ventilyatsiya tizimini tekshirishdan oldin korxonaning maxsus ventilyatsiya xizmati mutaxassislari bilan hamkorlik qilinadi va tekshiruv qaydnomalari, texnik sinov bayonnomalari, tizimlar pasportlari hamda loyihalari o'rganiladi. Qurilmani ta'mirlash va ishlatish jurnallari ham ko'rib chiqiladi, shu orqali tizimning joriy holati, ta'mirlash tarixi va loyihadan chetga chiqish hollari to'g'risida to'liq tasavvur hosil bo'ladi [5].",
+    "Texnologik jarayon korxona muhandislari ishtirokida o'rganilib, havoga ta'sir etuvchi asosiy xavfli va zararli omillar, ularning uzluksiz yoki vaqtincha ajralishi va butun xonaga yoki uning ma'lum qismiga tarqalishi aniqlanadi. Shundan so'ng tizimning to'g'ri tanlanganligi baholanadi, masalan chang ajraladigan joyda mahalliy so'rish, butun xonada esa umumiy havo uzatish tizimi samara beradi [5]."
+   ]
+  },
+  {
+   "heading": "Havo olish va chiqarish joylari",
+   "content": [
+    "Ventilyatsiya uchun tashqi havo ifloslanish darajasi kam bo'lgan joydan olinadi, ifloslangan havo esa atmosferaga to'g'ridan-to'g'ri chiqarilmaydi. Chiqindi havo kerak bo'lsa tozalanadi, zararli moddalarning qoldiq miqdori esa atmosferada tarqalishi sababli aholi punkti havosi uchun ruxsat etilgan darajadan oshmasligi kerak va tozalash qurilmalarining ishlashi muntazam tekshirilib turiladi, bu jarayon hujjatlashtiriladi [4, 5].",
+    "Qabul qilish qurilmalari, ochiladigan oynalar va teshiklar orqali xonaga kiradigan havodagi zararli moddalar ish zonasi uchun belgilangan chegaraviy qiymatning o'ttiz foizidan oshmasligi talab qilinadi. Shu sababli havo olish va chiqarish joylari bir-biriga nisbatan to'g'ri joylashtirilishi lozim, aks holda ifloslangan havo xonaga qayta kirib, samaradorlikni pasaytiradi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Havo balansi va disbalans",
+   "content": [
+    "Zararli moddalar yoki yoqimsiz hid ajraladigan ishlab chiqarish xonalarida manfiy disbalans ko'zda tutiladi, ya'ni chiqariladigan havo kiritiladigan havodan ko'p bo'ladi. Toza xonalarda esa ortiqcha bosim saqlanadi, konditsionerlanadigan xonalarda zararli gaz va hid bo'lmasa, musbat disbalans nazarda tutiladi, bunday yechim zararli moddalarning qo'shni xonalarga tarqalishining oldini oladi [4].",
+    "Tambur-shlyuzsiz xonada disbalans uchun havo sarfi himoyalanadigan xonaga nisbatan eshiklar yopiq holda kamida 10 Pa bosim farqini hosil qiladigan hajmda, lekin har bir eshik uchun soatiga kamida 100 m3 dan kam bo'lmagan miqdorda belgilanadi. Tambur-shlyuz bo'lsa, sarf unga beriladigan havoga teng olinadi va hisoblash natijasi loyiha bilan solishtiriladi [4]."
+   ]
+  },
+  {
+   "heading": "Havo taqsimoti va rekirkulyatsiya",
+   "content": [
+    "Kiruvchi havo ifloslanishi ko'p zonalardan kam zonalarga o'tmasligi va mahalliy so'rish tizimlari ishiga xalaqit bermasligi kerak. Havo ish zonasiga zona chegarasida yoki undan yuqorida gorizontal oqimlar bilan, polidan kamida 2 m balandlikda pastga qiya oqimlar bilan, kamida 4 m balandlikda esa vertikal oqimlar bilan beriladi, shu bilan havo toza zonalardan ifloslangan zonalar tomon yo'naltiriladi [4].",
+    "Birinchi va ikkinchi xavflilik sinfidagi moddalar ajralib, tashqi havo sarfi shu moddalar massasi bilan belgilanadigan xonalardan, shuningdek mahalliy so'rish tizimlaridan havoni qayta ishlatish taqiqlanadi. Qayta ishlatish bir xil moddalar ajraladigan xonalar doirasi bilan cheklanadi, bunday cheklov tashqi havo sarfini kamaytirish bilan birga zararli moddalarning boshqa xonalarga tarqalishini ham oldini oladi [4]."
+   ]
+  },
+  {
+   "heading": "Mahalliy so'rish tizimlari",
+   "content": [
+    "Zararli omillarni ajralgan joyida ushlab olish eng samarali usul sanaladi. Buning uchun so'ruvchi shkaf, qobiq, mo'ri, yon tomondan so'ruvchi qurilmalar qo'llanadi, ularning tanlovi tortib olinadigan omilga bog'liq bo'ladi. Aralash kimyoviy moddalar ajraladigan uchastkalarda alohida mahalliy tizimlar ko'zda tutiladi, shuning uchun har bir turning ishlash sharoitlari alohida baholanadi [3, 5].",
+    "Mahalliy so'rish tizimining ishi texnologik uskunani ishga tushirish mexanizmi bilan bog'lanadi. Birinchi va ikkinchi xavflilik sinfidagi moddalarni so'ruvchi tizim uchun zaxira ventilyator nazarda tutiladi, chunki to'xtash paytida konsentratsiya ish smenasi davomida chegaraviy qiymatdan oshishi mumkin, ayniqsa texnologik uskunani to'xtatib bo'lmaydigan jarayonlarda bu talab qat'iy bajariladi va tizimning ishlashi muntazam nazorat qilinadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Unumdorlikni o'lchash",
+   "content": [
+    "Ventilyatsiya unumdorligi vaqt birligida olib kelinadigan yoki olib ketiladigan havo miqdori bilan, ya'ni soatiga kub metr hisobida ifodalanadi. Quvur kesimi bo'yicha havo tezligi bir xil bo'lmagani uchun bir nechta nuqtada o'lchanib, dinamik bosim pnevmometrik naycha va mikromanometr yordamida aniqlanadi, natijada tizimning haqiqiy ishchi ko'rsatkichi ob'ektiv baholanadi [5].",
+    "O'rtacha tezlik quvur kesimi yuzasiga ko'paytirilib, soatdagi sekundlar soniga ko'paytiriladi va unumdorlik topiladi. Topilgan qiymat tizim pasporti yoki loyihasidagi ko'rsatkichga solishtiriladi, chunki pasport va loyiha har bir qurilma qanday unumdorlik bilan ishlashi lozimligini aniqlaydi, natijada chetga chiqish foizi hisoblanib, tekshiruv bayonnomasiga kiritiladi va keyingi ta'mirga asos bo'ladi [5]."
+   ]
+  },
+  {
+   "heading": "Unumdorlik pasayishining sabablari",
+   "content": [
+    "Agar o'lchangan unumdorlik hujjatdagi qiymatdan kam bo'lsa, pasayish sabablari aniqlanadi. Havo quvurlari butunligining buzilishi, ichining to'lib qolishi va loyihada ko'rsatilganidan kam quvvatli motor o'rnatilishi shunday sabablar qatoriga kiradi. Aniqlangan nuqsonlarni bartaraf etish chorasi ishlab chiqiladi, shundan so'ng tizim qayta sinovdan o'tkaziladi va natijalar jurnalga yoziladi [5].",
+    "Ishonchlilikni oshirish uchun tabiiy shamollatishsiz, doimiy odamlar bo'ladigan xonalarda umumiy almashinuv ventilyatsiyasi bir necha ventilyatordan iborat qilinadi va har biri talab qilingan almashinuvning yarmini ta'minlaydi. Ish zonasida chegaraviy qiymatdan oshganda avariya ventilyatsiyasi avtomatik ishga tushiriladi, shu bilan ventilyator nosozligida ham xonada havo almashinuvi saqlanib qoladi va xodimlar zararli ta'sirdan himoyalanadi [4]."
+   ]
+  },
+  {
+   "heading": "Ish zonasi havosining holati",
+   "content": [
+    "Ventilyatsiya samaradorligi ish joylaridagi havoning fizik holati va kimyoviy tarkibining amaldagi gigiyenik talablarga javob berishi bilan belgilanadi. Buning uchun nafas olish zonasidan sinama olinadi, zararli moddalar miqdori aniqlanib, ruxsat etilgan chegaraviy konsentratsiya bilan solishtiriladi, bunda eng yuqori bir martalik va o'rtacha smenalik qiymatlar alohida baholanib, xulosa chiqariladi [1, 2, 5].",
+    "Bir yo'nalishli ta'sirga ega moddalar bo'lsa, ularning haqiqiy konsentratsiyasini chegaraviy qiymatga nisbati yig'indisi birdan oshmasligi kerak. Nazorat xavflilik sinfiga qarab o'tkaziladi, o'tkir ta'sirli moddalar uchun esa chegaraviy qiymat oshganda signal beruvchi uzluksiz nazorat tashkil etiladi, shunda ventilyatsiya kutilgan darajada ishlayotgani kuzatiladi va zarur bo'lsa tuzatish tadbirlari belgilanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim ko'rsatkichlari",
+   "content": [
+    "Ventilyatsiya natijasida ish zonasida havoning harorati, nisbiy namligi va harakat tezligi ishning og'irligi va fasliga mos bo'lishi kerak. O'lchash yilning issiq va sovuq fasllarida smena boshida va o'rtasida, ish o'tirib bajarilsa polidan 1,0 m, tik turib bajarilsa 1,5 m balandlikda o'tkaziladi, shuningdek o'lchash joylari issiqlik manbalaridan eng yaqin va eng uzoq masofada tanlanadi [6].",
+    "Yuzasi yuz kvadrat metrgacha xonada to'rtta, 101 dan 400 kvadrat metrgacha sakkizta o'lchash uchastkasi tanlanadi, kattaroq xonalarda uchastkalar orasidagi masofa o'n metrdan oshmaydi. Harorat va namlik aspiratsion psixrometr bilan, harakat tezligi qanotli anemometr bilan o'lchanadi, past tezliklar esa elektroanemometr yoki kataterometr bilan, ayniqsa turli yo'nalishli oqimlar bo'lganda baholanadi [1, 6]."
+   ]
+  },
+  {
+   "heading": "Nazorat davriyligi va hujjatlashtirish",
+   "content": [
+    "Korxonalarda ishga tushirishdan oldin va keyin havo muhiti, shovqin, yoritilganlik, mikroiqlim va boshqa omillar bo'yicha davriy nazorat o'tkaziladi. O'lchashlar ish joylarida bajariladi, ish joyi bir necha uchastkadan iborat bo'lsa, har birida alohida o'lchanadi, davriylik esa xavflilik sinfiga qarab belgilanadi hamda ish sharoiti o'zgarganda davriylik qayta ko'rib chiqiladi [1, 3].",
+    "Ventilyatsiya uskunalari alohida xonalarda, texnik qavatlarda yoki tashqarida joylashtiriladi va ruxsat etilganidan yuqori shovqin va tebranish hosil qilmasligi kerak. Tekshiruv natijalari bayonnomaga kiritilib, aniqlangan kamchiliklarni bartaraf etish tadbirlari bilan birga ish beruvchiga topshiriladi, shu orqali ventilyatsiya xizmati va ma'muriyat tomonidan kamchiliklarning bartaraf etilishi nazoratga olinadi [3, 5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ventilyatsiya sistemasi ustidan sanitariya nazorati loyiha va hujjatlarni o'rganishni, havo olish hamda chiqarish joylarini, havo balansini, mahalliy so'rishni va unumdorlikni tekshirishni, so'ngra ish zonasi havosi va mikroiqlimni o'lchashni o'z ichiga oladi. Samaradorlik ish joyidagi havoning belgilangan talablarga mosligi bilan baholanadi va kamchiliklar aniqlansa, tuzatish tadbirlari belgilanib, qayta tekshiruv o'tkaziladi [1, 2, 3, 4, 5, 6]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 12.1.005-88. Mehnat xavfsizligi standartlari tizimi. Ish zonasi havosiga qo'yiladigan umumiy sanitariya-gigiyena talablari. Moskva: Standartinform, 2005. xayrullokomilov.uz/kutubxona, material ID 1032.",
+  "SanPiN RUz № 0294-11. Ish zonasi havosidagi zararli moddalarning ruxsat etilgan chegaraviy konsentratsiyalari (PDK) gigiyenik normativlari. Toshkent, 2011. xayrullokomilov.uz/kutubxona, material ID 697.",
+  "SanPiN № 0346-17. Nodavlat mulk shaklidagi korxonalar va ishlab chiqarishlar hamda individual mehnat faoliyati uchun sanitariya qoidalari va normalari. Toshkent, 2017. xayrullokomilov.uz/kutubxona, material ID 745.",
+  "QMQ 2.04.05-97*. Isitish, ventilyatsiya va konditsionerlash (2011-yil avgustga qadar o'zgartirishlar bilan qayta nashr). xayrullokomilov.uz/kutubxona, material ID 1140.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. Toshkent, 2009. xayrullokomilov.uz/kutubxona, material ID 1309.",
+  "SanQvaN № 0324-16. Ishlab chiqarish xonalari mikroiqlimini sanitar-gigiyenik normativlari. 2016. xayrullokomilov.uz/kutubxona, material ID 648."
+ ]
+}

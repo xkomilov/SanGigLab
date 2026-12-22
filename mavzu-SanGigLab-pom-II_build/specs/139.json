@@ -1,0 +1,101 @@
+{
+ "number": 139,
+ "title": "139. Qaysi kasb egalarida zaharlanish ehtimoli uchraydi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kasbiy zaharlanish ishlab chiqarish sharoitida zaharli moddaning ish zonasi havosi, teri yoki ovqat hazm qilish yo'llari orqali organizmga tushishi natijasida rivojlanadi. Uning ehtimoli kasbning texnologik jarayoni va ishlatiladigan modda turiga bog'liq bo'lib, qo'rg'oshin, simob, marganes, benzol va pestitsidlar bilan ishlovchi kasblarda eng yuqori bo'ladi [2].",
+    "Ushbu mavzuda kasbiy zaharlanishning tushunchasi, zaharning organizmga kirish yo'llari, har bir asosiy zaharli modda bo'yicha xavfli kasblar, ish zonasi havosidagi ruxsat etilgan konsentratsiyalar, individual sezgirlikning ahamiyati hamda tibbiy ko'riklar va profilaktika choralari ketma-ket ko'rib chiqiladi, shuningdek zaharlanish xavfi turli kasb guruhlari bo'yicha taqqoslanadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Kasbiy zaharlanish tushunchasi va kirish yo'llari",
+   "content": [
+    "Kasbiy zaharlanish ishlab chiqarish jarayonida zaharli kimyoviy modda bilan aloqa tufayli yuzaga keladigan o'tkir yoki surunkali kasallik hisoblanadi. Sanoat zaharlari organizmga asosan nafas yo'llari orqali aerozol yoki bug' holida kiradi, shuningdek shikastlangan teri va me'da-ichak yo'li orqali ham o'tishi mumkin, shuning uchun har bir kasb bo'yicha zararli omil alohida baholanadi [2].",
+    "Zaharning ta'siri bir xil emas: ayrim moddalar kumulyativ xususiyatga ega bo'lib, organizmda to'planadi, boshqalari esa tez so'riladi va o'tkir zaharlanishga olib keladi. Shu sababli kasbning ish sharoiti, modda bilan aloqa davomiyligi va uning havodagi miqdori zaharlanish ehtimolini belgilovchi asosiy omillardir hamda nazorat qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Qo'rg'oshin bilan ishlovchi kasblar",
+   "content": [
+    "Qo'rg'oshin va uning noorganik birikmalari mashinasozlikda, asbob-uskunalar ishlab chiqarishda, radioelektronikada qo'rg'oshin bilan payvandlashda, akkumulator va kabel ishlab chiqarishda ishlatiladi. Bu sohalardagi ishchilar, shuningdek tipografiyada harf teruvchilar, rangli va qora metallarni eritish bilan band xodimlar zaharlanish xavfi ostida bo'ladi va ularning kasbiy xavfi turli texnologik jarayonlarda saqlanib qoladi [2].",
+    "Chinni, sopol va billur buyumlar hamda qo'rg'oshinli bo'yoqlar ishlab chiqarishda ishlovchilar ham xavf guruhiga kiradi. Ishlab chiqarishda qo'rg'oshin organizmga asosan havodagi aerozol, ya'ni qo'rg'oshin oksidining mayda zarrachalari orqali nafas yo'li bilan tushadi, teri va me'da-ichak orqali kamroq o'tadi, shu bois bu sohalarda havo muhiti doimiy nazoratda turishi lozim [2]."
+   ]
+  },
+  {
+   "heading": "Qo'rg'oshinning ta'siri va gigiyenik me'yori",
+   "content": [
+    "Qo'rg'oshin kumulyativ ta'sir etuvchi zaharlar toifasiga kiradi, uning salmoqli qismi suyaklarning trabekulalarida to'planadi. Depodan u asta-sekin, ba'zan qo'rg'oshin bilan ishlash to'xtatilgandan keyin ham bir necha yil davomida ajraladi, shuning uchun uzoq yillik ish staji zaharlanish ehtimolini oshiradi va xavf ish to'xtatilgandan keyin ham saqlanib turadi [2].",
+    "Ish zonasi havosida qo'rg'oshin va uning noorganik birikmalari aerozolining o'rtacha smenaviy ruxsat etilgan konsentratsiyasi 0,05 mg/m3 etib belgilangan. Ratsionda kalsiy, temir va oqsil miqdori kam bo'lsa, qo'rg'oshinning me'da-ichak yo'li orqali so'rilishi oshadi, ya'ni bu xavfni kuchaytiradigan omil hisoblanadi, shu sababli ratsion ham profilaktikaning bir qismi hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Simob bilan ishlovchi kasblar",
+   "content": [
+    "Metallsimon simobdan surunkali zaharlanish simob olinadigan kon va zavodlarda, o'lchov jihozlari, elektron jihozlar, simobli o'tkazgichlar va nasoslarni ishlab chiqarish hamda sozlash jarayonlarida kuzatilishi mumkin. Ilmiy-tekshirish laboratoriyalarida ishlovchilar ham bu xavf guruhiga kiradi, bu sohalarda texnologik uskunalar va ish joylari doimiy sanitariya nazoratiga muhtoj bo'ladi [2].",
+    "Simob xona haroratida va nol haroratda ham bug'lanadi, bug'lari havodan 7 marta og'ir bo'lgani uchun xonaning pastki qavatlarida to'planadi va devor suvoqlarida ayniqsa ko'p ushlanib qoladi. Ishlab chiqarishda simob organizmga asosan nafas yo'llari orqali kiradi, ovqat hazm qilish yo'lidan esa deyarli so'rilmaydi, shu bois bug'lanishga qarshi choralar zarur [2]."
+   ]
+  },
+  {
+   "heading": "Simob bug'ining gigiyenik me'yori",
+   "content": [
+    "Ish zonasi havosida simob bug'ining eng yuqori bir martalik ruxsat etilgan konsentratsiyasi 0,01 mg/m3, o'rtacha smenaviy konsentratsiyasi esa 0,005 mg/m3 ni tashkil etadi. Simobning noorganik birikmalari aerozoli uchun o'rtacha smenaviy me'yor 0,05 mg/m3, bir martalik me'yor 0,2 mg/m3 deb o'rnatilgan, shuningdek ular ish joyidagi havoni baholash uchun asos bo'ladi [1].",
+    "Simob jigar, buyrak, taloq va miyada to'planish xususiyatiga ega, shu sababli xonalarda simob to'kilishi yoki uning bug'lanishiga yo'l qo'yilmaydi. Ish zonasi havosidagi konsentratsiyani nazorat qilish simob bilan ishlovchi kasb egalarida zaharlanishning oldini olishda muhim ahamiyatga ega va ish joylarining havosi muntazam o'lchanadi va xodimlar nazoratda bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Marganes bilan bog'liq kasblar",
+   "content": [
+    "Marganes 90-96 foiz hollarda metallurgiya sanoatida ishlatiladi, shu bois marganes rudasini qazib olish, po'lat quyish, ishlab chiqarish jarayonlarida qayta ishlash, marganesli elektrod va elementlar ishlab chiqarish hamda elektropayvandlash jarayonlarida kasbiy zaharlanish kelib chiqishi mumkin, shuningdek bu kasblar uchun doimiy sanitariya nazorati zarur va ish joylari tekshiriladi [2].",
+    "Ishlab chiqarish sharoitlarida marganes organizmga asosan aerozol holida nafas yo'llari orqali, ba'zan me'da-ichak yo'li orqali tushadi. Metallurgiya zavodlarida marganes olish va qayta ishlash jarayonida uning organizmga ko'p miqdorda tushish xavfi mavjud, u jigar, o'pka, taloq, suyaklar va bosh miyada to'planadi, shu bois bunday kasblarda nafas yo'llarini himoya qilish alohida ahamiyatga ega [2]."
+   ]
+  },
+  {
+   "heading": "Benzol va aromatik uglevodorodlar bilan ishlovchilar",
+   "content": [
+    "Benzol va uning hosilalari bo'yoqlar, mum va lak erituvchisi sifatida, sun'iy tola va kauchuk olishda, qishloq xo'jaligida hasharotlarga qarshi insektitsidlar yaratishda hamda portlovchi moddalar tayyorlashda ishlatiladi. Shu sohalardagi ishchi-xizmatchilar bu moddalar bilan bevosita yoki bilvosita aloqada bo'ladi, shu sababli bu kasb guruhlarida zaharlanish ehtimoli doimo saqlanib qoladi [2].",
+    "Ishlab chiqarishda benzol va uning hosilalari organizmga yuqori nafas yo'llari hamda shikastlangan teri orqali o'tadi. O'tkir zaharlanish benzol favqulodda to'kilganda yoki u bilan berk xonada ishlanganda, surunkali zaharlanish esa uzoq muddat oz-oz bug' nafas olinganda yoki teriga muttasil tushib turganda sodir bo'ladi, shuning uchun yopiq joyda ishlash alohida xavfli hisoblanadi [2]."
+   ]
+  },
+  {
+   "heading": "Pestitsidlar bilan ishlovchilar",
+   "content": [
+    "Pestitsidlar qishloq xo'jalik ekinlarini zararkunandalardan va begona o'tlardan himoya qilish uchun ishlatiladi, O'zbekiston sharoitida ularning 200 dan ortiq turi qo'llaniladi. Pestitsidlar eng avvalo shu moddalar bilan ishlovchilarga salbiy ta'sir etadi, noto'g'ri qo'llanganda ko'pdan-ko'p ishlovchilar o'tkir zaharlanishga chalinishi mumkin, shu sababli qishloq xo'jaligi xodimlari alohida e'tiborga muhtoj guruh hisoblanadi [2].",
+    "Fosfororganik pestitsidlardan nafas yo'llari orqali o'tkir zaharlanish berk xonalarda, zaharli modda bug'i nafasga olinganda, bog', tokzor va paxta dalalarida sodir bo'lishi mumkin. Moddalar qishloq xo'jaligi zararkunandalariga qarshi ishlatilganda va g'o'za bargini to'kish maqsadida qo'llanganda xavf yuqori bo'ladi, bunda ularning organizmga kirishi nafas yo'llari, teri va og'iz orqali bo'lishi mumkin [2]."
+   ]
+  },
+  {
+   "heading": "Aholining zaharlanish xavfi",
+   "content": [
+    "Pestitsidlar faqat shu moddalar bilan ishlovchi odamlargagina emas, balki ekinlarga yaqin turgan qishloq aholisiga ham salbiy ta'sir ko'rsatishi mumkin. Bundan tashqari, ular havo, tuproq va suvni ifloslantiradi, shu sababli zaharlanish xavfi ishlab chiqarish doirasidan tashqariga ham chiqadi. Shu bois pestitsidlar bilan ishlash joylari aholi punktlaridan va suv manbalaridan ehtiyotkorlik bilan ajratiladi [2].",
+    "Pestitsidlarni pala-partish qo'llash va ularni ishlatish qoidalariga puxta amal qilmaslik natijasida ko'pgina kasbga aloqador kasalliklar paydo bo'lishi mumkin. Shu sababli qishloq xo'jaligi ishchilari, ishlov beruvchi mexanizatorlar va dala ishlariga jalb etilgan xodimlar uchun xavfsizlik qoidalari muhim ahamiyatga ega va ularga rioya qilinishi doimiy nazorat qilinadi [2]."
+   ]
+  },
+  {
+   "heading": "Individual sezgirlik va qo'shimcha omillar",
+   "content": [
+    "Zaharlarning ta'siri hamma uchun bir xil emas: bir xillari ayniqsa yosh organizmga kuchliroq ta'sir etadi, o'smirlarning sanoat zaharlariga sezgirligi kattalarnikidan 2-3 marta, ba'zan 10 marta yuqori. Yosh, jins, antropometrik ko'rsatkichlar va moddalar almashinuvi ham kimyoviy moddalar ta'sirida muhim ahamiyatga ega, jismoniy zo'riqish esa salbiy ta'sirni kuchaytiradi [3].",
+    "Ovqatlanish ratsionining to'liqligi zaharlanish ehtimoliga ta'sir qiladi: kalsiy, temir va oqsil yetishmasa, qo'rg'oshinning ichakdan so'rilishi oshadi. Shuning uchun xavfli kasblarda ishlovchilar uchun ratsional ovqatlanish va individual sezgirlikni hisobga olish zaharlanishning oldini olish tadbirlari qatoriga kiradi va ish joyida bunday omillar doimiy hisobga olinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tibbiy ko'riklar va profilaktika",
+   "content": [
+    "Zaharli moddalar bilan ishlashga qabul qilishda dastlabki tibbiy ko'rik, ishlovchilar uchun esa davriy tibbiy ko'riklar sifatli o'tkazilishi kasbiy zaharlanish profilaktikasida muhim ahamiyatga ega. Bu tadbir o'zgarishlarni erta bosqichda aniqlashga va xodimni xavfsiz ishga o'tkazishga imkon beradi va kasbiy zaharlanish rivojlanishi oldini oladi hamda ishchilarning sog'lig'ini saqlaydi [2].",
+    "Profilaktikaning asosiy yo'nalishlari ish zonasi havosidagi konsentratsiyani ruxsat etilgan me'yor chegarasida saqlash, texnologik jarayonni zichlash, shaxsiy himoya vositalaridan foydalanish va kasbiy zaharlanishlarni o'z vaqtida aniqlash hamda tekshirishdir. Hodisa sodir bo'lsa, sabab aniqlanib, tegishli hujjatlar rasmiylashtiriladi va ular tartib bilan saqlanadi hamda tahlil qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Zaharlanish ehtimoli qo'rg'oshin, simob, marganes, benzol va pestitsidlar bilan ishlovchi kasblarda, ya'ni akkumulator, kabel, bosmaxona, metallurgiya, elektropayvandlash, kimyo, o'lchov asboblari ishlab chiqarish va qishloq xo'jaligi kasb egalarida yuqori bo'ladi. Ruxsat etilgan konsentratsiyalarga rioya qilish va tibbiy ko'riklar xavfni kamaytiradi, shuningdek zaharlanishning oldini olish tadbirlari ham muhim [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. СанПиН РУз № 0294-11. Гигиенические нормативы предельно-допустимые концентрации (ПДК) вредных веществ в воздухе рабочей зоны. Ташкент, 2011. xayrullokomilov.uz/kutubxona, material ID 697.",
+  "Mahmudova Sh.K. Kasb kasalliklari. Tibbiyot oliy o'quv yurtlari uchun darslik. Toshkent: Yangi asr avlodi, 2011. xayrullokomilov.uz/kutubxona, material ID 2777.",
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308."
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "number": 123,
+ "title": "123. Tuproqdan sinama olish, uning fizik xossalari va zaharli kimyoviy moddalarni aniqlashga tekshirishni.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Tuproq inson yashash muhitining asosiy tarkibiy qismi bo'lib, undan sinama olish uni fizik va kimyoviy jihatdan baholashning birinchi bosqichidir. Sinama hududning haqiqiy holatini aks ettirmasa, eng aniq laboratoriya tahlili ham noto'g'ri xulosaga olib keladi, shu sababli olish, saqlash va rasmiylashtirish qoidalari qat'iy tartibga solingan [1, 2, 3].",
+    "Ushbu mavzuda sinama olishning maqsadi, joyni tanlash, uchastka va aralash namuna, chuqurlik, asbob va idishlar, tuproqning fizik xossalarini aniqlash, namunani tayyorlash, zaharli kimyoviy moddalar ko'rsatkichlari hamda natijalarni baholash tartibi ketma-ket bayon etiladi. Har bir bosqichda sanitariya talablari va amaliy bajarilish izchil yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Tekshirishning maqsadi",
+   "content": [
+    "Tuproqni tekshirishdan maqsad sanoat, qishloq xo'jaligi, transport va maishiy manbalardan tushadigan zararli moddalar miqdorini aniqlash hamda ularning inson salomatligiga, o'simlikka va atrof-muhitga ta'sirini baholashdir. Tabiiy fon miqdoridan ortiq tushgan moddalar ekzogen zararli modda hisoblanadi, shuning uchun fon bilan taqqoslash zarur, shuningdek tahlil natijalari aholining yashash sharoitini yaxshilash bo'yicha qarorlar uchun asos bo'ladi [1].",
+    "Tuproqning sanitariya-gigiyenik holati laboratoriya tekshiruvlari, dala kuzatuvlari va gigiyenik tadqiqotlar natijalari asosida kompleks baholanadi. Fizik xossalar zararli moddalarning tarqalishi va chuqur qatlamlarga o'tishini belgilaydi, shu sababli kimyoviy tahlil natijalari tuproqning donadorligi, g'ovakliligi va namligi bilan birgalikda talqin qilinadi, shuningdek tekshirish aholi punktlarida ham, sanoat hududlarida ham o'tkaziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Sinama olish joyini tanlash",
+   "content": [
+    "Sinama olinadigan hudud ifloslanish manbasining joylashuvi va xususiyatlari, shamol yo'nalishi, relyef hamda moddalarning tarqalish xususiyati hisobga olingan holda tanlanadi. Maydonchalardan biri atrof-muhitni ifloslantiruvchi manbaga yaqin, ikkinchisi undan uzoqda joylashtiriladi, shunda manbaning ta'siri fon ko'rsatkichdan ajratib baholanadi, shuning uchun nuqtalar xaritada belgilanadi, shuningdek sana yoziladi [1, 3].",
+    "Shamol yo'nalishi bo'ylab nuqtalar manbadan 100 m dan 5000 m gacha oraliqda joylashtiriladi, lekin to'liq masofalar zanjiri faqat yirik sanoat manbalari uchun qo'llanadi. Kichik va kam quvvatli manbalarda masofa quvvat va tarqalish radiusiga qarab qisqartiriladi, bu ortiqcha namuna olishning oldini oladi, shuningdek masofa tanlash tadqiqot hajmini asosli darajada cheklaydi [1]."
+   ]
+  },
+  {
+   "heading": "Uchastka va aralash namuna",
+   "content": [
+    "Tekshiriladigan hududda har 15 gektargacha maydon uchun kamida bitta sinama olish uchastkasi tashkil etiladi. Har uchastkada 5 x 5 m maydon doirasidan konvert yoki diagonal usulda nuqtaviy namunalar olinadi, bunday joylashtirish butun maydonning o'rtacha holatini aks ettiruvchi vakillik namunasini olishga yordam beradi, shuningdek maydon bo'yicha teng taqsimlangan nuqtalar ishonchli natija beradi [1, 2].",
+    "Har uchastkadan teng hajmda olingan 5-10 ta nuqtaviy namuna aralashtirilib, bitta aralash namuna hosil qilinadi. Ifloslanish notekis taqsimlangan bo'lsa, nuqtaviy namunalar soni 20 tagacha oshiriladi, aralash namunaning massasi kimyoviy tahlil uchun kamida 1 kg bo'lishi talab etiladi, shu sababli nuqtalar soni oldindan rejalashtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Sinama olish chuqurligi",
+   "content": [
+    "Sinama olish chuqurligi tadqiqot maqsadi va yerdan foydalanish turiga qarab aniqlanadi. Aholi punktlari hududlarida va bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun 0-10 cm qatlamdan, qishloq xo'jaligiga mo'ljallangan yerlarda esa haydalma qatlam, ya'ni 0-25 cm chuqurlikdan namuna olinadi, shuningdek bu farq ifloslanishning qatlamlar bo'ylab turlicha tarqalishini hisobga olishga imkon beradi [1].",
+    "Neft mahsulotlari va og'ir metallar kabi yuzada to'planadigan moddalar uchun nuqtaviy namunalar 0-5 va 5-20 cm qatlamlardan olinadi. Oson ko'chuvchan moddalar nazorat qilinsa, namunalar tuproq profilining butun chuqurligi bo'yicha genetik gorizontlardan olinadi, shunda moddalarning chuqurlikka o'tishi va yer osti suvlariga xavfi baholanadi, shuningdek har bir qatlam alohida namuna sifatida rasmiylashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Asbob va idishlar",
+   "content": [
+    "Nuqtaviy namunalar pichoq yoki shpatel yordamida kovlangan chuqurchadan yoki tuproq burg'isi bilan olinadi. Og'ir metallarni aniqlash uchun metall bo'lmagan asbob ishlatiladi, chuqurcha devori va burg'i yuzasi polietilen yoki plastmassa pichoq bilan tozalanadi, bunday asboblar namunaga begona metallarning aralashib, natijani buzishining oldini oladi, shuningdek asbob har bir nuqtadan keyin tozalanadi [2].",
+    "Namunalar polietilen yoki plastmassa idishga yoki qopqog'i yaxshi yopiladigan bankaga solinadi. Uchuvchan moddalar uchun mo'ljallangan namunalar germetik yopiladigan maxsus idishga joylanadi, shu sababli idish turi aniqlanadigan ko'rsatkichga mos tanlanadi va namunalar bir-biri bilan aralashtirilmaydi, har biri tamg'alanadi, shuningdek idishlar oldindan yuvilib, quritiladi va toza holda saqlanadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Saqlash va rasmiylashtirish",
+   "content": [
+    "Kimyoviy tahlil uchun namunalar havo-quruq holatigacha quritiladi va mato xaltacha, karton quti yoki shisha idishda saqlanadi. Uchuvchan va kimyoviy barqaror bo'lmagan moddalar uchun mo'ljallangan namunalar laboratoriyaga yetkazilishi bilan darhol tahlil qilinadi, har bir namunadan takroriy tekshirish uchun zaxira qism ajratiladi, shuning uchun saqlash muddati va sharoiti har bir ko'rsatkich uchun alohida hisobga olinadi [2].",
+    "Barcha namunalar jurnalga yoziladi, raqamlanadi va har biriga hamrohlik talon to'ldiriladi: unda uchastka raqami, manzili, ifloslanish manbasiga nisbatan joylashuvi, sana, chuqurlik, tuproq nomi, relyef, grunt suvlari sathi va meteorologik sharoit yoziladi. Bu ma'lumotlar natijani aniq joy va vaqtga bog'laydi, shuningdek namunani olgan shaxsning imzosi qo'yiladi va nusxasi jurnalda saqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tuproqning donadorligi",
+   "content": [
+    "Tuproqning fizik xossalari uning mexanik tarkibiga bog'liq: diametri 3 mm dan yirik zarrachalar tosh va shag'alni, 1-3 mm bo'lganlar qumni, 1 mm dan kichiklari mayda qum, loy va changni tashkil etadi. Donadorlikni aniqlash uchun teshiklari 0,25-10 mm bo'lgan elaklar to'plamidan foydalaniladi, shu sababli tuproq turini bilish ifloslanish xavfini baholashga yordam beradi [3].",
+    "Quritilgan 300 g namuna elaklar to'plamining eng yuqorisiga solinib, asta-sekin elanadi, so'ng har bir elakdagi tuproq tortilib, foizda hisoblanadi. Yirik zarrachali tuproqda suv va havo o'tkazuvchanlik yuqori, o'z-o'zini tozalash yaxshi, mayda zarrachali tuproqda esa filtrlash past va tozalanish sust kechadi, shuning uchun donadorlik natijasi sanitariya xulosasida alohida ko'rsatkich sifatida inobatga olinadi [3]."
+   ]
+  },
+  {
+   "heading": "G'ovaklilik va suv ushlash qobiliyati",
+   "content": [
+    "G'ovaklilik g'ovaklar hajmining tuproq umumiy hajmiga nisbati sifatida foizda ifodalanadi va o'lchov silindrida suv hamda tuproq hajmini taqqoslash orqali aniqlanadi. Qum tuproqning g'ovakliligi taxminan 40 foiz, g'ovaklilik 60-65 foiz bo'lganda esa o'z-o'zini tozalash jarayoni yaxshi o'tadi, shuningdek g'ovaklilik yuqori bo'lsa, filtrlash xususiyati pasayadi va tuproq nosog'lom hisoblanadi [3].",
+    "Suv ushlash qobiliyati nam tuproq massasi bilan quritilgan tuproq massasi farqining quritilgan massaga nisbati sifatida foizda hisoblanadi. O'rtacha shag'al taxminan 7 foiz, yirik qum 23 foiz, o'rtacha qum 47 foiz, mayda qum esa 65 foizgacha suv ushlaydi, shuning uchun mayda zarrachali tuproq doim nam bo'ladi [3]."
+   ]
+  },
+  {
+   "heading": "Namlik, suv o'tkazuvchanlik va kapillyarlik",
+   "content": [
+    "Tuproq namligini aniqlash uchun 10 g namuna byuksga solinib tortiladi va quritish shkafida 100 darajada 5 soat quritiladi, sovigach yana tortiladi. Namlik boshlang'ich va quritilgan massa farqining boshlang'ich massaga nisbati sifatida foizda hisoblanadi, yuqori namlik binolarning poydevoriga zarar yetkazadi, shuning uchun namlikni aniqlash qurilish uchun joy tanlashda ham muhim hisoblanadi [3].",
+    "Suv o'tkazuvchanlik shisha naychada 20 cm balandlikdagi tuproq qatlamidan suv o'tishi uchun sarflangan vaqt bilan aniqlanadi, bunda tuproq ustidagi suv sathi kamida 4 cm bo'ladi. Kapillyarlik esa 20-30 cm tuproq to'ldirilgan naychada suvning ko'tarilish sathi bilan baholanadi va yuqori kapillyarlik poydevor qurishga to'sqinlik qiladi [3]."
+   ]
+  },
+  {
+   "heading": "Namunani kimyoviy tahlilga tayyorlash",
+   "content": [
+    "Kimyoviy aniqlash uchun tuproq laboratoriyada qog'ozga yoyiladi, yirik bo'laklar maydalanadi, ildiz, hasharot, tosh, shisha, ko'mir va suyak kabi qo'shilmalar ajratiladi. So'ng tuproq hovonchada ezilib, teshiklarining diametri 1 mm bo'lgan elakdan o'tkaziladi, ajratilgan yangi hosilalar esa alohida tahlil qilinadi, shuningdek bu amal namunaning bir jinsli bo'lishini ta'minlaydi [2].",
+    "Moddalarning yalpi tarkibini aniqlash uchun elangan namunadan 20 g dan oshmaydigan qism agat yoki yashma hovonchada kukun holigacha ezilib tayyorlanadi. Uchuvchan moddalar uchun tuproq bo'laklari oldindan quritish va ezish amallarisiz bevosita tortib olinadi, shunda uchuvchi moddalarning yo'qolishi oldi olinadi, shuningdek bu usul tahlil natijasining haqqoniyligini saqlaydi va takroriy tekshirishga imkon beradi [2]."
+   ]
+  },
+  {
+   "heading": "Zaharli kimyoviy moddalar ko'rsatkichlari",
+   "content": [
+    "Aholi punktlari tuprog'i uchun sanitariya-kimyoviy ko'rsatkichlarga oqsil azotining umumiy organik azotga nisbati, ammoniy va nitrat azoti, xloridlar, pH, pestitsidlar qoldig'i, og'ir metallar, neft uglevodorodlari, uchuvchan fenollar, oltingugurtli birikmalar hamda kanserogen moddalar kiradi. Radioaktivlik ham baholanadi, shuningdek tuproq pH va chirindi miqdori zararli moddalarning harakatchanligiga ta'sir qiladi, shu sababli ular ham aniqlanadi [1].",
+    "Pestitsid, og'ir metall va kanserogenlar ro'yxati hududda qo'llanadigan agrokimyo vositalari yoki sanoat chiqindilari tarkibiga qarab aniqlanadi. Sanoat chiqindisidagi moddalar xavflilik sinfi va o'rtacha o'ldiruvchi doza ko'rsatkichi bo'yicha tasniflanadi, shu sababli tahlil dasturini tuzishda zaharliligi yuqori moddalar ustuvor nazorat qilinadi, shuningdek tahlil usuli ko'rsatkichga mos tanlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Tuproqdagi ekzogen kimyoviy moddalarning ruxsat etilgan maksimal konsentratsiyasi va pestitsidlarning taxminiy ruxsat etilgan konsentratsiyalari tegishli ilovalarda berilgan va natijalar shu qiymatlar bilan solishtiriladi. Aholi punktlari tuprog'ida qo'rg'oshin 250 mg/kg va undan yuqori yoki mis 1500 mg/kg va undan yuqori bo'lganda atmosfera havosida ruxsat etilgan konsentratsiyadan oshishga yo'l qo'yilmaydi [1].",
+    "Bolalar o'yin maydonchalari tuprog'ining qo'rg'oshin va boshqa zararli moddalar bilan ifloslanishiga yo'l qo'yilmaydi. Baholashda bolalarning tuproq bilan bevosita aloqasi, ifloslangan qo'lni og'izga olib borishi va tuproq changini nafas orqali qabul qilishi ehtimoli hisobga olinadi, shuning uchun zarur sanitariya choralari va profilaktika tadbirlari rejalashtiriladi, shuningdek ifloslangan hududlar ro'yxatga olinadi [1]."
+   ]
+  },
+  {
+   "heading": "Tekshirish ustuvorligi va davriyligi",
+   "content": [
+    "Tuproqni tekshirish birinchi navbatda maktabgacha va umumiy o'rta ta'lim tashkilotlarida, tibbiyot tashkilotlarida, turar joy va rekreatsiya hududlarida, ichimlik suvi manbalarining sanitariya muhofazasi zonalarida hamda qishloq xo'jaligiga mo'ljallangan yerlarda o'tkaziladi. Bunday tartib nozik guruhlarning ifloslangan tuproq bilan aloqasini kamaytirishga qaratilgan, shuningdek ichimlik suvi manbalarining muhofaza zonalarida nazorat qat'iy tartibda olib boriladi [1].",
+    "Tekshirish yiliga ikki marta, bahor va kuz fasllarida bajariladi, davriy kuzatuvda bir xil uchastkalardan namuna olinishi natijalarni solishtirishga imkon beradi. Bahorgi tekshiruv qishdan keyingi holatni, kuzgi tekshiruv esa vegetatsiya davridan keyingi holatni aks ettiradi, shu sababli ikkala natijaning solishtirilishi yillik xulosa uchun asos bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tuproqdan sinama olish ifloslanish manbasi, shamol yo'nalishi va relyefni hisobga olib joy tanlash, uchastkalardan aralash namuna tuzish, maqsadga mos chuqurlikdan mos idish va asboblar bilan olish hamda tegishli tartibda saqlash va tayyorlashni o'z ichiga oladi. Fizik xossalar va zaharli moddalar natijalari birgalikda ruxsat etilgan konsentratsiyalar bilan solishtirilib baholanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. SanQvaN 0112-26. Tuproqning sanitariya-gigiyenik holatini baholash hamda tuproqdagi ekzogen zararli moddalarning ruxsat etilgan maksimal va taxminiy konsentratsiyalariga doir sanitariya qoidalari, normalari va gigiyena normativlari. 2026. xayrullokomilov.uz/kutubxona, material ID 2702.",
+  "GOST 17.4.4.02-2017. Tabiatni muhofaza qilish. Tuproqlar. Kimyoviy, bakteriologik va gelmintologik tahlil uchun namuna olish va tayyorlash usullari. Davlatlararo standart, 2017. xayrullokomilov.uz/kutubxona, material ID 1053.",
+  "Umumiy gigiyena va ekologiyadan o'quv qo'llanma (Tuproq gigiyenasi bo'limi). [yili faylda ko'rsatilmagan]. xayrullokomilov.uz/kutubxona, material ID 1325."
+ ]
+}

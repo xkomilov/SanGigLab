@@ -1,0 +1,101 @@
+{
+  "number": 76,
+  "title": "76. Havo radioaktivligini aniqlash maqsadida undan namuna olishning qanday usullari qo'llaniladi.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Havoning radioaktivligi radon, toron, aktinon va ularning parchalanish mahsulotlari hamda kosmik nurlanish ta'sirida hosil bo'ladigan uglerod va vodorodning radioaktiv izotoplari bilan belgilanadi. Uning darajasini baholash uchun havodan namuna olinadi. Namuna olish usuli aniqlanadigan ko'rsatkichga qarab tanlanadi va natijaning ishonchliligini belgilaydi, shu sababli to'g'ri tanlov muhim [2].",
+        "Ushbu mavzuda havo radioaktivligini aniqlash zaruriyati, namuna olishning sedimentatsion va aspiratsion usullari, filtrlar, radon hamda uning qisqa yashovchi mahsulotlari uchun namuna olish, stsintillyatsion kameralar va monitoring nuqtalarini tanlash ketma-ket ko'rib chiqiladi. Shuningdek hisoblash formulalari va natijalarni rasmiylashtirish tartibi bayon etiladi. Har bir usul uchun asosiy shartlar keltiriladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Havo radioaktivligining manbalari",
+      "content": [
+        "Havoning tabiiy radioaktivligini asosan Yer qobig'ining yuqori qatlamlaridan atmosferaga chiqadigan radon, toron va aktinon hamda ularning parchalanish mahsulotlari belgilaydi. Ularning ayrimlari elektr zaryadini olib yuradi va inert chang bilan birikib radioaktiv aerozollar hosil qiladi. Havoda kosmik nurlanish ta'sirida hosil bo'lgan uglerod va vodorod izotoplari ham oz miqdorda uchraydi [2].",
+        "Yopiq binolar havosining radioaktivligi qurilish materiallaridagi radionuklidlar miqdoriga bog'liq bo'ladi va yomon shamollatiladigan xonalarda radon hamda uning mahsulotlari to'planishi tufayli yuqori bo'ladi. Texnogen ifloslanish radioaktiv moddalar bilan ishlaydigan korxonalar atrofida va avariya paytida yuzaga kelishi mumkin, shu sababli xona va tashqi muhit alohida tekshiriladi. Bu holat namuna olish nuqtalari tanlashga ta'sir qiladi [2]."
+      ]
+    },
+    {
+      "heading": "Namuna olish zaruriyati",
+      "content": [
+        "Havo radioaktivligini tekshirish ochiq manbalar ishlatilishini gigiyenik baholashda, yadro obyektlari joylashgan hududda radioaktiv moddalar miqdorini aniqlashda, yadro sinovlari va avariya oqibatlarini baholashda hamda tashqi muhit nazoratida o'tkaziladi. Qo'yilgan maqsadga qarab namuna olish va qayta ishlash usuli tanlanadi, natijalar esa sanitariya xulosasi uchun asos bo'ladi. Shu tufayli tekshiruv rejasi oldindan tuziladi [2].",
+        "Radioaktiv moddalarni yutish organizmning ichki nurlanishiga olib keladi va asosiy yuklama nafas a'zolariga tushadi. O'pka ventilyatsiyasi sutkasiga 20 kub metrgacha yetishi mumkin, shu sababli havodagi har qanday radioaktiv ifloslanish nafas a'zolariga sezilarli yuklama beradi va uni o'z vaqtida aniqlash muhim ahamiyatga ega. Shuning uchun nazorat muntazam o'tkaziladi [2]."
+      ]
+    },
+    {
+      "heading": "Namuna olish usullarining tasnifi",
+      "content": [
+        "Havoning umumiy radioaktivligini aniqlash maqsadida namunalarni tanlash uchun ikki usul qo'llanadi: sedimentatsion va aspiratsion. Qo'yilgan vazifaga qarab namunalarni tanlash, qayta ishlash va aktivlikni hisoblashning turli usullaridan foydalanish mumkin, har bir usulning o'z hisoblash formulasi va o'lchov birligi bor. Natijalar hajm yoki yuza birligiga nisbatan ifodalanadi [2].",
+        "Sedimentatsion usul yer birlik yuzasiga radioaktiv tushishlarni nazorat qilish uchun, aspiratsion usul esa qisqa va uzoq yashovchi radioaktiv izotoplar bo'yicha havo aerozollari radioaktivligini aniqlash uchun ishlatiladi. Radon va uning mahsulotlari uchun alohida aspiratsion hamda stsintillyatsion usullar mavjud bo'lib, ular quyida alohida bayon etiladi. Usul tanlash vazifaga bog'liq [2]."
+      ]
+    },
+    {
+      "heading": "Sedimentatsion usul",
+      "content": [
+        "Atmosferadan tushuvchi moddalarni yig'ish uchun oldindan glitserinning yupqa qatlami surtilgan kyuvetalar yoki idishlar ishlatiladi. Ular gorizontal sirtga 3 dan 3,5 metrgacha balandlikda o'rnatiladi va 24 soatdan 30 kungacha muddatga qoldiriladi. Shu davrda tushishlar idishda to'planadi va keyingi tahlil uchun saqlanadi, hamda ular suv va changdan himoyalanadi [2].",
+        "Olingandan keyin yog'ingarchilik qoldiqlari chinni idishga quyilib bug'latiladi, barg va hasharotlar yuvilib bug'latiladi, kyuveta sirti esa 2 foizli ammiak bilan namlangan doka tamponlar bilan artiladi. Tamponlar kuydirilib, 400 dan 500 darajagacha haroratda muffel pechida kulga aylantiriladi, so'ng quruq qoldiq bilan aralashtirilib radiometrik va spektrometrik tekshiriladi [2]."
+      ]
+    },
+    {
+      "heading": "Sedimentatsion usulda hisoblash",
+      "content": [
+        "Namuna aktivligi preparat va fon sanash tezliklari farqini qayta ishlangan namuna og'irligiga ko'paytirib, qurilma sanash effektivligi, tekshirish uchun olingan qism og'irligi va sekundga o'tkazish koeffitsiyentiga bo'lish bilan hisoblanadi. Natija kyuveta yuzasiga tushgan aktivlik sifatida bekkerelda ifodalanadi va fon bilan birga qayd etiladi. Fon va preparat bir xil sharoitda o'lchanadi [2].",
+        "Solishtirma aktivlikni baholash uchun olingan qiymat kyuveta yuzasi hisobga olinib, kvadrat kilometr yuzaga qayta hisoblanadi. Shunday qilib hududdagi tushishlar bekkerel/km2 birligida ifodalanadi, shu sababli turli hududlar va turli davrlardagi natijalarni bir-biri bilan solishtirish imkonini beradi. Hisoblashda kyuvetaning yuzasi va namunaning qayta ishlangan massasi aniq yoziladi, bu natijaning to'g'riligini tekshirishga imkon beradi [2]."
+      ]
+    },
+    {
+      "heading": "Aspiratsion usul va filtrlar",
+      "content": [
+        "Aspiratsion usul aerozol filtri orqali tekshiriladigan havo haydalganda radioaktiv zarrachalarning filtrda ushlanishiga asoslanadi. Ko'proq analitik atsetilsellyuloza filtrlari va Petryanov gazlamasidan tayyorlangan filtrlar qo'llanadi, havoni haydash uchun esa elektr aspirator ishlatiladi. Filtr yuzasi va haydalgan havo hajmi natija bilan birga yoziladi, hamda haydash tezligi nazorat qilinadi [2].",
+        "Katta hajmli namunalarni tanlashda reometrli changyutgichdan foydalanish mumkin. Havo haydalgandan keyin filtr radiometrik yoki spektrometrik qurilmada tekshiriladi. Radioaktiv moddalar bilan ishlaydigan xonalardan chiqariladigan havo esa atmosferaga tashlashdan oldin aerozol filtrlarida tozalanadi, bu filtrlar kamera, quti va shkaflarning konstruksiyasida ko'zda tutilgan bo'lishi mumkin, shuningdek filtrlarning yaroqlilik holati kuzatiladi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Radiometrik o'lchash tartibi",
+      "content": [
+        "Fon aktivligini aniqlash uchun namuna olishdan oldin toza filtrdan sanash tezligi o'lchanadi. Havo namunasi 30 daqiqa davomida olinadi, havo haydalishi tugashi bilan aerozollar o'tirgan filtr sanagich ostiga qo'yiladi va qisqa yashovchi alfa hamda beta izotoplar mavjudligi tekshiriladi. Bu tartib namuna olish davomiyligi o'zgarmasligini ta'minlaydi, o'lchash vaqti esa yozib boriladi [2].",
+        "Xuddi shu o'lchash to'rt sutkadan keyin qaytariladi, bunda uzoq yashovchi alfa va beta izotoplar tekshiriladi. Birinchi o'lchash 5 daqiqa davom etadi, to'rt sutkadan keyingi o'lchash esa 30 daqiqa davom etadi, bunda avval alfa, keyin beta aktivlik o'lchanadi. Bunday ikki bosqichli tartib qisqa va uzoq yashovchi izotoplarni ajratadi [2]."
+      ]
+    },
+    {
+      "heading": "Filtrning ushlab qolish effektivligi",
+      "content": [
+        "Filtrdan aerozollarning bir qismi chopib o'tishi mumkin, shu sababli aniq natija olishda chopib o'tish koeffitsiyenti aniqlanadi. Buning uchun allonjga ikki filtr ketma-ket o'rnatiladi va havo haydalgach ularning har biridan sanash tezligi o'lchanadi. Koeffitsiyent ikkala filtrdagi sanash tezliklari farqi bo'yicha hisoblanadi, keyin tuzatma kiritiladi, bu qiymat keyingi hisoblarda e'tiborga olinadi [2].",
+        "Hisoblash formulalariga chopib o'tish koeffitsiyenti emas, balki aerozollarni ushlab qolish effektivligi kiritiladi, u birdan chopib o'tish koeffitsiyentini ayirganga teng. Atsetilsellyuloza filtrlari uchun u taxminan 0,99, ya'ni 99 foizni tashkil etadi, shu tariqa solishtirma aktivlik aniqroq hisoblanadi. Formulalarda bu qiymat bo'linuvchi sifatida qatnashadi va natijani haqiqiy aktivlikka yaqinlashtiradi [2]."
+      ]
+    },
+    {
+      "heading": "Radon parchalanish mahsulotlari uchun namuna",
+      "content": [
+        "Radon parchalanishining qisqa yashovchi mahsulotlarini aniqlash uchun tekshiriladigan havo aspirator yordamida filtr orqali 5 daqiqa davomida daqiqasiga 10 dan 15 litrgacha tezlikda haydaladi. So'ng preparat aktivligi alfa-datchikli qurilmada ikki marta o'lchanadi. Mahsulotlar tez parchalangani uchun vaqt qat'iy saqlanadi, hamda vaqt sekundomer bilan nazorat qilinadi, shu bois jarayon tez bajariladi [2].",
+        "O'lchashlar namuna olingandan keyin birinchi to'rt daqiqagacha va 7 dan 10 daqiqagacha oraliqda o'tkaziladi. Natijalar bo'yicha radon parchalanish mahsulotlarining konsentratsiyalari hisoblanadi. Nafas a'zolarida ajraladigan alfa-nurlantirgichlar yig'indi energiyasi, ya'ni yashirin energiya ham shu o'lchovlar asosida baholanadi, va natija formulalar bo'yicha chiqariladi, ularning qiymatlari jadvalga kiritiladi, ham aniqlanadi [2]."
+      ]
+    },
+    {
+      "heading": "Stsintillyatsion usul va radonometrlar",
+      "content": [
+        "Radon konsentratsiyasini o'lchash uchun stsintillyatsion usul yaxshi natija beradi: tekshiriladigan havo ichki sirti stsintillyator bilan qoplangan kameraga haydaladi, alfa zarrachalar hosil qilgan impulslar esa sanash qurilmasi bilan qayd etiladi. Namuna olishdan oldin kameraning fon qiymati o'lchanadi va keyin natijadan ayiriladi. Usul tezkor va sezgir hisoblanadi [2].",
+        "Ishlash tartibida kameradan vakuum nasos bilan havo so'rib olinadi, namuna olish nuqtasida kamera krani ochiladi va radon bilan uning mahsulotlari muvozanatga kelishi uchun kamera 3 soat ushlab turiladi. Qurilmaning sanash effektivligi ma'lum aktivlikdagi radiy preparati bilan aniqlanadi, ko'chma radonometrlar esa tezkor nazoratga imkon beradi, va bu usul dala sharoitida ham qo'llanishi mumkin [2]."
+      ]
+    },
+    {
+      "heading": "Monitoring nuqtalarini tanlash",
+      "content": [
+        "Radioaktiv chiqindilar joylashgan obyektlar atrofida atmosfera havosini radiatsion-ekologik monitoring qilish dasturiga qattiq zarrachalar va radon bo'yicha tekshiruvlar kiradi. Namuna olish joylari dastlabki tekshiruv bosqichida aniqlanadi va yillik shamol tezligi hamda yo'nalishi hisobga olinib tanlanadi. Nuqtalar ro'yxati hujjatlashtiriladi va keyingi yillarda o'zgarishsiz saqlanadi, shu orqali natijalar o'zaro solishtiriladi [1].",
+        "Yer yuzasiga yaqin havo ifloslanishini nazorat qilish belgilangan kuzatuv punktlarida, tasdiqlangan grafik bo'yicha, yiliga kamida bir marta o'tkaziladi. Sanitariya himoya zonasida esa havo aerozollarining hajmiy aktivligi va ulardagi radioaktiv moddalarning nuklid tarkibi nazorat qilinadi. Natijalar oldingi yillar ko'rsatkichlari bilan solishtirilib, dinamikada tahlil qilinadi va xulosaga kiritiladi [1]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Havo radioaktivligini aniqlash uchun namuna sedimentatsion usulda yerga tushishlarni yig'ish orqali, aspiratsion usulda esa aerozol filtri orqali havoni haydash orqali olinadi, radon va uning mahsulotlari uchun filtr orqali qisqa muddatli haydash hamda stsintillyatsion kameralar qo'llanadi. Natija filtr effektivligi, o'lchash vaqti va namuna olish nuqtasi bilan birga rasmiylashtiriladi [1, 2]."
+      ]
+    }
+  ],
+  "references": [
+    "SanPiN № 0361-18. Uran ishlab chiqarishning radioaktiv chiqindilari joylashtirilgan obyektlarda atrof-muhitning radioekologik monitoringi. 2018-yil 20-sentyabrda Bosh davlat sanitariya vrachi tomonidan tasdiqlangan. Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 756.",
+    "Duschanov B.A., Yusupova O.B., Nuraliyeva X.O., Aminov U.A. Radiatsion va harbiy gigiyena. Toshkent: Yangi asr avlodi, 2008. xayrullokomilov.uz/kutubxona, material ID 2362.",
+    "SanPiN № 0336-16. Pozitron emission tomografiyaga tayyorgarlik ko'rish va uni o'tkazishda radiatsion xavfsizlikni ta'minlashga qo'yiladigan gigiyenik talablar. 2016-yil 6-dekabr. xayrullokomilov.uz/kutubxona, material ID 735."
+  ]
+}

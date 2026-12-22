@@ -1,0 +1,103 @@
+{
+ "number": 87,
+ "title": "87. Palatalar havosi namligining asosiy turlarini ayting.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havo namligi havodagi suv bug'lari miqdoriga bog'liq bo'lib, harorat va havo harakati tezligi bilan birga palatalar mikroiqlimini belgilovchi asosiy ko'rsatkichdir. Namlikning mutlaq, maksimal va nisbiy turlari ajratiladi, ularning har biri havo holatini boshqacha jihatdan ifodalaydi. Shu sababli namlik palata sharoitini to'liq baholash uchun harorat bilan birga ko'riladi. [2, 3].",
+    "Ushbu mavzuda har bir namlik turining ta'rifi, ular orasidagi bog'lanish, nisbiy namlikning gigiyenik ahamiyati, palatalar mikroiqlimiga qo'yiladigan talablar hamda namlikni o'lchash usullari ketma-ket ko'rib chiqiladi. Har bir bo'lim amaldagi sanitariya hujjatlari va o'quv adabiyotlariga tayanadi. Atamalar yagona ma'noda qo'llanadi, shu bilan palata havosining holati aniq ko'rsatkichlar orqali baholanadi. [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Havo namligining mohiyati",
+   "content": [
+    "Atmosfera havosi va xona havosida doimo ma'lum miqdorda suv bug'i bo'ladi, shu bug' miqdori havo namligini tashkil etadi. Namlik harorat va havo harakati tezligi bilan birga berk xonalarda boshqariladigan omillar qatoriga kiradi, shu sababli palatalarda uni nazorat qilish mumkin. Palatada bemorlar soni va ularning nafasi havo namligini oshiradi. [3].",
+    "Harorat, namlik va havo harakati tezligining yig'indisi xonaning mikroiqlimini tavsiflaydi. Bu omillar issiqlik almashinuviga ta'sir etadi, ularning nomuvofiq qiymatlari esa yurak-tomir, asab, ovqat hazm qilish va endokrin tizimlar faoliyatini o'zgartirishi mumkin. Shu sababli bu kattalik bemorlar soni, shamollatish, yuvish-tozalash ishlariga va yil fasliga qarab o'zgarib turadi. [3]."
+   ]
+  },
+  {
+   "heading": "Mutlaq namlik",
+   "content": [
+    "Mutlaq namlik tekshiruv o'tkazilayotgan sharoitda bir kub metr havoda mavjud bo'lgan suv bug'lari miqdoridir. U gramm yoki milligramm hisobida ifodalanadi va havodagi bug'ning haqiqiy zaxirasini ko'rsatadi. U gramm yoki milligramm hisobida ifodalanadi va havodagi bug'ning haqiqiy zaxirasini ko'rsatadi, ammo havoning bug'ga qanchalik to'yinganini o'zi ko'rsatmaydi. [2, 3].",
+    "Mutlaq namlik psixrometrik jadval yoki formula yordamida hisoblanadi, bunda quruq va nam termometr ko'rsatkichlari hamda barometrik bosim hisobga olinadi. Hisoblash natijasi palata havosidagi suv bug'ining haqiqiy miqdorini aniqlashga va boshqa namlik turlarini topishga asos bo'ladi. Hisoblash natijasi palata havosidagi suv bug'ining haqiqiy miqdorini aniqlashga va boshqa namlik turlarini topishga asos bo'ladi. [2, 3]."
+   ]
+  },
+  {
+   "heading": "Maksimal namlik",
+   "content": [
+    "Maksimal namlik tekshiruv sharoitida bir kub metr havoni suv bug'i bilan to'liq to'yintirish uchun zarur bo'lgan bug' miqdoridir. Bu qiymat havo haroratiga bog'liq: harorat ko'tarilgan sari havo ko'proq bug' sig'dira oladi. Aynan shu sababli maksimal namlik qiymati yozning issiq kunlarida qishdagidan ancha yuqori bo'ladi va havo ko'proq bug' sig'dira oladi. [2, 3].",
+    "Maksimal namlik jadvaldan harorat bo'yicha topiladi va nisbiy namlikni hisoblashda taqqoslash asosi bo'lib xizmat qiladi. Palata havosi shu chegaraga yaqinlashganda bug' to'yinishga yetadi, ya'ni devor va derazalarda kondensatsiya paydo bo'lish xavfi ortadi. Shu tariqa maksimal namlik palata havosining bug' sig'imini ifodalovchi o'lchov chegarasi vazifasini bajaradi. [2, 3]."
+   ]
+  },
+  {
+   "heading": "Nisbiy namlik",
+   "content": [
+    "Nisbiy namlik mutlaq namlikning maksimal namlikka nisbati bo'lib, foizda ifodalanadi. Gigiyena amaliyotida havoning namlik darajasiga aynan nisbiy namlik bo'yicha baho beriladi, shu sababli namlikning gigiyenik me'yori foizlarda belgilanadi. Bunday ifodalash turli haroratdagi xonalar havosini bir-biri bilan solishtirishga imkon beradi, shu sababli mikroiqlim baholashda u ustuvor hisoblanadi. [2, 3].",
+    "Nisbiy namlik havoning bug' bilan to'yinish darajasini ko'rsatadi: qiymat qancha yuqori bo'lsa, havo to'yinishga shuncha yaqin bo'ladi. Palatalarda bemorlarning terisidan va nafas yo'llaridan bug'lanish sharoiti aynan shu ko'rsatkichga bog'liq bo'ladi. Qiymat past bo'lganda havo quruq, yuqori bo'lganda esa nam, to'yinishga yaqin deb baholanadi va xonada bug'lanish sekinlashadi. [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namlik turlarining o'zaro bog'lanishi",
+   "content": [
+    "Mutlaq namlik A = M(nam) − 0,5 (t(quruq) − t(nam)) · B / 755 formulasi bilan topiladi, bunda M(nam) nam termometr harorati bo'yicha jadvaldan olingan maksimal bug' tarangligi, B esa barometrik bosimdir. Psixrometrik koeffitsiyent 0,5 ga teng qabul qilinadi. Psixrometrik koeffitsiyent 0,5 ga teng qabul qilinadi, barometrik bosimning o'rtacha qiymati sifatida 755 olinadi. [3].",
+    "Nisbiy namlik R = (A : M(quruq)) · 100 % formulasi bilan hisoblanadi, bunda M(quruq) quruq termometr ko'rsatkichi bo'yicha jadvaldan olingan maksimal bug' tarangligi. Shunday qilib, uch tur o'zaro bog'liq bo'lib, bittasini bilgan holda qolganlarini hisoblash mumkin. Shunday qilib, uch tur o'zaro bog'liq bo'lib, bittasini bilgan holda qolganlarini hisoblash mumkin, natija foizlarda yoziladi. [3]."
+   ]
+  },
+  {
+   "heading": "Gigiyenik baholash ko'rsatkichi",
+   "content": [
+    "Mikroiqlim omillari organizmga muntazam ta'sir etadi va termoregulyatsiya uchun katta ahamiyatga ega, chunki issiqlik berish jadalligini o'zgartiradi. Bemor organizmi bu ta'sirga ayniqsa sezgir bo'ladi, sababi kasallik tufayli a'zo va tizimlarning funksional holati o'zgargan bo'ladi. Issiqlik berishning o'zgarishi organizmning harorat boshqaruvi uchun muhim ahamiyatga ega va ayniqsa kasal odamda yaqqol seziladi. [3].",
+    "Shu sababli nisbiy namlik palatalarda harorat bilan birga baholanadi va doimiy nazoratda turadi. Yuqori namlik issiqlik berishni qiyinlashtirsa, past namlik shilliq pardalarning qurishiga sharoit yaratadi, bemorning holatiga qarab bu ta'sirlar farqlanadi. Yuqori namlik issiqlik berishni qiyinlashtirsa, past namlik shilliq pardalarning qurishiga sharoit yaratadi, shu bois namlik doimiy nazoratda turadi. [3]."
+   ]
+  },
+  {
+   "heading": "Palatalar mikroiqlimiga qo'yiladigan umumiy talablar",
+   "content": [
+    "Isitish, shamollatish va havoni konditsiyalash tizimlari davolash-profilaktika muassasalari xonalarida mikroiqlim va havo muhitining optimal sharoitini ta'minlashi shart. Palatalardan havoni tortuvchi shamollatish individual kanallar orqali amalga oshiriladi. Tizimlar bir maromda isitishni ta'minlashi, hid va zararli moddalar ajratmasligi, ruxsat etilgan darajadan oshiq shovqin chiqarmasligi hamda xizmat ko'rsatish uchun qulay bo'lishi kerak. [1].",
+    "Palatalarda tabiiy shamollatish fortochka, deraza va eshiklar orqali ham bajariladi, fortochkalar ochish-yopish moslamalariga ega bo'lishi kerak. Mikroiqlim parametrlarining mos kelishi nafaqat bemor qulayligini, balki havo muhitining sanitariya holatini ham belgilaydi. Shu tarzda palata havosi namligi, harorati va tozaligi bir-biri bilan bog'liq ravishda hamda bemor qulayligi uchun tartibga solinadi. [1]."
+   ]
+  },
+  {
+   "heading": "Palatalarda havo harorati talablari",
+   "content": [
+    "Katta yoshdagi bemorlar palatalari uchun havo harorati sovuq davrda 20–22 °C, iliq davrda 25–27 °C qilib belgilangan. Harorat parametrlari muassasa xonalarining vazifasiga qarab 6-ilovaga muvofiq qabul qilinadi. Boshqa xonalar uchun parametrlar muassasa xonalari ro'yxatiga muvofiq alohida qabul qilinadi, yoz va qish davrlari ajratiladi, qiymatlar xonaga qarab farq qiladi. [1].",
+    "Namlik harorat bilan uzviy bog'liq bo'lgani sababli, palata mikroiqlimini baholashda ikkala ko'rsatkich birgalikda o'lchanadi. Bir xil mutlaq namlikda harorat pasayganda nisbiy namlik ortadi, ko'tarilganda esa kamayadi. Bir xil mutlaq namlikda harorat pasayganda nisbiy namlik ortadi, ko'tarilganda esa kamayadi, shuning uchun bitta ko'rsatkichning o'zi yetarli emas. [1, 3]."
+   ]
+  },
+  {
+   "heading": "Palatalarda nisbiy namlik me'yori masalasi",
+   "content": [
+    "Davolash-profilaktika muassasalari uchun amaldagi sanitariya qoidalarida palatalar havosining nisbiy namligi bo'yicha alohida son qiymati ko'rsatilmagan, harorat va havo almashinuvi parametrlari esa 6-ilovada berilgan. Shu sababli bu ko'rsatkich bo'yicha mos me'yoriy hujjat topilmadi. Harorat, havo almashinuvi va tozalik parametrlari bo'yicha me'yor mavjud, namlik bo'yicha esa uzluksiz talab belgilanmagan va taxmin qilinmaydi. [1].",
+    "Taqqoslash uchun turar joy xonalarida nisbiy namlik iliq davrda 30–65 foiz, sovuq davrda 30–45 foiz oralig'ida belgilangan. Bu qiymatlar turar joyga tegishli bo'lib, palatalar uchun me'yor sifatida qo'llanmaydi. Shu sababli namlik palata uchun turar joy qiymatiga tayanib baholanmaydi, balki o'lchash natijalari sifatida yozib boriladi va tahlil qilinadi. [5]."
+   ]
+  },
+  {
+   "heading": "Namlikni o'lchash asboblari",
+   "content": [
+    "Nisbiy namlik psixrometrik tamoyilga asoslangan asboblar, xususan aspiratsion psixrometr bilan o'lchanadi. Psixrometr yonma-yon turgan ikkita termometrdan iborat bo'lib, ulardan biri mato bilan o'ralib namlanadi, shu sababli quruq va nam termometrlar ko'rsatkichlari farq qiladi. Psixrometrdagi ikki termometr ko'rsatkichlari farqi bo'yicha jadval yoki formula orqali nisbiy namlik foizda topiladi, buning uchun ko'rsatkichlar aniq yozib olinadi. [2, 4].",
+    "Namlikni to'g'ridan-to'g'ri ko'rsatuvchi gigrometr va uzluksiz yozuvchi gigrograf asboblari ham ishlatiladi, biroq ularning ishiga havo harakati va nurlanish ta'sir qiladi. Shuning uchun ularning ko'rsatkichi aspiratsion psixrometr natijasi bilan solishtirib turiladi. Elektron asboblar ham qo'llanishi mumkin, ammo ularning kalibrovkasi muntazam tekshirilishi lozim, aks holda natija haqiqiy holatni aks ettirmaydi. [2, 4]."
+   ]
+  },
+  {
+   "heading": "O'lchash va nazorat tartibi",
+   "content": [
+    "Namlik o'tirib ishlash holatida polidan 1,0 m, tik turgan holatda 1,5 m balandlikda o'lchanadi, bu tartib mikroiqlim o'lchashlari uchun belgilangan. Natijalar har bir nuqta uchun alohida yoziladi va o'rtacha qiymat hisoblanadi. Asbob issiq sirtlar, deraza va to'g'ridan-to'g'ri havo oqimidan uzoqda o'rnatiladi, o'lchashlar esa sovuq va iliq davrlarda bajariladi. [4].",
+    "Operatsiya va operatsiyadan keyingi xonalar, tug'ruq va intensiv terapiya palatalarida havo harorati, namligi va havo muhitining kimyoviy ifloslanishi ustidan nazorat olib borilishi shart. Shamollatish tizimining profilaktik ko'rigi yiliga kamida 2 marta o'tkaziladi. Ushbu xonalarda mikroiqlim parametrlarining mosligi infeksion xavfsizlik va bemorlar holati uchun alohida ahamiyatga ega bo'ladi. [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Palatalar havosining namligi mutlaq, maksimal va nisbiy turlarga bo'linadi; mutlaq namlik havodagi bug' miqdorini, maksimal namlik to'yinish chegarasini, nisbiy namlik ularning nisbatini foizda ifodalaydi. Gigiyenik baho nisbiy namlik bo'yicha beriladi, u psixrometr bilan o'lchanadi, palatalar uchun alohida son me'yori topilmadi. Bu ko'rsatkich mikroiqlimning muhim qismi. [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining 2022-yil 22-yanvardagi qarori. 0020-22-son SanQvaN. Davolash-profilaktika muassasalarini loyihalashtirish, qurish va ekspluatatsiya qilishning sanitariya qoidalari, normalari va gigiyena normativlari. https://lex.uz/docs/5908387. xayrullokomilov.uz/kutubxona, material ID 678, 2022.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [yili faylda ko'rsatilmagan].",
+  "Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi. Umumiy gigiyena bilan ekologiya bo'yicha amaliy mashg'ulotlarga tayyorlanish uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1325 [yili faylda ko'rsatilmagan].",
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. SanPiN № 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitariya-gigiyenik normalari. xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 4-avgustdagi 22-son qarori bilan tasdiqlangan 0102-25-son SanQvaN. Turar joy obyektlarini loyihalashtirish va qurishga doir sanitariya qoidalari, normalari va gigiyena normativlari (5-ilova). xayrullokomilov.uz/kutubxona, material ID 674, 2025."
+ ]
+}

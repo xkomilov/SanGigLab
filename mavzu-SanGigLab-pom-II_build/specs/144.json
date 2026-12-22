@@ -1,0 +1,115 @@
+{
+ "number": 144,
+ "title": "144. Ishlab chiqarish korxonalarida sog'liqni saqlash punktlarini tashkil qilish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ishlab chiqarish korxonasida sog'liqni saqlash punkti xodimlarga birinchi tibbiy yordam ko'rsatish, davriy ko'riklarni o'tkazish va kasbiy kasalliklar profilaktikasini tashkil etishning birlamchi bo'g'ini hisoblanadi. Uni loyihalash va jihozlash korxona xodimlari soniga, tarmoq xususiyatlariga hamda amaldagi shaharsozlik normalariga asoslanadi. Shu sababli punkt korxonaning ichki sanitariya xizmati tarkibida alohida o'rin tutadi [1, 3].",
+    "Ushbu mavzuda sog'liqni saqlash xonalarini tashkil etish zarurati, tibbiy punkt va feldsherlik hamda vrachlik sog'liqni saqlash punktlarining turlari, maydoni, xonalar tarkibi, joylashuvi, xodimlarning vazifalari va profilaktik yo'nalishdagi faoliyat ketma-ket ko'rib chiqiladi. Har bir bo'limda ko'rsatkichlar tegishli shaharsozlik normasiga tayanadi. Bundan tashqari tibbiy ko'riklar tartibi ham yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Tashkil etish zarurati",
+   "content": [
+    "Sanoat va qishloq xo'jaligi korxonalarida ishlovchilarga tibbiy-sanitariya xizmati ikki yo'nalishda olib boriladi: mehnat sharoitlarini muhofaza qilish va yaxshilash hamda tibbiy-profilaktika yordamini ko'rsatish. Sog'liqni saqlash punkti ikkinchi yo'nalishning korxona ichidagi tayanch nuqtasi bo'lib xizmat qiladi. Shu sababli korxonada tibbiy punkt bo'lishi mehnat muhofazasining ajralmas qismi sanaladi va xodimlarning ish joyida tez tibbiy yordam olishini ta'minlaydi [3].",
+    "Sanoat korxonalari qoshida tibbiy punktlar yoki sog'liqni saqlash punktlari ko'zda tutilishi shart. Zarur bo'lsa loyihalash topshirig'iga muvofiq sog'lomlashtirish xizmati xonalari, masalan, sauna, jismoniy tarbiya zali, inhalatoriy yoki qisqa muddatli dam olish xonalari ham ajratiladi, ularning tarkibi texnologik asoslarga ko'ra belgilanadi. Bu xonalar xodimlarning umumiy holatini yaxshilashga xizmat qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Tibbiy punkt maydoni",
+   "content": [
+    "Xodimlarning ro'yxatdagi soni 30 nafardan 100 nafargacha bo'lgan korxonada maydoni 12-14 kvadrat metr bo'lgan tibbiy punkt ko'zda tutiladi. Xodimlar soni 100-150 nafar bo'lganda maydon kamida 16 kvadrat metr, 200-300 nafar bo'lganda esa kamida 20 kvadrat metrni tashkil etishi kerak. Maydon xodimlar sonining ortishi bilan bosqichma-bosqich kattalashadi [1].",
+    "Tibbiy punktda sovuq va issiq suv bilan ta'minlangan qo'l yuvish moslamasi bo'lishi shart. Kichik korxonalarda aynan shu xona xodimlarga birinchi yordam ko'rsatishning yagona joyi bo'lgani uchun uning maydoni va suv ta'minoti talabi qat'iy saqlanishi lozim. Shu sababli issiq va sovuq suv ta'minoti loyihalash bosqichida ko'zda tutilishi va tekshirilishi lozim [1]."
+   ]
+  },
+  {
+   "heading": "Feldsherlik punkti",
+   "content": [
+    "Feldsherlik yoki vrachlik sog'liqni saqlash punktlari tarmoq texnologik va sanitariya normalariga hamda mehnat muhofazasi talablariga muvofiq ko'zda tutiladi. Bunday punktlarni loyihalashda sanitariya qoidalari va amaldagi qurilish normalari hisobga olinadi, ular tibbiy punktdan ko'ra kengroq xonalar tarkibiga ega. Shu bois xizmat ko'rsatish hajmi ham kengroq bo'ladi [1].",
+    "Bitta feldsherlik punkti xizmat ko'rsatadigan xodimlar soni belgilangan: yer osti ishlarida 500 nafardan, kimyo, tog'-kon, ko'mir va neftni qayta ishlash sanoatida 1200 nafardan, boshqa tarmoqlarda 1700 nafardan oshmasligi kerak. Bu chegaralar xizmat sifati va xavf darajasiga qarab farqlanadi. Chegara xavfli sohalarda xodimlar soni kamroq bo'lishini ko'zda tutadi [1]."
+   ]
+  },
+  {
+   "heading": "Feldsherlik punkti xonalari",
+   "content": [
+    "Feldsherlik punkti tarkibiga kutish xonasi garderob va registratura bilan, bemorlar vaqtincha turadigan xona, muolaja xonalari, qabul kabineti, fizioterapiya kabineti hamda dori shakllari va tibbiy jihozlar ombori kiradi. Tavsiya etilgan maydonlar kutish xonasi uchun 18, vaqtincha turish xonasi uchun 10 kvadrat metrdir. Maydonlar loyihalash topshirig'iga ko'ra aniqlashtiriladi [1].",
+    "Muolaja xonalari uchun ikki xona, jami 24 kvadrat metr, qabul kabineti uchun 12-14 kvadrat metr, fizioterapiya kabineti uchun 18 kvadrat metr ajratiladi. Stomatolog kabineti 14, ginekolog kabineti 18, dori ombori 8 kvadrat metr bo'ladi va hojatxona tamburda qo'l yuvgich bilan jihozlanadi. Xonalar tarkibi loyihalash topshirig'iga qarab o'zgarishi mumkin [1]."
+   ]
+  },
+  {
+   "heading": "Mobil binodagi punkt",
+   "content": [
+    "Feldsherlik punkti mobil binoda joylashtirilganda xonalar maydoni kamaytirilgan miqdorda belgilanadi. Kutish xonasi uchun 10, vaqtincha turish xonasi uchun 9, muolaja xonalari uchun 12 kvadrat metr, qabul kabineti uchun 10 kvadrat metr, dori ombori uchun 6 kvadrat metr ko'zda tutiladi. Maydonlar mobil bino hajmiga moslab kamaytirilgan [1].",
+    "Xonalar tarkibi va maydoni loyihalash topshirig'iga muvofiq aniqlanadi, shu sababli jadvaldagi miqdorlar tavsiya xarakteriga ega. Mobil bino uchun alohida maydon kutish xonasi, vaqtincha turish xonasi, muolaja xonalari, qabul kabineti va dori ombori bo'yicha ko'rsatilgan, qolgan xonalar uchun esa mobil bino maydoni jadvalda belgilanmagan, shuning uchun ular alohida loyihalanadi [1]."
+   ]
+  },
+  {
+   "heading": "Vrachlik punktlari toifalari",
+   "content": [
+    "Vrachlik sog'liqni saqlash punktlari loyihalash topshirig'iga muvofiq toifalarga ajratiladi. I toifali punktda kutish xonasi registratura va garderob bilan 24, II toifali punktda 18, mobil binoda 15 kvadrat metrni tashkil etadi, bog'lov xonalari esa mos ravishda 2x18, 2x18 va 2x12 kvadrat metr. Toifalar bo'yicha maydonlar jadvalda alohida ko'rsatilgan [1].",
+    "Qabul kabinetlari I toifada 4 ta 14 kvadrat metrdan, II toifada va mobil binoda 2 tadan 12 kvadrat metrdan bo'ladi. Fizioterapiya kabineti 24, 18 va 12 kvadrat metr, bemorlar vaqtincha turadigan xona 12, 10 va 9 kvadrat metr etib belgilangan, stomatologiya kabineti esa 2x14, 14 va 12 kvadrat metr [1]."
+   ]
+  },
+  {
+   "heading": "Joylashuv va xonalar gabaritlari",
+   "content": [
+    "Feldsherlik yoki vrachlik sog'liqni saqlash punktlarini ma'muriy-maishiy yoki ishlab chiqarish binolarining birinchi qavatida joylashtirish kerak. Bu bemorlar va yordam chaqiriladigan xodimlar uchun qulaylik yaratadi, shuningdek shoshilinch holatda bemorni tashish imkonini osonlashtiradi. Bunday joylashuv tibbiy yordamga tezkor kirish imkonini beradi va boshqa qavatlarga ko'tarilish zaruratini yo'qotadi [1].",
+    "Kutish xonasi, bog'lov xonalari, shifokor qabul kabinetlari, fizioterapiya xonalari va bemorlar vaqtincha turadigan xonalarning gabaritlari jamoat binolari va inshootlariga oid shaharsozlik normasiga mos bo'lishi shart. Shu tariqa tibbiy punkt umumiy tibbiyot muassasalari talablaridan chetga chiqmaydi. Bu talab bemorlarni qabul qilish va yordam ko'rsatishning qulayligini ta'minlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Dastlabki va davriy tibbiy ko'riklar",
+   "content": [
+    "Ishlovchilarning tibbiy ko'riklari dastlabki va davriy turlarga bo'linadi. Dastlabki ko'rik kasbga nisbatan tibbiy reglamentni aniqlash maqsadida o'tkaziladi, davriy ko'rik esa mehnat faoliyati davomida salomatlikdagi o'zgarishlarni kuzatish va kasb kasalliklarining boshlang'ich belgilarini o'z vaqtida aniqlash uchun o'tkaziladi. Bunday ko'riklar kasbga yaroqlilikni aniqlashning asosiy vositasi hisoblanadi, shuningdek ularning natijalari dinamik kuzatuv asosini tashkil qiladi [3].",
+    "Voyaga yetmagan ishchilar 18 yoshga to'lgunga qadar, zararli ishda band yosh ishchilar esa 21 yoshga to'lgunga qadar har yili tibbiy ko'rikdan o'tadi. Ayrim ish turlarida reys oldi yoki navbatchilik oldi ko'rigi ham o'tkaziladi, shu orqali ishga yaroqlilik ish boshlanishidan oldin aniqlanadi. Ko'rik muddatlari qonuniy tartibda belgilangan [3]."
+   ]
+  },
+  {
+   "heading": "Ko'riklarning guruhlari",
+   "content": [
+    "Tibbiy ko'riklar ikki guruhga bo'linadi. Birinchi guruh ishlovchilarning kasbga yaroqliligini tekshirish va kasb kasalliklarining oldini olishga qaratilgan bo'lib, og'ir yoki zararli sharoitda ishlovchilar, transport harakati bilan bog'liq ishlarda band shaxslar va 18 yoshga yetmaganlar o'tadi. Bu guruhga kiruvchilar ko'rik natijalariga qarab ish bilan ta'minlanadi [3].",
+    "Ikkinchi guruh aholi salomatligini muhofaza qilish va yuqumli kasalliklar tarqalishining oldini olish maqsadida o'tkaziladi. Unga oziq-ovqat sanoati, umumiy ovqatlanish, suv ta'minoti hamda davolash-profilaktika va bolalar muassasalari xodimlari kiradi, korxona sog'liqni saqlash punkti ko'riklarni tashkil etishda ishtirok etadi. Ko'riklar korxona tibbiy punkti bilan hamkorlikda rejalashtiriladi [3]."
+   ]
+  },
+  {
+   "heading": "Dispanser guruhlari va dalolatnoma",
+   "content": [
+    "Davriy ko'rikdan keyin yakuniy dalolatnoma tuzilib, differensiallangan dispanser nazorati uchun uch guruh ajratiladi: D1 zararli omillar ta'siri bo'lmagan shaxslar, D2 kasb kasalliklari rivojlanish ehtimoli bor shaxslar, D3 kasb kasalligi bilan kasallanganlar. Korxona punkti shu guruhlar bo'yicha kuzatuvni yuritishda ishtirok etadi. Guruhlar kuzatuv chastotasini belgilaydi [3].",
+    "D2 guruhini o'z vaqtida aniqlash va ularga davolash-sog'lomlashtirish majmuasini o'tkazish ishchi aholi salomatligini saqlashda katta ahamiyatga ega. Jismoniy profilaktika va davolash usullari sog'lomlashtirish punkti, poliklinika, kunduzgi shifoxona, sanatoriy-profilaktoriy va statsionarda qo'llanilishi mumkin. Kasb kasalliklarining oldini olish bo'yicha tadbirlar majmuasi ham shu guruhlar asosida rejalashtiriladi [3]."
+   ]
+  },
+  {
+   "heading": "Tibbiy mutaxassislarning vazifalari",
+   "content": [
+    "Mehnatni muhofaza qilish va inson atrof-muhitining tibbiy jihatlari bo'yicha shifokorlar xavfsiz va sog'lom mehnat muhitini ta'minlash, kasbiy kasalliklarning oldini olish dasturlarini baholaydi, rejalashtiradi va amalga oshiradi. Ularning vazifalariga xavflarni aniqlash va qayd etish, ish joyi xavflarini baholash hamda xodimlarni o'qitish kiradi. Ushbu vazifalar kasbiy xavflarni kamaytirishga qaratilgan [2].",
+    "Bundan tashqari ular avariyalar va jihozlarning shikastlanishini ro'yxatga olish, xavfsizlik bo'yicha hisobot tayyorlash, jabrlangan ishchilarni kompensatsiya qilish, reabilitatsiya qilish va ishga qaytarish choralarini muvofiqlashtirishda ishtirok etadi. Bunday vazifalar korxona sog'liqni saqlash punkti faoliyatining profilaktik asosini tashkil qiladi. Shuningdek ular xodimlarga salomatlik masalalari bo'yicha axborot beradi [2]."
+   ]
+  },
+  {
+   "heading": "Sanitariya-gigiyena nazorati",
+   "content": [
+    "Mehnatni muhofaza qilish va atrof-muhitni muhofaza qilishning tibbiy jihatlari bo'yicha mutaxassislar va inspektorlar mehnat sharoitlari, jihozlar va ish joylarining sanitariya holatini tekshiradi, ish beruvchilar hamda xodimlarga mehnat muhofazasi qoidalari bo'yicha maslahat beradi. Ular xavfsizlik qoidalariga rioya etilishini ish joylarini tekshirish va so'rovlar orqali aniqlaydi [2].",
+    "Sanitariya-gigiyena sharoitlarini saqlash yoki yaxshilash bo'yicha ishlarda suv, havo va oziq-ovqat sifati ham nazorat qilinadi. Korxona sog'liqni saqlash punkti bunday nazoratdan olingan ma'lumotlarni xodimlar salomatligi ko'rsatkichlari bilan birgalikda tahlil qilib, profilaktik tadbirlar rejasini asoslashga yordam beradi. Bu ma'lumotlar ish joyi muhitini baholashga ham yordam beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sanitariya-oqartuv va profilaktika tadbirlari",
+   "content": [
+    "Kasb kasalliklarining profilaktikasi shaxsiy himoya choralariga rioya qilish, ishga kirishdan oldingi tibbiy ko'rikni sifatli o'tkazish va uning sifatini nazorat qilishni o'z ichiga oladi. Shuningdek ishlovchilarga sog'lom turmush tarzi va sog'lom mehnat sharoitlariga talab ko'nikmasini o'rgatish hamda sanitar-oqartuv ishlarini faollashtirish zarur. Bu choralar kasb kasalliklarining oldini olishda asosiy rol o'ynaydi [3].",
+    "Kasb kasalliklarining oldini olishga qaratilgan tadbirlarni o'tkazishda korxona ma'muriyati majburiy ishtirok etishi, ish beruvchi va ishlovchining majburiyatlari huquqiy hujjatlarda ko'rsatilishi maqsadga muvofiq. Tibbiy xodimlarning o'zi ham birlamchi profilaktika maqsadida sog'lom turmush tarzini o'zlashtirishga o'rgatiladi. Shu tariqa huquqiy hujjatlar profilaktika majburiyatlarini mustahkamlaydi va mas'uliyatni taqsimlaydi [3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ishlab chiqarish korxonalarida sog'liqni saqlash punktlarini tashkil etish xodimlar soniga qarab tibbiy punkt yoki feldsherlik va vrachlik punktini tanlashga, xonalar tarkibi va maydonini normaga muvofiq belgilashga, binoning birinchi qavatida joylashtirishga hamda tibbiy ko'rik va dispanser nazoratini yuritishga asoslanadi. Natijada xodimlarga o'z vaqtida tibbiy yordam ko'rsatiladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "ShNQ 2.09.04-09. Ma'muriy va maishiy binolar (Административные и бытовые здания предприятий). Shaharsozlik normalari va qoidalari. Toshkent: O'zbekiston Respublikasi Davlat arxitektura va qurilish qo'mitasi, 2009. xayrullokomilov.uz/kutubxona, material ID 1106.",
+  "O'zMSt 641:2025. O'zbekiston milliy standarti. Mashg'ulotlarning milliy klassifikatori (MMK-2025). xayrullokomilov.uz/kutubxona, material ID 1041, 2025.",
+  "Mahmudova Sh.K. Kasb kasalliklari. Tibbiyot oliy o'quv yurtlari uchun darslik. Toshkent: Yangi asr avlodi, 2011. xayrullokomilov.uz/kutubxona, material ID 2777."
+ ]
+}

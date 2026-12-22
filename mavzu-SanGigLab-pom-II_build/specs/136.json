@@ -1,0 +1,108 @@
+{
+ "number": 136,
+ "title": "136. Ovqatdan zaharlanishning sababini aniqlash, ovqatdan zaharlanish sodir bo'lganda oziq-ovqat korxonasini tekshirib, dalolatnoma tuzish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ovqatdan zaharlanish oziq-ovqat mahsuloti yoki tayyor taom orqali yuzaga keladigan o'tkir, ko'pincha guruhli kasallik bo'lib, uning sababini aniqlash sanitariya-epidemiologik nazoratning asosiy vazifalaridan biridir. Qayd etilgan har bir hodisa tekshirilib, ro'yxatga olinishi shart, chunki faqat shu yo'l bilan tarqalishning oldi olinadi va profilaktika choralari asoslanadi [2, 3].",
+    "Ushbu mavzuda hodisa haqidagi xabarni qabul qilish, bemorlarni so'rab-surishtirish, gumon qilingan mahsulotni aniqlash, oziq-ovqat korxonasini tekshirish, laboratoriya tekshiruvi yo'nalishini tanlash va ko'riladigan chora-tadbirlar ketma-ket ko'rib chiqiladi. Dalolatnoma tuzish, ro'yxatga olish hamda hisobot yuritish tartibi ham ko'rib chiqiladi, shu bilan birga barcha bosqichlarning o'zaro bog'liqligi yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Ovqatdan zaharlanish tushunchasi va tasnifi",
+   "content": [
+    "Ovqatdan zaharlanishlar mikrobli, mikrobsiz va etiologiyasi noma'lum guruhlarga bo'linadi. Mikrobli guruhga shartli patogen mikroorganizmlar keltirib chiqargan toksikoinfeksiyalar, stafilokokk va botulin toksinlari bilan bog'liq toksikozlar, mikotoksinlar hamda aralash etiologiyali shakllar kiradi. Mikrobsiz guruh zaharli o'simlik va hayvon to'qimalari hamda kimyoviy qo'shimchalar ta'siridan hosil bo'ladi, shuning uchun tasnif sababni aniqlashning birinchi qadami hisoblanadi [3].",
+    "Sababning qaysi guruhga mansubligi tekshiruvning butun yo'nalishini belgilaydi. Mikrob omili gumon qilinsa, bakteriologik va serologik tekshiruvlar tanlanadi, kimyoviy modda gumon qilinsa, sanitariya-kimyoviy tahlil o'tkaziladi. Shu sababli klinik belgilar va inkubatsion davr dastlabki bosqichdayoq tahlil qilinib, tasnif asosida taxminiy yo'nalish aniqlanadi va tekshiruv hajmi shunga muvofiq belgilanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Dastlabki xabarnoma va shoshilinch choralar",
+   "content": [
+    "Zaharlanishga gumon qilingan bemorga birinchi yordam ko'rsatgan har bir shifokor yoki o'rta tibbiyot xodimi hodisa haqida hududiy sanitariya-epidemiologiya markaziga telefon, elektron pochta orqali yoki shaxsan zudlik bilan xabar berishi shart. Sanitariya-epidemiologik tekshiruv xabar kelib tushgach darhol boshlanadi, chunki kechiktirish dalillarning yo'qolishiga olib keladi [2, 3].",
+    "Shifokor gumon qilingan mahsulotning qoldig'i iste'mol qilinmasligi choralarini ko'radi, shuningdek mahsulotdan, bemorlarning qusuq massasidan, oshqozon yuvindi suvidan, najasi va siydigidan, zarur bo'lsa qonidan namuna olib, hududiy markaz laboratoriyasiga yuboradi. Shu tariqa dalil materiallari dastlabki soatlardayoq saqlab qolinadi va tahlilga tayyor holatda topshiriladi va tegishli hujjatlar bilan rasmiylashtiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tekshiruvni tashkil etish va mutaxassislarni jalb qilish",
+   "content": [
+    "Tekshiruvni ovqatlanish gigiyenasi bo'yicha sanitariya vrachi yoki markaz bosh vrachining topshirig'i asosida boshqa mutaxassislar o'tkazadi. Sanitariya vrachi birinchi navbatda bemorni qabul qilgan shifoxona shifokori bilan bog'lanib, zaharlanganlar sonini, hodisa vaqti va sharoitini, klinik belgilarni hamda olingan namunalarni aniqlaydi, qabul bo'limi jurnali va kasallik tarixi bilan tanishadi [2, 3].",
+    "Zarur holatlarda epidemiolog, mikrobiolog, kimyogar, toksikolog, veterinariya xizmati xodimlari va klinik shifokorlar jalb etiladi. Laboratoriya xodimlari bilan birgalikda tekshiruv hajmi belgilanadi hamda uning to'liq bajarilishi nazoratga olinadi, chunki zaharlanish sababi ko'pincha bir necha yo'nalishdagi natijalarning majmuasi bilan isbotlanadi va yagona xulosaga keltiriladi va tekshiruv rahbariga topshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Zaharlanganlarni so'rab-surishtirish",
+   "content": [
+    "Har bir bemor bilan alohida suhbat o'tkazilib, kasallik belgilari paydo bo'lguncha oxirgi ikki kun davomida iste'mol qilingan ovqatlar, oila a'zolari orasida kasallanganlar borligi va ularning ham shu ovqatlardan yeganligi aniqlanadi. So'rov varaqasiga ism-sharif, yosh, ish joyi, kasallik boshlangan aniq vaqt va iste'mol joyi kiritiladi [2, 3].",
+    "Gumon qilingan mahsulot iste'mol qilingandan kasallik belgilari paydo bo'lgunga qadar o'tgan vaqt inkubatsion davrni ko'rsatadi. Bu ko'rsatkich qo'zg'atuvchini ajratishda muhim ahamiyatga ega, chunki salmonellyozda u 6-24 soat, shigellyozda 3-5 kun, botulizmda esa 2 soatdan bir necha kungacha davom etadi. Olingan ma'lumotlar keyingi tahlil uchun umumiy jadvalga ko'chiriladi [3]."
+   ]
+  },
+  {
+   "heading": "Gumon qilingan mahsulotni aniqlash",
+   "content": [
+    "Guruhli zaharlanishda barcha bemorlar iste'mol qilgan ovqatlar jadvalga kiritilib, har bir taom bo'yicha iste'mol qilganlar va qilmaganlar (+) hamda (-) belgilari bilan solishtiriladi. Kasallangan barcha shaxslar uchun umumiy bo'lgan taom sababchi mahsulot sifatida ko'rsatiladi, bu usul tahlil natijasini aniq va ko'rgazmali qiladi va keyingi laboratoriya tekshiruvi aynan shu taomga qaratiladi [2, 3].",
+    "Klinik belgilarni tahlil qilish uchun alohida jadval ham yuritiladi: ko'ngil aynishi, qusish, ich ketishi, qorin og'rig'i, tana harorati, bosh og'rig'i, ko'rishning buzilishi va qovoqning osilishi kabi alomatlar qayd etiladi. Ularni qo'zg'atuvchilarning xarakterli simptomlari bilan taqqoslab, sababchi mikroorganizm aniqlanadi, natijalar esa bemorlarning og'irlik darajasiga qarab guruhlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Oziq-ovqat korxonasini sanitariya jihatidan tekshirish",
+   "content": [
+    "Zaharlanish umumiy ovqatlanish korxonasida sodir bo'lsa, sababchi obyektda tekshiruv o'tkaziladi, gumon qilingan mahsulot qoldiqlari va boshqa oziq-ovqat iste'moldan olinib, tarqatilishi taqiqlanadi. Ikki-uch kun avval tayyorlangan taomlarning menyu-rasklad'kalari o'rganiladi, boshqa korxonalardan olib kelingan mahsulotlarning kelib chiqishi esa bemorlardan olingan ma'lumotlar bilan solishtiriladi va dalolatnomaga ilova qilinadi [2, 3].",
+    "Zarur bo'lsa, mahsulot olib kelingan ombor yoki boshqa korxona ham tekshiriladi, tarqatish to'xtatiladi va namunalar olinadi. Mahsulot boshqa tuman yoki viloyatda tayyorlangan bo'lsa, o'sha hududiy markazga shoshilinch xabar beriladi. Tayyor taomlardan olingan va kamida 48 soat saqlanadigan sutkalik namuna ham muhim dalil hisoblanadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Xodimlar va ishlab chiqarish sharoitini baholash",
+   "content": [
+    "Sanitariya vrachi korxona xodimlari orasida o'tkazilgan bakteriya tashuvchanlik tekshiruvlari natijalarini, yiringli kasalliklar va ichak infeksiyalari bo'yicha ma'lumotlarni, kasallik varaqalari va ish tabellarini o'rganadi. Zarur bo'lsa, ma'lumotlar markazdagi yozuvlar bilan solishtirilib aniqlashtiriladi, chunki infeksiya manbai ko'pincha xodim bo'ladi va tegishli xodimlar qo'shimcha tekshiruvga yo'naltiriladi [2, 3].",
+    "Umumiy ovqatlanish korxonasi xodimlari belgilangan tartibda tibbiy ko'rikdan o'tishi, tanasining ochiq yuzalarida yiringli yara bo'lmasligi shart, kasallik alomatlari topilgan xodim tibbiy xulosa olguncha ishga qo'yilmaydi. Shuningdek, jihoz va asbob-uskunalardan surtmalar olinib, sanitariya holati laboratoriya yo'li bilan baholanadi, shu tariqa takroriy zaharlanishning oldi olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya tekshiruvi yo'nalishini tanlash",
+   "content": [
+    "Zaharlanishga mikroblar sabab bo'lgan deb gumon qilinsa, namunalar sanitariya-kimyoviy tekshiruvga yuborilmaydi, tuz yoki shakar kabi mikrob o'sishiga qulay bo'lmagan mahsulot namunalari ham bakteriologik tekshiruvga topshirilmaydi. Pestitsid yoki boshqa kimyoviy modda gumon qilinsa, oziq-ovqat va bemordan olingan namunalar bakteriologik tahlilga yuborilmaydi, chunki noto'g'ri yo'nalish vaqtni yo'qotadi va natijani ishonchsiz qiladi [2, 3].",
+    "Mikrobli zaharlanishda qusuq massasi, oshqozon yuvindi suvi, najas, ovqat qoldiqlari va mahsulot namunalari bakteriologik tekshiriladi, kasallikning o'tkir davrida qon gemokulturaga ekiladi. Kimyoviy tahlil esa Sog'liqni saqlash vazirligi tasdiqlagan standartlar yoki laboratoriyada qo'llanayotgan uslubiy qo'llanmalar asosida bajariladi, natijalar esa dalolatnoma xulosasiga kiritiladi hamda yuqori turuvchi markazga yetkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Zaharlanish sababini asoslash",
+   "content": [
+    "Sabab klinik ko'rinish, inkubatsion davr, so'rov natijalari, korxonadagi sanitariya holati va laboratoriya xulosalarining birgalikdagi tahlili asosida belgilanadi. Bemorni davolovchi shifokor bilan birgalikda kasallikning boshlanishi, kechishi va yakuni tahlil qilinib, buyrak, jigar yallig'lanishi hamda boshqa oshqozon-ichak kasalliklari bilan solishtiriladi va shu asosda yakuniy tashxis ko'rsatiladi [2, 3].",
+    "Kimyoviy sabab bo'lsa, xom ashyo va mahsulotni ishlab chiqarish, tashish va saqlash sharoitlari, sertifikat hamda veterinariya xulosasi, qishloq xo'jalik mahsulotlariga zaharli kimyoviy moddalar bilan ishlov berish muddatlari o'rganiladi. Topilgan miqdorlar mahsulotdagi ruxsat etilgan qoldiq miqdorlar va minerallarning tabiiy miqdori bilan solishtiriladi, shuningdek xom ashyoning kelib chiqishi ham tekshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ko'riladigan chora-tadbirlar",
+   "content": [
+    "Sababchi mahsulotning iste'moli to'xtatiladi yoki ko'rsatmaga muvofiq maxsus ishlovdan o'tkazilib, ishlatilishi tartibga solinadi. Infeksiya manbai bo'lgan shaxslar zudlik bilan ishdan chetlatiladi yoki mahsulotga ishlov berish, saqlash va tashishga aloqasi bo'lmagan ishga o'tkaziladi, shu bilan kasallik tarqalishining yo'li uziladi va qayta ishlatilishiga yo'l qo'yilmaydi, nazorat esa sanitariya vrachi zimmasida qoladi [2, 3].",
+    "Hodisaga sabab bo'lgan korxonaning faoliyati to'xtatilib, ta'mirlash, jihozlarni almashtirish va dezinfeksiya tadbirlari nazoratga olinadi. Aybdor shaxsga nisbatan ma'muriy chora ko'riladi yoki jinoyat ishi qo'zg'atish uchun hujjatlar prokuraturaga topshiriladi, bu qonun talablariga asoslangan yakuniy bosqich hisoblanadi, barcha choralar esa hujjatlashtirib boriladi va muddatlari belgilanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Dalolatnoma tuzish",
+   "content": [
+    "Sanitariya-epidemiologik tekshiruv tugagach, sanitariya vrachi dalolatnoma tuzadi va tekshiruv ma'lumotlarini unda aks ettiradi. Dalolatnomaga hodisa vaqti va joyi, zaharlanganlar soni, iste'mol qilingan mahsulotlar, korxonada aniqlangan kamchiliklar, olingan namunalar va ko'rilgan choralar kiritiladi, shu tariqa hujjat tekshiruvning to'liq tarixini beradi va dalil sifatida saqlanadi [2, 3].",
+    "Tekshiruvda ishtirok etgan mutaxassislar va laboratoriya xodimlari bilan birga, tekshiruv va tahlil natijalariga asoslanib, zaharlanish sababi haqida xulosa yoziladi. Dalolatnoma, laboratoriya bayonnomalari va xulosa keyinchalik yakuniy ma'lumotnoma tayyorlash hamda hisobotga kiritish uchun asosiy hujjatlar bo'lib xizmat qiladi, shuning uchun ular aniq va izchil yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xabar berish, ro'yxatga olish va hisobot",
+   "content": [
+    "Hududiy markaz xabarnomani olgach, yuqori turuvchi markazga darhol dastlabki tezkor xabar yuboradi. Qoraqalpog'iston Respublikasi, viloyat va Toshkent shahar markazlarining bosh vrachlari ma'lumotni 24 soat ichida Bosh davlat sanitariya vrachiga yetkazadi, hodisa tasdiqlanmasa ham shu haqda yuqori markazga xabar beriladi va ma'lumot tasdiqlangunga qadar aniqlashtirib boriladi [2, 3].",
+    "Har bir hodisa tikilgan, raqamlangan va muhrlangan maxsus jurnalda qayd etiladi, yakuniy ma'lumotnoma esa laboratoriya natijalari olingach 30 kundan kechiktirmay yuqori turuvchi markazga yuboriladi. Yillik 18-shakl hisobotiga kiritilib, sabablar, mahsulotlar bilan bog'liqligi va ko'rilgan choralar tushuntirish xatida yoritiladi, shu tariqa har bir hodisa hisobda aks etadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ovqatdan zaharlanish sababini aniqlash xabarnomani qabul qilishdan boshlanib, so'rov, korxonani tekshirish, to'g'ri yo'naltirilgan laboratoriya tahlili va dalolatnomada xulosa chiqarish bilan yakunlanadi. Rasmiylashtirilgan chora-tadbirlar va o'z vaqtida yuboriladigan hisobotlar hodisaning qaytarilishini oldini oladi, profilaktik tadbirlarni asoslaydi hamda keyingi tekshiruvlarning sifatini sezilarli darajada oshiradi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati. Umumiy ovqatlanish korxonalariga qo'yiladigan sanitariya-gigiyena talablari (0027-22-son SanQvaN). Adliya vazirligida 2022-yil 20-avgustda 104 raqam bilan ro'yxatga olingan, 2022. xayrullokomilov.uz/kutubxona, material ID 892.",
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. №012-3/0215-sonli yo'riqnoma: ovqatdan zaharlanish holatlarini tekshirish, hisobga olish va laboratoriya tekshiruvlariga namunalar olish bo'yicha. 2011-yil 31-dekabrda tasdiqlangan. xayrullokomilov.uz/kutubxona, material ID 1302.",
+  "Respublika Davlat sanitariya-epidemiologiya nazorati markazi. Ovqatdan zaharlanish holatlarini tekshirish, hisobga olish va laboratoriya tekshiruvlariga namunalar olish bo'yicha qo'llanma (sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati hududiy boshqarma va bo'limlari xodimlari uchun). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 1330."
+ ]
+}

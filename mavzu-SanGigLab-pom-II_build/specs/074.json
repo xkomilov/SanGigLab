@@ -1,0 +1,108 @@
+{
+  "number": 74,
+  "title": "74. Simobli aneroid-barometrlar, barograf yordamida ishlash.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Atmosfera bosimi havoning fizik holatini tavsiflovchi asosiy kattaliklardan biri bo'lib, sanitariya laboratoriyasida havo namunasi hajmini standart sharoitga keltirishda va o'lchash sharoitini qayd etishda zarur bo'ladi. Uni o'lchash uchun simobli barometr, aneroid barometr va uzluksiz yozuvchi barograf qo'llanadi, shu sababli asbobni to'g'ri tanlash va u bilan ishlash qoidalarini bilish muhimdir [1, 2].",
+        "Ushbu mavzuda bosim birliklari, simobli va aneroid barometrlarning tuzilishi, ular bilan ishlash tartibi, standart sharoit va tuzatmalar, barografning tuzilishi hamda uni qo'llash, asboblarni joylashtirish va natijalarni rasmiylashtirish masalalari ketma-ket ko'rib chiqiladi. Har bir bo'lim laboratoriya amaliyotida bajariladigan aniq amallarga yo'naltirilgan. Asboblar kalibrlangan va tekshiruvdan o'tgan bo'lishi kerakligi ham ko'rsatiladi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Atmosfera bosimi va uning birliklari",
+      "content": [
+        "Atmosfera bosimi o'lchash joyidan yuqoridagi havo ustunining og'irligi bilan belgilanadi va balandlik ortishi bilan pasayadi. Xalqaro birliklar tizimida u paskalda ifodalanadi, amaliyotda esa gektopaskal va millimetr simob ustuni ham qo'llanadi. Bir gektopaskal 100 paskalga teng, shu sababli natija yozilganda birlik albatta ko'rsatiladi, hamda joy balandligi ham yoziladi [1].",
+        "Standart atmosfera bosimi 1013,25 gektopaskalga yoki taxminan 760 millimetr simob ustuniga mos keladi, bir millimetr simob ustuni esa taxminan 1,33322 gektopaskalga teng. Meteorologik o'lchovlar uchun bosim oralig'i 500 dan 1080 gektopaskalgacha, ko'rsatish qadami 0,1 gektopaskal qabul qilingan, birliklarni o'tkazish formulasi esa yozuvda saqlanadi. Hisob xatosiz bajariladi [1]."
+      ]
+    },
+    {
+      "heading": "Simobli barometrning tuzilishi",
+      "content": [
+        "Simobli barometrning asosiy tamoyili shundaki, atmosfera bosimi simob ustunining og'irligi bilan muvozanatlanadi. Meteorologik maqsadda simob ustunining uzunligi bosim birliklarida darajalangan shkala bo'yicha o'lchanadi, o'lchanadigan masofa esa ustun tepasi bilan idishdagi simob yuzasi orasidagi uzunlikdir. Simobli asbob uzoq muddat barqaror va aniq hisoblanadi, va undan standart sifatida foydalaniladi [1].",
+        "Meteorologik stansiyalarda eng ko'p qo'llanadigan turlar Fortin barometri va o'zgarmas idishli, ya'ni Kyu turidagi barometrdir. Fortin barometrida idishdagi simob sathi shkala nolida joylashgan fil suyagi uchi bilan tutashtiriladi, o'zgarmas idishli asbobda esa shkala simob sathi o'zgarishini hisobga olib qisqartirib darajalangan bo'ladi. Har ikkala tur ham o'lchash aniqligi yuqori asbob hisoblanadi [1]."
+      ]
+    },
+    {
+      "heading": "Simobli barometr bilan ishlash",
+      "content": [
+        "Ko'rsatkich olishdan oldin barometr yengil taqillatiladi, Fortin turida idishdagi simob sathi ko'rsatkich uchiga keltiriladi, so'ng nonius simob menisqining eng yuqori nuqtasiga o'rnatiladi. Nonius pastki cheti menisqqa tegib turganday ko'rinishi kerak, uni menisqni kesib o'tadigan qilib qo'yish mumkin emas. Shundan keyin ko'rsatkich o'qiladi va tuzatmalar kiritiladi [1].",
+        "Ko'rsatkich 0,1 gektopaskal aniqlikda o'qiladi, kuzatuvchining ko'zi esa nonius old va orqa pastki chetlari bir chiziqda ko'rinadigan holatda bo'ladi. Simob bug'i zaharli bo'lgani va asbob nozik bo'lgani uchun u ehtiyotkorlik bilan saqlanadi, tozalash va tashish ham ehtiyot choralariga rioya qilingan holda bajariladi. Maxsus optik va raqamli qurilmalar o'qishni yengillashtiradi [1]."
+      ]
+    },
+    {
+      "heading": "Standart sharoit va tuzatmalar",
+      "content": [
+        "Simob ustunining uzunligi bosimdan tashqari harorat va erkin tushish tezlanishiga ham bog'liq, shu sababli o'qishlar standart sharoitga keltiriladi. Standart harorat 0 daraja Selsiy, shu haroratda simob zichligi kubometriga 13595,1 kilogrammga teng deb qabul qilingan. Aralashmali simobning zichligi boshqacha bo'lgani uchun toza simob ishlatiladi, hamda tuzatma shu zichlikka asoslanadi [1].",
+        "Turli joy va vaqtlardagi o'qishlarni solishtirish uchun indeks xatosiga, og'irlik kuchiga va haroratga tuzatma kiritiladi. Ko'p amaliy vazifalarda ishlab chiqaruvchi ko'rsatmasi bo'yicha tuzatish yetarli bo'ladi, yuqori aniqlik talab etilsa batafsil usul qo'llanadi, tuzatmalar esa o'qish bilan birga yozib boriladi. Tuzatma qiymatlari o'qish bilan birga yoziladi, keyinchalik ularni mustaqil tekshirish mumkin [1]."
+      ]
+    },
+    {
+      "heading": "Aneroid barometrning tuzilishi",
+      "content": [
+        "Aneroid barometrning asosiy qismi to'liq yoki qisman havosi so'rib olingan metall quticha va uning ezilishiga yo'l qo'ymaydigan kuchli prujinadir. Har bir bosimda prujina kuchi bilan tashqi bosim kuchi o'zaro muvozanatlashadi, quticha siljishi esa richag tizimi orqali ko'rsatkich strelkasiga uzatiladi. Quticha materiali po'lat yoki berilliy bronzasi bo'lib, prujina vazifasini ham bajarishi mumkin [1].",
+        "Aneroid barometrning simobli asbobga nisbatan afzalligi ixchamligi va ko'chirib yurishga qulayligidir, shu sababli u dala sharoitida va tashqi ish joylarida ishlatiladi. Sinov laboratoriyalarini jihozlash ro'yxatiga aneroid-barometr alohida asbob sifatida kiritilgan, uning ko'rsatkichi esa vaqti-vaqti bilan simobli asbob bilan solishtiriladi. Bu tartib o'lchash natijalarining ishonchliligini saqlaydi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Aneroid barometr bilan ishlash",
+      "content": [
+        "Aneroid barometr har doim darajalash vaqtidagi holatda, ya'ni vertikal yoki gorizontal holatda o'qiladi va o'qishdan oldin yengil taqillatiladi. Ko'rsatkich imkon qadar 0,1 gektopaskal aniqlikda olinadi, optik yoki raqamli qurilmalar esa richaglardagi mexanik xatolarni kamaytirishga yordam beradi. Asbob tebranmaydigan tekis joyda turadi, ko'rsatkich esa jurnalga yoziladi [1].",
+        "Odatda aneroid asbob o'rnatilgan joy sathidagi bosimni ko'rsatishga sozlanadi, uning o'qishlari esa asbob xatolariga tuzatiladi. Harorat tuzatmasi asbobning o'zida kompensatsiya qilingan deb hisoblanadi, og'irlik kuchiga tuzatma esa talab qilinmaydi, o'qish natijasi jurnalga yoziladi. Yuqori aniqlik kerak bo'lsa, ko'rsatkich standart barometr bilan solishtirilib, tuzatma jadvali tuziladi [1]."
+      ]
+    },
+    {
+      "heading": "Aneroid asbob xatolari",
+      "content": [
+        "Aneroid barometrda harorat ortishi prujinani bo'shashtiradi va ko'rsatkichni oshirib yuboradi. Bu ta'sir richag tizimidagi bimetall bog'lanish yoki quticha ichida ma'lum miqdor gaz qoldirish yo'li bilan kompensatsiya qilinadi, yaxshi asbobda esa 30 darajalik harorat o'zgarishida ko'rsatkich 0,3 gektopaskaldan ortiq o'zgarmasligi kerak. Oddiy asboblarda bu kompensatsiya faqat bitta bosimda to'liq bo'ladi [1].",
+        "Quticha metallidagi sekin o'zgarishlar sababli yillik surilish yuz beradi, uni faqat standart barometr bilan muntazam, masalan yiliga bir marta solishtirish orqali aniqlash mumkin. Yaxshi aneroid barometr bir yildan ortiq vaqt davomida 0,1 gektopaskal aniqlikni saqlashi lozim, og'ish aniqlansa, asbob sozlanadi va natija jurnalga yoziladi, shu bilan keyingi o'lchovlarning ishonchliligi saqlanadi [1]."
+      ]
+    },
+    {
+      "heading": "Barografning tuzilishi",
+      "content": [
+        "Aneroid barograf tamoyili jihatidan aneroid barometrga o'xshaydi, faqat strelka o'rniga yozuvchi qalam ishlatiladi. Qalam soat mexanizmi bilan aylanadigan baraban tasmasiga bosim o'zgarishini chizadi, shuning uchun quticha soni va o'lchami kattalashtirilib, umumiy kattalashtirish kamaytiriladi. Natijada bosim o'zgarishining uzluksiz grafigi hosil bo'ladi, va uni keyin tahlil qilish mumkin [1].",
+        "Tasma gektopaskalda darajalangan va 0,1 gektopaskal aniqlikda o'qishga imkon beradigan bo'lishi, shkala koeffitsiyenti esa 10 gektopaskalga 1,5 santimetr bo'lishi tavsiya etiladi. Asbob harorat uchun kompensatsiyalangan bo'lishi va birinchi sinf aneroid birligidan foydalanishi kerak, bu talablar yozuvning o'qish qulayligini ta'minlaydi. Bu talablar yozuvni o'qish qulayligini va ishonchliligini ta'minlaydi [1]."
+      ]
+    },
+    {
+      "heading": "Barograf bilan ishlash",
+      "content": [
+        "Barograf yozuvi uzluksiz bo'lgani sababli bosimning eng yuqori va eng past qiymatlarini hamda ularning vaqtini aniqlashga, shuningdek o'zgarish tezligini baholashga imkon beradi. Tasmadagi yozuv asbobga tegmasdan 0,1 gektopaskal aniqlikda o'qiladi, tasma almashtirish vaqti esa belgilanadi va yozib boriladi. Shu tariqa kunlik o'zgarishni to'liq tahlil qilish mumkin [1].",
+        "Vaqt belgisi va asbob qopqog'ini ochish bilan bog'liq har qanday ish o'qishdan keyin bajariladi. Mutlaq qiymat kerak bo'lsa, yozuv tuzatilgan simobli yoki yaxshi aneroid barometr ko'rsatkichi bilan kamida sutkada bir marta solishtiriladi va kerakli qiymatlar interpolyatsiya yo'li bilan topiladi. Yozuv shu tariqa aniq bosim qiymatlariga aylantiriladi [1]."
+      ]
+    },
+    {
+      "heading": "Barograf aniqligi va xatolari",
+      "content": [
+        "Aneroid barometrdagi xatolarga qo'shimcha ravishda barografda qalam bilan qog'oz orasidagi ishqalanish muhim ahamiyatga ega. Qalam harakati asosan quticha ko'ndalang kesimiga bog'liq, shuning uchun sifatli asbobda kattaroq quticha qo'llanadi va ishqalanish kamaytiriladi, shunda yozuv tafsilotlariga ta'sir qiluvchi omil susayadi. Ishqalanish sifatsiz asbobda yozuvni xiralashtiradi va aniqlikni pasaytiradi [1].",
+        "Birinchi sinf barograf tuzatmalardan keyin taxminan 0,2 gektopaskal noaniqlikka erishadi va bir-ikki oy davomida o'zgarmay turishi kerak. Har bir asbobning harorat kompensatsiyasi alohida tekshiriladi, yozuvdagi uzilishlar esa nol qiymat sifatida emas, alohida belgi bilan qayd etiladi. Bu tekshiruvlar yozuvning yaroqliligini tasdiqlaydi va keyingi muddatni belgilaydi [1]."
+      ]
+    },
+    {
+      "heading": "Barometr va barografni joylashtirish",
+      "content": [
+        "Barometr changdan, havo oqimidan va qo'pol muomaladan himoyalash uchun eshikchali yashikka qo'yiladi, yashik esa havo almashinuvi uchun yetarli shamollatiladi. Aneroid asbob uchun joy kun davomida harorat bir tekis bo'lgan, quyosh nuri va issiqlik yoki sovuq manbalaridan himoyalangan bo'lishi kerak, shu bilan harorat tebranishidan kelib chiqadigan xatolar kamayadi [1].",
+        "Barograf harorat keskin o'zgarishidan, tebranishdan, changdan va to'g'ridan-to'g'ri quyosh nuridan himoyalangan, toza va quruq joyga o'rnatiladi, tebranishni kamaytirish uchun esa shimgichli rezina ostlik qo'llanadi. Asbob shkalasi ko'z balandligida bo'lishi parallaks xatosini kamaytiradi, ruxsatsiz shaxslar tegmaydigan joy tanlanadi. Yoritish bir tekis bo'lishi va ko'rsatkichni o'qishga yetarli bo'lishi kerak [1]."
+      ]
+    },
+    {
+      "heading": "Laboratoriya hisoblarida bosim va rasmiylashtirish",
+      "content": [
+        "Havo namunasi hajmini boshqa sharoitga keltirishda aynan namuna olingan joydagi mahalliy bosim ishlatiladi, dengiz sathiga qayta hisoblangan qiymat esa bu maqsadda yaramaydi. Shu sababli barometr namuna olinadigan joyda yoki shu balandlikdagi nuqtada o'rnatiladi va hisobotda bosim turi ko'rsatiladi, aks holda hisoblangan hajmda tizimli xato yuzaga keladi [1, 2].",
+        "Yozuvga sana, vaqt, joy, asbob turi va raqami, bosim qiymati birligi bilan kiritiladi, o'lchash noaniqligi esa sinov laboratoriyalariga qo'yiladigan umumiy talablar asosida baholanadi. Atmosfera bosimi uchun gigiyenik chegaraviy qiymat bo'yicha mos sanitariya normativi topilmadi, shu sababli u o'lchash sharoitini tavsiflovchi qiymat sifatida qayd etiladi, qiymat esa ob-havo sharoiti bilan birga yoziladi va namuna raqamiga bog'lanadi [1, 3]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Atmosfera bosimi simobli yoki aneroid barometr bilan o'lchanadi, o'zgarish dinamikasi esa barograf yordamida uzluksiz yoziladi. Ishonchli natija asbobni to'g'ri joylashtirish, taqillatib o'qish, tuzatmalar kiritish, vaqti-vaqti bilan standart barometr bilan solishtirish va to'liq rasmiylashtirish orqali olinadi. Shunday tartib har bir namuna uchun bosim qiymatini izlanuvchan qiladi [1, 2, 3]."
+      ]
+    }
+  ],
+  "references": [
+    "World Meteorological Organization. Guide to Meteorological Instruments and Methods of Observation. WMO-No. 8. Seventh edition. I qism, 3-bob. Geneva: WMO, 2008. https://www.weather.gov/media/epz/mesonet/CWOP-WMO8.pdf",
+    "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati sinov laboratoriyalarini zarur jihozlar, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari. 2022-yil 20-dekabrda tasdiqlangan. 2022. xayrullokomilov.uz/kutubxona, material ID 1886.",
+    "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). 2019. xayrullokomilov.uz/kutubxona, material ID 1042."
+  ]
+}

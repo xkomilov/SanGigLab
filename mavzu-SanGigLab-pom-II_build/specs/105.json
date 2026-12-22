@@ -1,0 +1,110 @@
+{
+  "number": 105,
+  "title": "105. Sut va sut mahsulotlarini organoleptik, kimyoviy jihatdan tekshirish.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Sut va sut mahsulotlari bolalar va kattalar ratsionida muhim o'rin tutadi, ularning sifati tashqi ko'rinish, ta'm, hid va konsistensiya kabi organoleptik belgilar hamda kislotalilik, pasterizatsiya darajasi kabi kimyoviy ko'rsatkichlar bilan baholanadi. Mikroblar tez ko'payadigan bu mahsulotlar uchun ikkala tekshiruv turi ham zarur hisoblanadi, shu sababli ularni tekshirish sanitariya laboratoriyasining muntazam vazifasi hisoblanadi [1, 2, 5].",
+        "Ushbu mavzuda sinamani tayyorlash, organoleptik baholash, zichlikni tekshirish, titrlanuvchi kislotalilikni fenolftalein va potensiometrik usullarda aniqlash, natijani Terner darajasida hisoblash, pasterizatsiyani peroksidaza va fosfataza bo'yicha tekshirish hamda sanitariya nazorati masalalari ketma-ket ko'rib chiqiladi, natijalarni baholash va sinamani saqlash tartibi ham yoritiladi [1, 2, 3, 4, 5]."
+      ]
+    },
+    {
+      "heading": "Tekshiruvlarning ketma-ketligi",
+      "content": [
+        "Sut va sut mahsulotlarini tekshirishda mikrobiologik sinama birinchi bo'lib olinadi, so'ngra organoleptik ko'rsatkichlar, keyin esa fizik-kimyoviy ko'rsatkichlar aniqlanadi. Har bir tekshiriladigan idish uchun harorat, sof massa yoki hajm sinama olishdan oldin o'lchanadi, shu tufayli natijalarni ishonchli taqqoslash mumkin bo'ladi, bu tartib sinamaning tashqi ifloslanishdan himoyalanishini ta'minlaydi [1].",
+        "Idish va yorliqning holati sinama olishdan oldin ko'zdan kechiriladi: tashish idishi tashqi ko'rinishi va yorlig'i jihatidan yaroqli mahsulotgina qabul qilinadi. Begona qo'shilmalar yoki mog'or topilgan tashish idishlari partiyasida har bir birlik tekshiriladi, iste'mol idishida topilsa, partiya qabul qilinmaydi, bu qoida sifatsiz partiyaning iste'molga o'tishini oldini oladi [1]."
+      ]
+    },
+    {
+      "heading": "Fizik-kimyoviy tahlil uchun sinamani tayyorlash",
+      "content": [
+        "Sut va suyuq sut mahsulotlari sinamasi idishni kamida uch marta ag'darish yoki mahsulotni boshqa idishga quyib qaytarish bilan aralashtiriladi, so'ng harorati 20 darajaga, ya'ni (20±2) gradusga keltiriladi. Yog' ajralib qolgan bo'lsa, mahsulot suv hammomida (32±2) darajagacha isitiladi, bunday tayyorlash tahlil uchun olinadigan qismning butun sinamaga mosligini kafolatlaydi [1].",
+        "Kefir, kumis va boshqa achitilgan sut ichimliklari karbonat angidrid chiqib ketishi uchun (32±2) darajali suv hammomida 10 daqiqa ushlanadi va aralashtiriladi. Tvorog va quruq mahsulotlar hovonchada ezilib bir jinsli holatga keltiriladi, tolali yoki meva to'ldirgichli mahsulotlar esa gomogenizatsiya qilinadi, shundan keyin sinama tayyorlangan idishga solinib, 20 darajagacha sovitiladi [1]."
+      ]
+    },
+    {
+      "heading": "Organoleptik baholash",
+      "content": [
+        "Sutni sanitariya-epidemiologik ekspertizadan o'tkazishda organoleptik ko'rsatkichlar, zichlik va kislotalilik aniqlanadi. Organoleptik baholash rangni, konsistensiyani, ta'm va hidni, shuningdek begona qo'shilmalar va cho'kma borligini o'z ichiga oladi, bu belgilar mahsulotning yangiligi va tabiiyligi haqida dastlabki ma'lumot beradi, shuningdek bakteriyalarning umumiy soni ham alohida tekshiruvda aniqlanadi [5].",
+        "Sut tabiiy, bir jinsli, yot hidsiz va yot ta'msiz bo'lishi kerak; mikroblar ta'sirida buzilish dastlab ta'm va hid o'zgarishida, so'ngra ivish va ko'pirishda namoyon bo'ladi. Organoleptik tekshiruv sinama olingandan keyin darhol o'tkazilib, boshqa tahlillardan oldin bajariladi, shu bois organoleptik natija mikrobiologik tahlilni to'ldiruvchi dastlabki ma'lumot bo'ladi [1, 5]."
+      ]
+    },
+    {
+      "heading": "Zichlikni tekshirish",
+      "content": [
+        "Zichlik sutning tabiiyligini aniqlashga xizmat qiladi: me'yoridan past zichlik sut suv bilan suyultirilganini yoki kasal hayvondan olinganini bildirishi mumkin. Zichlik sinama olingandan keyin o'lchanadi va natija sutning tabiiyligi haqida xulosa chiqarishga asos bo'ladi, zichlik past bo'lganda qo'shimcha kimyoviy tekshiruvlar o'tkazish zarur bo'ladi, shuning uchun bu ko'rsatkich doimiy nazoratda turadi [5].",
+        "Zichlik raqamli chegarasi bo'yicha mos sanitariya yoki texnik hujjat topilmaganligi sababli matnda aniq qiymat keltirilmaydi. Shuning uchun zichlikni baholashda sut uchun amaldagi texnik talablardan foydalaniladi, ular mahsulot turi va navini hisobga olib tasdiqlanadi, bu ko'rsatkich bo'yicha mos sanitariya normativi topilmagani uchun qiymat taxmin qilinmaydi va tahlilda amaldagi texnik talablar qo'llanadi [5]."
+      ]
+    },
+    {
+      "heading": "Titrlanuvchi kislotalilik tushunchasi",
+      "content": [
+        "Kislotalilik sutning yangiligi va tabiiyligining muhim ko'rsatkichi bo'lib, sut kislotasi va boshqa kislotali birikmalarning umumiy miqdorini aks ettiradi. Mikroblar sut shakarini parchalab sut kislotasi hosil qilgani sari kislotalilik ortadi, shu sababli u saqlash sharoitiga rioya etilishini ham baholash imkonini beradi, kislotalilik yuqori bo'lgan sut ivib qoladi va qayta ishlashga yaroqsiz hisoblanadi [2, 5].",
+        "Kislotalilik Terner darajasi, ya'ni 100 sm3 mahsulotni neytrallash uchun ketgan 0,1 mol/dm3 ishqor hajmi bilan ifodalanadi. Titrlash natijasi sut, qaymoq va achitilgan sut ichimliklari uchun 10 ga, muzqaymoq, smetana va tvorog uchun 20 ga ko'paytirib hisoblanadi, ko'paytiruvchi koeffitsiyent mahsulot turiga mos ravishda tanlanadi, shu sababli mahsulot turini aniq belgilash muhim [2]."
+      ]
+    },
+    {
+      "heading": "Fenolftalein usuli",
+      "content": [
+        "Usul mahsulotdagi kislotalarni fenolftalein indikatori ishtirokida natriy gidroksid eritmasi bilan neytrallashga asoslanadi. Konussimon kolbaga 10 sm3 sut, 20 sm3 distillangan suv va uch tomchi fenolftalein solinib, aralashma 0,1 mol/dm3 natriy gidroksid eritmasi bilan titrlanadi, titrlash sekin va tomchilab bajarilganda aniq natija olinadi, indikator miqdori esa bir xil saqlanadi [2].",
+        "Titrlash oxiri sutda kobalt sulfat qo'shilgan nazorat namunasiga mos kuchsiz pushti rang paydo bo'lib, bir daqiqa davomida yo'qolmasligi bilan aniqlanadi. Tvorog uchun 5 g mahsulot hovonchada ezilib, 35-40 darajali suv bilan aralashtiriladi; smetana va muzqaymoq uchun esa 5 g mahsulotga 30 sm3 suv qo'shiladi [2]."
+      ]
+    },
+    {
+      "heading": "Potensiometrik usul",
+      "content": [
+        "Potensiometrik usul munozarali holatlarda qo'llanadi va mahsulotdagi kislotalarni natriy gidroksid bilan pH 8,9 qiymatigacha avtomatik titrlashga asoslanadi. Bunda 10 sm3 mahsulotga 20 sm3 distillangan suv qo'shiladi, aralashma magnitli aralashtirgichda aralashtiriladi, elektrodlar va titrlash naychasi stakanga tushiriladi, usul qimmatroq asbob talab qiladi, ammo yuqori aniqlik beradi va rang o'zgarishiga bog'liq emas [2].",
+        "Titrlash pH 8,9 ga yetib, 30 soniya ushlab turilgach avtomatik to'xtaydi va ketgan ishqor hajmi bo'yicha Terner darajasi hisoblanadi. Titrlash asbobini tayyorlash uchun potensiometrik analizator 10 daqiqa isitiladi, so'ng pH 4,0 dan boshlab ishqor tomchilab beriladi, asbob har safar ishlatishdan oldin tekshiriladi va sozlanadi, natija aniqligi shunga bog'liq bo'ladi [2]."
+      ]
+    },
+    {
+      "heading": "Natijani hisoblash va tafovutlar",
+      "content": [
+        "Kislotalilik graduslarini topish uchun titrlashga ketgan 0,1 mol/dm3 ishqor hajmi sut va qaymoq uchun 10 ga ko'paytiriladi. Yakuniy natija ikkita parallel aniqlash natijasining o'rtacha arifmetik qiymati sifatida olinadi va ikkinchi o'nlik xonagacha yaxlitlanadi, bu qiymat mahsulotning yangiligi haqida xulosa chiqarishga asos bo'ladi va tahlil takrorlanuvchanligini ko'rsatadi [2].",
+        "Sut va qaymoq uchun natijaning ruxsat etilgan xatoligi 0,8 Terner darajasi, ikki parallel aniqlash o'rtasidagi tafovut esa 1,2 darajadan oshmasligi kerak. Tafovut katta bo'lsa, tahlil to'rtta parallel aniqlash bilan takrorlanadi, bunda o'rtacha qiymatdan har bir natijaning og'ishi 0,8 darajadan oshmasligi lozim, ruxsat etilgan chegaradan chiqilsa, reaktivlar qayta tayyorlanadi va asboblar tekshiriladi [2]."
+      ]
+    },
+    {
+      "heading": "Pasterizatsiyani peroksidaza bo'yicha aniqlash",
+      "content": [
+        "Peroksidaza fermenti kamida 80 darajada 20-30 soniya pasterizatsiyada parchalanadi, shu sababli ferment topilmasa, mahsulot yetarli haroratda ishlangan hisoblanadi. Usul fermentning vodorod peroksidni parchalab, ajralgan kislorod bilan parafenilendiamin kabi moddani oksidlab, ko'k rang hosil qilishiga asoslanadi, shuning uchun usul pasterizatsiya rejimiga rioya etilishini tez baholashga imkon beradi [3].",
+        "Peroksidaza yo'q bo'lsa, probirkadagi rang o'zgarmaydi; sut va qaymoqda to'q ko'k rang paydo bo'lsa, mahsulot pasterizatsiya qilinmagan, 80 darajadan past haroratda ishlangan yoki xom mahsulot bilan aralashtirilgan. Usul pasterizatsiyalangan mahsulotga kamida 5 foiz xom sut qo'shilganini aniqlay oladi, tahlilda ishlatiladigan parafenilendiamin eritmasi beqaror bo'lgani uchun uni qorong'i joyda saqlash lozim [3]."
+      ]
+    },
+    {
+      "heading": "Fosfataza usuli",
+      "content": [
+        "Fosfataza fermenti past haroratli pasterizatsiya, ya'ni kamida 63 darajada 30 daqiqa ushlash bilan inaktivlanadi. Arbitraj usulida fermentning fenilfosfat kislota dinatriy tuzini gidrolizlashi 4-aminoantipirin bilan rang reaksiyasi asosida aniqlanadi, shu sababli usul past haroratli ishlov samaradorligini baholaydi, ferment faolligi saqlanib qolsa, mahsulot yetarlicha ishlanmagan hisoblanadi [3].",
+        "Peroksidaza va fosfataza usullari bir-birini to'ldiradi: birinchisi yuqori haroratli, ikkinchisi past haroratli pasterizatsiyani nazorat qilishga imkon beradi. Tahlilga sinama sut va sut mahsulotlari uchun belgilangan tartibda olinadi, shuning uchun sinama olish qoidalariga rioya qilish natijaga bevosita ta'sir ko'rsatadi, bu ikki usul bir vaqtda qo'llanganda pasterizatsiya haqidagi xulosa to'liqroq bo'ladi [1, 3]."
+      ]
+    },
+    {
+      "heading": "Pasterizatsiya samaradorligining sanitariya nazorati",
+      "content": [
+        "Korxonada pasterizatsiya haroratining nazorati har bir ish sikli uchun jurnalda yoziladi, qayd etuvchi qurilma bo'lmasa, harorat smenada har 3-4 soatda tekshiriladi. Pasterizatsiya samaradorligi har bir pasterizatorda mahsulot sifatidan qat'i nazar kamida o'n kunda bir marta mikrobiologik usul bilan tekshiriladi, bu yozuvlar laboratoriyada tahlil qilinib, bir yil davomida saqlanadi [4].",
+        "Pasterizatsiya ichak tayoqchalari guruhi 10 sm3 sutda bo'lmasa va 1 sm3 sutdagi bakteriyalarning umumiy soni 10 000 gacha bo'lsa, samarali o'tgan hisoblanadi va rejim to'g'ri tanlangan bo'ladi. Achitilgan sut mahsulotlari uchun yuqoriroq harorat (80, 85 yoki 90 daraja) va mos ravishda 30, 10-15 yoki 3-5 daqiqa ushlash qo'llanadi [4]."
+      ]
+    },
+    {
+      "heading": "Natijalarni baholash va sinamani saqlash",
+      "content": [
+        "Organoleptik yoki fizik-kimyoviy ko'rsatkichlardan birortasi bo'yicha qoniqarsiz natija olinsa, shu ko'rsatkich bo'yicha birlashtirilgan sinama ikki barobar hajmda yoki tanlama bo'yicha qayta tahlil qilinadi. Qayta tahlil natijalari butun partiyaga tatbiq etiladi va yakuniy baho shu asosda chiqariladi, takroriy tahlil bir xil sharoitda, bir xil usullarda bajarilishi shart [1].",
+        "Sinamalar tahlilga qadar 2 dan 8 darajagacha haroratda saqlanadi, tahlil olingandan keyin 24 soatdan kechiktirmay o'tkaziladi. Mikrobiologik va organoleptik tekshiruv uchun mo'ljallangan sinamalarni konservalash mumkin emas, qolgan holatlarda konservant turi va miqdori dalolatnoma hamda yorliqda yoziladi, bu muddat sinamadagi mikroblar ko'payishi va kislotalilik o'zgarishini cheklaydi [1]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Sut va sut mahsulotlari organoleptik jihatdan, zichlik va titrlanuvchi kislotalilik bo'yicha, shuningdek pasterizatsiya darajasi peroksidaza va fosfataza usullarida tekshiriladi. Kislotalilik Terner darajasida hisoblanadi, pasterizatsiya samaradorligi esa korxonada mikrobiologik nazorat bilan tasdiqlanadi va natijalar sanitariya qoidalariga mosligi bo'yicha baholanadi [1, 2, 3, 4, 5]."
+      ]
+    }
+  ],
+  "references": [
+    "GOST 26809.1-2014. Sut va sut mahsulotlari. Qabul qilish qoidalari, namuna olish usullari va tahlilga tayyorlash. 1-qism. Sut, sut, sut tarkibli va sut saqlovchi mahsulotlar. Standartinform, nashr 2019. xayrullokomilov.uz/kutubxona, material ID 1002.",
+    "GOST 3624-92. Sut va sut mahsulotlari. Kislotalilikni aniqlashning titrimetrik usullari. 1992. xayrullokomilov.uz/kutubxona, material ID 1060.",
+    "GOST 3623-73. Sut va sut mahsulotlari. Pasterizatsiyani aniqlash usullari. Izdatelstvo standartov, 2003. xayrullokomilov.uz/kutubxona, material ID 1059.",
+    "SanQvaN 0039-22. Sut va sut mahsulotlarini ishlab chiqaruvchi korxonalarga qo'yiladigan sanitariya-gigiyena talablari. Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining 2022-yil 23-noyabrdagi 34-sonli qarori bilan tasdiqlangan, Adliya vazirligida 2023-yil 11-yanvarda 133-son bilan ro'yxatga olingan. xayrullokomilov.uz/kutubxona, material ID 777, 2022.",
+    "Sanitariya-epidemiologik ekspertiza: sut va sut mahsulotlarining sifati. I.V.Stepanova. Sanitariya va ovqatlanish gigiyenasi. O'quv qo'llanma. [yili faylda ko'rsatilmagan]. xayrullokomilov.uz/kutubxona, material ID 2760."
+  ]
+}

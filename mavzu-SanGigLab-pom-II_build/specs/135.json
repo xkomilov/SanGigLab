@@ -1,0 +1,107 @@
+{
+ "number": 135,
+ "title": "135. Zaharlanganlardan so'rab chiqish, sxemasini tuzish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ovqatdan zaharlanish holatini tekshirishda zaharlanganlardan so'rab chiqish sababchi mahsulotni, kasallikning yashirin davrini va klinik belgilarini aniqlashning asosiy usullaridan biridir. Har bir zaharlangan bemor bilan alohida suhbat o'tkaziladi, natijalar esa belgilangan sxema bo'yicha qayd etiladi. Shuning uchun suhbat tekshiruvning dastlabki va eng muhim bosqichlaridan biri hisoblanadi [1, 2].",
+    "Ushbu mavzuda so'rab chiqishning maqsadi, aniqlanadigan ma'lumotlar, sxemaning tuzilishi, gumon qilingan mahsulotni aniqlash tartibi, klinik belgilarni tahlil qilish jadvali, namunalar olish va natijalarni rasmiylashtirish masalalari ketma-ket bayon etiladi. Mavzu amaldagi uslubiy qo'llanma va yo'riqnomaga asoslanadi. Shu bilan birga tekshiruvning keyingi bosqichlari ham qisqacha yoritiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tekshiruvning maqsadi",
+   "content": [
+    "Ovqatdan zaharlanishni tekshirishning maqsadi kelib chiqish sababini aniqlash, tarqalishiga yo'l qo'ymaslik va profilaktik tadbirlarni ishlab chiqishdir. Shu sababli sanitariya-epidemiologiya markazlari tomonidan qayd etilgan har bir holat tekshirilib, qat'iy ro'yxatga olinishi zarur. Olingan natijalar keyingi profilaktik tadbirlarni rejalashtirishda asos sifatida ishlatiladi va profilaktika choralarining yo'nalishini belgilaydi [1, 2].",
+    "Sanitariya-epidemiologik tekshiruv zaharlanish haqida xabar kelgandan so'ng zudlik bilan o'tkaziladi. Uni ovqatlanish gigiyenasi bo'yicha sanitariya vrachi yoki markaz bosh vrachi hamda bosh vrach topshirig'iga ko'ra boshqa mutaxassislar bajaradi. Ularning ishi laboratoriya, epidemiolog va klinik shifokorlar bilan hamkorlikda tashkil etiladi va ularning faoliyati bosh vrach nazoratiga olinadi, tekshiruv natijalari esa shu mutaxassislar bilan muhokama qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Dastlabki ma'lumotlarni yig'ish",
+   "content": [
+    "So'rab chiqishdan oldin sanitariya vrachi birinchi tibbiy yordam ko'rsatgan shifoxona shifokori bilan bog'lanib, zaharlanganlar sonini, vaqtini, hodisa sharoitini, klinik belgilarini va olingan namunalarni aniqlaydi. U shifoxonaning qabul bo'limi jurnali va bemorning kasallik tarixi bilan ham tanishadi. Shu tariqa suhbat savollari aniq maqsadga qaratilib, takroriy yoki ortiqcha savollar kamayadi [1].",
+    "Bunday dastlabki tanishuv so'rov savollarini aniqlashtirishga yordam beradi, chunki bemorlarning soni va holati oldindan ma'lum bo'ladi. Shuningdek, qanday namunalar olingani va qo'shimcha namuna zarurligi shu bosqichda baholanadi. Bu ma'lumotlar bemorning aytib berganlari bilan solishtirilib, nomuvofiqliklar aniqlanadi va suhbat to'ldiriladi, shuning uchun hujjatlar bilan tanishish muhim [1]."
+   ]
+  },
+  {
+   "heading": "Zaharlanganlar bilan suhbat",
+   "content": [
+    "Iste'mol qilingan oziq-ovqat mahsuloti va kasallik belgilarini aniqlash maqsadida barcha zaharlanganlarning har biri bilan alohida suhbat o'tkaziladi. Suhbat sanitariya vrachi tomonidan olib borilib, bemorlarning javoblari bir xil tartibda qayd etiladi, shunda ularni solishtirish mumkin bo'ladi. Suhbat har bir bemor bilan alohida o'tkazilgani sababli javoblar bir-biriga bog'liq bo'lmaydi va ob'ektiv baholanadi [1].",
+    "Guruhli zaharlanishda barcha bemorlar bilan bir xil savollar asosida ishlash gumon qilinayotgan mahsulotni ajratishga imkon beradi. Yagona sxema bo'lmasa, javoblarning turlicha yozilishi sababli muhim ma'lumotlar yo'qolishi mumkin. Bunday yondashuv guruhli zaharlanishda sababchi taomni aniq belgilash imkonini beradi, ma'lumotlar esa jadvalga kiritilib, keyingi tahlil uchun asos bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "So'rash orqali aniqlanadigan ma'lumotlar",
+   "content": [
+    "So'rov davomida kasallik belgilari paydo bo'lgunga qadar oxirgi ikki kun ichida qanday ovqatlar iste'mol qilingani aniqlanadi. Shuningdek, oila a'zolari orasida boshqa zararlanganlar bor-yo'qligi va ularning shu ovqatlardan iste'mol qilgan-qilmagani so'raladi. Bu savollar barcha bemorlar uchun bir xil beriladi, shu sababli ularning javoblarini taqqoslash oson bo'ladi [1].",
+    "Gumon qilinayotgan mahsulot iste'mol qilingandan keyin kasallik belgilari paydo bo'lguncha o'tgan vaqt ham yozib olinadi. Shu ma'lumotlar yordamida sababchi mahsulot, kasallikning yashirin davri va klinik belgilari aniqlanadi. Shuningdek, har bir ma'lumot vaqt bilan bog'lab yoziladi, shunda ovqatlanish bilan belgilar paydo bo'lishi orasidagi bog'liqlik ko'rinadi [1]."
+   ]
+  },
+  {
+   "heading": "So'rov sxemasining tuzilishi",
+   "content": [
+    "So'rov sxemasi ro'yxat shaklida tuzilib, familiyasi, ismi, sharifi, yoshi, ish joyi, oxirgi kun mobaynida qaerda va nima iste'mol qilingani, oila a'zolari orasida zararlanganlar mavjudligi kabi bandlarni qamrab oladi. Bu bandlar bemorni identifikatsiya qilish va ovqatlanish tarixini tiklash uchun zarur. Ushbu bandlar sxemaning birinchi qismini tashkil qiladi va barcha bemorlar uchun to'ldiriladi [1].",
+    "Sxemaga kasallik belgilari boshlangan vaqt (yil, oy, kun, soat, daqiqa), gumon qilinayotgan mahsulot, klinik simptomlar, mahsulotni iste'mol qilgan vaqt va joy hamda inkubatsion davr kiritiladi. Vaqtni daqiqagacha qayd etish yashirin davrni aniq hisoblash imkonini beradi. Shu sababli sxema to'liq va o'z vaqtida to'ldirilishi tekshiruv natijasining ishonchliligini belgilaydi [1]."
+   ]
+  },
+  {
+   "heading": "Gumon qilingan mahsulotni aniqlash sxemasi",
+   "content": [
+    "Guruhli zaharlanishda gumon qilinayotgan mahsulotni aniqlash uchun alohida sxema qo'llanadi. U har bir bemor va har bir iste'mol qilingan taom o'rtasidagi bog'liqlikni ko'rsatib, barcha bemorlar umumiy iste'mol qilgan mahsulotni ajratib olishga imkon beradi. Bu sxema tekshiruvda har bir taomning bemorlar bilan aloqasini ko'rish uchun qulay vosita hisoblanadi [1].",
+    "Sxemani to'ldirishda bemorlar ro'yxati va menyu taomlari solishtiriladi. Bemorlarning hammasi iste'mol qilgan mahsulot sababchi sifatida gumon qilinadi, so'ngra bu taxmin laboratoriya natijalari bilan tekshiriladi. Shu usul bilan gumon qilingan mahsulotlar doirasi qisqartiriladi va namuna olish aniqroq yo'naltiriladi, shuningdek tekshiruvchi vaqtini tejaydi va tekshiruv tezligini oshiradi [1]."
+   ]
+  },
+  {
+   "heading": "Klinik belgilarni tahlil qilish jadvali",
+   "content": [
+    "Klinik belgilar jadvalida har bir bemor bo'yicha familiyasi, gumon qilingan mahsulotni iste'mol qilgan vaqt, kasallik belgilari paydo bo'lgan vaqt, shifoxonaga yotqizilgan vaqt hamda holati ko'rsatiladi. Belgilar qatoriga ko'ngil aynishi, qayt qilish, ich ketishi, qorin og'rig'i, tana haroratining ko'tarilishi va holsizlanish kiradi. Bu belgilar bemorning umumiy holatiga qarab yengil, o'rta va og'ir darajalarga ajratib baholanadi [1].",
+    "Jadvalda nerv tizimi belgilari ham qayd etiladi: ko'rishning buzilishi, qovoqning osilib qolishi, qorachiqning kengayishi, ovozning o'zgarishi va yutishning buzilishi. Bunday belgilar klinik ko'rinishni boshqa qo'zg'atuvchilar belgilari bilan solishtirishga va mikrob sababini aniqlashga yordam beradi. Jadval to'ldirilgach, bemorlarning klinik ko'rinishi guruh bo'yicha umumlashtiriladi va sababchi qo'zg'atuvchi haqida taxmin shakllanadi [1]."
+   ]
+  },
+  {
+   "heading": "Yashirin davr va ayirmali tashxis",
+   "content": [
+    "Mahsulotni iste'mol qilish va kasallik belgilari paydo bo'lishi orasidagi vaqt yashirin davrni ko'rsatadi, uning qisqa yoki uzoqligi gumon qilingan qo'zg'atuvchini taxmin qilishga yordam beradi. Shu sababli sxemada bu vaqt alohida bandda yoziladi. Bu davr zaharlanish turini aniqlashda yo'naltiruvchi ko'rsatkich hisoblanadi, shu sababli bemorlardan uni aniq so'rab olish zarur [1].",
+    "Tahlil jarayonida buyrak va jigar yallig'lanishi, zaharlanishga o'xshash oshqozon-ichak va o't pufagi kasalliklari ham hisobga olinadi. Shuning uchun klinik belgilar qo'zg'atuvchilarning tegishli jadvali bilan solishtiriladi va davolovchi shifokor bilan birgalikda baholanadi. Ayirmali tashxis ma'lumotlari shifokor bilan birgalikda baholanadi va laboratoriya natijalari bilan mos kelishi tekshiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Namunalar olish",
+   "content": [
+    "Zaharlanishga sabab bo'lgan mahsulot qoldig'idan, zaharlanganlarning qusuq massasi, oshqozon yuvindi suvi, najasi, siydigi va zarur topilganda qonidan namunalar olinib, laboratoriyaga yuboriladi. Agar kerakli namunalar olinmagan bo'lsa, ular zudlik bilan olinadi, jihoz va uskunalardan surtmalar ham yuboriladi. Namunalar olinishi laboratoriya xodimlari bilan kelishilgan holda tashkil etiladi [1, 2].",
+    "Namunalarni sanitariya vrachi yoki taklif etilgan laboratoriya xodimlari oladi. Mikrob sababi gumon qilinganda namuna sanitariya-kimyoviy tekshiruvga yuborilmaydi, kimyoviy modda gumon qilinganda esa bakteriologik tekshiruvga yuborilmaydi, chunki noto'g'ri yo'naltirish natijani buzadi. Bu talab tahlil natijalarining ishonchliligi uchun muhim, chunki noto'g'ri yo'naltirilgan namuna foydasiz bo'lib, tashxis va sababni aniqlashni kechiktiradi [1]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya tekshiruvlari",
+   "content": [
+    "Mikrob sababli zaharlanishda qon gemokulturaga ekiladi, botulizm gumon qilinganda esa antitoksik zardob berishdan oldin qon olinib, neytralizatsiya reaksiyasi o'tkaziladi. Salmonellyoz va boshqa toksikoinfeksiyalarda serologik reaksiya 1-3 va 7-10 yoki 15-18 kunlari ikki marta qo'yiladi. Bunday tekshiruvlar so'rab chiqish natijalarini laboratoriya orqali tasdiqlaydi va tashxisni aniqlashtiradi [1].",
+    "Zaharlanganlar ko'p bo'lsa, og'ir kasallangan 10-15 bemor qoni serologik reaksiyaga yuboriladi, kam bo'lsa barcha bemorlar tekshiriladi. Namunalar attestatsiya va akkreditatsiyadan o'tgan ixtisoslashgan laboratoriyalarga jo'natilishi lozim. Shu bilan kasallik qo'zg'atuvchisining turi aniqlanib, sababchi mahsulot bilan bog'lanadi, natijalar esa hisobotga kiritiladi, tushuntirish yoziladi, shu bilan so'rov va laboratoriya ma'lumotlari birlashtiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Ob'ektdagi tekshiruv va chora-tadbirlar",
+   "content": [
+    "Zaharlanish umumiy ovqatlanish korxonasida sodir bo'lsa, gumon qilinayotgan mahsulot qoldiqlari iste'moldan olinib, tarqatilishi taqiqlanadi. Ikki-uch kun avval tayyorlangan taomlarning menyu-raskladkalari va mahsulotlarni olib kelish hujjatlari o'rganilib, bemorlardan olingan ma'lumotlarga taqqoslanadi. Bu choralar so'rab chiqish natijalari bilan birgalikda zaharlanish manbaini aniq belgilashga yordam berib, boshqa xodimlar va iste'molchilar uchun xavfni kamaytiradi [1].",
+    "Sanitariya vrachi mahsulot iste'molini to'xtatadi, infeksiya tarqatuvchi shaxslarni ishdan chetlashtiradi, korxona faoliyatini to'xtatishi va dezinfeksiya o'tkazishni nazorat qilishi mumkin. Epidemiolog, mikrobiolog, kimyogar, toksikolog va veterinariya xizmati xodimlari tekshiruvga jalb etiladi. Zarur bo'lsa, boshqa hududlarda tayyorlangan mahsulot bo'yicha tegishli markazlarga ham tezlik bilan xabar beriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish va xabar berish",
+   "content": [
+    "Tekshiruv tugagach sanitariya vrachi dalolatnoma tuzadi va mutaxassislar bilan birgalikda sabab bo'yicha xulosa yozadi. Zaharlanish haqida xabar kelgach, markaz darhol yuqori turuvchi markazga xabar yuboradi, bosh vrach esa 24 soat ichida Bosh davlat sanitariya vrachiga ma'lum qiladi. Xabar mulkchilik shaklidan qat'i nazar barcha korxonalardagi holatlar bo'yicha beriladi [1].",
+    "Har bir holat raqamlangan, tikilgan va muhrlangan maxsus jurnalda qayd etiladi, yakuniy ma'lumotnoma esa 30 kundan kechiktirmay yuqori markazga yuboriladi. Holatlar yillik 18-shakl hisobotiga kiritiladi va tushuntirish xati yoziladi. Shu hujjatlar asosida zaharlanishning sabablari, javobgar shaxslar va ko'rilgan choralar tahlil qilinadi, natijalar esa chora ko'rish yoki prokuraturaga hujjat o'tkazish uchun asos bo'lishi mumkin [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Zaharlanganlardan so'rab chiqish sababchi mahsulotni, yashirin davrni va klinik belgilarni aniqlash uchun belgilangan sxema bo'yicha o'tkaziladi, natijalar jadval va dalolatnomada rasmiylashtirilib, laboratoriya tekshiruvlari bilan tasdiqlanadi. Yagona sxemadan foydalanish guruhli zaharlanishda sababni tezkor va ishonchli topish imkonini beradi. Shu sababli sxema to'g'ri tuzilishi va to'liq to'ldirilishi tekshiruvning muvaffaqiyatini ta'minlaydi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati hududiy boshqarma va bo'limlari xodimlari uchun ovqatdan zaharlanish holatlarini tekshirish, hisobga olish va laboratoriya tekshiruvlariga namunalar olish bo'yicha qo'llanma. Respublika davlat sanitariya-epidemiologiya nazorati markazi, Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 1330.",
+  "Bosh davlat sanitariya vrachining 2011-yil 31-dekabrdagi №012-3/0215-sonli yo'riqnomasi. Ovqatdan zaharlanish holatlarida tekshiruv. xayrullokomilov.uz/kutubxona, material ID 1302."
+ ]
+}

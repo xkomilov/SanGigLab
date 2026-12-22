@@ -1,0 +1,101 @@
+{
+ "number": 137,
+ "title": "137. Ovqatdan zaharlanish hodisasi sodir bo'lganda mahsulotdan namuna va surtmalar olish, dalolatnoma tuzish uchun material to'plash, sanitariya statistika va dinamik kuzatish usullarini qo'llash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ovqatdan zaharlanish hodisasida laboratoriya tekshiruvi uchun olingan namunalar va surtmalar sababni isbotlovchi asosiy dalil hisoblanadi, shu sababli ularni to'g'ri tanlash, olish va yo'naltirish tekshiruv natijasining ishonchliligini belgilaydi. Mahsulot, bemor materiallari va jihozlardan olingan namunalar dalolatnoma uchun yagona dalillar majmuasini hosil qiladi, shuningdek hodisaning huquqiy va epidemiologik baholanishiga asos bo'ladi [2, 3].",
+    "Ushbu mavzuda namuna olishning umumiy tartibi, bemorlar materiallari, mahsulot va tayyor taom namunalari, jihozlardan surtmalar, laboratoriya yo'nalishini tanlash, dalolatnoma uchun ma'lumot to'plash, sanitariya statistikasi va dinamik kuzatish usullari ketma-ket ko'rib chiqiladi. Hisobot yuritish tartibi ham bayon etiladi, shuningdek tekshiruv bosqichlarining o'zaro bog'liqligi va ularning ketma-ketligi ko'rsatiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olishning umumiy tartibi",
+   "content": [
+    "Laboratoriya tekshiruvi uchun namunalarni sanitariya vrachi yoki sharoitga qarab taklif qilingan laboratoriya xodimlari, ya'ni mikrobiolog va kimyogar oladi. Namunalar yo'nalish bo'yicha ixtisoslashtirilgan, attestatsiya va akkreditatsiyadan o'tgan sanitariya-bakteriologiya laboratoriyalariga jo'natilishi lozim, kimyoviy tahlillar esa Respublika, viloyat va shahar markazlaridagi jihozlangan laboratoriyalarda bajariladi va natijalar belgilangan tartibda rasmiylashtiriladi [2, 3].",
+    "Namuna olish zaharlanish haqida xabar kelgach, mahsulot iste'moldan olinishi bilan bir vaqtda amalga oshiriladi. Birinchi yordam ko'rsatgan shifokor ham gumon qilingan mahsulot, qusuq massasi, oshqozon yuvindi suvi, najas, siydik va zarur bo'lsa qon namunalarini olib laboratoriyaga yuborishi shart, shu tariqa dalillar dastlabki soatlarda saqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Bemorlardan olinadigan materiallar",
+   "content": [
+    "Bemorlardan qusuq massasi, oshqozon yuvindi suvi, najas, siydik va kasallikning o'tkir davrida gemokulturaga tekshirish uchun qon olinadi. Birinchi yordam ko'rsatgan va davolovchi shifokorlar olgan namunalar hujjatlari ko'rib chiqiladi, zarur namunalar olinmagan bo'lsa, ular zudlik bilan olinib laboratoriyaga yuboriladi, shu bilan dalillar yo'qolishining oldi olinadi [2, 3].",
+    "Ko'rsatma bo'yicha gemokulturaga ekish va serologik tekshiruvlar uchun shifoxonaga murojaat etgan bemorlardan qon olinishi tashkil etiladi. Ma'lumotlar bemorning kasallik tarixi bilan solishtirilib, klinik belgilar jadvaliga ko'chiriladi, shu tariqa keyingi bosqichda sababchi qo'zg'atuvchi aniqlanadi va tekshiruv yo'naltiriladi. Namunalar belgilangan idishlarda, bemor ismi va olingan vaqti ko'rsatilgan holda laboratoriyaga topshiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Mahsulot va tayyor taomdan namuna olish",
+   "content": [
+    "Zaharlanishga sabab bo'lgan mahsulot yoki ovqat qoldiqlari, shuningdek sifati va xavfsizligiga shubha bo'lgan boshqa mahsulotlar laboratoriya tekshiruviga olinadi. Mahsulot boshqa korxonadan olib kelingan bo'lsa, ombor yoki yetkazib beruvchi korxonadan ham namuna olinadi, gumon qilingan mahsulotning tarqatilishi esa tekshiruv davomida to'xtatiladi va namuna olingan joy, vaqt hamda mahsulot nomi dalolatnomada qayd etiladi [2, 3].",
+    "Tayyor taomdan olinadigan sutkalik namuna sterillangan yoki qaynatilgan qoshiq bilan, qopqog'i zich yopiladigan sterillangan shisha yoki metall qopqoqli idishga joylanadi. Salatlar, birinchi va uchinchi taomlar hamda garnirlar kamida 100 grammdan olinadi va kamida 48 soat +2 dan +6 °C gacha haroratda saqlanadi, bu muddat mahsulot sifatini keyinchalik tekshirishga imkon beradi [1]."
+   ]
+  },
+  {
+   "heading": "Surtmalar va jihozlardan olinadigan materiallar",
+   "content": [
+    "Zaharlanishning sababi korxonadagi sanitariya holati bilan bog'liq bo'lsa, jihoz va asbob-uskunalardan surtmalar olinib, laboratoriya tekshiruviga yuboriladi. Bu tadbir tekshiruvning ajralmas qismi bo'lib, namuna olinmagan bo'lsa, sanitariya vrachi uni zudlik bilan olib, tahlilga yuborishni tashkil etadi, shu tariqa ifloslanish yo'li isbotlanadi va ularning natijalari dalolatnomaga qo'shiladi [2, 3].",
+    "Surtma natijalari xodimlarning bakteriya tashuvchanligi bo'yicha ma'lumotlar, yiringli kasalliklar va ichak infeksiyalariga o'tkazilgan tekshiruvlar bilan birga baholanadi. Shu tariqa ifloslanish manbai aniqlanadi: xom mahsulot, jihoz yoki xodim, shundan so'ng korxonaga tegishli sanitariya tadbirlari belgilanadi va ularning bajarilishi nazorat qilinadi, natijada tekshiruv xulosasi aniq dalillarga tayanadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya yo'nalishini tanlash",
+   "content": [
+    "Mikrob omili gumon qilinsa, namunalar bakteriologik, kimyoviy modda gumon qilinsa, sanitariya-kimyoviy tekshiruvga yo'naltiriladi. Mikroblar sababchi bo'lgan taqdirda namunalar kimyoviy tekshiruvga yuborilmaydi, tuz va shakar kabi mikrob o'sishiga qulay bo'lmagan mahsulotlar esa bakteriologik tahlilga topshirilmaydi, shu tariqa tekshiruv aniq maqsadga qaratiladi va tahlil muddati qisqaradi [2, 3].",
+    "Pestitsid va boshqa kimyoviy moddalar bilan zaharlanishga gumon qilinganda ham namunalar bakteriologik tekshiruvga yuborilmaydi. Kimyoviy moddalarni aniqlash Sog'liqni saqlash vazirligi tasdiqlagan standartlar asosida, ular bo'lmasa laboratoriyalarda amalda qo'llanayotgan uslubiy qo'llanmalar bo'yicha bajariladi, alkaloidlar esa sud-tibbiy ekspertiza laboratoriyalarida aniqlanishi maqsadga muvofiq hamda zarur bo'lsa ilmiy-tadqiqot institutlari ham jalb etiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Botulizmga gumon qilingan holat",
+   "content": [
+    "Konservalangan oziq-ovqat iste'mol qilingandan keyin botulizmga gumon qilinsa, birinchi navbatda konserva qoldiqlari hamda sifati va xavfsizligiga shubha bo'lgan konservalar laboratoriya tekshiruviga olinadi. Bemordan qon olinib, botulinga qarshi davolovchi zardob berishdan oldin qondagi toksin turi aniqlanadi, qoldiqlarning iste'moli esa darhol to'xtatiladi hamda boshqa shaxslarga tegishi oldi olinadi [2, 3].",
+    "Bunda diagnostikada ishlatiladigan botulinga qarshi zardob bilan neytrallanish reaksiyasi o'tkaziladi. Qon namunasi davolovchi zardob yuborilishidan oldin olinishi lozim, shu sababli namuna olish vaqti bu holatda alohida ahamiyatga ega bo'lib, natijada toksin turi aniqlanadi va hodisa haqida zudlik bilan xabar beriladi va davolash choralari shunga mos tanlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "O'lim holatida material olish",
+   "content": [
+    "Ovqatdan zaharlanish oqibatida o'lim holati sodir bo'lsa, murdadan patologoanatomik namunalar olinadi: parenximatoz a'zolar, oshqozon va ichaklardagi massa hamda yurakdagi qon. Olingan materiallar bakteriologik va kimyoviy laboratoriya tekshiruvlaridan o'tkaziladi, natijalar dalolatnomaga kiritiladi va bu tekshiruv sababning isbotlanishida hal qiluvchi bo'lib, boshqa namunalar bilan birgalikda tahlil qilinadi hamda dalolatnoma xulosasini to'ldiradi [2, 3].",
+    "O'lim, botulizm va kimyoviy moddalar bilan zaharlanish holatlari to'g'risida mulkchilik shaklidan qat'i nazar har bir hodisa bo'yicha yuqori turuvchi sanitariya-epidemiologiya markaziga zudlik bilan xabar beriladi. Shu sababli bunday hodisalarda namuna olish va xabar berish bir vaqtda, kechiktirilmasdan amalga oshiriladi va yakuniy xulosa asoslanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Dalolatnoma uchun ma'lumot to'plash",
+   "content": [
+    "Dalolatnoma uchun material bemorlarning so'rov varaqalari, gumon qilingan mahsulotni aniqlash jadvali va klinik belgilar jadvalidan to'planadi. So'rov varaqasiga ism-sharif, yosh, ish joyi, oxirgi kun mobaynida iste'mol qilingan ovqatlar, kasallik boshlangan vaqt va inkubatsion davr kiritiladi, bu sababchi mahsulotni tez ajratishga yordam beradi va tekshiruv yo'nalishini belgilaydi [2, 3].",
+    "Umumiy ovqatlanish korxonasida menyu-rasklad'kalar, mahsulot hujjatlari, xodimlarning tibbiy ko'rik va bakteriya tashuvchanlik natijalari hamda kasallik varaqalari o'rganiladi. Barcha ma'lumotlar laboratoriya bayonnomalari bilan birgalikda tahlil qilinib, dalolatnomada tekshiruv xulosasi uchun asos sifatida keltiriladi, shuningdek mahsulotlarning kelib chiqishi, saqlanish sharoiti va tayyorlash texnologiyasi bo'yicha qo'shimcha ma'lumotlar ham tekshiriladi va yozib olinadi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Sanitariya statistikasi usullari",
+   "content": [
+    "Sanitariya statistikasi har bir hodisani ro'yxatga olish va hisobotga kiritishga asoslanadi. Hodisalar markazlarda yuritiladigan raqamlangan, tikilgan va muhrlangan maxsus jurnallarga shoshilinch xabarnoma, tekshiruv dalolatnomasi va laboratoriya xulosalari asosida yoziladi, shu bilan ularni yagona hisobda yuritish ta'minlanadi hamda hisobot davrida ularning soni va tuzilishi tahlil qilinadi [2, 3].",
+    "Har bir ovqatdan zaharlanish holati yillik 18-shakl hisobotiga kiritilib, tushuntirish xati yoziladi. Unda yil davomida qayd etilgan hodisalar, ularning sabablari, ayrim oziq-ovqat mahsulotlarini iste'mol qilish bilan bog'liqligi, sodir bo'lgan joyi, amalga oshirilgan choralar va tergov organlariga topshirilgan ishlar natijalari ko'rsatiladi, bu ma'lumotlar profilaktik tadbirlarni rejalashtirishda asos bo'ladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Dinamik kuzatish usullari",
+   "content": [
+    "Dinamik kuzatish bemorlarning holatini va laboratoriya ko'rsatkichlarini bir necha marta takroran baholashni nazarda tutadi. Salmonellyoz va boshqa oziq-ovqat toksikoinfeksiyalarida bemor qon zardobi bilan serologik reaksiya ikki marta o'tkaziladi: kasallikning 1-3 kunlarida hamda 7-10 yoki 15-18 kunlarida, bu antitanalar miqdoridagi o'zgarishni ko'rsatadi va kasallik bosqichini aniqlashga yordam beradi [2, 3].",
+    "Zaharlanganlar soni ko'p bo'lsa, ularning 10-15 nafar og'ir kasallanganlarining qoni serologik reaksiyaga topshiriladi, kam bo'lsa barcha bemorlarning qoni tekshiriladi. Davolovchi shifokor bilan birgalikda kasallikning boshlanishi, kechishi va yakuni tahlil qilinib, davolash hujjatlari ma'lumotlaridan ham foydalaniladi. Natijalar yakuniy ma'lumotnomaga kiritilib, hodisaning to'liq tavsifini shakllantiradi hamda xulosani tasdiqlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni tahlil qilish va xabar berish muddatlari",
+   "content": [
+    "Namunalar tekshiruvi tugagach, dalolatnoma, xulosa va boshqa hujjatlarga asoslanib yakuniy ma'lumotnoma tayyorlanadi. U belgilangan tartibda tarmoq yo'nalishi bo'yicha yuqori turuvchi markazga 30 kundan kechiktirmay yuboriladi, ya'ni statistik ma'lumotlar tasdiqlangan laboratoriya natijalariga tayanadi. Muddatlarga rioya qilish hisobotning to'liqligini ta'minlaydi, kechikish esa ma'lumotlarning yo'qolishiga va epidemiologik nazoratning susayishiga olib kelishi mumkin [2, 3].",
+    "Hodisa haqida xabarnoma kelgan paytdan boshlab bosh vrach 24 soat ichida Bosh davlat sanitariya vrachiga ma'lum qiladi, tekshiruv natijasida zaharlanish tasdiqlanmasa ham yuqori markazga shu haqda xabar beriladi. Shu tariqa vaqtida olingan namunalar va to'g'ri hisob epidemiologik vaziyatni baholashga imkon beradi va qarorlar qabul qilinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ovqatdan zaharlanish hodisasida namunalar va surtmalar sababga mos yo'nalishda, qisqa muddatda va to'g'ri rasmiylashtirilib olinganda dalolatnoma uchun ishonchli material hosil bo'ladi. Ro'yxatga olish, hisobot va dinamik kuzatish bu materialni to'ldirib, hodisaning sababini, kechishini hamda ko'rilgan choralarning samarasini baholashga imkon beradi hamda profilaktikaning samaradorligini oshiradi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati. Umumiy ovqatlanish korxonalariga qo'yiladigan sanitariya-gigiyena talablari (0027-22-son SanQvaN). Adliya vazirligida 2022-yil 20-avgustda 104 raqam bilan ro'yxatga olingan, 2022. xayrullokomilov.uz/kutubxona, material ID 892.",
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. №012-3/0215-sonli yo'riqnoma: ovqatdan zaharlanish holatlarini tekshirish, hisobga olish va laboratoriya tekshiruvlariga namunalar olish bo'yicha. 2011-yil 31-dekabrda tasdiqlangan. xayrullokomilov.uz/kutubxona, material ID 1302.",
+  "Respublika Davlat sanitariya-epidemiologiya nazorati markazi. Ovqatdan zaharlanish holatlarini tekshirish, hisobga olish va laboratoriya tekshiruvlariga namunalar olish bo'yicha qo'llanma (sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati hududiy boshqarma va bo'limlari xodimlari uchun). Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 1330."
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "number": 142,
+ "title": "142. Mehnatga yaroqsizlik varaqasini o'rganish, nogironlikning sabablarini aniqlash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Mehnatga yaroqsizlik varaqasi xodimning kasallik yoki shikastlanish tufayli vaqtincha ishga chiqa olmasligini tasdiqlovchi hujjat bo'lib, kasallanishni o'rganishning asosiy manbalaridan biri hisoblanadi. Barqaror nuqsonlar yuzaga kelganda esa masala nogironlikni aniqlash va uning sababini belgilashga o'tadi, bu ikki yo'nalish bir-biri bilan uzviy bog'liq. Ikkala masala o'zaro bog'liq [1, 2, 4].",
+    "Ushbu mavzuda varaqaning huquqiy mohiyati, berish tartibi, muddatlari va statistik tahlil ko'rsatkichlari, shuningdek nogironlikni aniqlash tartibi, uning boshlanish sababini belgilash hamda kasb kasalliklarida nogironlik guruhlari va mehnat layoqatini yo'qotish darajasini baholash ketma-ket ko'rib chiqiladi. Alohida e'tibor reabilitatsiya va dispanser nazoratiga qaratiladi [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Varaqaning huquqiy mohiyati",
+   "content": [
+    "Mehnatga yaroqsizlik varaqasi bir vaqtning o'zida xodimning ishga chiqmaslik sababini tasdiqlovchi statistik va huquqiy hujjat, shuningdek vaqtincha yaroqsizlik uchun nafaqa to'lanadigan moliyaviy hujjat hisoblanadi. Shu sababli har bir rekvizitning to'g'ri to'ldirilishi hujjatning uchala vazifasi uchun ham muhim ahamiyatga ega bo'ladi. Xato to'ldirilgan hujjat nafaqa to'lashni kechiktirishi mumkin [1, 4].",
+    "Varaqa shifokor tomonidan bemor shaxsan ko'rikdan o'tkazilgandan keyin beriladi, uning asosida kasallanish korxonalar va sexlar bo'yicha hisobga olinadi. Ma'lumotlar keyinchalik tarmoqlar bo'yicha umumlashtirilib, ishlovchilar salomatligini baholash hamda profilaktika choralarini rejalashtirish uchun foydalaniladi, bu hujjatning ilmiy qiymatini ham belgilaydi. Bunday umumlashtirish tarmoqlar o'rtasida taqqoslash imkonini beradi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Berish tartibi va muddatlari",
+   "content": [
+    "Ambulatoriya sharoitida davolovchi shifokor varaqani yakka o'zi besh kalendar kunigacha berishga haqli. Vaqtincha layoqatsizlik besh kundan oshsa, muddat davolovchi shifokor va bo'lim mudiri tomonidan har safar o'n kalendar kundan ortiq bo'lmagan muddatga uzaytiriladi, uzaytirish sabablari esa tibbiy axborot tizimida ko'rsatiladi. Bunday bosqichma-bosqich nazorat asossiz uzaytirishlarni cheklaydi [1].",
+    "Statsionarda davolangan bemorga varaqa davolanishning butun davri uchun chiqarilish paytida bir yo'la beriladi. Bemor belgilangan muddatda shifokor qabuliga kelmasa, o'tkazib yuborilgan kunlar hisobga olinmaydi va varaqa murojaat qilingan kundan boshlab uzaytiriladi, bunday tartib davolanish rejimiga rioya etilishini nazorat qilish imkonini beradi. Muddatlarni tizim orqali yuritish hisobning aniqligini oshiradi [1]."
+   ]
+  },
+  {
+   "heading": "Vrachlik maslahat komissiyasi va boshqa ishga o'tkazish",
+   "content": [
+    "Kasb kasalligi sababli mehnat qobiliyatini vaqtincha yo'qotgan shaxs davolanish tartibini buzmasdan boshqa ishni bajara olsa, vrachlik maslahat komissiyasi unga ikki oydan ortiq bo'lmagan muddatga varaqa beradi. Bunda komissiya xulosasi talab etiladi va hujjatlashtiriladi, boshqa ishga o'tkazish zarurati hamda muddati ekspertiza chog'ida aniqlanadi. Bunday tartib hujjatli asosni yaratadi [1].",
+    "Kasb kasalligida bemorni zararli omil ta'siridan chetlashtirish kasallikning zo'rayishi va asoratlar qo'shilishining oldini oladi. Shu sababli komissiya qarori, varaqa muddati va tibbiy yozuvlardagi ishdan ozod etilish davri o'zaro mos bo'lishi kerak, aks holda nafaqa to'lash va keyingi ekspertiza bosqichlarida kelishmovchiliklar yuzaga keladi. Ayniqsa tashxis o'zgarganda bu muhim [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tashxis va uning kodlanishi",
+   "content": [
+    "Varaqaning yakuniy tashxis satrida mehnatga vaqtincha layoqatsizlikka sabab bo'lgan kasallik nomi va KXT-10 kodi sindrom hamda simptomlarsiz ko'rsatiladi. Tashxis klinik va ob'ektiv ma'lumotlar, shuningdek laboratoriya-instrumental tekshiruv natijalari bilan tasdiqlanib, tibbiy yozuvlarga kiritilishi shart. Bunday talab tashxisning asosliligini ta'minlaydi, uni keyinchalik qayta isbotlash zaruratini kamaytiradi va hisobot ma'lumotlarining ishonchliligini oshiradi [1].",
+    "Kod xalqaro tasnifga mos bo'lgani uchun uni kasallanishni statistik hisobga olishda va keyingi ekspertiza bosqichlarida bir xil talqin qilish ta'minlanadi. Kasb kasalligida klinik belgilar majmui, rentgenologik o'zgarishlar va biologik suyuqliklardagi zararli moddalar miqdori birgalikda baholanadi, faqat shikoyatlarga tayanib varaqa berilmaydi. Shu bois ob'ektiv ma'lumotlar tibbiy yozuvlarga kiritiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Kasallanishni o'rganish ko'rsatkichlari",
+   "content": [
+    "Vaqtincha mehnat qobiliyatini yo'qotishga olib keladigan kasalliklar mehnatga yaroqsizlik varaqalariga qarab o'rganiladi va aholining ishlaydigan qismiga taalluqli bo'ladi. Ma'lumotlar korxonalar va sexlar bo'yicha qayta ishlanadi, so'ngra kasaba uyushmalari statistika bo'limlarida sanoat tarmoqlari kesimida umumlashtiriladi. Hisob 16-VN shakliga muvofiq yuritiladi, shu sababli natijalarni boshqa korxonalar bilan solishtirish mumkin [4].",
+    "Tahlilda uchta asosiy ko'rsatkich qo'llanadi: har 100 ishchiga to'g'ri keladigan yaroqsizlik holatlari soni, har 100 ishchiga to'g'ri keladigan yaroqsizlik kunlari soni va bitta holatning o'rtacha davomiyligi. Birinchi va ikkinchisi tegishli sonni 100 ga ko'paytirib ishchilar soniga bo'lish, uchinchisi kunlarni holatlarga bo'lish yo'li bilan topiladi [4]."
+   ]
+  },
+  {
+   "heading": "Kontingent bo'yicha ko'rsatkichlar",
+   "content": [
+    "O'rtacha ko'rsatkichlardan tashqari bemorlar kontingentini hisobga olish katta ahamiyatga ega, chunki ishchilarning ayrim qismida yaroqsizlik holatlari umuman bo'lmaydi. Ko'pchilik yiliga bir-ikki marta, ayrimlari esa besh marta va undan ko'p kasallanadi, holat va kunlarning asosiy qismi shu kam sonli guruhga to'g'ri keladi. Bu guruh kasallanish tahlilida alohida e'tibor talab qiladi [4].",
+    "Kontingent bo'yicha salomatlik indeksi yil davomida kasal bo'lmagan ishchilar sonini o'rtacha ishchilar soniga nisbatan foizda ifodalaydi. Bemor shaxslar ko'rsatkichi esa joriy yilda mehnat qobiliyatini yo'qotgan ishchilar sonining o'rtacha ishchilar soniga nisbati bo'lib, birgalikda ular profilaktik ishning yo'nalishini aniqlaydi. Ikkala ko'rsatkich korxona jamoasining umumiy salomatligini baholashga imkon beradi [4]."
+   ]
+  },
+  {
+   "heading": "Nogironlik tushunchasi",
+   "content": [
+    "Nogironligi bo'lgan shaxs deb jismoniy, aqliy, sensor yoki ruhiy sohadagi barqaror nuqsonlari tufayli ijtimoiy qo'llab-quvvatlash va to'laqonli ishtirok etish uchun sharoit talab qiladigan fuqaro tushuniladi. Bu holat vaqtincha mehnatga layoqatsizlikdan davomiyligi va barqarorligi bilan farq qiladi. Shu sababli nogironlik ijtimoiy himoya choralarini belgilashda asosiy mezon bo'lib xizmat qiladi [2].",
+    "Tibbiy-ijtimoiy ekspertiza sog'liqning yo'qotilish darajasini, hayot faoliyatining cheklanish darajasini, nogironlik guruhini hamda uning boshlanish sababi va vaqtini aniqlashni o'z ichiga oladi. Shu tariqa varaqa bilan kuzatilgan vaqtincha yaroqsizlik doimiy nogironlikka o'tganda, masala ekspert komissiyasi vakolatiga yo'naltiriladi. Bunday xulosa fuqaroning huquqlari va qo'llab-quvvatlash turlarini belgilashda hal qiluvchi bo'ladi [2]."
+   ]
+  },
+  {
+   "heading": "Ekspertizaga yo'llash",
+   "content": [
+    "Fuqaroning nogironligi bo'lgan shaxs yoki nogironligi bo'lgan bola ekanligini tibbiy-ijtimoiy ekspert komissiyalari aniqlaydi. Shaxs ekspertizaga, qoida bo'yicha, davlat tibbiyot muassasasi tomonidan yuboriladi, nogironlik belgilari yaqqol ko'rinadigan hollarda esa qo'shimcha klinik-funksional tekshiruvlar talab qilinmasligi mumkin. Bunday tartib ekspertiza jarayonini tezlashtiradi va fuqaroning ortiqcha tekshiruvlardan o'tishini kamaytiradi [2].",
+    "Mehnatga vaqtincha layoqatsizlikni ekspertiza qilishda nogironlik belgilari aniqlansa, fuqaro komissiyaga yo'llanadi va varaqa muddati yo'llangan kundan to'xtatiladi. Nogironlik belgilanmagan, ammo vaqtincha layoqatsiz deb topilgan shaxsga varaqa ikki oydan ortiq bo'lmagan muddatga mehnat qobiliyati tiklanguncha uzaytiriladi. Shuningdek komissiyaga yo'llanma tayyorlanganda davolash natijalarini aks ettiruvchi hujjatlar to'plami taqdim etiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nogironlik sababini aniqlash",
+   "content": [
+    "Ekspertiza jarayonida nogironlikning boshlanish sababi va vaqti alohida belgilanadi, chunki bu ma'lumot ijtimoiy ta'minot va kompensatsiya huquqini aniqlaydi. Sabab sifatida kasb kasalligi ko'rsatilsa, kasallikning ish joyidagi zararli omil bilan bog'liqligi hujjatlar bilan tasdiqlanishi shart. Shu bois sababni belgilash faqat tibbiy emas, huquqiy ahamiyatga ham ega bo'ladi [2, 3].",
+    "Kasbiy bog'liqlikni isbotlash uchun kasbiy anamnez, ish joyining sanitariya-gigiyenik tavsifnomasi, davriy tibbiy ko'rik xulosalari va ambulatoriya yozuvlari to'planadi. Bir kasbdagi ishchilar orasida o'xshash holatlarning mavjudligi ham hisobga olinadi, shunda sabab umumiy kasallikdan aniq ajratiladi va nogironlik to'g'ri rasmiylashtiriladi. Natijada ish beruvchining sanitariya-gigiyenik choralarni ko'rish majburiyati ham asoslanadi [3]."
+   ]
+  },
+  {
+   "heading": "Kasb kasalliklarida nogironlik guruhlari",
+   "content": [
+    "Kasb kasalliklarida III guruh nogironligi zararli omil ta'sirini bartaraf etish, bemorga boshqa kasbni o'rgatish yoki yangi ish sharoitida ish hajmini muayyan muddatga qisman cheklash zarur bo'lganda belgilanadi. Bunda kasallik ish joyiga qaytganda yana qaytalanishi mumkinligi hisobga olinadi. Shu sababli bunday bemorlar ish hajmini cheklash va qayta o'qitish orqali ishga moslashtiriladi [3].",
+    "II guruh mehnat layoqatini muddatsiz yoki uzoq muddatga butunlay yo'qotgan, oddiy ishlab chiqarish sharoitida ishlay olmaydigan shaxslarga beriladi, masalan vibratsiya kasalligining II va III bosqichlari yoki silikozning II va III bosqichlari. I guruh o'z-o'ziga xizmat qila olmaydigan va doimiy parvarishga muhtoj bemorlarga tayinlanadi, bunday holat kam uchraydi [3]."
+   ]
+  },
+  {
+   "heading": "Kasbiy layoqatni yo'qotish darajasi",
+   "content": [
+    "Kasb kasalligiga uchragan bemor kasbi bo'yicha mehnat layoqatini qay darajada yo'qotganini aniqlash maqsadida vrachlik mehnat ekspert komissiyasiga yuboriladi. Bunday yuborish kasallikni keltirib chiqargan omil ta'sirini bartaraf etish va boshqa kasbni o'rganish zarur bo'lganda yoki sog'liqqa yetkazilgan zararni to'ldirish miqdorini belgilashda amalga oshiriladi. Ekspertiza natijasi bemor huquqlarini belgilaydi [3].",
+    "Layoqatsizlikning foiz miqdori korxona rahbariyati, yurist, kasaba uyushmasi talabi bilan yoki sud qaroriga binoan aniqlanadi. To'lanadigan mablag' ijtimoiy ta'minot jamg'armasidan emas, bemor ishlagan korxona tomonidan to'lanadi, kasallikning boshlang'ich bosqichida aniqlash esa bemorni o'z vaqtida ishga to'g'ri joylashtirishga imkon beradi. Bunday tartib ish beruvchining profilaktikaga e'tiborini kuchaytiradi [3]."
+   ]
+  },
+  {
+   "heading": "Reabilitatsiya va dispanser nazorati",
+   "content": [
+    "Tibbiy, mehnat va ijtimoiy reabilitatsiya bemorning sog'lig'ini tiklashga qaratilgan bo'lib, kasalliklarni boshlang'ich bosqichda aniqlash, kasallik patogenezi asosida to'g'ri davolash hamda bemorni vaqtincha yoki doimiy ishga to'g'ri joylashtirishni o'z ichiga oladi. Joylashtirishda funksional imkoniyatlar bilan birga bemorning istagi ham inobatga olinadi. Shu orqali ishga qaytish imkoniyati kengayadi [3].",
+    "Kasb kasalligi aniqlangan barcha bemorlar, kasallikning dastlabki klinikasi kam ifodalangan bo'lsa ham, dispanser nazoratiga olinadi va ishlayotgan yoki nafaqadaligidan qat'i nazar doimiy nazoratda qoladi. Yaqqol ifodalangan shakllarda ular har yili kasb kasalliklari klinikasida davolanishi tavsiya etiladi. Dispanser kuzatuvi kasallikning avj olishi va asoratlar qo'shilishining oldini olishga xizmat qiladi [3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Mehnatga yaroqsizlik varaqasini o'rganish uni berish tartibini, muddatlarini, tashxis kodlanishini va uch asosiy ko'rsatkich hamda kontingent ko'rsatkichlari bilan statistik tahlilini o'z ichiga oladi. Nogironlik sababi tibbiy-ijtimoiy ekspertiza orqali, kasb kasalliklarida esa kasbiy bog'liqlik va guruh belgilanishi bilan aniqlanadi. Bu jarayonlar kasbiy salomatlikni asrashga xizmat qiladi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Mehnatga layoqatsizlik varaqalarini berish tartibi to'g'risidagi yo'riqnoma (2015-yil 20-martdagi 25-son buyruq bilan tasdiqlangan; Adliya vazirligida 2015-yil 17-aprelda 2667 raqam bilan ro'yxatga olingan; 2025-yil 15-sentabrdagi 9-son buyruq tahririda). lex.uz/docs/-2625878, 2025.",
+  "O'zbekiston Respublikasining Qonuni. Nogironligi bo'lgan shaxslarning huquqlari to'g'risida, 15.10.2020 yildagi O'RQ-641-son (2025-yil tahririda). lex.uz/docs/-5049511, 2025.",
+  "Mahmudova Sh.K. Kasb kasalliklari. Tibbiyot oliy o'quv yurtlari uchun darslik. Toshkent: Yangi asr avlodi, 2011. xayrullokomilov.uz/kutubxona, material ID 2777.",
+  "Iskandarov T.I., Mamatqulov B. Sanitariya-statistik va ijtimoiy-gigiyenik tadqiqot uslublari. Toshkent, 1994. xayrullokomilov.uz/kutubxona, material ID 2347."
+ ]
+}

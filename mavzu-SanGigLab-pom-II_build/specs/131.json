@@ -1,0 +1,108 @@
+{
+ "number": 131,
+ "title": "131. Savdo korxonalarida sanitariya-epidemiya xavfini tug'diruvchi omillarni aniqlash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Savdo korxonalari oziq-ovqat mahsulotlari ishlab chiqaruvchidan iste'molchiga yetib borishidagi so'nggi bo'g'in hisoblanadi. Shu bosqichda mahsulotning ifloslanishi yoki buzilishi ichak infeksiyalari va ovqatdan zaharlanish xavfini bevosita oshiradi, shuning uchun xavf omillarini oldindan aniqlash sanitariya nazoratining asosiy vazifalaridan biri bo'lib qoladi. Shu sababli ularni oldindan aniqlash profilaktikaning asosi hisoblanadi [1, 2].",
+    "Ushbu mavzuda savdo korxonasining joylashuvi, binolari, suv ta'minoti, mikroiqlimi, jihozlari, zararkunandalarga qarshi tadbirlari, saqlash va tashish tartibi hamda xodimlar gigiyenasi bo'yicha xavf omillari ketma-ket ko'rib chiqiladi. Har bir omil amaldagi sanitariya talablari bilan solishtirilib, uni aniqlash usullari bayon etiladi. Aniqlash usullari tekshiruv amaliyotiga mos ravishda keltiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xavf omili tushunchasi va tasniflanishi",
+   "content": [
+    "Sanitariya-epidemiya xavfi deganda oziq-ovqat mahsuloti orqali yuqumli kasalliklar tarqalishi yoki zaharlanish ehtimoli tushuniladi. Uning omillari biologik (mikroorganizmlar, kemiruvchilar, hasharotlar), kimyoviy (tozalash vositalari, yoqilg'i, moylash materiallari) va fizik (shisha parchalari, harorat, chang) guruhlarga bo'linadi. Shu sababli tekshiruv har bir xavf guruhini alohida baholashni talab qiladi [2, 3].",
+    "Savdo korxonasida xavf omillarini aniqlash joylashuvdan boshlanib, binolar, jihozlar, mahsulot oqimi va xodimlargacha davom etadi. Har bir bosqich uchun alohida talab belgilangani sababli, tekshiruv tizimli o'tkazilganda nuqsonlar mahsulotning ikkilamchi ifloslanishidan oldin aniqlanadi va o'z vaqtida bartaraf etiladi. Shu tarzda mahsulot xavfsizligi bir butun tizim sifatida ko'riladi [2]."
+   ]
+  },
+  {
+   "heading": "Korxona joylashuvi va hududi",
+   "content": [
+    "Savdo korxonasi chiqindilar yig'iladigan joylar, cho'chqachilik va chorvachilik majmualari hamda teri va suyakni qayta ishlash korxonalari joylashgan hududlarda joylashtirilmasligi shart. Bunday hududlarda mahsulotning ekologik ifloslanish ehtimoli yuqori bo'lib, sanitariya-himoya mintaqasi atmosfera havosini muhofaza qilish talablariga mos kelishi lozim. Shu bois joylashuv savdo korxonasini loyihalash bosqichida ham hisobga olinadi [2].",
+    "Korxona atrofidagi xodimlar, xaridorlar va avtotransport uchun mo'ljallangan yo'llar va yo'laklar qattiq qoplamali bo'lishi hamda toza saqlanishi zarur. Qoplamasiz yoki changlanadigan yo'llar mahsulotning ifloslanishiga sabab bo'lgani uchun joylashuv bosqichidayoq alohida xavf omili sifatida baholanadi va tekshiruvda qayd etiladi. Yo'llarning holati xaridorlar oqimi katta korxonalarda ayniqsa muhimdir [2]."
+   ]
+  },
+  {
+   "heading": "Bino yuzalari va xonalar tuzilishi",
+   "content": [
+    "Devor va pollar namlikka chidamli va toksik bo'lmagan materiallardan yasalishi, pollarda suv to'planib qolmasligi kerak. Shiftda, devorlarda va jihozlarda mog'or paydo bo'lishi mikrobiologik xavfning aniq belgisi bo'lib, derazalar hasharotlardan himoya qilish uchun oson tozalanadigan to'rlar bilan jihozlanishi zarur. Namlik va mog'or mahsulot saqlanadigan muhitni xavfli holga keltiradi [2].",
+    "Javonlar, shkaflar va mahsulot saqlanadigan ishchi yuzalar poldan kamida 45 sm balandlikda joylashtiriladi. Past joylashgan javonlar tozalashni qiyinlashtirib, kemiruvchilar va namlik ta'sirini kuchaytiradi, shuning uchun balandlik tekshiruvda o'lchab ko'riladigan va aniq qayd etiladigan ko'rsatkichlardan biri hisoblanadi. Bu ko'rsatkichni tekshiruvda oddiy o'lchov yordamida tez aniqlash mumkin [2]."
+   ]
+  },
+  {
+   "heading": "Suv ta'minoti va chiqindilar",
+   "content": [
+    "Savdo korxonasi markazlashtirilgan ichimlik suvi ta'minotiga ulangan bo'lishi, bunday tizim bo'lmasa, mustaqil suv ta'minoti qurilishi zarur. Texnologik, maishiy va ichimlik uchun ishlatiladigan suv amaldagi gigiyenik mezonlarga javob bermasa, mahsulot, jihoz va xodimlarning qo'llari suv orqali ifloslanadi. Shuning uchun suv sifati davriy nazorat qilib boriladi [2].",
+    "Chiqindi qutilari kuniga kamida ikki marta bo'shatilishi, hudud chiqindilaridan kuniga kamida bir marta tozalanishi va chiqindi maydoni kuniga bir marta zararkunandalarga tekshirilishi kerak. Chiqindilarning o'z vaqtida olib ketilmasligi pashsha va kemiruvchilarni jalb qiluvchi asosiy omil hisoblanadi. Shu sababli chiqindi maydoni ham xavf omillari ro'yxatiga kiritiladi [2]."
+   ]
+  },
+  {
+   "heading": "Yoritish, ventilyatsiya va mikroiqlim",
+   "content": [
+    "Xonalar yoritilishi tabiiy va sun'iy yoritish bo'yicha qurilish normalariga mos bo'lishi, xom ashyo va tayyor mahsulot saqlanadigan xonalarda plafonlar shisha bo'laklarining mahsulotga tushishiga yo'l qo'ymasligi shart. Yoritgichlar har chorakda kamida bir marta tozalanadi, chunki chang va shisha jismoniy ifloslanish manbaiga aylanishi mumkin. Shu sababli yoritgich turi va holati tekshiruv ro'yxatiga kiritiladi [2].",
+    "Savdo korxonasi issiqlik tarmog'iga ulangan, mexanik ventilyatsiya bilan ta'minlangan bo'lishi, harorat va nisbiy namlikni o'lchaydigan termometrlar o'rnatilishi talab qilinadi. Mikroiqlim, shovqin va tebranish ish joylari uchun amal qiladigan sanitariya talablariga mos kelmasa, mahsulot tez buziladi va xodimlar salomatligiga zarar yetadi. Ularning ishlashini tekshirish xavfni oldindan aniqlashga yordam beradi [2]."
+   ]
+  },
+  {
+   "heading": "Asbob-uskuna va jihozlar",
+   "content": [
+    "Savdo uskunalari, idish-tovoqlar va qadoqlar oson yuviladigan va dezinfeksiyalanadigan materiallardan (plastik, keramika, shisha) tayyorlanishi kerak. Yuzasi yorilgan, zanglagan yoki sinib ketgan jihozlarda mikroorganizmlar to'planadi, shu sababli bunday idishlardan foydalanish mumkin emas va ular o'z vaqtida almashtiriladi. Idishlarning holati har kuni ish boshlanishidan oldin ko'zdan kechiriladi [2].",
+    "Uskunalar har ish yakunidan keyin yuvish vositalari qo'shilgan iliq suvda yuviladi hamda 50-60 °C haroratli qaynoq suv bilan 30 soniya davomida zararsizlantiriladi. Zararsizlantirish rejimiga rioya qilinmagan jihoz xom va tayyor mahsulotlar orasida kontaminatsiyani yetkazuvchi vositaga aylanishi mumkin. Shu sababli rejimning bajarilishi har kuni kuzatiladi va yozib boriladi [2]."
+   ]
+  },
+  {
+   "heading": "Zararkunandalar va dezinfeksiya",
+   "content": [
+    "Savdo korxonasi xonalari va jihozlari kuniga kamida ikki marta tozalanishi, yuvilishi va zararsizlantirilishi lozim. Deratizatsiya va dezinseksiya choralari oyiga kamida bir marta o'tkaziladi, bunda ishlatiladigan kimyoviy, fizik yoki biologik vositalar mahsulot xavfsizligi va sifatiga zarar yetkazmasligi kerak. Shu tufayli tozalash jadvali va uning bajarilishi alohida tekshiriladi [2].",
+    "Deraza, devor, shift va pollarning birikkan joylari germetik yopiq, ochiq deraza, oqava va ventilyatsiya quvurlari simli to'r bilan berkitilgan bo'lishi talab qilinadi. Korxona hududida kemiruvchi, hasharot va bo'g'imoyoqlilarning bo'lishiga yo'l qo'yilmaydi, ularning izlari esa jiddiy xavf omili sifatida qayd etiladi. Zararkunandalar aniqlansa, qo'shimcha zararsizlantirish tadbirlari belgilanadi [2]."
+   ]
+  },
+  {
+   "heading": "Saqlash va harorat rejimi",
+   "content": [
+    "Xom, qayta ishlanmagan mahsulotlar tayyor mahsulotlardan alohida saqlanadi va sotiladi, ular saqlanadigan joylar kuniga kamida uch marta tozalanib zararsizlantiriladi. Tez buziladigan mahsulotlar kontaminatsiya manbai bo'lgan mahsulotlardan ajratib joylashtiriladi, kimyoviy moddalar esa alohida, quruq va shamollatiladigan xonada saqlanadi. Bunday ajratish ikkilamchi ifloslanishning oldini oladi va tekshiruvda birinchi navbatda ko'riladi [2].",
+    "Sovutgichlarda harorat 4 °C dan, muzlatgichlarda -18 °C dan oshmasligi kerak, mahsulotlar kameralarda zich joylashtirilmaydi. Savdo rastalaridagi termometr iste'molchiga ko'rinadigan joyda turishi va kamida 12 oyda bir marta qiyoslanishi shart, aks holda haroratning buzilishi ko'pincha sezilmay qoladi. Shu sababli harorat jurnali va termometr holati tekshiruvda birinchi navbatda ko'riladi [2]."
+   ]
+  },
+  {
+   "heading": "Mahsulotni tashish",
+   "content": [
+    "Oziq-ovqat mahsulotlari yopiladigan va toza taralarda, toza hamda tashishga yaroqli transport vositalarida tashiladi. Mahsulotni xom oziq-ovqat, hayvonlar va zaharli moddalar bilan birga tashish taqiqlanadi, bir transport turli yuklar uchun ishlatilsa, yuklar oralig'ida dezinfeksiyalovchi eritma bilan artiladi. Tashish sharoitidagi buzilish mahsulot sifatiga savdo nuqtasiga yetmasdan ta'sir qiladi [2].",
+    "Issiq faslda tez buziladigan mahsulotlar, sut va sut mahsulotlari sovutgichli yuk mashinalarida 6 soat, ixtisoslashgan va bortli transportda 2 soatdan oshmagan muddatda yetkaziladi. Ularni tashish harorati 2 dan 4 °C gacha bo'lishi zarur, shu sababli yetkazish muddati va harorat birgalikda nazorat qilinadi. Muddat oshsa, mahsulot sifati pasayadi [2]."
+   ]
+  },
+  {
+   "heading": "Sotish jarayonidagi xavflar",
+   "content": [
+    "Mahsulot sotishdan oldin yorliqdagi yaroqlilik muddati savdo korxonasi xodimlari tomonidan tekshiriladi, muddati o'tgan mahsulotni sotish yoki iste'mol uchun ishlatish taqiqlanadi. Bo'laklangan mevalar va bevosita iste'mol qilinadigan boshqa mahsulotlar buzilish va ifloslanishning oldini olish uchun yopiq sovutgich-vitrinalarda sotiladi. Shu sababli sotuvchining ish uslubi ham xavf omillari qatoriga kiradi [2].",
+    "Qadoqlanmagan mahsulot va tayyor taomlar toza qisqich, qoshiq yoki sanchqi bilan yoki bir martalik qo'lqop kiyilgan holda beriladi, paketlarni og'iz bilan puflab ochish taqiqlanadi. Sotuvchi qog'oz pulni ushlagan qo'li bilan mahsulotga tegmasligi lozim, chunki pul orqali mikroorganizmlar mahsulotga o'tadi. Bunday qoidalar iste'molchi salomatligini bevosita himoya qiladi [2]."
+   ]
+  },
+  {
+   "heading": "Xodimlar shaxsiy gigiyenasi va tibbiy ko'rik",
+   "content": [
+    "Xodimlar ishga kirishdan oldin dastlabki, keyin davriy tibbiy ko'rikdan o'tadi, ko'rikdan o'z vaqtida o'tmagan shaxslarni vaqtincha ishdan chetlashtirish taklif etilishi mumkin. Teri jarohati bo'lsa, jarohat plastir bilan yopiladi, maxsus himoya kiyimi, bosh kiyim va poyabzal kiyiladi. Shu tariqa xodim sog'lig'i mahsulot xavfsizligining muhim sharti sifatida ko'riladi [1, 2].",
+    "Qo'llar ish boshlashdan oldin, har tanaffusdan keyin, jarayonlar almashganda, ifloslangan narsaga tekkandan keyin va hojatdan oldin hamda keyin suyuq sovun bilan yuviladi va dezinfeksiya qilinadi. Maxsus kiyim ustidan ustki kiyim kiyish taqiqlanadi, korxona hududidan chiqishda maxsus kiyim yechiladi. Bu amallar ichak infeksiyalarining tarqalishini sezilarli kamaytiradi [2]."
+   ]
+  },
+  {
+   "heading": "Xavf omillarini aniqlash usullari",
+   "content": [
+    "Xavf omillari sanitariya-gigiyenik tekshiruv, mahsulot va chiqindi oqimini kuzatish, harorat va namlik o'lchovlari hamda hujjatlarni ko'rib chiqish orqali aniqlanadi. Tozalash va dezinfeksiya jurnallari, termometrlarni qiyoslash yozuvlari va xodimlarning tibbiy daftarchalari tekshiruv uchun asosiy ob'ektiv dalillar hisoblanadi. Bu usullar birgalikda ob'ektiv va to'liq baho berishga imkon beradi [1, 2].",
+    "Ovqatdan zaharlanish holatlari qayd etilganda gumon qilingan mahsulotning savdo zanjiridagi yo'li, saqlash sharoiti va sotuvchining sog'liq holati o'rganiladi. Aniqlangan omillar yozma qayd etilib, ularni bartaraf etish choralari va muddatlari belgilanadi, so'ngra ijrosi qayta tekshiriladi. Shu orqali tekshiruv natijalari aniq va nazorat qilinadigan choralarga aylantiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Savdo korxonalarida sanitariya-epidemiya xavfini joylashuv, bino yuzalari, suv va chiqindi, mikroiqlim, jihozlar, zararkunandalar, harorat va tashish rejimi hamda xodimlar gigiyenasi belgilaydi. Bu omillarning har biri amaldagi sanitariya talablari bilan solishtirib aniqlanadi va o'z vaqtida bartaraf etilsa, oziq-ovqat orqali yuqadigan kasalliklarning oldi olinadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasining «Aholining sanitariya-epidemiologik osoyishtaligi to'g'risida»gi O'RQ-393-son Qonuni, 2015-yil 26-avgust. lex.uz/uz/docs/2732587.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 13-fevraldagi 4-son qarori bilan tasdiqlangan 0068-24-son SanQvaN. Oziq-ovqat savdosi bilan shug'ullanuvchi savdo korxonalariga qo'yiladigan sanitariya-gigiyena talablari. 2024. xayrullokomilov.uz/kutubxona, material ID 643.",
+  "Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati hududiy boshqarma va bo'limlari xodimlari uchun ovqatdan zaharlanish holatlarini tekshirish, hisobga olish va laboratoriya tekshiruvlariga namunalar olish bo'yicha qo'llanma. Respublika davlat sanitariya-epidemiologiya nazorati markazi, Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 1330."
+ ]
+}

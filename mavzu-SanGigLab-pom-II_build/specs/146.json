@@ -1,0 +1,121 @@
+{
+ "number": 146,
+ "title": "146. Qishloq xo'jaligida o'simliklar himoyasida qo'llaniladigan kimyoviy moddalarni saqlash, qo'llash, tashish tartibi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "O'simliklar himoyasida qo'llaniladigan kimyoviy moddalar, ya'ni pestitsidlar, zararli organizmlarga qarshi kurashishda muhim vosita bo'lib, ularning saqlanishi, qo'llanishi va tashilishi odamlar salomatligi hamda atrof-muhit uchun xavf tug'dirishi mumkin. Shu sababli mulkchilik shaklidan qat'i nazar barcha xo'jaliklar uchun majburiy sanitariya qoidalari belgilangan. Qoidalarni buzish qonunga ko'ra javobgarlikka olib keladi [1, 2].",
+    "Ushbu mavzuda pestitsidlarning ta'rifi va ro'yxatga olinishi, zaharlilik bo'yicha tasnifi, ishchilarga qo'yiladigan talablar, omborlarda saqlash, qo'llash, urug'larni dorilash, havodan ishlov berish, tashish, aholi punktlari atrofidagi himoya hamda zaharlanishda birinchi yordam tartiblari ketma-ket ko'rib chiqiladi. Har bir bo'limda sanitariya talablari yoritiladi. Bayon amaldagi me'yoriy hujjatlarga asoslanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Pestitsidlarning ta'rifi va ro'yxatga olinishi",
+   "content": [
+    "Pestitsidlar zararli organizmlarga, ya'ni hasharotlar, o'simlik kasalliklari qo'zg'atuvchilari, begona o'tlar, kemiruvchilar va yuqumli kasalliklar tashuvchilariga qarshi qo'llanadigan kimyoviy yoki biologik moddalardir. Ayrim hollarda ular o'simlik bargini to'kish yoki o'sish jarayoniga ta'sir etish uchun ham ishlatiladi. Shu sababli pestitsid tushunchasi keng bo'lib, ularni qo'llash maqsadlari turlicha bo'ladi [1].",
+    "O'zbekistonda faqat tibbiy-gigiyenik guvohnomasi bor va tarmoqlararo kimyo komissiyasi ro'yxatidan o'tgan pestitsidlarni qo'llash, tashish va saqlash mumkin. Ro'yxatdan o'tmagan preparatlar faqat alohida hollarda yoki davlat sinov-tajribalari uchun Bosh davlat sanitariya vrachining ruxsati bilan ishlatiladi, yillik qo'llash rejasi esa sanitariya nazorati bilan kelishiladi. Bu tartib nazoratni ta'minlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Zaharlilik va xavflilik bo'yicha tasnif",
+   "content": [
+    "Pestitsidlar zaharlilik va xavflilik darajasi bo'yicha to'rt guruhga bo'linadi: I guruh o'ta zaharli va xavfli, II zaharli va xavfli, III o'rtacha zaharli va xavfli, IV kam zaharli va xavfli. Tasnif eng yuqori zaharlilik mezoniga ko'ra amalga oshiriladi va mikrobiologik preparatlarga tatbiq etilmaydi. Shu sababli tasnif ehtiyot choralarini tanlash uchun asos bo'ladi [2].",
+    "Me'daga yuboriladigan o'rtacha o'lim dozasi qattiq shakldagi preparat uchun I guruhda 10 mg/kg va undan kam, II guruhda 11-100, III guruhda 101-1000 mg/kg, IV guruhda esa 1000 mg/kg va undan ko'p. Suyuq shaklda chegaralar 30, 31-300, 301-3000 va 3000 mg/kg dan yuqori. Teriga yuboriladigan doza uchun alohida chegaralar belgilangan [2]."
+   ]
+  },
+  {
+   "heading": "Ishchilarga qo'yiladigan talablar",
+   "content": [
+    "Pestitsidlar bilan ishlashga oldindan tibbiy ko'rikdan o'tgan, ishlashga ruxsat beruvchi tibbiy-sanitariya guvohnomasi bor, maxsus xavfsizlik qoidalari bilan tanishtirilgan sog'lom shaxslargina qo'yiladi. Ishchilar himoya vositalari, texnik jihozlar bilan ish beruvchi hisobidan ta'minlanadi va tibbiy ko'rikdan Sog'liqni saqlash vazirligi tartibi bo'yicha o'tkaziladi. Bu talab zaharlanish xavfini kamaytirishga qaratilgan [1, 2].",
+    "Bunday ishga 18 yoshga to'lmaganlar, emizikli yoki homilador ayollar, 55 yoshdan oshgan erkaklar va 50 yoshdan oshgan ayollar, shuningdek tibbiy ko'rikda nosog'lom deb topilganlar jalb etilmaydi. Ish kuni pestitsid bilan 4 soatgacha, zaharliligi kam preparatlar bilan (III-IV sinf) 6 soatgacha bo'lishi mumkin. Bu cheklovlar organizmga yuklamani kamaytiradi [1]."
+   ]
+  },
+  {
+   "heading": "Omborlarga qo'yiladigan talablar",
+   "content": [
+    "Pestitsidlar faqat maxsus ajratilgan omborlarda, hududiy davlat sanitariya nazorati tasdiqlagan sanitariya pasporti mavjud bo'lganda saqlanadi. Omborda ruxsat etilganidan ortiq miqdorda preparat saqlash qat'iyan man etiladi, idishlar esa metall yoki yog'och taglik, ya'ni poddon ustida turishi shart. Ombor mudiri saqlash xavfsizligi uchun to'liq javobgar bo'lib, doimiy tibbiy-sanitariya daftarchasiga ega bo'lishi kerak [1].",
+    "Idishlarning og'zi mahkam yopiq bo'lishi, ular salqin, yaxshi shamollatiladigan va imkon qadar aholi yashash joyidan, oziq-ovqat omborlaridan uzoqroq joyda saqlanishi lozim. Har bir preparat turi va maqsadiga qarab alohida xonada turadi, yong'in xavfi bo'lganlari esa yong'inga qarshi anjomlar mavjud alohida joyda saqlanadi. Bu tartib yong'in va zaharlanish xavfini kamaytiradi [1]."
+   ]
+  },
+  {
+   "heading": "Markirovka va hisob yuritish",
+   "content": [
+    "Qabul qilinayotgan va tarqatilayotgan har bir preparat idishida nomi va ta'sir etuvchi modda foizi, guruhi, og'irligi, partiya raqami, ishlab chiqarilgan vaqti va yaroqlilik muddati, zaharlilik va yong'in xavfi haqidagi ma'lumot yozilgan bo'lishi kerak. Qo'llanish yo'nalishini ogohlantiruvchi rangli yo'llar bildiradi. Ma'lumotlar idish yoki qutida yaxshi ko'rinadigan qilib yoziladi [1].",
+    "Gerbitsidlar qizil, defoliantlar oq, insektitsidlar qora, fungitsidlar yashil, ekishdan oldin ishlov beruvchi preparatlar ko'k, zoosidlar sariq rangda belgilanadi. Omborga qabul qilingan va undan berilgan barcha preparatlar omborxona jurnalida ro'yxatga olinadi, jurnal varaqlari raqamlangan, ip bilan tikilgan va muhrlangan bo'lishi talab etiladi. Jurnal omborning bevosita ish hujjati hisoblanadi va yopiq holda saqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Omborda tartib va taqiqlar",
+   "content": [
+    "Omborda ovqatlanish, chekish, suv ichish, spirtli ichimlik iste'mol qilish, maxsus kiyimsiz yoki chang va bug' hosil qiluvchi preparatlar bilan respiratorsiz ishlash hamda ishga aloqasi yo'q shaxslarni kiritish mutlaqo taqiqlanadi. Omborni boshqarish uchun ombor mudiri to'liq javobgardir. Bunday taqiqlar zaharli moddalarning organizmga ovqat, suv yoki nafas orqali tushishining oldini oladi [1].",
+    "Ombor oyiga kamida ikki marta yig'ishtirilib, tozalanadi va bu kun sanitariya kuni deb e'lon qilinadi. Yil oxirida barcha preparatlar qayta ro'yxatdan o'tkaziladi, inventarizatsiya hujjati rahbar, bosh hisobchi va bosh agronom imzosi bilan topshirilmasa, keyingi yil uchun sanitariya pasporti berilmaydi. Inventarizatsiya hisobning to'g'riligini tekshirishga imkon beradi [1]."
+   ]
+  },
+  {
+   "heading": "Shaxsiy himoya vositalari",
+   "content": [
+    "Pestitsid bilan ishlovchilar maxsus kiyim, qo'lqop, himoya ko'zoynagi va nafas yo'llarini himoyalovchi vositalar bilan, ularning ehtiyot qismlari bilan yetarli ta'minlanadi. I va II xavf guruhidagi pestitsidlar bilan ishlaganda maxsus matodan kiyim hamda fartuk va plyonkali yengchalar kabi qo'shimcha vositalar qo'llanadi. Vositalar o'lchami xodimga noqulaylik tug'dirmasligi lozim [1, 2].",
+    "Uchuvchan birikmalar va I-II guruh pestitsidlaridan himoya uchun universal respiratorlar yoki almashtiriladigan qutili gazga qarshi niqoblar, fosforli va xlorli organik pestitsidlardan himoya uchun A toifali germetik ko'zoynak ishlatiladi. Vositalar ajratilgan quruq xonada alohida shkafda saqlanadi, pestitsid omborida saqlash taqiqlanadi. Ishdan keyin maxsus vositalar va xavfsizlik poyabzalini kiyib yurish qat'iyan man etiladi [2]."
+   ]
+  },
+  {
+   "heading": "Himoya vositalarini zararsizlantirish",
+   "content": [
+    "Har bir ish smenasi oxirida shaxsiy himoya vositalari zararsizlantiriladi. Rezina qo'lqoplar yechilmasdan neytrallovchi eritmada, ya'ni 3-5 foizli soda eritmasi yoki ohak sutida yuviladi, so'ngra toza suvda chayilib, etik, kombinezon, ko'zoynak va respirator olib tashlanadi, qo'lqoplar esa oxirida yechiladi. Zararsizlantirish ishchining ish kunidan keyin zaharli qoldiqlarni uyga olib ketishining oldini oladi [2].",
+    "Gazga qarshi niqoblarning rezinali old qismi sovun-soda eritmasi bilan, ya'ni bir litr suvga 25 gramm sovun va 5 gramm natriy karbonat hisobida, zararsizlantirilib, toza suvda yuviladi va quritiladi. Shuningdek niqob va respirator old qismlari kaliy permanganat yoki spirtning 0,5 foizli eritmasiga namlangan paxta bilan dezinfeksiya qilinadi [2]."
+   ]
+  },
+  {
+   "heading": "Pestitsidlarni qo'llash tartibi",
+   "content": [
+    "Pestitsidlarni qo'llashda barcha ishlar yetarli darajada mexanizatsiyalashgan bo'lishi, qo'l mehnati va odamlar ishtiroki iloji boricha kam bo'lishi kerak. Qo'llanish bilan bog'liq barcha ishlar xo'jalik daftariga yozilib, brigadir yoki agronom imzosi bilan tasdiqlanadi, daftar zaharlanishda yoki tekshiruvda asosiy dalil bo'ladi. Ishlatiladigan barcha asbob va mexanizmlar faqat shu maqsad uchun mo'ljallangan bo'lishi shart [1].",
+    "Ishlov beriladigan maydon chegarasi oldindan aniqlanib, 48 soat avval sanitariya himoya maydoni bo'ylab kamida 200 metr masofada ogohlantiruvchi belgilar qo'yiladi. Purkagichlar ishlaydigan maydon aholi punktlari va fermalardan kamida 500 metr uzoqda bo'lib, shamol tezligi 3 m/s dan, gerbitsid suvli eritmalari uchun 4 m/s dan oshmasligi shart [1]."
+   ]
+  },
+  {
+   "heading": "Urug'larni dorilash",
+   "content": [
+    "Urug'larni ekishdan oldin dorilash, qadoqlash, tashish va ishlatish jarayoni maksimal mexanizatsiyalashgan bo'lishi, maxsus ajratilgan ixtisoslashgan sexlarda olib borilishi talab etiladi. Mavsumiy dorilash boshlanishidan oldin hududiy davlat sanitariya nazoratining ruxsati olinadi, dorilangan urug'lar odatda qizil rangga bo'yaladi. Ishga yetarli tajribaga ega ishchilar jalb etiladi, urug'ni qo'l bilan aralashtirish esa taqiqlanadi [1].",
+    "Dorilangan urug'lik maxsus qop yoki qutilarda saqlanib, ustiga zaharlangan degan yozuv qo'yiladi, uni boshqa preparatlar, oziq-ovqat va em-xashak bilan birga saqlash taqiqlanadi. Urug' dorilash va saqlash maydonida yer osti suvi sathi yer yuzasidan kamida 1,5 metr chuqurlikda bo'lishi shart. Dorilangan urug'ni sababsiz qayta qadoqlash ham taqiqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Havodan ishlov berish va issiqxonalar",
+   "content": [
+    "Havoda uchuvchi vositalar, ya'ni samolyot va vertolyotlar bilan pestitsid qo'llash O'zbekistonda ruxsat etilmaydi. Zarurat tug'ilsa viloyat Bosh sanitariya vrachi va tabiatni muhofaza qilish qo'mitasining maxsus roziligi olinadi, bunda kamida 2000 metrli sanitariya himoya maydoni ta'minlanadi. Bunday ishni tibbiy ko'rikdan o'tgan va xavfsizlik bo'yicha tayyorgarligi bor mutaxassislar bajaradi [1].",
+    "Issiqxonalarda pestitsidlar faqat hududiy o'simliklarni himoya qilish boshqarmasi roziligi bilan qo'llanadi va karantin muddati tugamaguncha ishchilar kiritilmaydi. Davlat sanitariya nazorati issiqxonalarni ro'yxatga oladi va kamida 30 kunda bir marta mahsulotdan namuna olib tekshiradi. Issiqxona rahbari xavfsizlik uchun to'liq javobgar bo'ladi, mahsulotdagi pestitsid qoldig'i esa ruxsat etilgan chegaradan oshmasligi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Pestitsidlarni tashish",
+   "content": [
+    "Pestitsidlar avtomobil, traktor, temir yo'l va havo transportida faqat ishlab chiqarish korxonasi qadoqlagan idishlarda tashiladi. Tashish uchun transport maxsus ajratilgan yoki moslashtirilgan, ogohlantiruvchi belgilar bilan belgilangan bo'lishi, uni haydovchidan tashqari xavfsizlik qoidalari bilan tanishtirilgan va tibbiy ko'rikdan o'tgan yana bir kishi kuzatib borishi shart [1].",
+    "Pestitsidlarni boshqa mahsulotlar, odamlar, oziq-ovqat, chorva va parrandalar bilan birga tashish qat'iyan taqiqlanadi. Idishlarni ezish, yirtish, teshish va preparat to'kilishiga yo'l qo'yilmaydi, qopqoqlari yuqoriga qaratib joylanadi, yozda quyosh nuridan yopinchiq bilan himoyalanadi, ishdan keyin transport yuvilib degazatsiya qilinadi. Yong'in xavfi bo'lgan preparatlar tashilganda transportda yong'inga qarshi anjomlar bo'lishi shart [1]."
+   ]
+  },
+  {
+   "heading": "Aholi punktlari va atrof-muhitni himoya qilish",
+   "content": [
+    "Aholi yashaydigan joylarda atmosfera havosida pestitsid miqdori ruxsat etilgan chegaradan oshmasligi qonuniy shart hisoblanadi. Kasalxonalar, maktablar, bolalar muassasalari va sport maydonlarida kimyoviy preparatlar ishlatish mutlaqo taqiqlanadi, bog' va xiyobonlarda ishlov asosan tunda yoki erta tongda va bir martada 5 gektardan ko'p bo'lmagan maydonda o'tkaziladi. Ishlov vaqti ham shu sababli cheklangan [1].",
+    "Xiyobon va bog'lar kimyoviy vositalar bilan ishlanganda aholi ogohlantiriladi va maydonga qachongacha kirib bo'lmasligi haqida to'liq axborot oladi. Ishlov oqibatida atmosferadagi preparat miqdori yaqin aholi yashash joylarida me'yordan oshsa, havo vositalarida ish to'xtatilib, yer usti texnikasida davom ettiriladi. Shunda ham miqdor kamaymasa, preparatdan foydalanish butunlay to'xtatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Zaharlanishda birinchi yordam",
+   "content": [
+    "Pestitsiddan zaharlanishda birinchi yordam zararli moddaning turidan qat'i nazar ko'rsatiladi: bemor pestitsid bo'lmagan hududga olib chiqiladi, himoya kiyimi va respirator yechiladi, tanani siqib turuvchi kiyimlardan bo'shatiladi. Teri ta'sirlanganda joy oqar suvda sovun bilan yuviladi, ko'zga tushsa 2 foizli ichimlik sodasi yoki bor kislotasi bilan yuviladi [2].",
+    "Oshqozon-ichak orqali zaharlanganda ichish uchun bir necha stakan iliq suv beriladi. Teri qoplamasiga xavfli pestitsid zarar yetkazgan xodimlar ikki haftagacha pestitsid ishlangan o'simliklarni parvarish qilish bilan bog'liq ishga qo'yilmaydi, ish joyida esa birinchi yordam to'plami va ko'rgazmali qo'llanma bo'lishi talab etiladi. Shu tariqa kutilmagan holatlarda tezkor yordam ko'rsatish ta'minlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Qishloq xo'jaligida o'simliklar himoyasida qo'llaniladigan kimyoviy moddalarni saqlash, qo'llash va tashish ro'yxatdan o'tgan preparatlardan foydalanishga, zaharlilik guruhini aniqlashga, sanitariya pasportli omborlarda saqlashga, shaxsiy himoya vositalaridan foydalanishga, himoya maydonlariga va maxsus transportga rioya qilishga asoslanadi. Shu talablar odamlar salomatligi va atrof-muhitni himoya qiladi. Rioya etmaganlar qonun bo'yicha javobgar bo'ladi [1, 2]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQM № 0150-04. O'zbekiston xalq xo'jaligida pestitsidlar ishlatilishi, saqlanishi va tashish jarayonidagi sanitariya qoidalari va gigiyena me'yorlari. Toshkent: O'zbekiston Respublikasi Bosh davlat sanitariya vrachi tasdiqlagan, 2004. xayrullokomilov.uz/kutubxona, material ID 635.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 12-fevraldagi 6-son qarori bilan tasdiqlangan SanQvaN 0067-24. Pestitsidlarni zaharliligi va xavfliligiga ko'ra tasniflarga ajratishga doir gigiyenik talablar. xayrullokomilov.uz/kutubxona, material ID 642, 2024."
+ ]
+}

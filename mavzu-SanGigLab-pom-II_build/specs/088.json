@@ -1,0 +1,109 @@
+{
+ "number": 88,
+ "title": "88. Havoning namligini qanday turlarini bilasiz, qaysi moslamalar yordamida o'lchanadi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havo namligi havodagi suv bug'lari miqdorini ifodalaydi va mikroiqlimning harorat hamda havo harakati tezligi bilan birga asosiy ko'rsatkichlaridan biridir. Namlik mutlaq, maksimal va nisbiy turlarga bo'linadi, ularni o'lchash uchun psixrometr, gigrometr va gigrograf kabi asboblar qo'llanadi. Namlik mikroiqlimning boshqariladigan omili bo'lgani uchun uni o'lchash sanitariya laboratoriyasining muntazam vazifalaridan biridir. [1, 2].",
+    "Ushbu mavzuda namlik turlarining ta'rifi, ularni hisoblash formulalari, psixrometrning tuzilishi va turlari, gigrometr hamda gigrograf asboblarining vazifasi, o'lchash nuqtalari va natijalarni ruxsat etilgan oraliq bilan solishtirish tartibi ko'rib chiqiladi. Har bir masala sanitariya hujjatlari va o'quv adabiyotlari asosida yoritiladi. Matn amaldagi me'yoriy hujjatlar va o'quv qo'llanmalariga tayanadi, atamalar esa yagona ma'noda ishlatiladi. [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Havo namligi turlari",
+   "content": [
+    "Havo namligi mutlaq, maksimal va nisbiy ko'rsatkichlar bilan aniqlanadi. Ularning har biri havodagi suv bug'ining boshqa jihatini tavsiflaydi: haqiqiy miqdorini, mumkin bo'lgan eng yuqori miqdorini va ikkalasining nisbatini. Mutlaq namlik havoning bug' zaxirasini, maksimal namlik shu haroratdagi chegarani, nisbiy namlik esa ular nisbatini ko'rsatadi, shuning uchun uchalasi birga ko'riladi. [1, 2].",
+    "Gigiyenik me'yor foizlarda, ya'ni nisbiy namlikning o'lchov birligida beriladi. Shu sababli amaliy ishda nisbiy namlik asosiy baholash ko'rsatkichi hisoblanadi, mutlaq va maksimal namlik esa uni hisoblash uchun oraliq kattaliklar sifatida ishlatiladi. Mutlaq va maksimal namlik jadval va formula yordamida topiladi, nisbiy namlikning o'zi esa ishchi baholash ko'rsatkichi sifatida ma'lumotnomada keltiriladi. [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mutlaq namlik",
+   "content": [
+    "Mutlaq namlik tekshiruv sharoitida bir kub metr havoda bor bo'lgan suv bug'lari miqdoridir. U psixrometr ko'rsatkichlari va jadval yordamida aniqlanadi, hisoblashda barometrik bosimning o'rtacha qiymati sifatida 755 qabul qilinadi. Natija gramm yoki milligramm hisobida beriladi va nam hamda quruq termometr ko'rsatkichlari, shuningdek barometrik bosim yordamida hisoblanadi. [1, 2].",
+    "Formulada nam termometr harorati bo'yicha jadvaldan topilgan maksimal bug' tarangligidan psixrometrik tuzatma ayiriladi. Tuzatma quruq va nam termometr farqining 0,5 koeffitsiyentga ko'paytmasiga teng, u barometrik bosimning 755 ga nisbatiga ko'paytiriladi. Mutlaq namlik havoning to'yinish darajasini ko'rsatmaydi, shu sababli u o'z holicha gigiyenik baho uchun yetarli hisoblanmaydi va nisbiy namlik hisobiga ishlatiladi. [2]."
+   ]
+  },
+  {
+   "heading": "Maksimal namlik",
+   "content": [
+    "Maksimal namlik tekshiruv sharoitida bir kub metr havoni suv bug'lari bilan to'liq to'yintirish uchun zarur bo'lgan miqdordir. U havo haroratiga bog'liq bo'lib, quruq termometr ko'rsatkichi bo'yicha jadvaldan topiladi. Maksimal namlik jadvalda har bir harorat uchun alohida beriladi, shu bois hisoblashda to'g'ri termometr ko'rsatkichini tanlash natijaning aniqligini belgilaydi. [1, 2].",
+    "Maksimal namlik nisbiy namlikni hisoblashda maxraj vazifasini bajaradi. Havo qizigan sari to'yinish uchun ko'proq bug' kerak bo'ladi, shuning uchun bir xil mutlaq namlikda nisbiy namlik harorat oshganda kamayadi. Shu tariqa harorat o'lchovi namlikni aniqlashning ajralmas qismi bo'lib, quruq termometrni ham namlik, ham harorat uchun birga ishlatish mumkin. [2]."
+   ]
+  },
+  {
+   "heading": "Nisbiy namlik",
+   "content": [
+    "Nisbiy namlik mutlaq namlikning maksimal namlikka nisbati bo'lib, foizda ifodalanadi. Hisoblash R = (A : M) · 100 % formulasi bilan bajariladi, bunda M quruq termometr ko'rsatkichi bo'yicha jadvaldan olinadi. Natija foizda ifodalanadi va 100 foizga yaqinlashgan sari havo to'yinadi, bug'lanish sekinlashadi va organizmdan issiqlik berish qiyinlashadi. [1, 2].",
+    "Gigiyena amaliyotida havoning namlik darajasiga aynan nisbiy namlik bo'yicha baho beriladi. Bu ko'rsatkich turar joy, jamoat va ishlab chiqarish xonalarining mikroiqlimini sovuq va iliq davrlar uchun belgilangan oraliqlar bilan solishtirishga imkon beradi. Namlik me'yorlari yil davri va xona vazifasiga qarab belgilanadi, shuning uchun baholash uchun natijani tegishli oraliq bilan solishtirish zarur. [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Psixrometrning tuzilishi va ishlash tamoyili",
+   "content": [
+    "Namlikni o'lchash uchun psixrometrik tamoyilga asoslangan asboblar, xususan aspiratsion psixrometr qo'llanadi. Psixrometr yonma-yon joylashgan ikkita termometrdan iborat bo'lib, ulardan biri maxsus mato parchasi bilan o'ralgan va namlangan bo'ladi. Bunday tuzilma bug'lanish hisobiga nam termometr sovuq bo'lishiga asoslanadi, jarayon esa havo namligi qancha past bo'lsa shuncha tez kechadi. [1, 3].",
+    "Nam termometrdan suv bug'lanadi va u quruq termometrga qaraganda pastroq haroratni ko'rsatadi. Havo qancha quruq bo'lsa, ikki termometr orasidagi farq shuncha katta bo'ladi, shu farq va maxsus jadval yordamida nisbiy namlik foizda topiladi. Psixrometr harorat o'lchovi uchun ham ishlatiladi, bunda quruq termometr ko'rsatkichi olinadi va nurlanish ta'siri e'tiborga olinadi. [1, 2]."
+   ]
+  },
+  {
+   "heading": "Avgust psixrometri",
+   "content": [
+    "Avgust psixrometri ikki oddiy termometrdan tuzilgan, uning namlanadigan termometri mato bilan o'ralgan. Asbob havo harakati tez bo'lmagan sharoitda qo'llanadi va ko'rsatkichlar 15–20 daqiqadan so'ng yoziladi. Asbob ko'p qo'llanadi, chunki sodda tuzilgan va namlikni jadval yordamida tez topish imkonini beradi, shu sababli ishlab chiqarishda ham laboratoriyada ham ishlatiladi. [1].",
+    "Quruq termometrdan olingan qiymat havo harorati sifatida ham ishlatiladi. Asbob o'lchash joyiga o'rnatilgach, mato toza suv bilan namlanadi, o'lchovdan so'ng ikkala termometr ko'rsatkichi bo'yicha jadvaldan nisbiy namlik aniqlanadi. Ko'rsatkichlar aniqroq bo'lishi uchun termometrlar bir xil sharoitda, tekis joyda, shamoldan va nurlanishdan himoyalangan holda o'rnatiladi, sharchalarga qo'l tegizilmaydi. [1]."
+   ]
+  },
+  {
+   "heading": "Assman aspiratsion psixrometri",
+   "content": [
+    "Assman psixrometrida termometrlar sharchasi himoya qoplamasiga joylashtirilgan va ularni ventilyator havo oqimi bilan majburan shamollatadi. Bu tuzilma issiqlik nurlanishining ta'sirini kamaytiradi, shu sababli asbob infraqizil nurlanish bo'lgan joylarda ham ishonchli natija beradi. Termometrlar sharchasi himoya qoplamasi ichida bo'lgani sababli ularga issiqlik nurlanishi kam ta'sir qiladi va natijadagi xato kamayadi. [1, 2].",
+    "Sanitariya amaliyotida havo namligi asosan Assman aspiratsion psixrometri bilan aniqlanadi. Ko'rsatkichlar Avgust psixrometriga nisbatan ancha tez, taxminan 3–4 daqiqadan so'ng yoziladi, nam termometr sharchasi esa distillangan suv bilan namlanadi. Namlash uchun faqat distillangan suv ishlatiladi, mato toza saqlanadi, ventilyator ishga tushirilgandan so'ng ko'rsatkichlar barqarorlashishi kutiladi. [1, 2]."
+   ]
+  },
+  {
+   "heading": "Gigrometr va gigrograf",
+   "content": [
+    "Nisbiy namlikni to'g'ridan-to'g'ri ko'rsatuvchi asboblar gigrometr deyiladi, vaqt bo'yicha uzluksiz yozib boruvchi asbob esa gigrograf hisoblanadi. Ularning ishiga havo harakati tezligi va infraqizil nurlanish ta'sir qiladi, shu sababli har doim qo'llab bo'lmaydi. Gigrometr o'rnatilgan balandlikda nisbiy namlikni darhol ko'rsatadi, ammo vaqti-vaqti bilan aspiratsion psixrometr bilan solishtirilib, tuzatma kiritiladi. [1, 3].",
+    "Lokal issiqlik manbai bo'lmaganda harorat va nisbiy namlik kunlik va haftalik termograf hamda gigrograflar bilan baholanishi mumkin. Buning sharti shuki, ularning ko'rsatkichi aspiratsion psixrometr natijasi bilan solishtirib turiladi. Gigrograf diagramma tasmasi sutkalik yoki haftalik bo'ladi, boshlanish vaqti yoziladi va natijalardan o'rtacha, eng katta va eng kichik qiymatlar topiladi. [3]."
+   ]
+  },
+  {
+   "heading": "Termograf bilan birgalikda qo'llash",
+   "content": [
+    "Haroratni uzluksiz yozuvchi termograf namlikni yozuvchi gigrograf bilan birga ishlatiladi, sababi ikkala ko'rsatkich o'zaro bog'liq. Yozuv lentasi sutkalik yoki haftalik bo'lib, namlikning kun davomidagi o'zgarishini ko'rsatadi. Ularning birgalikda ishlatilishi sutka davomida smena boshi, o'rtasi va oxiridagi o'zgarishlarni, shuningdek shamollatish va isitish ishining ta'sirini aniqlashga yordam beradi. [2, 3].",
+    "Uzluksiz yozuv mikroiqlim barqarorligini baholash, shamollatish va isitish tizimi ta'sirini aniqlash imkonini beradi. Bir martalik o'lchov esa kun bo'yicha namlikning haqiqiy holatini to'liq aks ettirmasligi mumkin. Chetga chiqish qaysi vaqtda va qancha davom etgani gigrograf yozuvidan ko'rinadi, shu tufayli namlikni barqarorlashtirish bo'yicha tadbirlarni rejalashtirish va ularning samarasini baholash osonlashadi. [2, 3]."
+   ]
+  },
+  {
+   "heading": "O'lchash nuqtalari va balandliklari",
+   "content": [
+    "Nisbiy namlik o'tirib ishlash holatida polidan 1,0 m, tik turgan holatda 1,5 m balandlikda o'lchanadi. O'lchov nuqtalari xona bo'ylab bir tekis taqsimlanadi va natijalar har bir nuqta uchun alohida yoziladi. Nuqtalar soni xona o'lchamiga qarab tanlanadi, maydoni kichik xonada kam, katta xonada ko'p nuqtada o'lchanadi, natijalar esa jadvalga kiritiladi. [3].",
+    "Asbob issiq sirtlardan, derazadan va to'g'ridan-to'g'ri havo oqimidan uzoqda o'rnatiladi, o'lchashlar sovuq va iliq davrlarda bajariladi. Olingan qiymatlar bo'yicha o'rtacha, eng katta va eng kichik namlik aniqlanadi. Har bir o'lchash uchun sana, vaqt, joy, asbob turi va raqami, harorat va namlik yoziladi, shu bilan natijani keyinchalik qayta tekshirish imkoni saqlanadi. [3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni ruxsat etilgan oraliq bilan solishtirish",
+   "content": [
+    "Turar joy xonalarida nisbiy namlik iliq davrda 30–65 foiz, sovuq davrda 30–45 foiz bo'lishi kerak, havo harakati tezligi esa mos ravishda 0,2–0,25 va 0,1–0,15 m/s qilib belgilangan. O'lchash natijasi shu oraliqlar bilan taqqoslanadi. Namlik oshib ketsa, shamollatish va isitish tizimi ishi tekshiriladi, chunki havo almashinuvi yetarli bo'lmaganda xonada namlik to'planib, sharoit yomonlashadi. [4].",
+    "Ishlab chiqarish xonalarida namlik harorat va ish toifasiga qarab alohida normalanadi, shu sababli namlik doim harorat bilan birga baholanadi. Me'yordan chetlanish aniqlansa, shamollatish, isitish yoki namlantirish tizimi tekshiriladi. Ishlab chiqarish xonalarida norma harorat va ish toifasiga qarab belgilanadi, shuning uchun natijani to'g'ri baholash uchun ikki ko'rsatkich birga hisobga olinadi. [3, 4]."
+   ]
+  },
+  {
+   "heading": "Asboblarni tekshirish va ishonchlilik",
+   "content": [
+    "O'lchash asboblari qiyoslash va kalibrlashdan o'tgan bo'lishi kerak, gigrograf ko'rsatkichi esa psixrometr bilan taqqoslanib turiladi. Sezgir element ifloslansa yoki nam termometr mato quruq qolsa, natija buziladi. Hisobotda asbob turi, tekshiruv sanasi va aniqlik tavsifi ko'rsatiladi, natija chegaraga yaqin bo'lsa o'lchash xatosi ham e'tiborga olinadi, bu natijani boshqa o'lchovlar bilan solishtirishga imkon beradi. [2, 3].",
+    "Aspiratsiya yetarli bo'lmaganda yoki termometr sharchasi ifloslanganda psixrometrda katta xato yuzaga keladi. Shu bois mato toza saqlanadi, nam termometr har bir o'lchovdan oldin yangidan namlanadi, natija esa asbob turi bilan birga qayd etiladi. Asboblar qiyoslashdan o'tgan bo'lishi kerak, gigrograf ko'rsatkichi esa psixrometr bilan solishtirilib turiladi, shu sababli asboblar jurnalga yozilib, muntazam nazorat qilinadi. [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Havo namligi mutlaq, maksimal va nisbiy turlarga bo'linadi; gigiyenik baho nisbiy namlik bo'yicha beriladi. Uni o'lchash uchun Avgust va Assman psixrometrlari, gigrometr hamda uzluksiz yozuvchi gigrograf qo'llanadi, ko'rsatkichlar esa aspiratsion psixrometr bilan solishtirilib, sovuq va iliq davrlar uchun ruxsat etilgan oraliq bilan taqqoslanadi. Bu gigiyenik baho asosi. [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [yili faylda ko'rsatilmagan].",
+  "Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi. Umumiy gigiyena bilan ekologiya bo'yicha amaliy mashg'ulotlarga tayyorlanish uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1325 [yili faylda ko'rsatilmagan].",
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. SanPiN № 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitariya-gigiyenik normalari. xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 4-avgustdagi 22-son qarori bilan tasdiqlangan 0102-25-son SanQvaN. Turar joy obyektlarini loyihalashtirish va qurishga doir sanitariya qoidalari, normalari va gigiyena normativlari (5-ilova). xayrullokomilov.uz/kutubxona, material ID 674, 2025."
+ ]
+}

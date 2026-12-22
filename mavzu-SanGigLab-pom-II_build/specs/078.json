@@ -40,7 +40,7 @@
   {
    "heading": "O'lchash sharoitlari",
    "content": [
-    "O'lchashlar anod kuchlanishining standart qiymatlarida, anod toki kamida 2 mA va apparat hujjatlarida ko'rsatilgan filtrlar mavjud bo'lganda o'tkaziladi. Dozimetrik o'lchashlar to'qimaga ekvivalent suvli fantomlar bilan bajariladi, umumiy rentgendiagnostika xonalarida fantom o'lchami 250 x 250 x 150 mm bo'ladi, bunda har bir uskuna turi uchun standart sharoitlar alohida aniqlanadi [1].",
+    "O'lchashlar anod kuchlanishining standart qiymatlarida, anod toki kamida 2 mA va apparat bilan birga keladigan filtrlar mavjud bo'lganda o'tkaziladi. Dozimetrik o'lchashlar to'qimaga ekvivalent suvli fantomlar bilan bajariladi, umumiy rentgendiagnostika xonalarida fantom o'lchami 250 x 250 x 150 mm bo'ladi, bunda har bir uskuna turi uchun standart sharoitlar alohida aniqlanadi [1].",
     "Xodim ish joyida o'lchash apparat yonida 60 x 60 sm maydonlarda bosh, ko'krak, qorin pastki qismi va oyoqlar balandligida, ya'ni 160, 120, 80 va 30 sm atrofida o'tkaziladi. Har bir nuqtada kamida uch marta o'lchanib, o'rtacha qiymat hisoblanadi, himoya vositasiz o'lchash esa ruxsat etilmaydi, shu bilan o'lchash natijalarining takrorlanuvchanligi ta'minlanadi [1]."
    ]
   },
@@ -61,7 +61,7 @@
   {
    "heading": "Himoya vositalarini tekshirish",
    "content": [
-    "Himoya ekranlari, fartuklar, yoqalar va qo'lqoplar kabi ko'chma va yakka himoya vositalarining texnik holati hamda himoya samaradorligi kamida ikki yilda bir marta tekshiriladi. Himoya samaradorligi qo'rg'oshin ekvivalenti bilan ifodalanadi va belgilangan eng kam qiymatlardan past bo'lmasligi kerak, shuningdek tekshiruv natijalari alohida hujjatda qayd etilib, nuqsonli vositalar darhol ishlatishdan chiqariladi [1].",
+    "Himoya ekranlari, fartuklar, yoqalar va qo'lqoplar kabi ko'chma va yakka himoya vositalarining texnik holati hamda himoya samaradorligi kamida ikki yilda bir marta tekshiriladi. Himoya samaradorligi qo'rg'oshin ekvivalenti bilan ifodalanadi va talab etiladigan eng kam qiymatdan past bo'lmasligi kerak, shuningdek tekshiruv natijalari alohida jurnalga yozilib, nuqsonli vositalar darhol ishlatishdan chiqariladi [1].",
     "Rentgen xonasi ishlatilayotgan paytda xodim yakka himoya vositalarisiz bemor yonida bo'lishi mumkin emas, yakka dozimetrsiz ishlash ham taqiqlanadi. Himoya vositalarining soni va turi tekshiruv turiga qarab belgilangan to'plamga muvofiq bo'lishi kerak, bu tartib ish xavfsizligi uchun majburiydir, vositalarning yaroqliligi esa muntazam kuzatiladi va shikastlanganlari almashtiriladi [1]."
    ]
   },
@@ -90,13 +90,13 @@
    "heading": "Aholi himoyasi va nazorat",
    "content": [
     "Aholining nurlanishi uchun yillik samarali doza chegarasi 1 mZv qilib belgilangan, bu qiymat rentgen xonasiga tutash turar joylar uchun doza quvvati normalarini aniqlashda asos bo'ladi. Rentgen xonalarini bolalar muassasalari va turar joy binolarida joylashtirish cheklanadi, qurilishi esa xodimlar hamda aholining qo'shimcha himoyasini ta'minlaydi [1, 2].",
-    "Hodisa yoki avariya, jumladan xodimlarning me'yordan ortiq nurlanishi sodir bo'lganda, xodimlar belgilangan yo'riqnomaga muvofiq harakat qiladi va voqea haqida davlat nazorat organlariga zudlik bilan xabar beriladi. Bunday tartib nurlanish oqibatlarini cheklash va takrorlanishining oldini olishga xizmat qiladi hamda yuzaga kelgan sabablar chuqur tahlil qilinib, takroriy hodisalarning oldi olinadi [1]."
+    "Hodisa yoki avariya, jumladan xodimlarning me'yordan ortiq nurlanishi sodir bo'lganda, xodimlar avariya vaqtidagi harakat tartibiga muvofiq ish tutadi va voqea haqida davlat nazorat organlariga zudlik bilan xabar beriladi. Bunday tartib nurlanish oqibatlarini cheklash va takrorlanishining oldini olishga xizmat qiladi hamda yuzaga kelgan sabablar chuqur tahlil qilinib, takroriy hodisalarning oldi olinadi [1]."
    ]
   },
   {
    "heading": "Xulosa",
    "content": [
-    "Rentgen xonalaridagi radiatsion nazorat doza quvvatini xodim ish joylarida va tutash xonalarda o'lchashni, yakka dozimetriyani, himoya vositalarining samaradorligini tekshirishni, bemorlar dozasini hisobga olishni va natijalarni bayonnoma bilan rasmiylashtirishni birlashtiradi, bu esa xodimlar, bemorlar va aholining xavfsizligini ta'minlaydi va sanitariya organlari nazorati bilan uyg'unlashtiriladi [1, 2]."
+    "Rentgen xonalaridagi radiatsion nazorat doza quvvatini xodim ish joylarida va tutash xonalarda o'lchashni, yakka dozimetriyani, himoya vositalarining samaradorligini tekshirishni, bemorlar dozasini hisobga olishni va natijalarni bayonnoma bilan rasmiylashtirishni birlashtiradi, shu bilan xodimlar, bemorlar va aholining xavfsizligini ta'minlaydi va sanitariya organlari nazorati bilan uyg'unlashtiriladi [1, 2]."
    ]
   }
  ],

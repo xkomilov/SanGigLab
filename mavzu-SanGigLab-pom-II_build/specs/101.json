@@ -1,0 +1,108 @@
+{
+ "number": 101,
+ "title": "101. Kasallanishning asosiy ko'rsatkichlarini hisoblab chiqish, ularning ishonchliligini aniqlash va grafik tasvirini chizish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kasallanish ko'rsatkichlari aholi yoki ishchilar guruhi salomatligini miqdoriy baholash vositasidir. Ular hodisalar sonini muhit kattaligiga nisbatan ifodalab, hududlar, kasblar va davrlarni solishtirish imkonini beradi, ko'rsatkich xatosi va grafik tasviri esa natijaning ishonchliligi va ko'rgazmaliligini ta'minlaydi. Ularni hisoblash va tasvirlash sanitariya statistikasining asosiy vazifalaridan biri hisoblanadi [1, 2].",
+    "Ushbu mavzuda ma'lumot manbalari, intensiv va ekstensiv ko'rsatkichlarni hisoblash, ishchilar kasallanishining asosiy ko'rsatkichlari, ko'rsatkichning o'rtacha xatosi, ishonchlilik chegarasi va grafik tasvir turlari ketma-ket ko'rib chiqiladi. Mavzu hisoblash formulalari bilan birga ularning amaliy qo'llanilishini ham qamrab oladi va natijani jadval hamda diagramma shaklida rasmiylashtirish tartibini bayon etadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ma'lumot manbalari",
+   "content": [
+    "Ishchilar kasallanishi davolash-profilaktika muassasalariga murojaat, tibbiy ko'riklar natijasi va o'lim sabablari bo'yicha o'rganiladi. Mehnat qobiliyatini vaqtincha yo'qotish bilan bog'liq kasallanish kasallik varaqasi asosida rasmiylashtiriladi va 16-VN hisobot shakli yoki shaxsiy hisob materiallari bo'yicha chuqur tahlil qilinadi. Murojaatlar bo'yicha usul qisqa vaqtda dinamikani o'rganishga imkon bergani uchun ko'proq qo'llanadi [2].",
+    "Tibbiy ko'riklar natijasi ma'lumotni kengaytiradi, chunki ular umumiy kasallanish bilan birga kasb kasalliklarini ham o'rganishga imkon beradi. Davriy ko'rik dalolatnomasida ko'rikdan o'tganlar, kasb kasalligiga shubha qilinganlar va boshqa ishga o'tkazilishi zarur xodimlar soni ko'rsatiladi, bu qiymatlar ko'rsatkichlar hisobining asosi bo'ladi. Ular tahlilda umumiy kasallanish va kasb kasalligini ajratadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Nisbiy ko'rsatkichlar va muhit tushunchasi",
+   "content": [
+    "Ijtimoiy-gigiyenik tadqiqotlarda muhit sifatida odatda aholi yoki uning yosh, jins va kasb bo'yicha guruhlari olinadi, hodisa deb esa shu muhitdan kelib chiqqan voqea tushuniladi. Masalan, aholi orasidagi tug'ilish va o'lim holatlari hodisa hisoblanadi. Kasallanish holati shu guruhda ro'yxatga olingan kasallik bo'lib, uning kattaligiga nisbatan solishtiriladi [1].",
+    "Kasallanishni baholashda hodisalarning mutlaq soni yetarli emas, chunki turli kattalikdagi guruhlarni faqat nisbiy ko'rsatkichlar solishtirishga imkon beradi. Shu sababli hisob muhit kattaligini aniqlashdan boshlanadi va keyin intensiv, ekstensiv yoki alohida ko'rsatkich tanlanadi. Tadqiqot maqsadiga qarab intensiv ko'rsatkich tarqalishni, ekstensiv ko'rsatkich tarkibni, aloqadorlik ko'rsatkichi esa ta'minlanganlikni ifodalaydi [1]."
+   ]
+  },
+  {
+   "heading": "Intensiv ko'rsatkichni hisoblash",
+   "content": [
+    "Intensiv ko'rsatkich hodisaning muhitda tarqalish darajasini ko'rsatadi. Hodisalar soni asosga (100, 1000, 10 000 yoki 100 000) ko'paytirilib, muhit kattaligiga bo'linadi, natija mos ravishda foiz, promille, prodetsimille yoki prosantimille bilan ifodalanadi. Hisoblash asosining tanlanishi hodisaning kattaligiga bog'liq bo'lib, kam uchraydigan hodisalar uchun katta asos olinadi [1].",
+    "Umumiy kasallanish va o'lim aholining har 1000 nafariga, vaqtincha mehnatga layoqatsizlik esa har 100 ishchiga hisoblanadi. Masalan, 50 000 aholida bir yilda 350 o'lim bo'lsa, ko'rsatkich 350 × 1000 / 50 000 = 7 promilleni tashkil etadi. Umumiy ko'rsatkich butun aholiga, xususiy ko'rsatkich yosh, jins yoki ish staji guruhiga hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Ekstensiv ko'rsatkichni hisoblash",
+   "content": [
+    "Ekstensiv ko'rsatkich qismning butunga nisbatini yoki butunning qismlarga taqsimlanishini ko'rsatadi va odatda foizda hisoblanadi. Hisoblash uchun butun 100 deb olinadi, uning qismlari esa noma'lum X sifatida proporsiya bilan topiladi. Ulushlar yig'indisi 100 foizga teng bo'lishi hisobning to'g'riligini ko'rsatadi va jadvalda jami qiymat bilan birga keltiriladi [1].",
+    "Bunday ko'rsatkich kasalliklar tuzilishini, masalan umumiy kasallanishda ayrim nozologik guruhlarning ulushini ifodalaydi. Ekstensiv ko'rsatkich hodisaning tarqalish darajasini ko'rsatmaydi, shu sababli u intensiv ko'rsatkich o'rnini bosmaydi va faqat tarkibni tahlil qilishda qo'llanadi. Masalan, bir yoshli bolalar o'limi sabablari tuzilmasida har bir sababning ulushi alohida foizda hisoblanadi [1]."
+   ]
+  },
+  {
+   "heading": "Ishchilar kasallanishining asosiy ko'rsatkichlari",
+   "content": [
+    "Ishchilar kasallanishi to'rt asosiy ko'rsatkich bilan baholanadi: har 100 ishchiga to'g'ri keladigan kasallanish holatlari, har 100 ishchiga to'g'ri keladigan mehnatga layoqatsizlik kunlari, bitta kasallanish holatining o'rtacha davomiyligi va kasalliklar tarkibi foizda. Bu ko'rsatkichlar korxona va sexlar kesimida alohida hisoblanib, ishchilarning sog'lig'i va mehnat sharoiti orasidagi bog'liqlikni ko'rsatadi [2].",
+    "Olingan natijalar jadvalga solinadi, oldingi davr ma'lumotlari bilan taqqoslanadi va Ye.L. Notkin shkalasi bo'yicha baholanadi, so'ngra mehnat sharoiti bilan solishtirilib, mehnat sharoitlari bilan vaqtincha mehnatga layoqatsizlik orasida sabab-oqibat bog'liqlik bor-yo'qligi haqida xulosa beriladi. Shkala kasallanish darajasini juda yuqoridan juda pastgacha bo'lgan guruhlarga ajratadi va ko'rsatkichlarni baholashni osonlashtiradi [2]."
+   ]
+  },
+  {
+   "heading": "Ko'rsatkichning o'rtacha xatosi",
+   "content": [
+    "Tanlama kuzatuvdan olingan nisbiy ko'rsatkich butun to'plam qiymatidan farq qilishi mumkin, shu sababli uning ishonchliligi o'rtacha xato bilan baholanadi. Nisbiy ko'rsatkichning o'rtacha xatosi m = √(P·q / n) formulasi bilan topiladi, bunda P ko'rsatkich, n kuzatuvlar soni. Xato qancha kichik bo'lsa, ko'rsatkich haqiqatga shuncha yaqin bo'ladi [1].",
+    "Ko'rsatkich foizda berilsa q = 100 − P, promillada berilsa q = 1000 − P bo'ladi. Kuzatuvlar soni 30 dan kam bo'lsa, formulaga qo'shimcha tuzatma kiritiladi. Kuzatuv soni oshgan sari xato kamayadi, shuning uchun kichik guruhlar bo'yicha hisoblangan ko'rsatkichlar kamroq ishonchli bo'ladi. Shu sababli kuzatuv soni yetarli bo'lishi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Ishonchlilik chegarasini aniqlash",
+   "content": [
+    "Ko'rsatkichning butun to'plamdagi qiymati P ± t·m chegarasida bo'ladi, bunda t ishonchlilik mezoni. Sanitariya statistikasida t = 1 bo'lsa ishonchlilik 68,3 foiz, t = 2 bo'lsa 95,0 foiz, t = 3 bo'lsa 99,0 foiz hisoblanadi. Chegara ko'rsatkichdan ikki o'rtacha xatoni ayirish va unga qo'shish bilan topiladi [1].",
+    "Tibbiy va biologik tadqiqotlarda t = 2, ya'ni 95 foizli aniqlik yetarli hisoblanadi. Masalan, 520 bolani ko'rikdan o'tkazishda 26 tasida surunkali tonzillit topilsa, P = 26/520 × 100 = 5,0 foiz, m = √(5,0 × 95 / 520) ≈ 0,95, chegara 5 ± 2 × 0,95, ya'ni 3,1 dan 6,9 foizgacha bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Ko'rsatkichlar farqining ishonchliligi",
+   "content": [
+    "Ikki guruh yoki ikki davr ko'rsatkichlari taqqoslanganda ularning farqi tasodifiy emasligi tekshiriladi. Farq 95 foiz va undan yuqori ehtimollik bilan ishonchli bo'lsa, u omil ta'sirini ko'rsatadi va xulosa uchun asos bo'ladi. Farq ishonchli bo'lsa, tafovut tasodif bilan emas, omillar ta'siri bilan izohlanadi va tadbirlar shunga mos rejalashtiriladi [2].",
+    "Kasallanishga u yoki bu omilning ta'sir ulushini va ahamiyatini miqdoriy aniqlash uchun murakkabroq matematik-statistik usullar, xususan xi-kvadrat va dispersion tahlil qo'llanadi. Ishonchsiz farq bo'yicha mehnat sharoiti bilan kasallanish orasida aloqa borligi haqida qat'iy xulosa chiqarilmaydi. Shu sababli kichik kuzatuvlar bo'yicha topilgan farqlar ehtiyotkorlik bilan talqin qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Grafik tasvirning vazifasi va turlari",
+   "content": [
+    "Jadvalda berilgan qiymatlar tahlil etilayotgan hodisani har doim yaqqol ko'rsatmaydi, shu sababli natijalarni ko'rgazmali qilish uchun grafik tasvirlar qo'llanadi. Ular diagramma, kartogramma va kartodiagramma shaklida bo'lib, sanitariya statistikasida eng ko'p diagrammalar ishlatiladi. Diagramma qiymatlarni tez ko'rish, taqqoslash va tahlil qilish imkonini beradi, shu bois u ilmiy tahlilni osonlashtiradi [1, 2].",
+    "Diagrammalar chiziqli, ustunli, sektorli, radial va figurali turlarga bo'linadi. Kasallanish ma'lumotlarini ko'rsatishda chiziqli, ustunli va aylanali diagrammalardan foydalaniladi, biroq barcha ko'rsatkichlarning qiymati va ishonchliligi jadvalda to'liqroq aks etadi. Kartogramma va kartodiagramma hodisaning hududlar bo'yicha o'zgarishini geografik yoki sxematik xaritada rang yoki shtrixlar bilan ko'rsatadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Chiziqli diagramma",
+   "content": [
+    "Chiziqli diagramma hodisaning vaqt davomidagi dinamikasini ko'rsatadi. Absissa o'qida yillar yoki oylar, ordinata o'qida kasallanish ko'rsatkichi belgilanadi, har bir vaqtga mos nuqtalar belgilab, ular o'zaro tutashtiriladi. Bunday diagramma kasallanishning vaqt davomida ortishi yoki kamayishini ko'rsatadi, ikki hodisaning o'zaro bog'liqligini tasvirlashda ham qo'llanadi. Absissa o'qida vaqt belgilanadi [1].",
+    "Diagramma tuzishda ma'lumotlar chapdan o'ngga va pastdan yuqoriga joylashtiriladi, nol nuqtasi imkon qadar ko'rsatiladi, o'qlar qalinroq chiziladi, shkala bo'linmalari chap va pastki tomonda joylashadi. Diagramma nomi to'liq va aniq yoziladi, kuzatuvlarga mos nuqtalar albatta belgilanadi. Bir xil hodisalarni solishtirishda chiziqlar rangi yoki qalinligi bilan farqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Ustunli, sektorli va radial diagrammalar",
+   "content": [
+    "Ustunli diagramma hodisa dinamikasini emas, uning ma'lum vaqt oralig'ida yoki hududlardagi kattaligini solishtirish uchun qo'llanadi. Sektorli diagramma aylana yoki lenta shaklida bo'lib, odatda ekstensiv ko'rsatkichda ifodalangan kasalliklar tarkibini ko'rsatadi. Ustunlar to'g'ri burchakli bo'lib, ularning balandligi yoki uzunligi ko'rsatkich kattaligiga mutanosib bo'ladi, aylana sektorlari esa butunning qismlarini bildiradi [1].",
+    "Radial diagramma kasallanish ko'rsatkichining yil mavsumi bo'yicha o'zgarishini tasvirlaydi. Aylana oylar soniga qarab 12 bo'lakka bo'linadi, aylana radiusi yillik o'rtacha kattalikka teng olinadi va oylik ko'rsatkich o'rtachadan yuqori bo'lsa radius tashqariga davom ettiriladi. Nuqtalar soat strelkasi yo'nalishida belgilanib, siniq chiziq bilan tutashtiriladi va mavsumiylik aniq ko'rinadi [1]."
+   ]
+  },
+  {
+   "heading": "Hisoblash va tasvirlash tartibi",
+   "content": [
+    "Hisoblash ketma-ketligi quyidagicha: birlamchi ma'lumotlar yig'iladi, muhit kattaligi aniqlanadi, intensiv va ekstensiv ko'rsatkichlar hisoblanadi, har bir ko'rsatkich uchun o'rtacha xato va ishonchlilik chegarasi topiladi. Natijalar jadvalga kiritilib, so'ng grafik tuziladi. Har bir bosqich natijasi jadvalga kiritiladi va keyingi bosqich uchun asos bo'ladi, hisobda xatolik bo'lsa tuzatiladi [1, 2].",
+    "Olingan natijalar oldingi davr ma'lumotlari bilan taqqoslanadi va mehnat sharoitiga bog'lanadi. Xulosada ko'rsatkichlar darajasi, farqlarning ishonchliligi va kasallanishni kamaytirishga qaratilgan sog'lomlashtirish tadbirlari ko'rsatiladi, davriy ko'rik guruhlari D1, D2, D3 bo'yicha dinamik kuzatuv rejalashtiriladi. Shu tariqa kasallanish tahlili korxonada profilaktik va boshqaruv qarorlari uchun ilmiy asos beradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Kasallanishning asosiy ko'rsatkichlari muhit kattaligiga nisbatan intensiv va ekstensiv usullarda hisoblanadi, ishonchliligi esa o'rtacha xato va t = 2 mezonida 95 foizli chegara bilan baholanadi. Natija chiziqli, ustunli, sektorli yoki radial diagrammada ko'rsatiladi va oldingi davr hamda mehnat sharoiti bilan solishtiriladi. Bu tahlil profilaktika tadbirlarini asoslaydi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "Iskandarov T.I., Mamatqulov B. Sanitariya-statistik va ijtimoiy-gigiyenik tadqiqot uslublari. Toshkent: Guzal K LTD firmasi. xayrullokomilov.uz/kutubxona, material ID 2347, 1994.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. Toshkent, 2009. xayrullokomilov.uz/kutubxona, material ID 1309.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2012-yil 10-iyuldagi 200-son buyrug'i bilan tasdiqlangan Xodimlarni tibbiy ko'rikdan o'tkazish tartibi to'g'risidagi nizom (Adliya vazirligida 2012-yil 29-avgustda 2387-son bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 2745, 2012."
+ ]
+}
