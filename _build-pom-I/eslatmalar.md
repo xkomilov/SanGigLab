@@ -1,2 +1,3 @@
 - 001: "non qo'shilgan tegishli mahsulot uchun 36 soat" me'yori shubhali (manba SanQvaN jadvali bilan solishtirish kerak: panirovka qilingan yarim tayyor mahsulot va non qo'shilgan qiyma kotlet aralashgan bo'lishi mumkin); 48/36 soat raqamlari savolga olinmadi.
+- 008: matnda bayonnomada huquqlar MJtKning 294-moddasi bo'yicha tushuntiriladi deyilgan, adabiyotlarda esa 279–282-moddalar ko'rsatilgan; modda raqamini kodeksning amaldagi tahriri bilan solishtirish kerak.
 - 020: matnda himoya vositalarini tekshirish davriyligi ikki xil (80-band: kamida yiliga bir marta; 128-band: kamida ikki yilda bir marta); matn ularni alohida vazifa deb izohlaydi, asl hujjat bilan solishtirish tavsiya etiladi.

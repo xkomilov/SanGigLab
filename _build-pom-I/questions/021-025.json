@@ -1,0 +1,562 @@
+{
+ "021": [
+  {
+   "q": "Yopiq manbadagi radioaktiv moddaning himoyalanganligi nimani istisno qilmaydi?",
+   "c": "Manbadan tashqi nurlanish chiqishini",
+   "w": [
+    "Manbaning hisob qaydlarida turishini",
+    "Xodimlar dozasining kamayishini",
+    "Kapsulaning butun saqlanishini"
+   ],
+   "x": "«Bu xususiyat manbadan tashqi nurlanish chiqishini istisno qilmaydi»"
+  },
+  {
+   "q": "Ionlashtiruvchi nurlanish manbalari bilan ishlashga tegishli sanitariya-epidemiologik xulosa pasporti qaysi shaklda hisobga olinadi?",
+   "c": "279-shaklda",
+   "w": [
+    "319-shaklda",
+    "356-shaklda",
+    "358-shaklda"
+   ],
+   "x": "«Ionlashtiruvchi nurlanish manbalari bilan ishlashga tegishli sanitariya-epidemiologik xulosa pasporti 279-shaklda hisobga olinadi.»"
+  },
+  {
+   "q": "Ro'yxatda eski uskuna saqlanib qolsa, qanday xatolik yuzaga keladi?",
+   "c": "Amalda ishlayotgan manba soni noto'g'ri chiqadi",
+   "w": [
+    "Xodimning individual dozasi noto'g'ri hisoblanadi",
+    "Manba germetikligi bayonnomasi bekor hisoblanadi",
+    "Asbobning kalibrlash diapazoni o'zgarib qoladi"
+   ],
+   "x": "«Ro'yxatda eski uskuna saqlanib qolsa, amalda ishlayotgan manbalar soni noto'g'ri chiqadi.»"
+  },
+  {
+   "q": "Uskuna saqlanib, uning tarkibidagi manba almashtirilgan bo'lsa, nimalar solishtiriladi?",
+   "c": "Almashtirish dalolatnomasi va hisob qaydlaridagi yangilanishlar",
+   "w": [
+    "Tashqi korpusning holati va asbobning zavod raqamidagi yozuvlar",
+    "Xodimning individual dozasi va oldingi davr ko'rsatkichi",
+    "Xona sxemasi va o'lchov nuqtalarining belgilari"
+   ],
+   "x": "«Bunday vaziyatda almashtirish dalolatnomasi va hisob qaydlaridagi yangilanishlar solishtiriladi.»"
+  },
+  {
+   "q": "Yopiq manbaning tashqi korpusi yaxshi ko'rinishi nimani bildirmaydi?",
+   "c": "Ichki kapsula butunligi bo'yicha maxsus sinov o'tkazilganini",
+   "w": [
+    "Uskunaning individual belgisi hisob hujjatlarida yozib qo'yilganini",
+    "Manba saqlanayotgan joyga kirish huquqi belgilanganini",
+    "Xodimning o'qitilganligi haqida yozuv mavjud ekanini"
+   ],
+   "x": "«Tashqi korpus yaxshi ko'rinayotgani ichki kapsula butunligi bo'yicha maxsus sinov o'tkazilganini bildirmaydi»"
+  },
+  {
+   "q": "Yopiq manbaning shikastlanish ehtimoli aniqlansa, qanday yo'l tutiladi?",
+   "c": "Ish to'xtatilib, mas'ul mutaxassis xabardor qilinadi",
+   "w": [
+    "Himoya blokini ochib, kapsula butunligi tekshiriladi",
+    "Qurilma me'yordan tashqari rejimga o'tkazib sinaladi",
+    "Tekshiruv yakunlanguncha ish odatdagi tartibda bajariladi"
+   ],
+   "x": "«Shikastlanish ehtimoli, hisobdagi tafovut yoki noodatiy ko'rsatkich aniqlansa, ish to'xtatilib, radiatsiyaviy xavfsizlik uchun mas'ul mutaxassis xabardor qilinadi.»"
+  },
+  {
+   "q": "Qanday holatda xodimdagi past doza ko'rsatkichi himoya samaradorligini isbotlamaydi?",
+   "c": "Dozimetr ish vaqtida taqilmagan bo'lsa",
+   "w": [
+    "Tekshiruvlar soni oldingi davrdan oshgan bo'lsa",
+    "Muolaja turi va ish vaqti o'zgarmagan bo'lsa",
+    "Asbobning metrologik hujjatlari mavjud bo'lsa"
+   ],
+   "x": "«Past ko'rsatkich dozimetr ish vaqtida taqilmagan bo'lsa, himoya samaradorligini isbotlamaydi.»"
+  },
+  {
+   "q": "Bir xodimning ishi boshqasiga o'tkazilsa, qanday holat yuz berishi mumkin?",
+   "c": "Xodim dozasi tushsa ham, yig'indi doza kamaymasligi mumkin",
+   "w": [
+    "Yig'indi doza kamayib, xodim dozasi o'zgarmay qolishi mumkin",
+    "Jamoa bo'yicha nurlanishni alohida o'rganish shart bo'lmaydi",
+    "Dozimetrni taqish tartibini tekshirish talab etilmay qoladi"
+   ],
+   "x": "«Bir xodimning ishini boshqasiga o'tkazish birinchi xodim dozasini tushirishi mumkin, ammo barcha xodimlar olgan yig'indi doza kamaymasligi mumkin.»"
+  },
+  {
+   "q": "Sanitariya tekshiruvi o'tkazilganligi qaysi shakldagi dalolatnoma bilan bog'lanadi?",
+   "c": "319-shakldagi dalolatnoma",
+   "w": [
+    "279-shaklda hisobga olinadigan",
+    "356-shakldagi dozimetrik",
+    "358-shakldagi radiometrik"
+   ],
+   "x": "«Sanitariya tekshiruvi o'tkazilganligi 319-shakldagi dalolatnoma bilan bog'lanadi.»"
+  },
+  {
+   "q": "Tekshiruv kuni germetiklik sinovi bayonnomasi taqdim etilmasa, nima qayd etiladi?",
+   "c": "Hujjat ko'rsatilmagani",
+   "w": [
+    "Kapsula nuqsonli ekani",
+    "Manba germetik ekani",
+    "Xavfsizlik ta'minlangani"
+   ],
+   "x": "«Tekshiruv kuni germetiklik sinovi bayonnomasi taqdim etilmagan bo'lsa, hujjat ko'rsatilmagani qayd etiladi.»"
+  },
+  {
+   "q": "Nazorat o'lchovlarida odatdagi ko'rsatkichdan keskin chetlanish aniqlansa, avval nimalar qayta ko'riladi?",
+   "c": "Asbob, sharoit va yozuvlar",
+   "w": [
+    "Ruxsat hujjati va xulosa pasporti",
+    "Manba toifasi va mas'ul xodim",
+    "Xona sxemasi va kirish huquqi"
+   ],
+   "x": "«Nazorat o'lchovlarida odatdagi ko'rsatkichdan keskin chetlanish aniqlansa, avval asbob, sharoit va yozuvlar qayta ko'riladi.»"
+  }
+ ],
+ "022": [
+  {
+   "q": "Bitta dozimetr navbat bilan bir necha xodimga berilsa, qanday muammo yuzaga keladi?",
+   "c": "Yig'ilgan ko'rsatkichni aniq shaxsga tegishli deb bo'lmaydi",
+   "w": [
+    "Asbobning energiya diapazonini tekshirib bo'lmay qoladi",
+    "Impulslar sonini doza quvvatiga bog'lash imkoni yo'qoladi",
+    "Kameraning harorat va bosim tuzatishi ikki marta kiritiladi"
+   ],
+   "x": "«Bitta dozimetr navbat bilan bir necha xodimga berilsa, yig'ilgan ko'rsatkichni aniq shaxsga tegishli deb bo'lmaydi.»"
+  },
+  {
+   "q": "Ionizatsion kamerada yig'ilgan zaryad yoki tok kerakli fizik kattalikka nima yordamida bog'lanadi?",
+   "c": "Kalibrlash koeffitsiyenti yordamida",
+   "w": [
+    "Fonni avtomatik ayirish yordamida",
+    "Ichki sinov va nolni tekshirish yordamida",
+    "Xodimga biriktirilgan dozimetr belgisi yordamida"
+   ],
+   "x": "«Yig'ilgan zaryad yoki tok kalibrlash koeffitsiyenti yordamida kerakli fizik kattalikka bog'lanadi.»"
+  },
+  {
+   "q": "Atmosfera bilan tutashuvchi kamerada havoning zichligi nimalarga bog'liq?",
+   "c": "Harorat va bosimga",
+   "w": [
+    "Batareya holati va ekranga",
+    "O'lchash vaqti va davomiylikka",
+    "Fon va impulslar tezligiga"
+   ],
+   "x": "«Atmosfera bilan tutashuvchi kamerada havoning zichligi harorat va bosimga bog'liq.»"
+  },
+  {
+   "q": "Geiger–Myuller hisoblagichida impuls tezligi bilan doza quvvati o'rtasidagi bog'lanish nimalarga bog'liq?",
+   "c": "Detektorning energiyaga javobi va kalibrlanishiga",
+   "w": [
+    "Detektorning tashqi korpusi va batareya holatiga",
+    "Xodimning qaydi va dozimetrning kuzatuv davriga",
+    "Xona sxemasi va nazorat nuqtasining belgisiga"
+   ],
+   "x": "«Impuls tezligi bilan doza quvvati o'rtasidagi bog'lanish detektorning energiyaga javobi va kalibrlanishiga bog'liq.»"
+  },
+  {
+   "q": "Uzluksiz maydon uchun mo'ljallangan asbob impulsli maydonda ishlatilsa, nima bo'lishi mumkin?",
+   "c": "To'g'ri natija bermasligi mumkin",
+   "w": [
+    "Yig'indi qiymatni o'zi o'chirishi mumkin",
+    "Fonni har doim avtomatik ayirishi mumkin",
+    "Kalibrlash talabi bekor bo'lishi mumkin"
+   ],
+   "x": "«Uzluksiz maydon uchun mo'ljallangan asbob impulsli maydonda to'g'ri natija bermasligi mumkin.»"
+  },
+  {
+   "q": "Asbob o'lchash diapazoni oshgani haqida signal bersa, xodim qanday yo'l tutadi?",
+   "c": "Xavfsizlik tartibiga rioya qilib, mas'ul shaxsga murojaat etadi",
+   "w": [
+    "Signalni oddiy sonli natija sifatida bayonnomaga yozib qo'yadi",
+    "Impulslar sonini mikrozivertga tenglashtirib hisoblab chiqadi",
+    "Oldingi o'lchovdan qolgan yig'indi qiymatni natija deb oladi"
+   ],
+   "x": "«Bunday vaziyatda xodim tasdiqlangan xavfsizlik tartibiga rioya qiladi va mas'ul shaxsga murojaat etadi»"
+  },
+  {
+   "q": "Doza quvvati 12 µSv/soat bo'lgan shartli maydonda o'n daqiqada qancha doza yig'iladi?",
+   "c": "2 µSv yig'iladi",
+   "w": [
+    "1 µSv yig'iladi",
+    "6 µSv yig'iladi",
+    "3 µSv yig'iladi"
+   ],
+   "x": "«O'n daqiqa soatning oltidan biriga teng, shuning uchun shu vaqt ichida 2 µSv yig'iladi.»"
+  },
+  {
+   "q": "Xodim 15 daqiqa 8 µSv/soat va 30 daqiqa 2 µSv/soat maydonda tursa, shartli yig'indi doza qancha bo'ladi?",
+   "c": "Yig'indi 3 µSv",
+   "w": [
+    "Yig'indi 10 µSv",
+    "Yig'indi 5 µSv",
+    "Yig'indi 2 µSv"
+   ],
+   "x": "«Bir xil kattalik bo'yicha shartli yig'indi 3 µSv ga teng»"
+  },
+  {
+   "q": "Nazorat nuqtasida fon o'zgarsa, bunga qaysi holat sabab bo'lishi mumkin?",
+   "c": "Asbob nosozligi, joy almashishi yoki boshqa manba",
+   "w": [
+    "Bayonnoma shakli, hujjat raqami yoki tekshiruv sanasi",
+    "Dozimetr belgisi, xodim qaydi yoki kuzatuv davri",
+    "Saqlash joyi, butunlik qaydi yoki o'chirish tartibi"
+   ],
+   "x": "«Fon o'zgarsa, bunga asbob nosozligi, joy almashishi yoki yaqin atrofdagi boshqa manba sabab bo'lishi mumkin.»"
+  },
+  {
+   "q": "Ifloslanish ehtimoli bo'lgan hududda ishlatilgan asbobni umumiy saqlash joyiga olib chiqishdan avval nima qilinadi?",
+   "c": "Belgilangan radiatsion nazorat o'tkaziladi",
+   "w": [
+    "Kalibrlash koeffitsiyenti qayta hisoblanadi",
+    "Yig'indi qiymat yangi natijaga qo'shib yoziladi",
+    "Dozimetr boshqa xodimga biriktirib qo'yiladi"
+   ],
+   "x": "«Ifloslanish ehtimoli bo'lgan hududda ishlatilgan asbobni umumiy saqlash joyiga olib chiqishdan avval belgilangan radiatsion nazorat o'tkaziladi»"
+  },
+  {
+   "q": "Dozimetriyada 360-shakl nimaga mo'ljallangan?",
+   "c": "Dozimetrik o'lchovlarni hisobga olishga",
+   "w": [
+    "Dozimetrik o'lchov bayonnomasini rasmiylashtirishga",
+    "Asbobning metrologik hujjatlarini saqlashga",
+    "Ishlatilgan detektor turini va raqamini belgilashga"
+   ],
+   "x": "«Dozimetrik o'lchovlarni hisobga olish uchun 360-shakl va dozimetrik o'lchov bayonnomasi uchun 356-shakl ajratilgan.»"
+  }
+ ],
+ "023": [
+  {
+   "q": "Ekspozitsion doza foton nurlanishining qaysi xususiyatini ifodalaydi?",
+   "c": "Havoda ionlanish hosil qilish xususiyatini",
+   "w": [
+    "To'qimada yutilgan energiya ulushini",
+    "Teridagi radioaktiv ifloslanish darajasini",
+    "Zaryadli zarrachaga uzatilgan kinetik energiyani"
+   ],
+   "x": "«Ekspozitsion doza foton nurlanishining havoda ionlanish hosil qilish xususiyatini ifodalaydi.»"
+  },
+  {
+   "q": "Ekspozitsion dozaning SI birligi qaysi?",
+   "c": "Kulon taqsim kilogramm",
+   "w": [
+    "Joul taqsim kilogramm massa",
+    "Joul taqsim kulon birligi",
+    "Grey birligi"
+   ],
+   "x": "«SI birligi kulon taqsim kilogramm, ya'ni C/kg»"
+  },
+  {
+   "q": "Ta'rifda nima uchun ikkala ishoradagi zaryad modullari qo'shilmaydi?",
+   "c": "Bir xil ionlanish hodisasi ikki marta hisobga olinib qoladi",
+   "w": [
+    "Zaryadlar o'zaro kompensatsiya bo'lib, natija yo'qolib qoladi",
+    "Havo massasi kilogrammga noto'g'ri o'tkazilgan bo'lib qoladi",
+    "Asbobning kalibrlash sharoiti tekshirilmay qoladi"
+   ],
+   "x": "«Ikkala ishoradagi zaryad modullarini qo'shish bir xil ionlanish hodisasini ikki marta hisobga olishga olib keladi.»"
+  },
+  {
+   "q": "Havoning 0,002 kg massasida bir ishorali zaryad 5,16 × 10⁻¹⁰ C bo'lsa, ekspozitsion doza qancha bo'ladi?",
+   "c": "2,58 × 10⁻⁷ C/kg hosil bo'ladi",
+   "w": [
+    "2,58 × 10⁻⁴ C/kg hosil bo'ladi",
+    "5,16 × 10⁻⁷ C/kg hosil bo'ladi",
+    "1,29 × 10⁻⁴ C/kg hosil bo'ladi"
+   ],
+   "x": "«Zaryadni massaga bo'lganda 2,58 × 10⁻⁷ C/kg hosil bo'ladi.»"
+  },
+  {
+   "q": "Bir rentgen SI birligida qanchaga teng?",
+   "c": "2,58 × 10⁻⁴ C/kg ga teng",
+   "w": [
+    "2,58 × 10⁻⁷ C/kg ga teng",
+    "5,16 × 10⁻⁴ C/kg ga teng",
+    "5,16 × 10⁻¹⁰ C/kg ga teng"
+   ],
+   "x": "«Bir rentgen aniq 2,58 × 10⁻⁴ C/kg ga teng.»"
+  },
+  {
+   "q": "Asbob allaqachon yig'indi dozani bergan bo'lsa, qaysi amalni bajarish mumkin emas?",
+   "c": "Uni vaqtga qayta ko'paytirishni",
+   "w": [
+    "Uni C/kg birligiga o'tkazishni",
+    "Uni dastlabki birlik bilan yozishni",
+    "Uni teskari hisob bilan tekshirishni"
+   ],
+   "x": "«Asbob allaqachon yig'indi dozani bergan bo'lsa, uni vaqtga qayta ko'paytirish mumkin emas»"
+  },
+  {
+   "q": "Doimiy 6 mR/soat ko'rsatkich 20 daqiqa davom etsa, yig'indi ekspozitsiya qancha bo'ladi?",
+   "c": "Yig'indi 2 mR",
+   "w": [
+    "Yig'indi 6 mR",
+    "Yig'indi 3 mR",
+    "Yig'indi 20 mR"
+   ],
+   "x": "«Yig'indi 6 × 20 / 60 = 2 mR, ya'ni 5,16 × 10⁻⁷ C/kg.»"
+  },
+  {
+   "q": "Ekspozitsion dozadan farqli ravishda kerma nimaning massa birligiga nisbatini bildiradi?",
+   "c": "Zaryadli zarrachalarga uzatilgan boshlang'ich kinetik energiyaning",
+   "w": [
+    "Havoda hosil bo'lgan bir ishorali ionlar umumiy zaryadi modulining",
+    "Ionizatsion kamerada yig'ilgan tok va zaryad oqish tokining",
+    "Teridagi radioaktiv ifloslanish va neytron maydoni ko'rsatkichining"
+   ],
+   "x": "«Kerma zaryadsiz nurlanish ta'sirida modda ichida ajralgan zaryadli zarrachalarga uzatilgan boshlang'ich kinetik energiyaning massa birligiga nisbatini bildiradi.»"
+  },
+  {
+   "q": "Nima sababdan rentgen sonini o'zgartirmasdan zivert birligida qayta yozish mumkin emas?",
+   "c": "Havodagi ionlanish a'zolar yutgan energiyani bevosita ko'rsatmaydi",
+   "w": [
+    "Rentgen bilan zivert orasida vaqt birliklari muvofiqlashtirilmagan",
+    "Asbobning oqish toki va fon hisobga olinmaydi",
+    "Zaryad va massa nisbati faqat bir jinsli maydonda topiladi"
+   ],
+   "x": "«Havoda ionlanishni aniqlash odam a'zolarining yutgan energiyasini bevosita ko'rsatmaydi.»"
+  },
+  {
+   "q": "Hisobning ichki mosligi nimani isbotlamaydi?",
+   "c": "O'lchash vositasi to'g'ri kalibrlanganini",
+   "w": [
+    "Massa birligi kilogrammga o'tkazilganini",
+    "Daraja ko'rsatkichi to'g'ri yozilganini",
+    "Teskari hisob dastlabki zaryadni qaytarganini"
+   ],
+   "x": "«Hisobning ichki mosligi o'lchash vositasi to'g'ri kalibrlanganini isbotlamaydi»"
+  },
+  {
+   "q": "Eski va yangi asbob ko'rsatkichlarini taqqoslash boshlanishida nima aniqlanadi?",
+   "c": "Har ikki asbobning kalibrlash kattaligi",
+   "w": [
+    "Har ikki asbobning zaryad oqish toki",
+    "Ikki sonning to'g'ridan-to'g'ri ayirmasi",
+    "Ikki sonning foizli farq qiymati"
+   ],
+   "x": "«Taqqoslash boshlanishida har ikki asbobning kalibrlash kattaligi aniqlanadi.»"
+  }
+ ],
+ "024": [
+  {
+   "q": "O'tkazilgan radiometrik o'lchov bayonnomasi uchun qaysi shakl ajratilgan?",
+   "c": "358-shakl",
+   "w": [
+    "355-shakl",
+    "356-shakl",
+    "359-shakl"
+   ],
+   "x": "«Radiometrik o'lchovlarni hisobga olish uchun 355-shakl, o'tkazilgan radiometrik o'lchov bayonnomasi uchun 358-shakl ajratilgan.»"
+  },
+  {
+   "q": "Oziq-ovqat namunalarida spektrometrik o'lchovlarni hisobga olish uchun qaysi shakl ko'zda tutilgan?",
+   "c": "353-shakl spektrometrik",
+   "w": [
+    "357-shakl dalolatnomasi",
+    "360-shakl dozimetrik",
+    "359-shakl bayonnomasi"
+   ],
+   "x": "«Oziq-ovqat namunalarida spektrometrik o'lchovlarni hisobga olish uchun 353-shakl ko'zda tutilgan.»"
+  },
+  {
+   "q": "Rentgen nurlaridan saqlanish vositalarini tekshirish bayonnomasi qaysi shaklda yuritiladi?",
+   "c": "359-shaklda",
+   "w": [
+    "357-shaklda",
+    "356-shaklda",
+    "358-shaklda"
+   ],
+   "x": "«rentgen nurlaridan saqlanish vositalarini tekshirish bayonnomasi uchun 359-shakl ajratilgan.»"
+  },
+  {
+   "q": "Bayonnomada laboratoriyaning yuridik manzilidan tashqari qaysi ma'lumot alohida ko'rsatiladi?",
+   "c": "O'lchash joyi",
+   "w": [
+    "Yillik doza chegarasi",
+    "Takroriy qiymatlar orasidagi farq",
+    "Qamrov koeffitsiyenti"
+   ],
+   "x": "«O'lchash joyi alohida ko'rsatiladi»"
+  },
+  {
+   "q": "Avtomatik tuzatilgan ko'rsatkichga koeffitsiyent qayta qo'llansa, qanday oqibat bo'lishi mumkin?",
+   "c": "Natija sun'iy o'zgarib ketadi",
+   "w": [
+    "Noaniqlik kengaytirilgan qiymatga aylanadi",
+    "Nuqta belgisi sxemaga mos kelmaydi",
+    "Asbobning individual raqami o'zgaradi"
+   ],
+   "x": "«Avtomatik tarzda tuzatilgan ko'rsatkichga xodim shu koeffitsiyentni qayta qo'llashi natijani sun'iy o'zgartirishi mumkin»"
+  },
+  {
+   "q": "Bir nuqtada 0,12, 0,14 va 0,13 µSv/soat olingan bo'lsa, ruxsat etilgan o'rtachalashda natija qancha?",
+   "c": "0,13 µSv/soat",
+   "w": [
+    "0,39 µSv/soat",
+    "0,12 µSv/soat",
+    "0,14 µSv/soat"
+   ],
+   "x": "«ularning yig'indisi 0,39 ni uchga bo'lish orqali 0,13 µSv/soat olinadi»"
+  },
+  {
+   "q": "Kengaytirilgan noaniqlik berilsa, uning birligi bilan birga nima ko'rsatiladi?",
+   "c": "Qamrov koeffitsiyenti",
+   "w": [
+    "Yillik doza chegarasi",
+    "Tuzatish tarixi sanasi",
+    "Detektorning individual belgisi"
+   ],
+   "x": "«Kengaytirilgan noaniqlik berilsa, uning birligi va qamrov koeffitsiyenti ko'rsatiladi.»"
+  },
+  {
+   "q": "Noaniqlik ifodalanganda natija qanday yaxlitlanadi?",
+   "c": "Noaniqlik oxirgi raqami bilan bir xil o'rinda",
+   "w": [
+    "Natija chegaradan oshmaydigan qilib tanlangan o'rinda",
+    "Xulosa olingandan keyin qulay tanlangan o'rinda",
+    "Asbob ekrani ko'rsatgan barcha raqamlar saqlanadigan o'rinda"
+   ],
+   "x": "«natija esa noaniqlik oxirgi raqami bilan bir xil o'rinda yaxlitlanadi»"
+  },
+  {
+   "q": "Doza quvvati uchun yozilgan qiymatni nimaga bevosita qiyoslab bo'lmaydi?",
+   "c": "Yillik doza chegarasiga",
+   "w": [
+    "Boshlang'ich qaydlardagi qiymatga",
+    "Bir xil sharoitdagi takroriy o'lchovga",
+    "Nuqtaning o'rtachalangan natijasiga"
+   ],
+   "x": "«Doza quvvati uchun yozilgan qiymatni yillik doza chegarasiga bevosita qiyoslab bo'lmaydi.»"
+  },
+  {
+   "q": "Millizivert bilan mikrozivertni adashtirish qanday farqqa olib keladi?",
+   "c": "Ming martalik farqqa",
+   "w": [
+    "O'n martalik farqqa sabab",
+    "Ikki martalik farqqa sabab",
+    "Uch martalik farqqa sabab"
+   ],
+   "x": "«Millizivert bilan mikrozivertni adashtirish ming martalik farqqa sabab bo'ladi»"
+  },
+  {
+   "q": "Berilgan bayonnomada xato aniqlansa, yangi tahrir bo'yicha qanday yo'l tutiladi?",
+   "c": "Avvalgi hujjat bilan bog'lanib, oluvchi xabardor qilinadi",
+   "w": [
+    "Dastlabki ma'lumot o'chirilib, yozuv qaytadan yuritiladi",
+    "Yaxlitlash tartibi o'zgartirilib, xulosa yangidan olinadi",
+    "Hujjat raqami almashtirilib, avvalgi nusxa bekor saqlanmaydi"
+   ],
+   "x": "«Yangi tahrir avvalgi hujjat bilan bog'lanadi, tegishli oluvchi xabardor qilinadi.»"
+  }
+ ],
+ "025": [
+  {
+   "q": "Kaliy xloridi tuzini kimyoviy tozalash nimani anglatmaydi?",
+   "c": "Elementning izotop tarkibini tanlab o'zgartirishni",
+   "w": [
+    "Tuzning massasini nazorat namunasi uchun tortishni",
+    "Idish belgisi va reagent partiyasini qayd qilishni",
+    "Moddani ishchi maydonga bir tekis joylashtirishni"
+   ],
+   "x": "«Tuzni kimyoviy tozalash elementning izotop tarkibini tanlab o'zgartirish degani emas»"
+  },
+  {
+   "q": "Gamma spektrometriyada tabiiy kaliyni aniqlashda taxminan qaysi energiyali fotonlar cho'qqisi qo'llanadi?",
+   "c": "Taxminan 1461 keV",
+   "w": [
+    "Taxminan 600 keV",
+    "Taxminan 420 keV",
+    "Taxminan 300 keV"
+   ],
+   "x": "«Gamma spektrometriyada taxminan 1461 keV energiyali fotonlarga tegishli cho'qqi tabiiy kaliyni aniqlashda qo'llanadi.»"
+  },
+  {
+   "q": "0,250 g kaliy xloridi tarkibida taxminan qancha tabiiy kaliy bor?",
+   "c": "0,131 g",
+   "w": [
+    "0,250 g",
+    "0,524 g",
+    "0,099 g"
+   ],
+   "x": "«Shunga ko'ra 0,250 × 0,524 = 0,131 g tabiiy kaliy hosil bo'ladi.»"
+  },
+  {
+   "q": "Tabiiy kaliyning solishtirma faolligi hisobida qaysi xato ikki karra tuzatishga olib keladi?",
+   "c": "Natijani izotopning ulushiga yana bir marta ko'paytirish",
+   "w": [
+    "Natijadan fon impulslari tezligini alohida ayirib tashlash",
+    "Natijani tuzning haqiqiy massasi bo'yicha hisoblab chiqish",
+    "Natija yonida idish va qo'llangan ta'rifni yozib qo'yish"
+   ],
+   "x": "«Natijani izotopning ulushiga yana bir marta ko'paytirish ikki karra tuzatishga olib keladi.»"
+  },
+  {
+   "q": "Nazorat o'lchovlarida natijaning takrorlanishi uchun nimalar o'zgarmay saqlanadi?",
+   "c": "Idish va joylashuv",
+   "w": [
+    "Fon va impulslar soni",
+    "Kuzatuv davri va hisobot",
+    "Reagent partiyasi va sanasi"
+   ],
+   "x": "«Nazorat o'lchovlarida idish va joylashuv saqlanadi»"
+  },
+  {
+   "q": "Namuna qatlami bir safar qalin, keyingi safar yupqa bo'lsa, ayniqsa nima farqlanadi?",
+   "c": "Beta zarrachalarining namuna ichida yutilishi",
+   "w": [
+    "Kaliy-40 izotopining tabiiy ulushi qiymati",
+    "Tuz tarkibidagi kaliyning molyar massasi",
+    "Sertifikatlangan qiymatning tayinlanish tartibi"
+   ],
+   "x": "«ayniqsa beta zarrachalarining namuna ichida yutilishi farqlanadi»"
+  },
+  {
+   "q": "Sof sanash tezligini hisoblashda qaysi ifoda qo'llanadi?",
+   "c": "r = N/t − N₀/t₀ ifodasi",
+   "w": [
+    "r = N/t + N₀/t₀ ifodasi",
+    "r = (N − N₀)/t₀ ifodasi",
+    "r = N/t₀ − N₀/t ifodasi"
+   ],
+   "x": "«Sof sanash tezligi r = N/t − N₀/t₀ ifodasi bilan hisoblanadi.»"
+  },
+  {
+   "q": "600 sekundda 420 ta, 300 sekundda fon uchun 90 ta impuls qayd etilsa, sof tezlik qancha?",
+   "c": "0,40 impuls/s",
+   "w": [
+    "0,70 impuls/s",
+    "0,30 impuls/s",
+    "0,55 impuls/s"
+   ],
+   "x": "«Yalpi tezlik 0,70 impuls/s, fon tezligi 0,30 impuls/s va sof tezlik 0,40 impuls/s bo'ladi.»"
+  },
+  {
+   "q": "Sof tezlik 0,40 impuls/s va faollik 4,06 Bq bo'lsa, umumiy qayd samaradorligi taxminan qancha?",
+   "c": "Taxminan 9,9 foiz",
+   "w": [
+    "Taxminan 31 foiz",
+    "Taxminan 40 foiz",
+    "Taxminan 52 foiz"
+   ],
+   "x": "«shartli natija 0,40 / 4,06 ≈ 0,099 yoki taxminan 9,9 foiz bo'ladi.»"
+  },
+  {
+   "q": "Alohida gamma cho'qqining samaradorligi formulasidagi maxraj A × P da P nimani bildiradi?",
+   "c": "Bir parchalanishga to'g'ri keladigan foton chiqish ehtimolini",
+   "w": [
+    "Namuna bilan birga qayd qilingan umumiy impulslar sonini",
+    "Tuz tarkibidagi umumiy kaliyning massa ulushini",
+    "Fon impulslarini kuzatish uchun ketgan umumiy vaqtni"
+   ],
+   "x": "«P bitta parchalanishga to'g'ri keladigan tegishli foton chiqish ehtimolidir.»"
+  },
+  {
+   "q": "Sof qiymat nolga yaqin bo'lsa, asbob ishlamayapti degan qarordan oldin nima baholanadi?",
+   "c": "Usulning aniqlash imkoniyati",
+   "w": [
+    "Tuzning kimyoviy tarkibi va tozaligi",
+    "Kaliyning molyar massasi",
+    "Idishning bo'sh massasi"
+   ],
+   "x": "«asbob mutlaqo ishlamayapti degan qaror chiqarishdan oldin usulning aniqlash imkoniyati baholanadi»"
+  }
+ ]
+}
