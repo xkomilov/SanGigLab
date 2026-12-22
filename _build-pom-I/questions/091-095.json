@@ -1,0 +1,552 @@
+{
+ "091": [
+  {
+   "q": "Taqsimlash tarmog'idan sinamalar qaysi davrda olinadi?",
+   "c": "Suv sarfi eng yuqori davrlarda",
+   "w": [
+    "Suv sarfi eng past davrlarda",
+    "Sovuq mavsum boshlangan davrda",
+    "Suv rezervuari to'ldirilgan davrda"
+   ],
+   "x": "«Tarmoq sinamalari suv sarfi eng yuqori davrlarda olinadi»"
+  },
+  {
+   "q": "Bir nuqtadan turli tahlillar uchun suv olinganda birinchi navbatda qaysi tahlil uchun sinama olinadi?",
+   "c": "Bakteriologik tahlil sinamasi",
+   "w": [
+    "Parazitologik tahlil sinamasi",
+    "Radiologik tahlil sinamasi",
+    "Organoleptik tahlil sinamasi"
+   ],
+   "x": "«Bir nuqtada turli maqsadlarda sinama olinsa, birinchi navbatda bakteriologik tahlil uchun sinama olinadi»"
+  },
+  {
+   "q": "Materiallarning suv sifatiga ta'sirini baholashda uy ichidagi krandan sinama qanday olinadi?",
+   "c": "Suvni oldindan oqizmasdan olinadi",
+   "w": [
+    "Suvni 2-3 daqiqa oqizib olinadi",
+    "Suvni kamida 10 daqiqa oqizib olinadi",
+    "Kranni sterillab, keyin oqizib olinadi"
+   ],
+   "x": "«materiallarning suv sifatiga ta'sirini baholashda sinama oldindan oqizmasdan»"
+  },
+  {
+   "q": "Yuqumli kasalliklar avj olganda iste'molchi kranidan sinama olishdan oldin kran nega dezinfeksiya qilinmaydi?",
+   "c": "Ifloslanish manbasi aniqlanishi kerakligi sababli",
+   "w": [
+    "Idishning steril holati to'liq saqlanishi sababli",
+    "Tiqin ho'llanmasligi kerakligi sababli",
+    "Qoldiq dezinfektant neytrallanishi sababli"
+   ],
+   "x": "«Yuqumli kasalliklar avj olganda iste'molchi kranidan sinama olishda kran va unga ulangan moslamalar dezinfeksiya qilinmaydi va oldindan suv oqizilmaydi, chunki ifloslanish manbasi aniqlanadi»"
+  },
+  {
+   "q": "Kimyoviy tahlilda organik moddalarni aniqlash uchun sinama qanday idishga olinadi?",
+   "c": "Faqat shisha idishlarga",
+   "w": [
+    "Ruxsat etilgan polimer idishlarga",
+    "Konsentratsiyalash uchun katta idishlarga",
+    "Formalin qo'shilgan maxsus idishlarga"
+   ],
+   "x": "«organik moddalarni aniqlashda esa faqat shisha idishlar qo'llaniladi»"
+  },
+  {
+   "q": "Kislorod va erigan gazlarni aniqlash uchun suv idishga qanday quyiladi?",
+   "c": "Idish tubiga yetadigan shlang orqali sekin",
+   "w": [
+    "Shlangsiz, tarqatgich to'r orqali erkin oqimda",
+    "Idishni kamida ikki marta chayib, yuqoridan quyib",
+    "Kran to'liq ochiq holda bosim ostida quyib"
+   ],
+   "x": "«Kislorod va erigan gazlarni aniqlash uchun suv idish tubiga yetadigan shlang orqali sekin quyiladi»"
+  },
+  {
+   "q": "Xlorlangan suvdan mikrobiologik sinama olinadigan idishga sterilizatsiyadan oldin 500 sm3 suv hisobiga qancha kristall natriy tiosulfat solinadi?",
+   "c": "10 mg kristall natriy tiosulfat",
+   "w": [
+    "50 mg kristall natriy tiosulfat",
+    "100 mg kristall natriy tiosulfat",
+    "500 mg kristall natriy tiosulfat"
+   ],
+   "x": "«idishga sterilizatsiyadan oldin 500 sm3 suvga 10 mg kristall natriy tiosulfat»"
+  },
+  {
+   "q": "Sinamani sovutish imkoni bo'lmasa, mikrobiologik tahlil qancha vaqt ichida boshlanadi?",
+   "c": "2 soat ichida",
+   "w": [
+    "6 soat ichida",
+    "12 soat ichida",
+    "24 soat ichida"
+   ],
+   "x": "«Sinamani sovutish imkoni bo'lmasa, tahlil 2 soat ichida boshlanadi»"
+  },
+  {
+   "q": "Sinama olishning amaldagi tartibidan chetga chiqilsa, nima qilish kerak?",
+   "c": "Chetga chiqishni dalolatnomaga yozish",
+   "w": [
+    "Chetga chiqishni idish yorlig'idan o'chirish",
+    "Sinamani konservatsiya qilib saqlab qo'yish",
+    "Tahlil turini maqsadga qarab tanlash"
+   ],
+   "x": "«Amaldagi tartibdan har qanday chetga chiqish ham dalolatnomaga yoziladi»"
+  },
+  {
+   "q": "Yo'llanma varaqasi va idish yorlig'idagi yozuvlarga qanday talab qo'yiladi?",
+   "c": "Yorliqdagi yozuvlar varaqaga mos bo'lishi",
+   "w": [
+    "Yorliqda faqat idish raqami yozilgan bo'lishi",
+    "Varaqa tahlil tugagandan keyin to'ldirilishi",
+    "Mikrobiologik sinama alohida yuborilmasligi"
+   ],
+   "x": "«Har bir idish yorlig'idagi yozuvlar varaqadagi ma'lumotlarga mos kelishi shart»"
+  }
+ ],
+ "092": [
+  {
+   "q": "Hid, maza va rangdorlik uchun konservatsiya qilinmagan sinama qancha muddatdan kechiktirmay tekshiriladi?",
+   "c": "2 soatdan kechiktirmay",
+   "w": [
+    "6 soatdan kechiktirmay",
+    "12 soatdan kechiktirmay",
+    "24 soatdan kechiktirmay"
+   ],
+   "x": "«olingan paytdan boshlab 2 soatdan kechiktirmay tekshiriladi»"
+  },
+  {
+   "q": "Suv harorati nega sinama olingan joyning o'zida o'lchanadi?",
+   "c": "Harorat yetkazish vaqtida o'zgarib ketadi",
+   "w": [
+    "Harorat rangdorlik shkalasini o'zgartirib yuboradi",
+    "Haroratni laboratoriyada o'lchash asbobi yo'q",
+    "Harorat uchun sinama konservatsiya qilinadi"
+   ],
+   "x": "«harorat laboratoriyaga yetkazilgunga qadar o'zgarib ketadi»"
+  },
+  {
+   "q": "Hidni 60 gradusda aniqlashda suvni isitish nima beradi?",
+   "c": "Uchuvchan moddalar chiqishini kuchaytiradi",
+   "w": [
+    "Zarrachalarni tindirib, suv loyqaligini kamaytiradi",
+    "Havo pufakchalarini chiqarib, suv rangini aniqlaydi",
+    "Mikroorganizmlar ko'payishi bilan hidni o'zgartiradi"
+   ],
+   "x": "«Isitish suvdagi uchuvchan moddalarning chiqishini kuchaytiradi»"
+  },
+  {
+   "q": "Besh ballik shkalada iste'molchi e'tibor qaratgandagina sezadigan kuchsiz hid necha ball bilan baholanadi?",
+   "c": "2 ball",
+   "w": [
+    "1 ball",
+    "3 ball",
+    "4 ball"
+   ],
+   "x": "«2 ball kuchsiz hidni (iste'molchi e'tibor qaratgandagina sezadi)»"
+  },
+  {
+   "q": "Suv mazasini aniqlashda og'izga olingan suv qanday tekshiriladi?",
+   "c": "Yutilmasdan 3-5 soniya ushlab turiladi",
+   "w": [
+    "Kichik hajmda yutiladi va 2 soat ichida baholanadi",
+    "100 sm3 hajmda kolbaga solib, tiqin yopib aralashtiriladi",
+    "60 gradusgacha isitilib, soat oynasi bilan yopiladi"
+   ],
+   "x": "«Mazani aniqlashda kichik hajmli suv og'izga olinib, yutilmasdan 3-5 soniya ushlab turiladi»"
+  },
+  {
+   "q": "Rangdorlikni vizual aniqlashda qaysi shkala qo'llanadi?",
+   "c": "Xrom-kobalt shkalasi",
+   "w": [
+    "Kaolin standarti shkalasi",
+    "Formazin standarti shkalasi",
+    "Besh ballik intensivlik shkalasi"
+   ],
+   "x": "«Rangdorlik xrom-kobalt shkalasi bilan taqqoslash orqali aniqlanadi»"
+  },
+  {
+   "q": "Vizual usulda rangdorlik 70 darajadan yuqori chiqsa, laborant nima qiladi?",
+   "c": "Sinamani distillangan suv bilan suyultiradi",
+   "w": [
+    "Sinamani suv hammomida isitib qayta solishtiradi",
+    "Sinamaga sulfat kislota qo'shib tindiradi",
+    "Sinamani yashil filtrli kyuvetada o'lchaydi"
+   ],
+   "x": "«Rangdorlik 70 darajadan yuqori bo'lsa, sinama distillangan suv bilan suyultiriladi»"
+  },
+  {
+   "q": "Rangdorlikni fotoelektrokolorimetrik usulda aniqlashda qanday filtr ishlatiladi?",
+   "c": "Ko'k filtr, to'lqin uzunligi 413 nm",
+   "w": [
+    "Yashil filtr, to'lqin uzunligi 530 nm",
+    "Ko'k filtr, to'lqin uzunligi 530 nm",
+    "Yashil filtr, to'lqin uzunligi 413 nm"
+   ],
+   "x": "«Fotoelektrokolorimetrik usulda ko'k filtr (to'lqin uzunligi 413 nm)»"
+  },
+  {
+   "q": "Loyqalikni aniqlashda standart eritmalar qanday tayyorlanadi va ishlatiladi?",
+   "c": "Ikki marta distillangan suvda, bir kun ichida",
+   "w": [
+    "Filtrlangan kran suvida, 2-3 oy davomida",
+    "Oddiy distillangan suvda, bir hafta davomida",
+    "Sinama suvining o'zida, 24 soat ichida"
+   ],
+   "x": "«Standart eritmalar 0,5 dan 5,0 mg/dm3 gacha ikki marta distillangan suvda tayyorlanadi va bir kun ichida ishlatiladi»"
+  },
+  {
+   "q": "Suvning tiniqligi loyqalik va rangdorlikka qanday bog'liq?",
+   "c": "Suv loyqa va rangli bo'lsa, tiniqligi past",
+   "w": [
+    "Suv loyqa va rangli bo'lsa, tiniqligi yuqori",
+    "Suv tiniqligi faqat haroratga bog'liq bo'ladi",
+    "Suv tiniqligi loyqalikka bog'liq emas"
+   ],
+   "x": "«suv qanchalik loyqa va rangli bo'lsa, tiniqligi shunchalik past bo'ladi»"
+  },
+  {
+   "q": "Ichimlik suvida hid va maza 20 gradusda ko'pi bilan necha ball bo'lishi mumkin?",
+   "c": "Hid va maza 2 balldan oshmaydi",
+   "w": [
+    "Hid va maza 3 balldan oshmaydi",
+    "Hid va maza 4 balldan oshmaydi",
+    "Hid va maza 5 balldan oshmaydi"
+   ],
+   "x": "«Ichimlik suvi uchun hid va maza 20 gradusda 2 balldan oshmasligi kerak»"
+  }
+ ],
+ "093": [
+  {
+   "q": "Gidrokarbonat ishqoriylikni titrlashda qaysi indikator va titrant qo'llanadi?",
+   "c": "Metiloranj va 0,1 n xlorid kislota",
+   "w": [
+    "Kaliy xromat va kumush nitrat",
+    "Qora erioxrom va 0,05 n trilon B",
+    "Gris reaktivi va 0,01 n oksalat kislota"
+   ],
+   "x": "«Gidrokarbonat ishqoriylik 100 ml suvga 2-3 tomchi metiloranj qo'shib, 0,1 n xlorid kislota bilan och pushti rang paydo bo'lguncha titrlash yo'li bilan aniqlanadi»"
+  },
+  {
+   "q": "Umumiy qattiqlikni trilon B bilan titrlashda ekvivalent nuqtada rang qanday o'zgaradi?",
+   "c": "Qizil-vino rangdan ko'k rangga",
+   "w": [
+    "Ko'k rangdan qizil-vino rangga",
+    "Rangsizdan och pushti rangga",
+    "Pushti rangdan qizil rangga"
+   ],
+   "x": "«qizil-vino rangdan ko'k ranggacha titrlanadi»"
+  },
+  {
+   "q": "Manba suvida xloridlarning keskin ko'payishi nimadan darak beradi?",
+   "c": "Siydik, go'ng yoki oqova suv bilan ifloslanishdan",
+   "w": [
+    "Azotli o'g'itlar hisobiga nitratlar to'planishidan",
+    "Kalsiy va magniy gidrokarbonatlarining kamayishidan",
+    "Suvning o'z-o'zini tozalash qobiliyati ortishidan"
+   ],
+   "x": "«Manba suvida xloridlarning keskin ko'payishi siydik, go'ng yoki oqova suv bilan ifloslanishdan darak beradi»"
+  },
+  {
+   "q": "Sulfatlarni aniqlashning hakamlik usulida sulfat ionlari qaysi modda bilan cho'ktiriladi?",
+   "c": "Bariy xlorid",
+   "w": [
+    "Kumush nitrat",
+    "Natriy xlorid",
+    "Kaliy permanganat"
+   ],
+   "x": "«kislotali muhitda sulfat ionlari bariy xlorid bilan bariy sulfat shaklida cho'ktiriladi»"
+  },
+  {
+   "q": "Ichimlik suvida permanganat oksidlanuvchanligi qancha qiymatdan oshmasligi kerak?",
+   "c": "5,0 mg/dm3",
+   "w": [
+    "2,0 mg/dm3",
+    "10,0 mg/dm3",
+    "45,0 mg/dm3"
+   ],
+   "x": "«Ichimlik suvida permanganat oksidlanuvchanligi 5,0 mg/dm3 dan oshmasligi kerak»"
+  },
+  {
+   "q": "Suvda faqat nitratlar topilishi sanitariya jihatdan nimani ko'rsatadi?",
+   "c": "Ilgari bo'lgan ifloslanishni",
+   "w": [
+    "Yangi sodir bo'lgan ifloslanishni",
+    "Manbaning doimiy ifloslanishini",
+    "Yaqinda sodir bo'lgan ifloslanishni"
+   ],
+   "x": "«faqat nitratlar esa ilgari bo'lgan ifloslanish belgisidir»"
+  },
+  {
+   "q": "Ichimlik suvida nitratlarning ruxsat etilgan miqdori qancha?",
+   "c": "45,0 mg/dm3 gacha",
+   "w": [
+    "3,0 mg/dm3 gacha",
+    "2,0 mg/dm3 gacha",
+    "250 mg/dm3 gacha"
+   ],
+   "x": "«nitratlar esa 45,0 mg/dm3 dan oshmasligi kerak»"
+  },
+  {
+   "q": "Nitritlarni sifat jihatdan aniqlashda Gris reaktivi qanday belgi beradi?",
+   "c": "Pushti rang hosil qiladi",
+   "w": [
+    "Oq cho'kma hosil qiladi",
+    "Ko'k rang hosil qiladi",
+    "Kuchsiz oqarish beradi"
+   ],
+   "x": "«Nitritlar Gris reaktivi bilan pushti rang beradi»"
+  },
+  {
+   "q": "Erigan kislorodni aniqlash uchun namuna olishda nega idish to'liq to'ldiriladi?",
+   "c": "Namuna havo bilan aralashmasligi kerakligi sababli",
+   "w": [
+    "Organik moddalar parchalanishi kerakligi sababli",
+    "Cho'kma idish tubiga yig'ilishi kerakligi sababli",
+    "Titrlashga kislota qo'shilishi kerakligi sababli"
+   ],
+   "x": "«namuna havo bilan aralashmasligi uchun idish to'liq to'ldirilib olinadi»"
+  },
+  {
+   "q": "Biokimyoviy kislorod sarfi qanday topiladi?",
+   "c": "Inkubatsiyadan oldingi va keyingi kislorod farqi sifatida",
+   "w": [
+    "Kalibrlash grafigidan optik zichlik qiymati sifatida",
+    "Permanganat sarfi va 0,08 omili ko'paytmasi sifatida",
+    "Qaynatishdan oldingi va keyingi cho'kma massasi sifatida"
+   ],
+   "x": "«Biokimyoviy kislorod sarfi 20 darajada 5 yoki 20 sutka inkubatsiyadan oldingi va keyingi kislorod miqdorlari farqi sifatida topiladi»"
+  },
+  {
+   "q": "Bir nechta zararli modda aniqlanganda konsentratsiyalarning ruxsat etilgan qiymatlarga nisbatlari yig'indisiga qanday talab qo'yiladi?",
+   "c": "Yig'indi birdan oshmasligi kerak",
+   "w": [
+    "Yig'indi ikkidan oshmasligi kerak",
+    "Yig'indi beshdan oshmasligi kerak",
+    "Yig'indi birdan kam bo'lmasligi kerak"
+   ],
+   "x": "«ularning haqiqiy konsentratsiyalarining ruxsat etilgan qiymatlarga nisbatlari yig'indisi birdan oshmasligi kerak»"
+  }
+ ],
+ "094": [
+  {
+   "q": "Ichimlik suvida koli-indeks 1 dm3 da ko'pi bilan qancha bo'lishi lozim?",
+   "c": "Ko'pi bilan 3",
+   "w": [
+    "Ko'pi bilan 10",
+    "Ko'pi bilan 20",
+    "Ko'pi bilan 100"
+   ],
+   "x": "«ichak tayoqchalari guruhi bakteriyalari (koli-indeks) esa 1 dm3 suvda ko'pi bilan 3 bo'lishi lozim»"
+  },
+  {
+   "q": "Suvning yangi najasli ifloslanishini qaysi mikrobiologik ko'rsatkich bildiradi?",
+   "c": "Esherixiyalar",
+   "w": [
+    "Umumiy mikroblar soni",
+    "Lyambliya sistalari",
+    "Kolifaglar miqdori"
+   ],
+   "x": "«Yangi najasli ifloslanish ko'rsatkichi bo'lgan esherixiyalar»"
+  },
+  {
+   "q": "Parazitologik nazorat qanday holatda o'tkaziladi?",
+   "c": "Epidemiologik ko'rsatmalar bo'yicha, ochiq manbali quvurlarda",
+   "w": [
+    "Har soatda, toza suv rezervuaridan keyingi suv quvurlarida",
+    "Radiatsion holat o'zgarganda, barcha yer osti suv manbalarida",
+    "Loyqalik me'yordan oshganda, taqsimlash tarmog'ining berk qismida"
+   ],
+   "x": "«Parazitologik nazorat epidemiologik ko'rsatmalar bo'yicha, ochiq suv manbalaridan oziqlanadigan suv quvurlarida o'tkaziladi»"
+  },
+  {
+   "q": "Qaysi holatda suvning loyqaligi 2,0 mg/dm3 gacha ruxsat etiladi?",
+   "c": "Suv zararsizlantirilishi kafolatlanganda",
+   "w": [
+    "Manbaga oqova suv tushishi aniqlanganda",
+    "Qoldiq ozon konsentratsiyasi ortganda",
+    "Toksik moddalar qo'shimcha aniqlanganda"
+   ],
+   "x": "«loyqaligi 1,5 mg/dm3 dan (suv zararsizlantirilishi kafolatlanganda 2,0 mg/dm3 gacha)»"
+  },
+  {
+   "q": "Ichimlik suvining umumiy alfa-radioaktivligi qancha qiymatdan oshmasligi kerak?",
+   "c": "0,1 Bk/dm3",
+   "w": [
+    "1,0 Bk/dm3",
+    "0,5 Bk/dm3",
+    "0,3 Bk/dm3"
+   ],
+   "x": "«umumiy alfa-radioaktivlik 0,1 Bk/dm3 dan»"
+  },
+  {
+   "q": "Toza suv rezervuaridan keyin erkin qoldiq xlor va tutashuv vaqti qanday bo'lishi kerak?",
+   "c": "0,2-0,5 mg/dm3, kamida 30 daqiqa",
+   "w": [
+    "0,8-1,2 mg/dm3, kamida 60 daqiqa",
+    "0,1-0,3 mg/dm3, kamida 12 daqiqa",
+    "0,8-1,2 mg/dm3, kamida 30 daqiqa"
+   ],
+   "x": "«Toza suv rezervuaridan keyin erkin qoldiq xlor 0,2-0,5 mg/dm3 bo'lib, suv bilan kamida 30 daqiqa»"
+  },
+  {
+   "q": "Suv aminlanganda zararsizlantirish ishonchliligi nima bo'yicha nazorat qilinadi?",
+   "c": "Bog'langan xlor konsentratsiyasi bo'yicha",
+   "w": [
+    "Erkin xlor konsentratsiyasi bo'yicha",
+    "Qoldiq ozonning tutashuv vaqti bo'yicha",
+    "Permanganat oksidlanuvchanligi bo'yicha"
+   ],
+   "x": "«Suv aminlanganda zararsizlantirish ishonchliligi erkin emas, balki bog'langan xlor konsentratsiyasi bo'yicha nazorat qilinadi»"
+  },
+  {
+   "q": "Qisqartirilgan nazorat tarkibiga qaysi ko'rsatkichlar to'plami kiradi?",
+   "c": "Mikroblar soni, koli-indeks, hid, ta'm, rang, loyqalik, pH",
+   "w": [
+    "Nitratlar, ftor, mishyak, qo'rg'oshin, kadmiy, simob, ammiak",
+    "Alfa va beta faollik, uran, radiy, radon, stronsiy miqdori",
+    "Lyambliya, amyoba, balantidiy sistalari, gelmint tuxumlari, pH"
+   ],
+   "x": "«Qisqartirilgan nazorat umumiy mikroblar soni, koli-indeks, hid, ta'm, rang, loyqalik va pH ni o'z ichiga oladi»"
+  },
+  {
+   "q": "Aholisi 20-50 ming bo'lgan hududda taqsimlash tarmog'idan oyiga kamida nechta namuna olinadi?",
+   "c": "Oyiga kamida 30 ta namuna",
+   "w": [
+    "Oyiga kamida 10 ta namuna",
+    "Oyiga kamida 100 ta namuna",
+    "Oyiga kamida 200 ta namuna"
+   ],
+   "x": "«Taqsimlash tarmog'idan oyiga olinadigan namunalarning eng kam soni xizmat ko'rsatiladigan aholiga bog'liq: 10 mingdan kam bo'lsa 2, 10-20 ming bo'lsa 10, 20-50 ming bo'lsa 30»"
+  },
+  {
+   "q": "Namuna olish dalolatnomasida namuna olgan shaxs haqida nima ko'rsatiladi?",
+   "c": "Lavozimi, ismi va imzosi",
+   "w": [
+    "Ismi, manzili va suv harorati",
+    "Joy nomi, manzili va sanasi",
+    "Xizmat qiladigan aholi soni"
+   ],
+   "x": "«namuna olgan shaxsning lavozimi, ismi va imzosi ko'rsatiladi»"
+  },
+  {
+   "q": "Sanitariya xulosasida qaysi ko'rsatkichlar bo'yicha vaqtincha og'ish bilan baholash mumkin?",
+   "c": "Organoleptik ko'rsatkichlar bo'yicha",
+   "w": [
+    "Mikrobiologik ko'rsatkichlar bo'yicha",
+    "Parazitologik ko'rsatkichlar bo'yicha",
+    "Toksikologik ko'rsatkichlar bo'yicha"
+   ],
+   "x": "«organoleptik ko'rsatkichlar esa vaqtincha og'ish bilan baholanishi mumkin»"
+  }
+ ],
+ "095": [
+  {
+   "q": "Sun'iy biologik tozalashdan keyin oqova suv nega albatta dezinfeksiya qilinadi?",
+   "c": "Kasallik qo'zg'atuvchi bakteriyalar to'liq halok bo'lmaydi",
+   "w": [
+    "Cho'kindidagi gelmint tuxumlari to'liq cho'kib qolmaydi",
+    "Sianidlar sianat va ammoniy shakliga aylantirilmaydi",
+    "Suvning faol reaksiyasi kislotali bo'lib qolaveradi"
+   ],
+   "x": "«Sun'iy biologik tozalashda, masalan biofiltr va aerotenkda, kasallik qo'zg'atuvchi bakteriyalar to'liq halok bo'lmaydi»"
+  },
+  {
+   "q": "Gazsimon xlor suv bilan reaksiyaga kirishganda mikroblarni halok qiladigan qaysi modda hosil bo'ladi?",
+   "c": "Gipoxlorit kislota",
+   "w": [
+    "Xlorid kislota",
+    "Natriy gipoxlorid",
+    "Xlor ohagi"
+   ],
+   "x": "«Gipoxlorit kislota hujayra protoplazmasi tarkibidagi moddalarni oksidlab, mikroblarni halok qiladi»"
+  },
+  {
+   "q": "Tozalanmagan oqova suvni xlorlash nega maqsadga muvofiq emas?",
+   "c": "Zarrachalar ichidagi bakteriyalarga xlor yetib bormaydi",
+   "w": [
+    "Suv ta'mi buzilmaydi, rang va hid yo'qotiladi",
+    "Cho'kindi qizib, gelmint tuxumlari saqlanib qoladi",
+    "Bakteriyalar biologik tozalashdan keyin ham saqlanadi"
+   ],
+   "x": "«ifloslik zarrachalari ichidagi bakteriyalarga xlorning dezinfeksiyalovchi ta'siri yetib bormaydi»"
+  },
+  {
+   "q": "Mexanik tozalashdan keyingi oqova suv uchun faol xlorning hisobiy dozasi qancha?",
+   "c": "Faol xlor 10 g/m3 qabul qilinadi",
+   "w": [
+    "Faol xlor 5 g/m3 qabul qilinadi",
+    "Faol xlor 3 g/m3 qabul qilinadi",
+    "Faol xlor 1,5 g/m3 qabul qilinadi"
+   ],
+   "x": "«Faol xlorning hisobiy dozasi oqova suvning oldingi tozalash darajasiga bog'liq: mexanik tozalashdan keyin 10 g/m3, mexanik-kimyoviy tozalash (cho'ktirish samaradorligi 70 foizdan yuqori) va to'liq bo'lmagan biologik tozalashdan keyin 5 g/m3, biologik, fizik-kimyoviy va chuqur tozalashdan keyin 3 g/m3 qabul qilinadi»"
+  },
+  {
+   "q": "Tutashuvdan keyin zararsizlangan oqova suvda qoldiq xlor kamida qancha bo'lishi kerak?",
+   "c": "Kamida 1,5 g/m3",
+   "w": [
+    "Kamida 0,5 g/m3",
+    "Kamida 3 g/m3",
+    "Kamida 5 g/m3"
+   ],
+   "x": "«tutashuvdan keyin zararsizlangan suvdagi qoldiq xlor miqdori kamida 1,5 g/m3 bo'lishi kerak»"
+  },
+  {
+   "q": "Xlorning oqova suv bilan tutashish davomiyligi qancha qabul qilinadi?",
+   "c": "30 daqiqa",
+   "w": [
+    "12 daqiqa",
+    "20 daqiqa",
+    "60 daqiqa"
+   ],
+   "x": "«quvurlarda 30 daqiqa qabul qilinadi»"
+  },
+  {
+   "q": "Kontakt rezervuarlari qanday loyihalanadi?",
+   "c": "Qirg'ichsiz birlamchi cho'ktirgich sifatida, kamida ikkita",
+   "w": [
+    "Qirg'ichli biofiltr sifatida, kamida uchta rezervuarli",
+    "Isitiladigan yopiq xona sifatida, bitta rezervuar",
+    "Siqilgan xlorni saqlaydigan ballon sifatida, ikkita"
+   ],
+   "x": "«Kontakt rezervuarlari qirg'ichsiz birlamchi cho'ktirgich sifatida loyihalanadi, ularning soni ikkitadan kam bo'lmasligi kerak»"
+  },
+  {
+   "q": "Bevosita elektroliz usulini qaysi oqova suvga qo'llash mumkin?",
+   "c": "Biologik yoki fizik-kimyoviy tozalashdan keyingi suvga",
+   "w": [
+    "Mexanik tozalashdan oldingi tozalanmagan xom suvga",
+    "Sanoat obyektidan chiqqan tozalanmagan kislotali suvga",
+    "Balchiq maydonlarida qurigan va suvsizlangan cho'kindiga"
+   ],
+   "x": "«Ular faqat biologik yoki fizik-kimyoviy tozalashdan keyingi suvga qo'llanishi mumkin»"
+  },
+  {
+   "q": "Ultrabinafsha nurlar bilan zararsizlantirish ishonchli bo'lishi uchun suvga qanday talab qo'yiladi?",
+   "c": "Suv tiniq bo'lishi shart",
+   "w": [
+    "Suv ishqoriy bo'lishi shart",
+    "Suv sovitilgan bo'lishi shart",
+    "Suv xlorlangan bo'lishi shart"
+   ],
+   "x": "«Nurlantirishni qo'llash uchun suv tiniq bo'lishi shart»"
+  },
+  {
+   "q": "Ozonlashda ishlatiladigan ozon qanday olinadi?",
+   "c": "Sovitilgan va quritilgan havoga elektr razryadi berib",
+   "w": [
+    "Oqova suvni bevosita elektroliz qilib, xlor ajratib",
+    "Simob-kvarts lampasi atrofida suvni yupqa qatlamda o'tkazib",
+    "Suyuq xlorni normal bosimda sovitib, suyultirib"
+   ],
+   "x": "«Ozonlash sovitilgan va quritilgan havoga jimjit elektr razryadini berish yo'li bilan olinadigan ozon bilan suvga ishlov berishga asoslangan»"
+  },
+  {
+   "q": "Xom va mezofil bijg'igan cho'kindilar qanday harorat rejimida zararsizlantiriladi?",
+   "c": "60 darajagacha qizdirib, kamida 20 daqiqa ushlab turib",
+   "w": [
+    "20 darajada kamida 5 sutka davomida inkubatsiyaga qo'yib",
+    "34 darajagacha sovitib, 30 daqiqa ushlab turib",
+    "50 darajagacha isitib, 5 daqiqa aralashtirib"
+   ],
+   "x": "«Xom, mezofil bijg'igan va aerob barqarorlashtirilgan cho'kindilar 60 darajagacha qizdirilib, hisobiy haroratda kamida 20 daqiqa ushlab turiladi»"
+  }
+ ]
+}
