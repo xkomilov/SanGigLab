@@ -1,0 +1,562 @@
+{
+  "026": [
+    {
+      "q": "Qo'rg'oshin organizmga kirganda asosiy depo vazifasini qaysi to'qima yoki a'zo bajaradi?",
+      "c": "Suyak to'qimasi, ayniqsa uning trabekulalari",
+      "w": [
+        "Jigar to'qimasi, ayniqsa uning gepatotsitlari",
+        "Mushak to'qimasi hamda limfa tugunlari",
+        "Bosh miya to'qimasi hamda miokard"
+      ],
+      "x": "«Uning asosiy qismi suyak to'qimasida, ayniqsa suyak trabekulalarida yig'iladi, shuning uchun suyak qo'rg'oshinning asosiy depo a'zosi hisoblanadi»"
+    },
+    {
+      "q": "Qo'rg'oshinning suyak to'qimasida to'planishi qaysi xususiyati bilan tushuntiriladi?",
+      "c": "Suyakdan kalsiy tuzlarini siqib chiqarishi",
+      "w": [
+        "Suyakda yog' kislotalari bilan yog'li tuz hosil qilishi",
+        "Suyakda o't suyuqligi yordamida emulsiyalanishi",
+        "Suyakdagi oqsillarda porfirin biosintezini kuchaytirishi"
+      ],
+      "x": "«To'planish suyak to'qimasidan kalsiy tuzlarini siqib chiqarish xususiyati bilan tushuntiriladi»"
+    },
+    {
+      "q": "Ish zonasi havosida qo'rg'oshin va uning noorganik birikmalari uchun o'rtacha smenali ruxsat etilgan konsentratsiya (qo'rg'oshin hisobida) qancha?",
+      "c": "0,05 mg/m3, 1-xavf sinfi",
+      "w": [
+        "1 mg/m3, 2-xavf sinfi",
+        "2 mg/m3, 3-xavf sinfi",
+        "10 mg/m3, 4-xavf sinfi"
+      ],
+      "x": "«Ish zonasi havosida qo'rg'oshin va uning noorganik birikmalarining o'rtacha smenali ruxsat etilgan konsentratsiyasi qo'rg'oshin hisobida 0,05 mg/m3, modda aerozol holatida bo'ladi va 1-xavf sinfiga kiradi»"
+    },
+    {
+      "q": "Ratsiondagi qaysi holat qo'rg'oshinning ichakdan so'rilishini kuchaytiradi?",
+      "c": "Kalsiy, temir va oqsilning kam bo'lishi",
+      "w": [
+        "Oqsil, vitamin va pektinning ko'p bo'lishi",
+        "Ishqoriy elementlarning yetarli bo'lishi",
+        "Lavlagi, olma va sabzining ko'p bo'lishi"
+      ],
+      "x": "«Ratsionda kalsiy, temir va oqsil kam bo'lsa, qo'rg'oshinning ichakdan so'rilishi kuchayadi»"
+    },
+    {
+      "q": "Qo'rg'oshindan zaharlanish darajasi birinchi navbatda qaysi ko'rsatkichga bog'liq?",
+      "c": "Qon tarkibida mavjud qo'rg'oshin miqdoriga",
+      "w": [
+        "Suyakda to'plangan umumiy qo'rg'oshin miqdoriga",
+        "So'lakda ajraladigan qo'rg'oshin miqdoriga",
+        "Jigarda o't bilan chiqadigan qo'rg'oshin miqdoriga"
+      ],
+      "x": "«Qo'rg'oshindan zaharlanish darajasi to'plangan umumiy miqdorga emas, qon tarkibida mavjud qo'rg'oshin miqdoriga bog'liq»"
+    },
+    {
+      "q": "Depodagi erimaydigan qo'rg'oshin birikmalarini eruvchan shaklga o'tkazib, zaharlanishni kuchaytiruvchi omillar qaysi qatorda berilgan?",
+      "c": "Ichkilik ichish, jarohatlar va fizioterapevtik muolajalar",
+      "w": [
+        "Respirator, maxsus kiyim va oqilona ventilyatsiya",
+        "Germetizatsiya, mexanizatsiya va moddalarni almashtirish",
+        "Pektinli mahsulotlar, vitaminlar va ishqoriy elementlar"
+      ],
+      "x": "«Ichkilik ichish, qo'shimcha kasalliklar, jarohatlar, fizioterapevtik muolajalar, ovqatlanish tartibining buzilishi va kislota-ishqor muvozanatining o'zgarishi depodagi erimaydigan birikmalarni eruvchan shaklga o'tkazadi»"
+    },
+    {
+      "q": "Yengil zaharlanishda qondagi qo'rg'oshin miqdori qaysi qiymatgacha ko'tarilishi mumkin?",
+      "c": "80 mkg% gacha",
+      "w": [
+        "40 mkg% gacha",
+        "10 mkg% gacha",
+        "70 mkg% gacha"
+      ],
+      "x": "«Boshlang'ich davrda qonda qo'rg'oshin 40 mkg% gacha bo'lishi mumkin, yengil zaharlanishda 80 mkg% gacha ko'tariladi, yaqqol shaklda esa bu qiymatdan oshadi»"
+    },
+    {
+      "q": "Qo'rg'oshin organizmdan asosan qaysi yo'llar orqali chiqariladi?",
+      "c": "Ichak va buyraklar orqali",
+      "w": [
+        "So'lak va ona suti orqali",
+        "Teri va nafas yo'llari orqali",
+        "Limfa va qopqa vena orqali"
+      ],
+      "x": "«Qo'rg'oshin organizmdan asosan ichak va buyraklar orqali chiqariladi»"
+    },
+    {
+      "q": "Tetatsin kalsiy va pentatsin kabi kompleksonlar qo'rg'oshin ioni bilan qanday ta'sir ko'rsatadi?",
+      "c": "Eruvchan, kam zaharli birikma hosil qilib, chiqishini tezlashtiradi",
+      "w": [
+        "Erimaydigan uch asosli fosfat hosil qilib, suyakda mustahkam saqlaydi",
+        "Yog'li tuz hosil qilib, o't suyuqligi bilan so'rilishini kuchaytiradi",
+        "Porfirin biosintezini buzib, eritrotsitlarda protoporfirinni ko'paytiradi"
+      ],
+      "x": "«Kompleksonlar, jumladan tetatsin kalsiy va pentatsin qo'rg'oshin ioni bilan eruvchan, kam zaharli birikma hosil qilib, buyrak orqali chiqib ketishini tezlashtiradi»"
+    },
+    {
+      "q": "Qo'rg'oshin intoksikatsiyasida porfirin almashinuvining buzilishi qanday laborator belgi bilan namoyon bo'ladi?",
+      "c": "Siydikda aminolevulin kislota va koproporfirin ko'payadi",
+      "w": [
+        "Siydikda fosfatlar va albuminatlar keskin kamayib ketadi",
+        "Qonda kalsiy, temir va oqsil miqdori keskin ko'payadi",
+        "Eritrotsitlarda protoporfirin miqdori keskin kamayib ketadi"
+      ],
+      "x": "«Porfirin almashinuvining buzilishi siydikda aminolevulin kislota va koproporfirinning, eritrotsitlarda protoporfirinning ko'payishi bilan namoyon bo'ladi»"
+    },
+    {
+      "q": "Intoksikatsiyaning yengil shaklida davolangan xodim oldingi ishiga qachon qaytishi mumkin?",
+      "c": "Porfirin almashinuvi to'liq tiklangandan keyin",
+      "w": [
+        "Qonda retikulotsitoz paydo bo'lganidan keyin",
+        "Siydikda koproporfirin oshgandan keyin",
+        "Kompleksonlar qo'llanila boshlangandan keyin"
+      ],
+      "x": "«Intoksikatsiyaning yengil shaklida davolanishdan keyin 1-2 oyga boshqa ishga o'tkazish tavsiya etiladi, qaytish esa porfirin almashinuvi to'liq tiklangandan keyin mumkin»"
+    }
+  ],
+  "027": [
+    {
+      "q": "Interstitsial pnevmokoniozning birinchi bosqichida rentgenogrammada qanday o'zgarishlar ko'rinadi?",
+      "c": "O'pka ildizlari kengayishi va o'pka suratining kuchayishi",
+      "w": [
+        "Juda ko'p tugunchalar tufayli o'pka surati aniqlanmasligi",
+        "Mayda tugunchali fonda yirik soyalar paydo bo'lishi",
+        "Tugunchalar yonida perinodulyar emfizema paydo bo'lishi"
+      ],
+      "x": "«Interstitsial pnevmokoniozning rentgenologik ko'rinishi o'pka ildizlarining kengayishi, qon tomirlar, bronxlar atrofida va alveolalar orasida fibroz to'qimaning rivojlanishi hamda o'pka suratining kuchayishi bilan tavsiflanadi»"
+    },
+    {
+      "q": "Tugunchali pnevmokoniozning birinchi bosqichiga xos rentgen manzarasi qaysi?",
+      "c": "Interstitsial o'zgarishlar fonida ko'p bo'lmagan tugunchalar",
+      "w": [
+        "Diffuz joylashgan, o'pka suratini yopadigan juda ko'p tugunchalar",
+        "O'pka cho'qqisida qo'shilib ketgan yirik tugunli soyalar",
+        "Tugunchasiz, faqat plevradagi ohaklanishlar va chandiqlar"
+      ],
+      "x": "«Tugunchali pnevmokoniozning birinchi bosqichi o'rtacha ifodalangan diffuz interstitsial o'zgarishlar fonida uncha ko'p bo'lmagan tugunchalar borligi bilan xarakterlanadi»"
+    },
+    {
+      "q": "Silikozning I bosqichida to'rsimon surat fonida ko'rinadigan tugunchalarning diametri qancha?",
+      "c": "Diametri 1-2 mm",
+      "w": [
+        "Diametri 3-6 mm",
+        "Diametri 5-10 mm",
+        "Diametri 10-15 mm"
+      ],
+      "x": "«O'pka maydonida to'rsimon surat fonida, asosan o'rta va pastki qismlarda diametri 1-2 mm tugunchalar soyasi ko'rinadi»"
+    },
+    {
+      "q": "Silikozda rentgenologik o'zgarishlar o'pkada qanday joylashadi?",
+      "c": "Ikki tomonlama simmetrik, o'rta va pastki bo'limlarda",
+      "w": [
+        "Bir tomonlama, asosan o'pkaning cho'qqi qismida",
+        "Ikki tomonlama, asosan o'pka cho'qqisi va yuqori bo'limda",
+        "Bir tomonlama, bo'limlararo plevra bo'ylab chiziqsimon"
+      ],
+      "x": "«Silikozda o'zgarishlar ikki tomonlama simmetrik va o'pkaning o'rta hamda pastki bo'limlarida joylashadi»"
+    },
+    {
+      "q": "Interstitsial fibrozda limfa tugunlari bor o'pka ildizlarining tashqi konturlari qanday tus oladi?",
+      "c": "Politsiklik tus oladi",
+      "w": [
+        "Chiziqsimon tus oladi",
+        "To'rsimon tus oladi",
+        "Nuqtasimon tus oladi"
+      ],
+      "x": "«ildizlarning tashqi konturlari politsiklik tus oladi»"
+    },
+    {
+      "q": "Kristalli kremniy dioksidi 70 foizdan ortiq bo'lgan chang uchun maksimal va o'rtacha smenali ruxsat etilgan konsentratsiya qancha?",
+      "c": "Maksimal 3 mg/m3, smenali 1 mg/m3",
+      "w": [
+        "Maksimal 6 mg/m3, smenali 2 mg/m3",
+        "Maksimal 10 mg/m3, smenali 6 mg/m3",
+        "Maksimal 5 mg/m3, smenali 3 mg/m3"
+      ],
+      "x": "«Ish zonasi havosida tarkibida 70 foizdan ortiq kristalli kremniy dioksidi bo'lgan chang uchun ruxsat etilgan konsentratsiya 3 mg/m3 (maksimal) va 1 mg/m3 (o'rtacha smenali)»"
+    },
+    {
+      "q": "O'pkada «changli depo» qanday sharoitda shakllanadi?",
+      "c": "Tushgan chang miqdori chiqarilayotgan miqdordan ko'p bo'lganda",
+      "w": [
+        "Chiqarilayotgan chang miqdori tushgan miqdordan ko'p bo'lganda",
+        "Bronxial eliminatsiya kuchayib, chang limfaga o'tmaganda",
+        "Plevrada bitishmalar paydo bo'lib, bo'limlar qalinlashganda"
+      ],
+      "x": "«U nafas bilan tushgan chang miqdori o'pkadan chiqarilayotgan miqdordan ko'p bo'lganda shakllanadi»"
+    },
+    {
+      "q": "Qaysi o'lchamdagi chang zarrachalari bronxial daraxtning chuqur qismlariga o'tib, eng yuqori patogenlikka ega?",
+      "c": "Diametri 5 mkm dan kichik zarrachalar",
+      "w": [
+        "Diametri 10 mkm dan katta zarrachalar",
+        "Diametri 20 mkm dan katta zarrachalar",
+        "Diametri 50 mkm dan katta zarrachalar"
+      ],
+      "x": "«Diametri 5 mkm dan kichik mayda dispers zarrachalar bronxial daraxtning chuqur qismlariga o'tib, o'pka parenximasida to'planadi va eng yuqori patogenlikka ega»"
+    },
+    {
+      "q": "Silikozning I bosqichida tashxis nega birinchi navbatda rentgenologik o'zgarishlar va kasbiy anamnezga tayanadi?",
+      "c": "Klinik belgilar kam ifodalangan bo'ladi",
+      "w": [
+        "Klinik belgilar juda yaqqol ifodalangan bo'ladi",
+        "Tuberkulyoz har doim birga kechadigan bo'ladi",
+        "Perkutor va auskultativ belgilar yetakchi bo'ladi"
+      ],
+      "x": "«Klinik belgilar kam ifodalangan bo'lgani uchun tashxis rentgenologik o'zgarishlar va kasbiy anamnezga tayanadi»"
+    },
+    {
+      "q": "Ozod kremniy dioksidi 10 foizgacha bo'lgan kam fibrogen changdan rivojlangan interstitsial pnevmokonioz odatda qanday kechadi?",
+      "c": "I bosqichda kechadi, o'zgarishlar ikki tomonlama diffuz",
+      "w": [
+        "II bosqichga o'tadi, o'zgarishlar bir tomonlama",
+        "III bosqichga o'tadi, yirik tugunli soyalar paydo bo'ladi",
+        "Tugunchali shaklda kechadi, o'zgarishlar bir tomonlama"
+      ],
+      "x": "«Kam fibrogen changdan (ozod kremniy dioksidi 10 foizgacha) rivojlangan interstitsial pnevmokonioz odatda I bosqichda kechadi. O'zgarishlar ikki tomonlama, diffuz bo'ladi»"
+    },
+    {
+      "q": "Pnevmokonioz o'pka tuberkulyozi bilan birga kechsa, u qanday ataladi?",
+      "c": "Koniotuberkulyoz",
+      "w": [
+        "Pnevmofibroz",
+        "Perinodulyar emfizema",
+        "Bullyoz emfizema"
+      ],
+      "x": "«Pnevmokoniozning ko'p uchraydigan asoratlaridan biri o'pka tuberkulyozidir, pnevmokonioz va tuberkulyoz birga kechsa koniotuberkulyoz deyiladi»"
+    }
+  ],
+  "028": [
+    {
+      "q": "Tugunchali pnevmokoniozning ikkinchi bosqichida rentgenogrammada qanday manzara kuzatiladi?",
+      "c": "Diffuz joylashgan juda ko'p mayda tugunchalar",
+      "w": [
+        "Oz sonli tugunchalar va ildizning yengil kengayishi",
+        "Mayda tugunchali fonda paydo bo'lgan yirik soyalar",
+        "Tugunchasiz, faqat kuchaygan o'pka surati"
+      ],
+      "x": "«Tugunchali pnevmokoniozning ikkinchi bosqichi diffuz joylashgan juda ko'p mayda tugunchalar bilan ifodalanadi»"
+    },
+    {
+      "q": "Silikozning II bosqichida fibroz tugunchalarning diametri va ko'rinishi qanday?",
+      "c": "1-3,5 mm, yumaloq yoki oval, konturlari aniq",
+      "w": [
+        "1-2 mm, oz sonli, konturlari aniq emas",
+        "5-10 mm, qo'shilgan, konturlari noto'g'ri",
+        "5-10 mm, cho'ziqsimon, konturlari noto'g'ri"
+      ],
+      "x": "«Silikozning II bosqichida fibroz tugunchalar diametri 1 mm dan 3,5 mm gacha, yumaloq yoki oval shaklda bo'ladi, zichligi o'rtacha va konturlari aniq»"
+    },
+    {
+      "q": "Silikozning II bosqichida «qor bo'roni» ko'rinishida tugunchalar qaysi sohalarda nisbatan kam joylashadi?",
+      "c": "O'pka cho'qqisi va pastki-sirtqi qismida",
+      "w": [
+        "O'pkaning o'rta va pastki bo'limlarida",
+        "O'pka ildizlari atrofi va o'rta qismida",
+        "Bo'limlararo plevra va diafragma sohasida"
+      ],
+      "x": "«Tugunchalar o'pka cho'qqisi va pastki-sirtqi qismidan tashqari hamma joyda ancha qalin joylashadi»"
+    },
+    {
+      "q": "«Qor bo'roni» yoki «sochma o'pka» ko'rinishi rentgenologik jihatdan qaysi kasallikni eslatadi?",
+      "c": "Disseminatsiyalangan va miliar tuberkulyozni",
+      "w": [
+        "Surunkali o'pka-yurak yetishmovchiligini",
+        "Bullyoz emfizema va plevra ohaklanishini",
+        "Asbestozning interstitsial shaklini"
+      ],
+      "x": "«disseminatsiyalangan hamda miliar tuberkulyozni eslatadi»"
+    },
+    {
+      "q": "II bosqichda o'pka ildizlarining konturlari qanday bo'ladi?",
+      "c": "Kengaygan ildizlarning konturlari noto'g'ri",
+      "w": [
+        "Kengaygan ildizlarning konturlari juda aniq",
+        "Kengaymagan ildizlarning konturlari aniq",
+        "O'zgarmagan ildizlarning konturlari aniq"
+      ],
+      "x": "«II bosqichda o'pka ildizlari kengaygan, konturlari noto'g'ri, ba'zan shakli o'zgargan»"
+    },
+    {
+      "q": "Rentgenogrammada tugunchalarning qo'shilishi nimani bildiradi?",
+      "c": "Jarayon uchinchi bosqichga o'tganini",
+      "w": [
+        "Jarayon birinchi bosqichda qolganini",
+        "Plevrodiafragmal bitishma paydo bo'lganini",
+        "Jarayon interstitsial shaklda kechayotganini"
+      ],
+      "x": "«tugunchalarning qo'shilishi esa jarayon uchinchi bosqichga o'tganini bildiradi»"
+    },
+    {
+      "q": "Ikkinchi bosqichda bo'limlararo plevraning qalinlashishi rentgenogrammada qanday soya beradi?",
+      "c": "Cho'ziqsimon soya",
+      "w": [
+        "Yumaloq soya",
+        "Oval tugunli soya",
+        "To'rsimon surat soyasi"
+      ],
+      "x": "«bo'limlararo plevraning qalinlashishi cho'ziqsimon soya paydo qiladi»"
+    },
+    {
+      "q": "EKGda o'ng qorincha gipertrofiyasi va rentgenda o'ng qorincha kattalashishi nimadan darak beradi?",
+      "c": "Surunkali o'pka-yurak yetishmovchiligi rivojlanayotganidan",
+      "w": [
+        "Plevradagi plevrodiafragmal bitishmalar ohaklanayotganidan",
+        "Pnevmokoniozga o'pka tuberkulyozi qo'shilganidan",
+        "Jarayonning birinchi bosqichda ekanligidan"
+      ],
+      "x": "«Rentgenologik tekshiruvda o'pka ildizlarining kengayishi va o'ng qorincha kattalashishi, EKGda o'ng qorincha gipertrofiyasi belgilari surunkali o'pka-yurak yetishmovchiligining rivojlanishidan darak beradi»"
+    },
+    {
+      "q": "II bosqichda tashqi nafas ko'rsatkichlari qanday o'zgaradi?",
+      "c": "Tiriklik sig'imi kamayadi, qoldiq havo hajmi ko'payadi",
+      "w": [
+        "Tiriklik sig'imi ko'payadi, qoldiq havo hajmi kamayadi",
+        "Tiriklik sig'imi va qoldiq havo hajmi birga ko'payadi",
+        "Tiriklik sig'imi va qoldiq havo hajmi birga kamayadi"
+      ],
+      "x": "«O'pkaning tiriklik sig'imi kamayadi, qoldiq havo hajmi ko'payadi»"
+    },
+    {
+      "q": "Kristalli kremniy dioksidi 10 dan 70 foizgacha bo'lgan chang uchun maksimal va o'rtacha smenali ruxsat etilgan konsentratsiya qancha?",
+      "c": "Qiymatlar 6 va 2 mg/m3",
+      "w": [
+        "Qiymatlar 3 va 1 mg/m3",
+        "Qiymatlar 10 va 4 mg/m3",
+        "Qiymatlar 4 va 1 mg/m3"
+      ],
+      "x": "«Tarkibida kristalli kremniy dioksidi 10 dan 70 foizgacha bo'lgan chang uchun bu qiymatlar 6 va 2 mg/m3 ni tashkil qiladi»"
+    },
+    {
+      "q": "Ikkinchi bosqichda perkussiyada o'pkaning pastki va yon qismlarida qanday tovush eshitiladi?",
+      "c": "Qutichaga xos tovush",
+      "w": [
+        "Susaygan nafasga xos tovush",
+        "Qattiq nafasga xos tovush",
+        "Quruq yo'talga xos tovush"
+      ],
+      "x": "«Perkussiyada o'pkaning pastki va yon qismlarida qutichaga xos tovush eshitiladi»"
+    }
+  ],
+  "029": [
+    {
+      "q": "Kasbiy bronxial astmaning boshlanish davrida bo'g'ilish xurujlari qachon paydo bo'ladi?",
+      "c": "Faqat ish vaqtida, ishlab chiqarish allergeni ta'sirida",
+      "w": [
+        "Uyda tunda, allergen ta'siri bo'lmagan vaqtda",
+        "Dam olish va ta'til kunlarida, allergensiz sharoitda",
+        "Ishga birinchi marta kelgan kuni, smena boshida"
+      ],
+      "x": "«Kasallikning boshlanishida bo'g'ilish xurujlari, xurujli yo'tal yoki nafas chiqarishdagi noqulaylik faqat ish vaqtida, ishlab chiqarish allergeni ta'sirida kuzatiladi»"
+    },
+    {
+      "q": "Birinchi nafas qisish xurujining ishlab chiqarish jarayonida paydo bo'lishi qanday belgi deb ataladi?",
+      "c": "Ekspozitsiya belgisi",
+      "w": [
+        "Eliminatsiya belgisi",
+        "Reekspozitsiya belgisi",
+        "Sensibilizatsiya belgisi"
+      ],
+      "x": "«Birinchi nafas qisish xurujining ishlab chiqarish jarayonida paydo bo'lishi ekspozitsiya belgisi deb ataladi»"
+    },
+    {
+      "q": "Allergen bilan aloqa to'xtaganda xurujlarning yo'qolishi nima deb ataladi?",
+      "c": "Eliminatsiya belgisi",
+      "w": [
+        "Ekspozitsiya belgisi",
+        "Reekspozitsiya belgisi",
+        "Giperreaktivlik belgisi"
+      ],
+      "x": "«Allergen bilan aloqa to'xtaganda xurujlarning yo'qolishi eliminatsiya belgisi deb ataladi»"
+    },
+    {
+      "q": "Reekspozitsiya belgisi nimani anglatadi?",
+      "c": "Ishga qaytgandan so'ng bemor ahvolining yomonlashishini",
+      "w": [
+        "Ta'til kunlarida bo'g'ilish xurujlarining yo'qolishini",
+        "Birinchi xurujning ishlab chiqarishda paydo bo'lishini",
+        "Xurujlararo davrda klinik belgilarning bo'lmasligini"
+      ],
+      "x": "«Ishga qaytgandan so'ng bemor ahvolining yomonlashishi reekspozitsiya belgisi hisoblanadi»"
+    },
+    {
+      "q": "Nima uchun xurujlar allergenga birinchi marta duch kelganda darhol paydo bo'lmaydi?",
+      "c": "Yashirin davrda avval sensibilizatsiya shakllanadi",
+      "w": [
+        "Yashirin davrda avval bronxlar giperreaktivligi yo'qoladi",
+        "Dam olish kunlarida avval allergen organizmda to'planadi",
+        "Ish vaqtida avval status astmatikus holati rivojlanadi"
+      ],
+      "x": "«Kasallikning boshlanishida yashirin davr mavjud bo'lib, u davomida organizmda sensibilizatsiya shakllanadi»"
+    },
+    {
+      "q": "Nima sababdan keyinchalik xurujlar uyda, tunda va dam olish kunlarida ham rivojlanishi mumkin?",
+      "c": "Har xil allergenlarga sezgirlik oshishi sababli",
+      "w": [
+        "Allergen bilan aloqa butunlay to'xtashi sababli",
+        "Ish joyidagi ventilyatsiya kuchayishi sababli",
+        "Bronxolitik dori doimiy qo'llanishi sababli"
+      ],
+      "x": "«Bemorda har xil allergenlarga sezgirlik oshgani sababli, bo'g'ilish xurujlari uyda, tunda va dam olish kunlarida ham rivojlanishi mumkin»"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri kimyoviy gaptenlar guruhiga kiradi?",
+      "c": "Xrom va nikel birikmalari, formaldegid",
+      "w": [
+        "Jun, tabiiy ipak, qush pati kabi mahsulotlar",
+        "Yog'och, paxta, don va tamaki changlari",
+        "Dori vositalari ishlab chiqarishdagi changlar"
+      ],
+      "x": "«kimyoviy gaptenlar (xrom va nikel birikmalari, formaldegid, epoksid smolalar)»"
+    },
+    {
+      "q": "Kasbiy allergenlar qaysi guruhlarga bo'linadi?",
+      "c": "Yuqori va past molekulali hamda qitiqlovchi guruhlarga",
+      "w": [
+        "Birinchi va ikkinchi xavflilik sinfidagi guruhlarga",
+        "Yengil va og'ir darajali xuruj beruvchi guruhlarga",
+        "Ekspozitsiya va eliminatsiya belgisi guruhlariga"
+      ],
+      "x": "«Allergenlar yuqori molekulali, past molekulali va shilliq qavatni qitiqlovchi guruhlarga bo'linadi»"
+    },
+    {
+      "q": "Birinchi xavflilik sinfidagi moddalar ish zonasi havosida qanday davriylikda nazorat qilinadi?",
+      "c": "Kamida 10 kunda bir marta",
+      "w": [
+        "Kamida oyda bir marta",
+        "Kamida choragiga bir marta",
+        "Kamida yilda bir marta"
+      ],
+      "x": "«birinchi sinf uchun kamida 10 kunda bir marta, ikkinchi sinf uchun oyda bir marta»"
+    },
+    {
+      "q": "Kasbiy astma tashxisida eng ishonchli, ammo xavfi sababli faqat maxsus markazlarda o'tkaziladigan usul qaysi?",
+      "c": "Spetsifik ingalatsion test",
+      "w": [
+        "Terida allergologik test",
+        "Cho'qqi hajm tezligini kuzatish",
+        "Perkussiya va auskultatsiya"
+      ],
+      "x": "«Spetsifik ingalatsion test eng ishonchli usul hisoblanadi, uni xavfi sababli faqat maxsus markazlarda o'tkazish tavsiya etiladi»"
+    },
+    {
+      "q": "Yengil darajali kasbiy astmada xurujlar qanday chastotada uchraydi?",
+      "c": "Haftasiga bir martadan kam",
+      "w": [
+        "Har ish smenasida bir necha marta",
+        "Har kuni va uzoq davom etadi",
+        "Status astmatikus bilan uzoq davom etadi"
+      ],
+      "x": "«Yengil darajada xurujlar haftasiga bir martadan kam uchraydi»"
+    }
+  ],
+  "030": [
+    {
+      "q": "Surunkali kasbiy zaharlanishda xabarnoma olingandan yakunlovchi tashxisgacha sababni aniqlash muddati haqida qaysi fikr to'g'ri?",
+      "c": "Kuchdagi hujjatlarda aniq raqamli muddat topilmadi",
+      "w": [
+        "Kuchdagi hujjatlarda muddat aniq 10 kun deb olinadi",
+        "Kuchdagi hujjatlarda muddat aniq bir oy deb olinadi",
+        "Kuchdagi hujjatlarda muddat aniq bir chorak deb olinadi"
+      ],
+      "x": "«Surunkali kasbiy zaharlanishda xabarnoma olingandan yakunlovchi tashxis qo'yilgunga qadar sababni aniqlash muddati bo'yicha kuchdagi sanitariya yoki mehnatni muhofaza qilish hujjatlarida aniq raqamli ko'rsatkich topilmadi»"
+    },
+    {
+      "q": "Sababni aniqlashning amaldagi davomiyligi nimalarga bog'liq?",
+      "c": "Tekshiruv hajmi va natijalarning tayyor bo'lishiga",
+      "w": [
+        "Xodimning kasbi va ilgari o'tkazgan kasalliklariga",
+        "Aerozollar yig'indisi va havo haroratining o'zgarishiga",
+        "Zahar moddaning xavflilik sinfi va aerozol holatiga"
+      ],
+      "x": "«Bu muddat tekshiruv hajmiga va laboratoriya hamda klinik natijalarning tayyor bo'lishiga bog'liq»"
+    },
+    {
+      "q": "Aniq muddat belgilanmagan holatda tekshiruvni qanday tashkil etish tavsiya etiladi?",
+      "c": "Havo o'lchovlari va biologik tahlillarni bir vaqtda o'tkazish",
+      "w": [
+        "Avval biologik tahlillarni, keyin havo o'lchovlarini o'tkazish",
+        "Raqamni taxmin qilib, klinik natijalarni kutib turish",
+        "Havo o'lchovlarini davriy tibbiy ko'rikkacha qoldirish"
+      ],
+      "x": "«tekshiruv kechiktirilmasligi, ish joyi havosi o'lchovlari va biologik tahlillar bir vaqtda o'tkazilishi tavsiya etiladi»"
+    },
+    {
+      "q": "Shoshilinch xabarnomada qaysi ma'lumotlar ko'rsatiladi?",
+      "c": "Xodimning kasbi, ish joyi va shubha qilingan zararli omil",
+      "w": [
+        "Yakunlovchi tashxis, davolash muddati va dispanser rejasi",
+        "Havo namunalari natijasi, xavf sinfi va aerozol holati",
+        "Ventilyatsiya holati, himoya vositalari va texnologik jarayon"
+      ],
+      "x": "«Xabarnomada xodimning kasbi, ish joyi va shubha qilingan zararli omil ko'rsatiladi»"
+    },
+    {
+      "q": "Xodim mehnat sharoitini ob'ektiv baholovchi asosiy hujjat qaysi?",
+      "c": "Sanitariya-gigiyenik tavsif",
+      "w": [
+        "Shoshilinch xabarnoma",
+        "Ambulatoriya varaqasi",
+        "Kasb kasalliklari ro'yxati"
+      ],
+      "x": "«Sanitariya-gigiyenik tavsif xodim mehnat sharoitini ob'ektiv baholovchi asosiy hujjat hisoblanadi»"
+    },
+    {
+      "q": "Ikkinchi xavflilik sinfidagi moddalar uchun ish zonasi havosi qanchalik davriylikda nazorat qilinadi?",
+      "c": "Oyda bir marta",
+      "w": [
+        "10 kunda bir marta",
+        "Choragiga bir marta",
+        "Yilda bir marta"
+      ],
+      "x": "«ikkinchi sinf uchun oyda bir marta, uchinchi va to'rtinchi sinflar uchun choragiga bir marta»"
+    },
+    {
+      "q": "Havo namunalari tahlili natijalari qaysi standart sharoitga keltiriladi?",
+      "c": "20 daraja Selsiy va 101,3 kPa",
+      "w": [
+        "10 daraja Selsiy va 101,3 kPa",
+        "20 daraja Selsiy va 10 kPa",
+        "0,05 daraja Selsiy va 10 kPa"
+      ],
+      "x": "«Natijalar 20 daraja Selsiy va 101,3 kPa sharoitiga keltiriladi»"
+    },
+    {
+      "q": "Bir yo'nalishli ta'sirli bir nechta modda havoda bo'lganda qaysi shart bajarilishi kerak?",
+      "c": "Konsentratsiya va PDK nisbatlari yig'indisi birdan oshmasligi",
+      "w": [
+        "Har bir moddaning konsentratsiyasi PDK dan ikki baravar oshmasligi",
+        "Konsentratsiyalar yig'indisi eng katta PDK dan oshmasligi",
+        "Konsentratsiya va PDK ko'paytmalari yig'indisi 10 dan oshmasligi"
+      ],
+      "x": "«Bir yo'nalishli ta'sirli bir nechta modda bo'lganda ularning haqiqiy konsentratsiyasi va PDK nisbatlari yig'indisi birdan oshmasligi lozim»"
+    },
+    {
+      "q": "Nima uchun biologik ko'rsatkichlar mehnat sharoiti tavsifi va klinik tasvir bilan birga talqin etiladi?",
+      "c": "Ayrim o'zgarishlar umumiy kasalliklarda ham uchraydi",
+      "w": [
+        "Biologik suyuqliklarda zaharli modda aniqlanmaydi",
+        "Ayrim o'zgarishlar faqat o'tkir zaharlanishda uchraydi",
+        "Klinik belgilar har doim aniq spetsifik bo'ladi"
+      ],
+      "x": "«chunki ayrim o'zgarishlar, masalan kamqonlik, umumiy kasalliklarda ham uchraydi»"
+    },
+    {
+      "q": "Zaharli moddaning o'zi organizmda to'planib borishi qaysi atama bilan ifodalanadi?",
+      "c": "Moddiy kumulatsiya",
+      "w": [
+        "Funksional kumulatsiya",
+        "Moddiy germetizatsiya",
+        "Funksional ventilyatsiya"
+      ],
+      "x": "«Organizmda to'planadigan moddalar (moddiy kumulatsiya) yoki ta'sirlari yig'ilib boradigan moddalar (funksional kumulatsiya) alohida xavf tug'diradi»"
+    },
+    {
+      "q": "Kasbiy zaharlanishning yakunlovchi tashxisi qayerda qo'yiladi?",
+      "c": "Ixtisoslashgan institut yoki universitet klinikasida",
+      "w": [
+        "Korxonadagi davriy tibbiy ko'rik paytida",
+        "Hududiy sanitariya-epidemiologiya markazida",
+        "Ish joyidagi laboratoriya namuna olish nuqtasida"
+      ],
+      "x": "«komissiya xodimni kasallikning mehnat bilan bog'liqligini aniqlash uchun ixtisoslashgan ilmiy-tadqiqot institutiga yoki tibbiyot universiteti klinikalariga yo'llaydi. Yakunlovchi tashxis shu muassasalarda»"
+    }
+  ]
+}
