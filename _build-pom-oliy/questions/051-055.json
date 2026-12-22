@@ -1,0 +1,562 @@
+{
+ "051": [
+  {
+   "q": "O'pka karsinomatozini tekshirishda asosiy maqsad nima?",
+   "c": "o'sma tabiatini isbotlash va birlamchi manbani aniqlash",
+   "w": [
+    "kasbiy zararli omillar va changli sharoit davomiyligini baholash",
+    "ko'krak ichi limfa tugunlarining kattalashuvini tasvirda o'lchash",
+    "pnevmokoniozning sekin rivojlanish bosqichini belgilash"
+   ],
+   "x": "«Shu sababli tekshirishning asosiy maqsadi o'pkadagi o'zgarishlarning o'sma tabiatini isbotlash va birlamchi manbani aniqlashdir.»"
+  },
+  {
+   "q": "Karsinomatozda anamnez yig'ishda mavjud o'sma kasalligi bilan birga nima aniqlanadi?",
+   "c": "kasbiy omillar va changli sharoitda ishlash davomiyligi",
+   "w": [
+    "bronxoskopiya uchun namuna olish joyi va usuli",
+    "limfa tugunining morfologik tuzilishi va turi",
+    "suyak sintigrafiyasida umurtqalardagi o'choqlar soni"
+   ],
+   "x": "«Anamnezda mavjud o'sma kasalligi va kasbiy omillar, shu jumladan changli sharoitda ishlash davomiyligi aniqlanadi»"
+  },
+  {
+   "q": "Karsinomatozda ko'krak qafasi rentgenografiyasida qanday soyalar aniqlanadi?",
+   "c": "noaniq chegarali o'choqli soyalar",
+   "w": [
+    "aniq chegarali tugunli soyalar",
+    "ildiz yonidagi halqasimon soyalar",
+    "ikkala o'pkada aniq tugunchali soyalar"
+   ],
+   "x": "«Ko'krak qafasi rentgenografiyasida noaniq chegarali o'choqli soyalar aniqlanadi»"
+  },
+  {
+   "q": "Karsinomatozning muhim tomografik belgilaridan biri qaysi?",
+   "c": "interlobulyar to'siqlarning qalinlashuvi",
+   "w": [
+    "bel umurtqalaridagi qo'shimcha o'choqlar",
+    "o'pka ildizining «chopilgan» ko'rinishi",
+    "periferik limfa tugunlarining kattalashuvi"
+   ],
+   "x": "«Interlobulyar to'siqlarning qalinlashuvi karsinomatozning muhim tomografik belgilaridan biri hisoblanadi.»"
+  },
+  {
+   "q": "Karsinomatozda balg'am sitologik tekshiruvi nimaga qaratilgan?",
+   "c": "notipik hujayralarni aniqlashga",
+   "w": [
+    "qon hujayralarini aniqlashga",
+    "o'sma manbasini aniqlashga",
+    "limfa tuguni o'sishini baholashga"
+   ],
+   "x": "«Differensial tashxis uchun balg'amni notipik hujayralarga nisbatan sitologik tekshirish o'tkaziladi.»"
+  },
+  {
+   "q": "Periferik limfa tugunlari biopsiyasida material qanday usulda tekshirilib, nima aniqlanadi?",
+   "c": "o'sma hujayralarini gistologik usulda",
+   "w": [
+    "notipik hujayralarni sitologik usulda",
+    "limfa tugunlarini tomografik usulda",
+    "o'pka to'qimasini rentgenologik usulda"
+   ],
+   "x": "«Biopsiya materialini gistologik tekshirish o'sma hujayralarini bevosita ko'rsatadi va jarayonning metastatik tabiatini tasdiqlaydi»"
+  },
+  {
+   "q": "Transbronxial biopsiyada namuna olish joyi nimaga qarab belgilanadi?",
+   "c": "tomografiya natijalariga qarab",
+   "w": [
+    "balg'am sitologiyasiga qarab",
+    "intoksikatsiya belgilariga qarab",
+    "kolonoskopiya natijasiga qarab"
+   ],
+   "x": "«Jarayonning diffuz xarakteri sababli namuna olish joyi tomografiya natijalariga qarab belgilanadi.»"
+  },
+  {
+   "q": "Biopsiya namunasining immunogistokimyoviy tekshiruvi qanday imkon beradi?",
+   "c": "metastaz hujayralari qaysi a'zodan kelib chiqqanini taxmin qilish",
+   "w": [
+    "o'pka va ko'krak ichi limfa tugunlari tarqalishini tasvirda ko'rsatish",
+    "pnevmokoniozning changli muhitdagi davomiyligini hisoblab chiqish",
+    "suyak va bel umurtqalaridagi qo'shimcha o'choqlar sonini aniqlash"
+   ],
+   "x": "«Biopsiya namunasining immunogistokimyoviy tekshiruvi metastaz berayotgan hujayralarning qaysi a'zodan kelib chiqqanini taxmin qilishga imkon beradi.»"
+  },
+  {
+   "q": "Karsinomatoz tasdiqlangach, birlamchi o'sma manbasini izlash dastlab qaysi a'zolarni qamrab oladi?",
+   "c": "ko'krak bezi, me'da va jigarni",
+   "w": [
+    "traxeya, aorta va bronxlarni",
+    "yo'g'on ichak, suyak va umurtqalarni",
+    "umurtqa, o'pka ildizi va limfa yo'llarini"
+   ],
+   "x": "«Karsinomatoz tashxisi tasdiqlangandan keyin birlamchi o'sma manbasi izlanadi, chunki jarayon ko'pincha ko'krak bezi, me'da va jigardagi o'smalardan kelib chiqadi. Tekshiruv dastlab ushbu a'zolarni qamrab oladi»"
+  },
+  {
+   "q": "Dinamik kuzatuvda karsinomatozni pnevmokoniozdan qaysi xususiyat ajratadi?",
+   "c": "rentgenologik va klinik o'zgarishlarning qisqa muddatda avj olishi",
+   "w": [
+    "o'pkadagi tarqoq o'zgarishlarning kasbiy omillar bilan bog'liqligi",
+    "o'pka ildizi atrofida interstitsial o'zgarishlar ko'rinishi",
+    "klinik ko'rinish va rentgenologik belgilarning mos kelmasligi"
+   ],
+   "x": "«Karsinomatozda o'pkadagi asoratli jarayon tez avj oladi, shuning uchun tekshiruvlar qisqa muddatda takrorlanib, rentgenologik va klinik o'zgarishlar dinamikada baholanadi.»"
+  },
+  {
+   "q": "Karsinomatoz tashxisining asosi nima hisoblanadi?",
+   "c": "gistologik tasdiq",
+   "w": [
+    "rentgenologik tasvir",
+    "balg'am sitologiyasi",
+    "klinik intoksikatsiya"
+   ],
+   "x": "«Gistologik tasdiq tashxisning asosi hisoblanadi»"
+  }
+ ],
+ "052": [
+  {
+   "q": "Ko'rish ishining razryadi asosan qaysi ko'rsatkich bilan aniqlanadi?",
+   "c": "ajratiladigan obyektning eng kichik yoki ekvivalent o'lchami",
+   "w": [
+    "ish joyi va yo'laklarda o'lchangan yoritilganlik qiymati",
+    "yoritgichlarni tozalash muddati va nazorat nuqtalari soni",
+    "tabiiy yoritilganlik koeffitsiyentining ahamiyat darajasi"
+   ],
+   "x": "«Razryad ajratiladigan obyektning eng kichik yoki ekvivalent o'lchami bilan aniqlanadi.»"
+  },
+  {
+   "q": "Ko'rish ishlari aniqlik darajasiga ko'ra nechta razryadga bo'linadi?",
+   "c": "oltita razryadga",
+   "w": [
+    "uchta razryadga",
+    "to'rtta razryadga",
+    "beshta razryadga"
+   ],
+   "x": "«Ko'rish ishlari aniqlik darajasiga ko'ra oltita razryadga bo'linadi»"
+  },
+  {
+   "q": "Obyektning o'lchami 0,15 dan 0,3 mm gacha bo'lsa, ish qaysi razryadga kiradi?",
+   "c": "ikkinchi razryadga",
+   "w": [
+    "birinchi razryadga",
+    "uchinchi razryadga",
+    "to'rtinchi razryadga"
+   ],
+   "x": "«Birinchi razryadda o'lcham 0,15 mm dan kam, ikkinchi razryadda 0,15 dan 0,3 mm gacha»"
+  },
+  {
+   "q": "To'rtinchi razryad uchun ajratiladigan obyekt o'lchami qancha?",
+   "c": "0,5 dan 1 mm gacha",
+   "w": [
+    "0,3 dan 0,5 mm gacha",
+    "1 dan 5 mm gacha",
+    "0,15 dan 0,3 mm gacha"
+   ],
+   "x": "«To'rtinchi razryad uchun obyekt o'lchami 0,5 dan 1 mm gacha»"
+  },
+  {
+   "q": "Fon sirtining qaytarish koeffitsiyenti qanday bo'lsa, fon och rangli hisoblanadi?",
+   "c": "0,4 dan yuqori bo'lsa",
+   "w": [
+    "0,2 dan kam bo'lsa",
+    "0,2 dan 0,4 gacha bo'lsa",
+    "0,5 dan yuqori bo'lsa"
+   ],
+   "x": "«Fon sirtining qaytarish koeffitsiyenti 0,4 dan yuqori bo'lsa fon och rangli»"
+  },
+  {
+   "q": "Obyekt bilan fon kontrasti 0,2 dan 0,5 gacha bo'lsa, u qanday baholanadi?",
+   "c": "o'rtacha, obyekt va fon sezilarli farqlanadi",
+   "w": [
+    "katta, obyekt va fon keskin farqlanadi",
+    "kichik, obyekt va fon juda kam farqlanadi",
+    "to'q, obyektni fondan ajratish qiyinlashadi"
+   ],
+   "x": "«Kontrast 0,2 dan 0,5 gacha bo'lsa o'rtacha, obyekt va fon sezilarli farqlanadi»"
+  },
+  {
+   "q": "Razryadni aniqlash tartibida obyekt o'lchami bo'yicha razryad topilgach, keyingi qadam qaysi?",
+   "c": "fon va kontrastga qarab kichik razryad belgilanadi",
+   "w": [
+    "yoritgichlarni tozalash muddati bo'yicha baholanadi",
+    "mahalliy yoritgichlar qo'shilib razryad belgilanadi",
+    "ish kuni davomidagi band vaqt bo'yicha o'lcham topiladi"
+   ],
+   "x": "«So'ngra o'lcham bo'yicha razryad topiladi, keyin fon va kontrastga qarab kichik razryad belgilanadi»"
+  },
+  {
+   "q": "Aralash yoritish qaysi razryadli ishlarda qo'llanadi?",
+   "c": "birinchi-uchinchi razryadli ishlarda",
+   "w": [
+    "to'rtinchi-oltinchi razryadli ishlarda",
+    "beshinchi va oltinchi razryadli ishlarda",
+    "obyektni ajratishni talab etmaydigan ishlarda"
+   ],
+   "x": "«Aralash yoritish birinchi-uchinchi razryadli ishlar bajarilganda»"
+  },
+  {
+   "q": "Ish joyida yoritilganlik o'lchanganda nazorat nuqtalari va namunalar soni kamida qancha bo'lishi kerak?",
+   "c": "nazorat nuqtalari beshta, namunalar uchta",
+   "w": [
+    "nazorat nuqtalari uchta, namunalar beshta",
+    "nazorat nuqtalari oltita, namunalar ikkita",
+    "nazorat nuqtalari to'rtta, namunalar oltita"
+   ],
+   "x": "«nazorat nuqtalari kamida beshta, namunalar soni kamida uchta bo'lishi kerak»"
+  },
+  {
+   "q": "Razryad bilan birga zo'riqishni belgilashda ish vaqtining qancha ulushida aniq ko'rish bilan bandlik hisobga olinadi?",
+   "c": "60 foizi va undan ortig'i",
+   "w": [
+    "15 foizi va undan ortig'i",
+    "20 foizi va undan ortig'i",
+    "3 foizi va undan ortig'i"
+   ],
+   "x": "«bunda ish vaqtining 60 foizi va undan ortig'i belgilovchi hisoblanadi»"
+  },
+  {
+   "q": "Yoritilganlik me'yoriga rioya qilinganda ko'rish organi va rang ajratish bilan bog'liq tarmoqlarda mehnat unumdorligi qanchaga oshadi?",
+   "c": "15-20 foizga",
+   "w": [
+    "3-5 foizga",
+    "40-45 foizga",
+    "60-65 foizga"
+   ],
+   "x": "«ko'rish organi va rang ajratish bilan bog'liq tarmoqlarda 15-20 foizga oshishi aniqlangan»"
+  }
+ ],
+ "053": [
+  {
+   "q": "To'g'ri kalorimetriya qanday usul hisoblanadi?",
+   "c": "organizm ajratayotgan issiqlikni bevosita o'lchash usuli",
+   "w": [
+    "energiya sarfini gazlar almashinuvi orqali hisoblash usuli",
+    "mushak chidamliligini yuklamani ushlab turib aniqlash usuli",
+    "kasallanish darajasini shkala bo'yicha baholash usuli"
+   ],
+   "x": "«To'g'ri kalorimetriya organizm ajratayotgan issiqlik miqdorini bevosita o'lchash usuli bo'lib»"
+  },
+  {
+   "q": "Qulay mikroiqlim sharoitida organizmdan issiqlikning qancha qismi nurlanish yo'li bilan chiqadi?",
+   "c": "45 foizi",
+   "w": [
+    "30 foizi",
+    "25 foizi",
+    "60 foizi"
+   ],
+   "x": "«45 foizi nurlanish, 25 foizi ter bug'lanishi yo'li bilan chiqadi»"
+  },
+  {
+   "q": "Konveksiya, kondukciya va nurlanish orqali jami issiqlik berilishi qaysi asbob bilan aniqlanadi?",
+   "c": "biotemplomer yordamida",
+   "w": [
+    "differensial radiometr yordamida",
+    "dinamometr yordamida",
+    "gaz tahlilchisi yordamida"
+   ],
+   "x": "«Konveksiya, kondukciya va nurlanish orqali jami issiqlik berilishi bioissiqlik o'lchash asbobi (biotemplomer) bilan aniqlanadi.»"
+  },
+  {
+   "q": "Nurlanish yo'li bilan berilayotgan issiqlik qanday tuzilishli asbobda o'lchanadi?",
+   "c": "alyuminiy korpusda termobatareyali radiometrda",
+   "w": [
+    "yuz va tizzaga qo'yilgan filtr qog'ozlarida",
+    "nafas havosi yig'iladigan Duglas qopida",
+    "yuklamani ushlab turuvchi dinamometrda"
+   ],
+   "x": "«Nurlanish yo'li bilan berilayotgan issiqlik alyuminiy korpusdagi termobatareyadan iborat differensial radiometr yordamida o'lchanadi.»"
+  },
+  {
+   "q": "1 g ter bug'langanda organizmdan qancha issiqlik sarflanadi?",
+   "c": "0,6 kkal",
+   "w": [
+    "2,5 kkal",
+    "4,1 kkal",
+    "0,15 kkal"
+   ],
+   "x": "«1 g ter bug'langanda organizmdan 0,6 kkal issiqlik sarflanadi»"
+  },
+  {
+   "q": "Konveksiya va kondukciya yo'li bilan chiqayotgan issiqlik qanday topiladi?",
+   "c": "biotemplomer ko'rsatkichidan radiometr ko'rsatkichini ayirib",
+   "w": [
+    "radiometr ko'rsatkichiga ter bug'lanishi qiymatini qo'shib",
+    "kislorod miqdorini energetik ekvivalentga ko'paytirib",
+    "filtr qog'ozlari massasi o'zgarishini vaqtga bo'lib"
+   ],
+   "x": "«Biotemplomer ko'rsatkichidan radiometr ko'rsatkichi ayirilganda konveksiya va kondukciya yo'li bilan chiqayotgan issiqlik topiladi.»"
+  },
+  {
+   "q": "Issiqlik balansining musbat qiymati nimani bildiradi?",
+   "c": "organizmda issiqlik to'planishini",
+   "w": [
+    "issiqlikning ko'proq yo'qotilishini",
+    "optimal mikroiqlimdagi muvozanatni",
+    "ter bug'lanishi orqali issiqlik chiqishini"
+   ],
+   "x": "«musbat qiymat issiqlik to'planishini, manfiy qiymat issiqlik hosil bo'lishiga nisbatan ko'proq yo'qotilishini bildiradi»"
+  },
+  {
+   "q": "Bilvosita kalorimetriyada nafas koeffitsiyenti qanday aniqlanadi?",
+   "c": "chiqarilgan karbonat angidridning yutilgan kislorodga nisbati",
+   "w": [
+    "yutilgan kislorodning o'pka ventilyatsiyasi hajmiga nisbati",
+    "ajralgan issiqlikning tana yuzasi va vaqt birligiga nisbati",
+    "mehnatga layoqatsizlik kunlarining hodisalar soniga nisbati"
+   ],
+   "x": "«Chiqarilgan karbonat angidridning yutilgan kislorodga nisbati nafas koeffitsiyentini beradi.»"
+  },
+  {
+   "q": "O'rtacha og'irlikdagi ish qanday energiya sarfi bilan tavsiflanadi?",
+   "c": "2,5 dan 4,1 kkal/daqiqagacha",
+   "w": [
+    "2,5 kkal/daqiqagacha",
+    "4,1 kkal/daqiqadan yuqori",
+    "0,6 dan 2,5 kkal/daqiqagacha"
+   ],
+   "x": "«o'rtacha og'irlikdagi ish 2,5 dan 4,1 kkal/daqiqagacha»"
+  },
+  {
+   "q": "Vaqtincha mehnatga layoqatsizlikda bitta hodisaning davomiyligi qanday hisoblanadi?",
+   "c": "layoqatsizlik kunlarini hodisalar soniga bo'lib",
+   "w": [
+    "hodisalar sonini kasallangan shaxslarga bo'lib",
+    "layoqatsizlik kunlarini 100 ishchiga ko'paytirib",
+    "kasallangan shaxslarni ish stajiga nisbatan olib"
+   ],
+   "x": "«Davomiylik mehnatga layoqatsizlik kunlari sonining hodisalar soniga nisbatiga teng.»"
+  },
+  {
+   "q": "Kasallanish darajasi qaysi shkala bo'yicha baholanadi?",
+   "c": "E.L. Notkin shkalasi",
+   "w": [
+    "Styudent mezoni shkalasi",
+    "nafas koeffitsiyenti shkalasi",
+    "energetik ekvivalent shkalasi"
+   ],
+   "x": "«Kasallanish darajasi E.L. Notkin shkalasi bo'yicha baholanadi.»"
+  }
+ ],
+ "054": [
+  {
+   "q": "Bronxial astmaning infeksion-allergik turi rivojlanishida qaysi omillar birgalikda ishtirok etadi?",
+   "c": "nafas yo'llaridagi infeksion jarayon va allergik sezgirlik",
+   "w": [
+    "aspirin ta'siri va autoimmun jarayonning erta boshlanishi",
+    "noqulay mikroiqlim va katta jismoniy zo'riqishning ta'siri",
+    "mehnat faoliyatidan oldingi allergik belgilar va latent davr"
+   ],
+   "x": "«uning rivojlanishida nafas yo'llaridagi infeksion jarayon va allergik sezgirlik birgalikda ishtirok etadi»"
+  },
+  {
+   "q": "Infeksion-allergik tur qaysi kasalliklardan keyin rivojlanadi?",
+   "c": "changli bronxit, pnevmokonioz va toksik pnevmoskleroz",
+   "w": [
+    "kasbiy bo'lmagan astma va surunkali obstruktiv bronxit",
+    "o'pka emfizemasi va o'pka-yurak yetishmovchiligi",
+    "atopik shakl va aspirin ta'siridagi shakl"
+   ],
+   "x": "«Infeksion-allergik tur changli bronxit, pnevmokonioz, toksik pnevmoskleroz va o'pkaning boshqa kasalliklaridan keyin rivojlanadi.»"
+  },
+  {
+   "q": "A.D. Ado va P.K. Bulatov tasnifi bo'yicha bronxial astma qaysi klinik turlarda kechadi?",
+   "c": "noinfeksion-allergik va infeksion-allergik",
+   "w": [
+    "atopik va autoimmun-allergik tur",
+    "sensibilizatsiyalovchi va qitiqlovchi",
+    "aspirin-allergik va zamburug'li-allergik"
+   ],
+   "x": "«ikki klinik turda kechadi: noinfeksion-allergik va infeksion-allergik tur»"
+  },
+  {
+   "q": "Changli va gazli sharoitda ishlovchilarda astmaning dastlabki bosqichi ko'pincha nima bo'ladi?",
+   "c": "bronxit",
+   "w": [
+    "emfizema",
+    "dekompensatsiya",
+    "obstruksiya"
+   ],
+   "x": "«bronxit ko'pincha astmaning dastlabki bosqichi bo'lib qoladi»"
+  },
+  {
+   "q": "Kasbiy astma patogenezining asosiy zanjiri nima?",
+   "c": "nafas yo'llaridagi surunkali persistik yallig'lanish",
+   "w": [
+    "nafas yo'llaridagi nerv-regulator va endokrin o'zgarishlar",
+    "nafas yo'llarida mast hujayralar sonining kamayishi",
+    "nafas funksiyasining paroksizmal bo'lmagan buzilishi"
+   ],
+   "x": "«Astma patogenezining asosiy zanjiri nafas yo'llaridagi surunkali persistik yallig'lanishdir.»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri irritant (qitiqlovchi) moddalar guruhiga kiradi?",
+   "c": "azot dioksidi",
+   "w": [
+    "antibiotiklar",
+    "sulfanilamidlar",
+    "vitaminlar"
+   ],
+   "x": "«ikkinchisiga azot dioksidi, kislota va ishqorlar, kvars, silikatlar va ko'mir changlari kabi irritantlar kiradi»"
+  },
+  {
+   "q": "Yengil astmada funksional ko'rsatkichlar va ularning kunlik o'zgarishi qanday bo'ladi?",
+   "c": "ko'rsatkichlar 80 foizdan yuqori, o'zgarish 20 foizdan kam",
+   "w": [
+    "ko'rsatkichlar 60-80 foiz, kunlik o'zgarish 20-30 foiz",
+    "ko'rsatkichlar 60 foizdan past, o'zgarish 30 foizdan yuqori",
+    "ko'rsatkichlar 70 foizdan past, o'zgarish 30 foizdan kam"
+   ],
+   "x": "«funksional ko'rsatkichlar 80 foizdan yuqori, kunlik o'zgarishi 20 foizdan kam bo'ladi»"
+  },
+  {
+   "q": "Kasbiy astmada eliminatsiya effekti nimani anglatadi?",
+   "c": "dam olish va ta'til kunlarida simptomlarning yaxshilanishi",
+   "w": [
+    "ishga qaytgandan keyin simptomlarning yomonlashishi",
+    "allergen ta'siridan bir necha daqiqa keyin bronxospazm",
+    "kasallik belgilarining 30 yoshdan keyin boshlanishi"
+   ],
+   "x": "«dam olish va ta'til kunlarida yaxshilanishi (eliminatsiya effekti)»"
+  },
+  {
+   "q": "Spetsifik ingalatsion sinama o'tkazishdan oldin qanday shart bajarilishi kerak?",
+   "c": "1 sekunddagi nafas hajmi 70 foizdan kam bo'lmasligi",
+   "w": [
+    "tiriklik sig'imi 10-15 foizga oldindan pasaygan bo'lishi",
+    "bemor sinamadan oldin 30 daqiqa allergen ta'sirida bo'lishi",
+    "periferik qonda eozinofiliya darajasi yuqori bo'lishi"
+   ],
+   "x": "«Sinamadan oldin nafas chiqarishning 1 sekunddagi hajmi 70 foizdan kam bo'lmasligi kerak»"
+  },
+  {
+   "q": "Astmani surunkali obstruktiv bronxitdan ajratishda qaysi belgi astma foydasiga dalolat beradi?",
+   "c": "balg'amda Kurshman spirallari va Sharko-Leyden kristallari",
+   "w": [
+    "bronxolitiklarning samara bermasligi va doimiy hansirash",
+    "bo'g'ilish xurujlarisiz asta-sekin zo'rayuvchi yetishmovchilik",
+    "obstruktiv sindromning butunlay yo'qolmasligi va sekin kechishi"
+   ],
+   "x": "«Astmada esa Kurshman spirallari, Sharko-Leyden kristallari va periferik qonda eozinofiliya uchraydi»"
+  },
+  {
+   "q": "Ish zonasi havosida formaldegid qaysi xavflilik sinfiga kiritilgan?",
+   "c": "2-xavflilik sinfiga",
+   "w": [
+    "1-xavflilik sinfiga",
+    "3-xavflilik sinfiga",
+    "4-xavflilik sinfiga"
+   ],
+   "x": "«formaldegidning ruxsat etilgan konsentratsiyasi 0,5 mg/m3 (2-xavflilik sinfi, allergen belgisi bilan)»"
+  }
+ ],
+ "055": [
+  {
+   "q": "Ekzogen allergik alveolit asosan nimaning uzoq ta'siri tufayli paydo bo'ladi?",
+   "c": "organik changning",
+   "w": [
+    "bakteriya endotoksinining",
+    "kimyoviy birikmalarning",
+    "yuvuvchi moddalarning"
+   ],
+   "x": "«asosan organik changning uzoq muddat ta'sir qilishi tufayli»"
+  },
+  {
+   "q": "Ekzogen allergik alveolitda o'pkaning qaysi tuzilmasi diffuz zararlanadi?",
+   "c": "interstitsial to'qimasi",
+   "w": [
+    "retikuloendotelial tizimi",
+    "jigar va buyrak to'qimasi",
+    "bo'g'im va teri to'qimasi"
+   ],
+   "x": "«o'pkaning interstitsial to'qimasi diffuz zararlanadigan kasallikdir»"
+  },
+  {
+   "q": "Alveolitni chaqiruvchi bakterial omillarga qaysilar misol bo'ladi?",
+   "c": "termofil aktinomitsetlar",
+   "w": [
+    "penitsillin zamburug'lari",
+    "parranda oqsilli antigenlari",
+    "kanop va paxta changlari"
+   ],
+   "x": "«bakteriyalar (termofil aktinomitsetlar)»"
+  },
+  {
+   "q": "Alveolitga xos muhim immunologik belgi qaysi?",
+   "c": "qon zardobida pretsipitatsiyalovchi antitelalar",
+   "w": [
+    "balg'amda eozinofillar va termofil aktinomitsetlar",
+    "qonda neytrofil leykotsitoz va subfebril harorat",
+    "teri sinamalarining ko'pincha qoniqarsiz chiqishi"
+   ],
+   "x": "«Muhim immunologik belgi qon zardobida antigenga qarshi pretsipitatsiyalovchi antitelalarning topilishidir»"
+  },
+  {
+   "q": "O'tkir davrda klinik belgilar allergen organizmga tushgandan qancha vaqt o'tgach paydo bo'ladi?",
+   "c": "4-5 soat o'tgach",
+   "w": [
+    "12-24 soat o'tgach",
+    "8 soat o'tgach",
+    "40 soat o'tgach"
+   ],
+   "x": "«Klinik belgilar allergen organizmga tushgandan 4-5 soat o'tgach paydo bo'ladi»"
+  },
+  {
+   "q": "Qaysi ko'rsatkich ekzogen allergik alveolitni idiopatik fibrozlanuvchi alveolitdan ajratishga yordam beradi?",
+   "c": "monotsitlar fagotsitozi 55 foizdan oshishi",
+   "w": [
+    "eritrotsitlar cho'kishi 20 mm/soatdan oshishi",
+    "tana haroratining qaltirash bilan ko'tarilishi",
+    "rentgenda pastki bo'limlarda noaniq infiltratlar"
+   ],
+   "x": "«Monotsitlar fagotsitozi 55 foizdan oshishi faqat ekzogen allergik alveolitga xos bo'lib»"
+  },
+  {
+   "q": "O'tkir davrda allergen ta'siri to'xtatilgach, rentgenologik o'zgarishlar qancha vaqtda yo'qoladi?",
+   "c": "2-3 haftada",
+   "w": [
+    "4-5 soatda",
+    "12-24 soatda",
+    "2-3 yilda"
+   ],
+   "x": "«allergen ta'siri to'xtatilgach, o'zgarishlar 2-3 haftada yo'qoladi»"
+  },
+  {
+   "q": "Surunkali shaklda fibroz natijasida o'pkaning qaysi xususiyati yo'qoladi?",
+   "c": "qayishqoqligi",
+   "w": [
+    "o'tkazuvchanligi",
+    "sezuvchanligi",
+    "sensibilizatsiyasi"
+   ],
+   "x": "«Fibroz natijasida o'pka qayishqoqligi yo'qoladi»"
+  },
+  {
+   "q": "Kasallikning keyingi davrida nafas funksiyasi buzilishi qaysi tipda bo'ladi?",
+   "c": "restruktiv tipda",
+   "w": [
+    "obstruktiv tipda",
+    "bronxospastik tipda",
+    "vazomotor tipda"
+   ],
+   "x": "«Kasallikning keyingi davrida buzilish restruktiv tipda bo'lib»"
+  },
+  {
+   "q": "Ishlab chiqarish sharoitida provokatsion ingalatsion test qanday o'tkaziladi?",
+   "c": "ish boshlanishidan oldin va ish tugagach tekshirib",
+   "w": [
+    "surunkali shaklda teri sinamasini qo'llab",
+    "antigen bilan aloqa to'xtatilgach tekshirib",
+    "ishga qabul qilishdan oldin ko'rikdan o'tkazib"
+   ],
+   "x": "«bemor ish boshlanishidan oldin va ish tugagach tekshiriladi»"
+  },
+  {
+   "q": "Ish zonasi havosidagi allergen moddalarning ruxsat etilgan konsentratsiyasi qaysi ish rejimi uchun hisoblangan?",
+   "c": "8 soatlik ish kuni, haftasiga 40 soatgacha",
+   "w": [
+    "12 soatlik ish kuni, haftasiga 40 soatgacha",
+    "8 soatlik ish kuni, haftasiga 24 soatgacha",
+    "5 soatlik ish kuni, haftasiga 30 soatgacha"
+   ],
+   "x": "«ruxsat etilgan konsentratsiya 8 soatlik ish kuni va haftasiga 40 soatdan oshmaydigan ish uchun hisoblangan»"
+  }
+ ]
+}
