@@ -1,0 +1,562 @@
+{
+ "061": [
+  {
+   "q": "Qo'lda yuvish jarayoni qaysi amaldan boshlanadi?",
+   "c": "Qoldiqlarni mexanik yo'l bilan tozalashdan",
+   "w": [
+    "Idishlarni issiq suv bilan yog'sizlantirishdan",
+    "Idishlarni panjarali javonlarda quritishdan",
+    "Yuvilgan idishlarni issiq suvda chayishdan"
+   ],
+   "x": "«Qo'lda yuvish jarayoni idishdagi oziq-ovqat qoldiqlarini mexanik yo'l bilan tozalashdan boshlanadi»"
+  },
+  {
+   "q": "Vannaning birinchi bo'limida suv harorati qanday bo'lishi kerak?",
+   "c": "Kamida +40 gradus",
+   "w": [
+    "Kamida +65 gradus",
+    "Kamida +20 gradus",
+    "Kamida +50 gradus"
+   ],
+   "x": "«Birinchi bo'limda kamida +40 gradus haroratdagi issiq suv bilan yog'li idishlar yog'sizlantiruvchi va dezinfeksiyalovchi vositalar qo'shilgan holda yuviladi»"
+  },
+  {
+   "q": "Ikkinchi bo'limda idishlar qaysi haroratdagi suvda chayiladi?",
+   "c": "Kamida +65 gradus haroratdagi issiq suvda",
+   "w": [
+    "Kamida +40 gradus haroratdagi issiq suvda",
+    "Kamida +50 gradus haroratdagi issiq suvda",
+    "Kamida +30 gradus haroratdagi iliq suvda"
+   ],
+   "x": "«Ikkinchi bo'limda yuvilgan idishlar kamida +65 gradus haroratdagi issiq suv bilan chayiladi»"
+  },
+  {
+   "q": "Chayishning asosiy vazifasi nimadan iborat?",
+   "c": "Vosita qoldig'ini idish sirtidan yuvib tashlash",
+   "w": [
+    "Yog'li qoldiqlarni mexanik yo'l bilan tozalash",
+    "Idish sirtidagi yoriq va tirqishlarni aniqlash",
+    "Idishga dezinfeksiyalovchi vosita qoldig'ini saqlash"
+   ],
+   "x": "«Chayish yuvish vositasi qoldig'ini idish sirtidan yuvib tashlaydi va yuvish bosqichidan keyin qolgan mikroorganizmlar sonini yanada kamaytiradi»"
+  },
+  {
+   "q": "Chayilgan idishlar qayerda quritiladi?",
+   "c": "Panjarali javonlarda",
+   "w": [
+    "Yopiladigan chiqindi idishlarida",
+    "Ikki bo'limli vannalarda",
+    "Patnislarda sochilgan holda"
+   ],
+   "x": "«Chayilgan idishlar panjarali javonlarda quritiladi»"
+  },
+  {
+   "q": "Toza idish-tovoq saqlanadigan tokchalar poldan qancha balandlikda bo'lishi kerak?",
+   "c": "Kamida 0,2 metr",
+   "w": [
+    "Kamida 0,1 metr",
+    "Kamida 0,5 metr",
+    "Kamida 0,8 metr"
+   ],
+   "x": "«Toza idish-tovoq va inventarlar poldan kamida 0,2 metr balandlikdagi tokchalarda saqlanadi»"
+  },
+  {
+   "q": "Kafeteriyada qaysi holatda bir bo'limli yuvish vannasiga ruxsat beriladi?",
+   "c": "Qo'l yuvish uchun alohida rakovina bo'lganda",
+   "w": [
+    "Jihozlar uchun alohida tokcha o'rnatilganda",
+    "Bir martalik idishlar qayta yuvib ishlatilganda",
+    "Yuvish vannasi kanalizatsiyaga ulanmaganda"
+   ],
+   "x": "«Kafe va kafeteriyalarda xodimlar qo'lini yuvish uchun alohida rakovina o'rnatilgan bo'lsa, bir bo'limli yuvish vannasiga ruxsat beriladi»"
+  },
+  {
+   "q": "Nega yorilgan yoki sirlari ko'chgan idishlarni ishlatish mumkin emas?",
+   "c": "Yoriqlardagi qoldiqlarni yuvib to'liq tozalab bo'lmaydi",
+   "w": [
+    "Yoriqlardagi suv idishlarning qurishini tezlashtiradi",
+    "Yoriq idishlar yuvish vositasi sarfini kamaytiradi",
+    "Yoriq idishlar chayish suvining haroratini pasaytiradi"
+   ],
+   "x": "«Yoriq va tirqishlarda oziq-ovqat qoldiqlari to'planib, ularni yuvish orqali to'liq tozalab bo'lmaydi»"
+  },
+  {
+   "q": "Idish yuvish cho'tkalari qancha vaqt qaynatib dezinfeksiya qilinadi?",
+   "c": "15 daqiqa",
+   "w": [
+    "5 daqiqa",
+    "30 daqiqa",
+    "45 daqiqa"
+   ],
+   "x": "«Idish yuvishda ishlatiladigan cho'tkalar foydalanilgandan keyin tozalanadi, issiq suvda ivitilib dezinfeksiyalanadi yoki 15 daqiqa qaynatiladi, oqar suvda yuvilib quritiladi va maxsus qutida saqlanadi»"
+  },
+  {
+   "q": "Mijozlar foydalangan patnislar ish kuni oxirida qanday qayta ishlanadi?",
+   "c": "Vositali issiq suvda yuvib, chayib quritiladi",
+   "w": [
+    "Toza salfetka bilan artib, tokchaga qo'yiladi",
+    "Sovuq suvda chayib, salfetka bilan artiladi",
+    "Cho'tka bilan tozalab, qutiga joylashtiriladi"
+   ],
+   "x": "«Ish kuni oxirida patnislar yuvuvchi va dezinfeksiyalovchi vositalar qo'shilgan issiq suv bilan yuviladi, iliq oqib turgan suv bilan chayiladi va quritiladi»"
+  },
+  {
+   "q": "Idish yuvishda qaysi material va anjomdan foydalanish taqiqlanadi?",
+   "c": "Mochalka va g'ovak materiallardan",
+   "w": [
+    "Cho'tka va panjarali javonlardan",
+    "Polimer va rezina tiqinlardan",
+    "Toza salfetka va o'lchov idishidan"
+   ],
+   "x": "«Idishlarni yuvishda mochalkadan hamda sifatli tozalashga imkon bermaydigan g'ovak materialdan foydalanish taqiqlanadi»"
+  }
+ ],
+ "062": [
+  {
+   "q": "Korxona xodimlari tibbiy ko'rikdan qachon o'tkaziladi?",
+   "c": "Ishga kirishdan oldin va keyin muntazam",
+   "w": [
+    "Ishga kirgandan keyin bir marta",
+    "Kasallik alomati paydo bo'lgandagina",
+    "Ish davomida belgilar paydo bo'lganda"
+   ],
+   "x": "«Ishga kirishdan oldin va keyinchalik muntazam o'tkaziladigan ko'rik yashirin kasallik tashuvchilarni va yuqumli kasallikka chalingan shaxslarni aniqlash imkonini beradi»"
+  },
+  {
+   "q": "Shaxsiy tibbiy kitobchaga qaysi ma'lumotlar kiritiladi?",
+   "c": "Ko'rik, tahlil natijalari va gigienik tayyorgarlik belgilari",
+   "w": [
+    "Sanitariya kiyimi yuvilishi va almashtirilishi qaydlari",
+    "Taom tarqatish vaqti va idishlar yaroqliligi belgilari",
+    "Xodimning ish jadvali va shaxsiy buyumlari ro'yxati"
+   ],
+   "x": "«Unda tibbiy ko'riklar va laboratoriya tahlillari natijalari, yuqumli kasalliklar to'g'risidagi ma'lumotlar hamda kasbiy-gigienik tayyorgarlik haqidagi belgilar kiritiladi»"
+  },
+  {
+   "q": "Yiringli yaralari bor xodim qo'li orqali taomga tushgan mikroblar nimaning sababchisi bo'lishi mumkin?",
+   "c": "Stafilokokk zaharlanishining",
+   "w": [
+    "Yashirin kasallik tashuvchanligining",
+    "Yuqori nafas yo'llari yallig'lanishining",
+    "Teri yiringlashi kasalligining"
+   ],
+   "x": "«Yiringli yaralardagi mikroblar taomga qo'l orqali tushib, stafilokokk zaharlanishining sababchisiga aylanishi mumkin»"
+  },
+  {
+   "q": "Ichak infeksiyasi bilan og'rigan xodim qachon ishga qaytariladi?",
+   "c": "Tuzalgandan va shifokor xulosasidan keyin",
+   "w": [
+    "Qo'llarini dezinfeksiya qilgandan so'ng",
+    "Bir martalik qo'lqop kiyishga rozi bo'lgach",
+    "Isitmasi tushib, ish kiyimini almashtirgach"
+   ],
+   "x": "«Ichak infeksiyasi, teri yiringlashi yoki yuqori nafas yo'llari yallig'lanishi bo'lganda xodim faqat tuzalgandan va shifokor xulosasidan keyin ishga qaytariladi»"
+  },
+  {
+   "q": "Hojatxonaga borgan xodim qo'lini necha marta va qachon yuvishi kerak?",
+   "c": "Ikki marta: hojatxonadan keyin va ish boshlashdan oldin",
+   "w": [
+    "Bir marta: hojatxonadan chiqqach, rakovinada sovunlab",
+    "Ikki marta: smena boshida va smena oxirida kiyimsiz",
+    "Uch marta: har tanaffusda ishlab chiqarish vannasida"
+   ],
+   "x": "«Hojatxonaga borganda qo'l ikki marta yuviladi: hojatxonadan keyin va ish joyida bevosita ishni boshlashdan oldin»"
+  },
+  {
+   "q": "Nega ishlab chiqarish vannalarida qo'l yuvish mumkin emas?",
+   "c": "Chunki bu idishlar suvini ifloslantiradi",
+   "w": [
+    "Chunki bu issiq suv tizimini ishdan chiqaradi",
+    "Chunki bu sovun va salfetka yetishmaydi",
+    "Chunki bu rakovinalar ishini to'sadi"
+   ],
+   "x": "«Ishlab chiqarish vannalarida qo'l yuvish mumkin emas, chunki bu idishlar suvini ifloslantiradi»"
+  },
+  {
+   "q": "Sanitariya kiyimi qachon almashtirilishi kerak?",
+   "c": "Har smenada va kiyim ifloslanganda",
+   "w": [
+    "Har tanaffusda va hojatxonadan keyin",
+    "Har uch kunda va tekshiruv oldidan",
+    "Oyda bir marta markazlashgan holda"
+   ],
+   "x": "«Sanitariya kiyimlari har smenada hamda ifloslanishi bilan almashtiriladi»"
+  },
+  {
+   "q": "Xodim uchun kamida necha komplekt ish kiyimi nazarda tutiladi?",
+   "c": "Uch komplekt ish kiyimi",
+   "w": [
+    "Ikki komplekt ish kiyimi",
+    "Besh komplekt ish kiyimi",
+    "Bir komplekt ish kiyimi"
+   ],
+   "x": "«Xodim uchun kamida uch komplekt ish kiyimi nazarda tutilib, ularni markazlashgan holda yuvish tashkil etiladi»"
+  },
+  {
+   "q": "Bir martalik qo'lqop kiyishdan oldin qo'llarga nisbatan qanday talab qo'yiladi?",
+   "c": "Qo'llar yuviladi va dezinfeksiyalanadi",
+   "w": [
+    "Qo'llar sochiq bilan artib quritiladi",
+    "Qo'llarga hech qanday ishlov berilmaydi",
+    "Qo'llar ishlab chiqarish vannasida chayiladi"
+   ],
+   "x": "«Bir martalik qo'lqopdan foydalanish qo'l yuvishni bekor qilmaydi, chunki qo'lqop kiyishdan oldin ham qo'llar yuviladi va dezinfeksiyalanadi»"
+  },
+  {
+   "q": "Tayyor sho'rva va issiq taomlar marmit yoki issiq plitada ko'pi bilan qancha turishi mumkin?",
+   "c": "3 soatdan ko'p emas",
+   "w": [
+    "1 soatdan ko'p emas",
+    "5 soatdan ko'p emas",
+    "8 soatdan ko'p emas"
+   ],
+   "x": "«Tayyor sho'rvalar va issiq taomlar tayyorlangan paytdan e'tiboran 3 soatdan ko'p bo'lmagan muddatda marmit yoki issiq plitada turishi mumkin»"
+  },
+  {
+   "q": "Tarqatish zonasidan tashqarida saqlanayotgan mahsulot idishlarida nimani qoldirish taqiqlanadi?",
+   "c": "Qoshiq, kurak va cho'mich kabi inventarni",
+   "w": [
+    "Belgilangan mahsulot va yaroqlilik muddatini",
+    "Bir martalik salfetka va qog'oz sochiqni",
+    "Toza patnis va ovqatlanish stoli anjomini"
+   ],
+   "x": "«Tayyor mahsulotlarni tarqatish zonasidan tashqarida saqlashda mahsulot solingan idishlarda qoshiq, kurak, cho'mich va boshqa inventarlarni qoldirishga yo'l qo'yilmaydi»"
+  }
+ ],
+ "063": [
+  {
+   "q": "Tuproqning o'z-o'zidan tozalanishi deb nimaga aytiladi?",
+   "c": "Yukni biologik va fizik-kimyoviy yo'l bilan zararsizlantirish",
+   "w": [
+    "Ifloslantiruvchi moddalarni tuproq sirtida uzoq saqlash",
+    "Tuproqning azotli birikmalar bilan boyishi va unumdorligi",
+    "Ifloslangan qatlamni mexanik yo'l bilan yig'ib olish"
+   ],
+   "x": "«Tuproqning bu yukni biologik va fizik-kimyoviy yo'l bilan zararsizlantirish qobiliyati o'z-o'zidan tozalanish deb ataladi»"
+  },
+  {
+   "q": "Tozalanishning birinchi bosqichida qanday jarayon kechadi?",
+   "c": "Moddalarning fizik-mexanik tarzda ushlab qolinishi",
+   "w": [
+    "Ammoniy tuzlarining nitritlargacha oksidlanishi",
+    "Nitritlarning nitratlargacha oksidlanib borishi",
+    "Oqsillardan ammiak hosil bo'lib parchalanishi"
+   ],
+   "x": "«Birinchi bosqichda ifloslantiruvchi moddalar tuproq qatlamida fizik-mexanik tarzda ushlab qolinadi»"
+  },
+  {
+   "q": "Oqsillar parchalanishidan hosil bo'ladigan birinchi azot saqlovchi anorganik modda qaysi?",
+   "c": "Ammiak",
+   "w": [
+    "Nitritlar",
+    "Nitratlar",
+    "Uglerod birikmasi"
+   ],
+   "x": "«Oqsillarning parchalanishidan hosil bo'ladigan birinchi azot saqlovchi anorganik modda ammiak hisoblanadi»"
+  },
+  {
+   "q": "Tuproqda ammoniy tuzlarining ko'p bo'lishi nimadan dalolat beradi?",
+   "c": "Yaqinda sodir bo'lgan organik ifloslanishdan",
+   "w": [
+    "Ancha oldin yakunlangan mineralizatsiyadan",
+    "Mineral o'g'itsiz toza tuproq holatidan",
+    "Tozalanish jarayoni yakunlanayotganidan"
+   ],
+   "x": "«Tuproqda ammoniy tuzlarining ko'p bo'lishi yaqinda sodir bo'lgan organik, ayniqsa najas bilan ifloslanishdan dalolat beradi»"
+  },
+  {
+   "q": "Uchinchi bosqichda ammoniy qanday o'zgarishga uchraydi?",
+   "c": "Kislorod ishtirokida nitritlarga oksidlanadi",
+   "w": [
+    "Kislorodsiz sharoitda ammiakka qaytariladi",
+    "Tuproq g'ovaklarida filtrlanib ushlab qolinadi",
+    "Mikroorganizmlarsiz bevosita nitratga aylanadi"
+   ],
+   "x": "«Uchinchi bosqichda ammoniy kislorod ishtirokida nitrifikatsiyalovchi mikroorganizmlar ta'sirida nitritlarga oksidlanadi»"
+  },
+  {
+   "q": "Tuproqda faqat nitratlarning topilishi odatda nimani ko'rsatadi?",
+   "c": "Ifloslanish ancha oldin bo'lganini",
+   "w": [
+    "Ifloslanish endigina sodir bo'lganini",
+    "Ammonifikatsiya boshlanganini",
+    "Tozalanish jarayoni to'xtab qolganini"
+   ],
+   "x": "«Tuproqda faqat nitratlarning topilishi ifloslanish ancha oldin bo'lganini va tozalanish jarayoni yakunlanayotganini ko'rsatadi»"
+  },
+  {
+   "q": "Nitrat natijasini talqin qilishda nima uchun ehtiyot bo'lish kerak?",
+   "c": "Nitratlar mineral o'g'itlardan ham kelib chiqishi mumkin",
+   "w": [
+    "Nitratlar tuproqda najas ifloslanishidan hosil bo'lmaydi",
+    "Nitratlar beqaror bo'lib, tuproqda uzoq saqlanmaydi",
+    "Nitratlar sifat reaksiyalari bilan aniqlanmaydi"
+   ],
+   "x": "«Biroq nitratlar mineral o'g'itlardan ham kelib chiqishi mumkin, shuning uchun natija ammoniy, nitrit va nitrat miqdorining o'zaro nisbati va ifloslanish manbasi bilan birgalikda talqin qilinadi»"
+  },
+  {
+   "q": "Tuproqning g'ovakligi qancha foiz bo'lsa, o'z-o'zini tozalash yaxshi o'tadi?",
+   "c": "60-65 foizni",
+   "w": [
+    "20-25 foizni",
+    "35-40 foizni",
+    "85-90 foizni"
+   ],
+   "x": "«Tuproqning g'ovakligi 60-65 foizni tashkil qilsa, o'z-o'zini tozalash jarayoni yaxshi o'tadi»"
+  },
+  {
+   "q": "Mikrobiologik va biokimyoviy ko'rsatkichlar fonga nisbatan qancha chegaradan oshmasa, tuproq ifloslanmagan hisoblanadi?",
+   "c": "Mos ravishda 50 foizdan va 25 foizdan",
+   "w": [
+    "Mos ravishda 25 foizdan va 50 foizdan",
+    "Mos ravishda 60 foizdan va 65 foizdan",
+    "Mos ravishda 10 foizdan va 5 foizdan"
+   ],
+   "x": "«Tuproqning biologik faollik ko'rsatkichlari fon yoki nazorat ko'rsatkichlariga nisbatan mikrobiologik ko'rsatkichlar bo'yicha 50 foizdan, biokimyoviy ko'rsatkichlar bo'yicha esa 25 foizdan ortiq o'zgarmasa, tuproq ifloslanmagan deb baholanadi»"
+  },
+  {
+   "q": "Bitta aralash tuproq namunasi qanday hosil qilinadi?",
+   "c": "5-10 ta teng hajmli nuqtaviy namunani birlashtirib",
+   "w": [
+    "2-3 ta turli hajmli nuqtaviy namunani birlashtirib",
+    "Bitta nuqtadan olingan namunani suvli eritma qilib",
+    "15-20 ta uchastkadan steril eritma tayyorlab"
+   ],
+   "x": "«Har bir namuna olish uchastkasidan teng hajmda olingan 5-10 ta nuqtaviy namuna birlashtirilib, bitta aralash tuproq namunasi hosil qilinadi va laboratoriyaga yuboriladi»"
+  },
+  {
+   "q": "Aholi punktlarida yuzaki ta'sirni baholash uchun namunalar qaysi chuqurlikdan olinadi?",
+   "c": "0-10 santimetr",
+   "w": [
+    "10-30 santimetr",
+    "30-50 santimetr",
+    "60-70 santimetr"
+   ],
+   "x": "«Aholi punktlari hududlarida yuzaki ta'sirni baholash uchun namunalar 0-10 santimetr chuqurlikdagi qatlamdan olinadi»"
+  }
+ ],
+ "064": [
+  {
+   "q": "Sanitariya qoidalarida suyuq maishiy chiqindilar qanday ta'riflanadi?",
+   "c": "Nomarkazlashtirilgan kanalizatsiyaning najas chiqindilari",
+   "w": [
+    "Markazlashtirilgan kanalizatsiyaning sanoat oqova suvlari",
+    "Ko'cha supurindisi va qattiq maishiy chiqindi aralashmasi",
+    "Obodonlashgan binolardan keladigan yomg'ir suvlari"
+   ],
+   "x": "«Sanitariya qoidalarida suyuq maishiy chiqindilar nomarkazlashtirilgan kanalizatsiyaning najas chiqindilari sifatida ta'riflanadi»"
+  },
+  {
+   "q": "Pomoynitsaning yer usti qismida qattiq qismlarni ajratish uchun nima bo'lishi kerak?",
+   "c": "Panjara",
+   "w": [
+    "Ventilyatsiya",
+    "Qopqoqli chuqur",
+    "Chuqurcha"
+   ],
+   "x": "«Ular suv o'tkazmaydigan chuqurga va qopqoq hamda qattiq qismlarni ajratish uchun panjaraga ega yer usti qismiga ega bo'lishi kerak»"
+  },
+  {
+   "q": "Hovli hojatxonalari turar-joy binolari va maktablardan qanday masofada joylashtiriladi?",
+   "c": "Kamida 20 va ko'pi bilan 100 metr",
+   "w": [
+    "Kamida 5 va ko'pi bilan 20 metr",
+    "Kamida 50 va ko'pi bilan 500 metr",
+    "Kamida 100 va ko'pi bilan 1000 metr"
+   ],
+   "x": "«Hovli hojatxonalari turar-joy binolari, bolalar muassasalari, maktablar, bolalar o'yin maydonchalari va aholi dam olish joylaridan kamida 20 va ko'pi bilan 100 metr masofada joylashtiriladi»"
+  },
+  {
+   "q": "Markazlashmagan suv ta'minotida hovli hojatxonasi quduqdan kamida necha metr uzoqda bo'lishi kerak?",
+   "c": "50 metr",
+   "w": [
+    "20 metr",
+    "10 metr",
+    "35 metr"
+   ],
+   "x": "«Markazlashmagan suv ta'minoti sharoitida hovli hojatxonalari quduqlar va buloq kaptajlaridan kamida 50 metr uzoqlikda bo'lishi shart»"
+  },
+  {
+   "q": "Hovli hojatxonasi chuqurining chuqurligi ko'pi bilan qancha bo'lishi mumkin?",
+   "c": "3 metrdan oshmasligi lozim",
+   "w": [
+    "5 metrdan oshmasligi lozim",
+    "8 metrdan oshmasligi lozim",
+    "10 metrdan oshmasligi lozim"
+   ],
+   "x": "«Chuqurning chuqurligi yer osti suvlari sathiga bog'liq bo'ladi, ammo 3 metrdan oshmasligi lozim»"
+  },
+  {
+   "q": "Suyuq chiqindi chuquri to'lishiga qarab, lekin kamida qancha muddatda tozalanadi?",
+   "c": "Yarim yilda bir marta",
+   "w": [
+    "Ikki yilda bir marta",
+    "Uch yilda bir marta",
+    "Besh yilda bir marta"
+   ],
+   "x": "«Chuqur to'lib borgan sari tozalanadi, ammo yarim yilda kamida bir marta»"
+  },
+  {
+   "q": "Hovli hojatxonasi dezinfeksiyalovchi vositalar qo'shilgan suv bilan qanchalik tez-tez yuviladi?",
+   "c": "Haftasiga kamida bir marta",
+   "w": [
+    "Oyiga kamida bir marta",
+    "Uch oyda kamida bir marta",
+    "Yarim yilda kamida bir marta"
+   ],
+   "x": "«Hovli hojatxonalari xonasi toza saqlanib, har kuni yig'ishtiriladi, haftasiga kamida bir marta suv bilan dezinfeksiyalovchi vositalar qo'shilib yuviladi»"
+  },
+  {
+   "q": "Suyuq chiqindilarning yig'ilish me'yori kamida necha yilda bir marta qayta ko'rib chiqiladi?",
+   "c": "Besh yilda",
+   "w": [
+    "Ikki yilda",
+    "Uch yilda",
+    "Bir yilda"
+   ],
+   "x": "«Me'yor kamida besh yilda bir marta qayta ko'rib chiqiladi»"
+  },
+  {
+   "q": "Kanalizatsiyalanmagan uylardan suyuq chiqindilar qaysi transport bilan olib chiqiladi?",
+   "c": "Assenizatsiya vakuum transporti",
+   "w": [
+    "Musor tashuvchi yopiq transport",
+    "Maxsus mashinalar parkining yuk transporti",
+    "Qishloq xo'jaligi tirkama transporti"
+   ],
+   "x": "«Kanalizatsiyalanmagan uy-joylardan suyuq chiqindilar assenizatsiya vakuum transporti bilan olib chiqiladi»"
+  },
+  {
+   "q": "Suyuq maishiy chiqindilar zararsizlantirish uchun qayerga olib chiqiladi?",
+   "c": "Quyish stansiyalari yoki assenizatsiya maydonlariga",
+   "w": [
+    "Qishloq xo'jaligi dalalari yoki aholi tomorqalariga",
+    "Hovli chuqurlari yoki pomoynitsalarning panjarasiga",
+    "Qattiq chiqindi maydonchalari yoki ko'cha urnalariga"
+   ],
+   "x": "«Suyuq maishiy chiqindilar zararsizlantirish uchun maxsus ajratilgan uchastkalar yoki inshootlarga, ya'ni quyish stansiyalariga yoki assenizatsiya maydonlariga olib chiqiladi»"
+  },
+  {
+   "q": "Assenizatsiya maydonlari uchun sanitariya himoya zonasi necha metr?",
+   "c": "1000 metr",
+   "w": [
+    "100 metr",
+    "50 metr",
+    "20 metr"
+   ],
+   "x": "«Assenizatsiya va ag'darib ko'mish maydonlari birinchi sinf sanitariya himoya zonasiga, ya'ni 1000 metr masofaga kiradigan obyektlar qatoriga kiritilgan»"
+  }
+ ],
+ "065": [
+  {
+   "q": "Chiqindining o'rtacha yillik morfologik tarkibida qaysi qism eng katta ulushni egallaydi?",
+   "c": "Oziq-ovqat qoldiqlari",
+   "w": [
+    "Qog'oz chiqindilari",
+    "Polietilen va plastmassalar",
+    "To'qimachilik mahsulotlari"
+   ],
+   "x": "«Chiqindining o'rtacha yillik morfologik tarkibida oziq-ovqat qoldiqlari eng katta ulushni egallaydi va og'irlik bo'yicha 38,4 foizni tashkil etadi»"
+  },
+  {
+   "q": "Qaysi faslda bir kishidan hosil bo'ladigan sutkalik chiqindi miqdori eng ko'p?",
+   "c": "Kuzda",
+   "w": [
+    "Qishda",
+    "Bahorda",
+    "Yozda"
+   ],
+   "x": "«Mavsumiy farq sezilarli: qishda 0,8 kg/sutka, bahorda 1,0, yozda 1,3, kuzda 1,6 kg/sutka hosil bo'ladi»"
+  },
+  {
+   "q": "Yig'ish maydonchasi turar joy derazalaridan qanday oraliqda joylashtiriladi?",
+   "c": "20 metrdan 100 metrgacha",
+   "w": [
+    "5 metrdan 20 metrgacha",
+    "100 metrdan 500 metrgacha",
+    "50 metrdan 250 metrgacha"
+   ],
+   "x": "«Chiqindi yig'ish maydonchasi va idishlari turar joy derazalaridan 20 metrdan 100 metrgacha, maktabgacha va boshqa ta'lim tashkilotlari binolarining derazalaridan ham xuddi shu oraliqda joylashtiriladi»"
+  },
+  {
+   "q": "Piyodalar ko'p yuradigan ko'chalarda urnalar har necha metrda o'rnatiladi?",
+   "c": "Har 50 metrda",
+   "w": [
+    "Har 100 metrda",
+    "Har 250 metrda",
+    "Har 30 metrda"
+   ],
+   "x": "«Ko'chalarda chiqindi urnalari odam harakati zichligiga qarab o'rnatiladi: piyodalar ko'p yuradigan ko'chalarda har 50 m ga»"
+  },
+  {
+   "q": "Chiqindi yig'ish idishlarini yuvish va dezinfeksiya qilish kamida qancha muddatda o'tkaziladi?",
+   "c": "Oyiga bir marta",
+   "w": [
+    "Yiliga bir marta",
+    "Kuniga bir marta",
+    "10 kunda bir marta"
+   ],
+   "x": "«Yig'ish idishlarini yuvish va dezinfeksiya qilish oyiga kamida bir marta o'tkaziladi»"
+  },
+  {
+   "q": "Qattiq maishiy chiqindini zararsizlantirishda qaysi usullardan foydalanish talab etiladi?",
+   "c": "Biotermik, termik yoki kimyoviy usullardan",
+   "w": [
+    "Rejali, doimiy yoki mavsumiy tashish usullaridan",
+    "Ko'mish, tuproq yotqizish yoki yopish usullaridan",
+    "Rekultivatsiya, izolyatsiya yoki yoritish usullaridan"
+   ],
+   "x": "«Qattiq maishiy chiqindilarni zararsizlantirishda biotermik, termik yoki kimyoviy usullardan foydalanish talab etiladi»"
+  },
+  {
+   "q": "Biotermik usulning mohiyati nimadan iborat?",
+   "c": "Organik qism mikroorganizmlar ta'sirida parchalanadi",
+   "w": [
+    "Chiqindi yuqori haroratda yoqilib qayta ishlanadi",
+    "Chiqindiga dezinfeksiyalovchi moddalar qo'llanadi",
+    "Chiqindi qatlamlari orasiga tuproq yotqiziladi"
+   ],
+   "x": "«Biotermik usulda organik qism mikroorganizmlar ta'sirida parchalanadi va issiqlik ajraladi»"
+  },
+  {
+   "q": "Poligon bilan aholi punkti orasidagi sanitariya-muhofaza zonasi qancha?",
+   "c": "500 metr",
+   "w": [
+    "100 metr",
+    "20 metr",
+    "250 metr"
+   ],
+   "x": "«Poligon va aholi punkti orasidagi sanitariya-muhofaza zonasi 500 metrni tashkil etadi»"
+  },
+  {
+   "q": "Yirik poligonda transheya tubi yer osti suvi sathidan qancha yuqorida joylashadi?",
+   "c": "0,5 metr",
+   "w": [
+    "1,5 metr",
+    "0,2 metr",
+    "2,5 metr"
+   ],
+   "x": "«uning tubi yer osti suvi sathidan 0,5 metr yuqorida joylashadi»"
+  },
+  {
+   "q": "Avvalgi poligondan qayta foydalanilganda tashqi izolyatsiya qatlami qalinligi kamida qancha bo'lishi shart?",
+   "c": "1,5 metr",
+   "w": [
+    "0,5 metr",
+    "0,8 metr",
+    "5 metr"
+   ],
+   "x": "«avvalgi poligondan qayta foydalanilganda tashqi izolyatsiya qatlamining qalinligi kamida 1,5 metr bo'lishi shart»"
+  },
+  {
+   "q": "Chiqindini zararsizlantirish usulini tanlashda qaysi ko'rsatkichlar inobatga olinadi?",
+   "c": "Namlik, organik moddalar va issiqlik chiqarish qobiliyati",
+   "w": [
+    "Urnalar soni, ko'chalar zichligi va bozorlar maydoni",
+    "Deraza masofasi, yoritgichlar va suv ta'minoti holati",
+    "Xodimlar soni, ovqatlanish xonalari va dush sig'imi"
+   ],
+   "x": "«Usul tanlashda chiqindining namligi, organik moddalar miqdori va issiqlik chiqarish qobiliyati inobatga olinadi»"
+  }
+ ]
+}
