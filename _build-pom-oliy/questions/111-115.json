@@ -1,0 +1,562 @@
+{
+ "111": [
+  {
+   "q": "Sekundiga 1 m dan oshadigan havo harakati tezligi qaysi asboblar bilan o'lchanadi?",
+   "c": "Parrakli va kosachali anemometrlarda",
+   "w": [
+    "Silindrsimon va sharsimon katatermometrlarda",
+    "Elektroanemometr va elektr termoanemometrda",
+    "Elektroanemometr va sharsimon katatermometrda"
+   ],
+   "x": "«Sekundiga 1 m dan yuqori tezlik katta hisoblanadi va uni o'lchash uchun parrakli hamda kosachali anemometrlardan foydalaniladi»"
+  },
+  {
+   "q": "Kosachali anemometr qaysi tezlik oralig'ini o'lchaydi?",
+   "c": "Sekundiga 1 m dan 30 m gacha",
+   "w": [
+    "Sekundiga 1 m dan 10 m gacha",
+    "Sekundiga 0,3 m dan 5 m gacha",
+    "Sekundiga 0,1 m dan 0,5 m gacha"
+   ],
+   "x": "«kosachali anemometr sekundiga 1 m dan 30 m gacha, parrakli anemometr esa sekundiga 1 m dan 10 m gacha tezlikni o'lchaydi»"
+  },
+  {
+   "q": "Parrakli anemometr hisoblagichining ko'rsatishi metr/sekundga qanday o'tkaziladi?",
+   "c": "Asbobning darajalash grafigi orqali",
+   "w": [
+    "Katatermometrning sovish ko'rsatkichi orqali",
+    "Ish toifasi bo'yicha me'yor jadvali orqali",
+    "Oraliq haroratlar uchun interpolyatsiya orqali"
+   ],
+   "x": "«hisoblagich ko'rsatishi asbobning darajalash grafigi orqali metr/sekundga o'tkaziladi»"
+  },
+  {
+   "q": "Anemometrda o'lchashni boshlashda hisoblagich va sekundomer qachon ishga tushiriladi?",
+   "c": "Parrak yoki kosacha to'liq aylana boshlagach",
+   "w": [
+    "Asbob belgilangan joyga o'rnatilishidan oldin",
+    "Hisoblagichning ko'rsatishi yozib olinishidan oldin",
+    "Uch daqiqadan besh daqiqagacha vaqt o'tgach"
+   ],
+   "x": "«Parrak yoki kosacha to'liq aylana boshlagach, hisoblagich va sekundomer bir vaqtda ishga tushiriladi»"
+  },
+  {
+   "q": "Hisoblagich 60 sekundda 180 bo'linmaga o'zgarsa, keyingi qadam nima bo'ladi?",
+   "c": "Sekundiga 3 bo'linmani grafik orqali tezlikka almashtirish",
+   "w": [
+    "Sekundiga 3 bo'linmani tayyor tezlik sifatida bayonnomaga yozish",
+    "180 bo'linmani grafik orqali to'g'ridan-to'g'ri tezlikka almashtirish",
+    "Sekundiga 3 bo'linmani me'yor jadvali qiymati bilan solishtirish"
+   ],
+   "x": "«sekundiga 3 bo'linma to'g'ri keladi. Bu son hali tezlik emas, uni grafik orqali tezlikka almashtirish zarur»"
+  },
+  {
+   "q": "Tik turib bajariladigan ishlarda havo harakati tezligi qaysi balandlikda o'lchanadi?",
+   "c": "Poldan yoki maydonchadan 1,5 m balandlikda",
+   "w": [
+    "Poldan yoki maydonchadan 1,0 m balandlikda",
+    "Poldan yoki maydonchadan 1,7 m balandlikda",
+    "Poldan yoki maydonchadan 0,1 m balandlikda"
+   ],
+   "x": "«Havo harakati tezligi o'tirib bajariladigan ishlarda poldan yoki ish maydonchasidan 1,0 m balandlikda, tik turib bajariladigan ishlarda 1,5 m balandlikda o'lchanadi»"
+  },
+  {
+   "q": "Mahalliy manbalari bo'lmagan, maydoni 100 m² gacha xonada kamida nechta uchastka belgilanadi?",
+   "c": "Kamida 4 ta uchastka",
+   "w": [
+    "Kamida 8 ta uchastka",
+    "Kamida 2 ta uchastka",
+    "Kamida 10 ta uchastka"
+   ],
+   "x": "«maydoni 100 m² gacha bo'lsa kamida 4 ta»"
+  },
+  {
+   "q": "Smena davomida mikroiqlim o'lchashlari qaysi paytlarda bajariladi?",
+   "c": "Smenaning boshida, o'rtasida va oxirida",
+   "w": [
+    "Smenaning boshida hamda yilning sovuq davrida",
+    "Smenaning oxirida hamda yilning issiq davrida",
+    "Smenaning o'rtasida eng katta termik yuklamada"
+   ],
+   "x": "«bir kun ichida smenaning boshida, o'rtasida va oxirida bajariladi»"
+  },
+  {
+   "q": "Kosachali anemometr hisoblagichi siljimasa, mutaxassis avval nima qilishi kerak?",
+   "c": "Asbobning boshlang'ich sezgirligini tekshirishi",
+   "w": [
+    "Havoni mutlaqo harakatsiz degan xulosa chiqarishi",
+    "Tezlikni darajalash grafigi orqali hisoblashi",
+    "Darajalash grafigini interpolyatsiya qilishi"
+   ],
+   "x": "«havo mutlaqo harakatsiz degan xulosa chiqarilmaydi va avval asbobning boshlang'ich sezgirligi tekshiriladi»"
+  },
+  {
+   "q": "Tezlik 0,5 m/s dan yuqori bo'lganda o'lchov asbobining ruxsat etilgan xatoligi qancha?",
+   "c": "0,1 m/s dan oshmasligi kerak",
+   "w": [
+    "0,05 m/s dan oshmasligi kerak",
+    "0,3 m/s dan oshmasligi kerak",
+    "0,5 m/s dan oshmasligi kerak"
+   ],
+   "x": "«0,5 m/s dan yuqori bo'lganda 0,1 m/s dan oshmasligi kerak»"
+  },
+  {
+   "q": "Katatermometr yordamida havo harakati tezligi qanday aniqlanadi?",
+   "c": "Spirtning sovish vaqti bo'yicha hisoblab topiladi",
+   "w": [
+    "Qizdirilgan sezgir elementning sovishi o'lchanadi",
+    "Aylanishlar soni bo'yicha grafikdan topiladi",
+    "Kosachalarning aylantiruvchi momenti o'lchanadi"
+   ],
+   "x": "«Katatermometr spirtning belgilangan harorat oralig'ida sovish vaqti bo'yicha havoning sovitish qobiliyatini baholaydi va undan tezlik hisoblanadi»"
+  }
+ ],
+ "112": [
+  {
+   "q": "Ish joyidagi yoritilganlik qaysi asbob yordamida o'lchanadi?",
+   "c": "Fotoelementli lyuksmetr yordamida",
+   "w": [
+    "Pulsatsiya o'lchash kanali yordamida",
+    "Aniqlik sinfi 1,5 voltmetr yordamida",
+    "Spektral tuzatishli datchik yordamida"
+   ],
+   "x": "«Yoritilganlik fotoelementli lyuksmetr bilan o'lchanadi»"
+  },
+  {
+   "q": "Sun'iy yoritilganlikni baholashdan avval qanday tayyorgarlik o'tkaziladi?",
+   "c": "Kuygan lampalar almashtirilib, chiroqlar tozalanadi",
+   "w": [
+    "Mahalliy chiroqlar o'chirilib, pardalar yopiladi",
+    "Deraza oynalari bo'yalib, soya joylari o'lchanadi",
+    "Qo'shimcha sun'iy yoritgichlar o'rnatib chiqiladi"
+   ],
+   "x": "«Sun'iy yoritilganlikni baholashdan avval barcha kuygan lampalar almashtiriladi va chiroqlar tozalanadi»"
+  },
+  {
+   "q": "O'rtacha yoritilganlikni o'lchashda nazorat nuqtalari to'rining qadami qancha bo'lishi kerak?",
+   "c": "10 m dan oshmaydi",
+   "w": [
+    "1 m dan oshmaydi",
+    "5 m dan oshmaydi",
+    "15 m dan oshmaydi"
+   ],
+   "x": "«katak uzunligining eniga nisbati 0,5 dan 2 gacha, to'r qadami esa 10 m dan oshmaydi»"
+  },
+  {
+   "q": "Ishchi yoritilganlik qaysi sharoitda o'lchanadi?",
+   "c": "Tabiiy yoritilganlikning sun'iyga nisbati 0,1 dan oshmaganda",
+   "w": [
+    "Tabiiy yoritilganlikning sun'iyga nisbati 0,5 dan oshmaganda",
+    "Sidirg'a bulutli kunda sun'iy va tabiiy yoritish birga yoqilganda",
+    "Kunduzi derazalar ochiq va mahalliy chiroqlar o'chirilgan holda"
+   ],
+   "x": "«tabiiy yoritilganlikning sun'iy yoritilganlikka nisbati 0,1 dan oshmaganda o'lchanadi»"
+  },
+  {
+   "q": "Tabiiy yoritilganlik koeffitsiyenti qaysi formula bilan hisoblanadi?",
+   "c": "e = (E ichki / E tashqi) × 100",
+   "w": [
+    "e = (E tashqi / E ichki) × 100",
+    "e = (E ichki − E tashqi) × 100",
+    "e = (E tashqi − E ichki) / 100"
+   ],
+   "x": "«Koeffitsiyent e = (E ichki / E tashqi) × 100 formulasi bilan foizda hisoblanadi»"
+  },
+  {
+   "q": "Tabiiy yoritilganlikni o'lchash uchun qanday kun tanlanadi?",
+   "c": "Osmonni sidirg'a bulut qoplagan kun",
+   "w": [
+    "Bevosita quyosh nuri tushadigan kun",
+    "Osmon ochiq va quyoshli bo'lgan kun",
+    "Yarim bulutli va o'zgaruvchan kun"
+   ],
+   "x": "«O'lchash uchun osmonni qoplagan sidirg'a bulutli kun tanlanadi»"
+  },
+  {
+   "q": "Tarmoq kuchlanishi nominaldan necha foizdan ko'proq farq qilsa, o'lchangan yoritilganlikka tuzatish kiritiladi?",
+   "c": "5 foizdan ko'proq",
+   "w": [
+    "1,5 foizdan ko'proq",
+    "10 foizdan ko'proq",
+    "15 foizdan ko'proq"
+   ],
+   "x": "«Tarmoq kuchlanishi nominal qiymatdan 5 foizdan ko'proq farq qilsa»"
+  },
+  {
+   "q": "Ko'rish ishining birinchi-uchinchi toifalarida pulsatsiya koeffitsiyenti qancha bo'lishi mumkin?",
+   "c": "10 foizdan oshmasligi kerak",
+   "w": [
+    "20 foizdan oshmasligi kerak",
+    "40 foizdan oshmasligi kerak",
+    "5 foizdan oshmasligi kerak"
+   ],
+   "x": "«Ko'rish ishining birinchi-uchinchi toifalari uchun pulsatsiya koeffitsiyenti 10 foizdan oshmasligi kerak»"
+  },
+  {
+   "q": "Yorug'likni o'lchash bayonnomasi qaysi shaklda rasmiylashtiriladi va qancha saqlanadi?",
+   "c": "342-shaklda, bir yil saqlanadi",
+   "w": [
+    "343-shaklda, besh yil saqlanadi",
+    "342-shaklda, besh yil saqlanadi",
+    "343-shaklda, bir yil saqlanadi"
+   ],
+   "x": "«Yorug'likni o'lchash bayonnomasi 342-shaklda rasmiylashtiriladi, uning o'rni Sog'liqni saqlash vazirining 2025-yil 26-dekabrdagi 399-son buyrug'ining 3-ilovasidagi ro'yxatda, saqlash muddati esa bir yil»"
+  },
+  {
+   "q": "Kombinatsiyalangan yoritishda jami yoritilganlik qanday o'lchanadi?",
+   "c": "Avval umumiy, so'ng mahalliy chiroqlar ham yoqilib",
+   "w": [
+    "Umumiy chiroqlar o'chirilib, mahalliy chiroqlar yoqilib",
+    "Jami qiymatga umumiy yoritish hissasi qayta qo'shilib",
+    "Sun'iy yoritish o'chirilib, tashqi maydonda bir vaqtda"
+   ],
+   "x": "«Kombinatsiyalangan yoritishda avval umumiy chiroqlar, so'ng mahalliy chiroqlar yoqilgan holda jami yoritilganlik o'lchanadi»"
+  },
+  {
+   "q": "Yoritishni yaxshilash ko'rsatmasi bajarilgani qanday tekshiriladi?",
+   "c": "Bir xil nuqta va asbobda takroriy o'lchash orqali",
+   "w": [
+    "Yangi nuqta va boshqa asbobda pulsatsiya o'lchash orqali",
+    "Dastlabki bayonnomadagi sana va sharoitni qayd etish orqali",
+    "Chiroqlar joylashuvi va nuqtalar sxemasini chizish orqali"
+   ],
+   "x": "«Ko'rsatma bajarilgandan keyin takroriy o'lchash o'tkaziladi, yangi sana va sharoit qayd etiladi. Dastlabki bayonnoma bilan solishtirish yoritish tizimidagi o'zgarishning samarasini aniq baholashga imkon beradi. Bir xil nuqtalar va bir xil asbob qo'llanganda taqqoslash ishonchli bo'ladi»"
+  }
+ ],
+ "113": [
+  {
+   "q": "O'zbekistonda qaysi pestitsidlarni qo'llash va saqlashga ruxsat beriladi?",
+   "c": "Gigiyenik guvohnomasi bor va komissiya ro'yxatidan o'tganlarni",
+   "w": [
+    "Zaharliligi kam va xo'jalik daftariga yozilgan preparatlarni",
+    "Sanitariya pasporti bor omborga qabul qilingan barcha preparatlarni",
+    "Davlat sinov tajribasi uchun ruxsatsiz olib kelingan preparatlarni"
+   ],
+   "x": "«faqat tibbiy-gigiyenik guvohnomasi bor va tarmoqlararo Kimyo komissiyasi ro'yxatidan o'tgan pestitsidlarni qo'llash, tashish va saqlashga ruxsat beriladi»"
+  },
+  {
+   "q": "Qattiq preparatlarning II guruhida me'daga yuboriladigan o'rtacha o'lim dozasi qancha?",
+   "c": "11-100 mg/kg",
+   "w": [
+    "10 mg/kg va undan kam",
+    "101-1000 mg/kg",
+    "31-300 mg/kg"
+   ],
+   "x": "«II guruhda 11-100 mg/kg»"
+  },
+  {
+   "q": "Gerbitsidlar idishidagi ogohlantiruvchi yo'l qaysi rangda beriladi?",
+   "c": "Qizil rangda",
+   "w": [
+    "Qora rangda",
+    "Yashil rangda",
+    "Sariq rangda"
+   ],
+   "x": "«Ogohlantiruvchi rangli yo'l gerbitsidlar uchun qizil, insektitsidlar uchun qora, fungitsidlar uchun yashil, zootsidlar uchun sariq rangda beriladi»"
+  },
+  {
+   "q": "Ombori bo'lmagan xo'jalik pestitsidni qancha miqdorda olishi mumkin?",
+   "c": "Faqat bir kunlik miqdorni",
+   "w": [
+    "Bir haftalik ishlatish miqdorini",
+    "Yillik qo'llanish rejasidagi miqdorni",
+    "Bir oylik ehtiyoj miqdorini"
+   ],
+   "x": "«Ombori bo'lmagan xo'jalik sanitariya nazorati roziligi bilan faqat bir kunlik miqdorni olishi mumkin»"
+  },
+  {
+   "q": "Zaharliligi yuqori pestitsidlar bilan ishlash kuni odatda necha soat bilan cheklanadi?",
+   "c": "4 soatgacha",
+   "w": [
+    "6 soatgacha",
+    "7 soatgacha",
+    "8 soatgacha"
+   ],
+   "x": "«Ish kuni 4 soatgacha, zaharliligi kam III-IV sinf preparatlari bilan esa 6 soatgacha cheklanadi»"
+  },
+  {
+   "q": "Smena oxirida pestitsid bilan ishlagan qo'lqoplar qanday yuviladi?",
+   "c": "3-5 foizli soda eritmasida",
+   "w": [
+    "0,5 foizli kaliy permanganatda",
+    "2 foizli soda eritmasida",
+    "Oqar suvda sovun yordamida"
+   ],
+   "x": "«Smena oxirida qo'lqoplar 3-5 foizli soda eritmasida yuviladi»"
+  },
+  {
+   "q": "Purkagichlar ishlaganda aholi punktlari va fermalardan kamida qancha himoya zonasi talab qilinadi?",
+   "c": "Kamida 500 m",
+   "w": [
+    "Kamida 200 m",
+    "Kamida 300 m",
+    "Kamida 2000 m"
+   ],
+   "x": "«Purkagichlar ishlashi uchun aholi punktlari va fermalardan kamida 500 m himoya zonasi talab qilinadi»"
+  },
+  {
+   "q": "Fumigatsiya qanday havo sharoitida o'tkaziladi?",
+   "c": "Harorat 10-25 daraja, shamol 7 m/s dan past bo'lganda",
+   "w": [
+    "Harorat 25 darajadan yuqori, shamol 7 m/s dan past bo'lganda",
+    "Harorat 10 darajadan past, shamol 3 m/s dan oshmaganda",
+    "Yog'ingarchilik paytida, shamol 4 m/s gacha bo'lganda"
+   ],
+   "x": "«havo harorati 10-25 daraja va shamol tezligi 7 m/s dan past bo'lganda o'tkaziladi»"
+  },
+  {
+   "q": "Ochiq suv havzalaridan qancha masofadagi himoya zonasida preparat ishlatilmaydi?",
+   "c": "Kamida 300 m",
+   "w": [
+    "Kamida 1,5 m",
+    "Kamida 50 m",
+    "Kamida 100 m"
+   ],
+   "x": "«Ochiq suv havzalaridan kamida 300 m himoya zonasida hech qanday preparat ishlatilmaydi»"
+  },
+  {
+   "q": "Ovqatdagi pestitsid qoldig'ini aniqlash uchun namuna kim ishtirokida olinadi?",
+   "c": "Mahsulot egasi ishtirokida",
+   "w": [
+    "Ombor mudiri ishtirokida",
+    "Bosh agronom ishtirokida",
+    "Brigadir ishtirokida"
+   ],
+   "x": "«namuna dala yoki xirmondan mahsulot egasi ishtirokida olinadi»"
+  },
+  {
+   "q": "Pestitsiddan zaharlanishda bemorning ko'zi nimada yuviladi?",
+   "c": "2 foizli soda eritmasida",
+   "w": [
+    "0,5 foizli kaliy permanganatda",
+    "3-5 foizli soda eritmasida",
+    "Spirtli tozalash eritmasida"
+   ],
+   "x": "«ko'z 2 foizli soda eritmasi bilan yuviladi»"
+  }
+ ],
+ "114": [
+  {
+   "q": "Yuqori xavfli qurilish ishlari uchun qanday hujjat beriladi?",
+   "c": "Buyurtma-ruxsat",
+   "w": [
+    "Akt-ruxsat",
+    "N-1 shakldagi dalolatnoma",
+    "Jamoa shartnomasi"
+   ],
+   "x": "«Yuqori xavfli ishlar uchun buyurtma-ruxsat beriladi»"
+  },
+  {
+   "q": "Barcha xodimlar uchun takroriy yo'l-yo'riq (instruktaj) kamida qancha muddatda o'tkaziladi?",
+   "c": "Uch oyda bir marta",
+   "w": [
+    "Yiliga bir marta",
+    "Olti oyda bir marta",
+    "Har oyda bir marta"
+   ],
+   "x": "«barcha xodimlar uchun uch oyda kamida bir marta o'tkaziladi»"
+  },
+  {
+   "q": "Kran yukni 10 m gacha balandlikka ko'targanda xavfli zona chegarasi qancha olinadi?",
+   "c": "4 m li chegara",
+   "w": [
+    "7 m li chegara",
+    "10 m li chegara",
+    "2 m li chegara"
+   ],
+   "x": "«Kran ishlaganda xavfli zona chegarasi yuk tushish balandligiga bog'liq: 10 m gacha bo'lganda 4 m»"
+  },
+  {
+   "q": "Elektr o'tkazgich kuchlanishi 35-110 kV bo'lganda xavfli masofa qancha?",
+   "c": "4,0 m masofa",
+   "w": [
+    "1,5 m masofa",
+    "2,0 m masofa",
+    "10 m masofa"
+   ],
+   "x": "«Elektr o'tkazgichlar uchun xavfli masofa 1 kV gacha 1,5 m, 1-20 kV da 2,0 m, 35-110 kV da 4,0 m»"
+  },
+  {
+   "q": "Balandlikda mustaqil ishlashga qaysi xodim qo'yiladi?",
+   "c": "18 yoshdan kichik bo'lmagan, bir yillik stajli, 3-razryadli",
+   "w": [
+    "18 yoshdan kichik, tibbiy ko'rikdan o'tmagan, stajli o'quvchi",
+    "18 yoshga to'lgan, bilim nazoratidan o'tmagan amaliyotchi xodim",
+    "55 yoshdan oshgan, balandlikda ishlash stajiga ega bo'lmagan"
+   ],
+   "x": "«faqat 18 yoshdan kichik bo'lmagan, tibbiy ko'rikdan o'tgan, kamida bir yillik balandlikda ishlash staji va uchinchidan past bo'lmagan razryadli xodimlarga ruxsat etiladi»"
+  },
+  {
+   "q": "Ko'chma yog'och narvonlar qancha muddatda sinaladi?",
+   "c": "Har yarim yilda",
+   "w": [
+    "Yiliga bir marta",
+    "Har uch oyda",
+    "Ikki yilda bir marta"
+   ],
+   "x": "«yog'och narvonlar har yarim yilda, metall narvonlar yiliga bir marta»"
+  },
+  {
+   "q": "Hovozaning ish tagligi taxtalari orasidagi oraliq qancha bo'lishi mumkin?",
+   "c": "5 mm dan oshmaydi",
+   "w": [
+    "10 mm dan oshmaydi",
+    "20 mm dan oshmaydi",
+    "50 mm dan oshmaydi"
+   ],
+   "x": "«Ish tagliklarining taxtalari orasidagi oraliq 5 mm dan oshmasligi kerak»"
+  },
+  {
+   "q": "Shovqin qaysi darajadan oshgan joylarda qurilish ishlari olib borilmaydi?",
+   "c": "135 dBA darajasi",
+   "w": [
+    "80 dBA darajasi",
+    "95 dBA darajasi",
+    "65 dBA darajasi"
+   ],
+   "x": "«Shovqin 135 dBA dan oshgan joylarda qurilish ishlari olib borilmaydi»"
+  },
+  {
+   "q": "Asbest saqlovchi konstruksiyalar qanday buziladi?",
+   "c": "Ixtisoslashgan tashkilotlar tomonidan namlangan holda",
+   "w": [
+    "Qurilish ishchilari tomonidan quruq holda respiratorsiz",
+    "Payvandchilar tomonidan mahalliy so'ruvchi ventilyatsiyada",
+    "Pudratchi ishchilar tomonidan mexanizatsiyasiz quruq holda"
+   ],
+   "x": "«Asbest saqlovchi konstruksiyalar ixtisoslashgan tashkilotlar tomonidan, namlangan holda buziladi»"
+  },
+  {
+   "q": "Ichimlik suvi qurilmalari ish joyidan qancha masofadan uzoq bo'lmasligi kerak?",
+   "c": "75 m dan uzoq bo'lmagan",
+   "w": [
+    "50 m dan uzoq bo'lmagan",
+    "150 m dan uzoq bo'lmagan",
+    "200 m dan uzoq bo'lmagan"
+   ],
+   "x": "«suv qurilmalari ish joyidan 75 m dan uzoq bo'lmagan, quyosh va yog'indan himoyalangan joyda o'rnatiladi»"
+  },
+  {
+   "q": "Jarohatlanish tezligi ko'rsatkichi (Kch) nimani ifodalaydi?",
+   "c": "Ming ishchiga to'g'ri keluvchi baxtsiz hodisalar soni",
+   "w": [
+    "Bitta hodisadagi mehnatga layoqatsizlik o'rtacha kunlari",
+    "Ming ishchiga to'g'ri keluvchi mehnatga layoqatsizlik kunlari",
+    "Yuz ishchiga to'g'ri keluvchi kasb kasalligi holatlari soni"
+   ],
+   "x": "«Kch ming ishchiga to'g'ri keluvchi baxtsiz hodisalar sonini ifodalaydi»"
+  }
+ ],
+ "115": [
+  {
+   "q": "Surunkali kasallik bilan bemor yil davomida bir necha marta murojaat qilsa, u qanday hisobga olinadi?",
+   "c": "Birinchi murojaatda bir marta",
+   "w": [
+    "Har bir murojaatda yangi holat",
+    "Qaytalanishlar soni bo'yicha",
+    "Oxirgi murojaatda ikki marta"
+   ],
+   "x": "«u birinchi murojaatda bir marta hisobga olinadi»"
+  },
+  {
+   "q": "Vaqtincha mehnatga layoqatsizlik ko'rsatkichi qaysi asosga hisoblanadi?",
+   "c": "Har 100 ishchiga",
+   "w": [
+    "Har 1000 aholiga",
+    "Har 10000 ishchiga",
+    "Har 100000 aholiga"
+   ],
+   "x": "«vaqtincha mehnatga layoqatsizlik har 100 ishchiga hisoblanadi»"
+  },
+  {
+   "q": "50000 aholida bir yilda 350 o'lim bo'lsa, o'lim ko'rsatkichi qancha bo'ladi?",
+   "c": "7 promille",
+   "w": [
+    "70 promille",
+    "3,5 promille",
+    "35 promille"
+   ],
+   "x": "«50000 aholida bir yilda 350 o'lim bo'lsa, ko'rsatkich 7 promilleni tashkil etadi»"
+  },
+  {
+   "q": "Vaqtincha mehnat qobiliyatini yo'qotish bilan kechadigan kasalliklar qaysi hujjatlar asosida o'rganiladi?",
+   "c": "Mehnatga yaroqsizlik varaqalari",
+   "w": [
+    "Epidemiologik tekshiruv kartalari",
+    "O'lim sabablari statistikasi",
+    "Tibbiy ko'rik dalolatnomalari"
+   ],
+   "x": "«kasalliklar mehnatga yaroqsizlik varaqalari asosida o'rganiladi»"
+  },
+  {
+   "q": "Salomatlik indeksi nimani bildiradi?",
+   "c": "Yil davomida kasal bo'lmagan ishchilar ulushini",
+   "w": [
+    "Mehnat qobiliyatini yo'qotgan ishchilar ulushini",
+    "Bitta holatning o'rtacha davomiylik kunlarini",
+    "Har 100 ishchiga yaroqsizlik holatlari sonini"
+   ],
+   "x": "«salomatlik indeksi yil davomida kasal bo'lmagan ishchilar ulushini»"
+  },
+  {
+   "q": "Mehnat sharoitlari tasnifida 3-sinf qanday nomlanadi?",
+   "c": "Zararli sinf",
+   "w": [
+    "Maqbul sinf",
+    "Ruxsat etilgan sinf",
+    "O'ta xavfli sinf"
+   ],
+   "x": "«1-sinf maqbul, 2-sinf ruxsat etilgan, 3-sinf zararli va 4-sinf o'ta xavfli»"
+  },
+  {
+   "q": "Davriy tibbiy ko'rik natijasiga ko'ra D2 guruhiga qaysi xodimlar kiritiladi?",
+   "c": "Kasb kasalligi rivojlanish xavfi yuqori bo'lganlar",
+   "w": [
+    "Zararli ta'sir belgilarisiz bo'lgan sog'lom xodimlar",
+    "Kasb kasalligi aniqlangan va dispanserdagi xodimlar",
+    "Birinchi marta umumiy kasallik aniqlangan xodimlar"
+   ],
+   "x": "«D2 kasb kasalligi rivojlanish xavfi yuqori»"
+  },
+  {
+   "q": "Kt ko'rsatkichi qanday hisoblanadi?",
+   "c": "Yo'qotilgan kunlar jarohatlanganlar soniga bo'linadi",
+   "w": [
+    "Jarohatlanganlar soni ishchilarning o'rtacha soniga bo'linadi",
+    "Halok bo'lganlar soni ishchilarning o'rtacha soniga bo'linadi",
+    "Yaroqsizlik holatlari ishlaydigan aholi soniga bo'linadi"
+   ],
+   "x": "«umumiy yo'qotilgan kunlar D ni jarohatlanganlar soniga nisbatini bildiradi»"
+  },
+  {
+   "q": "Baxtsiz hodisalar joylashuvini korxona xaritasida ko'rish qaysi usulga xos?",
+   "c": "Topografik usul",
+   "w": [
+    "Statistik usul",
+    "Guruhli usul",
+    "Monografik usul"
+   ],
+   "x": "«topografik usul esa hodisalar joylashuvini korxona xaritasida ko'rishni nazarda tutadi»"
+  },
+  {
+   "q": "Nisbiy ko'rsatkichning o'rtacha xatosi qaysi formula bilan topiladi?",
+   "c": "m = √(P·q/n), bunda q = 1000−P",
+   "w": [
+    "m = √(n·q/P), bunda q = 1000−P",
+    "m = √(P·n/q), bunda q = 1000−n",
+    "m = √(P·q·n), bunda q = 1000+P"
+   ],
+   "x": "«nisbiy ko'rsatkichning o'rtacha xatosi m = √(P·q/n) formulasi bilan topiladi, bunda q = 1000−P»"
+  },
+  {
+   "q": "Ishonchlilik mezoni t = 2 bo'lganda natijaning haqiqiyligi necha foiz hollarda ta'minlanadi?",
+   "c": "95 foiz",
+   "w": [
+    "68 foiz",
+    "80 foiz",
+    "99 foiz"
+   ],
+   "x": "«Ishonchlilik mezoni t = 2 bo'lganda natijaning haqiqiyligi 95 foiz hollarda ta'minlanadi»"
+  }
+ ]
+}

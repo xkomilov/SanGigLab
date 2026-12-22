@@ -1,0 +1,562 @@
+{
+ "101": [
+  {
+   "q": "Koli-indeks qanday ta'riflanadi?",
+   "c": "Bir litr suvdagi ichak tayoqchasi guruhi bakteriyalari soni",
+   "w": [
+    "Bitta ichak tayoqchasi to'g'ri keladigan eng kam suv hajmi",
+    "Bir millilitr suvdagi umumiy mikroblar va kolifaglar soni",
+    "Bir litr suvdagi patogen enterobakteriyalar umumiy miqdori"
+   ],
+   "x": "«Koli-indeks bir litr suvdagi ichak tayoqchasi guruhi bakteriyalarining soni bilan ifodalanadi.»"
+  },
+  {
+   "q": "Koli-indeksi 3 bo'lgan suvda koli-titr taxminan nechaga teng?",
+   "c": "333 ml",
+   "w": [
+    "300 ml",
+    "100 ml",
+    "1000 ml"
+   ],
+   "x": "«koli-titr 1000 ni koli-indeksga bo'lish bilan topiladi, shu sababli koli-indeksi 3 bo'lgan suvda koli-titr taxminan 333 ml ga teng bo'ladi»"
+  },
+  {
+   "q": "Xlorlangan suvdan namuna oladigan idishga sterilizatsiyadan oldin natriy tiosulfat nima maqsadda solinadi?",
+   "c": "Qoldiq dezinfektantni neytrallash",
+   "w": [
+    "Tiqinning namlanishini kamaytirish",
+    "Endo muhitida koloniya o'stirish",
+    "Begona mikroblar tushishini to'sish"
+   ],
+   "x": "«xlor bilan zararsizlantirilgan suvda qoldiq dezinfektantni neytrallash maqsadida sterilizatsiyadan oldin natriy tiosulfat solinadi»"
+  },
+  {
+   "q": "Sovitish imkoni bo'lmaganda suv namunasining tahlili qaysi muddatda o'tkaziladi?",
+   "c": "Namuna olingandan keyin 2 soat ichida",
+   "w": [
+    "Namuna olingandan keyin 6 soat ichida",
+    "Namuna olingandan keyin 24 soat ichida",
+    "Namuna olingandan keyin 48 soat ichida"
+   ],
+   "x": "«sovitish imkoni bo'lmasa, tahlil namuna olingandan keyin 2 soat ichida o'tkaziladi»"
+  },
+  {
+   "q": "Tarmoqqa beriladigan ichimlik suvi membrana filtri usulida tekshirilganda qanday hajm olinadi va necha filtrdan o'tkaziladi?",
+   "c": "Kamida 333 sm3, kamida ikkita filtrdan",
+   "w": [
+    "Kamida 100 sm3, kamida uchta filtrdan",
+    "Kamida 500 sm3, kamida bitta filtrdan",
+    "Kamida 200 sm3, kamida ikkita filtrdan"
+   ],
+   "x": "«Tarmoqqa beriladigan ichimlik suvi tahlilida kamida 333 sm3 hajm olinadi va u kamida ikkita filtrdan o'tkaziladi.»"
+  },
+  {
+   "q": "Membrana filtri Endo muhitiga qanday holatda qo'yiladi?",
+   "c": "Bakteriyali yuzasi yuqoriga, havo pufakchalarisiz",
+   "w": [
+    "Bakteriyali yuzasi muhitga, havo pufakchalarisiz",
+    "Bakteriyali yuzasi yuqoriga, muhitga botirilgan holda",
+    "Bakteriyali yuzasi muhitga, suyuqlikka botirilgan holda"
+   ],
+   "x": "«Filtr bakteriyalar yuzasi yuqoriga qaragan holda, havo pufakchalarisiz Endo muhitiga qo'yiladi.»"
+  },
+  {
+   "q": "Bijg'ish usulida tarmoqqa chiqishdagi suv qaysi hajmlarda ekiladi?",
+   "c": "Uchta 100, uchta 10 va uchta 1 sm3 hajm",
+   "w": [
+    "Bitta 100, bitta 10 va bitta 0,1 sm3 hajm",
+    "Ikkita 300, ikkita 100 va ikkita 10 sm3 hajm",
+    "Uchta 10, uchta 1 va uchta 0,1 sm3 hajm"
+   ],
+   "x": "«Tarmoqqa chiqishda uchta 100 sm3, uchta 10 sm3 va uchta 1 sm3 hajm ekiladi.»"
+  },
+  {
+   "q": "Membrana filtri usulida uchta 100 sm3 hajmda uchta koloniya o'sgan bo'lsa, koli-indeksning hisob formulasi qanday qiymat beradi?",
+   "c": "Hisob formulasi 10 ni beradi",
+   "w": [
+    "Hisob formulasi 3 ni beradi",
+    "Hisob formulasi 30 ni beradi",
+    "Hisob formulasi 100 ni beradi"
+   ],
+   "x": "«Uchta 100 sm3 hajmda uchta koloniya o'sgan bo'lsa, hisob (3 x 1000) : 300 formulasi bilan 10 ni beradi.»"
+  },
+  {
+   "q": "300 sm3 suvda o'sish kuzatilmasa, natija qanday qayd etiladi?",
+   "c": "Koli-indeks 3 dan kam",
+   "w": [
+    "Koli-indeks 0 ga teng",
+    "Koli-indeks 3 ga teng",
+    "Koli-titr 300 dan kam"
+   ],
+   "x": "«Agar 300 sm3 suvda o'sish bo'lmasa, koli-indeks 3 dan kam deb qayd etiladi»"
+  },
+  {
+   "q": "Tarqatish tarmog'ida ketma-ket ikki namunada koli-indeks 20 dan oshsa, qaysi qo'shimcha tekshiruv o'tkaziladi?",
+   "c": "Patogen enterobakteriyalar mavjudligiga",
+   "w": [
+    "Gepatit A virusi antigeni mavjudligiga",
+    "Ichak infeksiyalari qo'zg'atuvchisi bo'lmagan mikroblarga",
+    "Suvdagi qoldiq dezinfektant miqdoriga"
+   ],
+   "x": "«Ketma-ket ikki namunada koli-indeks 20 dan oshsa, patogen enterobakteriyalar mavjudligiga tekshiriladi»"
+  },
+  {
+   "q": "Ichimlik suvida esherixiyalar qanday hajmda mavjud bo'lmasligi talab qilinadi?",
+   "c": "300 sm3 suvda",
+   "w": [
+    "200 sm3 suvda",
+    "100 sm3 suvda",
+    "500 sm3 suvda"
+   ],
+   "x": "«Esherixiyalar uchun 300 sm3 suvda mavjud emaslik talab qilinadi»"
+  }
+ ],
+ "102": [
+  {
+   "q": "Tuproqni kimyoviy tekshirishda qanday moddalar ekzogen zararli modda hisoblanadi?",
+   "c": "Tabiiy fon miqdoridan ortiq tushgan moddalar",
+   "w": [
+    "Tuproqning tabiiy tarkibiy qismidagi moddalar",
+    "Konservatsiya uchun qo'shilgan moddalar",
+    "Elakda ajratilgan ildiz va tosh kabi qo'shilmalar"
+   ],
+   "x": "«Tabiiy fon miqdoridan ortiq tushgan moddalar ekzogen zararli modda hisoblanadi»"
+  },
+  {
+   "q": "Avtomobil yo'li ta'sirini baholashda namunalar asfalt chetidan qaysi masofalarda olinadi?",
+   "c": "0-10 m, 10-50 m va 50-100 m masofalarda",
+   "w": [
+    "0-25 cm, 25-100 m va 100-200 m masofalarda",
+    "0-5 cm, 5-20 m va 20-50 m masofalarda",
+    "100-200 m, 200-500 m va 5000 m masofalarda"
+   ],
+   "x": "«namunalar asfalt qoplamasi chetidan 0-10 m, 10-50 m va 50-100 m masofalarda joylashgan nuqtalardan olinadi»"
+  },
+  {
+   "q": "Har qancha maydon uchun kamida bitta namuna olish uchastkasi tashkil etiladi?",
+   "c": "15 gektargacha maydonga",
+   "w": [
+    "5 gektargacha maydonga",
+    "50 gektargacha maydonga",
+    "100 gektargacha maydonga"
+   ],
+   "x": "«Tekshiriladigan hududda har 15 gektargacha bo'lgan maydon uchun kamida bitta namuna olish uchastkasi tashkil etiladi.»"
+  },
+  {
+   "q": "Kimyoviy tahlil uchun birlashtirilgan tuproq namunasining massasi kamida qancha bo'lishi kerak?",
+   "c": "Kamida 1 kg massa",
+   "w": [
+    "Kamida 200 g massa",
+    "Kamida 500 g massa",
+    "Kamida 20 g massa"
+   ],
+   "x": "«birlashtirilgan namuna massasi kamida 1 kg bo'lishi talab qilinadi»"
+  },
+  {
+   "q": "Qishloq xo'jaligiga mo'ljallangan yerlarda tuproq namunasi qaysi chuqurlikdan olinadi?",
+   "c": "Haydalma qatlamdan, 0-25 cm",
+   "w": [
+    "Yuzaki qatlamdan, 0-10 cm",
+    "Yuzaki qatlamdan, 0-5 cm",
+    "Genetik gorizontlardan, butun profil"
+   ],
+   "x": "«qishloq xo'jaligiga mo'ljallangan yerlarda esa haydalma qatlam chuqurligida, ya'ni 0-25 cm dan namuna olinadi»"
+  },
+  {
+   "q": "Og'ir metallarni aniqlash uchun tuproq namunasi olishda qanday asbob ishlatiladi?",
+   "c": "Metall bo'lmagan asbob",
+   "w": [
+    "Metall pichoq va shpatel",
+    "Metall sirtli tuproq burg'isi",
+    "Metall yuzali hovoncha va pichoq"
+   ],
+   "x": "«Og'ir metallarni aniqlash uchun namuna olishda metall bo'lmagan asbob ishlatiladi»"
+  },
+  {
+   "q": "Uchuvchan va kimyoviy barqaror bo'lmagan moddalarga mo'ljallangan namunalar laboratoriyada qachon tahlil qilinadi?",
+   "c": "Yetkazilishi bilan darhol",
+   "w": [
+    "Havo-quruq holga kelgach",
+    "Bir oy saqlab turilgandan keyin",
+    "Zaxira namuna tekshirilgach"
+   ],
+   "x": "«Uchuvchan va kimyoviy barqaror bo'lmagan moddalarni aniqlash uchun mo'ljallangan namunalar laboratoriyaga yetkazilishi bilan darhol tahlil qilinadi.»"
+  },
+  {
+   "q": "Kimyoviy aniqlash uchun tayyorlanayotgan tuproq hovonchada ezilgach, teshiklari qanday o'lchamdagi elakdan o'tkaziladi?",
+   "c": "Teshiklari 1 mm bo'lgan",
+   "w": [
+    "Teshiklari 3 mm bo'lgan",
+    "Teshiklari 0,25 mm bo'lgan",
+    "Teshiklari 10 mm bo'lgan"
+   ],
+   "x": "«So'ng tuproq hovonchada ezilib, teshiklari 1 mm bo'lgan elakdan o'tkaziladi»"
+  },
+  {
+   "q": "Uchuvchan moddalarni aniqlashda tuproq namunasi qanday tayyorlanadi?",
+   "c": "Quritilmay va ezilmay, bevosita tortiladi",
+   "w": [
+    "Havo-quruq holgacha quritilib, so'ng tortiladi",
+    "Agat hovonchada kukun holigacha eziladi",
+    "Qog'ozga yoyilib, 1 mm li elakdan o'tkaziladi"
+   ],
+   "x": "«Uchuvchan moddalarni aniqlash uchun tuproq bo'laklari oldindan quritish va ezish amallarisiz, bevosita tortib olinadi»"
+  },
+  {
+   "q": "Davriy kuzatuvda tuproqni kimyoviy tekshirish yiliga necha marta va qaysi fasllarda bajariladi?",
+   "c": "Ikki marta, bahor va kuzda",
+   "w": [
+    "Ikki marta, qishda va davriy kuzatuvda",
+    "Bir marta, bahor faslida",
+    "Bir marta, kuz faslida"
+   ],
+   "x": "«Tekshirish yiliga ikki marta, bahor va kuz fasllarida bajariladi.»"
+  },
+  {
+   "q": "Magistral yo'l yaqinida namuna olish nuqtalari yo'l bo'ylab qanday uzunlikdagi transekt doirasida joylashtiriladi?",
+   "c": "200-500 m uzunlikdagi",
+   "w": [
+    "50-100 m uzunlikdagi",
+    "5-10 m uzunlikdagi",
+    "100-5000 m uzunlikdagi"
+   ],
+   "x": "«Nuqtalar yo'l bo'ylab 200-500 m uzunlikdagi transekt doirasida joylashtiriladi.»"
+  }
+ ],
+ "103": [
+  {
+   "q": "Donadorlik tasnifida 1 dan 3 mm gacha bo'lgan tuproq zarrachalari nimani tashkil etadi?",
+   "c": "Qumni",
+   "w": [
+    "Tosh va shag'alni",
+    "Loy va changni",
+    "Mayda qumni"
+   ],
+   "x": "«Diametri 3 mm dan yirik zarrachalar tosh va shag'alni, 1 dan 3 mm gacha bo'lganlari qumni, 1 mm dan kichiklari mayda qum, loy va changni tashkil etadi.»"
+  },
+  {
+   "q": "Mayda zarrachali tuproq qanday xususiyatga ega?",
+   "c": "Namni ko'p tortadi, filtrlashi past",
+   "w": [
+    "Havo almashinuvi yuqori, quriydi",
+    "Suv o'tkazuvchanligi juda yuqori",
+    "O'z-o'zini tozalashi yaxshi kechadi"
+   ],
+   "x": "«Mayda zarrachali tuproq namni ko'p tortadi, suv ushlash qobiliyati yuqori, filtrlash xususiyati past bo'lib, tozalanish jarayoni sust ketadi»"
+  },
+  {
+   "q": "Donadorlikni aniqlashda qanday miqdordagi tuproq olib, quritilgach elanadi?",
+   "c": "300 g tuproq",
+   "w": [
+    "200 g tuproq",
+    "100 g tuproq",
+    "1 kg tuproq"
+   ],
+   "x": "«Tekshiriladigan tuproqdan 300 g olinib, yaxshilab quritiladi»"
+  },
+  {
+   "q": "300 g namunadan 1 mm li elakda 150 g tuproq qolsa, bu fraksiya necha foizni tashkil etadi?",
+   "c": "50 foiz",
+   "w": [
+    "33,3 foiz",
+    "16,6 foiz",
+    "15 foiz"
+   ],
+   "x": "«1 mm elakda 150 g qolsa 50 foiz»"
+  },
+  {
+   "q": "Gelmintologik tahlil uchun bitta maydonchadan qanday namuna olinadi?",
+   "c": "200 g li bitta birlashtirilgan namuna",
+   "w": [
+    "1 kg li bitta birlashtirilgan namuna",
+    "200-250 g li o'nta birlashtirilgan namuna",
+    "20 g li bitta nuqtaviy tuproq namunasi"
+   ],
+   "x": "«Gelmintologik tahlil uchun har bir namuna olish maydonchasidan massasi 200 g bo'lgan bitta birlashtirilgan namuna olinadi.»"
+  },
+  {
+   "q": "Darhol tahlil qilinmaganda geogelmint tuxumlariga tekshiriladigan tuproq 4-5 °C da ko'pi bilan qancha saqlanadi?",
+   "c": "Ko'pi bilan 1 oy",
+   "w": [
+    "Ko'pi bilan 7 sutka",
+    "Ko'pi bilan 3 sutka",
+    "Ko'pi bilan 24 soat"
+   ],
+   "x": "«geogelmint tuxumlari uchun esa ko'pi bilan 1 oy saqlanishi mumkin»"
+  },
+  {
+   "q": "Gelmintologik namunani bir oydan ortiq saqlash uchun qaysi eritma ishlatiladi?",
+   "c": "3 foizli formalin yoki xlorid kislota",
+   "w": [
+    "3 foizli natriy xlorid va suv eritmasi",
+    "Steril suv yoki xona haroratidagi suv",
+    "Toza polietilen idish yoki steril idish"
+   ],
+   "x": "«Bir oydan ortiq saqlash uchun 3 foizli formalin yoki 3 foizli xlorid kislota eritmasi ishlatiladi»"
+  },
+  {
+   "q": "Ekstensiv parazitologik ifloslanish ko'rsatkichi qanday ifodalanadi?",
+   "c": "Ijobiy namunalarning jami namunalarga foiz nisbati",
+   "w": [
+    "1 kg tuproqda aniqlangan tuxum va lichinkalar soni",
+    "Parazit aniqlanadigan eng kam tuproq massasi, gramm",
+    "100 g tuproqdagi protozoy sistalarining umumiy soni"
+   ],
+   "x": "«parazitar kasalliklar qo'zg'atuvchilari aniqlangan namunalar sonining tekshirilgan namunalar umumiy soniga nisbati sifatida foizda ifodalanadi»"
+  },
+  {
+   "q": "Sanitariya-muhofaza zonasi tuprog'i gijja tuxumlari bo'yicha qaysi holda toza deb baholanadi?",
+   "c": "1 kg da 5 donagacha bo'lsa",
+   "w": [
+    "1 kg da 10 donagacha bo'lsa",
+    "100 g da 50 donagacha bo'lsa",
+    "1 kg da 99 donagacha bo'lsa"
+   ],
+   "x": "«tuproq gijja tuxumlari (askarida, onkosfera, teniidlar) bo'yicha 1 kg da 5 donagacha bo'lsa toza, 5 dan ortiq bo'lsa ifloslangan deb baholanadi»"
+  },
+  {
+   "q": "Tuproqning ichak tayoqchasi bo'yicha titri nimani bildiradi?",
+   "c": "Bitta tayoqcha aniqlanadigan eng kam tuproq massasi",
+   "w": [
+    "Bir kilogramm tuproqdagi ichak tayoqchalari soni",
+    "Ijobiy namunalarning jami namunalarga nisbati",
+    "Ichak tayoqchasi yashab qoladigan eng uzoq muddat"
+   ],
+   "x": "«Titr bitta ichak tayoqchasi aniqlanadigan eng kam tuproq massasini, ya'ni gramm hisobidagi qiymatni bildiradi»"
+  },
+  {
+   "q": "Aholi punktlari tuprog'ining sanitariya-entomologik holati qanday maydonda baholanadi?",
+   "c": "20 x 20 cm maydonda",
+   "w": [
+    "5 x 5 m maydonda",
+    "10 x 10 cm maydonda",
+    "1 x 1 m maydonda"
+   ],
+   "x": "«Tuproqning entomologik holati 20 x 20 cm maydonda sinantrop pashshalarning lichinkalari va g'umbaklari mavjudligi bo'yicha baholanadi.»"
+  }
+ ],
+ "104": [
+  {
+   "q": "Ishlab chiqarish changi aerozol sifatida qanday tizimdan iborat?",
+   "c": "Havo dispersion muhit, qattiq zarracha dispers faza",
+   "w": [
+    "Suv dispersion muhit, qattiq zarracha dispers faza",
+    "Qattiq zarracha dispersion muhit, havo dispers faza",
+    "Havo dispersion muhit, suyuq tomchi dispers faza"
+   ],
+   "x": "«u aerodinamik tizim bo'lib, dispersion muhit havo, dispers faza esa qattiq zarrachalardan iborat»"
+  },
+  {
+   "q": "Qaysi chang eng agressiv fibrogen chang hisoblanadi?",
+   "c": "Erkin kristall kremniy oksidi, kvars changi",
+   "w": [
+    "Kremniy oksidi 2 foizdan kam bo'lgan un changi",
+    "Qonga so'riladigan eruvchan zararli chang",
+    "O'pkadan chiqib ketadigan zararsiz chang"
+   ],
+   "x": "«erkin kristall kremniy oksidi, ya'ni kvars changi eng agressiv fibrogen chang hisoblanadi»"
+  },
+  {
+   "q": "Havodagi chang miqdorini aniqlashning asosiy usuli qanday usul?",
+   "c": "Tortish, ya'ni gravimetrik usul",
+   "w": [
+    "Sanash, ya'ni kamerali usul",
+    "Mikroskopda okulyar-mikrometr usuli",
+    "Organoleptik va sanitariya usuli"
+   ],
+   "x": "«Asosiy usul tortish, ya'ni gravimetrik usul bo'lib»"
+  },
+  {
+   "q": "Chang namunasi olishda filtr orqali o'tuvchi havo tezligi va hajmi qanday bo'lishi tavsiya etiladi?",
+   "c": "Kamida 10 l/min, 50-100 litr",
+   "w": [
+    "Kamida 1 l/min, 5-10 litr",
+    "Kamida 5 l/min, 20-30 litr",
+    "Kamida 2 l/min, 500 litr"
+   ],
+   "x": "«havo tezligi 10 l/min dan kam bo'lmasligi tavsiya etiladi. Filtr orqali 50-100 litr tekshiriladigan havo o'tkaziladi»"
+  },
+  {
+   "q": "Changlanganlikni X = (m2 - m1) x 1000 / V20 formulasida hisoblaganda V20 nimani bildiradi?",
+   "c": "Normal sharoitga moslangan havo hajmini",
+   "w": [
+    "Namuna olingandan keyingi filtr massasini",
+    "Namuna olinguncha tortilgan filtr massasini",
+    "Reometrda o'rnatilgan havo tezligini"
+   ],
+   "x": "«V20 esa filtrdan o'tkazilgan havo hajmining normal sharoitga moslangan qiymati bo'lib»"
+  },
+  {
+   "q": "Tarkibida 70 foizdan ortiq SiO2 bo'lgan changning maksimal bir martalik va smenalik o'rtacha normasi qanday?",
+   "c": "Maksimal 3, smenalik o'rtacha 1 mg/m3",
+   "w": [
+    "Maksimal 6, smenalik o'rtacha 2 mg/m3",
+    "Maksimal 10, smenalik o'rtacha 4 mg/m3",
+    "Maksimal 10, smenalik o'rtacha 6 mg/m3"
+   ],
+   "x": "«70 foizdan ortiq SiO2 bo'lsa, maksimal bir martalik 3, smenalik o'rtacha 1 mg/m3»"
+  },
+  {
+   "q": "SiO2 miqdori 2 foizdan kam bo'lgan un va yog'och changi uchun smenalik o'rtacha norma qancha?",
+   "c": "Smenalik norma 6 mg/m3",
+   "w": [
+    "Smenalik norma 4 mg/m3",
+    "Smenalik norma 2 mg/m3",
+    "Smenalik norma 1 mg/m3"
+   ],
+   "x": "«SiO2 2 foizdan kam bo'lgan un va yog'och changi uchun smenalik o'rtacha 6 mg/m3»"
+  },
+  {
+   "q": "Xavflilik sinfi I bo'lgan zararli modda uchun havo holati qanday davriylikda nazorat qilinadi?",
+   "c": "10 kunda kamida bir marta",
+   "w": [
+    "Oyda kamida bir marta",
+    "Har chorakda kamida bir marta",
+    "Yilda kamida bir marta"
+   ],
+   "x": "«I sinf uchun 10 kunda kamida bir marta»"
+  },
+  {
+   "q": "Chang dispersligini aniqlashda preparat FPP filtridan qanday tayyorlanadi?",
+   "c": "Qaynayotgan aseton bug'ida filtr eritiladi",
+   "w": [
+    "Chang zarrachalari kamerada sanaladi",
+    "Filtr analitik tarozida qayta tortiladi",
+    "Aspirator bilan allonjdan havo tortiladi"
+   ],
+   "x": "«Changli filtr predmet oynasiga chang tomoni bilan qo'yilib, qaynayotgan aseton bug'iga tutiladi, filtr eriydi»"
+  },
+  {
+   "q": "Chang dispersligi preparatida mikroskop ostida nechta zarracha o'lchanadi va ular qanday guruhlanadi?",
+   "c": "100 ta; 5 gacha, 5-10, 10 mikrondan yirik",
+   "w": [
+    "100 ta; 1 gacha, 1-5, 5 mikrondan yirik",
+    "100 ta; 5 gacha, 5-50, 50 mikrondan yirik",
+    "100 ta; 10 gacha, 10-70, 70 mikrondan yirik"
+   ],
+   "x": "«100 ta chang zarrachasi o'lchanadi. Zarrachalar 5 mikrongacha, 5-10 mikron va 10 mikrondan yirik uch guruhga bo'linib»"
+  },
+  {
+   "q": "Chang namunasi ishchi zonasining qaysi joyidan olinadi?",
+   "c": "Ishchining nafas olish zonasidan",
+   "w": [
+    "Xonaning markazidagi havo qatlamidan",
+    "Changli havo chiqadigan ventilyatsiya joyidan",
+    "Deraza va yoritgich armaturasi yonidan"
+   ],
+   "x": "«namuna esa ishchining nafas olish zonasida olinadi»"
+  }
+ ],
+ "105": [
+  {
+   "q": "Radiometr radiologik nazoratda nimani aniqlaydi?",
+   "c": "Faollik, zarracha oqimi zichligi va ifloslanishni",
+   "w": [
+    "Yutilgan doza, ekvivalent doza va doza quvvatini",
+    "Xodimning umr bo'yi yig'ilgan yillik dozalarini",
+    "Devor va qoplamaning qalinligi hamda materialini"
+   ],
+   "x": "«Radiometr esa manba yoki yuzaning faolligini, zarrachalar oqimi zichligini va ifloslanish darajasini aniqlaydi.»"
+  },
+  {
+   "q": "Radiologik asboblarning qabul qiluvchi qismi sifatida nima qo'llanadi?",
+   "c": "Geyger-Myuller hisoblagichi yoki sintillyatsion detektor",
+   "w": [
+    "Radiometr-signalizator yoki individual dozalar kartochkasi",
+    "Ventilyatsiya filtrlari yoki qattiq radioaktiv chiqindilar",
+    "Maxsus jurnallar yoki dozimetrik o'lchash bayonnomalari"
+   ],
+   "x": "«Qabul qiluvchi qism sifatida Geyger-Myuller hisoblagichi yoki sintillyatsion detektor qo'llanadi.»"
+  },
+  {
+   "q": "Alfa va beta faollikni aniqlash uchun qaysi radiometrlar ishlatiladi?",
+   "c": "UMF-2000 va AT1329",
+   "w": [
+    "MKS-17D va MKS-RM1405",
+    "RM1703MA-II va DKS-1125",
+    "MKGB-01 va DKS-1125"
+   ],
+   "x": "«Alfa va beta faollikni aniqlash uchun UMF-2000 va AT1329 alfa-beta radiometrlari»"
+  },
+  {
+   "q": "O'lchashdan oldin radiologik asbobda nimalar tekshiriladi?",
+   "c": "Yaroqlilik hujjati, batareya, fon va ish rejimi",
+   "w": [
+    "Xodimning yillik dozasi va shaxsiy kartochkasi",
+    "Ventilyatsiya filtrlari va qattiq chiqindilar holati",
+    "Devor va qoplamaning himoya samaradorligi darajasi"
+   ],
+   "x": "«Asbobning yaroqlilik hujjati, batareya holati, fon ko'rsatkichi hamda ish rejimi tekshiriladi.»"
+  },
+  {
+   "q": "Himoya hisobida ustki xonada o'lchash nuqtasi qanday balandlikda belgilanadi?",
+   "c": "Pol sathidan 50 sm balandlikda",
+   "w": [
+    "Pol sathidan 150 sm balandlikda",
+    "Pol sathidan 10 sm balandlikda",
+    "Pol sathidan 200 sm balandlikda"
+   ],
+   "x": "«ustki xonada pol sathidan 50 sm balandlikda, ostki xonada esa 150 sm balandlikda belgilanadi»"
+  },
+  {
+   "q": "Muolaja xonasidan chiqishda radiometr-signalizator signal bersa, xodim nima qiladi?",
+   "c": "Qaytib, qo'lini yuvadi va kiyimini almashtiradi",
+   "w": [
+    "Chiqib, natijani choraklik yozuvga kiritib qo'yadi",
+    "Turib, asbobning o'lchash diapazonini o'zgartiradi",
+    "Kutib, doza quvvatini tashqi hududda o'lchaydi"
+   ],
+   "x": "«Signal chiqqanda xodim xonaga qaytib, qo'lini qayta yuvadi va maxsus kiyimini almashtiradi.»"
+  },
+  {
+   "q": "A toifadagi xodimlarning individual dozimetrik nazorat natijalari yozuvlarga qanday davriylikda kiritiladi?",
+   "c": "Kamida har chorakda",
+   "w": [
+    "Kamida har besh yilda",
+    "Kamida ikki yilda bir",
+    "Kamida yilda bir marta"
+   ],
+   "x": "«A toifadagi xodimlar uchun individual dozimetrik nazorat doimiy olib boriladi, natijalar esa kamida choraklik yozuvlarga kiritiladi.»"
+  },
+  {
+   "q": "Xodimlar uchun yillik samarali doza chegarasi qanday belgilangan?",
+   "c": "5 yilda o'rtacha 20 mZv, bir yilda 50 mZv gacha",
+   "w": [
+    "5 yilda o'rtacha 1 mZv, bir yilda 5 mZv gacha",
+    "5 yilda o'rtacha 50 mZv, bir yilda 100 mZv gacha",
+    "5 yilda o'rtacha 5 mZv, bir yilda 20 mZv gacha"
+   ],
+   "x": "«Xodimlar uchun yillik samarali doza ketma-ket besh yilda o'rtacha 20 mZv, biroq istalgan yilda 50 mZv dan oshmasligi kerak»"
+  },
+  {
+   "q": "Nazorat darajasidan oshganlik aniqlanganda qanday chora ko'riladi?",
+   "c": "Sababi o'rganilib, o'lchash takrorlanadi",
+   "w": [
+    "Natija xonadagi fon qiymati deb olinadi",
+    "Nazorat nuqtalari ro'yxati o'zgartiriladi",
+    "Asbob shkalasi birligi o'zgartirib yoziladi"
+   ],
+   "x": "«Nazorat darajasidan oshganligi aniqlansa, uning sababi o'rganiladi. Shu maqsadda manba holati, himoya vositalari, ventilyatsiya va ish tartibi tekshiriladi hamda o'lchash takrorlanadi.»"
+  },
+  {
+   "q": "Ko'chma va individual himoya vositalarining holati qanday davriylikda tekshiriladi?",
+   "c": "Kamida ikki yilda bir marta",
+   "w": [
+    "Kamida besh yilda bir marta",
+    "Kamida har chorakda bir marta",
+    "Kamida har sanada bir marta"
+   ],
+   "x": "«Ko'chma va individual himoya vositalarining holati kamida ikki yilda bir marta tekshiriladi.»"
+  },
+  {
+   "q": "Radioaktiv ifloslanish o'lchovi natijasi qanday birlikda ifodalanadi?",
+   "c": "1 sm2 yuzadan 1 daqiqadagi zarracha soni",
+   "w": [
+    "Bir soatda to'plangan mikrozivert qiymati",
+    "Besh yilda yig'ilgan o'rtacha millizivert",
+    "Manba faolligining nazorat darajasiga nisbati"
+   ],
+   "x": "«ifloslanish esa bir kvadrat santimetr yuzadan bir daqiqada qayd etilgan zarrachalar soni bilan ifodalanadi»"
+  }
+ ]
+}
