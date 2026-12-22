@@ -7,7 +7,7 @@
 - Repodagi vr-1, vr-II, vr-oliy mavzulari bilan savollar aynan mos kelmadi (o'xshashlik <0,8), shuning uchun matnlar yangidan yozildi.
 
 ## Foydalanuvchi qarori talab qiladigan joylar
-- 70: sarlavhada «5 dBA gacha o'zgarib tursa» — SanQvaN 0111-26 ta'riflari 5 dB chegarasida ustma-ust tushadi; matnda «doimiy bo'lmagan shovqin», oldingi vr-oliy/35 da esa «doimiy».
+- 70: qaror qabul qilindi — 5 dBA gacha o'zgarsa «doimiy shovqin», 5 dBA dan ortiq o'zgarsa «doimiy bo'lmagan» (matn shunga moslab qayta yozildi; SanQvaN 0111-26 ning «doimiy bo'lmagan» ta'rifidagi «5 dB(A) dan ortiq bo'lmagan» iborasi ustma-ust tushadi).
 - 30: surunkali kasbiy zaharlanish sababini tekshirish muddati bo'yicha amaldagi raqam topilmadi (7 kun — bekor qilingan buyruqdan); matnda raqam yo'q.
 - 31: namuna olish muddati aniq topilmadi; GOST 12.1.005-88 qiymatlari berilgan.
 - 53: «kolorimetriya» — «kalorimetriya» (energiya sarfi) deb talqin qilindi. 22: «zaharlanish» — fizik ta'sir (katarakta) deb olindi. 75, 76: shoshilinch xabarnoma va tekshiruv muddatlari O'zbekiston hujjatidan topilmadi, raqam yozilmadi.

@@ -6,7 +6,7 @@
    "heading": "Kirish",
    "content": [
     "Shovqin turli chastotali va kuchli tovush to'lqinlarining tartibsiz aralashmasidan hosil bo'lgan, inson eshitish tizimi va butun organizmga salbiy ta'sir ko'rsatadigan akustik tebranishdir. Ish joyida uning gigiyenik baholanishi vaqt bo'yicha o'zgarish xarakteriga ham bog'liq bo'ladi, shu sababli ish joyidagi shovqinni tasniflash gigiyenik baholashning birinchi bosqichi hisoblanadi [1, 2].",
-    "Ushbu mavzuda ish smenasida tovush darajasi 5 dBA doirasida o'zgarib turishi qaysi shovqin turiga kirishi, bunday shovqinning doimiy shovqindan farqi, ekvivalent darajani hisoblash va o'lchash talablari, shuningdek ruxsat etilgan darajalar bilan solishtirish tartibi bayon etiladi, hamda gigiyenik xulosa chiqarishda qo'llanadigan hisob tartibi ham yoritiladi [1, 3]."
+    "Ushbu mavzuda ish smenasida tovush darajasi 5 dBA gacha o'zgarib turishi qaysi shovqin turiga kirishi, bunday shovqinning doimiy bo'lmagan shovqindan farqi, ekvivalent darajani hisoblash va o'lchash talablari, shuningdek ruxsat etilgan darajalar bilan solishtirish tartibi yoritiladi [1, 3]."
    ]
   },
   {
@@ -19,21 +19,21 @@
   {
    "heading": "Doimiy shovqin",
    "content": [
-    "Sakkiz soatlik ish kuni davomida tovush darajasi 5 dBA dan ortiq o'zgarmaydigan shovqin doimiy shovqin deb ataladi. Bunday shovqin barqaror ishlayotgan ventilyator, nasos yoki uzluksiz texnologik liniyada kuzatiladi va uning darajasi smena davomida deyarli bir xil saqlanadi, va uning darajasi smena bo'yicha taqqoslanadi [1, 2].",
+    "Ish smenasida tovush darajasi 5 dBA gacha o'zgarib tursa, ya'ni sakkiz soatlik ish kuni davomida 5 dBA dan ortiq o'zgarmasa, bunday shovqin doimiy shovqin deb ataladi. U barqaror ishlayotgan ventilyator, nasos yoki uzluksiz texnologik liniyada kuzatiladi va uning darajasi smena davomida deyarli bir xil saqlanadi [1, 2].",
     "Doimiy shovqin darajasi 31,5; 63; 125; 250; 500; 1000; 2000; 4000 va 8000 Hz o'rtacha geometrik chastotali oktava polosalaridagi tovush bosimi darajalari bo'yicha baholanadi. Ushbu ko'rsatkichlar ish joyi uchun belgilangan chegaradan oshmasligi kerak, va natijalar jadvalga kiritiladi hamda smena bo'yicha taqqoslanadi, bunda har bir chastota sohasi alohida tekshiriladi [1]."
    ]
   },
   {
    "heading": "Doimiy bo'lmagan shovqin",
    "content": [
-    "Tovush darajasi vaqt davomida uzluksiz o'zgarib turadigan, bunda o'zgarish 5 dBA doirasida bo'ladigan shovqin doimiy bo'lmagan shovqin deyiladi. Ish smenasida daraja 5 dBA gacha o'zgarib tursa, shovqin aynan shu tavsifga javob beradi, shu sababli tasnifda daraja o'zgarishining chegarasi asosiy ko'rsatkich sifatida e'tiborga olinadi va uni baholashda butun smena hisobga olinadi [1].",
+    "Tovush darajasi vaqt davomida 5 dBA dan ortiq uzluksiz o'zgarib turadigan shovqin doimiy bo'lmagan shovqin deyiladi. Bunday shovqin harakatlanuvchi transport vositalari yoki sikl bilan ishlaydigan jihozlar yonida kuzatiladi, shu sababli uni baholashda butun smena davomidagi o'zgarish hisobga olinadi va o'lchash vaqti texnologik siklga moslanadi [1].",
     "Bunday shovqin yuklamasi o'zgaruvchan uskunalar, aylanish tezligi o'zgaradigan mexanizmlar va davriy ishlaydigan jihozlar atrofida uchraydi. Uning darajasi bitta lahzadagi o'lchash bilan emas, balki ish kuni davomidagi ekvivalent daraja orqali ifodalanadi, shu bois baholash uchun bir lahzadagi emas, balki butun smenani qamrab olgan ma'lumotlar kerak bo'ladi [1, 3]."
    ]
   },
   {
    "heading": "5 dBA mezonining ma'nosi",
    "content": [
-    "Beshta dBA chegarasi shovqin darajasining vaqt bo'yicha o'zgarishini miqdoriy baholash uchun qo'llanadi. Eng yuqori va eng past ko'rsatish orasidagi farq shu chegarada qolsa, shovqin barqaror yoki sekin o'zgaruvchan deb tavsiflanadi, undan oshganda esa o'zgarish kuchli hisoblanadi, bu chegara tasnifning asosiy sonli mezoni sifatida qo'llanishi zarur [1].",
+    "Beshta dBA chegarasi shovqin darajasining vaqt bo'yicha o'zgarishini miqdoriy baholash uchun qo'llanadi. Eng yuqori va eng past ko'rsatish orasidagi farq shu chegarada qolsa, shovqin doimiy deb tavsiflanadi, undan oshganda esa doimiy bo'lmagan hisoblanadi, bu chegara tasnifning asosiy sonli mezoni sifatida qo'llanishi zarur [1].",
     "Tasnif faqat o'zgarish miqdori bo'yicha beriladi va ruxsat etilganlikni anglatmaydi. Shovqinning doimiy yoki doimiy bo'lmaganligidan qat'i nazar, uning ekvivalent darajasi ish turiga belgilangan norma bilan alohida solishtiriladi va gigiyenik xulosa shu asosda chiqariladi, chunki ruxsat etilganlik alohida mezonlar bo'yicha, ya'ni norma bilan solishtirish orqali aniqlanadi [1, 2]."
    ]
   },
@@ -48,7 +48,7 @@
    "heading": "Keng polosali shovqin",
    "content": [
     "Keng polosali shovqin tovush chastotalari bir oktavadan kengroq oraliqda tarqalgan uzluksiz shovqin hisoblanadi. Ish joylaridagi bunday shovqin darajasi mehnat xavfsizligi standartining talablariga javob berishi lozim va oktava polosalari bo'yicha tekshiriladi, shu bois ish joyida spektr tekshirilmasa, shovqin tavsifi to'liq bo'lmaydi va noto'g'ri baho berilishi mumkin [1, 2].",
-    "Vaqt bo'yicha 5 dBA doirasida o'zgaradigan shovqin ham keng polosali bo'lishi mumkin. Shu sababli tasnif ikki yo'nalishda olib boriladi: spektr bo'yicha keng polosali yoki tonal, vaqt bo'yicha doimiy yoki doimiy bo'lmagan deb ajratiladi, bunda har bir tasnif belgisi alohida tekshirilib, natijalar bir hujjatda umumlashtiriladi [1, 2]."
+    "Vaqt bo'yicha 5 dBA doirasida o'zgaradigan doimiy shovqin ham keng polosali bo'lishi mumkin. Shu sababli tasnif ikki yo'nalishda olib boriladi: spektr bo'yicha keng polosali yoki tonal, vaqt bo'yicha doimiy yoki doimiy bo'lmagan deb ajratiladi, bunda har bir belgi alohida tekshirilib, natijalar bir bayonnomada umumlashtiriladi [1, 2]."
    ]
   },
   {
@@ -82,7 +82,7 @@
   {
    "heading": "Xulosa",
    "content": [
-    "Ish smenasida shovqin darajasi 5 dBA gacha o'zgarib tursa, bunday shovqin vaqt bo'yicha uzluksiz o'zgaruvchi, ya'ni doimiy bo'lmagan shovqin hisoblanadi. Uning gigiyenik bahosi ekvivalent daraja, oktava polosalaridagi bosim va ish turiga belgilangan norma bilan solishtirish orqali beriladi, bu baho ish joyining sanitariya holatini ko'rsatadi [1, 2, 3]."
+    "Ish smenasida shovqin darajasi 5 dBA gacha o'zgarib tursa, bunday shovqin doimiy shovqin hisoblanadi, 5 dBA dan ortiq o'zgarsa doimiy bo'lmagan shovqin deyiladi. Gigiyenik baho ekvivalent daraja, oktava polosalaridagi bosim va ish turiga belgilangan norma bilan solishtirish orqali beriladi [1, 2, 3]."
    ]
   }
  ],
