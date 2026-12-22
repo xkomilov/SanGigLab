@@ -1,0 +1,532 @@
+{
+ "071": [
+  {
+   "q": "Kompyuter texnikasida tartibli tanaffussiz uzluksiz ish necha soatdan oshmasligi kerak?",
+   "c": "2 soatdan",
+   "w": [
+    "4 soatdan",
+    "1 soatdan",
+    "3 soatdan"
+   ],
+   "x": "«Kompyuter texnikasida tartibli tanaffussiz uzluksiz ish 2 soatdan oshmasligi kerak.»"
+  },
+  {
+   "q": "Kechki smenada tartibli tanaffuslarning umumiy davomiyligi qanday o'zgartiriladi?",
+   "c": "60 daqiqaga oshiriladi",
+   "w": [
+    "15 daqiqaga oshiriladi",
+    "30 daqiqaga oshiriladi",
+    "20 daqiqaga kamaytiriladi"
+   ],
+   "x": "«Kechki smenada tartibli tanaffuslarning umumiy davomiyligi 60 daqiqaga oshiriladi»"
+  },
+  {
+   "q": "Kompyuter ekrani foydalanuvchi ko'zidan qanday optimal masofada joylashtiriladi?",
+   "c": "600-700 mm masofada",
+   "w": [
+    "kamida 2 m masofada",
+    "kamida 1,2 m masofada",
+    "30 sm gacha bo'lgan masofada"
+   ],
+   "x": "«Ekran ko'zdan kamida 500 mm, optimal 600-700 mm masofada joylashadi»"
+  },
+  {
+   "q": "Har bir foydalanuvchi ish joyiga kamida qancha maydon va hajm to'g'ri kelishi kerak?",
+   "c": "6,0 m2 maydon va 20,0 m3 hajm",
+   "w": [
+    "4,0 m2 maydon va 15,0 m3 hajm",
+    "5,0 m2 maydon va 30,0 m3 hajm",
+    "2,0 m2 maydon va 12,0 m3 hajm"
+   ],
+   "x": "«Har bir foydalanuvchi ish joyiga kamida 6,0 m2 maydon va 20,0 m3 hajm to'g'ri kelishi kerak.»"
+  },
+  {
+   "q": "Kompyuter operatorlari va injener-dasturchilar ish joyida shovqin darajasi qaysi qiymatdan oshmasligi kerak?",
+   "c": "50 dBA darajasidan",
+   "w": [
+    "60 dBA darajasidan",
+    "75 dBA darajasidan",
+    "85 dBA darajasidan"
+   ],
+   "x": "«Shovqin darajasi kompyuter operatorlari, injener-dasturchilar uchun 50 dBA dan»"
+  },
+  {
+   "q": "Sovuq davrda kompyuterli doimiy ish joyida optimal havo harorati qanday bo'ladi?",
+   "c": "21-24 °C harorat",
+   "w": [
+    "24-27 °C harorat",
+    "15-18 °C harorat",
+    "28-30 °C harorat"
+   ],
+   "x": "«sovuq davrda harorat 21-24 °C, namlik 40-60 foiz»"
+  },
+  {
+   "q": "Ozon va toner changi hosil bo'ladigan joylarda umumiy ventilyatsiyaga qo'shimcha nima qo'llanadi?",
+   "c": "Mahalliy so'rish qo'shiladi",
+   "w": [
+    "Elektr isitgich qo'shiladi",
+    "Ekran filtri yerga ulanadi",
+    "Har kuni nam tozalash kifoya"
+   ],
+   "x": "«ozon va toner changi hosil bo'ladigan joylarda esa mahalliy so'rish qo'shiladi.»"
+  },
+  {
+   "q": "Elektromagnit maydon darajasi davriy nazoratdan tashqari qaysi hollarda o'lchanadi?",
+   "c": "Ta'mirlashdan so'ng va yangi ish joylari ishga tushganda",
+   "w": [
+    "Toner solingandan so'ng va nusxa sifati tuzatilganda",
+    "Har bir tartibli tanaffusdan so'ng va smena oxirida",
+    "Ekran filtri changdan tozalangan har bir kunda"
+   ],
+   "x": "«shuningdek ta'mirlashdan so'ng va yangi ish joylari ishga tushirilganda nazorat qilinadi.»"
+  },
+  {
+   "q": "Kompyuter bilan ishlovchilarning davriy tibbiy ko'rigida qaysi mutaxassislar ishtirok etadi?",
+   "c": "Terapevt, nevropatolog va okulist",
+   "w": [
+    "Terapevt, okulist va psixologik xizmat xodimi",
+    "Nevropatolog, o'qituvchi va sanitariya xodimi",
+    "Okulist, tarbiyachi va laboratoriya xodimi"
+   ],
+   "x": "«so'ng yiliga bir marta terapevt, nevropatolog va okulist ishtirokida davriy ko'rikdan o'tadi.»"
+  },
+  {
+   "q": "Maktab o'quvchilari uchun V-IX sinflarda kompyuterda uzluksiz ish davomiyligi qancha bilan chegaralanadi?",
+   "c": "15 daqiqa",
+   "w": [
+    "10 daqiqa",
+    "20 daqiqa",
+    "35 daqiqa"
+   ],
+   "x": "«uzluksiz ish I-IV sinflarda 10 daqiqa, V-IX sinflarda 15 daqiqa»"
+  },
+  {
+   "q": "Kompyuter bilan ishlashda ko'z mashqlari majmuasidan tanaffusda qanday foydalaniladi?",
+   "c": "Oltita mashqdan uchtasi tanlab, 4-5 marta bajariladi",
+   "w": [
+    "Oltita mashqning hammasi ketma-ket 10 marta bajariladi",
+    "Bitta mashq tanlanib, ko'z charchaguncha takrorlanadi",
+    "Uchta mashqdan bittasi tanlab, 1-2 marta bajariladi"
+   ],
+   "x": "«Oltita mashqdan istalgan uchtasi tanlab olinadi va har biri 4-5 marta bajariladi.»"
+  }
+ ],
+ "072": [
+  {
+   "q": "Sog'lom turmush tarzi bir vaqtning o'zida nimani qo'llab-quvvatlovchi odatlar majmuasidir?",
+   "c": "Jismoniy, ruhiy va ijtimoiy farovonlikni",
+   "w": [
+    "Mehnat, dam olish va uyqu davomiyligini",
+    "Teri, soch, tish va poyabzal tozaligini",
+    "Oqsil, yog', tuz va shakar muvozanatini"
+   ],
+   "x": "«Sog'lom turmush tarzi bir vaqtning o'zida jismoniy, ruhiy va ijtimoiy farovonlikni qo'llab-quvvatlovchi odatlar majmuasidir.»"
+  },
+  {
+   "q": "Sanitariya-epidemiologik osoyishtalik to'g'risidagi qonunning qaysi moddasi gigiyenik o'qitish va tarbiyalashga bag'ishlangan?",
+   "c": "36-moddasi",
+   "w": [
+    "26-moddasi",
+    "15-moddasi",
+    "31-moddasi"
+   ],
+   "x": "«Qonunning 36-moddasi fuqarolarni gigiyenik o'qitish va tarbiyalashga bag'ishlangan»"
+  },
+  {
+   "q": "Kattalar haftasiga kamida qancha o'rtacha intensivlikdagi jismoniy faollikka ega bo'lishi kerak?",
+   "c": "150 daqiqa",
+   "w": [
+    "400 daqiqa",
+    "50 daqiqa",
+    "35 daqiqa"
+   ],
+   "x": "«Kattalar haftasiga kamida 150 daqiqa o'rtacha intensivlikdagi jismoniy faollikka ega bo'lishi kerak.»"
+  },
+  {
+   "q": "Homilador ayollarda jismoniy faollik qaysi holatlar xavfini kamaytiradi?",
+   "c": "Preeklampsiya va homiladorlik diabeti",
+   "w": [
+    "Karies va og'ir parodont kasalligi",
+    "Semirish va yomon uyqu holati",
+    "Kasbiy kasallik va toliqish holati"
+   ],
+   "x": "«Homilador va tug'ruqdan keyingi ayollarda jismoniy faollik preeklampsiya, homiladorlik diabeti va tug'ruqdan keyingi depressiya xavfini kamaytiradi.»"
+  },
+  {
+   "q": "Sog'lom ovqatlanishda kattalar kuniga kamida qancha meva va sabzavot iste'mol qilishi kerak?",
+   "c": "400 g miqdorida",
+   "w": [
+    "250 g miqdorida",
+    "350 g miqdorida",
+    "150 g miqdorida"
+   ],
+   "x": "«Sog'lom ovqatlanish uchun kuniga kamida 400 g meva va sabzavot iste'mol qilinadi»"
+  },
+  {
+   "q": "Kattalar uchun kunlik tuz iste'moli qaysi chegaradan kam bo'lishi tavsiya etiladi?",
+   "c": "5 g tuz",
+   "w": [
+    "10 g tuz",
+    "30 g tuz",
+    "25 g tuz"
+   ],
+   "x": "«Kattalarda tuz iste'moli kuniga 5 g dan kam bo'ladi»"
+  },
+  {
+   "q": "Kariesning oldini olish uchun tish yuvishda qanday ftorli pasta va tartib tavsiya etiladi?",
+   "c": "1000-1500 ppm pasta bilan kuniga ikki marta",
+   "w": [
+    "1000-1500 ppm pasta bilan haftada ikki marta",
+    "100-150 ppm pasta bilan kuniga bir marta",
+    "5000-6000 ppm pasta bilan kuniga besh marta"
+   ],
+   "x": "«Oldini olish uchun kuniga ikki marta 1000-1500 ppm ftorli tish pastasi bilan tish yuvish»"
+  },
+  {
+   "q": "Kiyimning komfortlik darajasi ko'p jihatdan nimaga bog'liq?",
+   "c": "Matoning gigiyenik xossalariga",
+   "w": [
+    "Kiyimning almashtirilishiga",
+    "Yashash muhitining tozaligiga",
+    "Kundalik harakat faolligiga"
+   ],
+   "x": "«Komfortlik darajasi ishlatilgan matoning gigiyenik xossalariga ko'p jihatdan bog'liq.»"
+  },
+  {
+   "q": "Kompyuter bilan ishlovchilarda gipokineziyani kamaytirish uchun tanaffuslarda nima bajariladi?",
+   "c": "Jismoniy mashqlar majmuasi",
+   "w": [
+    "Og'iz bo'shlig'i gigiyenasi",
+    "Sanitariya byulletenlari chiqarish",
+    "Polivitaminlar kursi o'tkazish"
+   ],
+   "x": "«Ularni kamaytirish uchun tartibli tanaffuslarda jismoniy mashqlar bajariladi»"
+  },
+  {
+   "q": "Maktabda gigiyenik tarbiya shakllari sifatida nimalar qo'llanadi?",
+   "c": "Gigiyena darslari, suhbatlar va videofilmlar",
+   "w": [
+    "Davriy ko'riklar, suhbatlar va sayohatlar",
+    "Plakatlar, mashqlar va tibbiy ko'riklar",
+    "Sport, faol dam olish va sayohatlar"
+   ],
+   "x": "«Gigiyenik tarbiya shakllari sifatida gigiyena darslari, suhbatlar, video va kinofilmlar namoyishi qo'llanadi»"
+  }
+ ],
+ "073": [
+  {
+   "q": "Hayotning dastlabki olti oyida bolani qanday oziqlantirish tavsiya etiladi?",
+   "c": "Faqat ona suti berish",
+   "w": [
+    "Ona suti va shakar berish",
+    "Meva va sabzavotlar berish",
+    "Hayvon mahsulotlari berish"
+   ],
+   "x": "«Hayotning dastlabki olti oyida bola faqat ona suti bilan oziqlantirilishi tavsiya etiladi»"
+  },
+  {
+   "q": "Qo'shimcha ovqat necha oylikdan boshlanadi va unga nima qo'shilmaydi?",
+   "c": "6 oylikdan; tuz yoki shakar",
+   "w": [
+    "3 oylikdan; meva yoki sabzavot",
+    "9 oylikdan; go'sht yoki baliq",
+    "12 oylikdan; sut yoki tvorog"
+   ],
+   "x": "«Qo'shimcha ovqat 6 oylikdan boshlanadi, unga tuz yoki shakar qo'shilmaydi»"
+  },
+  {
+   "q": "Bir yoshgacha bolalarda oqsil, yog' va uglevod ehtiyoji nimaga nisbatan hisoblanadi?",
+   "c": "Tana vaznining kilogrammiga",
+   "w": [
+    "Kunlik energiyaning foiziga",
+    "O'rtacha kunlik mahsulot miqdoriga",
+    "O'rtacha antropometrik ko'rsatkichga"
+   ],
+   "x": "«Bir yoshgacha bolalarda oqsil, yog' va uglevod ehtiyoji tana vazni kilogrammiga hisoblanadi»"
+  },
+  {
+   "q": "14-17 yoshli qizlarda temir ehtiyojining o'g'il bolalarnikidan yuqoriligi nima bilan izohlanadi?",
+   "c": "Hayz davridagi qon yo'qotish",
+   "w": [
+    "Mushak massasining kattaligi",
+    "Modda almashinuvining pasayishi",
+    "Suyak massasining jadal o'sishi"
+   ],
+   "x": "«Qizlarda temir ehtiyojining yuqoriligi hayz davridagi qon yo'qotish bilan izohlanadi»"
+  },
+  {
+   "q": "Homiladorlikning ikkinchi va uchinchi trimestrlarida energiyaga qo'shimcha ehtiyoj qancha?",
+   "c": "300 kkal",
+   "w": [
+    "100 kkal",
+    "600 kkal",
+    "800 kkal"
+   ],
+   "x": "«birinchi trimestrda qo'shimcha 100 kkal, ikkinchi va uchinchi trimestrlarda esa 300 kkal.»"
+  },
+  {
+   "q": "Homiladorlikda qo'shimcha energiya qaysi hisobga ham ta'minlanishi kerak?",
+   "c": "Oqsil, vitamin va minerallar",
+   "w": [
+    "Shakar, tuz va shirin ichimliklar",
+    "Kartoshka, non va o'simlik yog'i",
+    "Yog', uglevod va erkin shakarlar"
+   ],
+   "x": "«Qo'shimcha energiya oqsil, vitamin va minerallar hisobiga ham ta'minlanishi kerak»"
+  },
+  {
+   "q": "Ayollarning o'rtacha energiya ehtiyoji erkaklarnikidan taxminan necha foiz kam deb qabul qilingan?",
+   "c": "15 foiz",
+   "w": [
+    "30 foiz",
+    "40 foiz",
+    "25 foiz"
+   ],
+   "x": "«ularning energiya ehtiyoji o'rtacha erkaklarnikidan taxminan 15 foiz kam deb qabul qilingan.»"
+  },
+  {
+   "q": "Qariyalar ratsionida tuz miqdorini cheklash nimaning oldini oladi?",
+   "c": "Qon bosimi oshishining",
+   "w": [
+    "Mushak massasi ortishining",
+    "Suv-tuz almashinuvining",
+    "Yod tanqisligi paydo bo'lishining"
+   ],
+   "x": "«tuz miqdorini cheklash esa qon bosimi oshishining oldini oladi.»"
+  },
+  {
+   "q": "To'rt mahal ovqatlanishda tushlikka kunlik energiyaning qancha qismi to'g'ri keladi?",
+   "c": "40 foizi",
+   "w": [
+    "30 foizi",
+    "20 foizi",
+    "10 foizi"
+   ],
+   "x": "«nonushta kunlik energiyaning 30 foizi, tushlik 40 foizi»"
+  },
+  {
+   "q": "Bolalar va qariyalarda ovqatlanish oralig'i va porsiyalar qanday bo'lishi maqsadga muvofiq?",
+   "c": "Oraliq qisqaroq, porsiya kichikroq",
+   "w": [
+    "Oraliq uzoqroq, porsiya kattaroq",
+    "Oraliq qisqaroq, porsiya kattaroq",
+    "Oraliq uzoqroq, porsiya kichikroq"
+   ],
+   "x": "«Bolalar va qariyalarda ovqatlanish oralig'i qisqaroq, porsiyalar kichikroq bo'lishi maqsadga muvofiq»"
+  }
+ ],
+ "074": [
+  {
+   "q": "Mehnatga layoqatli aholi ovqatlanish normativlari mehnat og'irligiga qarab nechta guruhga bo'lingan?",
+   "c": "5 ta mehnat guruhiga",
+   "w": [
+    "3 ta mehnat guruhiga",
+    "4 ta mehnat guruhiga",
+    "6 ta mehnat guruhiga"
+   ],
+   "x": "«Mehnatga layoqatli aholi uchun ovqatlanish normativlari mehnatning og'irligiga qarab beshta guruhga bo'lingan.»"
+  },
+  {
+   "q": "Birinchi mehnat guruhining jismoniy faollik koeffitsiyenti nechaga teng?",
+   "c": "1,4 koeffitsiyentga",
+   "w": [
+    "1,9 koeffitsiyentga",
+    "2,2 koeffitsiyentga",
+    "1,6 koeffitsiyentga"
+   ],
+   "x": "«Guruhlar jismoniy faollik koeffitsiyenti bilan farqlanadi: birinchisida 1,4»"
+  },
+  {
+   "q": "O'qituvchilar, hisobchilar va dispetcherlar qaysi mehnat guruhiga kiradi?",
+   "c": "Birinchi, aqliy mehnat guruhiga",
+   "w": [
+    "Ikkinchi, yengil mehnat guruhiga",
+    "Uchinchi, o'rta og'ir mehnat guruhiga",
+    "To'rtinchi, og'ir mehnat guruhiga"
+   ],
+   "x": "«Birinchi guruhga talabalar, o'qituvchilar, hisobchilar, kotiblar, dispetcherlar, ekran va pult operatorlari kiradi.»"
+  },
+  {
+   "q": "Aqliy mehnatda jismoniy yuklama kam bo'lsa ham energiya ehtiyojini nima oshiradi?",
+   "c": "Nerv-ruhiy zo'riqish",
+   "w": [
+    "Mushak ishining hajmi",
+    "Suyuqlik yo'qotilishi",
+    "Issiq sharoitda ishlash"
+   ],
+   "x": "«Ularda jismoniy yuklama kam bo'lsa ham, nerv-ruhiy zo'riqish energiya ehtiyojini oshiradi»"
+  },
+  {
+   "q": "Konchilar va yuk tashuvchilar mehnati qaysi toifaga mansub?",
+   "c": "O'ta og'ir mehnat toifasiga",
+   "w": [
+    "O'rta og'ir mehnat toifasiga",
+    "Yengil jismoniy mehnat toifasiga",
+    "Asosan aqliy mehnat toifasiga"
+   ],
+   "x": "«o'ta og'ir mehnat esa konchilar va yuk tashuvchilarni qamrab oladi.»"
+  },
+  {
+   "q": "Ideal tana massasining bir kilogrammiga beshinchi guruhda qancha energiya ehtiyoji belgilangan?",
+   "c": "61 kkal",
+   "w": [
+    "40 kkal",
+    "46 kkal",
+    "53 kkal"
+   ],
+   "x": "«to'rtinchisida 53 va beshinchisida 61 kkal.»"
+  },
+  {
+   "q": "Ayollar normasining erkaklarnikidan pastligi nima bilan izohlanadi?",
+   "c": "Asosiy almashinuv sekinligi va tana massasi kamligi",
+   "w": [
+    "Nerv-ruhiy zo'riqish kamligi va suyuqlik yo'qotilishi",
+    "Ovqat hazm qilish tezligi va kletchatkaga talab kamligi",
+    "Mehnat intensivligi yuqoriligi va tana massasi kattaligi"
+   ],
+   "x": "«Bu farq ayollarda asosiy almashinuvning sekinligi va tana massasining kamligi bilan izohlanadi»"
+  },
+  {
+   "q": "Ratsional ovqatlanishda milliy taomlarning ratsionga kiritilishi nimaga asoslanib foydali hisoblanadi?",
+   "c": "Mahalliy, mavsumiy va arzon mahsulotlarga",
+   "w": [
+    "Qovurilgan, yog' va tuzi ko'p mahsulotlarga",
+    "Yog', shakar va tuzning ortiqcha miqdoriga",
+    "Uglevod va yog'lar ulushi yuqori mahsulotlarga"
+   ],
+   "x": "«Milliy taomlar mahalliy, mavsumiy va arzon mahsulotlarga asoslangani uchun»"
+  },
+  {
+   "q": "Milliy taomlarning zaif tomoni ko'pincha nima bilan bog'liq?",
+   "c": "Yog' va tuzning ortiqchaligi",
+   "w": [
+    "Oqsil va sut mahsulotlari ko'pligi",
+    "Sabzavot va mevalar ulushi yuqoriligi",
+    "Suyuqlik va vitaminlar ko'pligi"
+   ],
+   "x": "«Milliy taomlarning zaif tomoni ko'pincha yog' va tuzning ortiqchaligi bilan bog'liq.»"
+  },
+  {
+   "q": "Issiqlik ishlovi vaqtida vitaminlar yo'qolishini kamaytirish uchun nima qilish maqsadga muvofiq?",
+   "c": "Pishirish vaqtini qisqartirish",
+   "w": [
+    "Issiqlik ishlovida yog'ni ko'paytirish",
+    "O'simlik moyini ko'paytirish",
+    "Yodlangan tuzni ko'paytirish"
+   ],
+   "x": "«issiqlik ishlovi vaqtida vitaminlar yo'qolishini kamaytirish uchun pishirish vaqtini qisqartirish ham maqsadga muvofiq»"
+  },
+  {
+   "q": "Ovqat hajmi kamroq va tez-tez bo'lishi qaysi mehnat turida maqsadga muvofiq?",
+   "c": "Aqliy mehnatda",
+   "w": [
+    "Og'ir jismoniy mehnatda",
+    "O'ta og'ir jismoniy mehnatda",
+    "Issiq sharoitdagi mehnatda"
+   ],
+   "x": "«Aqliy mehnatda ovqat hajmi kamroq, tez-tez bo'lishi»"
+  }
+ ],
+ "075": [
+  {
+   "q": "Psixologik ta'sir kishining ruhiy holatiga qanday vositalar yordamida yo'naltiriladi?",
+   "c": "So'z, muhit va maxsus usullar",
+   "w": [
+    "Ish, dam olish va tanaffus tartibi",
+    "Jismoniy faollik va yetarli uyqu",
+    "Musiqa, rang va yorug'lik dasturi"
+   ],
+   "x": "«Psixologik ta'sir kishining ruhiy holati, fikri va xulq-atvoriga so'z, muhit hamda maxsus usullar vositasida yo'naltirilgan ta'sir bo'lib»"
+  },
+  {
+   "q": "Psixofiziologik bo'shatish seansi qaysi uch davrdan iborat?",
+   "c": "Chalg'itish, tinchlantirish va faollashtirish",
+   "w": [
+    "Moslashish, charchash va zaiflashish davrlari",
+    "Tekshirish, davolash va reabilitatsiya davrlari",
+    "Uyg'otish, zo'riqtirish va tormozlash davrlari"
+   ],
+   "x": "«Seans tiklanish jarayonining fazalariga mos uch davrdan iborat: chalg'itish, tinchlantirish va faollashtirish.»"
+  },
+  {
+   "q": "Psixofiziologik bo'shatishning tinchlantirish davrida qanday yorug'lik qo'llanadi?",
+   "c": "Yashil yorug'lik",
+   "w": [
+    "O'zgaruvchan qizil yorug'lik",
+    "Tarqoq oddiy yorug'lik",
+    "Sekin o'zgaruvchan yorug'lik"
+   ],
+   "x": "«bunda tinch musiqa, yashil yorug'lik va tinchlantiruvchi formulalar qo'llanadi.»"
+  },
+  {
+   "q": "Faollashtirish davri tiklanishning qaysi fazasiga mos keladi?",
+   "c": "Yuqori qo'zg'aluvchanlik fazasiga",
+   "w": [
+    "Qoldiq qo'zg'alish fazasiga",
+    "Tiklanish tormozlanishi fazasiga",
+    "Charchash va zo'riqish fazasiga"
+   ],
+   "x": "«Uchinchi davr faollashtirishga qaratilgan bo'lib, yuqori qo'zg'aluvchanlik fazasiga mos keladi»"
+  },
+  {
+   "q": "Autogen mashqda asosiy e'tibor qaysi ko'nikmani egallashga qaratiladi?",
+   "c": "Mushaklarni bo'shashtirishga",
+   "w": [
+    "Mushaklarni zo'riqtirishga",
+    "Diqqat bilan kuzatishga",
+    "Jismoniy mashqlar sonini oshirishga"
+   ],
+   "x": "«asosiy e'tibor mushaklarni bo'shashtirish, ya'ni relaksatsiya ko'nikmasini egallashga qaratiladi.»"
+  },
+  {
+   "q": "Umumiy adaptatsiya sindromida glyukokortikoidlarning haddan tashqari ajralishi nimaga olib keladi?",
+   "c": "Immunologik himoya reaksiyalari susayadi",
+   "w": [
+    "Immunologik himoya reaksiyalari kuchayadi",
+    "Yallig'lanish jarayoni keskin zo'rayadi",
+    "Sezgi organlari sezgirligi ortadi"
+   ],
+   "x": "«uning haddan tashqari bo'lishi immunologik himoya reaksiyalarini, shu jumladan yallig'lanishni susaytirib»"
+  },
+  {
+   "q": "Mehnat tig'izligida asosiy funksional zo'riqish qayerga to'g'ri keladi?",
+   "c": "Markaziy asab tizimi, sezgi organlari va emotsiyaga",
+   "w": [
+    "Harakat-tayanch, nafas va yurak-qon tomir tizimiga",
+    "Qo'l mushaklari, majburiy holat va gipokineziyaga",
+    "Endokrin, immun tizimi va modda almashinuviga"
+   ],
+   "x": "«asosiy funksional zo'riqish markaziy asab tizimi, sezgi organlari va emotsional holatlarning kuchayishiga to'g'ri keladigan mehnat jarayoni turiga aytiladi.»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri mehnat tig'izligi ko'rsatkichlariga kiradi?",
+   "c": "Signallar zichligi",
+   "w": [
+    "Mushaklarning bo'shashishi",
+    "Harakat-tayanch yuklamasi",
+    "Qo'l mushaklarining yuklamasi"
+   ],
+   "x": "«Tig'izlik ko'rsatkichlariga signallar zichligi, kuzatiladigan ob'ektlar soni, diqqat bilan kuzatish davomiyligi, mehnat monotonligi va emotsional zo'riqish kiradi.»"
+  },
+  {
+   "q": "Zo'riqishni kompyuterda ishlashda kamaytirish uchun 2 soatdan keyin qanday tanaffus beriladi?",
+   "c": "15 daqiqalik tanaffus",
+   "w": [
+    "5 daqiqalik tanaffus",
+    "30 daqiqalik tanaffus",
+    "45 daqiqalik tanaffus"
+   ],
+   "x": "«2 soatdan keyin 15 daqiqalik, tushlikdan keyin har soatda tanaffus berilishi»"
+  },
+  {
+   "q": "Ijobiy emotsional holat ish qobiliyatiga qanday ta'sir qiladi?",
+   "c": "Ish qobiliyatining ko'tarilishiga olib keladi",
+   "w": [
+    "Ish qobiliyatining pasayishiga olib keladi",
+    "Charchash belgilarining kuchayishiga olib keladi",
+    "Ish qobiliyatiga sezilarli ta'sir ko'rsatmaydi"
+   ],
+   "x": "«ijobiy emotsional holat ish qobiliyatining ko'tarilishiga, salbiy holat esa uning pasayishiga olib keladi.»"
+  }
+ ]
+}

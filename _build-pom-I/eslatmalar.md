@@ -17,6 +17,13 @@
 - 069: Yuqori tezlik 1 m/s dan, rotatsion asboblar ishonchsizligi 0,3 m/s dan kam deb berilgan; 0,3-1 m/s oralig'i uchun asbob aniq emas.
 - 070: Uzoq ta'sir etuvchi qurilma (7,5 Vt/m2, 60 mer soat/m2) va fotariy (30 mVt/m2, 600 mer soat/m2) me'yorlarining birlik/qiymatlari shubhali; SanQvaN 0014-21 asl matni bilan solishtirish kerak; savolga olinmadi.
 - 070: Fotariy joylashuvi haqidagi gap (kiyim saqlanadigan xona / alohida bino) chalkash; savolga olinmadi.
+- 071: Magnit maydon chegarasi "5-400 Gts diapazonida 5 A/m" shubhali (displey normalarida odatda magnit oqimi zichligi nT da beriladi); savolga olinmadi.
+- 071: Issiq davr uchun havo harakati 0,3-0,6 m/s odatdagi optimal me'yordan yuqori ko'rinadi; savolga olinmadi.
+- 071: Tabiiy yoritilganlik koeffitsienti haqidagi jumla chalkash ("aralash yoritishda ... yuqori va birlashtirilgan yoritishda kamida 3"); savolga olinmadi.
+- 071: Darsning umumiy davomiyligida III-IV sinflar uchun qiymat yo'q.
+- 071: Matnda "Kechki smenada" tanaffus 60 daqiqaga oshiriladi, 075-mavzuda esa "tungi smenada"; atama nomuvofiq.
+- 073: Homiladorlikda qo'shimcha energiya 100/300/300 kkal; "xalqaro tavsiyalar"ga moslangan deyilgan, ammo JSST/FAO qiymatlari boshqacha (ayniqsa III trimestr yuqoriroq); tekshirish kerak.
+- 074: Birinchi guruh energiya sarfi 1800-2450 kkal, shu guruh mahsulotlar kaloriyasi 3158,5 kkal (ayollar 2764,7) - ziddiyatli ko'rinadi (brutto/netto izohi yo'q); 073-mavzuda ham shu qiymatlar bor; bu raqamlar to'g'ri javob qilinmadi.
 - 076: "Sog'lom o'quvchilarga asosiy qismda o'rtacha 160-180 puls" yuqori ko'rinadi va 80-100% oshish me'yori bilan to'liq mos emas bo'lishi mumkin; savolga olinmadi.
 - 079: yangi binolarda radonning yillik o'rtacha hajmi 370 Bk/m3 dan oshmasligi shubhali (yangi binolar uchun odatda qat'iyroq me'yor); savolga olinmadi.
 - 079: "Ekologiya va atrof-muhitni muhofaza qilish davlat qo'mitasi" nomi eskirgan bo'lishi mumkin; savolga olinmadi.
