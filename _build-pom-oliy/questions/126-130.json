@@ -1,0 +1,562 @@
+{
+ "126": [
+  {
+   "q": "Jismoniy tarbiya darsining kirish qismi necha daqiqa davom etadi?",
+   "c": "5-10 daqiqa",
+   "w": [
+    "25-30 daqiqa",
+    "3-5 daqiqa",
+    "30-45 daqiqa"
+   ],
+   "x": "«Kirish qism 5-10 daqiqa davom etib, bolalarda hissiy kayfiyat uyg'otadi, e'tiborni faollashtiradi va organizmni yuklamaga tayyorlaydi»"
+  },
+  {
+   "q": "Dars qismlari nisbati buzilib, yakuniy qism tushib qolsa, qanday oqibat kuzatiladi?",
+   "c": "organizm tinchlanmay qoladi va tiklanish sekinlashadi",
+   "w": [
+    "bolalarda hissiy kayfiyat uyg'onadi va e'tibor faollashadi",
+    "harakat ko'nikmalari mustahkamlanib, sifatlar rivojlanadi",
+    "organizm yuklamaga bosqichma-bosqich yaxshi tayyorlanadi"
+   ],
+   "x": "«Qismlar davomiyligining nisbati buzilsa, masalan asosiy qism cho'zilib yoki yakuniy qism tushib qolsa, organizm tinchlanmay qoladi va tiklanish sekinlashadi»"
+  },
+  {
+   "q": "Jismoniy tarbiya mashg'ulotlarida harakat zichligi kamida necha foiz bo'lishi belgilangan?",
+   "c": "kamida 70 foiz",
+   "w": [
+    "kamida 25 foiz",
+    "kamida 30 foiz",
+    "kamida 80 foiz"
+   ],
+   "x": "«Jismoniy tarbiya mashg'ulotlarida harakat zichligi kamida 70 foiz bo'lishi belgilangan»"
+  },
+  {
+   "q": "Darsning harakat zichligi qanday aniqlanadi?",
+   "c": "mashq bajarilgan vaqtning butun darsga nisbati",
+   "w": [
+    "tashkiliy yo'qotishlar vaqtining asosiy qismga nisbati",
+    "dam olish oraliqlari vaqtining mashq vaqtiga nisbati",
+    "dars oxiridagi pulsning tinch holatdagi pulsga nisbati"
+   ],
+   "x": "«Umumiy zichlik foydali vaqtning dars davomiyligiga, harakat zichligi esa mashq bajarilgan vaqtning butun darsga nisbati sifatida hisoblanadi»"
+  },
+  {
+   "q": "Pulsometriyada darsning har 5-6 daqiqasida puls qancha vaqt davomida sanaladi?",
+   "c": "10 soniya davomida",
+   "w": [
+    "15 soniya davomida",
+    "30 soniya davomida",
+    "60 soniya davomida"
+   ],
+   "x": "«darsning har 5-6 daqiqasida bir o'quvchida puls 10 soniya davomida hisoblab, tegishli ustunga yoziladi»"
+  },
+  {
+   "q": "Sog'lom o'quvchilarda asosiy qismdagi o'rtacha yurak urishi daqiqasiga necha martani tashkil etadi?",
+   "c": "160-180 marta",
+   "w": [
+    "80-100 marta",
+    "25-30 marta",
+    "50-60 marta"
+   ],
+   "x": "«Sog'lom o'quvchilarda asosiy qismdagi o'rtacha yurak urishi daqiqasiga 160-180 martani tashkil etadi»"
+  },
+  {
+   "q": "Dars oxirida puls boshlang'ich darajaga qaytmasa, o'qituvchi qanday yo'l tutishi kerak?",
+   "c": "yuklamani kamaytirib, mashqlar tanlovini qayta ko'rish",
+   "w": [
+    "yuklamani oshirib, asosiy qism davomiyligini uzaytirish",
+    "yakuniy qismni tushirib, sport o'yinini kiritish",
+    "dam olish oraliqlarini kamaytirib, zichlikni oshirish"
+   ],
+   "x": "«Tiklanish sekin kechsa yoki puls dars oxirida boshlang'ich darajaga qaytmasa, yuklama kamaytiriladi va mashqlar tanlovi qayta ko'riladi»"
+  },
+  {
+   "q": "Jismoniy tarbiya darsi jadvalda qanday joylashtirilishi tavsiya etiladi?",
+   "c": "kunning oxirgi darslari qatoriga, keyin yozma ishsiz",
+   "w": [
+    "kunning birinchi darslari qatoriga, keyin nazorat ishi",
+    "har kuni ketma-ket qo'sh dars shaklida, keyin yozma ish",
+    "nazorat ishidan oldingi darslar qatoriga, keyin yozma ish"
+   ],
+   "x": "«Jismoniy tarbiya darsini kunning oxirgi darslari qatoriga kiritish tavsiya etiladi, undan keyin yozma topshiriqli darslar va nazorat ishlari o'tkazilmaydi»"
+  },
+  {
+   "q": "Sport zali mashg'ulot xonalari havosida karbonat angidrid miqdori qancha foizdan oshmasligi kerak?",
+   "c": "0,1 foizdan",
+   "w": [
+    "0,5 foizdan",
+    "1,75 foizdan",
+    "2,5 foizdan"
+   ],
+   "x": "«Mashg'ulot xonalari havosida uning miqdori 0,1 foizdan, changlilik esa 1 m3 havoda 1,75 mln zarradan oshmasligi kerak»"
+  },
+  {
+   "q": "Sport zalida optimal havo harorati qanday bo'lishi kerak?",
+   "c": "havo +17-+20 °C bo'lishi",
+   "w": [
+    "havo +20-+23 °C bo'lishi",
+    "havo +5-+10 °C bo'lishi",
+    "havo +25-+30 °C bo'lishi"
+   ],
+   "x": "«Sport zalida optimal havo harorati +17-+20 °C, kiyinish xonalarida +20-+23 °C bo'ladi, zal yaxshi shamollatiladi»"
+  },
+  {
+   "q": "Sintetik materiallar ko'p qo'llanishida statik elektr maydonining oldini olish uchun nima tavsiya etiladi?",
+   "c": "yuzalar va pollarni yerga ulash, antistatik mastika",
+   "w": [
+    "yuzalarni sintetik qoplama bilan qayta to'liq qoplash",
+    "shamollatishni cheklash va quruq tozalashni qo'llash",
+    "akustika va tovush yutuvchi qoplamalarni ko'paytirish"
+   ],
+   "x": "«Uning oldini olish uchun yuzalar va pollarni yerga ulash, polni antistatik mastika bilan ishlash, samarali shamollatish, sintetika qo'llanishini cheklash, nam tozalash va dushdan foydalanish tavsiya etiladi»"
+  }
+ ],
+ "127": [
+  {
+   "q": "Bufet qanday vazifalar uchun mo'ljallangan xona va jihozlarga ega bo'lishi shart?",
+   "c": "mahsulot tarqatish, ichimlik va alohida taomlar tayyorlash",
+   "w": [
+    "xom go'sht va baliqqa ishlov berib, yarim tayyor tayyorlash",
+    "sabzavotlarni tozalash va ombor mahsulotlarini uzoq saqlash",
+    "oshxona va ovqat idishlarini birgalikda yuvib zararsizlash"
+   ],
+   "x": "«Bufet esa mahsulotlarni xavfsiz tarqatish, issiq ichimliklar va alohida taomlarni, ya'ni tuxum qaynatish, salat tayyorlash, tayyor mahsulotlarni bo'laklashni amalga oshirish uchun mo'ljallangan xona va jihozlarga ega bo'lishi shart»"
+  },
+  {
+   "q": "Chiqindi konteynerlari maydoni oshxona kirish joyi va oynalaridan kamida qancha uzoqlikda joylashadi?",
+   "c": "kamida 25 m",
+   "w": [
+    "kamida 1 m",
+    "kamida 5 m",
+    "kamida 10 m"
+   ],
+   "x": "«Maydon oshxona kirish joyi va oynalaridan kamida 25 m uzoqlikda joylashadi»"
+  },
+  {
+   "q": "Ovqatlanish zaliga kirishda necha o'ringa bitta qo'l yuvish chig'anog'i o'rnatiladi?",
+   "c": "20 o'ringa",
+   "w": [
+    "10 o'ringa",
+    "40 o'ringa",
+    "100 o'ringa"
+   ],
+   "x": "«Ovqatlanish zaliga kirishda 20 o'rin uchun bitta qo'l yuvish chig'anog'i o'rnatiladi»"
+  },
+  {
+   "q": "Ikki seksiyali vannada oshxona idishlari yuvilgandan keyin qanday haroratli suvda chayiladi?",
+   "c": "oqib turgan kamida 65 °C li issiq suvda",
+   "w": [
+    "oqib turmaydigan kamida 45 °C li suvda",
+    "oqib turgan kamida 14 °C li sovuq suvda",
+    "oqib turgan kamida 75 °C li issiq suvda"
+   ],
+   "x": "«oqib turgan kamida 65 °C li issiq suvda chayish va panjarali polkalarda to'nkarib quritish»"
+  },
+  {
+   "q": "Tayyor sho'rva, sous va ichimliklar issiq holatda tarqatilganda harorati qanday bo'lishi kerak?",
+   "c": "75 °C dan past bo'lmasligi",
+   "w": [
+    "65 °C dan past bo'lmasligi",
+    "45 °C dan past bo'lmasligi",
+    "14 °C dan yuqori bo'lmasligi"
+   ],
+   "x": "«Tayyor taomlar issiq holatda tarqatilganda sho'rva, sous va ichimliklar harorati 75 °C dan, ikkinchi taom va garnirlar 65 °C dan past bo'lmasligi»"
+  },
+  {
+   "q": "Porsiyalangan salatlar qanday sharoitda saqlanib tarqatiladi?",
+   "c": "+2...+4 °C li peshtaxtada, bir soat ichida",
+   "w": [
+    "+14 °C li peshtaxtada, ikki soat davomida",
+    "+2...+4 °C li omborda, bir sutka davomida",
+    "+65 °C li peshtaxtada, bir soat ichida"
+   ],
+   "x": "«Salatlar porsiyalangan holda +2...+4 °C li sovutiladigan peshtaxtada joylashtirilib, bir soat ichida tarqatiladi»"
+  },
+  {
+   "q": "Mahsulotlar sifatini tekshiruvchi bakeraj komissiyasi tarkibiga kimlar kiradi?",
+   "c": "tibbiyot xodimi, oshxona xizmatchisi va muassasa vakili",
+   "w": [
+    "mahsulot yetkazuvchi, haydovchi va oshxona xizmatchisi",
+    "o'quvchilar vakili, ombor mudiri va muassasa vakili",
+    "sanitariya xizmati, veterinar va mahsulot yetkazuvchi"
+   ],
+   "x": "«Mahsulotlar sifatini bakeraj komissiyasi tekshiradi, uning tarkibida tibbiyot xodimi, oshxona xizmatchisi va ta'lim muassasasi vakili kabi kamida uch kishi bo'lishi lozim»"
+  },
+  {
+   "q": "Kunlik namuna sifatida olingan taomlar kamida qancha muddat saqlanadi?",
+   "c": "kamida 24 soat",
+   "w": [
+    "kamida 2 soat",
+    "kamida 12 soat",
+    "kamida 72 soat"
+   ],
+   "x": "«salat, birinchi va uchinchi taomlar hamda garnirlar kamida 100 g miqdorda, steril idishga, kamida 24 soat saqlash uchun olinadi»"
+  },
+  {
+   "q": "Qaysi holatdagi oshxona xodimi vaqtincha ishga qo'yilmaydi?",
+   "c": "yuqori nafas yo'llari yallig'lanishi bo'lgan xodim",
+   "w": [
+    "shaxsiy tibbiy daftarchasi bo'lgan sog'lom xodim",
+    "sog'ayib, shifokor xulosasi bilan qaytgan xodim",
+    "tibbiy ko'rik va laboratoriya tahlilini topshirgan xodim"
+   ],
+   "x": "«Ichak infeksiyalari, terining yiringlashi, yuqori nafas yo'llari yallig'lanishi bo'lgan, kuygan yoki kesilgan xodim vaqtincha ishga qo'yilmaydi»"
+  },
+  {
+   "q": "Tayyor taomlarning mikrobiologik tahlili qanday davriylikda o'tkaziladi?",
+   "c": "har chorakda bir marta, 2-3 taom bo'yicha",
+   "w": [
+    "yilda bir marta, barcha taomlar bo'yicha",
+    "yilda ikki marta, bitta taom bo'yicha",
+    "har kuni bir marta, 2-3 taom bo'yicha"
+   ],
+   "x": "«Taomlar mikrobiologik tahlili har chorakda bir marta, 2-3 taom bo'yicha»"
+  },
+  {
+   "q": "Rejalashtirishni baholashda oqimlarning to'qnashmasligi qanday ahamiyatga ega?",
+   "c": "ifloslanish va ovqat orqali infeksiya xavfini kamaytiradi",
+   "w": [
+    "xo'jalik xonalarining gidroizolyatsiya talabini bekor qiladi",
+    "chiqindi konteynerlarining to'lish hajmini kamaytiradi",
+    "sexlarda sovutgich va nazorat tarozisi zaruratini kamaytiradi"
+   ],
+   "x": "«Oqimlarning kesishmasligi ifloslanishning oldini oladi va ovqat orqali yuqadigan infeksiyalar xavfini kamaytiradi»"
+  }
+ ],
+ "128": [
+  {
+   "q": "Ichimlik suvi xavfsizligiga tahdid soluvchi asosiy mikrobiologik xavf nima?",
+   "c": "suvning axlat bilan ifloslanishi",
+   "w": [
+    "azot saqlovchi moddalar ko'pligi",
+    "xloridlar miqdorining suvda oshishi",
+    "qoldiq ozonning suvda saqlanishi"
+   ],
+   "x": "«Axlat bilan ifloslanish ichimlik suvi xavfsizligiga tahdid soluvchi asosiy mikrobiologik xavf hisoblanadi»"
+  },
+  {
+   "q": "Markazlashtirilgan tarmoqda suvning ikkilamchi ifloslanishiga nima sabab bo'ladi?",
+   "c": "quvurlar holati, ta'mirlash va ekspluatatsiya buzilishi",
+   "w": [
+    "yer osti manbalarining sanitariya muhofazasi tashkil etilishi",
+    "chuqur joylashgan himoyalangan suv qatlamlaridan foydalanish",
+    "taqsimlash tarmog'ida qoldiq xlor va ozonning nazorat qilinishi"
+   ],
+   "x": "«Markazlashtirilgan tarmoqda ikkilamchi ifloslanish quvur tarmog'ining sanitariya-texnik holati, ta'mirlash va ekspluatatsiya qoidalarining buzilishidan kelib chiqadi»"
+  },
+  {
+   "q": "Ichimlik suvida 1 cm3 hajmdagi umumiy mikroblar soni ko'pi bilan qancha bo'lishi kerak?",
+   "c": "ko'pi bilan 100",
+   "w": [
+    "ko'pi bilan 3",
+    "ko'pi bilan 10",
+    "ko'pi bilan 300"
+   ],
+   "x": "«1 cm3 suvda umumiy mikroblar soni ko'pi bilan 100, 1 dm3 da BGKP bo'yicha koli-indeks ko'pi bilan 3 bo'ladi»"
+  },
+  {
+   "q": "Parazitologik ko'rsatkichlar bo'yicha qancha hajm suvda lyamblia kistalari bo'lmasligi me'yorlangan?",
+   "c": "25 dm3 suvda",
+   "w": [
+    "1 cm3 suvda",
+    "200 cm3 suvda",
+    "300 cm3 suvda"
+   ],
+   "x": "«Parazitologik ko'rsatkichlar bo'yicha 25 dm3 suvda lyamblia kistalari, dizenteriya amyobalari, balantidiy kistalari hamda gelmint tuxumlari va lichinkalari mavjud emas»"
+  },
+  {
+   "q": "Ichimlik suvida erkin qoldiq xlor miqdori qanday bo'lishi kerak?",
+   "c": "0,2-0,5 mg/dm3",
+   "w": [
+    "0,8-1,2 mg/dm3",
+    "0,1-0,3 mg/dm3",
+    "1,5-2,0 mg/dm3"
+   ],
+   "x": "«Erkin qoldiq xlor 0,2-0,5 mg/dm3, bog'langan xlor 0,8-1,2 mg/dm3, qoldiq ozon 0,1-0,3 mg/dm3 bo'lishi kerak»"
+  },
+  {
+   "q": "Erkin xlor bilan zararsizlantirishda suv bilan aloqa vaqti kamida qancha bo'ladi?",
+   "c": "kamida 30 daqiqa",
+   "w": [
+    "kamida 12 daqiqa",
+    "kamida 60 daqiqa",
+    "kamida 90 daqiqa"
+   ],
+   "x": "«Zararsizlantirishda suv bilan aloqa vaqti erkin xlor uchun kamida 30 daqiqa, bog'langan xlor uchun kamida 60 daqiqa, ozon uchun 12 daqiqa bo'ladi»"
+  },
+  {
+   "q": "Koli-indeksi 20 dan yuqori namunalar foizi nimani bildiradi?",
+   "c": "iste'molchiga epidemik xavfli suv berilishi mumkinligini",
+   "w": [
+    "aholining suv bilan to'liq qamrab olinganligi darajasini",
+    "yer osti manbasining yetarlicha himoyalanganligi holatini",
+    "bir kishiga to'g'ri keladigan sutkalik suv sarfi miqdorini"
+   ],
+   "x": "«Koli-indeksi 20 dan yuqori namunalar foizi iste'molchiga epidemik jihatdan xavfli suv berilishi mumkinligini bildiradi»"
+  },
+  {
+   "q": "Ketma-ket ikkita namunada kolifaglar topilsa, suv nimaga tekshiriladi?",
+   "c": "enteroviruslarga",
+   "w": [
+    "gelmint tuxumlariga",
+    "lyamblia kistalariga",
+    "dizenteriya amyobalariga"
+   ],
+   "x": "«ikkita ketma-ket namunada kolifaglar topilsa, enteroviruslarga tekshiriladi»"
+  },
+  {
+   "q": "Aholisi 20-50 ming bo'lgan joyda tarmoqdan oyiga kamida nechta namuna olinadi?",
+   "c": "30 ta namuna",
+   "w": [
+    "10 ta namuna",
+    "100 ta namuna",
+    "200 ta namuna"
+   ],
+   "x": "«10 mingdan kam aholida 2 ta, 10-20 mingda 10 ta, 20-50 mingda 30 ta, 50-100 mingda 100 ta, 100 mingdan ortiqda 200 ta namuna olinadi»"
+  },
+  {
+   "q": "Qishloq sharoitida yer usti havzalari suvini tozalashning eng maqbul usuli qaysi?",
+   "c": "yuzuvchi yuklamali filtrlar bilan sekin filtrlash",
+   "w": [
+    "taqsimlash nuqtalarida suvni ozon bilan zararsizlash",
+    "chuqur skvajinalarda suv sifatini doimiy nazorat qilish",
+    "quduq va buloqlarga xlorli reagentlar qo'shib turish"
+   ],
+   "x": "«Qishloq sharoitida yer usti havzalari suvini tozalash uchun yuzuvchi yuklamali filtrlar bilan sekin filtrlash eng maqbul usul hisoblanadi»"
+  },
+  {
+   "q": "Markazlashtirilgan suv ta'minotida tarmoqqa kirishdan oldingi va tarmoqdagi nostandart namunalar foizini taqqoslash nimaga imkon beradi?",
+   "c": "sifat yomonlashuvi inshootdanmi yoki tarmoqdanmi aniqlashga",
+   "w": [
+    "aholining suv bilan qamrab olinishi darajasini aniqlashga",
+    "suv berishdagi uzilish kunlarining umumiy sonini aniqlashga",
+    "parazitar kasalliklar qo'zg'atuvchisining turini aniqlashga"
+   ],
+   "x": "«Ikkala foizni taqqoslash suv sifati yomonlashuvining sababini, ya'ni tozalash inshootlari samarasizligini yoki tarmoq ekspluatatsiyasidagi buzilishni aniqlashga imkon beradi»"
+  }
+ ],
+ "129": [
+  {
+   "q": "Umumiy ovqatlanish korxonalari faoliyati qaysi hujjat bilan tartibga solinadi?",
+   "c": "0027-22-son SanQvaN",
+   "w": [
+    "0310-14-son SanQvaN",
+    "0017-21-son SanPiN",
+    "2387-son nizom"
+   ],
+   "x": "«Umumiy ovqatlanish korxonalari faoliyati 0027-22-son SanQvaN bilan tartibga solinadi»"
+  },
+  {
+   "q": "Ta'lim muassasasi oshxonasida har kuni ish boshlanishidan oldin tibbiyot xodimi ishchilarda nimani tekshiradi?",
+   "c": "yiringli yara va nafas yo'llari kataral holatlari",
+   "w": [
+    "qo'l va kiyimdagi BGKP ko'rsatkichi surtmalari",
+    "iersiniozlar qo'zg'atuvchisi bo'yicha surtmalar",
+    "gigiyenik tayyorgarlik va attestatsiya natijalari"
+   ],
+   "x": "«Ta'lim muassasalari oshxonalarida har kuni ish boshlanishidan oldin tibbiyot xodimi ishchilarda yiringli yara, qo'l terisi va tananing ochiq joylari kasalliklari, shuningdek angina va nafas yo'llarining kataral holatlari yo'qligini tekshiradi»"
+  },
+  {
+   "q": "Ish jarayonida isitmasi ko'tarilgan yoki oshqozon-ichak kasalligi belgisi paydo bo'lgan xodim nima qilishi shart?",
+   "c": "ma'muriyatga xabar berib, tibbiy muassasaga murojaat qilishi",
+   "w": [
+    "smena oxirigacha qo'lqop bilan ishlab, keyin xabar berishi",
+    "qo'llarini dezinfeksiyalab, ishlab chiqarishda bevosita qolishi",
+    "sanitariya kiyimini almashtirib, taom tarqatishga o'tishi"
+   ],
+   "x": "«Ish jarayonida oshqozon-ichak kasalliklari, isitma ko'tarilishi yoki boshqa kasallik belgilari paydo bo'lgan xodim bu haqda darhol ma'muriyatga xabar beradi va tibbiy muassasaga murojaat qilishi shart»"
+  },
+  {
+   "q": "Xodim ish boshlashdan oldin qo'llariga qanday ishlov beradi?",
+   "c": "iliq suvda sovun bilan yuvib, dezinfeksiyalaydi",
+   "w": [
+    "sovuq suvda chayib, sochiq bilan artib oladi",
+    "ishlab chiqarish vannasida issiq suvda yuvadi",
+    "sochiq bilan artib, keyin qo'lqop kiyib oladi"
+   ],
+   "x": "«Ishlab chiqarish jarayonida bevosita ishtirok etuvchi xodimlar ish boshlashdan oldin qo'llarini iliq suvda sovun bilan yuvadi va dezinfeksiyalovchi vosita bilan ishlov beradi»"
+  },
+  {
+   "q": "Ta'lim muassasasi oshxonasida har bir ishchiga kamida necha komplekt maxsus ish kiyimi beriladi?",
+   "c": "uch komplekt",
+   "w": [
+    "bir komplekt",
+    "ikki komplekt",
+    "har smenada bir komplekt"
+   ],
+   "x": "«Ta'lim muassasalari oshxonasida har bir ishchiga muntazam almashtirish uchun uch komplektdan kam bo'lmagan maxsus ish kiyimi beriladi va uni markazlashgan holda yuvish tashkil etiladi»"
+  },
+  {
+   "q": "Xom va pishgan mahsulot uchun ajratilgan jihozlar va inventarlar qanday farqlanadi?",
+   "c": "rang yoki harf bilan belgilanadi",
+   "w": [
+    "sanitariya kiyimi ustiga osib qo'yiladi",
+    "qadoqlanmagan holda birga saqlanadi",
+    "poldan balandligiga qarab joylashtiriladi"
+   ],
+   "x": "«Jihozlar, ish stollari va inventarlar sabzavot, xom mahsulot, yarim tayyor va pishgan mahsulot uchun alohida ajratilib, rang yoki harf bilan belgilanadi»"
+  },
+  {
+   "q": "Termik ishlov berilmaydigan taomlarni porsiyalash va tarqatish qanday amalga oshiriladi?",
+   "c": "bir martalik qo'lqop kiyib",
+   "w": [
+    "ishlab chiqarish sochig'i bilan ushlab",
+    "yuvilgan ochiq qo'l tekkizib",
+    "toza salfetka qo'lga olib"
+   ],
+   "x": "«Termik ishlov berilmaydigan taomlarni tayyorlash, bezatish, porsiyalash va tarqatish bir martalik qo'lqop bilan amalga oshiriladi»"
+  },
+  {
+   "q": "Toza idish-tovoq va inventarlar saqlanadigan tokchalar poldan kamida qancha balandlikda bo'ladi?",
+   "c": "poldan kamida 0,2 m",
+   "w": [
+    "poldan kamida 0,15 m",
+    "poldan kamida 0,65 m",
+    "poldan kamida 0,7 m"
+   ],
+   "x": "«Toza idish-tovoq va inventarlar poldan kamida 0,2 m balandlikdagi tokchalarda saqlanadi»"
+  },
+  {
+   "q": "Xodimlar qo'li va kiyimidan BGKP ko'rsatkichi uchun surtma namunalari qanday davriylikda olinadi?",
+   "c": "yiliga bir marta 10 ta",
+   "w": [
+    "har chorakda bir marta 2 ta",
+    "yiliga ikki marta 30 ta",
+    "har oyda bir marta 100 ta"
+   ],
+   "x": "«ishchilarning qo'li va maxsus kiyimidan sanitariya mikroflora (BGKP) ko'rsatkichini aniqlash uchun yiliga bir marta 10 ta surtma namunasi olinib, mikrobiologik tahlil qilinadi»"
+  },
+  {
+   "q": "Sabzavot ishlov beriladigan sex jihozlaridan surtma qaysi qo'zg'atuvchini aniqlash uchun olinadi?",
+   "c": "iersiniozlar qo'zg'atuvchisi",
+   "w": [
+    "ichak infeksiyasi qo'zg'atuvchisi",
+    "sanitariya mikroflorasi ko'rsatkichi",
+    "yiringli kasallik qo'zg'atuvchisi"
+   ],
+   "x": "«Sabzavot ishlov beriladigan sex jihozlaridan iersiniozlar qo'zg'atuvchisi uchun yiliga bir marta 5-10 ta surtma olinadi»"
+  },
+  {
+   "q": "Hojatxonalarning joylashuviga qanday gigiyenik talab qo'yiladi?",
+   "c": "ishlab chiqarish sexlari ustida joylashtirilmaydi",
+   "w": [
+    "ishlab chiqarish sexlari ustida joylashtirilishi shart",
+    "eshiklari ishlab chiqarish xonalariga chiqishi kerak",
+    "maxsus kiyim saqlash xonasi ichida joylashtiriladi"
+   ],
+   "x": "«Hojatxonalar ishlab chiqarish sexlari ustida joylashtirilmaydi, ularning eshiklari ishlab chiqarish xonalariga chiqmaydi»"
+  }
+ ],
+ "130": [
+  {
+   "q": "Maktab yoshidagi bolalar uchun namunaviy taomnoma kamida necha kunga ishlab chiqiladi?",
+   "c": "kamida 10 kunga",
+   "w": [
+    "kamida 5 kunga",
+    "kamida 7 kunga",
+    "kamida 30 kunga"
+   ],
+   "x": "«Maktab yoshidagi bolalar uchun namunaviy taomnoma kamida 10 kunga ishlab chiqiladi va mahsulotlar ro'yxati ko'rsatilgan menyu-tartib asosida tuziladi»"
+  },
+  {
+   "q": "7-11 yoshdagi o'quvchilar uchun kunlik energiya ehtiyoji qancha?",
+   "c": "2350 kkal",
+   "w": [
+    "2713 kkal",
+    "2990 kkal",
+    "3450 kkal"
+   ],
+   "x": "«7-11 yoshdagi o'quvchilar uchun kunlik ehtiyoj 77 g oqsil, 79 g yog', 335 g uglevod va 2350 kkal energiyani»"
+  },
+  {
+   "q": "Kunlik ratsionda oqsil, yog' va uglevodlarning optimal nisbati qanday?",
+   "c": "nisbat 1:1:4 bo'ladi",
+   "w": [
+    "nisbat 1:1:1 bo'ladi",
+    "nisbat 1:2:3 bo'ladi",
+    "nisbat 4:1:1 bo'ladi"
+   ],
+   "x": "«Kunlik ovqatlanish ratsionida oqsil, yog' va uglevodlarning optimal nisbati 1:1:4 bo'ladi»"
+  },
+  {
+   "q": "Go'sht, baliq va tuxum kabi taomlar nima uchun kunning birinchi yarmida beriladi?",
+   "c": "oshqozonda uzoq saqlanib, ko'proq hazm shirasi talab qiladi",
+   "w": [
+    "sutli va o'simlik mahsulotlaridan yengilroq hazm bo'ladi",
+    "kunlik energiyaning oz qismini tashkil etadi",
+    "dekada davomida belgilangan miqdori to'liq berilmaydi"
+   ],
+   "x": "«Oqsilga boy mahsulotlar yog' bilan berilganda oshqozonda uzoq saqlanib, ko'proq hazm shirasini talab qiladi»"
+  },
+  {
+   "q": "Maktabda tushlik kunlik energiya va ozuqa ehtiyojining qancha qismini qoplaydi?",
+   "c": "ehtiyojning 30-35 %",
+   "w": [
+    "ehtiyojning 20-25 %",
+    "ehtiyojning 10-15 %",
+    "ehtiyojning 55-60 %"
+   ],
+   "x": "«Maktabda nonushta kunlik energiya va ozuqa ehtiyojining 20-25 %, tushlik 30-35 %, ikkinchi tushlik 10-15 % ni qoplaydi»"
+  },
+  {
+   "q": "Har bir ovqat uchun kaloriya miqdori belgilangan normadan qanchaga chetlanishi mumkin?",
+   "c": "normadan ±5 %",
+   "w": [
+    "normadan ±10 %",
+    "normadan ±15 %",
+    "normadan ±25 %"
+   ],
+   "x": "«Har bir ovqat uchun kaloriya miqdori belgilangan normadan ±5 % chetlanishi mumkin»"
+  },
+  {
+   "q": "Maktabgacha tashkilotda qaysi mahsulot har kuni berilmaydi, ammo dekada davomida to'liq beriladi?",
+   "c": "baliq",
+   "w": [
+    "saryog'",
+    "sabzavot",
+    "non"
+   ],
+   "x": "«Baliq, tuxum, pishloq, smetana va tvorog kunlik normada oz miqdorni tashkil etgani sababli har kuni berilmaydi»"
+  },
+  {
+   "q": "Namunaviy taomnomada taomlar takrorlanishiga qanday talab qo'yiladi?",
+   "c": "bir kunda va ketma-ket ikki kun takrorlanmaydi",
+   "w": [
+    "bir kunda takrorlanmaydi, ertasiga qaytarilishi shart",
+    "ketma-ket ikki kun bir taom kiritilishi tavsiya etiladi",
+    "dekada davomida bir taom ikki marta ham berilmaydi"
+   ],
+   "x": "«Namunaviy taomnomaga bir taom yoki pishiriq mahsulotlari bir kunning o'zida takroran hamda ketma-ket ikki kun kiritilmaydi»"
+  },
+  {
+   "q": "Texnologik xaritada nimalar ko'rsatiladi?",
+   "c": "retseptura, texnologiya, tarkib va ozuqaviy qiymat",
+   "w": [
+    "xodimlarning tibbiy ko'riklari va tahlil natijalari",
+    "mahsulotlarning kunlik assortimenti va saqlanish muddati",
+    "taomlar ro'yxati va taomnoma osib qo'yiladigan vaqt"
+   ],
+   "x": "«unda taom retsepturasi, tayyorlash texnologiyasi, tarkibiy qismlari, energetik qiymati, oqsil, yog' va uglevod miqdori ko'rsatiladi»"
+  },
+  {
+   "q": "Maktabgacha tashkilotda hamshira ertasi kun uchun taomnoma taqsimotini qaysi vaqtda tuzadi?",
+   "c": "soat 8:00 dan 9:00 gacha",
+   "w": [
+    "soat 12:00 dan 13:00 gacha",
+    "soat 15:00 dan 16:00 gacha",
+    "soat 17:00 dan 18:00 gacha"
+   ],
+   "x": "«Maktabgacha tashkilotda hamshira ertasi kun uchun taomnoma taqsimotini har kuni soat 8:00 dan 9:00 gacha tuzadi»"
+  },
+  {
+   "q": "Ikkinchi tushlikda ichimlik bilan birga nima tavsiya etiladi?",
+   "c": "bulochka yoki kremsiz tvorogli qandolat mahsuloti",
+   "w": [
+    "go'sht, baliq yoki parranda go'shtidan issiq ovqat",
+    "yangi yoki tuzlangan sabzavotlardan salat va sho'rva",
+    "sabzavotli yoki sutli taom hamda ikkinchi asosiy taom"
+   ],
+   "x": "«Ikkinchi tushlikda ichimlik bilan birga bulochka yoki kremsiz tvorogli qandolat mahsulotlari tavsiya etiladi»"
+  }
+ ]
+}
