@@ -1,0 +1,542 @@
+{
+ "011": [
+  {
+   "q": "Savdo korxonasida xavf-omillarni tekshirishda mahsulot yo'lini qaysi tartibda kuzatish foydali?",
+   "c": "Oxirgi porsiyadan omborga kelishigacha teskari tartibda",
+   "w": [
+    "Ombordagi yopiq qadoqdan xaridorgacha bo'lgan to'g'ri tartibda",
+    "Chiqindi yig'iladigan joydan yuk qabul qilish maydonigacha",
+    "Vitrinadagi harorat ko'rsatkichidan kassa yozuvigacha"
+   ],
+   "x": "«Tekshiruvda xaridorga beriladigan oxirgi porsiyadan boshlab uning omborga kelishigacha bo'lgan yo'lni teskari tartibda kuzatish foydali»"
+  },
+  {
+   "q": "Kasallik manbai va yuqish omilini farqlashda qaysi biri ehtimoliy manba hisoblanadi?",
+   "c": "Kasallik alomatlari bo'lgan xodim",
+   "w": [
+    "Xom go'shtdan keyin ifloslangan taxta",
+    "Taomga ifloslanish o'tkazuvchi sochiq",
+    "Yuvishda ishlatiladigan oshxona suvi"
+   ],
+   "x": "«Kasallik alomatlari bo'lgan xodim ehtimoliy manba bo'lishi mumkin»"
+  },
+  {
+   "q": "Xodim xom go'shtdan keyin qo'lini yuvmasdan toza kesish taxtasini joyiga qo'ysa, nima yuz beradi?",
+   "c": "Yangi taxta ham ifloslanadi",
+   "w": [
+    "Yangi taxta toza holatda qoladi",
+    "Faqat eski taxta ifloslangan bo'ladi",
+    "Ifloslanish yo'li butunlay uziladi"
+   ],
+   "x": "«Xodim xom go'shtdan keyin qo'lini yuvmasdan toza taxtani joyiga qo'ysa, yangi taxta ham ifloslanadi»"
+  },
+  {
+   "q": "Qo'lqopli xodim pul olib, o'sha qo'lqopda non uzatishining oldini olishda qaysi chora to'g'ri?",
+   "c": "Vazifalarni ajratish va iflos ishdan keyin qo'l gigiyenasi",
+   "w": [
+    "Toza rakovina mavjudligini tekshirib, kuzatuvni yakunlash",
+    "O'sha qo'lqopda ikki ishni ketma-ket davom ettirish",
+    "Kuzatuvni mijozlar kam keladigan paytda o'tkazish"
+   ],
+   "x": "«Vazifalarni ajratish va iflos ish tugagach qo'l gigiyenasini bajarish amaliyotini yo'lga qo'yish bunday aloqani uzadi»"
+  },
+  {
+   "q": "Nega muzlatkich ishga tushirilgan paytdagi ko'rsatkich tekshiruv uchun yetarli emas?",
+   "c": "Kun davomidagi sharoitni to'liq ifodalamaydi",
+   "w": [
+    "Mahsulot markazidagi haroratni aniq ko'rsatadi",
+    "Butun partiyaning iliq turgan vaqtini belgilaydi",
+    "Takroriy tekshiruv natijasi bilan teng bo'ladi"
+   ],
+   "x": "«Muzlatkich ishga tushirilgan paytdagi ko'rsatkich kun davomidagi sharoitni to'liq ifodalamaydi»"
+  },
+  {
+   "q": "Sovutkich eshigi ochilganda kamera havosi va mahsulot markazi harorati qanday o'zgaradi?",
+   "c": "Havo oldin isiydi, markazdagi harorat sekinroq o'zgaradi",
+   "w": [
+    "Mahsulot markazi oldin isiydi, havo harorati o'zgarmaydi",
+    "Havo va mahsulot markazi harorati bir xil o'zgaradi",
+    "Havo sekinroq isiydi, mahsulot markazi oldin isiydi"
+   ],
+   "x": "«Eshik ochilganda havo tez isiydi, mahsulot markazidagi harorat sekinroq o'zgaradi»"
+  },
+  {
+   "q": "Shubhali oziq-ovqat mahsulotini baholashda qaysi usul xavfli hisoblanadi?",
+   "c": "Mahsulotni tatib baholash",
+   "w": [
+    "Laboratoriyada tekshirtirish",
+    "Partiyani alohida belgilash",
+    "Massasi va sonini qayd qilish"
+   ],
+   "x": "«Shubhali mahsulotni tatib baholash xavfli»"
+  },
+  {
+   "q": "Un va yorma saqlanadigan quruq omborda qaysi belgilar qidiriladi?",
+   "c": "Devor namlanishi, qotgan qatlam, mog'or hidi, hasharot izlari",
+   "w": [
+    "Narx ko'rsatkichi, kassa yozuvi, qadoq belgisi, xaridor shikoyati",
+    "Tarozi pallasi, pichoq, kesish taxtasi, umumiy qisqich holati",
+    "Vitrinaga tushayotgan quyosh nuri va eshikning ochilish soni"
+   ],
+   "x": "«Un va yorma saqlanadigan xonada devorning namlanishi, qoplar tagida qotgan qatlam, mog'or hidi va hasharot izlari qidiriladi»"
+  },
+  {
+   "q": "Xom go'sht suyuqligi tayyor mahsulotga oqayotgan bo'lsa, avvalo qanday chora ko'riladi?",
+   "c": "Ta'sirlangan mahsulot ajratilib, suyuqlik tarqalishi to'xtatiladi",
+   "w": [
+    "Noto'g'ri joylashtirilgan narx ko'rsatkichi darhol almashtiriladi",
+    "Kassa yozuvi yetkazib beruvchining ma'lumotlari bilan solishtiriladi",
+    "Vitrinadagi harorat o'lchanib, natija kun oxirida baholanadi"
+   ],
+   "x": "«Avvalo ta'sirlangan mahsulot ajratilib, suyuqlik tarqalishini to'xtatish zarur»"
+  },
+  {
+   "q": "Qadog'i shikastlangan mahsulot olib qo'yilgach, xodim yana nimani ko'rib chiqadi?",
+   "c": "Tokcha va yonma-yon turgan mahsulotlar holatini",
+   "w": [
+    "Kioskadagi mahsulot olinadigan peshtaxta holatini",
+    "Muzlatkich ishga tushirilgan paytdagi ko'rsatkichni",
+    "Qo'l yuvish joyiga olib boradigan yo'l holatini"
+   ],
+   "x": "«Xodim shikastlangan qadoqni olib qo'ygach, tokcha va yonma-yon turgan mahsulotlar holatini ham ko'rib chiqadi»"
+  }
+ ],
+ "012": [
+  {
+   "q": "Dehqon bozoridagi veterinariya-sanitariya ekspertizasi laboratoriyasi qaysi xizmat tarkibiga kiradi?",
+   "c": "Davlat veterinariya xizmati",
+   "w": [
+    "Davlat sanitariya xizmati",
+    "Bozor ma'muriyati bo'limi",
+    "Gigiyena sinov laboratoriyasi"
+   ],
+   "x": "«Bozordagi veterinariya-sanitariya ekspertizasi laboratoriyasi davlat veterinariya xizmati tarkibiga kiradi»"
+  },
+  {
+   "q": "Bozorda sotiladigan o'simlik mahsulotlariga veterinariya-sanitariya ekspertizasi talabi qanday tatbiq etiladi?",
+   "c": "Ular ham ekspertiza talabi doirasiga kiradi",
+   "w": [
+    "Veterinariya-sanitariya ekspertizasi talabi doirasiga kirmaydi",
+    "Ular faqat gigiyena laboratoriyasida tekshiriladi",
+    "Ular uchun faqat bozor ma'muriyati xulosa beradi"
+   ],
+   "x": "«Bozorlarda sotiladigan o'simlik oziq-ovqat mahsulotlari ham ushbu talab doirasiga kiradi»"
+  },
+  {
+   "q": "Veterinariya-sanitariya ekspertizasi laboratoriyasi qayerga yaqin joylashtiriladi?",
+   "c": "Go'sht va sut sotiladigan usti yopiq inshootlarga",
+   "w": [
+    "Kuchli ta'sir etuvchi moddalar saqlanadigan omborlarga",
+    "Yashash uylari joylashgan hudud va omborlarga",
+    "Sabzavot mahsulotlari sotiladigan savdo qatorlariga"
+   ],
+   "x": "«Veterinariya-sanitariya ekspertizasi laboratoriyasi go'sht va sut mahsulotlari sotiladigan usti yopiq inshootlar yaqiniga joylashtiriladi»"
+  },
+  {
+   "q": "Bozordagi sut savdosiga shikoyat tushganda suv sifatini tekshirish nimani aniqlamaydi?",
+   "c": "Sutning kelib chiqishini",
+   "w": [
+    "Idish yuvish suvining sifatini",
+    "Ichimlik suvidagi modda miqdorini",
+    "Suv namunasining o'lchov natijasini"
+   ],
+   "x": "«Suv sifatini tekshirish sutning kelib chiqishini aniqlamaydi»"
+  },
+  {
+   "q": "Turli xo'jaliklardan keltirilgan bir xil ko'rinishdagi mahsulotlarni bitta namunaga birlashtirish nimaga xalaqit beradi?",
+   "c": "Tekshirilishi kerak bo'lgan yetkazib beruvchini aniqlashga",
+   "w": [
+    "Sinov bayonnomasida qo'llangan usulni yozib qo'yishga",
+    "Laboratoriya mudiri uchun alohida xona ajratishga",
+    "Tekshirish stoli yuzasini yuvish va ishlov berishga"
+   ],
+   "x": "«Ularni bitta namuna sifatida birlashtirish nuqson aniqlanganda aynan qaysi yetkazib beruvchini tekshirish kerakligini aniqlashga xalaqit beradi»"
+  },
+  {
+   "q": "Bir litr suv uchun hisoblangan qiymatni bir kilogramm mahsulot mezoni bilan bevosita solishtirish qanday baholanadi?",
+   "c": "Bu solishtirish xato hisoblanadi",
+   "w": [
+    "Bu solishtirish to'g'ri usul bo'ladi",
+    "Bu faqat sabzavot uchun yaroqlidir",
+    "Bu umumiy ruxsat berish uchun yetarli"
+   ],
+   "x": "«Bir litr suv uchun hisoblangan qiymatni bevosita bir kilogramm mahsulotga belgilangan mezon bilan solishtirish xatodir»"
+  },
+  {
+   "q": "Sinov bayonnomasida qaysi ma'lumotlar ko'rsatiladi?",
+   "c": "Tekshirilgan namuna, qo'llangan usul va olingan natija",
+   "w": [
+    "Barcha xavflar bo'yicha berilgan yakuniy umumiy ruxsat",
+    "Mahsulotning savdoda sotilgan miqdori va qolgan qismi",
+    "Bozor ma'muriyatining savdo joyi haqidagi umumiy qarori"
+   ],
+   "x": "«Sinov bayonnomasida esa qaysi namuna tekshirilgani, qanday usul qo'llangani va qanday natija olingani ko'rsatiladi»"
+  },
+  {
+   "q": "Turli vaqtlarda olingan ikki natija farq qilsa, birinchi natijani bekor qilishdan oldin nima hal etiladi?",
+   "c": "Ikkinchi sinov aynan o'sha savolga javob bergani",
+   "w": [
+    "Sotuvchi haqidagi ma'lumot mahsulot bilan bog'langani",
+    "Laboratoriya yopiq inshootga yaqin joylashgani",
+    "Mahsulot qaysi rastada sotilayotgani"
+   ],
+   "x": "«Birinchi laboratoriyadagi natijani bekor qilishdan oldin ikkinchi sinov aynan o'sha savolga javob berganmi, degan masala hal etiladi»"
+  },
+  {
+   "q": "Bir nechta rasta bitta sovutish kamerasidan foydalansa, tekshiruv qanday olib boriladi?",
+   "c": "Kameradan foydalangan boshqa partiyalar ham aniqlanadi",
+   "w": [
+    "Tekshiruv shikoyat tushgan sotuvchi bilan cheklanadi",
+    "Partiyalarning ekspertiza ma'lumotlari birga saqlanadi",
+    "Umumiy ta'sir davri alohida hisobga olinmaydi"
+   ],
+   "x": "«Kameradan foydalangan boshqa partiyalar ham aniqlanadi»"
+  },
+  {
+   "q": "Sutning savdo joyidagi haroratini baholash topshirig'iga nimalar kiritiladi?",
+   "c": "O'lchash vaqti, jihoz belgisi va o'lchangan muhit",
+   "w": [
+    "Faqat sut sifati tekshirilsin degan umumiy ibora",
+    "Sotuvchi haqidagi ma'lumot va rastaning belgisi",
+    "Mahsulot yetkazib beruvchisining boshqa partiyalari"
+   ],
+   "x": "«Masalan, sutning savdo joyidagi haroratini baholash topshirig'iga o'lchash vaqti, jihoz belgisi va o'lchangan muhit kiritiladi»"
+  }
+ ],
+ "013": [
+  {
+   "q": "Sog'lomlashtirish tadbirlarining reja-topshirig'i qaysi elementlarni birlashtiradi?",
+   "c": "Bajariladigan ish, ijrochi, muddat va natijani tekshirish usuli",
+   "w": [
+    "Obyekt manzili, bino tarkibi, suv manbai va oqova suv tarmog'i",
+    "Haqiqiy ish hajmi, smenalar, uskunalar va oxirgi o'lchovlar",
+    "Tekshiruv sanasi, vaqti, ishtirokchilar va ma'muriy qaror"
+   ],
+   "x": "«Sog'lomlashtirish tadbirlarining reja-topshirig'i aniqlangan xavfni bartaraf etish uchun bajariladigan ish, ijrochi, muddat va natijani tekshirish usulini birlashtiradi»"
+  },
+  {
+   "q": "Obyekt pasportida qaysi ma'lumot vaqt davomida yangilanib turadigan guruhga kiradi?",
+   "c": "Haqiqiy ish hajmi va smenalar",
+   "w": [
+    "Obyekt manzili va bino tarkibi",
+    "Asosiy faoliyat va loyiha quvvati",
+    "Suv manbai va oqova suv tarmog'i"
+   ],
+   "x": "«Ikkinchi guruh haqiqiy ish hajmi, smenalar, foydalanilayotgan uskunalar va oxirgi o'lchovlar kabi yangilanib turadigan ma'lumotlarni qamrab oladi»"
+  },
+  {
+   "q": "Ish yuritish uchun tuzilgan ichki ma'lumot varag'i qanday talqin qilinmaydi?",
+   "c": "Ruxsat beruvchi rasmiy sanitariya pasporti sifatida",
+   "w": [
+    "Ma'lumotlarni solishtirishga yordam beruvchi jadval sifatida",
+    "Obyekt kuzatuvlari tarixini tartibga soluvchi yozuv sifatida",
+    "Keyingi ish uchun kerakli ma'lumotlar ro'yxati sifatida"
+   ],
+   "x": "«Ish yuritish uchun tuzilgan ichki ma'lumot varag'ini ruxsat beruvchi rasmiy sanitariya pasporti sifatida talqin qilish mumkin emas»"
+  },
+  {
+   "q": "Tayyor ovqatga iflos suv tegishi xavfi mavjud bo'lsa, birinchi navbatda nima qilinadi?",
+   "c": "Iflos suv bilan ovqat aloqasi to'xtatiladi",
+   "w": [
+    "Saqlanadigan tokchalar holati baholanadi",
+    "Yangi uskuna xarid qilish sanasi belgilanadi",
+    "Obyekt pasportiga inventar raqami qo'shiladi"
+   ],
+   "x": "«Tayyor ovqatga iflos suv tegishi xavfi mavjud bo'lsa, shu aloqa birinchi navbatda to'xtatiladi»"
+  },
+  {
+   "q": "Qo'lda idish yuviladigan ikki bo'limli vannaning chayish qismida suv harorati kamida qancha bo'lishi kerak?",
+   "c": "+65 °C harorat",
+   "w": [
+    "+58 °C harorat",
+    "+40 °C harorat",
+    "+7 °C harorat"
+   ],
+   "x": "«Masalan, qo'lda idish yuviladigan ikki bo'limli vannaning chayish qismida suv harorati kamida +65 °C bo'lishi kerak»"
+  },
+  {
+   "q": "Ikkinchi bo'limdagi chayish suvi +58 °C bo'lsa, talab qilingan qiymatdan farqi qancha?",
+   "c": "Talabdan 7 °C past",
+   "w": [
+    "Talabdan 7 °C yuqori",
+    "Talabdan 15 °C past",
+    "Talabdan 5 °C past"
+   ],
+   "x": "«Masalan, ikkinchi bo'limdagi chayish suvi ish vaqtida +58 °C bo'lgan deb olinsa, u kamida +65 °C bo'lishi kerak bo'lgan qiymatdan 7 °C past»"
+  },
+  {
+   "q": "Isitgich ishdan chiqqani texnik tekshiruvda hali isbotlanmasa, u qanday qayd etiladi?",
+   "c": "Ehtimoliy sabab sifatida ko'rsatiladi",
+   "w": [
+    "Aniqlangan yakuniy sabab deb yoziladi",
+    "Bartaraf etilgan kamchilik deb olinadi",
+    "Xulosaga kiritilmaydigan holat sanaladi"
+   ],
+   "x": "«Isitgich ishdan chiqqani texnik tekshiruv bilan tasdiqlanmagan bo'lsa, bu ehtimoliy sabab sifatida ko'rsatiladi»"
+  },
+  {
+   "q": "Chayish vannasida sanitariya talabi tiklanganligini nima baholash imkonini beradi?",
+   "c": "Vannadagi haqiqiy harorat",
+   "w": [
+    "Isitgich ta'mirlangani dalili",
+    "Yangi uskunaning inventar raqami",
+    "Oshxona boshlig'ining bergan taklifi"
+   ],
+   "x": "«Vannadagi haqiqiy harorat esa sanitariya talabi tiklanganligini baholash imkonini beradi»"
+  },
+  {
+   "q": "Ta'mirdan avval va keyingi o'lchovlarni qiyoslash uchun nimalar tekshiriladi?",
+   "c": "Asbob, nuqta, yuklama va o'lchash vaqti",
+   "w": [
+    "Manzil, bino, faoliyat va loyiha quvvati",
+    "Ijrochi, muddat, taklif va mas'ul shaxs",
+    "Smena, jihoz, xato va o'qitish tartibi"
+   ],
+   "x": "«Ta'mirdan avval va keyin bajarilgan o'lchovlarni qiyoslash uchun asbob, nuqta, yuklama va o'lchash vaqti tekshiriladi»"
+  },
+  {
+   "q": "Harorat qayta o'lchanganda yangi qiymat qanday qayd etiladi?",
+   "c": "Avvalgisining o'rniga yozilmaydi",
+   "w": [
+    "Avvalgi qiymatning o'rniga yoziladi",
+    "O'rtacha qiymat sifatida yoziladi",
+    "Faqat ta'mir yakunida yoziladi"
+   ],
+   "x": "«Harorat qayta o'lchanganda yangi qiymat avvalgisining o'rniga yozilmaydi»"
+  },
+  {
+   "q": "Bir nechta ish joyida o'xshash xato takrorlansa, nima baholanadi?",
+   "c": "Xodimlarni o'qitish yoki ish tartibini o'zgartirish zarurati",
+   "w": [
+    "Faqat bitta jihozdagi texnik sababga e'tibor qaratish zarurati",
+    "Obyektning loyiha quvvati va suv manbaini qayta rasmiylashtirish",
+    "Pasportdagi oldingi inventar raqamini chiqarib tashlash zarurati"
+   ],
+   "x": "«Bir nechta ish joyida o'xshash xato aniqlansa, xodimlarni o'qitish yoki ishni tashkil qilish tartibini o'zgartirish zarurati baholanadi»"
+  }
+ ],
+ "014": [
+  {
+   "q": "Ovqatdan zaharlanish tekshiruvida dastlabki holat ta'rifiga qaysi shartni qo'yish xolislikka xalaqit beradi?",
+   "c": "Faqat gumon qilingan bitta taomni yeganlik",
+   "w": [
+    "Kuzatiladigan alomatlar ro'yxatiga mos kelish",
+    "Belgilangan vaqt oralig'ida kasallanganlik",
+    "Tekshiruvga kiradigan odamlar guruhiga mansublik"
+   ],
+   "x": "«Dastlabki ta'rifga faqat gumon qilinayotgan bitta taomni yeganlikni shart qilib qo'yish o'sha taom bilan bog'liqlikni xolis tekshirishga xalaqit beradi»"
+  },
+  {
+   "q": "Salat yegan 40 kishidan 16 kishi, yemagan 20 kishidan 2 kishi kasallangan. Nisbiy xavf nechaga teng?",
+   "c": "4 ga teng",
+   "w": [
+    "30 ga teng",
+    "10 ga teng",
+    "2 ga teng"
+   ],
+   "x": "«Nisbiy xavf 0,40 / 0,10 = 4 ga teng»"
+  },
+  {
+   "q": "Kasallanishning vaqt bo'yicha taqsimoti grafigida vertikal o'qda nima beriladi?",
+   "c": "Yangi holatlar soni",
+   "w": [
+    "Ovqatlangan vaqt oralig'i",
+    "Nisbiy xavf ko'rsatkichi",
+    "Kasallanganlar ulushi"
+   ],
+   "x": "«Grafikning gorizontal o'qida vaqt, vertikal o'qida yangi holatlar soni beriladi»"
+  },
+  {
+   "q": "Salat yeganlarning aksariyati bir xil ichimlik ham ichgan bo'lsa, nima qilinadi?",
+   "c": "Ichimlik ta'siri qo'shimcha tekshiriladi",
+   "w": [
+    "Salat yakuniy sabab deb e'lon qilinadi",
+    "Aybdor xodim hisob asosida belgilanadi",
+    "Ichimlik tekshiruvdan chiqarib tashlanadi"
+   ],
+   "x": "«Agar salat yeganlarning aksariyati bir xil ichimlikni ham ichgan bo'lsa, ichimlik ta'siri qo'shimcha tekshiriladi»"
+  },
+  {
+   "q": "Oshxonani ish paytida kuzatishda mahsulot harakati qayerdan boshlab kuzatiladi?",
+   "c": "Xomashyo kiradigan eshikdan",
+   "w": [
+    "Tarqatish peshtaxtasi chetidan",
+    "Chiqindilarning teskari yo'nalishidan",
+    "Issiq sexdagi tayyorlash stolidan"
+   ],
+   "x": "«Oshxonada xomashyo kiradigan eshikdan boshlab mahsulotning ombor, tayyorlash stoli, issiq sex va tarqatish peshtaxtasi bo'ylab harakati kuzatiladi»"
+  },
+  {
+   "q": "Harorat me'yordan chetga chiqqanda sovutkichda o'lchash paytida nimalar tekshiriladi?",
+   "c": "Eshik holati, yaqinda yuk ortilgani va oldingi qaydlar",
+   "w": [
+    "Iste'molchining ovqatlangan vaqti va buyurtmasi ro'yxati",
+    "Taomlar ro'yxatida ko'rinmaydigan garnir, sous va bezaklar",
+    "Dalolatnomadagi tanishtirish, imzolash va nusxa berish"
+   ],
+   "x": "«Harorat me'yordan chetga chiqqanda o'lchash paytida eshikning holati, yaqinda yuk ortilganligi va oldingi qaydlar tekshiriladi»"
+  },
+  {
+   "q": "Turli taom yegan odamlarda o'xshash alomatlar kuzatilsa, qo'shimcha nimalar tekshiriladi?",
+   "c": "Umumiy suv, muz, ichimlik yoki bir xil xizmat joyi",
+   "w": [
+    "Faqat bemorlar eng ko'p tilga olgan bitta taom",
+    "Sovutkich panelida ko'ringan harorat raqami",
+    "Tasodifiy tanlangan qadoqning olingan javoni raqami"
+   ],
+   "x": "«Turli taomlarni yegan odamlar orasida o'xshash alomatlar kuzatilsa, umumiy suv, muz, ichimlik yoki bir xil xizmat ko'rsatish joyi ham tekshiriladi»"
+  },
+  {
+   "q": "Boshqa kuni tayyorlangan taomdagi salbiy laboratoriya natijasi nimani anglatadi?",
+   "c": "Avvalgi hodisani inkor qilmaydi",
+   "w": [
+    "Avvalgi hodisani inkor qiladi",
+    "Asosiy taxminni bekor qiladi",
+    "Sanitariya kamchiligini inkor qiladi"
+   ],
+   "x": "«Boshqa kuni tayyorlangan taomda salbiy laboratoriya natijasi olinishi avvalgi hodisani inkor qilmaydi»"
+  },
+  {
+   "q": "Obyekt vakilining sovutkich ertalabdan ishlamayotgani haqidagi izohi qanday yoziladi?",
+   "c": "Bevosita kuzatilgan faktlardan ajratib yoziladi",
+   "w": [
+    "Laboratoriya tasdiqlagan yakuniy dalil deb yoziladi",
+    "Kuzatilgan faktlar bilan aralashtirib bayon etiladi",
+    "Avtomatik yozuv bilan farqi yashirib rasmiylashtiriladi"
+   ],
+   "x": "«Obyekt vakilining izohi bevosita kuzatilgan faktlardan ajratib yoziladi»"
+  },
+  {
+   "q": "Bir xonada bir nechta sovutkich bo'lsa, dalolatnomada yozuvni nima aniqlashtiradi?",
+   "c": "Inventar raqami yoki joylashuvi",
+   "w": [
+    "Kasallanganlar soni va ulushi",
+    "Menyudagi taomlar tarkibi",
+    "Alomat boshlanish vaqti"
+   ],
+   "x": "«Bir xonada bir nechta sovutkich bo'lsa, ularning inventar raqami yoki joylashuvi yozuvni aniqlashtiradi»"
+  },
+  {
+   "q": "Bir odam haqida ikki muassasadan xabar tushsa, tekshiruvda nima qilinadi?",
+   "c": "Takror yozuv aniqlanadi",
+   "w": [
+    "Ikki alohida holat sanaladi",
+    "Ikkala yozuv ham chiqariladi",
+    "Yangi kasallanish qayd etiladi"
+   ],
+   "x": "«Bir odam haqida ikki muassasadan xabar tushsa, takror yozuv aniqlanadi»"
+  }
+ ],
+ "015": [
+  {
+   "q": "Ovqatdan zaharlanishda surtma nimaga bog'lanadi?",
+   "c": "Mahsulotga tegishi mumkin bo'lgan muayyan yuzaga",
+   "w": [
+    "Iste'mol qilingan taomning tarkibiy qismiga",
+    "Yetkazib beruvchi mahsulotining qadoq belgisiga",
+    "Xodimlarning smena ish jadvali ma'lumotiga"
+   ],
+   "x": "«surtma esa mahsulotga tegishi mumkin bo'lgan muayyan yuza bilan bog'lanadi»"
+  },
+  {
+   "q": "Ovqatdan zaharlanishda namuna olishni kim va qanday bajaradi?",
+   "c": "Vakolatli mutaxassis laboratoriya bilan kelishgan holda",
+   "w": [
+    "Obyekt vakili o'zi tanlagan bitta material asosida",
+    "Iste'molchi qaytgan mahsulotni tanlagan holda",
+    "Smenadagi xodim tayyorlash taxtasidan mustaqil holda"
+   ],
+   "x": "«Namuna olishni vakolatli mutaxassis laboratoriya bilan kelishgan holda bajaradi»"
+  },
+  {
+   "q": "Shikoyatdan keyin yangidan tayyorlangan porsiya qanday baholanadi?",
+   "c": "Avval iste'mol qilingan taom o'rnini bosa olmaydi",
+   "w": [
+    "Asl partiyaning o'rniga namuna deb olinadi",
+    "Tasodifiy tanlangan barcha qadoqlarga tenglashtiriladi",
+    "Cheklovni qayd etmasdan sinovga topshirish mumkin"
+   ],
+   "x": "«Shikoyat tushganidan keyin yangidan tayyorlangan porsiya avval iste'mol qilingan taomning o'rnini bosa olmaydi»"
+  },
+  {
+   "q": "Kimyoviy ifloslanishni baholashda namuna talablari haqida nima to'g'ri?",
+   "c": "Mikrobiologik tekshiruv talablaridan farq qilishi mumkin",
+   "w": [
+    "Mikrobiologik tekshiruv talablari bilan aynan bir xil",
+    "Barcha taom uchun bir xil miqdor va saqlash belgilanadi",
+    "Xodim o'zi tanlagan bitta sharoit barcha sinovga yetadi"
+   ],
+   "x": "«Tekshiruvdan maqsad kimyoviy ifloslanishni baholash bo'lsa, namuna talablari mikrobiologik tekshiruvdan farq qilishi mumkin»"
+  },
+  {
+   "q": "Surtma olish vaqti nimaga nisbatan ko'rsatiladi?",
+   "c": "Tozalash yoki dezinfeksiya vaqtiga",
+   "w": [
+    "Mahsulot yetkazib berilgan sanaga",
+    "Laboratoriya javobi tayyor bo'lgan vaqtga",
+    "Ovqat tayyorlangan va tarqatilgan vaqtga"
+   ],
+   "x": "«Surtma olish vaqti tozalash yoki dezinfeksiya vaqtiga nisbatan ko'rsatiladi»"
+  },
+  {
+   "q": "Salat qoldig'i, uning mahsuloti va taxtadan olingan material qanday belgilanadi?",
+   "c": "Umumiy voqea belgisi bo'lsa ham, raqamlari takrorlanmaydi",
+   "w": [
+    "Uchalasiga bitta umumiy individual raqam qo'yib yoziladi",
+    "Tashqi ko'rinishiga qarab ajratilib, raqamsiz qoldiriladi",
+    "Faqat salat qoldig'iga belgi berilib, qolgani yozilmaydi"
+   ],
+   "x": "«Ularning umumiy voqea belgisi bir xil bo'lishi mumkin, ammo individual raqamlari takrorlanmaydi»"
+  },
+  {
+   "q": "Belgisi o'chgan ikki namunaning nomini rangiga qarab tiklash qanday baholanadi?",
+   "c": "Ishonchsiz, tafovut laboratoriya mas'uliga bildiriladi",
+   "w": [
+    "Ishonchli, belgilar qayta yozilib sinov davom ettiriladi",
+    "Ruxsat etiladi, agar idishlarning butunligi saqlangan bo'lsa",
+    "Yetarli, natija gumon qilingan mahsulotga bog'lanadi"
+   ],
+   "x": "«Belgisi o'chgan ikki namunaning nomini faqat rangiga qarab tiklash ishonchsiz. Bunday tafovut laboratoriya mas'uliga bildiriladi»"
+  },
+  {
+   "q": "Yorliqda boshqa partiya raqami ko'rsatilsa, natijani mahsulotga qachon bog'lash mumkin emas?",
+   "c": "Tafovut bartaraf etilmaguncha",
+   "w": [
+    "Muhr raqami qayd etilgunicha",
+    "Sinov usuli tanlab bo'linguncha",
+    "Ichki raqam berib bo'linguncha"
+   ],
+   "x": "«Tafovut bartaraf etilmasdan natijani gumon qilingan mahsulotga bog'lash mumkin emas»"
+  },
+  {
+   "q": "319-shakl nima uchun ajratilgan?",
+   "c": "Sanitariya tekshiruvi dalolatnomasi",
+   "w": [
+    "Oziq-ovqatning bakteriologik tekshiruvi bayonnomasi",
+    "Laboratoriyaga yuboriladigan namuna yo'llanmasi",
+    "Namunani topshirish va qabul qilish qaydi"
+   ],
+   "x": "«Sanitariya tekshiruvi dalolatnomasi uchun 319-shakl»"
+  },
+  {
+   "q": "Laboratoriya javobi tekshiruv vaqtida tayyor bo'lmasa, nima qilinadi?",
+   "c": "Natija kutilayotgani yoziladi",
+   "w": [
+    "Natija salbiy deb qayd etiladi",
+    "Voqea yozuvi bekor qilinadi",
+    "Bayonnoma raqami taxmin qilinadi"
+   ],
+   "x": "«Laboratoriya javobi tekshiruv vaqtida tayyor bo'lmasa, natija kutilayotgani yoziladi»"
+  },
+  {
+   "q": "Birgina surtma natijasi haqida qaysi fikr to'g'ri?",
+   "c": "Yuza kasallanishga sabab bo'lganini mustaqil tasdiqlamaydi",
+   "w": [
+    "Yuza kasallanishga sabab bo'lganini to'liq isbotlab beradi",
+    "Iste'mol tarixi va vaqtni hisobga olishni keraksiz qiladi",
+    "Taom va tarkibiy qism natijalarining o'rnini bosa oladi"
+   ],
+   "x": "«Birgina surtma natijasi odamlarning kasallanishiga aynan shu yuza sabab bo'lganini mustaqil tasdiqlamaydi»"
+  }
+ ]
+}
