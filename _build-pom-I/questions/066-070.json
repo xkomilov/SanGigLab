@@ -1,0 +1,562 @@
+{
+ "066": [
+  {
+   "q": "Havoning nisbiy namligi foizda qanday hisoblab topiladi?",
+   "c": "Haqiqiy bug' bosimini to'yingan bug' bosimiga bo'lib, yuzga ko'paytirib",
+   "w": [
+    "To'yingan bug' bosimini haqiqiy bug' bosimiga bo'lib, yuzga ko'paytirib",
+    "Haqiqiy bug' bosimidan to'yingan bug' bosimini ayirib, yuzga bo'lib",
+    "Quruq termometr haroratini nam termometr haroratiga bo'lib, yuzga ko'paytirib"
+   ],
+   "x": "«Havodagi suv bug'ining haqiqiy parsial bosimi ayni haroratdagi to'yingan bug' bosimiga bo'linib, yuzga ko'paytirilsa, nisbiy namlik foizda olinadi.»"
+  },
+  {
+   "q": "Aspiratsion psixrometrda quruq termometrga suv tegsa, o'lchov natijasida nima yuz beradi?",
+   "c": "U ham soviydi va haqiqiy psixrometrik farq kichrayadi",
+   "w": [
+    "U isiy boshlaydi va haqiqiy psixrometrik farq kattalashadi",
+    "Uning ko'rsatkichi o'zgarmaydi va haqiqiy farq saqlanadi",
+    "Nam termometr isiydi va haqiqiy psixrometrik farq kattalashadi"
+   ],
+   "x": "«Quruq termometrga suv tegsa, u ham soviydi va haqiqiy farq kichrayadi»"
+  },
+  {
+   "q": "Quruq termometr 24 °C, nam termometr 19 °C bo'lsa va jadvalning ikkinchi kattaligi farq bo'lsa, qaysi katak o'qiladi?",
+   "c": "24 °C qatori bilan 5 °C ustuni kesishgan katak",
+   "w": [
+    "19 °C qatori bilan 5 °C ustuni kesishgan katak",
+    "24 °C qatori bilan 19 °C ustuni kesishgan katak",
+    "5 °C qatori bilan 19 °C ustuni kesishgan katak"
+   ],
+   "x": "«Quruq termometr va farq bo'yicha tuzilgan jadvalda 24 °C qatori bilan 5 °C ustuni kesishgan katak o'qiladi.»"
+  },
+  {
+   "q": "Klassik sochli gigrografda namlik ortganida sezgir tolalar qanday o'zgaradi?",
+   "c": "Tolalar uzayadi va siljish richaglar orqali kuchaytiriladi",
+   "w": [
+    "Tolalar qisqaradi va siljish richaglar orqali kuchaytiriladi",
+    "Tolalarning elektr sig'imi ortadi va signal qayta ishlanadi",
+    "Tolalar uzunligini saqlaydi va barabanning aylanishi tezlashadi"
+   ],
+   "x": "«Namlik ortganida tolalar uzayadi, kamayganida qisqaradi. Ushbu kichik siljish richaglar tizimi orqali kuchaytirilib, yozuvchi uchning harakatiga aylantiriladi»"
+  },
+  {
+   "q": "Mexanik gigrograf diagrammasida barabanning aylanishi nimani aks ettiradi?",
+   "c": "Vaqt o'tishini",
+   "w": [
+    "Namlik o'zgarishini",
+    "Havo haroratining o'zgarishini",
+    "Havo harakati tezligini"
+   ],
+   "x": "«Yozuvchi uchning vertikal siljishi namlik o'zgarishini, barabanning aylanishi esa vaqt o'tishini aks ettiradi»"
+  },
+  {
+   "q": "Elektron datchik har o'n daqiqada bitta qiymat qayd etsa, bir sutkada nechta yozuv hosil bo'ladi?",
+   "c": "144 ta yozuv",
+   "w": [
+    "24 ta qiymat",
+    "96 ta yozuv",
+    "60 ta yozuv"
+   ],
+   "x": "«Har o'n daqiqada bitta qiymat qayd etilsa, bir soatda oltita, bir sutkada 144 ta yozuv hosil bo'ladi.»"
+  },
+  {
+   "q": "Sig'imli elektron namlik datchigida qaysi kattalik o'lchanadi?",
+   "c": "Sezgir qatlamning elektr sig'imi",
+   "w": [
+    "Sezgir tolalarning uzunligi",
+    "Nam termometrning sovish darajasi",
+    "Barabanning aylanish tezligi"
+   ],
+   "x": "«Sig'imli datchikda elektr sig'imi o'lchanadi.»"
+  },
+  {
+   "q": "Namlik keskin o'zgarganda sekin javob beradigan qurilma natijaga qanday ta'sir qiladi?",
+   "c": "Qisqa namlanishning eng yuqori qiymatini pasaytirib ko'rsatadi",
+   "w": [
+    "Qisqa namlanishning eng yuqori qiymatini oshirib ko'rsatadi",
+    "Qisqa namlanishning davomiyligini aniq o'lchab yozib boradi",
+    "Yozish oralig'i qisqartirilsa, fizik sustlikni bartaraf qiladi"
+   ],
+   "x": "«Sekin javob beradigan qurilma qisqa namlanish hodisasining eng yuqori qiymatini pasaytirib ko'rsatadi.»"
+  },
+  {
+   "q": "Namlik datchiklaridagi gisterezis deganda nima tushuniladi?",
+   "c": "Bir xil namlikka pastdan yoki yuqoridan yaqinlashganda ko'rsatkichlar farqi",
+   "w": [
+    "Namlik keskin o'zgarganda sezgir elementning muvozanatga kech kelish vaqti",
+    "Bir joyda ikki asbobning vaqt sozlamasi har xil bo'lishidan hosil bo'lgan farq",
+    "Chang yoki yog'li iflosliklar tufayli qayd chizig'ining sust harakatlanishi"
+   ],
+   "x": "«Gisterezis deganda bir xil namlikka pastroq yoki yuqoriroq qiymatdan yaqinlashganda asbob ko'rsatkichlarining farqlanishi tushuniladi.»"
+  },
+  {
+   "q": "Namlik nazorat chegarasidan 10:20 da yuqoriga ko'tarilib, 11:05 da pastga tushsa, yuqori qiymatlar davri qancha bo'ladi?",
+   "c": "45 daqiqa",
+   "w": [
+    "25 daqiqa",
+    "55 daqiqa",
+    "85 daqiqa"
+   ],
+   "x": "«Shartli kuzatuvda namlik belgilangan nazorat chegarasidan soat 10:20 da yuqoriga ko'tarilib, 11:05 da yana pastga tushsa, yuqori qiymatlar davri 45 daqiqa bo'ladi.»"
+  },
+  {
+   "q": "Qayd qurilmasi yozuvida ma'lumot mavjud bo'lmagan oraliq hisobotda qanday ko'rsatiladi?",
+   "c": "Alohida belgilanadi va nol namlik deb olinmaydi",
+   "w": [
+    "Nol foiz namlik deb olinib, o'rtachaga qo'shiladi",
+    "Eng yuqori qiymat bilan to'ldirilib, yozib qo'yiladi",
+    "Diagrammadan chiqarilib, sababi yozilmay qoldiriladi"
+   ],
+   "x": "«Ma'lumot mavjud bo'lmagan vaqtni nol foiz namlik deb hisoblash natijani buzadi. Bunday oraliqlar hisobotda alohida belgilanadi»"
+  }
+ ],
+ "067": [
+  {
+   "q": "Kompyuter va videodispley terminalida ishlovchi uchun ekran ko'zdan kamida qancha masofada joylashtirilishi shart?",
+   "c": "500 mm",
+   "w": [
+    "600 mm",
+    "700 mm",
+    "520 mm"
+   ],
+   "x": "«Kompyuter va videodispley terminallarida ishlovchilar uchun ekran ko'zdan 500 mm dan yaqin bo'lmagan masofada joylashtirilishi shart.»"
+  },
+  {
+   "q": "Ekranning ko'z uchun optimal masofasi qaysi oraliqda belgilangan?",
+   "c": "600-700 mm oralig'ida",
+   "w": [
+    "500-550 mm oralig'ida",
+    "520-760 mm oralig'ida",
+    "400-500 mm oralig'ida"
+   ],
+   "x": "«Ekranning ko'z uchun optimal masofasi 600-700 mm oralig'ida belgilangan.»"
+  },
+  {
+   "q": "Ko'z yaqinga qaraganda ko'rish charchog'iga olib keluvchi qanday jarayon yuz beradi?",
+   "c": "Ciliar mushak qisqaradi va gavhar qavariqligi oshadi",
+   "w": [
+    "Ciliar mushak bo'shashadi va gavhar qavariqligi kamayadi",
+    "Bo'yin mushaklari bo'shashadi va ekran balandligi oshadi",
+    "Ciliar mushak tinch holatda qoladi va gavhar xiralashadi"
+   ],
+   "x": "«Ko'z yaqinga qaraganda ciliar mushak qisqaradi va gavhar qavariqligi oshadi.»"
+  },
+  {
+   "q": "Mayda shriftda ishlaganda ko'rish masofasini o'zgartirmaslik uchun nima qilinadi?",
+   "c": "Ekrandagi belgilar kattalashtiriladi",
+   "w": [
+    "Ekran ko'zga yaqinroq qo'yiladi",
+    "Yoritilganlik kamaytirilib, ekran sozlanadi",
+    "Stol yuzasi pasaytirilib, mahkamlanadi"
+   ],
+   "x": "«mayda shriftda ishlaganda foydalanuvchi ekranga intilmasligi uchun belgilar kattalashtiriladi»"
+  },
+  {
+   "q": "Foydalanuvchining bitta ish joyiga kamida qancha maydon va hajm to'g'ri kelishi kerak?",
+   "c": "6,0 m2 maydon va 20,0 m3 hajm",
+   "w": [
+    "4,0 m2 maydon va 12,0 m3 hajm",
+    "5,0 m2 maydon va 30,0 m3 hajm",
+    "3,0 m2 maydon va 15,0 m3 hajm"
+   ],
+   "x": "«Foydalanuvchining bitta ish joyiga kamida 6,0 m2 maydon va kamida 20,0 m3 hajm to'g'ri kelishi kerak.»"
+  },
+  {
+   "q": "Kompyuterdagi ishlar ko'rish ishining III razryadiga kiradi; umumiy sun'iy yoritishda qancha yoritilganlik ta'minlanadi?",
+   "c": "200-500 lk",
+   "w": [
+    "400-2000 lk",
+    "500-760 lk",
+    "600-700 lk"
+   ],
+   "x": "«Sun'iy yoritishda umumiy tizim bilan 200-500 lk, birlashtirilgan tizim bilan 400-2000 lk yoritilganlik ta'minlanadi»"
+  },
+  {
+   "q": "Videomonitor sirtidan 50 sm masofada 5 Gts-2 kGts diapazonida elektr maydon kuchlanganligi qaysi qiymatdan oshmasligi kerak?",
+   "c": "25 V/m kuchlanganlikdan",
+   "w": [
+    "2,5 V/m kuchlanganlikdan",
+    "5 V/m kuchlanganlikdan",
+    "50 V/m kuchlanganlikdan"
+   ],
+   "x": "«Videomonitor sirtidan 50 sm masofada elektr maydon kuchlanganligi 5 Gts-2 kGts diapazonida 25 V/m dan, 2-400 kGts diapazonida 2,5 V/m dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Kompyuterda ish boshlanganidan 2 soat o'tgach qanday tartibli tanaffus beriladi?",
+   "c": "15 daqiqalik tanaffus",
+   "w": [
+    "5 daqiqalik tanaffus",
+    "30 daqiqalik tanaffus",
+    "60 daqiqalik tanaffus"
+   ],
+   "x": "«Ish boshlanganidan 2 soat o'tgach 15 daqiqalik tartibli tanaffus beriladi»"
+  },
+  {
+   "q": "X-XI sinf o'quvchilari uchun kompyuterda uzluksiz ish davomiyligi qancha bilan chegaralanadi?",
+   "c": "20 daqiqa",
+   "w": [
+    "10 daqiqa",
+    "15 daqiqa",
+    "35 daqiqa"
+   ],
+   "x": "«I-IV sinflarda uzluksiz ish 10 daqiqa, V-IX sinflarda 15 daqiqa, X-XI sinflarda 20 daqiqa bilan chegaralanadi.»"
+  },
+  {
+   "q": "Kompyuter bilan ishlovchilarning davriy tibbiy ko'rigi qanday tartibda o'tkaziladi?",
+   "c": "Yiliga bir marta terapevt, nevropatolog, okulist ishtirokida",
+   "w": [
+    "Ikki yilda bir marta terapevt va okulist ko'rigi ishtirokida",
+    "Yiliga ikki marta faqat nevropatolog ishtirokida",
+    "Ishga kirishda bir marta faqat okulist ishtirokida"
+   ],
+   "x": "«so'ng yiliga bir marta terapevt, nevropatolog va okulist ishtirokidagi davriy ko'rikdan o'tadi»"
+  },
+  {
+   "q": "Sovuq davrda kompyuter xonasida havo harorati va nisbiy namlikning optimal qiymatlari qaysi?",
+   "c": "21-24 °C harorat va 40-60 foiz namlik",
+   "w": [
+    "24-27 °C harorat va 40-60 foiz namlik",
+    "17-19 °C harorat va 60-70 foiz namlik",
+    "21-24 °C harorat va 20-30 foiz namlik"
+   ],
+   "x": "«Sovuq davrda harorat 21-24 °C, nisbiy namlik 40-60 foiz, havo harakati 0,1-0,2 m/s»"
+  }
+ ],
+ "068": [
+  {
+   "q": "Qaysi qiymatdan kichik havo harakati tezligi past tezlik hisoblanadi?",
+   "c": "0,3 m/s dan kam",
+   "w": [
+    "1,0 m/s dan kam",
+    "0,5 m/s dan kam",
+    "5,0 m/s dan kam"
+   ],
+   "x": "«Havo harakatining 0,3 m/s dan kam tezliklari, ayniqsa xonada turli yo'nalishdagi oqimlar mavjud bo'lganda, past tezlik hisoblanadi.»"
+  },
+  {
+   "q": "Past tezlikdagi oqimlarni o'lchashda qaysi asboblar qo'llanadi?",
+   "c": "Elektroanemometr va silindrsimon yoki sharsimon katatermometrlar",
+   "w": [
+    "Parrakli anemometr va silindrsimon yoki kosachali anemometrlar",
+    "Kosachali anemometr va o'rtacha sovituvchi ta'sirli asboblar",
+    "Aylanuvchi rotorli anemometr va sekundomerli hisoblagichlar"
+   ],
+   "x": "«Past tezliklarni o'lchash uchun elektroanemometrlar hamda silindrsimon yoki sharsimon katatermometrlar qo'llanadi.»"
+  },
+  {
+   "q": "Elektroanemometrning ishlash tamoyili nimaga asoslangan?",
+   "c": "Qizdirilgan datchikning havo oqimi ta'sirida sovishiga",
+   "w": [
+    "Parrak rotorining havo oqimi ta'sirida aylanish soniga",
+    "Spirt ustunining shkala belgilari orasida tushishiga",
+    "Havo oqimi ta'sirida rotorli qismlarning aylanishiga"
+   ],
+   "x": "«Elektroanemometr havo oqimi ta'sirida qizdirilgan datchikning sovishiga asoslangan elektr o'lchash asbobidir.»"
+  },
+  {
+   "q": "Termoanemometr EA-2M tezlik bo'yicha qaysi oraliqda o'lchaydi?",
+   "c": "0,003 dan 5 m/s gacha",
+   "w": [
+    "1 dan 10 m/s gacha",
+    "1 dan 30 m/s gacha",
+    "0,5 dan 60 m/s gacha"
+   ],
+   "x": "«Qurilish xavfsizligi qoidalarida termoanemometrning tezlik bo'yicha o'lchash oralig'i 0,003 dan 5 m/s gacha belgilangan.»"
+  },
+  {
+   "q": "Katatermometr havoning juda kichik harakat tezligini qanday kattalik orqali baholashga imkon beradi?",
+   "c": "Havoning sovituvchi qobiliyatini aniqlash orqali",
+   "w": [
+    "Havoning nisbiy namligini bevosita o'qish orqali",
+    "Datchikning elektr qarshiligini o'lchash orqali",
+    "Parrakning aylanish sonini hisoblash orqali"
+   ],
+   "x": "«Katatermometr havoning sovituvchi qobiliyatini aniqlaydi va shu orqali havoning juda kichik harakat tezligi baholanadi»"
+  },
+  {
+   "q": "Ishdan oldin katatermometr qanday tayyorlanadi?",
+   "c": "Sharchasi qaynoq suvga tushirilib, spirt yuqori idishga ko'tariladi",
+   "w": [
+    "Sharchasi quruq artilib, spirt pastki idishga tushiriladi",
+    "Sharchasi o'lchash nuqtasida shtativga osilib, spirt sovitiladi",
+    "Sharchasi qaynoq suvdan himoyalanib, spirt idishda saqlanadi"
+   ],
+   "x": "«Ishdan oldin katatermometr sharchasi qaynoq suvga tushiriladi va yuqoridagi bo'sh idishda spirt yarmigacha ko'tarilgunicha ushlab turiladi.»"
+  },
+  {
+   "q": "Katatermometrda sovish vaqti shkalaning qaysi belgilari orasida sekundomer bilan o'lchanadi?",
+   "c": "38 dan 35 gacha",
+   "w": [
+    "40 dan 30 gacha",
+    "36 dan 33 gacha",
+    "45 dan 38 gacha"
+   ],
+   "x": "«shkaladagi 38 dan 35 gacha bo'lgan belgilar orasida o'tgan vaqt sekundomer bilan o'lchanadi.»"
+  },
+  {
+   "q": "Havoning sovitish qobiliyati H = F : a formulasida a nimani bildiradi?",
+   "c": "Spirtning tushish vaqtini",
+   "w": [
+    "Asbob omilining qiymatini",
+    "Xona havosi haroratini",
+    "Havo oqimining tezligini"
+   ],
+   "x": "«bunda F asbob omili, a esa spirtning tushish vaqti»"
+  },
+  {
+   "q": "Tezlikni hisoblash formulasidagi Q qanday aniqlanadi?",
+   "c": "36,5 °C bilan xona havosi harorati orasidagi farq",
+   "w": [
+    "38 °C bilan 35 °C shkala belgilari orasidagi farq",
+    "Quruq va nam termometr ko'rsatkichlari orasidagi farq",
+    "Asbob omili bilan spirt tushish vaqti orasidagi nisbat"
+   ],
+   "x": "«bunda Q katatermometrning o'rtacha harorati 36,5 °C bilan xona havosi harorati orasidagi farq»"
+  },
+  {
+   "q": "Tezligi 0 dan 0,5 m/s gacha oraliqda o'lchash asbobining ruxsat etilgan xatoligi qancha?",
+   "c": "±0,05 m/s xatolik",
+   "w": [
+    "±0,1 m/s xatolik",
+    "±0,2 m/s xatolik",
+    "±0,5 m/s xatolik"
+   ],
+   "x": "«ruxsat etilgan xatoligi 0 dan 0,5 m/s gacha oraliqda ±0,05 m/s, 0,5 m/s dan yuqori tezliklarda ±0,1 m/s dan oshmasligi kerak»"
+  },
+  {
+   "q": "Maydoni 100 m2 gacha bo'lgan xonada havo harakati tezligi kamida nechta nuqtada o'lchanadi?",
+   "c": "Kamida 4 nuqtada",
+   "w": [
+    "Kamida 2 nuqtada",
+    "Kamida 8 nuqtada",
+    "Kamida 12 nuqtada"
+   ],
+   "x": "«Havo harakati tezligi maydoni 100 m2 gacha bo'lgan xonada kamida 4 nuqtada»"
+  }
+ ],
+ "069": [
+  {
+   "q": "Kosachali va parrakli anemometrlardan qaysi tezliklarni o'lchash uchun foydalanish mumkin?",
+   "c": "1 m/s dan yuqori",
+   "w": [
+    "0,1 m/s dan past",
+    "0,3 m/s dan past",
+    "0,003 m/s dan past"
+   ],
+   "x": "«Havoning harakat tezligi 1 m/s dan yuqori bo'lganda uni o'lchash uchun kosachali va parrakli anemometrlardan foydalanish mumkin.»"
+  },
+  {
+   "q": "Rotatsion anemometr juda kuchsiz oqimlarni nima sababdan sezmaydi?",
+   "c": "Rotorning inersiyaga ega bo'lishi",
+   "w": [
+    "Parrakning kanalda joylashtirilishi",
+    "Sanagichning elektr manbasisiz o'qilishi",
+    "Kosachaning vertikal o'qqa o'rnatilishi"
+   ],
+   "x": "«Biroq rotor inersiyaga ega bo'lgani uchun juda kuchsiz oqimlarni sezmaydi»"
+  },
+  {
+   "q": "Parrakli anemometrning o'lchash oralig'i qaysi?",
+   "c": "1 dan 10 m/s gacha",
+   "w": [
+    "1 dan 30 m/s gacha",
+    "0 dan 5 m/s gacha",
+    "0,003 dan 5 m/s gacha"
+   ],
+   "x": "«Qurilish xavfsizligi qoidalarida parrakli anemometrning o'lchash oralig'i 1 dan 10 m/s gacha ko'rsatilgan»"
+  },
+  {
+   "q": "Parrakli anemometr oqimga to'g'ri yo'naltirilmasa, natija qanday bo'ladi?",
+   "c": "Tezlik kam ko'rsatiladi",
+   "w": [
+    "Tezlik ko'p ko'rsatiladi",
+    "Harorat kam ko'rsatiladi",
+    "Harorat ko'p ko'rsatiladi"
+   ],
+   "x": "«Parrakli anemometrni oqimga to'g'ri yo'naltirmasa, tezlik kam ko'rsatiladi.»"
+  },
+  {
+   "q": "Kosachali anemometr rotorining qanday tuzilishi uni oqim yo'nalishiga bog'liqsiz aylantiradi?",
+   "c": "Vertikal o'qqa o'rnatilgan yarim sharsimon kosachalar",
+   "w": [
+    "Oqim bo'ylab joylashtiriladigan bir necha qanotli parrak",
+    "Oqimga parallel o'rnatiladigan bir necha qanotli parrak",
+    "Oqim yo'nalishiga to'g'ri yo'naltiriladigan asbob o'qi"
+   ],
+   "x": "«Kosachali anemometrda rotor vertikal o'qqa o'rnatilgan yarim sharsimon kosachalardan iborat bo'lib, u oqim yo'nalishidan qat'i nazar aylanadi.»"
+  },
+  {
+   "q": "Anemometr bilan o'lchashda hisoblagich va sekundomer qachon ishga tushiriladi?",
+   "c": "Parrak yoki kosacha to'liq aylana boshlagach bir vaqtda",
+   "w": [
+    "Asbob o'rnatilishidan oldin, parrak hali aylana boshlamaganda",
+    "Parrak to'liq aylana boshlashidan oldin, asbob o'rnatilayotganda",
+    "Uch-besh daqiqadan keyin, yangi ko'rsatkich yozib olinganda"
+   ],
+   "x": "«parrak yoki kosacha to'liq aylana boshlagach, hisoblagich va sekundomer bir vaqtda ishga tushiriladi»"
+  },
+  {
+   "q": "Hisoblagich ko'rsatkichlari farqidan soniyadagi aylanishlar soni qanday topiladi?",
+   "c": "Farqni o'lchash vaqtiga, ya'ni soniyalarga bo'lib",
+   "w": [
+    "Farq o'lchash vaqtiga, ya'ni soniyalarga ko'paytiriladi",
+    "O'lchash vaqtini ikkala ko'rsatkich farqiga bo'lib",
+    "Ikkala ko'rsatkichni o'lchash vaqtiga, ya'ni soniyalarga bo'lib"
+   ],
+   "x": "«Ikkala ko'rsatkich orasidagi farq o'lchash vaqtiga, ya'ni soniyalarga bo'linadi va soniyadagi aylanishlar soni topiladi.»"
+  },
+  {
+   "q": "Anemometrda tezlik soniyadagi aylanishlar soniga qarab nimadan aniqlanadi?",
+   "c": "Asbob bilan birga berilgan grafikdan",
+   "w": [
+    "Kanal kesimidagi havo sarfidan",
+    "Loyihaviy ko'rsatkich qiymatidan",
+    "Xona maydoniga mos nuqtalar sonidan"
+   ],
+   "x": "«Tezlik asbob bilan birga berilgan grafik bo'yicha shu aylanishlar soniga qarab aniqlanadi»"
+  },
+  {
+   "q": "Maydoni 101-400 m2 bo'lgan xonada tezlikni o'lchash uchun kamida nechta nuqta olinadi?",
+   "c": "Kamida 8 ta",
+   "w": [
+    "Kamida 4 ta",
+    "Kamida 6 ta",
+    "Kamida 10 ta"
+   ],
+   "x": "«101-400 m2 xonada kamida 8 ta nuqta olinadi»"
+  },
+  {
+   "q": "Ventilyatsiya kanali kesimida tezlik nima sababli bir nechta nuqtada o'lchanadi?",
+   "c": "Tezlikning kesimda notekis taqsimlanishi",
+   "w": [
+    "Rotor inersiyasining kesimda yo'qolishi",
+    "Asbob kalibrlash muddatining o'tishi",
+    "Havo sarfining kesimda bir xil bo'lishi"
+   ],
+   "x": "«Kanal kesimida tezlik notekis taqsimlanadi, shu sababli bir nechta nuqtada o'lchash o'tkaziladi va o'rtacha qiymat hisoblanadi.»"
+  },
+  {
+   "q": "Aspiratsion psixrometr mikroiqlimni birgalikda o'lchashda nimalarni aniqlash uchun ishlatiladi?",
+   "c": "Havoning harorati va nisbiy namligini",
+   "w": [
+    "Issiqlik nurlanishining qiymatini",
+    "Havo oqimining yo'nalishi va tezligini",
+    "Kanal kesimi va havo sarfi miqdorini"
+   ],
+   "x": "«Havoning harorati va nisbiy namligi aspiratsion psixrometr kabi psixrometrik asboblar bilan, issiqlik nurlanishi esa aktinometr va elektrotermometr kabi asboblar bilan o'lchanadi»"
+  }
+ ],
+ "070": [
+  {
+   "q": "Ultrabinafsha nurlanish to'lqin uzunligi qaysi oraliqda bo'ladi?",
+   "c": "200 dan 400 nm gacha",
+   "w": [
+    "100 dan 200 nm gacha",
+    "400 dan 760 nm gacha",
+    "280 dan 315 nm gacha"
+   ],
+   "x": "«Ultrabinafsha nurlari to'lqin uzunligi 200 dan 400 nm gacha bo'lgan elektromagnit nurlanishdir.»"
+  },
+  {
+   "q": "Qisqa to'lqinli UB-C sohasining to'lqin uzunligi qancha?",
+   "c": "200-280 nm",
+   "w": [
+    "280-315 nm",
+    "315-400 nm",
+    "200-400 nm"
+   ],
+   "x": "«UB-C esa qisqa to'lqinli nurlar bo'lib, 200-280 nm ni tashkil etadi.»"
+  },
+  {
+   "q": "Ultrabinafsha nurlari ta'sirida ko'zda qaysi kasallik rivojlanadi?",
+   "c": "O'tkir keratokonyunktivit, ya'ni elektrooftalmiya",
+   "w": [
+    "Terida xavfli o'smalar, ya'ni kasbiy saraton",
+    "D vitamini yetishmovchiligi, ya'ni gipovitaminoz",
+    "Ko'z gavharining xiralashishi, ya'ni katarakta"
+   ],
+   "x": "«Ultrabinafsha nurlari ta'sirida ko'zda o'tkir keratokonyunktivit, ya'ni elektrooftalmiya rivojlanadi.»"
+  },
+  {
+   "q": "Ishlab chiqarishda elektrooftalmiya asosan qaysi ishlar bilan bog'liq?",
+   "c": "Gazli va elektr yoyi bilan payvandlash ishlari",
+   "w": [
+    "Yer osti va derazasiz joylardagi ishlab chiqarish ishlari",
+    "Bakteriologik laboratoriyalardagi nurlantirish ishlari",
+    "Fotariylarda xodimlar kiyimlari saqlanadigan ishlar"
+   ],
+   "x": "«gazli hamda elektr yoyi bilan payvandlash ishlari bilan bog'liq»"
+  },
+  {
+   "q": "Elektrooftalmiyada ko'zning qaysi qismlari yallig'lanadi?",
+   "c": "Shox parda va konyunktiva",
+   "w": [
+    "Ko'z gavhari va terining ochiq sohalari",
+    "Teri, yuz va qo'llarning ochiq sohalari",
+    "Ko'z gavhari va ko'rish organlari"
+   ],
+   "x": "«Kasallik shox parda va konyunktivaning yallig'lanishi bilan namoyon bo'ladi»"
+  },
+  {
+   "q": "Katarakta deganda nima tushuniladi?",
+   "c": "Ko'z gavharining xiralashishi",
+   "w": [
+    "Konyunktivaning o'tkir yallig'lanishi",
+    "Teri zararlanishi va o'smalar",
+    "Shox pardaning o'tkir yallig'lanishi"
+   ],
+   "x": "«Katarakta, ya'ni ko'z gavharining xiralashishi»"
+  },
+  {
+   "q": "Ruxsat etilgan intensivlik terida qaysi ko'rsatkichga qarab belgilanadi?",
+   "c": "Terining himoyalanmagan sathi maydoniga",
+   "w": [
+    "Ish joyining yer sathidan balandligiga",
+    "Ishchilarning katta guruhi soniga",
+    "Ish joyining tabiiy yoritilganligiga"
+   ],
+   "x": "«Shu sababli ruxsat etilgan intensivlik terining himoyalanmagan sathi maydoniga qarab belgilanadi.»"
+  },
+  {
+   "q": "Inson terisida ultrabinafsha nurlar ta'sirida qaysi vitamin sintezlanadi?",
+   "c": "D vitamini",
+   "w": [
+    "A vitamini",
+    "C vitamini",
+    "B vitamini"
+   ],
+   "x": "«D vitamini inson terisida ultrabinafsha nurlar ta'sirida sintezlanadi»"
+  },
+  {
+   "q": "Smenada 5 daqiqadan ortiq nurlantirishda UB-C sohasi uchun qanday talab qo'yiladi?",
+   "c": "Nurlanishga yo'l qo'yilmaydi",
+   "w": [
+    "Intensivlik 1 Vt/m2 gacha ruxsat etiladi",
+    "Intensivlik 0,01 Vt/m2 gacha belgilanadi",
+    "Ta'sir to'rt soatgacha ruxsat etiladi"
+   ],
+   "x": "«UB-C sohasida esa nurlanishga yo'l qo'yilmaydi»"
+  },
+  {
+   "q": "Doimiy ish joylarida nurlanish intensivligi kamida qanchalik tez-tez nazorat qilinadi?",
+   "c": "Yilda kamida bir marta",
+   "w": [
+    "Har smenada bir marta",
+    "Besh yilda bir marta",
+    "Ikki yilda bir marta"
+   ],
+   "x": "«Doimiy va doimiy bo'lmagan ish joylarida nurlanish intensivligi yilda kamida bir marta»"
+  },
+  {
+   "q": "Ultrabinafsha nurlanishni o'lchash ish joyida qaysi balandliklarda bajariladi?",
+   "c": "Yer sathidan 0,5, 1,0 va 1,5 metr balandlikda",
+   "w": [
+    "Yer sathidan 0,1, 1,0 va 1,7 metr balandlikda",
+    "Yer sathidan 0,2, 0,8 va 2,0 metr balandlikda",
+    "Faqat yer sathidan 2,5 metr balandlikda"
+   ],
+   "x": "«Ultrabinafsha o'lchash ish joyining yer sathidan 0,5, 1,0 va 1,5 metr balandligida»"
+  }
+ ]
+}
