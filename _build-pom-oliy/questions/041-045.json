@@ -1,0 +1,562 @@
+{
+ "041": [
+  {
+   "q": "Fosfororganik birikmalarning zaharli ta'siri nimaga asoslangan?",
+   "c": "Xolinesteraza fermentini bloklashga",
+   "w": [
+    "Atsetilxolinning ortiqcha miqdorini kamaytirishga",
+    "Xolinoblokator ta'sir ko'rsatishga",
+    "Ko'z shilliq qavatini zararlashga"
+   ],
+   "x": "«Ularning zaharli ta'siri xolinesteraza fermentini bloklashga asoslangan.»"
+  },
+  {
+   "q": "Quyidagi belgilar majmuasidan qaysi biri muskarinsimon ta'sirga xos?",
+   "c": "Qorachiq torayishi, bronxospazm va bradikardiya",
+   "w": [
+    "Mushaklar fibrillyar tortishishi va taxikardiya",
+    "Es-hushning yo'qolishi, talvasa va o'pka shishi",
+    "Bosh aylanishi, uyquchanlik va umumiy holsizlik"
+   ],
+   "x": "«Muskarinsimon ta'sir ko'z qorachig'ining torayishi, bronxospazm, ichak harakatining kuchayishi va bradikardiya bilan namoyon bo'ladi.»"
+  },
+  {
+   "q": "Zaharlanish belgilari paydo bo'lganda zararlangan kishiga nisbatan birinchi navbatda qanday tashkiliy chora ko'riladi?",
+   "c": "Uni ish xonasidan darhol olib chiqish",
+   "w": [
+    "Unga ish joyida tuzli surgi berish",
+    "Uni tibbiy yordam kelguncha ish xonasida qoldirish",
+    "Uni ish xonasida yotqizib, tinchligini ta'minlash"
+   ],
+   "x": "«Zaharlanish belgilari paydo bo'lganda zararlangan kishi ish xonasidan darhol olib chiqiladi.»"
+  },
+  {
+   "q": "Ifloslangan kiyim echilgandan keyin bemorning og'zi nima bilan chayqatiladi?",
+   "c": "Qaynatilgan suv yoki 2 foizli soda eritmasi",
+   "w": [
+    "Nashatir spirti yoki 5 foizli xloramin eritmasi",
+    "30 foizli albutsid yoki novokain eritmasi",
+    "Kanakunjut moyi yoki tuzli surgi eritmasi"
+   ],
+   "x": "«og'iz qaynatilgan suv yoki 2 foizli soda eritmasi bilan chayqatiladi»"
+  },
+  {
+   "q": "Quyuq emulsiya teriga tushganda uni olib tashlashning to'g'ri usuli qaysi?",
+   "c": "Paxta tamponi bilan ishqalamay olib tashlash",
+   "w": [
+    "Latta bilan kuchli ishqalab olib tashlash",
+    "Teri ustida bir necha daqiqa qoldirish",
+    "Teri nashatir spirti bilan ishqalab artish"
+   ],
+   "x": "«uni paxta tamponi yoki latta bilan ishqalamasdan ehtiyotkorlik bilan olib tashlanadi»"
+  },
+  {
+   "q": "Preparat ko'zga tushganda ko'zni yuvish uchun qaysi eritma afzal hisoblanadi?",
+   "c": "2 foizli ichimlik sodasi eritmasi",
+   "w": [
+    "30 foizli albutsid eritmasi",
+    "5 foizli xloramin eritmasi",
+    "0,1 foizli atropin sulfati eritmasi"
+   ],
+   "x": "«ko'z darhol oqar suv oqimi bilan, yaxshisi 2 foizli ichimlik sodasi eritmasi bilan bir necha daqiqa davomida yuviladi»"
+  },
+  {
+   "q": "Oshqozonga preparat tushgan bemorga nima uchun kanakunjut moyi berilmaydi?",
+   "c": "Yog'da eruvchi zaharlarning so'rilishi kuchayadi",
+   "w": [
+    "Yog'da eruvchi zaharlar ichakdan yuvilib ketadi",
+    "Xolinesteraza reaktivatorlarining ta'siri susayadi",
+    "Ko'z qorachig'ining torayishi yanada kuchayadi"
+   ],
+   "x": "«Kanakunjut moyini berish mumkin emas, chunki yog'da eruvchi zaharli birikmalarning so'rilishi kuchayadi.»"
+  },
+  {
+   "q": "Og'ir zaharlanishda 0,1 foizli atropin sulfati eritmasi qaysi miqdorda va qanday yo'l bilan yuboriladi?",
+   "c": "3-5 ml mushak ichiga",
+   "w": [
+    "1-2 ml mushak ichiga",
+    "3-5 ml qovoq ostiga",
+    "1-2 ml qovoq ostiga"
+   ],
+   "x": "«0,1 foizli atropin sulfati eritmasi mushak ichiga yuboriladi: yengil holatda 1-2 ml, og'ir zaharlanishda 3-5 ml»"
+  },
+  {
+   "q": "Besalol, bekarbon va belalgin fosfororganik zaharlanishda qanday ta'siri tufayli qo'llanadi?",
+   "c": "Xolinoblokator ta'siri bilan muskarinsimon belgilarni kamaytiradi",
+   "w": [
+    "Reaktivator ta'siri bilan xolinesteraza fermentini to'liq tiklaydi",
+    "Surgi ta'siri bilan zaharning ichakdan chiqishini tezlashtiradi",
+    "Adsorbent ta'siri bilan oshqozondagi zaharli moddani bog'laydi"
+   ],
+   "x": "«Bu preparatlar xolinoblokator ta'sirga ega bo'lib, muskarinsimon belgilarni kamaytiradi.»"
+  },
+  {
+   "q": "Zaharlangan bemorda o'pka shishi rivojlansa, qanday yordam ko'rsatiladi?",
+   "c": "O'tqazib, kislorod va yurak preparatlarini qo'llash",
+   "w": [
+    "Yotqizib, bir necha stakan iliq suv ichirish",
+    "O'tqazib, kanakunjut moyi va tuzli surgi berish",
+    "Yotqizib, qovoq ostiga albutsid eritmasini tomizish"
+   ],
+   "x": "«O'pka shishi rivojlansa, bemor o'tqaziladi, kislorod va yurak preparatlari qo'llanadi»"
+  },
+  {
+   "q": "Fosfororganik zaharlanish tashxisini tasdiqlashda qaysi laboratoriya ko'rsatkichi hal qiluvchi ahamiyatga ega?",
+   "c": "Xolinesteraza faolligining pasayish darajasi",
+   "w": [
+    "Atsetilxolinning ortiqcha to'planish darajasi",
+    "Qon bosimining pasayish darajasi",
+    "Ko'z qorachig'ining torayish darajasi"
+   ],
+   "x": "«Xolinesteraza faolligining pasayish darajasi laboratoriyada aniqlanadi va tashxisni tasdiqlashda hal qiluvchi ahamiyatga ega»"
+  }
+ ],
+ "042": [
+  {
+   "q": "Vaqtincha mehnat qobiliyatini yo'qotish bilan kasallanishni chuqur tahlil qilishda asosiy hisobga olish hujjati qaysi?",
+   "c": "Ishchining vaqtincha mehnatga qobiliyatsizlik kartasi",
+   "w": [
+    "Butun korxonaning rasmiy 16-VN hisobot shakli",
+    "Xodimlar bo'limining ishga kelib-ketish ro'yxati",
+    "Ishlab chiqarish omillarining umumiy yig'ma hisoboti"
+   ],
+   "x": "«Chuqur tahlilda barcha kasalliklar to'g'risidagi ma'lumot ishchining vaqtincha mehnatga qobiliyatsizlik kartasiga kiritiladi.»"
+  },
+  {
+   "q": "Mehnat gigiyenasi shifokori kasallanishni o'rganishda qaysi uch manbadan foydalanadi?",
+   "c": "Murojaat sabablari, tibbiy ko'riklar natijalari va o'lim sabablari",
+   "w": [
+    "Murojaat sabablari, tabel raqamlari va mehnatning og'irligi",
+    "Tibbiy ko'riklar natijalari, irsiyat va oilaviy-maishiy sharoit",
+    "O'lim sabablari, sex ro'yxati va ishga qadar salomatlik holati"
+   ],
+   "x": "«tibbiy yordamga murojaat sabablari, tibbiy ko'riklar natijalari va o'lim sabablari»"
+  },
+  {
+   "q": "Rasmiy 16-VN hisobot shaklining sabablarni aniqlash uchun asosiy kamchiligi nimada?",
+   "c": "Ko'plab kasalliklar «boshqa kasalliklar» guruhiga kiritiladi",
+   "w": [
+    "Yo'qotilgan kunlar sonining mutlaq ko'rsatkichlari berilmaydi",
+    "Korxonalarni o'zaro taqqoslash imkoniyati mutlaqo bo'lmaydi",
+    "Butun korxona bo'yicha kasallanish dinamikasi ko'rinmaydi"
+   ],
+   "x": "«barcha nozologik shakllar hisobga olinmay, ko'plab kasalliklar»"
+  },
+  {
+   "q": "Kasallanish tahliliga kiritiladigan «yil bo'yi ishlagan» kontingent qanday aniqlanadi?",
+   "c": "1 yanvardan 31 dekabrgacha uzluksiz ishlaganlar",
+   "w": [
+    "Yil davomida kamida bir marta kasallanganlar",
+    "Ishga yangi kirgan yoki ishdan ketgan shaxslar",
+    "Uch yildan besh yilgacha stajga ega bo'lganlar"
+   ],
+   "x": "«Kasallanish tahliliga 1 yanvardan 31 dekabrgacha uzluksiz ishlagan shaxslar kiritiladi.»"
+  },
+  {
+   "q": "Faqat yil bo'yi ishlaganlarni tanlash tahlilda nimani bartaraf qiladi?",
+   "c": "Ishchilarning ishga kelib-ketishi dinamikasini",
+   "w": [
+    "Ishchilarning jins va yosh bo'yicha farqlarini",
+    "Sexlardagi zararli omillarning turli darajasini",
+    "Kasalliklarni sinflar bo'yicha ajratish zarurligini"
+   ],
+   "x": "«Shunday tanlov ishchilarning ishga kelib-ketishi dinamikasini bartaraf qiladi»"
+  },
+  {
+   "q": "Vaqtincha mehnat qobiliyatini yo'qotish bilan kasallanish ko'rsatkichlari qanday hisoblash birligida ifodalanadi?",
+   "c": "100 ishchiga nisbatan",
+   "w": [
+    "Har bir sexga nisbatan",
+    "Har bir kasbga nisbatan",
+    "Butun korxonaga nisbatan"
+   ],
+   "x": "«Vaqtincha mehnat qobiliyatini yo'qotish bilan kasallanish ko'rsatkichlari 100 ishchiga hisoblanadi»"
+  },
+  {
+   "q": "Kasallanish darajasini aks ettiruvchi eng ma'lumotli ko'rsatkichlar qaysilar?",
+   "c": "Kasallangan shaxslar va holatlar chastotasi",
+   "w": [
+    "Bir holatning o'rtacha davomiyligi va shifri",
+    "Varaqani bergan muassasa va ozod etilgan sana",
+    "Kasalliklarning mutlaq soni va tabel raqami"
+   ],
+   "x": "«Eng ma'lumotli ko'rsatkichlar kasallangan shaxslar va holatlar chastotasi hisoblanadi»"
+  },
+  {
+   "q": "Kasbiy sharoitlar ta'sirini to'liq aniqlash uchun necha yillik kasallanishni tahlil qilish ma'qul?",
+   "c": "Uch yildan besh yilgacha",
+   "w": [
+    "Bir chorakdan bir yilgacha",
+    "Yigirma yilgacha bo'lgan davr",
+    "Bir oydan bir yilgacha"
+   ],
+   "x": "«Kasbiy sharoitlar ta'sirini to'liq aniqlash uchun uch yildan besh yilgacha bo'lgan kasallanishni tahlil qilish ma'qul.»"
+  },
+  {
+   "q": "Asosiy guruh bilan taqqoslanadigan nazorat guruhiga qanday talab qo'yiladi?",
+   "c": "Unda zararli omil bo'lmasligi kerak",
+   "w": [
+    "Unda mehnat staji bir xil bo'lmasligi kerak",
+    "Unda kasallik holatlari bo'lmasligi kerak",
+    "Unda omilning intensivligi yuqori bo'lishi kerak"
+   ],
+   "x": "«Isbotlilik maqsadida asosiy va nazorat guruhlari taqqoslanadi: nazorat guruhida zararli omil bo'lmaydi.»"
+  },
+  {
+   "q": "Styudent mezoni bo'yicha kasallanish ko'rsatkichlari farqi qachon ishonchli hisoblanadi?",
+   "c": "t qiymati ikkidan katta bo'lganda",
+   "w": [
+    "t qiymati ikkidan kichik bo'lganda",
+    "t qiymati ehtimollik 50 foizdan oshganda",
+    "t qiymati 95 dan katta bo'lganda"
+   ],
+   "x": "«farq ishonchli hisoblanishi uchun t qiymati ikkidan katta bo'lishi»"
+  },
+  {
+   "q": "Muayyan omilning kasallanishga ta'siri ulushini miqdoriy aniqlash uchun qaysi usullar qo'llanadi?",
+   "c": "Xi-kvadrat va dispersion tahlil",
+   "w": [
+    "Standartlashtirilgan ko'rsatkichni hisoblash",
+    "Ekstensiv ko'rsatkichni hisoblash",
+    "Profilaktik ko'rik va dispanserizatsiya"
+   ],
+   "x": "«jumladan xi-kvadrat va dispersion tahlil qo'llanadi»"
+  }
+ ],
+ "043": [
+  {
+   "q": "Infraqizil nur ta'sirida ko'zda rivojlanadigan asosiy kasbiy kasallik qaysi?",
+   "c": "Katarakta, ya'ni gavharning xiralashishi",
+   "w": [
+    "Elektrooftalmiya, ya'ni keratokonyunktivit",
+    "Issiq urishi, ya'ni umumiy qizib ketish",
+    "Ko'rish o'tkirligining vaqtincha ortishi"
+   ],
+   "x": "«Infraqizil nurlar ta'sirida ko'zda asosiy kasbiy kasallik katarakta, ya'ni ko'z gavharining xiralashishidir.»"
+  },
+  {
+   "q": "Infraqizil nurlanishning to'lqin uzunligi qaysi oraliqda bo'ladi?",
+   "c": "760 nm dan 1 mm gacha",
+   "w": [
+    "100 nm dan 180 nm gacha",
+    "1 mm dan 100 mm gacha",
+    "25 nm dan 50 nm gacha"
+   ],
+   "x": "«to'lqin uzunligi 760 nm dan 1 mm gacha bo'lgan elektromagnit to'lqinlarga aytiladi»"
+  },
+  {
+   "q": "Ko'z gavharining infraqizil nurlanishdan kuchli qizishiga uning qaysi xususiyati sabab bo'ladi?",
+   "c": "Gavharning tomirsiz to'qima ekanligi",
+   "w": [
+    "Gavharning qon bilan ko'p ta'minlanishi",
+    "Gavharning teri yuzasida joylashishi",
+    "Gavhar oqsillarining nur yutmasligi"
+   ],
+   "x": "«Gavhar tomirsiz to'qima bo'lgani uchun uning qizishi kuchli bo'ladi va oqsillar tuzilishi o'zgaradi.»"
+  },
+  {
+   "q": "Infraqizil nurlanish ta'sirida gavhar loyqalanishi qaysi ko'zdan boshlanadi?",
+   "c": "Nurlanish manbaiga yaqinroq ko'zdan",
+   "w": [
+    "Nurlanish manbaidan uzoqroq ko'zdan",
+    "Ko'rish o'tkirligi pastroq bo'lgan ko'zdan",
+    "Ko'rish o'tkirligi yuqoriroq bo'lgan ko'zdan"
+   ],
+   "x": "«Gavharning loyqalanishi avval infraqizil nurlanish manbaiga yaqinroq ko'zdan boshlanadi.»"
+  },
+  {
+   "q": "Infraqizil kataraktaga xos klinik belgilar majmuasi qaysi?",
+   "c": "Ko'rishning asta pasayishi va buyumlarning tumanli ko'rinishi",
+   "w": [
+    "Payvandlashdan keyin o'tkir keratokonyunktivitning boshlanishi",
+    "Bosh og'rig'i, tomir tezlashishi va ongning chalkashishi",
+    "Sistolik bosim ortishi va diastolik bosim pasayishi"
+   ],
+   "x": "«Katarakta rivojlanganda ko'rish o'tkirligi asta-sekin pasayadi, buyumlar xira va tumanli ko'rinadi»"
+  },
+  {
+   "q": "Gazli va elektr payvandlashda ultrabinafsha nurlar ta'sirida qanday kasallik yuzaga keladi?",
+   "c": "Elektrooftalmiya kasalligi",
+   "w": [
+    "Gavharning xiralashishi",
+    "Issiq urishi holati",
+    "Terining termik ta'sirlanishi"
+   ],
+   "x": "«ultrabinafsha nurlar o'tkir keratokonyunktivit, ya'ni elektrooftalmiyaga sabab bo'ladi»"
+  },
+  {
+   "q": "Tana yuzasining 50 foiz va undan ortiq qismi nurlanganda issiqlik nurlanishi intensivligi qancha qiymatdan oshmasligi kerak?",
+   "c": "35 Vt/m2 dan oshmasligi",
+   "w": [
+    "70 Vt/m2 dan oshmasligi",
+    "100 Vt/m2 dan oshmasligi",
+    "140 Vt/m2 dan oshmasligi"
+   ],
+   "x": "«tana yuzasining 50 foiz va undan ortiq qismi nurlanganda 35 Vt/m2 dan oshmasligi kerak»"
+  },
+  {
+   "q": "Ochiq nurlanishda tana yuzasining 25 foizgacha qismi uchun chegara va majburiy talab qanday?",
+   "c": "140 Vt/m2 gacha, yuz va ko'z himoyalanadi",
+   "w": [
+    "350 Vt/m2 gacha, havo dushi o'rnatiladi",
+    "70 Vt/m2 gacha, ish vaqti qisqartiriladi",
+    "268 Vt/m2 gacha, dam olish xonasi tashkil etiladi"
+   ],
+   "x": "«25 foizgacha yuza uchun 140 Vt/m2 dan oshmasligi va yuz hamda ko'zni himoya qilish vositalaridan foydalanish talab etiladi»"
+  },
+  {
+   "q": "Ish joylarida havo dushlari nurlanish qaysi qiymatdan oshganda o'rnatiladi?",
+   "c": "Daraja 350 Vt/m2",
+   "w": [
+    "Daraja 140 Vt/m2",
+    "Daraja 268 Vt/m2",
+    "Daraja 128 Vt/m2"
+   ],
+   "x": "«Havo dushlari nurlanish 350 Vt/m2 dan oshgan ish joylarida o'rnatiladi»"
+  },
+  {
+   "q": "Nurlanish ta'sirini kamaytirishning eng samarali yo'li qaysi?",
+   "c": "Zararli omilni manbaning o'zida bartaraf etish",
+   "w": [
+    "Ishchilarga ko'proq dam olish xonalari ajratish",
+    "Ishchilarni muntazam oftalmologik ko'rikka olish",
+    "Himoya ko'zoynaklarining butunligini tekshirish"
+   ],
+   "x": "«Nurlanish ta'sirini kamaytirishning eng samarali yo'li zararli omilni manbaning o'zida bartaraf etish yoki keskin kamaytirishdir»"
+  },
+  {
+   "q": "Nurlanish ostida ishlovchilarni muntazam oftalmologik ko'rikdan o'tkazish nima uchun zarur?",
+   "c": "Katarakta sekin rivojlanadi va erta aniqlanishi kerak",
+   "w": [
+    "Katarakta qisqa ta'sirdan keyin o'tkir rivojlanadi",
+    "Ko'zoynaklar gavharning qizishini kuchaytiradi",
+    "Nurlanish darajasi ko'rik natijasida o'lchanadi"
+   ],
+   "x": "«Katarakta sekin rivojlangani uchun nurlanish ostida ishlovchilar muntazam oftalmologik ko'rikdan o'tkaziladi.»"
+  }
+ ],
+ "044": [
+  {
+   "q": "Changdagi qaysi komponent miqdori aerozolning fibrogen kuchi va xavfliligini asosan belgilaydi?",
+   "c": "Ozod kremniy dioksidi",
+   "w": [
+    "Olti valentli xrom",
+    "Uglerodli changlar",
+    "Yomon eriydigan metall changi"
+   ],
+   "x": "«Changdagi ozod kremniy dioksidi miqdori qancha yuqori bo'lsa, uning fibrogenlik xususiyati va xavfliligi shuncha katta bo'ladi»"
+  },
+  {
+   "q": "Kremniy dioksidining qaysi shakllari eng yuqori fibrogen faollikka ega?",
+   "c": "Tridimit va kristobalit",
+   "w": [
+    "Amorf kremniy dioksidi",
+    "Olmos va uglerod changi",
+    "Umumiy kremniy birikmalari"
+   ],
+   "x": "«Eng yuqori fibrogen faollikka kremniy dioksidining tetraedrli kristallangan shakllari, ya'ni tridimit va kristobalit ega»"
+  },
+  {
+   "q": "Qaysi o'lchamdagi chang zarrachalari eng patogen hisoblanadi?",
+   "c": "Diametri 5 mkm dan kichik",
+   "w": [
+    "Diametri 10 mkm dan katta",
+    "Diametri 15 mkm dan katta",
+    "Diametri 30 mkm dan katta"
+   ],
+   "x": "«Diametri 5 mkm dan kichik mayda dispersli zarrachalar eng patogen hisoblanadi»"
+  },
+  {
+   "q": "Kondensatsiya aerozollari qaysi jarayonda hosil bo'ladi?",
+   "c": "Metall bug'larining sovishida",
+   "w": [
+    "Qattiq moddalarni maydalashda",
+    "Materiallarni ortish-tushirishda",
+    "Qattiq moddalarni silliqlashda"
+   ],
+   "x": "«Kondensatsiya aerozollari esa eritish va payvandlashda metall bug'larining sovishidan paydo bo'ladi»"
+  },
+  {
+   "q": "Fibrogen changlarning yomon eruvchanligi nima uchun salbiy ahamiyatga ega?",
+   "c": "Ular o'pkada to'planib qoladi",
+   "w": [
+    "Ular nafas a'zolaridan oson chiqadi",
+    "Ularning yig'indi yuzasi kamayadi",
+    "Ular fibrogen ta'sirini yo'qotadi"
+   ],
+   "x": "«Fibrogen changlarning yomon eruvchanligi salbiy ahamiyatga ega: ular o'pkada to'planib qoladi.»"
+  },
+  {
+   "q": "Changli muhitda pnevmokoniozning sekin kechuvchi shakli necha yilda rivojlanadi?",
+   "c": "10-15 yil ichida",
+   "w": [
+    "3-5 yil ichida",
+    "1-2 yil ichida",
+    "20-30 yil ichida"
+   ],
+   "x": "«Kasallik rivojlanish tezligi turlicha: sekin kechuvchi shaklda 10-15 yil»"
+  },
+  {
+   "q": "Changda kristall kremniy dioksidi 70 foizdan ortiq bo'lsa, ruxsat etilgan konsentratsiya qanday belgilangan?",
+   "c": "Konsentratsiya 3/1 mg/m3",
+   "w": [
+    "Konsentratsiya 6/2 mg/m3",
+    "Konsentratsiya 4 mg/m3",
+    "Konsentratsiya 10/4 mg/m3"
+   ],
+   "x": "«Ish zonasi havosida kristall kremniy dioksidining ruxsat etilgan konsentratsiyasi changdagi miqdoriga qarab belgilanadi: changda 70 foizdan ortiq bo'lsa 3/1 mg/m3»"
+  },
+  {
+   "q": "Fibrogen aerozollar uchun smenadagi maksimal bir martalik konsentratsiya ta'siri qanday cheklanadi?",
+   "c": "30 daqiqadan uzun emas, 4 martadan ko'p emas",
+   "w": [
+    "15 daqiqadan uzun emas, 8 martadan ko'p emas",
+    "60 daqiqadan uzun emas, 2 martadan ko'p emas",
+    "10 daqiqadan uzun emas, 6 martadan ko'p emas"
+   ],
+   "x": "«maksimal bir martalik konsentratsiya ta'sirining davomiyligi bunday aerozollar uchun 30 daqiqadan oshmasligi va 4 martadan ko'p takrorlanmasligi kerak»"
+  },
+  {
+   "q": "Havodagi chang miqdori va dispersligi qaysi usullar bilan aniqlanadi?",
+   "c": "Miqdori tortish, dispersligi mikroskopik usulda",
+   "w": [
+    "Miqdori mikroskopik, dispersligi tortish usulida",
+    "Miqdori rentgenologik, dispersligi kimyoviy usulda",
+    "Miqdori kimyoviy, dispersligi rentgenologik usulda"
+   ],
+   "x": "«Havo tarkibidagi chang miqdori tortish usuli bilan aniqlanadi, dispersligi mikroskopik usulda baholanadi»"
+  },
+  {
+   "q": "Pnevmokoniozning tugunchali shakli asosan qanday changda rivojlanadi?",
+   "c": "Kremniy dioksidi 10 foizdan ortiq changda",
+   "w": [
+    "Kremniy dioksidi 2 foizdan kam changda",
+    "Shakar va kraxmaldan iborat eruvchan changda",
+    "Uglerod va olmosdan iborat qattiq changda"
+   ],
+   "x": "«Tugunchali shakl asosan kremniy dioksidi miqdori 10 foizdan ortiq changda rivojlanadi»"
+  },
+  {
+   "q": "Aerozollarning fibrogen xavfini kamaytirish uchun texnologiyada qaysi tanlov samarali?",
+   "c": "Kam kremniyli materiallarni tanlash",
+   "w": [
+    "Qattiqligi yuqori materiallarni tanlash",
+    "Yomon eriydigan materiallarni tanlash",
+    "Yuqori dispersli materiallarni tanlash"
+   ],
+   "x": "«texnologiyada kam kremniyli materiallarni tanlash samarali bo'ladi»"
+  }
+ ],
+ "045": [
+  {
+   "q": "Fibrogen changga tananing qaysi a'zosi eng ta'sirchan?",
+   "c": "O'pka",
+   "w": [
+    "Teri",
+    "Shilliq qavat",
+    "Burun va xalqum"
+   ],
+   "x": "«Tananing a'zolari ichida bu omilga eng ta'sirchan a'zo o'pka hisoblanadi»"
+  },
+  {
+   "q": "O'pkaning fibrogen changga eng ta'sirchan bo'lishining asosiy sababi nima?",
+   "c": "Chang nafas yo'llaridan kirib, o'pkada to'planadi",
+   "w": [
+    "Chang asosan teri orqali kirib, o'pkada to'planadi",
+    "Chang o'pkada yaxshi erib, zararli ta'sir ko'rsatadi",
+    "Chang yuqori nafas yo'llarida to'liq tutilib qoladi"
+   ],
+   "x": "«chunki chang asosan nafas yo'llari orqali kiradi va o'pka to'qimasida to'planadi»"
+  },
+  {
+   "q": "Diametri 5 mkm dan kichik zarrachalar nafas tizimining qaysi qismida to'planadi?",
+   "c": "O'pka parenximasida",
+   "w": [
+    "Burun yo'llarining kirishida",
+    "Xalqum shilliq qavatida",
+    "Traxeya shilliq qavatida"
+   ],
+   "x": "«Diametri 5 mkm dan kichik zarrachalar bronx daraxtining eng mayda bo'limlaridan o'tib, o'pka parenximasigacha yetib boradi va shu yerda to'planadi.»"
+  },
+  {
+   "q": "Chang bilan nafas olishga yuqori nafas yo'llari shilliq qavatining dastlabki javobi qanday?",
+   "c": "Shilliq qavat qalinlashib, shilliq ajralishi ko'payadi",
+   "w": [
+    "Shilliq qavatda atrofik jarayonlar rivojlanadi",
+    "Shilliq qavatda tugunchali fibroz soyalar paydo bo'ladi",
+    "Shilliq qavatdagi limfa tugunlari ohaklanadi"
+   ],
+   "x": "«Chang bilan nafas olishning dastlabki javobi shilliq qavatning qalinlashishi va shilliq ajralishining ko'payishi bilan kechadigan gipertrofik o'zgarishdir»"
+  },
+  {
+   "q": "Kvars changini nafas olish natijasida pnevmokoniozning qaysi turi yuzaga keladi?",
+   "c": "Silikoz",
+   "w": [
+    "Asbestoz",
+    "Sementoz",
+    "Karbokonioz"
+   ],
+   "x": "«Silikoz kvars changini nafas olish natijasida yuzaga keladi»"
+  },
+  {
+   "q": "Asbestoz va sementoz pnevmokoniozlarning qaysi guruhiga kiradi?",
+   "c": "Silikatozlar",
+   "w": [
+    "Metallokoniozlar",
+    "Karbokoniozlar",
+    "Organik chang turlari"
+   ],
+   "x": "«asbestoz va sementoz silikatozlarga kiradi»"
+  },
+  {
+   "q": "Kristall kremniy dioksidi 10 dan 70 foizgacha bo'lgan changning o'rtacha smenaviy me'yori qancha?",
+   "c": "Me'yor 2 mg/m3",
+   "w": [
+    "Me'yor 1 mg/m3",
+    "Me'yor 4 mg/m3",
+    "Me'yor 6 mg/m3"
+   ],
+   "x": "«SiO2 miqdori 70 foizdan yuqori bo'lsa, o'rtacha smenaviy me'yor 1 mg/m3, 10 dan 70 foizgacha bo'lsa 2 mg/m3»"
+  },
+  {
+   "q": "Mehnat sharoitlarini baholashda fibrogen ta'sirga ega modda bo'lsa, sharoit sinfi qanday o'zgartiriladi?",
+   "c": "Bir pog'ona yuqoriga o'tkaziladi",
+   "w": [
+    "Bir pog'ona pastga o'tkaziladi",
+    "Ikki pog'ona pastga o'tkaziladi",
+    "Bir pog'ona o'zgarishsiz qoldiriladi"
+   ],
+   "x": "«mehnat sharoitlarini baholashda fibrogen ta'sirga ega modda bo'lsa, sharoit sinfi bir pog'ona yuqoriga o'tkaziladi»"
+  },
+  {
+   "q": "Pnevmokoniozni aniqlashda qaysi tekshiruv usuli asosiy o'rin tutadi?",
+   "c": "O'pkani rentgen usulida tekshirish",
+   "w": [
+    "Zarrachalar dispersligi va konsentratsiyasini o'lchash",
+    "Teri va shilliq qavatlarning zararlanishini aniqlash",
+    "Ish joyidagi chang konsentratsiyasini o'lchash"
+   ],
+   "x": "«Pnevmokoniozni aniqlashda o'pkani rentgen usulida tekshirish asosiy o'rin tutadi.»"
+  },
+  {
+   "q": "Rentgenogrammada pnevmokonioz jarayonining bosqichi nimaga qarab baholanadi?",
+   "c": "Soyalarning kattaligi, tarqalish qalinligi va maydoniga",
+   "w": [
+    "Zarrachalarning elektr zaryadi, shakli va qattiqligiga",
+    "Changning kelib chiqishi va hosil bo'lish usuliga",
+    "Ta'sirning bir smena, oy yoki yil davom etganiga"
+   ],
+   "x": "«Jarayonning bosqichi soyalarning kattaligi, tarqalish qalinligi va maydoniga qarab baholanadi.»"
+  },
+  {
+   "q": "Kasbiy zararlanish belgilari topilgan xodimga nisbatan qanday chora ko'riladi?",
+   "c": "Changdan xoli ishga o'tkaziladi",
+   "w": [
+    "Changli ishda respirator bilan ishlayveradi",
+    "Xavfli sharoit sinfidagi ishga o'tkaziladi",
+    "Davriy tibbiy ko'riklardan ozod etiladi"
+   ],
+   "x": "«Kasbiy zararlanish belgilari topilgan xodim changdan xoli ishga o'tkaziladi»"
+  }
+ ]
+}

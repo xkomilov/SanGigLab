@@ -1,0 +1,512 @@
+{
+ "036": [
+  {
+   "q": "Toksik ta'siriga ko'ra asab tizimida turg'un o'zgarish keltiruvchi ikkinchi guruhga qaysi erituvchilar kiradi?",
+   "c": "uglerod sulfid, trixloretilen va metil spirti",
+   "w": [
+    "benzol, toluol va uning gomologi ksilol",
+    "aseton, efirlar va benzin bilan uayt-spirit",
+    "dixloretan, xloroform va to'rt xlorli uglerod"
+   ],
+   "x": "«ikkinchi guruhga asab tizimida turg'un o'zgarish keltiruvchi uglerod sulfid, trixloretilen va metil spirti kiradi»"
+  },
+  {
+   "q": "Uglerod sulfid ta'sirida vitamin B6 tanqisligi qanday mexanizm orqali yuzaga keladi?",
+   "c": "piridoksaminni bog'lab, tanqislikka olib keladi",
+   "w": [
+    "lipoidlarda yaxshi erishi bilan bog'lanadi",
+    "suyak iligi va asab tizimini zararlaydi",
+    "parenximatoz a'zolarni zararlashi bilan bog'lanadi"
+   ],
+   "x": "«U sulfgidril va aminoguruhlar bilan birikib, ferment tizimlari faoliyatini susaytiradi hamda piridoksaminni bog'lab, vitamin B6 tanqisligiga olib keladi»"
+  },
+  {
+   "q": "Trixloretilen yuqori konsentratsiyada ta'sir etganda qaysi belgi kuzatiladi?",
+   "c": "ko'rish nervining retrobulbar nevriti",
+   "w": [
+    "yuqori nafas yo'llari shilliq qavati zararlanishi",
+    "ko'z va nafas yo'llarining qichishi",
+    "teriga tushganda dermatozlar paydo bo'lishi"
+   ],
+   "x": "«Yuqori konsentratsiyada uch shoxli nerv sezuvchi tolalarining zararlanishi, hid va ta'm bilishning buzilishi hamda ko'rish nervining retrobulbar nevriti belgilari kuzatiladi»"
+  },
+  {
+   "q": "Ish zonasi havosida metil spirti uchun PDK qiymati va xavf sinfi qanday belgilangan?",
+   "c": "15/5 mg/m3, xavf sinfi uchinchi",
+   "w": [
+    "10/3 mg/m3, xavf sinfi ikkinchi",
+    "30/10 mg/m3, xavf sinfi uchinchi",
+    "800/200 mg/m3, xavf sinfi to'rtinchi"
+   ],
+   "x": "«Ish zonasi havosi uchun metanolning PDK qiymati 15/5 mg/m3, xavf sinfi uchinchi, bug' holidagi modda sifatida baholanadi»"
+  },
+  {
+   "q": "Benzin bilan yaqqol surunkali zaharlanishda qaysi sindrom rivojlanadi?",
+   "c": "astenoorganik sindrom rivojlanadi",
+   "w": [
+    "funikulyar miyeloz sindromi rivojlanadi",
+    "toksik gepatit sindromi rivojlanadi",
+    "retrobulbar nevrit sindromi rivojlanadi"
+   ],
+   "x": "«Yaqqol zaharlanishda astenoorganik sindrom rivojlanadi»"
+  },
+  {
+   "q": "Ish zonasi havosida kanserogen sifatida belgilangan asab tizimini zararlovchi erituvchi qaysi?",
+   "c": "benzol, xavf sinfi ikkinchi",
+   "w": [
+    "ksilol, xavf sinfi uchinchi",
+    "aseton, xavf sinfi to'rtinchi",
+    "geksan, xavf sinfi to'rtinchi"
+   ],
+   "x": "«Benzol uchun ish zonasi havosida PDK 15/5 mg/m3, xavf sinfi ikkinchi, modda kanserogen sifatida belgilangan»"
+  },
+  {
+   "q": "Stirol ta'sirida qon tahlilida qanday o'zgarishlar kuzatiladi?",
+   "c": "o'rtacha leykopeniya va trombotsitopeniya",
+   "w": [
+    "qon va qon hosil qiluvchi a'zolarga ta'sir yo'qligi",
+    "qon manzarasidagi o'zgarishlar kuzatilmaydi",
+    "benzolga nisbatan kuchliroq ta'sirli qon o'zgarishlari"
+   ],
+   "x": "«qonda esa o'rtacha leykopeniya, nisbiy limfotsitoz va trombotsitopeniya kuzatiladi»"
+  },
+  {
+   "q": "Surunkali ta'sirda astenovegetativ sindrom va toksik gepatit ko'rinishida kechuvchi erituvchilar qaysilar?",
+   "c": "dixloretan va to'rt xlorli uglerod",
+   "w": [
+    "aseton va boshqa ketonlar hamda efirlar",
+    "benzin va uayt-spirit aralashmalari",
+    "toluol va ksilol izomerlari aralashmasi"
+   ],
+   "x": "«Xlorli uglevodorodlar, xususan dixloretan va to'rt xlorli uglerod, surunkali ta'sirda markaziy asab tizimi va parenximatoz a'zolarni zararlab, astenovegetativ sindrom hamda toksik gepatit ko'rinishida kechadi»"
+  },
+  {
+   "q": "Bir yo'nalishli ta'sirga ega bir necha erituvchi havoda bo'lganda me'yor qanday baholanadi?",
+   "c": "konsentratsiyalarning PDK ga nisbatlari yig'indisi birdan oshmasligi kerak",
+   "w": [
+    "har bir moddaning konsentratsiyasi o'z PDK qiymatiga teng bo'lishi kerak",
+    "eng zaharli moddaning PDK qiymati barcha aralashmaga qo'llanilishi kerak",
+    "konsentratsiyalarning o'rtacha qiymati eng yuqori PDK dan oshmasligi kerak"
+   ],
+   "x": "«Bir yo'nalishli ta'sirga ega bir necha modda havoda bo'lganda ularning haqiqiy konsentratsiyalarining PDK ga nisbatlari yig'indisi birdan oshmasligi kerak»"
+  },
+  {
+   "q": "Benzol va uning gomologlari bilan ishlovchilarning davriy tibbiy ko'rigida qaysi mutaxassislar qatnashadi?",
+   "c": "nevropatolog va terapevt",
+   "w": [
+    "terapevt va sanitariya vrachi",
+    "nevropatolog va sanitariya vrachi",
+    "sanitariya vrachi va klinik tahlil mutaxassisi"
+   ],
+   "x": "«ko'rikda nevropatolog va terapevt qatnashadi, qonning umumiy klinik tahlili o'tkaziladi»"
+  }
+ ],
+ "037": [
+  {
+   "q": "Qon va qon hosil qiluvchi a'zolarga toksik ta'sir ko'rsatuvchi erituvchilar guruhiga qaysilar kiradi?",
+   "c": "benzol, toluol, ksilol va xlorbenzol",
+   "w": [
+    "spirtlar, efirlar, ketonlar va benzin",
+    "alifatik uglevodorodlar va spirtlar",
+    "oltingugurt saqlovchi va xlorlangan uglevodorodlar"
+   ],
+   "x": "«Bu guruhning asosiy vakillari benzol va uning gomologlari bo'lgan toluol, ksilol, shuningdek xlorbenzol kabi aromatik uglevodorodlardir»"
+  },
+  {
+   "q": "Benzol bug'lari xonaning qaysi qismida to'planadi va buning sababi nima?",
+   "c": "past joylarda, chunki havodan og'ir",
+   "w": [
+    "past joylarda, chunki suvda juda qiyin eriydi",
+    "yuqori joylarda, chunki xona haroratida bug'lanadi",
+    "yuqori joylarda, chunki oson alangalanadi"
+   ],
+   "x": "«bug'lari havodan og'ir bo'lgani uchun past joylarda to'planadi»"
+  },
+  {
+   "q": "Organizmga kirgan benzol qaysi to'qimalarda ayniqsa ko'p to'planadi?",
+   "c": "yog' to'qimasi va suyak iligida",
+   "w": [
+    "qon, miya va buyrak usti bezida",
+    "jigar va buyrak usti bezida",
+    "nafas yo'llari va teri qoplamida"
+   ],
+   "x": "«yog' to'qimasi va suyak iligida esa ayniqsa ko'p to'planadi»"
+  },
+  {
+   "q": "Benzol va fenollarning miyelotoksik ta'sirida hujayra bo'linishi qaysi bosqichda to'xtaydi?",
+   "c": "metafazaning oxirida",
+   "w": [
+    "qon hosil bo'lishining boshida",
+    "ilik hujayralari bo'linishining boshida",
+    "qon hosil bo'lishining oxirgi tarmoqlarida"
+   ],
+   "x": "«hujayra bo'linishini metafazaning oxirida to'xtatib, tetraploid xromosomali yadrolar hosil bo'lishiga olib keladi»"
+  },
+  {
+   "q": "Benzolning amino va nitro birikmali hosilalari qonda qanday o'zgarish keltirib chiqaradi?",
+   "c": "metgemoglobin hosil qilib, gemoliz keltiradi",
+   "w": [
+    "tetraploid xromosomali yadrolar hosil qiladi",
+    "trombotsitlar sonini ko'paytirib, ivishni kuchaytiradi",
+    "leykotsitlar sonini turg'un kamaytiradi"
+   ],
+   "x": "«Amino va nitro birikmali hosilalari esa qonda metgemoglobin hosil qiladi, eritrotsitlar gemolizini keltirib chiqaradi va jigar faoliyatini buzadi»"
+  },
+  {
+   "q": "Surunkali benzol zaharlanishida periferik qonda ilk belgilardan hisoblanadigan o'zgarishlar ketma-ketligi qanday?",
+   "c": "qisqa leykotsitozdan so'ng leykopeniya va neytropeniya",
+   "w": [
+    "qisqa leykopeniyadan so'ng leykotsitoz va eritrotsitoz",
+    "turg'un leykotsitoz bilan neytrofillarning ko'payishi",
+    "trombotsitlarning ko'payishi bilan limfopeniya rivojlanishi"
+   ],
+   "x": "«Periferik qonda avval qisqa muddatli beqaror leykotsitoz, so'ngra leykopeniya, neytrofillarning mutlaq kamayishi va limfotsitlarning nisbiy ko'payishi aniqlanadi»"
+  },
+  {
+   "q": "Surunkali zaharlanishning yaqqol shaklida leykotsitlar soni qaysi darajagacha kamayadi?",
+   "c": "2,0 x 10^9/l va undan past",
+   "w": [
+    "4,0 x 10^9/l va undan kam",
+    "3,5 dan 3,0 x 10^9/l gacha",
+    "5,0 dan 4,5 x 10^9/l gacha"
+   ],
+   "x": "«Yaqqol shaklda leykotsitlar 2,0 x 10^9/l va undan past, trombotsitlar 50 dan 10 x 10^9/l gacha tushadi, eritrotsitlar cho'kish tezligi oshadi»"
+  },
+  {
+   "q": "Benzoldan rivojlanadigan aplastik kamqonlik qanday gematologik belgi bilan tavsiflanadi?",
+   "c": "makrotsitlar va me'yorda yoki yuqori rang ko'rsatkichi",
+   "w": [
+    "makrotsitlar kamayishi va rang ko'rsatkichi pasayishi",
+    "rang ko'rsatkichi past bo'lib, gemoglobin ko'payishi",
+    "metgemoglobin hosil bo'lishi va eritrotsitlar gemolizi"
+   ],
+   "x": "«Benzoldan rivojlanadigan aplastik kamqonlik toksik tabiatli bo'lib, makrotsitlar paydo bo'lishi va rang ko'rsatkichi me'yorda yoki yuqori bo'lgan holda gemoglobin pasayishi bilan tavsiflanadi»"
+  },
+  {
+   "q": "Ish zonasi havosida benzol bug'ining bir martalik va o'rtacha smenali ruxsat etilgan konsentratsiyasi qancha?",
+   "c": "bir martalik 15, o'rtacha smenali 5 mg/m3",
+   "w": [
+    "bir martalik 150, o'rtacha smenali 50 mg/m3",
+    "bir martalik 20, o'rtacha smenali 10 mg/m3",
+    "bir martalik 30, o'rtacha smenali 10 mg/m3"
+   ],
+   "x": "«Ish zonasi havosida benzol bug'ining chegaraviy ruxsat etilgan konsentratsiyasi maksimal bir martalik 15 mg/m3 va o'rtacha smenali 5 mg/m3 etib belgilangan»"
+  },
+  {
+   "q": "Benzoldan zaharlanishning profilaktikasida erituvchiga nisbatan qanday chora ko'riladi?",
+   "c": "kam zaharli erituvchilarni qo'llash",
+   "w": [
+    "aralash holdagi erituvchilarni qo'llash",
+    "aromatik qatordagi erituvchilarni qo'llash",
+    "benzolning nitro hosilalarini qo'llash"
+   ],
+   "x": "«Profilaktika benzol o'rniga kam zaharli erituvchilarni qo'llashni, jarayonlarni germetiklashni»"
+  }
+ ],
+ "038": [
+  {
+   "q": "Qo'rg'oshin ta'sirida nerv tizimi tomonidan qaysi sindromlar va holatlar farqlanadi?",
+   "c": "astenik, astenovegetativ, polinevropatiya, ensefalopatiya",
+   "w": [
+    "qon shikastlanishi, kamqonlik, sanchiq, toksik gepatit",
+    "astenoorganik, miyeloz, toksik gepatit, kamqonlik",
+    "sanchiq, kamqonlik, qon shikastlanishi, talassemiya"
+   ],
+   "x": "«Nerv tizimi tomonidan astenik sindrom, astenovegetativ sindrom, vegetativ-sensor polinevropatiya va turli darajadagi ensefalopatiya farqlanadi»"
+  },
+  {
+   "q": "Qo'rg'oshin zaharlanishining patogenezida qaysi jarayonning buzilishi birlamchi hisoblanadi?",
+   "c": "porfirin va gem biosintezi",
+   "w": [
+    "vitaminlar va gormonlar almashinuvi",
+    "qon tomirlar boshqaruvi",
+    "mediatorlar almashinuvi"
+   ],
+   "x": "«Qo'rg'oshin ta'sirida porfirin va gem biosintezining buzilishi birlamchi hisoblanadi va intoksikatsiya patogenezida hal qiluvchi o'rin tutadi»"
+  },
+  {
+   "q": "Nerv tolalarida demielinizatsiya uchun zamin yaratilishi nima bilan izohlanadi?",
+   "c": "porfirinlarning mielinizatsiyadagi ishtiroki buzilishi",
+   "w": [
+    "qo'rg'oshinning eritrotsitlarda fosfat holida yig'ilishi",
+    "qo'rg'oshinning ichak va buyraklar orqali chiqarilishi",
+    "Erbax va Meysner chigallarining distrofiyaga uchrashi"
+   ],
+   "x": "«Porfirinlarning nerv tolalari mielinizatsiyasidagi ishtiroki sababli ularning buzilishi demielinizatsiya va distrofik o'zgarishlarga zamin yaratadi»"
+  },
+  {
+   "q": "Astenik sindromli bemorning ob'ektiv ko'rigida qaysi belgilar aniqlanadi?",
+   "c": "mushak gipotoniyasi, turg'un dermografizm, bradikardiyaga moyillik",
+   "w": [
+    "mushak tarangligi, qorin og'rig'i va turg'un qabziyat",
+    "qorin tarangligi, turg'un qabziyat, tana haroratining ko'tarilishi",
+    "milklarda hoshiya, teri kulrang tusda oqargan bo'lishi"
+   ],
+   "x": "«Ob'ektiv ko'rikda mushak gipotoniyasi, turg'un dermografizm, gipergidroz, ko'z-yurak refleksining yaqqolligi, bradikardiyaga moyillik va qon bosimining o'zgaruvchanligi aniqlanadi»"
+  },
+  {
+   "q": "Qo'rg'oshinli polinevropatiyaning kasbga aloqadorligi qaysi tekshiruvlar bilan tasdiqlanadi?",
+   "c": "elektromiografiya va qo'zg'alish tezligini aniqlash",
+   "w": [
+    "qon va siydikda ALK miqdorini aniqlash",
+    "bemor shikoyati va davriy tibbiy ko'riklar",
+    "dinamik kuzatuv va kompleksonlar bilan davolash"
+   ],
+   "x": "«nevrologik belgilarning nospetsifikligi sababli kasbga aloqadorlikni elektromiografiya va qo'zg'alish yo'nalish tezligini aniqlash orqali tasdiqlash talab etiladi»"
+  },
+  {
+   "q": "Ensefalopatiyada eng yaqqol patomorfologik o'zgarishlar qayerda kuzatiladi?",
+   "c": "miya po'stlog'ining molekulyar qatlami hujayralarida",
+   "w": [
+    "orqa miya orqa shoxining sezuvchi hujayralarida",
+    "periferik nervlarning mielin qavati tolalarida",
+    "simpatik tugunlarning kattalashgan hujayralarida"
+   ],
+   "x": "«Patomorfologik jihatdan eng yaqqol o'zgarishlar bosh miya po'stlog'ining molekulyar qatlami nerv hujayralarida kuzatiladi»"
+  },
+  {
+   "q": "Qo'rg'oshinli sanchiqda yurak-tomir tizimida qanday o'zgarish kuzatiladi?",
+   "c": "bradikardiya va qon bosimining oshishi",
+   "w": [
+    "qon bosimining pasayishi va taxikardiya",
+    "qon bosimining o'zgarmasligi va taxikardiya",
+    "yurak urishining beqarorligi va qon bosimining pasayishi"
+   ],
+   "x": "«bradikardiya bilan qon bosimining oshishi va tana haroratining 37,8 daraja va undan yuqoriga ko'tarilishi bilan namoyon bo'ladi»"
+  },
+  {
+   "q": "Surunkali qo'rg'oshin zaharlanishining eng erta laboratoriya belgisi qaysi?",
+   "c": "DALK faolligining pasayishi",
+   "w": [
+    "ALK ekskretsiyasi 190 gacha ko'tarilishi",
+    "koproporfirin 770 gacha ko'tarilishi",
+    "bazofil donachali eritrotsitlarning ko'rinishi"
+   ],
+   "x": "«DALK faolligining pasayishi esa eng erta belgi hisoblanadi»"
+  },
+  {
+   "q": "Qo'rg'oshinli polinevropatiyani boshqa etiologiyali polinevropatiyalardan ajratishda nima tashxisni tasdiqlaydi?",
+   "c": "kompleksonlardan so'ng ekskretsiyaning keskin ortishi",
+   "w": [
+    "kompleksonlar bilan davolashda belgilarning yo'qolishi",
+    "kompleksonlar bilan davolashda qon bosimining oshishi",
+    "yumshatuvchi vositalar qo'llanganda og'riqning kamayishi"
+   ],
+   "x": "«Polinevropatiyani boshqa etiologiyali polinevropatiyalardan ajratishda kompleksonlar bilan davolashda qo'rg'oshin ekskretsiyasining keskin ortishi tashxisni tasdiqlaydi»"
+  },
+  {
+   "q": "Ish zonasi havosida qo'rg'oshin uchun o'rtacha smenali PDK va xavflilik sinfi qanday?",
+   "c": "0,05 mg/m3, birinchi xavflilik sinfi",
+   "w": [
+    "0,5 mg/m3, ikkinchi xavflilik sinfi",
+    "5 mg/m3, ikkinchi xavflilik sinfi",
+    "50 mg/m3, uchinchi xavflilik sinfi"
+   ],
+   "x": "«Ish zonasi havosida qo'rg'oshin va uning noorganik birikmalari uchun o'rtacha smenali chegaraviy ruxsat etilgan konsentratsiya 0,05 mg/m3 etib belgilangan, modda aerozol holatida bo'ladi va birinchi xavflilik sinfiga mansub»"
+  }
+ ],
+ "039": [
+  {
+   "q": "Pallesteziometriya nimani o'lchashga asoslangan funksional tekshiruv usuli?",
+   "c": "tebranish sezgirligi bo'sag'asini",
+   "w": [
+    "og'riq sezish bo'sag'asini",
+    "mushak kuchi va kuchlanishga bardoshlilikni",
+    "teri sathi harorati va tomirlar holatini"
+   ],
+   "x": "«Pallesteziometriya tebranish sezgirligini o'lchashga asoslangan funksional tekshiruv usuli bo'lib, qo'l-oyoq terisi va chuqur to'qimalarining tebranishni sezish bo'sag'asini aniqlaydi»"
+  },
+  {
+   "q": "Pallesteziometriyada sezish bo'sag'asi qanday tartibda aniqlanadi?",
+   "c": "tebranish kuchi asta-sekin oshirilib, eng kichik sezilgan qiymat olinadi",
+   "w": [
+    "tebranish kuchi asta-sekin pasaytirilib, og'riq paydo bo'lgan qiymat olinadi",
+    "tebranish kuchi eng yuqori darajada berilib, chidash vaqti qayd etiladi",
+    "tebranish bir xil kuchda berilib, teri haroratining tiklanishi kuzatiladi"
+   ],
+   "x": "«tebranish kuchi asta-sekin oshirilib, sezish paydo bo'ladigan eng kichik amplituda yoki tezlanish bo'sag'asi qayd etiladi»"
+  },
+  {
+   "q": "Nima sababdan tebranish sezgirligi turli chastotalarda alohida aniqlanadi?",
+   "c": "ular turli retseptor va nerv tolalari orqali seziladi",
+   "w": [
+    "ular qo'lga tayanch yuzalar orqali turlicha uzatiladi",
+    "ular teri sathi haroratiga qarab turlicha tiklanadi",
+    "ular mushak kuchiga qarab turlicha idrok qilinadi"
+   ],
+   "x": "«Sezgirlik turli chastotalarda alohida aniqlanadi, chunki past, o'rta va yuqori chastotalar turli retseptorlar va nerv tolalari orqali idrok qilinadi»"
+  },
+  {
+   "q": "Tebranish sezgisini o'lchashda qaysi asboblar qo'llaniladi?",
+   "c": "IVCH-02 uskunasi va VT-2 vibrotesteri",
+   "w": [
+    "dinamometriya va algezimetriya uskunalari",
+    "reovazografiya va okklyuzion pletizmografiya",
+    "termografiya va kapillyaroskopiya usullari"
+   ],
+   "x": "«xususan IVCH-02 turidagi uskuna va VT-2 vibrotester hamda shunga o'xshash qurilmalar qo'llaniladi»"
+  },
+  {
+   "q": "Pallesteziometriya qo'lning qaysi sohalarida o'tkaziladi?",
+   "c": "II va III barmoqlar oxirgi falangasi va kaftda",
+   "w": [
+    "I va V barmoqlar asosiy falangasi va bilakda",
+    "bilakning tashqi sathi va oyoq kaftida",
+    "qo'l-oyoq terisining barcha sohalarida"
+   ],
+   "x": "«Tebranish sezgirligi qo'lning II va III barmoqlari oxirgi falangalarida hamda kaft qismida aniqlanadi»"
+  },
+  {
+   "q": "8 dan 16 Gs gacha bo'lgan past chastotalarda sezgirlik pasayishi me'yorda qancha dB dan oshmasligi kerak?",
+   "c": "sezgirlik pasayishi 3 dB",
+   "w": [
+    "sezgirlik pasayishi 5 dB",
+    "sezgirlik pasayishi 7 dB",
+    "sezgirlik pasayishi 10 dB"
+   ],
+   "x": "«Past chastotalar uchun, ya'ni 8 dan 16 Gs gacha, sezgirlik pasayishi 3 dB dan»"
+  },
+  {
+   "q": "Tebranish kasalligining xarakterli belgisi sifatida qaysi o'zgarish baholanadi?",
+   "c": "barmoqlarda, ayniqsa yuqori chastotalarda sezgirlik pasayishi",
+   "w": [
+    "barmoqlarda, ayniqsa past chastotalarda sezgirlik ortishi",
+    "kaft sohasida og'riq sezish bo'sag'asining pasayishi",
+    "barmoqlarda teri sathi haroratining ko'tarilishi"
+   ],
+   "x": "«Qo'l barmoqlarida tebranish sezgirligining pasayishi, ayniqsa yuqori chastotalarda, tebranish kasalligining xarakterli belgisi hisoblanadi»"
+  },
+  {
+   "q": "Algezimetriyada kaft va bilakning tashqi sathida og'riq bo'sag'asining me'yori qancha?",
+   "c": "0,35 mm dan oshmaydi",
+   "w": [
+    "0,05 mm dan oshmaydi",
+    "1,5 mm dan oshmaydi",
+    "3,5 mm dan oshmaydi"
+   ],
+   "x": "«normal holatda kaft va bilakning tashqi sathida 0,35 mm dan oshmaydi»"
+  },
+  {
+   "q": "Sovuq sinamasida me'yorda teri haroratining asliga qaytish vaqti qancha daqiqadan oshmaydi?",
+   "c": "15-20 daqiqadan",
+   "w": [
+    "5-10 daqiqadan",
+    "25-30 daqiqadan",
+    "40-45 daqiqadan"
+   ],
+   "x": "«me'yorda teri haroratining asliga qaytish vaqti 15-20 daqiqadan oshmaydi»"
+  },
+  {
+   "q": "Tebranish sezgirligi bo'sag'asining normadan oshishi tashxisda qanday talqin qilinadi?",
+   "c": "alohida mezon emas, boshqa ko'rsatkichlar bilan baholanadi",
+   "w": [
+    "alohida tashxis mezoni sifatida yetarli baholanadi",
+    "tomir holatini baholovchi usullar o'rnida baholanadi",
+    "mushak kuchi pasayishining belgisi sifatida baholanadi"
+   ],
+   "x": "«Tebranish sezgirligi bo'sag'asining normadan oshishi alohida tashxis mezoni emas, balki boshqa ko'rsatkichlar bilan birga baholanadi»"
+  }
+ ],
+ "040": [
+  {
+   "q": "Reovazografiya qo'l va oyoq tomirlarining qon bilan to'lishini qaysi o'zgarish orqali qayd etadi?",
+   "c": "elektr qarshiligi o'zgarishi",
+   "w": [
+    "teri sathi harorati o'zgarishi",
+    "bioelektrik faollik o'zgarishi",
+    "tebranish sezgirligi o'zgarishi"
+   ],
+   "x": "«Reovazografiya qo'l va oyoq tomirlarining qon bilan to'lishini elektr qarshiligi o'zgarishi orqali qayd etuvchi tekshiruv usuli bo'lib»"
+  },
+  {
+   "q": "Reovazografiya tomirlarning qaysi holatini aniqlashga imkon beradi?",
+   "c": "arterial va vena tomirlari tonusi hamda qon ta'minoti",
+   "w": [
+    "mushak kuchi va qo'llarning kuchlanishga bardoshliligi",
+    "qo'zg'alish yo'nalish tezligining sekinlashuvi",
+    "teri va chuqur to'qimalarning tebranishni sezishi"
+   ],
+   "x": "«Reovazografiya arterial va vena qon tomirlari tonusini hamda ularning qon bilan ta'minlanishini aniqlashga imkon beradi»"
+  },
+  {
+   "q": "Mahalliy tebranish ta'sirida o'zgarishlar eng erta paydo bo'ladigan joylar qaysi reovazografiyada baholanadi?",
+   "c": "barmoqlar reovazografiyasida",
+   "w": [
+    "bilak reovazografiyasida",
+    "kaft reovazografiyasida",
+    "oyoqlar reovazografiyasida"
+   ],
+   "x": "«Barmoqlar reovazografiyasi mahalliy tebranish ta'sirida o'zgarishlar eng erta paydo bo'ladigan joylarni baholaydi»"
+  },
+  {
+   "q": "Reografik indeksning kamayishi nimani bildiradi?",
+   "c": "tomirlar qon to'lishining pasayganini",
+   "w": [
+    "tomirlar qon to'lishining ortganini",
+    "vena tomirlari tonusining yo'qolganini",
+    "qo'zg'alish yo'nalish tezligi sekinlashganini"
+   ],
+   "x": "«uning kamayishi tomirlar qon to'lishining pasayganini bildiradi»"
+  },
+  {
+   "q": "Yuqori chastotali tebranishdan kelib chiqqan kasallikning I darajasida reografik indeks necha foiz bemorda kamayadi?",
+   "c": "50-60 foiz bemorlarda",
+   "w": [
+    "20-30 foiz bemorlarda",
+    "70-80 foiz bemorlarda",
+    "90-95 foiz bemorlarda"
+   ],
+   "x": "«I darajasida reografik indeksning kamayishi 50-60 foiz bemorlarda»"
+  },
+  {
+   "q": "Qon bilan ta'minlanish vaqtining sekinlashishi nimani aks ettiradi?",
+   "c": "to'lishning kechikishi va periferik qarshilik ortishini",
+   "w": [
+    "to'lishning jadallashishi va qarshilik kamayishini",
+    "mushaklarning bioelektrik faolligi kamayishini",
+    "teri nurlanishining termoasimmetriyasi paydo bo'lishini"
+   ],
+   "x": "«U tomir to'lishining kechikishi va periferik qarshilikning ortishini aks ettiradi»"
+  },
+  {
+   "q": "Dikrotik va diastolik indekslar reografik egri chiziqning shakliga bog'liq holda nimani baholaydi?",
+   "c": "tomir devori tonusi va periferik qarshilikni",
+   "w": [
+    "qo'zg'alish yo'nalish tezligining sekinlashuvini",
+    "mushak kuchi va kuchlanishga bardoshlilikni",
+    "og'riq va tebranish sezish bo'sag'asini"
+   ],
+   "x": "«Dikrotik va diastolik indekslar reografik egri chiziqning shakli bilan bog'liq bo'lib, tomir devori tonusi va periferik qarshilikni baholash uchun informativ miqdoriy ko'rsatkichlar hisoblanadi»"
+  },
+  {
+   "q": "Sovuq ta'siridan keyin reografik indeksning asliga qaytish vaqti normada qancha bo'lishi kerak?",
+   "c": "15 daqiqadan oshmasligi",
+   "w": [
+    "30 daqiqadan oshmasligi",
+    "45 daqiqadan oshmasligi",
+    "20 daqiqadan oshmasligi"
+   ],
+   "x": "«normada bu vaqt 15 daqiqadan oshmasligi kerak»"
+  },
+  {
+   "q": "II darajali tebranish kasalligida miya tomirlaridagi o'zgarishlar qaysi usulda aniqlanadi?",
+   "c": "reoensefalografiya usulida",
+   "w": [
+    "elektromiografiya usulida",
+    "kapillyaroskopiya usulida",
+    "pallesteziometriya usulida"
+   ],
+   "x": "«reoensefalografiyada tomirlar qon bilan ta'minlanishining pasayishi hamda miyadagi vena tomirlar tonusining o'zgarishi aniqlanadi»"
+  },
+  {
+   "q": "Reyno sindromini kuzatishda sovuq sinamasi o'rniga qanday usul qo'llanishi mumkin?",
+   "c": "teri ichiga adrenalin eritmasini yuborish",
+   "w": [
+    "sovuq sinamasida kaft sathini muzlatish",
+    "barmoqlarda tebranish sezgirligini o'lchash",
+    "kaft nurlanishini termografiya bilan aniqlash"
+   ],
+   "x": "«Reyno sindromini aniqroq kuzatish uchun sovuq sinamasi o'rniga barmoq oxirgi falangasi terisi ichiga 0,1 foizli adrenalin eritmasidan 0,1 ml yuborish usuli ham qo'llanishi mumkin»"
+  }
+ ]
+}
