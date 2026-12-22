@@ -1,0 +1,512 @@
+{
+ "031": [
+  {
+   "q": "Radiologik kuzatuvda suv tubidagi cho'kmalar qaysi belgilar bo'yicha ajratiladi?",
+   "c": "Tub tuzilishi, namuna maydoni va qatlam chuqurligi",
+   "w": [
+    "Suv o'ti turi, o'sish joyi va rivojlanish bosqichi",
+    "Qirg'oqdan masofa, suv sathi va yog'in miqdori",
+    "Nam massa, quruq massa va erkin suv ulushi"
+   ],
+   "x": "«Suv o'tlari turi va o'sish joyi bo'yicha, cho'kmalar esa tubning tuzilishi, namuna olingan maydon va qatlam chuqurligi bo'yicha ajratiladi.»"
+  },
+  {
+   "q": "Nima uchun bir xil masofadagi ikki nuqtaning tub tarkibi turlicha bo'lishi mumkin?",
+   "c": "Oqim kuchiga qarab mayda zarrachalar turlicha ko'chib to'planadi",
+   "w": [
+    "Namuna idishlari yorlig'ida qatlam turlicha ko'rsatilishi sababli",
+    "Qirg'oq belgisi dala sxemasiga turlicha tartibda kiritiladi",
+    "Suv o'tining turi har bir nuqtada taxminiy nom bilan yoziladi"
+   ],
+   "x": "«Oqim kuchli bo'lgan joyda mayda zarrachalar olib ketilishi, sokin qo'ltiqda esa asta-sekin to'planishi mumkin.»"
+  },
+  {
+   "q": "Kuchli yog'indan keyin nega qirg'oqdan masofaning o'zi nuqtani qayta topishga yetmaydi?",
+   "c": "Suv sathi ko'tarilib, avvalgi quruqlik suv ostida qolishi mumkin",
+   "w": [
+    "Cho'kma yoshi chuqurlikdan kelib chiqib noto'g'ri belgilanishi mumkin",
+    "Oqim bilan kelgan o'simlik boshqa hududda o'sgan bo'lishi mumkin",
+    "Transport vaqtida idishdagi suyuqlik tashqariga sizishi mumkin"
+   ],
+   "x": "«Kuchli yog'indan keyin suv sathi ko'tarilgan bo'lsa, avval quruqlik bo'lgan yer suv ostida qolishi mumkin.»"
+  },
+  {
+   "q": "Ta'sir zonasidagi nuqta bilan qiyoslanadigan joy qanday tanlanadi?",
+   "c": "Tabiiy xususiyatlari imkon qadar o'xshash joy tanlanadi",
+   "w": [
+    "Tubi yirik toshli, suvi sokin bo'lmagan joy tanlanadi",
+    "Mutlaqo toza ekani oldindan qabul qilingan joy tanlanadi",
+    "Faqat qirg'oqdan masofasi bir xil bo'lgan joy tanlanadi"
+   ],
+   "x": "«Ehtimoliy ta'sir zonasidagi nuqta bilan qiyoslash uchun tanlangan joyning tabiiy xususiyatlari imkon qadar o'xshash bo'lishi kerak.»"
+  },
+  {
+   "q": "Oqim bilan kelgan suv o'ti topilgan nuqtani tavsiflashda qanday talqin qilinadi?",
+   "c": "Ehtiyotkorlik bilan, chunki boshqa hududda o'sgan bo'lishi mumkin",
+   "w": [
+    "Birikkan o'simlik kabi muayyan joyning doimiy belgisi sifatida",
+    "Tub cho'kmasi o'lchovining o'rnini bosuvchi natija sifatida",
+    "Tashqi tavsifsiz ham turi ishonchli aniqlangan material sifatida"
+   ],
+   "x": "«Oqim bilan kelgan o'simlik esa boshqa hududda o'sgan bo'lishi ehtimoli sababli topilgan nuqtaning doimiy belgisi sifatida ehtiyotkorlik bilan talqin qilinadi»"
+  },
+  {
+   "q": "Suv o'ti yangi (nam) massa bo'yicha tekshirilganda nimaga rioya qilinadi?",
+   "c": "Suvni ajratish va tortish oralig'i usulga muvofiq bir xil bo'ladi",
+   "w": [
+    "Yuzadagi erkin suv saqlanib, massa keyingi quritishda aniqlanadi",
+    "O'simlik yuviladi va massasi quruq modda hisobida yoziladi",
+    "Qum va qobiqlar qo'shilib, tortish oralig'i har xil olinadi"
+   ],
+   "x": "«Agar natija yangi massa bo'yicha berilsa, suvni ajratish va tortish oralig'i usulga muvofiq bir xilda bajariladi.»"
+  },
+  {
+   "q": "Tub qatlamlarining vertikal joylashuvini saqlash kerak bo'lsa, qaysi qurilma tanlanadi?",
+   "c": "Silindrsimon ustun namuna oladigan qurilma",
+   "w": [
+    "Ustki qismdan umumiy namuna oladigan cho'kma olgich",
+    "Tutqichi to'liq yopilmaydigan cho'kma olgich",
+    "Qatlamlarni bitta idishga aralashtiradigan qurilma"
+   ],
+   "x": "«Qatlamlarning vertikal joylashuvini saqlash talab etilganda silindrsimon ustun namuna oladigan qurilma tanlanadi.»"
+  },
+  {
+   "q": "Cho'kma olgich ko'tarilganda mayda yuza qatlami yuvilib ketgan bo'lsa, qanday yo'l tutiladi?",
+   "c": "Dala qaydiga yozilib, tasdiqlangan reja bo'yicha hal etiladi",
+   "w": [
+    "Namuna belgilangan maqsadga mos deb qabul qilinib, idishga olinadi",
+    "Yo'qolgan qatlam pastki qatlamdan olingan material bilan to'ldiriladi",
+    "Holat qayd qilinmasdan, namuna umumiy aralash idishga qo'shiladi"
+   ],
+   "x": "«Bunday holat dala qaydida yoziladi. Namuna qabul qilinishi yoki qaytadan olinishi tasdiqlangan reja bo'yicha hal etiladi»"
+  },
+  {
+   "q": "Turli chuqurlikdagi cho'kma materialini bitta idishga qo'shish qachon asosli?",
+   "c": "Dasturda umumiy aralash namuna talab qilinganda",
+   "w": [
+    "Cho'kma yoshini chuqurlikdan belgilash kerak bo'lganda",
+    "Qaysi chuqurlikda faollik yuqoriligini tiklashda",
+    "Qatlamlarning vertikal joylashuvi saqlanishi kerakda"
+   ],
+   "x": "«Turli chuqurlikdagi materialni bitta idishga qo'shish faqat dasturda umumiy aralash namuna talab qilinganida asosli bo'ladi.»"
+  },
+  {
+   "q": "500 g nam cho'kma quritilgach 200 g qoldi va radionuklid yo'qolmadi. Nam massaga 8 Bq/kg natija quruq massa hisobida qancha bo'ladi?",
+   "c": "Quruq massa hisobida 20 Bq/kg",
+   "w": [
+    "Quruq massa hisobida 3,2 Bq/kg",
+    "Quruq massa hisobida 8,4 Bq/kg",
+    "Quruq massa hisobida 40 Bq/kg"
+   ],
+   "x": "«nam massaga nisbatan 8 Bq/kg natija quruq massa hisobida 8 / 0,40 = 20 Bq/kg bo'ladi»"
+  }
+ ],
+ "032": [
+  {
+   "q": "Kulning bir kilogrammiga hisoblangan natijani yangi mahsulot talabi bilan solishtirish nega noto'g'ri?",
+   "c": "Suv va organik modda ajralib, birlik massadagi faollik ortadi",
+   "w": [
+    "Kul tayyorlashda radionuklid doim uchib, faollik kamayadi",
+    "Detektor kul qatlamida zarrachalarning yutilishini qayd etmaydi",
+    "Kul massasi ortib, birlik massadagi faollik keskin kamayadi"
+   ],
+   "x": "«Saqlanib qolgan radionuklidning birlik massaga to'g'ri keladigan faolligi shu sababli ortadi.»"
+  },
+  {
+   "q": "Radioaktiv yod tekshiruvida oziq-ovqat namunasi uchun qanday yondashuv tanlanadi?",
+   "c": "Ushbu radionuklid uchun mosligi tasdiqlangan boshqa tayyorlash",
+   "w": [
+    "Oddiy quruq kuydirish va kulni to'g'ridan-to'g'ri o'lchash",
+    "Kulni tashqi ko'rinishiga qarab yod saqlanganini aniqlash",
+    "Tuproq uchun olingan samaradorlik bilan kuydirishni davom ettirish"
+   ],
+   "x": "«Bunday vazifada tahlil qilinadigan radionuklid uchun mosligi tasdiqlangan boshqa tayyorlash tartibi tanlanadi»"
+  },
+  {
+   "q": "1,5 kg mahsulotdan 30 g kul olingan bo'lsa, 2 foiz kul chiqishi nimani ifodalaydi?",
+   "c": "Mineral qoldiq bilan boshlang'ich massa nisbatini",
+   "w": [
+    "Saqlangan radioaktiv moddaning ikki foizlik ulushini",
+    "Asbobning impulslarni qayd qilish samaradorligini",
+    "O'lchangan ulushning jami kuldagi hissasini"
+   ],
+   "x": "«Ushbu 2 foiz mineral qoldiq bilan boshlang'ich massa nisbatini ifodalaydi.»"
+  },
+  {
+   "q": "Kuldan vakil ulush olishdan oldin material qanday holatda bo'lishi kerak?",
+   "c": "Usulga muvofiq bir jinsli holga keltirilgan",
+   "w": [
+    "Mayda va yirik zarrachalarga alohida to'plangan",
+    "Suv bilan to'ldirilib, idishda tindirilgan",
+    "Zichligi turlicha qatlamlarga ajratilgan"
+   ],
+   "x": "«Bir xil tarkibdagi vakil ulushni olish uchun tayyor material usulga muvofiq bir jinsli holga keltirilgan bo'lishi kerak.»"
+  },
+  {
+   "q": "Kul qatlami qalinlashganda o'lchashga ta'sir qiluvchi qaysi hodisa kuchayadi?",
+   "c": "Ayrim zarrachalarning material ichida yutilishi ortadi",
+   "w": [
+    "Kimyoviy chiqishning nazorat qilinishi soddalashadi",
+    "Fon impulslari va fonni kuzatish vaqti qisqaradi",
+    "Radionuklidning uchuvchan shaklga o'tishi to'xtaydi"
+   ],
+   "x": "«Kul qatlami qalinlashganda ayrim zarrachalarning material ichida yutilishi ortadi.»"
+  },
+  {
+   "q": "Namuna impulslari N, vaqti t, fon impulslari N₀ va vaqti t₀ bo'lsa, sof sanash tezligi qanday topiladi?",
+   "c": "Sof tezlik r = N/t − N₀/t₀ ifodasidan",
+   "w": [
+    "Sof tezlik r = (N − N₀)/t ifodasidan",
+    "Sof tezlik r = N/t + N₀/t₀ ifodasidan",
+    "Sof tezlik r = N/t₀ − N₀/t ifodasidan"
+   ],
+   "x": "«Sof sanash tezligi r = N/t − N₀/t₀ ifodasi bilan hisoblanadi.»"
+  },
+  {
+   "q": "Namuna 600 sekundda 420 impuls, fon 300 sekundda 90 impuls bergan bo'lsa, sof sanash tezligi qancha?",
+   "c": "Sof tezlik 0,40 impuls/s",
+   "w": [
+    "Sof tezlik 0,55 impuls/s",
+    "Sof tezlik 0,70 impuls/s",
+    "Sof tezlik 0,30 impuls/s"
+   ],
+   "x": "«Yalpi tezlik 0,70 impuls/s, fon tezligi 0,30 impuls/s va sof tezlik 0,40 impuls/s bo'ladi.»"
+  },
+  {
+   "q": "10 g kulda 2 Bq aniqlandi, jami kul 30 g, boshlang'ich mahsulot 1,5 kg. Mahsulotning solishtirma faolligi qancha?",
+   "c": "Mahsulot uchun natija 4 Bq/kg",
+   "w": [
+    "Mahsulot uchun natija 6 Bq/kg",
+    "Mahsulot uchun natija 200 Bq/kg",
+    "Mahsulot uchun natija 20 Bq/kg"
+   ],
+   "x": "«Boshlang'ich mahsulot 1,5 kg bo'lganligi uchun natija 6 / 1,5 = 4 Bq/kg.»"
+  },
+  {
+   "q": "Hamma kul bir yo'la tekshirilgan bo'lsa, jami faollik hisobida nima o'zgaradi?",
+   "c": "m va q teng bo'lib, qayta ko'paytirish talab qilinmaydi",
+   "w": [
+    "Fon tezligini sof sanash tezligidan ayirish talab qilinmaydi",
+    "Boshlang'ich mahsulot massasiga bo'lish talab qilinmaydi",
+    "Kulning bir jinsli ekanini tekshirish va yozish shart bo'lmaydi"
+   ],
+   "x": "«Agar hamma kul bir yo'la tekshirilgan bo'lsa, m va q teng bo'ladi hamda qayta ko'paytirish talab qilinmaydi»"
+  },
+  {
+   "q": "Oziq-ovqat kulini tekshirishda 358-shakl nimaga bog'lanadi?",
+   "c": "Radiometrik o'lchov bayonnomasiga",
+   "w": [
+    "Namuna olish va qadoq tanlash rejasiga",
+    "Kimyoviy chiqishni nazorat qilishga",
+    "Bo'sh idish massasini ayirish qaydiga"
+   ],
+   "x": "«Radiometrik o'lchov bayonnomasi 358-shakl bilan bog'lanadi.»"
+  }
+ ],
+ "033": [
+  {
+   "q": "Sanitariya-ma'rifiy mashg'ulotning o'quv mavzusi nimaga qarab tanlanadi?",
+   "c": "Lavozim nomidan tashqari amalda bajariladigan vazifaga",
+   "w": [
+    "Xodimning lavozim nomiga va ish joyidagi suhbat mazmuniga",
+    "Sexning uzoq burchagida olingan havo sinamasiga",
+    "Korxonadagi plakat va belgilarning mazmuniga"
+   ],
+   "x": "«O'quv mavzusi lavozim nomidan tashqari amalda bajariladigan vazifaga mos tanlanadi»"
+  },
+  {
+   "q": "Moddaning hidi sezilmasligi mashg'ulotda qanday tushuntiriladi?",
+   "c": "Sharoitning xavfsiz ekanini tasdiqlamaydi",
+   "w": [
+    "Ish joyida bug' va mayda aerozollar yo'qligini tasdiqlaydi",
+    "Xodimga himoya vositasi zarur emasligini tasdiqlaydi",
+    "Ish joyi havosini o'lchash zarur emasligini bildiradi"
+   ],
+   "x": "«Moddaning hidi sezilmasligi xavfsiz sharoitni tasdiqlamaydi.»"
+  },
+  {
+   "q": "Nega sexning uzoq burchagida olingan havo sinamasi natijasi yetarli bo'lmasligi mumkin?",
+   "c": "Nafas olish joyidagi qisqa muddatli ko'tarilishni aks ettirmasligi mumkin",
+   "w": [
+    "Xodimning dastlabki va davriy tibbiy ko'riklarini aks ettirmasligi mumkin",
+    "Qo'lqop materialining erituvchiga mosligini aks ettirmasligi mumkin",
+    "Ichimlik idishining tashqaridan ifloslanishini aks ettirmasligi mumkin"
+   ],
+   "x": "«Sexning uzoq burchagida olingan natija ishchi nafas olayotgan joydagi qisqa muddatli ko'tarilishni aks ettirmasligi mumkin.»"
+  },
+  {
+   "q": "Ish kiyimini uy kiyimidan ajratishdan maqsad nima?",
+   "c": "Ifloslikni boshqa joyga olib chiqish ehtimolini kamaytirish",
+   "w": [
+    "Nafas orqali aerozol kirishini to'liq bartaraf etish",
+    "Qo'lqop materialining erituvchiga mosligini tekshirish",
+    "Shamollatishdagi nosozlikni o'z vaqtida aniqlash"
+   ],
+   "x": "«Ish kiyimini uy kiyimidan ajratish ifloslikni boshqa joyga olib chiqish ehtimolini kamaytiradi»"
+  },
+  {
+   "q": "Xavfsizlikni ta'minlash choralari ketma-ketligida birinchi bo'lib nima qilinadi?",
+   "c": "Xavf manbaini yo'q qilish yoki almashtirishga harakat qilinadi",
+   "w": [
+    "Xodimlarga shaxsiy himoya vositalari tarqatib chiqiladi",
+    "Tashkiliy tadbirlar va ogohlantiruvchi belgilar joriy etiladi",
+    "Texnik himoya vositalari ish joyiga o'rnatib chiqiladi"
+   ],
+   "x": "«Xavfsizlikni ta'minlashda birinchi navbatda xavf manbaini yo'q qilishga yoki almashtirishga harakat qilinadi»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri laboratoriyadagi texnik usulga kiradi?",
+   "c": "Mo'rili shkaflar va mahalliy so'rg'ichlar o'rnatish",
+   "w": [
+    "Birinchi yordam bo'yicha axborot lavhalarini osish",
+    "Xodimlarni davriy tibbiy ko'riklar bilan qamrash",
+    "Xavfsizlik burchagi va eslatmalar tayyorlash"
+   ],
+   "x": "«Laboratoriyada texnik usullar mo'rili shkaflar, mahalliy so'rg'ichlar, elektr jihozlarini yerga ulash»"
+  },
+  {
+   "q": "Changni ushlab qoladigan filtrga oid qaysi tushuntirish to'g'ri?",
+   "c": "U barcha gaz va bug'larga qarshi yetarli bo'lmaydi",
+   "w": [
+    "U gaz va bug'li noma'lum muhitga kirishga yetarli",
+    "U qo'lqop kabi teriga kimyoviy modda tegishidan himoya beradi",
+    "U shamollatish ishlamaganda ishni davom ettirishga yetarli"
+   ],
+   "x": "«Changni ushlab qoladigan filtr barcha gaz va bug'larga qarshi yetarli bo'lmaydi.»"
+  },
+  {
+   "q": "Xodim suyuqlik sizishi yoki shamollatish nosozligini sezsa, nimani bilishi kerak?",
+   "c": "Xavfli ishni to'xtatish va xabar berish yo'lini",
+   "w": [
+    "O'zboshimcha davolanish va ishga qaytish yo'lini",
+    "Tayyorgarliksiz xavfli joyda qolib ishlash yo'lini",
+    "Keyingi davriy tibbiy ko'rikni kutish yo'lini"
+   ],
+   "x": "«xavfsizlik tartibiga muvofiq xavfli ishni to'xtatish va xabar berish yo'lini bilishi kerak.»"
+  },
+  {
+   "q": "O'z sog'lig'idagi yomonlashuvni mehnat sharoiti bilan bog'lagan xodim qanday huquqqa ega?",
+   "c": "Navbatdan tashqari tibbiy ko'rik talab qilish",
+   "w": [
+    "Davriy tibbiy ko'riklarga qamrab olinmaslik",
+    "Himoya vositasisiz ishlashga ruxsat olish",
+    "Ichki nazoratni o'zi amalga oshirish"
+   ],
+   "x": "«Xodim o'z sog'lig'idagi yomonlashuvni mehnat sharoiti bilan bog'lasa, navbatdan tashqari ko'rik talab qilish huquqiga ega.»"
+  },
+  {
+   "q": "O'qitish samaradorligi keyingi smenada qanday tekshiriladi?",
+   "c": "O'rgatilgan harakatlarning amalda bajarilishi kuzatiladi",
+   "w": [
+    "O'quv materiallari va plakatlar mazmuni tekshiriladi",
+    "Uslubiy materiallarning kabinetda saqlanishi tekshiriladi",
+    "Moddaning hidini sezish qobiliyati tekshiriladi"
+   ],
+   "x": "«Keyingi smenada shu harakatlarning amalda bajarilishi kuzatiladi.»"
+  }
+ ],
+ "034": [
+  {
+   "q": "Ish beruvchi davriy ko'rikka jalb qilinadigan xodimlarni aniqlashni nimadan boshlaydi?",
+   "c": "Qaysi lavozimlar ko'rikni talab qilishini belgilashdan",
+   "w": [
+    "Ko'rikni tugatgan xodimlar qamrovini hisoblashdan",
+    "Davolash muassasasi bilan kalendar reja sanalarini tuzishdan",
+    "Tibbiyot xodimlari ko'rik hajmini belgilashidan"
+   ],
+   "x": "«Ish beruvchi avval qaysi lavozimlar ko'rikni talab qilishini belgilaydi, keyin ushbu lavozimlarda ishlayotgan shaxslarning ro'yxatini shakllantiradi»"
+  },
+  {
+   "q": "Dastlabki tibbiy ko'rikning vazifasi nima?",
+   "c": "Rejalashtirilgan ishga tibbiy jihatdan yo'l qo'yilishini aniqlash",
+   "w": [
+    "Mehnat faoliyati davomida sog'liqdagi o'zgarishlarni baholash",
+    "Ko'rikni tugatgan xodimlarning qamrov foizini hisoblash",
+    "Zararli omil ta'siridagi ish stajini ro'yxatga kiritish"
+   ],
+   "x": "«Uning vazifasi odamning rejalashtirilgan ishni bajarishiga tibbiy jihatdan yo'l qo'yilishi masalasini aniqlashdir.»"
+  },
+  {
+   "q": "Quyidagi toifalardan qaysi biri shaxsiy toifasiga ko'ra majburiy ko'rik doirasiga kiradi?",
+   "c": "O'n sakkiz yoshga to'lmagan xodimlar",
+   "w": [
+    "Umumiy o'rta ta'lim olgan xodimlar",
+    "Umumiy staji o'n yilga yetgan xodimlar",
+    "Yangi ishga o'tkazilmagan barcha xodimlar"
+   ],
+   "x": "«Mehnat kodeksining 360-moddasi bo'yicha o'n sakkiz yoshga to'lmaganlar, umumiy belgilangan pensiya yoshiga yetganlar va nogironligi bo'lgan shaxslar majburiy ko'rik doirasiga kiradi.»"
+  },
+  {
+   "q": "Bir xodim bir nechta asos bo'yicha ro'yxatga tushsa, hisob qanday yuritiladi?",
+   "c": "Asoslar saqlanadi, qamrovda esa bir odam bir marta sanaladi",
+   "w": [
+    "Bitta asos qoldirilib, qolgan asoslar ro'yxatdan o'chiriladi",
+    "Har bir asos bo'yicha alohida xodim sifatida qamrovda sanaladi",
+    "Xodim qamrov hisobidan chiqarilib, alohida nazorat qilinadi"
+   ],
+   "x": "«Barcha tegishli asoslar saqlanadi, lekin qamrovni hisoblashda bitta odam ikki xodim sifatida sanalmaydi»"
+  },
+  {
+   "q": "Nizom bo'yicha lavozimlar kontingenti qaysi muddatgacha aniqlanadi?",
+   "c": "Har kalendar yilning 1-dekabrigacha",
+   "w": [
+    "Har kalendar yilning 1-yanvarigacha",
+    "Har kalendar yilning 24-dekabrigacha",
+    "Har kalendar yilning 28-oktabrigacha"
+   ],
+   "x": "«lavozimlar bo'yicha kontingentni har kalendar yilning 1-dekabrigacha aniqlash belgilangan.»"
+  },
+  {
+   "q": "Kontingentni aniqlashda ish beruvchi bilan yana kimlar qatnashadi?",
+   "c": "Hududiy sanepid xizmati va kasaba uyushmasi qo'mitasi",
+   "w": [
+    "Davolash muassasasi rahbari va tibbiyot mutaxassislari",
+    "O'zbekiston Sog'liqni saqlash vazirligi xodimlari",
+    "Sex operatori, ta'mirlovchi va tozalovchi xodimlar"
+   ],
+   "x": "«Bu jarayonda ish beruvchi, hududiy sanitariya-epidemiologiya xizmati hamda tashkilot kasaba uyushmasi qo'mitasi qatnashadi.»"
+  },
+  {
+   "q": "O'n yil ishlab, oxirgi ikki yilda shovqinli sexga o'tgan xodimning ro'yxatida nima alohida ko'rsatiladi?",
+   "c": "Yangi joydagi zararli omil ta'siri davri",
+   "w": [
+    "Ishga qabul sanasidan hisoblangan ta'sir",
+    "Umumiy mehnat stajiga teng omil stajini",
+    "Avvalgi ishda ko'rikdan o'tilgan sanani"
+   ],
+   "x": "«yangi joydagi ta'sir davri alohida ko'rsatiladi.»"
+  },
+  {
+   "q": "Ko'rik kalendar rejasini kim tuzadi?",
+   "c": "Muassasa rahbari hududiy sanitariya xizmati bilan kelishib",
+   "w": [
+    "Ish beruvchi kasaba uyushmasi qo'mitasi bilan maslahatlashib",
+    "Ro'yxatni tuzgan xodim tibbiy komissiya tavsiyasiga qarab",
+    "Har bir xodim o'z ta'til va ish vaqtini hisobga olib"
+   ],
+   "x": "«Muassasa rahbari hududiy sanitariya xizmati bilan kelishib, nizomning 5-ilovasi bo'yicha kalendar reja tuzadi.»"
+  },
+  {
+   "q": "Majburiy tibbiy ko'rikdan o'tmagan xodimga nisbatan ish beruvchi nima qilishi shart?",
+   "c": "Uni ishdan chetlashtirib qo'yishi",
+   "w": [
+    "Tegishli xodimga mustaqil tashxis qo'yishi",
+    "Uni ko'rikni tugatganlar soniga kiritishi",
+    "Uning lavozimi va o'rtacha ish haqini saqlashi"
+   ],
+   "x": "«shaxsni ish beruvchi ishdan chetlashtirishi shart.»"
+  },
+  {
+   "q": "Ro'yxatdagi 120 xodimdan 108 nafari ko'rikni tugatgan bo'lsa, qamrov qancha?",
+   "c": "90 foiz",
+   "w": [
+    "12 foiz",
+    "88 foiz",
+    "108 foiz"
+   ],
+   "x": "«qamrov 108 / 120 × 100 = 90 foiz bo'ladi.»"
+  }
+ ],
+ "035": [
+  {
+   "q": "Bir xodim yil davomida uch marta kasallansa, kasallanganlar ulushiga qanday kiritiladi?",
+   "c": "Ushbu ulushga bir marta kiritiladi",
+   "w": [
+    "Har bir epizodi bo'yicha uch marta kiritiladi",
+    "Kunlar soni bo'yicha alohida odam sifatida kiritiladi",
+    "Takror kasallangani uchun ulushdan chiqariladi"
+   ],
+   "x": "«Bir xodim uch marta kasallansa ham ushbu ulushga bir marta kiradi.»"
+  },
+  {
+   "q": "500 xodimdan 60 nafari yil davomida kasallansa, ming nafar xodimga nisbatan ko'rsatkich qancha?",
+   "c": "Ming xodimga 120 kishi",
+   "w": [
+    "Ming xodimga 12 kishi",
+    "Ming xodimga 150 kishi",
+    "Ming xodimga 60 kishi"
+   ],
+   "x": "«Foizga o'tkazilganda 12 foiz, ming nafar xodimga nisbatan ifodalanganda 120 kishi chiqadi»"
+  },
+  {
+   "q": "Odamlar kuzatuvga turli paytda kirib chiqsa, yangi epizodlar tezligining maxraji qaysi birlikda beriladi?",
+   "c": "Odam-yil yoki odam-oy birligida",
+   "w": [
+    "Kuzatuv boshidagi odamlar sonida",
+    "Mehnatga layoqatsizlik kunlari sonida",
+    "Tanlangan kunda mavjud kasallar sonida"
+   ],
+   "x": "«Natijada maxraj oddiy odamlar sonidan farq qilib, odam-yil yoki odam-oy birligida beriladi»"
+  },
+  {
+   "q": "Muayyan kundagi tarqalganlik suratiga kimlar kiradi?",
+   "c": "O'sha kuni kasalligi mavjud barcha shaxslar",
+   "w": [
+    "Yil davomida yangi kasallangan barcha shaxslar",
+    "Bir yilda kasallanib, tanlangan kunda sog'aygan shaxslar",
+    "Kuzatuvga yangi kirgan barcha shaxslar"
+   ],
+   "x": "«Muayyan kundagi tarqalganlik shu kuni kasalligi mavjud barcha shaxslar sonini shu kundagi tegishli aholi soniga bo'lish orqali topiladi.»"
+  },
+  {
+   "q": "500 xodimli korxonada 75 epizod bo'yicha 600 kun yo'qotilgan. Bitta epizodning o'rtacha davomiyligi qancha?",
+   "c": "Bir epizodga 8 kun",
+   "w": [
+    "Bir epizodga 10 kun",
+    "Bir epizodga 15 kun",
+    "Bir epizodga 12 kun"
+   ],
+   "x": "«Bitta epizodning o'rtacha davomiyligi 600 / 75 = 8 kun.»"
+  },
+  {
+   "q": "Binomial model uchun ulushning standart xatosi qaysi formula bilan hisoblanadi?",
+   "c": "Standart xato SE = √(p × (1 − p) / n)",
+   "w": [
+    "Standart xato SE = √(p × (1 + p) / n)",
+    "Standart xato SE = p × (1 − p) × n",
+    "Standart xato SE = p ± 1,96 × √n"
+   ],
+   "x": "«ulushning standart xatosi SE = √(p × (1 − p) / n) bilan taxmin qilinadi.»"
+  },
+  {
+   "q": "Katta tanlanmada taxminiy 95 foizlik ishonch oralig'i qanday hisoblanadi?",
+   "c": "Interval p ± 1,96 × SE shaklida",
+   "w": [
+    "Interval p ± SE / 1,96 shaklida",
+    "Interval SE ± 1,96 × p shaklida",
+    "Interval p ± 0,95 × n shaklida"
+   ],
+   "x": "«Katta tanlanmada normal yaqinlashuv bo'yicha taxminiy 95 foizlik interval p ± 1,96 × SE shaklida hisoblanadi.»"
+  },
+  {
+   "q": "Ishonch oralig'i quyidagi xatolardan qaysi turini bartaraf etmaydi?",
+   "c": "Yo'qolgan hujjat va noto'g'ri tashxisdan kelgan muntazam xatoni",
+   "w": [
+    "Tanlanma bilan bog'liq tasodifiy noaniqlikning baholanishini",
+    "Binomial model bo'yicha hisoblangan standart xatoning o'zini",
+    "Mustaqil kuzatuvlar haqidagi modelga oid tasodifiy xatoni"
+   ],
+   "x": "«U yo'qolgan hujjatlar, noto'g'ri tashxis yoki takror qayd sababli yuzaga keladigan muntazam xatoni bartaraf etmaydi»"
+  },
+  {
+   "q": "Kasallanganlar ulushi 18 foizdan 12 foizga pasaysa, nisbiy kamayish qancha bo'ladi?",
+   "c": "Nisbiy kamayish 33,3 foiz",
+   "w": [
+    "Nisbiy kamayish 6,0 foiz",
+    "Nisbiy kamayish 50,0 foiz",
+    "Nisbiy kamayish 66,7 foiz"
+   ],
+   "x": "«Dastlabki qiymatga nisbatan kamayish esa (18 − 12) / 18 × 100 ≈ 33,3 foiz.»"
+  },
+  {
+   "q": "Uch yillik ustunli diagrammada ustunlar qanday chiziladi?",
+   "c": "Nol qiymatidan boshlanib, bir xil shkala bo'yicha",
+   "w": [
+    "Eng kichik ulushdan boshlanib, har xil shkala bo'yicha",
+    "Holatlar sonidan boshlanib, maxraj hisoblanmasdan",
+    "Birinchi yil qiymatidan boshlanib, nisbiy shkalada"
+   ],
+   "x": "«Ustunlar nol qiymatidan boshlanib, bir xil shkala bo'yicha chiziladi»"
+  }
+ ]
+}
