@@ -54,6 +54,14 @@
 - 099: yillik chiqindi me'yori "sutkasiga 1,17 kg yoki yiliga 437,7 kg" mos emas (1,17 x 365 = 427 kg), "0,003 m³" ham shubhali; savolga olinmadi.
 - 100: daraxtlar shovqinni "17–23 dB" gacha kamaytiradi degan qiymat oshirilgan ko'rinadi; savolga olinmadi.
 - 100: "guruhli xonalargacha 25 m" iborasi tushunarsiz; savolga olinmadi.
+- 101: "Vaqt davomida 5 dBA dan ko'p bo'lmagan darajada uzluksiz o'zgaradigan shovqin doimiy bo'lmagan shovqin" deyilgan; mantiqan bu doimiy shovqin ta'rifi (savolga olinmadi, faqat tonal savolida noto'g'ri variant sifatida ishlatilgan).
+- 101: daraxtlar shovqinni 17-23 dB gacha pasaytirishi va radiofikatsiyani binolardan 2 m masofada joylashtirish shubhali (to'g'ri javob qilinmadi).
+- 101: ikki qatorli 21-25 m yashil yo'lak 8-10 dBA, 104 da esa 8-9 dBA (ziddiyat; savolga olinmadi).
+- 101: asboblarni "O'zstandart" agentligi nazoratidan o'tkazish; tashkilot nomi eskirgan bo'lishi mumkin.
+- 103: formaldegidning bir martalik REK 0,01 mg/m³ va yangi uylarda radon 370 Bk/m³ tekshirilishi kerak (savolga olinmadi).
+- 103: "Burchak xonalarda havo harorati 2 °C dan yuqori bo'lishi" noaniq; me'yordan 2 °C yuqori bo'lishi nazarda tutilgan bo'lishi mumkin (104 da ham).
+- 104: ventilyatsiya bandida "Yashash xonasi uchun havo oqimi 80 m³/soat, tortish 80-100 m³/soat" noaniq (savolga olinmadi).
+- 105: operatsiya xonasi uchun 400 lk muolaja xonasidagi 500 lk dan past; shubhali (savolga olinmadi).
 - 106: bir o'rinli boks maydoni 22 m² deb ham, bir koykali boks 17 m² (ikki koykali 24 m²) deb ham berilgan; boks maydoni savolga olinmadi.
 - 108: hovuz suvi pH 7,2-7,6 (7,8 dan oshirilmaydi) deyilgan, 109 da esa pH 6-9; pH savolga olinmadi.
 - 108: hammom mebeli 0,5 foizli eritma bilan artilishi va "nam kimyoviy dezinfeksiya oyiga kamida bir marta" degan joy shubhali; savolga olinmadi.
