@@ -1,0 +1,562 @@
+{
+ "061": [
+  {
+   "q": "Mukammal sanitariya tekshiruvi dalolatnomasi qaysi to'rt mazmuniy qismdan iborat?",
+   "c": "Pasport qismi, asosiy qism, xulosa va takliflar",
+   "w": [
+    "Kirish, kuzatuv qismi, ilovalar va imzolar",
+    "Pasport qismi, sana, imzo va ilovalar",
+    "Asosiy qism, chizma, bayonnoma va ilova izohlari"
+   ],
+   "x": "«Bular pasport qismi, asosiy qism, xulosa va takliflardir.»"
+  },
+  {
+   "q": "Bir korxonada bir xil nomli ikkita qadoqlash bo'limi bo'lsa, pasport qismida nima kiritiladi?",
+   "c": "Bino raqami, qavat va liniya belgisi",
+   "w": [
+    "Asbob raqami, sana va vaqt yozuvi",
+    "Namuna belgisi va mahsulot partiyasi",
+    "Sovutkichning inventar raqami va joyi"
+   ],
+   "x": "«Bino raqami, qavat va liniya belgisi ham kiritiladi.»"
+  },
+  {
+   "q": "Issiq sexda sanitariya tekshiruvining birinchi vazifasi nimadan iborat?",
+   "c": "Issiqlik qayerdan kelayotgani va qayerga yetishini aniqlash",
+   "w": [
+    "Korxona rahbaridan obyekt bo'yicha yozma izoh olish",
+    "Sovutkichlarning inventar raqamlarini ro'yxatga olish",
+    "Dalolatnomaning 319-shakl maydonlarini to'ldirib chiqish"
+   ],
+   "x": "«Issiq sexda birinchi vazifa issiqlik qayerdan kelayotganini va qaysi ish o'rinlariga yetib borayotganini aniqlashdir.»"
+  },
+  {
+   "q": "Sex mikroiqlimini belgilangan mezon bilan taqqoslashda nimalar hisobga olinadi?",
+   "c": "Yil davri va mehnatning jismoniy og'irligi",
+   "w": [
+    "Korxona manzili va tekshiruvning asosi",
+    "Bino raqami va xonadagi sovutkichlar soni",
+    "Obyekt vakilining izohi va lavozimi"
+   ],
+   "x": "«Belgilangan mezon bilan taqqoslashda yil davri hamda mehnatning jismoniy og'irligi hisobga olinadi»"
+  },
+  {
+   "q": "Gigiyenik xulosada baholash doirasi nima bilan chegaralanadi?",
+   "c": "Amalda tekshirilgan joy va vaqt doirasi",
+   "w": [
+    "Korxonadagi barcha sex va bo'limlar doirasi",
+    "Ikki nuqtaning o'rtacha qiymati doirasi",
+    "Loyiha va xarid bosqichlari doirasi"
+   ],
+   "x": "«Baholash doirasi amalda tekshirilgan joy va vaqt bilan chegaralanadi.»"
+  },
+  {
+   "q": "Ikki o'lchov nuqtasidan birida yuqori chegaradan oshish aniqlansa, xulosa qanday tuziladi?",
+   "c": "Og'ish aniqlangan nuqta, miqdori va ish bosqichi qayd etiladi",
+   "w": [
+    "Ikkala nuqtaning o'rtachasi olinib, og'ish yo'q deb yoziladi",
+    "Me'yor bajarilgan nuqta asosida butun sex maqbul deb topiladi",
+    "Ikkinchi nuqtada me'yor bajarilgani birinchi og'ishni bekor qiladi"
+   ],
+   "x": "«Xulosada o'sha nuqta, og'ish miqdori va ish bosqichi qayd etiladi.»"
+  },
+  {
+   "q": "Issiqlik nurlanishi yuqori joy uchun dalolatnomada qanday aniq taklif beriladi?",
+   "c": "Himoya ekranini tekshirib tuzatish va nazorat o'lchovi o'tkazish",
+   "w": [
+    "Ikki nuqtaning o'rtachasini hisoblab, xulosani bekor qilish",
+    "Sex nomini almashtirib, pasport qismini qaytadan tuzib chiqish",
+    "Obyekt vakilining izohini kuzatilgan faktlarga qo'shib yozish"
+   ],
+   "x": "«himoya ekranining holatini muhandislik jihatidan tekshirish, kamchilikni tuzatish va ish yuklamasi tiklanganda nazorat o'lchovi o'tkazish»"
+  },
+  {
+   "q": "Obyekt vakilining izohi dalolatnomada qanday aks ettiriladi?",
+   "c": "Bevosita kuzatilgan faktlardan ajratib yoziladi",
+   "w": [
+    "Asbob bilan olingan natija o'rniga kiritiladi",
+    "Kuzatilgan faktlarga qo'shib bir matn qilinadi",
+    "Avtomatik yozuvga zid bo'lsa yashirib qo'yiladi"
+   ],
+   "x": "«Obyekt vakilining izohi bevosita kuzatilgan faktlardan ajratib yoziladi.»"
+  },
+  {
+   "q": "Sanitariya tekshiruvi dalolatnomasi birlamchi hisob hujjatlarining qaysi shakliga to'g'ri keladi?",
+   "c": "319-shakl",
+   "w": [
+    "399-shakl",
+    "726-shakl",
+    "27-shakl"
+   ],
+   "x": "«Birlamchi hisob hujjatlari ro'yxatida sanitariya tekshiruvi dalolatnomasi uchun 319-shakl ko'rsatilgan.»"
+  },
+  {
+   "q": "Liniya boshqa joyga ko'chirilgan bo'lsa, keyingi tekshiruv yozuvida nima qilinadi?",
+   "c": "Izoh beriladi va yangi joyning chizmasi qo'shiladi",
+   "w": [
+    "Eski bayonnoma raqami bilan natijalar qiyoslanadi",
+    "M-03 kodi saqlanib, joy o'zgarishi eslatilmaydi",
+    "Dastlabki dalolatnomadagi holat o'zgartirib yoziladi"
+   ],
+   "x": "«Liniya ko'chirilgan bo'lsa, bu haqda izoh beriladi va yangi joyning chizmasi qo'shiladi.»"
+  },
+  {
+   "q": "Pasportda bir sex, o'lchov ilovasida boshqa sex yozilgan bo'lsa, qanday yo'l tutiladi?",
+   "c": "Tafovut dastlabki qaydlar bo'yicha aniqlashtiriladi",
+   "w": [
+    "Ilovadagi sex raqami pasportga moslab almashtiriladi",
+    "Ilovadagi o'lchov natijalari hisobdan chiqariladi",
+    "Ikkala sex uchun bitta o'rtacha baho qo'yiladi"
+   ],
+   "x": "«tafovut dastlabki qaydlar bo'yicha aniqlashtiriladi.»"
+  }
+ ],
+ "062": [
+  {
+   "q": "Organizm termoregulyatsiyasiga ta'sir qiluvchi asosiy mikroiqlim omillari qaysi javobda to'g'ri keltirilgan?",
+   "c": "Harorat, namlik, havo harakati va issiqlik nurlanishi",
+   "w": [
+    "Harorat, namlik, ish toifasi va himoya kiyimi",
+    "Namlik, mushak ishi, himoya kiyimi va dam olish vaqti",
+    "Havo harakati, sirt maydoni, ish vaqti va kiyim qalinligi"
+   ],
+   "x": "«Organizm termoregulyatsiyasiga ta'sir qiluvchi asosiy mikroiqlim omillari havo harorati, nisbiy namlik, havo harakati tezligi va issiqlik nurlanishidir.»"
+  },
+  {
+   "q": "Havo teri haroratidan issiq bo'lganda konveksiya orqali nima sodir bo'lishi mumkin?",
+   "c": "Tana tashqi muhitdan issiqlik olishi",
+   "w": [
+    "Tanadan havoga issiqlik ko'proq o'tishi",
+    "Terning teri yuzasidan bug'lanishi to'xtashi",
+    "Ichki issiqlik hosil bo'lishi kamayishi"
+   ],
+   "x": "«Havo teridan issiq bo'lganda esa konveksiya orqali tana tashqi muhitdan issiqlik olishi mumkin»"
+  },
+  {
+   "q": "Sovuq muhitda organizm termoregulyatsiyasi qanday javob beradi?",
+   "c": "Issiqlik hosil bo'lishi ko'payadi",
+   "w": [
+    "Ter ajralishi kuchayadi",
+    "Bug'lanish orqali sovish kuchayadi",
+    "Issiqlik hosil bo'lishi kamayadi"
+   ],
+   "x": "«sovuqda issiqlik hosil bo'lishi ko'payadi, issiqda esa ter ajralishi kuchayadi»"
+  },
+  {
+   "q": "Nima uchun ko'p terlash doimo yetarli sovishni anglatmaydi?",
+   "c": "Tomchi bo'lib tushgan ter tanani sovitmaydi",
+   "w": [
+    "Ter suyuqlikdan bug'ga aylanib issiqlik oladi",
+    "Harakatdagi havo nam qatlamni almashtiradi",
+    "Terlagan odam suv yo'qotmasdan qoladi"
+   ],
+   "x": "«tomchi bo'lib tushib ketgan ter bug'lanish hisobiga tanani sovitmaydi.»"
+  },
+  {
+   "q": "Harakatdagi havo bug'lanishni tezlatishi nima bilan tushuntiriladi?",
+   "c": "Teri atrofidagi nam qatlamning almashinishi",
+   "w": [
+    "Teri yuzasida ter tomchilarining to'planishi",
+    "Issiq sirtdan keladigan nurlanishning kuchayishi",
+    "Havodagi suv bug'i bosimi farqining kamayishi"
+   ],
+   "x": "«Harakatdagi havo teri atrofidagi nam qatlamni almashtiradi.»"
+  },
+  {
+   "q": "Pech yaqinida turgan xodim qizigan sirtga tegmasdan issiqlikni qaysi yo'l bilan sezadi?",
+   "c": "Masofadan keluvchi issiqlik nurlanishi orqali",
+   "w": [
+    "Aloqa yuzasi bo'ylab o'tkazuvchanlik orqali",
+    "Teridagi ter tomchilarining oqib ketishi orqali",
+    "Sovuq metall buyumga qo'l tekkizish orqali"
+   ],
+   "x": "«Pechga yaqin turgan odam qizigan sirtga tegmasdan, masofadan kelayotgan issiqlik nurlanishini sezadi.»"
+  },
+  {
+   "q": "Bir xil haroratli metall yog'ochdan sovuqroq tuyulishining sababi nima?",
+   "c": "Metall issiqlikni tezroq olib ketadi",
+   "w": [
+    "Yog'och issiqlikni tezroq olib ketadi",
+    "Metallning harorati ancha past bo'ladi",
+    "Metall sirtidan nurlanish kuchi katta"
+   ],
+   "x": "«metall issiqlikni tezroq olib ketgani sababli sovuqroq tuyuladi.»"
+  },
+  {
+   "q": "Og'irroq ish uchun optimal havo harorati nima sababdan pastroq belgilanadi?",
+   "c": "Og'irroq ish ko'proq issiqlik ishlab chiqaradi",
+   "w": [
+    "Og'irroq ishda terning bug'lanishi cheklanadi",
+    "Og'irroq ishda organizm eng kam energiya sarflaydi",
+    "Og'irroq ishda issiqlik nurlanishi kamayadi"
+   ],
+   "x": "«Og'irroq ish ko'proq issiqlik ishlab chiqaradi, shu sababli uning uchun havo harorati past bo'lishi talab qilinadi»"
+  },
+  {
+   "q": "Sovuq davrda III toifa ish uchun optimal havo harorati qancha?",
+   "c": "16–18 °C harorat",
+   "w": [
+    "22–24 °C harorat",
+    "19–21 °C harorat",
+    "13–15 °C harorat"
+   ],
+   "x": "«sovuq davrda Ia toifa ish uchun optimal harorat 22–24 °C, III toifa uchun esa 16–18 °C.»"
+  },
+  {
+   "q": "Ekranli va ekransiz o'lchovlarni taqqoslaganda qaysi sharoitlar o'zgarmasligi kerak?",
+   "c": "Manba quvvati, masofa, datchik yo'nalishi va vaqt",
+   "w": [
+    "Ekran holati, masofa, xona namligi va yil davri",
+    "Masofa oshirilib, faqat manba quvvati saqlanishi",
+    "Datchik yo'nalishi o'zgarib, vaqt qisqartirilishi"
+   ],
+   "x": "«Ekranli va ekransiz o'lchovda issiqlik manbai quvvati, masofa, datchik yo'nalishi va kuzatuv vaqti o'zgarmasligi kerak.»"
+  },
+  {
+   "q": "Mikroiqlim talablarini ta'minlab bo'lmaydigan hollarda qaysi tadbirlar nazarda tutiladi?",
+   "c": "Mahalliy konditsionerlash, havo dushi va dam olish xonalari",
+   "w": [
+    "Ish yuklamasini oshirish va dam olish vaqtini kamaytirish",
+    "Xonaning havo almashinuvi va ventilyatsiyasini kamaytirish",
+    "Himoya kiyimi o'rniga bug' o'tkazmaydigan qalin kiyim berish"
+   ],
+   "x": "«mahalliy konditsionerlash, havo dushi, dam olish va isinish xonalari, maxsus kiyim, ish va dam olish vaqtini tartibga solish kabi tadbirlar nazarda tutiladi.»"
+  }
+ ],
+ "063": [
+  {
+   "q": "Toliqish qanday ta'riflanadi?",
+   "c": "Yuklama ta'sirida mehnat qobiliyatining vaqtincha pasayishi",
+   "w": [
+    "Yuklama ta'sirida mehnat qobiliyatining doimiy pasayishi",
+    "Uzoq davom etib, keyingi smenada ham saqlanadigan charchoq",
+    "Dam olish imkoniyati bo'lmaganda ish sur'atining oshib borishi"
+   ],
+   "x": "«Toliqish ish davomida jismoniy yoki aqliy yuklama ta'sirida mehnat qobiliyatining vaqtincha pasayishidir.»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri toliqishning subyektiv belgisi?",
+   "c": "Xodimning ko'zida og'irlik sezishi haqidagi shikoyati",
+   "w": [
+    "O'tkazib yuborilgan belgilar soni kuzatilishi",
+    "Tuzatishlar ulushining smena oxirida o'lchab borilishi",
+    "Bir xil topshiriqni bajarish vaqtining qayd etib borilishi"
+   ],
+   "x": "«Xodim ko'zida og'irlik, mushaklarida noqulaylik, uyqu bosishi yoki bir ishga diqqatini uzoq jamlay olmayotganini aytishi mumkin.»"
+  },
+  {
+   "q": "Aqliy ishda toliqishni baholash uchun qaysi funksional ko'rsatkichlar o'rganiladi?",
+   "c": "Diqqat va javob reaksiyasi",
+   "w": [
+    "Mushaklarning chidamliligi",
+    "Bajarilgan harakat soni",
+    "Bilakning bukilishi"
+   ],
+   "x": "«Jismoniy ishda mushak chidamliligi, aqliy ishda diqqat va javob reaksiyasi kabi funksional ko'rsatkichlar o'rganiladi.»"
+  },
+  {
+   "q": "Nima uchun faqat tayyorlangan buyumlar soni bo'yicha toliqish yo'q deb xulosa qilish ishonchsiz?",
+   "c": "Sur'at saqlansa ham xatolar ko'payishi mumkin",
+   "w": [
+    "Buyumlar soni xatolar ulushini to'liq aks ettiradi",
+    "Toliqqan xodim har doim ishni to'xtatib qo'yadi",
+    "Sifat pasayishi ish sur'atiga bog'liq bo'lmaydi"
+   ],
+   "x": "«Xodim avvalgidek tez ishlashni davom ettirayotgan bo'lsa ham, xatolari ko'payishi mumkin.»"
+  },
+  {
+   "q": "Katta og'irlik ko'tarmasdan ham majburiy ish holatida charchoq nima sababli yuzaga kelishi mumkin?",
+   "c": "Mushaklar uzoq vaqt bir xil taranglikda qoladi",
+   "w": [
+    "Mushaklar tanaffus bilan almashinib ishlaydi",
+    "Asosiy ekran ishchining oldiga joylashtiriladi",
+    "Oyoqlar tayanchga erkin yetib, bel qo'llab turiladi"
+   ],
+   "x": "«Mushaklar uzoq vaqt bir xil taranglikda qoladi.»"
+  },
+  {
+   "q": "O'rindiq sozlangach, nima tekshiriladi?",
+   "c": "Oyoqlar tayanchga yetishi va belning qo'llab turilishi",
+   "w": [
+    "Klaviaturaga cho'zilish va bilakning yuqoriga qayrilishi",
+    "Ekranning yon tomonda va hujjatlarning uzoqda turishi",
+    "Yelkaning ko'tarilgani va tananing bir tomonga burilishi"
+   ],
+   "x": "«O'rindiq sozlangach, oyoqlar tayanchga erkin yetishi va bel suyanchiq bilan qo'llab turilishi tekshiriladi.»"
+  },
+  {
+   "q": "Klaviatura yuzasi juda baland joylashsa, qanday noqulaylik yuzaga kelishi mumkin?",
+   "c": "Bilak yuqoriga qayrilib qolishi",
+   "w": [
+    "Yelka doim oldinga cho'zilishi",
+    "Oyoqlar tayanchga yetmay qolishi",
+    "Bel suyanchiqdan uzilib qolishi"
+   ],
+   "x": "«Klaviatura yuzasi juda baland bo'lsa, bilak yuqoriga qayrilishi mumkin.»"
+  },
+  {
+   "q": "Kompyuter oldida uzoq muddat qimirlamay ishlash muammosini kamaytirish uchun qanday tartib tashkil etiladi?",
+   "c": "Harakat turi va tana tayanch holatini o'zgartirish imkoni",
+   "w": [
+    "Bir to'g'ri holatni smena davomida uzluksiz saqlash talabi",
+    "Tanaffusda telefondagi mayda yozuvni o'qish majburiyati",
+    "Vazifalarni almashtirmasdan ekran qarshisida davom etish"
+   ],
+   "x": "«harakat turini va tananing tayanch holatini o'zgartirishga imkon beradigan tartib tashkil etiladi.»"
+  },
+  {
+   "q": "Smena boshida 200 yozuvdan 2 tasi, oxirida 150 yozuvdan 6 tasi xato bo'lsa, xato ulushi qanchaga ortgan?",
+   "c": "3 foiz punktiga",
+   "w": [
+    "4 foiz punktiga",
+    "2 foiz punktiga",
+    "6 foiz punktiga"
+   ],
+   "x": "«Farq uch foiz punktini tashkil etadi»"
+  },
+  {
+   "q": "Xodim xavfsiz ishlay olmayotganini sezsa, qanday harakat qiladi?",
+   "c": "Xavfli vazifani tartib bo'yicha to'xtatib, rahbarga bildiradi",
+   "w": [
+    "Ish sur'atini oshirib, vazifani smena oxirigacha yakunlaydi",
+    "Shubhali natijani qayta ko'rmasdan tasdiqlab, ishni topshiradi",
+    "Tugallanmagan ishni yozuvsiz keyingi navbatchiga qoldiradi"
+   ],
+   "x": "«xavfli vazifani belgilangan tartibda to'xtatib, rahbariga bildiradi.»"
+  },
+  {
+   "q": "Uzoq davom etadigan yoki kuchayadigan toliqish belgilarida nima zarur?",
+   "c": "Ish yuklamasiga bog'lamay tibbiy baholash o'tkazish",
+   "w": [
+    "Belgilarni faqat ish yuklamasi oqibati deb hisoblash",
+    "Xodimni dam olishsiz keyingi smenaga qayta chiqarish",
+    "Ish sur'atini oshirib, natijani faqat soni bilan baholash"
+   ],
+   "x": "«Uzoq davom etadigan yoki kuchayadigan belgilarni faqat ish yuklamasiga bog'lamasdan tibbiy baholash zarur»"
+  }
+ ],
+ "064": [
+  {
+   "q": "GOST 17.4.4.02-2017 bo'yicha kimyoviy tahlil uchun birlashtirilgan tuproq namunasi qanday olinadi?",
+   "c": "Kamida besh nuqtadan jami kamida bir kilogramm",
+   "w": [
+    "Kamida ikki nuqtadan jami kamida bir kilogramm",
+    "Bitta nuqtadan olingan kamida ikki kilogramm",
+    "Kamida besh nuqtadan jami kamida yuz gramm"
+   ],
+   "x": "«kamida besh nuqtadan jami kamida bir kilogramm birlashtirilgan namuna olinadi.»"
+  },
+  {
+   "q": "To'g'ri to'rtburchak maydonda konvert usulida namuna olish nuqtalari qanday joylashadi?",
+   "c": "To'rtta chekka nuqta va ularni bog'lovchi markaz",
+   "w": [
+    "Maydonning bir burchagiga to'plangan besh nuqta",
+    "Faqat pastqam joyda olingan bitta umumiy nuqta",
+    "Maydonning bir tomoni bo'ylab ikkita chekka nuqta"
+   ],
+   "x": "«to'rtta chekka nuqtani markaz bilan bog'lovchi konvert usuli»"
+  },
+  {
+   "q": "Aholi punktlari va bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun qaysi qatlam tekshiriladi?",
+   "c": "0–10 sm qatlam",
+   "w": [
+    "0–25 sm qatlam",
+    "10–20 sm qatlam",
+    "25–50 sm qatlam"
+   ],
+   "x": "«Aholi punktlari va bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun 0–10 sm qatlam tekshiriladi.»"
+  },
+  {
+   "q": "Yuz gramm materialning 35 grammi tanlangan elakda qolsa, shu fraksiyaning ulushi qancha?",
+   "c": "35 foizga teng",
+   "w": [
+    "65 foizga teng",
+    "20 foizga teng",
+    "54 foizga teng"
+   ],
+   "x": "«yuz gramm materialning o'ttiz besh grammi tanlangan elakda qolsa, shu fraksiyaning ulushi o'ttiz besh foizga teng»"
+  },
+  {
+   "q": "Nam tuproq 120 g, quruq tuproq 100 g bo'lsa, quruq massa asosidagi namlik necha foiz?",
+   "c": "20 foizdir",
+   "w": [
+    "16 foizdir",
+    "12 foizdir",
+    "30 foizdir"
+   ],
+   "x": "«Quruq massa asosidagi namlik 20 / 100 × 100 = 20 foizdir»"
+  },
+  {
+   "q": "Hajmi 100 sm³ halqadagi tuproq quritilgach 130 g chiqsa, hajmiy zichlik qancha?",
+   "c": "1,30 g/sm³ zichlik",
+   "w": [
+    "0,77 g/sm³ zichlik",
+    "1,00 g/sm³ zichlik",
+    "2,30 g/sm³ zichlik"
+   ],
+   "x": "«Yuz kub santimetr hajmdagi tuproq quritilgach 130 g chiqsa, hajmiy zichlik 1,30 g/sm³ bo'ladi.»"
+  },
+  {
+   "q": "Uchuvchan moddalarga tekshiriladigan tuproq namunalari qayerga joylanadi?",
+   "c": "Maxsus germetik idishlarga",
+   "w": [
+    "Ochiq turgan metall idishlarga",
+    "Ochiq havoda yoyilgan holda",
+    "Teshik o'lchami ma'lum elaklarga"
+   ],
+   "x": "«Uchuvchan moddalarga tekshiriladigan namunalar maxsus germetik idishlarga joylanadi.»"
+  },
+  {
+   "q": "Og'ir metallarni tekshirish uchun namunalar nimaga joylanadi?",
+   "c": "Toza polietilen paketlarga",
+   "w": [
+    "Qoplamali metall idishlarga",
+    "Ochiq holdagi idishlarga",
+    "Tirqishli metall moslamaga"
+   ],
+   "x": "«Og'ir metallarni tekshirish uchun 58-band toza polietilen paketlarga joylash, tamg'alash, ro'yxatga olish va raqamlashni belgilaydi.»"
+  },
+  {
+   "q": "Tuproqdagi pestitsidlarni aniqlash uchun qaysi usul tanlanadi?",
+   "c": "Birikmani aralashmadan ajratadigan xromatografik usul",
+   "w": [
+    "Metall elementlar uchun atom-absorbsiya spektrometriyasi",
+    "Fraksiyalarga ajratuvchi teshikli elaklar bilan elash",
+    "Halqadagi quruq massani hajmga bo'lib hisoblash usuli"
+   ],
+   "x": "«Pestitsidlar uchun birikmani aralashmadan ajrata oladigan xromatografik usul tanlanadi.»"
+  },
+  {
+   "q": "11-ilovada yalpi qo'rg'oshin uchun qaysi qiymat berilgan?",
+   "c": "yalpi miqdor 32,0 mg/kg",
+   "w": [
+    "yalpi miqdor 6,0 mg/kg",
+    "yalpi miqdor 10,0 mg/kg",
+    "yalpi miqdor 8,0 mg/kg"
+   ],
+   "x": "«yalpi miqdor uchun 32,0 mg/kg berilgan.»"
+  },
+  {
+   "q": "Nima uchun uchastkadan uchastkaga o'tishda namuna olgichning tuproq tegadigan joylari tozalanadi?",
+   "c": "Qolgan nam tuproq keyingi uchastkaga ko'chishi mumkin",
+   "w": [
+    "Toza asbob tuproqning tabiiy zichligini oshirib beradi",
+    "Tozalash namunaning umumiy massasini tenglashtiradi",
+    "Asbob materiali tuproqdagi elementlarni aniqlaydi"
+   ],
+   "x": "«Tirqishlarda qolgan nam tuproq navbatdagi uchastkaga ko'chishi mumkin.»"
+  }
+ ],
+ "065": [
+  {
+   "q": "Mushakning statik chidamliligi nima bilan ifodalanadi?",
+   "c": "Belgilangan kuchni saqlay olish vaqti",
+   "w": [
+    "Bir martalik eng yuqori siqish kuchi",
+    "Uzoq masofaga yugurish qobiliyati",
+    "Yurak va qon tomir faoliyati indeksi"
+   ],
+   "x": "«Mushakning statik chidamliligi belgilangan kuchni qancha vaqt saqlay olish bilan ifodalanadi.»"
+  },
+  {
+   "q": "Dinamometrik chidamlilik sinovida tekshiriluvchi qaysi kuchni ushlab turadi?",
+   "c": "Maksimal siqish kuchining yarmiga teng kuchni",
+   "w": [
+    "Maksimal siqish kuchiga to'liq teng kuchni",
+    "Maksimal siqish kuchining chorak qismini",
+    "Maksimal kuchning uchdan ikki qismini"
+   ],
+   "x": "«tekshiriluvchining maksimal siqish kuchining yarmiga teng kuchni ushlab turish vaqti o'lchanadi.»"
+  },
+  {
+   "q": "Kuchning vaqt davomida qanday o'zgarishini yozib boradigan asbob qaysi?",
+   "c": "Dinamograf",
+   "w": [
+    "Panja dinamometri",
+    "Sekundometr",
+    "Vaqt shkalasi"
+   ],
+   "x": "«Dinamograf kuchning vaqt davomida qanday o'zgarishini yozib boradi.»"
+  },
+  {
+   "q": "Maksimal kuch 320 N bo'lsa, ellik foizli nisbiy yuklama qanchaga teng?",
+   "c": "160 N kuch",
+   "w": [
+    "120 N kuch",
+    "240 N kuch",
+    "80 N kuch"
+   ],
+   "x": "«Uning yarmi 320 × 0,5 = 160 N bo'ladi.»"
+  },
+  {
+   "q": "Maksimal kuchi 240 N bo'lgan ishtirokchiga 160 N yuklama berilsa, nima kuzatilishi mumkin?",
+   "c": "Yuklama ulushi ko'pligi sababli vaqt qisqaroq chiqishi",
+   "w": [
+    "Yuklama ulushi kamligi sababli vaqt uzunroq chiqishi",
+    "Yuklama ellik foizga teng bo'lib, vaqt o'zgarmasligi",
+    "Maksimal kuchning vaqt davomida o'zgarishi"
+   ],
+   "x": "«vaqt qisqaroq chiqishi yuklamaning ulushi ko'proq bo'lgani bilan bog'liq bo'lishi mumkin.»"
+  },
+  {
+   "q": "O'quv usulida chidamlilik vaqti qaysi oraliqda hisoblanadi?",
+   "c": "Kuchga erishilgandan uning dastlabki pasayishigacha",
+   "w": [
+    "Asbobni qo'lga olishdan kuch pasaygunigacha",
+    "Kuchga erishilgandan og'riq sezilguncha",
+    "Kuch pasayganidan keyin qo'l bo'shashguncha bo'lgan"
+   ],
+   "x": "«vaqt belgilangan kuchga erishilganidan boshlab uning dastlabki pasayishigacha hisoblanadi.»"
+  },
+  {
+   "q": "Sinov og'riq yoki noqulaylik sababli to'xtatilgan bo'lsa, natija qanday rasmiylashtiriladi?",
+   "c": "Bu holat alohida qayd etiladi",
+   "w": [
+    "Odatdagi yakun bilan birlashtiriladi",
+    "Maksimal kuch bilan almashtirib yoziladi",
+    "Kuch ustuniga qo'shib yozib qo'yiladi"
+   ],
+   "x": "«Og'riq yoki noqulaylik sababli sinov to'xtatilgan bo'lsa, bu holat alohida qayd etiladi.»"
+  },
+  {
+   "q": "Kuch smena boshida 80 soniya, oxirida 52 soniya saqlansa, boshlang'ich qiymatga nisbatan kamayish qancha?",
+   "c": "35 foizga teng",
+   "w": [
+    "65 foizga teng",
+    "28 foizga teng",
+    "52 foizga teng"
+   ],
+   "x": "«Boshlang'ich qiymatga nisbatan kamayish 28 / 80 × 100 = 35 foizga teng.»"
+  },
+  {
+   "q": "Panja mushaklari chidamliligini qayta taqqoslashda qaysi ma'lumotlar qayd qilinishi kerak?",
+   "c": "Dastak kengligi va qaysi qo'l tekshirilgani",
+   "w": [
+    "Sichqoncha masofasi va ekranning balandligi",
+    "Yugurish masofasi va yurak urishi indeksi",
+    "Stul suyanchig'i va stol chetining balandligi"
+   ],
+   "x": "«Dastak kengligi hamda qaysi qo'l tekshirilgani qayd qilinadi.»"
+  },
+  {
+   "q": "Bir marta kamaygan chidamlilik ko'rsatkichi asosida qanday xulosa qilib bo'lmaydi?",
+   "c": "Kasb kasalligi tashxisini chiqarish",
+   "w": [
+    "Ish va dam olish tartibini baholash",
+    "Yuklama ulushini qayta hisoblash",
+    "Sinovdan oldingi holatni ko'rib chiqish"
+   ],
+   "x": "«Bir marta kamaygan ko'rsatkichdan kasb kasalligi tashxisini chiqarib bo'lmaydi.»"
+  },
+  {
+   "q": "Takroriy sinovda maksimal kuch qayta aniqlangan bo'lsa, bayonnomada nima aniq yoziladi?",
+   "c": "Eski kuch saqlanganmi yoki yangi yarmi olinganmi",
+   "w": [
+    "Sinovdan oldin xodim qaysi smenada ishlaganligi",
+    "Dinamometr qaysi laboratoriyadan keltirilganligi",
+    "Tanaffusda qanday vazifalar almashtirib berilgani"
+   ],
+   "x": "«Bayonnomada eski kuch saqlanganmi yoki yangi maksimal qiymatning yarmi olinganmi, aniq yoziladi»"
+  }
+ ]
+}

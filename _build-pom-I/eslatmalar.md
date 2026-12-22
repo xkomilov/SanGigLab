@@ -9,3 +9,20 @@
 - 055: "To'rt yilda bir marta" faqat an'anaviy o'quv tasnifi (matnning o'zi amaldagi huquqiy tartib alohida tekshirilishini aytadi); savol shu doirada berildi, amaldagi me'yor sifatida tekshirish kerak.
 - 057: "Kasb va haqiqiy vazifa" bo'limida "O'quv mavzusi lavozim nomidan tashqari amalda bajariladigan vazifaga mos tanlanadi" jumlasi matn tahriri xatosiga o'xshaydi (056 da: "Himoya chorasi ... tanlanadi").
 - 059: "Ta'sir davrini tiklash" bo'limi 058 dagi bo'lim bilan so'zma-so'z bir xil va kafolat/kompensatsiya mavzusiga bevosita bog'liq emas (savol olinmadi).
+- 061: "Sanitariya-gigiyenik tekshiruv" bo'limidagi ikki xatboshi 062-mavzuda ham aynan takrorlangan.
+- 063: "Obyektiv belgilar", "Majburiy ish holati", "Panja va barmoqlar" bo'limlari 065-mavzuda ham aynan takrorlangan.
+- 064: qo'rg'oshin bo'yicha "1 N azot kislotasi - 10,0 mg/kg" REMK qiymati 11-ilovaning asl matni bilan solishtirilmagan; savolda to'g'ri javob qilinmadi.
+- 067: Xulosadagi gapda tinish xatosi bor ("kamayadi.,").
+- 068: "Kompyuter xonalari" bo'limida issiq davr 0,3-0,6 m/s "past tezlik oralig'i" deyilgan, lekin matnning o'zida past tezlik chegarasi 0,3 m/s dan kam; savolga olinmadi.
+- 069: Yuqori tezlik 1 m/s dan, rotatsion asboblar ishonchsizligi 0,3 m/s dan kam deb berilgan; 0,3-1 m/s oralig'i uchun asbob aniq emas.
+- 070: Uzoq ta'sir etuvchi qurilma (7,5 Vt/m2, 60 mer soat/m2) va fotariy (30 mVt/m2, 600 mer soat/m2) me'yorlarining birlik/qiymatlari shubhali; SanQvaN 0014-21 asl matni bilan solishtirish kerak; savolga olinmadi.
+- 070: Fotariy joylashuvi haqidagi gap (kiyim saqlanadigan xona / alohida bino) chalkash; savolga olinmadi.
+- 082: 100 ming kishidan ortiq aholi uchun 200 ta sinama qat'iy son sifatida berilgan; [1] manbadan tekshirish kerak, savolga olinmadi.
+- 082: "Maxsus tozalashsiz suv beradigan suv quvurlari" uchun yengillashtirilgan me'yorlar asosiy me'yor bilan yonma-yon; savolda faqat asosiy qiymat so'raldi.
+- 083: Erigan kislorod me'yori ikki xil: bir joyda I toifa 6, II toifa 4 mg/dm3, boshqa joyda umumiy 4,0 mgO2/dm3; savolga olinmadi.
+- 083: Kimyoviy kislorod sarfi bandida "harorat esa 20 °C dan yuqori bo'lmasligi lozim" iborasi noaniq.
+- 084: Natriy tiosulfat dozasi "10 mg kristall yoki 18 mg/dm3 konsentratsiyali eritma" noaniq ifodalangan; savolga olinmadi.
+- 084: Suv obyektlaridan namuna olishdagi 500 m masofa bayoni (eng yaqin nuqtalar, har ikki yo'nalish) noaniq; savolga olinmadi.
+- 085: "G'ovaklilik yuqori bo'lsa, filtrlash pasayadi va tuproq nosog'lom" degan gap g'ovaklilik 60-65 foizda o'z-o'zini tozalash yaxshi degan gapga va fizik qonuniyatga zid; savolga olinmadi.
+- 085: Namlikni aniqlashda 100 daraja 5 soat ko'rsatilgan (amaliyotda 105 daraja); savolga olinmadi.
+- 085: Bakteriologik namuna saqlash muddati "24 soat" va ichak tayoqchalari uchun "3 sutka" o'zaro chalkash; savolga olinmadi.
