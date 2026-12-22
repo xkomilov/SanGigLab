@@ -1,0 +1,104 @@
+{
+ "number": 54,
+ "title": "54. Dozimetrik nazorat asboblari bilan ishlash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Dozimetrik nazorat asboblari ionlovchi nurlanish manbalari atrofidagi radiatsion vaziyatni son jihatdan baholashga xizmat qiladi. Dozimetr nurlanish dozasi va doza quvvatini, radiometr esa radioaktiv ifloslanish darajasini qayd etadi. Shu sababli ikkala asbob birgalikda nazoratning to'liq ko'rinishini hosil qiladi va nazoratning izchilligini ta'minlaydi Olingan natijalar xodimlar va aholi xavfsizligi bo'yicha qarorlar uchun asos bo'ladi [1, 4].",
+    "Ushbu mavzuda asboblar turlari, o'lchashga tayyorgarlik, doza quvvati va ifloslanishni aniqlash tartibi, individual dozimetrik nazorat, metrologik ta'minot hamda natijalarni tahlil qilish ketma-ket ko'rib chiqiladi. Har bir bosqich amaldagi radiatsion xavfsizlik talablari bilan bog'lanadi va hujjatlashtirish masalalari bilan yakunlanadi. Natijalar amaliy qaror qabul qilish uchun ishlatiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Radiologik laboratoriyaning vazifasi",
+   "content": [
+    "Radiologik laboratoriya ish joylari, xonalar va tashqi hududlardagi nurlanish darajasini, shuningdek yuza va kiyimlarning radioaktiv ifloslanishini nazorat qiladi. Nazorat aholi va xodimlar uchun belgilangan doza chegaralariga rioya etilishini tasdiqlashga yo'naltiriladi va tashkilotning radiatsion xavfsizligini ta'minlashning asosiy qismi hisoblanadi. Shu bilan laboratoriya faoliyati muntazam monitoringga aylanadi [1, 4].",
+    "Radiatsion nazorat tashqi nurlanish dozasi va doza quvvatini, shuningdek teri, kiyim, poyabzal va ish yuzalarining radioaktiv ifloslanishini o'z ichiga oladi. Har bir nazorat parametri uchun nazorat darajasi belgilanadi, ularning oshishi esa sababini aniqlash uchun rasmiy asos bo'lib xizmat qiladi. Parametrlar ro'yxati tashkilot faoliyatining xarakteriga moslab belgilanadi [1]."
+   ]
+  },
+  {
+   "heading": "Dozimetr va radiometrning farqi",
+   "content": [
+    "Dozimetr yutilgan yoki ekvivalent doza hamda doza quvvatini o'lchaydi, ya'ni muhitdagi nurlanish ta'sirining o'zini baholaydi. Radiometr esa manba yoki yuzaning faolligini, zarrachalar oqimi zichligini va ifloslanish darajasini aniqlaydi. Shu farq asbobni nazorat vazifasiga mos tanlashning asosi hisoblanadi. Noto'g'ri tanlangan asbob esa o'lchash natijasini haqiqatdan uzoqlashtiradi [1, 5].",
+    "Ikkala asbob ham qabul qiluvchi va qayd qiluvchi qismdan iborat bo'ladi. Qabul qiluvchi qism sifatida Geyger-Myuller hisoblagichi yoki sintillyatsion detektor qo'llanadi. Nurlanish zarrachasi yoki kvanti detektorga ta'sir etganda hosil bo'lgan impuls qayd etuvchi blokda hisoblanib, ko'rsatkichga aylantiriladi. Asbob shkalasi birligi va sezgirligi pasportga muvofiq tekshirib olinadi [5]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya asboblari",
+   "content": [
+    "Sanitariya-epidemiologik osoyishtalik markazlari radiologiya laboratoriyasining asosiy jihozlari qatoriga MKS-17D va MKS-RM1405 dozimetr-radiometrlari, shuningdek ISP-RM1703MA-II va DKS-1125 dozimetrlari kiradi. Ular yordamida gamma-nurlanish doza quvvati ish joylarida va hududda o'lchanadi. Asboblarning bu to'plami ish joyi va hududdagi nurlanishni keng ko'lamda baholashga imkon beradi, xodimlar xavfsizligi va aholi himoyasi uchun ham zarur hisoblanadi [4].",
+    "Alfa va beta faollikni aniqlash uchun UMF-2000 va AT1329 alfa-beta radiometrlari, nurlanish tarkibini ajratish uchun MKGB-01 spektr o'lchash majmuasi hamda ko'chma spektrometrik majmua ishlatiladi. Dala sharoitida ishlash uchun ko'char radiologik laboratoriya ham jihozlar ro'yxatida nazarda tutilgan. Spektrometr izotopik tarkibni aniqlashda qo'shimcha ma'lumot beradi. Bu uskunalar nurlanish turini ham ajratadi [4]."
+   ]
+  },
+  {
+   "heading": "O'lchashga tayyorgarlik",
+   "content": [
+    "O'lchashdan oldin nazorat maqsadi, nuqtalar ro'yxati va asbob turi belgilanadi. Asbobning yaroqlilik hujjati, batareya holati, fon ko'rsatkichi hamda ish rejimi tekshiriladi. Noto'g'ri tanlangan o'lchash diapazoni natijani yo'qotishi yoki kamaytirib ko'rsatishi mumkinligi sababli, bu bosqich alohida e'tiborni talab qiladi. Nazorat jarayoni ana shu tayyorgarlik asosida boshlanadi [3, 5].",
+    "Nazorat turlari, qo'llanadigan asbob turlari, o'lchash nuqtalari va davriyligini ko'rsatuvchi ro'yxatni tashkilot ma'muriyati ishlab chiqadi va tasdiqlaydi. Nazoratni radiatsion xavfsizlik xizmati yoki maxsus tayyorgarlikdan o'tgan mas'ul shaxs bajaradi, hajm va ish xarakteri esa nazorat ko'lamini belgilaydi. Shu tariqa har bir o'lchash oldindan rejalashtirilgan sxema bo'yicha bajariladi [3]."
+   ]
+  },
+  {
+   "heading": "Doza quvvatini o'lchash nuqtalari",
+   "content": [
+    "Doza quvvati xodimlarning ish joylarida, nurlanish manbai joylashgan xonaga tutash xonalarda va tashqi hududda nazorat qilinadi. Nuqtalar texnik pasportlashtirish va sanitariya-epidemiologik xulosa olish paytida aniqlanadi, keyingi o'lchashlarda esa solishtirish imkoniyatini saqlash uchun o'zgartirilmaydi. Shu tartib turli sanalardagi natijalarni to'g'ri taqqoslash uchun zarur. Ish joyidagi o'lchash xodim turadigan sathda bajariladi [2].",
+    "Himoya hisobida nuqtalar tutash xonalarning ichki devor yuzasiga yaqin, ustki xonada pol sathidan 50 sm balandlikda, ostki xonada esa 150 sm balandlikda belgilanadi. Aynan shu nuqtalarda o'lchangan quvvat bo'yicha devor va qoplamaning himoya samaradorligi baholanadi va hujjatlashtiriladi. Ularning o'zgarmas joylashuvi dinamik nazorat uchun asos bo'ladi [2]."
+   ]
+  },
+  {
+   "heading": "Ifloslanishni aniqlash",
+   "content": [
+    "Radioaktiv ifloslanish ishchi yuzalar, qo'l terisi, kiyim va poyabzalda radiometr yordamida aniqlanadi. Muolaja xonasidan chiqish joyiga o'rnatilgan radiometr-signalizator ruxsat etilgan ifloslanish darajasiga moslanadi va bu daraja oshganda yorug'lik yoki tovush signali beradi. Ishlab chiqarish faoliyati davomida bu nazorat qayta-qayta takrorlanadi. Bunda asbob yuzaga yaqin, qo'l esa detektor oldiga qo'yiladi [3, 5].",
+    "Signal chiqqanda xodim xonaga qaytib, qo'lini qayta yuvadi va maxsus kiyimini almashtiradi. Ifloslanishning ruxsat etilgan darajalari ish yuzalari, teri va himoya kiyimi uchun alohida jadvalda berilgan. Ventilyatsiya filtrlari va qattiq chiqindilar ham radiometrik tekshiruvdan o'tkaziladi. Bu tadbir xodimlar teri va kiyimi orqali nurlanish manbaining tarqalishini oldini oladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Individual dozimetrik nazorat",
+   "content": [
+    "A toifadagi xodimlar uchun individual dozimetrik nazorat doimiy olib boriladi, natijalar esa kamida choraklik yozuvlarga kiritiladi. Yig'ilgan yillik individual dozalar maxsus kartochka yoki ma'lumotlar bazasida saqlanadi, dozalarni hisobga olish esa yagona davlat tizimiga muvofiq bajariladi. Bu tartib har bir xodimning umr bo'yi olgan dozasini kuzatishga imkon beradi [1, 2].",
+    "Rentgenologik tekshiruvlarda vaqti-vaqti bilan qatnashuvchi shifokorlar uchun nazorat A toifa xodimlari kabi yuritiladi, ularning dozasini hisoblash yo'li bilan baholashga ham yo'l qo'yiladi. Bemorlarning doza yuklamasi esa har bir rentgenologik tekshiruvda alohida nazorat qilinadi. Natijalar xodimning shaxsiy hisobiga yoziladi va keyingi ish rejalashtirishda ishlatiladi. Bu hisob doza chegarasini nazorat qilishga imkon beradi [2]."
+   ]
+  },
+  {
+   "heading": "Metrologik ta'minot",
+   "content": [
+    "O'lchash vositalari faqat belgilangan vazifasi bo'yicha qo'llanadi va muntazam ravishda qiyoslash, kalibrlash hamda taqqoslashdan o'tkaziladi. Metrologik tekshiruvsiz olingan natija hujjat sifatida qabul qilinmaydi. Asbobning tekshiruv muddati o'lchash sanasida amal qilishi talab etiladi, radiometrik qurilmalar uchun sifat nazorati ham muntazam o'tkaziladi. Qayta tekshiruv sanasi hujjatda ko'rsatiladi [1, 3].",
+    "Sinov laboratoriyasida o'lchash noaniqligi baholanadi, asboblarning izlanuvchanligi ta'minlanadi va yozuvlar belgilangan tartibda saqlanadi. Shu tartib o'lchash natijalarining takrorlanuvchanligi va ishonchliligini kafolatlaydi, ular asosida chiqarilgan xulosaning huquqiy kuchini oshiradi. Bu talablar sinov natijalariga bo'lgan ishonchni ta'minlaydi, noaniqlik manbalari esa hisobda ko'rsatiladi, tekshiruv muddati o'tgan asbob esa ishdan chiqariladi [6]."
+   ]
+  },
+  {
+   "heading": "Natijalarni qayd etish",
+   "content": [
+    "Nazoratning barcha turlari natijalari maxsus jurnallarda qayd etiladi. Yozuvda o'lchash sanasi, nuqta, asbob turi va raqami, ko'rsatkich qiymati, fon ko'rsatkichi va bajaruvchi mutaxassis bo'ladi. Rentgen xonalari uchun dozimetrik o'lchash bayonnomalari hujjatlar tarkibiga alohida kiritiladi. Bu yozuvlar keyingi tekshiruvlarda asosiy dalil sifatida ko'riladi. Jurnal yozuvlari tuzatilmaydi, faqat izoh bilan o'zgartiriladi [2, 3].",
+    "Birlik xatosi ko'p uchraydigan holat hisoblanadi: doza quvvati mikrozivert soatda, ifloslanish esa bir kvadrat santimetr yuzadan bir daqiqada qayd etilgan zarrachalar soni bilan ifodalanadi. Shu sababli har bir son yonida uning birligi va o'lchash geometriyasi aniq yoziladi. Bunday ketma-ketlik nazorat natijalarini keyinchalik qayta tekshirishga yordam beradi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Natijalarni tahlil qilish",
+   "content": [
+    "Natijalar avvalo xonadagi fon qiymati bilan, so'ng nazorat darajasi va me'yoriy chegara bilan solishtiriladi. Xodimlar uchun yillik samarali doza ketma-ket besh yilda o'rtacha 20 mZv, biroq istalgan yilda 50 mZv dan oshmasligi kerak; aholi uchun mos qiymatlar 1 mZv va 5 mZv. Shu usul bilan ko'rsatkichning xavfsiz yoki xavfli ekanligi aniqlanadi [1].",
+    "Tahlil vaqtida bir nuqtadagi qisqa muddatli ko'rsatkich yillik dozaga to'g'ridan-to'g'ri tenglashtirilmaydi, chunki ish vaqti va manba rejimi hisobga olinadi. Bir necha nuqtadagi yuqori qiymatlar yoki o'sish tendensiyasi himoya yoki texnologiya buzilganidan dalolat beradi. Takroriy o'lchash olingan xulosaning ishonchliligini oshiradi. Shu bois bir nechta o'lchash natijalari taqqoslanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Nazorat darajasidan oshishda choralar",
+   "content": [
+    "Nazorat darajasidan oshganligi aniqlansa, uning sababi o'rganiladi. Shu maqsadda manba holati, himoya vositalari, ventilyatsiya va ish tartibi tekshiriladi hamda o'lchash takrorlanadi. Tashkilot ma'muriyati zarur bo'lsa, qat'iyroq ma'muriy darajalarni belgilashi mumkin. Bu tadbirlar xodimlar xavfsizligini kafolatlash uchun zarur. Aniqlangan sabablar jurnalda ham qayd etiladi Choralar bajarilishi keyingi o'lchashda tekshirilib, natija hujjatga kiritiladi [1, 3].",
+    "Radioaktiv ifloslanish aniqlangan joy ajratiladi, yuzalar tozalanib, so'ng radiometrik nazoratdan qayta o'tkaziladi. Yo'qolgan manba bo'yicha vizual va radiometrik qidiruv tashkil etiladi. Ko'chma va individual himoya vositalarining holati kamida ikki yilda bir marta tekshiriladi. Shu bilan keyingi muammolar oldi olinadi. Tozalashdan keyingi nazorat natijasi ham yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "SEOM radiologik laboratoriyasida dozimetr va radiometr bilan o'lchash tayyorgarlik, nuqtalarni belgilash, qayd etish, metrologik ta'minot va me'yoriy chegaralar bilan solishtirishdan iborat izchil jarayondir. Natijaning to'g'riligi asbob yaroqliligi, to'g'ri birlik va ro'yxatga olingan o'lchash sharoitiga bog'liq bo'lib, tahlil nazorat darajalariga asoslanadi. Shuning uchun nazorat har tomonlama puxta o'tkaziladi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi. 0193-06-son SanPiN. Radiatsion xavfsizlik normalari (NRB-2006) va radiatsion xavfsizlikni ta'minlashning asosiy sanitariya qoidalari (OSPORB-2006). https://lex.uz/docs/1908086 (2006).",
+  "0194-06-son SanPiN. Rentgen xonalarini qurish va ulardan foydalanishga qo'yiladigan gigiyenik talablar. xayrullokomilov.uz/kutubxona, material ID 785 (2006).",
+  "0336-16-son SanPiN. Pozitron-emission tomografiya tayyorlash va o'tkazishda radiatsion xavfsizlikni ta'minlashga qo'yiladigan gigiyenik talablar. xayrullokomilov.uz/kutubxona, material ID 735 (2016).",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886 (2022).",
+  "Umumiy gigiyena bilan ekologiyadan o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1325 [yili faylda ko'rsatilmagan].",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049 (2017)."
+ ]
+}

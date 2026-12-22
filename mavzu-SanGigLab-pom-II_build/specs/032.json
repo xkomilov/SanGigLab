@@ -1,0 +1,108 @@
+{
+ "number": 32,
+ "title": "32. O'yinchoqlardan chiqadigan shovqin darajasi va ularni o'lchash uslubini ko'rsating.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ovozli o'yinchoqlar bola bilan bevosita aloqada ishlatiladi, shu sababli ularning chiqaradigan shovqini sanitariya jihatidan cheklanadi. O'yinchoq ovozi eshitish a'zosiga ta'sir etuvchi jismoniy omillar qatoriga kiradi va yosh guruhiga qarab alohida chegaralar bilan baholanadi. Bu ko'rsatkich o'yinchoq xavfsizligining majburiy qismi hisoblanadi va uni laboratoriya sinovi bilan tasdiqlash talab etiladi [1].",
+    "Ushbu mavzuda o'yinchoqlar uchun ruxsat etilgan ekvivalent va maksimal ovoz darajalari, ochiq havo va impulsli o'yinchoqlar chegaralari ko'rib chiqiladi. Keyin shovqinni o'lchash asboblari, A tavsifi va vaqt tuzatishlari, sinov sharoitlari hamda natijani baholash tartibi yoritiladi, xulosada asosiy qoidalar va ularning amaliy ahamiyati qisqacha jamlanadi, mavzu esa mantiqiy ketma-ketlikda ochib beriladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Normativ asos",
+   "content": [
+    "O'yinchoqlarning ovoz darajasi SanPiN 0354-18 ning 2-ilovasida jismoniy omillar qatorida cheklanadi. Ovoz, elektrostatik va elektromagnit maydon, infraqizil nurlanish, tebranish hamda radionuklidlar o'yinchoq xavfsizligining jismoniy ko'rsatkichlari hisoblanadi, ovozli o'yinchoqlar uchun esa yosh bo'yicha tabaqalashgan alohida chegaralar qo'llanadi. Ushbu ko'rsatkichlardan birortasi bo'yicha nomuvofiqlik aniqlansa, o'yinchoq xavfsiz deb hisoblanmaydi [1].",
+    "Qoidalar o'yinchoqlarni ishlab chiqarish, olib kirish va sotishga tatbiq etiladi, ularga rioya qilish fuqarolar va yuridik shaxslar uchun majburiy. Nazoratni Davlat sanitariya-epidemiologiya nazorati organlari amalga oshiradi, ovoz darajasi esa laboratoriyada o'lchov asboblari yordamida aniqlanib, normalar bilan solishtiriladi. Natijalar o'yinchoqning yosh yo'nalishi va turi bilan birga sinov hisobotida rasmiylashtiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Ekvivalent ovoz darajasi",
+   "content": [
+    "Ovozli o'yinchoqlarning ekvivalent ovoz darajasi 3 yoshgacha bolalar uchun 60 dBA dan, 3 yoshdan 6 yoshgacha bolalar uchun 65 dBA dan, 6 yoshdan katta bolalar uchun 70 dBA dan oshmasligi kerak. Sport o'yinlari modellari bo'lgan o'yinchoqlar bu talabdan mustasno hisoblanadi. Ekvivalent daraja o'yinchoq ovozining o'rtacha yuklamasini baholaydi va yosh guruhiga bog'liq bo'ladi [1].",
+    "Ekvivalent daraja o'lchash vaqti davomidagi umumiy o'rtacha ovoz yuklamasini ifodalaydi. Chegara yosh ortishi bilan yuqoriroq belgilanadi, 3 yoshgacha bolalar uchun qiymat eng past bo'ladi. Shu sababli bir xil o'yinchoq mo'ljallangan yosh guruhiga qarab turli natija bilan baholanishi va ba'zan nomuvofiq deb topilishi mumkin [1, 2]."
+   ]
+  },
+  {
+   "heading": "Maksimal ovoz darajasi",
+   "content": [
+    "Maksimal ovoz darajasi 3 yoshgacha bolalar o'yinchoqlari uchun 70 dBA dan, 3 yoshdan 6 yoshgacha bolalar uchun 75 dBA dan, 6 yoshdan katta bolalar uchun 80 dBA dan oshmasligi kerak. Bu ko'rsatkich qisqa muddatli ovoz cho'qqilarini cheklaydi va ekvivalent darajaga qo'shimcha ravishda qo'llanadi. Shu sababli eng baland signal ham alohida o'lchanadi [1].",
+    "Ekvivalent daraja ovoz yuklamasini o'rtacha baholasa, maksimal daraja eng baland cho'qqini nazorat qiladi. Ikkala ko'rsatkich ham bajarilishi shart: o'rtacha daraja ruxsat etilgan bo'lsa ham, qisqa kuchli signal chegaradan oshsa, o'yinchoq talabga javob bermaydi, shu sababli baholash ikki parametr bo'yicha olib boriladi. Bu qoida bolalarni kuchli ovoz zarbalaridan himoya qiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ochiq havoda o'ynaladigan o'yinchoqlar",
+   "content": [
+    "Ochiq havoda o'ynaladigan o'yinchoqlarning, impulsli tovush chiqaradigan o'yinchoqlardan tashqari, ekvivalent ovoz darajasi 75 dBA dan, maksimal darajasi esa 85 dBA dan oshmasligi kerak. Bunday o'yinchoqlar uchun chegaralar xona ichida ishlatiladigan o'yinchoqlarnikidan yuqoriroq belgilanadi. Impulsli tovush chiqaradigan o'yinchoqlar bu guruhga kirmaydi va ular uchun alohida, yanada qat'iy maksimal chegara qo'llanadi [1].",
+    "Laboratoriya o'yinchoqning ishlatilish joyiga (xona ichida yoki ochiq havoda) mosligini avval aniqlaydi, so'ng tegishli ekvivalent va maksimal chegaralarni qo'llaydi. Ochiq havo uchun yuqoriroq chegara faqat shu maqsadda mo'ljallangan o'yinchoqlarga tatbiq etiladi, xona o'yinchoqlariga esa yosh bo'yicha past chegaralar saqlanadi. Bunday yondashuv noto'g'ri tanlangan chegara bilan xulosa chiqarilishining oldini oladi [1]."
+   ]
+  },
+  {
+   "heading": "Impulsli ovoz chiqaradigan o'yinchoqlar",
+   "content": [
+    "Impulsli ovoz chiqaradigan o'yinchoqlarning (masalan, o'q otish tovushini taqlid qiluvchi) maksimal ovoz darajasi 90 dBA dan oshmasligi kerak. Impulsli shovqin bir yoki bir necha tovush signalidan iborat bo'lib, har birining davomiyligi 1 soniyadan qisqa bo'ladi. Shu sababli bunday o'yinchoqlar eng ehtiyotkorlik bilan, maksimal daraja bo'yicha baholanadi [1, 2].",
+    "Impulsli shovqinda «impuls» va «sekin» vaqt tavsiflarida dBA da o'lchangan darajalar kamida 7 dBA ga farqlanadi. Shu sababli impulsli o'yinchoqlar uchun maksimal daraja alohida chegaralanadi va o'lchash tegishli vaqt tuzatishi bilan bajariladi, aks holda qisqa cho'qqining haqiqiy qiymati kam baholanadi. Natija sinov hisobotida alohida ko'rsatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Yosh guruhi va qo'llanish doirasi",
+   "content": [
+    "Chegaralar o'yinchoq mo'ljallangan yosh guruhiga bog'liq: 3 yoshgacha, 3 yoshdan 6 yoshgacha va 6 yoshdan katta bolalar. Shu sababli laboratoriyada avval o'yinchoqning yosh yo'nalishi aniqlanadi, so'ng unga mos ekvivalent va maksimal chegaralar tanlanadi va ishlab chiqaruvchi ko'rsatgan yosh chegarasi bilan solishtiriladi. Noto'g'ri yosh guruhi xato xulosaga olib keladi [1].",
+    "Musiqa asboblari, sport jihozlari va shunga o'xshash buyumlar, ularning modellari bo'lgan o'yinchoqlardan tashqari, o'yinchoq hisoblanmaydi va qoidalar ularga tatbiq etilmaydi. Bolalar o'yin maydonchalari jihozlari, o'yin avtomatlari va kompyuter o'yinlari ham qamrov doirasidan chiqarilgan, shu sababli ular bu usul bilan baholanmaydi. Bu cheklov qoidalarning aniq qamrov doirasini belgilaydi [1]."
+   ]
+  },
+  {
+   "heading": "Shovqinga oid asosiy tushunchalar",
+   "content": [
+    "Doimiy bo'lmagan shovqin vaqt davomida o'zgaradigan shovqin hisoblanadi. Uning ekvivalent darajasi doimiy shovqinning shunday darajasiki, u aniq vaqt oralig'ida berilgan doimiy bo'lmagan shovqinning o'rtacha kvadratik ovoz bosimiga teng ovoz bosimiga ega bo'ladi. Shu sababli ekvivalent daraja vaqt bo'yicha o'rtalashtiriladi va o'lchash natijasi bitta son bilan ifodalanadi [2].",
+    "Ruxsat etilgan shovqin darajasi odam organizmining shovqinga sezgir funksional tizimlari va analizatorlarida o'zgarish keltirib chiqarmaydigan hamda xavotir tug'dirmaydigan daraja hisoblanadi. O'yinchoq ovozi uchun chegaralar shu tamoyil asosida, bolalarning yosh guruhlariga moslab qo'llanadi va laboratoriya sinovida nazorat qilinadi. Chegaradan oshish organizmning shovqinga sezgir tizimlariga ta'sir xavfini bildiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash asboblari",
+   "content": [
+    "Shovqin darajasi 1- yoki 2-sinf aniqlikdagi integrallovchi yoki integrallovchi-o'rtalashtiruvchi shovqin o'lchagichlar bilan o'lchanadi, ular oktava va uchinchi oktava filtrlari bilan jihozlangan bo'lishi kerak. Qo'shimcha ravishda ovoz darajasini yozuvchi asbob, statistik taqsimot analizatori va osillograf ishlatilishi mumkin. Aniqlik sinfi natijaning ishonchliligini va o'lchash xatosini belgilaydi [2, 3].",
+    "Shovqin o'lchagichlarni sozlash uchun kalibrlangan ovoz etaloni (pistonfon) qo'llanadi. Barcha asboblar har yili O'zstandart agentligi tomonidan metrologik nazoratdan o'tkazilishi kerak, aks holda ularning ko'rsatkichlari rasmiy sinov natijasi sifatida qabul qilinmaydi va o'lchash qaytadan bajarilishi talab etiladi. Shu bilan ovoz o'lchash natijalarining ishonchliligi va takrorlanuvchanligi ta'minlanadi [2]."
+   ]
+  },
+  {
+   "heading": "A tavsifi va vaqt tuzatishlari",
+   "content": [
+    "O'yinchoq ovozi dBA birligida, A bo'yicha vaznlangan tavsifda o'lchanadi, bu tavsif inson qulog'ining chastotaga sezgirligini hisobga oladi. Ekvivalent daraja o'lchash vaqti davomida o'rtalashtirilib, maksimal daraja esa eng baland ko'rsatkich sifatida alohida yoziladi va natijalar jadvalda ko'rsatiladi. A tavsifi bolalar quloqlari idrok etadigan tovushni yaqinroq aks ettiradi [1, 3].",
+    "Maksimal daraja «sekin» (S) va «impuls» (I) vaqt tuzatishlari bilan o'lchangan A vaznli tovushning ma'lum vaqt oralig'idagi eng yuqori qiymati hisoblanadi. O'yinchoq turiga qarab mos vaqt tavsifi tanlanadi: impulsli tovush uchun «impuls» tavsifi qo'llanadi, boshqa o'yinchoqlar uchun esa «sekin» tavsif ishlatiladi. Tanlangan tavsif sinov hisobotida aniq ko'rsatiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sinov sharoitlari",
+   "content": [
+    "O'yinchoqlarni sinash usullari GOST 27178-93 va GOST 25779-90 kabi GOST va O'zDSt talablariga tayanadi. O'yinchoqdan o'lchov mikrofonigacha masofa, fon shovqinidan farq va quvvat manbaiga talablar bo'yicha mos me'yoriy hujjat topilmadi, shu sababli bu ko'rsatkichlar uchun raqamli qiymatlar keltirilmaydi. Shu sababli bu sharoitlar amaldagi usulning o'ziga muvofiq bajariladi [1].",
+    "O'lchash o'yinchoqning ishlatish rejimida, ovozli funksiyalari yoqilgan holda va amaldagi usul bo'yicha o'tkaziladi. O'lchov bir necha marta takrorlanib, eng baland natija baholanadi, chunki ruxsat etilgan chegaradan oshish bitta ko'rsatkich bo'yicha ham nomuvofiqlik uchun yetarli hisoblanadi. Natijalar o'lchash sharoiti, asbob turi va sana bilan birga hisobotga kiritiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Natijani baholash",
+   "content": [
+    "O'yinchoq ovozi bo'yicha xulosa ekvivalent va maksimal darajalarni yosh guruhi chegaralari bilan solishtirish orqali va har bir ko'rsatkich uchun alohida beriladi. Agar ko'rsatkichlardan biri ruxsat etilganidan yuqori bo'lsa, o'yinchoq talabga javob bermaydi va keyingi tadqiqotlar to'xtatiladi. Natija o'yinchoq yosh guruhi va o'lchash sharoiti ko'rsatilgan holda sinov hisobotida qayd qilinadi [1].",
+    "Nomuvofiq o'yinchoq bolalar uchun xavfsiz deb hisoblanmaydi va muomalaga chiqarilmaydi. Baholash ikkita ko'rsatkichning bir vaqtda bajarilishiga asoslanadi: ekvivalent daraja ham, maksimal daraja ham ruxsat etilgan chegaradan oshmasligi lozim, birining bajarilishi ikkinchisining bajarilishini kafolatlamaydi. Shu tariqa o'yinchoq ovozi bo'yicha qat'iy va bir ma'noli xulosa chiqariladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ovoz darajasi nazoratining amaliy ahamiyati",
+   "content": [
+    "O'yinchoq ovozining nazorati bolalar eshitish a'zosini asrashga va jismoniy omillar bo'yicha xavfsizlikni ta'minlashga xizmat qiladi. Ishlab chiqaruvchi o'yinchoq ovozining talabga mosligini sinov bilan tasdiqlashi, importchi va sotuvchi esa muvofiqlikni tasdiqlovchi hujjatlarni talab qilishi lozim. Bu talablar o'yinchoq bozorga chiqarilishidan oldin to'liq bajarilishi shart hisoblanadi [1].",
+    "Ovoz balandligini sozlash imkoniyati bo'lgan o'yinchoqlarda eng baland sozlamada ham chegaralar bajarilishi kerak. Laboratoriya bunday o'yinchoqni eng yuqori ovoz rejimida sinaydi va natijani sinov hisobotiga yozadi, shunda bola ovozni kuchaytirganda ham o'yinchoq xavfsiz bo'lib qoladi. Sinov natijasi o'yinchoq ovozini sozlash qismi bilan birga baholanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "O'yinchoqlar uchun ekvivalent ovoz darajasi yosh bo'yicha 60, 65 va 70 dBA, maksimal daraja 70, 75 va 80 dBA, ochiq havoda 75 va 85 dBA, impulsli ovozda 90 dBA dan oshmasligi kerak. Ovoz 1- yoki 2-sinf shovqin o'lchagich bilan, A tavsifida va mos vaqt tuzatishlarida o'lchanib, ikkala ko'rsatkich bo'yicha baholanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN № 0354-18. Bolalar uchun o'yinchoqlar (o'yinlar) xavfsizligiga qo'yiladigan gigienik talablar. Toshkent: rasmiy nashr, 2018. xayrullokomilov.uz/kutubxona, material ID 752.",
+  "SanQvaM № 0008-20. Turar joylarda, jamoat binolarida, aholi yashash hududlarida va dam olish zonalarida ruxsat etilgan shovqin darajasining sanitariya qoidalari va me'yorlari. O'zbekiston Respublikasi Bosh davlat sanitariya vrachining qarori, 2020-yil 29-dekabr. xayrullokomilov.uz/kutubxona, material ID 879.",
+  "SanQvaN № 0111-26. Ish joylaridagi shovqin, tebranish, infratovush va ultratovush darajalariga doir sanitariya qoidalari, normalari va gigiyena normativlari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi SEO va JSQ qo'mitasining 2026-yil 24-martdagi 5-son qarori. xayrullokomilov.uz/kutubxona, material ID 683."
+ ]
+}

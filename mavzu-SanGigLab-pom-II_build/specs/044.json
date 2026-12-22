@@ -1,0 +1,107 @@
+{
+  "number": 44,
+  "title": "44. Radiatsion moddalar odam organizmiga tushish yo'llari.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Radioaktiv moddalarning odam organizmiga tushishi inkorporatsiya deyiladi va ichki nurlanishning asosiy sharti hisoblanadi. Nurlanish manbai organizm ichida joylashgani sababli, bunday ta'sirni tashqi nurlanishdan farqli ravishda ekran yoki masofa bilan kamaytirib bo'lmaydi, shuning uchun tushish yo'llarini bilish radiatsion gigiyenada muhimdir. Bunday ichki nurlanish manba organizm bilan birga harakatlanishi tufayli uzoq vaqt davom etishi mumkin [1, 2].",
+        "Ushbu mavzuda radionuklidlarning manbalari, nafas olish, ovqat hazm qilish va teri orqali tushish yo'llari, ularning organizmda taqsimlanishi hamda ish sharoitida va halokatda tushishning o'ziga xos jihatlari ko'rib chiqiladi. Shuningdek, tushishni cheklash choralari va nazorat parametrlari bayon etiladi. Mavzu tushish yo'llarini xavfni baholash va profilaktika tadbirlarini tanlash nuqtai nazaridan tahlil qiladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Radionuklidlar manbalari",
+      "content": [
+        "Odam organizmiga tushadigan radionuklidlar tabiiy va sun'iy manbalardan kelib chiqadi. Tabiiy radionuklidlar atrof-muhitning barcha obyektlarida mavjud bo'lib, ular qatoriga kaliy-40, uglerod-14, tritiy, uran, radiy, toriy, qo'rg'oshin-210 va poloniy-210 kiradi, shuning uchun har bir inson doimiy ichki nurlanish oladi. Ularning miqdori joyning geologik xususiyatlariga va o'simliklarning yutish qobiliyatiga qarab farqlanadi [2].",
+        "Sun'iy radionuklidlar atrof-muhitga yadro qurollari sinovlari, bo'linuvchi moddalarni olish va qayta ishlash korxonalari hamda ishlab chiqarishda radioaktiv moddalarni ishlatuvchi muassasalar faoliyati natijasida tushadi. Atmosfera aylanishi, yog'ingarchilik va biologik zanjirlar ularni biosferada tarqatadi, natijada texnologik o'zgargan radiatsion fon hosil bo'ladi. Shuning uchun sun'iy radionuklidlarning ta'siri hududlar bo'yicha tekis bo'lmaydi va sanitariya nazoratini talab qiladi [2]."
+      ]
+    },
+    {
+      "heading": "Tushish yo'llarining tasnifi",
+      "content": [
+        "Radioaktiv moddalar organizmga uch asosiy yo'l bilan kiradi: nafas olish a'zolari orqali, ovqat hazm qilish yo'li orqali va ifloslangan teri orqali. Tushish yo'li radionuklidning fizik-kimyoviy shakliga, atrof-muhitdagi miqdoriga va odamning ish yoki yashash sharoitiga bog'liq bo'ladi. Har bir yo'l uchun alohida baholash usuli va nazorat chorasi qo'llanadi [1, 2].",
+        "Radiatsion xavfsizlik me'yorlarida ham nafas olish va ovqat hazm qilish a'zolari orqali tushish alohida hisoblanadi: ular uchun dozaviy koeffitsiyentlar, yillik tushishning chegarasi va havodagi ruxsat etilgan o'rtacha yillik hajmiy faollik belgilanadi. Shu asosda har bir yo'l bo'yicha xavf miqdoriy baholanadi. Bu ko'rsatkichlar ish joyida ham, aholi yashash muhitida ham xavfni solishtirish imkonini beradi [1]."
+      ]
+    },
+    {
+      "heading": "Nafas olish orqali tushish",
+      "content": [
+        "Nafas olish orqali tushish radioaktiv gaz, bug' va aerozollarning ingalyatsiyasi bilan bog'liq. Ochiq manbalar bilan ishlaganda ish xonasi havosi ifloslansa, xodimlar radioaktiv moddalarni nafas olish a'zolari orqali qabul qilishi mumkin, shu bois bunday ishlar boks, kamera yoki so'rib oluvchi shkafda bajariladi. Ventilyatsiya tizimi ham alohida nazoratda bo'ladi [2].",
+        "Aholi uchun muhim nafas yo'li tabiiy manba radon va uning qisqa yashovchi parchalanish mahsulotlaridir. Binoning havosiga radonning o'tishi va uning qiz mahsulotlarining ingalyatsion tushishi aholi dozasining muhim qismini hosil qiladi, shuning uchun xonalar havosida ularning ekvivalent muvozanat hajmiy faolligi normalashtiriladi. Shu bilan birga, qurilish materiallari va yer osti manbalaridan ajraladigan radon xonalarda to'planishi mumkin [1, 2]."
+      ]
+    },
+    {
+      "heading": "Ovqat hazm qilish orqali tushish",
+      "content": [
+        "Ovqat hazm qilish yo'li orqali tushish radionuklidlarning oziq-ovqat mahsulotlari, ichimlik suvi va ifloslangan qo'l bilan og'izga o'tishini o'z ichiga oladi. Oziq-ovqat mahsulotlari radionuklidlarning organizmga tushishidagi asosiy manbalardan biri bo'lib, suv esa faqat faolligi sezilarli kattalikka yetganda ahamiyat kasb etadi. Shu bois oziq-ovqat va suv sifati radionuklidlar bo'yicha ham muntazam tekshiriladi [2].",
+        "Radiatsion xavfsizlikda oziq-ovqat va suvdagi radionuklidlarning ruxsat etilgan miqdori yillik effektiv doza chegarasi 1 mZv ga mos holda hisoblanadi. Hisoblashda radionuklidlarning ratsion tarkibi bo'yicha taqsimlanishi, nafas olish orqali tushishi va tashqi nurlanish ham hisobga olinadi. Shunday hisob-kitob oziq-ovqat va ichimlik suvidagi radionuklid miqdorini me'yorlash asosini yaratadi va kritik aholi guruhini aniqlashga imkon beradi [1]."
+      ]
+    },
+    {
+      "heading": "Teri orqali tushish",
+      "content": [
+        "Ochiq radioaktiv moddalar bilan ishlaganda ish yuzalari, qo'llar, kiyim, asboblar va jihozlar ifloslanishi mumkin. Radioaktiv moddalar bu obyektlardan nafas olish a'zolari orqali, bevosita ifloslangan teri orqali yoki ifloslangan qo'l bilan og'iz orqali ishchilar organizmiga tushadi. Shuning uchun xodimlarning qo'li va kiyimi doimiy radiometrik nazoratdan o'tadi [2].",
+        "Shu sababli ish yuzalari va xodimlar qo'li ifloslanishining ruxsat etilgan darajalari belgilanadi. Qo'l va tananing boshqa qismlari uchun chegaraviy darajalar yuzalarnikidan past bo'lishi kerak, chunki ular orqali moddalarning organizm ichiga tushish ehtimoli boshqa holatlardagiga nisbatan katta bo'ladi. Qo'l ifloslanishini nazorat qilish uchun ish tugaganidan keyin stasionar radiometrlar qo'llanadi [2]."
+      ]
+    },
+    {
+      "heading": "Inkorporatsiya va ichki nurlanish",
+      "content": [
+        "Organizm ichiga tushgan radionuklid ichki nurlanish manbaiga aylanadi va xodim ichki nurlanish dozasini oladi. Ichki nurlanishning xavfi radionuklid turiga, nurlanish xarakteriga va organizmda ushlanish muddatiga bog'liq bo'ladi. Tushgan modda organizmdan chiqarilguncha yoki yemirilguncha nurlanish davom etadi, shuning uchun uni oldindan cheklash ayniqsa muhim hisoblanadi. Bu holat xodim ish joyini tark etgandan keyin ham saqlanadi [2].",
+        "Ichki nurlanishning ahamiyati shundaki, alfa nurlovchi moddalar organizmga tushganda beta nurlovchilarga nisbatan kattaroq xavf soladi. Shuning uchun alfa faol moddalar bilan ishlaganda yuzalar ifloslanishining ruxsat etilgan darajalari qat'iyroq belgilanadi va tushish ehtimoliga alohida e'tibor qaratiladi. Shu bois ichki nurlanishdan himoya ish sharoitini tashkil etishda eng avvalo hisobga olinadi [2]."
+      ]
+    },
+    {
+      "heading": "Radionuklidlarning taqsimlanishi",
+      "content": [
+        "Organizmga tushgandan keyin radionuklidlar kimyoviy xossalariga mos ravishda taqsimlanadi. Radiy va stronsiy-90 osteotrop xususiyatga ega bo'lib, suyaklarda to'planadi, shuning uchun oziq-ovqatda bu moddalar qancha ko'p bo'lsa, suyak to'qimasidagi miqdori ham shuncha katta bo'ladi. Shu sababli ularning to'qimalardagi miqdori suyak to'qimasi tarkibi va ovqatlanish xususiyatlariga bog'liq [2].",
+        "Kaliy-40, tritiy va uglerod-14 modda almashinuvida qatnashadi, shu sababli ularning miqdori stabil elementlarning organizmdagi miqdori orqali belgilanadi. Bu radionuklidlar ratsiondagi o'zgarishlarga qaramay, odam tanasi faolligiga kam ta'sir ko'rsatadi, chunki ularning miqdorini fiziologik ehtiyoj tartibga soladi. Bunday xususiyatlar nurlanish manbaini organizmda joylashuvini va kritik a'zoni aniqlashda muhimdir [2]."
+      ]
+    },
+    {
+      "heading": "Tabiiy radionuklidlarning tushishi",
+      "content": [
+        "Tabiiy manbalar bilan tushadigan radionuklidlar orasida poloniy-210 alohida ahamiyatga ega. U organizmga havo va sigaret tutuni orqali kiradi, kuniga bir quti sigaret chekish esa poloniyning kirishi va o'pkada to'planishini yuz martagacha oshiradi, choy kabi ayrim o'simlik mahsulotlarida ham yuqori miqdori aniqlangan. Shuning uchun chekish tabiiy nurlanishning qo'shimcha omili hisoblanadi [2].",
+        "Odam tabiiy radiatsion fon hisobiga ham tashqi, ham ichki nurlanish oladi. Ichki nurlanish dozasi tashqi nurlanish dozasidan taxminan 2,5 marta katta, bunga inkorporatsiyalangan tabiiy radionuklidlar sabab bo'ladi, shuning uchun tabiiy tushish yo'llari ham sanitariya nazorati doirasida baholanadi. Aholining yillik nurlanishida tabiiy manbalar katta ulushni egallaydi [2]."
+      ]
+    },
+    {
+      "heading": "Ish sharoitida tushish xavfi",
+      "content": [
+        "Ochiq radioaktiv moddalar bilan ishlaydigan radiologik laboratoriyalarda xodimlarga ifloslangan havo, ifloslangan qo'l va shaxsiy gigiyena talablariga rioya qilinmasligi orqali ichki nurlanish xavfi tug'iladi. Bunday xavf radiodiagnostika laboratoriyalari va radioizotop ishlatadigan boshqa muassasalarda uchraydi. Bunday xavfning oldini olish ish joyining ventilyatsiyasi, yuzalar qoplamasi va xodimlar intizomiga bog'liq [2].",
+        "Xavfni kamaytirish uchun ochiq manbali xonalarda uy kiyimlari va ovqat mahsulotlarini saqlash, ovqatlanish, chekish va kosmetika ishlatish taqiqlanadi. Xodimlar maxsus kiyim, xalat, fartuk va qo'lqop bilan ta'minlanadi hamda har bir ish tugagach qo'llar va kiyim ifloslanishi tekshiriladi. Shu tariqa ifloslangan qo'l orqali og'izga moddalar tushish yo'li to'sib qo'yiladi [2]."
+      ]
+    },
+    {
+      "heading": "Radiatsion halokatda tushish yo'llari",
+      "content": [
+        "Radiatsion halokatda aholining ichki nurlanishi radioaktiv bulutdan radionuklidlarning to'kilishi, ifloslangan suv va oziq-ovqat mahsulotlarini iste'mol qilish hamda nafas olish orqali yuzaga keladi. Halokatning dastlabki kunlarida suv va oziq-ovqat bilan tushgan yod-131 asosiy doza hosil qiluvchi omil bo'lgan. Bu omil sut va ko'katlar orqali tezda aholiga yetib boradi [2].",
+        "Keyinchalik ichki nurlanish darajasini asosan seziy-134 va seziy-137 belgilagan, oziq-ovqat mahsulotlarida esa ruteniy, sirkoniy, niobiy, stronsiy va seriy radionuklidlari ham aniqlangan. Shuning uchun halokatdan keyin nafas organlarini himoyalash va ifloslangan oziq-ovqatni iste'mol qilishni cheklash zarur. Bunday tavsif halokat sharoitida sanitariya-dozimetrik nazoratni tashkil etishda hisobga olinadi [2]."
+      ]
+    },
+    {
+      "heading": "Tushishni cheklash choralari",
+      "content": [
+        "Texnogen manbalardan aholining nurlanishi manbalar saqlanishini ta'minlash, texnologik jarayonlarni nazorat qilish va radionuklidlar chiqindisi hamda tashlamasini cheklash orqali kamaytiriladi. Bu tadbirlar loyihalash, ekspluatatsiya va manbadan foydalanishni to'xtatish bosqichlarida amalga oshiriladi. Bu usul radionuklidlarning atrof-muhitga tarqalishini manbaning o'zidayoq to'xtatadi. Manba bilan bog'liq har qanday faoliyat uchun bu talablar muntazam bajarilishi lozim [1].",
+        "Ish joyida tushishni cheklash uchun germetik uskunalar, so'rib oluvchi shkaflar, shaxsiy himoya vositalari, yuzalarni dezaktivatsiya qilish va ichki nurlanishni davriy aniqlash qo'llanadi. Halokatda ifloslangan hududdan aholini olib chiqish va ifloslangan oziq-ovqatni cheklash ham tushishni kamaytiradi. Bu choralar bir-birini to'ldirib, ichki nurlanishni ruxsat etilgan chegaradan past saqlashga xizmat qiladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Nazorat va baholash",
+      "content": [
+        "Radionuklidlarning organizmga tushishi nazoratda asosiy parametr hisoblanadi: nazorat qilinadigan kattaliklar qatoriga radionuklidlarning organizmga tushishi va undagi miqdori, havo, suv va oziq-ovqatdagi faollik hamda teri, kiyim va ish yuzalarining radioaktiv ifloslanishi kiradi. Shu asosda yillik tushish chegarasiga rioya etilishi tekshiriladi va tushishning asosiy yo'li aniqlanadi. Natijalar organizm sog'lig'ini baholash uchun ham ishlatiladi [1].",
+        "Ish yuzalari va qo'llar ifloslanishi stasionar va ko'chma radiometrlar yordamida davriy aniqlanadi va belgilangan darajalar bilan solishtiriladi. Bunday nazorat xodimlarning ichki nurlanishini ogohlantirishga qaratilgan va uni radiatsion xavfsizlik xizmati hamda sanitariya nazorati organlari amalga oshiradi. Chegaradan oshish aniqlansa, uning sababi o'rganiladi va choralar qayta ko'rib chiqiladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Radioaktiv moddalar odam organizmiga nafas olish a'zolari, ovqat hazm qilish yo'li va ifloslangan teri orqali tushadi, kirgan radionuklid esa ichki nurlanish manbaiga aylanadi va kimyoviy xossasiga ko'ra to'qimalarda taqsimlanadi. Shu sababli tushishni cheklash va nazorat qilish radiatsion gigiyenaning muhim vazifasidir. Tushish yo'li va radionuklid turiga mos nazorat xodimlar hamda aholi xavfsizligini ta'minlaydi [1, 2]."
+      ]
+    }
+  ],
+  "references": [
+    "Нормы радиационной безопасности (НРБ-99/2009). Санитарные правила и нормативы СанПиН 2.6.1.2523-09. 2009. xayrullokomilov.uz/kutubxona, material ID 2775.",
+    "Duschanov B.A., Yusupova O.B., Nuraliyeva X.O., Aminov U.A. Radiatsion va harbiy gigiyena. Toshkent: Yangi asr avlodi, 2008. xayrullokomilov.uz/kutubxona, material ID 2362."
+  ]
+}

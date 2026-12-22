@@ -1,0 +1,117 @@
+{
+ "number": 47,
+ "title": "47. Nurlanish qanday asbob bilan o'lchanadi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Nurlanishni o'lchash radiatsion xavfsizlikni ta'minlashning asosiy sharti hisoblanadi, chunki ionlashtiruvchi nurlanishni his qilib bo'lmaydi va uning mavjudligi faqat maxsus asboblar bilan aniqlanadi. Asbob nurlanish turiga, o'lchanadigan kattalikka va nazorat maqsadiga qarab tanlanadi. Shu sababli amaliyotda asboblarning keng turkumi qo'llanadi. Tanlov noto'g'ri bo'lsa, o'lchash xatosi ortadi [1, 4].",
+    "Ushbu mavzuda nurlanishni o'lchash asboblarining turlari, dozimetr, rentgenmetr va radiometrning vazifasi hamda ishlash prinsipi ko'rib chiqiladi. Shuningdek, shaxsiy dozimetriya vositalari, o'lchash tartibi, asboblarga qo'yiladigan metrologik talablar va nurlanishning boshqa turlarini o'lchash vositalari ketma-ket bayon etiladi. Har bir bo'limda amaldagi sanitariya qoidalari bo'yicha asbobning vazifasi va qo'llanish chegarasi alohida izohlanadi [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Nurlanishni o'lchash vazifalari",
+   "content": [
+    "Nurlanishni o'lchash uch yo'nalishda olib boriladi: ish joylaridagi nurlanish darajasini aniqlash, ishchi olgan dozani qayd etish va radioaktiv ifloslanishni baholash. Birinchisi umumiy dozimetrik nazorat, ikkinchisi shaxsiy nazorat, uchinchisi esa radiometrik nazorat deb ataladi. Har birining o'z asbobi va o'z o'lchash tartibi mavjud. Bu bo'linish asboblarni vazifasiga qarab tanlash uchun asos bo'ladi [1, 4].",
+    "Shunday bo'lgani uchun bitta asbob barcha masalani hal qilmaydi. Doza quvvati uchun dozimetr yoki rentgenmetr, kishining yig'indi dozasi uchun shaxsiy dozimetr, sirt va havoning ifloslanishi uchun radiometr qo'llanadi. Asbob turini noto'g'ri tanlash natijaning ishonchliligini va xulosaning to'g'riligini pasaytiradi, shuning uchun tanlov asoslanadi. Natijalar bir-birini to'ldirib, umumiy radiatsion vaziyatni to'liq baholashga yordam beradi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Dozimetr va rentgenmetr",
+   "content": [
+    "Umumiy dozimetrik nazorat ish joylari va qo'shni xonalardagi ekspozitsion doza quvvatini aniqlaydi, shu sababli qo'llanilayotgan himoyaning samaradorligi shu usul bilan baholanadi. Buning uchun rentgenmetr yoki dozimetr ishlatiladi. Ularning qabul qiluvchi qismi ko'pincha ionlashtirish kamerasidan iborat bo'ladi. O'lchash ishchi smena davomida, uskuna to'liq quvvatda ishlayotgan paytda o'tkazilsa, olingan qiymat haqiqiy yuklamani aks ettiradi [1, 4].",
+    "Nurlanish ta'sirida kamera zanjirida elektr toki paydo bo'ladi va uning qiymati doza quvvatiga to'g'ri proporsionaldir. Asbob shkalasi mZv/soat, mkZv/soat yoki mR/soat birliklarida darajalangan bo'ladi. O'lchashda qabul qiluvchi qism nurlanish manbaiga qaratiladi va ko'rsatkich barqarorlashgach qayd etiladi. Doza quvvati bir necha nuqtada o'lchanib, eng yuqori qiymat xulosa uchun asos qilib olinadi va ish joyi bo'yicha baholanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Ish joylarida o'lchash tartibi",
+   "content": [
+    "Rentgen kabinetida doza quvvati xodimlar ish joylarida va protsedura xonasiga tutash xonalarda o'lchanadi. Bunday nazorat kabinetning texnik pasportini rasmiylashtirishda va sanitariya-epidemiologik xulosa olishda o'tkaziladi. Ko'chma hamda shaxsiy himoya vositalarining holati esa kamida ikki yilda bir marta tekshiriladi. O'lchash nuqtalari va balandliklari bayonnomada ko'rsatiladi, shuning uchun takroriy nazoratda natijalarni solishtirish mumkin bo'ladi [1].",
+    "Radioizotop asboblari ishlatiladigan joylarda quvvat ish joylarida va odamlar bo'lishi mumkin bo'lgan nuqtalarda poldan 0,5, 1,0 va 1,5 m balandlikda o'lchanadi. Ko'chma asboblar uchun o'lchash sirtda va 1,0 m masofada olib boriladi. Sirtdagi ifloslanish esa surtma usuli bilan aniqlanadi. Natijalar me'yoriy hujjatdagi qiymatlar bilan solishtirilib, mos kelmaganda qo'shimcha himoya choralari ko'riladi va nazorat takrorlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Shaxsiy dozimetrlar",
+   "content": [
+    "Shaxsiy dozimetriya har bir xodim olgan nurlanish dozasini alohida qayd etish uchun o'tkaziladi. A toifadagi xodimlar uchun nazorat doimiy bo'lib, o'lchash natijalari chorakda bir marta qayd etiladi. Ba'zan jarroh va anesteziologlar kabi vaqti-vaqti bilan ishtirok etuvchi xodimlar dozasi hisoblash usuli bilan baholanadi. Nazorat natijalari xodimning shaxsiy hujjatiga ham kiritiladi [1].",
+    "Yillik shaxsiy dozalar maxsus hisob kartochkasida yoki ma'lumotlar bazasida saqlanadi. Kartochka nusxasi xodim ishdan bo'shaganidan keyin 50 yil davomida muassasada turishi kerak. Shu tufayli ish davridagi yig'indi doza keyinchalik ham aniqlanadi va xodim boshqa muassasaga o'tganda hujjat unga uzatiladi. Bunday tartib xodim olgan dozani doimiy kuzatish va chegaradan oshishning oldini olish imkonini beradi [1]."
+   ]
+  },
+  {
+   "heading": "Termolyuminessent dozimetrlar",
+   "content": [
+    "Termolyuminessent dozimetr (TLD) nurlanish energiyasini kristallda to'playdigan material, masalan litiy ftorid, asosida ishlaydi. Dozimetr qizdirilganda to'plangan energiya yorug'lik fotonlari ko'rinishida ajralib chiqadi. Yorug'likning jadalligi to'plangan nurlanish dozasiga to'g'ri proporsionaldir, shu sababli o'lchov aniq bo'ladi. Bu usulning afzalligi shundaki, dozimetr ixcham va uzoq muddat davomida dozani to'plashi mumkin, qayta ishlatish uchun esa tayyorlanadi [4].",
+    "TLD tabletka yoki kichik plastinka shaklida tayyorlanib, ishchi kiyimiga o'rnatiladi. Har bir dozimetr o'z qayd raqamiga ega bo'lgani sababli to'plangan doza aniq xodimga bog'lanadi. Hozirgi vaqtda bu usul shaxsiy dozimetriyada keng qo'llanmoqda, o'qish esa belgilangan davrdan keyin amalga oshiriladi. Shu tufayli xodimning o'z-o'zini nazorat qilish imkoniyati kengayadi va dozani baholash ob'ektiv ma'lumotga tayanadi [4]."
+   ]
+  },
+  {
+   "heading": "Fotodozimetrlar",
+   "content": [
+    "Fotoplyonkali dozimetr beta, gamma, rentgen va neytron nurlanishlarining dozasini o'lchash imkonini beradi. Ionlashtiruvchi nurlanish ta'sirida plyonka qorayadi va qorayish darajasi dozaga to'g'ri proporsionaldir. Shu sababli plyonka kassetadan olinib, maxsus ishlovdan keyin baholanadi va natija doza birligida beriladi. Fotoplyonka arzon va ixcham bo'lgani uchun uni ishchilar soni ko'p muassasalarda qo'llash qulay [4].",
+    "Kassetadagi alyuminiy va qo'rg'oshin ekranlari turli nurlanishlarni filtrlaydi, natijada plyonkaning alohida bo'laklari turlicha qorayadi va nurlanish turlari ajratiladi. Qorayish darajasi densitometrda o'lchanadi. Uning shkalasi yutilgan yoki ekvivalent doza birligida darajalangan bo'ladi, shuning uchun hisoblash qulay. Plyonkaning filtrlangan bo'laklari bo'yicha nurlanish turi va taxminiy energiyasi haqida ham xulosa chiqariladi, shu bilan natija aniqlashadi [4]."
+   ]
+  },
+  {
+   "heading": "Radiometrlar",
+   "content": [
+    "Radiometr radioaktiv moddalar bilan sirt, havo, qo'l va kiyim ifloslanishini nazorat qilish uchun qo'llanadi. Ochiq nurlanish manbalari ishlatiladigan bo'limlarda ichki nurlanish xavfi ham mavjud bo'ladi. Shuning uchun dozimetrik nazoratdan tashqari muntazam radiometrik nazorat ham olib boriladi. Ifloslanish darajasi sirt birligiga to'g'ri keladigan zarrachalar soni bilan ifodalanadi va ruxsat etilgan qiymat bilan solishtiriladi [3, 4].",
+    "Barcha radiometrlar qabul qiluvchi va qayd qiluvchi qismlardan tuziladi. Qabul qiluvchi qism sifatida Geyger-Myuller hisoblagichi yoki stsintillyatsion detektor ishlatiladi. Zarracha yoki kvant ta'sirida hisoblagich zaryadsizlanadi va bu impuls qayd qiluvchi qismda hisobga olinib, ifloslanish darajasi aniqlanadi. Asbob ko'rsatkichi fon qiymatiga tuzatilgan holda yoziladi, shu sababli o'lchashdan oldin fon alohida aniqlanadi va yozib qo'yiladi [4]."
+   ]
+  },
+  {
+   "heading": "Aktivlikni o'lchovchi asboblar",
+   "content": [
+    "Radiofarmpreparatlar bilan ishlaydigan bo'limlarda aktivlik maxsus radiometr, ya'ni dozkalibrator yordamida aniqlanadi. PET diagnostika bo'limi kamida bitta tekshirilgan ixtisoslashtirilgan radiometr bilan ta'minlanadi. Preparat bemorga yuborilishidan oldin shpritsdagi aktivlik o'lchanadi va natija ro'yxatga olinadi. Natija megabekkerel yoki kyuri birliklarida ifodalanib, shpritsga yozilgan qiymat bilan solishtiriladi va dozalash to'g'riligi tasdiqlanadi [3].",
+    "Asboblar pasportda ko'rsatilgan muddatlarda tekshiriladi, radiometrik uskunalarning metrologik tekshiruvi va sifat nazorati esa muntazam o'tkaziladi. Bu talab o'lchash natijasi bemorga beriladigan dozaning to'g'riligini hamda xodimlarning xavfsizligini kafolatlash uchun belgilangan. Nosoz asbob bilan o'lchash yo'l qo'yilmaydi. Bunday nazorat bemorlarni ortiqcha nurlantirishdan saqlaydi va xodimlarning tasodifiy nurlanish ehtimolini kamaytiradi [3]."
+   ]
+  },
+  {
+   "heading": "Stasionar signalizatorlar va ko'chma asboblar",
+   "content": [
+    "Radiologik bo'limlarda tozalikni nazorat qilish uchun ko'chma universal radiometrlar va universal tibbiy o'lchagichlar ishlatiladi. Xavfsiz ish sharoitlarini ta'minlash maqsadida protsedura xonasidan chiqish joyiga stasionar radiometr-signalizator o'rnatish tavsiya etiladi. Bunday qurilma nazoratni xodimning e'tiboriga bog'liq qilmaydi. Asbob kerakli kuchlanishga o'rnatilgan va radioaktiv ifloslanishdan tozalangan holda foydalanishga topshiriladi, bu o'lchash aniqligini oshiradi [4].",
+    "Signalizator belgilangan ruxsat etilgan ifloslanish darajasiga moslashtiriladi. Xodim qo'li yoki kiyimidagi ifloslanish bu darajadan oshsa, qizil yorug'lik ko'rsatkichi yonadi yoki ovozli signal beriladi. Shundan so'ng xodim qo'lini qayta yuvadi va maxsus kiyimini almashtirib, o'lchashni takrorlaydi. Signal ishga tushganda xodim xonadan chiqmaydi va ifloslanish manbai aniqlanguncha dezaktivatsiya choralari bajariladi [4]."
+   ]
+  },
+  {
+   "heading": "Asboblarga qo'yiladigan metrologik talablar",
+   "content": [
+    "Radiatsion nazorat uchun o'lchash vositalari nazorat qilinadigan kattaliklarni o'lchashga mo'ljallangan bo'lishi kerak. Ular o'lchash vositalarining davlat reyestriga kiritilgan va amaldagi davlat tekshiruvi guvohnomasiga ega bo'lishi shart. Aks holda olingan natija rasmiy xulosa uchun asos bo'la olmaydi. Bunday talab nosoz yoki tekshiruvdan o'tmagan asbob bilan olingan natijalarni sanitariya hujjatiga kiritishga yo'l qo'ymaydi [2].",
+    "Nazoratni mas'ul shaxs, tashkilotning radiatsion xavfsizlik xizmati yoki tegishli o'lchash sohalarida akkreditatsiyalangan laboratoriya bajarishi mumkin. O'lchash natijalari bo'yicha bayonnoma tuziladi. Unda asbob, o'lchash sanasi va o'lchangan doza quvvati qiymati aniq ko'rsatiladi, nusxalari esa tashkilotda saqlanadi. Bayonnomani sanitariya-epidemiologik xizmat vakili ham ko'rib chiqadi va tegishli nazorat hujjatlariga ilova qiladi [2]."
+   ]
+  },
+  {
+   "heading": "Doza kattaliklari va birliklari",
+   "content": [
+    "Ekspozitsion doza havoning ionlashish samarasini tavsiflaydi va kulon/kg bilan o'lchanadi, tizimdan tashqari birligi esa rentgendir. Yutilgan va ekvivalent dozalar uchun grey va zivert birliklari qo'llanadi. Asbob shkalasi ko'pincha doza quvvati birliklarida, ya'ni soatiga olingan qiymatda beriladi. Shuning uchun asbob turi hamda uning o'lchov birligi mos kelishi hisobga olinadi va hisob-kitoblarda xatolik chiqmaydi [4].",
+    "Dozimetr ko'rsatkichi qaysi kattalikni o'lchashi asbob pasportida ko'rsatiladi. Shu sababli natijani sanitariya me'yori bilan solishtirishda birliklar bir xil ko'rinishga keltiriladi. Xodimlar uchun yillik doza chegarasi 20 mZv, choraklik qiymati esa 5 mZv deb qabul qilingan va o'lchash natijalari shu qiymatlarga nisbatan baholanadi. Chegara qiymatidan oshgan holatda sabab aniqlanib, himoya vositalari qayta ko'rib chiqiladi [4]."
+   ]
+  },
+  {
+   "heading": "Nurlanishning boshqa turlarini o'lchash",
+   "content": [
+    "Ultrabinafsha nurlanish jadalligini o'lchash uchun energetik xarakteristikalarni baholaydigan ko'chma radiometrlar va dozimetrlar qo'llanadi. Bunday asboblar metrologik talablarga javob berishi shart. O'lchash har bir nurlanish manbaidan alohida olib borilib, olingan natijalar keyin qo'shiladi. Asbob ishchi diapazonidan tashqarida ishlatilsa, ko'rsatkich haqiqiy qiymatni aks ettirmaydi va natija noto'g'ri baholanadi [5].",
+    "Ionlashtiruvchi nurlanish asboblari ultrabinafsha yoki elektromagnit nurlanishni o'lchashga yaramaydi, chunki har bir nurlanish turi o'ziga xos qabul qiluvchi qismni va darajalashni talab qiladi. Shu sababli o'lchashdan oldin asbobning vazifasi va ishchi diapazoni pasport bo'yicha tekshiriladi. Elektromagnit maydon uchun alohida o'lchagichlar, ultrabinafsha nurlanish uchun esa radiometrlar qo'llanishi shart va ular mos metrologik tekshiruvdan o'tishi lozim [5, 4]."
+   ]
+  },
+  {
+   "heading": "Amaliy ahamiyati",
+   "content": [
+    "To'g'ri tanlangan asbob nurlanish xavfini erta aniqlash va himoya choralarini o'z vaqtida kuchaytirish imkonini beradi. Doza quvvati va shaxsiy dozalar muntazam solishtirilsa, himoya to'siqlari, ishlash vaqti va manbagacha bo'lgan masofa bo'yicha tuzatishlar asoslangan holda kiritiladi. Shu tariqa xodimlar olgan doza kamayadi. Natijada ish sharoitlari yaxshilanadi [1, 4].",
+    "Nazorat natijalari bemorlarni asossiz nurlanishdan himoya qilishga ham xizmat qiladi, chunki bemor olgan doza har bir rentgenologik tekshiruvda qayd etiladi. Shu tufayli asboblar nafaqat xodimlar, balki tekshirilayotgan shaxslar xavfsizligi uchun ham muhim vosita hisoblanadi va ularning ishonchli ishlashi doimiy kuzatiladi. Asboblar belgilangan muddatlarda tekshirilib turilsa, ularning ishonchliligi saqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Nurlanish o'lchanadigan kattalikka qarab dozimetr yoki rentgenmetr (doza quvvati), shaxsiy termolyuminessent yoki fotodozimetr (yig'indi doza) va radiometr (ifloslanish, aktivlik) bilan o'lchanadi. Asboblar davlat reyestriga kiritilgan va tekshiruvdan o'tgan bo'lishi, natijalar esa bayonnomada rasmiylashtirilib me'yorlar bilan solishtirilishi shart. Shu tartib radiatsion xavfsizlikni ta'minlashning asosi bo'lib xizmat qiladi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0194-06. Rentgen kabinetlarini tashkil etish va ulardan foydalanishga qo'yiladigan gigiyenik talablar (sanitariya qoidalari va normalari). xayrullokomilov.uz/kutubxona, material ID 785, 2006.",
+  "SanPiN 0252-08. Radioizotop asboblarni tashkil etish va ulardan foydalanishga qo'yiladigan gigiyenik talablar. xayrullokomilov.uz/kutubxona, material ID 621, 2008.",
+  "SanPiN 0336-16. Pozitron-emission tomografiyani tayyorlash va o'tkazishda radiatsion xavfsizlikni ta'minlashga qo'yiladigan gigiyenik talablar. xayrullokomilov.uz/kutubxona, material ID 735, 2016.",
+  "Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi (Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi). xayrullokomilov.uz/kutubxona, material ID 1325 [yili faylda ko'rsatilmagan].",
+  "SanPiN 0142-03. Ishlab chiqarish sharoitida ultrabinafsha nurlanish bo'yicha sanitariya qoidalari va normalari. xayrullokomilov.uz/kutubxona, material ID 913, 2003."
+ ]
+}

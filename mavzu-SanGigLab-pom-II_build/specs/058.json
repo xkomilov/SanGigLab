@@ -1,0 +1,117 @@
+{
+ "number": 58,
+ "title": "58. Havodagi CO2 gazini aniqlash usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havodagi karbonat angidrid (CO2) miqdori yopiq xonalarda havo tozaligini va shamollatish samaradorligini baholash uchun aniqlanadi. Aniqlash usullari tezkor maydon usullaridan tortib, indikator naychalar va uzluksiz ishlaydigan gazoanalizatorlargacha bo'lgan keng doirani qamrab oladi, tanlov esa o'lchash maqsadi va talab qilingan aniqlikka bog'liq bo'ladi, shuning uchun usulni to'g'ri tanlash natija ishonchliligining birinchi sharti hisoblanadi [2, 4].",
+    "Ushbu mavzuda aniqlash usullarining tasnifi, shprits usulining mohiyati va bajarilishi, tashqi havo bilan taqqoslash, natijani hisoblash va ruxsat etilgan chegaralar bilan solishtirish, ish zonasida o'lchash, indikator naychalar va gazoanalizatorlar, nazorat davriyligi hamda metrologik jihatlar ketma-ket ko'rib chiqiladi, ularning har biri amaldagi sanitariya hujjatlari va ilmiy ma'lumotlar bilan asoslanadi, natijalar esa me'yoriy chegaralar bilan taqqoslanadi [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Usullarning tasnifi",
+   "content": [
+    "Havodagi CO2 ni aniqlash tezkor va asbobli usullarga bo'linadi. Tezkor usullar joyida, qisqa vaqtda va oddiy asboblar bilan taxminiy natija beradi, asbobli usullar esa indikator naychalar yoki uzluksiz ishlaydigan avtomatik gazoanalizatorlar yordamida aniqroq o'lchash imkonini yaratadi, ikkala guruh ham namuna olish joyi va sharoitini yozib borishni talab qiladi [2, 4].",
+    "Xona havosi uchun odatda shprits usuli qo'llanadi, chunki u maxsus murakkab asbobni talab qilmaydi. Ish zonasi havosida esa ruxsat etilgan chegaraviy konsentratsiya bilan taqqoslash uchun milligramm kub metrda ifodalangan natija beruvchi o'lchash vositalari ishlatiladi, bunda o'lchash tartibi amaldagi standartlar talablariga mos bo'lishi kerak, shuningdek natija o'lchov birligida aniq ko'rsatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shprits usulining mohiyati",
+   "content": [
+    "Shprits usulida 10,0 yoki 20,0 ml hajmli shpritsga 1 yoki 2 ml aniq o'lchangan rang berilgan kuchsiz ishqoriy eritma olinadi, so'ng shpritsning to'liq hajmigacha tekshiriluvchi havo tortiladi. Ishqoriy eritma havodagi karbonat angidridni yutib, rangini o'zgartiradi, bunday tarkib usulni oddiy asboblar bilan o'tkazish, natijani esa joyida, laboratoriyaga olib borilmasdan olish imkonini beradi [4].",
+    "Havodagi CO2 qancha ko'p bo'lsa, eritmaning to'liq rangsizlanishi uchun zarur havo namunalari soni shuncha kam bo'ladi. Eritma rangsizlanishi ishqor CO2 bilan to'liq bog'langanini bildiradi, shu sababli rangsizlanish nuqtasigacha olingan havo hajmlari soni usulning o'lchanadigan ko'rsatkichi hisoblanadi, ya'ni o'lchov natijasi aniq namuna soni orqali ifodalanib, hisoblash uchun asos bo'ladi [4]."
+   ]
+  },
+  {
+   "heading": "Reaktiv va asboblar",
+   "content": [
+    "Usul uchun shprits, ishqoriy rang beruvchi eritma va chayqatish uchun qulay sharoit zarur. Shpritsning germetikligi tekshiriladi, aks holda havo sizib kirib, natijani buzadi. Eritma hajmi va konsentratsiyasi har bir o'lchovda bir xil saqlanishi lozim, aks holda natijalarni o'zaro taqqoslab bo'lmaydi, shuningdek shpritsning hajmi ham o'lchovlar orasida o'zgartirilmaydi [4].",
+    "Hisob-kitob uchun har bir qadam daftarga yoziladi: xonadagi havo uchun namunalar soni A harfi, tashqi atmosfera havosi uchun esa B harfi bilan belgilanadi. Bunday yozuv natijani keyinchalik qayta tekshirishga va boshqa xonalar bilan solishtirishga imkon beradi, shuning uchun uni to'liq yuritish talab etiladi, ya'ni natijani izlab topish va taqqoslash osonlashadi [4]."
+   ]
+  },
+  {
+   "heading": "Namuna olish shartlari",
+   "content": [
+    "Natija xona havosining haqiqiy holatini aks ettirishi uchun namuna odamlar bo'lgan va odatdagi ish rejimidagi xonadan olinadi. O'quv auditoriyasida havo ifloslanishi yaqqol bilinishi uchun mashg'ulotning birinchi yarmida xona shamollatilmaydi, namuna olish joyi va vaqti natija bilan birga yoziladi, chunki odamlar soni va xonaning odatdagi rejimi havodagi gaz miqdoriga bevosita ta'sir ko'rsatadi [4].",
+    "Xonadagi odamlar soni, xona hajmi va shamollatish holati ham qayd etiladi. Bu ma'lumotlarsiz CO2 miqdorini to'g'ri izohlab bo'lmaydi, chunki bir xil natija odamlar soni va shamollatish sharoitiga qarab turlicha ma'no kasb etadi. Shuning uchun o'lchov ma'lumotlari tegishli sharoit bilan birga hujjatlanadi, chunki shu ma'lumotlar yordamida xulosa chiqariladi [4]."
+   ]
+  },
+  {
+   "heading": "Bajarish tartibi",
+   "content": [
+    "Shpritsga tekshiriluvchi havo tortilgandan so'ng u 10–15 marta kuchli chayqatiladi, chunki eritma havo tarkibidagi CO2 ni to'liq yutishi kerak. Agar eritma rangsizlanmasa, shpritsdagi havo asta chiqarib yuboriladi, o'rniga yangi havo namunasi olinadi va yana chayqatiladi, shuning uchun chayqatishni shoshilmasdan, har safar bir xil kuch bilan bajarish kerak [4].",
+    "Jarayon eritma to'liq rangsizlanguncha davom ettiriladi va olingan havo namunalarining soni albatta sanab boriladi. Chayqatish davomiyligi har bir namuna uchun bir xil saqlanadi, bunda sub'ektiv xato minimal bo'ladi. Tajriba tugagach, olingan son hisob uchun daftarga yoziladi, va bu qiymat keyingi hisob-kitob uchun asosiy ma'lumot hisoblanadi, shuning uchun uni aniq sanash talab qilinadi [4]."
+   ]
+  },
+  {
+   "heading": "Tashqi havo bilan taqqoslash",
+   "content": [
+    "Xuddi shunday tajriba tashqaridagi toza atmosfera havosi bilan ham bajariladi va u yerda olingan havo namunalari soni belgilanadi. Atmosfera havosida karbonat angidridning konsentratsiyasi 0,03 foizga teng deb olinadi, shuning uchun tashqi havo o'lchovi hisoblash uchun tayanch qiymat vazifasini o'taydi, shuning uchun tashqi havo namunasi xonadan uzoqroqda, toza joyda olinadi va xuddi shu soatlarda o'lchanadi [4].",
+    "Ikkala o'lchovda ham bir xil shprits, reaktiv hajmi va chayqatish tartibi saqlanadi, aks holda natijalar mos kelmaydi. Ikki natijani solishtirish xonadagi ifloslanish darajasini ko'rsatadi: xonadagi havoning namunalari soni tashqi havoga qaraganda qancha kam bo'lsa, CO2 konsentratsiyasi shuncha yuqori bo'ladi, shu sababli sharoit bir xil bo'lishi natijaning to'g'riligi uchun hal qiluvchi ahamiyatga ega [4]."
+   ]
+  },
+  {
+   "heading": "Natijani hisoblash",
+   "content": [
+    "Xona havosidagi karbonat angidrid konsentratsiyasi A va B qiymatlarini solishtirish yo'li bilan atmosfera havosidagi 0,03 foiz fon qiymatiga nisbatan hisoblanadi. Hisoblashda ikkala sinovdagi namunalar soni bir xil usulda sanaladi, shundan keyingina natija foiz ko'rinishida ifodalanadi, bunda tashqi havo bo'yicha olingan qiymat boshlang'ich holatni, ya'ni o'lchovning nazorat nuqtasini bildiradi [4].",
+    "O'lchov natijasi bir martalik baho emas, balki shu paytdagi sharoit ko'rsatkichi sifatida qaraladi. Shu sababli bir xonada takroriy o'lchov o'tkazish ifloslanish dinamikasini ko'rsatadi: mashg'ulot boshida olingan natija oxirida olinganidan past bo'lishi mumkin, shamollatish rejimini baholashda e'tiborga olinadi, shuning uchun bir nechta o'lchov o'rtachasi bitta tasodifiy natijadan ko'ra ishonchliroq xulosa beradi [4]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan chegara bilan solishtirish",
+   "content": [
+    "Yashash va jamoat binolari hamda kasalxonalar havosida karbonat angidrid konsentratsiyasining 0,1 foizgacha bo'lishiga ruxsat etiladi. Jismoniy tarbiya mashg'ulotlari o'tkaziladigan xonalarda ham CO2 miqdori 0,1 foizdan oshmasligi kerak, bu ko'rsatkich havoning kimyoviy ifloslanishini bildiradi, amaliyotda bu chegara shamollatish yetarli yoki yetarli emasligini aniqlashning asosiy mezoni hisoblanadi, turli xona vazifalari uchun ham alohida qiyoslanadi [3, 4].",
+    "Olingan qiymat 0,1 foiz chegarasi bilan solishtiriladi. Chegaradan oshish xonaning yetarli shamollatilmaganini bildiradi va havo almashinuvini kuchaytirishni talab qiladi, shamollatilgandan keyin esa takroriy o'lchov natijaning pasayganini ko'rsatishi kerak. Shu bilan qabul qilingan chora samarasi tekshiriladi, shuning uchun natija xonaning vazifasi, undagi odamlar soni va o'lchov vaqti bilan birga baholanadi [3, 4]."
+   ]
+  },
+  {
+   "heading": "Ish zonasida o'lchash",
+   "content": [
+    "Ish zonasi havosida karbonat angidrid uchun ruxsat etilgan chegaraviy konsentratsiya bir martalik qiymat sifatida 27 000 mg/m3, o'rtacha smenali qiymat sifatida 9 000 mg/m3 etib belgilangan. O'lchash natijalari shu qiymatlar bilan taqqoslanadi, modda esa to'rtinchi xavflilik sinfiga kiritilgan, shu sababli ishlab chiqarish sharoitida ham natija mos me'yor turi bilan solishtirilishi shart [1].",
+    "Ish zonasida o'lchash xodimning nafas olish zonasida, odatdagi ishlab chiqarish sharoitida olib boriladi, o'lchash natijalari esa 293 K harorat va 101,3 kPa bosimga keltiriladi. Bir martalik chegara ta'siri ish smenasida 15 daqiqadan oshmasligi kerak, shuning uchun sinama muddati tekshiriladigan me'yorga moslanadi, shu tariqa o'lchovlar xodimning haqiqiy ish sharoitini aks ettiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Indikator naychalar va gazoanalizatorlar",
+   "content": [
+    "Ish zonasi havosidagi zararli moddalar konsentratsiyasini o'lchashda indikator naychalardan foydalanish mumkin. Indikator naychali usul tekshiriluvchi havoni reaktiv kukun to'ldirilgan naycha orqali o'tkazishga asoslanadi, naychada hosil bo'lgan rangli ustunning balandligi gaz konsentratsiyasiga proporsional bo'ladi va shkala bo'yicha o'qiladi, bunday usul ekspress o'lchash uchun qulay, lekin har bir gaz uchun alohida tayyorlangan shkaladan foydalanishni talab qiladi [2, 4].",
+    "Uzluksiz avtomatik nazorat uchun ruxsat etilgan turdagi avtomatik gazoanalizatorlar va gazoanalitik majmualar qo'llanadi. Indikator naycha yoki gazoanalizator CO2 uchun mos bo'lishi, o'lchash diapazoni va shkalasi esa qiymatlarni tekshirish uchun yetarli bo'lishi kerak. Asbob pasporti bu talablarning bajarilishini tasdiqlaydi, shuning uchun asbobni qo'llashdan oldin uning germetikligi va tayyorgarligi tekshiriladi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Nazorat davriyligi",
+   "content": [
+    "Ish zonasi havosini nazorat qilish davriyligi zararli moddaning xavflilik sinfiga bog'liq: uchinchi va to'rtinchi sinflar uchun chorakda kamida bir marta. Karbonat angidrid to'rtinchi sinfga kiritilgani sababli nazorat shu davriylikda tashkil etiladi, ruxsat etilgan darajaga muvofiqlik barqaror aniqlansa, nazorat yiliga bir martaga qisqartirilishi mumkin, ya'ni sinama davriyligi qo'llanilayotgan me'yorga muvofiq belgilanadi [1, 2].",
+    "Xona havosi uchun davriylik ob'ekt turiga qarab belgilanadi: o'quv xonalarida mashg'ulot jarayonida, kasalxona palatalarida shamollatish rejimi o'zgarganda, transportda ventilyatsiya ta'minoti tekshirilganda o'lchov takrorlanadi. Rejalashtirish bosqichida o'lchov nuqtalari va vaqtlari belgilab olinadi, natijalar esa jurnalga kiritiladi va keyingi o'lchov bilan solishtiriladi, shu bilan o'lchovlar tizimli va solishtirishga yaroqli bo'ladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Havo almashinuvini hisoblash",
+   "content": [
+    "CO2 bo'yicha baholashda har bir odam uchun bir soat davomida kamida o'rtacha 37 m3 havo kirib turishi lozim. Talab qilingan havo hajmi xonadagi odamlar soni bilan 37 m3/soat ko'paytmasiga teng bo'lib, uning xona hajmiga nisbati talab qilingan almashinuv karraligini ko'rsatadi, shu bilan havo tozaligi talab etilgan darajada ta'minlanishi hisobiy tarzda tekshiriladi [4].",
+    "Amaldagi karralikni topish uchun shamollatish tuynugi maydoni va undan kirayotgan havo tezligi o'lchanadi, bir soatda kirgan havo hajmi maydon, tezlik va 3600 ko'paytmasiga teng bo'ladi. Kasalxona palatalarida shamollatish soatiga ikki karralikni ta'minlashi kerak, amaldagi va talab qilingan qiymat solishtiriladi, bunday hisob xona havosi sifatini yaxshilash bo'yicha aniq qaror qabul qilishga yordam beradi [4]."
+   ]
+  },
+  {
+   "heading": "Metrologik ta'minot va cheklovlar",
+   "content": [
+    "Shprits usuli tezkor, taxminiy baholash usuli bo'lib, uning aniqligi eritma konsentratsiyasi, shpritsning germetikligi va chayqatish davomiyligiga bog'liq. Tezkor usul laboratoriya tahlilidan aniqligi bo'yicha farq qilishi mumkin, shuning uchun zarur bo'lsa asbobli o'lchov qo'shimcha o'tkaziladi, bunday cheklovlar natijani izohlashda doimo e'tiborga olinadi, tezkor natija esa oldindan baho sifatida qaraladi [4].",
+    "Asbobli o'lchashlarda o'lchash vositalari muntazam qiyoslash va kalibrlashdan o'tkaziladi, sinov laboratoriyasida o'lchash noaniqligi baholanadi va yozuvlar belgilangan tartibda saqlanadi. Metrologik tekshiruvsiz olingan natija hujjat sifatida qabul qilinmaydi, shu bilan natijalarning ishonchliligi ta'minlanadi, ya'ni o'lchov natijalari tegishli hujjatlarda qayd etilib, keyingi tekshiruvlarda dalil sifatida ishlatiladi hamda yozuvlar tartibli saqlanadi [5]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Havodagi CO2 xona havosi uchun shprits usulida tezkor aniqlanadi, natija tashqi havo (0,03 foiz) bilan taqqoslanib hisoblanadi va 0,1 foiz chegarasi bilan baholanadi. Ish zonasida ruxsat etilgan chegaraviy konsentratsiya bilan solishtirish uchun indikator naychalar va gazoanalizatorlar qo'llanadi, shamollatish karraligi esa hisob orqali tekshiriladi, bunda natijaning ishonchliligi usulning to'g'ri tanlanishi va o'lchash sharoitining hujjatlashtirilishiga bog'liq [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi. SanPiN 0294-11. Ish zonasi havosidagi zararli moddalarning ruxsat etilgan chegaraviy konsentratsiyalari bo'yicha gigiyenik normativlar (18.05.2011). xayrullokomilov.uz/kutubxona, material ID 697 (2011).",
+  "GOST 12.1.005-88. Mehnat xavfsizligi standartlari tizimi. Ish zonasi havosiga qo'yiladigan umumiy sanitariya-gigiyena talablari. xayrullokomilov.uz/kutubxona, material ID 1032 (1988).",
+  "O'zbekiston Respublikasi. SanPiN 0275-09. Ta'lim muassasalarida jismoniy tarbiya, sport jihozlari va inventariga qo'yiladigan gigiyenik talablar. xayrullokomilov.uz/kutubxona, material ID 849 (2009).",
+  "Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi (Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi). xayrullokomilov.uz/kutubxona, material ID 1325 [yili faylda ko'rsatilmagan].",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049 (2017)."
+ ]
+}

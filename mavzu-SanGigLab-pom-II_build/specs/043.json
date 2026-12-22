@@ -1,0 +1,107 @@
+{
+  "number": 43,
+  "title": "43. Radiatsiyadan himoya qilishning optimal usuli.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Radiatsiyadan himoya ionlovchi nurlanish manbalari bilan ishlaydigan xodimlar, bemorlar va aholi olishi mumkin bo'lgan dozalarni xavfsiz darajagacha kamaytirishga qaratilgan tadbirlar majmuasidir. Himoya usuli nurlanish turiga, manba xarakteriga va ish sharoitiga qarab tanlanadi, shuning uchun uni optimal tanlash gigiyenaning asosiy masalasidir. Shu sababli himoya tizimi ish boshlanishidan oldin rejalashtiriladi va doimiy nazoratda turadi [1, 2].",
+        "Ushbu mavzuda radiatsion xavfsizlikning asosiy tamoyillari, optimallashtirish tamoyilining mohiyati, miqdor, vaqt, masofa va ekran bilan himoyalanish usullari hamda ularni birgalikda qo'llash tartibi ko'rib chiqiladi. Shuningdek, neytron va beta nurlaridan himoya, ochiq radioaktiv moddalar bilan ishlashdagi choralar va nazorat masalalari ko'rib chiqiladi. Har bir usul manbaning xususiyatlariga bog'langan holda tahlil qilinadi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Radiatsion xavfsizlik tamoyillari",
+      "content": [
+        "Normal ekspluatatsiyada radiatsion xavfsizlik uchta asosiy tamoyilga tayanadi: me'yorlash, asoslash va optimallashtirish. Me'yorlash tamoyili talabiga binoan barcha manbalardan olingan individual dozalar ruxsat etilgan chegaradan oshmasligi kerak, ya'ni har bir kishi uchun doza qat'iy chegaralanadi. Shu tariqa me'yorlash tamoyili oshib bo'lmaydigan yuqori chegarani belgilaydi. Bu chegara xodimlar va aholi uchun alohida belgilanadi [1].",
+        "Asoslash tamoyili manbadan foydalanishdan olingan foyda ehtimoliy zarardan ortiq bo'lmagan barcha faoliyat turlarini taqiqlaydi. Optimallashtirish tamoyili esa iqtisodiy va ijtimoiy omillarni hisobga olib, individual dozalarni va nurlanuvchilar sonini mumkin qadar past hamda erishish mumkin bo'lgan darajada ushlab turishni talab qiladi. Uchala tamoyil birgalikda ishlaydi va bir-birini to'ldiradi [1]."
+      ]
+    },
+    {
+      "heading": "Optimal usul tushunchasi",
+      "content": [
+        "Optimal himoya usuli deganda eng yuqori himoya samarasiga eng maqbul xarajat va ish qulayligi bilan erishishni ta'minlaydigan yechim tushuniladi. Birorta usul barcha holatlarda mukammal emas, shuning uchun optimal variant amaldagi sharoit, manba faolligi va nurlanish turiga qarab aniqlanadi. Optimal tanlov nafaqat texnik, balki iqtisodiy jihatdan ham asoslangan bo'lishi lozim [1, 2].",
+        "Himoya xarajatlarini asoslash uchun jamoaviy effektiv dozaning bir kishi-zivertga teng miqdori taxminan bir kishi-yil umr yo'qotilishiga teng potensial zarar deb qabul qilinadi. Shu hisob himoyani kuchaytirish chiqimlarining maqsadga muvofiqligini baholashga imkon beradi va optimallashtirishning iqtisodiy mezonini beradi. Shu bois optimallashtirish faqat texnik emas, balki iqtisodiy hisob-kitoblarga tayanadi [1]."
+      ]
+    },
+    {
+      "heading": "Tashqi nurlanish dozasining omillari",
+      "content": [
+        "Izotop manbalardan foydalanganda xodim oladigan tashqi nurlanish dozasi manba faolligiga, ish vaqtiga va manbaning gamma-doimiyligiga to'g'ri proporsional bo'ladi. Shu bilan birga u manbadan ishchigacha bo'lgan masofaning kvadratiga va ekranning susaytirish karraligiga teskari proporsional hisoblanadi. Shu bog'liqlik himoya choralarini ilmiy asosda tanlashga imkon beradi va har bir omilning ta'sirini alohida hisoblash uchun asos bo'ladi [2].",
+        "Bu bog'liqlik himoyaning to'rt yo'nalishini belgilaydi: faollikni kamaytirish, vaqtni qisqartirish, masofani oshirish va ekran qo'yish. Ularning har biri formuladagi alohida kattalikka ta'sir qilgani uchun usullar birgalikda qo'llanilganda dozani eng samarali kamaytirish mumkin bo'ladi. Hisoblash natijasi esa mavjud ish joyi uchun qaysi usul eng samarali ekanini ko'rsatadi [2]."
+      ]
+    },
+    {
+      "heading": "Miqdor bilan himoyalanish",
+      "content": [
+        "Miqdor bilan himoyalanish ishni ish joyida eng kam faollikka ega manba bilan olib borishni bildiradi. Bu usul eng ishonchli, chunki manbaning o'zidagi nurlanish kamayadi, ammo uning qo'llanilishi cheklangan, chunki ko'pincha texnologiyani o'zgartirishni yoki ish vaqtini uzaytirishni talab qiladi. Shu bois manba tanlashda zarur faollikdan ortiq manba qo'llanmaydi [2].",
+        "Faollikni kamaytirish boshqa usullarga qaraganda dozani manbaning o'zidayoq pasaytirishi bilan afzal, shu sababli bu imkoniyat bo'lganda birinchi navbatda shu yo'l tanlanadi, bo'lmaganda boshqa usullar bilan to'ldiriladi. Optimallashtirish nuqtai nazaridan manba faolligi aniq vazifani bajarish uchun zarur bo'lgan eng kichik qiymatda saqlanishi lozim. Shu bilan ishchi o'rnidagi nurlanish darajasi kamayadi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Vaqt bilan himoyalanish",
+      "content": [
+        "Vaqt bilan himoyalanish ionlovchi nurlanish manbalari bilan ishlash vaqtini qisqartirishni nazarda tutadi. Qisqa ish kuni va ta'til kabi tashkiliy choralar ham shu yo'nalishga kiradi, chunki nurlanish dozasi ta'sir davomiyligiga proporsionaldir. Shuning uchun ish vaqtini rejalashtirish dozani boshqarishning dastlabki bosqichi bo'lib xizmat qiladi, qisqa muddatli ishlar esa dozani ancha kamaytiradi [2].",
+        "Amalda bu usul ish operatsiyalarini oldindan rejalashtirish, ishni mashq qilish va xodimlar o'rtasida nurlanish yukini taqsimlash orqali amalga oshiriladi. Ish vaqtini qisqartirish dozani kamaytirsa-da, yagona usul sifatida yetarli emas, chunki manba faolligi yuqori bo'lsa, qisqa muddatda ham sezilarli doza olinishi mumkin. Shu sababli vaqt omili masofa va ekran bilan uyg'unlashtiriladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Masofa bilan himoyalanish",
+      "content": [
+        "Masofa bilan himoyalanish masofadan boshqarish va manipulyatorlardan foydalanishni o'z ichiga oladi va juda samarali usul hisoblanadi. Manbadan ishchigacha masofa ikki marta oshirilsa, nurlanish dozasi to'rt marta kamayadi, chunki doza masofa kvadratiga teskari proporsional. Bu qonuniyat manipulyator uzunligini va ishchi o'rnini tanlashning asosi hisoblanadi. Shuning uchun masofa eng arzon himoya choralaridan biri hisoblanadi [2].",
+        "Shu sababli faol manbalar bilan ishlaganda boshqaruv pulti alohida xonaga chiqariladi, manba joylashgan xona eshigi esa bloklanadi. Yopiq manbalar faolligi yuqori bo'lganda masofadan boshqarish zaruriy talab bo'lib, optimal himoyaning asosiy elementlaridan biri hisoblanadi. Bu tadbirlar xodimning manba bilan bevosita aloqasini cheklaydi. Shu bilan doza sezilarli kamayadi [2]."
+      ]
+    },
+    {
+      "heading": "Ekran bilan himoyalanish",
+      "content": [
+        "Ekran bilan himoyalanish turli qalinlik va materialdan tayyorlangan to'siqlarni qo'llashga asoslanadi. Rentgen va gamma nurlaridan himoyalanish uchun qo'rg'oshin, qo'rg'oshinli shisha yoki rezina, temir, g'isht, beton va suv ishlatiladi, ekran vazifasini konteyner, devor, eshik, deraza va fartuk bajarishi mumkin. Bunday yondashuv himoya qurilmasini loyihalashda va ish joyini jihozlashda hisobga olinadi [2].",
+        "Ekran materiali nurlanish energiyasi va xarakteriga, quvvatiga hamda materialning turiga qarab tanlanadi. Gamma nurlanish uchun zarur qalinlik energiyaga, manba faolligiga va ekran materialiga bog'liq bo'lgani sababli, ekranni hisoblash himoyaning ishonchli bo'lishi shartidir. Qalinlik kerakli kuchsizlantirish karraligi yoki yarim kuchsizlantirish qavati orqali aniqlanadi. Jadval ma'lumotlari va qo'rg'oshin uchun yarim kuchsizlantirish qavati bunday hisoblashda qo'llanadi [2]."
+      ]
+    },
+    {
+      "heading": "Neytron va beta nurlaridan himoya",
+      "content": [
+        "Neytronlardan himoya bir necha qavatli tuzilmaga asoslanadi: birinchi qavat tezkor neytronlarni susaytiradi, ikkinchisi sekin neytronlarni yutadi, uchinchisi esa yutilishda hosil bo'ladigan gamma nurlarni ushlaydi. Birinchi qavat uchun parafin va suv, ikkinchisi uchun bor va kadmiy qo'llanadi. Bunday tartib nurlanishning har bir tarkibiy qismini ketma-ket ushlab qolishga imkon beradi [2].",
+        "Beta nurlaridan himoyalanish uchun yengil materiallar, ya'ni alyuminiy, plastmassa va organik shisha ishlatiladi. Nurlanish turiga mos materialni tanlash optimal himoyaning muhim sharti hisoblanadi, shuning uchun neytron va beta manbalari yonida har xil tuzilishdagi to'siqlar qo'llanadi. Bitta universal material barcha nurlanish turlari uchun yetarli emas, chunki ularning kirib borish qobiliyati bir xil emas [2]."
+      ]
+    },
+    {
+      "heading": "Ochiq manbalar bilan ishlashda himoya",
+      "content": [
+        "Ochiq manbalar bilan ishlaganda tashqi nurlanishdan tashqari tashqi muhitning ifloslanishi va radioaktiv moddalarning organizmga tushishi xavfi ham mavjud. Shu sababli bunday ishlarda tashqi nurlanishdan himoya bilan bir qatorda ifloslanishning oldini oluvchi choralar ham ko'zda tutiladi. Ochiq manbalar tashqi va ichki nurlanishning birgalikdagi xavfini keltirib chiqaradi, himoya tizimi shunga mos bo'lishi shart [2].",
+        "Havoga radioaktiv modda tushishi mumkin bo'lgan barcha ishlar boks, kamera yoki so'rib oluvchi shkafda bajariladi. Xodimlar maxsus kiyim va shaxsiy himoya vositalari bilan ta'minlanadi, ish yuzalarida bir marta ishlatiladigan materiallar qo'llanadi, ovqatlanish va chekish esa taqiqlanadi. Bu choralar ifloslangan qo'l yoki havo orqali ichki nurlanish olish ehtimolini keskin kamaytiradi [2]."
+      ]
+    },
+    {
+      "heading": "Usullarni birgalikda qo'llash",
+      "content": [
+        "Optimal himoya bitta usulga emas, balki usullar uyg'unligiga tayanadi. Faollikni kamaytirish, ish vaqtini qisqartirish, masofani oshirish va ekran qo'yish formuladagi turli kattaliklarga ta'sir qilgani uchun ularning birgalikda qo'llanishi eng yuqori samarani beradi. Shuning uchun amaliyotda bitta usulga ortiqcha tayanish ishonchsiz hisoblanadi, chunki har biri alohida cheklovlarga ega [2].",
+        "Birlashtirish tartibi obyekt turiga bog'liq: yopiq manbalarda masofa va ekran ustun bo'ladi, ochiq manbalarda esa germetik uskunalar, ventilyatsiya va shaxsiy vositalar qo'shiladi. Har holda tanlov optimallashtirish tamoyiliga, ya'ni dozani erishish mumkin bo'lgan eng past darajada saqlashga bo'ysunadi. Bunday yondashuv himoyani yetarli va ortiqcha xarajatsiz qiladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Aholini himoya qilish choralari",
+      "content": [
+        "Aholi nurlanishi texnogen manbalar uchun manbalar xavfsizligini saqlash, texnologik jarayonlarni nazorat qilish va radionuklidlar chiqindisini cheklash orqali kamaytiriladi. Shu bilan birga, aholi uchun yillik effektiv dozaning chegarasi xodimlarnikidan yigirma barobar past, ya'ni o'rtacha 1 mZv/yil darajasida belgilangan. Bu choralar aholi sog'lig'i uchun xavf yuzaga kelmasligini oldindan ta'minlashga qaratilgan [1].",
+        "Radiatsion halokatda himoya choralari oldi olinadigan doza va chorani qo'llash oqibatlari solishtirilib tanlanadi. Halokatning dastlabki sutkalarida binolarga yashirinish, nafas olish a'zolarini himoyalash va yodli profilaktika kabi tadbirlar o'tkaziladi, zarur bo'lsa ifloslangan odamlar va kiyimlarga dezaktivatsiya ham qo'llanadi. Bunday qarorlar radiatsion vaziyat va mahalliy sharoitga qarab qabul qilinadi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Nazorat va dozimetriya",
+      "content": [
+        "Radiatsion nazorat himoya choralarining samaradorligini o'lchash orqali tasdiqlaydi va optimallashtirish uchun zarur ma'lumotlarni beradi. Nazorat ish joyidagi doza quvvatini, radionuklidlar tushishini, yuzalar va kiyim ifloslanishini hamda xodimlarning individual dozalarini qamrab oladi. Bu ma'lumotlarsiz himoyaning haqiqiy samarasini baholash qiyin bo'ladi, shuning uchun nazorat ish davomida muntazam o'tkaziladi [1].",
+        "Nazorat darajasidan oshish aniqlansa, sababi o'rganiladi va himoya choralari qayta ko'rib chiqiladi. Shu tariqa dozimetrik nazorat himoya usulini doimiy takomillashtirish uchun teskari aloqa vazifasini bajaradi va tanlangan usulning optimalligini tasdiqlaydi. Natijalar xodimlarning individual dozalarini hisobga olish tizimiga ham kiritiladi. Bu jarayon har bir obyekt uchun doimiy takrorlanadi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Radiatsiyadan himoya qilishning optimal usuli yagona vosita emas, balki optimallashtirish tamoyiliga asoslangan uyg'un tizimdir: manba faolligi kamaytiriladi, ish vaqti qisqartiriladi, masofa oshiriladi va nurlanish turiga mos ekranlar qo'llanadi, ochiq manbalarda esa ifloslanishdan himoya qo'shiladi, doza erishish mumkin bo'lgan eng past darajada saqlanadi. Bunday tizim xodimlar va aholi xavfsizligini barqaror ta'minlaydi [1, 2]."
+      ]
+    }
+  ],
+  "references": [
+    "Нормы радиационной безопасности (НРБ-99/2009). Санитарные правила и нормативы СанПиН 2.6.1.2523-09. 2009. xayrullokomilov.uz/kutubxona, material ID 2775.",
+    "Duschanov B.A., Yusupova O.B., Nuraliyeva X.O., Aminov U.A. Radiatsion va harbiy gigiyena. Toshkent: Yangi asr avlodi, 2008. xayrullokomilov.uz/kutubxona, material ID 2362."
+  ]
+}

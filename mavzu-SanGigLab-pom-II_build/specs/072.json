@@ -1,0 +1,111 @@
+{
+  "number": 72,
+  "title": "72. Termometrlarning turlari.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Termometr harorat o'zgarishiga javob beradigan jismning xususiyatidan foydalanib, haroratni son qiymatida ifodalovchi asbobdir. Sanitariya laboratoriyasida u havo, namlangan sirt, devor, jihoz va issiqlik nurlanishining ta'sirini baholashda qo'llanadi. Shu sababli asbob turini to'g'ri tanlash mikroiqlim o'lchovlarining ishonchliligini belgilaydi [1, 3, 4].",
+        "Ushbu mavzuda termometrlarning tasnifi, suyuqlikli shisha termometrlar, maksimal va minimal asboblar, psixrometr termometrlari, mexanik termograflar, elektr termometrlar, katatermometr va qora shar termometri hamda sirt haroratini o'lchash vositalari ko'rib chiqiladi. Shuningdek aniqlik talablari, tekshirish va qo'llash tartibi bayon etiladi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Termometrlarning ishlash tamoyili va tasnifi",
+      "content": [
+        "Termometrlar ishlash tamoyiliga ko'ra suyuqlikning issiqlikdan kengayishiga, bimetall plastinkaning egilishiga, o'tkazgich qarshiligining o'zgarishiga va ikki metall tutashmasida hosil bo'ladigan termoelektr yurituvchi kuchga asoslanadi. Shu tamoyillar asbobning o'lchash oralig'ini, sezgirligini va ma'lumotni qayd etish imkoniyatini belgilaydi [3].",
+        "Amaliy jihatdan termometrlar suyuqlikli shisha, mexanik yozuvchi va elektr turlarga bo'linadi. Sanitariya amaliyotida havo haroratini o'lchash uchun simobli va spirtli termometrlar, harorat o'zgarishini dinamikada yozish uchun termograf, issiqlik nurlanishi va sirt haroratini baholash uchun esa termoelektrik asboblar ishlatiladi [1, 4]."
+      ]
+    },
+    {
+      "heading": "Simobli shisha termometrlar",
+      "content": [
+        "Suyuqlikli shisha termometrda toza suyuqlikning shisha idishga nisbatan farqli kengayishi harorat o'zgarishini ko'rsatadi: suyuqlik rezervuardan ingichka naychaga ko'tariladi va shkalada o'qiladi. Simobli termometr barqarorligi va aniqligi bilan ajralib turadi, shuning uchun u havo haroratini o'lchashda keng qo'llanadi [3, 4].",
+        "Termometrlar shkalasi naychaning o'ziga o'yilgan yoki alohida shisha plastinkaga joylashtirilgan, g'ilofli yoki g'ilofsiz bo'ladi. Sinov laboratoriyalarini jihozlash me'yorlarida 0 dan 100 darajagacha o'lchaydigan simobli termometrlar ko'zda tutilgan, simob bug'i esa zaharli bo'lgani uchun asbob ehtiyotkorlik bilan saqlanadi va ishlatiladi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Spirtli termometrlar",
+      "content": [
+        "Spirtli termometrda ishchi suyuqlik sifatida etil spirti qo'llanadi, uning kengayish koeffitsiyenti simobnikidan ancha katta va muzlash nuqtasi juda past. Shu sababli asbob sovuq sharoitda ham ishlaydi, rangsiz suyuqlik esa kattaroq naycha ochishga imkon beradi va minimal harorat o'lchashda qulaylik yaratadi [3, 4].",
+        "Biroq spirt shishaga yopishadi, tez sovishda suyuqlikning bir qismi devorda qolib ko'rsatkichni pasaytirishi mumkin, naychaning yuqori qismida tomchilar hosil bo'lib ustun uzilishi ham kuzatiladi. Organik suyuqlik vaqt o'tishi bilan o'zgargani uchun spirtli termometrlar simobliga qaraganda kamroq aniq hisoblanadi [3]."
+      ]
+    },
+    {
+      "heading": "Maksimal va minimal termometrlar",
+      "content": [
+        "Maksimal termometr simobli bo'lib, rezervuar bilan shkala boshlanishi orasidagi naychada toraytirma bor: u harorat pasayganda simob ustunining orqaga qaytishiga yo'l qo'ymaydi va eng yuqori qiymatni saqlaydi. Asbob gorizontalga nisbatan taxminan ikki daraja qiyalikda o'rnatiladi, har bir o'lchovdan keyin esa simob ustuni silkitib birlashtiriladi [3].",
+        "Minimal termometr spirtli bo'lib, spirt ichida uzunligi taxminan ikki santimetr bo'lgan qora shisha ko'rsatkich joylashadi. Harorat pasayganda spirt menisk orqali ko'rsatkichni o'zi bilan tortadi, harorat ko'tarilganda esa ko'rsatkich joyida qoladi va eng past qiymatni belgilaydi. Asbob ham deyarli gorizontal holatda mahkamlanadi [3]."
+      ]
+    },
+    {
+      "heading": "Psixrometr termometrlari",
+      "content": [
+        "Havo haroratini o'lchash namlikni aniqlash bilan bir vaqtda bajariladi va buning uchun Avgust hamda Assman psixrometrlarining quruq termometrlari qo'llanadi. Psixrometr ikki yonma-yon joylashgan termometrdan iborat bo'lib, ulardan biri nam mato bilan o'raladi. Shu sababli quruq va namlangan termometr ko'rsatkichlari farqi namlikni beradi [5].",
+        "Havo harorati va nisbiy namligi psixrometrik tamoyilga asoslangan asboblar, ya'ni aspiratsion psixrometr bilan o'lchanishi kerak. Issiqlik nurlanishi mavjud joyda Assman asbobi afzal, chunki uning termometr uchlari maxsus qoplama bilan himoyalangan. Nurlanish bo'lmaganda harorat termograf yordamida ham baholanadi [1, 5]."
+      ]
+    },
+    {
+      "heading": "Mexanik termograflar",
+      "content": [
+        "Termograf harorat o'zgarishini uzluksiz yozib boruvchi asbob bo'lib, aylanuvchi diagramma tasmasiga qalam bilan chizadi. Eng ko'p ishlatiladigan mexanik termograflarda sezgir element sifatida bimetall plastinka yoki Burdon naychasi qo'llanadi. Bunday asboblar arzon, ishonchli va ko'chirib yurishga qulay hisoblanadi, biroq ma'lumotni elektron uzatishga kam moslashgan [3].",
+        "Sutkalik va haftalik termograflar havo harorati hamda namligining kun va hafta davomidagi o'zgarishini baholash uchun ishlatiladi. Asbob ko'rsatkichi aspiratsion psixrometr natijasi bilan solishtiriladi, termograf esa nurlanuvchi issiqlik manbalaridan himoyalangan holda o'rnatiladi. Shu tartib yozuvning haqiqiy haroratga mosligini ta'minlaydi [1, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Elektr termometrlar",
+      "content": [
+        "Elektr termometrlar harorat o'zgarishini elektr signaliga aylantiradi, shu sababli natijani masofadan ko'rsatish, yozish, saqlash va uzatish mumkin. Eng ko'p ishlatiladigan sezgir elementlar sifatida qarshilik termometrlari, yarimo'tkazgichli termistorlar va termojuftlar qo'llanadi, toza platina esa eng barqaror material hisoblanadi [3].",
+        "Platina qarshilik termometrlarining vaqt doimiysi suyuqlikli shisha termometrlarnikidan kichik bo'ladi, ular ish sensori hamda ikkilamchi etalon sifatida ishlatiladi. Termojuft ikki xil metall tutashmasidagi elektr yurituvchi kuchni o'lchaydi, shu bois u haroratlar farqini o'lchashga eng mos asbob hisoblanadi [3]."
+      ]
+    },
+    {
+      "heading": "Katatermometr va qora shar termometri",
+      "content": [
+        "Havoning sovitish qobiliyatini va kichik harakat tezligini aniqlash uchun katatermometr qo'llanadi. Uning rezervuari qaynoq suvda isitilib, spirt ustuni shkalaning yuqori belgisigacha ko'tariladi, so'ng asbob xonada osib qo'yiladi va spirtning ma'lum belgilar orasidan tushish vaqti o'lchanadi [4, 5].",
+        "Qora shar yoki globus termometri ichi bo'sh qora sharsimon moslama bo'lib, uning ichiga termometr o'rnatiladi. Asbob konvektsion va nurlanish issiqligining birgalikdagi ta'sirini ko'rsatadi, shuning uchun issiq sexlarda umumiy issiqlik yuklamasini baholashda ishlatiladi. Havo harakati 0,3 m/s dan past bo'lsa, katatermometr yoki elektr anemometr qo'llanadi [1, 5]."
+      ]
+    },
+    {
+      "heading": "Sirt va nurlanish haroratini o'lchash vositalari",
+      "content": [
+        "Devor, pol, shift, ekran va texnologik jihozlarning sirt harorati hamda issiqlik nurlanishi termoelektrik samaraga asoslangan asboblar bilan o'lchanadi. Bunday asboblarga aktinometrlar, bolometrlar va elektr termometrlar kiradi, o'lchash esa doimiy va doimiy bo'lmagan ish joylarida bajariladi. Natijalar har bir nuqta uchun alohida yoziladi [1].",
+        "Tana va teri haroratini o'lchash uchun ham maxsus elektr termometrlar ishlatiladi, ularning datchigi teri yuzasiga qo'yilib, natija raqamli ko'rsatiladi. Sirt haroratini o'lchashda ruxsat etilgan xatolik havo harorati asboblariga qaraganda kattaroq belgilangan, shu sababli sirt uchun alohida asbob tanlanadi va qiyoslanadi [1, 5]."
+      ]
+    },
+    {
+      "heading": "Aniqlik va ruxsat etilgan xatolik",
+      "content": [
+        "Quruq termometr bilan havo haroratini o'lchash oralig'i minus 30 dan 50 darajagacha, ruxsat etilgan xatolik esa ±0,2 daraja Selsiy. Namlangan termometr uchun oraliq 0 dan 50 darajagacha va xatolik ±0,2, sirt harorati uchun 0 dan 50 darajagacha va xatolik ±0,5 daraja qilib belgilangan [1].",
+        "Asbobning o'lchash oralig'i kutilayotgan haroratdan keng bo'lishi, shkala bo'linmasi esa ruxsat etilgan xatolikka mos kelishi kerak. Chegaraviy qiymatlar yaqinida xulosa chiqarishda asbob xatoligi hisobga olinadi, o'lchash noaniqligi esa sinov laboratoriyasiga qo'yiladigan umumiy talablar asosida baholanadi va natija bilan birga ko'rsatiladi [1, 6]."
+      ]
+    },
+    {
+      "heading": "Tekshirish va kalibrlash",
+      "content": [
+        "Termometrlar gostlangan va kalibrlangan bo'lishi, kerak bo'lganda esa issiqlik nurlanishidan himoyalangan holda qo'llanishi shart. Sinov laboratoriyasi asbobning etalon bilan solishtirilganini tasdiqlovchi guvohnomani saqlaydi, muddati o'tgan yoki tekshirilmagan asbobda esa o'lchov o'tkazilmaydi va natija rasmiy hisobotga kiritilmaydi [1, 6].",
+        "Suyuqlikli shisha termometrlarda nol nuqta asta-sekin siljiydi, shuning uchun ularni muntazam, odatda ikki yilda bir marta tekshirish tavsiya etiladi. Muz nuqtasi toza suvdan olingan maydalangan muzda tekshiriladi, tekshirishdan oldin esa asbob kamida bir sutka xona haroratida tik holatda saqlanadi [3]."
+      ]
+    },
+    {
+      "heading": "Termometrni tanlash va o'rnatish",
+      "content": [
+        "Mikroiqlim o'lchovlarida harorat o'tirib bajariladigan ishlar uchun polidan 1,0 m, tik turib bajariladigan ishlar uchun 1,5 m balandlikda o'lchanadi. Vertikal farqni aniqlash uchun 0,1; 1,0 va 1,7 m balandliklarda ham o'lchovlar o'tkaziladi, har bir nuqta natijasi alohida yoziladi va keyin umumlashtiriladi [1].",
+        "Termometr quyosh nuri va isitish jihozlarining to'g'ridan-to'g'ri ta'siridan himoyalanadi, ko'rsatkich esa asbob barqarorlashgandan keyin o'qiladi. Tanlashda o'lchanayotgan muhit, kerakli aniqlik, qayd qilish zaruriyati va ish joyidagi nurlanish hisobga olinadi, shu asosda tegishli asbob turi belgilanadi [1, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Termometrlar tuzilishi bo'yicha suyuqlikli shisha, mexanik termograf va elektr turlarga bo'linadi: havo harorati simobli va spirtli asboblar bilan, o'zgarish dinamikasi termograf bilan, issiqlik nurlanishi va sirt harorati termoelektrik asboblar bilan o'lchanadi. Ishonchli natija gostlangan, kalibrlangan va nurlanishdan himoyalangan termometr bilan olinadi [1, 2, 3]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. Ishlab chiqarish xonalari mikroiqlimini sanitar-gigiyenik normativlari (SanQvaN № 0324-16). 2016-yil 1-fevralda tasdiqlangan. Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 648.",
+    "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati sinov laboratoriyalarini zarur jihozlar, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari. 2022-yil 20-dekabrda tasdiqlangan. 2022. xayrullokomilov.uz/kutubxona, material ID 1886.",
+    "World Meteorological Organization. Guide to Meteorological Instruments and Methods of Observation. WMO-No. 8. Seventh edition. I qism, 2-bob. Geneva: WMO, 2008. https://www.weather.gov/media/epz/mesonet/CWOP-WMO8.pdf",
+    "Ponomareva L.A., Kazakov E.K., Abdukodirova L.K. va boshq. Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. Toshkent tibbiyot akademiyasi, Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325.",
+    "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. Toshkent, 2009. xayrullokomilov.uz/kutubxona, material ID 1309.",
+    "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). 2019. xayrullokomilov.uz/kutubxona, material ID 1042."
+  ]
+}

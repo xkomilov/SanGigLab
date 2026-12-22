@@ -1,0 +1,109 @@
+{
+ "number": 41,
+ "title": "41. Suv manbai oldidagi joyda radiometrik tekshiruvlar o'tkazilishining tartibi qanday.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Radiometrik tekshiruv suv, oziq-ovqat va boshqa obyektlarning radioaktiv moddalar bilan ifloslanish darajasini maxsus asboblar yordamida aniqlash usuli hisoblanadi. Suv manbai oldidagi joyda u suvni iste'molga yaroqli yoki yaroqsiz deb baholashning birinchi bosqichini tashkil etadi va ketma-ket bajariladigan aniq amallarni talab qiladi. Shu sababli tekshiruv tartibi qat'iy bajarilishi kerak [1, 2, 4].",
+    "Ushbu mavzuda radiometrik tekshiruvning mohiyati, asbobni tayyorlash, joyni ko'zdan kechirish, gamma fonni o'lchash, suv namunasini olish va o'lchash, natijani baholash, laboratoriya tasdig'i, qo'shimcha nazorat, tekshiruv davriyligi hamda dezaktivatsiya masalalari izchil ko'rib chiqiladi. Shu tartib amalda bajariladigan ishlarning ketma-ketligini aks ettiradi. Mavzuda suv manbai oldidagi joyda bajariladigan ishlar bosqichma-bosqich yoritiladi [1, 2, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Radiometrik tekshiruv mohiyati",
+   "content": [
+    "Radiometrik nazorat radioaktiv modda bilan ifloslanish darajasini radiometr asboblari yordamida aniqlashdan iborat bo'lib, u dozimetrik nazoratni to'ldiradi. Barcha radiometrlar qabul qiluvchi va qayd qiluvchi qismlardan tashkil topadi, qabul qiluvchi qism sifatida Geyger-Myuller hisoblagichi yoki stsintillyatsion uzatgich ishlatiladi. Radiometrik nazorat ish joyi, suv va kiyim kabi obyektlarning toza yoki ifloslanganini aniqlaydi [4].",
+    "Nurlanish zarrachasi yoki kvanti hisoblagichga ta'sir etganda u zaryadsizlanadi va bu hodisa qayd qilish qismida hisobga olinadi. Shu tariqa o'lchangan qiymat suv yoki boshqa namunadagi radioaktiv ifloslanish darajasi haqida to'g'ri xulosa chiqarishga asos bo'ladi, shuning uchun asbobning ishonchli ishlashi muhim. Hisoblash natijasi shkalada ko'rinadi va yozib olinadi [4]."
+   ]
+  },
+  {
+   "heading": "Tekshiruvning maqsadi va asosi",
+   "content": [
+    "Ichimlik suvi umumiy alfa va beta radioaktivlik bo'yicha O'zMSt 133:2024 talablariga mos kelishi shart, chunki radioaktiv ifloslanish ko'rsatkichlari suv sifatining majburiy guruhiga kiradi. Shu sababli suv manbai oldida o'tkaziladigan radiometrik tekshiruv suvning ifloslanishini erta aniqlash va undan foydalanish mumkinligi masalasini hal qilishga qaratilgan [1, 4].",
+    "Markazlashtirilgan xo'jalik-ichimlik suvi manbaini tanlashda suvdagi kimyoviy moddalarning konsentratsiyasi yo'l qo'yilgan chegaraviy qiymatdan, shuningdek amalda bo'lgan radiatsion xavfsizlik normasidan oshmasligi kerak. Shu bois radiatsion holat suv manbaining yaroqliligini baholashning majburiy tarkibiy qismi hisoblanadi va tekshiruv shu maqsadga xizmat qiladi. Natijada tekshiruv suvdan foydalanishga ruxsat berish qarorining asosiga aylanadi [2]."
+   ]
+  },
+  {
+   "heading": "Asbobni tayyorlash",
+   "content": [
+    "Dala sharoitida suv va oziq-ovqatning yadro portlashi mahsulotlari bilan ifloslanishini aniqlash DP-5A (B, V, M) rentgenmetrlari yordamida o'tkaziladi. Asbob uzatgich qismi qo'yilgan nuqtadagi gamma-nurlanish doza quvvatini R/soat yoki mR/soat birligida o'lchaydi, shuningdek beta-nurlanishni aniqlash imkoniyatiga ega bo'lgani uchun tekshiruvda keng qo'llanadi. Asbob dala sharoitida ishlashga mo'ljallangan, shu sababli u suv manbai oldida to'g'ridan-to'g'ri ishlatiladi [4].",
+    "O'lchashdan oldin asbob tekshiriladi: u tok manbaiga va telefonga ulanadi, ish diapazoni burag'ichi rejim holatiga qo'yiladi, qopqoqdagi nazorat manbai ochilib, uning ustiga zond keltiriladi. Burag'ich 1000, 100, 10, 1 va 0,1 holatlariga navbat bilan o'tkaziladi va strelka xatti-harakati kuzatiladi, shundan so'ng asbob ishga yaroqli hisoblanadi [4]."
+   ]
+  },
+  {
+   "heading": "Joyni ko'zdan kechirish",
+   "content": [
+    "Tekshiruv joyni va suv manbaini diqqat bilan ko'zdan kechirishdan boshlanadi. Bunda suv va oziq-ovqatdagi ifloslanishning tashqi belgilari, masalan g'ayrioddiy hid, shubhali tomchi, yog'li iz, hayvon o'limtiklari va o'lik baliqlar aniqlanadi, ya'ni ifloslanishning ko'zga ko'rinadigan oqibatlari baholanadi. Bunday kuzatuv radiometrik o'lchashni to'ldiradi va tekshiruvchiga shubhali joylarni ajratishga yordam beradi [4].",
+    "Ko'zdan kechirish natijasida ifloslanishning kimyoviy yoki radioaktiv xarakteri haqida dastlabki taxmin qilinadi va namuna olinadigan nuqtalar belgilanadi. Shu sababli radiometrik o'lchashdan oldin bu bosqichni o'tkazish tekshiruv natijasini to'g'ri izohlash va keraksiz o'lchashlarni kamaytirish uchun zarur hisoblanadi. Bu bosqichda tekshiruvchi joyning umumiy ahvolini ham baholaydi [4]."
+   ]
+  },
+  {
+   "heading": "Gamma fonni o'lchash",
+   "content": [
+    "Olingan namunaning ifloslanishini o'lchashdan oldin tekshiruv qayerda o'tkazilsa, shu joyning gamma foni aniqlanadi. Fonni o'lchash suv manbai oldidagi aynan o'sha nuqtada, namunani keltirmasdan bajariladi, shunda tabiiy va tashqi nurlanish namuna ko'rsatkichiga aralashmaydi. Bu ish tartibi o'lchashning to'g'riligini ta'minlaydi va tabiiy fon ta'sirini chiqarib tashlash imkonini beradi [4].",
+    "Gamma fon qiymati yozib olinadi, chunki keyingi o'lchashlar natijasi undan tuzatiladi. Joyning o'zi radioaktiv jihatdan ifloslangan bo'lsa, fonning yuqori bo'lishi suv namunasi ko'rsatkichini sun'iy ravishda oshirib yuborishi mumkin, shuning uchun bu bosqich hech qachon o'tkazib yuborilmaydi. Fonning yozib olinishi keyingi hisobning asosi hisoblanadi va natijaning ishonchliligini oshiradi [4]."
+   ]
+  },
+  {
+   "heading": "Suv namunasini olish",
+   "content": [
+    "Suv namunasi suv sathidan va suv manbaining tubidan batometr yordamida 2 litr miqdorida olinadi va shisha idishga solinadi. Oziq-ovqat namunalari esa polietilen qopchalarga yoki og'zi zich yopiladigan shisha idishlarga 0,5-1 kg miqdorida joylashtiriladi, suyuq mahsulot oldindan yaxshilab aralashtiriladi. Ikkala chuqurlikdan olingan namuna suvning butun qatlamidagi holatni aks ettiradi [4].",
+    "Radiometrik o'lchash uchun suv chelakda yoki shunga o'xshash idishda tayyorlanadi. Namuna idishining tashqi ifloslanishi o'lchash natijasini buzmasligi uchun toza idish tanlanadi va namuna olish joyi hamda suv manbaining nomi aniq belgilab qo'yiladi, ya'ni namunani tekshiruvga tayyorlash puxta bajariladi. Chelakdagi suv yoki mahsulotning bir qismi bevosita zond ostida tekshiriladi [4]."
+   ]
+  },
+  {
+   "heading": "Namunani o'lchash",
+   "content": [
+    "Namuna keltirilgach, zondning yopiq holatdagi oynasi tekshiriladigan suvdan 0,5-2 sm yuqorida ushlanadi. Diapazon burag'ichi strelka shkala chegarasida bo'ladigan holatga qo'yiladi, shkala ko'rsatkichi yozib olinadi va burag'ich turgan diapazon soniga ko'paytiriladi, natijada doza quvvati topiladi. Zond va namuna orasidagi masofa har safar bir xil saqlanadi [4].",
+    "O'lchash diapazonlari doza quvvatining uch guruhini qamrab oladi: 0,05 dan 50 mR/soatgacha, 50 mR/soatdan 5 R/soatgacha va 5 dan 200 R/soatgacha. Shu tariqa kam ifloslanishni ham, yuqori ifloslanishni ham bitta asbobda o'lchash va natijani aniq o'qish mumkin bo'ladi. Shu bilan tekshiruv har qanday ifloslanish darajasida o'tkaziladi [4]."
+   ]
+  },
+  {
+   "heading": "Natijani baholash",
+   "content": [
+    "Haqiqiy ifloslanish darajasini aniqlash uchun olingan qiymatdan gamma fon qiymati ayirib tashlanadi. Hosil bo'lgan doza quvvati suvni iste'mol qilish natijasida organizmga tushishi mumkin bo'lgan oqibatlarni hisobga olib, uni ichish mumkinligi haqida xulosa chiqarish uchun ishlatiladi va asosiy hisob qiymati hisoblanadi. Shu tartibda hisob xatosi kamayadi [4].",
+    "Xulosa chiqarishda maxsus grafik va nomogramma qo'llanadi: dastlab doza quvvati bo'yicha suvning taxminiy solishtirma faolligi topiladi, so'ng bir kunlik ratsiondagi radioaktiv moddalarning jami miqdori hisoblanadi. Bu usul yadro portlashi yuz bergan hudud sharoiti uchun ishlab chiqilgan va shu sharoitda qo'llanadi. Hisob natijasi kunlik iste'mol bilan taqqoslanadi [4]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya tasdig'i",
+   "content": [
+    "Dala usuli dastlabki natija beradi, aniq solishtirma faollik esa namunalar maxsus laboratoriyalarga jo'natilgach aniqlanadi. Ichimlik suvida umumiy alfa-radioaktivlik 0,1 Bk/dm3 dan, umumiy beta-radioaktivlik esa 1,0 Bk/dm3 dan oshmasligi kerak, ular ISO 9696 va ISO 9697 usullari bilan o'lchanadi. Dala natijasi laboratoriya natijasi bilan solishtiriladi [1, 4].",
+    "Suvdan iste'mol qilish mumkinligi haqidagi yakuniy xulosa maxsus laboratoriya tekshiruvi natijalari asosida beriladi, ekspertiza haqidagi xulosa esa ikki nusxada tuziladi. Birinchi nusxa namunani yuborgan tashkilotga topshiriladi, ikkinchisi laboratoriya hujjatlariga tikib qo'yiladi va saqlanadi. Shu orqali tekshiruv natijasi keyinchalik qayta ko'rib chiqilishi mumkin, xulosa esa mas'ul xodim tomonidan tasdiqlanadi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Qo'shimcha nazorat",
+   "content": [
+    "Umumiy alfa yoki beta radioaktivlik uchun o'rnatilgan qiymatdan oshib ketganda amaldagi sanitariya qoidalariga muvofiq ifloslanishning radionuklid tarkibi qo'shimcha nazorat qilinadi. Bu tekshiruv uran-238, radiy-226, radon-222 va stronsiy-90 ko'rsatkichlarini o'z ichiga oladi va ifloslanish xarakterini aniqlashtiradi. Qo'shimcha nazorat bu ko'rsatkichlar oshganda majburiy bo'ladi va dastlabki natijani aniqlashtiradi [1].",
+    "Radionuklid tarkibini aniqlash ifloslanishning haqiqiy xavf darajasini baholashga va suvga ishlov berish usulini tanlashga imkon beradi. Shu sababli umumiy faollikdan oshgan har bir holatda tahlil kengaytiriladi va natija suv manbaidan foydalanish yoki foydalanmaslik haqidagi qarorning asosiga aylanadi. Bunday yondashuv suv ta'minoti xavfsizligini oshiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tekshiruv davriyligi",
+   "content": [
+    "Maxsus radiatsion nazorat, ya'ni umumiy hajmiy alfa va beta faollik hamda radionuklid tarkibini aniqlash davriyligi radiatsion holatni hisobga olib sanitariya normalari bo'yicha belgilanadi, lekin yilda kamida bir marta o'tkaziladi. Bu talab suv ta'minoti korxonasining nazorat dasturiga kiritiladi va muntazam bajariladi. Davriylik joyning radiatsion holatiga bog'liq ravishda aniqlanadi [1].",
+    "Suv manbaini tanlashda yer osti suvi uchun oxirgi yilning choraklari bo'yicha, yer usti suvi uchun oxirgi uch yilning choraklari bo'yicha olingan namunalar tahlili bo'lishi kerak. Shu tariqa manbaning radiatsion holati vaqt davomida baholanadi va tasodifiy o'zgarishlar hisobga olinadi. Bu tekshiruv manba tanlash bosqichidagi majburiy talab hisoblanadi [2]."
+   ]
+  },
+  {
+   "heading": "Dezaktivatsiya va chiqindi suvlar",
+   "content": [
+    "Radioaktiv moddalar bilan ifloslangan suvni tozalashda muallaq moddalar koagulyatsiya, tindirish va filtrlash orqali ajratiladi, erigan moddalar esa distillash yoki ion almashinuvchi filtrlar bilan yo'qotiladi. Dala sharoitida kationitlar, jumladan sulfokumir, qo'llanadi, chunki ifloslantiruvchilar asosan kationlardan iborat bo'ladi. Dezaktivatsiya samarasi nazorat asboblari bilan tekshiriladi va suv tozalanganidan so'ng takroriy o'lchash o'tkaziladi [4].",
+    "Tarkibida radionuklid bo'lgan oqova suvlarni oqizish, yo'q qilish va zararsizlantirishda umumiy alfa va beta faollik O'zMSt 133:2024 talablariga mos kelishi kerak. Bunda qo'rg'oshin, radiy va toriy mavjudligini aniqlash zarur, tozalash samarasi esa DP-5A yordamida baholanadi va nazorat qilinadi. Shu bilan suv obyektlarining ifloslanishi oldi olinadi [1, 3, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Suv manbai oldidagi radiometrik tekshiruv asbobni tayyorlash, joyni ko'zdan kechirish, gamma fonni o'lchash, 2 litr suv namunasini olish, uni zondning 0,5-2 sm balandligida o'lchash va fonni ayirib natijani baholash tartibida o'tkaziladi. Ichimlik suvida umumiy alfa va beta radioaktivlik 0,1 va 1,0 Bk/dm3 dan oshmasligi laboratoriyada tasdiqlanadi [1, 2, 3, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston milliy standarti, rasmiy nashr, 2024. xayrullokomilov.uz/kutubxona, material ID 1035.",
+  "O'zMSt 134:2024. Markazlashtirilgan xo'jalik-ichimlik suvi bilan ta'minlash manbalari. Gigiyenik, texnik talablar va tanlash qoidalari. O'zbekiston milliy standarti, rasmiy nashr, 2024. xayrullokomilov.uz/kutubxona, material ID 1036.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. Yer osti va yer usti suv obyektlarini muhofaza qilish bo'yicha sanitariya qoidalari, normalari va gigiyena normativlari (0083-24-son SanQvaN). 2024-yil 22-noyabrdagi 26-son qaror, Adliya vazirligida 2024-yil 13-dekabrda 321-son bilan ro'yxatga olingan. xayrullokomilov.uz/kutubxona, material ID 656, 2024.",
+  "Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi. Umumiy gigiyena bilan ekologiya bo'yicha amaliy mashg'ulotlarga tayyorlanish uchun o'quv qo'llanma. Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325, 2010."
+ ]
+}

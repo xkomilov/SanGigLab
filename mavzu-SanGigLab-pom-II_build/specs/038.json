@@ -1,0 +1,101 @@
+{
+ "number": 38,
+ "title": "38. Matoning bug' o'tkazuvchanlik talablarini tushuntirib bering.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Bug' o'tkazuvchanlik matoning o'zi orqali suv bug'larini o'tkazish qobiliyati bo'lib, teridan bug'lanadigan namlikning kiyim osti makonidan tashqariga chiqishini belgilaydi. Bu xossa kiyimning issiqlik va namlik almashinuviga ta'sir qiladi, shu sababli u kiyim gigiyenasidagi asosiy ko'rsatkichlardan biri hisoblanadi. Bolalar kiyimida teri orqali nafas olishning ahamiyati katta bo'lgani uchun bu xossa alohida baholanadi [1, 2, 3].",
+    "Ushbu mavzuda bug' o'tkazuvchanlik tushunchasi va o'lchov birligi, fiziologik ahamiyati, kiyim osti mikroiqlimiga ta'siri, turli matolardagi qiymatlari, ichki, yozgi va ustki kiyim uchun talablar, bog'liq xossalar, sintetik materiallar xususiyati hamda sanitariya normalari va laboratoriya baholash masalalari ko'rib chiqiladi. Sanitariya normalarining holati va laboratoriya baholash tartibi ham yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Tushuncha va o'lchov birligi",
+   "content": [
+    "Bug' o'tkazuvchanlik materialning 1 m2 yuzasi orqali bir soatda o'tadigan suv bug'larining grammlardagi miqdori bilan ifodalanadi. Birlik g/m2 soat ko'rinishida yoziladi va qiymat qanchalik katta bo'lsa, mato namlikni shunchalik yaxshi o'tkazadi. Bu ko'rsatkich matoning boshqa gigiyenik xossalari, masalan havo o'tkazuvchanlik va gigroskopiklik bilan birga baholanadi, chunki ular kiyim ostidagi sharoitni birgalikda belgilaydi [3].",
+    "Bug' tola orqali diffuziya yo'li bilan o'tadi va bu jarayon teri ostida doimiy sharoit saqlanishini ta'minlaydi. Ter bug'lari kiyim ostida to'planib qolmay, mato orqali tashqi muhitga chiqib turishi kerak, aks holda kiyimning gigiyenik qulayligi buziladi. Shu sababli matoning tuzilishi va tola tarkibi bug' o'tkazuvchanlikni belgilovchi asosiy omillar hisoblanadi [3]."
+   ]
+  },
+  {
+   "heading": "Fiziologik ahamiyati",
+   "content": [
+    "Inson organizmida issiqlik yo'qotishning muhim yo'llaridan biri terning bug'lanishidir. Kiyim bug'ning chiqishiga to'sqinlik qilsa, bug'lanish sekinlashadi, organizm issiqlikni yetarlicha chiqara olmaydi va qizib ketish ehtimoli ortadi. Shu sababli kiyim bug'ning chiqishiga imkon berishi kerak, aks holda terlash kuchayib, nam kiyim teriga yopishib qoladi, issiqlik almashinuvi buziladi [3].",
+    "Shu sababli bug' o'tkazuvchanlik issiq mavsumda kiyimning qulayligini belgilovchi omil bo'lib qoladi. Bolalar organizmida teri orqali nafas olish va moddalar almashinuvi katta ahamiyatga ega, shuning uchun bolalar kiyimida bu xossaga alohida e'tibor beriladi. Shu bois yozgi va ichki kiyim bug'ni yaxshi o'tkazadigan matodan tikiladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kiyim osti mikroiqlimi",
+   "content": [
+    "Kiyimning asosiy gigiyenik vazifasi kiyim osti mikroiqlimini saqlab turishdan iborat. Bu mikroiqlim harorat, namlik va havo harakatidan tashkil topadi, matoning bug' o'tkazuvchanligi esa namlik ko'rsatkichini belgilovchi omillardan biri hisoblanadi. Shu tariqa kiyim osti muhitining namligi mato xossalariga bevosita bog'liq bo'ladi va kiyim tanlashda e'tiborga olinadi [2].",
+    "Mato bug'ni yomon o'tkazsa, kiyim ostida nam havo to'planadi va teri bilan kiyim orasidagi muhit noqulay bo'lib qoladi. Shu sababli kiyim osti mikroiqlimini saqlay olish gigiyenik talablar qatoriga kiritilgan va mato tanlashda inobatga olinadi. Bunday kiyim uzoq kiyilganda noqulaylik hosil qiladi va teri holatiga salbiy ta'sir ko'rsatishi mumkin [2, 3]."
+   ]
+  },
+  {
+   "heading": "Turli matolardagi qiymatlar",
+   "content": [
+    "Matolar bug' o'tkazuvchanligi jihatidan sezilarli farq qiladi. Paxtali madapolamda u soatiga 16,2 g/m2, tabiiy shoyida 4,62 g/m2, kapronda esa atigi 1,09 g/m2 ni tashkil etadi, ya'ni kapron madapolamga nisbatan taxminan 15 baravar kam bug' o'tkazadi. Farq tola va to'qima tuzilishi bilan izohlanadi va mato tanlashda inobatga olinadi [3].",
+    "Bu raqamlar tola turi va mato tuzilishi bug' o'tkazuvchanlikni qay darajada o'zgartirishini ko'rsatadi. Tabiiy paxta mato yozgi va ichki kiyim uchun eng qulay material bo'lib qoladi, sintetik tola esa bu ko'rsatkichda ancha ortda turadi. Shu sababli kiyim matosini tanlashda faqat qalinlik emas, bug' o'tkazish qobiliyati ham hisobga olinadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Ichki kiyim uchun talab",
+   "content": [
+    "Ichki kiyim va oqliklar teri qoplamiga to'g'ridan-to'g'ri yopishadigan kiyim hisoblanadi, shu sababli ular kiyim ostidan almashinuv mahsulotlarini, ya'ni gazlar, bug'lar va yog'larni chiqarishga qaratilishi kerak. Ichki kiyim erkin va yumshoq bo'lishi hamda terining nafas olish vazifasini saqlashi lozim. Shu tariqa ichki kiyim kiyim osti muhitini toza saqlaydi [3].",
+    "Ichki kiyim uchun trikotajsimon tuzilishli yengil materiallar tanlanadi, ular yuqori havo va bug' o'tkazuvchanlikni, gigroskopiklik, namlik tutish va gidrofillik xossalari bilan birga namoyon qiladi. Yangi tug'ilgan chaqaloqlar va 3 yoshgacha bolalar uchun ichki kiyim toza tabiiy matolardan tikiladi. Tabiiy matolar bu talabga eng yaxshi javob beradi [3]."
+   ]
+  },
+  {
+   "heading": "Yozgi kiyim uchun talab",
+   "content": [
+    "Yozgi kiyim uchun ishlatiladigan materiallar oq kiyimlar kabi yumshoq bo'lishi, yuqori havo va bug' o'tkazuvchanlikka, gigroskopiklik va gidrofillikka, shuningdek issiqlik o'tkazuvchanlikka ega bo'lishi kerak. Issiq mavsumda organizm issiqlikni asosan bug'lanish orqali yo'qotadi, shuning uchun bug' o'tkazuvchanlik birinchi darajali ahamiyat kasb etadi. Bunday xossalar yozgi kiyimning qulayligini belgilaydi [3].",
+    "Iqlim va meteorologik sharoitni hisobga olib, yozda bir yoki ikki qavatli kiyim afzal ko'riladi, bunda birinchi qavat ichki ko'ylak, ikkinchisi esa kofta yoki yengil to'n bo'lishi mumkin. Qavatlar soni kam bo'lgani uchun bug' chiqishiga to'siq ham kam bo'ladi. Yengil ikki qavat yozda qulay hisoblanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ustki va qishki kiyim",
+   "content": [
+    "Kuzgi, qishki va fasllararo kiyimning yuza qatlami sovuq havo o'tishidan himoya qilishi kerak, shu sababli bunday matoda havo o'tkazuvchanlik past bo'ladi. Uchinchi qavatga kiruvchi palto, kurtka va yomg'irpo'sh kabi buyumlarning asosiy vazifasi tashqi sovuq va namlikdan himoyalashdir. Shu sababli ustki kiyimda asosiy talab issiqlik himoyasi hisoblanadi [1, 3].",
+    "Ustki kiyim ostidagi ichki qatlam namlikni chiqarib yuborishi uchun yuqori bug' o'tkazuvchan va gigroskopik bo'lishi maqsadga muvofiq. Tashqi qatlam esa atmosfera namligini yutmasligi uchun gigroskopikligi past va gidrofob xossali bo'lishi lozim, chunki aks holda issiqlik saqlash pasayadi. Shu tariqa ikki qatlam turli vazifani bajaradi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Bog'liq xossalar",
+   "content": [
+    "Bug' o'tkazuvchanlik havo o'tkazuvchanlik, g'ovaklik, qalinlik, gigroskopiklik va gidrofillik bilan bevosita bog'liq. Mato qalinligi oshgan sari unda havo qatlami ko'payadi va issiqlik o'tkazuvchanlik kamayadi, shuningdek bug'ning o'tish yo'li uzayadi. Natijada bir ko'rsatkichni boshqalardan ajratib baholash qiyin va hukm chiqarishda ularning majmuasi hisobga olinadi [2, 3].",
+    "G'ovaklik mato hajmidagi bo'shliqlar ulushini ifodalaydi va yuqori g'ovaklik odatda havo hamda bug' almashinuvini yaxshilaydi. Yuqori gidrofillikka ega mato esa teri yuzasidan suv bug'larini tezroq tarqatadi, shu sababli bu xossalar kiyimni baholashda birgalikda tahlil qilinadi. Bu bog'lanish natijani sharhlashda inobatga olinadi va noto'g'ri xulosadan saqlaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sintetik materiallar",
+   "content": [
+    "Sintetik tolalardan to'qilgan matolar ayrim fizik xossalari bo'yicha afzal bo'lsa-da, gigiyenik xossalari jihatidan har qanday kiyimga yaramaydi. Kapronning bug' o'tkazuvchanligi paxtaga nisbatan keskin past bo'lgani uning ichki va yozgi kiyim uchun kam yaroqliligini ko'rsatadi. Shuning uchun bunday mato bolalarning ichki va yozgi kiyimi uchun kam tanlanadi [2, 3].",
+    "Bolalar kiyimida kimyoviy tolalar qo'shilgan matolar ishlatilganda ularning gigiyenik ko'rsatkichlari amaldagi sanitariya normalariga mos kelishi shart. Sintetik material uchun yaroqlilik tabiiy matolar ko'rsatkichlari bilan taqqoslash orqali aniqlanadi va bug' o'tkazuvchanlik ham shu taqqoslashga kiradi. Bunday qoida bolalar salomatligini asrash maqsadida amal qiladi va sinovdan o'tmagan matoning ishlatilishiga yo'l qo'ymaydi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sanitariya normalarining holati",
+   "content": [
+    "Bolalar to'qimachilik kiyimlari uchun amaldagi sanitariya qoidalari fizik-gigiyenik ko'rsatkichlar sifatida gigroskopiklik va havo o'tkazuvchanlikni sonli qiymatlar bilan normallashtiradi. Masalan, birinchi qavat kiyimlarida 1 yoshgacha gigroskopiklik kamida 14 %, havo o'tkazuvchanlik kamida 150 dm3/m2s bo'lishi kerak. Boshqa qavatlar va yosh guruhlari uchun qiymatlar alohida belgilangan [1].",
+    "Bug' o'tkazuvchanlik uchun sonli chegara bo'yicha mos me'yoriy hujjat topilmadi, shu sababli kiyim ushbu talab jihatidan sifat bo'yicha, ya'ni tabiiy mato ko'rsatkichlari bilan taqqoslab baholanadi. Aniq raqamli qiymat yozilmaydi, chunki taxminiy chegara gigiyenik asosga ega emas. Shu tariqa noaniq raqam yozilishining oldi olinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya baholash",
+   "content": [
+    "Laboratoriya sinovlaridan oldin mato maxsus ishlovdan o'tkaziladi: sovunli va sodali eritmada qaynatiladi, distillangan suvda chayiladi va havoda quritiladi. So'ng ip yo'nalishi bo'yicha 10x10 sm o'lchamli 10-12 ta namuna kesib olinadi, mato turi esa yondirish va mikroskopiya orqali aniqlanadi. Bu tayyorlov barcha gigiyenik ko'rsatkichlar uchun umumiy hisoblanadi [2].",
+    "Qalinlik, massa, zichlik va g'ovaklik aniqlangach, havo o'tkazuvchanlik, gigroskopiklik va suv tutish kabi gigiyenik ko'rsatkichlar o'lchanadi. Bug' o'tkazuvchanlikni aniqlash usuli bo'yicha ham mos me'yoriy hujjat topilmadi, shu sababli uni boshqa gigiyenik ko'rsatkichlar bilan birga, bir xil sharoitda tabiiy mato namunasi bilan solishtirib baholash maqsadga muvofiq [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Matoning bug' o'tkazuvchanligi teri bug'lanishi va kiyim osti mikroiqlimini belgilaydi, soatiga g/m2 hisobida o'lchanadi va ichki hamda yozgi kiyimda yuqori bo'lishi talab etiladi. Tabiiy mato bu jihatdan sintetikdan ustun, bolalar kiyimida esa sonli normalar gigroskopiklik va havo o'tkazuvchanlik uchun belgilangan. Aniq sonli chegara mavjud emasligi tufayli baholash taqqoslash asosida olib boriladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. Bolalar uchun mo'ljallangan mahsulotlarga qo'yiladigan sanitariya qoidalari, normalari va gigiyena normativlari (0087-24-son SanQvaN). 2024-yil 27-dekabrdagi 31-son qaror, Adliya vazirligida 2025-yil 27-yanvarda 329-son bilan ro'yxatga olingan. xayrullokomilov.uz/kutubxona, material ID 653, 2024.",
+  "Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi. Umumiy gigiyena bilan ekologiya bo'yicha amaliy mashg'ulotlarga tayyorlanish uchun o'quv qo'llanma. Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325, 2010.",
+  "Shayxova G.I., Ermatov N.J., Salomova F.I., Azizova F.L., Alimuxamedov D.Sh. Bolalar va o'smirlar gigiyenasi (G.I. Shayxova tahriri ostida). Tibbiyot instituti talabalari uchun amaliy mashg'ulotlar o'quv darsligi. Toshkent, 2004. xayrullokomilov.uz/kutubxona, material ID 2778, 2004."
+ ]
+}

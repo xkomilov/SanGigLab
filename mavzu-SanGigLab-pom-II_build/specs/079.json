@@ -1,0 +1,64 @@
+{
+  "number": 79,
+  "title": "79. Qanday moddalar inson organizmiga radioaktiv moddalar tabiiy tushishiga sabab bo'ladi.",
+  "sections": [
+    {"heading": "Kirish", "content": [
+      "Inson organizmiga radioaktiv moddalar tabiiy yo'l bilan doimiy tushib turadi, chunki yer po'stlog'i, suv, havo, tuproq va oziq-ovqat tarkibida tabiiy radionuklidlar mavjud. Bunday tushish tabiiy radiatsion fonning asosiy ichki qismini tashkil etadi va aholining yillik nurlanishida muhim o'rin tutadi [1, 2].",
+      "Ushbu mavzuda tabiiy radionuklidlarning asosiy turlari, ularning organizmga tushish yo'llari, ichimlik suvi, radon, kaliy-40, oziq-ovqat, o'g'itlar, changli aerozollar va qurilish materiallarining roli hamda tegishli gigiyenik me'yorlar ketma-ket ko'rib chiqilib, xulosada asosiy manbalar jamlanadi [1, 2, 3, 4]."
+    ]},
+    {"heading": "Tabiiy radionuklidlar", "content": [
+      "Tabiiy radionuklidlar er kelib chiqishiga ko'ra uran-238, uran-235 va toriy-232 qatorlariga kiradi, shuningdek kaliy-40 va rubidiy-87 ham ularga mansub. Yer po'stlog'ining tog' jinslarida bu radionuklidlardan eng muhimlari radiy-226, toriy-232 va kaliy-40 hisoblanadi [1, 4].",
+      "Kosmik nurlar ta'sirida hosil bo'ladigan kosmogen radionuklidlar ham mavjud, ularning ichida faqat tritiy-3, berilliy-7, uglerod-14 va natriy-22 odam nurlanishiga ma'lum hissa qo'shadi. Tabiiy radionuklidlar tuproq, suv va havo orqali oziq zanjiriga o'tadi, shu sababli ularning organizmga tushishi muqarrar jarayon hisoblanadi [4]."
+    ]},
+    {"heading": "Organizmga tushish yo'llari", "content": [
+      "Aholi nurlanish dozasini hosil qiluvchi moddalar organizmga ovqat, ichimlik, nafas olish orqali, shuningdek jarohat yoki kesilgan joylar orqali kirishi mumkin. Dozaning kattaligi radionuklid turiga, uning faolligiga, kimyoviy shakliga va moddaning molekulyar, aerozol yoki kolloid holatiga bog'liq bo'ladi [1].",
+      "Shuningdek moddaning organizmda tutilib qolish muddati uning fizik yarim yemirilish davriga va mineral almashinuv orqali chiqarilish tezligiga qarab belgilanadi. Ichak yoki o'pkadan so'rilish darajasi hamda hayotiy muhim a'zoda to'planish moyilligi ichki nurlanish xavfini yanada oshirishi mumkin [1]."
+    ]},
+    {"heading": "Ichimlik suvi", "content": [
+      "Ichimlik suvi tarkibidagi tabiiy radionuklidlar organizmga ovqat hazm qilish yo'li orqali tushadi, shu sababli suv sifati radioaktiv ifloslanish ko'rsatkichlari bo'yicha ham nazorat qilinadi. Umumiy alfa-radioaktivlik 0,1 Bk/dm3 dan, umumiy beta-radioaktivlik esa 1,0 Bk/dm3 dan oshmasligi belgilangan [3].",
+      "Bu ko'rsatkichlar oshganda suvning radionuklid tarkibi qo'shimcha tekshiriladi, ya'ni uran-238, radiy-226, radon-222 va stronsiy-90 aniqlanadi. Yer osti suvlarida radon-222 ning solishtirma faolligini aniqlash majburiy bo'lib, suvdagi radon uchun aralashuv darajasi 60 Bk/kg qilib belgilangan [1, 2, 3]."
+    ]},
+    {"heading": "Radon va uning hosilalari", "content": [
+      "Radon-222 radiy-226 yemirilishining mahsuloti bo'lib, tuproq va qurilish materiallaridan binolar havosiga o'tadi hamda nafas olish orqali organizmga tushadi. Nurlanishning asosiy xavfi radonning o'zi emas, balki uning qisqa yashovchi hosilalarining o'pkada to'planishi bilan bog'liq hisoblanadi [1, 2].",
+      "Yangi qurilayotgan turar va jamoat binolari havosida radon va toron hosilalarining o'rtacha yillik ekvivalent muvozanat hajmiy faolligi 100 Bk/m3 dan, foydalanilayotgan binolarda esa 200 Bk/m3 dan oshmasligi kerak. Yer osti suvi orqali radon xona havosiga o'tishi ham ushbu xavfni kuchaytirishi mumkin [1, 2]."
+    ]},
+    {"heading": "Kaliy-40", "content": [
+      "Kaliy-40 tabiiy kaliy tarkibida doim uchraydigan radioaktiv izotop bo'lib, kaliy hujayra faoliyati uchun zarur element sifatida organizmga ovqat orqali tushadi. Shu sababli inson tanasi doimiy ravishda tabiiy kaliy hosil qiladigan ichki nurlanishga duchor bo'ladi [2, 4].",
+      "Ichki nurlanishning bunday turiga amalda ta'sir ko'rsatish imkoni yo'qligi uchun radiatsion xavfsizlik me'yorlari uni cheklash talablaridan chiqarib qo'yadi. Kaliy-40 ning ulushi shuningdek qurilish materiallarining samarali solishtirma faolligini hisoblashda ham e'tiborga olinadi [2]."
+    ]},
+    {"heading": "Radiy va toriy izotoplari", "content": [
+      "Radioaktiv moddalar orasida radiy izotoplari, ya'ni radiy-226, radiy-228 va radiy-224, hamda ularning yemirilish mahsuloti radon-222 eng katta toksikologik ahamiyatga ega. Bir gramm radiy-226 sutkasiga bir kub millimetr radon ajratadi va bu tabiiy manbaning faolligini ko'rsatadi [1].",
+      "Xavfli toriy izotoplariga toriy-232, toriy-228, toriy-234 va toriy-230 kiradi, ularning yemirilishidan toron hosil bo'ladi. Radiy suyak to'qimasiga o'xshash kalsiy bilan tushganligi sababli, bu moddalar uzoq muddat organizmda saqlanib, ichki nurlanishni davom ettirishi mumkin [1, 5]."
+    ]},
+    {"heading": "Oziq-ovqat va o'simliklar", "content": [
+      "Tabiiy radionuklidlar tuproqdan o'simliklarga, ulardan esa hayvon mahsulotlari va inson organizmiga o'tadi, shu sababli oziq-ovqat tabiiy tushishning muhim yo'li hisoblanadi. Tuproq, grunt, oziq-ovqat va o'simliklar radioaktiv moddalar miqdori hamda ularning ko'chish tendensiyasini aniqlash uchun nazorat qilinadi [1].",
+      "O'g'itlar tarkibidagi tabiiy radionuklidlar ham tuproq orqali oziq zanjiriga qo'shilishi mumkin, shu sababli ularning miqdori me'yorlanadi. O'g'itlarda uran-238 va toriy-232 ning solishtirma faolligi 1200 Bk/kg dan, ularni ishlab chiqarish xomashyosida umumiy alfa-faollik 10000 Bk/kg dan oshmasligi belgilangan [4]."
+    ]},
+    {"heading": "Changli aerozollar", "content": [
+      "Radioaktiv chang uran va toriy rudalarini qazib olishda, polimetall rudalarni qayta ishlashda hosil bo'lishi mumkin, shuningdek changning o'zi radioaktiv gazlarni yuzasida adsorbsiya qilishi orqali shunday xususiyatga ega bo'ladi. Bunday chang nafas yo'llari orqali organizmga tushadi [5].",
+      "Radioaktiv changning o'pka va limfa bezlarida to'planishi ichki nurlanishga olib keladi, ayniqsa uzoq yashovchi izotoplar xavflidir. Atmosfera havosini nazorat qilishda tabiiy uran, toriy-230, radiy-226, qo'rg'oshin-210, poloniy-210, toriy-232 va radiy-228 tutuvchi qattiq zarrachalar hamda radon o'lchanadi [1, 5]."
+    ]},
+    {"heading": "Qurilish materiallari va gamma-nurlanish", "content": [
+      "Qurilish materiallari, jumladan shag'al, qum, tosh va sement xomashyosi tarkibidagi tabiiy radionuklidlar bino ichida gamma-nurlanish hosil qiladi va radon manbai bo'ladi. Yangi turar va jamoat binolarida ishlatiladigan materiallar uchun samarali solishtirma faollik 370 Bk/kg dan oshmasligi kerak [2].",
+      "Samarali faollik radiy-226, toriy-232 va kaliy-40 ning solishtirma faolliklaridan maxsus formula bo'yicha hisoblanadi, bunda toriy 1,3, kaliy esa 0,09 koeffitsiyent bilan kiradi. Bino ichidagi samarali doza quvvati ochiq joydagidan 0,2 mkZv/soatdan ortiq bo'lmasligi lozim [2]."
+    ]},
+    {"heading": "Tabiiy nurlanish dozasi me'yorlari", "content": [
+      "Tabiiy manbalardan olinadigan nurlanish aholi uchun yig'indi me'yor bilan cheklanmaydi, uni kamaytirish alohida tabiiy manbalar bo'yicha cheklovlar o'rnatish orqali ta'minlanadi. Ishlab chiqarish sharoitida tabiiy manbalardan olinadigan samarali doza barcha xodimlar uchun yiliga 5 mZv dan oshmasligi kerak [2].",
+      "Aholi uchun tabiiy manbalardan samarali dozaning nisbiy xavfsizligi quyidagicha baholanadi: yiliga 2 mZv dan kam bo'lsa, nurlanish mamlakat o'rtacha ko'rsatkichidan oshmaydi; 2 dan 5 mZv gacha bo'lsa, nurlanish yuqori; 5 mZv dan ko'p bo'lsa, juda yuqori hisoblanadi [1]."
+    ]},
+    {"heading": "Profilaktika va nazorat", "content": [
+      "Tabiiy radionuklidlar ta'sirini kamaytirish radon kirishiga qarshi texnik himoya, xonalarni shamollatish va qurilish materiallarini tanlab ishlatish orqali amalga oshiriladi. Radon oqimining zichligi 80 mBk/(m2 s) dan yuqori maydonda bino qurilishi rejalashtirilsa, uning loyihasida radonga qarshi himoya ko'zda tutilishi shart [1].",
+      "Yuqori nurlanish darajalarini pasaytirish choralari birinchi navbatda amalga oshiriladi, ichimlik suvi va oziq-ovqat radioaktiv ko'rsatkichlar bo'yicha muntazam nazorat qilinadi. Radiatsion monitoring tabiiy radionuklidlar bo'yicha yillik reja-jadvalga muvofiq o'tkaziladi, natijalar esa me'yorlar bilan taqqoslanadi [1, 3]."
+    ]},
+    {"heading": "Xulosa", "content": [
+      "Inson organizmiga radioaktiv moddalar tabiiy tushishiga radiy-226, toriy-232, uran-238 va kaliy-40 radionuklidlari, radon va uning hosilalari, shuningdek ichimlik suvi, oziq-ovqat, o'g'itlar, radioaktiv chang va qurilish materiallari sabab bo'ladi, shu sababli ularning tarkibi va dozasi gigiyenik me'yorlar bilan nazorat qilinadi [1, 2, 3]."
+    ]}
+  ],
+  "references": [
+    "SanPiN № 0361-18. Radioekologik monitoring: uran ishlab chiqarish radioaktiv chiqindilari joylashgan obyektlarda atrof-muhit monitoringi (Радиоэкологический мониторинг окружающей среды на объектах размещения радиоактивных отходов уранового производства). Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 756.",
+    "NRB-99/2009. Нормы радиационной безопасности. Санитарные правила и нормативы СанПиН 2.6.1.2523-09, 2009. xayrullokomilov.uz/kutubxona, material ID 2775.",
+    "O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston milliy standarti, 2024. xayrullokomilov.uz/kutubxona, material ID 1035.",
+    "SanPiN № 0134-03. Предельно-допустимые концентрации естественных радионуклидов в удобрениях и в сырье (продуктах и концентратах) для их производства. Toshkent, 2003. xayrullokomilov.uz/kutubxona, material ID 912.",
+    "Mahmudova Sh. Kasb kasalliklari. xayrullokomilov.uz/kutubxona, material ID 2777 [yili faylda ko'rsatilmagan]."
+  ]
+}
