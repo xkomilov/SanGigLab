@@ -1,0 +1,101 @@
+{
+ "number": 141,
+ "title": "141. Bolalar o'ynash maydonchalarini tekshirib, baho berish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Bolalar o'ynash maydonchalari bolalarning ochiq havoda harakat faolligini ta'minlaydigan, shu bilan birga tuproq, qum va jihozlar orqali yuqumli hamda parazitar kasalliklar tarqalishi mumkin bo'lgan sanitariya jihatidan muhim obyektlardir. Shu sababli ularni joylashtirish, jihozlash va tozaligini nazorat qilish sanitariya qoidalari va normalari bilan tartibga solinadi, tekshiruv esa avvalo bolalar xavfsizligini ta'minlashga qaratiladi [1, 2, 3].",
+    "Ushbu mavzuda maydonchalar turlari, solishtirma sig'imi, yashash binolarigacha bo'lgan masofalar, insolyatsiya, qoplama, jihozlar, qum havzalari, tuproqning sanitariya holati hamda laboratoriya ko'rsatkichlari ketma-ket ko'rib chiqiladi. So'nggi qismlarda tekshirish tartibi va yakuniy baho berish asoslari bayon etiladi hamda aniqlangan kamchiliklarni bartaraf etishga qaratilgan tavsiyalar va keyingi nazorat choralari shakllantiriladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Maydonchalarning gigiyenik ahamiyati",
+   "content": [
+    "O'ynash maydonchasi bola organizmining o'sishi, harakat ko'nikmalari va chiniqishi uchun zarur muhitni yaratadi. Quyosh nuri, toza havo va muntazam o'yin immunitetni mustahkamlaydi, biroq ifloslangan maydoncha bolalar uchun ichak infeksiyalari va gelmintozlar manbaiga aylanishi mumkin, shuning uchun uning holati doimiy baholanadi, shu bois ularning sanitariya holatini muntazam tekshirish va xulosa chiqarish zarur hisoblanadi [2, 3].",
+    "Kichik yoshdagi bolalar qo'lini va o'yinchoqlarini og'ziga olib boradi, tuproq zarralarini tasodifan yutadi. Shu sababli tuproqning sanitariya-gigiyenik holatini baholashda bolalarning tuproq bilan bevosita aloqasi alohida hisobga olinadi, bolalar o'yin maydonchalari esa tekshiruvning birinchi navbatdagi obyektlari qatoriga kiradi, chunki ular tuproq bilan eng yaqin muloqotda bo'ladi va gigiyena ko'nikmalari endigina shakllanadi [3]."
+   ]
+  },
+  {
+   "heading": "Maydonchalar turlari",
+   "content": [
+    "Yangi qurilayotgan turar joy binolariga tutash hududda kamida quyidagi maydonchalar joylashtiriladi: tinch dam olish, bolalar o'yini, shovqinli o'yin, jismoniy tarbiya va sport, suv qurilmalari hamda xo'jalik maydonchalari. Har bir tur o'z vazifasi va sanitariya talablariga ega bo'lib, bir-biridan masofa bilan ajratiladi, ularning har biri yoshga mos jihozlanishi shart [1].",
+    "Bolalar o'yin maydonchalari yoshga qarab bo'linadi: ilk bolalik (bir yoshdan uch yoshgacha), maktabgacha kichik, o'rta va katta yosh guruhlari uchun belanchak, arg'imchoq, dovon va suv havzalari bilan jihozlangan joylar ajratiladi. Yetti yosh va undan katta bolalar uchun sport gimnastika anjomlari bilan jihozlangan maydonlar ko'zda tutiladi [1]."
+   ]
+  },
+  {
+   "heading": "Solishtirma sig'im va masofalar",
+   "content": [
+    "Maydonchalar sig'imi oila hajmiga bog'liq holda belgilanadi. Bir yoshdan uch yoshgacha bo'lgan bolalar maydonchasi uchun katta oilalarda 0,6, o'rta oilalarda 0,4 va kichik oilalarda 0,3 kvadrat metr, tinch dam olish maydonchasi uchun esa mos ravishda 0,25, 0,20 va 0,14 kvadrat metr hisob qabul qilinadi, bu ko'rsatkich maydonchani loyihalash va tekshirishda asosiy hisob birligi vazifasini bajaradi [1].",
+    "Shovqinli o'yin maydonchalari yashash binolarining derazalaridan 30–40 metr masofada joylashtiriladi va ular uchun 0,7, 0,4 hamda 0,2 kvadrat metr hisob qabul qilinadi. Jismoniy tarbiya va sport bilan shug'ullanish maydonchalarining sig'imi 2,0 kvadrat metrni tashkil etadi, ularning derazalargacha masofasi ham 30–40 metrdir, bu talab shovqin ta'sirini kamaytirish va yashovchilar osoyishtaligini saqlashga xizmat qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Hududni tashkil etish va yoritish",
+   "content": [
+    "Maktabgacha ta'lim muassasasi hududida o'yin va xo'jalik zonalari ajratiladi, o'yin zonasi o'yin, bilish va jismoniy tarbiya maydonchalaridan iborat bo'ladi. Xo'jalik zonasi guruh maydonchalaridan ko'kalamzor bilan ajratiladi, hudud perimetri bo'ylab kamida 1,6 metr balandlikdagi to'siq o'rnatiladi, daraxtlar binodan kamida 10 metr uzoqlikka ekiladi, bu rejalash tartibi bolalar xavfsizligini hamda sanitariya jihatdan toza muhitni ta'minlaydi [2].",
+    "Hudud tashqi elektr yoritish bilan ta'minlanadi, yer sathida sun'iy yoritilganlik kamida 10 lyuks bo'lishi shart. Ko'kalamzorlashtirishda tikanli va zaharli mevali butalar ekilmaydi, ko'kalamzor ko'rilmagan maydonning kamida 30 foizini egallaydi, murakkab relyefda yomg'ir suvlari maydonchalarga to'planib qolmasligi ta'minlanadi, shuningdek hududda suv to'planishi bolalar o'yin maydonchalarining ifloslanishiga olib kelmasligi uchun nazorat qilinadi [2]."
+   ]
+  },
+  {
+   "heading": "Insolyatsiya va shovqin",
+   "content": [
+    "Guruh va jismoniy tarbiya maydonchalarida insolyatsiya davomiyligi har bir maydoncha yuzasining kamida 50 foizida 3 soatdan kam bo'lmasligi kerak. Quyosh nuri tuproq yuzasidagi mikroorganizmlarning ko'payishini cheklaydi va bolalar organizmida D vitamini hosil bo'lishiga yordam beradi, shu sababli maydonchalarni joylashtirishda dunyo tomonlari va binolarning soyasi albatta hisobga olinadi [2].",
+    "Muassasa hududidagi shovqin darajasi turar joy hududi uchun belgilangan ruxsat etilgan darajadan oshmasligi lozim. Mahalla ichidagi chiqindi yig'ish maydonchalari muassasa to'sig'idan kamida 20 metr masofada joylashtiriladi, bu hid, kemiruvchilar va pashshalar tarqalishining oldini olishga xizmat qiladi, shuningdek yo'l va transport harakati tomonidan hosil bo'ladigan ortiqcha shovqin ta'siri ham inobatga olinadi [2]."
+   ]
+  },
+  {
+   "heading": "Qoplama va jihozlar",
+   "content": [
+    "Guruh va jismoniy tarbiya maydonchalarining qoplamasi o't, zichlangan tuproq yoki bolalar sog'lig'iga zararsiz zamonaviy sintetik materiallardan bajariladi. Barcha turdagi muassasalar hududida asfalt qoplamadan foydalanish ruxsat etilmaydi, chunki asfalt issiq mavsumda qizib, bolalar yiqilganda jarohat xavfini oshiradi, shuning uchun qoplamaning sifati va holati tekshiruvda alohida baholanadi [2].",
+    "O'yin va jismoniy tarbiya inshootlari hamda anjomlari bolalarning bo'y va yosh xususiyatlariga mos ravishda jihozlanadi. Quyosh va yog'indan himoya qilish uchun soyabonlar bolalar soniga qarab o'rnatiladi, binoga qo'shib qurilgan soyabonlar guruh xonalarini soyalamasligi va tabiiy yoritilganlikni pasaytirmasligi talab etiladi, bunda inshootlarning shikastlanmaganligi va to'g'ri o'rnatilganligi ham tekshiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Qum havzalari",
+   "content": [
+    "Qum havzalari o'yin maydonchalaridagi eng xavfli epidemiologik nuqtalardan biri hisoblanadi, chunki qum hayvonlar axlati va chang bilan ifloslanib, gelmint tuxumlari hamda ichak infeksiyalari qo'zg'atuvchilarini saqlab qolishi mumkin. Shu sababli qum havzalaridan foydalanish alohida sanitariya talablariga bo'ysunadi, ayniqsa issiq iqlimda qum tezda quriydi va mikroorganizmlar ko'payishi uchun qulay sharoit vujudga keladi [2, 3].",
+    "Bolalar bo'lmagan vaqtda qum havzalari qopqoq, polimer plyonka, tent yoki boshqa himoya vositalari bilan yopiladi. Bu talab hovlilarga tutash hududlardagi maydonchalarga ham tegishli bo'lib, qumning mushuk, it va qushlar najasi bilan ifloslanishini sezilarli darajada kamaytiradi hamda bolalar xavfsizligini oshiradi, shu tariqa qum havzalarining sanitariya holati kun davomida saqlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Qumni almashtirish va sifati",
+   "content": [
+    "O'yin maydonchalarida qum har yili bahorda to'liq almashtiriladi. Yangi olib kelingan qum mikrobiologik va sanitariya-kimyoviy ko'rsatkichlar hamda gelmint tuxumlari miqdori bo'yicha ruxsat etilgan darajalarga javob berishi shart, aks holda uni maydonchaga yotqizish va bolalarning o'yiniga ruxsat berish mumkin emas, shuning uchun yangi qumning kelib chiqishi va tahlil natijalari hujjatlashtirib boriladi [2].",
+    "Qumda parazitar kasallik qo'zg'atuvchilari, o'tkir ichak infeksiyalari qo'zg'atuvchilari yoki bolalar sog'lig'iga xavfli kimyoviy va mexanik aralashmalar aniqlansa, qum muddatidan oldin ham almashtiriladi. Qum tarkibini laboratoriyada nazorat qilish tekshiruv natijalariga baho berishning muhim qismini tashkil etadi, bunday holatda ayni maydonchadan foydalanish qum almashtirilguncha cheklanadi va qayta tekshiruv o'tkaziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Tuproqning sanitariya-gigiyenik holati",
+   "content": [
+    "Aholi punktlari tuprog'ining sanitariya-epidemiologik holati va epidemik xavf darajasi patogen hamda sanitariya-ko'rsatkich mikroorganizmlar, patogen enterobakteriyalar, enteroviruslar, shuningdek geogelmint tuxumlari va lichinkalarining mavjudligi, miqdori va yashovchanligi bo'yicha baholanadi, shu bois tekshiruv natijalari faqat laboratoriya ko'rsatkichlari asosida, tuproq namunalarining har bir ko'rsatkichi alohida hisobga olingan holda talqin qilinadi va baho beriladi [3].",
+    "Tuproqni tekshirish birinchi navbatda maktabgacha va umumiy o'rta ta'lim tashkilotlari, tibbiyot tashkilotlari, turar joy va rekreatsiya hududlarida o'tkaziladi. Tekshiruv yiliga ikki marta, bahor va kuz fasllarida amalga oshiriladi, shu tariqa mavsumiy o'zgarishlar kuzatib boriladi va natijalar solishtiriladi, ayni vaqtda tekshiruv natijalari maydonlarning ifloslanish dinamikasini aniqlashga imkon beradi [3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish va laboratoriya ko'rsatkichlari",
+   "content": [
+    "Bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun namunalar 0–10 sm chuqurlikdagi qatlamdan olinadi. Mikrobiologik va parazitologik tekshiruvlar uchun namunalar steril idishlarga joylashtiriladi, og'ir metallar va radiologik tekshiruvlar uchun esa toza polietilen paketlarga solinadi, tamg'alanadi va ro'yxatga olinadi, bu tartib namunaning tasodifiy ifloslanishini oldini oladi va natijaning ishonchliligini ta'minlaydi [3].",
+    "Sanitariya-bakteriologik ko'rsatkichlarga termofil bakteriyalar, ichak tayoqchasi guruhi bakteriyalari, Clostridium perfringens va patogen mikroorganizmlar kiradi, salmonellalar namunada aniqlanmasligi shart. Sanitariya-gelmintologik ko'rsatkich sifatida hayotiy qobiliyatli gelmint tuxumlari va lichinkalari soni dona/kg tuproq hisobida aniqlanadi, bu ko'rsatkichlar bolalar uchun epidemik xavf darajasini aniq belgilashga hamda tekshiruv natijasiga asoslangan baho berishga imkon beradi [3]."
+   ]
+  },
+  {
+   "heading": "Entomologik holat va baho berish",
+   "content": [
+    "Tuproqning entomologik holati 20 × 20 sm maydonda sinantrop pashshalarning preimaginal shakllari, lichinkalari va g'umbaklarining mavjudligi bo'yicha baholanadi. Bolalar o'yin maydonchalari tuprog'ida sinantrop pashshalarning lichinkalari yoki g'umbaklari aniqlansa, tuproqning sanitariya-entomologik holati qoniqarsiz deb baholanadi, bunday natija maydonchani tozalash va dezinsektsiya choralarini o'tkazish uchun asos bo'ladi [3].",
+    "Tekshirish jarayonida maydonchaning joylashuvi, insolyatsiyasi, qoplamasi, jihozlari, qum havzalarining yopilishi, qum almashtirilgan sana va laboratoriya natijalari birgalikda taqqoslanadi. Barcha ko'rsatkich talabga javob berganda maydoncha qoniqarli deb baholanadi, aks holda kamchiliklarni bartaraf etish choralari belgilanadi, bu orqali bola salomatligi uchun xavf omillari o'z vaqtida aniqlanadi va baho asosida chora ko'riladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Bolalar o'ynash maydonchalarini tekshirib, baho berish joylashuv va sig'imni, insolyatsiyani, qoplama va jihozlarni, qum havzalari holatini hamda tuproq va qumning laboratoriya ko'rsatkichlarini bir butun tizim sifatida taqqoslashni talab qiladi. Normativdan chetga chiqish sanitariya choralarini belgilash, qayta tekshirish va muammoni bartaraf etish uchun asos bo'ladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN № 0101-25. O'zbekiston hududlarida turar joy mavzelarini rivojlantirishning maqbul va ruxsat etilgan zichligi bo'yicha sanitariya qoidalari, normalari va gigiyena normativlari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 1-avgustdagi 21-son qarori bilan tasdiqlangan; Adliya vazirligida 2025-yil 2-sentabrda 369-son bilan ro'yxatga olingan. xayrullokomilov.uz/kutubxona, material ID 673.",
+  "SanPiN № 0355-18. O'zbekiston Respublikasida maktabgacha ta'lim muassasalarining mazmuni, tuzilishi va ish rejimini tashkil etishga sanitariya-gigiyenik talablar. Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 639.",
+  "SanQvaM № 0112-26. Tuproqning sanitariya-gigiyenik holatini baholash hamda tuproqdagi ekzogen zararli moddalarning ruxsat etilgan maksimal va taxminiy konsentratsiyalariga doir sanitariya qoidalari, normalari va gigiyena normativlari. Adliya vazirligida 2026-yil 21-iyulda 409-son bilan ro'yxatga olingan. xayrullokomilov.uz/kutubxona, material ID 2702."
+ ]
+}

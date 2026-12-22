@@ -1,0 +1,104 @@
+{
+  "number": 135,
+  "title": "135. Ishchi xodimlar: o'qituvchilar, tarbiyachilar, taom tayyorlovchi va boshqalarning tibbiy ko'rikdan o'tganligini tekshirish.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Ta'lim muassasalari xodimlarining tibbiy ko'rikdan o'tganligini tekshirish bolalar orasida yuqumli va parazitar kasalliklar kelib chiqishi va tarqalishining oldini olishning muhim bo'g'ini hisoblanadi. O'qituvchilar, tarbiyachilar va oshxona xodimlari bolalar bilan doimiy aloqada bo'lgani uchun ularning sog'lig'i bevosita bolalar xavfsizligiga ta'sir qiladi. Shu sababli tekshiruv har bir xodim toifasi bo'yicha alohida o'tkaziladi [1, 2].",
+        "Ushbu mavzuda tibbiy ko'rikning me'yoriy asoslari, xodimlar toifalari, ko'rik turlari va davriyligi, ko'rik hajmi, ishga qo'yishga to'sqinlik qiluvchi kasalliklar hamda tekshiruv chog'ida baholanadigan hujjatlar ko'rib chiqiladi. Yakunda tekshiruv natijalari bo'yicha ko'riladigan choralar bayon etiladi. Tekshiruv natijalari rahbarga yozma ravishda taqdim etiladi va nazoratga olinadi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Me'yoriy asoslar",
+      "content": [
+        "Xodimlarni tibbiy ko'rikdan o'tkazish tartibi O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2012-yil 10-iyuldagi 200-son buyrug'i bilan tasdiqlangan Nizom bilan belgilangan. Tibbiy ko'riklar yuqumli va parazitar kasalliklar kelib chiqishi va tarqalishiga, shuningdek kasb kasalliklari, zaharlanishlar va baxtsiz hodisalarga yo'l qo'ymaslik maqsadida o'tkaziladi. Nizom tibbiy ko'rikdan o'tishi shart bo'lgan lavozimlarga ega barcha tashkilotlarga taalluqlidir [1].",
+        "Mehnat kodeksining 214-moddasiga asosan ish beruvchi tibbiy ko'rikdan o'tishi shart bo'lgan xodimlarni mehnat shartnomasi tuzilayotganda dastlabki tarzda va keyinchalik vaqti-vaqti bilan ko'rikdan o'tkazishni tashkil qilishi shart. Sanitariya qoidalari ham maktab, maktabgacha ta'lim va oshxona xodimlari uchun ushbu talabni takrorlaydi. Shu tariqa huquqiy talab ish beruvchining majburiyatiga aylanadi va tekshiruv uning bajarilishini baholaydi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Tekshiruvga kiruvchi xodimlar toifalari",
+      "content": [
+        "Nizomning 3-ilovasida bevosita bolalarga ta'lim yoki tarbiya berish bilan shug'ullanuvchi umumta'lim maktablari, maktabgacha ta'lim va boshqa muassasalarning pedagoglari va boshqa xodimlari alohida ro'yxatga kiritilgan. Ularga umumta'lim maktablari pedagoglari, maktabgacha ta'lim muassasalari, bolalar uylari va maktab-internatlar xodimlari kiradi. Tekshiruvchi avvalo muassasadagi xodimlarning lavozimlari ro'yxatini ushbu toifalar bilan solishtiradi [1].",
+        "Ro'yxatda shuningdek yozgi bolalar sog'lomlashtirish oromgohlari xodimlari hamda ta'lim muassasalarining oshxona xodimlari, ekspeditorlar, oziq-ovqat tashuvchi transport haydovchilari va omborxona xodimlari ko'rsatilgan. Tekshiruvda ana shu lavozimlarning har biri bo'yicha ko'rik muddati va hajmi alohida solishtiriladi. Ro'yxatdagi lavozimlar bo'yicha ko'rik muddati, mutaxassislar tarkibi va tahlillar hajmi alohida belgilangan [1]."
+      ]
+    },
+    {
+      "heading": "Ko'rik turlari va uni o'tkazuvchi muassasa",
+      "content": [
+        "Tibbiy ko'rik dastlabki tarzda, ya'ni ishga qabul qilishda, va ish davomida vaqti-vaqti bilan o'tkaziladi. Dastlabki ko'rik mehnat shartnomasi tuzilayotganda, davriy ko'rik esa ish jarayonida amalga oshiriladi, shu vaqt davomida xodimning ish joyi va o'rtacha ish haqi saqlanadi. Ko'rik natijalari ishga qabul qilish va ishda qoldirish bo'yicha qarorlar uchun asos bo'ladi [1].",
+        "Ko'riklarni tashkilotga tibbiy xizmat ko'rsatuvchi davolash-profilaktika muassasasi, bo'lmagan taqdirda esa hududiy davolash-profilaktika muassasasi o'tkazadi. Agar xodim sog'lig'i mehnat sharoiti bilan bog'liq holda yomonlashgan deb hisoblasa, navbatdan tashqari ko'rikdan o'tkazishni talab qilish huquqiga ega. Tekshiruvda bunday murojaatlarning mavjudligi, ko'rikdan o'tkazish tartibi bajarilganligi va uning natijalari ham so'raladi [1]."
+      ]
+    },
+    {
+      "heading": "Kontingent aniqlash va kalendar reja",
+      "content": [
+        "Ish beruvchi hududiy davlat sanitariya-epidemiologiya nazorati markazi va kasaba uyushmasi qo'mitasi bilan birgalikda har kalendar yilning 1-dekabrigacha ko'rikdan o'tishi shart bo'lgan xodimlar kontingentini aniqlaydi va Nizomning 4-ilovasi shaklida dalolatnoma tuzadi. Xodimlar ro'yxatiga lavozim, bo'linma va zararli omillar kiritiladi. Dalolatnomada xodimning lavozimi, ishlayotgan bo'linmasi va ish staji ham qayd etiladi [1].",
+        "Davolash-profilaktika muassasasi rahbari hududiy markaz bilan kelishib, 5-ilova shaklida ko'riklarning kalendar rejasini tuzadi. Tekshiruvda ushbu reja va ro'yxatning mavjudligi hamda ular asosida har bir xodimning ko'rikdan o'z vaqtida o'tganligi solishtirib baholanadi, o'tmaganlar alohida aniqlanadi. Shu sababli tekshiruv chog'ida rejaga kiritilmagan yoki ko'rikdan o'z vaqtida o'tmagan xodimlar to'liq aniqlanadi va alohida ro'yxatga olinadi [1]."
+      ]
+    },
+    {
+      "heading": "Dastlabki ko'rik va yo'llanma",
+      "content": [
+        "Dastlabki tarzda ko'rikdan o'tishi shart bo'lgan xodimlar tashkilot tomonidan davolash-profilaktika muassasasiga Nizomning 6-ilovasi shaklida taqdim etilgan yo'llanma asosida ko'rikdan o'tkaziladi. Xodim ko'rikka pasporti yoki shaxsini tasdiqlovchi boshqa hujjati bilan kelishi lozim. Yo'llanmada xodimning ish joyi, lavozimi va zararli omillari ko'rsatilishi lozim, tekshiruvda esa yo'llanmalarning nusxalari va ko'rik natijalari birga ko'rib chiqiladi [1].",
+        "Dastlabki ko'rikda dermatovenerolog ko'rigi majburiy, davriy ko'rikda esa faqat terapevt ko'rsatmasi bo'lganda o'tkaziladi. Ayollar yilda kamida bir marta akusher-ginekolog ko'rigidan o'tishi lozim, psixik kasalliklarni tekshirish esa yashash joyidagi vrach-psixiatr tomonidan amalga oshiriladi. Yuqumli yoki parazitar kasallik tashxisini aniqlash zarur bo'lsa, vrach-infeksionist yoki boshqa mutaxassislar jalb etiladi, bu esa tekshiruvda ham e'tiborga olinadi [1]."
+      ]
+    },
+    {
+      "heading": "Umumta'lim maktablari pedagoglari uchun ko'rik hajmi",
+      "content": [
+        "Umumta'lim maktablari pedagoglari yilda bir marta ko'rikdan o'tadi. Ko'rik terapevt, dermatovenerolog va ginekolog ishtirokida o'tkaziladi, laboratoriya va funksional tekshiruvlarga flyuorografiya, gelmintlarni aniqlash uchun najas tahlili, gonokokklarga tekshirish va RW ga qon tekshirish kiradi. Ushbu hajm bolalar bilan doimiy aloqada bo'lgan pedagoglarda yuqumli kasalliklarni erta aniqlashga xizmat qiladi, tekshiruvda esa tahlillar sanasi va natijalari solishtiriladi [1].",
+        "Ishga qo'yishga to'sqinlik qiluvchi kasalliklar qatoriga qorin tifi, paratiflar, dizenteriya, salmonellez, gimenolepidoz, enterobioz, sifilisning yuqumli davri, terining yuqumli kasalliklari, tuberkulyozning yuqumli shakllari va ruhiy kasalliklar kiradi. Shuningdek eshitish qobiliyatining pasayishi va ovoz boylamlari kasalliklari ham hisobga olinadi. Bunday kasalliklar aniqlanganda xodimning ishga qo'yilishi tibbiy komissiya xulosasi bilan hal etiladi [1]."
+      ]
+    },
+    {
+      "heading": "Maktabgacha ta'lim muassasalari xodimlari uchun ko'rik",
+      "content": [
+        "Maktabgacha ta'lim muassasalari, bolalar uylari, maktab-internatlar va bolalar sanatoriylari xodimlari yilda 2 marta ko'rikdan o'tadi. Terapevt ko'rigidan tashqari ichak infeksiyalarini aniqlash uchun najas tahlili o'tkaziladi, bu esa bolalar jamoasida ichak infeksiyalari xavfini kamaytirishga qaratilgan. Tekshiruvda har bir xodim uchun ikkala ko'rik sanasi va najas tahlili natijalari alohida tasdiqlanadi [1].",
+        "Muassasada ishga qabul qilingan tibbiyot xodimlari ham, tarbiyachilar ham belgilangan tartibda tibbiy ko'rikdan o'tishi lozim. Rahbar barcha xodimlarning davriy tibbiy ko'rikdan amaldagi buyruq bo'yicha o'z vaqtida o'tishini ta'minlashi sanitariya qoidasi talablaridan biri hisoblanadi. Shuning uchun hisobot yilida o'tkazilgan ko'riklar soni xodimlar soniga mos kelishi tekshiriladi va farq sababi so'raladi [3, 6]."
+      ]
+    },
+    {
+      "heading": "Oshxona xodimlari ko'rigi va ular uchun qo'shimcha talablar",
+      "content": [
+        "Ta'lim muassasalari oshxonalari xodimlari, ekspeditorlar, oziq-ovqat tashuvchi haydovchilar va omborxona xodimlari yilda 2 marta ko'rikdan o'tadi, terapevt ko'rigi va ichak infeksiyalarini aniqlash uchun najas tahlili o'tkaziladi. Oshxona xodimlari uchun ish boshlashdan oldin va ishga qo'yish davomida tibbiy ko'rik majburiy hisoblanadi. Ular bolalar ovqatiga bevosita yoki bilvosita aloqada bo'lgani sababli talablar qat'iy qo'llaniladi [1].",
+        "Oshxonaga tibbiy ko'rikdan o'tmagan va maxsus kiyimsiz shaxslarning kirishi mumkin emas. Bundan tashqari tibbiyot xodimi har kuni ish boshlashdan oldin xodimlarning yiringli yaralari, qo'l terisi kasalliklari, anginasi va yuqori nafas yo'llari kataral holatlarini tekshirib, natijani Salomatlik jurnaliga yozadi. Jurnaldagi har kunlik yozuvlar tekshiruv sanasigacha uzluksiz yuritilganligi baholanadi [4, 5]."
+      ]
+    },
+    {
+      "heading": "Tibbiy komissiya xulosasi va tibbiy hujjatlar",
+      "content": [
+        "Ko'rikni o'tkazish uchun davolash-profilaktika muassasasi rahbarining buyrug'i bilan terapevt, nevropatolog, oftalmolog, dermatovenerolog, otolaringolog, psixiatr, akusher-ginekolog va jarrohdan iborat tibbiy komissiya tuziladi. Har bir xodimga ambulator karta (025-u shakli) yuritilib, unda kasbga yaroqlilik xulosalari ko'rsatiladi. Komissiya raisi kasb kasalliklari yoki profpatologiya bo'yicha tayyorgarlikdan o'tgan vrach bo'lishi lozim, shuning uchun tekshiruvda komissiya tarkibi ham hujjat bilan tasdiqlanadi [1].",
+        "Xodim zararli omillar sharoitida ishlashga yaroqsiz deb topilsa, tibbiy-maslahat komissiyasining xulosasi beriladi va uning nusxasi uch kun ichida tashkilotga yuboriladi. Ish joyi o'zgarganda ambulator karta yangi ish joyiga xizmat ko'rsatuvchi davolash-profilaktika muassasasiga jo'natiladi. Tekshiruvda xulosa nusxasining tashkilotga yuborilganligi, xodimlarning yaroqlilik haqidagi yozuvlari va ambulator kartalarning mavjudligi surishtiriladi, ayniqsa xodim boshqa muassasaga o'tganda [1]."
+      ]
+    },
+    {
+      "heading": "Shaxsiy tibbiy daftarcha va nazorat jurnallari",
+      "content": [
+        "Oshxona va ta'lim muassasasining har bir xodimida belgilangan namunadagi shaxsiy tibbiy daftarcha bo'lishi shart, unda tibbiy ko'riklar, laboratoriya tahlillari, yuqumli kasalliklar va kasbiy gigienik tayyorgarlik to'g'risidagi belgilar qayd etiladi. Maktab xodimlari uchun ham tibbiy daftarchaning mavjudligi tekshiriladi. Bu hujjat xodimning sog'lig'i to'g'risidagi yagona rasmiy yozuv bo'lib, tekshiruvda birinchi navbatda so'raladi [2, 5].",
+        "Tekshiruvda daftarchadagi ko'rik sanasi, mutaxassislar xulosasi, najas va qon tahlillari natijalari hamda yaroqlilik haqidagi yozuv ish joyidagi xodimlar ro'yxati bilan solishtiriladi. Yozuvlari to'liq bo'lmagan yoki muddati o'tgan daftarcha dalolatnomada kamchilik sifatida qayd etiladi. Daftarchalarning ish joyida mavjudligi va to'ldirilish sifati ham baholanadi [1, 4, 5]."
+      ]
+    },
+    {
+      "heading": "Tekshiruv natijalarini baholash va choralar",
+      "content": [
+        "Natijalar bo'yicha ko'rikdan o'tgan va o'tmagan xodimlar soni, muddati o'tgan ko'riklar, daftarchasi yo'q xodimlar va kasal holda ishlayotganlar aniqlanadi. Har bir holat Nizom yoki sanitariya qoidalarining tegishli bandiga bog'lanib dalolatnomada qayd etiladi, rahbarga esa bartaraf etish uchun muddat belgilanadi. Dalolatnoma nusxasi hududiy sanitariya-epidemiologiya xizmatiga yuboriladi va nazoratda saqlanadi [1, 2, 5].",
+        "Tibbiy ko'rikdan o'tmagan shaxslarning oshxonaga kirishiga yo'l qo'yilmaydi, shu sababli bu holat dalolatnomada jiddiy kamchilik sifatida qayd etiladi. Ko'rik natijasida kasallik aniqlansa, yuqumli kasallikning xodimlar orasida tarqalishiga yo'l qo'ymaslik uchun davolash va ishdan vaqtincha chetlatish choralari ko'rilib, xodim faqat shifokor xulosasidan keyin ishga qaytariladi. Qayta tekshiruv natijalari ham dalolatnomada ko'rsatiladi [4, 5]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Ishchi xodimlarning tibbiy ko'rikdan o'tganligini tekshirish Nizom va sanitariya qoidalari talablari bo'yicha toifalar, muddat, hajm, tibbiy komissiya xulosasi va shaxsiy tibbiy daftarcha asosida o'tkaziladi. Aniqlangan kamchiliklar dalolatnomada qayd etilib, bolalar salomatligini muhofaza qilish uchun muddatli tadbirlar bilan bartaraf etiladi. Shu tariqa bolalar muassasalarida yuqumli kasalliklarning xodimlar orqali tarqalishi oldi olinadi [1, 2, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2012-yil 10-iyuldagi 200-son buyrug'i bilan tasdiqlangan Xodimlarni tibbiy ko'rikdan o'tkazish tartibi to'g'risidagi Nizom (Adliya vazirligida 2012-yil 29-avgustda 2387-son bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 2745. 2012.",
+    "SanPiN № 0341-16. Sanitarno-epidemiologicheskie trebovaniya k usloviyam i organizatsii obucheniya v obshcheobrazovatelnykh shkolakh (Umumta'lim maktablarida ta'lim sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar). O'zbekiston Respublikasi Bosh davlat sanitariya vrachi tomonidan 2016-yil 22-dekabrda tasdiqlangan. xayrullokomilov.uz/kutubxona, material ID 742. 2016.",
+    "SanPiN № 0355-18. Sanitarno-gigienicheskie trebovaniya k soderzhaniyu, ustroystvu i organizatsii rezhima raboty doshkolnykh obrazovatelnykh uchrezhdeniy v Respublike Uzbekistan (Maktabgacha ta'lim muassasalarining joylashuvi, tuzilishi va ishini tashkillashtirishga oid sanitariya-gigienik talablar). Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 639.",
+    "O'zbekiston Respublikasi Bosh davlat sanitariya vrachining qarori. SanQvaN № 0016-21. O'zbekiston Respublikasi maktabgacha ta'lim tashkilotlarida tarbiyalanayotgan bolalarni xavfsiz va sifatli ovqatlanishini tashkil etilishiga oid gigienik talablar (Adliya vazirligida 2021-yil 26-iyunda 30-son bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 886. 2021.",
+    "Umumiy o'rta, o'rta maxsus, professional ta'lim muassasalarida o'quvchilar ovqatlanishini tashkil etishning sanitariya qoidalari, normalari va gigiena normativlari. SanPiN № 0017-21 (Adliya vazirligida 2021-yilda 32-son bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 887. 2021.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi va Xalq ta'limi vazirligining 2013-yil 2-oktabrdagi 26 va 40-son qo'shma qarori. Maktabgacha va umumiy o'rta ta'lim muassasalarida tibbiy xizmatni takomillashtirish to'g'risida (1-ilova: bolalarga birlamchi tibbiy-sanitariya va profilaktik yordam ko'rsatish to'g'risidagi Nizom). xayrullokomilov.uz/kutubxona, material ID 9. 2013."
+  ]
+}

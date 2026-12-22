@@ -1,0 +1,119 @@
+{
+  "number": 112,
+  "title": "112. Ish joyidagi yorug'likni o'lchash, o'lchov natijalarini baholash va dalolatnoma tuzish, yorug'likni yaxshilash uchun ko'rsatma berish.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Ish joyidagi yoritilganlik ko'rish ishining aniqligiga, ko'z charchashiga va mehnat unumdorligiga bevosita ta'sir qiladi. Shu sababli sanitariya laboratoriyasi yoritilganlikni lyuksmetr bilan o'lchaydi, natijani me'yoriy talablar bilan solishtiradi, dalolatnoma rasmiylashtiradi va yoritishni yaxshilash bo'yicha ko'rsatma beradi. Bu faoliyat mehnat sharoitini yaxshilash va kasb kasalliklarining oldini olishga xizmat qiladi [1, 2, 5].",
+        "Ushbu mavzuda o'lchashga tayyorgarlik, nazorat nuqtalarini tanlash, sun'iy va tabiiy yoritilganlikni o'lchash, natijalarni qayta ishlash va baholash tartibi ko'rib chiqiladi. Shuningdek, bayonnoma va dalolatnomani rasmiylashtirish hamda yoritish sharoitini yaxshilash choralari yoritib beriladi. Har bir bosqich amaldagi standart va qurilish normasining tegishli talablariga bog'lanadi [1, 2, 5, 6]."
+      ]
+    },
+    {
+      "heading": "O'lchashning maqsadi va o'tkazilish holatlari",
+      "content": [
+        "Ishlab chiqarishda yoritilganlikni gigiyenik baholash qurilishi tugagan korxonani qabul qilishda, texnologik jarayon yoki uskuna o'zgargandan keyin, yoritish qurilmalari ta'mirlangach yoki o'zgartirilgach o'tkaziladi. Shuningdek, kasb kasalliklari va jarohatlanish sabablarini hamda ishchilardan tushgan shikoyatlar sababini aniqlashda ham o'tkaziladi. Natija mehnat sharoitiga gigiyenik baho berishning tarkibiy qismi bo'ladi [5].",
+        "Ishlab chiqarishda yoritilganlik yetarli, sirt bo'ylab tekis taqsimlangan va ishchilar uchun xavfsiz bo'lishi kerak. Miqdoriy va sifat ko'rsatkichlarini baholash uchun o'lchash usuli standartga, me'yor esa amaldagi qurilish normasiga asoslanadi, shu sababli har ikkala hujjat bir vaqtda qo'llanadi. Yoritish tizimi odatdagi ish rejimida ishlayotgan vaqtda o'lchash o'tkaziladi [1, 2, 5]."
+      ]
+    },
+    {
+      "heading": "Asbob va metrologik talablar",
+      "content": [
+        "Yoritilganlik fotoelementli lyuksmetr bilan o'lchanadi. Asbobning qabul qiluvchi qismiga tushgan yorug'lik elektr signaliga aylanib, o'lchash qismida lyuksda ko'rsatiladi. Ayrim klassik asboblarda 10, 100 va 1000 karrali susaytirgichlar bo'ladi, ko'rsatish shu koeffitsiyentga ko'paytiriladi, shuning uchun har bir o'lchashda qo'llangan diapazon va ko'paytiruvchi albatta yozib boriladi [2, 5].",
+        "Lyuksmetrning ruxsat etilgan nisbiy xatolik chegarasi spektral tuzatishni hisobga olganda 10 foizdan oshmasligi kerak. Asbob amaldagi qiyoslash guvohnomasiga ega bo'ladi, tarmoq kuchlanishini o'lchash uchun esa aniqlik sinfi kamida 1,5 bo'lgan voltmetr qo'llanadi. Muddati o'tgan asbob bilan o'lchash o'tkazilmaydi, qiyoslashni standartlashtirish va metrologiya organlari amalga oshiradi [2]."
+      ]
+    },
+    {
+      "heading": "O'lchashga tayyorgarlik",
+      "content": [
+        "O'lchashdan oldin nazorat nuqtalari xona rejasiga yoki yoritish qurilmasining chizmasiga tushiriladi, chiroqlar joylashuvi ko'rsatiladi. Sun'iy yoritilganlikni baholashdan avval barcha kuygan lampalar almashtiriladi va chiroqlar tozalanadi. Bu tayyorgarlik natijaning yoritish tizimining haqiqiy holatini aks ettirishini ta'minlaydi, shundagina natijalarni keyingi takroriy o'lchash bilan to'g'ri taqqoslash mumkin [2].",
+        "Tayyorgarliksiz o'lchashga ham yo'l qo'yiladi, ammo bu holat natijalarni rasmiylashtirishda albatta qayd etiladi. Mutaxassis ish joylarining eskizini chizib, nuqtalarni raqamlaydi va asbobning shkala diapazonini kutilayotgan yoritilganlikka mos tanlaydi. Ish joylari xaritasi keyingi tekshiruvlarda ham qo'llanadi va bayonnomaga ilova qilib saqlanadi, shuning uchun uni aniq chizish zarur [2, 5]."
+      ]
+    },
+    {
+      "heading": "Nazorat nuqtalarini joylashtirish",
+      "content": [
+        "Eng kichik yoritilganlik uchun nazorat nuqtalari xona markazida chiroqlar tagida, chiroqlar va ularning qatorlari orasida hamda devor yonida, qatorlar orasidagi masofaning 0,15 dan 0,25 qismigacha, lekin devordan 1 m dan uzoq bo'lmagan joyda joylashtiriladi. Bu nuqtalar xona bo'ylab yoritilganlik o'zgarishini ifodalaydi. Shunday joylashtirish yorug' va soya qismlarni birdek qamrab oladi [2].",
+        "O'rtacha yoritilganlik uchun nazorat nuqtalari to'g'ri to'rtburchakli to'r tugunlarida olinadi, katak uzunligining eniga nisbati 0,5 dan 2 gacha, to'r qadami esa 10 m dan oshmaydi. Devordan yarim metrlik chiziq o'lchanadigan hududdan chiqariladi, faqat u yerda ish joylari bo'lsa kiritiladi. Nuqtalar soni xona o'lchamiga qarab belgilanadi va xona bo'ylab bir tekis taqsimlanadi [2]."
+      ]
+    },
+    {
+      "heading": "Sun'iy yoritilganlikni o'lchash sharoiti",
+      "content": [
+        "Ishchi va avariya yoritilganligi qorong'i vaqtda, tabiiy yoritilganlikning sun'iy yoritilganlikka nisbati 0,1 dan oshmaganda o'lchanadi. Kunduzi o'lchash zarur bo'lsa, derazalar yorug'lik o'tkazmaydigan qora mato bilan to'silishi mumkin. O'lchash boshida va oxirida yoritish shchitlarida kuchlanish o'lchanadi, chunki kuchlanish o'zgarishi lampalarning yorug'lik oqimiga bevosita ta'sir qiladi [2].",
+        "Yoritish qurilmasining yorug'lik oqimi barqarorlashgach o'lchash boshlanadi, fotometrik datchikka odam, daraxt yoki begona jism soyasi va boshqa manbalarning nuri tushmaydi. Kombinatsiyalangan yoritishda avval umumiy chiroqlar, so'ng mahalliy chiroqlar yoqilgan holda jami yoritilganlik o'lchanadi. Natijalar har bir holat uchun alohida yozilib, jami qiymatga umumiy yoritish hissasi qayta qo'shilmaydi [2, 5]."
+      ]
+    },
+    {
+      "heading": "Tabiiy yoritilganlikni o'lchash",
+      "content": [
+        "Tabiiy yoritilganlik koeffitsiyenti uchun xona ichidagi nazorat nuqtalarida va tashqarida, osmonning to'liq yorug'ligi bilan yoritiladigan gorizontal maydonda yoritilganlik bir vaqtda o'lchanadi. O'lchash uchun osmonni qoplagan sidirg'a bulutli kun tanlanadi, sun'iy yoritish esa o'chiriladi. Ichki va tashqi o'lchovlar orasida vaqt farqi bo'lmasligi, bevosita quyosh nuri esa fotoelementga tushmasligi shart [1, 2].",
+        "Nazorat nuqtalari soni kamida beshta bo'lib, ular xonaning xarakterli kesimi bilan ish yuzasi kesishgan chiziqda joylashadi, birinchi va oxirgi nuqta devordan 1 m uzoqda olinadi. Koeffitsiyent e = (E ichki / E tashqi) × 100 formulasi bilan foizda hisoblanadi. Natijalar har bir nuqta uchun alohida jadvalga yoziladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "O'lchov natijalarini qayta ishlash",
+      "content": [
+        "Eng kichik yoritilganlik nazorat nuqtalarida o'lchangan qiymatlarning eng kichigi sifatida topiladi. O'rtacha yoritilganlik esa nuqtalardagi qiymatlarning arifmetik o'rtachasi, ya'ni yig'indining nuqtalar soniga nisbati bilan hisoblanadi. Qiymatlar lyuksda, bir xil birlikda jadvalga kiritiladi, shuning uchun ularni bir-biridan ajratib yozish va har biriga mos me'yor bilan solishtirish lozim [2].",
+        "Tarmoq kuchlanishi nominal qiymatdan 5 foizdan ko'proq farq qilsa, haqiqiy yoritilganlik kuchlanishning o'lchash boshi va oxiridagi o'rtacha qiymati hamda lampa turiga bog'liq daraja ko'rsatkichi bilan tuzatiladi. Tuzatish usuli lampa va yorug'lik diodi turiga qarab farqlanadi. Natijada o'lchangan qiymat lampa turi va tarmoq sharoitidan qat'i nazar taqqoslanadigan bo'ladi [2]."
+      ]
+    },
+    {
+      "heading": "O'lchov natijalarini baholash",
+      "content": [
+        "Sun'iy yoritilganlikni baholash o'lchangan qiymat bilan me'yoriy qiymatni solishtirishga asoslanadi. Yoritish qurilmasini foydalanishga qabul qilishda umumiy yoritishda o'lchangan qiymat me'yoriy qiymatning 0,9 va zaxira koeffitsiyenti ko'paytmasidan kam bo'lmasa, qurilma mos hisoblanadi. Inspektorlik nazoratida o'lchangan qiymat me'yordan kam bo'lmasligi kerak, shuning uchun hisob qurilma holatiga mos usulda olib boriladi [1, 2].",
+        "Tabiiy yoritilganlik me'yorlanadigan nuqtadagi koeffitsiyent me'yoriy qiymatdan kam bo'lmasa, tabiiy yoritilish talabga mos hisoblanadi. Me'yoriy qiymat xonaning vazifasiga, ko'rish ishining aniqligiga va yoritish turiga qarab tanlanadi, shuning uchun jadval satri avval to'g'ri belgilanadi. Me'yordan past qiymat aniqlangan nuqtalar xona sxemasida raqami bilan alohida ko'rsatiladi va sababi izohlanadi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Pulsatsiya va ko'zni qamashtirish",
+      "content": [
+        "Yoritilganlikning vaqt bo'yicha tebranishi pulsatsiya koeffitsiyenti bilan baholanadi, uni o'lchash usuli alohida standartda berilgan. Ko'rish ishining birinchi-uchinchi toifalari uchun pulsatsiya koeffitsiyenti 10 foizdan oshmasligi kerak, 300 Hz va undan yuqori chastotada cheklov qo'llanmaydi. Pulsatsiya yuqori bo'lsa, ko'z tez charchaydi va harakatlanuvchi qismlar noto'g'ri ko'rinishi mumkin [1, 3].",
+        "Oddiy lyuksmetrning barqaror ko'rinadigan raqami tez o'zgarishlar yo'qligini isbotlamaydi, shu sababli pulsatsiya uchun alohida o'lchash kanali kerak. Ko'zni qamashtirish ham baholanadi: o'quv xonalarida umumiy yoritish qurilmasining noqulaylik ko'rsatkichi 40 birlikdan oshmasligi belgilangan, shuning uchun yoritgich turini tanlashda va nazoratda bu ko'rsatkich ham hisobga olinadi [3, 4]."
+      ]
+    },
+    {
+      "heading": "O'lchash bayonnomasini rasmiylashtirish",
+      "content": [
+        "Yorug'likni o'lchash bayonnomasi 342-shaklda rasmiylashtiriladi, uning o'rni Sog'liqni saqlash vazirining 2025-yil 26-dekabrdagi 399-son buyrug'ining 3-ilovasidagi ro'yxatda, saqlash muddati esa bir yil. Fizik omillarni o'lchash uchun alohida 343-shakl yuritiladi va besh yil saqlanadi. Bayonnoma yagona shaklda to'ldirilgani uchun uni keyinchalik tekshirish va arxivlash oson bo'ladi [6, 7].",
+        "Bayonnomada xona tavsifi, nazorat nuqtalari sxemasi, asbob turi va zavod raqami, qiyoslash guvohnomasi, o'lchash sanasi va soati, chiroqlar holati, har bir nuqtadagi qiymat hamda tekislik balandligi yoziladi. Tabiiy yoritilganlik koeffitsiyenti uchun ichki va tashqi o'lchovlar birga keltiriladi. Natijalar jadvali va sxema o'zaro mos bo'lishi imzo qo'yishdan oldin tekshiriladi [2, 6]."
+      ]
+    },
+    {
+      "heading": "Dalolatnoma tuzish",
+      "content": [
+        "Dalolatnoma o'lchash bayonnomasi va sanitariya tekshiruvi natijalariga asoslanadi. Tekshiruv texnologik jarayonni o'rganish, asboblar yordamida omillar darajasini aniqlash, yozma tavsiflash, olingan ma'lumotlarga amaldagi qoidalar va me'yorlar bilan solishtirib gigiyenik baho berish bosqichlaridan iborat bo'ladi. Dalolatnoma shu tartibda tuzilganda uning har bir xulosasi o'lchangan qiymatga tayanadi [5].",
+        "Gigiyenik baho asosida sog'lomlashtirish chora-tadbirlari ishlab chiqiladi, ularni bajarish muddatlari korxona ma'muriyati bilan kelishiladi va dalolatnomaga kiritiladi. Mukammal sanitariya tekshiruvi dalolatnomasi to'rt qismdan iborat bo'lib, unda o'lchash natijasi, me'yor qiymati, mos kelmagan nuqtalar raqami va xulosa ko'rsatiladi. Dalolatnomaga o'lchashni bajargan mutaxassisning lavozimi, familiyasi va imzosi qo'yiladi [2, 5]."
+      ]
+    },
+    {
+      "heading": "Yorug'likni yaxshilash bo'yicha ko'rsatma",
+      "content": [
+        "Yorug'likni yaxshilash bo'yicha ko'rsatma aniqlangan sababga qarab belgilanadi. Kuygan lampalar almashtiriladi, chiroqlar tozalanadi, deraza oynalari belgilangan muddatlarda yuviladi: o'quv xonalarida oyna yuvish kamida yiliga ikki marta, kuz va bahorda bajariladi. Oyna bo'yalmaydi, deraza ostiga gul qo'yilmaydi, chunki toza oyna va chiroq yorug'likni ichkariga ko'proq o'tkazadi [2, 4].",
+        "Tabiiy yoritilganlik yetarli bo'lmasa, qo'shimcha sun'iy yoritgichlar o'rnatiladi, soya soluvchi jihoz joyi o'zgartiriladi, yorug'likni cheklovchi parda ishlatilmaydi. Bir xonada umumiy yoritish uchun lyuminestsent va cho'g'lanma lampalarni birga qo'llash tavsiya etilmaydi, pulsatsiyani kamaytirish uchun elektron ballastli yoki o'zgarmas tokli yoritgichlar tanlanadi. Bu choralar sabab aniqlanganidan keyingina belgilanadi [1, 4]."
+      ]
+    },
+    {
+      "heading": "Takroriy nazorat",
+      "content": [
+        "Ko'rsatma bajarilgandan keyin takroriy o'lchash o'tkaziladi, yangi sana va sharoit qayd etiladi. Dastlabki bayonnoma bilan solishtirish yoritish tizimidagi o'zgarishning samarasini aniq baholashga imkon beradi. Bir xil nuqtalar va bir xil asbob qo'llanganda taqqoslash ishonchli bo'ladi, shu sababli takroriy nazorat vaqti ko'rsatmada oldindan belgilab qo'yiladi [2, 5].",
+        "Sinovli tekshiruvning asosiy maqsadi dalolatnomadagi takliflar qachon va qanday bajarilganini hamda ularning samaradorligini aniqlashdir. Bajarilmagan yoki samarasiz choralar bo'yicha yangi muddat belgilanadi va nazorat davom etadi va mas'ul shaxslar aniqlanadi. Natijalar bayonnoma bilan birga arxivga topshiriladi va keyingi baholashda asos bo'lib xizmat qiladi va jarayon yozib boriladi [5]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Ish joyidagi yorug'lik lyuksmetr bilan nazorat nuqtalarida o'lchanadi, natija amaldagi qurilish normasi talablari bilan baholanadi va bayonnoma hamda dalolatnomada rasmiylashtiriladi. Aniqlangan kamchiliklar bo'yicha ko'rsatma beriladi, uning bajarilishi esa takroriy o'lchash bilan tekshiriladi. Shu tartib yoritishning gigiyenik jihatdan to'g'ri tashkil etilishini ta'minlaydi [1, 2, 5, 6]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Qurilish va uy-joy kommunal xo'jaligi vazirligi. SHNQ 2.01.05-24 «Tabiiy va sun'iy yoritish». 26-sentabrdagi 1/2-68-son buyruq. https://lex.uz/uz/mact/-7218587 (2024).",
+    "GOST 24940-2016. Zdaniya i sooruzheniya. Metody izmereniya osveshchennosti. Davlatlararo standart. https://protect.gost.ru/gost/details/884289be-2f2b-44d8-ac19-5c12fa4745bc (2016).",
+    "GOST 33393-2015. Zdaniya i sooruzheniya. Metody izmereniya koeffitsiyenta pulsatsii osveshchennosti. 3, 6 va 7-bo'limlar. https://files.stroyinf.ru/Data2/1/4293758/4293758030.pdf (2015).",
+    "O'zbekiston Respublikasi. 0341-16-son SanQvaN. Umumta'lim maktablarida ta'lim sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar. VII bo'lim. xayrullokomilov.uz/kutubxona, material ID 742, 2016.",
+    "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. Toshkent. xayrullokomilov.uz/kutubxona, material ID 1309, 2009.",
+    "O'zbekiston Respublikasi sog'liqni saqlash vazirining 2025-yil 26-dekabrdagi 399-son buyrug'i. Elektron shaklda yuritiladigan birlamchi tibbiy hisob hujjatlari. https://xayrullokomilov.uz/kutubxona, ID 388 (2025).",
+    "O'zbekiston Respublikasi SSV. 399-son buyruqning 3-ilovasi. Birlamchi tibbiy hisob hujjatlari shakllari va saqlash muddatlari ro'yxati. https://xayrullokomilov.uz/kutubxona, ID 389 (2025)."
+  ]
+}

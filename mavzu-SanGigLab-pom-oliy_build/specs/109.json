@@ -62,7 +62,7 @@
       "heading": "Suspenziya hosil qilish sharoitlari",
       "content": [
         "Nefelometriya uchun zarrachalarning eng qulay o'lchami taxminan 0,1 mkm dan 1 mkm gacha. Harorat, pH, reagent konsentratsiyasi, reagentlarni qo'shish tartibi, aralashtirish va cho'kma hosil bo'lishi bilan o'lchash orasidagi vaqt zarracha o'lchami va shaklini o'zgartiradi. Bu omillar nazorat ostida ushlanadi. Shartlar qayd etilmasa, natijani takrorlab bo'lmaydi [6].",
-        "Shu bois barcha namuna va standartlar bir xil tartibda tayyorlanadi: reagent hajmi, aralashtirish davomiyligi va kutish vaqti qayd etiladi. Konsentratsiyasi bir xil, ammo zarracha o'lchami turlicha suspenziyalar har xil signal beradi, natijada tizimli xatolik paydo bo'lishi mumkin. Shuning uchun tayyorlash tartibi o'zgartirilmaydi. Tayyorlash yozuvi hisobotga kiritiladi [6]."
+        "Shu bois barcha namuna va kalibrlash eritmalari bir xil tartibda tayyorlanadi: reagent hajmi, aralashtirish davomiyligi va kutish vaqti yozib boriladi. Konsentratsiyasi bir xil, ammo zarracha o'lchami turlicha suspenziyalar har xil signal beradi, natijada tizimli xatolik paydo bo'lishi mumkin. Shuning uchun tayyorlash tartibi o'zgartirilmaydi. Tayyorlash yozuvi hisobotga kiritiladi [6]."
       ]
     },
     {
@@ -82,14 +82,14 @@
     {
       "heading": "Natijalarni hisoblash va baholash",
       "content": [
-        "Filtrdagi yoki yutgich eritmadagi metall massasi kalibrlash grafigidan topiladi. Massa normal sharoitga keltirilgan havo hajmiga bo'linib, mg/m³ da ifodalanadi. Havo hajmi o'tkazish tezligi va namuna olish vaqtidan hisoblanadi, shuning uchun reometr ko'rsatishi va vaqt aniq yozib boriladi. Natija mg/m³ birligida ifodalanadi, chunki me'yor aynan shu birlikda berilgan [3].",
+        "Filtrdagi yoki yutgich eritmadagi metall massasi kalibrlash grafigidan topiladi. Massa normal sharoitga o'tkazilgan havo hajmiga bo'linib, mg/m³ da ifodalanadi. Havo hajmi o'tkazish tezligi va namuna olish vaqtidan hisoblanadi, shuning uchun reometr ko'rsatishi va vaqt aniq yozib boriladi. Natija mg/m³ birligida ifodalanadi, chunki me'yor aynan shu birlikda berilgan [3].",
         "Topilgan konsentratsiya moddaning PDK turiga qarab bir martalik yoki smenaning o'rtacha qiymati bilan solishtiriladi. Bir yo'nalishli bir nechta metall bo'lsa, nisbatlar yig'indisi hisoblanadi va birdan oshmasligi tekshiriladi. Oshgan holatda texnologik va sanitariya-texnik choralar belgilanadi. Baholash natijasi jadvalda har bir ish joyi bo'yicha alohida ko'rsatiladi [1, 2]."
       ]
     },
     {
       "heading": "Metrologik ta'minot va hujjatlashtirish",
       "content": [
-        "Ish zonasi havosidagi zararli moddalar konsentratsiyasini o'lchash usullari tasdiqlangan va metrologik jihatdan attestatsiyadan o'tgan bo'lishi kerak. Usulning tuzilishi, mazmuni va bayoni belgilangan standart talablariga mos keladi, attestatsiyadan o'tmagan usul bilan olingan natija esa rasmiy baholashda qo'llanmaydi. Shu talab natijaning ishonchliligini, qayta takrorlanuvchanligini va ilmiy asosliligini ta'minlaydi [2].",
+        "Ish zonasi havosidagi zararli moddalar konsentratsiyasini o'lchash usullari tasdiqlangan va metrologik jihatdan attestatsiyadan o'tgan bo'lishi kerak. Usulning tuzilishi, mazmuni va bayoni amaldagi talablarga mos keladi, attestatsiyadan o'tmagan usul bilan olingan natija esa rasmiy baholashda ishlatilmaydi. Shu talab natijaning ishonchliligini, qayta takrorlanuvchanligini va ilmiy asosliligini ta'minlaydi [2].",
         "Hisobotda namuna olish joyi va vaqti, filtr turi, havo hajmi, reagent va standartlar partiyasi, asbob raqami, kalibrlash grafigi, natija hamda PDK bilan taqqoslash yoziladi. Nefelometr, aspirator va reometr uchun amaldagi tekshiruv hujjatlari saqlanadi, muddati o'tgan asbobda o'lchash o'tkazilmaydi. Yozuvlar keyingi nazoratda taqqoslash imkonini beradi [2, 3]."
       ]
     },

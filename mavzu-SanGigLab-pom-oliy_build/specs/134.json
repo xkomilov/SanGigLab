@@ -1,0 +1,103 @@
+{
+  "number": 134,
+  "title": "134. Bolalar va o'smirlar muassasalarida tibbiy xizmatning tashkil qilinganligini tekshirish.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Bolalar va o'smirlar muassasalarida tibbiy xizmat tarbiyalanuvchi va o'quvchilarning salomatligini muhofaza qilish, kasalliklarning oldini olish va birlamchi tibbiy-sanitariya yordamining sifatini ta'minlashga qaratilgan. Tibbiy xizmatning tashkil etilganligini tekshirish kadrlar, xona, jihozlar, ko'riklar va hujjatlarni baholashni o'z ichiga oladi. Tekshiruv shuning uchun ro'yxat bo'yicha izchil o'tkaziladi [1, 2, 3].",
+        "Ushbu mavzuda tekshiruvning me'yoriy asoslari, tibbiy xodimlar bilan ta'minlanganlik, tibbiy xona talablari, bolalarni tibbiy ko'rikdan o'tkazish davriyligi, qabul filtri, yuqumli kasalliklarning oldini olish va hujjatlar yuritilishi ketma-ket ko'rib chiqiladi. Xulosada tekshiruv natijalarini baholash tartibi bayon etiladi. Har bir yo'nalish bo'yicha aniqlangan holatlar me'yoriy talablar bilan solishtiriladi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Tekshiruvning maqsadi va me'yoriy asoslari",
+      "content": [
+        "Maktabgacha va umumiy o'rta ta'lim muassasalarida tibbiy xizmatni tashkil etish Sog'liqni saqlash va Xalq ta'limi vazirliklarining 2013-yil 2-oktabrdagi 26 va 40-son qo'shma qarori bilan tasdiqlangan Nizom asosida olib boriladi. Qaror sanitariya-gigiyena me'yorlariga mos sharoit yaratish va profilaktik yordam sifatini oshirishni maqsad qiladi. Shu bilan birga ijro to'g'risidagi ma'lumot har yili taqdim etiladi [1].",
+        "Sanitariya talablari esa maktablar uchun 0341-16-son SanQvaN, maktabgacha ta'lim muassasalari uchun 0355-18-son SanQvaN bilan belgilanadi. Ushbu hujjatlar tibbiy xonalar tarkibi, joylashuvi, bolalarni qabul qilish, kasallarni ajratish va tibbiy xodimlarning vazifalarini tartibga soladi, tekshiruv aynan shu mezonlar bo'yicha o'tkaziladi. Muassasa turiga qarab qo'llaniladigan hujjat to'g'ri tanlanishi muhim [2, 3]."
+      ]
+    },
+    {
+      "heading": "Tibbiy xodimlar bilan ta'minlanganlik",
+      "content": [
+        "Har bir maktabgacha va umumiy o'rta ta'lim muassasasi malakali shifokor va o'rta tibbiyot xodimlari bilan ta'minlangan bo'lishi lozim. Doimiy ishlash uchun pediatr yoki umumiy amaliyot shifokori hududiy ko'p tarmoqli markaziy poliklinikaning shtat me'yorlari hisobidan tayinlanadi, shifokor esa pedagogik kengashning hal qiluvchi ovozli a'zosi hisoblanadi [1].",
+        "O'rta tibbiyot xodimi maktabgacha ta'lim muassasalarida muassasa shtati hisobidan, umumiy o'rta ta'lim muassasalarida esa hududiy poliklinika yoki qishloq vrachlik punkti shtati hisobidan tayinlanadi. U shifokor rahbarligida ishlaydi, tibbiyot xodimlariga amaliy va uslubiy yordam ko'rsatish uchun esa poliklinika malakali hamshirani biriktiradi. Biriktirilgan hamshira o'z faoliyatini rejalashtirishda ham yordam beradi [1]."
+      ]
+    },
+    {
+      "heading": "Tibbiy xona joylashuvi va maydoni",
+      "content": [
+        "Yangi quriladigan umumta'lim maktablarida shifokor xonasining uzunligi ko'rish va eshitish o'tkirligini aniqlash uchun kamida 7,0 metr, maydoni kamida 21,0 kvadrat metr bo'lishi talab etiladi. Dezinfeksiya eritmalari tayyorlash va tozalash inventarini saqlash uchun kamida 4,0 kvadrat metrlik xona hamda hojatxona ham ko'zda tutiladi. Ushbu ko'rsatkichlar tekshiruvda o'lchov bilan tasdiqlanadi [2].",
+        "Tibbiy maqsadli barcha xonalar bitta blokda, binoning birinchi qavatida joylashtirilishi shart. Maktabgacha ta'lim muassasalarida tibbiy xona yangi qurilayotgan va qayta qurilayotgan binolarda sig'imidan qat'i nazar birinchi qavatda, koridordan alohida kirish yo'li bilan ta'minlanadi, mavjud binolarda esa loyihaga muvofiq tarkib qoldiriladi. Bu joylashuv bolalarning tibbiy yordamga tez yetishini ta'minlaydi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Tibbiy xona jihozlari va dori-darmon ta'minoti",
+      "content": [
+        "Muassasalar rahbarlariga tibbiy xonalarni sig'imidan kelib chiqib tashkil etish, ularni Nizomning 1-ilovasiga muvofiq jihoz va tibbiy asbob-uskunalar bilan ta'minlash vazifasi yuklatilgan. Tibbiy xonaning mavjudligi, kerakli jihozlarning to'liqligi va holati tekshiruvda alohida baholanadi. Ushbu talablar bajarilmasa, bolalarga birinchi tibbiy yordam ko'rsatish va kasallarni kuzatish sifati pasayadi, shu sababli mazkur band birinchi navbatda tekshiriladi [1].",
+        "Dori-darmon jamlanmalari 2-ilovaga muvofiq doimiy ravishda ta'minlanishi, birinchi tibbiy yordam uchun dori-darmon to'plami esa mavjud bo'lishi va o'z vaqtida to'ldirilishi lozim. Dezinfeksiya vositalari, tibbiy asboblar va ularni sterilizatsiya qilish sharoitlari ham tibbiy xonaning sanitariya holatini baholashda hisobga olinadi. Dorilarning yaroqlilik muddati va saqlash sharoitlari ham tekshiriladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Tarbiyalanuvchilarni tibbiy ko'rikdan o'tkazish davriyligi",
+      "content": [
+        "Maktabgacha ta'lim muassasalarida chuqurlashtirilgan tibbiy ko'rik maktabga chiqishdan bir yil oldin (6 yosh) va maktabga chiqish arafasida (6-7 yosh) nevropatolog, okulist, otolaringolog, xirurg-ortoped, endokrinolog, stomatolog, logoped va psixonevrolog ishtirokida, qon, peshob va najas tahlillari bilan o'tkaziladi. Muassasaga kelishdan oldin (2-3 yosh) tor mutaxassis ko'rigi o'tganligi hisobga olinadi [1].",
+        "4-5 yoshli tarbiyalanuvchilar yilda 2 marta muassasa shifokori ko'rigidan o'tkaziladi, zarur bo'lsa tor mutaxassislarga yo'llanadi. Umumiy o'rta ta'lim maktablarida chuqurlashtirilgan ko'rik 4, 6, 8 va 9-sinflarda, shifokor ko'rigi 2, 3, 5 va 7-sinflarda o'tkaziladi, 1 dan 4-sinfgacha yilda bir marta gijjaga najas tekshiriladi. Bu davriylik bolalar salomatligidagi o'zgarishlarni o'z vaqtida aniqlashga yordam beradi [1]."
+      ]
+    },
+    {
+      "heading": "Salomatlik guruhlari, dispanser nazorati va emlash",
+      "content": [
+        "Shifokor ko'rik natijalarini umumlashtirib, har bir bola uchun jismoniy rivojlanish bahosini, aniqlangan o'zgarishlarni va salomatlik guruhini belgilaydi. Shu asosda jismoniy tarbiya mashg'ulotlari uchun tibbiy guruh aniqlanadi, kasal bolalar esa dispanser nazoratiga olinib, sog'lomlashtirish tadbirlari rejalashtiriladi. Natijalar monitoring qilinib, sog'lomlashtirish samarasi rejali baholanadi, yakuniy xulosalar esa har bir bola uchun alohida tuziladi [1].",
+        "Tarbiyalanuvchi va o'quvchilar orasida emlash ishlari tibbiy nazoratda olib boriladi, rejali emlashni shifokor nazorati ostida hamshira amalga oshiradi. Maktabdagi sinf jurnalida har bir o'quvchi uchun antropometrik ma'lumotlar, salomatlik guruhi, jismoniy tarbiya guruhi va tavsiya etilgan mebel o'lchami ko'rsatilgan salomatlik varag'i yuritilishi tavsiya etiladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Qabul filtri va kasal bolalarni ajratish",
+      "content": [
+        "Maktabgacha ta'lim muassasasiga birinchi marta kelayotgan bolalar hududiy davolash-profilaktika muassasasi bergan tibbiy xulosa asosida qabul qilinadi. Har kuni ertalabki qabul filtrini tarbiyachilar o'tkazib, ota-onalardan bolaning sog'lig'i haqida so'rashadi, kasal yoki kasallikka shubhali bolalar muassasaga qabul qilinmaydi. Bu tartib maktabgacha muassasada yuqumli kasalliklarning tarqalishiga yo'l qo'ymaslik uchun muhim hisoblanadi [3].",
+        "Kun davomida kasallangan bolalar ota-onasi yoki tez yordam mashinasi kelguncha sog'lom bolalardan ajratiladi. Kasallikdan keyin bola muassasaga ko'ruvchi shifokor ma'lumotnomasi bilan qabul qilinadi, unda tashxis, kasallik muddati, yuqumli bemorlar bilan aloqa bo'lmaganligi va tavsiyalar ko'rsatilishi lozim. Ushbu ma'lumotnoma mavjudligi tekshiruvda hujjatlar bo'yicha tasdiqlanadi va dalolatnomaga yoziladi [3]."
+      ]
+    },
+    {
+      "heading": "Pedikulyoz va yuqumli kasalliklar nazorati",
+      "content": [
+        "Pedikulyozni aniqlash uchun tibbiy xodim maktablarda har ta'tildan keyin yilda kamida 4 marta, shuningdek har oy tanlab to'rt-besh sinfda bolalar boshining sochli qismi va kiyimini ko'zdan kechiradi. Ko'rik yaxshi yoritilgan xonada lupa va zich taroq yordamida o'tkaziladi. Har bir ko'rikdan keyin taroq qaynoq suv bilan ishlanadi yoki 70 darajali spirt bilan artiladi [2].",
+        "Maktabgacha ta'lim muassasasi tibbiyot xodimlari yuqumli va parazitar kasalliklarga, ovqatdan zaharlanishga shubha bo'lganda 2 soat ichida hududiy sanitariya-epidemiologiya markazi va sog'liqni saqlash muassasasiga xabar berishi shart. Qo'tir aniqlansa, aloqada bo'lganlarni davolash masalasini shifokor epidemiologik vaziyatga qarab hal qiladi. Bu choralar kasallik o'chog'ini tez aniqlash va chegaralash imkonini beradi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Ovqatlanish ustidan tibbiy nazorat",
+      "content": [
+        "Tibbiyot xodimi ta'lim muassasasida oziq-ovqat xavfsizligi va sifatini nazorat qiladi: mahsulot qabulida brakeraj jurnaliga xulosa yozadi, tayyor taomni organoleptik baholab tarqatishga ruxsat beradi va sutkalik namunalar saqlanishini kuzatadi. Shuningdek u taomnoma taqsimotini tuzishda va taomlarni vitaminlashda ishtirok etadi. Bu yo'nalish bolalar ovqatlanishining xavfsizligini ta'minlashda tibbiy xodimning asosiy vazifasi hisoblanadi [3, 4].",
+        "Har kuni ish boshlashdan oldin hamshira oshxona xodimlarini yiringli yara, qo'l terisi kasalliklari va yuqori nafas yo'llari kataral holatlari bo'yicha tekshirib, natijani jurnalga yozadi. Ovqatlanishning tashkil etilishi, sanitariya talablari bajarilishi va oshxona xodimlarining o'z vaqtida ko'rikdan o'tishi ham o'rta tibbiyot xodimining nazorat vazifalariga kiradi [1, 4]."
+      ]
+    },
+    {
+      "heading": "Xodimlarning tibbiy ko'rigi va hujjatlar yuritilishi",
+      "content": [
+        "Ta'lim muassasalarida ishlaydigan tibbiyot xodimlari ham, pedagoglar ham, oshxona xodimlari ham belgilangan tartibda tibbiy ko'rikdan o'tishi kerak. Har bir xodimda shaxsiy tibbiy daftarcha bo'lishi, rahbar esa ularning davriy tibbiy ko'rikdan o'z vaqtida o'tishini ta'minlashi sanitariya qoidalarida talab qilinadi. Shunday qilib xodimlarning sog'lig'i ham bolalar xavfsizligining tarkibiy qismi sifatida baholanadi [1, 2, 5].",
+        "Tibbiy xodim Sog'liqni saqlash vazirligi tasdiqlagan hujjatlar bo'yicha ishlaydi: tibbiy jihozlar, dori-darmon va emlash materiallari hisobi, jarohatlanish holatlari tahlili va ko'rik natijalari mutaxassis xulosalari bilan birga yuritiladi. Qarorning ijrosi to'g'risidagi ma'lumotnoma esa har yili 25-dekabrgacha Nizomning 4-ilovasi bo'yicha topshiriladi. Hujjatlarning to'liqligi va ularning belgilangan shakllarga muvofiqligi alohida tekshiriladi [1]."
+      ]
+    },
+    {
+      "heading": "Tekshiruv natijalarini baholash va tavsiyalar",
+      "content": [
+        "Tekshiruv natijalari kadrlar ta'minoti, tibbiy xona, jihozlar, bolalar ko'rigi, qabul filtri, yuqumli kasalliklar nazorati, ovqatlanish nazorati va hujjatlar bo'yicha alohida baholanadi. Har bir yo'nalishdagi muvofiqlik yoki kamchilik tegishli me'yoriy bandga bog'lanib, dalolatnomada qayd etiladi. Baholash natijalari tekshiruv varaqasida ball yoki izoh shaklida umumlashtirilib, muassasa rahbariga yetkaziladi [1, 2, 3].",
+        "Aniqlangan kamchiliklar bo'yicha muassasa rahbari, hududiy poliklinika va sanitariya-epidemiologiya xizmatiga tavsiyalar beriladi: shifokor yoki hamshira tayinlash, tibbiy xonani jihozlash, ko'riklarni rejalashtirish va hujjatlarni to'g'rilash. Bajarilish muddatlari belgilanib, qayta tekshiruv orqali nazorat qilinadi. Shuningdek mas'ul shaxslar belgilanadi, tavsiyalarning bajarilishi esa belgilangan muddatda hisobot bilan tasdiqlanishi talab etiladi, aks holda takroriy chora ko'riladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Bolalar va o'smirlar muassasalarida tibbiy xizmat shifokor va hamshira bilan ta'minlanganlik, me'yorga mos tibbiy xona, rejali ko'riklar, qabul filtri, yuqumli kasalliklar va ovqatlanish nazorati hamda hujjatlar yuritilishi bo'yicha tekshiriladi. Natijalar sanitariya qoidalari bandlariga bog'lanib, kamchiliklarni bartaraf etish tadbirlari bilan yakunlanadi. Shu tartibda tibbiy xizmatning tashkil etilganligi to'liq baholanadi [1, 2, 3]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi va Xalq ta'limi vazirligining 2013-yil 2-oktabrdagi 26 va 40-son qo'shma qarori. Maktabgacha va umumiy o'rta ta'lim muassasalarida tibbiy xizmatni takomillashtirish to'g'risida (1-ilova: bolalarga birlamchi tibbiy-sanitariya va profilaktik yordam ko'rsatish to'g'risidagi Nizom). xayrullokomilov.uz/kutubxona, material ID 9. 2013.",
+    "SanPiN № 0341-16. Sanitarno-epidemiologicheskie trebovaniya k usloviyam i organizatsii obucheniya v obshcheobrazovatelnykh shkolakh (Umumta'lim maktablarida ta'lim sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar). O'zbekiston Respublikasi Bosh davlat sanitariya vrachi tomonidan 2016-yil 22-dekabrda tasdiqlangan. xayrullokomilov.uz/kutubxona, material ID 742. 2016.",
+    "SanPiN № 0355-18. Sanitarno-gigienicheskie trebovaniya k soderzhaniyu, ustroystvu i organizatsii rezhima raboty doshkolnykh obrazovatelnykh uchrezhdeniy v Respublike Uzbekistan (Maktabgacha ta'lim muassasalarining joylashuvi, tuzilishi va ishini tashkillashtirishga oid sanitariya-gigienik talablar). Toshkent, 2018. xayrullokomilov.uz/kutubxona, material ID 639.",
+    "O'zbekiston Respublikasi Bosh davlat sanitariya vrachining qarori. SanQvaN № 0016-21. O'zbekiston Respublikasi maktabgacha ta'lim tashkilotlarida tarbiyalanayotgan bolalarni xavfsiz va sifatli ovqatlanishini tashkil etilishiga oid gigienik talablar (Adliya vazirligida 2021-yil 26-iyunda 30-son bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 886. 2021.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2012-yil 10-iyuldagi 200-son buyrug'i bilan tasdiqlangan Xodimlarni tibbiy ko'rikdan o'tkazish tartibi to'g'risidagi Nizom (Adliya vazirligida 2012-yil 29-avgustda 2387-son bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 2745. 2012."
+  ]
+}

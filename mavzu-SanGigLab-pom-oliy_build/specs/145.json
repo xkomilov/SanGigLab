@@ -1,49 +1,104 @@
-{"number":145,"title":"145. Oziq-ovqat mahsulotlaridan namuna olish va laboratoriyaga tekshirishga olinganligi to'g'risida dalolatnoma to'ldirish.",
-"sections":[
-{"heading":"Kirish","content":[
-"Namuna olish dalolatnomasi oziq-ovqat mahsulotining tekshiruvga qaysi partiyadan, qachon, kim tomonidan va qanday sharoitda olinganini tasdiqlovchi hujjatdir. Hujjatsiz namuna laboratoriyada kelib chiqishi noma'lum material hisoblanadi, shu sababli tahlil natijasi huquqiy va uslubiy jihatdan ishonchsiz bo'ladi [1, 4].",
-"Ushbu mavzuda namuna turlari, dalolatnomaga kiritiladigan ma'lumotlar, qadoqlash, muhrlash, tashish va saqlash shartlari hamda oziq-ovqatdan zaharlanish holatlaridagi tartib ketma-ket ko'rib chiqiladi. Har bir bo'limda amaldagi uslubiy hujjatlardagi aniq talablar bayon etiladi [1, 2, 5]."]},
-{"heading":"Dalolatnomaning vazifasi","content":[
-"Dalolatnoma namuna olish jarayonini rasmiylashtiradi va namunaning mahsulot partiyasiga tegishliligini isbotlaydi. Unda mahsulot nomi, ishlab chiqaruvchi, partiya raqami va sanasi, olingan miqdor, tekshiriladigan ko'rsatkichlar hamda namuna olgan shaxslarning imzosi aks etadi [1, 5].",
-"Hujjat laboratoriya uchun ham, mahsulot egasi uchun ham dalil bo'lib xizmat qiladi. Nizoli natija olinganda dalolatnoma bo'yicha namuna manbasi, olingan vaqti va saqlash sharoiti qayta tiklanadi, shuning uchun ma'lumotlar to'liq va o'chirilmaydigan shaklda yoziladi [1, 5]."]},
-{"heading":"Namuna olishdan oldingi tayyorgarlik","content":[
-"Namuna olishdan avval laboratoriya vakili hamrohlik hujjatlari bilan tanishadi va butun partiyani tashqi ko'rikdan o'tkazadi. Idish holati, qadoq va markirovkaning talabga muvofiqligi, hujjat ma'lumotlarining markirovkaga mosligi hamda tashish harorati va muddati tekshiriladi [6].",
-"Partiyaning bir xilligi alohida ahamiyatga ega: bir xil nomdagi, bir smenada bitta korxonada ishlab chiqarilgan va birga topshirilgan mahsulot bir xil partiya hisoblanadi. Bir jinsli bo'lmagan mahsulot bo'laklarga ajratiladi va namuna har bir qismdan alohida olinadi [5, 6]."]},
-{"heading":"Namuna turlari","content":[
-"Standartlashtirilgan atamalarga ko'ra nuqtaviy namuna mahsulotning ma'lum qismidan bir vaqtda olingan miqdor, birlashtirilgan namuna esa nuqtaviy namunalar to'plamidir. Laboratoriyaga yuboriladigan qism laboratoriya namunasi, bevosita tahlilga olinadigani esa tahlil uchun namuna deb ataladi [1].",
-"Dalolatnomada qaysi turdagi namuna olingani ko'rsatiladi, chunki tahlil natijasi butun partiyaga shu namuna orqali tarqatiladi. Sut tashuvchi sisternalarda sifatni tekshirish uchun hajmi kamida 1,0 dm3 bo'lgan birlashtirilgan namuna olinadi [1]."]},
-{"heading":"Dalolatnomadagi majburiy ma'lumotlar","content":[
-"Laboratoriyadan tashqariga yuboriladigan namunalarga yorliq va namuna olish dalolatnomasi ilova qilinadi. Dalolatnomada namuna olingan joy, ishlab chiqaruvchi nomi, mahsulot nomi, navi va ishlab chiqarilgan sana, partiya raqami va hajmi ko'rsatiladi [1].",
-"Shuningdek mahsulot harorati, namuna olingan sana va soat, namuna olgan shaxslarning lavozimi va imzosi yoziladi. Aniqlanishi lozim bo'lgan ko'rsatkichlar, topshiruvchi va qabul qiluvchi nomi, transport hujjatining raqami va sanasi hamda mahsulotga tegishli standart yoki texnik shart belgisi ham qayd etiladi [1]."]},
-{"heading":"Mahsulot harorati va sanalarni qayd etish","content":[
-"Mahsulot harorati, sof massasi yoki hajmi namuna olishdan oldin har bir tanlangan qadoq birligi bo'yicha aniqlanadi. Sisternadagi mahsulot uchun o'lchash har bir sisterna yoki uning seksiyasi bo'yicha o'tkaziladi, natija esa dalolatnomaga kiritiladi [1].",
-"Namuna olingan sana va soat tahlil boshlanish muddatini belgilaydi. Mahsulot namunalari sovutilgan holatda saqlanganda ham tahlil olingandan keyin 24 soatdan kechiktirilmay o'tkazilishi kerak, shu sababli aniq vaqtni yozish natija talqini uchun zarur [1]."]},
-{"heading":"Tekshiriladigan ko'rsatkichlarni belgilash","content":[
-"Dalolatnomada mahsulotdan qaysi ko'rsatkichlar bo'yicha tahlil o'tkazilishi oldindan belgilanadi. Mikrobiologik tahlil uchun namuna boshqa tahlillardan oldin va aseptik usulda olinadi, organoleptik baholash uchun namuna esa fizik-kimyoviy namunadan avval ajratiladi [1, 2].",
-"Namuna massasi yoki hajmi mahsulot bo'yicha me'yoriy hujjatda belgilanadi va tahlil uchun yetarli bo'lishi kerak. Hujjatda ko'rsatilmagan hollarda har bir qadoq birligidan kamida bitta iste'mol qadog'i, transport idishidagi mahsulotdan esa 1000 g gacha namuna olinadi [2]."]},
-{"heading":"Qadoqlash va yorliqlash","content":[
-"Mikrobiologik tahlil uchun namunalar sterillangan idishga va sterillangan asboblar yordamida olinadi, idish bo'g'zi gorelka alangasida kuydiriladi. Har bir namunaga mahsulot nomi, ishlab chiqaruvchi, partiya raqami, olingan sana, tahlil maqsadi va namuna olgan shaxslar imzosi yozilgan yorliq yopishtiriladi [2].",
-"Umumiy ovqatlanish mahsulotlari quruq va toza idishga, ya'ni shisha bankalar, metall sudoklar, pergament yoki polimer plyonkaga o'raladi. Yorliqda nomi, olingan sana va soat hamda me'yoriy hujjat yoki retsept raqami ko'rsatiladi, bankalar qog'oz bilan yopilib bog'lanadi va plombalanadi [5]."]},
-{"heading":"Muhrlash va hamroh hujjat","content":[
-"Korxonadan tashqarida tahlil qilinadigan namunalar plombalanadi va mahsulot uchun mas'ul tashkilotning muhri bilan muhrlanadi. Sut mahsulotlarida shisha va banka bo'g'zi pishiq ip bilan bog'lanib, ip uchlari tiqin yoki qopqoq ustida plombalanadi [1, 2].",
-"Go'sht namunalarida har bir namuna alohida o'raladi va yashik muhrlanadi. Hamroh hujjatda namuna olingan sana va joy, chorva turi, tana raqami, tekshiruv sababi va maqsadi hamda yuboruvchi imzosi ko'rsatiladi, bu ma'lumotlar yorliqdagi yozuvga mos kelishi shart [3]."]},
-{"heading":"Tashish va saqlash shartlari","content":[
-"Namunalar laboratoriyaga imkon qadar zudlik bilan, umumiy ovqatlanish mahsulotlari uchun odatda 6 soatdan kechiktirmay yetkaziladi. Tez buziladigan mahsulotlar 5 °C haroratda 6 soatdan ortiq tashilmaydi, muzlatilgan namunalar esa izotermik idishda minus 15 °C dan yuqori bo'lmagan haroratda saqlanadi [2, 5].",
-"Tahlil boshlanguncha sut mahsulotlari namunalari 2 °C dan 8 °C gacha, muzqaymoq namunalari esa minus 2 °C dan yuqori bo'lmagan haroratda saqlanadi. Mikrobiologik va organoleptik tahlil uchun mo'ljallangan namunalarga konservant qo'shish mumkin emas [1]."]},
-{"heading":"Nusxalar va imzolar","content":[
-"Umumiy ovqatlanish sohasida namuna olish dalolatnomasi ikki nusxada tuziladi: bittasi korxonada qoladi, ikkinchisi laboratoriyaga topshiriladi. Namunalar solingan plombalangan idishlar dalolatnomadagi yozuv tartibida raqamlanadi, shu orqali har bir idish hujjat bilan bog'lanadi [5].",
-"Tahlil tugagach namunalarning qoldig'i natija berilguncha 4–8 °C da saqlanadi va laboratoriya mudirining ruxsati bilan yo'q qilinadi. Organoleptik baho dalolatnomada berilgan bo'lsa, laboratoriya uni faqat tahlilchi rozi bo'lmagan hollarda qayta o'tkazadi [5]."]},
-{"heading":"Oziq-ovqatdan zaharlanish holatlarida namuna olish","content":[
-"Oziq-ovqatdan zaharlanish gumon qilinganda shifokor yoki o'rta tibbiyot xodimi hududiy sanitariya-epidemiologiya markaziga zudlik bilan xabar beradi va gumon qilingan mahsulotning qoldig'ini iste'mol qilishga yo'l qo'ymaydi. Mahsulotdan, qusuq massasidan, oshqozon yuvindi suvidan va najasdan namunalar olinadi [4].",
-"Namunalarni sanitariya shifokori yoki taklif etilgan mikrobiolog va kimyogar oladi, ular attestatsiyadan o'tgan laboratoriyaga yuboriladi. Sanitariya-epidemiologik tekshiruv tugagach dalolatnoma tuziladi, yakuniy ma'lumotnoma esa 30 kundan kechiktirilmay yuqori turuvchi markazga jo'natiladi [4]."]},
-{"heading":"Xulosa","content":[
-"Namuna olish dalolatnomasi mahsulot kelib chiqishi, olish sharoiti, harorat, vaqt va tekshiriladigan ko'rsatkichlar haqidagi ma'lumotlarni birlashtiradi. Yorliqlash, muhrlash, tashish va saqlash talablariga rioya qilinganda laboratoriya natijasi butun partiyaga nisbatan asosli xulosa chiqarishga imkon beradi [1, 2, 5]."]}
-],
-"references":[
-"GOST 26809.1-2014. Молоко и молочная продукция. Правила приемки, методы отбора и подготовка проб к анализу. Часть 1. Молоко, молочные, молочные составные и молокосодержащие продукты. Standartinform, nashr 2019. xayrullokomilov.uz/kutubxona, material ID 1002.",
-"GOST 26668-85. Продукты пищевые и вкусовые. Методы отбора проб для микробиологических анализов. Qayta nashr 2010. xayrullokomilov.uz/kutubxona, material ID 999.",
-"GOST 7269-79. Мясо. Методы отбора образцов и органолептические методы определения свежести. Standartinform, 2006. xayrullokomilov.uz/kutubxona, material ID 959.",
-"Respublika Davlat sanitariya-epidemiologiya nazorati markazi. Ovqatdan zaharlanish holatlarini tekshirish, hisobga olish va laboratoriya tekshiruvlariga namunalar olish bo'yicha qo'llanma. Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 1330.",
-"Методические указания по лабораторному контролю качества продукции общественного питания. 1991. xayrullokomilov.uz/kutubxona, material ID 1889.",
-"УкрНИИТОП. Методические указания по лабораторному контролю качества пищи. Часть III. Отбор проб и физико-химические методы испытаний. Министерство торговли СССР, 1983. xayrullokomilov.uz/kutubxona, material ID 1888."
-]}
+{
+ "number": 145,
+ "title": "145. Oziq-ovqat mahsulotlaridan namuna olish va laboratoriyaga tekshirishga olinganligi to'g'risida dalolatnoma to'ldirish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Namuna olish dalolatnomasi oziq-ovqat mahsulotining tekshiruvga qaysi partiyadan, qachon, kim tomonidan va qanday sharoitda olinganini tasdiqlovchi hujjatdir. Hujjatsiz namuna laboratoriyada kelib chiqishi noma'lum material hisoblanadi, shu sababli tahlil natijasi huquqiy va uslubiy jihatdan ishonchsiz bo'ladi. Shu sababli namuna olish bosqichi hujjatlashtirishdan ajratilmaydi. Shu bois hujjatni to'ldirish tartibi alohida e'tiborni talab etadi [1, 4].",
+    "Ushbu mavzuda namuna turlari, dalolatnomaga kiritiladigan ma'lumotlar, qadoqlash, muhrlash, tashish va saqlash shartlari hamda oziq-ovqatdan zaharlanish holatlaridagi tartib ketma-ket ko'rib chiqiladi. Har bir bo'limda amaldagi uslubiy hujjatlardagi aniq talablar, ya'ni miqdor, harorat va muddat ko'rsatkichlari bayon etiladi. Mavzuning amaliy qiymati ham aynan shu izchillikda namoyon bo'ladi [1, 2, 5]."
+   ]
+  },
+  {
+   "heading": "Dalolatnomaning vazifasi",
+   "content": [
+    "Dalolatnoma namuna olish jarayonini rasmiylashtiradi va namunaning mahsulot partiyasiga tegishliligini isbotlaydi. Unda mahsulot nomi, ishlab chiqaruvchi, partiya raqami va sanasi, olingan miqdor, tekshiriladigan ko'rsatkichlar hamda namuna olgan shaxslarning imzosi aks etadi. Shu tariqa namunaning hujjatga bog'lanishi har qanday tekshiruvda qayta tekshirilishi mumkin bo'lib qoladi [1, 5].",
+    "Hujjat laboratoriya uchun ham, mahsulot egasi uchun ham dalil bo'lib xizmat qiladi. Nizoli natija olinganda dalolatnoma bo'yicha namuna manbasi, olingan vaqti va saqlash sharoiti qayta tiklanadi, shuning uchun ma'lumotlar to'liq va o'chirilmaydigan shaklda yoziladi. Mazkur izchillik laboratoriya xodimiga ham, nazorat qiluvchi organga ham bir xil ma'lumotni taqdim etadi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Namuna olishdan oldingi tayyorgarlik",
+   "content": [
+    "Namuna olishdan avval laboratoriya vakili hamrohlik hujjatlari bilan tanishadi va butun partiyani tashqi ko'rikdan o'tkazadi. Idish holati, qadoq va markirovkaning talabga muvofiqligi, hujjat ma'lumotlarining markirovkaga mosligi hamda tashish harorati va muddati tekshiriladi. Tashqi ko'rik natijasi dalolatnomada qayd etilib, shubhali qadoqlar alohida ajratiladi. Ko'rik natijalari keyingi tanlash tartibini belgilaydi [6].",
+    "Partiyaning bir xilligi alohida ahamiyatga ega: bir xil nomdagi, bir smenada bitta korxonada ishlab chiqarilgan va birga topshirilgan mahsulot bir xil partiya hisoblanadi. Bir jinsli bo'lmagan mahsulot bo'laklarga ajratiladi va namuna har bir qismdan alohida olinadi. Shu sababli partiyani aniqlash namuna olishdan oldingi eng muhim amal sanaladi [5, 6]."
+   ]
+  },
+  {
+   "heading": "Namuna turlari",
+   "content": [
+    "Standartlashtirilgan atamalarga ko'ra nuqtaviy namuna mahsulotning ma'lum qismidan bir vaqtda olingan miqdor, birlashtirilgan namuna esa nuqtaviy namunalar to'plamidir. Laboratoriyaga yuboriladigan qism laboratoriya namunasi, bevosita tahlilga olinadigani esa tahlil uchun namuna deb ataladi. Atamalarning to'g'ri qo'llanishi dalolatnoma matnida chalkashlikning oldini oladi. Bu farqlash hisobotdagi ma'lumotlarni to'g'ri talqin qilishga imkon beradi [1].",
+    "Dalolatnomada qaysi turdagi namuna olingani ko'rsatiladi, chunki tahlil natijasi butun partiyaga shu namuna orqali tarqatiladi. Sut tashuvchi sisternalarda sifatni tekshirish uchun hajmi kamida 1,0 dm3 bo'lgan birlashtirilgan namuna olinadi. Natijada hujjatdan namuna hajmi va olinish usuli aniq ko'rinadi. Qaysi namunadan tahlil olinayotgani dalolatnomada ravshan ko'rsatilishi kerak [1]."
+   ]
+  },
+  {
+   "heading": "Dalolatnomadagi majburiy ma'lumotlar",
+   "content": [
+    "Laboratoriyadan tashqariga yuboriladigan namunalarga yorliq va namuna olish dalolatnomasi ilova qilinadi. Dalolatnomada namuna olingan joy, ishlab chiqaruvchi nomi, mahsulot nomi, navi va ishlab chiqarilgan sana, partiya raqami va hajmi ko'rsatiladi. Bu ma'lumotlarning to'liqligi laboratoriyaga namunani qabul qilish yoki rad etish uchun asos bo'ladi, shuning uchun hech bir band bo'sh qoldirilmaydi [1].",
+    "Shuningdek mahsulot harorati, namuna olingan sana va soat, namuna olgan shaxslarning lavozimi va imzosi yoziladi. Aniqlanishi lozim bo'lgan ko'rsatkichlar, topshiruvchi va qabul qiluvchi nomi, transport hujjatining raqami va sanasi hamda mahsulotga tegishli standart yoki texnik shart belgisi ham qayd etiladi. Ko'rsatkichlar ro'yxati namunaga qo'yiladigan talablarni ham belgilaydi [1]."
+   ]
+  },
+  {
+   "heading": "Mahsulot harorati va sanalarni qayd etish",
+   "content": [
+    "Mahsulot harorati, sof massasi yoki hajmi namuna olishdan oldin har bir tanlangan qadoq birligi bo'yicha aniqlanadi. Sisternadagi mahsulot uchun o'lchash har bir sisterna yoki uning seksiyasi bo'yicha o'tkaziladi, natija esa dalolatnomaga kiritiladi. Bu qiymatlar tahlil natijasini to'g'ri izohlash uchun zaruriy shart hisoblanadi. Aniq o'lchov asbobi va natija qaydga olinadi [1].",
+    "Namuna olingan sana va soat tahlil boshlanish muddatini belgilaydi. Mahsulot namunalari sovutilgan holatda saqlanganda ham tahlil olingandan keyin 24 soatdan kechiktirilmay o'tkazilishi kerak, shu sababli aniq vaqtni yozish natija talqini uchun zarur. Vaqt belgisi qoldirilsa, namunaning yaroqliligi haqida xulosa chiqarish qiyinlashadi. Soat va daqiqa bilan yozilgan vaqt muddatlarni nazorat qilishni osonlashtiradi [1]."
+   ]
+  },
+  {
+   "heading": "Tekshiriladigan ko'rsatkichlarni belgilash",
+   "content": [
+    "Dalolatnomada mahsulotdan qaysi ko'rsatkichlar bo'yicha tahlil o'tkazilishi oldindan belgilanadi. Mikrobiologik tahlil uchun namuna boshqa tahlillardan oldin va aseptik usulda olinadi, organoleptik baholash uchun namuna esa fizik-kimyoviy namunadan avval ajratiladi. Namuna turiga mos hajm belgilanmasa, tahlilni takrorlash imkoni cheklanadi. Ko'rsatkichlar tanlovi mahsulot turiga bog'liq bo'ladi [1, 2].",
+    "Namuna massasi yoki hajmi mahsulot bo'yicha me'yoriy hujjatda belgilanadi va tahlil uchun yetarli bo'lishi kerak. Hujjatda ko'rsatilmagan hollarda har bir qadoq birligidan kamida bitta iste'mol qadog'i, transport idishidagi mahsulotdan esa 1000 g gacha namuna olinadi. Qadoq birligidan olinadigan miqdorni oldindan rejalashtirish ortiqcha yo'qotishning oldini oladi [2]."
+   ]
+  },
+  {
+   "heading": "Qadoqlash va yorliqlash",
+   "content": [
+    "Mikrobiologik tahlil uchun namunalar sterillangan idishga va sterillangan asboblar yordamida olinadi, idish bo'g'zi gorelka alangasida kuydiriladi. Har bir namunaga mahsulot nomi, ishlab chiqaruvchi, partiya raqami, olingan sana, tahlil maqsadi va namuna olgan shaxslar imzosi yozilgan yorliq yopishtiriladi. Idishni tanlash va sterillash tartibi namunaning boshqa mikroblar bilan ifloslanishini oldini oladi [2].",
+    "Umumiy ovqatlanish mahsulotlari quruq va toza idishga, ya'ni shisha bankalar, metall sudoklar, pergament yoki polimer plyonkaga o'raladi. Yorliqda nomi, olingan sana va soat hamda me'yoriy hujjat yoki retsept raqami ko'rsatiladi, bankalar qog'oz bilan yopilib bog'lanadi va plombalanadi. Yorliqdagi yozuv dalolatnomadagi ma'lumotlar bilan to'liq mos bo'lishi lozim [5]."
+   ]
+  },
+  {
+   "heading": "Muhrlash va hamroh hujjat",
+   "content": [
+    "Korxonadan tashqarida tahlil qilinadigan namunalar plombalanadi va mahsulot uchun mas'ul tashkilotning muhri bilan muhrlanadi. Sut mahsulotlarida shisha va banka bo'g'zi pishiq ip bilan bog'lanib, ip uchlari tiqin yoki qopqoq ustida plombalanadi. Muhrning butunligi namunaga tashqaridan aralashuv bo'lmaganini tasdiqlaydi. Bunday himoya namunaning almashtirilishiga yo'l qo'ymaydi [1, 2].",
+    "Go'sht namunalarida har bir namuna alohida o'raladi va yashik muhrlanadi. Hamroh hujjatda namuna olingan sana va joy, chorva turi, tana raqami, tekshiruv sababi va maqsadi hamda yuboruvchi imzosi ko'rsatiladi, bu ma'lumotlar yorliqdagi yozuvga mos kelishi shart. Yozuvlarning o'zaro mosligi laboratoriya qabulida alohida tekshiriladi. Yozuvlarning mosligi hujjatning ishonchliligini oshiradi [3]."
+   ]
+  },
+  {
+   "heading": "Tashish va saqlash shartlari",
+   "content": [
+    "Namunalar laboratoriyaga imkon qadar zudlik bilan, umumiy ovqatlanish mahsulotlari uchun odatda 6 soatdan kechiktirmay yetkaziladi. Tez buziladigan mahsulotlar 5 °C haroratda 6 soatdan ortiq tashilmaydi, muzlatilgan namunalar esa izotermik idishda minus 15 °C dan yuqori bo'lmagan haroratda saqlanadi. Tashish davomidagi harorat rejimi namuna xossalarining o'zgarmasligini ta'minlaydi [2, 5].",
+    "Tahlil boshlanguncha sut mahsulotlari namunalari 2 °C dan 8 °C gacha, muzqaymoq namunalari esa minus 2 °C dan yuqori bo'lmagan haroratda saqlanadi. Mikrobiologik va organoleptik tahlil uchun mo'ljallangan namunalarga konservant qo'shish mumkin emas. Muddat va harorat buzilsa, namuna tahlilga yaroqsiz deb topilishi mumkin. Harorat yozuvi dalolatnomaga kiritilsa, nazorat osonlashadi [1]."
+   ]
+  },
+  {
+   "heading": "Nusxalar va imzolar",
+   "content": [
+    "Umumiy ovqatlanish sohasida namuna olish dalolatnomasi ikki nusxada tuziladi: bittasi korxonada qoladi, ikkinchisi laboratoriyaga topshiriladi. Namunalar solingan plombalangan idishlar dalolatnomadagi yozuv tartibida raqamlanadi, shu orqali har bir idish hujjat bilan bog'lanadi. Raqamlash tartibi namunalarning adashib qolishiga yo'l qo'ymaydi. Bu tartib hujjatning yo'qolishidan himoya qiladi [5].",
+    "Tahlil tugagach namunalarning qoldig'i natija berilguncha 4–8 °C da saqlanadi va laboratoriya mudirining ruxsati bilan yo'q qilinadi. Organoleptik baho dalolatnomada berilgan bo'lsa, laboratoriya uni faqat tahlilchi rozi bo'lmagan hollarda qayta o'tkazadi. Natija hisoboti dalolatnoma ma'lumotlariga tayanib rasmiylashtiriladi. Qoldiq namunalar nizoli holatlarda qayta tekshirish imkonini beradi [5]."
+   ]
+  },
+  {
+   "heading": "Oziq-ovqatdan zaharlanish holatlarida namuna olish",
+   "content": [
+    "Oziq-ovqatdan zaharlanish gumon qilinganda shifokor yoki o'rta tibbiyot xodimi hududiy sanitariya-epidemiologiya markaziga zudlik bilan xabar beradi va gumon qilingan mahsulotning qoldig'ini iste'mol qilishga yo'l qo'ymaydi. Mahsulotdan, qusuq massasidan, oshqozon yuvindi suvidan va najasdan namunalar olinadi. Zaharlanish holatlarida namunalarni o'z vaqtida olish sababni aniqlashning asosiy sharti hisoblanadi. Bu amallar zaharlanish sababini aniqlash uchun dastlabki shartdir [4].",
+    "Namunalarni sanitariya shifokori yoki taklif etilgan mikrobiolog va kimyogar oladi, ular attestatsiyadan o'tgan laboratoriyaga yuboriladi. Sanitariya-epidemiologik tekshiruv tugagach dalolatnoma tuziladi, yakuniy ma'lumotnoma esa 30 kundan kechiktirilmay yuqori turuvchi markazga jo'natiladi. Tekshiruv dalolatnomasi keyingi profilaktik va ma'muriy qarorlar uchun asos bo'ladi. Hujjatlarning to'liqligi hisobotning to'g'riligini ta'minlaydi [4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Namuna olish dalolatnomasi mahsulot kelib chiqishi, olish sharoiti, harorat, vaqt va tekshiriladigan ko'rsatkichlar haqidagi ma'lumotlarni birlashtiradi. Yorliqlash, muhrlash, tashish va saqlash talablariga rioya qilinganda laboratoriya natijasi butun partiyaga nisbatan asosli xulosa chiqarishga imkon beradi. Shu tarzda hujjat to'ldirish sanitariya nazoratining ishonchli va isbotlanadigan bo'lishini ta'minlaydi [1, 2, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 26809.1-2014. Молоко и молочная продукция. Правила приемки, методы отбора и подготовка проб к анализу. Часть 1. Молоко, молочные, молочные составные и молокосодержащие продукты. Standartinform, nashr 2019. xayrullokomilov.uz/kutubxona, material ID 1002.",
+  "GOST 26668-85. Продукты пищевые и вкусовые. Методы отбора проб для микробиологических анализов. Qayta nashr 2010. xayrullokomilov.uz/kutubxona, material ID 999.",
+  "GOST 7269-79. Мясо. Методы отбора образцов и органолептические методы определения свежести. Standartinform, 2006. xayrullokomilov.uz/kutubxona, material ID 959.",
+  "Respublika Davlat sanitariya-epidemiologiya nazorati markazi. Ovqatdan zaharlanish holatlarini tekshirish, hisobga olish va laboratoriya tekshiruvlariga namunalar olish bo'yicha qo'llanma. Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 1330.",
+  "Методические указания по лабораторному контролю качества продукции общественного питания. 1991. xayrullokomilov.uz/kutubxona, material ID 1889.",
+  "УкрНИИТОП. Методические указания по лабораторному контролю качества пищи. Часть III. Отбор проб и физико-химические методы испытаний. Министерство торговли СССР, 1983. xayrullokomilov.uz/kutubxona, material ID 1888."
+ ]
+}

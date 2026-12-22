@@ -1,0 +1,53 @@
+{
+ "number": 128,
+ "title": "128. Suvning yuqumli kasalliklar tarqalishidagi roli.",
+ "sections": [
+  {"heading": "Kirish", "content": [
+   "Suv inson hayoti uchun zarur bo'lishi bilan birga ichak infeksiyalari va parazitar kasalliklar qo'zg'atuvchilarini tarqatuvchi omil hamdir. Axlat bilan ifloslanish ichimlik suvi xavfsizligiga tahdid soluvchi asosiy mikrobiologik xavf hisoblanadi, shu sababli suv sifati epidemiologik nazoratning markaziy yo'nalishidir [2, 3].",
+   "Ushbu mavzuda suvning yuqumli kasalliklar tarqalishidagi o'rni, suv omilining ahamiyati, ifloslanish yo'llari, suv orqali yuqadigan kasalliklar, epidemiologik baholash ko'rsatkichlari, ichimlik suvi mikrobiologik me'yorlari, zararsizlantirish, nazorat va profilaktika choralari ketma-ket ko'rib chiqiladi [1, 2, 3, 4]."]},
+  {"heading": "Suv omilining epidemiologik ahamiyati", "content": [
+   "Suv ta'minoti loyihalash va tashkil etish me'yorlarining buzilishi, kanalizatsiya va obodonlashtirishning qoniqarsiz holati hamda suv manbalarining mikrob bilan ifloslanishi ichak infeksiyalarining paydo bo'lishi va tarqalishida, jumladan ularning suv avj olishlarida hal qiluvchi ahamiyatga ega [1].",
+   "Ifloslangan suv bilan katta miqdordagi organik moddalar qatorida patogenlar ham suv havzalariga tushadi. Shu sababli suvning organik ifloslanishi jiddiy epidemiologik xavf tug'diradi, uning ko'rsatkichlari suvdan aholini ta'minlashda foydalanish imkonini belgilaydi [1, 4]."]},
+  {"heading": "Suvning ifloslanish yo'llari", "content": [
+   "Ochiq suv havzalari ko'pincha axlat, siydik, hayvon o'laksalari, suyuq va qattiq chiqindilar bilan ifloslanadi. Manbalar tozalanmagan maishiy oqava suvlar, sanoat korxonalari va qishloq xo'jaligi oqova suvlari hisobiga ham ifloslanishi mumkin [4].",
+   "Markazlashtirilgan tarmoqda ikkilamchi ifloslanish quvur tarmog'ining sanitariya-texnik holati, ta'mirlash va ekspluatatsiya qoidalarining buzilishidan kelib chiqadi. Suv uzluksiz yetkazilmaganda ham sifat yomonlashadi, shu bois nomuntazam suv berilgan kunlar soni alohida hisoblanadi [1]."]},
+  {"heading": "Suv orqali yuqadigan kasalliklar", "content": [
+   "Ifloslangan suv va yetarli bo'lmagan sanitariya vabo, diareya, dizenteriya, gepatit A, qorin tifi va poliomielit bilan bog'liq. Mikrobiologik ifloslangan ichimlik suvi har yili yarim milliondan ortiq diareyadan o'limga sabab bo'ladi deb baholanadi [3].",
+   "Ichak infeksiyalaridan tashqari suv orqali lyamblia kistalari, dizenteriya amyobalari, balantidiylar va gelmint tuxumlari ham tarqaladi. Shu sababli standartda parazitologik ko'rsatkichlar mikrobiologik ko'rsatkichlar bilan bir qatorda nazorat qilinadi [2]."]},
+  {"heading": "Suv yo'li bilan tarqalishni baholash bosqichlari", "content": [
+   "Suv yo'lining ahamiyatini aniqlash uch bosqichda olib boriladi: suvdan foydalanishning sanitariya-gigienik sharoitlarini baholash, suv yo'li bilan tarqalishga eng katta hissa qo'shadigan omillarni aniqlash va shu omillarni bartaraf etuvchi sanitariya-profilaktika tadbirlarini o'tkazish [1].",
+   "Baholash natijasida suv ta'minoti va kommunal xizmatlardagi kamchiliklar aniqlanadi, suv omili bilan bog'liq ichak infeksiyalarining potensial epidemik xavfi darajasi belgilanadi. Olingan ko'rsatkichlar kasallanish dinamikasi bilan korrelyatsion tahlil orqali taqqoslanadi [1]."]},
+  {"heading": "Markazlashtirilgan suv ta'minotini baholash ko'rsatkichlari", "content": [
+   "Markazlashtirilgan suv ta'minoti taqsimlash tarmog'iga kirishdan oldin va tarmoqda koli-indeksi 3 dan yuqori bo'lgan namunalar foizi bilan baholanadi. Ikkala foizni taqqoslash suv sifati yomonlashuvining sababini, ya'ni tozalash inshootlari samarasizligini yoki tarmoq ekspluatatsiyasidagi buzilishni aniqlashga imkon beradi [1].",
+   "Koli-indeksi 20 dan yuqori namunalar foizi iste'molchiga epidemik jihatdan xavfli suv berilishi mumkinligini bildiradi. Tarmoqdagi saprofitlarning o'rtacha soni ikkilamchi bakterial ifloslanishni, aholining suv bilan qamrab olinishi, bir kishiga to'g'ri keladigan sutkalik suv sarfi esa ta'minot darajasini ko'rsatadi [1]."]},
+  {"heading": "Suv manbalari va markazlashmagan ta'minotni baholash", "content": [
+   "Yer usti manbalari bo'yicha koli-indeksi me'yordan oshgan namunalar foizi, o'rtacha koli-indeks va sanitariya muhofazasi zonasining birinchi hamda ikkinchi mintaqalarida ichak infeksiyalari qo'zg'atuvchilari topilgan namunalar foizi aniqlanadi. Yer osti manbalarida faqat ichak tayoqchalari guruhi bakteriyalari aniqlanadi [1].",
+   "Markazlashmagan ta'minotda quduq, buloq, alohida skvajina, ochiq havza va keltirilgan suv koli-indeksi 10 dan yuqori namunalar foizi va o'rtacha koli-indeks bilan baholanadi. Quduq va buloqlar ifloslanish manbalaridan 50 m gacha masofada joylashtirilishi, tashqi ifloslanishdan himoyalanishi shart [1]."]},
+  {"heading": "Ichimlik suvining mikrobiologik va parazitologik me'yorlari", "content": [
+   "Ichimlik suvi epidemik jihatdan xavfsiz bo'lishi kerak: 1 cm3 suvda umumiy mikroblar soni ko'pi bilan 100, 1 dm3 da BGKP bo'yicha koli-indeks ko'pi bilan 3 bo'ladi. 300 cm3 suvda eshirixiyalar va 200 cm3 suvda kolifaglar mavjud bo'lmasligi shart [2].",
+   "Parazitologik ko'rsatkichlar bo'yicha 25 dm3 suvda lyamblia kistalari, dizenteriya amyobalari, balantidiy kistalari hamda gelmint tuxumlari va lichinkalari mavjud emas. Bu talablar suvning axlat bilan ifloslanmaganligini va epidemik xavfsizligini tasdiqlaydi [2]."]},
+  {"heading": "Suvni zararsizlantirish orqali xavfni kamaytirish", "content": [
+   "Suv ta'minoti manbasidan qat'i nazar, xlor yoki ozon bilan zararsizlantirishni nazorat qilishda qoldiq xlor va qoldiq ozon konsentratsiyasi soatiga kamida bir marta aniqlanadi. Erkin qoldiq xlor 0,2-0,5 mg/dm3, bog'langan xlor 0,8-1,2 mg/dm3, qoldiq ozon 0,1-0,3 mg/dm3 bo'lishi kerak [2].",
+   "Zararsizlantirishda suv bilan aloqa vaqti erkin xlor uchun kamida 30 daqiqa, bog'langan xlor uchun kamida 60 daqiqa, ozon uchun 12 daqiqa bo'ladi. Zararsizlantirish ishonchliligi taqsimlash nuqtalarida nazorat qilinadi va qishloq joylarda xlorli reagentlar qo'llash mumkin [1, 2]."]},
+  {"heading": "Taqsimlash tarmog'ida laboratoriya nazorati", "content": [
+   "Ichimlik suvi sifati suv olish joylarida, manbalarda, taqsimlash tarmog'iga kirishdan oldin va tarmoqda nazorat qilinadi; qisqartirilgan nazorat umumiy mikroblar soni, koli-indeks va organoleptik ko'rsatkichlarni qamrab oladi. Maxsus parazitologik va virusologik nazorat patogen protozoa, gelmint tuxumlari, enterovirus hamda gepatit A ni aniqlashni o'z ichiga oladi [2].",
+   "Tarmoqdan oyiga olinadigan namunalarning minimal soni xizmat ko'rsatiladigan aholiga bog'liq: 10 mingdan kam aholida 2 ta, 10-20 mingda 10 ta, 20-50 mingda 30 ta, 50-100 mingda 100 ta, 100 mingdan ortiqda 200 ta namuna olinadi [2]."]},
+  {"heading": "Me'yordan chetlashganda epidemiologik chora", "content": [
+   "Tarqatish tarmog'ida mikrob ifloslanishi aniqlansa, shu ko'rsatkichlar bo'yicha namunalar qayta olinadi. Ketma-ket ikkita namunada koli-indeks 20 dan oshsa, patogen enterobakteriyalar mavjudligiga, ikkita ketma-ket namunada kolifaglar topilsa, enteroviruslarga tekshiriladi [2].",
+   "Epidemiologik ma'lumotlarni hisobga olib, suvni gepatit A virusi antigeniga, shuningdek azot saqlovchi mineral moddalar va xloridlarga tekshirish tavsiya etilishi mumkin. Bu tadbirlar suv omili bilan bog'liq avj olishni erta aniqlash va bartaraf etishga qaratilgan [2]."]},
+  {"heading": "Profilaktika", "content": [
+   "Suv omilini zararsizlantirish tadbirlari yer osti suvlarining ifloslanishiga qarshi kurashni, suv olish inshootlarining ekspluatatsiyasini nazorat qilishni, yer osti manbalarining 1 va 2 mintaqa sanitariya muhofazasini tashkil etishni, chuqur joylashgan himoyalangan suv qatlamlaridan foydalanishni o'z ichiga oladi [1].",
+   "Maktabgacha muassasalar, maktablar, davolash-profilaktika muassasalari va umumiy ovqatlanish korxonalariga suv quvurlarini birinchi navbatda yotqizish, tozalash va zararsizlantirish inshootlarining to'liq majmuasini ta'minlash va ichimlik suvini boshqa maqsadlarda ishlatmaslik ham ichak infeksiyalari kasallanishini kamaytiradi [1]."]},
+  {"heading": "Markazlashmagan ta'minotda sog'lomlashtirish", "content": [
+   "Markazlashmagan ta'minotda suv olish inshootlari tarkibida muallaq moddalar va mikrob ifloslanishi minimal bo'lgan suv kelishini ta'minlashi kerak. Qishloq sharoitida yer usti havzalari suvini tozalash uchun yuzuvchi yuklamali filtrlar bilan sekin filtrlash eng maqbul usul hisoblanadi [1].",
+   "Yuqori suvli qatlam yetarlicha himoyalanmagan bo'lsa, quduq va buloq suvi xlorli reagentlar bilan doimiy zararsizlantiriladi. Zavod ishlab chiqargan qurilmalar yoki yakka tartibdagi filtrlardan ham foydalanish mumkin, skvajinalarda esa texnik holat va suv sifati doimiy nazorat qilinadi [1]."]},
+  {"heading": "Xulosa", "content": [
+   "Suv ichak infeksiyalari va parazitar kasalliklar qo'zg'atuvchilarini tarqatuvchi yetakchi omillardan biri bo'lib, uning roli suv manbasi, tozalash, zararsizlantirish va tarmoq holati bilan belgilanadi. Mikrobiologik va parazitologik me'yorlarga rioya qilish, doimiy laboratoriya nazorati va sanitariya muhofazasi suv omili bilan bog'liq kasallanishning oldini oladi [1, 2, 3]."]}
+ ],
+ "references": [
+  "SanPiN № 0217-06. Ichak infeksiyalari va ayrim o'ziga xos yuqumli bo'lmagan kasalliklar (o't-tosh va siydik-tosh kasalliklari, fluoroz va kariyes) bilan kasallanish darajasini kamaytirishga qaratilgan sanitariya-profilaktika tadbirlari. O'zbekiston Respublikasi Bosh davlat sanitariya shifokori, 2006-yil 26-oktabr. xayrullokomilov.uz/kutubxona, material ID 803, 2006.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigienik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti, 2024-yil 9-apreldagi 9/MSt-son buyrug'i bilan tasdiqlangan. xayrullokomilov.uz/kutubxona, material ID 1035, 2024.",
+  "Jahon sog'liqni saqlash tashkiloti. Drinking-water (Ichimlik suvi). Axborot varaqasi. who.int/news-room/fact-sheets/detail/drinking-water, 2026.",
+  "Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi. Umumiy gigiyena bilan ekologiya bo'yicha amaliy mashg'ulotlarga tayyorlanish uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1325, [yili faylda ko'rsatilmagan]."
+ ]
+}
