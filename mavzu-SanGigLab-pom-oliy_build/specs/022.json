@@ -1,0 +1,61 @@
+{
+  "number": 22,
+  "title": "22. Elektromagnit manbaidagi yuqori chastotali nurlanish bilan ishlash natijasida ko'zda qanday zaharlanish kuzatiladi.",
+  "sections": [
+    {"heading": "Kirish", "content": [
+      "Radiochastotali elektromagnit nurlanish kimyoviy zahar emas, fizik omil bo'lib, mavzu nomidagi «zaharlanish» iborasi uning ko'zga ko'rsatadigan zararli ta'sirini bildiradi. Yuqori chastotali generatorlar bilan ishlaganda ko'z gavhari xiralashib, kasbiy katarakta rivojlanishi mumkin [2].",
+      "Ushbu mavzuda radiochastotalarning ta'sir mexanizmi, ko'z gavharining zararlanishi, umumiy klinik sindromlar va tashxis masalalari ko'rib chiqiladi. Shuningdek, ruxsat etilgan darajalar, o'lchov nazorati hamda ishchilarni himoya qilish va tibbiy ko'rikdan o'tkazish tartibi bayon etiladi [1, 2]."
+    ]},
+    {"heading": "Chastota diapazonlari va me'yorlash", "content": [
+      "Ish joylarida 30 kHz dan 300 GHz gacha chastota oralig'idagi elektromagnit maydon me'yorlanadi. 30 kHz dan 300 MHz gacha maydonning elektr va magnit komponentlari intensivligi, 300 MHz dan 300 GHz gacha esa sirt energiya oqimining zichligi hamda u hosil qiladigan energiya ta'siri baholanadi [1].",
+      "Ruxsat etilgan eng yuqori daraja ta'sir qilish vaqtiga bog'liq holda formulalar bilan hisoblanadi va jadvaldagi chegaraviy qiymatlardan oshmasligi kerak. Bunday tartib ishchining ko'zi va boshqa a'zolariga tushadigan umumiy energiya yukini chegaralaydi [1]."
+    ]},
+    {"heading": "Ta'sir mexanizmi", "content": [
+      "Radio to'lqinlar organizmga issiqlik va o'ziga xos biologik ta'sir ko'rsatadi. Elektromagnit maydon kuchi va ta'sir muddati qancha katta bo'lsa, biologik ta'sir shuncha kuchli bo'ladi, kuchli nurlanish esa avvalo to'qimalarni isitadi [2].",
+      "Maydon ta'sirida asab sinapslarida, parasimpatik asab tizimi va asab hujayralarida o'ziga xos o'zgarishlar yuz beradi. Patogenezning asosini yurak-qon tomir va markaziy asab tizimi funksional holatining o'zgarishi hamda boshqa a'zolar siljishlari tashkil etadi [2]."
+    ]},
+    {"heading": "Ko'zning zararlanishi", "content": [
+      "Ish sharoitlari noqulay bo'lganda mikroto'lqinlar ko'zga shikastlantiruvchi ta'sir ko'rsatadi: ko'z gavhari xiralashadi va katarakta rivojlanadi. Bunday o'zgarish elektromagnit maydon kuchi va ta'sir muddatiga bog'liq holda kuchayadi [2].",
+      "Kasbiy kasalliklar ro'yxatida katarakta alohida ko'rsatilgan bo'lib, uni o'ta yuqori chastotali nurlar, infraqizil va ultrabinafsha nurlar, rentgen, gamma, neytron va proton nurlanishlarining muntazam ta'siri keltirib chiqaradi. Shu sababli ko'z holatini nazorat qilish ishchilar tibbiy ko'rigining zaruriy qismi hisoblanadi [2]."
+    ]},
+    {"heading": "Umumiy klinik belgilar", "content": [
+      "Surunkali ta'sirda ko'z o'zgarishlari bilan birga asab va yurak-qon tomir tizimi buzilishlari kuzatiladi. Bemorlarda bosh og'rig'i, uyquchanlik, tez charchash, bradikardiya, arterial gipotoniya va yurak sohasidagi o'zgarishlar aniqlanadi, elektrokardiogrammada sinusli bradikardiya va aritmiya qayd etiladi [2].",
+      "Qonda leykopeniya, neytropeniya, nisbiy limfotsitoz, gistamin va umumiy oqsil miqdorining oshishi aniqlanishi mumkin. Qalqonsimon bez funksiyasi izdan chiqadi, og'ir holatlarda jinsiy bezlar faoliyati ham buziladi [2]."
+    ]},
+    {"heading": "Sindromlar tasnifi", "content": [
+      "Radio to'lqinlar ta'siridagi kasallikda vegetativ, astenik, astenovegetativ, angiodistonik va diensefal sindromlar farqlanadi. Vegetativ va astenik sindromlar jarayonning boshlang'ich bosqichiga xos bo'lib, bosh og'rig'i, uyquchanlik va tez charchash bilan namoyon bo'ladi [2].",
+      "Kasallik boshlang'ich, o'rtacha ifodalangan va yaqqol ifodalangan bosqichlarga bo'linadi. Yaqqol bosqichda angiodistonik yoki diensefal buzilishlar, tomir labilligi, qon bosimining ko'tarilishi, leykopeniya va trombositopeniya aniqlanadi [2]."
+    ]},
+    {"heading": "Tashxis", "content": [
+      "Elektromagnit to'lqinlarning surunkali ta'siridagi klinik belgilar qat'iy maxsus xususiyatga ega emas va charchash, infeksiya hamda noqulay turmush sharoitlari ta'sirida o'zgarib turadi. Shu sababli tashxis puxta tekshiruvga va kasallik dinamikasini tahlil qilishga asoslanadi [2].",
+      "Tashxis qo'yishda mehnat sharoitlari va dozimetrik ma'lumotlarni chuqur o'rganish talab etiladi. Ko'z tomonidan gavharning xiralashuvi okulist tekshiruvida aniqlanadi, shu sababli oftalmolog yillik ko'rik komissiyasining majburiy a'zosi hisoblanadi [2]."
+    ]},
+    {"heading": "Davolash va mehnatga layoqat", "content": [
+      "Davolash umumiy quvvatlovchi vositalar, tinchlantiruvchi va uxlatuvchi dori-darmonlar, antigistamin preparatlar, vitaminlar va biogen stimulyatorlarni o'z ichiga oladi. Astenik sindrom turg'un bo'lib, qon ko'rsatkichlari o'zgarganda bemor statsionarda davolanadi [2].",
+      "Kasallikning dastlabki belgilarida mehnat qobiliyati saqlanadi, yaqqol hollarda esa bemor vaqtincha elektromagnit to'lqinlar bilan bog'liq bo'lmagan ishga o'tkaziladi. Kataraktasi bo'lgan kishilar radio to'lqinlar ta'sir qiladigan ishga umuman qo'yilmaydi [2]."
+    ]},
+    {"heading": "Ruxsat etilgan darajalar", "content": [
+      "Ish kuni davomida 30 kHz dan 3 MHz gacha chastotalarda elektr maydon kuchlanganligi 50 V/m, 3 dan 30 MHz gacha 30 V/m, 30 dan 300 MHz gacha 10 V/m dan oshmasligi kerak. 30 kHz dan 3 MHz gacha chastotalarda magnit maydon kuchlanganligi 5 A/m dan oshmasligi belgilangan [1].",
+      "300 MHz dan 300 GHz gacha diapazonda jami energiya yuki 200 mkVt/sm2 soat dan oshmasligi kerak, aylanuvchi yoki skanerlovchi antennalarda esa biologik faollikni kamaytirish koeffitsienti hisobga olinadi. Bunday cheklov ishchiga tushadigan umumiy energiya yukini chegaralaydi [1]."
+    ]},
+    {"heading": "O'lchov nazorati", "content": [
+      "Elektromagnit maydon darajalarini o'lchash yiliga kamida bir marta, shuningdek yangi qurilma ishga tushirilganda, ish joylari attestatsiyadan o'tkazilganda va himoya vositalari o'zgartirilganda amalga oshiriladi. O'lchovlar polidan 0,5 m, 1 m va 1,7 m balandliklarda olib boriladi [1].",
+      "Har bir nazorat nuqtasida uchta mustaqil o'lchov bajariladi va ularning eng yuqori qiymati hisobga olinadi. Natijalar asosida elektromagnit maydon kuchlanishini o'lchash bayonnomasi tuziladi. Shu hujjat ish joyini gigienik baholash uchun asos bo'ladi [1]."
+    ]},
+    {"heading": "Himoya choralari", "content": [
+      "Xodimlarni radiochastotalarning salbiy ta'siridan himoya qilish tashkiliy, muhandislik, texnik hamda davolash-profilaktika choralari bilan ta'minlanadi. Nazorat o'rnatish, nurlardan himoya qiluvchi ekranli moslamalar qo'llash asosiy yo'nalishlar hisoblanadi [1, 2].",
+      "Shaxsiy himoya vositalari sifatida mayda latundan ishlangan ko'zoynak va metall panjara ishlatiladi. Ishchilar yilda bir marta terapevt, nevropatolog va okulist ishtirokida tibbiy ko'rikdan o'tadi, gemoglobin, leykotsitlar soni va eritrotsitlar cho'kish tezligi aniqlanadi [2]."
+    ]},
+    {"heading": "Ishga qabul qilish cheklovlari", "content": [
+      "Yuqori va o'ta yuqori chastotali elektromagnit to'lqinlar bilan aloqador ishga qon kasalliklari, ikkilamchi kamqonlik, gipertoniya, yurak ishemik kasalligi va markaziy asab tizimining organik kasalliklari bor kishilar olinmaydi. Katarakta va ruhiy kasalliklar ham to'siq hisoblanadi [2].",
+      "Homilador va emizikli ayollar organizmga noxush ta'sir ko'rsatmaydigan ishga o'tkaziladi. Tashkiliy, texnik, sanitariya-gigiyena va davolash-profilaktika choralari bajarilgandagina bu kasalliklar xavfini keskin kamaytirishga erishiladi [2]."
+    ]},
+    {"heading": "Xulosa", "content": [
+      "Yuqori chastotali elektromagnit nurlanish bilan ishlaganda ko'zda asosan ko'z gavharining xiralashishi va kasbiy katarakta kuzatiladi, bunga asab, yurak-qon tomir va qon tizimi o'zgarishlari qo'shiladi. Oldini olish uchun ruxsat etilgan darajalarga rioya qilish, yillik o'lchov nazorati, ko'zoynak kabi himoya vositalari va okulist ishtirokidagi ko'rik zarur [1, 2]."
+    ]}
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. SanQvaN 0060-23. Radiochastotalarning elektromagnit maydonlari manbalari bilan ishlashning sanitariya qoidalari va normalari. 2023. xayrullokomilov.uz/kutubxona, material ID 637.",
+    "Mahmudova Sh. Kasb kasalliklari. Darslik. [yili faylda ko'rsatilmagan]. xayrullokomilov.uz/kutubxona, material ID 2777."
+  ]
+}

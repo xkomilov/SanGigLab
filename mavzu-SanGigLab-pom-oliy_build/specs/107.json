@@ -1,0 +1,111 @@
+{
+ "number": 107,
+ "title": "107. Ishlab chiqarish korxonalarida shovqin darajasini o'lchash va natijalarni baholash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ishlab chiqarish shovqini eshitish a'zosiga, asab va yurak-qon tomir tizimiga ta'sir qiluvchi keng tarqalgan kasbiy omil hisoblanadi. Uni o'lchash va baholash ish joyidagi tovush bosimi darajasini, vaqt bo'yicha o'zgarishini va spektrini aniqlab, ularni sanitariya me'yorlari bilan solishtirishni nazarda tutadi. Baholash natijasi texnik va tibbiy profilaktika choralarini belgilaydi [1, 2].",
+    "Ushbu mavzuda shovqinning me'yoriy chegaralari, o'lchash vositalari, tayyorgarlik, nuqtalarni tanlash, ekvivalent darajani hisoblash, natijalarni baholash va bayonnomani rasmiylashtirish tartibi ketma-ket ko'rib chiqiladi. Har bir bosqich ish joyining vazifasi va ishlash rejimiga bog'lanadi. Hujjatlashtirish tekshiruvning huquqiy kuchini ta'minlaydi, shu sababli bayonnomani to'ldirish ham alohida bosqich sifatida qaraladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Shovqinning gigiyenik ahamiyati",
+   "content": [
+    "Shovqin eshitish sezgirligining pasayishiga, charchoqqa, diqqatning susayishiga va qon bosimining o'zgarishiga sabab bo'lishi mumkin. Uning ta'siri tovush bosimi darajasi, spektr tarkibi va ta'sir davomiyligiga bog'liq bo'lib, ishlab chiqarishda keng tarqalgan zararli omillar qatoriga kiradi, shu sababli doimiy baholashni talab qiladi. Shovqinning xarakteri me'yorni tanlash uchun dastlabki shart sanaladi [2, 4].",
+    "Shovqin doimiy yoki doimiy bo'lmagan, keng polosali yoki tonal, impulsli bo'lishi mumkin. Har bir turi uchun alohida baholash mezoni qo'llanadi, shu sababli o'lchashdan oldin shovqinning xarakteri aniqlanadi. Xarakterni noto'g'ri belgilash me'yor bilan solishtirishda xatoga olib keladi. Bu holat korxonaning har bir sexida alohida baholash zarurligini bildiradi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ruxsat etilgan darajalar",
+   "content": [
+    "Ishlab chiqarish binolari va korxona hududidagi doimiy ish joylari uchun, maxsus toifalarga kirmaydigan ishlarda, tovush yoki ekvivalent tovush darajasi 80 dB(A) bilan chegaralanadi. Qisqa muddatli maksimal daraja sekin rejimda 110 dB(A), impuls rejimida 125 dB(A) dan oshmasligi kerak. Qiymatlar sakkiz soatlik ish kuniga o'tkazilgan yuklamaga tegishli [1].",
+    "C bo'yicha vaznlangan cho'qqi tovush bosimi darajasi 137 dB(C) dan oshmasligi talab qilinadi. Har qanday oktava tasmasida tovush bosimi darajasi 135 dB yoki undan yuqori bo'lgan ish joyida ishlashga ham, qisqa muddat bo'lishga ham yo'l qo'yilmaydi. Bunday joylarga kirish cheklanadi. Shu bois xavfli zonalarda masofadan boshqarish va manbani xavfsiz to'xtatish imkoniyati ham ko'rib chiqiladi [1]."
+   ]
+  },
+  {
+   "heading": "Faoliyat turiga qarab chegaralar",
+   "content": [
+    "Ish joyi bajariladigan faoliyatga qarab toifalanadi va chegara aynan shu toifaga mos tanlanadi. Ilmiy, o'qituvchilik, shifokorlik va dasturchilik ishlari hamda ma'lumotlarni qayta ishlash laboratoriyalari uchun 50 dB(A), yuqori diqqat talab qiladigan laboratoriya o'lchovlari va tahlil ishlari uchun 60 dB(A) belgilangan. Faoliyat tavsifi va o'lchov joyi yozuvda birgalikda ko'rsatiladi [1].",
+    "Akustik signalga tayanuvchi operator yoki dispetcher ishi uchun 65 dB(A), diqqatni jamlab ishlab chiqarish jarayonini kuzatish va masofadan boshqarish uchun 75 dB(A) olinadi. Sexda joylashgan tahlil xonasiga faqat joylashuvi sababli 80 dB(A) chegarasini qo'llash noto'g'ri bo'ladi. Ish tavsifi bilan o'lchov nuqtasi mos kelishi tekshiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Oktava tasmalari bo'yicha me'yor",
+   "content": [
+    "Doimiy shovqinning spektral baholashi oktava tasmalarida o'tkaziladi. Oddiy ishlab chiqarish ish joyi uchun 31,5, 63 va 125 Hz markaziy chastotalarda yuqori chegaralar mos ravishda 107, 95 va 87 dB, 250, 500 va 1000 Hz tasmalarida esa 82, 78 va 75 dB bo'ladi. Chegaralar ishlab chiqarish uchun asosiy ko'rsatkich hisoblanadi [1].",
+    "Yuqori chastotali 2000, 4000 va 8000 Hz tasmalarida chegara 73, 71 va 69 dB ga teng. Har bir tasmaning natijasi faqat shu tasma uchun belgilangan qiymat bilan solishtiriladi, oktavadagi bosimni umumiy A bo'yicha vaznlangan daraja bilan bevosita taqqoslab bo'lmaydi. Shu tartibda spektr bo'yicha oshgan tasma aniqlanib, kamaytirish chorasi aynan shu chastotaga yo'naltiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Tonal va impulsli shovqin",
+   "content": [
+    "Spektrda alohida tonning yaqqol ajralishi yoki qisqa zarbalarning takrorlanishi baholash mezoniga ta'sir qiladi. Tonal va impulsli shovqin uchun jadvaldagi tovush bosimi, tovush va ekvivalent tovush darajalaridan 5 dB past qiymat olinadi. Bu tuzatma jadval izohiga tegishli bo'lib, maksimal ko'rsatkichlarga qo'llanilmaydi. Tuzatma faqat jadvalda ko'rsatilgan darajalarga tegishli [1].",
+    "Shuning uchun tonal xususiyat tasdiqlangan joyda 80 dB(A) o'rniga 75 dB(A) qabul qilinadi. Tonallik oktava va uchdan bir oktava spektri bo'yicha aniqlanadi, shu sababli o'lchashda oktava filtrlari bo'lishi muhim hisoblanadi. Impuls hodisalari tegishli vaqt rejimida alohida tekshiriladi. Shu sababli tonallik tasdiqlanmasa, 80 dB(A) chegarasi saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash vositalari",
+   "content": [
+    "Ish joylarida birinchi yoki ikkinchi aniqlik sinfidagi integrallovchi yoxud integrallovchi-o'rtachalovchi shovqin o'lchagich qo'llanadi. Asbob oktava va uchdan bir oktava filtrlari bilan jihozlanadi, chunki me'yor spektr bo'yicha ham beriladi. Ko'chib ishlaydigan xodim uchun shaxsiy shovqin dozimetri qo'shimcha ma'lumot beradi. Integrallovchi asbob smena davomida o'zgaruvchan tovush energiyasini yig'ib, bir son bilan ifodalaydi [1, 3, 4].",
+    "Shovqin o'lchagichning asosiy qismi mikrofon bo'lib, u havo bosimining kichik o'zgarishlarini elektr signaliga aylantiradi. Mikrofonning sezgirligi va yo'nalishga bog'liqligi natijaga ta'sir qiladi. Mikrofon boshqasi bilan almashtirilsa, yangi to'plamning o'lchash sharoitiga mosligi qayta tekshiriladi. Mikrofon identifikatsiya raqami bilan asosiy blok raqami ish yozuvida ko'rsatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Chastotaviy va vaqt tavsiflari",
+   "content": [
+    "A tavsif inson eshitishining chastotaga bog'liq sezgirligini hisobga oladi, shu sababli ekvivalent daraja dB(A) da beriladi. C tavsif past chastotalarni kamroq susaytiradi va cho'qqi bosimni baholashda ishlatiladi. O'lchov yozuvida faqat detsibel sonini keltirish yetarli emas, tavsif harfi ham ko'rsatiladi. Shu bois yozuvda tavsif harfi ham ko'rsatiladi [1, 3].",
+    "Sekin vaqt tavsifi tez tebranadigan ko'rsatkichni tekislaydi, impuls tavsifi esa qisqa hodisaga boshqacha javob beradi. Maksimal qiymat yozilganda chastotaviy vaznlash bilan birga sekin yoki impuls tavsifi ham aniq ko'rsatiladi, aks holda ikkita natijani solishtirib bo'lmaydi va hisobiy xato yuzaga keladi. Yozuvda tanlangan rejim aniq belgilanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tayyorgarlik va akustik tekshiruv",
+   "content": [
+    "O'lchash boshlanishidan oldin mikrofonga mos akustik kalibrator yordamida ma'lum tovush signali beriladi va asbob javobi yoziladi. Ish tugagach tekshiruv takrorlanadi, shu orqali kuzatuv davomida tizim sezgirligi sezilarli o'zgarmaganligi tasdiqlanadi. Tafovut usul talabidan oshsa, natijalar qayta ko'rib chiqiladi va o'lchash takrorlanadi. Bunday tekshiruv natijaning ishonchliligini oshiradi [3].",
+    "Dala sharoitidagi akustik tekshiruv bilan davriy metrologik qiyoslash alohida vazifaga ega. O'zbekistonda shovqin va tebranishni o'lchash vositalari uchun 12 oylik qiyoslashlararo muddat belgilangan. Asbobning qiyoslash hujjati o'lchash sanasida amal qilishi shart, aks holda natija rasmiy xulosaga asos bo'la olmaydi. Tekshiruv natijalari jurnalga sana va vaqt bilan kiritiladi [5]."
+   ]
+  },
+  {
+   "heading": "Nuqtalarni tanlash va fon",
+   "content": [
+    "Mikrofon xodim qulog'iga keladigan tovushni imkon qadar to'g'ri aks ettiradigan joyga o'rnatiladi, tekshiruvchining tanasi manba bilan mikrofon orasida to'siq hosil qilmasligi kerak. Ochiq joyda yoki ventilyator oqimida shamol himoyasi qo'llanadi, chunki oqim membranada qo'shimcha signal hosil qiladi. Mikrofon kiyimga ishqalanmasligi ham nazorat qilinadi [3, 4].",
+    "Asosiy uskuna to'xtaganda ham qo'shni liniya, shamollatish yoki transport tovushi saqlanishi mumkin, shu sababli fon darajasi alohida o'lchanadi. Ish joyidagi tovush fondan kamida 10 dB(A) yuqori bo'lgandagina vaqt tuzatmasini qo'llash sharti ko'riladi. Har bir ish joyi uchun vaqt va daraja alohida yoziladi. Smena davomiyligi bilan barcha davrlar yig'indisi solishtiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Ekvivalent darajani hisoblash",
+   "content": [
+    "Shovqin darajasi detsibelda logarifmik kattalik bo'lgani uchun turli davrlardagi ko'rsatkichlarning oddiy arifmetik o'rtachasi haqiqiy yuklamani bermaydi. Ekvivalent daraja har bir davrning energiyasini va vaqt ulushini hisobga olib topiladi: davr darajalari o'nga bo'linib o'nning darajasiga ko'tariladi, o'rtacha energiyaning o'nli logarifmi o'nga ko'paytiriladi. Shu sababli natijani butun sexga umumlashtirishdan oldin boshqa nuqtalar ham tekshiriladi [1, 3].",
+    "Teng vaqt davomida 70 va 80 dB(A) qayd etilgan ikki davr butun smenani egallasa, energiya bo'yicha o'rtacha daraja taxminan 77,4 dB(A) chiqadi, arifmetik o'rtacha esa 75 dB(A) bo'lar edi. Qisqa muddatli eng shovqinli operatsiya ham hisobdan tushib qolmasligi kerak. Hisobda boshlang'ich qiymatlar saqlansa, natijani mustaqil tekshirish mumkin bo'ladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash va bayonnoma",
+   "content": [
+    "Hisoblangan ekvivalent daraja, maksimum va cho'qqi qiymatlari har biri o'zining chegarasi bilan solishtiriladi, spektr bo'yicha oshish bo'lsa, aynan qaysi tasmada qancha farq borligi ko'rsatiladi. Ish joyidagi tovush darajalari 0111-26-son SanQvaN ikkinchi ilovasining to'rtinchi jadvaliga, smena yuklamasining oshishi esa uchinchi jadvalga kiritiladi. Mutaxassislar ishtiroki nazoratdan o'tadi [1].",
+    "Bayonnomada laboratoriya nomi, sana, korxona, sex, kasb, ish operatsiyasi, ta'sir vaqti, asbob, mikrofon va kalibrator tavsifi hamda o'lchash noaniqligi ko'rsatiladi. Shovqin va tebranishni o'lchash bayonnomasi sog'liqni saqlash vazirligi buyrug'iga muvofiq 341-shaklda yuritiladi va bir yil saqlanadi. Natijaning qaysi sharoitga tegishli ekanligi bayonnomada aniq belgilanadi [1, 3, 6]."
+   ]
+  },
+  {
+   "heading": "Profilaktik choralar",
+   "content": [
+    "Me'yordan oshish aniqlansa, kam shovqinli uskunani tanlash, manbani ajratish, akustik ekran va tovush yutuvchi qoplamalar o'rnatish, ishlash rejimini o'zgartirish kabi texnik choralar ko'riladi. Shaxsiy eshitish himoya vositalari bilan ta'minlash va tibbiy kuzatuv ham muntazam tashkil etiladi. Texnik va tibbiy choralar birgalikda qo'llanilganda eng yaxshi samara beradi [1, 2].",
+    "Texnologik o'zgarishdan so'ng avvalgi ish rejimida yangi o'lchash o'tkaziladi va natija bilan oldingi qiymat solishtiriladi. Himoya vositasi mavjudligi o'lchangan shovqin qiymatini kamaytirib yozishga asos bo'lmaydi. Chora samaradorligi takroriy o'lchash bilan tasdiqlanadi va hisobotda ko'rsatiladi. Chora ko'rilgach, ishchi o'rinlarida shovqin darajasi qayta nazorat qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ishlab chiqarishdagi shovqinni to'g'ri baholash faoliyat turiga mos chegarani, mos aniqlik sinfidagi asbobni, akustik tekshiruvni, nuqtalarni to'g'ri tanlashni va energiya bo'yicha ekvivalent darajani hisoblashni talab qiladi. Natija bayonnomada o'lchash sharoiti bilan birga rasmiylashtirilib, maksimum, cho'qqi va spektr ko'rsatkichlari bilan to'ldiriladi. Ish joyi nomi, nuqtasi va rejimi ham ko'rsatiladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. 0111-26-son SanQvaN. Ish joylaridagi shovqin, tebranish, infratovush va ultratovush darajalariga doir sanitariya qoidalari, normalari va gigiyena normativlari. 24-mart, 5-son qaror. https://lex.uz/docs/-8163034. xayrullokomilov.uz/kutubxona, material ID 683 (2026).",
+  "GOST 12.1.003-2014. Mehnat xavfsizligi standartlari tizimi. Shovqin. Umumiy xavfsizlik talablari. Davlatlararo standart (2014).",
+  "GOST ISO 9612-2016. Akustika. Ish joyida shovqin ta'sirini aniqlash. Muhandislik usuli. Davlatlararo standart (2016).",
+  "CDC, NIOSH. Understand Noise Exposure. https://www.cdc.gov/niosh/noise/prevent/understand.html (2024).",
+  "O'zbekiston Respublikasi. Qiyoslashdan o'tkazilishi lozim bo'lgan o'lchash vositalari turkumlarining ro'yxati. 10-fevralda 3606-son bilan ro'yxatga olingan. https://lex.uz/docs/-7373784 (2025).",
+  "O'zbekiston Respublikasi sog'liqni saqlash vazirining 2025-yil 26-dekabrdagi 399-son buyrug'i. Elektron shaklda yuritiladigan birlamchi tibbiy hisob hujjatlari. xayrullokomilov.uz/kutubxona, material ID 388 va 389 (2025)."
+ ]
+}

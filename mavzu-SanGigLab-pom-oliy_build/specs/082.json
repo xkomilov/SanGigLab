@@ -1,0 +1,108 @@
+{
+  "number": 82,
+  "title": "82. Epidemiologik nuqtai nazardan qaysi mikroorganizm suvning xavfsizligini ta'minlovchi ko'rsatkichi hisoblanadi.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Ichimlik suvining epidemik xavfsizligi suv orqali tarqaladigan ichak infeksiyalari qo'zg'atuvchilarining yo'qligi bilan belgilanadi. Qo'zg'atuvchilarni bevosita aniqlash murakkab va ko'p vaqt talab qilgani uchun xavfsizlik sanitariya-ko'rsatkich mikroorganizmlar yordamida baholanadi, ularning topilishi esa suvning najas bilan ifloslanganini bildiradi. Shu sababli bunday ko'rsatkichlar suv sifatining nazoratida birinchi o'rinda turadi [1].",
+        "Ushbu mavzuda epidemiologik nuqtai nazardan suv xavfsizligini ta'minlovchi asosiy mikroorganizm, uning ichak tayoqchalari guruhi bilan aloqasi, qo'shimcha mikrobiologik ko'rsatkichlar va ularning chegaraviy qiymatlari, namuna olish shartlari hamda zararsizlantirish bilan bog'liqligi ketma-ket ko'rib chiqiladi, shu tariqa mavzu to'liq va izchil yoritiladi, har bir ko'rsatkichning o'rni aniqlanadi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Sanitariya-ko'rsatkich mikroorganizm tushunchasi",
+      "content": [
+        "Sanitariya-ko'rsatkich mikroorganizm deb odam va hayvon ichagida doimiy yashaydigan hamda najas bilan suvga tushganda uni belgilab beradigan bakteriyaga aytiladi. Bunday mikroorganizmning suvda bo'lishi patogen bakteriyalar va viruslar ham tushganligi ehtimolini bildiradi va suvni ichish xavfli ekanini ko'rsatadi, shuning uchun tekshiruv ular bo'yicha olib boriladi [1].",
+        "Ko'rsatkich sifatida tanlangan bakteriya suvda oson aniqlanishi, patogenlar bilan birga tushishi va ular kabi tashqi muhitda yashashi kerak. Shu talablarga ichak tayoqchalari guruhi, ayniqsa esherixiyalar mos keladi, shu sababli ichimlik suvining mikrobiologik nazorati aynan ular bo'yicha tashkil etiladi va natijalar suvning epidemik xavfsizligini aniq ifodalaydi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Esherixiyalar yangi najasli ifloslanish ko'rsatkichi sifatida",
+      "content": [
+        "Epidemiologik nuqtai nazardan suvning xavfsizligini ta'minlovchi asosiy mikroorganizm esherixiyalar, ya'ni Escherichia coli hisoblanadi. Ichimlik suvining 300 cm3 hajmida esherixiyalar bo'lmasligi kerak, ularning topilishi yangi najasli (fekal) ifloslanishni va suv orqali infeksiya tarqalish xavfining yuqoriligini bildiradi, shu sababli bunday suv iste'molga yaroqsiz hisoblanadi va uni ichish taqiqlanadi [1].",
+        "Esherixiyalar odam ichagida doimiy yashaydi va najas bilan suvga tushadi, tashqi muhitda esa uzoq saqlanmaydi. Shuning uchun ularning topilishi ifloslanish yaqinda bo'lganini ko'rsatadi va suvni zudlik bilan zararsizlantirish hamda ifloslanish manbasini aniqlash va bartaraf etishni taqozo etadi, aks holda ichak infeksiyalari avj olishi mumkin [1, 2]."
+      ]
+    },
+    {
+      "heading": "Ichak tayoqchalari guruhi bakteriyalari va koli-indeks",
+      "content": [
+        "Ichak tayoqchalari guruhi bakteriyalari (BGKP) miqdori koli-indeks bilan, ya'ni 1 dm3 suvdagi bakteriyalar soni bilan ifodalanadi. Ichimlik suvida koli-indeks ko'pi bilan 3 bo'lishi kerak, bu miqdordan oshish suvning umumiy mikrobiologik ifloslanishini va ichak infeksiyalari xavfi ortganini bildiradi hamda qayta tekshiruv va sababni aniqlashni talab qiladi [1].",
+        "Guruhga gramm-manfiy, spora hosil qilmaydigan, laktozani 37 ± 0,5 °C haroratda 24–48 soat ichida kislota va gaz hosil qilib bijg'itadigan tayoqchalar kiradi. Guruh esherixiyalardan tashqari boshqa ichak bakteriyalarini ham o'z ichiga oladi, shu sababli u umumiy ifloslanishning, esherixiyalar esa yangi najasli ifloslanishning ko'rsatkichi hisoblanadi [2]."
+      ]
+    },
+    {
+      "heading": "Esherixiyalarni aniqlash sharti",
+      "content": [
+        "Esherixiyalarni aniqlash koli-indeks bilan bog'langan: koli-indeks 3 dan oshganda o'sgan koloniyalar identifikatsiya bosqichida esherixiyalarga ham tekshiriladi. Yangi najasli ifloslanishni aniqlash uchun laktozani 43 ± 0,5 °C haroratda kislota va gazgacha bijg'itish qobiliyati ishlatiladi, chunki bu haroratda begona mikroflora rivojlanishi to'xtatiladi va aniqlash ishonchli bo'ladi [1, 2].",
+        "Bunday tekshiruv ifloslanishning yangi yoki eskiligini farqlashga imkon beradi: esherixiyalar topilsa, ifloslanish yaqinda sodir bo'lgan va epidemik xavf yuqori deb baholanadi. Esherixiyalar topilmasa-yu, koli-indeks oshgan bo'lsa, suv qayta tekshiriladi va ifloslanish sababi aniqlanadi, chunki umumiy ifloslanish ham xavfli hisoblanadi va suvni ichishga yaroqsiz qiladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Umumiy mikroblar soni",
+      "content": [
+        "Umumiy mikroblar soni 1 cm3 suvda ko'pi bilan 100 bo'lishi kerak. Bu ko'rsatkich suvdagi mikroorganizmlarning umumiy miqdorini ifodalaydi va suvni tozalash hamda zararsizlantirish samaradorligini, shuningdek tarqatish tarmog'ining holatini baholashga imkon beradi, shu sababli u muntazam kuzatiladigan asosiy bakteriologik ko'rsatkichlardan biridir va suv sifati yomonlashganini birinchi bo'lib ko'rsatadi [1].",
+        "Umumiy mikroblar soni va koli-indeks qisqartirilgan nazoratning asosiy bakteriologik ko'rsatkichlari hisoblanadi. Toshqin va noxush tabiiy hodisalarda ushbu ko'rsatkichlar bo'yicha yiliga ko'pi bilan 5 foiz namunada belgilangan qiymatdan og'ishga yo'l qo'yiladi, ammo esherixiyalar bo'yicha bunday istisno nazarda tutilmagan, ya'ni ular suvda hech qachon bo'lmasligi shart va bu talab doimiy kuchda qoladi [1]."
+      ]
+    },
+    {
+      "heading": "Kolifaglar va virusli xavfsizlik",
+      "content": [
+        "Kolifaglar 200 cm3 ichimlik suvida bo'lmasligi kerak. Kolifaglar ichak tayoqchalarida ko'payadigan viruslar bo'lib, ularning topilishi virusli ifloslanishdan darak beradi, chunki ular zararsizlantirishga bakteriyalarga nisbatan chidamliroq bo'lishi mumkin va shu sababli suvdagi virusli xavfni bilvosita ko'rsatadi, ayniqsa tarqatish tarmog'ida va suv quvurlari shikastlangan yoki avariya bo'lgan joylarda [1].",
+        "Ikkita ketma-ket olingan namunada kolifaglar topilsa, suv enteroviruslar mavjudligiga tekshiriladi va natija alohida baholanadi. Epidemiologik ma'lumotlar bo'lsa, ichimlik suvi gepatit A virusi antigeniga ham tekshirilishi mumkin, shuningdek tarqatish tarmog'idagi suvda mineral azotli moddalar va xloridlarni aniqlash tavsiya etiladi, bu ifloslanish manbasini aniqlashga va epidemik xavfni to'liqroq baholashga yordam beradi [1]."
+      ]
+    },
+    {
+      "heading": "Parazitologik ko'rsatkichlar",
+      "content": [
+        "Ichimlik suvining parazitologik xavfsizligi 25 dm3 suvda ichak patogen protozoalarining (lyambliya sistalari, dizenteriya amyobalari, balantidiylar) hamda gelmint tuxumlari va lichinkalarining bo'lmasligi bilan belgilanadi. Bu ko'rsatkich bakteriologik tekshirish bilan aniqlanmaydigan, ammo suv orqali yuqadigan xavfni qamrab oladi va tekshiruvni to'ldiradi, ayniqsa ochiq suv manbalaridan foydalanilganda va ifloslanish ehtimoli yuqori bo'lganda muhim [1].",
+        "Parazitologik tekshiruv epidemiologik ko'rsatmalar mavjud bo'lganda, ayniqsa ochiq suv manbalaridan ta'minlanadigan suv quvurlarida o'tkaziladi. Bakteriologik ko'rsatkichlar normada bo'lsa ham sistalar saqlanishi mumkin, chunki ular xlorlashga chidamli, shu sababli bu tekshiruv suv xavfsizligini to'ldiruvchi alohida va muhim yo'nalish hisoblanadi, chunki bakteriologik nazorat faqat bakteriyalarni ko'rsatadi [1]."
+      ]
+    },
+    {
+      "heading": "Takroriy namuna olish va keyingi tekshiruvlar",
+      "content": [
+        "Tarqatish tarmog'ida koli-indeks 20 dan yuqori bo'lsa, esherixiyalar aniqlanishidan qat'i nazar, takroriy suv namunalari olinadi. Yangi najasli ifloslanish aniqlanganda ham BGKP va esherixiyalar bo'yicha takroriy namuna olinadi, bu tasodifiy yoki noto'g'ri natijani istisno qiladi va ifloslanishning davomiyligini hamda tarqalish ko'lamini aniqlashga imkon beradi, shuningdek zararsizlantirish natijasini tekshiradi [1].",
+        "Ikkita ketma-ket olingan namunada koli-indeks 20 dan oshsa, suv belgilangan tartibda patogen enterobakteriyalarga tekshiriladi. Shuning uchun mikrobiologik nazorat bosqichma-bosqich o'tkaziladi: avval ko'rsatkich bakteriyalar, so'ng kerak bo'lsa patogen enterobakteriyalar va viruslar aniqlanadi, shu tariqa ortiqcha tahlilsiz xavfni baholash mumkin bo'ladi, chunki har bir bosqich oldingisini tasdiqlaydi [1]."
+      ]
+    },
+    {
+      "heading": "Namuna olish va tashish talablari",
+      "content": [
+        "Mikrobiologik tahlil uchun suv namunasi namuna olish kranidan, shlanglar va nasadkalarsiz olinadi. Kran kuydirib zararsizlantiriladi va kamida 10 daqiqa oqizib tashlanadi, namuna hajmi kamida 500 cm3 bo'lgan steril idishga solinadi; suv xlor bilan zararsizlantirilgan bo'lsa, idishga natriy tiosulfat solinadi, idishni oldindan chayish mumkin emas va u ochilganda og'zi ifloslanmasligi kerak [3].",
+        "Natriy tiosulfat idishning sterilizatsiyasidan oldin 500 cm3 suvga 10 mg hisobida solinadi va qoldiq dezinfektantni neytrallaydi. Namuna konteyner-muzlatkichda 4–10 °C haroratda tashiladi va olinganidan tahlilgacha 6 soatdan oshmasligi kerak; sovitish imkoni bo'lmasa, tahlil 2 soat ichida o'tkaziladi, shu bilan natija buzilmaydi va mikroorganizmlar soni o'zgarmaydi [3]."
+      ]
+    },
+    {
+      "heading": "Nazorat turi va davriyligi",
+      "content": [
+        "Taqsimlash tarmog'idagi suv sifati qisqartirilgan nazorat ko'rsatkichlari bo'yicha tekshiriladi: umumiy mikroblar soni, koli-indeks, hid, ta'm, loyqalik, pH va boshqalar. Namunalar tarmoqning berk ko'chalaridan va eng baland uchastkalaridan, ya'ni suv sifati yomonlashishi ehtimoli yuqori nuqtalardan olinadi, shu sababli nazorat eng xavfli joylarni qamrab oladi va natijalar tarmoq holatini ishonchli aks ettiradi [1].",
+        "Tarqatish tarmog'idan olinadigan namunalarning soni xizmat ko'rsatiladigan aholi soniga bog'liq: 10 ming kishigacha bo'lgan tarmoqda oyiga kamida 2 ta namuna olinadi. Aholi soni oshgan sari namunalar soni ham ko'payadi, bu mikrobiologik xavfsizlikning doimiy va muntazam nazoratini ta'minlaydi hamda ifloslanishni o'z vaqtida aniqlashga imkon beradi [1]."
+      ]
+    },
+    {
+      "heading": "Zararsizlantirish bilan bog'liqligi",
+      "content": [
+        "Mikrobiologik xavfsizlik suvni zararsizlantirishning ishonchliligiga bog'liq. Erkin qoldiq xlor toza suv rezervuaridan keyin 0,2–0,5 mg/dm3 bo'lishi va suv bilan kamida 30 daqiqa aloqada bo'lishi kerak; bog'langan qoldiq xlor 0,8–1,2 mg/dm3 bo'lib, aloqa vaqti kamida 60 daqiqa bo'ladi, shunda ichak bakteriyalari va esherixiyalar nobud bo'ladi, suv esa xavfsiz holatga keladi [1].",
+        "Ozon bilan zararsizlantirishda qoldiq ozon aralashtirish kamerasidan keyin 0,1–0,3 mg/dm3 bo'lishi va aloqa vaqti kamida 12 daqiqa bo'lishi talab etiladi. Qoldiq reagent konsentratsiyasi har soatda kamida bir marta aniqlanadi, shu bilan esherixiyalarning nobud bo'lishi va suvning bakteriologik xavfsizligi ishonchli kafolatlanadi, shuning uchun reagent miqdori doimiy nazorat qilinadi [1]."
+      ]
+    },
+    {
+      "heading": "Amaliy ahamiyati",
+      "content": [
+        "Esherixiyalar va koli-indeks bo'yicha nazorat suv orqali tarqaladigan ichak infeksiyalari epidemiyasining oldini olishning asosiy usuli hisoblanadi. Natija suv ta'minoti tashkilotiga ifloslanishni tezda aniqlash va zararsizlantirishni kuchaytirish imkonini beradi, bu bilan epidemiya xavfi kamayadi, shuningdek aholini xavfdan o'z vaqtida ogohlantirishga asos bo'ladi va kasallanish ehtimolini kamaytiradi, ayniqsa bolalar orasida [1].",
+        "Ko'rsatkichlar belgilangan qiymatdan oshganda takroriy namuna olinadi, ifloslanish manbasi aniqlanadi, tarmoq tekshiriladi va zararsizlantirish kuchaytiriladi. Shu sababli mikrobiologik nazorat suv sifati nazoratining bosh yo'nalishi bo'lib, aholining epidemik xavfsizligini ta'minlashda hal qiluvchi rol o'ynaydi va ichak infeksiyalari kasallanishini kamaytiradi, shu tariqa jamoat salomatligi muhofaza qilinadi [1, 3]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Epidemiologik nuqtai nazardan suv xavfsizligini ta'minlovchi asosiy mikroorganizm esherixiyalar (Escherichia coli) hisoblanadi: 300 cm3 ichimlik suvida ular bo'lmasligi kerak. Ichak tayoqchalari guruhi (koli-indeks ko'pi bilan 3), umumiy mikroblar soni (ko'pi bilan 100) va kolifaglar bilan birga ular suvning mikrobiologik xavfsizligini to'liq baholaydi [1, 2, 3]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti (2024-yil 9-apreldagi 9/MSt-sonli buyruq bilan tasdiqlangan; O'zDSt 950:2011 o'rniga ishlab chiqilgan). Toshkent, 2024. xayrullokomilov.uz/kutubxona, material ID 1035.",
+    "GOST 18963-73. Ichimlik suvi. Sanitariya-bakteriologik tahlil usullari. Davlatlararo standart, nashri 2008. Moskva: Standartinform, 2008. xayrullokomilov.uz/kutubxona, material ID 991.",
+    "GOST 31862-2012. Ichimlik suvi. Namuna olish. Davlatlararo standart. xayrullokomilov.uz/kutubxona, material ID 1013, 2012."
+  ]
+}

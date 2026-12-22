@@ -1,0 +1,101 @@
+{
+ "number": 96,
+ "title": "96. Havo harorati, namligi, harakat tezligi, atmosfera bosimini aniqlash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havoning harorati, namligi, harakat tezligi va atmosfera bosimi muhitning asosiy fizik ko'rsatkichlari bo'lib, ular organizmning issiqlik almashinuvi va ish qobiliyatiga bevosita ta'sir qiladi. Bu ko'rsatkichlarni to'g'ri o'lchash xona sharoitini gigiyenik baholashning boshlang'ich bosqichi hisoblanadi va keyingi sanitariya tadbirlari uchun asos yaratadi, shuning uchun usullarni bilish laboratoriya uchun zarur [1, 3].",
+    "Ushbu mavzuda har bir ko'rsatkichni o'lchash uchun ishlatiladigan asboblar, o'lchash balandligi va nuqtalari, hisoblash formulalari hamda olingan natijalarni ruxsat etilgan chegaralar bilan solishtirish tartibi ko'rib chiqiladi. Ishlab chiqarish xonalari va turar joylar uchun talablar alohida bayon etiladi, shuningdek asboblarning o'lchash xatoligi va ularni tekshiruvdan o'tkazish masalalari ham yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim tushunchasi",
+   "content": [
+    "Yopiq xonalarda havoning harorati, nisbiy namligi, harakat tezligi va issiqlik nurlanishi mikroiqlimni tavsiflaydi. Mikroiqlim ichki muhitning meteorologik sharoiti bo'lib, tashqi atrof konstruksiyalar va jihozlar harorati bilan birga inson organizmiga ta'sir qiladigan omillar majmuasi sifatida qaraladi, shu sababli ularni birgalikda va bir vaqtning o'zida o'lchash zarur [1].",
+    "Havo harorati, namligi va harakati yopiq xonalarda boshqarish mumkin bo'lgan omillar sanaladi. Ularning noto'g'ri majmuasi yurak-qon tomir, markaziy asab, ovqat hazm qilish va endokrin tizimlar faoliyatini o'zgartiradi. Kasal organizm esa bu ta'sirlarga ayniqsa sezgir bo'ladi, shuning uchun ko'rsatkichlar muntazam nazoratda bo'lishi shart va natijalar yoziladi [3]."
+   ]
+  },
+  {
+   "heading": "Havo haroratini o'lchash",
+   "content": [
+    "Havo harorati simobli va spirtli termometrlar bilan o'lchanadi, vaqt davomidagi o'zgarishni aniqlash uchun esa yozib boruvchi asbob termograf qo'llanadi. O'tirib ishlanadigan joyda o'lchash poldan 1,0 m, tik turib ishlanadigan joyda 1,5 m balandlikda bajariladi, asboblar sertifikatlangan va kalibrlangan bo'lishi kerak, o'lchash nuqtasi doimiy yoki doimiy bo'lmagan ish joyiga mos tanlanadi [1, 3].",
+    "Vertikal bo'yicha harorat farqini aniqlash uchun o'lchash poldan 0,1, 1,0 va 1,7 m balandliklarda o'tkaziladi. Vertikal gradient 2,5 °C dan, gorizontal gradient 1,5 °C dan oshmasligi kerak, aks holda oyoqlarning sovishi va shamollash xavfi ortadi. Quruq termometrning o'lchash xatoligi ±0,2 °C dan oshmaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Havo namligini aniqlash",
+   "content": [
+    "Nisbiy namlik psixrometr yoki gigrometr bilan aniqlanadi, sanitariya amaliyotida esa Assman aspiratsion psixrometri asosiy asbob hisoblanadi. Uning ishlash printsipi quruq va ho'llangan termometr ko'rsatishlari farqiga asoslangan bo'lib, o'lchash diapazoni 10-90 foiz va xatolik ±5 foizdan oshmaydi, bunda asbob nurlanish manbalaridan himoyalangan holda o'rnatiladi [1, 3].",
+    "Ho'l termometr sharchasiga o'ralgan doka distillangan suv bilan ho'llanadi, asbob ventilyatori buralib, xona o'rtasida shtativga osiladi. 7-8 daqiqadan keyin ko'rsatishlar yoziladi. Nurli issiqlik manbalari bo'lmaganda ham, solishtirish uchun sutkalik va haftalik termograf hamda gigrograflardan foydalanish mumkin, ko'rsatishlar barqarorlashgach yozib olinadi va jadval yoki formula bilan qayta hisoblanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Namlikni hisoblash",
+   "content": [
+    "Mutlaq namlik A = M(ho'l) - 0,5 (t(quruq) - t(ho'l)) · (B/755) formulasi bilan hisoblanadi. Bunda M(ho'l) jadvaldan ho'l termometr harorati bo'yicha olinadigan suv bug'ining maksimal tarangligi, 0,5 psixrometrik koeffitsiyent, B esa o'lchash paytidagi barometrik bosim hisoblanadi, shuning uchun hisoblashdan oldin barometr ko'rsatishi ham yoziladi [3].",
+    "Nisbiy namlik R = (A : M(quruq)) · 100 foiz formulasi bilan topiladi, bu yerda M(quruq) quruq termometr harorati bo'yicha jadvaldan olinadigan maksimal tarangligi. Ikkala qiymat psixrometrik jadval yordamida ham topiladi, psixrometr esa havo haroratini o'lchash uchun ham ishlatiladi, hisoblash natijasi foizlarda yoziladi va ruxsat etilgan oraliq bilan solishtiriladi [3]."
+   ]
+  },
+  {
+   "heading": "Havo harakati tezligini o'lchash",
+   "content": [
+    "Havo harakati tezligi kosachali va parrakli anemometrlar bilan o'lchanadi, bu asboblar 1 m/s dan yuqori tezliklar va ventilyatsiya kanallari uchun qulay. Anemometr ko'rsatkichi yozib olinadi, asbob o'lchash joyiga o'rnatiladi, parrak to'liq aylana boshlagach sanagich va sekundomer birga ishga tushiriladi, shuning uchun asbob tanlashda kutilayotgan tezlik oldindan baholanadi [1, 3].",
+    "3-5 daqiqadan keyin sanagich o'chiriladi, ikki ko'rsatkich farqi o'lchash vaqtiga (soniya) bo'linadi va soniyadagi aylanish soni topiladi. Tezlik grafik bo'yicha aniqlanadi. 0,5 m/s gacha o'lchash xatoligi ±0,05 m/s, undan yuqorida ±0,1 m/s dan oshmasligi kerak, o'lchash xonaning bir necha nuqtasida takrorlanib, o'rtacha qiymat olinadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Past tezlikni katatermometr bilan o'lchash",
+   "content": [
+    "Havoning juda kichik tezligi (0,3 m/s dan kam), ayniqsa turli yo'nalishdagi oqimlar mavjud bo'lsa, elektr anemometrlar yoki sharsimon va silindrsimon katatermometrlar bilan o'lchanadi. Katatermometr sharchasi qaynoq suvda isitiladi, spirt yuqori idishning yarmigacha ko'tarilgach, asbob quruq artilib shtativga osiladi, bunday o'lchash faqat shamolsiz va barqaror sharoitda bajariladi [1, 3].",
+    "Spirtning shkaladagi 38 dan 35 gacha belgidan tushishiga ketgan vaqt a soniya bilan o'lchanadi, so'ng havoning sovitish qobiliyati H = F : a formulasi bilan topiladi. Tezlik V = ((H : Q - 0,2) : 0,4)² m/s ga teng bo'lib, bunda Q katatermometr o'rtacha harorati (36,5 °C) bilan xona havosi harorati farqidir [3]."
+   ]
+  },
+  {
+   "heading": "Atmosfera bosimini aniqlash",
+   "content": [
+    "Atmosfera bosimi barometr yordamida o'lchanadi, o'lchash natijasi psixrometrik hisobda hisobga olinadi. Germetik yopilmaydigan xonalarda bosim tashqaridagi bosim bilan bir xil bo'ladi va uni boshqarib bo'lmaydi, shuning uchun u mikroiqlimning boshqariladigan omillari qatoriga kirmaydi, shu sababli barometr ko'rsatishi o'lchash jurnaliga yoziladi va namlik hisobida ishlatiladi [3].",
+    "Bosim qiymatini aniqlash ikki maqsadda zarur: mutlaq namlikni hisoblashda ishlatiladigan barometrik bosim 755 qiymatidan farq qilsa tuzatma kiritiladi, shuningdek ob-havoga sezgir shaxslar organizmiga ta'sirni baholashda ham hisobga olinadi. Bosim o'lchash vaqti va joyi yozib qo'yiladi, shu sababli bosim ham namlik bilan birga o'lchash jurnaliga kiritiladi [3]."
+   ]
+  },
+  {
+   "heading": "O'lchash nuqtalari va vaqti",
+   "content": [
+    "Ishlab chiqarish xonalarida o'lchash yilning issiq va sovuq fasllarida bir kun davomida smena boshida va o'rtasida o'tkaziladi. Doimiy va doimiy bo'lmagan ish joylarida o'lchash issiqlik, sovuqlik yoki namlik manbalaridan eng yaqin va eng uzoq masofada bir marta bajariladi, o'lchash balandligi esa ish holatiga qarab tanlanadi [1].",
+    "Maydoni 100 m² gacha bo'lgan xonada kamida 4 ta, 101-400 m² da kamida 8 ta o'lchash maydonchasi tanlanadi, 400 m² dan katta xonada maydonchalar orasidagi masofa 10 m dan oshmaydi. Barcha parametrlar normadagi chegarada bo'lsa, gigiyenik talab bajarilgan hisoblanadi, shuningdek o'lchash nuqtalari xona sxemasida belgilanadi [1]."
+   ]
+  },
+  {
+   "heading": "Ishlab chiqarish xonalari uchun chegaralar",
+   "content": [
+    "Ishlab chiqarish xonalarida mikroiqlimning maqbul harorati ishning og'irligi va yil fasliga bog'liq. Sovuq davrda yengil Ia toifada 22-24 °C, Ib toifada 21-23 °C, IIa toifada 18-20 °C, IIb toifada 17-19 °C, og'ir III toifada 16-18 °C bo'lib, nisbiy namlik 40-60 foiz oralig'ida saqlanadi, yoz va qish uchun ko'rsatkichlar alohida beriladi [1].",
+    "Iliq davrda maqbul harorat Ia toifada 25-27 °C, Ib da 24-26 °C, IIa da 23-25 °C, IIb da 22-24 °C, III da 21-23 °C. Sovuq davrda Ia toifada havo harakati 0,1 m/s dan, IIa toifada 0,2 m/s dan oshmasligi lozim. Atrof sirtlar harorati 45 °C dan oshmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Turar joy xonalari uchun chegaralar",
+   "content": [
+    "Turar joy xonalarida yashash xonasining havo harorati sovuq davrda 20-23 °C, iliq davrda 26-28 °C bo'lishi kerak. Oshxona va alohida hojatxonada sovuq davrda 18 °C, vannada va aralash sanitariya uzelida 25 °C, zinapoya maydonchasida 12 °C. Bu qiymatlar xonaning vazifasiga bog'liq, shuning uchun o'lchash xona turini inobatga olgan holda amalga oshiriladi [2].",
+    "Nisbiy namlik iliq davrda 30-65 foiz, sovuq davrda 30-45 foiz, havo harakati tezligi iliq davrda 0,2-0,25 m/s, sovuq davrda 0,1-0,15 m/s bo'lishi lozim. Isitiladigan xonalarda sutka davomida harorat o'zgarishi ±3 °C dan oshmaydi. O'lchash natijalari shu chegaralar bilan solishtiriladi, shuningdek burchak xonalarda sovuq davrda qo'shimcha isitish talab qilinadi [2]."
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "O'lchangan harorat, namlik va havo harakati qiymatlari xonaning vazifasiga mos chegara bilan solishtiriladi va ularning barchasi ruxsat etilgan oraliqda bo'lsa, sharoit qoniqarli deb baholanadi. Biror ko'rsatkich chetga chiqsa, sababi aniqlanadi, masalan isitishning noto'g'ri ishlashi yoki ventilyatsiyaning yetishmasligi, bu holda tuzatish choralari va takroriy o'lchash muddati belgilanadi [1, 2].",
+    "Natija o'lchash sanasi, joyi, balandligi, asbob turi va sharoit bilan birga yoziladi. Nurli issiqlik manbalari yaqinida namlik va harorat faqat o'lchash vositasining himoyalanganligi tekshirilgandan keyin baholanadi, shuningdek asbobning ruxsat etilgan xatoligi hisobga olinadi va xulosa shunga qarab chiqariladi, shuningdek bosim va tashqi harorat ham yozib qo'yiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Havo harorati, namligi, harakat tezligi va atmosfera bosimini aniqlash tegishli asboblar, to'g'ri o'lchash balandligi, yetarli nuqtalar soni va hisoblash formulalariga asoslanadi. Olingan qiymatlar ishlab chiqarish xonalari va turar joylar uchun ruxsat etilgan chegaralar bilan solishtirilganda xonaning gigiyenik holati ishonchli baholanadi, shunda keyingi nazorat uchun taqqoslash imkoniyati ham saqlanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Bosh davlat sanitariya shifokori tomonidan 2016-yil 1-fevralda tasdiqlangan SanQvaN № 0324-16. Ishlab chiqarish xonalari mikroiqlimini sanitar-gigiyenik normativlari. Toshkent, 2016. xayrullokomilov.uz/kutubxona, material ID 648.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 4-avgustdagi 22-son qarori bilan tasdiqlangan 0102-25-son SanQvaN. Turar joy obyektlarini loyihalashtirish va qurishga doir sanitariya qoidalari, normalari va gigiyena normativlari (kuchga kirish sanasi 16.12.2025). 2025. xayrullokomilov.uz/kutubxona, material ID 674.",
+  "Ponomareva L.A., Kazakov E.K., Abdukodirova L.K. va boshq. Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. Toshkent tibbiyot akademiyasi, Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325."
+ ]
+}

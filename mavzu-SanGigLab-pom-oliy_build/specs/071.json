@@ -1,0 +1,94 @@
+{
+ "number": 71,
+ "title": "71. Ish joylarida tovush bosimi oktava yo'llarida va dBA larda me'yorlash qaysi shovqinga mansub.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Shovqin darajasini me'yorlash ish joyida eshitish a'zosi va butun organizmni zararli akustik ta'sirdan himoya qilishning asosiy gigiyenik vositasidir. Me'yorlash tovush bosimining oktava polosalaridagi darajasi hamda A bo'yicha vaznlangan tovush darajasi, ya'ni dBA ko'rsatkichlari orqali amalga oshiriladi, shu sababli me'yorlash gigiyenik nazoratning asosiy tamoyili hisoblanadi [1, 2].",
+    "Ushbu mavzuda oktava polosalaridagi tovush bosimi va dBA da me'yorlash qaysi shovqin turiga tegishli ekani, bunday me'yorlashga kirmaydigan shovqin turi, jadvaldagi me'yoriy qiymatlar va ularning tonal xususiyat bo'yicha tuzatilishi hamda o'lchash talablari ketma-ket ko'rib chiqiladi, shu tariqa shovqinning vaqt va chastota bo'yicha tavsifi to'liq ko'rsatiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Me'yorlanadigan ko'rsatkichlar",
+   "content": [
+    "Ish joylaridagi shovqin darajasini o'rganishda ekvivalent tovush darajasi, A bo'yicha vaznlangan tovushning «S» va «I» rejimlaridagi maksimal darajalari, vaznlangan tovush bosimining eng yuqori darajasi hamda oktava polosalaridagi tovush bosimi darajalari inobatga olinadi. Har bir ko'rsatkich o'z chegarasi bilan solishtiriladi, bu ko'rsatkichlarning barchasi birgalikda qo'llanadi [1].",
+    "Ekvivalent daraja ish kuni davomida xodimga ta'sir etuvchi shovqinni sakkiz soatlik ish kuniga keltirib ifodalaydi. Oktava polosalaridagi daraja esa shovqin spektrini tavsiflab, qaysi chastota sohasida ruxsat etilgan chegara oshganini ko'rsatadi va himoya choralarini tanlashga yordam beradi, shu tariqa har bir qiymat ish turiga mos jadval ustuni bilan alohida solishtiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Oktava polosalari bo'yicha me'yorlash",
+   "content": [
+    "Doimiy shovqin darajasi o'rtacha geometrik chastotalari 31,5; 63; 125; 250; 500; 1000; 2000; 4000 va 8000 Hz bo'lgan oktava polosalaridagi tovush bosimi darajasidan oshmasligi kerak. Bunday bo'linish tovush energiyasining chastotalar bo'yicha taqsimlanishini baholash imkonini beradi, shu sababli har bir chastota sohasidagi natija alohida tekshirilib, jadval bilan taqqoslanadi [1].",
+    "Tovush bosimi darajalari desibellarda ifodalanadi va ish turiga mos jadval qiymatlari bilan taqqoslanadi. Past chastotali sohada ruxsat etilgan daraja yuqori, yuqori chastotali sohada esa past belgilanadi, chunki eshitish a'zosi yuqori chastotalarga sezgirroqdir, shu sababli har bir oktava chastotasi uchun jadvaldagi mos ustun va ish turining talabchanligi tanlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Doimiy va doimiy bo'lmagan shovqin",
+   "content": [
+    "Ish joylarida impulsli shovqin bundan mustasno, doimiy va doimiy bo'lmagan shovqinning oktava polosalaridagi tovush bosimi, tovush va ekvivalent tovush darajalari bo'yicha me'yorlash shu ikki turga mansub. Shu sababli oktava polosalari va dBA dagi me'yor aynan shu ikki turga tegishli bo'ladi, bu ikki tur uchun umumiy jadval qo'llanadi [1].",
+    "Doimiy shovqin sakkiz soatlik ish kunida 5 dBA dan ortiq o'zgarmaydigan shovqindir. Doimiy bo'lmagan shovqin esa vaqt davomida uzluksiz o'zgarib turadi. Ikkala turga ham oktava polosalari va dBA dagi bir xil jadval qiymatlari qo'llanadi, shu bois baholash natijasi har ikki holatda bir xil jadval qiymatlari bilan solishtiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Impulsli shovqinning istisno qilinishi",
+   "content": [
+    "Impulsli shovqin oktava polosalari va dBA dagi umumiy jadvaldan tashqarida qoladi va alohida ko'rsatkichlar bilan chegaralanadi. A bo'yicha vaznlangan tovushning maksimal darajasi «S» rejimida 110 dBA dan, «I» rejimida 125 dBA dan oshmasligi lozim, bu ko'rsatkichlar impulsli shovqinning qisqa muddatli, ammo kuchli ta'sirini cheklash uchun kiritilgan [1].",
+    "Vaznlangan tovush bosimining eng yuqori darajasi esa 137 dBC dan oshmasligi zarur. Bundan tashqari, har qanday oktava diapazonida tovush bosimi darajasi 135 dB va undan yuqori bo'lgan ish o'rinlarida ishlash yoki qisqa vaqt bo'lish ham mumkin emas, bu chegaralar eshitish a'zosini keskin shikastlanishdan saqlaydi [1]."
+   ]
+  },
+  {
+   "heading": "A vaznlangan tovush darajasi",
+   "content": [
+    "dBA da me'yorlash eshitish a'zosining chastotaga sezgirligini hisobga oladigan A vaznlangan umumiy daraja bilan olib boriladi. U butun spektrni bitta son bilan ifodalab, shovqinni tezkor baholashga va ish joylarini o'zaro solishtirishga qulaylik yaratadi, shu sababli dBA qiymati ish joylarini taqqoslash uchun qulay, ammo yagona ko'rsatkich hisoblanmaydi [1, 2].",
+    "Biroq bitta dBA qiymati spektrning shaklini ko'rsatmaydi. Shu sababli ish joyida dBA bilan birga oktava polosalaridagi bosim darajalari ham tekshiriladi va ikkala ko'rsatkich bir vaqtda ruxsat etilgan chegaradan oshmasligi kerak, chunki bir xil dBA qiymatli shovqinlarning chastota tarkibi turlicha bo'lishi va ta'siri farq qilishi mumkin [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yuqori talabli ish o'rinlari uchun qiymatlar",
+   "content": [
+    "Ijodiy, ilmiy, konstruktorlik-loyihalash, o'qituvchilik, shifokorlik va rahbarlik faoliyatiga oid ish joylari va dasturchilar ish o'rinlari uchun oktava polosalaridagi bosim 86, 71, 61, 54, 49, 45, 42, 40 va 38 dB, ekvivalent daraja esa 50 dBA qilib belgilangan, bu daraja ish turining talabchanligiga to'liq mos belgilangan [1].",
+    "Diqqatni jamlashni talab qiluvchi yuqori malakali ishlar, laboratoriya tahlillari va o'lchash ishlari uchun daraja 93, 79, 70, 63, 58, 55, 52, 50 va 49 dB, ekvivalent daraja 60 dBA. Akustik signallar asosida bajariladigan operatorlik ishlarida ekvivalent daraja 65 dBA hisoblanadi, bu daraja ham umumiy jadvalga kiradi [1]."
+   ]
+  },
+  {
+   "heading": "Ishlab chiqarish ish o'rinlari uchun qiymatlar",
+   "content": [
+    "Diqqatni jamlash talab qilinadigan va ishlab chiqarish jarayonlarini kuzatish hamda masofadan boshqarishga oid ishlar uchun oktava polosalaridagi bosim 103, 91, 83, 77, 73, 70, 68, 66 va 64 dB, ekvivalent daraja esa 75 dBA ga teng, bu qiymatlar ishlab chiqarish sharoitida eng yuqori ruxsat etilgan chegarani belgilaydi [1].",
+    "Korxonalarning ishlab chiqarish binolari va hududidagi doimiy ish o'rinlarida bosim darajalari 107, 95, 87, 82, 78, 75, 73, 71 va 69 dB, ekvivalent tovush darajasi 80 dBA qilib belgilangan. Bu eng yuqori ruxsat etilgan qiymatlar ishlab chiqarish sharoitiga tegishli, bu chegaradan oshish nazorat talab qiladi [1]."
+   ]
+  },
+  {
+   "heading": "Tonal shovqin uchun tuzatma",
+   "content": [
+    "Tonal shovqinda oktava polosalaridagi tovush bosimi, tovush darajalari va ekvivalent tovush darajalari jadvaldagi qiymatlardan 5 dB past bo'lishi lozim. Tonal shovqin keng spektr orasida aniq bir chastotada ajralib turadigan tovush bilan tavsiflanadi, shuning uchun spektrda ajralib turuvchi chastota aniqlanib, jadval qiymatlariga tuzatma kiritilishi lozim bo'ladi [1].",
+    "Bu tuzatma me'yorlash qiymatini qat'iylashtiradi. Shuning uchun ish joyida shovqin baholanganda oldin uning tonal xususiyati aniqlanadi, so'ng mos qiymat tanlanadi va o'lchash natijasi shu qiymat bilan solishtiriladi, chunki tonal shovqin spektr bo'yicha tekis taqsimlanmagan bo'lib, bitta chastotada kuchli ajralib chiqishi bilan farqlanadi va baholash qat'iyroq bo'ladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Mehnat og'irligiga qarab me'yorlash",
+   "content": [
+    "Mehnat jarayonining og'irligi va zo'riqish toifasiga qarab ish joylarida shovqinning ruxsat etilgan darajalari alohida jadvalda ham berilgan. Shu tariqa me'yorlash faqat ish turi bilan emas, ish og'irligi bilan ham bog'lanadi, bu jadval tegishli zo'riqish toifalari uchun ruxsat etilgan dBA qiymatlarini alohida tartibda ko'rsatadi va shu asosda ish joyi baholanadi [1].",
+    "Ish kuni davomida shovqin ta'sir vaqti va ish joyi o'zgarsa, haqiqiy ekvivalent ruxsat etilgan daraja shu vaqtlarni hisobga olgan holda aniqlanadi. Fon shovqinidan 10 dBA yoki undan ortiq yuqori darajalarda umumiy ta'sir vaqtiga qarab tuzatma kiritiladi, bu hisob ishchining haqiqiy ish sharoitiga yaqinroq baho beradi [1]."
+   ]
+  },
+  {
+   "heading": "O'lchash va nazorat",
+   "content": [
+    "Shovqin darajasi 1 yoki 2-sinf aniqlikdagi integrallovchi yoki integrallovchi-o'rtalashtiruvchi shovqin o'lchagichlar bilan o'lchanadi. Asboblar oktava va uchdan bir oktava filtrlari bilan jihozlangan bo'lishi kerak, shu orqali oktava polosalaridagi bosim darajasi aniqlanadi, ya'ni o'lchash vositasi spektrni oktava polosalari bo'yicha ajrata olishi shart, aks holda me'yor bilan solishtirib bo'lmaydi [1].",
+    "Doimiy bo'lmagan shovqin darajasi xalqaro akustik usul bilan aniqlanadi, keng polosali shovqin esa mehnat xavfsizligi talablariga muvofiq bo'lishi lozim. O'lchash natijalari ish turiga mos jadval bilan solishtirilib, shovqin yuklamasining oshib ketish ko'rsatkichi hisoblanadi, bunda natijalar tegishli jadvalga kiritilib, muvofiqligi baholanadi va yozma rasmiylashtiriladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ish joylarida tovush bosimini oktava polosalarida va dBA da me'yorlash impulsli shovqin bundan mustasno, doimiy va doimiy bo'lmagan shovqinga mansub. Impulsli shovqin esa maksimal va eng yuqori daraja ko'rsatkichlari bilan alohida chegaralanadi, shuning uchun har bir turning me'yorlash usuli farqlanadi, va alohida tartibda baholanadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. SanQvaN 0111-26-son. Ish joylaridagi shovqin, tebranish, infratovush va ultratovush darajalariga doir sanitariya qoidalari, normalari va gigiyena normativlari. 24.03.2026, 5-son qaror. https://lex.uz/docs/-8163034. xayrullokomilov.uz/kutubxona, material ID 683, 2026.",
+  "GOST 12.1.003-2014. Mehnat xavfsizligi standartlari tizimi. Shovqin. Umumiy xavfsizlik talablari. Davlatlararo standart, 2014.",
+  "GOST ISO 9612-2016. Akustika. Ish joyida shovqin ta'sirini aniqlash. Muhandislik usuli. Davlatlararo standart, 2016."
+ ]
+}

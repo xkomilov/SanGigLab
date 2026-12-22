@@ -1,0 +1,115 @@
+{
+ "number": 97,
+ "title": "97. Hisoblash jadvali yordamida havo namligini hisoblab topish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havo namligi ishlab chiqarish xonalari mikroiqlimining asosiy ko'rsatkichlaridan biri bo'lib, odam tanasining issiqlik almashinuviga, terlash jadalligiga va ish qobiliyatiga bevosita ta'sir qiladi. Gigiyena amaliyotida namlik nisbiy ko'rsatkich bilan baholanadi va u quruq hamda nam termometr ko'rsatishlari bo'yicha psixrometrik jadvaldan topiladi, shuning uchun u keng qo'llanadi [1, 2].",
+    "Ushbu mavzuda namlik turlari, psixrometrning tuzilishi va ishlash prinsipi, asbobni o'lchashga tayyorlash, jadvaldan foydalanish tartibi, o'lchash balandligi va nuqtalar soni, me'yoriy qiymatlar hamda natijani rasmiylashtirish ketma-ket ko'rib chiqiladi. Alohida e'tibor o'lchash xatolari va asbobni metrologik tekshirish masalalariga qaratiladi, bu natijaning ishonchliligini belgilaydi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Havo namligining turlari",
+   "content": [
+    "Havo namligi absolyut, maksimal va nisbiy ko'rsatkichlar bilan tavsiflanadi. Absolyut namlik bir kub metr havodagi suv bug'lari miqdorini bildiradi, maksimal namlik esa o'sha sharoitda bir kub metr havoni to'liq to'yintirish uchun zarur bo'lgan bug' miqdoriga teng bo'ladi, bu ko'rsatkichlar o'zaro bog'liq bo'lib, nisbiy qiymatni hisoblash uchun asos bo'ladi [2].",
+    "Nisbiy namlik absolyut namlikning maksimal namlikka nisbati bo'lib, foizda ifodalanadi. Gigiyena amaliyotida havoning namlik darajasi aynan shu ko'rsatkich bo'yicha baholanadi, chunki mikroiqlimning talablari nisbiy namlikka nisbatan belgilanadi, o'lchash natijasi esa bevosita shu qiymat bilan taqqoslanadi, shu sababli o'lchash ishlari shu ko'rsatkichga yo'naltiriladi, bu tavsif natijani talabga solishtirish uchun zarur [1, 2]."
+   ]
+  },
+  {
+   "heading": "Psixrometrik usulning mohiyati",
+   "content": [
+    "Nisbiy namlikni aniqlashning psixrometrik usuli ikkita termometr ko'rsatishlari orasidagi farqqa asoslanadi. Termometrlardan biri quruq holatda havo haroratini o'lchaydi, ikkinchisining rezervuari esa nam mato bilan o'ralgan bo'ladi va suvning bug'lanishi hisobiga quruq termometrga nisbatan pastroq harorat ko'rsatadi, bunda farq qanchalik katta bo'lsa, havo shunchalik quruq hisoblanadi [2].",
+    "Havo qancha quruq bo'lsa, namlangan termometrdan bug'lanish shuncha tez kechadi va ikki termometr orasidagi farq shuncha ortadi. Shu sababli ko'rsatishlar farqi va quruq termometrning harorati nisbiy namlikni bir qiymatli aniqlash imkonini beradi, tayyor natija esa maxsus jadvaldan olinadi, ya'ni hisoblash bevosita o'lchash natijasiga tayanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Psixrometr turlari",
+   "content": [
+    "Ishlab chiqarish amaliyotida ikki xil psixrometr qo'llanadi: Avgust psixrometri va Assman aspiratsion psixrometri. Avgust asbobi ikki yonma-yon joylashgan termometrdan iborat bo'lib, unda havo harakati tabiiy kechadi va ko'rsatishlar barqarorlashishi uchun uzoqroq vaqt talab etiladi, shu sababli bunday asbobda o'qish uchun navbatdagi kutish vaqti ancha uzun bo'ladi [2].",
+    "Assman psixrometrida termometrlar himoya qobig'iga joylashtirilgan va ventilyator yordamida havo majburiy so'riladi. Termometr uchlari maxsus qoplama bilan yopilgani sababli infraqizil nurlanish ta'siri kamayadi, shuning uchun asbob nurlanish manbalari mavjud joylarda ham ishonchliroq natija beradi, ko'rsatishlar esa tezroq barqarorlashadi, shu bois u gigiyenik o'lchashlarda afzal asbob hisoblanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Asbobni o'lchashga tayyorlash",
+   "content": [
+    "Aspiratsion psixrometrni tayyorlashda nam termometrning sharchasi distillangan suv bilan ho'llanadi, so'ngra ventilyator ishga tushiriladi va asbob o'lchanadigan joyga osib qo'yiladi. Distillangan suv ishlatilishi mato yuzasida tuz qatlami hosil bo'lishining oldini oladi va bug'lanish tezligini barqaror saqlaydi, shuning uchun suv tozaligiga alohida e'tibor beriladi va u har o'lchashdan oldin yangilanadi [2].",
+    "Termometrlarning sozligi, mato qatlamining butunligi hamda ventilyator ishlashi o'lchashdan oldin tekshiriladi. Asbob issiq sirtlar, deraza va to'g'ridan-to'g'ri havo oqimidan uzoqda o'rnatiladi, aks holda quruq va nam termometr ko'rsatishlari xonaning haqiqiy sharoitini aks ettirmaydi va hisoblangan namlik noto'g'ri chiqadi, shu sababli asbob joylashuvi o'lchashdan oldin tanlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ko'rsatishlarni olish muddati",
+   "content": [
+    "Ko'rsatishlar asbob turiga qarab turli vaqtdan keyin yoziladi. Avgust psixrometrida o'qish 15–20 daqiqadan so'ng, Assman psixrometrida esa 3–4 daqiqadan so'ng amalga oshiriladi, chunki majburiy ventilyatsiya termometrlarning muvozanat holatiga tezroq erishishini ta'minlaydi, muvozanat holati esa nam termometr ko'rsatishi o'zgarmay qolgan paytda hisoblanadi, shuning uchun vaqt oldindan belgilanadi [2].",
+    "Aspiratsion psixrometrni ishga tayyorlash tartibida ho'llangan asbob ishga tushirilgandan 7–8 daqiqa o'tgach nam va quruq termometr ko'rsatishlari yoziladi. Muddat tugamasdan o'qilgan qiymat namlikni yuqori ko'rsatadi, shu sababli vaqt soat yoki sekundomer bilan nazorat qilinadi va qiymatlar bir vaqtda olinadi, shuningdek ko'rsatishlar yozuvi jurnalda saqlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Psixrometrik jadvaldan foydalanish",
+   "content": [
+    "Quruq va nam termometr ko'rsatishlari yozib olingach, psixrometrik jadvalda quruq termometr harorati bo'yicha qator, ikki termometr orasidagi farq bo'yicha ustun tanlanadi. Ularning kesishgan joyida havoning nisbiy namligi foizda turadi va shu son o'lchash sharoiti bilan birga yoziladi, shundan so'ng qiymat xonaning me'yoriy chegarasi bilan solishtiriladi [2].",
+    "Quruq termometr 24 daraja, nam termometr 18 daraja ko'rsatsa, farq 6 darajani tashkil etadi va qiymat tegishli qator hamda ustun kesishmasidan o'qiladi. Oraliq qiymatlar uchun qo'shni kataklar orasida chiziqli interpolyatsiya qo'llanadi, natija esa butun foizgacha yaxlitlanadi va me'yor bilan solishtiriladi, shu qiymat keyin xulosada ko'rsatiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Jadval bo'lmagan holda hisoblash",
+   "content": [
+    "Psixrometrik jadval mavjud bo'lmaganda nisbiy namlik hisoblash usuli bilan topilishi mumkin. Hisoblashda nam termometr haroratidagi to'yingan suv bug'i bosimi, quruq va nam termometr haroratlari farqi hamda asbobga xos psixrometrik koeffitsient hisobga olinadi, shu sababli hisoblash jadvalga nisbatan murakkabroq va xatolik ehtimoli yuqoriroq hisoblanadi, uni ehtiyotkorlik bilan bajarish kerak [2].",
+    "Hisoblash natijasi jadvaldagi qiymat bilan mos kelishi lozim, shuning uchun jadval asosiy usul bo'lib qoladi, hisoblash esa nazorat uchun yoki jadval bo'lmagan hollarda qo'llanadi. Psixrometrik koeffitsientning aniq qiymati bo'yicha mos me'yoriy hujjat topilmadi, shu sababli u asbob pasportidan olinadi, shuningdek natija jadval bilan tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash balandligi va vaqti",
+   "content": [
+    "Havo harorati va nisbiy namligi o'tirib bajariladigan ishlarda pol yoki ish maydonchasidan 1,0 m, tik turib bajariladigan ishlarda 1,5 m balandlikda o'lchanadi. O'lchash doimiy va doimiy bo'lmagan ish joylarida, issiqlik yoki namlik ajralish manbalaridan eng yaqin hamda eng uzoq masofada bir martadan o'tkaziladi, bu qoida barcha xonalarga tatbiq etiladi [1].",
+    "O'lchovlar yilning sovuq va issiq davrlarida, bir kun ichida smena boshida, o'rtasida va oxirida bajariladi. Texnologik sabablarga ko'ra sharoit o'zgarsa, issiqlik yuklamasi eng katta va eng kichik bo'lgan paytlarda ham qo'shimcha o'lchash o'tkaziladi, shunda namlikning kunlik tebranishi to'liq qamrab olinadi, shuningdek natijalar alohida yoziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "O'lchash nuqtalari soni",
+   "content": [
+    "Ish joylari zich joylashgan va mahalliy issiqlik, sovish yoki namlik manbalari bo'lmagan xonalarda o'lchash nuqtalari xona bo'ylab tekis taqsimlanadi. Maydoni 100 m2 gacha bo'lgan xonada kamida 4 nuqta, 101–400 m2 oraliqda kamida 8 nuqta belgilanadi va har bir nuqtada alohida o'lchov olinadi, natijalar xona sxemasiga tushiriladi [1].",
+    "Maydoni 400 m2 dan katta xonalarda nuqtalar soni ular orasidagi masofaga qarab aniqlanadi va bu masofa 10 m dan oshmasligi kerak. Bunday taqsimot xonaning turli qismlaridagi namlik farqini qamrab oladi hamda o'rtacha qiymatni haqiqiy holatga yaqinlashtiradi, natijada xulosaning ishonchliligi ortadi, shuningdek barcha nuqtalar bo'yicha natija alohida yoziladi [1]."
+   ]
+  },
+  {
+   "heading": "Namlikning ruxsat etilgan qiymatlari",
+   "content": [
+    "Ishlab chiqarish xonalari ish zonasida nisbiy namlikning optimal qiymati 40–60 % oralig'ida bo'ladi, sovuq davrda ruxsat etilgan eng yuqori qiymat 75 % ni tashkil etadi. Issiq davrda ruxsat etilgan namlik harorat oshishi bilan kamayib boradi va ish toifasiga qarab farqlanadi, shuning uchun o'lchash ham shu davrlarda bajariladi [1].",
+    "Havo harorati 32 daraja bo'lganda nisbiy namlik 30 % dan, 31 darajada 35 % dan, 30 darajada 40 % dan oshmasligi kerak. Shu sababli namlik doimo harorat bilan birga baholanadi, ular bir-biriga bog'liq holda me'yor bilan solishtiriladi va faqat bitta ko'rsatkichga asoslangan xulosa chiqarilmaydi [1]."
+   ]
+  },
+  {
+   "heading": "Gigrograf ma'lumotlari bilan taqqoslash",
+   "content": [
+    "Harorat va nisbiy namlikni sutkalik hamda haftalik termograf va gigrograflar bilan baholashga issiqlik nurlanishi manbalari bo'lmaganda yo'l qo'yiladi. Bunda yozuv asboblarining ko'rsatishlari aspiratsion psixrometr natijalari bilan majburiy ravishda solishtiriladi, shuning uchun psixrometrik jadval nazorat vositasi vazifasini ham bajaradi, ushbu tartib o'lchov ishonchliligini oshiradi [1, 2].",
+    "Gigrograf havo harakati va infraqizil nurlanish ta'siriga sezgir bo'lgani uchun uning qiymatlari psixrometrik jadvaldan olingan natija bilan tekshiriladi. Farq katta bo'lsa, asbob sozlanadi, aks holda diagramma lentasidagi qiymatlar me'yor bilan solishtirish uchun yaroqsiz hisoblanadi va o'lchash psixrometr bilan takrorlanadi, shuningdek xato sababi aniqlanadi va yozib qo'yiladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xatolar va asbobni metrologik nazorat qilish",
+   "content": [
+    "Natija xatolari asosan namlangan matoning ifloslanishi, distillanmagan suv ishlatilishi, ventilyator tezligining pasayishi va o'qish muddatiga rioya qilinmasligi sababli yuzaga keladi. Termometrlarga nurlanish ta'siri va o'lchovchining nafasi ham ko'rsatishlarni buzishi mumkin, shu bois asbob ehtiyotkorlik bilan ushlanadi, ularni oldini olish uchun asbob doimiy toza saqlanadi va ko'rsatishlar ikki marta tekshiriladi [2, 3].",
+    "Laboratoriya sinov natijalarining ishonchliligi uchun o'lchash vositalari muntazam tekshirilib, ularning aniqligi hujjatlashtiriladi. Natija me'yorga yaqin bo'lganda o'lchash noaniqligi hisobga olinadi, hisobotda esa asbob turi, tekshiruv sanasi va aniqlik tavsifi ko'rsatiladi, bu natijani qayta tekshirish imkonini beradi, shuningdek aniqlik tavsifi natijalar bilan birga saqlanadi va taqqoslash uchun tayyor bo'ladi [3]."
+   ]
+  },
+  {
+   "heading": "Natijani rasmiylashtirish va baholash",
+   "content": [
+    "O'lchash natijalari bayonnomaga kiritiladi: sana, ish joyi, yil davri, o'lchash balandligi, quruq va nam termometr ko'rsatishlari hamda jadvaldan topilgan nisbiy namlik yoziladi. Barcha nuqtalar bo'yicha o'rtacha, eng katta va eng kichik qiymatlar aniqlanadi va jadval shaklida beriladi, bu natijani hisobot hujjatiga qo'shish imkonini beradi [1, 2].",
+    "Olingan qiymatlar ish toifasi, yil davri va havo haroratiga mos me'yoriy talablar bilan taqqoslanadi va xulosa chiqariladi. Me'yordan chetlanish aniqlansa, namlantirish, quritish yoki shamollatishni sozlash bo'yicha takliflar bayonnomaga qo'shiladi va takroriy o'lchash muddati belgilanadi, shuningdek mas'ul shaxs va muddat ko'rsatilib, bayonnoma imzolanadi va natijalar arxivlanadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Havo namligi psixrometr yordamida quruq va nam termometr ko'rsatishlarini o'lchab, psixrometrik jadvaldan nisbiy namlik sifatida topiladi. Natijaning to'g'riligi asbobni tayyorlash, o'qish muddati, o'lchash balandligi va nuqtalar sonining talablarga muvofiqligiga bog'liq bo'lib, qiymat harorat bilan birga me'yor orqali baholanadi, shu sababli asbob tekshiruvi ham muhim [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanPiN 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitariya-gigiyenik normalari (qabul qilingan sana 01.02.2016). xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [yili faylda ko'rsatilmagan].",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049, 2017."
+ ]
+}

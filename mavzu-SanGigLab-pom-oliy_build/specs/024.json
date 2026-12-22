@@ -1,0 +1,65 @@
+{
+  "number": 24,
+  "title": "24. Pestitsidlar bilan zaharlanganda ko'zga tomiziladi.",
+  "sections": [
+    {"heading": "Kirish", "content": [
+      "Pestitsidlar ko'z shilliq qavati va shox pardasiga tushganda mahalliy kuyish va yallig'lanish yuzaga keladi, shu sababli birinchi yordam ko'zni yuvishdan boshlanadi. Ko'z yuvilgandan keyin tibbiy xodim tomonidan mahalliy eritmalar tomiziladi va ko'z qovoqlariga yallig'lanishga qarshi malham surtiladi [1, 2].",
+      "Ushbu mavzuda pestitsidlarning ko'zga ta'siri, birinchi yordam tartibi, ko'zga tomiziladigan eritmalar, fosfororganik birikmalarda ko'zning umumiy zaharlanish belgilari va himoya vositalari ko'rib chiqiladi. Shuningdek, umumiy davolash tamoyillari bayon etiladi [1, 2]."
+    ]},
+    {"heading": "Ko'zning zararlanish sharoitlari", "content": [
+      "Pestitsidlar ko'zga ishchi eritmalar va konsentrlangan preparatlar bilan ishlash paytida tushadi. Ko'z pestitsid bilan ishlovchi xodimlarda terining boshqa joylari kabi mahalliy zararlanishga uchraydigan a'zodir [1, 2].",
+      "Zararlanish darajasi pestitsidning qo'zg'atuvchi ta'siriga bog'liq: kuchli qo'zg'atuvchi preparatlar ko'z shox pardasi va shilliq qavatining kuyishiga olib keladi. Shu sababli har bir pestitsid uchun toksiklik va xavflilik guruhi oldindan aniqlanadi [1]."
+    ]},
+    {"heading": "Qo'zg'atuvchi ta'sir bo'yicha tasnif", "content": [
+      "Pestitsidlarni zaharliligi va xavfliligiga ko'ra tasniflashda qo'zg'atuvchi ta'sir ham alohida ko'rsatkich sifatida hisobga olinadi. Eng xavfli guruhda o'tkir toksik dermatit hamda ishchi eritmalar va konsentrlangan preparatlardan ko'z shox pardasi va shilliq qavatining kuyishlari kuzatiladi [1].",
+      "Keyingi guruhda qo'zg'atuvchi ta'sir ishchi eritmalarning qayta ta'siridan va konsentrlangan preparatlardan toksik dermatit sifatida namoyon bo'ladi. Eng kam xavfli guruhda ishchi eritmaning qayta ta'siri qo'zg'atuvchi ta'sir keltirib chiqarmaydi [1]."
+    ]},
+    {"heading": "Birinchi yordamning umumiy tartibi", "content": [
+      "Zararli moddaning turidan qat'i nazar zaharlangan kishi avvalo pestitsiddan holi hududga olib chiqiladi. Individual himoya kiyimi va respirator yechiladi, tanani siqib turuvchi kiyimlar bo'shatiladi, toki bemor erkin nafas olib o'zini tiklab olsin [1].",
+      "Bunday tartib pestitsidning teriga yoki nafas organlariga qayta tushishini oldini oladi. Teri orqali ta'sir qilgan joy oqar suvda sovun bilan yuviladi, oshqozon-ichak trakti orqali tushganda esa bir necha stakan iliq suv beriladi [1]."
+    ]},
+    {"heading": "Ko'zni yuvish", "content": [
+      "Pestitsid ko'zga tushsa, ko'z suv bilan yoki 2 foizli ichimlik sodasi eritmasi bilan yuviladi, bor kislotasi eritmasidan ham foydalanish mumkin.",
+      "Toksik modda ko'zga tushganda ko'z suv yoki natriy bikarbonatning 2 foizli eritmasi bilan yuviladi. Shundan keyingina ko'zga mahalliy dori eritmalari tomiziladi, ya'ni tomizish yuvishdan keyingi bosqich hisoblanadi [2]."
+    ]},
+    {"heading": "Ko'zga tomiziladigan eritmalar", "content": [
+      "Ko'z yuvilgandan keyin unga 0,1-0,2 foizli dikain eritmasi va 30 foizli natriy sulfatsil eritmasi tomiziladi. Bu eritmalar zaharli modda ta'siridan zararlangan ko'z shilliq qavatini davolashning navbatdagi bosqichi hisoblanadi [2].",
+      "Eritmalar faqat tibbiy xodim tomonidan, ko'z yuvilib bo'lgach qo'llanadi va ko'z qovoqlariga malham bilan birga ishlatiladi. Tomizish soni va hajmi bemor holatiga qarab shifokor tomonidan belgilanadi [2]."
+    ]},
+    {"heading": "Ko'z qovoqlariga malham", "content": [
+      "Ko'z eritmalari tomizilgandan keyin ko'z qovoqlariga yallig'lanishga qarshi malham qo'yiladi. Buning uchun 0,5 foizli sintomitsin malhami yoki 10 foizli sulfatsil malhami ishlatiladi [2].",
+      "Malham ko'z qovoqlari terisi va shilliq qavatidagi yallig'lanish jarayonini kamaytirishga qaratilgan. Bunday yordam birinchi tibbiy yordam bosqichidan keyin mutaxassis nazoratida davom ettiriladi [2]."
+    ]},
+    {"heading": "Fosfororganik birikmalarda ko'z belgilari", "content": [
+      "Fosfororganik pestitsidlar bilan zaharlanishda ko'z qorachiqlarining torayishi va akkomodatsiyaning buzilishi kuzatiladi. Bu belgilar muskarinsimon ta'sirning bir qismi bo'lib, bronxospazm, ich peristaltikasining kuchayishi va bradikardiya bilan birga uchraydi [2].",
+      "Ko'z belgilari umumiy zaharlanishning dalili sifatida baholanadi va faqat mahalliy muolaja bilan bartaraf etilmaydi. Shuning uchun qorachiq torayishi aniqlanganda bemorning umumiy ahvoli, qondagi xolinesteraza faolligi va nafas holati tekshiriladi [2]."
+    ]},
+    {"heading": "Xolinergik mexanizm", "content": [
+      "Fosfororganik pestitsidlar xolinesteraza fermentini tanlab ingibirlaydi, natijada atsetilxolin organizmda to'planadi. Atsetilxolinning ortiqcha miqdori markaziy asab tizimining qo'zg'alishiga, silliq mushaklar spazmiga va bezlar sekretsiyasining oshishiga olib keladi [2].",
+      "M-xolinoretseptorlarning o'ta qo'zg'alishi qorachiq torayishi, bronxospazm va bradikardiyani keltirib chiqaradi. N-xolinoretseptorlar qo'zg'alganda esa mushaklar fibrillyar tortishishi, titrash va taxikardiya kuzatiladi [2]."
+    ]},
+    {"heading": "Umumiy davolash", "content": [
+      "Fosfororganik birikmalardan zaharlanishda maxsus davo xolinolitiklar va xolinesteraza reaktivatorlarini qo'llashga asoslanadi. Xolinolitik sifatida atropin ishlatiladi, uning miqdori zaharlanish og'irligiga qarab belgilanadi va faqat shifokor tayinlaydi [2].",
+      "Zaharli moddani organizmdan chiqarish uchun oshqozonni yuvish, tuzli surgi vositalari va ishqoriy suv ichirish orqali diurezni oshirish qo'llanadi. Bu choralar zaharli moddaning organizmdagi miqdorini kamaytirishga qaratilgan [2]."
+    ]},
+    {"heading": "Xlororganik birikmalar va ko'rish", "content": [
+      "Xlororganik pestitsidlar yog'larda yaxshi eriydi, organizmda to'planish xususiyatiga ega va og'iz, nafas yo'llari hamda sog'lom teri orqali kirishi mumkin. Og'ir zaharlanishda markaziy asab tizimi zararlanib, ataksiya, talvasa va ko'rishning yomonlashuvi kuzatiladi [2].",
+      "Bunday zaharlanishda birinchi yordam sof havoga olib chiqish, ust-bosh almashtirish va teri tushgan joyni sovunlab yuvishdan iborat. Fosfororganik birikmalardan farqli o'laroq, xlororganik birikmalar ko'z va nafas yo'llari shilliq qavatini qo'zg'atishi bilan bir qatorda umumiy asab belgilarini keltirib chiqaradi [2]."
+    ]},
+    {"heading": "Himoya vositalari", "content": [
+      "Fosforli, xlorli va boshqa organik pestitsidlardan himoya qilish uchun A toifali gazga qarshi germetik ko'zoynakli himoya vositasidan foydalanish kerak. Birinchi va ikkinchi xavf guruhidagi pestitsidlar bilan ishlaganda maxsus matodan kiyim va qo'shimcha himoya vositalari qo'llanadi [1].",
+      "Har bir ish smenasi oxirida shaxsiy himoya vositalari 3-5 foizli sodali suv eritmasida yoki ohak sutida zararsizlantiriladi. Ko'zoynak va respirator yechilgandan keyin qo'lqoplar qayta dezinfeksiya eritmasi va suvda yuviladi [1]."
+    ]},
+    {"heading": "Tibbiy ko'rik va ishga qo'yish", "content": [
+      "Pestitsidlar bilan ishlovchi xodimlar belgilangan tartibda davriy tibbiy ko'rikdan o'tadi. Pestitsid terini jiddiy zararlagan xodimlar o'simliklarni qayta ishlash bilan bog'liq vazifalardan ikki haftagacha chetlashtiriladi [1].",
+      "Himoya vositalari alohida ajratilgan, toza va quruq xonada, alohida shkaflarda saqlanadi, pestitsidlar saqlanadigan xonada saqlash taqiqlanadi. Ishdan keyin maxsus himoya vositalarini kiyib yurish qat'iyan man etiladi [1]."
+    ]},
+    {"heading": "Xulosa", "content": [
+      "Pestitsidlar ko'zga tushganda avvalo ko'z suv yoki 2 foizli natriy bikarbonat eritmasi bilan yuviladi, so'ngra unga 0,1-0,2 foizli dikain va 30 foizli natriy sulfatsil eritmalari tomiziladi, ko'z qovoqlariga esa sintomitsin yoki sulfatsil malhami qo'yiladi. Fosfororganik zaharlanishda qorachiqlar torayishi umumiy davolashni, jumladan atropinni talab qiladi, himoya ko'zoynagi esa zararlanishning oldini oladi [1, 2]."
+    ]}
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. SanQvaN 0067-24. Pestitsidlarni zaharliligi va xavfliligiga ko'ra tasniflarga ajratishga doir gigiyenik talablar. Adliya vazirligida 11.03.2024 yil 239-son bilan ro'yxatdan o'tgan. 2024. xayrullokomilov.uz/kutubxona, material ID 642.",
+    "Mahmudova Sh. Kasb kasalliklari. Darslik. [yili faylda ko'rsatilmagan]. xayrullokomilov.uz/kutubxona, material ID 2777."
+  ]
+}

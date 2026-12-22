@@ -1,0 +1,71 @@
+{
+  "number": 21,
+  "title": "21. Nur kasalligining klinik belgilariga nimalar kiradi.",
+  "sections": [
+    {"heading": "Kirish", "content": [
+      "Nur kasalligi ionlashtiruvchi nurlanishning organizmga yuqori dozada ta'sir etishi natijasida rivojlanadigan, qon yaratish, ovqat hazm qilish va asab tizimlarining zararlanishi bilan kechadigan umumiy kasallikdir. Kasbiy kasalliklar tasnifida u o'tkir yoki surunkali shaklda ionlashgan nurlar ta'siri bilan bog'liq kasalliklar guruhiga kiritilgan [3, 4].",
+      "Ushbu mavzuda nur kasalligining rivojlanish shartlari, hujayra darajasidagi mexanizmi, klinik bosqichlari va asosiy sindromlari ketma-ket ko'rib chiqiladi. Shuningdek, teri va ko'z zararlanishi, tashxis belgilari, surunkali shakl hamda nurlanish dozalarini chegaralash masalalari bayon etiladi [1, 2, 3]."
+    ]},
+    {"heading": "Ta'rif va tasnif", "content": [
+      "Kasbiy kasalliklar ro'yxatida nur kasalligi o'tkir yoki surunkali shaklda alohida band sifatida ko'rsatilgan, nur bilan mahalliy zararlanishlar esa undan ajratib qaraladi. Kasallik tashqi ionlashtiruvchi nurlarning bir martalik umumiy ta'siri yoki radioaktiv moddalarning organizmga tushishi natijasida rivojlanadi [4].",
+      "Surunkali shakl ruxsat etilgan kasbiy nurlanish miqdoridan oshib ketgan nurlarning uzoq muddat muntazam ta'sir etishi bilan bog'lanadi. Ionlashtiruvchi nurlanishning somatik oqibatlari qatoriga o'tkir va surunkali nurlanish kasalligi, kuyish hamda katarakta kiradi [3, 4]."
+    ]},
+    {"heading": "Rivojlanish shartlari", "content": [
+      "O'tkir nurlanish sindromi tananing ko'p qismi yoki hammasiga yutilgan katta dozadan keyin rivojlanadi. Odatda doza taxminan 0,7 Gy dan oshishi, nurlanish asosan tashqi va kirib boruvchi bo'lishi hamda bir necha daqiqa kabi juda qisqa vaqt ichida berilishi talab qilinadi [2].",
+      "Dozaning bo'laklarga bo'linib berilishi kasallik rivojlanish ehtimolini kamaytiradi. Kasallik asosan to'qimalardagi yetilmagan o'zak hujayralarning kamayib ketishi bilan bog'liq, shu sababli hujayralari tez yangilanadigan to'qimalar birinchi navbatda zararlanadi [2]."
+    ]},
+    {"heading": "Hujayra darajasidagi mexanizm", "content": [
+      "Nurlanish energiyasi to'qimada yutilganda suv molekulasi ionlashib, oqsillarni oksidlovchi yuqori faol erkin radikallar hosil bo'ladi. Ionlashtiruvchi nurlarning bevosita ta'siri esa oqsil bog'larini uzadi va denaturatsion o'zgarishlarni keltirib chiqaradi [3].",
+      "Hujayralarda bo'linish mexanizmi va xromosoma apparati shikastlanadi, qayta tiklanish jarayonlari to'silib, to'qimaning fiziologik yangilanishi buziladi. Eng yuqori radiosezgirlik qizil suyak ko'migi, jinsiy a'zolar va taloqqa xos, teri va suyak to'qimasi esa eng kam sezgirdir [3]."
+    ]},
+    {"heading": "Klinik bosqichlar", "content": [
+      "O'tkir nurlanish sindromi to'rt bosqichda kechadi: prodromal davr, yashirin davr, kasallikning yaqqol namoyon bo'lish davri va tuzalish yoki o'lim. Bosqichlarning davomiyligi va ifoda darajasi yutilgan dozaga bog'liq bo'lib, doza ortgani sari boshlanish muddati qisqaradi [2].",
+      "Yaqqol namoyon bo'lish davri soatlardan bir necha oygacha davom etadi va uning manzarasi zararlangan tizimga qarab farqlanadi. Tuzalish bir necha haftadan ikki yilgacha cho'ziladi, tuzalmagan bemorlarning ko'pchiligi bir necha oy ichida vafot etadi [2]."
+    ]},
+    {"heading": "Prodromal davr belgilari", "content": [
+      "Prodromal davrning asosiy belgilari ko'ngil aynishi, qusish, ishtahaning yo'qolishi va dozaga qarab ich ketishidir. Ular nurlanishdan keyin bir necha daqiqadan bir necha kungacha bo'lgan muddatda boshlanadi [2].",
+      "Belgilar bir necha daqiqadan bir necha kungacha vaqti-vaqti bilan takrorlanishi mumkin. Dozaga qarab prodromal davr soatlar yoki kunlar o'tgach namoyon bo'lishi mumkin, shu sababli davolash boshlangan paytda bemor allaqachon yashirin davrda bo'lishi ehtimoli bor [2]."
+    ]},
+    {"heading": "Yashirin davr", "content": [
+      "Yashirin davrda bemor tashqi ko'rinishdan va o'zini his qilishi bo'yicha sog'lom bo'lib ko'rinadi. Bu davr soatlardan bir necha haftagacha davom etadi va qancha yuqori doza olingan bo'lsa, shuncha qisqa bo'ladi [2].",
+      "Tashqi farovonlik ortida suyak ko'migi, ichak epiteliysi kabi tez bo'linuvchi to'qimalarda hujayralar zaxirasi tugab borishi davom etadi. Shu sababli prodromal belgilar o'tib ketgan bemorlar ham kamida bir necha hafta tibbiy kuzatuvda saqlanadi [2, 3]."
+    ]},
+    {"heading": "Suyak ko'migi sindromi", "content": [
+      "Suyak ko'migi (gemopoetik) sindromi taxminan 0,7 dan 10 Gy gacha bo'lgan dozalarda to'liq rivojlanadi, yengil belgilar esa 0,3 Gy dan boshlab kuzatilishi mumkin. Asosiy belgilar isitma, holsizlik va bir necha hafta davomida qon hujayralari sonining pasayishidir [2].",
+      "Granulotsitlar va trombotsitlar kamayishi infeksiyaga moyillikni oshiradi va qon ketishlarga olib keladi. Bu sindromda o'lim odatda infeksiya yoki qon ketishdan bir necha oy ichida sodir bo'ladi, shuning uchun qon tarkibini kuzatish asosiy tashxis vositasi hisoblanadi [2]."
+    ]},
+    {"heading": "Oshqozon-ichak sindromi", "content": [
+      "Oshqozon-ichak sindromi taxminan 10 Gy va undan yuqori dozalarda to'liq namoyon bo'ladi, ayrim belgilar 6 Gy dan boshlanishi mumkin. Og'ir ich ketishi, isitma, suvsizlanish va elektrolitlar muvozanatining buzilishi bu sindromning asosiy klinik belgilaridir [2].",
+      "Ichak shilliq qavati hujayralarining yo'qolishi suyak ko'migi zararlanishiga qo'shilib, bemorni og'ir ahvolga soladi. Bu sindromda bemorning tirik qolishi juda kam ehtimolli bo'lib, o'lim odatda ikki hafta ichida yuz beradi [2]."
+    ]},
+    {"heading": "Yurak-qon tomir va markaziy asab sindromi", "content": [
+      "Yurak-qon tomir va markaziy asab tizimi sindromi taxminan 50 Gy va undan yuqori dozalarda to'liq rivojlanadi, ayrim belgilar 20 Gy dan boshlanadi. Bunda ongning chalkashishi, talvasa, koma va suvsimon ich ketishi kuzatiladi [2].",
+      "Prodromal davr bir necha daqiqa ichida boshlanadi, kasallikning yaqqol davri nurlanishdan 5-6 soat o'tgach namoyon bo'ladi. O'lim odatda uch kun ichida yuz beradi, shuning uchun bu shaklda davolash asosan simptomatik yordamdan iborat bo'ladi [2]."
+    ]},
+    {"heading": "Teri va ko'z zararlanishi", "content": [
+      "Teri zararlanishi sochning to'kilishi, qizarish, pufakchalar paydo bo'lishi va yara hosil bo'lishi bilan namoyon bo'ladi. Nurlanishdan bir necha soat o'tgach vaqtinchalik qizarish paydo bo'ladi, undan keyin kunlar yoki haftalar davom etadigan yashirin davrdan so'ng terining aniq o'zgarishlari ko'rinadi [2, 3].",
+      "Ko'z gavhari ionlashtiruvchi nurlanishga o'rtacha radiosezgirlikka ega a'zolar qatoriga kiradi. Rentgen, gamma, neytron va proton nurlarining muntazam ta'siri natijasida ko'z gavharining xiralashuvi, ya'ni katarakta rivojlanadi va u kasbiy kasalliklar ro'yxatida alohida ko'rsatilgan [3, 4]."
+    ]},
+    {"heading": "Tashxis belgilari", "content": [
+      "O'tkir nurlanish sindromiga xos yagona maxsus belgi yoki simptom mavjud emas, shu sababli tashxis nurlanish vaziyati, klinik manzara va laboratoriya ko'rsatkichlarini birgalikda baholashga asoslanadi. Gumon qilingan nurlanishdan keyin limfotsitlar soniga e'tibor qaratgan holda umumiy qon tahlili takroran o'tkaziladi [2].",
+      "Kasallikni istisno qilishdan oldin radiatsiya bo'yicha mutaxassislar bilan maslahatlashish tavsiya etiladi. Radiatsion halokat paytida nurlanishdan shubhalangan shaxslar kasalxonaga yotqiziladi, halokat hududida esa dozimetrik va radiometrik tekshiruvlar shoshilinch o'tkaziladi [2, 3]."
+    ]},
+    {"heading": "Surunkali shakl", "content": [
+      "Surunkali nur kasalligi ruxsat etilgan kasbiy miqdordan oshgan nurlanishning uzoq muddat muntazam ta'siri natijasida rivojlanadi va kasbiy kasalliklar ro'yxatida o'tkir shakldan alohida ko'rsatiladi. Uning rivojlanishi dozaga bog'liq bo'lib, shikastlanish og'irligi doza ortishi bilan kuchayadi [1, 4].",
+      "Surunkali nurlanishda yillik yutilgan dozalar belgilangan chegaradan oshganda jiddiy deterministik oqibatlar, ya'ni kasallikning klinik jihatdan aniqlanadigan zararli ta'sirlari yuzaga keladi. Undan tashqari, har qanday dozada somatik-stoxastik oqibatlar, ya'ni leykoz va xavfli o'smalar xavfi saqlanadi [1, 3]."
+    ]},
+    {"heading": "Nurlanish dozalarini me'yorlash", "content": [
+      "Xodimlar (A guruhi) uchun samarali doza ketma-ket har besh yilda o'rtacha yiliga 20 mSv bo'lishi, biroq bir yilda 50 mSv dan oshmasligi kerak. Aholi uchun bu ko'rsatkich o'rtacha yiliga 1 mSv, bir yilda esa 5 mSv dan ortiq bo'lmasligi belgilangan [1].",
+      "Ko'z gavhari uchun yillik ekvivalent doza chegarasi xodimlarda 150 mSv, aholida 15 mSv. Qisqa muddatda ko'z gavhariga 2 Gy yoki butun tanaga 1 Gy yutilishi kutilganda deterministik oqibatlarning oldini olish uchun shoshilinch himoya choralari talab etiladi [1]."
+    ]},
+    {"heading": "Xulosa", "content": [
+      "Nur kasalligining klinik belgilari prodromal davrdagi ko'ngil aynishi va qusishdan boshlanib, yashirin davrdan keyin suyak ko'migi, oshqozon-ichak yoki yurak-qon tomir va asab tizimi sindromlari ko'rinishida namoyon bo'ladi, teri va ko'z gavhari zararlanishi esa unga qo'shiladi. Belgilar dozaga bog'liq, shu sababli tashxis qon tahlili va dozimetrik ma'lumotlarga tayanadi [1, 2, 3]."
+    ]}
+  ],
+  "references": [
+    "Нормы радиационной безопасности (НРБ-99/2009). Санитарные правила и нормативы СанПиН 2.6.1.2523-09. 2009. xayrullokomilov.uz/kutubxona, material ID 2775.",
+    "Centers for Disease Control and Prevention. Acute Radiation Syndrome: Information for Clinicians. Radiation Emergencies. 2024. https://www.cdc.gov/radiation-emergencies/hcp/clinical-guidance/ars.html",
+    "Duschanov B.A., Yusupova O.B., Nuraliyeva X.O., Aminov U.A. Radiatsion va harbiy gigiyena. Toshkent: Yangi asr avlodi, 2008. xayrullokomilov.uz/kutubxona, material ID 2362.",
+    "Mahmudova Sh. Kasb kasalliklari. Darslik. [yili faylda ko'rsatilmagan]. xayrullokomilov.uz/kutubxona, material ID 2777."
+  ]
+}

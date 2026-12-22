@@ -1,0 +1,66 @@
+{
+  "number": 56,
+  "title": "56. Nafas olish tizimining zaharli kimyoviy omillar ta'siridan rivojlangan kasb kasalliklari.",
+  "sections": [
+    {"heading": "Kirish", "content": [
+      "Nafas olish tizimining toksik-kimyoviy moddalar ta'siridan zararlanishi kimyo, metallurgiya, o'g'it va boshqa ishlab chiqarishlarda uchraydigan kasb kasalliklari guruhidir. Qo'zg'atuvchi moddalar kimyoviy tuzilishi va agregat holatidan qat'i nazar, to'qimalarda yallig'lanish reaksiyasini chaqiradi va o'xshash klinik belgilar majmuasini keltirib chiqaradi [2].",
+      "Ushbu mavzuda qo'zg'atuvchi moddalar guruhlari, ish zonasi havosidagi chegaraviy konsentratsiyalar, o'tkir va surunkali zararlanish shakllari, ularning patogenezi, klinikasi, davolash va mehnat layoqati ekspertizasi ko'rib chiqiladi [1, 2]."
+    ]},
+    {"heading": "Qo'zg'atuvchi moddalar guruhlari", "content": [
+      "Qo'zg'atuvchi ta'sirli toksik moddalar xlor va uning birikmalari (xlor, xlorli vodorod, xlorid kislota, xlorpikrin, fosgen), oltingugurt birikmalari (oltingugurt gazi, oltingugurtli vodorod, dimetilsulfat), azot birikmalari (azot oksidlari, ammiak, gidrazin) va ftor birikmalaridan iborat [2].",
+      "Ularga shuningdek xrom birikmalari, metallarning karbonil birikmalari (nikel karbonili, temir pentakarbonili) va berilliyning eruvchan birikmalari kiradi. Moddalarning ta'siri nafas olish a'zolari bilan cheklanmay, teri va ko'zga tushganda ham namoyon bo'ladi, shuning uchun aralash zararlanishlar uchraydi [2]."
+    ]},
+    {"heading": "Chegaraviy konsentratsiyalar", "content": [
+      "Ish zonasi havosidagi zararli moddalarning chegaraviy ruxsat etilgan konsentratsiyasi (PDK) kundalik 8 soat va haftada 40 soatdan oshmaydigan ishda butun mehnat staji davomida kasallik chaqirmaydigan miqdor deb belgilangan. Ish zonasi pol sathidan 2 m balandlikkacha bo'lgan fazodir [1].",
+      "Xlor uchun PDK 1 mg/m3 (2-xavflilik sinfi, o'tkir yo'naltirilgan ta'sirli modda), azot dioksidi uchun 2 mg/m3 (3-sinf), ammiak uchun 20 mg/m3 (4-sinf), formaldegid uchun 0,5 mg/m3. Eng yuqori bir martalik konsentratsiya ta'siri smenada 15 daqiqadan oshmasligi va 4 martadan ko'p takrorlanmasligi kerak [1]."
+    ]},
+    {"heading": "Eruvchanlik va zararlanish joyi", "content": [
+      "Zararlanish chuqurligi moddaning suvda eruvchanligiga bog'liq. Suvda yaxshi eriydigan moddalar (xlor, oltingugurt gazi, ammiak) yuqori nafas yo'llari, traxeya va yirik bronxlar shilliq qavatiga ta'sir etadi, ta'siri kontaktdan so'ng darhol bilinadi va yashirin davr kuzatilmaydi [2].",
+      "Suvda yomon eriydigan moddalar (azot oksidlari, fosgen) nafas yo'llarining chuqur bo'limlarini zararlaydi va o'pka shishiga olib kelishi mumkin. Ilk belgilar har xil muddatli latent davrdan keyin paydo bo'ladi, bronxial daraxt intraretseptorlarining qo'zg'alishi esa reflektor ta'sirni ham keltirib chiqaradi [2]."
+    ]},
+    {"heading": "O'tkir zararlanish shakllari", "content": [
+      "O'tkir zaharlanish ko'pincha baxtsiz hodisalarda toksik moddalarning yuqori miqdori ta'sirida kuzatiladi. Besh klinik shakl farqlanadi: yuqori nafas yo'llari zararlanishi, o'tkir toksik bronxit, o'tkir toksik bronxiolit, o'pkaning toksik shishi va toksik pnevmoniya [2].",
+      "Og'irlik jarayon chuqurligi bilan aniqlanadi: yengil shakl yuqori nafas yo'llari zararlanishiga, o'rtacha shakl bronxial daraxt zararlanishiga (bronxit, bronxiolit), og'ir shakl o'pka parenximasi zararlanishiga (toksik shish) to'g'ri keladi [2]."
+    ]},
+    {"heading": "Patogenez va patologik anatomiya", "content": [
+      "Barcha shakllar uchun umumiy asos nafas olish a'zolaridagi reaktiv toksik-kimyoviy yallig'lanishdir; giperemiya, transsudatsiya va shilliq gipersekretsiyasi infeksiyasiz ham rivojlanadi. Asoratlarning eng xavflisi infeksiya qo'shilishi bo'lib, u shilliq qavat butunligini va umumiy reaktivlikni buzadi [2].",
+      "O'pka shishida alveolyar epiteliy va endoteliy zararlanishi tufayli alveolyar-kapillyar membrana o'tkazuvchanligi oshadi, bunda gistamin va faol globulinlar ishtirok etadi. Morfologik jihatdan yuqori yo'llarda giperemiya, shish, kuyish va nekroz, shishda alveolalarning fibrinsiz suyuqlik bilan to'lishi aniqlanadi [2]."
+    ]},
+    {"heading": "Yuqori nafas yo'llari va bronxlarning zararlanishi", "content": [
+      "Yuqori nafas yo'llari zararlanganda burun va halqumda achishish, yo'tal, og'riq va ovoz bo'g'ilishi darhol paydo bo'ladi; zahar ta'siri to'xtatilsa, bir necha kunda sog'ayish kuzatiladi. Og'ir hollarda ovoz yoriqlarining reflektor spazmi va stridoz nafas, hatto asfiksiya rivojlanishi mumkin [2].",
+      "O'tkir toksik bronxitda balg'amli yo'tal, to'sh osti og'rig'i, hansirash, quruq xirillashlar va obstruktiv tipdagi ventilyatsiya buzilishi bo'ladi, davo bilan 10-12 kunda sog'ayish kuzatiladi. Bronxiolitda bo'g'ilish xurujlari, sianoz va hansirash (daqiqada 22-24) bo'lib, jarayon emfizema va spontan pnevmotoraksga olib kelishi mumkin [2]."
+    ]},
+    {"heading": "O'pkaning toksik shishi", "content": [
+      "O'pkaning toksik shishi zaharlanishning og'ir shakli bo'lib, besh davrdan o'tadi: boshlang'ich belgilar, yashirin davr, shishning zo'rayishi, tugallangan shish va orqaga qaytish. Yashirin davr bir necha daqiqadan 24 soatgacha, ko'pincha 6-12 soat davom etadi va bemor o'zini sog'lom his qiladi [2].",
+      "Tugallangan shishda diffuz sianoz, ko'pikli, ba'zan pushti balg'am va masofadan eshitiladigan nafas kuzatiladi; rentgenda «erib borayotgan qor parchalari»ga o'xshash soyalar ko'rinadi. «Ko'k» va «kulrang» gipoksemiya farqlanadi, kulrang shakl kollaps va o'lim bilan tugashi mumkin [2]."
+    ]},
+    {"heading": "Toksik pnevmoniya va tashxis", "content": [
+      "O'tkir toksik pnevmoniya mustaqil holda kam uchraydi, ko'pincha nafas yo'llari zararlanishi bilan birga rivojlanadi; aspiratsion pnevmoniya, masalan shlang orqali benzin so'rishda, shu guruhga kiradi. Tashxis anamnez va zaharlanishning klinik xususiyatlariga asoslanadi [2].",
+      "Toksik zararlanish yuqori miqdordagi moddadan keyin birdaniga boshlanishi, jarayonning boshidanoq tarqalganligi, nafas yo'llari va ko'z zararlanishi bilan birga kelishi bilan ajraladi. Kasb bilan bog'liq bo'lmagan yallig'lanishdan farqli, haroratning ko'tarilishi va qondagi o'zgarishlar kam ifodalanadi [2]."
+    ]},
+    {"heading": "Birinchi yordam va davolash", "content": [
+      "Birinchi yordam zaharlanganni ifloslangan havodan olib chiqish, nafasni qiyinlashtiruvchi kiyimni yechish, teri va ko'zni suv bilan yuvishdan iborat; ko'z 2 foizli natriy bikarbonat eritmasi bilan yuviladi. Yuqori nafas yo'llari uchun 2 foizli natriy gidrokarbonat bilan chayish va iliq-nam ingalyatsiyalar qo'llanadi [2].",
+      "Toksik shishga shubha tug'ilganda mutlaq tinchlik yaratiladi, bemor zudlik bilan yotqiziladi va 12 soat statsionarda kuzatiladi. Namlangan kislorod bilan oksigenoterapiya, ko'pik so'ndiruvchilar, degidratatsiya uchun saluretiklar, kortikosteroidlar va keng spektrli antibiotiklar beriladi, og'ir hollarda sun'iy ventilyatsiya va gemosorbsiya qo'llanadi [2]."
+    ]},
+    {"heading": "Surunkali toksik bronxit", "content": [
+      "Surunkali zararlanishning asosiy shakli surunkali toksik bronxit bo'lib, qo'zg'atuvchi moddalarning uzoq ta'sirida endobronxial tuzilmalar zararlanishi va infeksion-yallig'lanish jarayoni qo'shilishi bilan rivojlanadi. Yengil, o'rtacha og'irlikdagi va og'ir shakllari farqlanadi [2].",
+      "Yengil shaklda qaytalanuvchi endobronxit, oz balg'amli yo'tal va jismoniy zo'riqishdagi hansirash kuzatiladi. Og'ir shaklda doimiy yo'tal, ko'p balg'am, tinch holatda hansirash, emfizema, diffuz pnevmoskleroz, bronxoektazlar va surunkali o'pka yuragi rivojlanadi; bronx devori chuqur zararlanib, qisqa muddatda bronxoskleroz paydo bo'ladi [2]."
+    ]},
+    {"heading": "Davolash tamoyillari va mehnat layoqati ekspertizasi", "content": [
+      "Surunkali toksik bronxitda davo infeksiyaga qarshi kurash, bronxlar drenaj funksiyasini yaxshilash, bronxolitiklar va antigistaminlarni qo'llash hamda nafas gimnastikasi, massaj va fizioterapiyadan iborat. Qo'zg'alish davrida sezgirlik hisobga olingan holda antibakterial terapiya o'tkaziladi [2].",
+      "O'tkir zaharlanishning yengil holatida vaqtincha mehnatga layoqatsizlik bir necha kun davom etadi. O'rtacha og'irlikda davo 2 haftadan 3-5 haftagacha statsionarda o'tadi, so'ng 2 oyga zaharli moddasiz boshqa ishga o'tkaziladi; surunkali zararlanishda esa bemor doimiy ravishda toksik modda, chang va noqulay mikroiqlimsiz ishga yoki tibbiy-mehnat ekspert komissiyasiga yuboriladi [2]."
+    ]},
+    {"heading": "Profilaktika", "content": [
+      "Profilaktika ish zonasi havosida PDK talablariga rioya qilishni, o'tkir yo'naltirilgan ta'sirli moddalar (xlor, azot dioksidi, formaldegid) uchun havoni avtomatik nazorat qilishni va teri hamda ko'zning maxsus himoyasini o'z ichiga oladi [1].",
+      "Dastlabki va davriy tibbiy ko'riklar zararli omil bilan ishlovchilarda sifatli o'tkazilishi, nafas funksiyasi o'zgarishlari erta aniqlanib, ishchi o'z vaqtida boshqa ishga o'tkazilishi kerak. Ko'riklar tartibi sog'liqni saqlash vazirligi buyrug'i bilan belgilangan [2, 3]."
+    ]},
+    {"heading": "Xulosa", "content": [
+      "Nafas olish tizimining toksik-kimyoviy zararlanishi eruvchanligi turlicha qo'zg'atuvchi moddalar ta'sirida yuqori yo'llardan o'pka parenximasigacha turli chuqurlikda rivojlanib, o'tkir shakllarda toksik shish bilan, surunkali shaklda esa toksik bronxit va pnevmoskleroz bilan namoyon bo'ladi. Havodagi PDK ga rioya, o'z vaqtidagi birinchi yordam va tibbiy ko'riklar zararlanish og'irligini kamaytiradi [1, 2, 3]."
+    ]}
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. SanPiN RUz № 0294-11. Ish zonasi havosidagi zararli moddalarning chegaraviy ruxsat etilgan konsentratsiyalari (PDK) gigiyenik normativlari (tasdiqlangan 18.05.2011). Toshkent, 2011. xayrullokomilov.uz/kutubxona, material ID 697.",
+    "Mahmudova Sh.K. Kasb kasalliklari. Tibbiyot oliy o'quv yurtlari uchun darslik. Toshkent: Yangi asr avlodi, 2011. xayrullokomilov.uz/kutubxona, material ID 2777.",
+    "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. Toshkent: Tibbiyot o'quv adabiyoti, 2009. xayrullokomilov.uz/kutubxona, material ID 1309."
+  ]
+}

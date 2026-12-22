@@ -1,0 +1,53 @@
+{
+"number": 32,
+"title": "32. Metallokoniozni keltirib chiqaruvchi omillar.",
+"sections": [
+{"heading": "Kirish", "content": [
+"Metallokoniozlar temir, alyuminiy, bariy, marganes va boshqa metallar changining uzoq muddatli ta'sirida rivojlanadigan pnevmokoniozlar guruhidir. Ular sanoatda metallarga ishlov berish, payvandlash va metallurgiya jarayonlari bilan bog'liq bo'lib, nafas a'zolarining kasb kasalliklari orasida ahamiyatli o'rin tutadi [3].",
+"Ushbu mavzuda metallokoniozlarning tasnifdagi o'rni, ishlab chiqarishdagi manbalari, changning xususiyatlari, ta'sir muddati, individual omillar, toksik-allergik ta'sir, ish zonasi havosi normativlari va profilaktika masalalari ko'rib chiqiladi [1, 3, 4]."]},
+{"heading": "Metallokoniozlarning tasnifdagi o'rni", "content": [
+"Pnevmokoniozlar kelib chiqish sabablariga ko'ra olti turga bo'linadi: silikoz, silikatoz, metallokoniozlar, karbokoniozlar, aralash chang ta'siridagi pnevmokoniozlar va organik chang pnevmokoniozlari. Metallokoniozlar har xil metall changlaridan, ya'ni temir, alyuminiy, bariy, marganes va boshqa metallardan hosil bo'ladi [3].",
+"Bu guruhga sideroz, alyuminoz va baritoz kiradi. Ular kechishi bo'yicha silikozdan farq qiladi, chunki metall changining fibrogen faolligi odatda ozod kremniy dioksididan past bo'ladi [3]."]},
+{"heading": "Changning kimyoviy tarkibi", "content": [
+"Metallokoniozni keltirib chiqaruvchi asosiy omil ishlab chiqarish havosidagi metall yoki uning oksidi changining kimyoviy tarkibidir. Temir, alyuminiy va bariy changlari o'pkaga tushganda fibroz jarayoni silikozga qaraganda sekinroq rivojlanadi [3].",
+"Changda ozod kremniy dioksidining aralashmasi bo'lsa, kasallikning klinik kechishi og'irlashadi va aralash changli pnevmokoniozlar, masalan siderosilikoz shakllanadi. Shu sababli changning tarkibi kasallikning turini belgilovchi birinchi mezon hisoblanadi [3]."]},
+{"heading": "Changning dispersligi va konsentratsiyasi", "content": [
+"Diametri 5 mkm dan kichik mayda zarrachalar eng yuqori patogenlikka ega, ular bronxial daraxtning mayda bo'limlaridan o'tib, o'pka alveolalarigacha yetadi va u yerda to'planadi. Zarrachalarning o'lchamlari bilan birga ularning yig'indi yuzasi va og'irligi ham ahamiyatga ega [3].",
+"Havodagi chang konsentratsiyasi qancha yuqori bo'lsa, o'pkada to'planadigan chang miqdori shuncha ko'p bo'ladi. Shu sababli ish zonasi havosidagi aerozollar ruxsat etilgan konsentratsiyalar bilan taqqoslanib nazorat qilinadi [1, 3]."]},
+{"heading": "Ta'sir muddati va mehnat staji", "content": [
+"Pnevmokoniozlarning rivojlanish jarayoni to'rt xil kechadi: sekin va uzoq davom etadigan (10-15 yil), tez kechadigan (3-5 yil), kech rivojlanadigan hamda regressiv. Metallokoniozlarda kasallikning rivojlanish tezligi chang tarkibi va miqdoriga, uning dispersligiga hamda organizm reaktivligiga bog'liq bo'ladi [3].",
+"Mehnat staji uzoq bo'lgan va changli muhitda uzluksiz ishlagan xodimlarda o'pkada chang to'planishi ortadi. Changli muhitda ishlash to'xtatilgandan keyin ham o'pkada o'zgarishlar bir necha yildan so'ng namoyon bo'lishi mumkin [3]."]},
+{"heading": "Ishlab chiqarish jarayonlari va kasblar", "content": [
+"Chang hosil bo'lishi tog' jinslarini parmalash, maydalash, elakdan o'tkazish, metallarni gaz yordamida qirqish, elektr payvandlash va metall sirtiga ishlov berish jarayonlarida kuzatiladi. Metallar changi va ularning oksidlari, shu jumladan payvandlash aerozoli, nafas yo'llariga uzoq vaqt tushganda pnevmokoniozga sabab bo'ladi [3].",
+"Metallokoniozlar metallurgiya, mashinasozlik, tog'-kon sanoati, payvandlash va quyish sexlari xodimlarida ko'proq uchraydi. Tarkibida ozod kremniy dioksidi bo'lmagan yoki kam bo'lgan aralash chang elektr payvandchilarda va sayqallovchilarda pnevmokoniozga sabab bo'ladi [3]."]},
+{"heading": "Rentgenkontrast changlarning xususiyati", "content": [
+"Sideroz, baritoz va rentgenkontrast changlar ta'siridan rivojlangan boshqa pnevmokoniozlarning kechishi silikozdan, antrakosilikozdan va siderosilikozdan farq qiladi. Bunday changlar o'pkada to'planganda rentgenogrammada o'ziga xos soyalar hosil qiladi [3].",
+"Rentgenologik tasvirni baholashda o'pka va plevradagi o'zgarishlar xalqaro tasnifning standart etalonlari bo'yicha kodlanadi. Tashxis qo'yishda kasbiy anamnez, mehnat sharoitining sanitariya-gigiyenik tavsifi va o'pka funksiyasi ko'rsatkichlari ham hisobga olinadi [3]."]},
+{"heading": "Toksik-allergik ta'sirli metall aerozollari", "content": [
+"Tarkibida metall-allergenlar (nikel, kobalt) bo'lgan changlar va berillioz kabi toksik-allergik aerozollar o'pkada immunopatologik o'zgarishlarni keltirib chiqaradi. Bunday holatda dastlab surunkali bronxobronxiolit va alveolit rivojlanadi, keyinchalik epitelioid granulemalar va diffuz pnevmofibroz hosil bo'ladi [3].",
+"Berilliy va uning birikmalari birinchi xavflilik sinfiga mansub bo'lib, kantserogen va allergen ta'sirli deb belgilangan. Bunday moddalar uchun ruxsat etilgan konsentratsiya juda past: eng yuqori bir martalik 0,003 mg/m3, smena bo'yicha o'rtacha 0,001 mg/m3 [1]."]},
+{"heading": "Individual va ichki omillar", "content": [
+"Kasallikning rivojlanishi organizmning individual xususiyatlariga, bronxogen va limfogen yo'llarning kompensatsiyasiga hamda ishlab chiqarish aerozollarining chiqarilish qobiliyatiga bog'liq. O'pka-bronx apparatida anomaliyalari bo'lgan shaxslarda kasb kasalligi qisqa muddatda rivojlanadi va og'irroq kechadi [3].",
+"Yuqori nafas yo'llarining holati, genetik moyillik, immun va ferment tizimining faoliyati ham sezgirlikni belgilaydi. Noqulay meteorologik omillar pnevmokoniozlarda surunkali bronxit rivojlanishiga sabab bo'lishi mumkin [3]."]},
+{"heading": "Ish zonasi havosining gigiyenik me'yorlari", "content": [
+"Fibrogen ta'sirli aerozollar normativlarda «Ф» belgisi bilan ajratilgan va ularning ruxsat etilgan konsentratsiyasi smena bo'yicha o'rtacha qiymat shaklida belgilanadi. Alyuminiy va uning qotishmalari uchun u 6 mg/m3 (eng yuqori bir martalik) va 2 mg/m3 (smena bo'yicha o'rtacha), uchinchi xavflilik sinfi sifatida belgilangan [1].",
+"Temir uch oksidi aerozoli uchun smena bo'yicha o'rtacha ruxsat etilgan konsentratsiya 6 mg/m3, xavflilik sinfi to'rtinchi. Aerozollarning ruxsat etilgan konsentratsiyasi, shu jumladan aerozollar yig'indisi uchun ham, 10 mg/m3 dan oshmasligi kerak [1]."]},
+{"heading": "Ish zonasi havosini nazorat qilish", "content": [
+"Fibrogen ta'sirli aerozollar uchun namuna olishning umumiy vaqti 30 daqiqa, bitta namuna olishga ruxsat etiladi. Nazorat davriyligi xavflilik sinfiga bog'liq: uchinchi va to'rtinchi sinflar uchun choragiga bir marta [4].",
+"Smena davomida eng yuqori bir martalik konsentratsiya ta'siri fibrogen aerozollar uchun 30 daqiqadan oshmasligi va smenada to'rt martadan ko'p takrorlanmasligi kerak. Natijalar belgilangan shartlarga keltirilib, ruxsat etilgan konsentratsiya bilan solishtiriladi [1, 4]."]},
+{"heading": "Klinik oqibatlar va tashxis", "content": [
+"Pnevmokonioz zo'rayib borgan sari o'pka yetishmovchiligi belgilari paydo bo'ladi, tashqi nafas funksiyasi ko'rsatkichlari pasayadi. Kasallikning asosiy natijasi surunkali o'pka-yurak hisoblanadi, silikozda bronxitga o'xshash klinik belgilar bemorlarning 25 foizida uchraydi [3].",
+"Tashxis qo'yishda rentgen tekshiruvi asosiy o'rin tutadi. Rentgenogrammada o'pka tasvirining qorayishi, ildizlarning kengayishi va fibroz soyalari aniqlanadi, kasallik I-III darajalarga bo'linadi [3]."]},
+{"heading": "Profilaktika", "content": [
+"Metallokoniozlar profilaktikasi texnologik jarayonlarni yopiq tizimga o'tkazish, mahalliy so'rish ventilyatsiyasi, changni namlash va shaxsiy himoya vositalaridan foydalanishga asoslanadi. Ishga kirishdan oldingi dastlabki tibbiy ko'rik nafas yo'llarining surunkali kasalliklari bo'lgan shaxslarni aniqlaydi [3].",
+"Kasb kasalligi belgilari aniqlansa, komissiya xodimni ixtisoslashgan muassasaga yo'llaydi, hududiy sanitariya-epidemiologiya markazi esa kasb kasalligi aniqlangan xodimlar hisobini yuritadi. Bunday xodimlar dispanser nazoratida bo'ladi va har yili davolanadi [2, 3]."]},
+{"heading": "Xulosa", "content": [
+"Metallokoniozlarni metall va metall oksidlari changining kimyoviy tarkibi, dispersligi va konsentratsiyasi, ta'sir muddati, aralashmadagi kremniy dioksidi, toksik-allergik aerozollar hamda individual omillar keltirib chiqaradi; ularning oldini ish zonasi havosini gigiyenik me'yorlar bo'yicha nazorat qilish va tibbiy ko'riklar orqali olish mumkin [1, 2, 3, 4]."]}
+],
+"references": [
+"O'zbekiston Respublikasi SanPiN № 0294-11. Ish zonasi havosidagi zararli moddalarning gigiyenik normativlari, ruxsat etilgan chegaraviy konsentratsiyalar (PDK). Toshkent: 2011 (Bosh davlat sanitariya shifokori tomonidan 18.05.2011 da tasdiqlangan). xayrullokomilov.uz/kutubxona, material ID 697.",
+"O'zbekiston Respublikasi Sog'liqni saqlash vazirining 10.07.2012 yildagi 200-son buyrug'i bilan tasdiqlangan «Xodimlarni tibbiy ko'rikdan o'tkazish tartibi to'g'risida»gi nizom (Adliya vazirligida 29.08.2012 da ro'yxatga olingan, ro'yxat raqami 2387; keyingi tahrirlar bilan). lex.uz/acts/-2046010, 2012.",
+"Mahmudova Sh.K. Kasb kasalliklari. Tibbiyot oliy o'quv yurtlari uchun darslik. Toshkent: Yangi asr avlodi, 2011. 408 b. xayrullokomilov.uz/kutubxona, material ID 2777.",
+"GOST 12.1.005-88. Mehnat xavfsizligi standartlari tizimi. Ish zonasi havosiga qo'yiladigan umumiy sanitariya-gigiyena talablari. Moskva: Standartinform, 2005. xayrullokomilov.uz/kutubxona, material ID 1032."
+]
+}

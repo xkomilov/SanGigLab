@@ -1,0 +1,103 @@
+{
+  "number": 115,
+  "title": "115. Laboratoriya tekshiruv natijalarini hisobga olib, kasallanish va shikastlanish ko'rsatkichlarini tahlil qilish.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Kasallanish va shikastlanish ko'rsatkichlari aholi va ishchilar salomatligini miqdoriy baholashning asosiy vositasidir. Laboratoriya tekshiruv natijalari bu ko'rsatkichlarni tasdiqlaydi, ishlab chiqarish va yashash muhiti omillari bilan bog'laydi, shu bois statistik tahlil laboratoriya ma'lumotlarisiz to'liq va ishonchli bo'lmaydi, shu jumladan epidemiologik va gigiyenik qarorlarni asoslash uchun [1, 3].",
+        "Ushbu mavzuda ma'lumot to'plash yo'llari, kasallanish turlari, intensiv ko'rsatkichlarni hisoblash, mehnat qobiliyatini yo'qotish va tibbiy ko'rik natijalari ketma-ket ko'rib chiqiladi. Shuningdek laboratoriya ko'rsatkichlarini kasallanish bilan bog'lash, kasb kasalliklari hisobi, shikastlanish koeffitsientlari, baxtsiz hodisalarni o'rganish usullari va natijalarni rasmiylashtirish hamda qarorlar qabul qilish yoritiladi [2, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Ma'lumot manbalari va kuzatuv birligi",
+      "content": [
+        "Kasallanishni o'rganishning asosiy manbalari aholining davolash-profilaktika muassasalariga murojaati, profilaktik tibbiy ko'riklar va o'lim sabablari statistikasidir. Har bir kasallik bo'yicha joriy yildagi birlamchi murojaat kuzatuv birligi hisoblanadi, shu sababli ma'lumotlar yig'ilganda murojaat sabablari to'liq hisobga olinadi, yig'ilgan ma'lumotlar esa hududlar va davrlar bo'yicha solishtirish uchun yagona asosda guruhlanadi [3].",
+        "Surunkali kasallikda bemor yil davomida bir necha marta murojaat qilsa ham, u birinchi murojaatda bir marta hisobga olinadi, qaytalanish natijasidagi takroriy murojaatlar qo'shilmaydi. O'tkir kasalliklar yil davomida har gal yangi holat sifatida qayd etiladi. Ma'lumotlar to'liqligiga tibbiy yordamning yaqinligi va aholi sanitariya madaniyati ta'sir qiladi [3]."
+      ]
+    },
+    {
+      "heading": "Kasallanish turlari",
+      "content": [
+        "Statistik tahlilda birlamchi, umumiy, yuqumli kasalliklar bilan, muhim noepidemik kasalliklar bilan, vaqtincha mehnat qobiliyatini yo'qotishga olib keladigan, statsionardagi, nogironlikka sabab bo'lgan va tibbiy ko'rikda aniqlangan kasalliklar bo'yicha kasallanish farqlanadi. Har bir tur o'z hisobot hujjati va hisoblash asosiga ega, shuning uchun tahlilda ularning manbalarini ajratish zarur [3].",
+        "Sil, yuqumli tanosil kasalliklari, zamburug'li kasalliklar, traxoma va xavfli o'smalar alohida hisobga olinadi, ular haqida ixtisoslashgan dispanserlarga xabar beriladi. Yuqumli kasalliklar haftalik, o'n kunlik, oylik, choraklik, yarim yillik va yillik ko'rsatkichlar bo'yicha tahlil qilinadi, o'choq epidemiologik tekshiruv kartasi bilan to'ldiriladi, shu tariqa muhim kasalliklar nazoratda saqlanadi [3]."
+      ]
+    },
+    {
+      "heading": "Intensiv ko'rsatkichlarni hisoblash",
+      "content": [
+        "Intensiv ko'rsatkich muhitda hodisaning tarqalish darajasini ko'rsatadi: hodisalar soni asos (100, 1000, 10000 yoki 100000) ga ko'paytirilib, muhit kattaligiga bo'linadi. Umumiy kasallanish va o'lim aholining har 1000 nafariga, vaqtincha mehnatga layoqatsizlik har 100 ishchiga hisoblanadi, bunda muhit sifatida aholi yoki uning yosh, jins va kasb bo'yicha guruhlari olinadi [3].",
+        "Muhim noepidemik kasalliklar bo'yicha viloyatlar kasallanishi har 100000 aholiga, statsionar kasallanish esa har 1000 aholiga hisoblanadi. Masalan, 50000 aholida bir yilda 350 o'lim bo'lsa, ko'rsatkich 7 promilleni tashkil etadi. Dinamikani baholashda bir xil asos va bir xil hududdagi ma'lumotlar solishtiriladi, bu yondashuv hududlar o'rtasida taqqoslash imkonini beradi [3]."
+      ]
+    },
+    {
+      "heading": "Mehnat qobiliyatini vaqtincha yo'qotish",
+      "content": [
+        "Vaqtincha mehnat qobiliyatini yo'qotishga olib keladigan kasalliklar mehnatga yaroqsizlik varaqalari asosida o'rganiladi va ishlaydigan aholiga taalluqli bo'ladi. Uchta asosiy ko'rsatkich qo'llanadi: har 100 ishchiga to'g'ri keluvchi yaroqsizlik holatlari, har 100 ishchiga to'g'ri keluvchi yaroqsizlik kunlari va bitta holatning o'rtacha davomiyligi, bu ko'rsatkichlar korxona va sexlar kesimida alohida hisoblanadi [3].",
+        "Bundan tashqari kontingent bo'yicha ko'rsatkichlar hisoblanadi: salomatlik indeksi yil davomida kasal bo'lmagan ishchilar ulushini, bemor shaxslar ko'rsatkichi esa mehnat qobiliyatini yo'qotgan ishchilar ulushini bildiradi. Ko'pchilik ishchilar yiliga bir-ikki marta, ozchilik esa besh va undan ortiq marta kasallanadi, holat va kunlar asosan shu guruhga to'g'ri keladi [3]."
+      ]
+    },
+    {
+      "heading": "Laboratoriya natijalarini hisobga olish",
+      "content": [
+        "Ish joyi muhitining laboratoriya o'lchovlari mehnat sharoitini sinflarga ajratish imkonini beradi: 1-sinf maqbul, 2-sinf ruxsat etilgan, 3-sinf zararli va 4-sinf o'ta xavfli. Zararli sinf to'rt darajaga bo'linadi, 3.1 dan 3.4 gacha, bunda me'yordan oshish darajasi ortgani sari kasallanish va kasb kasalligi xavfi ham ko'tariladi, bu bog'liqlik kasallanishning sababini aniqlashda hisobga olinadi [1].",
+        "Laboratoriya natijasi kasallanishni tahlil qilishda omil va oqibatni bog'lash uchun ishlatiladi. Masalan, 3.2 darajada vaqtincha mehnatga layoqatsizlik bilan kechuvchi kasalliklar ko'payadi, umumiy kasallanish ortadi, uzoq davom etgan sharoitda kasb kasalligining dastlabki belgilari paydo bo'ladi. Shu sababli o'lchash natijalari kasallanish ko'rsatkichi bilan solishtiriladi, bu sababli o'lchov natijalari qayd etiladi [1, 3]."
+      ]
+    },
+    {
+      "heading": "Tibbiy ko'rik natijalari va xodimlar guruhlari",
+      "content": [
+        "Davriy tibbiy ko'rik natijalariga ko'ra xodimlar differensiallangan guruhlarga bo'linadi: D1 zararli ta'sir belgilarisiz, D2 kasb kasalligi rivojlanish xavfi yuqori, D3 kasb kasalligi aniqlangan. Komissiya laboratoriya va asbobiy tekshiruvlar bilan dalolatnoma tuzadi, u hududiy sanitariya markaziga, tashkilotga va kasaba uyushmasiga yuboriladi, natijalar xodimlarni dinamik kuzatishning asosiga aylanadi [2].",
+        "Dalolatnomada ko'rikdan o'tganlar foizi, kasbdan zaharlanish yoki kasb kasalligiga shubha qilingan, birinchi marta umumiy kasallik aniqlangan, kasb kasalligi bo'yicha birinchi marta nogironlik olgan va boshqa ishga o'tkazilishi zarur bo'lgan xodimlar soni ko'rsatiladi. Bu ma'lumotlar kasallanish ko'rsatkichlarini hisoblash uchun bevosita asos bo'ladi, ular tahlilda umumiy kasallanish va kasb kasalligi ko'rsatkichlarini ajratish imkonini ham beradi [2]."
+      ]
+    },
+    {
+      "heading": "Kasb kasalliklari hisobi",
+      "content": [
+        "Kasb kasalligi turi Vazirlar Mahkamasining 2022-yil 8-fevraldagi 62-son qarori bilan tasdiqlangan Kasb kasalliklari ro'yxatiga muvofiq aniqlanadi. Kasb bilan bog'liqlik shubhasi bo'lganda xodim ilmiy-tadqiqot instituti va universitet klinikalariga yuboriladi, hududiy sanitariya markazlari kasb kasalligiga chalingan xodimlar hisobini yuritadi, shuningdek mehnat sharoitining gigiyenik sinfi bilan solishtirish uchun asos yaratiladi [2].",
+        "Kasb kasalligi aniqlanganlar dispanser nazoratida turadi va har yili kasb kasalliklari klinikalarida davolanadi. Nogironlik statistikasi nogironlik sabablari, birlamchi nogironlik darajasi va dinamikasini o'z ichiga oladi, shuning uchun kasb kasalliklari tahlili faqat tashxis soni bilan emas, mehnat layoqatini yo'qotish ko'rsatkichlari bilan ham olib boriladi [2, 5]."
+      ]
+    },
+    {
+      "heading": "Shikastlanish koeffitsientlari",
+      "content": [
+        "Mehnat muhofazasi holati to'rt ko'rsatkich bilan baholanadi: jarohatlanish tezligi Kch, jarohatlanish og'irligi Kt, mehnat qobiliyatini yo'qotish Kn va halok bo'lish tezligi Kl. Kch yil davomida ro'yxatdagi har ming ishchiga to'g'ri keladigan baxtsiz hodisalar sonini ko'rsatadi, hisoblash uchun jarohatlanganlar soni T va ishchilarning o'rtacha soni C kerak yil davomida [4].",
+        "Kt har bir baxtsiz hodisa oqibatida mehnat qobiliyatini yo'qotishning o'rtacha davomiyligini, ya'ni umumiy yo'qotilgan kunlar D ni jarohatlanganlar soniga nisbatini bildiradi. Kn tezlik va og'irlikni birgalikda ifodalaydi, Kl esa har ming ishchiga halok bo'lganlar soni Nl ni ko'rsatadi, bu ko'rsatkichlar dinamikada baholanadi va hududlar hamda yillar bo'yicha solishtiriladi [4]."
+      ]
+    },
+    {
+      "heading": "Baxtsiz hodisalarni o'rganish usullari",
+      "content": [
+        "Baxtsiz hodisalar sabablari statistik, guruhli, monografik va topografik usullar bilan tahlil qilinadi. Statistik usul ma'lumotlarni to'plash va umumlashtirishni, guruhli usul ish turlari, uskunalar va iqlim sharoiti bo'yicha taqqoslashni, topografik usul esa hodisalar joylashuvini korxona xaritasida ko'rishni nazarda tutadi, shu bois usullar bir-birini to'ldirib qo'llanadi [4].",
+        "Monografik usul eng to'liq hisoblanadi, u texnik, tashkiliy-ijtimoiy, psixofiziologik va sanitariya-gigiyenik omillar ta'sirini aniqlaydi. Shikastlanish va mehnat qobiliyatini yo'qotish dinamikasi korxonada mehnat muhofazasidagi o'zgarishlarni ko'rsatadi va ish beruvchi hamda yuqori organlar uchun boshqaruv qarorlari asosi bo'ladi, natijada bir xil sabab takrorlanishi oldindan aniqlanadi va oldi olinadi [4]."
+      ]
+    },
+    {
+      "heading": "Ko'rsatkichlarning ishonchliligi va bog'liqlikni baholash",
+      "content": [
+        "Statistik tahlilda nisbiy ko'rsatkichning o'rtacha xatosi m = √(P·q/n) formulasi bilan topiladi, bunda q = 1000−P (promilleda ifodalanganda), n kuzatuvlar soni. Ishonchlilik mezoni t = 2 bo'lganda natijaning haqiqiyligi 95 foiz hollarda ta'minlanadi, shu orqali guruhlar orasidagi farq tasodifiy emasligi baholanadi, ishonchli farq ko'rsatkichlar orasidagi bog'liqlikni asoslaydi [3].",
+        "Omillar va kasallanish orasidagi bog'liqlik korrelyatsiya koeffitsienti bilan o'lchanadi. Masalan, emlash qamrovi va yuqumli kasallanish ko'rsatkichi hududlar bo'yicha solishtiriladi. Kasbiy o'smalarni aniqlashda shu kasb egalaridagi o'smalar chastotasi va erta rivojlanishi statistikasi hamda moddalar kanserogenligining tajribada tasdiqlanishi muhim mezon hisoblanadi, korrelyatsiya natijalari mehnat sharoiti bilan kasallanish orasidagi aloqani tasdiqlashda qo'llanadi [3, 5]."
+      ]
+    },
+    {
+      "heading": "Natijalarni rasmiylashtirish va qaror qabul qilish",
+      "content": [
+        "Tahlil natijalari jadval, dinamik qator va xulosa shaklida rasmiylashtiriladi, kasallanish ko'rsatkichlari hududlar, ish turlari, yosh va jins bo'yicha taqqoslanadi. Laboratoriya ko'rsatkichlarining me'yordan oshgan holatlari alohida ajratiladi, mehnat sharoiti sinfi bilan bog'lanadi va sanitariya nazorati organiga taqdim etiladi, hisobot esa mas'ul organlarga o'z vaqtida topshiriladi [1, 2, 3].",
+        "Natijaga ko'ra sog'lomlashtirish, dinamik kuzatuv, yengilroq ishga vaqtincha o'tkazish, statsionar yoki sanatoriy-kurortda davolanishga yuborish va ish joyini yaxshilash tadbirlari rejalashtiriladi. Kasb kasalligi aniqlangan xodimlar yildan yilga dinamik nazorat qilinadi, ko'rsatkichlar keyingi davr bilan solishtirilib, tadbirlar samarasi baholanadi, shu bilan profilaktik rejalar yangilanadi, bu rejalar yangilanadi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Laboratoriya natijalarini hisobga olgan holda kasallanish va shikastlanish ko'rsatkichlarini tahlil qilish ma'lumot manbalarini aniqlash, intensiv va nisbiy ko'rsatkichlarni hisoblash, mehnat sharoiti sinflarini baholash, tibbiy ko'rik guruhlari hamda koeffitsientlarni solishtirishni o'z ichiga oladi. Bunday tahlil ishlab chiqarish va profilaktika qarorlarini ilmiy asoslash imkonini beradi [1, 2, 3, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "SanQvaN № 0069-24. Ishlab chiqarish muhiti omillarining zararliligi va xavfliligi, mehnat jarayonining og'irligi va tig'izligi ko'rsatkichlari bo'yicha mehnat sharoitlarining gigiyenik tasnifi. Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 22-fevraldagi 8-son qarori (Adliya vazirligida 2024-yil 25-martda 241 raqam bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 665, 2024.",
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Xodimlarni tibbiy ko'rikdan o'tkazish tartibi to'g'risidagi nizomni tasdiqlash haqida, 2012-yil 10-iyuldagi 200-son buyruq (Adliya vazirligida 2012-yil 29-avgustda 2387 raqam bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 2745, 2012.",
+    "Iskandarov T.I., Mamatqulov B. Sanitariya-statistik va ijtimoiy-gigiyenik tadqiqot uslublari. Toshkent: Guzal K LTD firmasi. xayrullokomilov.uz/kutubxona, material ID 2347, 1994.",
+    "Abdurahmonov Q.X., Irmatova A.B. Mehnat muhofazasi. O'quv qo'llanma. Toshkent: Toshkent davlat iqtisodiyot universiteti. xayrullokomilov.uz/kutubxona, material ID 1284, 2015.",
+    "Mahmudova Sh.K. Kasb kasalliklari. Tibbiyot oliy o'quv yurtlari uchun darslik. Toshkent: Yangi asr avlodi. xayrullokomilov.uz/kutubxona, material ID 2777, 2011."
+  ]
+}

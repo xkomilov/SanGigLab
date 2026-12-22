@@ -1,0 +1,111 @@
+{
+  "number": 109,
+  "title": "109. Metall aerozollarni nefelometrik yo'l bilan aniqlash.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Metall aerozollar ish zonasi havosida qattiq zarracha yoki tuman holida tarqalgan metall va uning birikmalaridan iborat bo'lib, nafas yo'llari orqali organizmga o'tadi. Ularning miqdori gigiyenik me'yor bilan solishtiriladi, shuning uchun havo namunasini olish va tahlil usulini to'g'ri tanlash zarur. Nefelometriya shunday usullardan biridir [1, 2, 3].",
+        "Ushbu mavzuda aerozollarning hosil bo'lishi, me'yorlash tamoyillari, namuna olish tartibi hamda nefelometrik o'lchashning fizik asosi ketma-ket ko'rib chiqiladi. Shuningdek, kalibrlash, sezgirlik, xatolik va natijani ruxsat etilgan konsentratsiya bilan solishtirish masalalari hamda natijani rasmiylashtirish tartibi bayon etiladi. Har bir bosqich amaldagi me'yoriy talablar bilan bog'lanadi [2, 3, 5, 6]."
+      ]
+    },
+    {
+      "heading": "Metall aerozollarning hosil bo'lishi",
+      "content": [
+        "Metallar bilan bog'liq ishlab chiqarishda aerozollarning ikki turi hosil bo'ladi. Qattiq materialni maydalash, silliqlash va ko'chirishda dezintegratsiya aerozoli, cho'yan va po'latni eritishda esa kondensatsiya aerozoli vujudga keladi. Ularning zarrachalari o'lchami, shakli va kimyoviy tarkibi bilan bir-biridan farqlanadi. Shu sababli bir xil metall turli jarayonlarda turlicha namoyon bo'ladi [4].",
+        "Har bir ishlab chiqarish uchastkasi uchun havoga ajralishi mumkin bo'lgan moddalar oldindan aniqlanadi. Havoda bir necha zararli modda mavjud bo'lsa, nazorat eng xavfli va eng xarakterli moddalar bo'yicha o'tkazilishi mumkin. Shundan keyingina tahlil usuli va asbob tanlanadi. Bu tanlov namuna hajmi va tahlil sezgirligini belgilaydi [2, 4]."
+      ]
+    },
+    {
+      "heading": "Gigiyenik me'yorlash",
+      "content": [
+        "Ish zonasi havosidagi zararli moddalar uchun chegaraviy ruxsat etilgan konsentratsiya (PDK) belgilanadi. Ko'pchilik moddada u eng yuqori bir martalik qiymat hisoblanadi, yuqori kumulyativ moddalar uchun esa smenaning o'rtacha qiymati ham beriladi. Ish zonasi poldan yoki maydonchadan ikki metr balandlikkacha bo'lgan fazodir. Me'yor har bir modda uchun alohida belgilanadi [1].",
+        "Aerozollar uchun PDK, shu jumladan aerozollar yig'indisi uchun ham, 10 mg/m³ dan oshmasligi kerak. Bir yo'nalishda ta'sir etuvchi bir nechta modda bo'lsa, ularning haqiqiy konsentratsiyalari PDK ga nisbatan olinadi va nisbatlar yig'indisi birdan oshmasligi talab etiladi. Hisob shu qoida bo'yicha yuritiladi. Yig'indi qoidasi birgalikdagi ta'sirni hisobga oladi [1]."
+      ]
+    },
+    {
+      "heading": "Havo namunasini olish",
+      "content": [
+        "Namuna nafas zonasida, xarakterli ishlab chiqarish sharoitida olinadi. Eng xarakterli ish joylari tekshiriladi, uskunalar bir xil bo'lsa xona markazi va chekkasidagi ish joylari tanlab tekshiriladi. Namuna olish nuqtalari esa avvaldan xona eskizida belgilab qo'yiladi. Bunda havo oqimi chang manbaiga emas, xodimning nafas olish balandligiga yo'naltiriladi [2, 3].",
+        "Aspiratsion usulda ma'lum hajmdagi havo AFA filtri kabi qattiq yutish muhiti orqali o'tkaziladi. Filtr allonj deb ataluvchi moslamaga joylanadi, havo tezligi reometr bilan belgilanadi. Olingan havo hajmi keyin normal sharoitga keltiriladi, shundagina natijalarni o'zaro solishtirish mumkin bo'ladi. Filtr oldindan tayyorlanib, namuna olingach, ehtiyotkorlik bilan idishga solinadi [3]."
+      ]
+    },
+    {
+      "heading": "Namuna olish muddati va soni",
+      "content": [
+        "Bitta nuqtadagi konsentratsiya zaharli moddalar uchun jami 15 daqiqa, asosan fibrogen ta'sirli aerozollar uchun 30 daqiqa davomida olingan namuna bilan tavsiflanadi. Shu vaqt ichida bitta yoki teng oraliqli bir nechta ketma-ket namuna olinadi. Natija eng yuqori bir martalik PDK bilan solishtiriladi. Muddat moddaning xavf xarakteriga qarab tanlanadi [2].",
+        "Smena davomida bir nuqtada kamida uchta namuna ketma-ket olinadi, fibrogen aerozol uchun esa bitta namuna yetarli. Smena bo'yicha o'rtacha konsentratsiya uchun kuzatuv smena davomiyligining kamida 75 foizini qamrab olib, kamida uchta smenada o'tkaziladi va vaqt bo'yicha o'rtacha hisoblanadi. Natijalar jurnalda har bir smena bo'yicha alohida yoziladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Nazorat davriyligi",
+      "content": [
+        "Nazorat davriyligi moddaning xavf sinfiga bog'liq. Birinchi sinf uchun kamida o'n kunda bir marta, ikkinchi sinf uchun oyda bir marta, uchinchi va to'rtinchi sinflar uchun choraklik nazorat belgilanadi. Uchinchi va to'rtinchi sinf moddalar PDK darajasiga mos kelsa, yiliga bir marta tekshirish ham yetarli. Bu jadval nazorat hajmini rejalashtirishga asos bo'ladi [2].",
+        "Ishlab chiqarish sharoitiga qarab davriylik sanitariya nazorati organlari bilan kelishilib o'zgartirilishi mumkin. Havoga o'tkir yo'nalgan ta'sirli moddalar chiqishi ehtimoli bo'lsa, PDK oshganda signal beruvchi uzluksiz nazorat tashkil etiladi. Bunday moddalar PDK jadvalida alohida belgi bilan ajratilgan. Bunday kelishuv yozma shaklda rasmiylashtiriladi va keyingi tekshiruvlarda hisobga olinadi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Nefelometriyaning mohiyati",
+      "content": [
+        "Nefelometriya yoritilgan muhitdagi zarrachalar sochgan nur intensivligini o'lchashga asoslanadi. Aerozol uchun natija sochilgan va tushayotgan nur intensivliklarining nisbati sifatida ifodalanib, ma'lum xossali namuna bilan solishtiriladi. Usul optik usullar qatorida loyqalanish zichligini aniqlashga xizmat qiladi, rangning zichligini baholovchi kolorimetriyadan shu bilan farqlanadi. Natija qiymati asbob va standart sharoitiga bog'liq bo'ladi [3, 5].",
+        "Eritmadagi metallni aniqlash uchun uni erimaydigan zarrachalar suspenziyasi holatiga keltirish mumkin. Doimiy sharoitda va suyultirilgan suspenziyada sochilgan nur intensivligi zarracha konsentratsiyasiga mutanosib bo'ladi, shuning uchun o'lchangan signaldan metall miqdori topiladi. Aniqlanayotgan metall miqdori ortgan sari suspenziya loyqaligi ham ortib boradi, loyqalik o'zgarishi asbob ko'rsatishida aks etadi [3, 6]."
+      ]
+    },
+    {
+      "heading": "Asbob tuzilishi va o'lchash geometriyasi",
+      "content": [
+        "Nefelometrda detektor tushayotgan nur o'qida emas, unga nisbatan burchak ostida joylashadi, shu sababli o'tgan nur qayd etilmaydi. Odatda 30, 70 yoki 90 gradusli burchak qo'llanadi. Yirik cho'kma va komplekslar nurni asosan oldinga sochadi, kichik molekulalar esa deyarli simmetrik sochadi. Detektor burchagi aniqlanayotgan zarrachalar o'lchamiga qarab tanlanadi [6].",
+        "Sochilgan nur intensivligi Is = ks × I0 × C munosabati bilan ifodalanadi, bunda I0 manba intensivligi, C zarracha konsentratsiyasi, ks esa tizimni kalibrlash orqali topiladigan doimiy. Zarracha o'lchami va shakli ham signalga ta'sir qiladi, shu sababli konsentratsiyasi teng namunalar har xil signal berishi mumkin [6]."
+      ]
+    },
+    {
+      "heading": "Suspenziya hosil qilish sharoitlari",
+      "content": [
+        "Nefelometriya uchun zarrachalarning eng qulay o'lchami taxminan 0,1 mkm dan 1 mkm gacha. Harorat, pH, reagent konsentratsiyasi, reagentlarni qo'shish tartibi, aralashtirish va cho'kma hosil bo'lishi bilan o'lchash orasidagi vaqt zarracha o'lchami va shaklini o'zgartiradi. Bu omillar nazorat ostida ushlanadi. Shartlar qayd etilmasa, natijani takrorlab bo'lmaydi [6].",
+        "Shu bois barcha namuna va standartlar bir xil tartibda tayyorlanadi: reagent hajmi, aralashtirish davomiyligi va kutish vaqti qayd etiladi. Konsentratsiyasi bir xil, ammo zarracha o'lchami turlicha suspenziyalar har xil signal beradi, natijada tizimli xatolik paydo bo'lishi mumkin. Shuning uchun tayyorlash tartibi o'zgartirilmaydi. Tayyorlash yozuvi hisobotga kiritiladi [6]."
+      ]
+    },
+    {
+      "heading": "Kalibrlash va standart qatorlar",
+      "content": [
+        "Nefelometr standart suspenziyalar yordamida kalibrlanadi. Nefelometrik loyqalik birligi formazin suspenziyasi bilan sozlangan asbobda belgilanadi. Metall miqdori uchun esa ma'lum konsentratsiyali standart eritmalar qatori aynan shu reagent va shartlar bilan tayyorlanadi, shundan so'ng namuna signali standart qator bilan solishtiriladi. Standart eritmalar toza reagent va tozalangan idishlarda tayyorlanadi [5, 6].",
+        "Standart qator bo'yicha signal va konsentratsiya bog'lanishi grafigi tuziladi, namuna signali shu grafikdan o'qiladi. Nol namuna sifatida reagentlar bilan tayyorlangan, metall qo'shilmagan eritma olinadi va uning signali ayriladi. Standartlar har tahlil seriyasida yangidan tayyorlanadi. Grafikning chiziqli qismidan tashqarida qolgan namunalar suyultirilib, qayta o'lchanadi [3, 6]."
+      ]
+    },
+    {
+      "heading": "Sezgirlik va xatolik talablari",
+      "content": [
+        "Aniqlash usuli aynan shu moddani aniqlashga yaroqli bo'lishi va PDK ning kamida yarmini aniqlay oladigan sezgirlikka ega bo'lishi shart. Aniqlashning umumiy xatosi 25 foizdan oshmasligi lozim. Past konsentratsiyalarda nefelometriya turbidimetriyadan sezgirroq hisoblanadi, chunki signal nolga yaqin qiymatdan boshlanadi. Bu talab usulning PDK darajasida ishonchli ishlashini ta'minlaydi [3, 6].",
+        "Nafas a'zolari va teri bilan aloqasi butunlay chiqarib tashlanishi kerak bo'lgan birikmalar uchun havo nazorati kamida 0,001 mg/m³ sezgirlikdagi tasdiqlangan usul bilan o'tkaziladi. Bunday birikmalar uchun PDK qiymati berilmaydi, faqat xavf sinfi va havodagi agregat holati ko'rsatiladi. Bunday modda bilan ishlashda nafas yo'llari va terini himoya qilish ham majburiy [1]."
+      ]
+    },
+    {
+      "heading": "Natijalarni hisoblash va baholash",
+      "content": [
+        "Filtrdagi yoki yutgich eritmadagi metall massasi kalibrlash grafigidan topiladi. Massa normal sharoitga keltirilgan havo hajmiga bo'linib, mg/m³ da ifodalanadi. Havo hajmi o'tkazish tezligi va namuna olish vaqtidan hisoblanadi, shuning uchun reometr ko'rsatishi va vaqt aniq yozib boriladi. Natija mg/m³ birligida ifodalanadi, chunki me'yor aynan shu birlikda berilgan [3].",
+        "Topilgan konsentratsiya moddaning PDK turiga qarab bir martalik yoki smenaning o'rtacha qiymati bilan solishtiriladi. Bir yo'nalishli bir nechta metall bo'lsa, nisbatlar yig'indisi hisoblanadi va birdan oshmasligi tekshiriladi. Oshgan holatda texnologik va sanitariya-texnik choralar belgilanadi. Baholash natijasi jadvalda har bir ish joyi bo'yicha alohida ko'rsatiladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Metrologik ta'minot va hujjatlashtirish",
+      "content": [
+        "Ish zonasi havosidagi zararli moddalar konsentratsiyasini o'lchash usullari tasdiqlangan va metrologik jihatdan attestatsiyadan o'tgan bo'lishi kerak. Usulning tuzilishi, mazmuni va bayoni belgilangan standart talablariga mos keladi, attestatsiyadan o'tmagan usul bilan olingan natija esa rasmiy baholashda qo'llanmaydi. Shu talab natijaning ishonchliligini, qayta takrorlanuvchanligini va ilmiy asosliligini ta'minlaydi [2].",
+        "Hisobotda namuna olish joyi va vaqti, filtr turi, havo hajmi, reagent va standartlar partiyasi, asbob raqami, kalibrlash grafigi, natija hamda PDK bilan taqqoslash yoziladi. Nefelometr, aspirator va reometr uchun amaldagi tekshiruv hujjatlari saqlanadi, muddati o'tgan asbobda o'lchash o'tkazilmaydi. Yozuvlar keyingi nazoratda taqqoslash imkonini beradi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Metall aerozollarni nefelometrik aniqlash namuna olish, eritmaga o'tkazish, suspenziya hosil qilish, kalibrlash va sochilgan nurni o'lchash bosqichlaridan iborat. Natija amaldagi PDK va namuna olish talablari bilan baholanadi, usul esa yetarli sezgirlik va 25 foizdan oshmaydigan xato bilan tasdiqlangan bo'lishi shart. Shundagina o'lchov gigiyenik xulosa uchun asos bo'ladi [1, 2, 3, 6]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi. SanPiN № 0294-11. Gigienicheskie normativy predel'no-dopustimye kontsentratsii (PDK) vrednykh veshchestv v vozdukhe rabochey zony. xayrullokomilov.uz/kutubxona, material ID 697, 2011.",
+    "GOST 12.1.005-88. Sistema standartov bezopasnosti truda. Obshchie sanitarno-gigienicheskie trebovaniya k vozdukhu rabochey zony. xayrullokomilov.uz/kutubxona, material ID 1032, 1988.",
+    "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. Toshkent. xayrullokomilov.uz/kutubxona, material ID 1309, 2009.",
+    "Sh. Mahmudova. Kasb kasalliklari. xayrullokomilov.uz/kutubxona, material ID 2777 [yili faylda ko'rsatilmagan].",
+    "IUPAC. Compendium of Chemical Terminology (Gold Book). Nephelometry (N04107). https://goldbook.iupac.org/html/N/N04107.html (2025).",
+    "BMG LABTECH. Nephelometry: Principle, Method and Applications. https://www.bmglabtech.com/en/nephelometry/ [yili ko'rsatilmagan]."
+  ]
+}

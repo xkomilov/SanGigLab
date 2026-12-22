@@ -1,0 +1,103 @@
+{
+ "number": 106,
+ "title": "106. Changlanish darajasini aniqlash uchun havodan namuna olish, namunani aspiratsion usulda aniqlash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ishlab chiqarish changi ish zonasi havosidagi eng keng tarqalgan zararli omillardan biri bo'lib, uning miqdori milligramm bo'yicha bir kub metr havoda ifodalanadi. Changlanish darajasini aniqlash uchun havodan namuna olish aspirator yordamida bajariladi, namuna filtrda ushlanadi va tortish yo'li bilan baholanadi. Usul sanitariya laboratoriyalarida eng ko'p qo'llanadi [1, 2, 3].",
+    "Ushbu mavzuda changning gigiyenik ahamiyati, namuna olish nuqtalari va muddati, aspiratsion usulning bosqichlari, hisoblash tartibi, me'yor bilan solishtirish, dispersiyani aniqlash hamda natijalarni hujjatlashtirish ketma-ket ko'rib chiqiladi. Har bir bosqich ish zonasi havosiga qo'yiladigan sanitariya talablari bilan bog'lanadi. Natijalar profilaktik qarorlar uchun asos bo'ladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Changning gigiyenik ahamiyati",
+   "content": [
+    "Chang ishlab chiqarish jarayonida qattiq jismlarning maydalanishi natijasida hosil bo'ladi va sex havosida ma'lum o'lchamdagi qattiq zarrachalar sifatida muallaq turadi. U tog'-kon, metallurgiya, un sanoati, qurilish va qishloq xo'jaligida uchraydi, shu sababli changlanish eng ko'p tarqalgan kasbiy zararli omillar qatoriga kiradi. Shu sababli changni baholash kasbiy xavfni aniqlashning birinchi bosqichidir [3].",
+    "Eng xavfli changlar tarkibida kremniy dioksidi bo'ladi, chunki ular o'pkada pnevmokonioz deb ataluvchi kasb kasalligini keltirib chiqaradi. Erkin kristall kremniy dioksidi, ya'ni kvars changi eng agressiv fibrogen chang hisoblanadi, uning havoda muallaq turish davomiyligi va o'pka yuzasiga yetib borishi zarracha o'lchamiga bog'liq. Bunday changning organizmga ta'siri uzoq yillar davomida yig'ilib boradi [3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish nuqtalarini tanlash",
+   "content": [
+    "Havodagi zararli moddalar miqdorini nazorat qilish eng xarakterli ish joylarida o'tkaziladi. Bir xil uskuna yoki bir xil amallar mavjud bo'lsa, nazorat tanlama tarzda bajarilib, xonaning markazida va chetida joylashgan alohida ish joylari tekshiriladi. Nuqta tanlashdan oldin korxona texnologiyasi hisobga olinadi. Tanlangan nuqtalar ro'yxati hujjatda saqlanadi [1, 3].",
+    "Namuna olish joyi nafas olish zonasiga mos kelishi kerak, chunki ish zonasi havosining ruxsat etilgan konsentratsiyasi aynan shu zonadagi havoga nisbatan belgilanadi. Doimiy ish joyi sifatida ishchi vaqtining yarmidan ortig'ini yoki uzluksiz ikki soatdan ko'pini o'tkazadigan joy olinadi. Aniq nuqtani tanlash natijaning vakilligini belgilaydi [1]."
+   ]
+  },
+  {
+   "heading": "Aspiratsion usulning mohiyati",
+   "content": [
+    "Aspiratsion usul chang ajratib olish uchun havoni aspirator yordamida filtr orqali so'rib o'tkazishga asoslanadi. Filtr sirtida ushlangan zarrachalar miqdori massa o'zgarishi bo'yicha aniqlanadi va tortish usuli deb ataladi. Natija havoning ma'lum hajmiga nisbatan mg/m³ da ifodalanadi, chunki me'yor aynan shu birlikda berilgan. Shuning uchun massaviy usul gigiyenik amaliyotda asosiy hisoblanadi [3].",
+    "Usulning afzalligi shundaki, u fibrogen va boshqa changlar uchun umumiy massaviy konsentratsiyani beradi hamda me'yor bilan to'g'ridan-to'g'ri solishtirishga imkon beradi. Kamchiligi esa filtr sirtidagi zarrachalar sonini va ularning o'lchamini ko'rsatmasligi hisoblanadi, shuning uchun qo'shimcha dispersiya tahlili o'tkaziladi. Shu sabab filtr tahlili ikki bosqichda bajariladi [3]."
+   ]
+  },
+  {
+   "heading": "Kerakli jihozlar",
+   "content": [
+    "Namuna olish uchun filtrlar, filtr ushlagichlari (allonjlar), havo so'ruvchi aspirator, o'tgan havo hajmini ko'rsatuvchi reometr va analitik tarozi talab etiladi. Chang ushlash uchun elektr zaryadlangan matodan tayyorlangan AFA filtrlari keng ishlatiladi, oddiy filtr qog'ozi va yog'sizlantirilgan paxta ham mos keladi. Bu to'plam namuna olishning butun jarayonini ta'minlaydi [3].",
+    "Sanitariya-gigiyena laboratoriyalarini jihozlash me'yorlarida generatorli APV aspiratorlari, ish joylari havosidagi zararli moddalarni aniqlash uchun gaz analizatorlari, anyeroid-barometr, gigrometr va aspiratsion psixrometr ko'zda tutilgan. Bu asboblar havo sharoitini qayd etish va hajmni normal sharoitga keltirishga imkon beradi. Shu bilan o'lchash natijalari bevosita shu sharoitdagi qiymatlardan hisoblanadi, jihozlar esa muntazam metrologik tekshiruvdan o'tkaziladi [4]."
+   ]
+  },
+  {
+   "heading": "Filtrlarni tayyorlash va tortish",
+   "content": [
+    "Namuna olishdan oldin har bir filtr analitik tarozida tortilib, boshlang'ich massasi mg da yoziladi va raqamlanadi. Tortish uchun filtr xona sharoitida bir xil namlikka keltiriladi, aks holda namlik o'zgarishi massa farqiga qo'shilib, chang miqdorini noto'g'ri ko'rsatadi. Shuning uchun tortishdan oldin filtrlar bir xil sharoitda saqlanadi [3].",
+    "Namuna olingandan keyin filtr ehtiyotkorlik bilan olinib, chang tushgan tomoni ichkariga qaratilgan holda saqlanadi va qayta tortiladi. Ikkala tortish orasidagi farq ushlangan chang massasini beradi. Filtrni tashish paytida zarrachalar to'kilmasligi uchun yopiq idish yoki konvert qo'llash maqsadga muvofiq. Namunalar kuzatuv jurnaliga raqami bilan yoziladi [3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish rejimi va davomiyligi",
+   "content": [
+    "Havoni filtr orqali o'tkazish tezligi chang uchun 10 l/min dan kam bo'lmasligi tavsiya etiladi, o'tgan havo hajmi esa reometr bo'yicha aniqlanadi. Aspirator ishga tushirilgach, namuna olish vaqti daqiqalarda qayd etiladi, chunki hajm sarf va vaqt ko'paytmasidan topiladi. Vaqt qiymati hisobning aniqligini va kerakli sarfni belgilaydi [3].",
+    "Fibrogen ta'sirli aerozollar uchun bitta nuqtadagi namuna olish davomiyligi 30 daqiqa bo'lib, shu vaqt davomida bir yoki bir necha ketma-ket namuna olinishi mumkin. Boshqa moddalar uchun smena davomida bitta nuqtada kamida uchta namuna olinadi, fibrogen aerozollar uchun esa bitta namuna yetarli. Bunda namuna olish xarakterli ish rejimida bajariladi [1]."
+   ]
+  },
+  {
+   "heading": "Konsentratsiyani hisoblash",
+   "content": [
+    "Chang konsentratsiyasi X filtrning namuna olingandan keyingi va oldingi massalari farqini 1000 ga ko'paytirib, normal sharoitga o'tkazilgan havo hajmiga bo'lish yo'li bilan mg/m³ da topiladi. Normal sharoitga o'tkazilgan hajm esa sarf, vaqt va tuzatish koeffitsiyenti ko'paytmasiga teng. Bu hisob havo hajmining aniq hisobiga tayanadi [3].",
+    "O'lchash natijalari 293 K (20 °C) harorat va 101,3 kPa bosimga keltiriladi, shuning uchun namuna olish paytidagi harorat va atmosfera bosimi albatta qayd etiladi. Natijaning mumkin bo'lgan mutlaq xatosi me'yordan past konsentratsiyalarda ±0,25 PDK dan oshmasligi talab qilinadi. Xato bo'lishi mumkin bo'lgan omillar bayonnomada ko'rsatiladi [1]."
+   ]
+  },
+  {
+   "heading": "Natijani me'yor bilan solishtirish",
+   "content": [
+    "Chang miqdori tarkibida kremniy dioksidi bo'lishiga qarab me'yorlanadi: tarkibida kremniy dioksidi qancha ko'p bo'lsa, ruxsat etilgan chegara shuncha past. Bir nechta komponentli changlar eng xavfli qismi bo'yicha baholanadi, fibrogen changlar esa ro'yxatda Ф belgisi bilan ajratiladi. Bu tamoyil natijani baholashda hal qiluvchi ahamiyatga ega [3, 5].",
+    "Ish zonasi havosi uchun PDK sakkiz soatlik ish kuni va haftada 40 soatdan oshmaydigan ish davomida kunlik ishda ta'sir ko'rsatmaydigan konsentratsiyadir. O'rtacha smena konsentratsiyasi smenaning kamida 75 foizi davomida, kamida uch smenada olingan o'lchovlar bo'yicha vaqt bo'yicha o'rtacha hisoblanadi. Shu bois konsentratsiya vaqt bo'yicha o'rtacha hisoblanadi [1, 5]."
+   ]
+  },
+  {
+   "heading": "Dispersiyani aniqlash",
+   "content": [
+    "Chang zarrachalarining o'lchami ularning havoda muallaq turish muddati va nafas yo'llaridan o'tib o'pka yuzasigacha yetishi bilan bog'liq. Dispersiya darajasini aniqlash uchun namuna olingan filtrdan chang preparati tayyorlanadi: filtrning chang tushgan tomoni predmet oynasiga yopilib, aseton bug'i ustida eritiladi. Shunday ajratish natijani boshqa guruhlardan farqlashga imkon beradi [3].",
+    "Tayyor preparat mikroskop stoliga qo'yiladi va okulyar chizg'ich yordamida yuzta zarrachaning o'lchami aniqlanadi. Natija 2 mkm gacha, 2 dan 5 gacha, 6 dan 10 gacha va 10 mkm dan katta guruhlar bo'yicha son va foizlarda ifodalanadi. Hisoblash usuli esa tasdiqlangan me'yor yo'qligi tufayli kam qo'llanadi [3]."
+   ]
+  },
+  {
+   "heading": "Nazorat davriyligi",
+   "content": [
+    "Nazorat davriyligi moddaning xavf sinfiga bog'liq: birinchi sinf uchun kamida o'n kunda bir marta, ikkinchi sinf uchun oyda bir marta, uchinchi va to'rtinchi sinflar uchun choraklikda bir marta o'tkaziladi. Sanitariya nazorati organlari bilan kelishilgan holda davriylik o'zgartirilishi mumkin. Davriylik moddaning xavfliligiga mos belgilanadi va nazorat natijasiga qarab qayta ko'rib chiqiladi [1].",
+    "Uchinchi va to'rtinchi xavf sinfidagi moddalar miqdori PDK ga mos ekani aniqlangan bo'lsa, nazoratni yiliga bir marta o'tkazishga yo'l qo'yiladi. O'rtacha smena konsentratsiyasini nazorat qilish davriyligi esa davriy tibbiy ko'riklar o'tkazish kratnosti bilan belgilanadi. Natijalar yig'ilgach nazorat tartibi qayta ko'rib chiqiladi, tibbiy ko'riklar bilan taqqoslanadi va profilaktika choralari rejalashtiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Laboratoriya sifati va hujjatlashtirish",
+   "content": [
+    "Namuna olish bayonnomasida sana, vaqt, nuqta tavsifi, texnologik jarayon, aspirator tipi, havo sarfi, davomiyligi, harorat, bosim hamda filtr raqami va massalari ko'rsatiladi. Har bir son o'z birligi bilan yoziladi, shu tufayli natijani keyinchalik mustaqil qayta tekshirish mumkin. Bu ma'lumotlar keyingi tekshiruvlarda taqqoslash uchun saqlanadi [2].",
+    "Sinov laboratoriyasi uchun tarozi va aspiratorning metrologik ta'minoti, o'lchash noaniqligini baholash va yozuvlarni saqlash talablari belgilangan. Aniqlangan konsentratsiya me'yordan oshsa, texnologik jarayon, mahalliy ventilyatsiya va shaxsiy himoya vositalari bo'yicha sanitariya choralari ko'riladi. Choralar natijasi qayta o'lchash yo'li bilan tasdiqlanadi va hisobotda ko'rsatiladi, davriy nazorat esa yangilangan sharoitda davom ettiriladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Changlanish darajasi aspiratorli namuna olish va filtrni tortish yo'li bilan mg/m³ da aniqlanadi, so'ngra nafas zonasi, davomiyligi va davriyligi bo'yicha qo'yilgan talablarga muvofiq me'yor bilan solishtiriladi. Dispersiya tahlili va to'g'ri hujjatlashtirish gigiyenik xulosaning ishonchliligini ta'minlaydi. Shu tartibga rioya etish ish zonasidagi changlanishni haqqoniy baholashga imkon beradi [1, 2, 3, 5]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 12.1.005-88. Mehnat xavfsizligi standartlari tizimi. Ish zonasi havosiga qo'yiladigan umumiy sanitariya-gigiyena talablari. Moskva: Standartinform, 2005. xayrullokomilov.uz/kutubxona, material ID 1032.",
+  "O'zSt (ISO) 17025-2017. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1049 (2017).",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886 (2022).",
+  "0294-11-son SanPiN. Ish zonasi havosidagi zararli moddalarning ruxsat etilgan konsentratsiyalari (PDK) gigiyenik normativlari. xayrullokomilov.uz/kutubxona, material ID 697 (2011)."
+ ]
+}

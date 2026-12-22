@@ -1,0 +1,69 @@
+{
+  "number": 53,
+  "title": "53. To'g'ri kolorimetriya. Salomatlikni ifodalovchi ko'rsatkichlari.",
+  "sections": [
+    {"heading": "Kirish", "content": [
+      "To'g'ri kalorimetriya organizm ajratayotgan issiqlik miqdorini bevosita o'lchash usuli bo'lib, mehnat gigiyenasida ishchining issiqlik holatini va energiya sarfini baholashga xizmat qiladi. Salomatlikni ifodalovchi ko'rsatkichlar esa ishchilar guruhining sog'lig'ini son jihatdan tavsiflaydi [2].",
+      "Ushbu mavzuda issiqlik berilish yo'llari, o'lchash asboblari, issiqlik balansi, energiya sarfi me'yorlari hamda kasallanish ko'rsatkichlari ketma-ket ko'rib chiqiladi. Mavzu nomidagi «kolorimetriya» atamasi organizmdagi issiqlik miqdorini o'lchash usulini, ya'ni kalorimetriyani bildiradi [1, 2]."
+    ]},
+    {"heading": "Kalorimetriya tushunchasi", "content": [
+      "Kalorimetriya organizmda hosil bo'ladigan va tashqi muhitga beriladigan issiqlik miqdorini aniqlash usullari majmuasidir. Bunda issiqlik kilokaloriya hisobida, tana yuzasi birligi va vaqt birligiga nisbatan, ya'ni kkal/(m2·soat) ko'rinishida ifodalanadi [2].",
+      "Usullar ikki guruhga bo'linadi: to'g'ri kalorimetriyada ajralayotgan issiqlik bevosita o'lchanadi, bilvosita kalorimetriyada esa energiya sarfi gazlar almashinuvi ko'rsatkichlari orqali hisoblanadi. Mehnat gigiyenasida har ikki usul bir-birini to'ldiradi [2]."
+    ]},
+    {"heading": "To'g'ri kalorimetriyaning tamoyili", "content": [
+      "To'g'ri kalorimetriya tana yuzasidan konveksiya, kondukciya, nurlanish va ter bug'lanishi yo'llari bilan chiqayotgan issiqlikning har birini alohida o'lchashga asoslanadi. Yo'llarning yig'indisi organizmning tashqi muhitga bergan umumiy issiqligini ko'rsatadi [2].",
+      "Natijalar ish joyining mikroiqlim sharoiti bilan birga baholanadi, chunki issiqlik berilish yo'llarining ulushi havo harorati, namligi va nurlanish manbalariga bog'liq. Shu sababli o'lchashlar haqiqiy ish sharoitida va ish davomida o'tkaziladi [2]."
+    ]},
+    {"heading": "Issiqlik berilish yo'llari", "content": [
+      "Qulay (komfort) mikroiqlim sharoitida organizmdan issiqlikning 30 foizi kondukciya va konveksiya, 45 foizi nurlanish, 25 foizi ter bug'lanishi yo'li bilan chiqadi. Bu nisbat ish sharoitida keskin o'zgarishi mumkin [2].",
+      "Ulushlarning o'zgarishi fiziologik jarayonlarda zo'riqish va u bilan bog'liq oqibatlarga olib keladi. Mehnat gigiyenasi vrachi aniq ish sharoitida ishchining issiqlik holatini ob'ektiv baholay olishi hamda sog'lomlashtirish choralarini belgilashi zarur [2]."
+    ]},
+    {"heading": "O'lchash asboblari", "content": [
+      "Konveksiya, kondukciya va nurlanish orqali jami issiqlik berilishi bioissiqlik o'lchash asbobi (biotemplomer) bilan aniqlanadi. Qabul qiluvchi qismlar termojuft va termobatareya ko'rinishida bajarilgan, ular yuz, ko'krak, qo'lning tashqi qismi, son va tizza nuqtalariga o'rnatiladi [2].",
+      "Nurlanish yo'li bilan berilayotgan issiqlik alyuminiy korpusdagi termobatareyadan iborat differensial radiometr yordamida o'lchanadi. Hosil bo'lgan elektr potensiali potensiometrda kkal/(m2·soat) birligida o'qiladi [2]."
+    ]},
+    {"heading": "Ter bug'lanishi orqali issiqlik yo'qotilishi", "content": [
+      "Ter bug'lanishiga sarflanadigan issiqlik ishlab chiqarish sharoitida asosan teri yuzasidan ter chiqishiga to'g'ri keladi; 1 g ter bug'langanda organizmdan 0,6 kkal issiqlik sarflanadi. Bu yo'l issiqlik berishning boshqarilishi eng yuqori bo'lgan qismidir [2].",
+      "Ter miqdori tana nuqtalariga qo'yilgan tortilgan filtr qog'ozlari yordamida aniqlanadi. Tortilgan qog'ozlar massasining o'zgarishi bo'yicha 1 m2 yuzadan bir soatda bug'langan ter miqdori ma'lum koeffitsiyent va tana nuqtalarining ulushlari asosida hisoblanadi [2]."
+    ]},
+    {"heading": "Issiqlik balansini hisoblash", "content": [
+      "Biotemplomer ko'rsatkichidan radiometr ko'rsatkichi ayirilganda konveksiya va kondukciya yo'li bilan chiqayotgan issiqlik topiladi. Konveksiya, kondukciya, nurlanish va bug'lanish yo'llaridagi issiqlik yig'indisi 100 foiz qabul qilinib, har yo'lning solishtirma ulushi aniqlanadi [2].",
+      "Organizmda hosil bo'layotgan issiqlik bilan taqqoslanganda issiqlik balansining ishorasi aniqlanadi: musbat qiymat issiqlik to'planishini, manfiy qiymat issiqlik hosil bo'lishiga nisbatan ko'proq yo'qotilishini bildiradi. Nolga teng qiymat optimal mikroiqlimdagi muvozanatni ko'rsatadi [2]."
+    ]},
+    {"heading": "Bilvosita kalorimetriya bilan taqqoslash", "content": [
+      "Bilvosita kalorimetriyada Duglas qopiga yig'ilgan nafas havosida kislorod va karbonat angidrid ulushi gaz tahlilchilari bilan aniqlanadi. O'pka ventilyatsiyasi hajmi ma'lum bo'lsa, bir daqiqada yutilgan kislorod va chiqarilgan karbonat angidrid miqdori hisoblanadi [2].",
+      "Chiqarilgan karbonat angidridning yutilgan kislorodga nisbati nafas koeffitsiyentini beradi. Koeffitsiyent bo'yicha jadvaldan kislorodning energetik ekvivalenti tanlanadi va uni kislorod miqdoriga ko'paytirib, energiya sarfi kkal/daq hisobida topiladi [2]."
+    ]},
+    {"heading": "Energiya sarfi va mehnat og'irligi", "content": [
+      "Vaqt birligidagi energiya sarfi mehnat og'irligini belgilovchi asosiy ko'rsatkichlardan biridir. Yengil ish 2,5 kkal/daqiqagacha, o'rtacha og'irlikdagi ish 2,5 dan 4,1 kkal/daqiqagacha, og'ir ish 4,1 kkal/daqiqadan yuqori energiya sarfi bilan tavsiflanadi [2].",
+      "Biroq mehnat og'irligi faqat energiya sarfiga qarab to'liq baholanmaydi. Mushak kuchi dinamometr bilan, mushak chidamliligi esa maksimal kuchning yarmiga teng yuklamani ushlab turish vaqti bilan aniqlanib, harakat tizimining funksional holatini to'ldiruvchi ma'lumot beradi [2]."
+    ]},
+    {"heading": "Energiya ehtiyojining fiziologik asosi", "content": [
+      "Katta yoshli mehnatga layoqatli aholining fiziologik ehtiyoji mehnat intensivligining beshta guruhi bo'yicha belgilangan. Birinchi guruh asosan aqliy mehnat bilan band xodimlarni, beshinchi guruh esa mexanizatsiyalashmagan o'ta og'ir jismoniy mehnat bilan band ishchilarni o'z ichiga oladi [1].",
+      "Ideal tana massasining 1 kg ga energiya ehtiyoji birinchi guruhda 40 kkal, ikkinchisida 43, uchinchisida 46, to'rtinchisida 53, beshinchisida 61 kkal. Ayollarda energiya ehtiyoji o'rtacha 15 foizga kam deb qabul qilinadi [1]."
+    ]},
+    {"heading": "Salomatlikni ifodalovchi ko'rsatkichlar", "content": [
+      "Ishchilar salomatligi ko'pincha kasallanish ko'rsatkichlari bilan tavsiflanadi, bunda vaqtincha mehnatga layoqatsizlik bilan kechadigan kasallanish asosiy o'rinni egallaydi. Mehnat gigiyenasi umumiy kasallanishni kamaytirish va kasbiy kasallanishning oldini olishni asosiy vazifa deb biladi [2].",
+      "Kasallanishni o'rganish uchun uchta manba ishlatiladi: davolash-profilaktika muassasalariga murojaatlar, tibbiy ko'riklar natijalari va o'lim sabablari. Murojaatlar bo'yicha umumiy kasallanishning dinamikasi, tibbiy ko'riklar bo'yicha esa kasbiy kasallanish ham o'rganiladi [2]."
+    ]},
+    {"heading": "Kasallanish ko'rsatkichlarini hisoblash", "content": [
+      "Vaqtincha mehnatga layoqatsizlik ko'rsatkichlari beshta: kasallangan shaxslar, hodisalar, kunlar, bitta hodisaning davomiyligi va taqsimlanish (nisbiy ulush). Dastlabki uch ko'rsatkich 100 ishchiga nisbatan hisoblanadi [2].",
+      "Davomiylik mehnatga layoqatsizlik kunlari sonining hodisalar soniga nisbatiga teng. Chuqur tahlilda qo'shimcha ravishda uzoq muddatli va tez-tez kasallanganlar foizi hamda jins, yosh, staj va kasb bo'yicha ajratilgan ko'rsatkichlar qo'llanadi [2]."
+    ]},
+    {"heading": "Kasallanish darajasini baholash shkalasi", "content": [
+      "Kasallanish darajasi E.L. Notkin shkalasi bo'yicha baholanadi. «Juda yuqori» daraja 80 foiz va undan ortiq kasallangan shaxs, 100 ishchiga 150 va undan ortiq hodisa hamda 1500 va undan ortiq kun bilan belgilanadi [2].",
+      "O'rtacha daraja 50-59 foiz kasallangan shaxs, 80-99 hodisa va 800-999 kunga mos keladi. Past daraja 35-39 foiz kasallangan shaxs, 50-59 hodisa va 500-599 kun oralig'ida bo'ladi [2]."
+    ]},
+    {"heading": "Kasallanishga ta'sir etuvchi omillar", "content": [
+      "Kasallanish to'rt guruh omillarga bog'liq: biologik (jins, yosh, irsiyat), tibbiy-ijtimoiy, tibbiy yordamga murojaatga ta'sir etuvchi hamda ishlab chiqarish omillari. Ishlab chiqarish omillariga mehnat sharoiti, zararli omillarning turi va darajasi, ish staji, kasb va mehnatning og'irligi kiradi [2].",
+      "Kasbiy sharoit ta'sirini aniqlash uchun yil bo'yi ishlagan ishchilar 3-5 yillik davrda kuzatiladi, chunki bunda tasodifiy omillar kamroq aks etadi. Asosiy guruh zararli omilsiz nazorat guruhi bilan solishtirilib, farqning ishonchliligi Styudent mezoni bilan 95 foiz ehtimollikda baholanadi [2]."
+    ]},
+    {"heading": "Xulosa", "content": [
+      "To'g'ri kalorimetriya issiqlik berilish yo'llarini o'lchab issiqlik balansini aniqlaydi, bilvosita kalorimetriya esa gaz almashinuvi orqali energiya sarfini hisoblaydi; energiya ehtiyoji mehnat intensivligi guruhlari bo'yicha belgilangan. Salomatlik 100 ishchiga hisoblangan kasallangan shaxslar, hodisalar va kunlar bilan ifodalanib, Notkin shkalasi bo'yicha baholanadi [1, 2]."
+    ]}
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. SanPiN RUz № 0347-17. Aholining yosh-jins va kasbiy guruhlari uchun oziq moddalari va energiyaga fiziologik ehtiyoj me'yorlari (tasdiqlangan 22.03.2017). Toshkent, 2017. xayrullokomilov.uz/kutubxona, material ID 746.",
+    "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. Toshkent: Tibbiyot o'quv adabiyoti, 2009. xayrullokomilov.uz/kutubxona, material ID 1309."
+  ]
+}

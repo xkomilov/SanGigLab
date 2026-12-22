@@ -1,0 +1,62 @@
+{
+  "number": 48,
+  "title": "48. Kasbiy zaharlanish va kasb kasalliklarini tekshirishda qanday hujjat rasmiylashtiriladi.",
+  "sections": [
+    { "heading": "Kirish", "content": [
+      "Kasbiy zaharlanish va kasb kasalliklari har bir holat bo'yicha maxsus tekshiriladi va tekshiruv natijasi tekshiruv dalolatnomasi (tekshiruv qaydnomasi) bilan rasmiylashtiriladi. Dalolatnoma to'rt nusxada tuziladi va kasallikning sabablari hamda uni keltirib chiqargan sharoitlarni qayd etadi [2, 3].",
+      "Ushbu mavzuda tekshiruvga asos bo'ladigan hujjatlar, ya'ni shoshilinch xabarnoma, sanitariya-gigiyenik tavsifnoma va tibbiy hujjatlar ketma-ketligi ko'rib chiqiladi. Tekshiruv komissiyasining tarkibi, dalolatnoma nusxalarining taqsimoti hamda hisobga olish va kuzatuv tartibi bayon etiladi [1, 2, 3]."
+    ]},
+    { "heading": "Asosiy atamalar", "content": [
+      "Kasb kasalligi ish sharoitidagi zararli omillar ta'sirida kelib chiqadigan kasallikdir. Bir ish kuni davomidagi ta'sirdan rivojlansa o'tkir, ko'p marta va uzoq muddat ta'sir natijasida rivojlansa surunkali kasb kasalligi deyiladi. O'tkir va surunkali kasbiy zaharlanishlar kasb kasalliklarining alohida ko'rinishlaridir [2].",
+      "Maxsus tekshiruv kasb kasalligining sabablarini va uni keltirib chiqargan sharoitlarni aniqlashga qaratilgan, sanitariya-epidemiologik nazorat vakili korxona ma'muriyati va kasaba uyushmasi bilan birga o'tkazadigan ishdir. Ikki va undan ortiq kishining bir vaqtda kasallanishi guruhli holat hisoblanadi [2]."
+    ]},
+    { "heading": "Kasbiy kasallikka shubha va tashxis qo'yish", "content": [
+      "Kasb kasalligiga shubha qilgan shifokor bemorni kasb kasalliklari xizmatiga yuborishi lozim. Bunda kasbiy anamnez, ish joyining sanitariya-gigiyenik tavsifnomasi, dastlabki va davriy tibbiy ko'rik natijalari asos bo'ladi. Yo'llanmada kasb kasalligi tashxisini oldindan qo'yish deontologik qoidalarga zid hisoblanadi [3].",
+      "Kasb kasalligining birinchi marta tashxisini qo'yish huquqi maxsus ilmiy-tadqiqot muassasalari va ularning klinikalariga berilgan. Ishda tibbiy ko'rik paytida kasb kasalligi belgilari aniqlansa, xodim kasbiy bog'liqlikni aniqlash uchun Sanitariya, gigiyena va kasb kasalliklari ilmiy-tadqiqot institutiga yoki tegishli klinikaga yuboriladi [1, 2, 3]."
+    ]},
+    { "heading": "Sanitariya-gigiyenik tavsifnoma", "content": [
+      "Kasbiy omilning ta'sirini kasbiy anamnez, kasallikning mehnat jarayonida rivojlanishi va bemor ish joyining sanitariya-gigiyenik tavsifnomasi tasdiqlaydi. Tavsifnoma ish joyidagi zararli omillar, ularning o'lchangan darajasi va ta'sir davomiyligini o'z ichiga oladi. Usiz kasb kasalligi tashxisini asoslash mumkin emas [2, 3].",
+      "Tavsifnoma sanitariya-epidemiologik nazorat muassasasi tomonidan tuziladi va tibbiy tekshiruv paytida kasbiy bog'liqlikni baholashda ishlatiladi. Kasbiy etiologiya anamnez, klinik ko'rinish va mehnat sharoitlarini tekshirish natijalariga ko'ra tasdiqlanadi. Natijalar tibbiy kartaga kiritiladi [3]."
+    ]},
+    { "heading": "Shoshilinch xabarnoma", "content": [
+      "O'tkir kasb kasalligi yoki zaharlanish aniqlangan yoki shubha qilinganida shifokor shoshilinch xabarnoma to'ldiradi va uni xodim ishlaydigan ob'ekt ustidan sanitariya nazoratini amalga oshiruvchi muassasaga yuboradi. Xabarnomada dastlabki yoki yakuniy tashxis va ehtimoliy zararli omillar ko'rsatiladi [2].",
+      "Tashxis aniqlashtirilgan yoki o'zgartirilgan bo'lsa, davolash muassasasi yangi xabarnoma tuzadi. Ikki va undan ortiq kishi jabrlansa, o'lim yuz bersa yoki ayrim yuqumli kasalliklar kasbiy faoliyat bilan bog'liq aniqlansa, qo'shimcha ravishda telefon orqali darhol xabar qilinadi [2]."
+    ]},
+    { "heading": "Surunkali kasb kasalligi xabarnomasi", "content": [
+      "Surunkali kasb kasalligi yoki zaharlanishning yakuniy tashxisi qo'yilgach, tashxis qo'ygan muassasa kasb kasalligi haqidagi xabarnomani xodim ishlaydigan ob'ektga xizmat ko'rsatuvchi sanitariya-epidemiologik nazorat muassasasiga va kerak bo'lsa davolash muassasasiga yuboradi [2].",
+      "Bu xabarnoma shoshilinch xabarnomadan farqli ravishda kasallik surunkali kechgani uchun to'ldiriladi va maxsus tekshiruvni boshlashga asos bo'ladi. Voqea haqida navbatdan tashqari xabar sanitariya-epidemiologik nazorat markazi tomonidan Sog'liqni saqlash vazirligiga belgilangan tartibda taqdim etiladi [2]."
+    ]},
+    { "heading": "Maxsus tekshiruv komissiyasi", "content": [
+      "Maxsus tekshiruv komissiyasi tarkibiga sanitariya-epidemiologik nazorat markazining mehnat gigiyenasi vrachi, korxona ma'muriyati, mehnatni muhofaza qilish bo'limi, kasaba uyushmasi vakili hamda korxona tibbiy xizmatining sex terapevti yoki tibbiyot xodimi kiradi [2].",
+      "O'tkir zaharlanish bir vaqtning o'zida ishlab chiqarishdagi baxtsiz hodisa hisoblanganda, tekshiruv baxtsiz hodisani tekshirish bilan birga o'tkaziladi. Sanitariya vrachi baxtsiz hodisani tekshirishda qatnashmagan bo'lsa, o'tkir kasbiy zaharlanishni alohida maxsus tekshiradi [2]."
+    ]},
+    { "heading": "Tekshiruv jarayonida bajariladigan ishlar", "content": [
+      "Tekshiruvda kasallik paydo bo'lgan sabablar va sharoitlar, kasallik yuz bergan ish zonasi, uchastka yoki sex tekshiriladi. Zarur bo'lsa zararli ishlab chiqarish omillari laborator va asbob-uskunalar yordamida o'lchanadi. Ishlovchilarning sanitariya-gigiyenik mehnat sharoitlari baholanadi [2].",
+      "Natijalar asosida kasallik yoki zaharlanish holatlarini bartaraf etish va ularning oldini olish bo'yicha sanitariya-profilaktik, tashkiliy va texnik choralar ishlab chiqiladi. Ish joyi sanitariya-gigiyenik talablarga mosligi aniqlanadi, sababchi shaxslar va noto'g'ri sharoitlar qayd etiladi [2]."
+    ]},
+    { "heading": "Tekshiruv dalolatnomasi", "content": [
+      "Maxsus tekshiruv natijalari bo'yicha belgilangan shaklda to'rt nusxada tekshiruv dalolatnomasi tuziladi. Birinchi nusxa korxona ma'muriyatida qoladi, ikkinchisi sanitariya-epidemiologik nazorat muassasasiga, uchinchisi korxonaga xizmat ko'rsatuvchi davolash-profilaktika muassasasiga, to'rtinchisi kasaba uyushmasiga topshiriladi [2].",
+      "Dalolatnomada kasallikning sabablari, ish joyi holati, buzilgan sanitariya-gigiyena me'yorlari, javobgar shaxslar va ko'rilishi lozim bo'lgan choralar ko'rsatiladi. Hujjat kasbiy etiologiyani tasdiqlovchi asosiy rasmiy hujjat bo'lib, hisobga olish va tegishli to'lovlarni belgilashda ishlatiladi [2, 3]."
+    ]},
+    { "heading": "Tibbiy hujjatlar va hisobga olish", "content": [
+      "Kasb kasalliklari klinikasida tasdiqlangan holat statsionar bemorning tibbiy kartasiga, boshqa davolash muassasalarida esa ambulator bemorning tibbiy kartasiga yoziladi. Sanitariya-epidemiologik markaz tekshiruv dalolatnomalari va kasb kasalliklari jurnallari asosida kasbdan kasallanishni hisobga olish kartalarini to'ldiradi [2].",
+      "Davriy tibbiy ko'rikda ham komissiya to'rt nusxali dalolatnoma tuzadi, nusxalar hududiy sanitariya-epidemiologik markazga, ish beruvchiga va kasaba uyushmasi qo'mitasiga yuboriladi, bittasi ko'rik o'tkazgan muassasada qoladi. Hududiy markazlar kasb kasalligi aniqlangan xodimlar ro'yxatini yuritadi [1]."
+    ]},
+    { "heading": "Mas'uliyat va choralar", "content": [
+      "Tekshiruv natijasida kasallikning yuz berishiga sabab bo'lgan sanitariya-gigiyena me'yorlarini buzgan mas'ul shaxslarga nisbatan sanitariya-epidemiologik nazorat organi tomonidan ma'muriy choralar ko'riladi. Tegishli hollarda hujjatlar tergov organlariga taqdim etiladi [2].",
+      "Ish beruvchi vaqtida ko'rik o'tkazilishi va natijalarga rioya qilinishi uchun javobgar. Kasallik aniqlangan xodim zararli omildan xoli ishga o'tkaziladi, uning kasbiy mehnatga layoqatsizligi darajasi belgilangan tartibda aniqlanadi, ko'rik muassasasi rahbari esa ko'rik sifati uchun javob beradi [1, 3]."
+    ]},
+    { "heading": "Dispanser kuzatuvi va profilaktika", "content": [
+      "Kasb kasalligi aniqlangan xodimlar kasallik davomida dispanser kuzatuvida bo'ladi va kasb kasalliklari xizmatida muntazam ko'rikdan o'tadi. Kuzatuv davolash natijalarini mustahkamlash, kasallik dinamikasini baholash va mehnat qobiliyatini belgilashga xizmat qiladi [1, 3].",
+      "Tekshiruv natijalari boshqa xodimlarda kasallikning oldini olish uchun asos bo'ladi. Aniqlangan zararli omil bartaraf etiladi, shaxsiy himoya vositalari va ish rejimi takomillashtiriladi, ish joyi havosining muntazam nazorati ta'minlanadi. Shu tariqa tekshiruv hujjati profilaktikaning amaliy vositasiga aylanadi [2, 3]."
+    ]},
+    { "heading": "Xulosa", "content": [
+      "Kasbiy zaharlanish va kasb kasalliklarini tekshirishda asosiy rasmiy hujjat maxsus tekshiruv dalolatnomasi bo'lib, u shoshilinch yoki surunkali kasb kasalligi xabarnomasi, sanitariya-gigiyenik tavsifnoma va tibbiy hujjatlar asosida to'rt nusxada tuziladi. Hujjat sabablarni belgilaydi, mas'ul shaxslarni aniqlaydi va profilaktika choralarining asosi bo'ladi [1, 2, 3]."
+    ]}
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2012-yil 10-iyuldagi 200-son buyrug'i bilan tasdiqlangan Xodimlarni tibbiy ko'rikdan o'tkazish tartibi to'g'risidagi nizom. Adliya vazirligida 2012-yil 29-avgustda 2387-son bilan ro'yxatga olingan (keyingi tahrirlar bilan). lex.uz/docs/-2046010. 2012.",
+    "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. Toshkent. [yili faylda ko'rsatilmagan] (xayrullokomilov.uz/kutubxona, material ID 1309)",
+    "Mahmudova Sh.K. Kasb kasalliklari. Tibbiyot oliy o'quv yurtlari uchun darslik. Toshkent: Yangi asr avlodi, 2011. 408 b. (xayrullokomilov.uz/kutubxona, material ID 2777)"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "number": 23,
+  "title": "23. Bitsinozning asoratlari.",
+  "sections": [
+    {"heading": "Kirish", "content": [
+      "Bitsinoz paxta, zig'ir va kanop kabi o'simlik changlarini uzoq muddat nafas yo'li orqali olish natijasida rivojlanadigan, o'ziga xos bronxospastik sindrom bilan ifodalanadigan kasbiy kasallikdir. Dastlab qaytar bo'lgan bronxlar torayishi kasallik davom etgan sari surunkali o'pka patologiyasiga aylanishi mumkin [1, 2].",
+      "Ushbu mavzuda bitsinozning ta'rifi va klinik boshlanishi, shuningdek surunkali bronxit, obstruktiv sindrom, bronxial astma va allergik alveolit kabi asoratlari ketma-ket ko'rib chiqiladi. Davolash, ishga joylashtirish va profilaktika masalalari ham bayon etiladi [1, 2, 3]."
+    ]},
+    {"heading": "Ta'rif va sabablari", "content": [
+      "Bitsinoz xom paxta, zig'ir yoki kanop bilan ishlaydigan to'qimachilik xodimlarida uchraydigan astmaga o'xshash sindromdir. Paxta changidagi bakterial endotoksinning nafas yo'llariga ta'siri bronxlar torayishiga, surunkali bronxitga va o'pka funksiyasining asta-sekin pasayishiga olib keladi, ayniqsa irsiy moyil kishilarda [1].",
+      "Xalqaro tasnifda bitsinoz changli kasalliklar guruhida ko'rsatilgan bo'lsa-da, u o'ziga xos bronxospastik sindrom bilan ifodalanadi va pnevmokonioz hisoblanmaydi. Mehnat gigiyenasida u organik changlar, jumladan paxta changi ta'siridagi kasallik sifatida qaraladi [2, 3]."
+    ]},
+    {"heading": "Klinik boshlanishi", "content": [
+      "Kasallikning dastlabki belgilari ko'krakda siqilish va hansirash bo'lib, ular dam olish kunlari yoki ta'tildan keyingi birinchi ish kunida paydo bo'ladi. Ish kunlari davom etgan sari belgilar susayadi, shu bilan bitsinoz oddiy bronxial astmadan farqlanadi [1].",
+      "Takroriy ta'sir bilan bu qaytar bosqich barqarorlashib boradi va davomiy simptomlarga o'tadi. Shu sababli kasallikning dastlabki bosqichida chang bilan aloqani to'xtatish yoki kamaytirish asoratlar rivojlanishining oldini oladigan asosiy chora hisoblanadi [1]."
+    ]},
+    {"heading": "Asoratlarning umumiy xususiyati", "content": [
+      "Surunkali ta'sir odatda besh-o'n yil va undan ko'proq davom etsa, astma va surunkali obstruktiv o'pka kasalligi belgilarini birlashtirgan obstruktiv o'pka kasalligi rivojlanadi. Dastlabki bosqichda havo oqimining torayishi qaytar bo'ladi, keyinchalik esa doimiy tus oladi [1].",
+      "Asoratlar bronx-o'pka tizimining organik changga javob reaksiyasi bilan bog'liq, bunda irsiy moyillik, immun va ferment tizimining holati ahamiyatli. Shu sababli moyilligi yuqori xodimlarda asoratlar tezroq shakllanadi [2]."
+    ]},
+    {"heading": "Surunkali bronxit", "content": [
+      "Paxta changi sensibilizatsiyalovchi va qitiqlovchi ta'sirni birga saqlovchi changlar guruhiga kiradi, shu sababli uning uzoq ta'siri surunkali bronxitga olib keladi. Surunkali bronxit bitsinozning eng ko'p uchraydigan asorati bo'lib, o'pka funksiyasining asta-sekin pasayishi bilan kechadi [1, 2].",
+      "Bronxitda yo'tal doimiy bo'lib, ertalabki vaqtda kuchayadi, shilliq yoki shilliqli-yiringli balg'am ajraladi. Chang va toksik omillar noqulay ob-havo bilan birgalikda ta'sir etganda jarayon obstruksiyasiz, obstruksiyali yoki astmatik shaklda kechishi mumkin [2]."
+    ]},
+    {"heading": "Obstruktiv sindrom va o'pka yuragi", "content": [
+      "Surunkali obstruktiv bronxitda klinik va tashqi nafas funksiyasi tekshiruvi bilan aniqlanadigan obstruktiv sindrom butunlay yo'qolmaydi. Hansirash jismoniy zo'riqish yoki yo'taldan keyin kuchayadi va xuruj xarakteriga ega bo'lmaydi [2].",
+      "Surunkali obstruktiv bronxit nafas yetishmovchiligi va surunkali o'pka yuragi bilan asoratlanadi. Bunday bronxitda bronxolitik dori vositalari ijobiy samara bermaydi, shu sababli profilaktika va erta aniqlash alohida ahamiyat kasb etadi [2]."
+    ]},
+    {"heading": "Bronxial astma", "content": [
+      "Paxta, un, tamaki, jun va sement changlari sensibilizatsiyalovchi hamda mahalliy qitiqlovchi ta'sirga ega moddalar qatoriga kiradi. Ularning ta'sirida bronxial astma birlamchi yoki surunkali bronxit va pnevmokonioz fonida ikkilamchi tarzda rivojlanishi mumkin [2].",
+      "Kasbiy bronxial astmaning asosida nafas yo'llaridagi surunkali persistent yallig'lanish yotadi. Kasbiy omil ta'sirini to'xtatish va bemorni o'z vaqtida boshqa ishga o'tkazish davolashning birinchi sharti hisoblanadi [2]."
+    ]},
+    {"heading": "Ekzogen allergik alveolit", "content": [
+      "O'simlik antigenlari, jumladan yog'och, paxta va kanop changi ekzogen allergik alveolitning sabablari qatoriga kiradi. Bu kasallik o'pka interstitsial to'qimasi va alveolalarning diffuz zararlanishi, allergik tabiatli granulemalar va fibroz to'qima rivojlanishi bilan kechadi [2].",
+      "Paxta va kanopni qayta ishlovchi to'qimachilik xodimlari bu kasallikning xavf guruhiga kiradi. Kasallikning patogenezi spetsifik antitelalar va immun komplekslar hosil bo'lishiga asoslanadi, oxir-oqibatda pnevmofibrozga olib kelishi mumkin [2]."
+    ]},
+    {"heading": "Nafas funksiyasining pasayishi", "content": [
+      "Bitsinozda o'pka funksiyasining asta-sekin pasayishi surunkali bronxit va obstruktiv o'zgarishlar bilan bog'liq. Tashxis chang bilan aloqa anamnezi va spirometriyada aniqlanadigan havo oqimi obstruksiyasi asosida qo'yiladi [1].",
+      "Funksional pasayish davom etgan sari nafas yetishmovchiligi bosqichma-bosqich kuchayadi. Chang bilan aloqa to'xtatilgan hollarda o'pka funksiyasining yaxshilanishi mumkin, shu sababli o'zgarishlarni erta aniqlash prognoz uchun hal qiluvchi ahamiyatga ega [1]."
+    ]},
+    {"heading": "Ishga joylashtirish", "content": [
+      "Barqaror simptomlar yoki spirometriyada sezilarli obstruksiya aniqlangan xodimlar chang ta'siri kam bo'lgan ish joyiga o'tkaziladi. Bunday tartib kasallikning keyingi og'irlashuvi va asoratlar qo'shilishining oldini oladi [1].",
+      "Kasbiy bronxial astma yoki allergik alveolit rivojlangan bemorlarda etiologik omil, ya'ni kasbiy allergen aniqlanib, bemor boshqa ishga o'tkaziladi. Davolash natijasi aynan chang bilan aloqa to'xtatilishiga bog'liq bo'ladi [2]."
+    ]},
+    {"heading": "Davolash", "content": [
+      "Bitsinozni davolashning asosi chang ta'sirini kamaytirish yoki to'xtatish, shuningdek astma va surunkali obstruktiv o'pka kasalligida qo'llaniladigan dori vositalaridir. Dorilar shifokor tomonidan bemorning holatiga qarab tanlanadi [1].",
+      "Bronxospazm kuchaygan hollarda bronxolitiklar, xolinolitiklar, spazmolitiklar va og'ir kechganda antigistamin hamda gormonal preparatlar qo'llanadi. Dori turlari bemorni statsionarda davolash va kasallikning kechishini doimiy nazorat qilish bilan birga olib boriladi [2]."
+    ]},
+    {"heading": "Profilaktika", "content": [
+      "Changni kamaytirish uchun materiallarni namlash, umumiy ventilyatsiyani kuchaytirish va mahalliy so'rish moslamalaridan foydalanish tavsiya etiladi. Ayrim operatsiyalarda muhandislik choralari bilan bir qatorda nafas yo'llarini himoya qilish vositalari ham qo'llanadi [1].",
+      "Changga qarshi kurash texnologik, sanitar-texnologik va tibbiy-profilaktik yo'nalishlarda olib boriladi. Eng samarali yo'l changni hosil bo'lish manbaida kamaytirish yoki butunlay bartaraf etish bo'lgani uchun texnologik choralar birinchi o'rinda turadi [3]."
+    ]},
+    {"heading": "Tibbiy kuzatuv", "content": [
+      "To'qimachilik xodimlarida simptomlarni so'rab-surishtirish va spirometriya orqali muntazam kuzatuv bitsinozni erta aniqlash imkonini beradi. Erta bosqichda aniqlangan holatlarda xodimni boshqa ishga o'tkazish asoratlar rivojlanishini to'xtatadi [1].",
+      "Tibbiy ko'rikda surunkali bronxit, bronxial astma va ekzogen allergik alveolit alomatlariga alohida e'tibor beriladi. Bunday kuzatuv xavf guruhini aniqlash va profilaktik tadbirlarni o'z vaqtida o'tkazishga yordam beradi [1, 2]."
+    ]},
+    {"heading": "Xulosa", "content": [
+      "Bitsinozning asoratlari surunkali bronxit, doimiy obstruktiv sindrom, nafas yetishmovchiligi va o'pka yuragi, kasbiy bronxial astma hamda ekzogen allergik alveolit ko'rinishida namoyon bo'ladi. Asoratlarning oldini olish uchun chang ta'sirini kamaytirish, spirometriya orqali kuzatuv va xodimni o'z vaqtida kam xavfli ishga o'tkazish zarur [1, 2, 3]."
+    ]}
+  ],
+  "references": [
+    "Redlich C.A., James E.S., Linde B. Byssinosis. MSD Manual Professional Edition. Pulmonary Disorders. 2023. https://www.msdmanuals.com/professional/pulmonary-disorders/environmental-and-occupational-pulmonary-diseases/byssinosis",
+    "Mahmudova Sh. Kasb kasalliklari. Darslik. [yili faylda ko'rsatilmagan]. xayrullokomilov.uz/kutubxona, material ID 2777.",
+    "Mehnat gigiyenasi. Qo'llanma. 2009. xayrullokomilov.uz/kutubxona, material ID 1308."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+ "number": 52,
+ "title": "52. Ko'z bilan bajariladigan ishlarda razryad qanday aniqlanadi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ko'rish ishining razryadi ish joyidagi yoritilganlik me'yorini belgilovchi asosiy ko'rsatkich hisoblanadi. Razryad ko'z bilan bajariladigan ishning aniqlik darajasini ifodalaydi va yoritishni loyihalash hamda gigiyenik baholashda birinchi navbatda aniqlanadi [1, 2].",
+    "Ushbu mavzuda razryadning aniqlash mezoni bo'lgan ajratiladigan obyekt o'lchami, razryadlar tasnifi, fon va kontrast bo'yicha kichik razryadlar, yoritish tizimi bilan bog'liqligi hamda gigiyenik baholash tartibi ko'rib chiqiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Ko'rish ishining zo'riqish darajasi",
+   "content": [
+    "Ko'rish bilan bog'liq ishlarning zo'riqish darajasini aniqlik tavsifiga qarab baholash mumkin. Ajratilishi kerak bo'lgan obyekt qancha kichik bo'lsa, ko'rish analizatori shuncha ko'p zo'riqadi [4].",
+    "Zo'riqish ko'rsatkichlaridan yana biri ish kuni davomida aniq ko'rish bilan band bo'lish vaqtidir, bunda ish vaqtining 60 foizi va undan ortig'i belgilovchi hisoblanadi. Shu sababli razryad bilan birga ishlash davomiyligi ham hisobga olinadi [4]."
+   ]
+  },
+  {
+   "heading": "Me'yoriy asos",
+   "content": [
+    "Ishlab chiqarishda yoritilganlik miqdori amaldagi QMQ 2.01.05-98 «Tabiiy va sun'iy yoritish» me'yoriga mos bo'lishi lozim. Hujjat ko'rish ishining tavsifiga qarab yoritilganlikning me'yoriy qiymatini belgilaydi [1, 2].",
+    "Yoritilganlik miqdori ko'rish ishining tavsifiga, ajratiladigan obyektning o'lchamiga, sirt rangiga, ya'ni fonning qaytarish koeffitsiyentiga, obyektning fon bilan kontrastiga va yoritish turiga bog'liq. Mazkur ko'rsatkichlar razryadni aniqlash uchun boshlang'ich ma'lumot hisoblanadi [2]."
+   ]
+  },
+  {
+   "heading": "Razryadlar tasnifi",
+   "content": [
+    "Ko'rish ishlari aniqlik darajasiga ko'ra oltita razryadga bo'linadi: o'ta yuqori aniqlik birinchi, juda yuqori ikkinchi, yuqori uchinchi, o'rtacha to'rtinchi, kichik beshinchi va juda kichik aniqlik oltinchi razryadga kiradi [2].",
+    "Issiq sexlarda yarqirab ko'rinadigan material va buyumlar bilan ishlash hamda ishlab chiqarish jarayonini umumiy kuzatish ishlari ham oltinchi razryadga kiritiladi. Bu guruh obyektni aniq ajratishni talab etmaydigan ishlarni qamrab oladi [2]."
+   ]
+  },
+  {
+   "heading": "Obyekt o'lchami bo'yicha aniqlash",
+   "content": [
+    "Razryad ajratiladigan obyektning eng kichik yoki ekvivalent o'lchami bilan aniqlanadi. Birinchi razryadda o'lcham 0,15 mm dan kam, ikkinchi razryadda 0,15 dan 0,3 mm gacha, uchinchi razryadda 0,3 dan 0,5 mm gacha bo'ladi [2, 4].",
+    "To'rtinchi razryad uchun obyekt o'lchami 0,5 dan 1 mm gacha, beshinchi razryad uchun 1 dan 5 mm gacha, oltinchi razryad uchun 5 mm dan ortiq. Ish joyida aniq o'lchov asbobi yoki ko'rish tekshiruvi yordamida eng kichik detal o'lchami topiladi [2]."
+   ]
+  },
+  {
+   "heading": "Fon bo'yicha kichik razryad",
+   "content": [
+    "Har bir razryad fon va kontrast bo'yicha kichik razryadlarga ajratiladi. Fon sirtining qaytarish koeffitsiyenti 0,4 dan yuqori bo'lsa fon och rangli, 0,2 dan 0,4 gacha bo'lsa o'rtacha rangli, 0,2 dan kam bo'lsa to'q rangli hisoblanadi [2].",
+    "Fon qanchalik to'q bo'lsa, obyektni ajratish shunchalik qiyinlashadi. Shu sababli fon rangi sirtning qaytarish koeffitsiyenti bo'yicha aniqlanadi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Kontrast bo'yicha kichik razryad",
+   "content": [
+    "Obyektning fon bilan kontrasti 0,5 dan yuqori bo'lsa katta hisoblanadi, bunda obyekt va fon yorqinligi bo'yicha keskin farqlanadi. Kontrast 0,2 dan 0,5 gacha bo'lsa o'rtacha, obyekt va fon sezilarli farqlanadi [2].",
+    "Kontrast 0,2 dan kam bo'lsa kichik hisoblanadi, bunda obyekt va fon yorqinligi bo'yicha juda kam farqlanadi. Kontrast obyektni fondan ajratish qulayligini belgilaydi va yoritilganlik me'yorini tanlashda hisobga olinadi [2]."
+   ]
+  },
+  {
+   "heading": "Razryadni aniqlash tartibi",
+   "content": [
+    "Razryad aniqlash uchun avval ish joyida bajariladigan operatsiyaning eng kichik detali yoki ajratiladigan obyekt o'lchami aniqlanadi. So'ngra o'lcham bo'yicha razryad topiladi, keyin fon va kontrastga qarab kichik razryad belgilanadi [2, 3].",
+    "Detalning eng kichik o'lchami 0,4 mm bo'lsa, ish uchinchi razryadga kiradi, fon to'q rangli bo'lsa kichik razryad shunga mos belgilanadi. Obyektning eng kichik o'lchami 0,17 dan 0,3 mm gacha bo'lsa, ish ikkinchi razryadga to'g'ri keladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Yoritish tizimi bilan bog'liqligi",
+   "content": [
+    "Birinchi-beshinchi razryadli ishlarda, ayniqsa relyef chuqurliklarini ajratish uchun turli yo'nalishdagi yorug'lik oqimi talab etilganda kombinatsiyalangan yoritish qo'llanadi. Bunda umumiy yoritishga ish joyidagi mahalliy yoritgichlar qo'shiladi [2].",
+    "Aralash yoritish birinchi-uchinchi razryadli ishlar bajarilganda hamda tabiiy yoritilganlik koeffitsiyenti ahamiyatga ega bo'lmagan korxonalarda qo'llanadi. Shuning uchun razryad yoritish turini tanlashga ham ta'sir qiladi [2]."
+   ]
+  },
+  {
+   "heading": "Yoritilganlikni nazorat qilish",
+   "content": [
+    "Razryad aniqlangach, o'lchangan yoritilganlik qiymati shu razryad uchun belgilangan miqdor bilan solishtiriladi. Yoritilganlik ish joyida va yo'laklarda o'lchanadi, nazorat nuqtalari kamida beshta, namunalar soni kamida uchta bo'lishi kerak [2].",
+    "Amaliy gigiyenik tahlilda o'lchangan yoritilganlik, razryad, yoritgichlarni tozalash muddati va tabiiy yoritilganlik koeffitsiyenti QMQ 2.01.05-98 me'yorlari bilan solishtirilib baholanadi. Natija ish joyini yaxshilash choralarini belgilaydi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Yoritilganlikning mehnat unumdorligiga ta'siri",
+   "content": [
+    "Yoritilganlik me'yoriga rioya qilinganda ishlab chiqarish mehnati unumdorligi umumiy sanoatda 3 foizga, ko'rish organi va rang ajratish bilan bog'liq tarmoqlarda 15-20 foizga oshishi aniqlangan. Shu sababli to'g'ri razryad aniqlash iqtisodiy ahamiyatga ham ega [2].",
+    "Yoritilganlik yetarli bo'lmaganda ko'rish zo'riqishi ortadi va astenopiya, ya'ni ish qobiliyatining pasayishiga olib keluvchi ko'zning charchash holati rivojlanadi [4]."
+   ]
+  },
+  {
+   "heading": "Yuqori aniqlikdagi kasblar",
+   "content": [
+    "Yuqori ko'rish zo'riqishi bilan bog'liq kasblarga mayda qismlarni mexanik qayta ishlash, navlarga ajratish va yig'ish, radioelektron asbob-uskunalar qismlarini tayyorlash hamda yig'ish kiradi. Bunday kasblarda ko'z ajratish chegarasidagi obyektlar bilan ishlaydi [4].",
+    "Lupa va mikroskop bilan doimiy ishlash soatsozlik, zargarlik, aniq mexanika, optika va mikroelektronikada, shuningdek bosma matn bilan bog'liq ishlarda uchraydi. Bunday ishlar razryadi yuqori bo'lgani sababli yoritilganlik talabi ham yuqori darajada belgilanadi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Amaliy ahamiyati",
+   "content": [
+    "Razryadni to'g'ri aniqlash ish joylarini loyihalash, yoritgichlarni tanlash va sanitariya nazoratida yoritilganlikni baholash uchun zarur. Sanitariya-gigiyena laboratoriyasi o'lchov natijalarini faqat to'g'ri aniqlangan razryad bo'yicha me'yor bilan solishtirishi mumkin [1, 2].",
+    "Aniq aniqlangan razryad xodimlarning ko'z zo'riqishi va charchashining oldini olishga yordam beradi. Razryadni aniqlashdagi xatolik yoritilganlikni noto'g'ri baholashga olib keladi [2, 4]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ko'z bilan bajariladigan ishlarda razryad ajratiladigan obyektning eng kichik o'lchamiga qarab oltita razryaddan biri sifatida aniqlanadi, fon rangi va obyektning fon bilan kontrasti esa kichik razryadni belgilaydi. Razryad yoritilganlik me'yorini tanlash asosi hisoblanadi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "QMQ 2.01.05-98. Tabiiy va sun'iy yoritish. Qurilish me'yorlari va qoidalari [to'liq matni kutubxonada topilmadi; nomi o'quv adabiyotlaridan olindi].",
+  "Mehnat gigiyenasi. 2009. xayrullokomilov.uz/kutubxona, material ID 1308, 2009.",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda ko'rsatilmagan].",
+  "Mahmudova Sh. Kasb kasalliklari. O'quv adabiyoti. xayrullokomilov.uz/kutubxona, material ID 2777 [yili faylda ko'rsatilmagan]."
+ ]
+}

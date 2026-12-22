@@ -1,0 +1,52 @@
+{
+ "number": 125,
+ "title": "125. O'quvchilar o'rtasida xronometraj kuzatuvlarini olib borish.",
+ "sections": [
+  {"heading": "Kirish", "content": [
+   "Xronometraj o'quv faoliyatining har bir elementiga sarflangan vaqtni soniyagacha aniqlikda qayd etib boruvchi gigienik kuzatuv usulidir. U bolalar va o'smirlarning o'quv-tarbiya jarayonini baholashda dars, kun va hafta tartibining fiziologik mosligini ob'ektiv ko'rsatadi [1, 3].",
+   "Ushbu mavzuda xronometrajning mohiyati, turlari, o'tkazish texnikasi, faollik va dars zichligini hisoblash, xulq-atvor kuzatuvi, kun tartibini o'rganish hamda natijalarni tahlil qilish tartibi ketma-ket ko'rib chiqiladi. Ko'rsatkichlar amaldagi sanitariya qoidalari bilan solishtiriladi [1, 2, 3]."]},
+  {"heading": "Xronometrajning mohiyati", "content": [
+   "Xronometraj mehnat va o'qish faoliyatini aniqlashning nisbatan sodda hamda qulay usuli bo'lib, dars va kun davomida o'quvchilarning umumiy bandligini kuzatish imkonini beradi. U yuklamalar davomiyligini va ish vaqtidagi dam olishlarni ham aniqlaydi [3].",
+   "Usul o'quv jarayoni gigienik tahlilining asosiy bosqichlaridan biri hisoblanadi, chunki vaqt taqsimotidagi nomuvofiqlik charchash va ish qobiliyatining pasayishiga sabab bo'ladi. Shu bois kuzatuv natijalari sanitariya xulosasi va tavsiyalar berishda asos qilib olinadi [1, 3]."]},
+  {"heading": "Xronometraj turlari", "content": [
+   "Xronometraj individual va ommaviy bo'lishi mumkin. Ommaviy turi sinfda yoki mehnat xonalarida o'quvchilarning umumiy o'quv faolligini aniqlash uchun qo'llaniladi, individual turi esa darsning turli elementlari bajarilishi haqida to'liqroq ma'lumot beradi [3].",
+   "Turni tanlash tadqiqot maqsadiga bog'liq bo'ladi: sinf miqyosidagi faollik uchun ommaviy, bitta o'quvchining yuklamasi va tanaffuslari uchun individual kuzatuv mos keladi. Ikkala turni birga qo'llash dars zichligining to'liq manzarasini beradi [1, 3]."]},
+  {"heading": "Kuzatuvga tayyorgarlik", "content": [
+   "Kuzatuvdan oldin maktab, sinf, sana, hafta kuni, jadval bo'yicha dars, fan va dars mundarijasi qayd etiladigan dars kundaligi to'ldiriladi. Tekshiruvchi sekundomer, xronokarta va belgilar jadvaliga ega bo'lishi kerak [3].",
+   "Sekundomer dars qo'ng'irog'i bilan birga ishga tushiriladi va dars oxirigacha, ya'ni 45 daqiqa davomida to'xtatilmaydi. Bu tartib barcha harakatlarni qo'ng'iroqdan boshlab uzluksiz qayd etishni ta'minlaydi va vaqt hisobida yo'qotishlarni oldini oladi [1]."]},
+  {"heading": "Ommaviy xronometraj texnikasi", "content": [
+   "Ommaviy xronometrajda tekshiruvchi bir vaqtning o'zida 20 nafar o'quvchini kuzatadi va har 2 daqiqada ishlayotgan hamda ishlamayotganlarni xronokartaga belgilab boradi. Belgilar: ishlamoqda (+), chalg'imoqda (−), javob bermoqda (V), sinfdan tashqariga chiqdi (O) [3].",
+   "Xronokarta o'quvchilar ro'yxati va vaqt oraliqlari (1-2, 3-4, 5-6 daqiqalar va dars oxirigacha) ustunlaridan iborat. Belgilarni gorizontal hamda vertikal sanab chiqib, ularning umumiy soni 100 foiz deb olinadi va faollik shu asosda hisoblanadi [3]."]},
+  {"heading": "O'quv faolligini hisoblash", "content": [
+   "O'quvchilar faolligi ishlayotgan bolalar belgilari sonining belgilarning umumiy soniga nisbatan foizdagi ifodasi bilan aniqlanadi. Umumiy belgilar soni 440 ta, ishlayotganlar 265 ta bo'lsa, faollik (265 x 100) : 440 = 60,2 foizni tashkil etadi [3].",
+   "Dars bo'yicha olingan foiz darsning birinchi, o'rta va oxirgi qismlari uchun alohida hisoblanganda yanada informativ bo'ladi. Faollikning dars oxiriga qarab pasayishi charchash boshlanganini va yuklamaning noto'g'ri taqsimlanganini ko'rsatadi [1, 3]."]},
+  {"heading": "Individual xronometraj texnikasi", "content": [
+   "Individual xronometrajda tekshiruvchi qo'lida sekundomer bilan 1-2 nafar o'quvchini kuzatadi, ularning har bir harakatiga ketgan vaqtni va dam olish vaqtlarini belgilab boradi. Qo'ng'iroqdan boshlab qurilish, salomlashish, tushuntirishni tinglash, topshiriqni bajarish va tayyorgarlik ketma-ket yoziladi [1, 3].",
+   "Olingan ma'lumotlar asosida dars vaqtidagi ish zichligi, mikrotanaffuslar, o'z-o'zidan olingan tanaffus va alohida faoliyatlar davomiyligi aniqlanadi. Har bir faoliyat tugash vaqti sekundomer ko'rsatkichi bo'yicha yoziladi, oraliq esa avvalgi qiymatni ayirib topiladi [1, 3]."]},
+  {"heading": "Dars zichligi va uning me'yori", "content": [
+   "Dars zichligi o'quvchining o'quv ishi bilan band bo'lgan vaqtining butun dars uchun ketgan vaqtga nisbatining foizdagi ifodasidir. Band vaqtga topshiriqni bajarish, o'qituvchi tushuntirishini tinglash, ko'rgazmalarni ko'rish, ish joyini tayyorlash va tozalash kiradi [3].",
+   "Asosiy fanlar bo'yicha darslarda o'quv ishi zichligi 60-80 foizni tashkil etishi lozim, dars davomiyligi esa 45 daqiqadan oshmaydi. Kompensatsiyalovchi sinflarda dars 40 daqiqagacha cheklanadi, zichlik me'yoridan chetga chiqish tahlilni talab qiladi [2]."]},
+  {"heading": "O'quv kuni va dars davomiyligi talablari", "content": [
+   "Mashg'ulotlar soat 8.00 dan oldin boshlanmaydi, nolinchi darslar o'tkazilmaydi, uch smenali o'qitish man etiladi. Tanaffuslar kamida 10 daqiqa, katta tanaffus esa 20-30 daqiqa bo'lishi belgilangan; xronometraj shu vaqt taqsimotining amalda bajarilishini tekshiradi [2].",
+   "Birinchi sinfda pog'onali tartib qo'llaniladi: sentabr-oktabrda kuniga 35 daqiqalik uchta dars, noyabr-dekabrda to'rtta dars, yanvar-mayda 45 daqiqalik to'rtta dars. Kunning o'rtasida kamida 40 daqiqalik dinamik pauza ham ko'zda tutiladi [2]."]},
+  {"heading": "Xulq-atvor kuzatuvi va charchash belgilari", "content": [
+   "Xronometrajni xulq-atvor kuzatuvi to'ldiradi: bajarilayotgan ishga diqqat va e'tibor, ish qobiliyati pasayishining ob'ektiv belgilari, o'z-o'zidan olingan tanaffuslar soni, boshqa ish yoki suhbatga chalg'ish qayd etiladi. Tanaffusdagi tana holati ham baholanadi [3].",
+   "Charchash, bosh og'rig'i va bosh aylanishiga subyektiv shikoyatlar yozib boriladi. Ular ish qobiliyatining o'ziga xos xususiyatlarini to'g'ri tushunishga yordam beradi va faollik foizi bilan taqqoslanganda yuklama darajasini aniqroq baholash imkonini beradi [3]."]},
+  {"heading": "Kun tartibini so'rov usulida o'rganish", "content": [
+   "Kun tartibini o'rganish bolalar va o'smirlarning o'quv-tarbiya jarayonini tekshirishning zaruriy qismi hisoblanadi. U maxsus bir kunlik so'rov varaqlari va haftalik xronometraj kartalaridan iborat bo'lib, o'quvchilar o'tgan kun ma'lumotlari asosida savollarga javob beradi [3].",
+   "Bir kunlik so'rov varag'i kundalik tartib savollarini o'z ichiga oladi va o'quvchilarga tarqatiladi. Haftalik kartalar uyqu, ovqatlanish, sayr, uy vazifasi va dam olishning haqiqiy davomiyligini ko'rsatib, o'quv hamda uy yuklamasi yig'indisini baholashga imkon beradi [3]."]},
+  {"heading": "Dars jadvali va yuklamani baholash", "content": [
+   "Dars jadvali kun va hafta davomidagi aqliy ish qobiliyatiga muvofiq tuziladi. Bolalar uchun aqliy ish qobiliyatining bioritmik optimumi soat 10-12 ga to'g'ri keladi; ish qobiliyati hafta o'rtasiga qarab ortadi, dushanba va juma kunlari past bo'ladi [2].",
+   "Eng katta yuklama seshanba va chorshanbaga rejalashtiriladi, yangi mavzu va nazorat ishlari 2-4 darslarda o'tkaziladi. Uy vazifasiga sarflanadigan vaqt 2-3-sinflarda 1,5 soat, 4-5-sinflarda 2 soat, 6-8-sinflarda 2,5 soatdan oshmasligi kerak [2]."]},
+  {"heading": "Natijalarni tahlil qilish va tavsiyalar", "content": [
+   "Xronometraj yakunida vaqt graflar bo'yicha taqsimlanadi, umumiy va foydali sarflangan vaqt jamlanadi, zichlik hisoblanadi. Tahlilda dars vazifalari, turi, davomiyligi, vaqtning qismlar va faoliyat turlari bo'yicha taqsimlanishi hamda uning maqsadga muvofiqligi ko'rib chiqiladi [1].",
+   "Tahlil oxirida dars sifatini yaxshilash bo'yicha ko'rsatmalar beriladi: ortiqcha sarf bo'lgan vaqtni qisqartirish, dam olish pauzalarini kiritish va yuklamani tekislash. Olingan foizlar sanitariya qoidalaridagi 60-80 foizlik zichlik bilan solishtirilib, xulosa chiqariladi [1, 2, 3]."]},
+  {"heading": "Xulosa", "content": [
+   "Xronometraj kuzatuvlari o'quvchilarning o'quv faolligi, dars zichligi va kun tartibini ob'ektiv, raqamli ko'rsatkichlarda baholaydigan gigienik usul hisoblanadi. Ommaviy va individual turlarni birga qo'llash, natijalarni sanitariya me'yorlari bilan solishtirish o'quv jarayonini sog'lomlashtirishga qaratilgan asosli tavsiyalar berishga imkon beradi [1, 2, 3]."]}
+ ],
+ "references": [
+  "SanPiN № 0275-09. Ta'lim muassasalarida jismoniy tarbiya, sport jihozlari va inventariga qo'yiladigan gigienik talablar. O'zbekiston Respublikasi Bosh davlat sanitariya shifokori. xayrullokomilov.uz/kutubxona, material ID 849, 2009.",
+  "SanQvaN № 0341-16. Umumta'lim maktablarida ta'lim sharoitlari va tashkil etilishiga qo'yiladigan sanitariya-epidemiologik talablar (2022-yil 25-noyabrdagi 35-son va 2023-yil 15-sentabrdagi 22-son qarorlar bilan kiritilgan o'zgartirishlar bilan). xayrullokomilov.uz/kutubxona, material ID 742, 741, 632, 2016.",
+  "Shayxova G.I., Ermatov N.J., Salomova F.I., Azizova F.L., Alimuhamedov D.Sh. Tibbiyot instituti talabalari uchun amaliy mashg'ulotlar o'quv darsligi. xayrullokomilov.uz/kutubxona, material ID 2778, 2004."
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "number": 94,
+ "title": "94. Turar joyni sanitariya jihatidan tekshirish kartasini to'ldirish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Turar joyning sanitariya jihatidan tekshirish kartasi binoning gigiyenik holatini bir izchil sxema bo'yicha tavsiflaydigan asosiy yozma ish hisoblanadi. Karta orqali joylashuv, rejalashtirish, yoritilish, mikroiqlim, suv ta'minoti va yashovchilar shikoyatlari bir-biri bilan bog'lab o'rganiladi va yig'ma baho beriladi, shuning uchun karta tekshiruvning barcha keyingi bosqichlari uchun yagona tayanch bo'lib xizmat qiladi [1, 3].",
+    "Ushbu mavzuda kartaning tuzilishi, uning har bir bo'limini to'ldirish tartibi va qaysi ko'rsatkichlar ruxsat etilgan chegaralar bilan solishtirilishi ko'rib chiqiladi. Sanitariya talablari amaldagi SanQvaN va ichimlik suvi standarti asosida keltiriladi, o'lchash natijalari esa xulosa qismiga ko'chiriladi, bunda har bir ko'rsatkich o'lchash usuli va ruxsat etilgan chegarasi bilan birga yoziladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Kartaning maqsadi va tuzilishi",
+   "content": [
+    "Sanitariya tavsiflash usuli gigiyenada qo'llanilgan eng qadimgi usullardan biri bo'lib, hozir ham amaliy faoliyatda asosiy usul sifatida saqlanib qolgan. Usul yordamida bino va uning atrofidagi omillar tizimli ko'rib chiqiladi, instrumental va laboratoriya o'lchovlariga zarurat aniqlanadi, shu sababli karta to'ldirilishidan oldin hududning umumiy sanitariya holati ko'zdan kechiriladi [3].",
+    "Tekshiruvdan oldin tekshiruvchi shifokor ko'rik sxemasini tuzadi va unga muvofiq ishlaydi. Savollar qisqa va aniq javob beriladigan shaklda, ko'pincha ha yoki yo'q ko'rinishida to'ldiriladi, raqamli ma'lumotlar uchun maxsus bo'sh joylar qoldiriladi. Tugagach, tekshiruv bayonnomasi tuziladi va unga karta ilova qilinadi, shu bilan kartaning barcha bandlari bir xil tartibda va bo'sh qoldirilmasdan to'ldiriladi [3]."
+   ]
+  },
+  {
+   "heading": "Umumiy ma'lumotlar bo'limi",
+   "content": [
+    "Kartaning birinchi qismida bino manzili, qaysi tashkilot qaramog'ida turishi, qurilgan yili, devor materiali, qavatlar soni va rejasi yoziladi. Turar joy deganda doimiy yashash uchun uy-joylar, shuningdek vaqtincha yashash uchun yotoqxonalar, mehmonxonalar, maktab-internatlar va qariyalar uylari tushuniladi, chunki bu ma'lumotlar keyingi bo'limlarda ko'rsatkichlarni to'g'ri talqin qilish uchun zarur [1, 3].",
+    "Yashovchilar kontingenti ham shu qismda ko'rsatiladi: umumiy soni, oilalar va yolg'iz yashovchilar soni, 14 yoshgacha bolalar miqdori. Bu ma'lumotlar bir kishiga to'g'ri keladigan maydon va havo kubaturasini hisoblash uchun zarur bo'lib, keyingi bo'limlardagi baholashga asos bo'ladi, shuningdek yashovchilarning yoshi va kasbi ham kartaning keyingi qismlarida inobatga olinadi [3]."
+   ]
+  },
+  {
+   "heading": "Yer uchastkasi va joylashuv",
+   "content": [
+    "Uchastkaning maydoni, ko'kalamzorlashtirilishi, shamollatilishi va hovli yuzasining qoplamasi baholanadi. Turar joy qishloq xo'jaligiga mo'ljallanmagan yerlarda, tekis relyefli hududda joylashishi lozim, nishablik bo'lsa uning optimal qiymati 1,5-10 foizdan oshmaydi. Sanitariya-muhofaza zonasida qurish ruxsat etilmaydi, shuningdek yer osti suvlari sathi va yerning namligi ham tekshiruvda hisobga olinadi [1].",
+    "Atmosfera havosini ifloslantiruvchi korxonalar, yirik shosse va temir yo'l, chiqindi maydonlari yaqinligi alohida yoziladi. O'zbekiston iqlimida binolar janub, janubi-sharq, sharq va shimoli-sharq yo'nalishida joylashtiriladi, dominant shamolga nisbatan holat esa shamollar guli bo'yicha aniqlanadi, bu omillar yashovchilarning salomatligiga bevosita ta'sir qilishi sababli batafsil yoziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Rejalashtirish va maydon",
+   "content": [
+    "Bir kishi hisobiga turar joy maydoni kamida 16 m² bo'lishi, aravachada harakatlanuvchi nogironligi bo'lgan shaxs uchun esa 23 m² dan kam bo'lmasligi kerak. Karta bo'yicha asosiy xonalarning o'lchami, poldan shiftgacha balandligi va bir kishiga to'g'ri keladigan kubatura yoziladi, bunda yashovchilar soni va xonalar maydoni solishtirilib, gavjumlik darajasi aniqlanadi [1, 3].",
+    "Yordamchi xonalar maydoni oshxona uchun 6 m², ikki va undan ortiq xonali kvartirada 8 m², dahliz uchun 4 m², birlashtirilgan hojatxona uchun 4 m² dan kam bo'lmaydi. Yashash xonalarini yerto'lada joylashtirish ruxsat etilmaydi, yarim yerto'lada esa faqat qat'iy shartlar bajarilganda mumkin, shuningdek xonalarning sanitariya jihozlari bilan ta'minlanganligi va ularning holati ham tekshiriladi [1]."
+   ]
+  },
+  {
+   "heading": "Insolyatsiya va derazalar yo'nalishi",
+   "content": [
+    "Derazalarni ufqning g'arbiy tomoniga 200-290° oralig'ida yo'naltirish mumkin emas, ortiqcha issiqlik ta'sirini cheklash uchun yorug'lik darchalari 90° dan 290° gacha bo'lgan yo'nalishlarga qaratilmasligi kerak. Ikki xonali kvartirada kamida bitta xona, uch xonalida ikkita xona janub, janubi-sharq yoki sharq tomonga qaraydi, chunki bu quyoshning ortiqcha issiqlik ta'sirini kamaytiradi [1].",
+    "Eng maqbul insolyatsiya uchun xona 22-martdan 22-sentabrgacha kamida 2 soat, uy atrofidagi hudud esa kamida 0,5-1 soat uzluksiz quyosh nuri ostida bo'ladi. Kartada quyosh nurining tushish imkoniyati, yonma-yon binolar va daraxtlar soyasi alohida belgilanadi, baland daraxtlar binodan 10 m dan yaqin ekilmaydi, yil fasllari bo'yicha nur davomiyligi ham ko'rib chiqiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tabiiy va sun'iy yoritilish",
+   "content": [
+    "Yashash xonalari va oshxonada yorug'lik o'tkazuvchi tirqishlar maydonining pol maydoniga nisbati 1:10 gacha bo'lishi kerak. Bir tomondan yoritiladigan xonaning chuqurligi 6 m dan oshmaydi. Karta deraza soni, oynalarning ifloslanishi va osmon gumbazining ko'rinishi haqida ma'lumot kiritishni nazarda tutadi, shuningdek yo'lak va zinapoyalarda deraza maydonlari ham tegishli nisbatda bo'lishi talab etiladi [1, 3].",
+    "Sun'iy yoritilishda yashash xonalari va oshxonada o'rtacha yoritilganlik kamida 100 lk, yo'lak, hammom va hojatxonada pol sathida 50 lk bo'lishi kerak. Lampa turi, quvvati, osish balandligi va yoritishning bir tekisligi kartaga yoziladi, o'lchash esa lyuksmetr bilan bajariladi, bunda yoritgichlar xonaning vazifasiga mos kelishi va ko'zni qamashtirmasligi ham baholanadi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Mikroiqlim va isitish",
+   "content": [
+    "Yashash xonasida sovuq davrda havo harorati 20-23 °C, iliq davrda 26-28 °C bo'lishi kerak. Oshxona va alohida hojatxonada 18 °C, vannada 25 °C, zinapoya maydonchasida 12 °C. Nisbiy namlik iliq davrda 30-65 foiz, sovuq davrda 30-45 foiz atrofida saqlanadi, o'lchashlar xonaning bir necha nuqtasida va turli balandliklarda bajarilib, o'rtacha qiymat hisoblanadi [1].",
+    "Havo harakati tezligi iliq davrda 0,2-0,25 m/s, sovuq davrda 0,1-0,15 m/s ni tashkil etadi. Isitish elementlari o'rnatilgan konstruksiyalarda pol yuzasining o'rtacha harorati 24 °C dan, radiator yuzasi 90 °C dan oshmaydi. Sutka davomida havo haroratining o'zgarishi ±3 °C dan ortmasligi kerak, shuning uchun kartada isitish turi, jihozlarning joylashuvi va ularning yuzasi ham alohida yoziladi [1]."
+   ]
+  },
+  {
+   "heading": "Ventilyatsiya va havo muhiti",
+   "content": [
+    "Turar joy mahalliy va umumiy ventilyatsiya bilan ta'minlanadi, yashash xonalari, oshxona va hojatxonalarning ventilyatsiya tizimlari bir-biridan alohida bo'ladi. Tabiiy shamollatish framuga yoki deraza orqali amalga oshiriladi, oshxona, hammom va hojatxonada tortuvchi teshiklar o'rnatiladi, shuningdek burchak xonalarda tashqi devor yonida qo'shimcha isitish moslamasi bo'lishi ham talab etiladi [1].",
+    "Havo muhitini baholashda ifloslantiruvchi moddalar yig'indisi birdan oshmasligi, yengil musbat ionlar 1 sm³ da kamida 400-600, optimal 1500-5000, yo'l qo'yiladigan eng ko'pi 5000 ta bo'lishi talab etiladi. Hid, namlik izlari va zamburug' bor-yo'qligi kartaga alohida yoziladi, bunda xonalardagi havo almashinuvi yetarli ekani ham tekshirilib, natija bilan solishtiriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Suv ta'minoti, kanalizatsiya va chiqindi",
+   "content": [
+    "Markazlashtirilgan tizim bo'lmasa, mahalliy quduq qazishga ruxsat etiladi, ammo yer osti suv manbai binodan 5-15 m, hojatxonadan 10-20 m dan kam bo'lmagan masofada joylashishi lozim. Oqova suv uchun chuqur o'ra yoki filtr quduqli septik ishlatiladi. Hojatxonaning ichkarida yoki tashqarida joylashgani yoziladi, bu masofalar ichimlik suvining ifloslanishini oldini olish uchun qat'iy saqlanishi lozim [1, 3].",
+    "Ichimlik suvi epidemik jihatdan xavfsiz, kimyoviy tarkibi zararsiz va organoleptik xususiyatlari yoqimli bo'lishi kerak, shuning uchun jo'mrakdan namuna olinib, hid, ta'm, rangdorlik va loyqalik aniqlanadi. Axlat qutilari, konteynerlar va ularning sanitariya holati ham kartada baholanadi, namuna olish va tahlil tartibi suv sifatini nazorat qilish qoidalariga muvofiq bajariladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Shovqin va nurlanish omillari",
+   "content": [
+    "Turar joy ichida sanoat chastotasi 50 Gts bo'lgan elektr maydon kuchlanganligi 0,5 kV/m dan, magnit maydon induksiyasi 10 mkT dan oshmaydi. Ichki nurlanish dozasining quvvati ochiq joydagidan 0,3 mkZv/soat dan ko'p bo'lmasligi, yangi binolarda radonning yillik o'rtacha hajmi 370 Bk/m³ dan oshmasligi kerak, o'lchash devor va derazalardan 0,2 m ichkarida bajariladi [1].",
+    "Shovqin va tebranish hosil qiluvchi obyektlarning turi, masofasi va ishlash vaqti kartaga yoziladi. Yashash xonalari ustida, ostida yoki yonida kuchli zararli fizik omil chiqaruvchi jihozlarni joylashtirish mumkin emas, ruxsat etilgan darajalar tegishli ilovalar bo'yicha o'lchanadi, yo'l harakati va ishlab chiqarish yaqinligi esa alohida yoziladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ichki pardoz, tozalik va yashovchilar shikoyati",
+   "content": [
+    "Qurilish materiallari past issiqlik o'tkazuvchanlikka, yaxshi havo o'tkazuvchanlikka ega bo'lishi, namlikni shimmasligi va zararli uchuvchi moddalar ajratmasligi kerak. Asbest asosli materiallar ko'p qavatli va yakka tartibdagi uylarda ishlatilmaydi. Devor, pol qoplamasi va xonalarning tozalik darajasi kartada yoziladi, shuningdek elektrostatik maydon va materiallarning radioaktivligi ham ruxsat etilgan chegarada bo'lishi kerak [1, 3].",
+    "Hasharotlar, kemiruvchilar va uy hayvonlarining mavjudligi, xonalarning namligi hamda uning sabablari belgilanadi. Yashovchilarning shikoyatlari alohida ahamiyatga ega, chunki ular instrumental tekshiruvga asos bo'ladi va shamollash, yuqumli hamda oshqozon-ichak kasalliklarining tarqalish darajasini baholashga imkon beradi, shu bilan birga yashovchilarning o'zlari ham so'rovdan o'tkaziladi va javoblar karta bilan birga saqlanadi [3]."
+   ]
+  },
+  {
+   "heading": "Xulosa qismini rasmiylashtirish",
+   "content": [
+    "Karta to'ldirilgach, bayonnomaning pasport qismi, kim tekshirgani va kimlar qatnashgani, tavsiflovchi qism, gigiyenik talablarga muvofiqlik haqidagi xulosa hamda aniqlangan kamchiliklarni bartaraf etish takliflari muddatlari bilan yoziladi. Har bir xulosa o'lchangan qiymat va ruxsat etilgan chegara bilan asoslanadi, shu bilan xulosa ko'rikdan, o'lchovdan va so'rovdan olingan ma'lumotlarga tayanadi [1, 3].",
+    "Muvofiqlik tekshiruvi har bir ko'rsatkich bo'yicha alohida bajariladi: harorat, namlik, havo harakati, yoritilganlik, maydon, suv sifati va ionlar miqdori. Chegaradan chetga chiqish aniqlansa, sababi, tuzatish choralari va qayta o'lchash muddati belgilanadi. Natija umumiy sanitariya holati bahosi bilan yakunlanadi, bu usul tekshiruvning qayta o'tkazilishida o'zgarishlarni kuzatish imkonini beradi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Turar joyni sanitariya jihatidan tekshirish kartasi ko'rik, o'lchash va baholashni yagona izchil hujjatga birlashtiradi. Uni to'ldirishda joylashuv, rejalashtirish, insolyatsiya, yoritilish, mikroiqlim, ventilyatsiya, suv ta'minoti, nurlanish omillari va yashovchilar shikoyatlari amaldagi talablar bilan solishtirilib, aniq gigiyenik xulosa shakllantiriladi, bu tartib har qanday turar joy uchun qo'llanadi va natijalarni solishtirish imkonini beradi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025-yil 4-avgustdagi 22-son qarori bilan tasdiqlangan 0102-25-son SanQvaN. Turar joy obyektlarini loyihalashtirish va qurishga doir sanitariya qoidalari, normalari va gigiyena normativlari (kuchga kirish sanasi 16.12.2025). 2025. xayrullokomilov.uz/kutubxona, material ID 674.",
+  "O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston milliy standarti, 2024. xayrullokomilov.uz/kutubxona, material ID 1035.",
+  "Ponomareva L.A., Kazakov E.K., Abdukodirova L.K. va boshq. Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. Toshkent tibbiyot akademiyasi, Toshkent, 2010. xayrullokomilov.uz/kutubxona, material ID 1325."
+ ]
+}

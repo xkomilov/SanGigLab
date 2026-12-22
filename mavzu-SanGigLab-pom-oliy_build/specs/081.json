@@ -1,0 +1,107 @@
+{
+  "number": 81,
+  "title": "81. Sanitar-bakteriologik tekshirish usuli orqali tuproqning qaysi ko'rsatkichlari aniqlanadi.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Tuproq aholi punktlarida odam bilan bevosita aloqada bo'ladigan muhit bo'lib, uning sanitariya holati kimyoviy, mikrobiologik, gelmintologik va entomologik ko'rsatkichlar majmuasi bilan baholanadi. Sanitar-bakteriologik tekshirish shu majmuaning mikrobiologik qismini tashkil etadi va tuproqning epidemik xavf darajasini ko'rsatadi. Natija tuproqni toza yoki ifloslangan deb tasniflashga asos bo'ladi [1].",
+        "Ushbu mavzuda sanitar-bakteriologik usul bilan aniqlanadigan ko'rsatkichlar, ularning mazmuni, namuna olish va saqlash tartibi, natijalarni baholash mezonlari hamda amaliy ahamiyati ketma-ket ko'rib chiqiladi. Har bir bo'limda ko'rsatkichning tuproq sanitariya holatidagi o'rni va uni aniqlash shartlari ochib beriladi, shu tariqa usulning mohiyati to'liq yoritiladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Sanitar-bakteriologik ko'rsatkichlar tarkibi",
+      "content": [
+        "Aholi punktlari tuprog'ining sanitar-bakteriologik ko'rsatkichlari to'rtta: termofil bakteriyalar indeksi, ichak tayoqchasi guruhi bakteriyalarining titri, Clostridium perfringens titri hamda salmonellalarni o'z ichiga olgan patogen mikroorganizmlar. Ular tuproqning najas bilan ifloslanishini va yuqumli kasallik qo'zg'atuvchilari bilan zararlanish ehtimolini ifodalaydi, shu sababli tekshiruv biologik xavfni ham qamrab oladi [1].",
+        "Qolgan ko'rsatkichlar boshqa guruhlarga kiradi: sanitar-kimyoviy ko'rsatkichlar o'n to'rtta, sanitar-gelmintologik va sanitar-entomologik guruhlar esa bittadan. Shu sababli bakteriologik tekshirish yakka holda emas, qolgan uch yo'nalish bilan birga qo'llanadi va tuproqning umumiy sanitariya holati shu majmua asosida baholanadi, bunda har bir guruh xavfning alohida jihatini ko'rsatadi [1]."
+      ]
+    },
+    {
+      "heading": "Ichak tayoqchasi guruhi bakteriyalari",
+      "content": [
+        "Ichak tayoqchasi guruhi bakteriyalari tuproqning najas bilan ifloslanganligini ko'rsatadigan asosiy sanitariya-ko'rsatkich mikroorganizmlardir. Ularning miqdori titr bilan, ya'ni bakteriyalar aniqlanadigan eng kam tuproq massasi (gramm) bilan ifodalanadi. Titr qanchalik kichik bo'lsa, ifloslanish shunchalik kuchli hisoblanadi, shu sababli ko'rsatkich turli hududlardagi tuproqlarni o'zaro taqqoslashga va ifloslanish dinamikasini kuzatishga qulay bo'ladi [1].",
+        "Tuproq yuzasida najas qoldiqlari qancha ko'p bo'lsa, ichak infeksiyalari qo'zg'atuvchilari tushgan bo'lish ehtimoli shuncha yuqori bo'ladi. Shuning uchun bu ko'rsatkichni aniqlash yerdan foydalanishning yetti turidan beshtasida majburiy, qolgan ikkitasida esa faqat ifloslanishning aniq manbai bo'lgandagina talab etiladi. Shu tariqa tahlil hajmi oqilona saqlanadi va laboratoriya resurslari asosiy xavf manbalariga yo'naltiriladi [1]."
+      ]
+    },
+    {
+      "heading": "Clostridium perfringens",
+      "content": [
+        "Clostridium perfringens titri tuproqning fekal ifloslanishini baholashda ishlatiladigan ikkinchi muhim ko'rsatkichdir. Bu bakteriya spora hosil qiladi va tuproqda uzoq saqlanadi. Shu sababli ichak tayoqchalari yo'qolib ketgan bo'lsa ham, ko'rsatkich avvalgi, ya'ni uzoq vaqt oldingi ifloslanish izini topishga imkon beradi va baholashni to'ldiradi, chunki sporalar noqulay sharoitda ham uzoq yashab qoladi [1].",
+        "Titr gramm hisobida ifodalanadi va yerdan foydalanish turiga qarab tekshiriladi. Ko'rsatkichni aniqlash yetti turdan to'rttasida majburiy, ikkitasida faqat ifloslanishning aniq manbai bo'lgandagina talab etiladi, bittasida esa umuman talab etilmaydi. Shuning uchun tekshiruv dasturi hududning vazifasiga moslab tuziladi va keraksiz tahlil o'tkazilmaydi, natijada mablag' tejaladi [1]."
+      ]
+    },
+    {
+      "heading": "Termofil bakteriyalar",
+      "content": [
+        "Termofil bakteriyalar indeksi tuproqdagi organik moddalarning chirishi va mineralizatsiyasi faolligini, ya'ni tuproqning o'zini tozalash jarayoni kuchini ko'rsatadi. Bu ko'rsatkich sanitar-bakteriologik baholashda ichak tayoqchalari va Clostridium perfringens ko'rsatkichlarini to'ldiruvchi qo'shimcha tavsif beradi hamda organik ifloslanish darajasi va tuproqda mikrobiologik jarayonlar faolligi haqida fikr yuritishga imkon beradi [1].",
+        "Termofil bakteriyalar uchun yerdan foydalanishning birorta turida majburiy aniqlash belgilanmagan: ko'rsatkich yetti turdan beshtasida faqat ifloslanishning aniq manbai mavjud bo'lgandagina tekshiriladi, qolgan ikkitasida talab etilmaydi. Shu sababli asosiy baho ichak tayoqchasi guruhi va Clostridium perfringens natijalariga tayanadi, termofil bakteriyalar esa yordamchi ko'rsatkich sifatida qo'llanadi [1]."
+      ]
+    },
+    {
+      "heading": "Patogen mikroorganizmlar va salmonellalar",
+      "content": [
+        "Patogen mikroorganizmlar, shu jumladan salmonellalar tuproq namunasida aniqlanmasligi kerak. Natija namunaning belgilangan massasida, gramm hisobida izlanadi. Birorta patogenning topilishi tuproqni epidemik jihatdan xavfli deb baholash uchun yetarli asos hisoblanadi, chunki bunday tuproq odamlarga infeksiya yuqtirishi mumkin va tezkor sanitariya choralarini, jumladan hududni ajratib qo'yish va ifloslanish manbasini aniqlashni talab qiladi [1].",
+        "Aholi punktlari tuprog'ining epidemik xavf darajasi patogen va sanitariya-ko'rsatkich mikroorganizmlarning, jumladan patogen enterobakteriyalar va enteroviruslarning mavjudligi, miqdori hamda yashovchanligi bo'yicha aniqlanadi. Shu sababli faqat ko'rsatkich bakteriyalar bilan cheklanmasdan, patogenlarni to'g'ridan-to'g'ri izlash ham tekshiruv tarkibiga kiradi va xavf aniqroq baholanadi, bunda yashovchanlik alohida e'tiborga olinadi [1]."
+      ]
+    },
+    {
+      "heading": "Kolifaglar va enteroviruslar",
+      "content": [
+        "Tuproqdagi kolifaglar miqdori virusli fekal ifloslanishning ko'rsatkichi sifatida baholanadi. Kolifaglar ichak tayoqchalarida ko'payadigan viruslar bo'lgani uchun ularning topilishi tuproqning najas bilan ifloslanganini hamda enteroviruslar tushishi ehtimolini bilvosita bildiradi. Bu holat qo'shimcha virusologik tekshiruvga asos bo'ladi va natijani aniqlashtiradi, shuningdek ifloslanish manbasini izlashga yo'l ochadi [1].",
+        "Tuproqning enteroviruslar bilan ifloslanganligi esa ularni bevosita aniqlash usullari natijalari asosida baholanadi. Kolifaglar va enteroviruslar bo'yicha tahlilning birga qo'llanishi bakteriyalar uchun o'tkaziladigan tekshiruv bilan ushlanmaydigan virusli xavfni ham ko'rishga imkon beradi va epidemik baholashni to'liqroq, ishonchliroq qiladi, ayniqsa bolalar o'ynaydigan hududlarda va suv manbalariga yaqin joylarda [1]."
+      ]
+    },
+    {
+      "heading": "Koli-indeks va entero-indeks bo'yicha baholash",
+      "content": [
+        "Ifloslanish darajasi ichak tayoqchalari (koli-indeks) va enterokokklar (entero-indeks) qiymatlari bilan belgilanadi. Yuqori xavf zonalarida 1 dan 9 gacha qiymat toza, 10 va undan yuqori qiymat ifloslangan tuproqni bildiradi; ifloslangan tuproqda patogen enterobakteriyalar, enteroviruslar va gelmintlar ham aniqlanadi, ya'ni ular uchun natija musbat bo'ladi va tuproq epidemik jihatdan xavfli deb hisoblanadi [1].",
+        "Sanitariya-muhofaza zonalarida chegara kengroq: 1 dan 99 gacha qiymat toza, 100 va undan yuqori qiymat ifloslangan hisoblanadi. Shunday qilib, bir xil indeks turli zonalarda har xil baholanadi va natija tekshirilgan joyning xavf darajasiga qarab talqin qilinadi, bu yuqori xavfli zonalar uchun qat'iyroq talabni ta'minlaydi [1]."
+      ]
+    },
+    {
+      "heading": "Yerdan foydalanish turiga qarab qo'llash",
+      "content": [
+        "Ko'rsatkichlarning qo'llanishi yerdan foydalanish turiga bog'liq: har bir ko'rsatkich uchun aniqlash majburiy, talab etilmaydi yoki faqat ifloslanishning aniq manbai bo'lgandagina majburiy deb belgilangan. Ichak tayoqchasi guruhi bakteriyalari yetti turdan beshtasida majburiy tekshiriladi, shu sababli u sanitar-bakteriologik baholashning asosiy ko'rsatkichi sanaladi va deyarli barcha hududlarda tekshiriladi [1].",
+        "Clostridium perfringens va gelmint tuxumlari ham bir qator yer turlarida majburiy, sinantrop pashsha lichinkalari esa kamroq turlarda talab etiladi, termofil bakteriyalar uchun majburiylik belgisi umuman yo'q. Shuning uchun tekshiruv dasturi hududning vazifasiga mos tuziladi, vaqt va mablag' sarfi kamayadi, ortiqcha tahlil o'tkazilmaydi, xavfli hududlar esa to'liq qamrab olinadi [1]."
+      ]
+    },
+    {
+      "heading": "Namuna olish tartibi",
+      "content": [
+        "Namuna olish hududi ifloslanish manbasi, shamol yo'nalishi va relyefga qarab belgilanadi. Har bir uchastkada 5 x 5 m maydondan konvert yoki diagonal usulida 5–10 ta nuqtaviy namuna olinib, bitta kompozit namuna hosil qilinadi; mikrobiologik tekshiruv uchun namunalar faqat steril idishlarga solinadi, shu tariqa tashqi ifloslanishning oldi olinadi [1].",
+        "Aholi punktlari va bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun 0–10 cm qatlamdan, qishloq xo'jaligiga mo'ljallangan yerlarda esa haydalma qatlam (0–25 cm) dan namuna olinadi. Har bir tahlil qilinadigan namunadan zaxira qismi ajratiladi, bu natijani zarur bo'lganda qayta tekshirishga imkon beradi va xatoni kamaytiradi [1]."
+      ]
+    },
+    {
+      "heading": "Namunani tayyorlash, saqlash va tashish",
+      "content": [
+        "Bakteriologik tahlil uchun tuproq namunasi aseptika sharoitida tayyorlanadi: tuproq steril yuzaga sepiladi, steril asboblar bilan aralashtiriladi va diametri 3 mm bo'lgan steril elakdan o'tkaziladi. Bunday tartib tashqaridan mikroorganizmlar tushishini, ya'ni namunaning ikkilamchi ifloslanishini oldini oladi va natijaning to'g'riligini ta'minlaydi, chunki begona mikroorganizmlar tahlilni buzib ko'rsatishi mumkin [2].",
+        "Bakteriologik namuna sumka-muzlatkichda laboratoriyaga darhol yetkaziladi; bir kun ichida tahlil qilib bo'lmasa, 4–5 °C haroratda ko'pi bilan 24 soat saqlanadi. Ichak tayoqchalari va enterokokklarni aniqlash uchun namuna sovitgichda ko'pi bilan 3 sutka turishi mumkin, shu orqali mikroorganizmlar sonining o'zgarib ketishiga, ya'ni ko'payib yoki kamayib ketishiga yo'l qo'yilmaydi [2]."
+      ]
+    },
+    {
+      "heading": "Tekshiruv davriyligi va ustuvor hududlar",
+      "content": [
+        "Tuproq tekshiruvi birinchi navbatda maktabgacha va umumiy o'rta ta'lim tashkilotlarida, tibbiyot tashkilotlarida, turar joy va rekreatsiya hududlarida, ichimlik suvi manbalarining sanitariya muhofazasi zonalarida hamda qishloq xo'jaligiga mo'ljallangan yerlarda o'tkaziladi. Bu joylarda odamning tuproq bilan aloqasi eng ko'p bo'lgani uchun ularga ustuvorlik beriladi va tekshiruv shu joylardan boshlanadi [1].",
+        "Tekshiruv yiliga ikki marta, bahor va kuz fasllarida takrorlanadi. Bunday davriylik mavsumiy o'zgarishlarni, masalan bahorgi erish va kuzgi yog'in davrida ifloslanish darajasining o'zgarishini kuzatishga imkon beradi, natijalar esa yerdan foydalanish turi bo'yicha alohida tahlil qilinadi va xavfli joylar o'z vaqtida aniqlanib, ularda sanitariya choralari belgilanadi [1]."
+      ]
+    },
+    {
+      "heading": "Gelmintologik va entomologik ko'rsatkichlar bilan bog'liqligi",
+      "content": [
+        "Sanitar-bakteriologik tekshiruv gelmintologik va entomologik ko'rsatkichlar bilan to'ldiriladi: hayotiy qobiliyatli gelmint tuxumlari va lichinkalari hamda sinantrop pashshalarning lichinka va g'umbaklari 1 kg tuproqdagi donalar soni bilan ifodalanadi. Gelmintologik tahlil uchun alohida kompozit namuna, ya'ni massasi 200 g bo'lgan va o'nta nuqtaviy namunadan tuzilgan namuna ishlatiladi [1, 2].",
+        "Bakteriologik tekshiruv natijalari bilan birga baholanganda bu ko'rsatkichlar tuproq orqali yuqadigan odamlarning ichak infeksiyalari, geogelmintozlar va pashshalar orqali tarqaladigan kasalliklar xavfini to'liq va izchil tavsiflaydi. Shu sababli sanitar-bakteriologik usul tuproqni epidemik baholashning ajralmas qismi hisoblanadi va profilaktika choralarini rejalashtirishga hamda ifloslanish manbasini aniqlashga asos bo'ladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Sanitar-bakteriologik usul bilan tuproqning to'rtta ko'rsatkichi aniqlanadi: termofil bakteriyalar indeksi, ichak tayoqchasi guruhi titri, Clostridium perfringens titri va patogen mikroorganizmlar, shu jumladan salmonellalar. Kolifaglar va enteroviruslar ular bilan birga baholanadi, natijalar koli-indeks va entero-indeks, yerdan foydalanish turi hamda aseptik namuna olish talablariga muvofiq talqin qilinadi [1, 2]."
+      ]
+    }
+  ],
+  "references": [
+    "0112-26-son SanQvaN. Tuproqning sanitariya-gigiyenik holatini baholash hamda tuproqdagi ekzogen zararli moddalarning ruxsat etilgan maksimal va taxminiy konsentratsiyalariga doir sanitariya qoidalari, normalari va gigiyena normativlari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining qarori (Adliya vazirligida 2026-yil 21-iyulda 409-son bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 2702, 2026.",
+    "GOST 17.4.4.02-2017. Tabiatni muhofaza qilish. Tuproqlar. Kimyoviy, bakteriologik, gelmintologik tahlil uchun namuna olish va tayyorlash usullari. Davlatlararo standart. xayrullokomilov.uz/kutubxona, material ID 1053, 2017."
+  ]
+}

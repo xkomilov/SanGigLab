@@ -1,0 +1,95 @@
+{
+ "number": 90,
+ "title": "90. Havoning yo'nalish tezligini o'lchash va tahlil qilish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Havoning yo'nalishi va harakat tezligi tashqi muhitda ifloslantiruvchi moddalarning tarqalishini, turar joy va ishlab chiqarish xonalarida esa issiqlik hissini hamda havo almashinuvini belgilaydi. Shu sababli sanitariya laboratoriyasida bu ikki kattalik birgalikda o'lchanadi va tegishli norma qiymatlari bilan solishtirib tahlil qilinadi, natijalar esa rasmiy yozuvda aks ettiriladi [1, 2, 4].",
+    "Ushbu mavzuda shamol yo'nalishi va tezligining ta'rifi, birliklari, o'rtachalash davri, flyuger va anemometr turlari, o'rnatish joyi, shamollar guli, turar joy xonalaridagi havo harakati normasi, o'lchash tartibi, asbob xatoligi hamda natijalarni baholash masalalari ko'rib chiqiladi. Har bir bo'lim laboratoriya amaliyotida qo'llanadigan aniq tartibni yoritishga yo'naltirilgan [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Shamol yo'nalishi va tezligining ta'rifi",
+   "content": [
+    "Shamol yo'nalishi havo oqimi qaysi tomondan esayotganini bildiradi va geografik shimoldan soat mili bo'ylab burchak bilan o'lchanadi. Masalan, shimoldan esayotgan shamol 0° yoki 360° ga, sharqdan esayotgani 90° ga, janubdan esayotgani 180° ga mos keladi. Yo'nalish burchak bilan ifodalangani uchun natijani boshqa kuzatuvlar bilan solishtirish va hisoblash qulay bo'ladi [4].",
+    "Shamol tezligi havo zarrachalarining vaqt birligida bosib o'tgan masofasini ifodalaydi va metr sekundda o'lchanadi. Yo'nalish va tezlik vektor kattalikning ikki tarkibiy qismi bo'lgani uchun ular bir vaqtda qayd etiladi, aks holda ifloslanish manbaiga nisbatan holatni baholab bo'lmaydi. Shuning uchun kuzatuv yozuvida ikkala qiymat yonma-yon ko'rsatiladi va o'lchash vaqti qo'shiladi [4]."
+   ]
+  },
+  {
+   "heading": "Birliklar va ifodalash aniqligi",
+   "content": [
+    "Shamol tezligi 0,5 m/s aniqligida yoki tugunlarda (1 tugun 0,515 m/s) yaxlitlanib ko'rsatiladi. Yo'nalish eng yaqin 10° gacha yaxlitlanadi va 01 dan 36 gacha bo'lgan kod bilan beriladi, masalan, 2 kodi 15–25° oralig'ini bildiradi. Yaxlitlash qadamlari umumiy yozuvda bir xil saqlanishi natijalarni o'zaro solishtirishga imkon beradi [4].",
+    "O'rtacha tezlik 1 tugundan kam bo'lsa, shamol tinch deb qayd etiladi va yo'nalish 00 kodi bilan yoziladi. Tezlikni 0,5 m/s gacha, yo'nalishni 5° gacha aniqlikda o'lchash ko'pchilik amaliy vazifalar uchun yetarli hisoblanadi. Qiymatlar yozuvda birligi bilan birga ko'rsatilishi kerak, aks holda bir xil son turli birlikda noto'g'ri talqin qilinadi [4]."
+   ]
+  },
+  {
+   "heading": "O'rtachalash davri va shamol kuchayishi",
+   "content": [
+    "Shamol doimiy emas, tabiiy turbulentlik tufayli tez-tez o'zgaradi, shu sababli o'rtacha qiymat 10 daqiqalik davr uchun olinadi. Bir daqiqalik o'rtacha turbulentlikni yetarli tekislamaydi va uzun shamol zarbasi sifatida ta'riflanadi. Bu davr tanlovi turli kuzatuvlarni o'zaro solishtirishga imkon beradi, shu sababli o'rtachalash davri har doim yozuvda ko'rsatiladi [4].",
+    "Eng yuqori shamol zarbasi belgilangan vaqt oralig'idagi maksimal tezlik bo'lib, odatda 3 soniyalik o'rtacha bilan ifodalanadi. Zarba davomiyligi o'lchash tizimining sezgirligiga bog'liq: sekin javob beruvchi asbob ekstremal qiymatlarni tekislab, ularni past ko'rsatadi. Shuning uchun tez javob beruvchi datchik zarbalarni to'liqroq qayd etadi, sekin datchik esa ularni tekislab yuboradi [4]."
+   ]
+  },
+  {
+   "heading": "Flyuger va yo'nalishni aniqlash",
+   "content": [
+    "Shamol yo'nalishi shamol ko'rsatkichi, ya'ni flyuger yordamida aniqlanadi. Uning dum qismi oqim kuchi ostida burilib, old uchini shamol esayotgan tomonga qaratadi, azimut halqasi esa o'qni geografik shimolga moslab o'rnatiladi. Asbob qo'lda yoki avtomatik yozuv tizimi bilan ulanishi mumkin, birinchi holda ko'rsatkich bir necha marta o'qilib, o'rtachasi olinadi [4].",
+    "Flyuger sezgirligi uning dum yuzasi, o'q ishqalanishi va susaytirish darajasiga bog'liq. Susayish yetarli bo'lmasa, vane tebranadi, haddan ortiq bo'lsa, yo'nalish o'zgarishiga kech javob beradi, shu sababli asbobning texnik holati va erkin aylanishi har safar tekshiriladi. Kuchsiz shamolda flyugerning harakatsizligi havoning to'liq tinchligini bildirmaydi, shuning uchun kuzatuv takrorlanadi [4]."
+   ]
+  },
+  {
+   "heading": "Anemometr turlari",
+   "content": [
+    "Yer yuzasi yaqinidagi shamol tezligi odatda kosachali yoki parrakli anemometr bilan o'lchanadi, ular ko'pincha shamol yo'nalishini ko'rsatuvchi flyuger bilan birga ishlatiladi. Rotorning aylanish chastotasi tezlikka mutanosib bo'lib, signal asbobning darajalash tavsifi orqali tezlikka aylantiriladi. Parrakli asbobda o'q oqim yo'nalishiga mos qo'yilganda ko'rsatkich to'g'ri chiqadi, aks holda tezlik kam ko'rsatilishi mumkin [4].",
+    "Ultratovushli anemometr aylanuvchi qismlarsiz ishlaydi va tovush impulsining ikki yo'nalishdagi o'tish vaqti farqidan oqim tezligini hisoblaydi. Bunday asbob yo'nalishni ham, zarbalarni ham aniq qayd etadi, biroq datchik sirtining ifloslanishi va to'siqlar uning ko'rsatkichiga ta'sir qiladi. Shu bois asbob sirti toza saqlanadi, signal yo'li to'silmaydi hamda muntazam tekshiriladi [4]."
+   ]
+  },
+  {
+   "heading": "O'rnatish joyi va ochiq hudud talabi",
+   "content": [
+    "Shamolning standart o'lchash balandligi ochiq tekis yer sathidan 10 m deb qabul qilingan. Ochiq hudud deb asbob bilan to'siq orasidagi masofa to'siq balandligidan kamida 10 marta ortiq bo'lgan maydon hisoblanadi. Balandlik bir xil tanlansa, turli punktlarda olingan natijalarni o'zaro solishtirish mumkin bo'ladi, aks holda sezilarli farq paydo bo'ladi [4].",
+    "Daraxt qatorlari va binolar orqasida, ya'ni ularning izida olingan o'lchovlar bezovtalanmagan oqim haqida kam ma'lumot beradi. Binoning tomiga o'rnatilganda asbob tomdan kamida bino kengligicha yuqoriga ko'tariladi, atrofdagi to'siqlar va o'zgarishlar kuzatuv jurnaliga yoziladi. Bunday joyda olingan qiymat butun hududdagi shamolni emas, faqat joyning mahalliy sharoitini tavsiflaydi [4]."
+   ]
+  },
+  {
+   "heading": "Shamollar guli va turar joylarni joylashtirish",
+   "content": [
+    "Shamollar guli muayyan hudud uchun rumblar bo'yicha shamol qaytalanishining grafik ifodasidir. U turar joy obyektlarini sanoat korxonalariga nisbatan joylashtirishda inobatga olinadi, chunki zararli chiqindilar chiqaruvchi korxonalarga nisbatan shamolga teskari tomonda joylashgan hudud ifloslanishga ko'proq uchraydi. Shuning uchun sanitariya-himoya zonalari va yashash joylarini taqsimlashda shamollar guli ma'lumotlari ishlatiladi [1].",
+    "Turar joy obyektini qurish uchun yer maydonini tanlashda havoning turg'unligi va hududning yomon shamollatilishi bilan ajraluvchi botiqlar nomaqbul hisoblanadi. Shu sababli ko'p yillik shamol yo'nalishi va tezligi to'g'risidagi kuzatuvlar sanitariya baholashning dastlabki ma'lumotlari sifatida ishlatiladi. Bu ma'lumotlar yer maydonini tanlash bosqichida yig'iladi va keyingi baholash uchun asos bo'ladi [1]."
+   ]
+  },
+  {
+   "heading": "Turar joy xonalarida havo harakati tezligi",
+   "content": [
+    "Turar joy obyektlari xonalarida havoning harakat tezligi iliq davrda 0,2–0,25 m/s, sovuq davrda 0,1–0,15 m/s bo'lishi belgilangan. Tezlik oshishi sovuq davrda sovishga, past tezlik esa havoning turib qolishiga olib kelishi mumkin. Qiymat yil davriga mos oraliq bilan solishtirilib, chetga chiqish alohida yozib qo'yiladi va tahlil qilinadi [1].",
+    "Havo harakati tezligi tabiiy shamollatish va havo almashinuvi bilan bog'liq. Yashash xonasi uchun tashqi havo kirishi 80 m3, so'rilishi 80–100 m3 oralig'ida belgilangan, shuning uchun ventilyatsiya va tezlik ko'rsatkichlari birga tahlil qilinadi. Natija shamollatish tizimining holati va derazalarning ochiqligi bilan bog'lab baholanadi, shuning uchun o'lchov sharoiti yoziladi [1]."
+   ]
+  },
+  {
+   "heading": "Xona ichida o'lchash asboblari va tartibi",
+   "content": [
+    "Xonada havo harakati tezligi aylanma harakatli, ya'ni parrakli anemometrlar bilan o'lchanadi. Tezlik 0,3 m/s dan kam bo'lganda, ayniqsa turli yo'nalishli oqimlar mavjud bo'lsa, elektroanemometr yoki silindrsimon yoxud sharsimon katatermometr qo'llanadi. Asbob havo oqimiga to'g'ri qo'yiladi, o'lchovchi oqimni to'smasligi uchun asbobni qo'lda uzoqroq tutadi va ko'rsatkich barqarorlashgach o'qiydi [2].",
+    "Tezlik polidan 1,0 yoki 1,5 m balandlikda, tanlab 0,1; 1,0 va 1,7 m balandliklarda ham o'lchanadi. Maydoni 100 m2 gacha xonada kamida 4 ta, 101–400 m2 xonada kamida 8 ta nuqta olinadi, bu tartib ishlab chiqarish xonalari uchun belgilangan. Nuqtalar xona bo'ylab bir tekis joylashtiriladi [2]."
+   ]
+  },
+  {
+   "heading": "Asbob xatoligi va natijalarni baholash",
+   "content": [
+    "Havo tezligini o'lchash asboblari uchun diapazon 0 dan 0,5 m/s gacha bo'lganda xatolik ±0,05 m/s, 0,5 m/s dan yuqori tezlikda ±0,1 m/s dan oshmasligi kerak. Asboblar belgilangan muddatda tekshiriladi va kalibrlash guvohnomasi saqlanadi. Muddati o'tgan yoki tekshiruvsiz asbobda o'lchov o'tkazilmaydi, chunki past tezliklarda xatolik natijaga kuchli ta'sir qiladi [2, 3].",
+    "Olingan qiymat xona turi va yil davri bo'yicha belgilangan oraliq bilan solishtiriladi, mos kelmagan nuqtalar ko'rsatiladi. Bayonnomada sana, nuqta, balandlik, asbob raqami, o'rtachalash davri va shamol yo'nalishi yoziladi, tezlik m/s birligida beriladi. Bu yozuv takroriy o'lchov va chora ko'rish samarasini tekshirish uchun asos bo'lib xizmat qiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Havoning yo'nalishi shamol ko'rsatkichi bilan, tezligi esa anemometr bilan o'lchanadi: ochiq joyda 10 m balandlikda va 10 daqiqalik o'rtacha bilan, turar joy xonasida 0,1–0,15 m/s (sovuq davr) va 0,2–0,25 m/s (iliq davr) normasi bilan solishtirib. Ishonchli natija to'g'ri joy, kalibrlangan asbob va to'liq rasmiylashtirishga bog'liq [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. Turar joy obyektlarini loyihalashtirish va qurishga doir sanitariya qoidalari, normalari va gigiyena normativlari (0102-25-son SanQvaN). 2025-yil 4-avgustdagi 22-son qaror bilan tasdiqlangan, 16.12.2025 dan kuchga kirgan. xayrullokomilov.uz/kutubxona, material ID 674, 2025.",
+  "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. SanPiN № 0324-16. Ishlab chiqarish xonalari mikroiqlimining sanitariya-gigiyenik normalari. xayrullokomilov.uz/kutubxona, material ID 726, 2016.",
+  "GOST ISO/IEC 17025-2019. Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar (ISO/IEC 17025:2017, IDT). xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "World Meteorological Organization. Guide to Meteorological Instruments and Methods of Observation. WMO-No. 8. Seventh edition. I qism, 5-bob. Measurement of surface wind. Geneva: WMO, 2008. https://www.weather.gov/media/epz/mesonet/CWOP-WMO8.pdf"
+ ]
+}

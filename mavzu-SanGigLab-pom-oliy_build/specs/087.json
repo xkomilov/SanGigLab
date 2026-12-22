@@ -1,0 +1,110 @@
+{
+  "number": 87,
+  "title": "87. Yoritilish qaysi uskunalarida aniqlanadi, tabiiy va sun'iy yoritilishni aniqlash.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Yoritilganlik ish yuzasiga tushayotgan yorug'lik oqimining shu yuza maydoniga nisbati bo'lib, lyuksda ifodalanadi va lyuksmetr deb ataluvchi asbob bilan aniqlanadi. Bir kvadrat metr sirtga bir tekis tushgan bir lyumen oqim bir lyuks yoritilganlik hosil qiladi [1, 2, 4].",
+        "Ushbu mavzuda yoritilganlikni o'lchaydigan uskunalar, ularning tuzilishi va metrologik talablari, sun'iy yoritilganlikni o'lchash tartibi, tabiiy yoritilganlik koeffitsiyentini aniqlash usuli hamda natijani me'yor bilan solishtirish ko'rib chiqiladi. Mavzu laboratoriya va ishlab chiqarish xonalarini gigiyenik baholashga yo'naltirilgan [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Me'yoriy va uslubiy asos",
+      "content": [
+        "O'zbekistonda tabiiy va sun'iy yoritishni me'yorlash uchun asosiy shaharsozlik hujjati ShNQ 2.01.05-24 hisoblanadi. U xonaning vazifasi, ko'rish ishining xususiyati va yoritish tizimiga mos hisobiy ko'rsatkichlarni belgilaydi. Kerakli jadval bino turi va bajariladigan ishga qarab tanlanadi [1].",
+        "Binolar va inshootlarda yoritilganlikni o'lchash usullari GOST 24940-2016 bilan belgilanadi. Hujjat minimal, o'rtacha va silindrik yoritilganlikni hamda tabiiy yoritilganlik koeffitsiyentini aniqlash uchun uslubiy asos bo'ladi. O'lchash uskunasi ham, nazorat nuqtalari ham shu usulga mos tanlanadi [2]."
+      ]
+    },
+    {
+      "heading": "Lyuksmetrning tuzilishi",
+      "content": [
+        "Lyuksmetr uch qismdan iborat: yorug'lik energiyasini elektr signaliga aylantiruvchi fotoelement, yoritilganlik darajasini ko'rsatuvchi o'lchash asbobi (galvanometr) va yorug'likni susaytiruvchi nasadka. Fotoelement yorug'lik tushadigan joyga qo'yiladi, ko'rsatuvchi qism esa gorizontal holatda turadi [3, 4].",
+        "Fotoelement oldidagi optik elementlar asbobning turli ranglarga va turli burchakdan tushayotgan nurlarga javobini shakllantiradi. Filtrning eskirishi, himoya oynasining ifloslanishi yoki zond kabelining shikastlanishi natijaga ta'sir qiladi. Shu sababli o'lchov bloki, optik boshcha va ulagichlar yagona tizim sifatida tekshiriladi [4, 5]."
+      ]
+    },
+    {
+      "heading": "Yu-116 va Yu-117 lyuksmetrlari",
+      "content": [
+        "Ishlab chiqarish va jamoat xonalarida yoritilganlikni o'lchash uchun an'anaviy ravishda Yu-116 va Yu-117 lyuksmetrlari ishlatiladi. Asbobda ikki shkala mavjud: 0 dan 30 gacha va 0 dan 100 gacha. Tugma yordamida tegishli shkala tanlanadi va strelka ko'rsatishi shu shkaladan o'qiladi [3, 4].",
+        "Nasadkalar yorug'likni 10, 100 va 1000 marta susaytiradi. Ko'rsatish tanlangan nasadkaning koeffitsiyentiga ko'paytirilib, natija lyuksda yoziladi. Xona ichidagi yoritilganlik uchun odatda 10 va 100 karrali, tashqi yorug'likni o'lchash uchun esa 1000 karrali nasadka ishlatiladi [3, 4]."
+      ]
+    },
+    {
+      "heading": "Raqamli asboblar",
+      "content": [
+        "Hozirgi kunda sanitariya-epidemiologiya markazlarining fizik laboratoriyalarida Argus-01 kabi raqamli lyuksmetrlar qo'llanadi. Ularda yoritilganlik qiymati ekranda tayyor son ko'rinishida beriladi, diapazon ayrim modellarda avtomatik tanlanadi. Foydalanuvchi ekrandagi birlik va ko'paytiruvchi belgini tekshirishi lozim [3, 5].",
+        "Raqamli ko'rsatish strelkani o'qishdagi xatoni kamaytiradi, biroq ko'p kasr xonasi asbobning yuqori aniqligini kafolatlamaydi. Ruxsat etilgan xatolik, o'lchash diapazoni va kalibrlash ma'lumotlari alohida tekshiriladi. Natija asbobning haqiqiy metrologik imkoniyatiga mos yaxlitlanadi [5]."
+      ]
+    },
+    {
+      "heading": "Metrologik va spektral talablar",
+      "content": [
+        "GOST 24940-2016 ning 4.1-bandida ko'zda tutilgan o'lchashlarda lyuksmetrning ruxsat etilgan nisbiy xatolik chegarasi o'n foizdan oshmasligi talab qilinadi. Asbob tanlashda spektral tuzatish va ish sharoiti bilan bog'liq xatolar ham hisobga olinadi. Qiyoslash yoki kalibrlash muddatlari saqlanadi [2].",
+        "Inson ko'zi kunduzgi ko'rishda turli to'lqin uzunliklariga bir xil sezgirlik ko'rsatmaydi, lyuksmetrning spektral javobi esa shu sezgirlikka yaqinlashtiriladi. Haqiqiy va maqsadli egri chiziq orasidagi farq yorug'lik manbai turiga bog'liq xatolikni keltirib chiqaradi, ayniqsa LED yoritgichlarda [5]."
+      ]
+    },
+    {
+      "heading": "Pulsatsiya va ravshanlikni o'lchash",
+      "content": [
+        "Ayrim fotometrlar yoritilganlikdan tashqari ma'lum yo'nalishdagi sirt ravshanligini kvadrat metrga kandelada ham o'lchaydi. Ravshanlik bilan yoritilganlikning o'lchash geometriyasi farq qiladi, shu sababli bir asbob bilan ikkala kattalikni o'lchashda tegishli zond va rejim tanlanadi [4, 5].",
+        "Yoritgich yorug'ligining vaqt bo'yicha tebranishini baholash uchun pulsatsiya koeffitsiyentini o'lchay oladigan asbob kerak. Oddiy lyuksmetrdagi barqaror son pulsatsiya me'yoriga rioya qilinganini tasdiqlamaydi. Kimyoviy laboratoriya guruhi uchun chegara 10 foiz, akustika laboratoriyasi uchun 15 foiz [1, 5]."
+      ]
+    },
+    {
+      "heading": "Sun'iy yoritilganlikni o'lchash tartibi",
+      "content": [
+        "O'lchashdan oldin ish joylarining chizmasi tuziladi va beshta nazorat nuqtasi belgilanadi: xona o'rtasi, devor oldi, yoritgichlar tagi, yoritgichlar ustki qismi hamda yoritgichlar qatori o'rtasi. Yoritgichlar ish rejimi barqarorlashgach, har bir nuqtada ko'rsatish uch marta o'lchanadi [2, 3].",
+        "Yorug'lik tushayotgan yuzaga ishchi yoki jihoz soyasi tushmasligi kerak. Kombinatsiyalashgan yoritishda avval umumiy yoritgichlar o'lchanadi, so'ng mahalliy yoritgichlar yoqilib, yig'indi ko'rsatkich hisobga olinadi. Natija me'yor bilan faqat xuddi shu hisob tekisligi uchun taqqoslanadi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Tabiiy yoritilganlikni aniqlash",
+      "content": [
+        "Tabiiy yorug'lik manbai quyosh bo'lgani uchun uni to'g'ridan-to'g'ri me'yorlab bo'lmaydi. Ish joyi yuzasida va tashqarida yoritilganlik bir vaqtda o'lchanadi va tabiiy yoritilganlik koeffitsiyenti (TYOK) hisoblanadi. Formula: TYOK = 100 × Eichki / Etashqi, natija foizda ifodalanadi [1, 2, 4].",
+        "Ichkarida 240 lx va tashqarida 20 000 lx qayd etilsa, koeffitsiyent 1,2 foizga teng. Ichki va tashqi o'lchovlar vaqt bo'yicha moslashtirilishi lozim, chunki bulut harakati tufayli osmon yorug'ligi tez o'zgaradi. Sun'iy lampalar o'chirilgan, to'g'ridan-to'g'ri quyosh nuri tushmaydigan sharoit tanlanadi [2, 4]."
+      ]
+    },
+    {
+      "heading": "Nazorat nuqtalari va tekislik",
+      "content": [
+        "Yon tomondan tabiiy yoritishda umumiy qoida bo'yicha derazadan olis devordan bir metr masofada shartli ish yuzasi tekshiriladi. Ikki qarama-qarshi tomondan yorug'lik tushganda xona o'rtasi olinadi. O'quv xonalari uchun olis devordan 1,2 m va poldan 0,85 m balandlik belgilangan [1].",
+        "Gigiyena va epidemiologiya markazlaridagi laboratoriyalar uchun hisob tekisligi G-0,8 bilan belgilanadi: gorizontal tekislik, poldan 0,8 m balandlikda. Lyuksmetrning sezgir yuzasi shu tekislikka parallel qo'yiladi. Vertikal yorliq yoki shkala uchun qo'shimcha o'lchov alohida qayd etiladi [1, 2]."
+      ]
+    },
+    {
+      "heading": "Laboratoriya xonalari uchun me'yor",
+      "content": [
+        "Kimyoviy va biokimyoviy laboratoriyalar A-2 ko'rish ishlari guruhiga kiritilgan. Umumiy sun'iy yoritishda ish yuzasi uchun 400 lx ko'rsatilgan. Tabiiy yoritishda yuqoridan yoki yuqori va yon tuynuklar birga ishlatilganda TYOK 3,5 foiz, yon tomondan yoritilganda 1,2 foiz [1].",
+        "Akustika, elektromagnit maydonlar va spektroskopiya xonalari B-1 guruhiga kiritilgan va umumiy sun'iy yoritishda 300 lx talab etiladi. Ularning tabiiy yoritilishida TYOK yuqoridan yoki aralash tuynukda 3,0 foiz, yon tomondan 1,0 foiz. Qamashtirish ko'rsatkichi UGR ko'pi bilan 21 bo'lishi kerak [1]."
+      ]
+    },
+    {
+      "heading": "Natijani baholash va bayonnoma",
+      "content": [
+        "Kimyoviy laboratoriyada olingan umumiy sun'iy yoritilganlik 340 lx bo'lsa, 400 lx qiymatga nisbatan 60 lx yetishmaydi, xuddi shu qiymat B-1 guruhining 300 lx chegarasidan yuqori. Taqqoslash faqat tegishli guruh va hisob tekisligi uchun mazmunli [1, 2].",
+        "Bayonnomada asbob rusumi, zavod raqami, diapazon, nazorat nuqtasi va tekislik balandligi yoziladi. Tabiiy yorug'likni tekshirishda tashqi kuzatuv vaqti, sun'iy yoritishda esa ishlagan yoritgichlar ko'rsatiladi. Dastlabki ko'rsatishlar saqlanadi, kamchilik topilsa, tuzatishdan keyin takroriy o'lchov o'tkaziladi [2, 5]."
+      ]
+    },
+    {
+      "heading": "O'lchash xatolari",
+      "content": [
+        "Eng ko'p uchraydigan xato asbobning sezgir yuzasi himoya qopqog'i bilan yopiq qolishi yoki ifloslanishi, ko'rsatuvchi qismning noto'g'ri diapazonda o'qilishidir. Strelkali asbobda qiyalikdan qaralganda parallaks xatosi paydo bo'ladi, shu sababli kuzatuvchi ko'zini tegishli belgi qarshisiga keltiradi [4, 5].",
+        "O'lchovchining soyasi, yaqin devordan qaytgan nur va nazorat nuqtasining noto'g'ri tanlanishi ham natijani buzadi. Ikki asbob keskin farq bersa, avval birlik, diapazon va zondlarning yo'nalishi tekshiriladi, so'ng yorug'lik manbai barqarorligi va metrologik holat o'rganiladi [2, 5]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Yoritilish lyuksmetrlar, ya'ni Yu-116, Yu-117 va raqamli asboblar bilan aniqlanadi. Sun'iy yoritilganlik nazorat nuqtalarida lyuksda o'lchanadi, tabiiy yoritilganlik esa ichki va tashqi yoritilganlik nisbati bo'yicha TYOK sifatida hisoblanadi. Natija xonaning vazifasiga mos ShNQ jadvali va GOST 24940-2016 usuli bilan solishtiriladi [1, 2, 3]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Qurilish va uy-joy kommunal xo'jaligi vazirligi. SHNQ 2.01.05-24 «Tabiiy va sun'iy yoritish». 26-sentabrdagi 1/2-68-son buyruq. https://lex.uz/uz/mact/-7218587 (2024).",
+    "GOST 24940-2016. Zdaniya i sooruzheniya. Metody izmereniya osveshchennosti. Davlatlararo standart. https://protect.gost.ru/gost/details/884289be-2f2b-44d8-ac19-5c12fa4745bc (2016).",
+    "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. Toshkent. xayrullokomilov.uz/kutubxona, material ID 1309 (2009).",
+    "Toshkent tibbiyot akademiyasi, Umumiy va radiatsion gigiyena kafedrasi. Umumiy gigiyena bilan ekologiya bo'yicha amaliy mashg'ulotlarga tayyorlanish uchun o'quv qo'llanma. Toshkent. xayrullokomilov.uz/kutubxona, material ID 1325 (2010).",
+    "ISO/CIE 19476:2014. Characterization of the Performance of Illuminance Meters and Luminance Meters. International Commission on Illumination. https://www.cie.co.at/publications/characterization-performance-illuminance-meters-and-luminance-meters (2014)."
+  ]
+}

@@ -1,0 +1,116 @@
+{
+ "number": 103,
+ "title": "103. Tuproqning donadorligini va undagi gijja tuxumlari sonini, ichak tayoqchasi titrini aniqlash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Tuproqning donadorligi uning fizik-mexanik xususiyatlarini, gijja tuxumlari soni parazitologik, ichak tayoqchasi titri esa bakteriologik ifloslanish darajasini tavsiflaydi. Uchala ko'rsatkich birgalikda tuproqning o'z-o'zini tozalash qobiliyatini va aholi uchun epidemik xavfini baholashga imkon beradi, shu sababli ularni aniqlash sanitariya tekshiruvining zaruriy qismi hisoblanadi, shuning uchun ular bir-birini to'ldiradi [1, 2, 3].",
+    "Ushbu mavzuda tuproq zarrachalarining o'lchami bo'yicha tarkibini elaklar bilan aniqlash, gelmintologik va bakteriologik namuna olish qoidalari, namunalarni saqlash, gijja tuxumlari va ichak tayoqchalarining sanitariya ko'rsatkichlari hamda ifloslanish darajasini baholash tartibi ketma-ket ko'rib chiqiladi, bunda har bir bosqichning amaliy bajarilishi va natijani sanitariya me'yori bilan solishtirish tartibi alohida yoritiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Donadorlik tushunchasi",
+   "content": [
+    "Tuproq qattiq zarrachalar va ular orasidagi g'ovak bo'shliqlardan tashkil topgan. Diametri 3 mm dan yirik zarrachalar tosh va shag'alni, 1 dan 3 mm gacha bo'lganlari qumni, 1 mm dan kichiklari mayda qum, loy va changni tashkil etadi. Donadorlik shu fraksiyalar nisbatini ifodalaydi, bunday tasnif laboratoriya amaliyotida tuproqni tez va aniq tavsiflashga yordam beradi [3].",
+    "Yirik zarrachali tuproqda suv va havo o'tkazuvchanligi yuqori, havo almashinuvi tez va u tez quriydi, shu sababli o'z-o'zini tozalash jarayoni yaxshi kechadi. Mayda zarrachali tuproq namni ko'p tortadi, suv ushlash qobiliyati yuqori, filtrlash xususiyati past bo'lib, tozalanish jarayoni sust ketadi, shu bois donadorlik tuproq ifloslanishining tarqalish yo'llarini oldindan baholashda muhim ko'rsatkich hisoblanadi [3]."
+   ]
+  },
+  {
+   "heading": "Donadorlikni elaklar yordamida aniqlash",
+   "content": [
+    "Zarrachalar o'lchamini aniqlash uchun teshiklari 0,25 mm dan 10 mm gacha bo'lgan elaklar to'plamidan foydalaniladi. Tekshiriladigan tuproqdan 300 g olinib, yaxshilab quritiladi, elaklar to'plamining eng yuqorisiga solinadi va asta-sekin elanadi, shunda zarrachalar o'lchamiga qarab har bir elakda to'planadi, bunday ketma-ketlik fraksiyalarni bir-biridan aniq ajratib, har birining massasini xatosiz tortishga imkon beradi [3].",
+    "Elash tugagach, har bir elakda qolgan tuproq miqdori tarozida tortiladi va namunaning umumiy massasiga nisbatan foizda ifodalanadi. Bunday usul tuproqning mexanik tarkibini oddiy asboblar bilan aniqlashga imkon beradi va dala sharoitida ham, laboratoriyada ham bajarilishi mumkin, shu tufayli usulni maxsus murakkab jihozlarsiz ham, kichik laboratoriyalarda ham muvaffaqiyatli qo'llash mumkin [3]."
+   ]
+  },
+  {
+   "heading": "Natijani hisoblash va baholash",
+   "content": [
+    "Hisoblashda 300 g namuna 100 foiz deb olinadi, har bir elakdagi massa shu qiymatga nisbatan foizga aylantiriladi. Masalan, 0,25 mm elakda 100 g qolsa 33,3 foiz, 1 mm elakda 150 g qolsa 50 foiz, 3 mm elakda 50 g qolsa 16,6 foiz topiladi, yig'indi 100 ga yaqin bo'lishi kerak [3].",
+    "Fraksiyalar foizi bo'yicha tuproq yirik yoki mayda zarrachali turga kiritiladi. Natijalar suv o'tkazuvchanligi, ushlab turish va tozalanish qobiliyati haqidagi xulosa uchun asos bo'ladi. Bu ko'rsatkichlar tuproqning g'ovaklilik va namlik kabi boshqa fizik xususiyatlari bilan birgalikda talqin qilinadi, shu bois xulosa chiqarishda bir ko'rsatkichga emas, balki ularning majmuasiga tayaniladi va sanitariya holati to'liq baholanadi [3]."
+   ]
+  },
+  {
+   "heading": "Donadorlikning gigiyenik ahamiyati",
+   "content": [
+    "Donadorlik chiqindilar bilan ifloslangan tuproqning o'z-o'zini tozalash tezligini belgilaydi. Mayda zarrachali, nam va zich tuproqda organik moddalar sekin parchalanadi, kimyoviy va biologik ifloslantiruvchilar uzoq saqlanadi, yirik zarrachali tuproqda esa ular chuqur qatlamlarga o'tib, yer osti suvlarini ifloslantirishi mumkin, shu sababli tuproq turini bilish profilaktika choralarini tanlashga yordam beradi [3].",
+    "Tuproq granulometrik tarkibi, kislotalilik darajasi va organik modda miqdori zararli moddalarning harakatchanligiga hamda bioo'zlashtiriluvchanligiga ta'sir qiladi. Shuning uchun qishloq xo'jaligi yerlari tuprog'ining holatini baholashda donadorlik hisobga olinadi va namuna olish tartibida ham alohida e'tibor beriladi, bunday yondashuv ifloslanish xavfini baholashda donadorlikni mustaqil ko'rsatkich sifatida emas, kompleks tahlilning bir qismi sifatida ko'rishni talab qiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Tuproqning epidemik ahamiyati",
+   "content": [
+    "Tuproqda turli kasallik qo'zg'atuvchi mikroblar va gelmintlar uchraydi, shu sababli u epidemiologik jihatdan muhim omil hisoblanadi. Aholi punktlari tuprog'ining epidemik xavfi patogen va sanitariya-ko'rsatkich mikroorganizmlar, patogen enterobakteriyalar, enteroviruslar hamda geogelmint tuxumlari va lichinkalarining mavjudligi, miqdori va yashovchanligi bilan baholanadi, shu sababli tuproq nazorati epidemiologik xavfsizlikni ta'minlashning muhim yo'nalishi hisoblanadi [1, 3].",
+    "Bolalar ifloslangan qo'l va buyumlarni og'izga olib borishi, tuproq zarrachalarini tasodifan yutishi yoki geofagiya natijasida tuproq bilan bevosita aloqada bo'ladi. Shu sababli bolalar o'yin maydonchalari va aholi punktlari tuprog'ining parazitologik hamda mikrobiologik holati birinchi navbatda nazorat qilinadi, bunday aloqa bolalarning parazitar kasalliklar bilan zararlanish ehtimolini oshiradi, shuning uchun nazorat ayniqsa qat'iy olib boriladi [1]."
+   ]
+  },
+  {
+   "heading": "Gelmintologik namuna olish",
+   "content": [
+    "Gelmintologik tahlil uchun har bir namuna olish maydonchasidan massasi 200 g bo'lgan bitta birlashtirilgan namuna olinadi. U 0-5 va 5-10 cm qatlamlardan olingan, har biri 20 g bo'lgan o'nta nuqtaviy namunadan tuziladi, kerak bo'lsa chuqur qatlamlardan ham namuna olinadi, bu tartib hududning o'rtacha ifloslanishini ishonchli aks ettiruvchi vakillik namunasini olishga imkon beradi [2].",
+    "Namunalar jurnalga yoziladi, raqamlanadi va har biriga hamrohlik talon to'ldiriladi. Tuproqni tekshirish birinchi navbatda bolalar tashkilotlari, tibbiyot muassasalari, turar joy va dam olish hududlari, ichimlik suvi manbalari va ularning muhofaza zonalarida, shuningdek qishloq xo'jaligi yerlarida, yiliga ikki marta bahor va kuz fasllarida o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Namunalarni saqlash va konservatsiya",
+   "content": [
+    "Gelmintologik tahlilga mo'ljallangan namunalar laboratoriyaga olingandan keyin darhol yetkaziladi. Darhol tahlil qilishning imkoni bo'lmasa, 4-5 °C haroratdagi muzlatgichda saqlanadi: biogelmint tuxumlari uchun ishlov berilmagan tuproq ko'pi bilan 7 sutka, geogelmint tuxumlari uchun esa ko'pi bilan 1 oy saqlanishi mumkin, bu muddatlar tuxumlarning hayotiy qobiliyati saqlanib qolishini va tahlil natijasining haqiqiy ahvolni aks ettirishini ta'minlaydi [2].",
+    "Quriyotgan va tuxumlar ichida lichinkalar rivojlanishining oldini olish uchun tuproq haftada bir marta muzlatgichdan olinib, 3 soat xona haroratida aeratsiya qilinadi va kerak bo'lsa suv bilan namlanadi. Bir oydan ortiq saqlash uchun 3 foizli formalin yoki 3 foizli xlorid kislota eritmasi ishlatiladi, bunday ishlov namunani uzoq asraydi [2]."
+   ]
+  },
+  {
+   "heading": "Parazitologik ifloslanish ko'rsatkichlari",
+   "content": [
+    "Tuproqning ekstensiv parazitologik ifloslanishi parazitar kasalliklar qo'zg'atuvchilari aniqlangan namunalar sonining tekshirilgan namunalar umumiy soniga nisbati sifatida foizda ifodalanadi, ya'ni A = B / C x 100. Bu yerda B ijobiy namunalar, C esa tekshirilgan namunalarning jami sonini bildiradi, bunday ifodalash turli hududlarni va turli yillardagi ma'lumotlarni o'zaro solishtirishga yordam beradi [1].",
+    "Intensiv ifloslanish ko'rsatkichi 100 g yoki 1 kg tuproqda aniqlangan tuxum, lichinka, kista va oosistalar soni bilan baholanadi. Gelmint tuxumlari va lichinkalari ayniqsa hayotiy qobiliyatli bo'lganda hisobga olinadi, chunki faqat shunday shakllar yuqumli xavf tug'diradi va natija dona/kg birligida ifodalanadi, shu sababli faqat hayotiy tuxumlar sanaladi [1]."
+   ]
+  },
+  {
+   "heading": "Gijja tuxumlari sonini baholash",
+   "content": [
+    "Sanitariya-muhofaza zonalarida tuproq gijja tuxumlari (askarida, onkosfera, teniidlar) bo'yicha 1 kg da 5 donagacha bo'lsa toza, 5 dan ortiq bo'lsa ifloslangan deb baholanadi. Yuqori xavf zonalarida hamda suv havzalarini muhofaza qilish hududlarida esa gijja tuxumlarining aniqlanishi ifloslanish belgisi hisoblanadi, shu bois hudud toifasi doimo hisobga olinadi [1].",
+    "Ichak patogen protozoylarining sistalari uchun ham 100 g tuproqda 5 donagacha va 5 dan ortiq darajalar farqlanadi. Tuxumlarni tuproqdan ajratish va sanash usuli bo'yicha mos me'yoriy hujjat kutubxonada topilmadi, shu sababli usul bosqichlari keltirilmaydi, baholash esa sanitariya normativi bo'yicha olingan sonlarga tayanadi, natijalar shu asosda talqin qilinadi [1]."
+   ]
+  },
+  {
+   "heading": "Bakteriologik namuna olish",
+   "content": [
+    "Bakteriologik tahlil uchun bitta maydonchadan 10 ta birlashtirilgan namuna tayyorlanadi. Har biri 0-5 va 5-20 cm qatlamlardan olingan, massasi 200-250 g bo'lgan uchta nuqtaviy namunadan tuziladi. Namuna olish aseptika qoidalariga rioya qilib, steril asbob bilan olinadi, steril yuzada aralashtiriladi va steril idishga solinadi, bu begona mikroblar tushishini oldini oladi [2].",
+    "Namunalar sovutgichli sumkaga solinib, laboratoriyaga darhol yetkaziladi. Bir kun ichida tahlil qilishning imkoni bo'lmasa, 4-5 °C da ko'pi bilan 24 soat saqlanadi, ichak tayoqchalari va enterokokklarga tekshirish uchun esa muzlatgichda ko'pi bilan 3 sutka saqlash mumkin. Tahlil oldidan tuproq teshigi 3 mm bo'lgan steril elakdan o'tkaziladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Ichak tayoqchasi titri va indeksi",
+   "content": [
+    "Tuproqning sanitariya-bakteriologik ko'rsatkichlari orasida ichak tayoqchasi guruhi bakteriyalari titr (g) bilan, klostridium perfringens ham titr bilan ifodalanadi, termofil bakteriyalar esa indeks bilan beriladi. Titr bitta ichak tayoqchasi aniqlanadigan eng kam tuproq massasini, ya'ni gramm hisobidagi qiymatni bildiradi, shuning uchun titr sanitariya amaliyotida tuproq ifloslanishining qulay hamda tushunarli ko'rsatkichi hisoblanadi [1, 4].",
+    "Patogen mikroorganizmlar, shu jumladan salmonella, belgilangan massadagi namunada aniqlanmasligi kerak. Tuproq ichak tayoqchasi bo'yicha koli-indeks orqali ham baholanadi. Titr qancha kichik bo'lsa, tuproqning ifloslanishi shuncha kuchli bo'ladi, indeks esa teskari bog'liqlikda o'sib boradi, shu sababli titr va indeksni birga qo'llash tuproqdagi najasli ifloslanishni har tomonlama baholashga imkon beradi [1, 4]."
+   ]
+  },
+  {
+   "heading": "Mikrobiologik ifloslanishni baholash",
+   "content": [
+    "Yuqori xavf zonalari va suv havzalarini muhofaza qilish hududlarida ichak tayoqchalari (koli-indeks) va enterobakteriyalar bo'yicha 1-9 toza, 10 va undan yuqori ifloslangan tuproqni bildiradi. Sanitariya-muhofaza zonalarida esa 1-99 toza, 100 va undan yuqori ifloslangan deb baholanadi, shu bois baholashda hudud toifasi doimo hisobga olinadi va natijalar toifaga mos talqin qilinadi [1].",
+    "Yuqori xavf zonalari va suv havzalarini muhofaza qilish hududlarida toza tuproqda patogen enterobakteriyalar va enteroviruslar aniqlanmasligi talab qilinadi. Tuproqdagi kolifaglar miqdori virusli najasli ifloslanishning ko'rsatkichi sifatida baholanadi. Tuproqning enterovirus bilan ifloslanishi ularni to'g'ridan-to'g'ri aniqlash natijalari asosida belgilanadi, shu sababli virusli ifloslanish alohida tekshiriladi va natija epidemiologik vaziyat bilan birga baholanadi [1]."
+   ]
+  },
+  {
+   "heading": "Sinantrop pashshalar va boshqa ko'rsatkichlar",
+   "content": [
+    "Tuproqning entomologik holati 20 x 20 cm maydonda sinantrop pashshalarning lichinkalari va g'umbaklari mavjudligi bo'yicha baholanadi. Aholi punktlari va bolalar o'yin maydonchalari tuprog'ida ularning lichinkasi yoki g'umbagi aniqlansa, tuproqning sanitariya-entomologik holati qoniqarsiz deb topiladi, bu holat chiqindilarni o'z vaqtida yig'ib olish va tuproqni nazorat qilish zarurligini ko'rsatadi [1].",
+    "Mikrobiologik va parazitologik tekshiruvlar kimyoviy ko'rsatkichlar bilan birgalikda o'tkaziladi, chunki bu natijalarning to'liq tasavvur berishiga imkon beradi. Zararli kimyoviy moddalar tuproq mikrobiotsenozi va patogen organizmlarning yashovchanligiga ham ta'sir etadi, shuning uchun baholash kompleks bajariladi va sanitariya xulosasi barcha ko'rsatkichlar majmuasiga asoslanadi, bu tuproq holatining to'liq tavsifini beradi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tuproq donadorligi 300 g quruq namunani 0,25-10 mm elaklarda elash va fraksiyalarni foizda hisoblash bilan, gijja tuxumlari soni dona/kg birligida, ichak tayoqchasi esa titr yoki indeks bilan aniqlanadi. Namunani aseptika va saqlash shartlariga rioya qilib olish natijalarni sanitariya normativi bilan to'g'ri solishtirishga imkon beradi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "SanQvaN № 0112-26. Tuproqning sanitariya-gigiyenik holatini baholash hamda tuproqdagi ekzogen zararli moddalarning ruxsat etilgan maksimal va taxminiy konsentratsiyalariga doir sanitariya qoidalari, normalari va gigiyena normativlari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi qarori, 2026. (xayrullokomilov.uz/kutubxona, material ID 2702)",
+  "GOST 17.4.4.02-2017. Охрана природы. Почвы. Методы отбора и подготовки проб для химического, бактериологического, гельминтологического анализа. Межгосударственный стандарт, 2017. (xayrullokomilov.uz/kutubxona, material ID 1053)",
+  "Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. [yili faylda ko'rsatilmagan]. (xayrullokomilov.uz/kutubxona, material ID 1325)",
+  "Tabiiy va oqova suv sifatini baxolash va tozalash asoslari. [yili faylda ko'rsatilmagan]. (xayrullokomilov.uz/kutubxona, material ID 1335)"
+ ]
+}

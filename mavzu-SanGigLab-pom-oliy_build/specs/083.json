@@ -1,0 +1,102 @@
+{
+  "number": 83,
+  "title": "83. Chiqindilarni vaqtincha saqlash joylariga qo'yiladigan gigienik talablar.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Chiqindilarni vaqtincha saqlash joylari chiqindi hosil bo'lgan joydan tashib chiqarilgunga qadar ularni to'plab turadigan maxsus tashkil etilgan xona yoki maydonchadir. Joyning noto'g'ri tashkil etilishi hasharotlar, kemiruvchilar va hayvonlarning ko'payishiga, shuningdek ichki infeksiya va atrof-muhit ifloslanishiga sabab bo'lishi mumkin. Shu sababli joyga qo'yiladigan sanitariya talablari majburiy hisoblanadi [1, 2].",
+        "Ushbu mavzuda chiqindilarning xavfliligi bo'yicha tasnifi, saqlash joyiga qo'yiladigan umumiy talablar, infeksion va kimyoviy chiqindilar uchun alohida shartlar, saqlash muddati, tozalash va dezinfeksiya tartibi hamda aholi punktlaridagi umumiy chiqindi maydonchalariga talablar ketma-ket ko'rib chiqiladi. Har bir bo'limda talabning sanitariya-epidemiologik asosi ham ochib beriladi [1, 2, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Chiqindilarning xavflilik bo'yicha tasnifi",
+      "content": [
+        "Davolash-profilaktika muassasalari chiqindilari xavflilik darajasiga ko'ra besh sinfga bo'linadi: A sinf xavfsiz chiqindilar, B sinf xavfli (potensial infeksion) chiqindilar, V sinf favqulodda xavfli chiqindilar, G sinf tarkibi jihatidan sanoat chiqindilariga yaqin kimyoviy chiqindilar va D sinf radioaktiv chiqindilar. Saqlash tartibi shu sinfga bog'liq bo'ladi [1].",
+        "Sinflarni farqlash uchun turli rangdagi paketlar qo'llanadi: A sinf uchun oq, B sinf uchun sariq, V sinf uchun to'q sariq, G sinf uchun qora va D sinf uchun jigarrang paketlar ishlatiladi. Shu tariqa saqlash joyida chiqindi turi bir qarashda aniqlanadi va aralashib ketishi oldi olinadi [1]."
+      ]
+    },
+    {
+      "heading": "Saqlash joyiga umumiy talablar",
+      "content": [
+        "Tibbiy chiqindilarni saqlash joyining pol qoplamasi namlik o'tkazmaydigan, qattiq bo'lishi hamda drenaj tizimiga ega bo'lishi, uni tozalash va dezinfeksiya qilish oson bo'lishi kerak. Saqlash joyini yuvish va tozalash uchun suv quvuri tortilgan bo'ladi, xodimlar esa toza oqar suvli rakovina va sovun bilan ta'minlanadi, chiqindi bilan ishlovchi xodimlar esa joyga erkin kira oladi [1].",
+        "Saqlash joyi begonalar kirishining oldini olish uchun qulflanadi, quyosh nuri ta'siridan va hayvonlar, hasharotlar hamda qushlarning kirishidan himoyalanadi, shu bilan infeksiya tarqalishining oldini oladi. U yaxshi yoritilgan va kamida passiv shamollatish imkoniyatiga ega bo'lishi, oziq-ovqat do'konlari va ovqat tayyorlanadigan joylardan uzoqda joylashishi shart, chunki bu mahsulotlarning ifloslanishini oldini oladi [1]."
+      ]
+    },
+    {
+      "heading": "Infeksion chiqindilar uchun alohida xona",
+      "content": [
+        "B va V sinf chiqindilarini yig'ish va vaqtincha saqlash boshqa sinf chiqindilaridan alohida, begona shaxslar kirishi taqiqlangan maxsus xonalarda amalga oshiriladi. Ajratilgan xona yoki binoga yuqumli moddalarning xalqaro belgisi qo'yiladi, bu xavf haqida xabar beradi va tasodifiy kirishning oldini oladi, shuningdek xodimlarga ehtiyot choralarini eslatib turadi [1].",
+        "Bunday xonaning pol va devorlari dezinfeksiya qilish uchun qulay germetik qoplama yoki plitka bilan qoplanadi. Saqlash joyi zararsizlantirilmagan yuqumli suyuqliklarni olib ketish uchun maxsus oqava tizimiga ulanadi, qon va boshqa biologik suyuqliklar to'kilishining oldini olish choralari ko'riladi, tashqarida utilizatsiya qilinadigan chiqindilar esa to'kilmaydigan holda joylanadi [1]."
+      ]
+    },
+    {
+      "heading": "Saqlash muddati va sovitish",
+      "content": [
+        "Oziq-ovqat chiqindilari va B sinf chiqindilari yozda 24 soatdan, qishda 48 soatdan ko'p saqlansa, sovutgich yoki muzlatgichga joylanadi. Maxsus sovutgich bo'lmaganda oziq-ovqat chiqindilarini vaqtincha saqlash 24 soatgacha ruxsat etiladi, shu sababli chiqindilarni o'z vaqtida olib chiqish tashkil etilishi kerak, aks holda ular chirib, hasharotlarni jalb qiladi [1].",
+        "Kichik tibbiyot muassasalarida (sog'liq punktlari, kabinetlar, qishloq vrachlik punktlari) B va V sinf chiqindilari yordamchi xonalarda maxsus idishlarda vaqtincha saqlanishi mumkin. Bunda ham yozda 24 soat, qishda 48 soatdan oshsa sovitish talab etiladi, chiqindi uchun mo'ljallangan sovutgichdan boshqa maqsadda, masalan oziq-ovqat yoki dori saqlash uchun foydalanish taqiqlanadi [1]."
+      ]
+    },
+    {
+      "heading": "Idishlarni almashtirish va to'ldirish",
+      "content": [
+        "A, B va V sinf chiqindilari hosil bo'lgan joyda ish smenasi davomida yig'ib boriladi. B sinf chiqindilari uchun konteynerlar bir smenada bir marta, ammo 8 soat ichida kamida bir marta almashtiriladi, operatsiya zallarida esa har bir operatsiyadan keyin, bu infeksiya tarqalishining oldini oladi va xodimlarning xavfsizligini ta'minlaydi [1].",
+        "O'tkir va sanchiladigan chiqindilar uchun bir martalik idishlar hajmining 3/4 qismigacha to'ldiriladi va shundan so'ng almashtiriladi. B va V sinf chiqindilarini yig'ish uchun ishlatiladigan bir martalik paketlar 15 kg gacha chiqindini xavfsiz saqlash imkoniga ega bo'lishi kerak, aks holda paket yirtilib, infeksion material to'kilishi xavfi ortadi [1]."
+      ]
+    },
+    {
+      "heading": "A sinf chiqindilari maydonchasi",
+      "content": [
+        "A sinf chiqindilari solingan idishlar maxsus maydonchalarda saqlanadi. Chiqindi to'planadigan maydoncha xo'jalik hududida, davolash binolaridan kamida 25 m va ovqat pishiriladigan blokdan 100 m uzoqlikda joylashtiriladi hamda qattiq qoplamaga ega bo'lishi kerak, shunda hasharotlar va yoqimsiz hid tarqalishi kamayadi, ovqat tayyorlash joyi esa himoyalanadi [1].",
+        "Maydoncha konteynerlar tagi maydonidan har tomonga 1,5 m kengroq bo'lishi va atrofi o'ralgan bo'lishi talab etiladi. Bunday o'lcham konteynerni xavfsiz yuvish va dezinfeksiya qilish uchun joy qoldiradi, o'rama esa begonalar va hayvonlarning kirishini cheklaydi, shu sababli maydoncha doim tartibda saqlanadi va sanitariya holati nazorat qilinadi [1]."
+      ]
+    },
+    {
+      "heading": "Muassasa hududidagi konteyner maydonchalari",
+      "content": [
+        "Muassasa hududida har kuni joriy tozalash o'tkaziladi, qattiq va maishiy chiqindilarni yig'ish uchun zich yopiladigan qopqoqli konteynerlar o'rnatiladi. Konteynerlar yuvish va dezinfeksiya uchun asfaltlangan yoki betonlangan maxsus maydonlarda turadi, maydon o'lchami konteyner asosining har tomonidan kamida 1,5 m bo'ladi va yuvish suvi oqib ketishi uchun sharoit yaratiladi [2].",
+        "Maydoncha atrofida oqava va yog'ingarchilik suvlarini chiqarib yuborish uchun tarnov o'rnatiladi. Maishiy chiqindi tashlash maydonidan palata va davolash-diagnostika binolarigacha masofa kamida 25 m bo'lishi lozim, konteynerlar muntazam yuvilib dezinfeksiya qilinadi, qattiq va oziq-ovqat chiqindilari esa har kuni olib ketiladi, bu chiqindi to'planib qolishining oldini oladi [2]."
+      ]
+    },
+    {
+      "heading": "Kimyoviy chiqindilarni saqlash",
+      "content": [
+        "G sinf kimyoviy chiqindilar yopiq, boshqa chiqindilar saqlanadigan joydan alohida xonada saqlanadi. Saqlash joyini rejalashtirishda moddalarning yonish, korroziya va portlash xavfi hisobga olinadi, xona yaxshi yoritilgan va zaharli bug'lar to'planishining oldini oladigan yaxshi ventilyatsiyaga ega bo'lishi kerak, suyuqlik oqishiga qarshi chora ham ko'riladi, xodimlar uchun esa ko'z yuvish moslamasi bo'ladi [1].",
+        "Xavfli kimyoviy reaksiyalarning oldini olish uchun saqlash joyida xavflilik darajasi bo'yicha ajratilgan va belgilangan bo'linmalar bo'ladi: portlovchi, agressiv kislotali, ishqoriy, zaharli, yonuvchi va oksidlovchi chiqindilar bir-biridan ajratiladi. Suyuq va qattiq chiqindilar alohida saqlanadi, idishga xavflilik belgisi, chiqindi sinfi, yig'ilgan joyi va sanasi yoziladi, shu bilan xavfsiz tashishni ta'minlaydi [1]."
+      ]
+    },
+    {
+      "heading": "Tozalash va dezinfeksiya",
+      "content": [
+        "Chiqindilarni saqlash joylari muntazam, haftasiga kamida bir marta tozalanadi. Tozalash uskunalari, himoya kiyimi va axlat xaltalari yoki idishlari saqlash joyiga yaqin joylashtiriladi, chiqindi sochilishi va to'kilishining oldini oladigan jihozlar bo'lishi kerak, saqlash joyining hajmi esa yig'iladigan chiqindi miqdoriga mos keladi, bu to'lib ketishning oldini oladi [1].",
+        "Ichki ko'p martalik B sinf idishlari har kuni dezinfeksiya qilinadi. Chiqindi tashiydigan A sinf konteynerlari kamida haftada bir marta, B sinf konteynerlari esa har ishlatilgandan keyin yuviladi va dezinfeksiya qilinadi, bu sinflarning aralashib ifloslanishini oldini oladi va xodimlarni muhofaza qiladi, chunki xavfli material tasodifan tarqalmaydi [1]."
+      ]
+    },
+    {
+      "heading": "Aholi punktlaridagi chiqindi maydonchalari",
+      "content": [
+        "Aholi punktlarida qattiq maishiy chiqindilarni yig'ish maydonchasi turar joy derazalaridan 20 m dan 100 m gacha uzoqlikda joylashtiriladi, o'lchami 12 m x 12 m bo'lishi va bino fasad tomon derazalaridan ko'rinmasligi kerak. Maydonchaga obodonlashgan kirish yo'li bo'lishi va u maxsus avtotransportning kirishiga xalaqit bermasligi lozim [3].",
+        "Maydonchada tungi tashqi yoritgichlar, ichimlik suvi ta'minoti va yomg'ir suvlarini oqizish kanalizatsiyasi bo'ladi, taralarni o'rnatish yuzasi qattiq qoplamali bo'lishi kerak. Chiqindi solish taralari kamida oyiga bir marta yuviladi va dezinfeksiya qilinadi, bu pashsha va kemiruvchilar ko'payishining oldini oladi va atrofdagi turar joylarning sanitariya holatini saqlaydi [3]."
+      ]
+    },
+    {
+      "heading": "Loyihalashdagi talablar",
+      "content": [
+        "Tibbiyot tashkilotlari hududida maishiy chiqindilarni vaqtincha saqlash joylari tashkil etilishi lozim, hududda esa u bilan funksional bog'liq bo'lmagan bino va inshootlarni joylashtirishga yo'l qo'yilmaydi. Shu tariqa chiqindi maydonchasi loyiha bosqichidayoq muassasaning umumiy rejasiga kiritiladi va hududning boshqa funksional zonalaridan ajratib joylashtiriladi, buning natijasida sanitariya talablariga rioya qilish osonlashadi [4].",
+        "Har bir muassasada tibbiy chiqindilar bilan ishlash sxemasi tuziladi va tashkilot rahbari tomonidan tasdiqlanadi. Sxemada chiqindilarning sifat va miqdoriy tarkibi, idishlarga bo'lgan ehtiyoj, to'plash tartibi, vaqtincha saqlash tartibi va joyi hamda chiqindilarni olib ketish davri ko'rsatiladi, bu saqlash joyi hajmini to'g'ri belgilashga imkon beradi [1]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Chiqindilarni vaqtincha saqlash joylari qattiq namlik o'tkazmaydigan qoplamali, suv quvuri, drenaj va qulfga ega, hasharot va hayvon kirmaydigan, yoritilgan bo'lishi, xavflilik sinflari bo'yicha ajratilishi hamda muntazam tozalanib dezinfeksiya qilinishi kerak. Saqlash muddati yozda 24 soat, qishda 48 soatdan oshsa, chiqindilar sovitiladi [1, 2, 3, 4]."
+      ]
+    }
+  ],
+  "references": [
+    "0317-15-son SanQvaM (SanPiN). Respublika davolash-profilaktika muassasalarida chiqindilarni yig'ish, saqlash va utilizatsiya qilishning sanitariya qoidalari va me'yorlari. 2015-yil 2-fevral. xayrullokomilov.uz/kutubxona, material ID 720.",
+    "0020-22-son SanQvaN. Davolash-profilaktika muassasalarini loyihalashtirish, qurish va ekspluatatsiya qilishning sanitariya qoidalari, normalari va gigiyena normativlari. O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining qarori, 2022-yil 22-yanvar (Adliya vazirligida 2022-yil 4-martda 70-son bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 678.",
+    "0082-24-son SanQvaN. Aholi punktlarini qattiq maishiy chiqindilardan tozalash bo'yicha sanitariya qoidalari, normalari va gigiyena normativlari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2024-yil 22-noyabrdagi 25-son qarori (Adliya vazirligida 2024-yil 13-dekabrda 320-son bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 655.",
+    "ShNQ 2.08.05-23. Tibbiyot tashkilotlari. Loyihalash talablari. O'zbekiston Respublikasi Qurilish va uy-joy kommunal xo'jaligi vazirining 2024-yil 22-oktabrdagi 01/2-79-son buyrug'i (Adliya vazirligida 2024-yil 20-noyabrda 315-son bilan ro'yxatga olingan). xayrullokomilov.uz/kutubxona, material ID 2756."
+  ]
+}

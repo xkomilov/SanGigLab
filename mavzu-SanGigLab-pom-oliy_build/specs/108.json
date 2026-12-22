@@ -1,0 +1,104 @@
+{
+ "number": 108,
+ "title": "108. Ekspress usuli yordamida havodagi zararli moddalarni aniqlash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ekspress usul havodagi zararli moddaning mavjudligini yoki taxminiy miqdorini ish joyining o'zida, qisqa vaqt ichida aniqlashga imkon beradi. Usulning ahamiyati shundaki, kasbiy zaharlanish sababini o'rganishda, ish joyi havosida moddaning bor-yo'qligini bilishda va keyingi laboratoriya tahlilini rejalashtirishda natijani darhol olish zarur bo'ladi. Tezkor usullar ayniqsa avariya sharoitlarida qo'l keladi [1, 4].",
+    "Ushbu mavzuda ekspress usulning mohiyati, uning guruhlari, indikator naychalar, universal gaz analizatorlari va elektron asboblar, ish tartibi, natijani me'yor bilan solishtirish hamda xatolik manbalari ketma-ket ko'rib chiqiladi. Har bir bosqich ish zonasi havosining sanitariya talablari bilan bog'lanadi. Natijalarning ishonchlilik darajasi ham alohida baholanadi [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Ekspress usulning mohiyati",
+   "content": [
+    "Havo tarkibidagi kimyoviy moddalarni aniqlashda optik, elektrokimyoviy va xromatografik usullar bilan bir qatorda tezkor usullar ham qo'llanadi. Tezkor usullarning sezgirligi yetarli darajada yuqori emas, shu sababli ular tezlik va modda miqdori haqida taxminiy ma'lumot kerak bo'lgan hollarda ishlatiladi. Shu bois ular boshqa usullarni to'ldiruvchi vosita hisoblanadi, aniq miqdoriy tahlil esa laboratoriyada o'tkaziladi [4].",
+    "Ekspress usulda reaksiya natijasida rang o'zgarishi kuzatiladi: reaktiv bilan shimdirilgan qog'oz, eritma yoki naychadagi qatlam havodagi modda ta'sirida rangini o'zgartiradi. Rangning intensivligi yoki bo'yalgan qatlam uzunligi modda miqdori haqida tez fikr bildirishga imkon beradi. Tezkor usullar uch guruhga bo'linadi va har birining o'ziga xos qo'llanish sohasi mavjud [4, 5]."
+   ]
+  },
+  {
+   "heading": "Qo'llanish doirasi",
+   "content": [
+    "Ekspress usul kasbiy o'tkir zaharlanish sabablarini aniqlashda, moddaning havoda bor-yo'qligini bilishda, avariya paytida va qisqa muddatli chiqindini qayd etishda foydali hisoblanadi. Bunday tekshiruv keyingi kuzatuv nuqtalari va namuna olish rejasini belgilashga yordam beradi. Tezkor ma'lumot ish xavfsizligi uchun ham muhim, chunki xavfli darajani erta aniqlash himoya choralarini qo'llashga imkon beradi [4, 5].",
+    "Rasmiy gigiyenik baho uchun qo'llanadigan usul tegishli me'yor atrofida yetarli aniqlikka ega bo'lishi kerak. Chunki ekspress usul natijasi taxminiy bo'lishi mumkin, uni ruxsat etilgan konsentratsiya bilan solishtirishda metrologik ko'rsatkichlar, ayniqsa sezgirlik va tanlovchanlik, hisobga olinadi. Ushbu ko'rsatkichlar asbob pasportida va tekshiruv yozuvlarida bo'ladi, ularning o'lchash maqsadiga mosligi oldindan tekshiriladi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Reaktiv qog'ozlar va rang shkalasi",
+   "content": [
+    "Ekspress usulning birinchi guruhi maxsus reaktivlar shimdirilgan qog'ozlardan foydalanishga asoslanadi. Havo qog'oz orqali o'tkazilganda yoki qog'ozga tegib turganda modda reaktiv bilan reaksiyaga kirishib, rangli dog' hosil qiladi. Dog' rangi taxminiy tavsif beradi. Bunday qog'ozlar sodda va arzon, ammo natijasi faqat sifat yoki taxminiy miqdor bo'yicha baholanadi, shu sababli ular dastlabki tekshiruvda ishlatiladi [4].",
+    "Ikkinchi guruh eritma rangini oldindan tayyorlangan standart shkala bilan solishtirishga asoslanadi. Havo yutuvchi eritmadan o'tkazilib, modda eritmada ushlanadi, so'ngra paydo bo'lgan rang standart eritmalar qatori bilan taqqoslanadi. Bu usul rang zichligi bo'yicha miqdorni baholash imkonini beradi. Standart shkala konsentratsiyasi oldindan ma'lum eritmalar qatoridan iborat bo'ladi, shuning uchun taqqoslash aniq natija beradi [4]."
+   ]
+  },
+  {
+   "heading": "Indikator naychalar",
+   "content": [
+    "Uchinchi guruh maxsus indikator naychalardan foydalanadi, ular ichida reaktiv shimdirilgan qatlam joylashgan. Nasos orqali belgilangan hajmdagi havo tortilganda gaz reagent qatlami bilan aloqaga kirishadi va qatlam rangi o'zgaradi. Ayrim naychalarda bo'yalgan qatlam uzunligi, boshqalarida rang intensivligi tahliliy belgi hisoblanadi. Naychaning ikki uchi tekshiruvdan oldin ochiladi [4, 5].",
+    "Naycha uchun tavsiya qilingan nasos va shkala birgalikda o'lchash tizimini tashkil etadi. Boshqa nasos bir yurishda turlicha hajm o'tkazishi mumkin, shu sababli tashqi ko'rinishi o'xshash jihozni mosligi tekshirilmasdan almashtirish konsentratsiya hisobida muntazam xatoga olib keladi. Indikator naychalar bilan o'lchash alohida standartga muvofiq o'tkaziladi [1, 5]."
+   ]
+  },
+  {
+   "heading": "UG asbobi va aspirator",
+   "content": [
+    "Indikator naychalar bilan ishlash uchun UG-1 asbobi yoki AM-5 aspiratoridan foydalaniladi. UG turidagi universal gaz analizatorida havo tortuvchi moslama, tegishli indikator naychasi va modda uchun belgilangan shkala birgalikda ishlaydi. Naychaning tarkibga mosligi tanlanishi natijaning to'g'riligini belgilaydi. Aspirator sarfi doimiy bo'lishi o'lchash aniqligi uchun shart hisoblanadi [4, 5].",
+    "Universal atamasi qurilma turli indikator vositalari bilan ishlay olishini anglatadi, ammo bitta naycha havodagi barcha gazlarni alohida aniqlab bermaydi. Aspirator havoni ma'lum sarf bilan o'tkazadi, hajm esa sarf va vaqt ko'paytmasi bilan aniqlanadi. Sanitariya laboratoriyalari generatorli APV aspiratorlari bilan jihozlanadi. Aspirator filtr yoki yutuvchi eritma bilan birga ishlatilishi mumkin [3, 4, 5]."
+   ]
+  },
+  {
+   "heading": "Elektron gaz analizatorlari",
+   "content": [
+    "Sanitariya-gigiyena laboratoriyalarining jihozlari qatoriga ish joylari havosidagi zararli moddalarni aniqlash uchun gaz analizatorlari, atmosfera havosidagi vodorod ftoridini aniqlash uchun gaz analizatori va ko'p komponentli gaz analizatori kiritilgan. Ular tez va uzluksiz o'lchash imkonini beradi. Bu jihozlar laboratoriyaning ish zonasi va atmosfera havosi bo'yicha nazorat qilish imkoniyatini kengaytiradi [3].",
+    "Elektrokimyoviy datchikda gazning elektrod yuzasidagi reaksiyasi elektr signalini hosil qiladi. Boshqa gazlar ham elektrod reaksiyasiga ta'sir qilib, maqsadli birikmaga o'xshash signal berishi mumkin. Shu sababli bir necha chiqindi aralashgan joyda ishlab chiqaruvchi ko'rsatgan o'zaro sezgirlik jadvali o'rganiladi. Datchik turi va uning ishchi oralig'i asbob pasportida ko'rsatiladi [5, 6]."
+   ]
+  },
+  {
+   "heading": "Ish tartibi",
+   "content": [
+    "Ish tartibi birinchi navbatda korxona texnologiyasini hisobga olib, tekshiruv o'tkaziladigan ish joylarini belgilashdan boshlanadi. Keyin taxmin qilingan kimyoviy moddani aniqlash uchun asbob va indikator naychalari tayyorlanadi, kerakli naycha mikroaspiratorga ulanadi. Har bir bosqichda asbobning ish sharoiti va xavfsizlik talablariga rioya qilinishi ham tekshiriladi [4].",
+    "Naycha orqali tekshiriladigan havo ish joyining belgilangan nuqtalarida so'riladi. So'ngra havo o'tkazilgan naychadagi indikator kukuni rangining o'zgargan ustuni mos modda shkalasi bo'yicha o'qiladi va konsentratsiya aniqlanadi. Rang chegarasi aniq ko'rinmasa, o'lchash takrorlanadi. Natija sana, nuqta va asbob nomi bilan birga yoziladi [4, 5]."
+   ]
+  },
+  {
+   "heading": "Nuqtalar va davriylik",
+   "content": [
+    "Havodagi zararli moddalar nazorati eng xarakterli ish joylarida o'tkaziladi, bir xil uskuna bo'lsa tanlama usulda xonaning markazi va chetidagi joylar tekshiriladi. Nuqta ish zonasining nafas olish sathida belgilanadi. Ish joyi doimiy hisoblanishi uchun xodim vaqtining yarmidan ko'pini u yerda o'tkazishi kerak. Bunday tanlov natijalarning vakilligini ta'minlaydi [1].",
+    "Nazorat davriyligi xavf sinfiga bog'liq: birinchi sinf uchun kamida o'n kunda bir marta, ikkinchi sinf uchun oyda bir marta, uchinchi va to'rtinchi sinflar uchun choraklikda bir marta. O'tkir ta'sir mexanizmli moddalar uchun uzluksiz nazorat va ruxsat etilgan konsentratsiya oshganda signalizatsiya talab etiladi. Davriylik sanitariya nazorati organlari bilan kelishilib o'zgartirilishi mumkin [1]."
+   ]
+  },
+  {
+   "heading": "Natijani me'yor bilan solishtirish",
+   "content": [
+    "Ish zonasi havosi uchun ruxsat etilgan konsentratsiyalar gigiyenik normativlar jadvalida beriladi va aksariyat moddalar uchun maksimal bir martalik qiymat hisoblanadi. O'lchangan qiymat shu birlikda, mg/m³ da, ifodalanadi va modda uchun belgilangan chegara bilan taqqoslanadi. Chegara qiymati moddaning xavf sinfi va ta'sir xarakteriga qarab o'zgaradi, shu sababli har bir modda uchun alohida tekshiriladi [1].",
+    "Natijalar 293 K harorat va 101,3 kPa bosimga keltiriladi, shu sababli o'lchash paytidagi sharoit ham yoziladi. Aniqlash usuli ruxsat etilgan chegaraning yarmiga teng darajada ham moddani yo'ldosh komponentlar ishtirokida tanlab o'lchashi, mutlaq xatosi esa me'yordan past konsentratsiyalarda ±0,25 PDK dan oshmasligi kerak. Bu talab natijaning xavfsizlik uchun yetarli ishonchliligini ta'minlaydi [1]."
+   ]
+  },
+  {
+   "heading": "Xatolik manbalari va tekshiruv",
+   "content": [
+    "Indikator naychasining yaroqlilik muddati, butunligi, saqlash sharoiti va nasosning zichligi tekshiriladi. Havo ulanish joyidan sizib kirsa, naychadan o'tgan haqiqiy hajm kamayadi va natija kamaytirib ko'rsatiladi. Elektron asbobda quvvat holati, nol ko'rsatkichi va nazorat gaziga javob ham sinaladi. Bunday xato natijani me'yor bilan solishtirishda salbiy ta'sir ko'rsatadi [5, 6].",
+    "Harorat, namlik va atmosfera bosimi reaksiyaga yoki datchik javobiga ta'sir qiladi. Sovuq joydan issiq va nam xonaga olib kirilgan asbob yuzasida kondensat paydo bo'lishi mumkin, shuning uchun qurilma barqaror ish holatiga kelmaguncha olingan ko'rsatkich yakuniy natija sifatida rasmiylashtirilmaydi. Asbobning ruxsat etilgan ish sharoiti haqiqiy sharoit bilan solishtirib ko'riladi [5, 6]."
+   ]
+  },
+  {
+   "heading": "Natijalarni hujjatlashtirish",
+   "content": [
+    "Yozuvda o'lchash vaqti, davomiyligi, asbob modeli, indikator partiyasi, ob-havo sharoiti va boshqa xalaqitlar yoziladi. Bir necha soniyada olingan yuqori ko'rsatkich o'rtacha konsentratsiyani bermaydi, shuning uchun uni me'yorning tegishli turi bilan taqqoslashda o'lchash vaqtiga e'tibor beriladi. Barcha ma'lumotlar jurnalga va bayonnomaga kiritiladi, shu tufayli o'lchash sharoitini keyinchalik tiklash mumkin [1, 6].",
+    "Ekspress usul natijasi me'yordan oshsa yoki shubhali bo'lsa, tasdiqlash uchun alohida namuna aspirator orqali yutuvchi eritma yoki filtrga olinib, laboratoriyada aniq usul bilan tekshiriladi. Shu tartib tezkor usulning tezligi bilan laboratoriya tahlilining aniqligini birlashtiradi. Natijaning to'liq bayoni keyingi nazoratlarda ham foydalanishga imkon beradi [2, 4, 6]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ekspress usul reaktiv qog'ozlar, rang shkalasi va indikator naychalar bilan ish joyida zararli moddani tez aniqlashga imkon beradi, ammo uning sezgirligi cheklangan. Natija mos asbob, to'g'ri nuqta va sharoitni hisobga olgan holda ruxsat etilgan konsentratsiya bilan solishtiriladi, shubhali holatda esa laboratoriya tahlili bilan tasdiqlanadi [1, 2, 4]."
+   ]
+  }
+ ],
+ "references": [
+  "GOST 12.1.005-88. Mehnat xavfsizligi standartlari tizimi. Ish zonasi havosiga qo'yiladigan umumiy sanitariya-gigiyena talablari. Moskva: Standartinform, 2005. xayrullokomilov.uz/kutubxona, material ID 1032.",
+  "0294-11-son SanPiN. Ish zonasi havosidagi zararli moddalarning ruxsat etilgan konsentratsiyalari (PDK) gigiyenik normativlari. xayrullokomilov.uz/kutubxona, material ID 697 (2011).",
+  "SEO va JSQ sinov laboratoriyalarini zarur jihozlari, o'lchov vositalari, mebel va kompyuter texnikalari bilan jihozlash me'yorlari (20.12.2022). xayrullokomilov.uz/kutubxona, material ID 1886 (2022).",
+  "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+  "Rossiya Fanlar akademiyasi Sibir bo'limi elektron kutubxonasi. Atmosfera havosini nazorat qilishning instrumental va indikator usullari. https://www.spsl.nsc.ru/download/ecology/V_81.pdf [yili ko'rsatilmagan].",
+  "OSHA Technical Manual. Section II, Chapter 3. Technical Equipment. On-site Measurements. https://www.osha.gov/otm/section-2-health-hazards/chapter-3 [yili ko'rsatilmagan]."
+ ]
+}

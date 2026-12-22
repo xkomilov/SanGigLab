@@ -1,0 +1,94 @@
+{
+ "number": 72,
+ "title": "72. Ishlab chiqarishda shovqinni me'yorlashda nimalar ko'zda tutilgan.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ishlab chiqarishda shovqinni me'yorlash xodimning eshitish a'zosini va umumiy salomatligini zararli akustik ta'sirdan saqlashga qaratilgan sanitariya talablari majmuidir. U faqat bitta qiymat bilan cheklanmaydi, balki daraja, spektr, vaqt va ish xarakterini birgalikda qamrab oladi, shu sababli me'yorlash gigiyenik nazoratning asosiy tamoyili sifatida qo'llanadi va shu asosda ish joyi baholanadi [1, 2].",
+    "Ushbu mavzuda me'yorlashda hisobga olinadigan ko'rsatkichlar, ularning chegaraviy qiymatlari, ta'sir vaqti va ish og'irligiga qarab tuzatmalar, o'lchash talablari hamda me'yordan oshganda ko'riladigan chora-tadbirlar ketma-ket yoritiladi, shuningdek o'lchash va hisob usullari hamda me'yordan oshganda qo'llanadigan texnik va tibbiy choralar ham alohida va izchil ko'rib chiqiladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Ekvivalent tovush darajasi",
+   "content": [
+    "Me'yorlashning birinchi ko'rsatkichi ish kuni yoki smena davomida xodimga ta'sir etuvchi shovqinning ekvivalent tovush darajasidir. U sakkiz soatlik ish kuniga nisbatan o'lchanadi yoki hisoblanadi va vaqt bo'yicha o'zgaruvchan shovqinni bitta qiymatga keltiradi, ya'ni ish kunining turli bosqichlarida o'zgargan darajalar yagona ko'rsatkichga umumlashtirilib, baholash soddalashadi [1].",
+    "Ekvivalent daraja har bir tovush darajasining umumiy ta'sir vaqti va ish kunining davomiyligi asosida hisoblanadi. Hisob natijasi ish turiga belgilangan chegara bilan solishtiriladi va shu asosda ish joyining sanitariya talablariga mosligi to'g'risida xulosa chiqariladi, bu hisob ish turi va smena davomiyligiga moslab olib boriladi [1, 3]."
+   ]
+  },
+  {
+   "heading": "Oktava polosalaridagi tovush bosimi",
+   "content": [
+    "Doimiy shovqin darajasi 31,5; 63; 125; 250; 500; 1000; 2000; 4000 va 8000 Hz o'rtacha geometrik chastotali oktava polosalaridagi tovush bosimi darajasidan oshmasligi kerak. Spektrning har bir sohasi alohida baholanadi, shu sababli faqat umumiy dBA qiymati yetarli hisoblanmaydi, bu talab doimiy shovqinga nisbatan qat'iy qo'llanadi [1].",
+    "Masalan, korxonalarning ishlab chiqarish binolaridagi doimiy ish joylarida ruxsat etilgan bosim darajalari 107, 95, 87, 82, 78, 75, 73, 71 va 69 dB, ekvivalent daraja esa 80 dBA. Qiymatlar ish turi talabchanligi ortgani sari pasayadi, bu holat ish talabchanligi oshgani sari qat'iyroq me'yor zarurligini ko'rsatadi [1]."
+   ]
+  },
+  {
+   "heading": "Maksimal va eng yuqori darajalar",
+   "content": [
+    "A bo'yicha vaznlangan tovushning maksimal darajalari «S» (sekin) va «I» (impuls) vaqt tuzatmalari bilan o'lchanadi. Ular mos ravishda 110 dBA va 125 dBA dan oshmasligi kerak, shu tariqa qisqa muddatli kuchli tovushlar ham nazoratga olinadi, shu bilan birga bu cheklovlar impulsli shovqinni ham nazoratga oladi [1].",
+    "Vaznlangan tovush bosimining eng yuqori darajasi 137 dBC dan oshmasligi zarur. Har qanday oktava diapazonida tovush bosimi darajasi 135 dB va undan yuqori bo'lgan ish o'rinlarida ishlashga yoki qisqa vaqt bo'lishga yo'l qo'yilmaydi, bu cheklovlar eshitish a'zosining keskin va qaytmas shikastlanishining oldini olishga qaratilgan [1]."
+   ]
+  },
+  {
+   "heading": "Mehnat og'irligi va zo'riqish",
+   "content": [
+    "Ish joylarida shovqinning ruxsat etilgan darajalari mehnat jarayonining og'irligiga ham bog'liq. Mehnat zo'riqishi toifasi va ishning og'irlik darajasi bo'yicha dBA dagi chegaralar alohida jadvalda berilgan va ular ish turiga qarab farqlanadi, bunda ish turining qiyinligi oshgani sari ruxsat etilgan daraja pasayadi va me'yor qat'iylashadi [1].",
+    "Diqqatni jamlashni talab qiladigan va aqliy zo'riqish yuqori bo'lgan ishlarda ruxsat etilgan daraja past bo'ladi. Masalan, ijodiy va ilmiy ish o'rinlari uchun 50 dBA, laboratoriya tahlili va o'lchash ishlari uchun 60 dBA qabul qilingan, bu qiymatlar ish turining zo'riqish toifasiga moslab olingan va jadvalga kiritilgan [1]."
+   ]
+  },
+  {
+   "heading": "Ta'sir vaqti va ish joyining o'zgarishi",
+   "content": [
+    "Ish kuni davomida shovqinning ta'sir vaqti, mehnat turi va ish joyining o'zgarishi hisobga olinib, haqiqiy ekvivalent ruxsat etilgan daraja aniqlanadi. Bunda har bir ish turi uchun sakkiz soatlik ta'sirga mos norma asos qilib olinadi, shu tariqa me'yorlash xodimning ish kunidagi haqiqiy yuklamasini aks ettiradi [1].",
+    "Doimiy ish joylarida tovush darajasi fon shovqinidan 10 dBA yoki undan ortiq bo'lsa, umumiy ta'sir vaqtiga qarab ruxsat etilgan darajaga tuzatma kiritiladi. Ish joylari yoki mehnat turi o'zgarganda esa darajalar alohida formula bo'yicha umumlashtiriladi, bunday tuzatma ish joylarining soni ko'p bo'lgan sharoitda ham qo'llanishi mumkin [1]."
+   ]
+  },
+  {
+   "heading": "Tonal va impulsli shovqin",
+   "content": [
+    "Tonal va impulsli shovqinning tovush bosimi, tovush va ekvivalent darajalari jadvalda ko'rsatilgan qiymatlardan 5 dB past bo'lishi lozim. Bu talab eshitish a'zosiga kuchliroq ta'sir qiluvchi shovqin xususiyatlarini hisobga olish uchun qo'yiladi, shu bois ish joyida tonal tarkib aniqlanib, jadval qiymatlariga mos tuzatma kiritilgandan keyingina baho beriladi [1].",
+    "Impulsli shovqin oktava polosalari bo'yicha umumiy jadvaldan tashqari alohida ko'rsatkichlar bilan chegaralanadi. Ular qatoriga «S» va «I» rejimlaridagi A bo'yicha vaznlangan maksimal darajalar hamda vaznlangan tovush bosimining eng yuqori darajasi kiradi, shuning uchun impulsli shovqin baholanganda ikkala ko'rsatkich guruhi ham tekshirilishi lozim bo'ladi va ular alohida o'lchanadi [1]."
+   ]
+  },
+  {
+   "heading": "Shovqin yuklamasining oshib ketish ko'rsatkichi",
+   "content": [
+    "Shovqin yuklamasining oshib ketish ko'rsatkichi ekvivalent tovush darajasi va haqiqiy ruxsat etilgan daraja orasidagi farq asosida aniqlanadi. Bu ko'rsatkich ish joyida me'yor qanchalik oshganini miqdoriy ifodalaydi va chora ko'rish zaruratini belgilaydi, bunda ortiqcha yuklama qancha katta bo'lsa, ish joyida chora ko'rish shuncha shoshilinch hisoblanadi hamda natija yozma rasmiylashtiriladi [1].",
+    "Aniqlash natijalari tegishli jadvallarga kiritiladi, tovush darajasini o'lchash natijalari esa alohida jadvalda rasmiylashtiriladi. Xodimlar quloqchin, shovqinga qarshi qistirma yoki shlem ishlatganda, ularning samaradorligini hisobga olib yuklama kamaytirib baholanishi mumkin, bunday hisob orqali xodimning ish joyida me'yor oshgan yoki oshmaganligi aniq ko'rsatiladi va hujjatlashtirilib, saqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "O'lchash talablari",
+   "content": [
+    "Shovqin darajasi 1 yoki 2-sinf aniqlikdagi integrallovchi yoki integrallovchi-o'rtalashtiruvchi shovqin o'lchagichlar bilan o'lchanadi. Asboblar oktava va uchdan bir oktava filtrlari bilan jihozlangan bo'ladi, shunda spektr bo'yicha baholash mumkin bo'ladi, shuning uchun o'lchash vositasi, o'lchash nuqtalari va sharoiti natijalarni qayd etishda alohida ko'rsatiladi hamda takrorlanadi [1].",
+    "Doimiy bo'lmagan shovqin darajasi xalqaro standartga muvofiq, keng polosali shovqin esa mehnat xavfsizligi standartiga muvofiq aniqlanadi. Hisobda ish kuni davomidagi ekvivalent daraja, fon shovqini darajalari va har bir darajaning ta'sir vaqti inobatga olinadi, shu bilan birga natijalar me'yoriy jadvallar bilan solishtirilib, xulosa beriladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Texnik va tashkiliy choralar",
+   "content": [
+    "Shovqin me'yordan oshgan hududlarga xodimlarning kirishiga yo'l qo'yilmaydi, bunday joylarda ogohlantiruvchi belgilar va to'siqlar o'rnatiladi. Kam shovqin hosil qiluvchi asbob-uskunalar tanlanadi va xodimlar minimal shovqinli uskunalar bilan ishlash haqida xabardor qilinadi, bu choralar shovqin manbasiga to'g'ridan-to'g'ri ta'sir qilish orqali xodim yuklamasini kamaytirishga qaratilgan va nazorat qilinadi [1].",
+    "Odamlar bo'ladigan joylarga akustik to'lqinlarning kirishini me'yorlargacha kamaytirish uchun himoya ekranlari, qurilish materiallari va boshqa vositalar qo'llanadi. Bu chora-tadbirlar manbani to'sish, tarqalish yo'lini kesish va ta'sir vaqtini qisqartirish tamoyillariga asoslanadi, ya'ni shovqinni kamaytirish uchun avvalo texnik yechimlar, so'ngra tashkiliy va shaxsiy vositalar qo'llanadi va ularning bajarilishi nazorat qilinadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Shaxsiy himoya va tibbiy nazorat",
+   "content": [
+    "Xodimlar shaxsiy himoya vositalari bilan ta'minlanadi. Bunday vositalar shovqinga qarshi qistirmalar, quloqchinlar yoki shlemlardan iborat bo'lib, ularning samaradorligi shovqin yuklamasini baholashda e'tiborga olinadi, ammo texnik choralarning o'rnini bosmaydi, ya'ni shaxsiy vositalardan foydalanish texnik choralarni to'ldiradi va xodim yuklamasini me'yorgacha tushirishga yordam beradi, chunki ular ta'sirni to'liq yo'qotmaydi [1].",
+    "Eshitish sezgirligi yo'qolishining dastlabki belgilarini o'z vaqtida aniqlash uchun 80 dB dan yuqori shovqin ta'sirida ishlovchi xodimlar xodimlarni tibbiy ko'rikdan o'tkazish tartibiga muvofiq davriy tibbiy ko'rikdan o'tkaziladi. Bu kasbiy eshitish buzilishlarining oldini olishga xizmat qiladi, shuning uchun ko'rik muddatlari tegishli tartibga muvofiq belgilanib, natijalari yuritiladi va davriy tekshiruv natijalari saqlanadi [1]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ishlab chiqarishda shovqinni me'yorlash ekvivalent daraja, oktava polosalaridagi bosim, maksimal va eng yuqori darajalar, ish og'irligi, ta'sir vaqti va tonal yoki impulsli xususiyatni birgalikda ko'zda tutadi. Natijalar o'lchash talablariga rioya qilingan holda baholanib, me'yor oshganda texnik va tibbiy choralar qo'llanadi, va ularning samaradorligi nazorat qilinadi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi. SanQvaN 0111-26-son. Ish joylaridagi shovqin, tebranish, infratovush va ultratovush darajalariga doir sanitariya qoidalari, normalari va gigiyena normativlari. 24.03.2026, 5-son qaror. https://lex.uz/docs/-8163034. xayrullokomilov.uz/kutubxona, material ID 683, 2026.",
+  "GOST 12.1.003-2014. Mehnat xavfsizligi standartlari tizimi. Shovqin. Umumiy xavfsizlik talablari. Davlatlararo standart, 2014.",
+  "GOST ISO 9612-2016. Akustika. Ish joyida shovqin ta'sirini aniqlash. Muhandislik usuli. Davlatlararo standart, 2016."
+ ]
+}

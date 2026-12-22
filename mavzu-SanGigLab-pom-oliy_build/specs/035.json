@@ -1,0 +1,63 @@
+{
+  "number": 35,
+  "title": "35. Simob ishlatadigan korxonalar havosida simobning ruxsat etilgan dozasi.",
+  "sections": [
+    {"heading": "Kirish", "content": [
+      "Simob ishlatiladigan korxonalar ish zonasi havosida metall simob bug'larining ruxsat etilgan chegaraviy konsentratsiyasi maksimal bir martalik qiymat bo'yicha 0,01 mg/m3, o'rtacha smenali qiymat bo'yicha 0,005 mg/m3 etib belgilangan. Modda birinchi, ya'ni o'ta xavfli sinfga kiradi [1, 3, 4].",
+      "Ushbu mavzuda «ruxsat etilgan doza» tushunchasining ish zonasi havosi uchun konsentratsiya sifatida ifodalanishi, simobning turli birikmalari uchun belgilangan qiymatlar, namuna olish va nazorat tartibi hamda moddaning gigiyenik va toksik xususiyatlari bayon etiladi. Shuningdek, profilaktika yo'nalishlari ko'rib chiqiladi [1, 2, 4]."
+    ]},
+    {"heading": "Me'yor tushunchasi: doza va konsentratsiya", "content": [
+      "Ish zonasi havosi uchun me'yor doza shaklida emas, konsentratsiya shaklida belgilanadi va ruxsat etilgan chegaraviy konsentratsiya (PDK) deb ataladi. U har kuni 8 soat va haftasiga 40 soatdan oshmaydigan ishda butun mehnat stajida kasallik yoki sog'liq o'zgarishlarini keltirib chiqarmaydigan konsentratsiyadir [1].",
+      "Ta'rif ishlovchi organizmiga tushgan miqdorni emas, nafas olinadigan havodagi konsentratsiyani cheklaydi. Ish zonasi deb pol yoki maydon sathidan 2 m balandlikkacha bo'lgan, doimiy yoki vaqtincha ish joylari joylashgan fazo tushuniladi [1, 2]."
+    ]},
+    {"heading": "Metall simob uchun qiymatlar", "content": [
+      "Metall simob bug'lari uchun me'yor kasr shaklida 0,01/0,005 mg/m3 deb yoziladi. Suratdagi qiymat maksimal bir martalik PDK ni, maxrajdagi qiymat o'rtacha smenali PDK ni bildiradi [1, 2].",
+      "Moddaning agregat holati bug' ko'rinishida, xavf sinfi esa birinchi sinf deb ko'rsatilgan. Milliy va davlatlararo talablar bo'yicha qiymatlar bir-biriga mos tushadi, 0,01 mg/m3 esa o'quv darsligidagi ruxsat etilgan miqdorga ham tengdir [1, 2, 4]."
+    ]},
+    {"heading": "Anorganik va organik birikmalar", "content": [
+      "Simobning anorganik birikmalari uchun me'yor 0,2/0,05 mg/m3 ni tashkil etadi, ular ish zonasi havosida aerozol holida bo'ladi va birinchi xavf sinfiga kiradi. Qiymat birikma tarkibidagi simob bo'yicha hisoblanadi [1, 2].",
+      "Dietilsimob kabi organik birikma uchun qiymat 0,005 mg/m3 bo'lib, bug' ko'rinishida baholanadi va birinchi sinfga kiradi. Simobli har bir birikma uchun alohida normativ belgilangani sababli havo tarkibidagi birikma shaklini aniqlash namuna tahlilining muhim bosqichi hisoblanadi [1]."
+    ]},
+    {"heading": "Xavf sinfi", "content": [
+      "Ish zonasi havosidagi zararli moddalar to'rt xavf sinfiga bo'linadi: birinchi sinf o'ta xavfli, ikkinchi sinf yuqori xavfli, uchinchi sinf xavfli, to'rtinchi sinf o'rtacha xavfli. Simob birinchi sinfga kiritilgani sababli uning me'yori ko'plab erituvchilarnikidan ancha past [1].",
+      "Metall simob atrof-muhitga ajraladigan zararli moddalar qatorida ham birinchi sinf sifatida tasniflanadi, ish zonasi havosi, atmosfera havosi, suv va tuproq uchun alohida me'yorlar belgilanadi. Shu sababli ish zonasi qiymatini boshqa muhitlarga ko'chirib bo'lmaydi [3]."
+    ]},
+    {"heading": "Namuna olish va o'lchash", "content": [
+      "Maksimal bir martalik PDK ga muvofiqlik zaharli moddalar uchun ish joyidagi aniq nuqtada jami 15 daqiqa davomida namuna olish orqali tekshiriladi. Smena davomida yoki texnologik jarayonning alohida bosqichlarida bir nuqtada kamida uchta namuna ketma-ket olinadi [2].",
+      "O'rtacha smenali konsentratsiya shaxsiy kuzatuv asboblari yordamida yoki alohida o'lchashlar natijasida vaqt bo'yicha o'rtacha qiymat sifatida topiladi. Tekshiruv smena davomiyligining kamida 75 foizini va kamida uchta smenani qamrab oladi, hisobda ishchining barcha bosqich va operatsiyalardagi bo'lish vaqti inobatga olinadi [2]."
+    ]},
+    {"heading": "Nazorat davriyligi", "content": [
+      "Nazorat davriyligi moddaning xavf sinfiga bog'liq: birinchi sinf moddalar uchun havo kamida 10 kunda bir marta, ikkinchi sinf uchun kamida oyda bir marta, uchinchi va to'rtinchi sinflar uchun kamida chorakda bir marta tekshiriladi [2].",
+      "Davriylik davlat sanitariya nazorati organlari bilan kelishilgan holda o'zgartirilishi mumkin. Modda o'tkir yo'nalgan ta'sir mexanizmiga ega bo'lsa, uzluksiz nazorat va ruxsat etilgan qiymat oshganini bildiruvchi signalizatsiya talab etiladi [2]."
+    ]},
+    {"heading": "Simobning fizik-kimyoviy xususiyatlari", "content": [
+      "Simob hidsiz suyuq metall bo'lib, xona haroratida va nol darajada ham bug'lanadi. Bug'lari havodan yetti marta og'ir bo'lgani uchun xonaning pastki qavatlarida to'planadi, suvoq qilingan devor yuzalarida esa ayniqsa ko'p yig'iladi [4].",
+      "Simob bug'lari havoda tez tarqaladi, shuning uchun havo nazorat qilinmasa, xodimlar uni sezmasdan uzoq muddat ta'sirga uchrashi mumkin. Sanoatda toksikologik ahamiyat asosan metallsimon simobga tegishli bo'lib, u simob kon va zavodlarida, o'lchov va elektron jihozlar ishlab chiqarishda hamda ilmiy laboratoriyalarda uchraydi [4]."
+    ]},
+    {"heading": "Organizmga kirish va to'planish", "content": [
+      "Ishlab chiqarishda simob organizmga asosan nafas yo'llari orqali kiradi, ovqat hazm qilish yo'liga tushganda metallsimon simob kam zaharli bo'lib, deyarli najas bilan chiqib ketadi. Shu sababli havodagi bug' konsentratsiyasini cheklash asosiy himoya chorasi hisoblanadi [4].",
+      "Simob jigar, buyrak, taloq, miya va suyaklarda o'rnashib qoladi, o'rnashgan miqdor esa vaqti-vaqti bilan qonga tushadi. Simob to'qima oqsillaridagi sulfgidril guruhli fermentlarni bloklaydi, surunkali zaharlanishda asab tizimi jarayonlari buzilishining asosiy mexanizmlaridan biri shudir [4]."
+    ]},
+    {"heading": "Surunkali ta'sir belgilari", "content": [
+      "Surunkali zaharlanish asta-sekin rivojlanadi va dastlab nevrozsimon sindrom fonida vegetativ qon tomirlar distoniyasi, emotsional beqarorlik, uyqu buzilishi va xotira pasayishi bilan namoyon bo'ladi. Cho'zilgan qo'l va barmoqlarning mayda amplitudali titrashi xos belgi hisoblanadi [4].",
+      "Simobli eretizm uyatchanlik, hayajonlanish va o'ziga ishonchsizlik bilan kechadi. O'tkir zaharlanish ishlab chiqarishda kamdan-kam, asosan avariya holatlarida uchraydi va og'izda metall ta'mi, bosh og'rig'i, qusish hamda ich ketishi bilan boshlanadi [4]."
+    ]},
+    {"heading": "Biologik nazorat va tashxis", "content": [
+      "Siydikda simobning aniqlanishi zaharlanishga faqat shubha tug'diradi, tashxis uchun mehnat sharoiti, anamnez va kasallik rivojlanishi bilan birga laborator tekshiruvlar hisobga olinadi. Ekskretsiyani qayta tekshirish uchun 3-5 kun davomida natriy giposulfat yoki unitiol berilib, simobning depodan ajralishi baholanadi [4].",
+      "Siydikda simobning ma'lum miqdorda bo'lishi organizmning o'z-o'zini himoya qilish xususiyatining belgisi bo'lishi mumkin, shuning uchun uni klinik ko'rinish bilan birga talqin qilish kerak. Tekshiruvda psixoemotsional buzilishlar, uyqu buzilishi, tremor, nistagm, gingivit va vegetativ o'zgarishlarga alohida e'tibor beriladi [4]."
+    ]},
+    {"heading": "Profilaktika", "content": [
+      "Simob bug'lari ta'sirining oldini olish uchun texnologik jarayonlarni germetizatsiyalash, mexanizatsiyalash, oqilona ventilyatsiya, zararli moddani kam zaharli moddaga almashtirish va shaxsiy himoya vositalarini qo'llash zarur. Ishchilar dastlabki va davriy tibbiy ko'rikdan o'tkaziladi [4].",
+      "Ish zonasidagi havo konsentratsiyasi nazorati asosiy tadbir bo'lib, o'lchash natijalari 0,01 mg/m3 va 0,005 mg/m3 qiymatlar bilan taqqoslanadi. Qiymat oshganda texnologik va sanitar-texnik choralar ko'riladi, ta'sir davom etsa, xodim zararli omil bo'lmagan ishga o'tkaziladi [1, 4]."
+    ]},
+    {"heading": "Xulosa", "content": [
+      "Simob ishlatadigan korxonalar ish zonasi havosida metall simob bug'lari uchun maksimal bir martalik 0,01 mg/m3 va o'rtacha smenali 0,005 mg/m3 qiymatlar belgilangan, moddaning xavf sinfi birinchi. Qiymatlarga rioya etilishi belgilangan tartibda namuna olish va xavf sinfiga qarab davriy nazorat orqali ta'minlanadi [1, 2, 4]."
+    ]}
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. SanPiN RUz № 0294-11. Ish zonasi havosidagi zararli moddalarning ruxsat etilgan chegaraviy konsentratsiyalari (PDK) gigiyenik normativlari (asl nomi: «Гигиенические нормативы предельно-допустимые концентрации (ПДК) вредных веществ в воздухе рабочей зоны»). Toshkent, 2011 (tasdiqlangan 18.05.2011). xayrullokomilov.uz/kutubxona, material ID 697.",
+    "GOST 12.1.005-88. Mehnat xavfsizligi standartlari tizimi. Ish zonasi havosiga qo'yiladigan umumiy sanitariya-gigiyena talablari (asl nomi: «Система стандартов безопасности труда. Общие санитарно-гигиенические требования к воздуху рабочей зоны»). Davlatlararo standart, Moskva: Standartinform, 2005 (nashr), standart yili 1988. xayrullokomilov.uz/kutubxona, material ID 1032.",
+    "SanPiN № 0273-09. 1-ilova. Atrof-muhitga ajraladigan zararli moddalar tavsifi va ularni nazorat qilish usullari (asl nomi: «Характеристика вредных веществ, выделяющихся в окружающую среду и методы их контроля»). 30.11.2009. xayrullokomilov.uz/kutubxona, material ID 843.",
+    "Mahmudova Sh.K. Kasb kasalliklari. Tibbiyot oliy o'quv yurtlari uchun darslik. Toshkent: Yangi asr avlodi, 2011. xayrullokomilov.uz/kutubxona, material ID 2777."
+  ]
+}

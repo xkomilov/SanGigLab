@@ -1,0 +1,61 @@
+{
+"number": 42,
+"title": "42. Qaysi ma'lumotlar asosida kasallanishning chuqurlashtirilgan tahlilini olib borish yaxshiroq.",
+"sections": [
+{"heading": "Kirish", "content": [
+"Ishlovchilar salomatligi ko'pincha kasallanish ko'rsatkichi orqali baholanadi, chunki u mehnat sharoitlarining organizmga ta'sirini aks ettiradi. Kasallanishni chuqurlashtirilgan o'rganish umumiy hisobotdagi yig'ma raqamlardan farqli ravishda, har bir ishchining kasallik holatlari bo'yicha alohida ma'lumotga tayanadi va sabablarni aniqlashga imkon beradi [1, 2].",
+"Ushbu mavzuda kasallanishga ta'sir qiluvchi omillar, ma'lumot olinadigan joylar, rasmiy hisobot shaklining cheklovlari, shaxsiy hisobga olish materiallarining mazmuni, ko'rsatkichlar tizimi, kuzatuv davri, taqqoslash guruhlari va statistik ishonchlilikni baholash tartibi ketma-ket bayon etiladi [1, 2]."
+]},
+{"heading": "Kasallanishga ta'sir qiluvchi omillar", "content": [
+"Ishchilar kasallanishi salomatlik ko'rsatkichlaridan biri sifatida to'rt guruh omilga bog'liq: biologik omillar (jins, yosh, irsiyat), tibbiy-ijtimoiy omillar (ishga qadar salomatlik holati, oilaviy-maishiy va iqtisodiy sharoit), tibbiy yordamga murojaatga ta'sir qiluvchi omillar hamda ishlab chiqarish omillari [1].",
+"Ishlab chiqarish omillariga zararli va xavfli omillarning turi va darajasi, mehnat stajini, kasbi, mehnatning og'irligi va keskinligi kiradi. Omillar o'zaro bog'liq bo'lgani uchun kasallanishni o'rganish murakkab va ko'p qirrali vazifa hisoblanadi, shu sababli tahlil ham ko'p ko'rsatkichli bo'lishi zarur [1, 2]."
+]},
+{"heading": "Tahlilning maqsad va vazifalari", "content": [
+"Ishchilar kasallanishini o'rganish va tahlil qilishning asosiy vazifasi kasallanish, mehnat sharoiti va mehnat faoliyatining xususiyati o'rtasidagi sabab-natijaviy bog'lanishni aniqlash va shu asosda sog'lomlashtirish chora-tadbirlarini ishlab chiqishdan iborat. Bunda umumiy kasalliklarni ham, kasb bilan bog'liq kasalliklarni ham kamaytirish ko'zda tutiladi [1, 2].",
+"Chuqurlashtirilgan tahlil kasallanishning o'sish sabablarini yetarli aniqlik bilan topish imkoni bo'lmayotgan yoki kasallanish ortib borayotgan korxonalarda qo'llanadi. Bunday hollarda oddiy hisobot ma'lumotlari ishlab chiqarish omillarining ulushini ajratib ko'rsata olmaydi, shuning uchun batafsil yozuvlarga ehtiyoj tug'iladi [1]."
+]},
+{"heading": "Ma'lumot manbalari", "content": [
+"Mehnat gigiyenasi shifokori kasallanishni o'rganish uchun uch manbadan foydalanadi: tibbiy yordamga murojaat sabablari, tibbiy ko'riklar natijalari va o'lim sabablari. Murojaatlar bo'yicha ishdan ozod etilmagan holda birlamchi murojaatlar yoki vaqtincha mehnat qobiliyatini yo'qotishga olib kelgan holatlar qayd etiladi [1, 2].",
+"Tibbiy ko'riklar profilaktik ko'rik, dispanserizatsiya va gospitalizatsiya natijalarini o'z ichiga oladi hamda umumiy kasallanish bilan bir qatorda kasb kasalliklarini ham aniqlash imkonini beradi. Murojaatlar bo'yicha ma'lumot dinamikani kuzatishga qulay, shu sababli odatda dastlab shu usul, so'ngra tibbiy ko'riklar qo'llanadi [1]."
+]},
+{"heading": "Rasmiy hisobot shaklining imkoniyatlari", "content": [
+"Vaqtincha mehnat qobiliyatini yo'qotish bilan kasallanish rasmiy hisobotning 16-VN shakli bo'yicha o'rganilishi mumkin. Bu shakl butun korxona bo'yicha dinamikani yoki boshqa korxonalar bilan taqqoslashni ta'minlaydi, unda kasallik guruhlari bo'yicha holatlar va yo'qotilgan kunlar sonining mutlaq ko'rsatkichlari beriladi [1, 2].",
+"Shaklning ma'lumotliligi cheklangan: barcha nozologik shakllar hisobga olinmay, ko'plab kasalliklar «boshqa kasalliklar» guruhiga kiritiladi va bu guruh ko'pincha birinchi o'rinda turadi. Sabablarni aniqlash va sog'lomlashtirish choralarini ishlab chiqish uchun bu ma'lumotlar mehnat gigiyenasi shifokoriga yetarli emas [1]."
+]},
+{"heading": "Shaxsiy hisobga olish materiallari", "content": [
+"Chuqur tahlilda barcha kasalliklar to'g'risidagi ma'lumot ishchining vaqtincha mehnatga qobiliyatsizlik kartasiga kiritiladi. Kartada familiya, ism, sharif, jins, yosh, kasb, sex, lavozim, korxonada va shu sexda mehnat faoliyatini boshlagan muddat, shaxsiy karta va tabel raqamlari qayd etiladi [1].",
+"Ma'lumotlar yil davomida kasallik varaqasidan ko'chiriladi: kasallik nomi va shifri, ishdan ozod etilgan sana, mehnatga qobiliyatsizlik kalendar kunlari soni, varaqani bergan muassasa, yakuniy tashxis, kasallik shu yilda yoki avvalgi yillarda birinchi marta aniqlanganligi. Bu yozuvlar kasallikni sinflar bo'yicha chuqurroq ajratishga imkon beradi [1]."
+]},
+{"heading": "«Yil bo'yi ishlagan» kontingent", "content": [
+"Kasallanish tahliliga 1 yanvardan 31 dekabrgacha uzluksiz ishlagan shaxslar kiritiladi. Bu kontingent xodimlar bo'limi materiallari bo'yicha aniqlanadi. Shunday tanlov ishchilarning ishga kelib-ketishi dinamikasini bartaraf qiladi va tahlilni kasb, mehnat staji hamda mehnat sharoitlarining xususiyatlari bo'yicha o'tkazishga imkon yaratadi [1].",
+"Tanlab olingan kontingent kasbiy sharoitlarning ta'sirini ko'proq aniqlik bilan ko'rsatadi, chunki ishga yangi kirgan yoki ketgan shaxslarning qisqa kuzatuv muddati ko'rsatkichlarni buzishi mumkin. Shu sababli ish stajini va sexni hisobga olgan holda guruhlash chuqurlashtirilgan tahlilning majburiy sharti hisoblanadi [1, 2]."
+]},
+{"heading": "Ko'rsatkichlar tizimi", "content": [
+"Vaqtincha mehnat qobiliyatini yo'qotish bilan kasallanish ko'rsatkichlari 100 ishchiga hisoblanadi: kasallangan shaxslar soni, kasallik holatlari soni, mehnatga qobiliyatsizlik kunlari soni. Shuningdek, bir holatning o'rtacha davomiyligi va holatlar yoki kunlarning nisbiy ulushi (ekstensiv ko'rsatkich) aniqlanadi [1].",
+"Eng ma'lumotli ko'rsatkichlar kasallangan shaxslar va holatlar chastotasi hisoblanadi, chunki ular kasallanish darajasini aks ettiradi. Chuqur tahlilda ko'rsatkichlar soni yigirmagacha yetadi: uzoq va tez-tez kasallanganlar foizi, bir holatning o'rtacha davomiyligi, jins, yosh, staj va kasb bo'yicha ajratilgan barcha ko'rsatkichlar [1]."
+]},
+{"heading": "Kuzatuv davri", "content": [
+"Kasbiy sharoitlar ta'sirini to'liq aniqlash uchun uch yildan besh yilgacha bo'lgan kasallanishni tahlil qilish ma'qul. Bunday davr kuzatuvlar sonini oshiradi va yuqori statistik aniqlikka erishishga yordam beradi. Bir yillik ko'rsatkichlarga nisbatan ko'p yillik ma'lumotda tasodifiy omillar kamroq namoyon bo'ladi [1].",
+"Kasallanish dinamikasi chorak, oy va yil bo'yicha ko'rilsa, mehnat sharoitlarining ta'siri belgilanishi mumkin. Lekin bu ta'sir aniqligi chuqur tahlilda yuqoriroq bo'ladi, chunki unda kasalliklar sinflari batafsil ajratiladi va ko'rsatkichlar muayyan kasb guruhlari bo'yicha hisoblanadi [1, 2]."
+]},
+{"heading": "Taqqoslash guruhlari", "content": [
+"Isbotlilik maqsadida asosiy va nazorat guruhlari taqqoslanadi: nazorat guruhida zararli omil bo'lmaydi. Bundan tashqari bir omilning turli intensivliklari ta'sirida bo'lgan ishlab chiqarish kasbiy guruhlari hamda bir xil sharoitda turli mehnat stajiga ega ishchilar guruhlarining kasallanishi qiyoslanadi [1].",
+"Agar bunday yondashuv kasallik sababini, ayniqsa uning o'sishini aniqlashga imkon bermasa, tahlil yosh va jins bo'yicha o'tkaziladi. Ma'lumotlar butun korxona, alohida sexlar, kasbiy guruhlar hamda bir turdagi ishlab chiqarishga ega boshqa korxonalar bo'yicha o'zaro solishtiriladi [1]."
+]},
+{"heading": "Statistik ishonchlilikni baholash", "content": [
+"Kasallanish ko'rsatkichlari o'rtasidagi farqning ishonchliligini topishda standartlashtirilgan ko'rsatkichlar qo'llanadi. Farq Styudent mezoni (t) yordamida baholanadi: farq ishonchli hisoblanishi uchun t qiymati ikkidan katta bo'lishi, ya'ni ehtimollik 95 foizdan oshishi kerak [1].",
+"Muayyan omilning kasallanishga ta'siri ulushi va ahamiyatini miqdoriy aniqlash uchun murakkabroq matematik-statistik usullar, jumladan xi-kvadrat va dispersion tahlil qo'llanadi. Shunday hisob-kitoblar mehnat sharoitlari va kasallanish orasidagi bog'liqlikni tasodifdan ajratib, xulosani asoslashga imkon beradi [1, 2]."
+]},
+{"heading": "Tarmoq xususiyatlari va amaliy ahamiyati", "content": [
+"Turli tarmoqdagi korxonalarning ishchilari kasallanishi o'ziga xos bo'ladi, chunki mehnat sharoitlari, bajariladigan ish va uni tashkil etish boshqa omillar bilan birga kasallanish tuzilishini belgilaydi. Shu sababli tahlilda tarmoq xususiyati e'tibor markazida turadi, korxonalar faqat o'xshash ishlab chiqarish ichida qiyoslanadi [2].",
+"Chuqur tahlil natijasi kasallanishni kamaytirishga qaratilgan chora-tadbirlarni asoslaydi: sexlar va kasblar bo'yicha xavfli guruhlar aniqlanadi, sog'lomlashtirish ishlari shu guruhlarga yo'naltiriladi. Rasmiy hisobot shakli bu tahlilni bekor qilmaydi, aksincha, uni to'ldiradi va sabab-natijaviy bog'lanishni yuqori aniqlik bilan ochadi [1, 2]."
+]},
+{"heading": "Xulosa", "content": [
+"Kasallanishning chuqurlashtirilgan tahlili uchun eng mos ma'lumot manbai vaqtincha mehnatga qobiliyatsizlik bo'yicha shaxsiy hisobga olish kartalaridir: ularga jins, yosh, kasb, sex, mehnat staji va kasallik tashxisi kiritiladi. Tahlil yil bo'yi ishlagan ishchilar bo'yicha uch-besh yil davomida o'tkaziladi, tibbiy ko'riklar va o'lim sabablari ma'lumotlari bilan to'ldiriladi hamda statistik ishonchlilik baholanadi [1, 2]."
+]}
+],
+"references": [
+"Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma (ishchilar kasallanishini o'rganish bo'limi). xayrullokomilov.uz/kutubxona, material ID 1309 [muallif va yili faylda tekshirilmadi].",
+"Mehnat gigiyenasi. O'quv adabiyoti. xayrullokomilov.uz/kutubxona, material ID 1308, 2009."
+]
+}

@@ -1,0 +1,116 @@
+{
+  "number": 111,
+  "title": "111. Yuqori havo harakati tezligi qaysi asboblarda va qanday o'lchanadi.",
+  "sections": [
+    {
+      "heading": "Kirish",
+      "content": [
+        "Havo harakati tezligi mikroiqlimning asosiy ko'rsatkichlaridan biri bo'lib, harorat va namlik bilan birgalikda organizmning issiqlik holatiga ta'sir qiladi. Yuqori tezlik deganda odatda sekundiga 1 m dan oshadigan harakat tushuniladi va u shamollatish kanallarida hamda ochiq oqimlarda uchraydi. Bunday tezlik aylanuvchi anemometrlar bilan o'lchanadi [1, 2, 3].",
+        "Ushbu mavzuda tezlikning gigiyenik ahamiyati, me'yoriy ko'rsatkichlar, anemometr turlari, o'lchash tartibi va nuqtalarni tanlash, asbobga qo'yiladigan talablar hamda natijalarni baholash ketma-ket ko'rib chiqiladi. Past tezliklar uchun qo'llanadigan asboblar bilan farqi ham bayon etiladi [1, 2, 3]."
+      ]
+    },
+    {
+      "heading": "Havo harakati tezligining gigiyenik ahamiyati",
+      "content": [
+        "Ishlab chiqarish xonalari mikroiqlimi havo harorati, nisbiy namligi va harakat tezligi, shuningdek to'siq yuzalari harorati hamda issiqlik nurlanishining birgalikdagi ta'siri bilan belgilanadi. Havo harakati tezligi ish joyidagi issiqlik holatiga ta'sir qiluvchi omillar qatoriga kiradi va doimiy nazorat talab etadi [1].",
+        "Mikroiqlim ko'rsatkichlari yilning sovuq va issiq davrlari hamda ish og'irligi toifasiga qarab alohida me'yorlanadi. Shu sababli havo harakati tezligining me'yori ham bir xil emas, o'lchash natijasi albatta davr va ish toifasi bilan birga baholanadi. Bu tamoyil o'lchashni rejalashtirishda ham hisobga olinadi [1, 3]."
+      ]
+    },
+    {
+      "heading": "Tezlik birligi va yuqori tezlik tushunchasi",
+      "content": [
+        "Havo harakati tezligi sekundiga metrda (m/s) ifodalanadi. Sekundiga 1 m dan yuqori tezlik katta hisoblanadi va uni o'lchash uchun parrakli hamda kosachali anemometrlardan foydalaniladi. Bunday asboblar ayniqsa shamollatish tizimi kanallaridagi havo harakatini o'lchashda qo'llaniladi [2, 3].",
+        "Sekundiga 0,3 m dan kam tezlik, ayniqsa oqim turli yo'nalishda bo'lganda, aylanuvchi anemometr bilan emas, elektroanemometr yoki katatermometr bilan o'lchanadi. Asbob tanlashda kutilayotgan tezlik oralig'i va oqim yo'nalishi hisobga olinadi, shundagina natija ishonchli chiqadi [1]."
+      ]
+    },
+    {
+      "heading": "Me'yoriy ko'rsatkichlar",
+      "content": [
+        "Havo harakati tezligining optimal qiymati sovuq davrda yengil ishlar uchun 0,1 m/s, o'rta og'irlikdagi ishlar uchun 0,2 m/s, og'ir ishlar uchun 0,3 m/s. Issiq davrda optimal qiymat 0,1 m/s dan 0,4 m/s gacha bo'lib, ish og'irligi ortgan sari ko'tariladi [1].",
+        "Ruxsat etilgan tezlik sovuq davrda 0,1 m/s dan 0,5 m/s gacha, issiq davrda 0,3 m/s dan 0,7 m/s gacha oraliqda ish toifasiga qarab belgilangan. Issiq davrdagi katta tezlik eng yuqori haroratga, kichik tezlik esa eng past haroratga mos keladi [1]."
+      ]
+    },
+    {
+      "heading": "Anemometr turlari",
+      "content": [
+        "Anemometrlar parrakli va kosachali turlarga bo'linadi. Qaysi turni qo'llash o'lchanayotgan tezlikka bog'liq: kosachali anemometr sekundiga 1 m dan 30 m gacha, parrakli anemometr esa sekundiga 1 m dan 10 m gacha tezlikni o'lchaydi [3].",
+        "Ishlab chiqarish xonalarida havo harakati tezligi aylanuvchi, ya'ni parrakli anemometrlar bilan o'lchanishi belgilangan. Kosachali anemometr kuchliroq oqimlarda, ochiq joylarda va shamol tezligini qayd etishda qo'llanadi, shuning uchun u mikroiqlim nazoratida kamroq uchraydi [1, 3, 4]."
+      ]
+    },
+    {
+      "heading": "Parrakli anemometr",
+      "content": [
+        "Parrakli anemometrda havo oqimi ta'sirida aylanuvchi yengil parrakli g'ildirak bo'ladi. Aylanish chastotasi oqim tezligiga bog'liq, shu sababli hisoblagich ko'rsatishi asbobning darajalash grafigi orqali metr/sekundga o'tkaziladi. Grafik har bir asbob uchun alohida tayyorlanadi [1, 3].",
+        "Asbob havo oqimiga qarshi qo'yiladi va parraklar bir tekis aylanayotganiga ishonch hosil qilingach, tutqich siljitilib hisoblagich ishga tushiriladi. O'lchash davomida asbob holati o'zgartirilmaydi. Aylanish notekis bo'lsa, ko'rsatish noto'g'ri chiqadi va o'lchash takrorlanadi [3]."
+      ]
+    },
+    {
+      "heading": "Kosachali anemometr",
+      "content": [
+        "Kosachali anemometrda vertikal o'q atrofida bir necha kosacha aylanadi. Kosachalarning botiq va qavariq tomonlariga tushadigan aerodinamik kuchlar farqi aylantiruvchi moment hosil qiladi. Bu turdagi asboblar gorizontal shamol tezligini qayd etishda keng qo'llanadi [3, 4].",
+        "Mexanik ishqalanish tufayli kosachalar juda sust oqimda harakatga kelmasligi mumkin. Hisoblagich siljimasa, havo mutlaqo harakatsiz degan xulosa chiqarilmaydi va avval asbobning boshlang'ich sezgirligi tekshiriladi. Past tezlik uchun mos asbob qo'llanmaguncha bunday xulosa asossiz hisoblanadi [1, 4]."
+      ]
+    },
+    {
+      "heading": "O'lchash tartibi",
+      "content": [
+        "O'lchashdan oldin anemometr hisoblagichining ko'rsatishi yozib olinadi va asbob belgilangan joyga o'rnatiladi. Parrak yoki kosacha to'liq aylana boshlagach, hisoblagich va sekundomer bir vaqtda ishga tushiriladi. Bu tartib sekunddagi aylanishlar sonini aniq topishga imkon beradi [2, 3].",
+        "Uch daqiqadan besh daqiqagacha o'tgach hisoblagich o'chirilib, ko'rsatish yoziladi, boshlang'ich va oxirgi ko'rsatishlar farqi o'lchash vaqtiga bo'linadi. Topilgan sekunddagi aylanish soni bo'yicha asbobga ilova grafikdan havo tezligi m/s da aniqlanadi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Natijani hisoblash",
+      "content": [
+        "Hisoblagich ko'rsatishlari farqi A ni o'lchash vaqti T ga bo'lib, sekunddagi aylanish soni B = A / T topiladi. Masalan, hisoblagich 60 sekundda 180 bo'linmaga o'zgarsa, sekundiga 3 bo'linma to'g'ri keladi. Bu son hali tezlik emas, uni grafik orqali tezlikka almashtirish zarur [2, 3].",
+        "Ayrim zamonaviy anemometrlar tezlikni to'g'ridan-to'g'ri m/s da ko'rsatadi, bunda hisob asbobning ichki dasturida bajariladi. Bunday asboblar ham muntazam tekshiruvdan o'tkaziladi va ularning ish diapazoni asbob tavsifida ko'rsatilgan shartlarda qo'llanadi [3]."
+      ]
+    },
+    {
+      "heading": "O'lchash balandligi va nuqtalar soni",
+      "content": [
+        "Havo harakati tezligi o'tirib bajariladigan ishlarda poldan yoki ish maydonchasidan 1,0 m balandlikda, tik turib bajariladigan ishlarda 1,5 m balandlikda o'lchanadi. O'lchash doimiy va nodoimiy ish joylarida, mahalliy issiqlik yoki sovish manbalariga eng yaqin va eng uzoq nuqtalarda o'tkaziladi [1].",
+        "Ish joylari zich joylashgan va mahalliy manbalari bo'lmagan xonada uchastkalar butun xona bo'ylab bir tekis taqsimlanadi: maydoni 100 m² gacha bo'lsa kamida 4 ta, 101 m² dan 400 m² gacha bo'lsa 8 ta uchastka. Katta xonada uchastkalar orasidagi masofa 10 m dan oshmaydi [1]."
+      ]
+    },
+    {
+      "heading": "Vertikal bo'yicha va smena davomida o'lchash",
+      "content": [
+        "Vertikal bo'yicha tezlik farqini aniqlash uchun tanlab o'lchash poldan yoki maydonchadan 0,1 m, 1,0 m va 1,7 m balandliklarda o'tkaziladi. Har bir balandlikda o'lchangan qiymat me'yoriy talablarga mos kelishi kerak. Natijalar balandliklar bo'yicha alohida yoziladi [1].",
+        "O'lchashlar yilning sovuq va issiq davrlarida, bir kun ichida smenaning boshida, o'rtasida va oxirida bajariladi. Texnologik yoki boshqa sabablarga ko'ra sharoit o'zgarsa, ishchilarga termik yuklama eng katta va eng kichik bo'lgan paytlarda ham o'lchash o'tkaziladi [1]."
+      ]
+    },
+    {
+      "heading": "Past tezliklar uchun asboblar",
+      "content": [
+        "Havo harakatining kichik qiymatlari, ya'ni 0,3 m/s dan kam tezliklar, ayniqsa turli yo'nalishli oqimlar mavjud bo'lganda, elektroanemometrlar hamda silindrsimon yoki sharsimon katatermometrlar bilan o'lchanadi. Aylanuvchi anemometr bunday sharoitda ishonchli ishlamaydi [1].",
+        "Katatermometr spirtning belgilangan harorat oralig'ida sovish vaqti bo'yicha havoning sovitish qobiliyatini baholaydi va undan tezlik hisoblanadi. Elektr termoanemometrda esa qizdirilgan sezgir elementning sovishi o'lchanadi. Tanlov kutilayotgan tezlik oralig'iga qarab amalga oshiriladi [2, 3]."
+      ]
+    },
+    {
+      "heading": "Asbobga qo'yiladigan talablar",
+      "content": [
+        "Havo harakati tezligini o'lchaydigan asbobning o'lchash oralig'i 0 dan 0,5 m/s gacha bo'lganda ruxsat etilgan xatolik 0,05 m/s, 0,5 m/s dan yuqori bo'lganda 0,1 m/s dan oshmasligi kerak. Asboblar davlat sinovidan o'tgan va kalibrlangan bo'lishi talab etiladi [1].",
+        "Asbob pasporti, darajalash grafigi va tekshiruv guvohnomasi saqlanadi, muddati o'tgan asbobda o'lchash o'tkazilmaydi. Mexanik qismlar eskirgan yoki shikastlangan bo'lsa, darajalash grafigi yaroqsiz hisoblanadi, shuning uchun asbob etalon bilan qayta tekshiriladi va guvohnoma yangilanadi [1]."
+      ]
+    },
+    {
+      "heading": "Natijalarni baholash va rasmiylashtirish",
+      "content": [
+        "O'lchangan tezlik ish toifasi va yil davriga mos jadval qiymati bilan solishtiriladi. Oraliq haroratlar uchun tezlik interpolyatsiya bilan aniqlanadi, minimal haroratda esa yengil ishlarda 0,1 m/s dan, o'rta og'irlikdagi va og'ir ishlarda 0,2 m/s dan past qiymat ham qabul qilinadi [1].",
+        "Bayonnomada o'lchash sanasi va joyi, nuqta raqami va balandligi, asbob turi va raqami, boshlang'ich va oxirgi ko'rsatishlar, o'lchash vaqti, hisoblangan tezlik hamda me'yor bilan taqqoslash yoziladi. Me'yordan chetlanish aniqlansa, ventilyatsiyani sozlash choralari ko'riladi [1, 3]."
+      ]
+    },
+    {
+      "heading": "Xulosa",
+      "content": [
+        "Yuqori havo harakati tezligi, ya'ni sekundiga 1 m dan oshadigani, parrakli va kosachali anemometrlar bilan o'lchanadi, ishlab chiqarish xonalarida esa aylanuvchi parrakli anemometrlar tavsiya etiladi. Past tezliklar elektroanemometr va katatermometr bilan aniqlanadi. Natija ish toifasi va yil davriga mos me'yor bilan baholanadi [1, 2, 3]."
+      ]
+    }
+  ],
+  "references": [
+    "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi. 0324-16-son SanQvaN. Ishlab chiqarish xonalari mikroiqlimining sanitariya-gigiyenik normativlari. 1-fevral. Toshkent. xayrullokomilov.uz/kutubxona, material ID 648, 2016.",
+    "Umumiy gigiyena bilan ekologiyadan o'quv qo'llanmasi. xayrullokomilov.uz/kutubxona, material ID 1325 [yili faylda ko'rsatilmagan].",
+    "Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. Toshkent. xayrullokomilov.uz/kutubxona, material ID 1309, 2009.",
+    "World Meteorological Organization. Guide to Meteorological Instruments and Methods of Observation. WMO-No. 8. I qism, 5-bob. Measurement of Surface Wind. https://www.weather.gov/media/epz/mesonet/CWOP-WMO8.pdf (2026-yilda ko'rilgan)."
+  ]
+}

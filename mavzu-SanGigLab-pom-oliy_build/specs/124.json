@@ -1,0 +1,101 @@
+{
+ "number": 124,
+ "title": "124. Laboratoriya tekshirish tahlillari yakuniga asosan dalolatnoma yozish va chora-tadbirlarni belgilash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya tekshirish natijalari sanitariya-epidemiologik nazoratda faqat to'g'ri rasmiylashtirilgandagina huquqiy va amaliy kuchga ega bo'ladi. Dalolatnoma tekshiruv holatini, namuna olish sharoitini va olingan natijalarni qayd etadi, chora-tadbirlar esa aniqlangan nomuvofiqliklarni bartaraf etishga qaratiladi. Shu sababli bu ikki bosqich o'zaro bog'liq bajariladi. Ular bir-biriga mantiqan bog'liq [1, 2].",
+    "Ushbu mavzuda dalolatnomaning huquqiy asosi va turlari, namuna olish dalolatnomasi tarkibi, sinov hisobotining majburiy elementlari, muvofiqlik xulosasini shakllantirish, qaror qabul qilish qoidasi hamda aniqlangan buzilishlar bo'yicha chora-tadbirlarni belgilash, ularni nazorat qilish tartibi ko'rib chiqiladi. Shu bilan birga hujjatlarni to'ldirishda yo'l qo'yiladigan tipik kamchiliklar ko'rsatiladi [1, 2, 3]."
+   ]
+  },
+  {
+   "heading": "Dalolatnomaning huquqiy asosi",
+   "content": [
+    "Sanitariya-epidemiologik osoyishtalikni ta'minlash sohasidagi munosabatlar O'zbekiston Respublikasining «Aholining sanitariya-epidemiologik osoyishtaligi to'g'risida»gi qonuni bilan tartibga solinadi. Qonun davlat sanitariya nazoratini amalga oshiruvchi mansabdor shaxslarning vakolatlarini, huquq va majburiyatlarini belgilaydi, shu asosda tekshiruv natijalari rasmiylashtiriladi. Shu sababli dalolatnomaning huquqiy asosi aniq bilinishi zarur. Shu asos hujjatning kuchini belgilaydi [1].",
+    "Mansabdor shaxslar sanitariya buzilishlarini bartaraf etishni talab qilish va buning uchun ko'rsatma berish huquqiga ega. Shu sababli laboratoriya tahlili asosida tuzilgan hujjat nafaqat natijani qayd etadi, balki keyingi ma'muriy va tashkiliy choralar uchun dalil sifatida ham xizmat qiladi. Hujjat to'liq va aniq bo'lishi talab etiladi [1]."
+   ]
+  },
+  {
+   "heading": "Dalolatnoma turlari",
+   "content": [
+    "Tekshiruv jarayonida bir necha hujjat tuziladi: namuna olish dalolatnomasi, sinov hisoboti va muvofiqlik xulosasi. Sanitariya-gigiyena laboratoriyasi amaliyotida namuna olish dalolatnomasi tashqi muhit anjomlaridan surtmalar olish, yopiq xonalar havosidan namuna olish va shunga o'xshash holatlar uchun belgilangan shakllarda rasmiylashtiriladi. Ularning har biri o'z vazifasi va to'ldirilish tartibiga ega [3].",
+    "Dalolatnoma shakllari Sog'liqni saqlash vazirining 2020-yil 31-dekabrdagi 363-son buyrug'i bilan tasdiqlangan 156-raqamli tibbiy hujjat shakliga muvofiq to'ldiriladi. Namuna olish dalolatnomasi tahlil natijasidan oldin tuziladi, sinov hisoboti esa tahlil tugagach beriladi. Ularning o'zaro bog'liqligi nomerlar orqali ta'minlanadi. Bu hujjatlar bir-biriga mos bo'lishi shart. Raqamlar mos tushishi shart [2, 3]."
+   ]
+  },
+  {
+   "heading": "Namuna olish dalolatnomasi tarkibi",
+   "content": [
+    "Namuna olish dalolatnomasida tashkilot nomi, hujjat tartib raqami, sanasi, tekshirilayotgan muassasa nomi va manzili, namuna olingan va laboratoriyaga yetkazilgan vaqt, tekshirishni asoslovchi hujjat ko'rsatiladi. Shuningdek, jadvalda namuna olingan aniq joy nuqtalari tartib raqami bilan qayd etiladi. Barcha ustunlar to'ldirilishi shart, bo'sh qoldirilgan ustunlar tekshiruvda kamchilik hisoblanadi [3].",
+    "Dalolatnoma namuna olgan shaxsning lavozimi, familiyasi, ismi va sharifi hamda imzosi bilan yakunlanadi. Namuna olishda ishtirok etgan tekshirilayotgan ob'ekt vakilining lavozimi, ismi va imzosi ham ko'rsatiladi. Shu orqali namunaning qaysi joydan, kim tomonidan va kimning ishtirokida olingani hujjatlashtiriladi. Hujjat shu tariqa nizoli holatda dalil sifatida ham foydalaniladi [3]."
+   ]
+  },
+  {
+   "heading": "Tekshiruv asosi va ob'ekt ma'lumotlari",
+   "content": [
+    "Dalolatnomada tekshiruvni o'tkazish asosi, ya'ni rejali yoki rejadan tashqari tekshiruv, murojaat yoki epidemiologik ko'rsatma bo'yicha ekanligi ko'rsatiladi. Ob'ekt nomi va manzili aniq yoziladi, chunki natija faqat shu ob'ektga tegishli bo'lib, boshqa ob'ektga umumlashtirilmaydi. Shu orqali tekshiruvning qonuniy asosi hujjatda ko'rinadi. Bu shartlar aniq ko'rsatiladi [2, 3].",
+    "Namuna olingan nuqtalar ketma-ket raqamlanadi va ob'ekt chizmasi yoki ro'yxati bilan bog'lanadi. Namuna olish vaqti va laboratoriyaga yetkazilgan vaqt ham qayd etiladi, chunki bu vaqt oralig'i natijaning ishonchliligiga ta'sir qiladi. Bu ma'lumotlar keyinchalik sinov hisobotida ham takrorlanadi. Shu sababli ular aniq va to'liq yoziladi [2, 3]."
+   ]
+  },
+  {
+   "heading": "Sinov hisobotining majburiy elementlari",
+   "content": [
+    "Sinov hisobotida hujjat nomi, laboratoriya nomi va manzili, sinov o'tkazilgan joy, hisobotning noyob identifikatsiyasi va tugash belgisi, buyurtmachi nomi va aloqa ma'lumotlari, qo'llangan usulning identifikatsiyasi ko'rsatiladi. Namunaning tavsifi va holati ham aniq yoziladi. Bu elementlar hisobotning bir ma'noli talqin qilinishini ta'minlaydi. Har bir band bevosita ob'ektga bog'liq [2].",
+    "Hisobotda namuna qabul qilingan va olingan sana, sinovlar o'tkazilgan sana, hisobot berilgan sana, namuna olish rejasi va usuliga havola, natijalar faqat sinalgan ob'ektlarga tegishli ekani haqidagi bayonot keltiriladi. Natijalar o'lchov birliklari bilan, usuldan chetga chiqishlar va hisobotni tasdiqlagan shaxs ko'rsatilgan holda beriladi. Ular hisobotning tugash belgisi bilan yakunlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Qo'shimcha ma'lumotlar va noaniqlik",
+   "content": [
+    "Natijalarni to'g'ri sharhlash uchun hisobotga sinov sharoitlari, masalan atrof-muhit sharoiti, kerak bo'lsa me'yoriy talablarga muvofiqlik haqidagi bayonot kiritiladi. O'lchash noaniqligi natijalarning ishonchliligi yoki qo'llanilishiga taalluqli bo'lsa, buyurtmachi talab qilsa yoki belgilangan chegaraga muvofiqlikka ta'sir etsa, o'lchanayotgan kattalik birligida beriladi. Bu ma'lumotlar natijani to'g'ri sharhlashga imkon beradi [2].",
+    "Laboratoriya hisobotdagi barcha ma'lumotlar uchun javobgar bo'ladi, buyurtmachi bergan ma'lumotlar bundan mustasno. Buyurtmachi taqdim etgan ma'lumotlar aniq ajratib ko'rsatiladi. Namunani buyurtmachi olib kelgan bo'lsa, natijalar aynan taqdim etilgan namunaga taalluqli ekani hisobotda aks ettirilishi shart. Shu tartib hisobot ishonchliligini oshiradi. Barcha ma'lumotlar tekshiriladigan shaklda saqlanadi [2]."
+   ]
+  },
+  {
+   "heading": "Muvofiqlik xulosasi va qaror qabul qilish qoidasi",
+   "content": [
+    "Sinov natijasi bo'yicha me'yoriy hujjat yoki texnik shartga muvofiqlik haqida xulosa berilsa, laboratoriya qaror qabul qilish qoidasini hujjatlashtiradi va uni qo'llaydi. Qoida xato qaror xavfini, ya'ni noto'g'ri ijobiy yoki noto'g'ri salbiy qarorni hisobga oladi. Buyurtmachi yoki me'yoriy hujjat qoida belgilasa, qo'shimcha baholash talab qilinmaydi. Shu tariqa laboratoriya xulosasining asoslanganligi ta'minlanadi va u ob'ektiv bo'ladi [2].",
+    "Muvofiqlik xulosasida qaysi natijalarga tegishli ekani, qaysi talab yoki standart bo'yicha muvofiqligi yoki nomuvofiqligi va qo'llangan qaror qoidasi aniq ko'rsatiladi. Fikr va sharhlar faqat vakolatli xodim tomonidan beriladi va ularning asoslari hujjatlashtiriladi. Xulosa shu tariqa bir ma'noli bo'ladi. Shuningdek, qo'llangan qoida hisobotda aniq ko'rsatiladi [2]."
+   ]
+  },
+  {
+   "heading": "Natijani me'yor bilan solishtirish",
+   "content": [
+    "Muvofiqlik xulosasi shakllanishidan oldin natija tegishli sanitariya qoidalari, normalari va gigiyenik normativlarning amaldagi tahriri bilan solishtiriladi. Ob'ekt turiga mos hujjat tanlanadi, o'lchov birliklari va ko'rsatkich shakli hujjat bilan bir xil bo'lishi kerak. Natija chegaradan oshsa, ko'rsatkich bo'yicha nomuvofiqlik qayd etiladi. Hujjat kuchini yo'qotgan bo'lsa, u me'yor manbai bo'lmaydi [1, 2].",
+    "Tekshirilgan har bir ko'rsatkich alohida baholanadi, so'ng ob'ekt bo'yicha umumiy xulosa chiqariladi. Dalolatnomada ko'rsatkich nomi, aniqlangan qiymat, me'yor qiymati va qaysi hujjat bo'yicha solishtirilgani keltiriladi. Shu tarzda dalolatnomadagi xulosa tekshirishga imkon beradigan va asoslangan bo'ladi. Bu yondashuv natijani to'g'ri talqin qilish uchun zarur. Shu tariqa xulosa asoslanadi [2]."
+   ]
+  },
+  {
+   "heading": "Chora-tadbirlarni belgilashning huquqiy asoslari",
+   "content": [
+    "Nomuvofiqlik aniqlanganda davlat sanitariya nazoratini amalga oshiruvchi mansabdor shaxslar davlat organlari, yuridik va jismoniy shaxslardan sanitariya buzilishlarini bartaraf etishni talab qilishi va buning uchun ko'rsatma berishi mumkin. Viloyat, shahar va tuman bosh davlat sanitariya shifokorlari ham majburiy ko'rsatmalar beradi. Ko'rsatma bajarilishi majburiy bo'lib, uning muddati belgilanadi [1].",
+    "Mavjud ob'ektlar, binolar yoki uskunalarning ishi buzilishlar bartaraf etilgunga qadar to'xtatib turilishi mumkin. Favqulodda holatlar, epidemiyalar yoki sog'liqqa boshqa real xavfning oldini olish uchun tadbirkorlik faoliyati o'n ish kunigacha cheklanishi, to'xtatilishi yoki taqiqlanishi mumkin. Chora ob'ekt xavfining darajasiga mutanosib tanlanadi. Bunday cheklash faqat zaruriy holatlarda qo'llanadi [1]."
+   ]
+  },
+  {
+   "heading": "Chora-tadbirlar tarkibi va nazorat",
+   "content": [
+    "Chora-tadbirlar ro'yxatida har bir nomuvofiq ko'rsatkich uchun tuzatish usuli, mas'ul shaxs va bajarish muddati aniq belgilanadi. Tadbirlar sababga qarab tanlanadi: ifloslanish manbasini bartaraf etish, dezinfeksiya va tozalash, ventilyatsiya yoki yoritishni tuzatish, ishlab chiqarish jarayonini o'zgartirish va ishlatilayotgan material yoki mahsulotni olib qo'yish. Muddatlar real bo'lishi uchun ob'ekt imkoniyatlari ham inobatga olinadi [1].",
+    "Belgilangan muddatdan keyin takroriy laboratoriya tekshiruvi o'tkaziladi va natija yangi dalolatnomada qayd etiladi. Takroriy natija me'yorga mos kelsa, chora bajarilgan hisoblanadi, aks holda qo'shimcha choralar ko'riladi. Shunday qilib, dalolatnoma va chora-tadbirlar bir-biri bilan nazorat tizimi orqali bog'lanadi. Bu jarayon sanitariya talablariga erishilgunga qadar davom etadi [1, 2]."
+   ]
+  },
+  {
+   "heading": "Dalolatnomani rasmiylashtirish va saqlash",
+   "content": [
+    "Dalolatnoma bir necha nusxada tuziladi va tomonlar imzolaydi. Ob'ekt vakili ishtirok etmasa yoki imzolashdan bosh tortsa, bu holat hujjatga yoziladi. Dalolatnomadagi ma'lumotlar bilan tahlil jurnali va sinov hisoboti nomerlar orqali bog'lanishi izlanuvchanlikni ta'minlaydi. Shu tariqa hujjat tekshiruvning huquqiy kuchini ta'minlaydi. Bu izchillik muhim [2, 3].",
+    "Hisobotga kiritilgan o'zgartirishlar ham hujjatlashtiriladi, bunda asl hisobot saqlanadi va o'zgartirish sababi ko'rsatiladi. Ma'lumotlar tasdiqlangandan keyin nusxalar ob'ekt va nazorat organiga beriladi. Shu tartib natijalarning ishonchli va huquqiy jihatdan yaroqli saqlanishini ta'minlaydi. Bu ularni nizo holatida ham dalil sifatida qo'llash imkonini beradi. Bu tartib doimiy ravishda qo'llanadi [2]."
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya tekshirish natijalari bo'yicha dalolatnoma yozish tekshiruv asosi, ob'ekt, namuna olish sharoiti, usul, natijalar, o'lchov birliklari va muvofiqlik xulosasini aniq qayd etishni talab qiladi. Nomuvofiqliklar bo'yicha chora-tadbirlar qonunda berilgan vakolatlar doirasida belgilanadi va takroriy laboratoriya tekshiruvi bilan nazorat qilinadi. Shu tariqa tekshiruv natijalari sog'liqni muhofaza qilishga xizmat qiladi [1, 2, 3]."
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasining «Aholining sanitariya-epidemiologik osoyishtaligi to'g'risida»gi O'RQ-393-sonli Qonuni, 2015-yil 26-avgust. lex.uz/docs/-2732587, 2015.",
+  "O'zDSt ISO/IEC 17025:2019 (GOST ISO/IEC 17025-2019). Sinov va kalibrlash laboratoriyalarining vakolatliligiga qo'yiladigan umumiy talablar. xayrullokomilov.uz/kutubxona, material ID 1042, 2019.",
+  "Tashqi muhit anjomlaridan surtmalar olish bo'yicha dalolatnoma (156-raqamli tibbiy hujjat shakli), O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2020-yil 31-dekabrdagi 363-son buyrug'i bilan tasdiqlangan. xayrullokomilov.uz/kutubxona, material ID 1322, 2020."
+ ]
+}
