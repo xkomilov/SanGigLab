@@ -39,3 +39,32 @@
 - 089: "Havo almashinuvi har 4 soatda bir marta" me'yori shubhali (odatda soatiga karralilik beriladi); savolga olinmadi.
 - 089: "Bakteriologik tahlil qoniqarsiz bo'lsa, quvurlar 14 kunda bir marta dezinfeksiya qilinadi" mantiqan shubhali; savolga olinmadi.
 - 090: Qoldiq erkin xlor 0,2-0,5 mg/l qiymatini SanPiN 0306-12 asl matni bilan solishtirish tavsiya etiladi (matndagi qiymat ishlatildi).
+- 091: parazitologik tahlil uchun kamida 50 dm3 suv deyilgan, shu mavzuda va 094 da esa 25 dm3; savolga olinmadi.
+- 091: natriy tiosulfat eritmasi "18 mg/dm3" shubhali (birlik ehtimol g/dm3); savolga olinmadi (faqat 10 mg kristall so'raldi).
+- 092: xulosada barcha fizik ko'rsatkichlar 2 soat ichida tekshiriladi deyilgan, matnda loyqalik uchun 24 soat; loyqalik muddati so'ralmadi.
+- 094: yer usti manbasida namuna "foydalanish nuqtasidan 500 m yuqoridan" me'yori tekshirishni talab qiladi; savolga olinmadi.
+- 095: xlor balloni sizganda chiqish joyiga suv oqimini yo'naltirish tavsiyasi xavfli (xlor sizishida suv purkash tavsiya etilmaydi); matnni tekshirish kerak, savolga olinmadi.
+- 095: tabiiy biologik tozalashdan keyin (99 foizgacha) zararsizlantirish shart emas degan qat'iy xulosa shubhali; savolga olinmadi.
+- 096: ozonning suv bilan aloqa vaqti bir joyda "kamida 5-10 daqiqa", boshqa joyda "kamida 12 daqiqa" (savolga olinmadi).
+- 096: dexlorlash bandidagi "biologik tozalash umumiy, mexanik tozalash alohida..." gapi chalkash; savolga olinmadi.
+- 096: namuna olish "eng yaqin nuqtasidan 500 m yuqoridan", oqmaydigan obyektda "ikki yo'nalishda 500 m" — amaldagi me'yorda masofa boshqacha bo'lishi mumkin, tekshirish kerak (savolga olinmadi).
+- 097: fraksiya chegaralari (3 mm dan yirik tosh/shag'al, 1-3 mm qum) va "o'rtacha qum 47 foizgacha suv ushlaydi" qiymatlarini tekshirish tavsiya etiladi (savolga olinmadi).
+- 098: "qo'rg'oshin 250 mg/kg ... havodagi ruxsat etilgan konsentratsiyadan oshishiga yo'l qo'yilmasligi lozim" gapi mantiqan buzilgan; savolga olinmadi.
+- 098: transheya tubi yer osti suvi sathidan 0,5 m yuqorida — manba me'yori bilan solishtirish kerak (savolga olinmadi).
+- 099: yillik chiqindi me'yori "sutkasiga 1,17 kg yoki yiliga 437,7 kg" mos emas (1,17 x 365 = 427 kg), "0,003 m³" ham shubhali; savolga olinmadi.
+- 100: daraxtlar shovqinni "17–23 dB" gacha kamaytiradi degan qiymat oshirilgan ko'rinadi; savolga olinmadi.
+- 100: "guruhli xonalargacha 25 m" iborasi tushunarsiz; savolga olinmadi.
+- 106: bir o'rinli boks maydoni 22 m² deb ham, bir koykali boks 17 m² (ikki koykali 24 m²) deb ham berilgan; boks maydoni savolga olinmadi.
+- 108: hovuz suvi pH 7,2-7,6 (7,8 dan oshirilmaydi) deyilgan, 109 da esa pH 6-9; pH savolga olinmadi.
+- 108: hammom mebeli 0,5 foizli eritma bilan artilishi va "nam kimyoviy dezinfeksiya oyiga kamida bir marta" degan joy shubhali; savolga olinmadi.
+- 109: "suzuvchilar qichishi (epidermofitiya)" tenglashtirilishi noto'g'riga o'xshaydi (suzuvchilar qichishi odatda serkariyali dermatit); savolga olinmadi.
+- 110: tuproqdagi qo'rg'oshin/mis miqdori "havodagi ruxsat etilgan konsentratsiya" oshishi xavfi bilan bog'langan joy shubhali; savolga olinmadi.
+- 111: Tuproq uchun taxminiy konsentratsiyalar ro'yxati (dimetoat va deltametrin 1,15, imidakloprid 1,15, DDT 0,5) amaldagi SanQvaN № 0112-26 bilan tekshirilsin; savolga olinmadi.
+- 111: Atropin dozalari, ichga tushganda suv berish/surgi va ko'zni borat kislota bilan chayish tavsiyalari tekshirilsin; savolga olinmadi.
+- 111: "Kumulyativ moddalar organizmda to'planib, funksional kumulyatsiya esa..." jumlasi mantiqan chalkash.
+- 112: Keksalar ko'rsatkichlari ziddiyatli (oqsil 106,3 g, yog' 112,6 g, uglevod 516,7 g taxminan 3500 kkal beradi, matnda 2856,4 kkal); savolga olinmadi.
+- 112: Yodlangan tuz kattalarga 5 g, parhez stollarida esa "6-8 g gacha cheklanadi" - ziddiyat; savolga olinmadi.
+- 112: Chaqaloq kuniga yetti marta oziqlantirilishi "har 4 soatda, 8 soatlik tanaffus bilan" tavsifiga mos kelmaydi; savolga olinmadi.
+- 113: "g'ovaklari berilganda" - imlo xatosi ("berkilganda").
+- 114: "oyoqlarini esa maxsus oqava suvda yuvishi" - "oqava suv" (chiqindi suv) xato, "oqar suv" yoki oyoq vannasi bo'lishi kerak; savolga olinmadi.
+- 115: Statik elektrlanishga moyillik "mutlaqo istisno etiladi" deyilgan, lekin 15 kV/m gacha ruxsat berilgan.

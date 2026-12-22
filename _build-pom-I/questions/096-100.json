@@ -1,0 +1,562 @@
+{
+ "100": [
+  {
+   "q": "Aholi soni bo'yicha 100 mingdan 250 minggacha bo'lgan shahar qaysi guruhga kiradi?",
+   "c": "katta shahar",
+   "w": [
+    "yirik shahar",
+    "o'rta shahar",
+    "eng yirik shahar"
+   ],
+   "x": "«100 mingdan 250 minggacha bo'lsa katta»"
+  },
+  {
+   "q": "Sanoat, qishloq xo'jaligi korxonalari va kommunal-omborxona obyektlari qaysi funksional zonada joylashtiriladi?",
+   "c": "ishlab chiqarish zonasi",
+   "w": [
+    "selitebli zona hududi",
+    "rekreatsion zona hududi",
+    "sanitariya-muhofaza zonasi"
+   ],
+   "x": "«ishlab chiqarish zonasi sanoat, qishloq xo'jaligi korxonalari va kommunal-omborxona obyektlari uchun mo'ljallangan»"
+  },
+  {
+   "q": "Selitebli zona zararli hid chiqaradigan korxonalarga nisbatan qanday joylashtiriladi?",
+   "c": "shamol yuzasi tomonida, daryo oqimida yuqorida",
+   "w": [
+    "shamol yo'nalishi bo'ylab, daryo oqimida quyida",
+    "ko'p yillik shamol yo'nalishida, ulardan pastda",
+    "zich yopiq hovlilarda, daryo oqimida pastda"
+   ],
+   "x": "«korxonalarining shamol yuzasi tomonida, daryolar oqimi bo'yicha esa ulardan yuqorida joylashtiriladi»"
+  },
+  {
+   "q": "Yashash binolari aeratsiya rejimida shamol qaysi tezlikdan oshsa kuchaygan hisoblanadi?",
+   "c": "5–7 m/s dan oshsa",
+   "w": [
+    "1–2 m/s dan oshsa",
+    "10–15 m/s dan oshsa",
+    "17–23 m/s dan oshsa"
+   ],
+   "x": "«shamol tezligi 5–7 m/s dan oshsa, u kuchaygan hisoblanadi»"
+  },
+  {
+   "q": "O'zbekiston hududida insolyatsiyaning optimal samarasi uchun 22 martdan 22 sentyabrgacha xonada uzluksiz quyosh nurlanishi qancha bo'lishi kerak?",
+   "c": "2,5 soat",
+   "w": [
+    "0,5 soat",
+    "1,0 soat",
+    "6,0 soat"
+   ],
+   "x": "«xonada uzluksiz quyosh nurlanishi 2,5 soat»"
+  },
+  {
+   "q": "Turar-joy binolariga tutashgan hududda shovqinning kunduzgi va tungi ekvivalent darajasi qanchadan oshmasligi kerak?",
+   "c": "kunduzi 55 dBA, kechasi 45 dBA",
+   "w": [
+    "kunduzi 70 dBA, kechasi 60 dBA",
+    "kunduzi 45 dBA, kechasi 35 dBA",
+    "kunduzi 80 dBA, kechasi 70 dBA"
+   ],
+   "x": "«kunduzi 55 dBA, kechasi 45 dBA ekvivalent daraja»"
+  },
+  {
+   "q": "Mikrorayonda kundalik xizmat muassasalari qanday radiusda joylashtiriladi?",
+   "c": "200–300 m radiusda",
+   "w": [
+    "1000 m radiusda",
+    "500 m radiusda",
+    "50–100 m radiusda"
+   ],
+   "x": "«kundalik xizmat muassasalari 200–300 m radiusda joylashadi»"
+  },
+  {
+   "q": "Shahar qurilishidagi mikrorayon hududida aholining hisobiy zichligi gektariga qanchadan oshmasligi kerak?",
+   "c": "400 kishidan",
+   "w": [
+    "250 kishidan",
+    "300 kishidan",
+    "1000 kishidan"
+   ],
+   "x": "«Aholining hisobiy zichligi shahar qurilishidagi mikrorayon hududida gektariga 400 kishidan oshmasligi kerak»"
+  },
+  {
+   "q": "Uzun tomonlari bo'ylab joylashgan 9 qavatli turar-joy binolari orasidagi masofa kamida qancha bo'lishi lozim?",
+   "c": "kamida 40 m",
+   "w": [
+    "kamida 25 m",
+    "kamida 15 m",
+    "kamida 20 m"
+   ],
+   "x": "«9 qavatli uylar uchun kamida 40 m bo'lishi lozim»"
+  },
+  {
+   "q": "Shahar qurilishi doirasida ko'kalamzor hududlar ulushi kamida necha foiz bo'lishi lozim?",
+   "c": "kamida 40 foiz",
+   "w": [
+    "kamida 25 foiz",
+    "kamida 10 foiz",
+    "kamida 15 foiz"
+   ],
+   "x": "«Shahar qurilishi doirasida ko'kalamzor hududlar ulushi kamida 40 foiz»"
+  },
+  {
+   "q": "Liftsiz turar-joy binolari 1-iqlim zonasida necha qavatdan oshmasligi kerak?",
+   "c": "3 qavatdan",
+   "w": [
+    "4 qavatdan",
+    "9 qavatdan",
+    "2 qavatdan"
+   ],
+   "x": "«Liftsiz turar-joy binolarining qavatlari 1-iqlim zonasida 3 qavatdan, 2 va 3-zonalarda 4 qavatdan oshmaydi»"
+  }
+ ],
+ "096": [
+  {
+   "q": "Rangi yuqori suv xlor bilan zararsizlantirilganda, trigalometanlar nazorati ta'minlansa, rang necha darajagacha ruxsat etiladi?",
+   "c": "25 darajagacha ruxsat etiladi",
+   "w": [
+    "20 darajagacha ruxsat etiladi",
+    "35 darajagacha ruxsat etiladi",
+    "12 darajagacha ruxsat etiladi"
+   ],
+   "x": "«suvni xlor bilan zararsizlantirishda trigalometanlar nazorati ta'minlansa 25 darajagacha ruxsat etiladi»"
+  },
+  {
+   "q": "Koagulyatsiya paytida reagentlar kolloid zarrachalarga qanday ta'sir qilib, cho'kishni tezlashtiradi?",
+   "c": "kolloidlarning agregativ turg'unligini buzadi",
+   "w": [
+    "kolloidlarning agregativ turg'unligini oshiradi",
+    "kolloidlarni faol ko'mir yuzasida ushlab qoladi",
+    "kolloidlarni kislorod bilan reaksiyaga kiritadi"
+   ],
+   "x": "«reagentlar kolloidlarning agregativ turg'unligini buzadi va yirik zarrachalar hosil bo'lib, cho'kish tezlashadi»"
+  },
+  {
+   "q": "Adsorberga keladigan oqovadagi muallaq moddalar miqdori qanday me'yordan oshmasligi kerak?",
+   "c": "5 mg/l dan oshmasligi kerak",
+   "w": [
+    "20 mg/l dan oshmasligi kerak",
+    "50 mg/l dan oshmasligi kerak",
+    "12 mg/l dan oshmasligi kerak"
+   ],
+   "x": "«Adsorberga keladigan oqovadagi muallaq moddalar 5 mg/l dan oshmasligi kerak»"
+  },
+  {
+   "q": "Ozonlash qurilmasida ozon qanday usul bilan olinadi?",
+   "c": "quritilgan va sovitilgan havoga jimjit elektr razryadi berib",
+   "w": [
+    "quritilgan havoni faol ko'mir qatlamidan asta o'tkazib",
+    "sovitilgan havoga faol xlor qo'shib oksidlanish o'tkazib",
+    "suvga havo berib va koagulyant reagentlari bilan aralashtirib"
+   ],
+   "x": "«Ozon quritilgan va sovitilgan havoga jimjit elektr razryadi berish yo'li bilan olinadi»"
+  },
+  {
+   "q": "Tindirilgan yer usti suvidan ichimlik suvi tayyorlashda ozon dozasi qancha?",
+   "c": "1-3 mg/l dozasi",
+   "w": [
+    "0,75-1 mg/l dozasi",
+    "0,1-0,3 mg/l dozasi",
+    "5-10 mg/l dozasi"
+   ],
+   "x": "«ozon dozasi yer osti suvi uchun 0,75-1 mg/l, tindirilgan yer usti suvi uchun 1-3 mg/l»"
+  },
+  {
+   "q": "Ozonlash bilan zararsizlantirishda qoldiq ozon konsentratsiyasi qanday davriylikda aniqlanadi?",
+   "c": "kamida soatiga bir marta",
+   "w": [
+    "kamida sutkada bir marta",
+    "kamida oyiga bir marta",
+    "kamida yiliga ikki marta"
+   ],
+   "x": "«qoldiq ozon konsentratsiyasi kamida soatiga bir marta aniqlanadi»"
+  },
+  {
+   "q": "Qoldiq ozon nazorati uchun namuna qaysi nuqtadan olinadi?",
+   "c": "aralashtirish kamerasidan keyin",
+   "w": [
+    "ozonlash qurilmasidan oldin",
+    "adsorberga kirish joyidan oldin",
+    "suv havzasiga tushgandan keyin"
+   ],
+   "x": "«Qoldiq ozon nazorati kamida 12 daqiqalik aloqa vaqtiga ega aralashtirish kamerasidan keyin amalga oshiriladi»"
+  },
+  {
+   "q": "Zararsizlantirishdan keyin oqovada qoldiq xlor miqdori kamida qancha bo'lishi kerak?",
+   "c": "kamida 1,5 g/m3",
+   "w": [
+    "kamida 0,3 g/m3",
+    "kamida 4,0 g/m3",
+    "kamida 8,5 g/m3"
+   ],
+   "x": "«Zararsizlantirishdan keyin oqovada qoldiq xlor kamida 1,5 g/m3 bo'lishi kerak»"
+  },
+  {
+   "q": "Zaharli sianidlarni faol xlor bilan oksidlash qanday pH sharoitida olib boriladi?",
+   "c": "pH 11-11,5 sharoitida",
+   "w": [
+    "pH 6,5-8,5 sharoitida",
+    "pH 8-8,5 sharoitida",
+    "pH 5-6,5 sharoitida"
+   ],
+   "x": "«pH 11-11,5 sharoitida sianid sianatga, so'ng ammoniy va karbonatga aylanadi»"
+  },
+  {
+   "q": "Sanitariya nazorati mansabdor shaxsining qaysi huquqi qonunda belgilangan?",
+   "c": "laboratoriya tekshiruvlari uchun namuna olish",
+   "w": [
+    "muhofaza zonalarida kon qazishga ruxsat berish",
+    "tozalanmagan sanoat oqovalarini oqizishga ruxsat berish",
+    "ichimlik suvi quvurlari zonalarini o'zi tasdiqlash"
+   ],
+   "x": "«obyektlarga kirish, laboratoriya tekshiruvlari uchun namuna olish huquqiga ega»"
+  },
+  {
+   "q": "Chiqindi poligonlari hududidagi yer osti suv obyektlari qanday tartibda laboratoriya tahlilidan o'tkaziladi?",
+   "c": "yiliga ikki marta, bahor va kuzda",
+   "w": [
+    "soatiga bir marta, suvni nazorat qilib",
+    "yiliga bir marta, faqat bahor mavsumida",
+    "har 12 daqiqada, aralashtirish kamerasida"
+   ],
+   "x": "«Chiqindi poligonlari hududidagi yer osti suv obyektlari yiliga ikki marta, bahor va kuz mavsumlarida laboratoriya tahlilidan o'tkaziladi»"
+  }
+ ],
+ "097": [
+  {
+   "q": "Tuproqning donadorligi deganda nima tushuniladi?",
+   "c": "zarrachalarning o'lchamlari bo'yicha taqsimlanishi",
+   "w": [
+    "g'ovak bo'shliqlar hajmining umumiy hajmga nisbati",
+    "suv miqdorining quritilgan tuproq massasiga nisbati",
+    "qattiq, suyuq va gazsimon qismlarning o'zaro nisbati"
+   ],
+   "x": "«Tuproqning donadorligi deb undagi zarrachalarning o'lchamlari bo'yicha taqsimlanishi tushuniladi»"
+  },
+  {
+   "q": "Mayda zarrachali tuproqqa qaysi xususiyatlar majmui xos?",
+   "c": "suv ushlashi yuqori, filtrlashi past",
+   "w": [
+    "suv ushlashi past, filtrlashi yuqori",
+    "yaxshi shamollaydi va oson quriydi",
+    "o'z-o'zini tozalashi uchun qulay"
+   ],
+   "x": "«Mayda zarrachali tuproq namni ko'p tortadi, suv ushlash qobiliyati yuqori, filtrlash xususiyati esa past bo'ladi»"
+  },
+  {
+   "q": "Aholi punktlari va bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun namuna qaysi qatlamdan olinadi?",
+   "c": "0-10 sm qatlamdan",
+   "w": [
+    "0-25 sm qatlamdan",
+    "5-20 sm qatlamdan",
+    "20-50 sm qatlamdan"
+   ],
+   "x": "«Aholi punktlari va bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun namuna 0-10 sm qatlamdan»"
+  },
+  {
+   "q": "Kimyoviy tahlil uchun aralash tuproq namunasiga qanday talab qo'yiladi?",
+   "c": "kamida 5 ta nuqtaviy namunadan, massasi kamida 1 kg",
+   "w": [
+    "kamida 10 ta nuqtaviy namunadan, massasi ko'pi bilan 200 g",
+    "kamida 3 ta nuqtaviy namunadan, massasi kamida 300 g",
+    "kamida 20 ta nuqtaviy namunadan, massasi ko'pi bilan 1 kg"
+   ],
+   "x": "«Kimyoviy tahlil uchun aralash namuna kamida beshta nuqtaviy namunadan tuziladi va uning massasi kamida 1 kg bo'lishi kerak»"
+  },
+  {
+   "q": "Bakteriologik namuna shu kuni tahlil qilinmasa, u qanday sharoitda saqlanadi?",
+   "c": "4-5 darajada ko'pi bilan 24 soat",
+   "w": [
+    "4-5 darajada kamida 24 soat davomida",
+    "havoda quritib, qog'ozga yoyilgan holda",
+    "polietilen paketda, xona sharoitida"
+   ],
+   "x": "«tahlil bir kunda o'tkazilmasa, 4-5 darajada ko'pi bilan 24 soat saqlanadi»"
+  },
+  {
+   "q": "Kimyoviy tahlilga tayyorlashda hovonchada ezilgan tuproq qanday elakdan o'tkaziladi?",
+   "c": "teshiklari diametri 1 mm bo'lgan elakdan",
+   "w": [
+    "teshiklari diametri 3 mm bo'lgan elakdan",
+    "teshiklari diametri 10 mm bo'lgan elakdan",
+    "teshiklari diametri 5 mm bo'lgan elakdan"
+   ],
+   "x": "«So'ngra tuproq hovonchada ezilib, teshiklarining diametri 1 mm bo'lgan elakdan o'tkaziladi»"
+  },
+  {
+   "q": "Elak usulida donadorlikni aniqlash uchun tekshiriladigan namunadan qancha tuproq olinadi?",
+   "c": "300 g olinib, yaxshilab quritiladi",
+   "w": [
+    "100 g olinib, yaxshilab quritiladi",
+    "200 g olinib, yaxshilab quritiladi",
+    "1 kg olinib, yaxshilab quritiladi"
+   ],
+   "x": "«Tekshiriladigan namunadan 300 g olinib, yaxshilab quritiladi»"
+  },
+  {
+   "q": "300 g tuproq elanganda 1 mm li elakda 150 g qolsa, bu fraksiyaning ulushi necha foiz?",
+   "c": "50 foiz",
+   "w": [
+    "33,3 foiz",
+    "16,6 foiz",
+    "65 foiz"
+   ],
+   "x": "«1 mm elakda 150 g qolsa 50 foiz»"
+  },
+  {
+   "q": "Elash natijalarida fraksiyalar foizlarining yig'indisi 100 ga yaqin bo'lmasa, bu nimani bildiradi?",
+   "c": "tortish yoki elashda xato yuz bergan",
+   "w": [
+    "tuproq yirik zarrachali turga kiradi",
+    "tuproqda g'ovaklik juda yuqori bo'lgan",
+    "namunada organik chirindi ko'paygan"
+   ],
+   "x": "«Fraksiyalar foizlarining yig'indisi 100 ga yaqin bo'lishi kerak, aks holda tortish yoki elashda xato yuz bergan bo'ladi»"
+  },
+  {
+   "q": "G'ovaklik X = (a + b - c) / a x 100 formulasida c nimani ifodalaydi?",
+   "c": "suv va tuproq aralashmasining hajmi",
+   "w": [
+    "o'lchov silindriga quyilgan suv hajmi",
+    "tekshirish uchun olingan tuproq hajmi",
+    "quritilgan tuproq namunasining massasi"
+   ],
+   "x": "«bunda a olingan tuproq hajmi, b suv hajmi, c suv va tuproq aralashmasining hajmi»"
+  },
+  {
+   "q": "Tuproqning o'z-o'zini tozalash jarayoni g'ovaklikning qaysi qiymatida yaxshi o'tadi?",
+   "c": "60-65 foizni tashkil qilsa",
+   "w": [
+    "7-23 foizni tashkil qilsa",
+    "15-25 foizni tashkil qilsa",
+    "90-100 foizni tashkil qilsa"
+   ],
+   "x": "«G'ovaklilik 60-65 foizni tashkil qilsa, tuproqning o'z-o'zini tozalash jarayoni yaxshi o'tadi»"
+  }
+ ],
+ "098": [
+  {
+   "q": "Quyidagi moddalardan qaysilari tuproqdagi xavflilik darajasi bo'yicha birinchi guruhga kiradi?",
+   "c": "mishyak, kadmiy, simob va qo'rg'oshin",
+   "w": [
+    "bor, kobalt, nikel va molibden",
+    "bariy, vanadiy, volfram va marganes",
+    "mis, surma, xrom va stronsiy"
+   ],
+   "x": "«Birinchi guruhga mishyak, kadmiy, simob, qo'rg'oshin, selen, rux, ftor va benz(a)piren»"
+  },
+  {
+   "q": "Sanoat chiqindisidagi modda uchun ruxsat etilgan maksimal konsentratsiya belgilanmagan bo'lsa, xavflilik sinfi nima asosida hisoblanadi?",
+   "c": "LD50 yoki ishchi hudud havosidagi xavflilik sinfi",
+   "w": [
+    "koli-indeks yoki tuproqdagi gelmint tuxumlari soni",
+    "fermentlar faolligi yoki tuproq respiratsiyasi",
+    "shamol yo'nalishi yoki namuna olish chuqurligi"
+   ],
+   "x": "«xavflilik sinfi LD50 ko'rsatkichi yoki ishchi hudud havosidagi xavflilik sinfi asosida hisoblanadi»"
+  },
+  {
+   "q": "Magistral avtomobil yo'llari ta'sirini baholashda nuqtalar asfalt chetidan qaysi masofalarda olinadi?",
+   "c": "0–10 m, 10–50 m va 50–100 m",
+   "w": [
+    "100 m, 500 m va 5000 m masofalarda",
+    "200–500 m va 500 m dan uzoqda",
+    "0–5 m va 5–20 m masofalarda"
+   ],
+   "x": "«asfalt chetidan 0–10 m, 10–50 m va 50–100 m masofalardagi nuqtalardan olingan namunalar bilan baholanadi»"
+  },
+  {
+   "q": "Uchuvchan moddalarni aniqlash uchun tuproq namunasi qanday idishga solinadi?",
+   "c": "germetik idishga",
+   "w": [
+    "steril idishga",
+    "toza polietilen paketga",
+    "zaxira namuna idishiga"
+   ],
+   "x": "«uchuvchan moddalar uchun germetik idishga»"
+  },
+  {
+   "q": "Yuqori xavf zonalarida koli-indeksning qaysi qiymatida tuproq toza hisoblanadi?",
+   "c": "1–9 bo'lsa",
+   "w": [
+    "10 va undan yuqori bo'lsa",
+    "100 dan yuqori bo'lsa",
+    "50 dan 60 gacha bo'lsa"
+   ],
+   "x": "«Yuqori xavf zonalarida koli-indeks 1–9 bo'lsa tuproq toza»"
+  },
+  {
+   "q": "Parazitologik ifloslanishning ekstensiv ko'rsatkichi qanday ifodalanadi?",
+   "c": "qo'zg'atuvchi topilgan namunalarning jami namunalarga foiz nisbati",
+   "w": [
+    "100 g yoki 1 kg tuproqdagi tuxum, lichinka va sistalar soni",
+    "20 × 20 sm maydondagi pashsha lichinkalari va g'umbaklari soni",
+    "tekshirilgan namunalardagi ichak tayoqchasi guruhining soni"
+   ],
+   "x": "«Parazitologik ifloslanishning ekstensiv ko'rsatkichi qo'zg'atuvchilar topilgan namunalar sonining tekshirilgan namunalar umumiy soniga nisbati bilan foizda ifodalanadi»"
+  },
+  {
+   "q": "Tuproqning entomologik holati nimaning mavjudligiga qarab baholanadi?",
+   "c": "sinantrop pashshalar lichinkalari va g'umbaklari",
+   "w": [
+    "gelmintlarning tuxumlari, sistalari va oosistalari",
+    "patogen enterobakteriyalar va salmonellalar",
+    "virusli fekal ifloslanish indikatori bo'lgan kolifaglar"
+   ],
+   "x": "«Entomologik holat 20 × 20 sm maydonda sinantrop pashshalarning lichinkalari va g'umbaklari mavjudligi bo'yicha baholanadi»"
+  },
+  {
+   "q": "Chiqindilar biotermik usulda kompostlanganda patogen bakteriyalar va gelmint tuxumlari qanday haroratda nobud bo'ladi?",
+   "c": "50–60 °C ga ko'tarilganda",
+   "w": [
+    "15–25 °C ga ko'tarilganda",
+    "20–30 °C ga ko'tarilganda",
+    "5–10 °C ga ko'tarilganda"
+   ],
+   "x": "«harorat 50–60 °C ga ko'tarilib, patogen bakteriyalar va gelmint tuxumlari nobud bo'ladi»"
+  },
+  {
+   "q": "Kompostlash maydoni turar-joy kvartallari va oziq-ovqat korxonalaridan kamida qanday uzoqlikda tashkil etiladi?",
+   "c": "kamida 1 km uzoqlikda",
+   "w": [
+    "kamida 500 m uzoqlikda",
+    "kamida 100 m uzoqlikda",
+    "kamida 2 m uzoqlikda"
+   ],
+   "x": "«Kompostlash maydonlari so'nggi turar-joy kvartallari va oziq-ovqat korxonalaridan kamida 1 km uzoqlikda»"
+  },
+  {
+   "q": "Poligon aholi punktiga nisbatan sanitariya nazorati talabiga ko'ra qanday joylashtiriladi?",
+   "c": "500 m zona, shamolga perpendikulyar",
+   "w": [
+    "100 m zona, shamol yo'nalishi bo'ylab",
+    "200 m zona, yer osti suvi sathida",
+    "50 m zona, yo'l bo'ylab transektda"
+   ],
+   "x": "«Poligonlar shamol yo'nalishiga perpendikulyar joylashtiriladi, poligon bilan aholi punkti orasidagi sanitariya-muhofaza zonasi 500 m bo'lishi lozim»"
+  },
+  {
+   "q": "Biologik faollik bo'yicha tuproq qaysi holda ifloslanmagan hisoblanadi?",
+   "c": "mikrobiologik ko'rsatkich 50%, biokimyoviy 25% dan ortiq o'zgarmasa",
+   "w": [
+    "mikrobiologik ko'rsatkich 25%, biokimyoviy 50% dan ortiq o'zgarsa",
+    "mikrobiologik va biokimyoviy ko'rsatkichlar 100% dan ortiq o'zgarsa",
+    "mikrobiologik biomassa va fermentlar faolligi aniqlanmaydigan bo'lsa"
+   ],
+   "x": "«Mikrobiologik ko'rsatkichlar 50 foizdan, biokimyoviy ko'rsatkichlar 25 foizdan ortiq o'zgarmasa, tuproq ifloslanmagan hisoblanadi»"
+  }
+ ],
+ "099": [
+  {
+   "q": "Kanalizatsiya tarmog'ining holati kuzatuv quduqlari orqali qanday usullar bilan baholanadi?",
+   "c": "ko'zdan kechirish, oqim tezligini kuzatish, tozalash vositalarini tushirish",
+   "w": [
+    "xronometraj tadqiqotlari, chiqindi me'yorlari va suv iste'moli hisobi",
+    "xodimlarning tibbiy ko'rigi, qatnov qismi va yo'l qoplamasini yuvish",
+    "avariya chiqarishlari orqali oqovani suv obyektlariga yo'naltirib ko'rish"
+   ],
+   "x": "«Tarmoqning holati kuzatuv quduqlari orqali, ya'ni ko'zdan kechirish, oqim tezligini kuzatish va tozalash vositalarini tushirish yo'li bilan baholanadi»"
+  },
+  {
+   "q": "Diametri 150 mm bo'lgan quvurning to'g'ri chiziqli qismida kuzatuv quduqlari oralig'i qancha?",
+   "c": "35 m masofada",
+   "w": [
+    "50 m masofada",
+    "75 m masofada",
+    "100 m masofada"
+   ],
+   "x": "«kuzatuv quduqlari orasidagi masofa quvur diametriga qarab belgilanadi: 150 mm uchun 35 m»"
+  },
+  {
+   "q": "Qurilmagan hududlarda kuzatuv qudug'i qopqog'i yer yuzasiga nisbatan qanday o'rnatiladi?",
+   "c": "200 mm yuqorida",
+   "w": [
+    "50–70 mm yuqorida",
+    "700 mm yuqorida",
+    "qatnov qismi bilan bir sathda"
+   ],
+   "x": "«qurilmagan hududlarda esa 200 mm yuqorida bo'ladi»"
+  },
+  {
+   "q": "Sizot suvlari sathi quduq tubidan yuqori bo'lsa, quduqning tubi va devorlari qaysi balandlikkacha namdan himoyalanadi?",
+   "c": "sizot suvlari sathidan 0,5 m balandlikkacha",
+   "w": [
+    "sizot suvlari sathidan 0,7 m balandlikkacha",
+    "quduq tubidan 1800 mm balandlikkacha",
+    "yer yuzasidan 200 mm balandlikkacha"
+   ],
+   "x": "«quduqning tubi va devorlari sizot suvlari sathidan 0,5 m balandlikkacha namdan himoyalanadi»"
+  },
+  {
+   "q": "Kanalizatsiya tarmog'ida avariya yuz berganda oqova suvlar qayerga yo'naltiriladi?",
+   "c": "oqova vaqtincha saqlanadigan maxsus omborlarga",
+   "w": [
+    "eng yaqin ochiq suv obyektlariga",
+    "qishloq xo'jaligi dalalari va tomorqalarga",
+    "yomg'ir suvlarini oqizish kanalizatsiyasiga"
+   ],
+   "x": "«avariya yuz berganda oqova suv vaqtincha saqlanadigan maxsus omborlarga yo'naltirilsin»"
+  },
+  {
+   "q": "Filtratsiya maydonlari uchun sanitariya himoya zonasi qancha qabul qilinadi?",
+   "c": "200–500 m",
+   "w": [
+    "150–400 m",
+    "100–300 m",
+    "15–30 m gacha"
+   ],
+   "x": "«Filtratsiya maydonlari uchun himoya zonasi 200–500 m»"
+  },
+  {
+   "q": "Kanalizatsiyalanmagan joyda hovli hojatxonasi ichimlik suvi qudug'idan kamida qancha masofada bo'lishi kerak?",
+   "c": "kamida 50 m masofada",
+   "w": [
+    "kamida 20 m masofada",
+    "kamida 10 m masofada",
+    "kamida 5 m masofada"
+   ],
+   "x": "«ichimlik suvi quduqlaridan esa kamida 50 m masofada joylashtiriladi»"
+  },
+  {
+   "q": "Hovli hojatxonasi chuqurini tozalash davriyligi bo'yicha qanday talab qo'yilgan?",
+   "c": "kamida yarim yilda bir marta",
+   "w": [
+    "kamida besh yilda bir marta",
+    "kamida uch yilda bir marta",
+    "kamida ikki yilda bir marta"
+   ],
+   "x": "«uni kamida yarim yilda bir marta tozalash talab etiladi»"
+  },
+  {
+   "q": "Qattiq maishiy chiqindilarni olib chiqish davriyligi issiq va sovuq faslda qanday belgilanadi?",
+   "c": "issiqda har kuni, sovuqda uch kunda bir",
+   "w": [
+    "issiqda uch kunda bir, sovuqda har kuni",
+    "issiqda haftada bir, sovuqda oyda bir",
+    "issiqda har o'n kunda, sovuqda har kuni"
+   ],
+   "x": "«issiq faslda har kuni, sovuq faslda uch kunda bir marta amalga oshiriladi»"
+  },
+  {
+   "q": "Qattiq maishiy chiqindi yig'ish maydonchasi turar-joy derazalaridan qanday masofada tashkil etiladi?",
+   "c": "20 m dan 100 m gacha",
+   "w": [
+    "5 m dan 10 m gacha",
+    "150 m dan 500 m gacha",
+    "200 m dan 300 m gacha"
+   ],
+   "x": "«turar-joy hamda ta'lim tashkilotlari derazalaridan 20 m dan 100 m gacha masofada»"
+  },
+  {
+   "q": "Piyodalar serharakat bo'lgan ko'chalarda urnalar qanday oraliqda o'rnatiladi?",
+   "c": "har 50 m ga bittadan",
+   "w": [
+    "har 100 m ga bittadan",
+    "har 250 m ga bittadan",
+    "har 30 m ga bittadan"
+   ],
+   "x": "«Urnalar piyodalar serharakat ko'chalarda har 50 m ga»"
+  }
+ ]
+}
