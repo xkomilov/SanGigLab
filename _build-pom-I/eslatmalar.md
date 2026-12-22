@@ -7,3 +7,5 @@
 - 052: Mavzu asosan "yo'riqnoma" haqida, lekin builder bu so'zni savol va variantlarda taqiqlaydi; yo'riqnoma ta'rifi bo'yicha savol berilmadi.
 - 052: SanPiN 0324-16 matnda "SanQvaN 0324-16", adabiyotlarda "SanPiN" deb yozilgan (053 da ham).
 - 055: "To'rt yilda bir marta" faqat an'anaviy o'quv tasnifi (matnning o'zi amaldagi huquqiy tartib alohida tekshirilishini aytadi); savol shu doirada berildi, amaldagi me'yor sifatida tekshirish kerak.
+- 057: "Kasb va haqiqiy vazifa" bo'limida "O'quv mavzusi lavozim nomidan tashqari amalda bajariladigan vazifaga mos tanlanadi" jumlasi matn tahriri xatosiga o'xshaydi (056 da: "Himoya chorasi ... tanlanadi").
+- 059: "Ta'sir davrini tiklash" bo'limi 058 dagi bo'lim bilan so'zma-so'z bir xil va kafolat/kompensatsiya mavzusiga bevosita bog'liq emas (savol olinmadi).

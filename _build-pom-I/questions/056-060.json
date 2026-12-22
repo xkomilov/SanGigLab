@@ -1,0 +1,562 @@
+{
+ "056": [
+  {
+   "q": "Reja-topshiriq qaysi tekshiruv natijalari bo'yicha tuziladi?",
+   "c": "Mukammal sanitariya tekshiruvi",
+   "w": [
+    "Mavzuviy sanitariya tekshiruvi",
+    "Keyingi nazorat tekshiruvi",
+    "Texnik xizmat tekshiruvi"
+   ],
+   "x": "«Reja-topshiriq ishlab chiqarish korxonasida o'tkazilgan mukammal sanitariya tekshiruvi natijalari bo'yicha tuziladi.»"
+  },
+  {
+   "q": "Reja-topshiriqqa qanday sog'lomlashtirish tadbirlari bir tizimga keltiriladi?",
+   "c": "Katta mablag' va muhandislik ishi talab qiladiganlari",
+   "w": [
+    "Idishlarni yig'ish tartibini darhol o'zgartiradiganlari",
+    "Bir martalik nosozlikni tezkor ta'mirlash bilan tuzatiladiganlari",
+    "Laboratoriyaga o'lchov vazifasi berish bilan cheklanadiganlari"
+   ],
+   "x": "«Mehnat gigiyenasi shifokori tekshiruvda aniqlangan muammolardan kelib chiqib, katta mablag', muhandislik ishlari yoki bir necha xizmat hamkorligini talab qiladigan sog'lomlashtirish tadbirlarini bir tizimga keltiradi»"
+  },
+  {
+   "q": "Dalolatnomaning takliflar qismi keyinchalik nimaga asos bo'ladi?",
+   "c": "Rejaga kiritiladigan ishlarni tanlashga",
+   "w": [
+    "Tekshirilayotgan obyektni aniqlashga",
+    "Kamchilikning ko'lamini ko'rsatishga",
+    "Gigiyenik ahamiyatini baholashga"
+   ],
+   "x": "«Takliflar qismi keyinchalik rejaga kiritiladigan ishlarni tanlash uchun asos bo'ladi»"
+  },
+  {
+   "q": "Mahalliy shamollatishni qayta qurish topshirig'ida birinchi navbatda qaysi ish o'tkaziladi?",
+   "c": "Muhandislik tekshiruvi",
+   "w": [
+    "Loyiha tayyorlash",
+    "Uskuna xaridi",
+    "Sinov va qabul qilish"
+   ],
+   "x": "«Mahalliy shamollatishni qayta qurish topshirig'ida avval muhandislik tekshiruvi o'tkaziladi.»"
+  },
+  {
+   "q": "Yangi so'rg'ich xarid qilingan, lekin ishga tushirilmagan bo'lsa, qanday xulosa to'g'ri?",
+   "c": "Ta'sir darajasi hali kamaydi deb bo'lmaydi",
+   "w": [
+    "Gigiyenik samara to'liq ta'minlandi deb bo'ladi",
+    "Texnik tayyorlik bosqichi bajarildi deb bo'ladi",
+    "Xarid bosqichi hali bajarilmadi deb bo'ladi"
+   ],
+   "x": "«U ishga tushirilmaguncha xodimga ta'sir darajasi kamaydi deb bo'lmaydi.»"
+  },
+  {
+   "q": "Qo'lda idish yuviladigan ikki bo'limli vannaning chayish qismida suv harorati kamida qancha bo'lishi kerak?",
+   "c": "Kamida +65 °C harorat",
+   "w": [
+    "Kamida +58 °C harorat",
+    "Kamida +45 °C harorat",
+    "Kamida +50 °C harorat"
+   ],
+   "x": "«qo'lda idish yuviladigan ikki bo'limli vannaning chayish qismida suv harorati kamida +65 °C bo'lishi kerak.»"
+  },
+  {
+   "q": "Isitgich ishdan chiqqani texnik tekshiruvda hali aniq bo'lmasa, u qanday ko'rsatiladi?",
+   "c": "Ehtimoliy sabab sifatida",
+   "w": [
+    "Aniqlangan kamchilik sifatida",
+    "Bajarilgan ta'mir sifatida",
+    "Gigiyenik talab sifatida"
+   ],
+   "x": "«Isitgich ishdan chiqqani texnik tekshiruv bilan tasdiqlanmagan bo'lsa, bu ehtimoliy sabab sifatida ko'rsatiladi.»"
+  },
+  {
+   "q": "Chayish suvi harorati qayta o'lchanganda yangi qiymat qanday qayd qilinadi?",
+   "c": "Avvalgisi o'rniga yozilmay, o'z vaqti bilan saqlanadi",
+   "w": [
+    "Avvalgi qiymat o'rniga yozilib, bitta natija qoldiriladi",
+    "Avvalgisi bilan qo'shilib, o'rtacha qiymat yoziladi",
+    "Talabga mos kelsagina dalolatnomaga kiritib qo'yiladi"
+   ],
+   "x": "«Harorat qayta o'lchanganda yangi qiymat avvalgisining o'rniga yozilmaydi. Har bir kuzatuv o'z vaqti bilan saqlansa»"
+  },
+  {
+   "q": "Uskuna almashtirilganda qaysi o'lchovlar avvalgi uskunaga tegishliligini ajratishga nima yordam beradi?",
+   "c": "Oldingi inventar raqami va chiqarilgan sanani saqlash",
+   "w": [
+    "Yangi inventar raqamini avvalgisi o'rniga yozish",
+    "Xarid sanasi bilan moliyaviy ijroni alohida kuzatish",
+    "Topshiriq raqami bilan muddatni qayta belgilash"
+   ],
+   "x": "«Oldingi raqam va chiqarilgan sana saqlansa, qaysi o'lchovlar avvalgi uskunaga tegishli bo'lganini keyinchalik ajratish mumkin»"
+  },
+  {
+   "q": "Yangi uskuna xarid qilish sanasi kelmagan xavfli sharoitda qaysi yondashuv to'g'ri?",
+   "c": "Ta'mirgacha xavfsiz faoliyat alohida ta'minlanadi",
+   "w": [
+    "Xizmat xarid sanasigacha o'zgartirishsiz davom ettiriladi",
+    "Kamchilik xarid bosqichida bartaraf etilgan hisoblanadi",
+    "Ijrochi va muddat ta'mir yakunidan keyin belgilanadi"
+   ],
+   "x": "«Doimiy ta'mir yakunigacha xavfsiz faoliyatni qanday ta'minlash mumkinligi alohida ko'rib chiqiladi.»"
+  },
+  {
+   "q": "Reja-topshiriq ishi yakunlanganini ko'rsatadigan eng muhim dalil qaysi?",
+   "c": "Ish joyida sharoit haqiqatda yaxshilanganini tasdiqlovchi ma'lumot",
+   "w": [
+    "Yangi uskuna xarid qilinganini tasdiqlovchi moliyaviy ijro ma'lumoti",
+    "Isitgich ta'mirlanganini tasdiqlovchi bajarilgan texnik ish ma'lumoti",
+    "Kamchiliklar sanab o'tilganini tasdiqlovchi dalolatnoma ma'lumoti"
+   ],
+   "x": "«Ish yakunlanganini ko'rsatadigan eng muhim dalil tegishli ish joyida mehnat sharoiti haqiqatda yaxshilanganini tasdiqlovchi ma'lumotdir»"
+  }
+ ],
+ "057": [
+  {
+   "q": "Quyidagilardan qaysi biri mehnat gigiyenasining asosiy vazifalari qatoriga kiradi?",
+   "c": "Gigiyena normativlarini ilmiy asoslash",
+   "w": [
+    "Individual kasbiy tashxis qo'yish",
+    "Yangi sanitariya normativini qabul qilish",
+    "Ish beruvchining zimmasini belgilash"
+   ],
+   "x": "«Uning asosiy vazifalari zararli omillarni aniqlash, ta'sir darajasini baholash, gigiyena normativlarini ilmiy asoslash hamda kasb kasalliklarining oldini olish choralarini ishlab chiqishdan iborat»"
+  },
+  {
+   "q": "Shovqin, tebranish, mikroiqlim va nurlanish qaysi ishlab chiqarish omillari guruhiga kiradi?",
+   "c": "Fizik omillar",
+   "w": [
+    "Kimyoviy omillar",
+    "Biologik omillar",
+    "Mehnat jarayoni omillari"
+   ],
+   "x": "«fizik (shovqin, tebranish, mikroiqlim, nurlanish)»"
+  },
+  {
+   "q": "Kimyoviy moddaning hidi sezilmasligi nimani anglatadi?",
+   "c": "Sharoit xavfsizligini tasdiqlamaydi",
+   "w": [
+    "Sharoit xavfsiz ekanini tasdiqlaydi",
+    "Modda nafas bilan organizmga kirmaydi",
+    "Ish joyi havosi me'yorda ekanini bildiradi"
+   ],
+   "x": "«Moddaning hidi sezilmasligi xavfsiz sharoitni tasdiqlamaydi.»"
+  },
+  {
+   "q": "Sexning uzoq burchagida olingan havo sinamasi natijasining asosiy kamchiligi nima?",
+   "c": "Ishchi nafas zonasidagi qisqa ko'tarilishni aks ettirmasligi mumkin",
+   "w": [
+    "Teri orqali tushadigan moddaning miqdorini oshirib ko'rsatishi mumkin",
+    "Qo'lqop materialining moslik darajasini noto'g'ri baholashi mumkin",
+    "Ovqat qutisining tashqaridan ifloslanishini yashirib qo'yishi mumkin"
+   ],
+   "x": "«Sexning uzoq burchagida olingan natija ishchi nafas olayotgan joydagi qisqa muddatli ko'tarilishni aks ettirmasligi mumkin.»"
+  },
+  {
+   "q": "Ish kiyimini uy kiyimidan ajratish nimani ta'minlaydi?",
+   "c": "Ifloslikni boshqa joyga olib chiqish ehtimolini kamaytiradi",
+   "w": [
+    "Nafas bilan kiradigan bug' va aerozol miqdorini kamaytiradi",
+    "Hamma erituvchilardan qo'l terisini yetarli himoya qiladi",
+    "Kimyoviy moddani adashib iste'mol qilish xavfini tug'diradi"
+   ],
+   "x": "«Ish kiyimini uy kiyimidan ajratish ifloslikni boshqa joyga olib chiqish ehtimolini kamaytiradi»"
+  },
+  {
+   "q": "Issiq sharoitda termoregulyatsiya tana haroratini qaysi yo'l bilan saqlashga harakat qiladi?",
+   "c": "Ter ajralishini kuchaytirish",
+   "w": [
+    "Issiqlik hosil bo'lishini ko'paytirish",
+    "Organizmda eng kam energiya sarflash",
+    "Nurlanish yo'qotilishini to'xtatish"
+   ],
+   "x": "«sovuqda issiqlik hosil bo'lishi ko'payadi, issiqda esa ter ajralishi kuchayadi»"
+  },
+  {
+   "q": "Yuk ko'tarish bilan bog'liq ish og'irligini baholashda massadan tashqari nima aniqlanadi?",
+   "c": "Ko'tarish soni, balandligi va tana holati",
+   "w": [
+    "Axborot oqimi va xatoning oqibat darajasi",
+    "Shovqin darajasi va chastota tarkibi",
+    "Havo sinamasi joyi va o'lchov vaqti"
+   ],
+   "x": "«Uni bir soat ichida necha marta, qancha balandlikka va qanday holatda ko'tarish ham aniqlanadi.»"
+  },
+  {
+   "q": "Dastlabki tibbiy ko'rikning vazifasi nima?",
+   "c": "Rejalashtirilgan ishga tibbiy yo'l qo'yilishini aniqlash",
+   "w": [
+    "Sog'liqdagi o'zgarishlarni mehnat davomida baholash",
+    "Kasallanishdagi o'zgarishni chora bajarilgach kuzatish",
+    "Ish joylarini xavf darajasi bo'yicha tasniflab chiqish"
+   ],
+   "x": "«Uning vazifasi odamning rejalashtirilgan ishni bajarishiga tibbiy jihatdan yo'l qo'yilishi masalasini aniqlashdir.»"
+  },
+  {
+   "q": "A sexida 200 xodimdan 30 nafari, B sexida 300 xodimdan 30 nafari kasallangan bo'lsa, ulushlar nisbati qancha?",
+   "c": "Ulushlar nisbati 1,5 ga teng",
+   "w": [
+    "Ulushlar nisbati 2,0 ga teng",
+    "Ulushlar nisbati 5,0 ga teng",
+    "Ulushlar nisbati 0,5 ga teng"
+   ],
+   "x": "«Ulushlar nisbati 0,15 / 0,10 = 1,5.»"
+  },
+  {
+   "q": "Mehnat sharoitini yaxshilash choralari qaysi holatda eng samarali bo'ladi?",
+   "c": "Zararli omil manbaiga qaratilganda",
+   "w": [
+    "Tibbiy ko'rikdan keyin qo'llanganda",
+    "Ish-dam rejimi bilan cheklanganda",
+    "Xodim sezgirligiga qaratilganda"
+   ],
+   "x": "«Choralar zararli omil manbaiga qaratilganda eng samarali bo'ladi»"
+  },
+  {
+   "q": "Yuqori ta'sir aniqlangan joyda texnik chora bajarilgach, takroriy o'lchov qanday o'tkaziladi?",
+   "c": "O'sha joyda, taqqoslanadigan ish rejimida",
+   "w": [
+    "Sexning uzoq burchagida, ish to'xtatilgach",
+    "Boshqa sexda, kasallanish o'zgargandan keyin",
+    "O'sha joyda, uskuna to'xtatilgan bosqichda"
+   ],
+   "x": "«Chora bajarilgach o'sha joyda taqqoslanadigan ish rejimida takroriy o'lchov qilinadi.»"
+  }
+ ],
+ "058": [
+  {
+   "q": "Mehnat gigiyenasida tekshiruvlarning to'rt asosiy guruhi qaysi qatorda to'g'ri berilgan?",
+   "c": "Sanitariya-gigiyenik, fiziologik, eksperimental, statistik",
+   "w": [
+    "Mukammal, mavzuviy, nazorat va sanitariya-gigiyenik tekshiruv",
+    "Sanitariya-gigiyenik, fiziologik, mavzuviy, nazorat",
+    "Eksperimental, statistik, mukammal va tibbiy ko'rik"
+   ],
+   "x": "«Bular sanitariya-gigiyenik, fiziologik, eksperimental va statistik tekshiruvlardir.»"
+  },
+  {
+   "q": "Tekshiruv turini ajratishda asbob nomidan ko'ra nima muhim?",
+   "c": "Nimani kuzatish, o'zgartirish va qanday qiyoslash rejalashtirilgani",
+   "w": [
+    "Qaysi asbob raqami, sana va vaqt natijalarga biriktirib qo'yilgani",
+    "Qaysi sexda qaysi kasb vakillari ishlashi va xodimlar soni",
+    "Xodimlarning soni, ish jadvali va ta'til davomiyligi qanday ekani"
+   ],
+   "x": "«nimani kuzatish, nimani o'zgartirish va natijani qanday qiyoslash rejalashtirilgani muhim»"
+  },
+  {
+   "q": "Issiq sexda sanitariya-gigiyenik tekshiruvning birinchi vazifasi nima?",
+   "c": "Issiqlik manbai va u yetib boradigan ish o'rinlarini aniqlash",
+   "w": [
+    "Smena boshida va dam olishdan keyin yurak urishini qiyoslash",
+    "Sexlar bo'yicha kasallanish va ko'rik natijalarini yig'ish",
+    "Ekranli va ekransiz o'lchovlarda nurlanishni taqqoslash"
+   ],
+   "x": "«Issiq sexda birinchi vazifa issiqlik qayerdan kelayotganini va qaysi ish o'rinlariga yetib borayotganini aniqlashdir.»"
+  },
+  {
+   "q": "Mikroiqlim natijalarini belgilangan mezon bilan taqqoslashda nimalar hisobga olinadi?",
+   "c": "Yil davri va mehnatning jismoniy og'irligi",
+   "w": [
+    "Ishga kirgan sana va o'tkazilgan vaqt",
+    "Guruhlar kattaligi va kuzatuv davomiyligi",
+    "Asbob raqami va ventilyatsiya turi"
+   ],
+   "x": "«Belgilangan mezon bilan taqqoslashda yil davri hamda mehnatning jismoniy og'irligi hisobga olinadi»"
+  },
+  {
+   "q": "Fiziologik tekshiruvda o'rganiladigan obyekt qaysi?",
+   "c": "Xodim organizmining funksional holati",
+   "w": [
+    "Ish joyidagi issiqlik manbalarining quvvati",
+    "Sexlar bo'yicha kasallanish ko'rsatkichlari",
+    "Himoya ekranining mos varianti"
+   ],
+   "x": "«Bu usulda o'rganiladigan obyekt xodim organizmining funksional holatidir.»"
+  },
+  {
+   "q": "Issiqlik qaytaruvchi ekran samarasini tajribada tekshirishda qaysi shart bajarilishi kerak?",
+   "c": "Manba quvvati, masofa va datchik yo'nalishi o'zgarmasligi",
+   "w": [
+    "Ekran o'rnatilganda masofa ham bir vaqtda oshirilishi",
+    "Odamni ataylab kuchli issiqlik ta'siriga duchor qilish",
+    "Ish jadvalini ekran bilan bir vaqtda yangilab qo'yish"
+   ],
+   "x": "«Ekranli va ekransiz o'lchovda issiqlik manbai quvvati, masofa, datchik yo'nalishi va kuzatuv vaqti o'zgarmasligi kerak.»"
+  },
+  {
+   "q": "500 xodimli korxonada 75 epizod qayd etilsa, har 100 xodimga nechta holat to'g'ri keladi?",
+   "c": "15 holat",
+   "w": [
+    "12 holat",
+    "8 holat",
+    "10 holat"
+   ],
+   "x": "«har 100 xodimga 75 / 500 × 100 = 15 holat to'g'ri keladi.»"
+  },
+  {
+   "q": "600 kun mehnatga layoqatsizlik va 75 epizod bo'lsa, bitta epizodning o'rtacha davomiyligi qancha?",
+   "c": "8 kun",
+   "w": [
+    "10 kun",
+    "15 kun",
+    "12 kun"
+   ],
+   "x": "«Bitta epizodning o'rtacha davomiyligi 600 / 75 = 8 kun.»"
+  },
+  {
+   "q": "Bir kasallik bo'yicha hujjat davom ettirilganda yangi epizodni hisoblashdan avval nima tekshiriladi?",
+   "c": "Kasallikning boshlanishi, yakuni va hujjatlar bog'liqligi",
+   "w": [
+    "Sexdagi havo harorati, namligi va nurlanish darajasi",
+    "Xodimning yurak urish tezligi va ko'targan yukining og'irligi",
+    "Korxonadagi o'rtacha xodimlar soni va smena davomiyligi"
+   ],
+   "x": "«Avval kasallikning boshlanishi, yakunlanishi va keyingi hujjat bilan bog'liqligi tekshiriladi.»"
+  },
+  {
+   "q": "Faqat ishda qolgan xodimlarni hisoblash qanday natijaga olib kelishi mumkin?",
+   "c": "Xavfni past ko'rsatishga",
+   "w": [
+    "Xavfni oshirib ko'rsatishga",
+    "Ko'rik qamrovini to'liqlashtirishga",
+    "Takror qaydlarni aniqlashga"
+   ],
+   "x": "«Faqat ishda qolganlarni hisoblash xavfni past ko'rsatishi mumkin»"
+  },
+  {
+   "q": "Yangi ventilyatsiyadan keyin olingan past qiymat nimani aks ettirmaydi?",
+   "c": "Xodimning o'tgan yillardagi ta'sirini",
+   "w": [
+    "Joriy ishlab chiqarish rejimini",
+    "O'lchov o'tkazilgan sana va vaqtni",
+    "Hozirgi havo harorati va namligini"
+   ],
+   "x": "«Yangi ventilyatsiya ishga tushirilgach olingan past qiymat xodimning o'tgan yillardagi ta'sirini aks ettirmaydi.»"
+  }
+ ],
+ "059": [
+  {
+   "q": "Zararli sharoitda ishlaydigan xodimlar uchun asosiy kafolatlar qaysi qatorda to'g'ri berilgan?",
+   "c": "Qisqa ish vaqti, qo'shimcha ta'til va oshirilgan haq",
+   "w": [
+    "Qisqa ish vaqti, qo'shimcha dam kuni va oddiy haq",
+    "Uzaytirilgan smena, qo'shimcha ta'til va ustama haq",
+    "Profilaktik ovqat, ixtiyoriy ta'til va to'liqsiz vaqt"
+   ],
+   "x": "«asosiy kafolatlar ish vaqtini qisqartirish, har yilgi qo'shimcha ta'til berish va mehnatga oshirilgan miqdorda haq to'lashdan iborat.»"
+  },
+  {
+   "q": "Ish joylarini attestatsiya qilishning birinchi bosqichida qaysi ish bajariladi?",
+   "c": "Ish joylari ro'yxati tuziladi va komissiya shakllantiriladi",
+   "w": [
+    "Mehnat sharoitlari sinflarga ajratilib, imtiyozlar belgilanadi",
+    "Ishlab chiqarish muhiti omillari o'lchanadi va baholab chiqiladi",
+    "Yaxshilash tadbirlari belgilanib, qo'shimcha ta'til beriladi"
+   ],
+   "x": "«Birinchi bosqichda ish joylari ro'yxati tuziladi, xavfli va zararli omillar aniqlanadi, komissiya shakllantiriladi va dastlabki materiallar yig'iladi»"
+  },
+  {
+   "q": "Zararli va xavfli omillar ta'siridagi xodimlarning haftalik ish vaqti necha soatdan oshmasligi kerak?",
+   "c": "O'ttiz olti soat",
+   "w": [
+    "Qirq soat",
+    "O'ttiz yetti yarim soat",
+    "O'ttiz soat"
+   ],
+   "x": "«xodimlar uchun haftalik ish vaqti o'ttiz olti soatdan oshmasligi kerak.»"
+  },
+  {
+   "q": "Muayyan ish uchun 36 soatdan qisqaroq muddat belgilangan bo'lsa, jadval qanday tuziladi?",
+   "c": "Belgilangan qisqaroq muddat hisobga olinadi",
+   "w": [
+    "O'ttiz olti soatlik yuqori chegara olinadi",
+    "Qirq soatlik ish haftasi asos qilinadi",
+    "Kunlik cheklovlar e'tiborga olinmaydi"
+   ],
+   "x": "«Muayyan ish uchun qisqaroq muddat belgilangan bo'lsa, jadval tuzishda shu muddat hisobga olinadi.»"
+  },
+  {
+   "q": "Besh kunlik haftada har smena yetti yarim soatdan belgilansa, jadval haftalik chegaradan qancha ortiq bo'ladi?",
+   "c": "Bir yarim soatga",
+   "w": [
+    "Olti yarim soatga",
+    "Yetti yarim soatga",
+    "To'rt yarim soatga"
+   ],
+   "x": "«Bu jadval haftalik chegaradan bir yarim soatga ortiq»"
+  },
+  {
+   "q": "Qo'shimcha ta'til davomiyligi va berish shartlarini aniqlashda nimalar hisobga olinadi?",
+   "c": "Ish o'rinlari attestatsiyasi va jamoa hujjatlari",
+   "w": [
+    "Ixtiyoriy to'liqsiz vaqt va tarif stavkasi",
+    "Tibbiy ko'riklar va laboratoriya o'lchov xulosasi",
+    "Smena davomiyligi va oylik maosh miqdori"
+   ],
+   "x": "«ta'tilni berish shartlarini aniqlashda ish o'rinlari attestatsiyasi va jamoa hujjatlari hisobga olinadi»"
+  },
+  {
+   "q": "Zararli yoki xavfli ishlar uchun haqni oshirishning eng kam miqdori qancha?",
+   "c": "Tarif stavkasi yoki maoshning 4 foizi",
+   "w": [
+    "Tarif stavkasi yoki maoshning 2 foizi",
+    "Tarif stavkasi yoki maoshning 6 foizi",
+    "Tarif stavkasi yoki maoshning 10 foizi"
+   ],
+   "x": "«Oshirishning eng kam miqdori normal sharoitda tegishli ish uchun belgilangan tarif stavkasi yoki maoshning to'rt foiziga teng»"
+  },
+  {
+   "q": "Tarif stavkasi 4 000 000 so'm bo'lsa, to'liq oylik me'yorda eng kam oshirish miqdori qancha?",
+   "c": "160 000 so'm",
+   "w": [
+    "40 000 so'm",
+    "4 000 000 so'm",
+    "4 160 000 so'm"
+   ],
+   "x": "«eng kam oshirish miqdori 4 000 000 × 0,04 = 160 000 so'm bo'ladi.»"
+  },
+  {
+   "q": "Qisqartirilgan hafta bo'yicha to'liq me'yorni bajargan xodimning oyligi haqida qaysi fikr to'g'ri?",
+   "c": "36/40 nisbatga ko'paytirib kamaytirish noto'g'ri",
+   "w": [
+    "36/40 nisbatga ko'paytirib kamaytirish to'g'ri",
+    "To'liqsiz vaqt ishlagandek hisoblash to'g'ri",
+    "Eng kam foizni yagona stavka deb olish to'g'ri"
+   ],
+   "x": "«Qisqartirilgan hafta bo'yicha belgilangan ish vaqtini to'liq bajargan xodimning oyligini oddiygina o'ttiz olti soatning qirq soatga nisbatiga ko'paytirish noto'g'ri.»"
+  },
+  {
+   "q": "Davolash-profilaktika oziq-ovqatining berilishi korxonaning qaysi majburiyatini bekor qilmaydi?",
+   "c": "Zararli omilni texnik yo'l bilan kamaytirish",
+   "w": [
+    "Ixtiyoriy to'liqsiz ish vaqtini joriy qilish",
+    "Haftalik ish vaqtini qirq soatga uzaytirish",
+    "Ish joylari ro'yxatini bekor qilib tashlash"
+   ],
+   "x": "«Ularni taqdim etish zararli omilni texnik yo'l bilan kamaytirish majburiyatini bekor qilmaydi.»"
+  },
+  {
+   "q": "Xavfsizlikni ta'minlash usullari ketma-ketligida oxirgi bosqichda nima qo'llanadi?",
+   "c": "Shaxsiy himoya vositalari",
+   "w": [
+    "Texnik himoya vositalari",
+    "Tashkiliy tadbirlar",
+    "Xavf manbaini almashtirish"
+   ],
+   "x": "«tashkiliy tadbirlar va oxirgi bosqichda shaxsiy himoya vositalari qo'llanadi.»"
+  }
+ ],
+ "060": [
+  {
+   "q": "Quyidagilardan qaysilari mehnat gigiyenasi bo'limining tashkiliy-uslubiy ishlariga kiradi?",
+   "c": "Reja, hisobot va tekshiruv dalolatnomasini tayyorlash",
+   "w": [
+    "Davlat sanitariya nazorati va ma'muriy chorani qo'llash",
+    "Ma'muriy chora qo'llash va davlat nazorati vakolatini olish",
+    "Laboratoriya bayonnomasini imzolash va chora qo'llash"
+   ],
+   "x": "«Reja tuzish, hisobot tayyorlash va tekshiruv dalolatnomasini rasmiylashtirish mehnat gigiyenasi bo'limining tashkiliy-uslubiy ishlari jumlasiga kiradi.»"
+  },
+  {
+   "q": "Yarim yillik va choraklik rejalarda ishlar qanday taqsimlanadi?",
+   "c": "Aniq ijrochi va sanalar bo'yicha",
+   "w": [
+    "Mavsumiy kuzatuv va omillar bo'yicha",
+    "Hujjat shakli va raqami bo'yicha",
+    "Hudud va o'lchov birliklari bo'yicha"
+   ],
+   "x": "«Yarim yillik hamda choraklik rejalarda bu ishlar aniq ijrochi va sanalar bo'yicha taqsimlanadi.»"
+  },
+  {
+   "q": "Ishlab chiqarish jarayoni faqat muayyan smenada bajarilsa, laboratoriya tekshiruvi qanday tashkil etiladi?",
+   "c": "Tekshiruv o'sha vaqtga moslanadi",
+   "w": [
+    "Tekshiruv boshqa smenada rejalashtiriladi",
+    "O'lchov o'rniga jurnal yozuvi olinadi",
+    "Natija oldingi chorakdan olinadi"
+   ],
+   "x": "«Ishlab chiqarish jarayoni faqat muayyan smenada bajarilsa, tekshiruv shu vaqtga moslanadi.»"
+  },
+  {
+   "q": "Sinov natijasi shubhali bo'lganda qaysi harakat to'g'ri?",
+   "c": "Asbob, hisoblash va tekshiruv sharoitini qayta ko'rish",
+   "w": [
+    "Qarorni tezlashtirish uchun sonni mezonga moslab qo'yish",
+    "Bayonnomani imzolab, ma'muriy chorani darhol qo'llash",
+    "Shubhali taxminni kuzatilgan fakt sifatida yozib qo'yish"
+   ],
+   "x": "«Asbob, hisoblash, namuna belgisi va tekshiruv sharoiti qayta ko'riladi.»"
+  },
+  {
+   "q": "Ichimlik suvini tekshirish natijalarini qayd qilish uchun qaysi shakl ajratilgan?",
+   "c": "317-shakl",
+   "w": [
+    "319-shakl",
+    "Sinov bayonnomasi",
+    "Jurnaldagi yozuv"
+   ],
+   "x": "«ichimlik suvini tekshirish natijalarini qayd qilish uchun 317-shakl ajratilgan.»"
+  },
+  {
+   "q": "Uslubiy materiallarga qo'yiladigan talab qaysi qatorda to'g'ri berilgan?",
+   "c": "Me'yorga mos, tushunarli va kasbga moslashgan bo'lishi",
+   "w": [
+    "Sodda tilda yozilib, barcha kasblarga bir xil bo'lishi",
+    "Faqat muqovasi yangilanib, mazmuni o'zgarmas bo'lishi",
+    "Arxivda saqlanib, xodimlar uchun yopiq bo'lishi"
+   ],
+   "x": "«Materiallar amaldagi me'yoriy talablarga mos bo'lishi, sodda va tushunarli tilda yozilishi hamda xodimning kasbiga moslashtirilishi kerak»"
+  },
+  {
+   "q": "Hisoblash koeffitsiyenti yoki qabul mezoni o'zgarsa, yana nima qilinadi?",
+   "c": "Ishchi jadval ham yangilanadi",
+   "w": [
+    "Faqat muqova almashtiriladi",
+    "Eski nusxa yo'q qilinadi",
+    "Seminar rejadan chiqariladi"
+   ],
+   "x": "«Hisoblash koeffitsiyenti yoki qabul mezoni o'zgarsa, ishchi jadval ham yangilanadi»"
+  },
+  {
+   "q": "Hujjatning avvalgi nusxasini arxivda saqlash nimaga imkon beradi?",
+   "c": "O'sha sanada qo'llangan tahrirni aniqlashga",
+   "w": [
+    "Kundalik ishda eski tahrirni qo'llab borishga",
+    "Seminar ishtirokchilari sonini hisoblashga",
+    "Rejadan tashqari maslahatlarni qayd qilishga"
+   ],
+   "x": "«Eski sinov natijasi qayta ko'rilganda o'sha sanada qaysi tahrir qo'llanganini aniqlash zarur.»"
+  },
+  {
+   "q": "Chorakka 12 uslubiy mashg'ulot belgilanib, 9 tasi bajarilsa, bajarilish ulushi qancha?",
+   "c": "75 foizga teng",
+   "w": [
+    "92 foizga teng",
+    "67 foizga teng",
+    "83 foizga teng"
+   ],
+   "x": "«bajarilish ulushi 9 / 12 × 100 = 75 foizga teng.»"
+  },
+  {
+   "q": "O'qitishning amaliy samarasini qaysi ko'rsatkich ko'rsatadi?",
+   "c": "Yozuvlar sifatidagi o'zgarish",
+   "w": [
+    "Seminar ishtirokchilari soni",
+    "Rejadan tashqari maslahatlar soni",
+    "Belgilangan mashg'ulotlar soni"
+   ],
+   "x": "«Seminar ishtirokchilari soni mashg'ulot qamrovini ko'rsatsa, yozuvlar sifatidagi o'zgarish uning amaliy samarasini ko'rsatadi»"
+  },
+  {
+   "q": "Ikki laboratoriya bir korxonada turli natija berganda, avvalo nimalar solishtiriladi?",
+   "c": "Namuna olingan vaqt, usul va o'lchov birliklari",
+   "w": [
+    "Xodimlar soni, ish jadvali va mehnatga haq miqdori",
+    "Seminar mavzusi, ishtirokchilar soni va ma'ruzachi",
+    "Hujjat muqovasi, arxiv nusxasi va elektron katalog"
+   ],
+   "x": "«avval namuna olingan vaqt, usul va o'lchov birliklari solishtiriladi.»"
+  }
+ ]
+}
