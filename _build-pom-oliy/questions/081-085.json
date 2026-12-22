@@ -1,0 +1,552 @@
+{
+ "081": [
+  {
+   "q": "Aholi punktlari tuprog'ining sanitar-bakteriologik ko'rsatkichlari tarkibiga qaysi to'plam kiradi?",
+   "c": "Termofil indeksi, ichak tayoqchasi va perfringens titri, patogenlar",
+   "w": [
+    "Termofil indeksi, koli-indeks, gelmint tuxumlari, pashsha g'umbaklari",
+    "Ichak tayoqchasi titri, kolifaglar, enteroviruslar va gelmint tuxumlari",
+    "Perfringens titri, sinantrop pashsha lichinkalari, kimyoviy moddalar"
+   ],
+   "x": "«Aholi punktlari tuprog'ining sanitar-bakteriologik ko'rsatkichlari to'rtta: termofil bakteriyalar indeksi, ichak tayoqchasi guruhi bakteriyalarining titri, Clostridium perfringens titri hamda salmonellalarni o'z ichiga olgan patogen mikroorganizmlar.»"
+  },
+  {
+   "q": "Tuproqda ichak tayoqchasi guruhi bakteriyalarining titri nimani ifodalaydi?",
+   "c": "Bakteriyalar aniqlanadigan eng kam tuproq massasini",
+   "w": [
+    "Bir kilogramm tuproqdagi bakteriyalar umumiy sonini",
+    "Bakteriyalar aniqlanadigan eng katta tuproq massasini",
+    "Tuproqdagi organik moddalarning chirish faolligini"
+   ],
+   "x": "«Ularning miqdori titr bilan, ya'ni bakteriyalar aniqlanadigan eng kam tuproq massasi (gramm) bilan ifodalanadi.»"
+  },
+  {
+   "q": "Nima sababdan Clostridium perfringens titri uzoq vaqt oldingi ifloslanishni aniqlashga imkon beradi?",
+   "c": "Spora hosil qilib, tuproqda uzoq saqlanadi",
+   "w": [
+    "Ichak tayoqchalarida ko'payib, uzoq yashaydi",
+    "Organik moddalarni parchalab, tuproqni tozalaydi",
+    "Tuproqda ichak tayoqchalaridan avval yo'qoladi"
+   ],
+   "x": "«Bu bakteriya spora hosil qiladi va tuproqda uzoq saqlanadi.»"
+  },
+  {
+   "q": "Termofil bakteriyalar indeksi tuproqning qaysi xususiyatini ko'rsatadi?",
+   "c": "O'zini tozalash jarayonining kuchini",
+   "w": [
+    "Yangi fekal ifloslanish bo'lgan vaqtini",
+    "Virusli fekal ifloslanish ehtimolini",
+    "Gelmintlar bilan zararlanish darajasini"
+   ],
+   "x": "«Termofil bakteriyalar indeksi tuproqdagi organik moddalarning chirishi va mineralizatsiyasi faolligini, ya'ni tuproqning o'zini tozalash jarayoni kuchini ko'rsatadi.»"
+  },
+  {
+   "q": "Sanitariya-muhofaza zonasi tuprog'ida koli-indeksning qaysi qiymatlari toza deb baholanadi?",
+   "c": "1 dan 99 gacha bo'lgan qiymatlar",
+   "w": [
+    "1 dan 9 gacha bo'lgan qiymatlar",
+    "10 va undan yuqori bo'lgan qiymatlar",
+    "100 va undan yuqori bo'lgan qiymatlar"
+   ],
+   "x": "«Sanitariya-muhofaza zonalarida chegara kengroq: 1 dan 99 gacha qiymat toza, 100 va undan yuqori qiymat ifloslangan hisoblanadi.»"
+  },
+  {
+   "q": "Tuproqda kolifaglarning topilishi laboratoriya xulosasida qanday talqin qilinadi?",
+   "c": "Virusli fekal ifloslanish ko'rsatkichi sifatida",
+   "w": [
+    "Organik moddalar mineralizatsiyasi belgisi sifatida",
+    "Uzoq vaqt oldingi ifloslanish izi sifatida",
+    "Tuproqning o'zini tozalash kuchi belgisi sifatida"
+   ],
+   "x": "«Tuproqdagi kolifaglar miqdori virusli fekal ifloslanishning ko'rsatkichi sifatida baholanadi.»"
+  },
+  {
+   "q": "Bitta kompozit namuna hosil qilish uchun uchastkadan nuqtaviy namunalar qanday olinadi?",
+   "c": "5 x 5 m maydondan konvert yoki diagonal usulida 5–10 ta",
+   "w": [
+    "1 x 1 m maydondan konvert yoki diagonal usulida 2–3 ta",
+    "5 x 5 m maydonning markazidagi bitta nuqtadan 1 ta",
+    "10 x 10 m maydondan diagonal usulida 1 ta nuqtaviy"
+   ],
+   "x": "«Har bir uchastkada 5 x 5 m maydondan konvert yoki diagonal usulida 5–10 ta nuqtaviy namuna olinib, bitta kompozit namuna hosil qilinadi»"
+  },
+  {
+   "q": "Bolalar o'yin maydonchasida yuzaki ta'sirni baholash uchun namuna qaysi qatlamdan olinadi?",
+   "c": "0–10 cm qatlamdan namuna olinadi",
+   "w": [
+    "0–25 cm haydalma qatlamdan namuna olinadi",
+    "25–50 cm qatlamdan namuna olinadi",
+    "10–25 cm tuproq qatlamidan namuna olinadi"
+   ],
+   "x": "«Aholi punktlari va bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun 0–10 cm qatlamdan, qishloq xo'jaligiga mo'ljallangan yerlarda esa haydalma qatlam (0–25 cm) dan namuna olinadi.»"
+  },
+  {
+   "q": "Bakteriologik tahlil uchun tuproq namunasi aseptika sharoitida qanday tayyorlanadi?",
+   "c": "Steril yuzada aralashtirib, 3 mm li steril elakdan o'tkaziladi",
+   "w": [
+    "Steril yuzaga sepib, aralashtirmasdan 1 kg donalarga bo'linadi",
+    "Steril idishda aralashtirib, sovitgichda 3 sutka saqlanadi",
+    "Steril yuzaga sepib, sovitgichda 24 soat davomida saqlanadi"
+   ],
+   "x": "«tuproq steril yuzaga sepiladi, steril asboblar bilan aralashtiriladi va diametri 3 mm bo'lgan steril elakdan o'tkaziladi»"
+  },
+  {
+   "q": "Aholi punktlarida tuproqning sanitariya tekshiruvi qanday davriylikda takrorlanadi?",
+   "c": "Yiliga ikki marta, bahor va kuz fasllarida",
+   "w": [
+    "Yiliga bir marta, bahor faslida o'tkaziladi",
+    "Har oyda bir marta, yog'in davrida",
+    "Yiliga uch marta, mavsumiy yog'in davrida"
+   ],
+   "x": "«Tekshiruv yiliga ikki marta, bahor va kuz fasllarida takrorlanadi.»"
+  }
+ ],
+ "082": [
+  {
+   "q": "Epidemiologik nuqtai nazardan ichimlik suvining xavfsizligini ta'minlovchi asosiy mikroorganizm qaysi?",
+   "c": "Esherixiyalar (Escherichia coli)",
+   "w": [
+    "Lyambliya sistalari va amyobalar",
+    "Ichak tayoqchalarida ko'payadigan kolifaglar",
+    "Umumiy mikroblar"
+   ],
+   "x": "«Epidemiologik nuqtai nazardan suvning xavfsizligini ta'minlovchi asosiy mikroorganizm esherixiyalar, ya'ni Escherichia coli hisoblanadi.»"
+  },
+  {
+   "q": "Ichimlik suvining qancha hajmida esherixiyalar bo'lmasligi me'yorlangan?",
+   "c": "300 cm3 hajmdagi suvda",
+   "w": [
+    "200 cm3 hajmdagi suvda",
+    "100 cm3 hajmdagi suvda",
+    "500 cm3 hajmdagi suvda"
+   ],
+   "x": "«Ichimlik suvining 300 cm3 hajmida esherixiyalar bo'lmasligi kerak»"
+  },
+  {
+   "q": "Nima sababdan esherixiyalarning suvda topilishi yangi najasli ifloslanishni bildiradi?",
+   "c": "Ular tashqi muhitda uzoq saqlanmaydi",
+   "w": [
+    "Ular xlorlash ta'siriga chidamli bo'ladi",
+    "Ular suvda spora hosil qilib uzoq yashaydi",
+    "Ular tarqatish tarmog'ida ko'payib boradi"
+   ],
+   "x": "«Esherixiyalar odam ichagida doimiy yashaydi va najas bilan suvga tushadi, tashqi muhitda esa uzoq saqlanmaydi.»"
+  },
+  {
+   "q": "Koli-indeks qaysi ko'rsatkich bilan ifodalanadi va ichimlik suvida uning chegarasi qancha?",
+   "c": "1 dm3 suvdagi bakteriyalar soni, ko'pi bilan 3",
+   "w": [
+    "1 cm3 suvdagi bakteriyalar soni, ko'pi bilan 100",
+    "25 dm3 suvdagi sistalar soni, ko'pi bilan 3",
+    "1 dm3 suvdagi kolifaglar soni, ko'pi bilan 20"
+   ],
+   "x": "«Ichak tayoqchalari guruhi bakteriyalari (BGKP) miqdori koli-indeks bilan, ya'ni 1 dm3 suvdagi bakteriyalar soni bilan ifodalanadi. Ichimlik suvida koli-indeks ko'pi bilan 3 bo'lishi kerak»"
+  },
+  {
+   "q": "Yangi najasli ifloslanishni aniqlashda laktozaning bijg'ishi qaysi haroratda tekshiriladi?",
+   "c": "43 ± 0,5 °C haroratda kislota va gazgacha bijg'itish",
+   "w": [
+    "37 ± 0,5 °C haroratda kislota va gazgacha bijg'itish",
+    "4–10 °C haroratda kislota va gazgacha bijg'itish",
+    "4–5 °C haroratda kislota va gazgacha bijg'itish"
+   ],
+   "x": "«Yangi najasli ifloslanishni aniqlash uchun laktozani 43 ± 0,5 °C haroratda kislota va gazgacha bijg'itish qobiliyati ishlatiladi»"
+  },
+  {
+   "q": "Ichimlik suvida umumiy mikroblar sonining me'yori qancha?",
+   "c": "1 cm3 suvda ko'pi bilan 100",
+   "w": [
+    "1 dm3 suvda ko'pi bilan 100",
+    "1 cm3 suvda ko'pi bilan 500",
+    "100 cm3 suvda ko'pi bilan 3"
+   ],
+   "x": "«Umumiy mikroblar soni 1 cm3 suvda ko'pi bilan 100 bo'lishi kerak.»"
+  },
+  {
+   "q": "Ketma-ket ikki namunada kolifaglar aniqlansa, keyingi qadam qanday bo'ladi?",
+   "c": "Suv enteroviruslar mavjudligiga tekshiriladi",
+   "w": [
+    "Suv lyambliya sistalari mavjudligiga tekshiriladi",
+    "Suvda umumiy mikroblar soni qayta aniqlanadi",
+    "Suvda erkin qoldiq xlor miqdori qayta aniqlanadi"
+   ],
+   "x": "«Ikkita ketma-ket olingan namunada kolifaglar topilsa, suv enteroviruslar mavjudligiga tekshiriladi va natija alohida baholanadi.»"
+  },
+  {
+   "q": "Bakteriologik ko'rsatkichlar normada bo'lsa ham parazitologik tekshiruv nima uchun ahamiyatli?",
+   "c": "Sistalar xlorlashga chidamli bo'lib, suvda saqlanishi mumkin",
+   "w": [
+    "Sistalar laktozani bijg'itib, koli-indeksni oshirishi mumkin",
+    "Kolifaglar ichak tayoqchalarida ko'payib, soni ortishi mumkin",
+    "Esherixiyalar tashqi muhitda uzoq vaqt saqlanishi mumkin"
+   ],
+   "x": "«Bakteriologik ko'rsatkichlar normada bo'lsa ham sistalar saqlanishi mumkin, chunki ular xlorlashga chidamli»"
+  },
+  {
+   "q": "Mikrobiologik tahlil uchun krandan namuna olishdan oldin kran qanday tayyorlanadi?",
+   "c": "Kuydirib zararsizlantiriladi va kamida 10 daqiqa oqiziladi",
+   "w": [
+    "Natriy tiosulfat bilan yuviladi va 2 daqiqa oqiziladi",
+    "Shlang va nasadka ulanadi, so'ng 5 daqiqa oqiziladi",
+    "Xlor bilan artiladi va suv oqizilmasdan namuna olinadi"
+   ],
+   "x": "«Kran kuydirib zararsizlantiriladi va kamida 10 daqiqa oqizib tashlanadi»"
+  },
+  {
+   "q": "Xlorlangan suvdan namuna olinadigan idishga natriy tiosulfat nima maqsadda solinadi?",
+   "c": "Qoldiq dezinfektantni neytrallash maqsadida",
+   "w": [
+    "Idishni sterilizatsiya qilish maqsadida",
+    "Begona mikroflorani to'xtatish maqsadida",
+    "Namunani tahlilgacha sovitish maqsadida"
+   ],
+   "x": "«Natriy tiosulfat idishning sterilizatsiyasidan oldin 500 cm3 suvga 10 mg hisobida solinadi va qoldiq dezinfektantni neytrallaydi.»"
+  },
+  {
+   "q": "Rezervuardan keyin erkin qoldiq xlor miqdori va suv bilan aloqa vaqti qanday bo'lishi kerak?",
+   "c": "0,2–0,5 mg/dm3, aloqa vaqti kamida 30 daqiqa",
+   "w": [
+    "0,8–1,2 mg/dm3, aloqa vaqti kamida 60 daqiqa",
+    "0,1–0,3 mg/dm3, aloqa vaqti kamida 12 daqiqa",
+    "0,2–0,5 mg/dm3, aloqa vaqti kamida 10 daqiqa"
+   ],
+   "x": "«Erkin qoldiq xlor toza suv rezervuaridan keyin 0,2–0,5 mg/dm3 bo'lishi va suv bilan kamida 30 daqiqa aloqada bo'lishi kerak»"
+  }
+ ],
+ "083": [
+  {
+   "q": "Vaqtincha saqlash joylarida B sinf tibbiy chiqindilari qaysi rangli paketlar bilan farqlanadi?",
+   "c": "Sariq rangdagi paketlar",
+   "w": [
+    "To'q sariq rangdagi paketlar",
+    "Jigarrang rangdagi paketlar",
+    "Qora rangdagi paketlar"
+   ],
+   "x": "«A sinf uchun oq, B sinf uchun sariq, V sinf uchun to'q sariq, G sinf uchun qora va D sinf uchun jigarrang paketlar ishlatiladi.»"
+  },
+  {
+   "q": "Tibbiy chiqindilar saqlanadigan joyning pol qoplamasiga qanday talab qo'yiladi?",
+   "c": "Namlik o'tkazmaydigan, qattiq va drenajli bo'lishi",
+   "w": [
+    "Namlik o'tkazadigan, qattiq va drenajsiz bo'lishi",
+    "Qattiq, ammo drenaj tizimisiz va g'ovak bo'lishi",
+    "Passiv shamollatiladigan va qulflanadigan bo'lishi"
+   ],
+   "x": "«Tibbiy chiqindilarni saqlash joyining pol qoplamasi namlik o'tkazmaydigan, qattiq bo'lishi hamda drenaj tizimiga ega bo'lishi»"
+  },
+  {
+   "q": "B va V sinf chiqindilarini vaqtincha saqlash xonasi qanday tashkil etiladi?",
+   "c": "Begonalar kirishi taqiqlangan alohida maxsus xonada",
+   "w": [
+    "Barcha sinf chiqindilari bilan umumiy yordamchi xonada",
+    "Ovqat tayyorlanadigan joyga yaqin yopiq xonada",
+    "Davolash binolaridan alohida ochiq konteyner maydonida"
+   ],
+   "x": "«B va V sinf chiqindilarini yig'ish va vaqtincha saqlash boshqa sinf chiqindilaridan alohida, begona shaxslar kirishi taqiqlangan maxsus xonalarda amalga oshiriladi.»"
+  },
+  {
+   "q": "Kichik tibbiyot muassasasida B sinf chiqindilari qaysi muddatdan oshganda sovitilishi shart?",
+   "c": "Yozda 24 soat, qishda 48 soatdan oshganda",
+   "w": [
+    "Yozda 48 soat, qishda 24 soatdan oshganda",
+    "Yozda 8 soat, qishda 24 soatdan oshganda",
+    "Yozda 72 soat, qishda 96 soatdan oshganda"
+   ],
+   "x": "«Bunda ham yozda 24 soat, qishda 48 soatdan oshsa sovitish talab etiladi»"
+  },
+  {
+   "q": "O'tkir va sanchiladigan chiqindilar uchun bir martalik idish qay darajada to'lganda almashtiriladi?",
+   "c": "Hajmining 3/4 qismigacha to'ldirilganda",
+   "w": [
+    "Hajmi butunlay to'ldirib bo'lingandan keyin",
+    "Hajmining 1/4 qismigacha to'ldirilganda",
+    "Ichida 15 kg chiqindi yig'ilganda"
+   ],
+   "x": "«O'tkir va sanchiladigan chiqindilar uchun bir martalik idishlar hajmining 3/4 qismigacha to'ldiriladi va shundan so'ng almashtiriladi.»"
+  },
+  {
+   "q": "A sinf chiqindilari maydonchasi davolash binolari va ovqat blokidan qancha uzoqda joylashtiriladi?",
+   "c": "Binolardan kamida 25 m, ovqat blokidan 100 m",
+   "w": [
+    "Binolardan kamida 100 m, ovqat blokidan 25 m",
+    "Binolardan kamida 10 m, ovqat blokidan 50 m",
+    "Binolardan kamida 20 m, ovqat blokidan 30 m"
+   ],
+   "x": "«Chiqindi to'planadigan maydoncha xo'jalik hududida, davolash binolaridan kamida 25 m va ovqat pishiriladigan blokdan 100 m uzoqlikda joylashtiriladi»"
+  },
+  {
+   "q": "Konteyner maydonchasi konteynerlar tagi maydonidan qancha kengroq bo'lishi talab etiladi?",
+   "c": "Har tomonga kamida 1,5 m kengroq",
+   "w": [
+    "Har tomonga kamida 0,5 m kengroq",
+    "Faqat kirish tomonga 3 m kengroq",
+    "Har tomonga kamida 5 m kengroq"
+   ],
+   "x": "«maydon o'lchami konteyner asosining har tomonidan kamida 1,5 m bo'ladi»"
+  },
+  {
+   "q": "G sinf kimyoviy chiqindilarni saqlash joyida qanday bo'linmalar tashkil etiladi?",
+   "c": "Xavflilik darajasi bo'yicha ajratilgan va belgilangan",
+   "w": [
+    "Chiqindining sinfi va yig'ilgan sanasi bo'yicha",
+    "Chiqindining yig'ilgan joyi va miqdori bo'yicha",
+    "Suyuq va qattiq moddalar aralash saqlanadigan"
+   ],
+   "x": "«Xavfli kimyoviy reaksiyalarning oldini olish uchun saqlash joyida xavflilik darajasi bo'yicha ajratilgan va belgilangan bo'linmalar bo'ladi»"
+  },
+  {
+   "q": "Chiqindilarni vaqtincha saqlash joylari kamida qanday davriylikda tozalanadi?",
+   "c": "Haftasiga kamida bir marta",
+   "w": [
+    "Oyiga kamida bir marta",
+    "Ikki haftada kamida bir marta",
+    "Har chorakda bir marta"
+   ],
+   "x": "«Chiqindilarni saqlash joylari muntazam, haftasiga kamida bir marta tozalanadi.»"
+  },
+  {
+   "q": "Chiqindi tashiydigan B sinf konteynerlari qachon yuviladi va dezinfeksiya qilinadi?",
+   "c": "Har ishlatilgandan keyin",
+   "w": [
+    "Haftada kamida bir marta",
+    "Oyiga kamida bir marta",
+    "Smenada kamida bir marta"
+   ],
+   "x": "«B sinf konteynerlari esa har ishlatilgandan keyin yuviladi va dezinfeksiya qilinadi»"
+  },
+  {
+   "q": "Aholi punktida qattiq maishiy chiqindi maydonchasi turar joy derazalaridan qancha masofada joylashtiriladi?",
+   "c": "20 m dan 100 m gacha uzoqlikda",
+   "w": [
+    "5 m dan 15 m gacha uzoqlikda",
+    "10 m dan 20 m gacha uzoqlikda",
+    "100 m dan 500 m gacha uzoqlikda"
+   ],
+   "x": "«Aholi punktlarida qattiq maishiy chiqindilarni yig'ish maydonchasi turar joy derazalaridan 20 m dan 100 m gacha uzoqlikda joylashtiriladi»"
+  }
+ ],
+ "084": [
+  {
+   "q": "Yetti yoshdan kattalar uchun yuqumsiz kasalliklar palatasida bitta o'ringa qancha maydon ajratiladi?",
+   "c": "7 m2 umumiy maydon",
+   "w": [
+    "5 m2 umumiy maydon",
+    "9 m2 umumiy maydon",
+    "12 m2 umumiy maydon"
+   ],
+   "x": "«yetti yoshdan katta bolalar va kattalar uchun yuqumsiz kasalliklar palatasida bitta o'ringa 7 m2 maydon ajratiladi»"
+  },
+  {
+   "q": "Onalar tun-kun bola yonida bo'ladigan yuqumsiz kasalliklar palatasida bitta o'ringa me'yor qancha?",
+   "c": "12 m2 maydon belgilanadi",
+   "w": [
+    "6 m2 maydon belgilanadi",
+    "8 m2 maydon belgilanadi",
+    "10 m2 maydon belgilanadi"
+   ],
+   "x": "«onalar tun-kun bola yonida bo'ladigan palatalarda esa 12 m2 belgilanadi»"
+  },
+  {
+   "q": "Jarrohlik palatalarida 9+7 ko'rinishidagi maydon me'yori qanday tushuniladi?",
+   "c": "Birinchi o'ringa 9 m2, har qo'shimcha o'ringa 7 m2",
+   "w": [
+    "Har bir bemor o'rniga 9 m2, onaga qo'shimcha 7 m2",
+    "Birinchi o'ringa 7 m2, har qo'shimcha o'ringa 9 m2",
+    "Palataga 9 m2, sanitariya uzeliga qo'shimcha 7 m2"
+   ],
+   "x": "«Jarrohlik palatalarida maydon 9+7 ko'rinishida, ya'ni birinchi o'rin uchun 9 m2 va har bir qo'shimcha o'rin uchun 7 m2»"
+  },
+  {
+   "q": "Yuqumli va sil kasalliklari bo'limidagi bir o'rinli boksda bitta bemorga qancha maydon belgilanadi?",
+   "c": "Bitta bemorga 22 m2",
+   "w": [
+    "Bitta bemorga 9 m2",
+    "Bitta bemorga 14 m2",
+    "Bitta bemorga 12 m2"
+   ],
+   "x": "«Bir o'rinli bokslar uchun bitta bemorga 22 m2»"
+  },
+  {
+   "q": "Kunduzgi stasionar palatalarida kattalar va bolalar uchun bitta o'ringa qancha maydon ajratiladi?",
+   "c": "Kattalarga 5 m2, bolalarga 4 m2",
+   "w": [
+    "Kattalarga 6 m2, bolalarga 5 m2",
+    "Kattalarga 7 m2, bolalarga 6 m2",
+    "Kattalarga 4 m2, bolalarga 3 m2"
+   ],
+   "x": "«Kunduzgi stasionar palatalarida kattalar uchun bitta o'ringa 5 m2, bolalar uchun 4 m2 ajratiladi.»"
+  },
+  {
+   "q": "Yangi qurilayotgan shifoxonada bir va ikki o'rinli palatalarning ulushi qancha bo'lishi kerak?",
+   "c": "Palatalarning 70 foizi",
+   "w": [
+    "Palatalarning 30 foizi",
+    "Palatalarning 50 foizi",
+    "Palatalarning 25 foizi"
+   ],
+   "x": "«Yangi qurilayotgan va qayta qurilayotgan shifoxonalarda bir va ikki o'rinli palatalar 70 foizni»"
+  },
+  {
+   "q": "50 o'ringacha bo'lgan shifoxona yer uchastkasida bitta o'ringa qancha maydon to'g'ri keladi?",
+   "c": "Bitta o'ringa 250 m2",
+   "w": [
+    "Bitta o'ringa 180 m2",
+    "Bitta o'ringa 100 m2",
+    "Bitta o'ringa 60 m2"
+   ],
+   "x": "«50 o'ringacha bitta o'ringa 250 m2»"
+  },
+  {
+   "q": "Bolalar o'rni uchun shifoxona yer uchastkasi maydoni qanday hisoblanadi?",
+   "c": "Belgilangan qiymatning 1,5 baravari olinadi",
+   "w": [
+    "Belgilangan qiymatning 0,5 baravari olinadi",
+    "Belgilangan qiymatning 3 baravari olinadi",
+    "Belgilangan qiymatning 50 foizi olinadi"
+   ],
+   "x": "«Bolalar o'rni uchun shifoxonaga belgilangan qiymatning 1,5 baravari (koeffitsiyenti) qabul qilinadi»"
+  },
+  {
+   "q": "Shifoxonada bitta o'ringa to'g'ri keladigan ko'kalamzorlashtirilgan hudud kamida qancha bo'lishi kerak?",
+   "c": "Kamida 25 m2 maydon",
+   "w": [
+    "Kamida 10 m2 maydon",
+    "Kamida 15 m2 maydon",
+    "Kamida 40 m2 maydon"
+   ],
+   "x": "«Shifoxonada ko'kalamzorlashtirilgan hudud bitta o'rin uchun kamida 25 m2 ni tashkil etishi talab etiladi»"
+  },
+  {
+   "q": "Insolyatsiya kamaymasligi uchun daraxtlar shifoxona binolaridan qancha masofada ekiladi?",
+   "c": "Binolardan kamida 10 m uzoqlikda",
+   "w": [
+    "Binolardan kamida 5 m uzoqlikda",
+    "Binolardan kamida 2 m uzoqlikda",
+    "Binolardan kamida 3 m uzoqlikda"
+   ],
+   "x": "«daraxtlar binolardan kamida 10 m»"
+  },
+  {
+   "q": "Bemorlarning kunduzi bo'lishi uchun xoll-mehmonxona maydoni bitta o'ringa qanday hisoblanadi?",
+   "c": "0,3–0,35 m2, umumiy 15–20 m2 va ko'p",
+   "w": [
+    "1,3–1,5 m2, umumiy 50–60 m2 va ko'p",
+    "0,1–0,15 m2, umumiy 5–10 m2 va ko'p",
+    "3,0–3,5 m2, umumiy 25–30 m2 va ko'p"
+   ],
+   "x": "«bitta o'ringa 0,3–0,35 m2 hisobidan, umumiy maydoni 15–20 m2 va undan ko'p bo'lgan xoll-mehmonxonalar ko'zda tutiladi»"
+  }
+ ],
+ "085": [
+  {
+   "q": "Ishga kirishdagi dastlabki tibbiy ko'rikning asosiy vazifasi nima?",
+   "c": "Sog'liqning tanlangan lavozimga mosligini aniqlash",
+   "w": [
+    "Kasb kasalligi aniqlangan bemorlarni D3 guruhiga ajratish",
+    "Xodimning o'rtacha ish haqi miqdorini belgilash",
+    "Kasb kasalliklarini davriy kuzatuvda aniqlash"
+   ],
+   "x": "«Ko'rik ish boshlanishidan oldin xodimning salomatligi tanlangan lavozimga mosligini aniqlaydi»"
+  },
+  {
+   "q": "Tibbiy komissiyaga qaysi mutaxassislar jalb etilishini kim hal qiladi?",
+   "c": "Terapevt belgilangan ro'yxatlar asosida",
+   "w": [
+    "Ish beruvchi mehnat shartnomasi asosida",
+    "Dermatovenerolog qon tekshiruvi asosida",
+    "Xodimning o'zi yo'llanma asosida"
+   ],
+   "x": "«Qaysi mutaxassis jalb etilishini terapevt belgilangan ro'yxatlar asosida hal qiladi»"
+  },
+  {
+   "q": "Tibbiy komissiya raisi qanday tayyorgarlikka ega shifokor bo'lishi lozim?",
+   "c": "Kasb patologiyasi yoki kasb kasalliklari bo'yicha",
+   "w": [
+    "Yuqumli va parazitar kasalliklar bo'yicha",
+    "Akusherlik va ginekologiya kasalliklari bo'yicha",
+    "Stomatologiya va tish kasalliklari bo'yicha"
+   ],
+   "x": "«Komissiya raisi kasb patologiyasi yoki kasb kasalliklari bo'yicha tayyorgarlikdan o'tgan shifokor bo'lishi lozim.»"
+  },
+  {
+   "q": "Kasalxona xodimlarida qorin tifi va salmonellez tashuvchiligi qaysi tekshiruv bilan aniqlanadi?",
+   "c": "Qon va najas tahlili orqali",
+   "w": [
+    "Ko'krak qafasi flyuorografiyasi orqali",
+    "HBs-antigenga qon tekshiruvi orqali",
+    "Otolaringolog ko'rigi orqali"
+   ],
+   "x": "«Kasalxona xodimlarining dastlabki ko'rigiga ichak infeksiyalarini aniqlash uchun qon va najas tahlili kiradi.»"
+  },
+  {
+   "q": "Dastlabki bosqichda xodimga qon orqali qaysi tekshiruvlar o'tkaziladi?",
+   "c": "Sifilis, HBs-antigen va OIVga tekshiruv",
+   "w": [
+    "Gonokokk, stafilokokk va lepraga tekshiruv",
+    "Gimenolepidoz va enterobiozga tekshiruv",
+    "Dizenteriya va paratif tashuvchiligiga tekshiruv"
+   ],
+   "x": "«Dastlabki bosqichda sifilisga qon tekshiruvi, HBs-antigen va OIVga qon tekshiruvi o'tkaziladi.»"
+  },
+  {
+   "q": "Jarrohlik statsionari xodimlariga qo'shimcha ravishda qanday tekshiruv belgilanadi?",
+   "c": "Otolaringolog ko'rigi va stafilokokk tashuvchiligi tekshiruvi",
+   "w": [
+    "Akusher-ginekolog ko'rigi va gonokokk tashuvchiligi tekshiruvi",
+    "Stomatolog ko'rigi va tishlar holatini baholash tekshiruvi",
+    "Terapevt ko'rigi va gelmintoz bo'yicha najas tekshiruvi"
+   ],
+   "x": "«Jarrohlik profilidagi statsionarlar, markaziy zararsizlantirish bo'linmalari va tug'ruq komplekslari xodimlari uchun otolaringolog ko'rigi hamda stafilokokk tashuvchiligiga tekshirish qo'shiladi.»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri ishga qo'yishga to'sqinlik qiluvchi gelmintoz hisoblanadi?",
+   "c": "Gimenolepidoz va enterobioz",
+   "w": [
+    "Salmonellez va dizenteriya",
+    "Lepra va sifilis",
+    "Gonoreya va paratiflar"
+   ],
+   "x": "«Gimenolepidoz va enterobioz ishga qo'yishga to'sqinlik qiluvchi holatlar hisoblanadi.»"
+  },
+  {
+   "q": "Virusli gepatit B ga qarshi emlanganlik ma'lumoti bo'lmagan xodimga ishga kirishda nima qilinadi?",
+   "c": "Profilaktik emlash o'tkaziladi",
+   "w": [
+    "Flyuorografiya takrorlanadi",
+    "Ishga qo'yilmaydi",
+    "D2 guruhiga kiritilib kuzatiladi"
+   ],
+   "x": "«Kasalxona xodimlari virusli gepatit B ga qarshi emlanganligi haqida ma'lumotga ega bo'lmasa, ishga kirishda ular uchun profilaktik emlash o'tkaziladi.»"
+  },
+  {
+   "q": "Ko'rikda qatnashgan shifokorlarning kasbga yaroqlilik xulosalari qaysi hujjatda ko'rsatiladi?",
+   "c": "025-u shakldagi ambulator tibbiy kartada",
+   "w": [
+    "Ish beruvchi beradigan yo'llanma shaklida",
+    "Xodimning pasport yoki boshqa guvohnomasida",
+    "Tashkilot bilan tuzilgan mehnat shartnomasida"
+   ],
+   "x": "«Har bir xodim uchun 025-u shakldagi ambulator tibbiy karta yuritiladi.»"
+  },
+  {
+   "q": "Xodim zararli omillar ostida ishlashga yaroqsiz deb topilsa, komissiya xulosasi qachon tashkilotga yuboriladi?",
+   "c": "Uch kun ichida",
+   "w": [
+    "Uch oy ichida",
+    "Ikki yil ichida",
+    "Bir yil ichida"
+   ],
+   "x": "«tibbiy-maslahat komissiyasining xulosasi uch kun ichida tashkilotga yuboriladi»"
+  },
+  {
+   "q": "Davriy ko'rik natijasiga ko'ra D2 guruhga qaysi xodimlar kiritiladi?",
+   "c": "Kasb kasalligi rivojlanish xavfi yuqori bo'lganlar",
+   "w": [
+    "Zararli omillar belgisi yo'q deb topilgan shaxslar",
+    "Kasb kasalligi allaqachon aniqlangan bemorlar",
+    "Ko'rikdan o'tishdan bosh tortgan xodimlar"
+   ],
+   "x": "«D2 guruhga kasb kasalligi rivojlanish xavfi yuqori bo'lganlar»"
+  }
+ ]
+}

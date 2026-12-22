@@ -1,0 +1,562 @@
+{
+ "086": [
+  {
+   "q": "Sanitariya-maorif ishining maqsadi qanday ta'riflanadi?",
+   "c": "Salomatlikni saqlash qoidalari bilan tanishtirib, amalda qo'llashga o'rgatish",
+   "w": [
+    "Sanitariya tekshiruvi vaqtida kasbiy xavflarni nazorat qilish va baholash",
+    "Kadrlarga ishlashga ruxsat berishdan oldin tibbiy tekshiruv natijalarini taqdim etish",
+    "Mahalliy epidemiologik holat va kasbiy xavflarni o'rganib, ularni jurnalga kiritish"
+   ],
+   "x": "«Sanitariya-maorif ishining maqsadi odamlarni salomatlikni saqlash qoidalari bilan tanishtirish va ularni amalda qo'llashga o'rgatishdir.»"
+  },
+  {
+   "q": "Nima uchun sanitariya-maorif ishi davlat sanitariya nazoratini to'ldiradi?",
+   "c": "Me'yorga rioya qilish ko'p jihatdan odamlarning o'z xatti-harakatiga bog'liq",
+   "w": [
+    "Maktab sharoitida kasalliklar profilaktikasiga doir bilimlar shakllana boshlaydi",
+    "Tibbiy ko'riklarning o'z vaqtida o'tkazilishi sanitariya tekshiruvida baholanadi",
+    "Faqat og'zaki ma'lumot tinglovchi tomonidan ancha qisqa muddatda unutiladi"
+   ],
+   "x": "«U davlat sanitariya nazoratini to'ldiradi, chunki me'yorga rioya qilish ko'p jihatdan odamlarning o'z xatti-harakatiga bog'liq bo'ladi»"
+  },
+  {
+   "q": "Gigiyenik tarbiyalashning birinchi tamoyili qaysi?",
+   "c": "Ma'lumotning tinglovchiga yetib borishi",
+   "w": [
+    "Ma'lumotning ko'rgazmali va yetarli bo'lishi",
+    "Mavzuning vaqti-vaqti bilan almashtirilishi",
+    "Ma'lumotning jurnalga muntazam kiritilishi"
+   ],
+   "x": "«Gigiyenik tarbiyalashning birinchi tamoyili ma'lumotning tinglovchiga yetib borishidir.»"
+  },
+  {
+   "q": "Maktabda sanitariya-maorif ishining asosiy yo'nalishi qaysi?",
+   "c": "O'quvchilarni gigiyenik tarbiyalash",
+   "w": [
+    "Pedagoglar uchun sanitariya-maorif ishi",
+    "Ota-onalar o'rtasida maorif ishlari",
+    "Xodimlarni gigiyenik tayyorlash kursi"
+   ],
+   "x": "«Asosiy yo'nalish o'quvchilarni tarbiyalash hisoblanadi, chunki maktab sharoitida sog'lom turmush tarzi ko'nikmalari»"
+  },
+  {
+   "q": "Og'zaki usulning asosiy kuchli tomoni nimada?",
+   "c": "Tinglovchi bilan bevosita aloqa o'rnatilishida",
+   "w": [
+    "Bilimning uzoq muddat davomida shakllanishida",
+    "Harakat ketma-ketligining ekranda ko'rinishida",
+    "Mavzuni ushlab ko'rib o'zlashtirish imkonida"
+   ],
+   "x": "«Og'zaki usulning kuchi tinglovchi bilan bevosita aloqa o'rnatilishida.»"
+  },
+  {
+   "q": "Qo'l yuvish kabi murakkab jarayonlar tartibini ko'rsatishda qaysi vosita samarali?",
+   "c": "Video va kinofilmlarni namoyish etish",
+   "w": [
+    "Sanitariya byulletenlarini chop etish",
+    "Katta auditoriyaga ma'ruza o'qib berish",
+    "Kichik guruhda savol-javob uyushtirish"
+   ],
+   "x": "«Video va kinofilmlarni namoyish etish murakkab jarayonlarni, masalan qo'l yuvish yoki shaxsiy himoya vositalarini kiyish tartibini ko'rsatishda samarali.»"
+  },
+  {
+   "q": "Sanitariya byulletenlari, plakatlar va bukletlarga qanday talab qo'yiladi?",
+   "c": "Qisqa, rangli va tushunarli bo'lishi",
+   "w": [
+    "Katta auditoriyaga tizimli bilim yetkazishi",
+    "Ikki yilda bir marta sinovdan o'tishi",
+    "Taqiq va ko'rsatmalardan iborat bo'lishi"
+   ],
+   "x": "«Ular qisqa, rangli va tushunarli bo'lishi kerak.»"
+  },
+  {
+   "q": "Oziq-ovqat bilan bevosita aloqada bo'ladigan xodimlar gigiyenik tayyorgarlikni qancha muddatda takrorlaydi?",
+   "c": "Ikki yilda bir marta sinov topshirib",
+   "w": [
+    "Har yili bir marta tibbiy ko'rikdan o'tib",
+    "Har yili ikki marta ma'ruza tinglab",
+    "Uch yilda bir marta kursni tugatib"
+   ],
+   "x": "«Oziq-ovqat, idish-tovoq va jihozlar bilan bevosita aloqada bo'ladigan xodimlar gigiyenik tayyorgarlikni ikki yilda bir marta sinov bilan takrorlaydi.»"
+  },
+  {
+   "q": "Ovqatlanish bo'limiga yangi qabul qilingan xodim qachongacha ishga qo'yilmaydi?",
+   "c": "Tekshiruv va sinov natijalari taqdim etilib, ruxsat olinguncha",
+   "w": [
+    "Sex vrachi suhbat va ma'ruza matnlarini tayyorlab, o'qib berguncha",
+    "Sanbyulleten va plakatlar bo'yicha takroriy kuzatuv yakunlanguncha",
+    "Xavfsizlik texnikasi va himoya vositalari tekshiruvda baholanguncha"
+   ],
+   "x": "«Tibbiy tekshiruv natijalari va sinov natijasi taqdim etilmaguncha hamda rasmiy ruxsat olinmaguncha xodim ishga qo'yilmaydi»"
+  },
+  {
+   "q": "Salomatlikni mustahkamlash qaysi uchta strategiyaga tayanadi?",
+   "c": "Targ'ibot, imkoniyat yaratish va vositachilik",
+   "w": [
+    "Suhbat, ma'ruza va ko'rgazmali mashg'ulot",
+    "Nazorat, tibbiy ko'rik va sinov topshirish",
+    "Bilim berish, taqiq qo'yish va tekshiruv"
+   ],
+   "x": "«Salomatlikni mustahkamlash uchta strategiyaga tayanadi: targ'ibot, imkoniyat yaratish va vositachilik.»"
+  },
+  {
+   "q": "Sanitariya-maorif mavzusi qaysi asoslardan kelib chiqib tanlanadi?",
+   "c": "Mahalliy epidemiologik holat, kasbiy xavflar va auditoriya ehtiyoji",
+   "w": [
+    "Mutaxassisning ish rejasi, korxona jurnali va shaxsiy tibbiy kitobcha",
+    "Plakatlar va bukletlarning rangi, sanbyulletenlar va kinofilmlar",
+    "Sinov natijalari, idish-tovoq holati va jihozlarning yoritilganligi"
+   ],
+   "x": "«Sanitariya-maorif mavzusi mahalliy epidemiologik holat, kasbiy xavflar va auditoriya ehtiyojidan kelib chiqib tanlanadi.»"
+  }
+ ],
+ "087": [
+  {
+   "q": "Yoritilganlik qanday kattalik sifatida ta'riflanadi?",
+   "c": "Yorug'lik oqimining yuza maydoniga nisbati",
+   "w": [
+    "Ma'lum yo'nalishdagi sirtning ravshanligi",
+    "Ichki va tashqi yoritilganlikning nisbati",
+    "Yorug'likning vaqt bo'yicha tebranish darajasi"
+   ],
+   "x": "«Yoritilganlik ish yuzasiga tushayotgan yorug'lik oqimining shu yuza maydoniga nisbati bo'lib, lyuksda ifodalanadi»"
+  },
+  {
+   "q": "Lyuksmetrning qaysi qismi yorug'lik energiyasini elektr signaliga aylantiradi?",
+   "c": "Yorug'lik tushadigan fotoelement",
+   "w": [
+    "Ko'rsatuvchi galvanometr qismi",
+    "Yorug'likni susaytiruvchi nasadka",
+    "Zond kabelining ulagich qismi"
+   ],
+   "x": "«Lyuksmetr uch qismdan iborat: yorug'lik energiyasini elektr signaliga aylantiruvchi fotoelement»"
+  },
+  {
+   "q": "Yu-116 va Yu-117 lyuksmetrlarining nasadkalari yorug'likni necha marta susaytiradi?",
+   "c": "10, 100 va 1000 marta",
+   "w": [
+    "10, 30 va 100 marta",
+    "30, 100 va 1000 marta",
+    "10, 100 va 300 marta"
+   ],
+   "x": "«Nasadkalar yorug'likni 10, 100 va 1000 marta susaytiradi.»"
+  },
+  {
+   "q": "Strelkali lyuksmetrda nasadka qo'llanganda natija qanday hisoblanadi?",
+   "c": "Ko'rsatish nasadka koeffitsiyentiga ko'paytiriladi",
+   "w": [
+    "Ko'rsatish nasadka koeffitsiyentiga bo'lib yoziladi",
+    "Ko'rsatishga nasadka koeffitsiyenti qo'shib qo'yiladi",
+    "Ko'rsatishdan nasadka koeffitsiyenti ayirib olinadi"
+   ],
+   "x": "«Ko'rsatish tanlangan nasadkaning koeffitsiyentiga ko'paytirilib, natija lyuksda yoziladi.»"
+  },
+  {
+   "q": "GOST 24940-2016 bo'yicha lyuksmetrning ruxsat etilgan nisbiy xatolik chegarasi qancha?",
+   "c": "O'n foizdan oshmasligi kerak",
+   "w": [
+    "Besh foizdan oshmasligi kerak",
+    "O'n besh foizdan oshmasligi kerak",
+    "Yigirma foizdan oshmasligi kerak"
+   ],
+   "x": "«lyuksmetrning ruxsat etilgan nisbiy xatolik chegarasi o'n foizdan oshmasligi talab qilinadi.»"
+  },
+  {
+   "q": "Sun'iy yoritilganlikni o'lchashda har bir nazorat nuqtasida ko'rsatish qachon va necha marta o'lchanadi?",
+   "c": "Yoritgichlar rejimi barqarorlashgach, uch marta",
+   "w": [
+    "Yoritgichlar yoqilishi bilan darhol, bir marta",
+    "Yoritgichlar o'chirilgach, har bir nuqtada besh marta",
+    "Mahalliy yoritgichlar yoqilmasdan, ikki marta"
+   ],
+   "x": "«Yoritgichlar ish rejimi barqarorlashgach, har bir nuqtada ko'rsatish uch marta o'lchanadi»"
+  },
+  {
+   "q": "Kombinatsiyalashgan yoritishni o'lchash qaysi tartibda bajariladi?",
+   "c": "Avval umumiy, so'ng mahalliy yoritgichlar yoqilib",
+   "w": [
+    "Avval mahalliy, so'ng umumiy yoritgichlar o'chirilib",
+    "Avval tashqi yorug'lik, so'ng sun'iy lampalar yoqilib",
+    "Avval devor oldi, so'ng derazadan olis nuqta olinib"
+   ],
+   "x": "«Kombinatsiyalashgan yoritishda avval umumiy yoritgichlar o'lchanadi, so'ng mahalliy yoritgichlar yoqilib, yig'indi ko'rsatkich hisobga olinadi.»"
+  },
+  {
+   "q": "Tabiiy yoritilganlik koeffitsiyenti qaysi formula bo'yicha hisoblanadi?",
+   "c": "100 × Eichki / Etashqi",
+   "w": [
+    "100 × Etashqi / Eichki",
+    "Eichki × Etashqi / 100",
+    "100 × (Etashqi − Eichki)"
+   ],
+   "x": "«Formula: TYOK = 100 × Eichki / Etashqi, natija foizda ifodalanadi»"
+  },
+  {
+   "q": "Ichkarida 240 lx va tashqarida 20 000 lx o'lchansa, TYOK nimaga teng bo'ladi?",
+   "c": "1,2 foizga",
+   "w": [
+    "3,5 foizga",
+    "0,8 foizga",
+    "1,0 foizga"
+   ],
+   "x": "«Ichkarida 240 lx va tashqarida 20 000 lx qayd etilsa, koeffitsiyent 1,2 foizga teng.»"
+  },
+  {
+   "q": "Kimyoviy laboratoriyada umumiy sun'iy yoritishda ish yuzasi uchun necha lyuks talab qilinadi?",
+   "c": "400 lx",
+   "w": [
+    "300 lx",
+    "340 lx",
+    "240 lx"
+   ],
+   "x": "«Umumiy sun'iy yoritishda ish yuzasi uchun 400 lx ko'rsatilgan.»"
+  },
+  {
+   "q": "Nima uchun oddiy lyuksmetr pulsatsiya me'yorini tekshirish uchun yetarli emas?",
+   "c": "Barqaror son pulsatsiya me'yoriga rioya qilinganini tasdiqlamaydi",
+   "w": [
+    "Strelka qiyalikdan qaralganda parallaks xatosi natijani buzadi",
+    "Fotoelement yorug'lik tushadigan joyga parallel qo'yilmaydi",
+    "Nasadka faqat tashqi yorug'likni o'lchash uchun mo'ljallangan"
+   ],
+   "x": "«Oddiy lyuksmetrdagi barqaror son pulsatsiya me'yoriga rioya qilinganini tasdiqlamaydi.»"
+  }
+ ],
+ "088": [
+  {
+   "q": "Somatometrik ko'rsatkichlarga qaysilar kiradi?",
+   "c": "Bo'y, tana vazni va ko'krak qafasi aylanasi",
+   "w": [
+    "Mushak kuchi, o'pka sig'imi va arterial bosim",
+    "Skelet, teri holati va doimiy tishlar soni",
+    "Sog'liq guruhi, kun tartibi va dars jadvali"
+   ],
+   "x": "«Somatometrik ko'rsatkichlarga bo'y, tana vazni va ko'krak qafasi aylanasi kiradi.»"
+  },
+  {
+   "q": "Qo'l mushaklari kuchi qaysi asbob bilan aniqlanadi?",
+   "c": "Qo'l dinamometri yordamida",
+   "w": [
+    "Oyoq dinamometri yordamida",
+    "Sirkul-kaliper yordamida",
+    "Tibbiy tarozi yordamida"
+   ],
+   "x": "«Qo'l mushaklari kuchi qo'l dinamometri bilan, orqa mushaklari kuchi esa oyoq dinamometri bilan aniqlanadi.»"
+  },
+  {
+   "q": "O'pkaning tirik sig'imi qaysi asbobda o'lchanadi?",
+   "c": "Spirometrda o'lchanadi",
+   "w": [
+    "Tonometrda o'lchanadi",
+    "Dinamometrda aniqlanadi",
+    "Bo'y o'lchagichda aniqlanadi"
+   ],
+   "x": "«O'pkaning tirik sig'imi spirometrda o'lchanadi, bunda bolaga to'liq nafas chiqarish tartibi tushuntiriladi.»"
+  },
+  {
+   "q": "Jismoniy rivojlanish standartlari qaysi omillarga bog'liq?",
+   "c": "Bolaning jinsi, yoshi, millati va yashash joyiga",
+   "w": [
+    "Sinf jurnali, mebel o'lchami va kiyim turiga",
+    "Dars jadvali, xona yoritilishi va kun tartibiga",
+    "Arterial bosim, puls tezligi va mushak kuchiga"
+   ],
+   "x": "«Standartlar bolaning jinsi, yoshi, millati va yashash joyiga bog'liq»"
+  },
+  {
+   "q": "Qiz bolalarda eng intensiv o'sish qaysi yoshda kuzatiladi?",
+   "c": "11-14 yoshda",
+   "w": [
+    "13-16 yoshda",
+    "15-17 yoshda",
+    "7-10 yoshda"
+   ],
+   "x": "«Eng intensiv o'sish o'g'il bolalarda 13-16 yoshda, qiz bolalarda 11-14 yoshda kuzatiladi.»"
+  },
+  {
+   "q": "Sigmal og'ish usulida bolaning ko'rsatkichi nima bilan solishtiriladi?",
+   "c": "Yosh-jins guruhining o'rtacha arifmetik qiymati",
+   "w": [
+    "Bo'y 1 sm o'zgarishiga mos aylana qiymati",
+    "Takrorlanish soniga qarab ajratilgan zonalar",
+    "Skrining-jadvaldagi vaznning quyi chegarasi"
+   ],
+   "x": "«Sigmal og'ish usulida bolaning antropometrik ko'rsatkichi o'sha yosh-jins guruhining o'rtacha arifmetik qiymati (M) bilan solishtiriladi»"
+  },
+  {
+   "q": "Regressiya shkalasida rivojlanishni belgilovchi ko'rsatkich sifatida nima qabul qilinadi?",
+   "c": "Bo'y ko'rsatkichi",
+   "w": [
+    "Tana vazni qiymati",
+    "Ko'krak aylanasi",
+    "Biologik yosh ko'rsatkichi"
+   ],
+   "x": "«ya'ni rivojlanishni belgilovchi ko'rsatkich sifatida bo'y qabul qilinadi»"
+  },
+  {
+   "q": "Sentil shkalasida zona raqamlari yig'indisi 10 dan kam bo'lsa, qaysi somatotip belgilanadi?",
+   "c": "Mikrosomatotip",
+   "w": [
+    "Makrosomatotip",
+    "Dissarmonik rivojlanish",
+    "O'rtacha somatotip"
+   ],
+   "x": "«10 dan kam bo'lsa mikrosomatotip, 16 dan ko'p bo'lsa makrosomatotip»"
+  },
+  {
+   "q": "Ortiqcha vaznli bolalar qayerga yo'naltiriladi?",
+   "c": "Endokrinolog maslahatiga",
+   "w": [
+    "Oila shifokori nazoratiga",
+    "Tor mutaxassislar tekshiruviga",
+    "Chuqurlashtirilgan ko'rik o'tkazishga"
+   ],
+   "x": "«Ortiqcha vaznli bolalar endokrinologga maslahat uchun yuboriladi, chunki ularning orasida semizlik uchrab turadi.»"
+  },
+  {
+   "q": "Maxsus jismoniy tarbiya guruhiga qaysi bolalar kiritiladi?",
+   "c": "Surunkali kasalligi yoki qaytmas og'ishlari borlar",
+   "w": [
+    "O'tkir kasallikdan keyin siljishi tuzatiladiganlar",
+    "Rivojlanishida og'ishi bo'lmagan amaliy sog'lomlar",
+    "Bo'yi jadvaldagidan kam, vazni oraliqda bo'lganlar"
+   ],
+   "x": "«Maxsus guruhga surunkali kasalligi bor yoki rivojlanishdagi og'ishlari qaytmaydigan bolalar kiradi»"
+  },
+  {
+   "q": "Skrining-jadval bo'yicha vazn normal oraliqning quyi chegarasidan past bo'lsa, qanday baholanadi?",
+   "c": "Vazn tanqisligi deb",
+   "w": [
+    "Ortiqcha vazn deb",
+    "Past bo'y holati deb",
+    "Normal rivojlanish deb"
+   ],
+   "x": "«quyi chegaradan past bo'lsa vazn tanqisligi, yuqori chegaradan oshsa ortiqcha vazn»"
+  }
+ ],
+ "089": [
+  {
+   "q": "Yashash xonasida sovuq davrda havo harorati qaysi oraliqda bo'lishi talab etiladi?",
+   "c": "20–23 °C oralig'ida",
+   "w": [
+    "26–28 °C oralig'ida",
+    "16–18 °C oralig'ida",
+    "23–25 °C oralig'ida"
+   ],
+   "x": "«Yashash xonasida sovuq davrda havo harorati 20–23 °C, iliq davrda 26–28 °C oralig'ida bo'lishi talab etiladi.»"
+  },
+  {
+   "q": "Sovuq davrda vanna va aralash sanitariya uzeli uchun qaysi harorat qabul qilingan?",
+   "c": "25 °C qiymati",
+   "w": [
+    "18 °C qiymati",
+    "15 °C qiymati",
+    "12 °C qiymati"
+   ],
+   "x": "«Sovuq davrda kvartira va yotoqxonalardagi oshxonada 18 °C, hojatxonada 18 °C, vanna va aralash sanitariya uzelida 25 °C, kir yuvish xonasida 15 °C, zinapoya maydonchasida 12 °C, chiqindi yig'gichda 5 °C qabul qilingan. Har bir xona turi uchun qiymat alohida taqqoslanadi»"
+  },
+  {
+   "q": "Sovuq mavsumda burchak xonalarda havo harorati jadvaldagi qiymatdan qancha farq qilishi kerak?",
+   "c": "2 °C yuqori bo'lishi",
+   "w": [
+    "1 °C yuqori bo'lishi",
+    "3 °C yuqori bo'lishi",
+    "5 °C yuqori bo'lishi"
+   ],
+   "x": "«burchak xonalarida sovuq mavsumda havo harorati jadvaldagi qiymatdan 2 °C yuqori bo'lishi»"
+  },
+  {
+   "q": "Doimiy odam turadigan xonalarda isitish elementli pol yuzasining o'rtacha harorati qaysi qiymatdan oshmasligi kerak?",
+   "c": "24 °C harorat",
+   "w": [
+    "28 °C harorat",
+    "30 °C harorat",
+    "35 °C harorat"
+   ],
+   "x": "«Ichiga isitish elementlari o'rnatilgan konstruksiyalar yuzasining o'rtacha harorati doimiy odam turadigan xonalar poli uchun 24 °C dan»"
+  },
+  {
+   "q": "Suvli isitish jihozlari yuzasining harorati ko'pi bilan qancha bo'lishi mumkin?",
+   "c": "90 °C harorat",
+   "w": [
+    "70 °C harorat",
+    "50 °C harorat",
+    "35 °C harorat"
+   ],
+   "x": "«harorati 90 °C dan yuqori bo'lmasligi kerak.»"
+  },
+  {
+   "q": "Davriy yoqiladigan xonalarda havo haroratining sutkalik o'zgarishi qanchadan oshmasligi kerak?",
+   "c": "±3 °C o'zgarish",
+   "w": [
+    "±2 °C o'zgarish",
+    "±0,5 °C o'zgarish",
+    "±5 °C o'zgarish"
+   ],
+   "x": "«Davriy yoqiladigan xonalarda havo haroratining sutka davomidagi o'zgarishi ±3 °C dan oshishi mumkin emas.»"
+  },
+  {
+   "q": "Turar joyda havo harorati va nisbiy namligi qaysi asbob bilan o'lchanadi?",
+   "c": "Aspiratsion psixrometr asbobi",
+   "w": [
+    "Sutkalik termograf yozuv asbobi",
+    "Sirt harorati asbobi",
+    "Haftalik termograf asbobi"
+   ],
+   "x": "«Havo harorati va nisbiy namligi psixrometrik tamoyilga asoslangan asboblar, ya'ni aspiratsion psixrometr bilan o'lchanadi.»"
+  },
+  {
+   "q": "Tik turib bajariladigan holatlar uchun havo harorati poldan qaysi balandlikda o'lchanadi?",
+   "c": "1,5 m balandlikda",
+   "w": [
+    "1,0 m balandlikda",
+    "0,8 m balandlikda",
+    "0,1 m balandlikda"
+   ],
+   "x": "«tik turib bajariladigan holatlar uchun 1,5 m balandlikda olinadi.»"
+  },
+  {
+   "q": "Mikroiqlim o'lchovlarida maydoni 100 m2 gacha bo'lgan xonada kamida nechta nuqta olinadi?",
+   "c": "4 ta nuqta",
+   "w": [
+    "8 ta nuqta",
+    "3 ta nuqta",
+    "5 ta nuqta"
+   ],
+   "x": "«Maydoni 100 m2 gacha bo'lgan xonada kamida 4 ta, 101–400 m2 xonada kamida 8 ta nuqtada o'lchanadi.»"
+  },
+  {
+   "q": "Quruq termometr uchun ruxsat etilgan o'lchash xatoligi qancha?",
+   "c": "±0,2 °C xatolik",
+   "w": [
+    "±0,5 °C xatolik",
+    "±1,0 °C xatolik",
+    "±0,1 °C xatolik"
+   ],
+   "x": "«Quruq termometr uchun o'lchash diapazoni –30 dan 50 °C gacha, ruxsat etilgan xatolik ±0,2 °C»"
+  },
+  {
+   "q": "Chegaraviy qiymatlar yaqinida xulosa qanday shakllantiriladi?",
+   "c": "Asbob xatoligi inobatga olingan holda",
+   "w": [
+    "Bitta nuqtadagi qulay ko'rsatkich bo'yicha",
+    "Sutkalik termograf ko'rsatkichi asos qilinib",
+    "O'rtadagi xonalar natijasi asos qilinib"
+   ],
+   "x": "«chegaraviy qiymatlar yaqinida esa xulosa asbob xatoligi inobatga olingan holda shakllantiriladi»"
+  }
+ ],
+ "090": [
+  {
+   "q": "Shamol yo'nalishi qayerdan boshlab va qanday o'lchanadi?",
+   "c": "Geografik shimoldan soat mili bo'ylab burchakda",
+   "w": [
+    "Geografik janubdan soat miliga teskari burchakda",
+    "Geografik sharqdan soat mili bo'ylab metrlarda",
+    "Eng yaqin to'siqdan oqim bo'ylab masofada"
+   ],
+   "x": "«geografik shimoldan soat mili bo'ylab burchak bilan o'lchanadi.»"
+  },
+  {
+   "q": "O'rtacha shamol tezligi 1 tugundan kam bo'lsa, qanday qayd etiladi?",
+   "c": "Shamol tinch, yo'nalish 00 kodida",
+   "w": [
+    "Shamol zarbasi, yo'nalish 36 kodida",
+    "Shamol kuchsiz, yo'nalish 01 kodida",
+    "Shamol o'zgaruvchan, yo'nalish 2 kodida"
+   ],
+   "x": "«O'rtacha tezlik 1 tugundan kam bo'lsa, shamol tinch deb qayd etiladi va yo'nalish 00 kodi bilan yoziladi.»"
+  },
+  {
+   "q": "Shamolning o'rtacha qiymati qaysi davr uchun olinadi?",
+   "c": "10 daqiqalik davr",
+   "w": [
+    "1 daqiqalik davr",
+    "3 soniyalik davr",
+    "Bir daqiqalik zarba davri"
+   ],
+   "x": "«o'rtacha qiymat 10 daqiqalik davr uchun olinadi.»"
+  },
+  {
+   "q": "Sekin javob beruvchi asbob ekstremal shamol qiymatlarini qanday ko'rsatadi?",
+   "c": "Tekislab, ularni past ko'rsatadi",
+   "w": [
+    "Kuchaytirib, yuqori qilib beradi",
+    "To'liqroq va aniq qayd etadi",
+    "Yo'nalishini teskari aks ettiradi"
+   ],
+   "x": "«sekin javob beruvchi asbob ekstremal qiymatlarni tekislab, ularni past ko'rsatadi.»"
+  },
+  {
+   "q": "Shamolning standart o'lchash balandligi qancha deb qabul qilingan?",
+   "c": "Ochiq tekis yer sathidan 10 m",
+   "w": [
+    "Ochiq tekis yer sathidan 2 m",
+    "Bino tomidan bino kengligicha yuqorida",
+    "Ochiq tekis yer sathidan 20 m"
+   ],
+   "x": "«Shamolning standart o'lchash balandligi ochiq tekis yer sathidan 10 m deb qabul qilingan.»"
+  },
+  {
+   "q": "Ochiq hudud uchun asbob bilan to'siq orasidagi masofa qanday bo'lishi kerak?",
+   "c": "To'siq balandligidan kamida 10 marta ortiq",
+   "w": [
+    "To'siq balandligidan kamida 2 marta ortiq",
+    "Bino kengligidan kamida 3 marta ortiq",
+    "To'siq balandligiga teng bo'lgan masofa"
+   ],
+   "x": "«Ochiq hudud deb asbob bilan to'siq orasidagi masofa to'siq balandligidan kamida 10 marta ortiq bo'lgan maydon hisoblanadi.»"
+  },
+  {
+   "q": "Shamollar guli nimani ifodalaydi?",
+   "c": "Rumblar bo'yicha shamol qaytalanishining grafigini",
+   "w": [
+    "Vaqt oralig'i bo'yicha shamol zarbalarining grafigini",
+    "Balandlik bo'yicha havo haroratining taqsimotini",
+    "Xonalarda havo almashinuvining hajm ko'rsatkichini"
+   ],
+   "x": "«Shamollar guli muayyan hudud uchun rumblar bo'yicha shamol qaytalanishining grafik ifodasidir.»"
+  },
+  {
+   "q": "Turar joy xonalarida iliq davrda havo harakati tezligi qancha bo'lishi belgilangan?",
+   "c": "0,2–0,25 m/s tezlik",
+   "w": [
+    "0,1–0,15 m/s tezlik",
+    "0,3–0,5 m/s tezlik",
+    "0,05–0,1 m/s tezlik"
+   ],
+   "x": "«havoning harakat tezligi iliq davrda 0,2–0,25 m/s, sovuq davrda 0,1–0,15 m/s bo'lishi belgilangan.»"
+  },
+  {
+   "q": "Xonada tezlik 0,3 m/s dan kam va oqimlar turli yo'nalishli bo'lsa, qaysi asbob qo'llanadi?",
+   "c": "Elektroanemometr yoki katatermometr",
+   "w": [
+    "Parrakli anemometr yoki azimut halqasi",
+    "Kosachali anemometr yoki psixrometr",
+    "Ultratovushli anemometr yoki flyuger"
+   ],
+   "x": "«Tezlik 0,3 m/s dan kam bo'lganda, ayniqsa turli yo'nalishli oqimlar mavjud bo'lsa, elektroanemometr yoki silindrsimon yoxud sharsimon katatermometr qo'llanadi.»"
+  },
+  {
+   "q": "Ultratovushli anemometr oqim tezligini qanday hisoblaydi?",
+   "c": "Tovush impulsining ikki yo'nalishdagi o'tish vaqti farqidan",
+   "w": [
+    "Rotorning aylanish chastotasi tezlikka mutanosibligidan",
+    "Flyugerning dum yuzasi oqim kuchi ostida burilishidan",
+    "Kosachalarning darajalash tavsifi bo'yicha aylanishidan"
+   ],
+   "x": "«tovush impulsining ikki yo'nalishdagi o'tish vaqti farqidan oqim tezligini hisoblaydi.»"
+  },
+  {
+   "q": "0,5 m/s dan yuqori tezlikni o'lchashda asbob xatoligi qanchadan oshmasligi kerak?",
+   "c": "±0,1 m/s xatolikdan",
+   "w": [
+    "±0,05 m/s xatolikdan",
+    "±0,2 m/s xatolikdan",
+    "±0,5 m/s xatolikdan"
+   ],
+   "x": "«Havo tezligini o'lchash asboblari uchun diapazon 0 dan 0,5 m/s gacha bo'lganda xatolik ±0,05 m/s, 0,5 m/s dan yuqori tezlikda ±0,1 m/s dan oshmasligi kerak.»"
+  }
+ ]
+}

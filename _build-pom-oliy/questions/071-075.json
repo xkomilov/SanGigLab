@@ -1,0 +1,562 @@
+{
+ "071": [
+  {
+   "q": "Oktava polosalaridagi tovush bosimi va dBA bo'yicha me'yorlash qaysi shovqin turlariga mansub?",
+   "c": "Impulsli shovqindan tashqari doimiy va doimiy bo'lmagan shovqinga",
+   "w": [
+    "Doimiy shovqin bundan mustasno, impulsli va tonal shovqin turlariga",
+    "Doimiy bo'lmagan shovqindan tashqari doimiy va impulsli shovqinga",
+    "Impulsli shovqinning maksimal va eng yuqori daraja ko'rsatkichlariga"
+   ],
+   "x": "«Ish joylarida impulsli shovqin bundan mustasno, doimiy va doimiy bo'lmagan shovqinning oktava polosalaridagi tovush bosimi, tovush va ekvivalent tovush darajalari bo'yicha me'yorlash shu ikki turga mansub.»"
+  },
+  {
+   "q": "Sakkiz soatlik ish kunida qanday shovqin doimiy shovqin hisoblanadi?",
+   "c": "Darajasi 5 dBA dan ortiq o'zgarmaydigan shovqin",
+   "w": [
+    "Darajasi 10 dBA dan ortiq o'zgarib turadigan shovqin",
+    "Vaqt davomida uzluksiz o'zgarib turadigan shovqin",
+    "Aniq bir chastotada ajralib turadigan tovushli shovqin"
+   ],
+   "x": "«Doimiy shovqin sakkiz soatlik ish kunida 5 dBA dan ortiq o'zgarmaydigan shovqindir.»"
+  },
+  {
+   "q": "Eshitish a'zosining sezgirligiga ko'ra past va yuqori chastotali sohalarda ruxsat etilgan daraja qanday belgilanadi?",
+   "c": "Past chastotalarda yuqori, yuqori chastotalarda past",
+   "w": [
+    "Past chastotalarda past, yuqori chastotalarda yuqori",
+    "Past va yuqori chastotalarda bir xil jadval qiymati",
+    "Past chastotalarda me'yorlanmaydi, yuqorida me'yorlanadi"
+   ],
+   "x": "«Past chastotali sohada ruxsat etilgan daraja yuqori, yuqori chastotali sohada esa past belgilanadi, chunki eshitish a'zosi yuqori chastotalarga sezgirroqdir»"
+  },
+  {
+   "q": "Ish joyida dBA bilan birga oktava polosalaridagi darajalarni ham tekshirishning sababi nima?",
+   "c": "Bitta dBA qiymati spektrning shaklini ko'rsatmaydi",
+   "w": [
+    "Bitta dBA qiymati ta'sir vaqtini ortiqcha hisoblaydi",
+    "dBA qiymati faqat impulsli shovqinning darajasini beradi",
+    "dBA qiymati ish joylarini o'zaro solishtirishga yaramaydi"
+   ],
+   "x": "«Biroq bitta dBA qiymati spektrning shaklini ko'rsatmaydi.»"
+  },
+  {
+   "q": "Impulsli shovqin ish joylarida qanday tartibda chegaralanadi?",
+   "c": "Umumiy jadvaldan tashqari, alohida ko'rsatkichlar orqali",
+   "w": [
+    "Umumiy jadval qiymatlaridan 5 dB past qiymatlar orqali",
+    "Doimiy shovqin bilan bir xil jadval qiymatlari orqali",
+    "Og'irlik va zo'riqish toifalari jadvali orqali"
+   ],
+   "x": "«Impulsli shovqin oktava polosalari va dBA dagi umumiy jadvaldan tashqarida qoladi va alohida ko'rsatkichlar bilan chegaralanadi.»"
+  },
+  {
+   "q": "Oktava diapazonida tovush bosimi darajasi qaysi qiymatga yetsa, ish o'rnida qisqa vaqt bo'lish ham mumkin emas?",
+   "c": "135 dB va undan yuqori",
+   "w": [
+    "125 dB va undan yuqori",
+    "110 dB va undan yuqori",
+    "107 dB va undan yuqori"
+   ],
+   "x": "«har qanday oktava diapazonida tovush bosimi darajasi 135 dB va undan yuqori bo'lgan ish o'rinlarida ishlash yoki qisqa vaqt bo'lish ham mumkin emas»"
+  },
+  {
+   "q": "Ijodiy, ilmiy va o'qituvchilik faoliyatiga oid ish joylari uchun ekvivalent tovush darajasi qancha belgilangan?",
+   "c": "Ekvivalent daraja 50 dBA",
+   "w": [
+    "Ekvivalent daraja 60 dBA",
+    "65 dBA ga teng",
+    "75 dBA ga teng"
+   ],
+   "x": "«ekvivalent daraja esa 50 dBA qilib belgilangan»"
+  },
+  {
+   "q": "Yuqori malakali ishlar, laboratoriya tahlillari va o'lchash ishlari uchun qaysi ekvivalent daraja belgilangan?",
+   "c": "60 dBA qiymati",
+   "w": [
+    "50 dBA qiymati",
+    "75 dBA qiymati",
+    "80 dBA qiymati"
+   ],
+   "x": "«laboratoriya tahlillari va o'lchash ishlari uchun daraja 93, 79, 70, 63, 58, 55, 52, 50 va 49 dB, ekvivalent daraja 60 dBA.»"
+  },
+  {
+   "q": "Tonal shovqinda oktava polosalari va dBA bo'yicha jadval qiymatlariga qanday tuzatma kiritiladi?",
+   "c": "Jadval qiymatlaridan 5 dB past bo'lishi lozim",
+   "w": [
+    "Jadval qiymatlaridan 5 dB yuqori bo'lishi mumkin",
+    "Jadval qiymatlaridan 10 dB past bo'lishi lozim",
+    "Jadval qiymatlari tuzatmasiz qo'llanishi lozim"
+   ],
+   "x": "«Tonal shovqinda oktava polosalaridagi tovush bosimi, tovush darajalari va ekvivalent tovush darajalari jadvaldagi qiymatlardan 5 dB past bo'lishi lozim.»"
+  },
+  {
+   "q": "Me'yor bilan solishtirish uchun shovqin o'lchash vositasi qanday talablarga javob berishi kerak?",
+   "c": "1 yoki 2-sinf integrallovchi, oktava filtrli asbob",
+   "w": [
+    "3 yoki 4-sinf integrallovchi, oktava filtrli asbob",
+    "1 yoki 2-sinf integrallovchi, filtrsiz o'lchagich",
+    "Aniqlik sinfi belgilanmagan, faqat dBA o'lchagich"
+   ],
+   "x": "«Shovqin darajasi 1 yoki 2-sinf aniqlikdagi integrallovchi yoki integrallovchi-o'rtalashtiruvchi shovqin o'lchagichlar bilan o'lchanadi.»"
+  },
+  {
+   "q": "Doimiy shovqinni oktava polosalarida me'yorlashda o'rtacha geometrik chastotalar qatori qaysi oraliqni qamraydi?",
+   "c": "31,5 Hz dan 8000 Hz gacha bo'lgan oktava polosalari",
+   "w": [
+    "63 Hz dan 4000 Hz gacha bo'lgan oktava polosalari",
+    "125 Hz dan 2000 Hz gacha bo'lgan oktava polosalari",
+    "250 Hz dan 1000 Hz gacha bo'lgan oktava polosalari"
+   ],
+   "x": "«Doimiy shovqin darajasi o'rtacha geometrik chastotalari 31,5; 63; 125; 250; 500; 1000; 2000; 4000 va 8000 Hz bo'lgan oktava polosalaridagi tovush bosimi darajasidan oshmasligi kerak.»"
+  }
+ ],
+ "072": [
+  {
+   "q": "Ishlab chiqarishda shovqinni me'yorlash qanday ko'rsatkichlar majmuini qamrab oladi?",
+   "c": "Daraja, spektr, vaqt va ish xarakterini birgalikda",
+   "w": [
+    "Ekvivalent darajaning bitta qiymatini alohida o'zini",
+    "Fon shovqini darajasi va quloqchin turini birgalikda",
+    "Oktava filtrlari va o'lchagichning aniqlik sinfini"
+   ],
+   "x": "«U faqat bitta qiymat bilan cheklanmaydi, balki daraja, spektr, vaqt va ish xarakterini birgalikda qamrab oladi»"
+  },
+  {
+   "q": "Ekvivalent tovush darajasi qaysi vaqt davomiyligiga nisbatan o'lchanadi yoki hisoblanadi?",
+   "c": "Sakkiz soatlik ish kuniga",
+   "w": [
+    "Bir soatlik ish vaqtiga",
+    "Ish kuni davomidagi bosqichga",
+    "Bir haftalik ish vaqtiga"
+   ],
+   "x": "«U sakkiz soatlik ish kuniga nisbatan o'lchanadi yoki hisoblanadi va vaqt bo'yicha o'zgaruvchan shovqinni bitta qiymatga keltiradi»"
+  },
+  {
+   "q": "Korxonalarning ishlab chiqarish binolaridagi doimiy ish joylarida ruxsat etilgan ekvivalent daraja qancha?",
+   "c": "Ekvivalent daraja 80 dBA",
+   "w": [
+    "Ekvivalent daraja 50 dBA",
+    "Ekvivalent daraja 60 dBA",
+    "Ekvivalent daraja 85 dBA"
+   ],
+   "x": "«korxonalarning ishlab chiqarish binolaridagi doimiy ish joylarida ruxsat etilgan bosim darajalari 107, 95, 87, 82, 78, 75, 73, 71 va 69 dB, ekvivalent daraja esa 80 dBA.»"
+  },
+  {
+   "q": "Vaznlangan tovush bosimining eng yuqori darajasi qaysi qiymatdan oshmasligi zarur?",
+   "c": "137 dBC qiymatidan",
+   "w": [
+    "125 dBC qiymatidan",
+    "135 dBC qiymatidan",
+    "110 dBC qiymatidan"
+   ],
+   "x": "«Vaznlangan tovush bosimining eng yuqori darajasi 137 dBC dan oshmasligi zarur.»"
+  },
+  {
+   "q": "Mehnat jarayonining qiyinligi oshgani sari shovqinning ruxsat etilgan darajasi qanday o'zgaradi?",
+   "c": "Pasayadi va me'yor qat'iylashadi",
+   "w": [
+    "Ish turiga qarab farqlanmay qoladi",
+    "O'zgarmay umumiy qiymatda qoladi",
+    "Bekor qilinib, faqat spektr baholanadi"
+   ],
+   "x": "«bunda ish turining qiyinligi oshgani sari ruxsat etilgan daraja pasayadi va me'yor qat'iylashadi»"
+  },
+  {
+   "q": "Doimiy ish joylarida ruxsat etilgan darajaga ta'sir vaqti bo'yicha tuzatma qachon kiritiladi?",
+   "c": "Daraja fon shovqinidan 10 dBA va undan ortiq yuqori bo'lsa",
+   "w": [
+    "Daraja fon shovqinidan 3 dBA va undan kam yuqori bo'lsa",
+    "Daraja fon shovqinidan 10 dBA va undan ortiq past bo'lsa",
+    "Daraja oktava polosalarida fon shovqiniga teng bo'lsa"
+   ],
+   "x": "«Doimiy ish joylarida tovush darajasi fon shovqinidan 10 dBA yoki undan ortiq bo'lsa, umumiy ta'sir vaqtiga qarab ruxsat etilgan darajaga tuzatma kiritiladi.»"
+  },
+  {
+   "q": "Shovqin yuklamasining oshib ketish ko'rsatkichi qanday aniqlanadi?",
+   "c": "Ekvivalent va haqiqiy ruxsat etilgan daraja farqi asosida",
+   "w": [
+    "Maksimal va eng yuqori darajalarning yig'indisi asosida",
+    "Fon shovqini va oktava filtri ko'rsatkichi nisbati asosida",
+    "Quloqchin samaradorligi va ko'rik muddati farqi asosida"
+   ],
+   "x": "«Shovqin yuklamasining oshib ketish ko'rsatkichi ekvivalent tovush darajasi va haqiqiy ruxsat etilgan daraja orasidagi farq asosida aniqlanadi.»"
+  },
+  {
+   "q": "Shovqin me'yordan oshgan hududlarda qanday chora ko'riladi?",
+   "c": "Kirish cheklanib, ogohlantiruvchi belgi va to'siq o'rnatiladi",
+   "w": [
+    "Kirishga ruxsat berilib, ish kuni uzaytirilib boriladi",
+    "Qistirma berilib, texnik choralar bekor qilinib boriladi",
+    "O'lchash natijalari hisobga olinib, kirish erkin qoladi"
+   ],
+   "x": "«Shovqin me'yordan oshgan hududlarga xodimlarning kirishiga yo'l qo'yilmaydi, bunday joylarda ogohlantiruvchi belgilar va to'siqlar o'rnatiladi.»"
+  },
+  {
+   "q": "Shaxsiy himoya vositalarining texnik choralarga nisbatan o'rni qanday?",
+   "c": "Texnik choralarni to'ldiradi, ularning o'rnini bosmaydi",
+   "w": [
+    "Texnik choralarni to'liq almashtirib, ta'sirni yo'qotadi",
+    "Texnik choralardan oldin yagona vosita sifatida qo'llanadi",
+    "Yuklamani baholashda samaradorligi e'tiborga olinmaydi"
+   ],
+   "x": "«shaxsiy vositalardan foydalanish texnik choralarni to'ldiradi va xodim yuklamasini me'yorgacha tushirishga yordam beradi»"
+  },
+  {
+   "q": "Qaysi darajadan yuqori shovqin ta'sirida ishlovchi xodimlar davriy tibbiy ko'rikdan o'tkaziladi?",
+   "c": "80 dB dan yuqori shovqinda",
+   "w": [
+    "50 dB dan yuqori shovqinda",
+    "135 dB dan yuqori shovqinda",
+    "110 dB dan yuqori shovqinda"
+   ],
+   "x": "«80 dB dan yuqori shovqin ta'sirida ishlovchi xodimlar»"
+  },
+  {
+   "q": "Doimiy shovqinni baholashda faqat umumiy dBA qiymati nima uchun yetarli hisoblanmaydi?",
+   "c": "Spektrning har bir sohasi alohida baholanadi",
+   "w": [
+    "Ta'sir vaqti dBA hisobiga umuman kiritilmaydi",
+    "Ish turi talabchanligi dBA bilan aniqlanadi",
+    "Impulsli shovqin dBA rejimida o'lchanmaydi"
+   ],
+   "x": "«Spektrning har bir sohasi alohida baholanadi, shu sababli faqat umumiy dBA qiymati yetarli hisoblanmaydi»"
+  }
+ ],
+ "073": [
+  {
+   "q": "Ish zonasiga o'tkir ta'sir mexanizmiga ega zararli modda tushishi mumkin bo'lganda sinama olish qanday tashkil etiladi?",
+   "c": "PDK oshganda signal beruvchi uzluksiz nazorat o'rnatiladi",
+   "w": [
+    "Smena davomida kamida uchta ketma-ket sinama tanlab olinadi",
+    "Smena davomida 30 daqiqalik bitta sinama olish yetarli bo'ladi",
+    "Har 10 kunda bir marta davriy tanlab sinama olib boriladi"
+   ],
+   "x": "«sinama davriy tanlab olinmaydi, balki PDK oshishi haqida signalizatsiya beruvchi uzluksiz nazorat ta'minlanadi.»"
+  },
+  {
+   "q": "Ish zonasi deb qanday fazo hisoblanadi?",
+   "c": "Pol yoki maydondan ikki metr balandlikkacha bo'lgan fazo",
+   "w": [
+    "Pol yoki maydondan bir metr balandlikkacha bo'lgan fazo",
+    "Uskuna joylashuvi atrofida ishchilar harakat yo'nalishi",
+    "Ishchining og'zi va burni yaqinidagi nuqtaning o'zi"
+   ],
+   "x": "«Ish zonasi deb pol yoki ishchilar turadigan maydondan ikki metr balandlikkacha bo'lgan fazo hisoblanadi»"
+  },
+  {
+   "q": "Maksimal bir martalik PDK ishchini qanday ta'sirdan himoya qilishga mo'ljallangan?",
+   "c": "Qisqa muddatli ta'sirdan",
+   "w": [
+    "Butun staj davomidagi ta'sirdan",
+    "Takroriy smenalik yuklamadan",
+    "Changning filtrda to'planishidan"
+   ],
+   "x": "«Maksimal bir martalik PDK qisqa muddatli ta'sirdan»"
+  },
+  {
+   "q": "Toksik moddalarni maksimal bir martalik PDK bilan solishtirishda nuqtadagi yig'indi namuna olish vaqti qancha?",
+   "c": "15 daqiqa davomida",
+   "w": [
+    "30 daqiqa davomida",
+    "60 daqiqa davomida",
+    "5 daqiqa davomida"
+   ],
+   "x": "«toksik moddalar uchun bu vaqt 15 daqiqa.»"
+  },
+  {
+   "q": "Oddiy toksik moddalarda bitta nuqtada kamida nechta ketma-ket sinama olinishi shart?",
+   "c": "Kamida uchta ketma-ket sinama",
+   "w": [
+    "Kamida ikkita ketma-ket sinama",
+    "Kamida beshta ketma-ket sinama",
+    "Kamida o'nta ketma-ket sinama"
+   ],
+   "x": "«bitta nuqtada kamida uchta ketma-ket sinama olinishi shart.»"
+  },
+  {
+   "q": "Uzluksiz nazoratda avtomatik gaz analizatori qanday vazifani bajaradi?",
+   "c": "Havoni doimiy o'lchab, PDK oshganda signal beradi",
+   "w": [
+    "Havoni oyiga bir marta o'lchab, natijani beradi",
+    "Changni filtrda to'plab, keyin laboratoriyaga beradi",
+    "Moddaning xavf sinfini aniqlab, jadvalga kiritadi"
+   ],
+   "x": "«avtomatik gaz analizatori havo tarkibini doimiy o'lchaydi va PDK oshganda ovozli yoki yorug'lik signali beradi.»"
+  },
+  {
+   "q": "I xavf sinfidagi (o'tkir ta'sirli bo'lmagan) moddalar uchun nazorat davriyligi qanday?",
+   "c": "Kamida 10 kunda bir marta",
+   "w": [
+    "Oyiga kamida bir marta",
+    "Choragiga kamida bir marta",
+    "Yiliga kamida bir marta"
+   ],
+   "x": "«I sinfda kamida 10 kunda bir marta»"
+  },
+  {
+   "q": "Asosan fibrogen ta'sirli aerozollar uchun bir nuqtadagi yig'indi namuna olish vaqti qancha?",
+   "c": "30 daqiqa qilib belgilangan",
+   "w": [
+    "15 daqiqa qilib belgilangan",
+    "45 daqiqa qilib belgilangan",
+    "10 daqiqa qilib belgilangan"
+   ],
+   "x": "«Asosan fibrogen ta'sirli aerozollar uchun bir nuqtadagi yig'indi namuna olish vaqti 30 daqiqa qilib belgilangan.»"
+  },
+  {
+   "q": "Sinama olish nuqtasi ishchiga nisbatan qayerda joylashtiriladi?",
+   "c": "Ishchining og'zi va burni yaqinida",
+   "w": [
+    "Xonaning chekkasida joylashgan uskuna yaqinida",
+    "Ishchi zonasidan uzoqdagi chekkada",
+    "Xonaning markazida joylashgan uskuna yaqinida"
+   ],
+   "x": "«Namuna olish nuqtasi ishchining og'zi va burni yaqinida joylashtiriladi»"
+  },
+  {
+   "q": "Bir yo'nalishli ta'sirga ega bir nechta modda havoda bo'lsa, qaysi shart bajarilishi kerak?",
+   "c": "Konsentratsiya va PDK nisbatlari yig'indisi birdan oshmasligi",
+   "w": [
+    "Har bir modda konsentratsiyasi o'z PDK sidan past bo'lishi",
+    "Moddalar PDK qiymatlari yig'indisi birdan kichik bo'lishi",
+    "Konsentratsiyalar o'rtachasi eng katta PDK ga teng bo'lishi"
+   ],
+   "x": "«ularning haqiqiy konsentratsiyasining mos PDK ga nisbatlari yig'indisi birdan oshmasligi kerak.»"
+  },
+  {
+   "q": "III va IV sinf moddalarida nazoratni yiliga bir martagacha kamaytirishga qanday shartda ruxsat etiladi?",
+   "c": "Konsentratsiya PDK darajasiga mosligi tasdiqlanganda",
+   "w": [
+    "Xona chekkasida bitta nuqta sinama uchun tanlanganda",
+    "Shaxsiy namuna olgich ishchilarga biriktirilganda",
+    "Havoda bir nechta zararli modda aralash bo'lganda"
+   ],
+   "x": "«III va IV sinf moddalarining konsentratsiyasi PDK darajasiga mos kelishi tasdiqlangan bo'lsa, nazoratni yiliga kamida bir marta o'tkazishga ruxsat etiladi.»"
+  }
+ ],
+ "074": [
+  {
+   "q": "Qaysi xususiyatli qichishtiruvchi gazlar bir daqiqa ichida o'limga olib kelishi mumkin?",
+   "c": "Suvda yaxshi eriydigan, yuqori yo'llarga darhol ta'sir qiluvchi",
+   "w": [
+    "Suvda yomon eriydigan, yashirin davrdan keyin ta'sir qiluvchi",
+    "Sekin ta'sir etuvchi metallar va dioksinlar qatoriga kiruvchi",
+    "Suvda yomon eriydigan, chuqur bo'limlarni zararlaydigan"
+   ],
+   "x": "«bir daqiqa ichidagi o'lim suvda yaxshi eriydigan, yuqori nafas yo'llariga darhol ta'sir qiluvchi qichishtiruvchi gazlarga xos»"
+  },
+  {
+   "q": "Asfiksik shaklda to'satdan o'limga olib keluvchi bevosita mexanizm qaysi?",
+   "c": "Ovoz yoriqlarining refleks spazmi va asfiksiya",
+   "w": [
+    "O'pka alveolalarining kechikkan toksik shishi",
+    "Bronxit va bronxiolitning uzoqroq davom etishi",
+    "Toksik kon'yunktivitning keyin zo'rayib ketishi"
+   ],
+   "x": "«ovoz yoriqlarining refleks spazmi kuzatiladi. Bunda stridoz nafas olish, ya'ni nafas olishning qiyinlashuvi paydo bo'ladi va asfiksiya natijasida to'satdan o'lim yuz berishi mumkin.»"
+  },
+  {
+   "q": "Quyidagi qaysi qator suvda yaxshi eriydigan qo'zg'atuvchi moddalarni o'z ichiga oladi?",
+   "c": "Xlor, oltingugurt gazi va ammiak",
+   "w": [
+    "Azot oksidlari, fosgen va xlor",
+    "Fosgen, azot oksidlari va berilliy sulfati",
+    "Uglerod sulfid, benzol va dioksinlar"
+   ],
+   "x": "«Suvda yaxshi eriydigan qo'zg'atuvchi moddalar, jumladan xlor, oltingugurt gazi va ammiak»"
+  },
+  {
+   "q": "Suvda yomon eriydigan azot oksidlari va fosgen ta'sirining o'ziga xos belgisi nima?",
+   "c": "Ilk klinik belgilar yashirin davrdan keyin paydo bo'ladi",
+   "w": [
+    "Ilk klinik belgilar kontaktdan so'ng darhol paydo bo'ladi",
+    "Ko'proq yuqori nafas yo'llari va traxeyani zararlaydi",
+    "Bir daqiqa ichidagi o'lim ular uchun xos hisoblanadi"
+   ],
+   "x": "«Ularning ilk klinik belgilari har xil muddatli yashirin davrdan keyin paydo bo'ladi»"
+  },
+  {
+   "q": "Xlor uchun hayot va sog'liq uchun darhol xavfli konsentratsiya qancha deb qabul qilingan?",
+   "c": "10 ppm qiymati",
+   "w": [
+    "34 ppm qiymati",
+    "51 ppm qiymati",
+    "5 ppm qiymati"
+   ],
+   "x": "«Xlor uchun hayot va sog'liq uchun darhol xavfli konsentratsiya 10 ppm deb qabul qilingan»"
+  },
+  {
+   "q": "Xlorning 34–51 ppm konsentratsiyasi qancha ta'sir vaqtida o'limga olib kelishi mumkin?",
+   "c": "Bir soatdan bir yarim soatgacha",
+   "w": [
+    "Bir daqiqadan besh daqiqagacha",
+    "Bir daqiqadan yuqori vaqtgacha",
+    "Bir necha kun davomida"
+   ],
+   "x": "«34–51 ppm esa bir soatdan bir yarim soatgacha vaqt ichida o'limga olib kelishi mumkin deb baholangan.»"
+  },
+  {
+   "q": "Bir daqiqa ichida o'limga olib keluvchi reaksiyalarga ko'pincha qanday sharoit sabab bo'ladi?",
+   "c": "Yopiq xona yoki avariyada juda yuqori konsentratsiya",
+   "w": [
+    "Ish zonasida me'yor chegarasidagi doimiy konsentratsiya",
+    "Ish zonasida oldindan cheklangan va nazorat qilingan miqdor",
+    "Suvda yomon eriydigan moddalarning yashirin davrli ta'siri"
+   ],
+   "x": "«toksik moddalarning massiv ta'siri sabab bo'ladi, ya'ni yopiq xonada yoki avariya paytida juda yuqori konsentratsiyada.»"
+  },
+  {
+   "q": "Kimyoviy avariyada nobarqaror o'choqli tez ta'sir etuvchi moddalar qatoriga qaysilar kiradi?",
+   "c": "Xlor, ammiak, benzol, gidrazin va uglerod sulfid",
+   "w": [
+    "Sirka va chumoli kislotalari, iprit hamda lyuizit",
+    "Tetraetilqo'rg'oshin, metallar hamda dioksinlar",
+    "Xrom angidridi, xrom oksidi hamda bixromatlar"
+   ],
+   "x": "«Nobarqaror o'choqli tez ta'sir etuvchi moddalar qatoriga xlor, ammiak, benzol, gidrazin va uglerod sulfid kiritilgan»"
+  },
+  {
+   "q": "Yuqori nafas yo'llari zararlanganda qaysi belgilar paydo bo'ladi?",
+   "c": "Burun va halqumda achishish, yo'tal, ovoz bo'g'ilishi",
+   "w": [
+    "Ilk belgilarsiz yashirin davr va o'pkaning chuqur shishi",
+    "Kuchli gipoksemiya va o'pkaning toksik shishi belgilari",
+    "O'pka alveolalari zararlanib, toksik shish paydo bo'lishi"
+   ],
+   "x": "«Yuqori nafas yo'llari zararlanganda burun va halqumda achishish, tomoqda qichishish, yo'tal, og'riq va ovoz bo'g'ilishi paydo bo'ladi»"
+  },
+  {
+   "q": "Ish zonasida o'tkir ta'sirli qo'zg'atuvchi gazlardan himoyaning asosiy nazorat usuli qaysi?",
+   "c": "PDK oshganda signal beruvchi uzluksiz nazorat",
+   "w": [
+    "Kimyoviy avariyadan keyingi moddalar tasnifi",
+    "Zaharlanishdan keyingi birinchi yordam ko'rsatish",
+    "Zaharlanishdan keyingi tibbiy ko'rik natijasi"
+   ],
+   "x": "«Ish zonasida o'tkir yo'nalishli ta'sirga ega moddalar uchun PDK oshganda signal beruvchi uzluksiz nazorat ta'minlanadi.»"
+  },
+  {
+   "q": "Zaharlanishning og'ir shakli hisoblanib, kuchli gipoksemiya bilan kechadigan holat qaysi?",
+   "c": "O'pkaning toksik shishi",
+   "w": [
+    "Yuqori yo'llar yallig'lanishi",
+    "Toksik kon'yunktivit belgisi",
+    "Ko'zdagi yorug'likdan qo'rqish belgisi"
+   ],
+   "x": "«o'pkaning toksik shishi esa zaharlanishning og'ir shakli hisoblanadi va kuchli gipoksemiya bilan kechadi.»"
+  }
+ ],
+ "075": [
+  {
+   "q": "Tez yordam sharoitida sabablari aniqlanmay qo'yilgan qo'rg'oshindan kasbiy zaharlanish tashxisiga qanday baho beriladi?",
+   "c": "Asoslanmagan, tashxis dastlabki deb hisoblanishi kerak",
+   "w": [
+    "Asoslangan, tashxis yakuniy deb hisoblanishi kerak",
+    "Asoslangan, klinik belgilar tashxisga yetarli bo'ladi",
+    "Asoslanmagan, bemorni dispanser hisobidan chiqarish kerak"
+   ],
+   "x": "«Tez yordam sharoitida bunday hujjatlar odatda mavjud bo'lmaydi, shu sababli tashxis dastlabki hisoblanadi.»"
+  },
+  {
+   "q": "Shoshilinch xabarnoma qaysi paytda yuborilishi kerak?",
+   "c": "Zaharlanishga shubha paydo bo'lgan paytda",
+   "w": [
+    "Yakuniy kasbiy tashxis tasdiqlangan paytda",
+    "Sanitariya tavsifi to'liq tuzib bo'lingach",
+    "Bemor klinikada davolanib bo'lgan paytda"
+   ],
+   "x": "«Xabarnoma zaharlanishga shubha paydo bo'lgan paytda yuboriladi, yakuniy tashxis tasdig'ini kutish shart emas»"
+  },
+  {
+   "q": "Xabarnomani bir sutkadan so'ng yuborish nima uchun kechikish deb baholanadi?",
+   "c": "Ish joyi sharoiti o'zgarishi va dalillar yo'qolishi mumkin",
+   "w": [
+    "Qondagi qo'rg'oshin bir sutkada to'liq chiqib ketishi mumkin",
+    "Sanitariya me'yorida aniq bir soatlik muddat belgilangan",
+    "Davolovchi vrach ambulatoriya varaqasini o'rgana olmaydi"
+   ],
+   "x": "«chunki shu vaqt ichida ish joyidagi sharoit o'zgarishi, boshqa xodimlar zaharlanishi yoki dalillar yo'qolishi mumkin.»"
+  },
+  {
+   "q": "O'tkir kasbiy zaharlanishda shoshilinch xabarnoma qayerga yuboriladi?",
+   "c": "Hududiy davlat sanitariya-epidemiologiya nazorati markaziga",
+   "w": [
+    "Toshkent davlat tibbiyot universitetining tegishli klinikasiga",
+    "Bemor ishlaydigan korxonaning ambulatoriya bo'limiga",
+    "Vazirlar Mahkamasining kasalliklar ro'yxati bo'limiga"
+   ],
+   "x": "«O'tkir kasbiy zaharlanish holatida shoshilinch xabarnoma hududiy davlat sanitariya-epidemiologiya nazorati markaziga yuboriladi.»"
+  },
+  {
+   "q": "Mehnat sharoitlarining sanitariya-gigiyenik tavsifida nimalar ko'rsatiladi?",
+   "c": "Zararli omillar, ularning konsentratsiyasi va ta'sir davomiyligi",
+   "w": [
+    "Bemorning klinik belgilari, davolash rejasi va sog'ayish muddati",
+    "Korxonaning javobgarligi, bemor huquqlari va hisob tartibi",
+    "Xabarnoma yuborilgan vaqt, vrach vakolati va tashxis shakli"
+   ],
+   "x": "«unda ish joyidagi zararli omillar, ularning konsentratsiyasi va ta'sir davomiyligi ko'rsatiladi.»"
+  },
+  {
+   "q": "Kasbga aloqadorlikni aniqlash uchun xodim qaysi muassasalarga yuboriladi?",
+   "c": "Kasb kasalliklari ITI va tibbiyot universiteti klinikalariga",
+   "w": [
+    "Korxonaning ambulatoriya va tibbiy ko'rik bo'limiga",
+    "Hududiy sanitariya markazining hisob yuritish bo'limiga",
+    "Vazirlar Mahkamasining kasalliklar ro'yxati bo'limiga"
+   ],
+   "x": "«xodim kasallikning kasb bilan bog'liqligini aniqlash uchun Sanitariya, gigiyena va kasb kasalliklari ilmiy-tadqiqot institutiga hamda Toshkent davlat tibbiyot universitetining tegishli klinikalariga yuboriladi.»"
+  },
+  {
+   "q": "Qo'rg'oshin zaharli ta'sir xususiyatiga ko'ra qaysi toifaga kiradi?",
+   "c": "Kumulyativ ta'sirli zaharlar",
+   "w": [
+    "Salmoqli ta'sirli asab zaharlari",
+    "Porfirin sintezini kuchaytiruvchi zaharlar",
+    "Organizmdan sekin chiqmaydigan zaharlar"
+   ],
+   "x": "«Qo'rg'oshin kumulyativ ta'sirli zaharlar toifasiga kiradi»"
+  },
+  {
+   "q": "Qo'rg'oshin ta'sirida porfirin almashinuvida qanday o'zgarish kuzatiladi?",
+   "c": "Aminolevulin kislotasi dehidrataza faolligi kamayadi",
+   "w": [
+    "Aminolevulin kislotasi dehidrataza faolligi ortadi",
+    "Siydikda koproporfirin miqdori sezilarli kamayadi",
+    "Eritrotsitlarda erkin protoporfirin miqdori kamayadi"
+   ],
+   "x": "«aminolevulin kislotasi dehidrataza faolligi kamayadi, siydikda aminolevulin kislotasi va koproporfirin miqdori ortadi»"
+  },
+  {
+   "q": "Tez yordamda olingan bitta qon tahliliga tayanib aniq xulosa chiqarish nima uchun asosli emas?",
+   "c": "Qondagi miqdor umumiy yuklamani ham aks ettirishi mumkin",
+   "w": [
+    "Qo'rg'oshin qon va siydikda laboratoriyada aniqlanmaydi",
+    "Qo'rg'oshin organizmdan bir sutkada to'liq chiqib ketadi",
+    "Qondagi miqdor oxirgi ta'sirning o'zini aniq ko'rsatadi"
+   ],
+   "x": "«qondagi miqdor oxirgi ta'sirni emas, balki umumiy yuklamani ham aks ettirishi mumkin.»"
+  },
+  {
+   "q": "Tez yordam vrachining zaharlanish holatidagi birinchi navbatdagi vazifasi nima?",
+   "c": "Shoshilinch yordam ko'rsatib, dastlabki tashxis qo'yish",
+   "w": [
+    "Kasbiy aloqadorlikni tasdiqlab, yakuniy tashxis qo'yish",
+    "Sanitariya-gigiyenik tavsif tuzib, korxonani tekshirish",
+    "Xodimni dispanser hisobiga olib, har yili davolatish"
+   ],
+   "x": "«Tez yordam vrachi birinchi navbatda bemorga shoshilinch yordam ko'rsatadi va zaharlanish ehtimolini bildiruvchi dastlabki tashxis qo'yadi.»"
+  },
+  {
+   "q": "Zaharlanishni kasbiy deb tan olish uchun nima aniq isbotlanishi zarur?",
+   "c": "Zararli omil mavjudligi va kasallik bilan sababiy bog'liqligi",
+   "w": [
+    "Organizmda zaharli modda aniqlanganining o'zi va miqdori",
+    "Kasallik belgilarining mavjudligi va ularning dinamikasi",
+    "Vrachning dastlabki xulosasi va bemordan olingan ma'lumotlar"
+   ],
+   "x": "«zaharlanishni kasbiy deb tan olish uchun zararli omilning mavjudligi va uning kasallik bilan sababiy bog'liqligi aniq isbotlanishi zarur.»"
+  }
+ ]
+}
