@@ -1,0 +1,562 @@
+{
+ "086": [
+  {
+   "q": "Turar-joy xonalaridagi mikroiqlim qaysi ko'rsatkichlar to'plami bilan tavsiflanadi?",
+   "c": "Havo harorati, namligi va harakat tezligi",
+   "w": [
+    "Havo harorati, namligi va shovqin darajasi",
+    "Havo harorati, tovush darajasi va insolyatsiya",
+    "Nisbiy namlik, yoritilganlik va havo tezligi"
+   ],
+   "x": "«Turar joy xonalaridagi mikroiqlim havo harorati, nisbiy namlik va havo harakati tezligi bilan tavsiflanadi.»"
+  },
+  {
+   "q": "Yashash xonasida sovuq davrda havo harorati qaysi oraliqda bo'lishi belgilangan?",
+   "c": "Sovuq davrda 20-23 °C",
+   "w": [
+    "Sovuq davrda 26-28 °C",
+    "Sovuq davrda 18-25 °C",
+    "Sovuq davrda 12-15 °C"
+   ],
+   "x": "«Yashash xonasida sovuq davrda havo harorati 20-23 °C, iliq davrda 26-28 °C bo'lishi belgilangan.»"
+  },
+  {
+   "q": "Havo harorati va nisbiy namligini o'lchashda qaysi asbob qo'llanadi?",
+   "c": "Aspiratsion psixrometr",
+   "w": [
+    "Oktavali shovqinmetr",
+    "Kalibrlovchi pistonfon",
+    "Oktava filtrli lyuksmetr"
+   ],
+   "x": "«Havo harorati va nisbiy namligi psixrometrik tamoyilga asoslangan asboblar, ya'ni aspiratsion psixrometr bilan o'lchanadi.»"
+  },
+  {
+   "q": "Tik turib bajariladigan holatlar uchun havo harorati poldan qaysi balandlikda olinadi?",
+   "c": "1,5 m balandlikda",
+   "w": [
+    "1,0 m balandlikda",
+    "0,8 m balandlikda",
+    "0,1 m balandlikda"
+   ],
+   "x": "«Harorat o'tirib bajariladigan holatlar uchun polidan 1,0 m, tik turib bajariladigan holatlar uchun 1,5 m balandlikda olinadi.»"
+  },
+  {
+   "q": "Kvartiraning yashash xonasida tungi vaqtda tovush darajasi qancha qiymatdan oshmasligi kerak?",
+   "c": "30 dBA qiymatidan",
+   "w": [
+    "35 dBA qiymatidan",
+    "45 dBA qiymatidan",
+    "55 dBA qiymatidan"
+   ],
+   "x": "«Kvartiralarning yashash xonalarida kunduzi (7 dan 23 gacha) tovush darajasi 40 dBA, tunda (23 dan 7 gacha) 30 dBA dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Doimiy bo'lmagan shovqin qaysi ko'rsatkichlar bo'yicha baholanadi?",
+   "c": "Ekvivalent va maksimal tovush darajasi",
+   "w": [
+    "Oktava darajasi va havo harakati tezligi",
+    "Tovush izolyatsiyasi va akustik loyihalash",
+    "Kunduzgi va tungi havo harorati darajasi"
+   ],
+   "x": "«Doimiy bo'lmagan shovqin uchun ekvivalent va maksimal tovush darajasi bir vaqtda baholanadi, ulardan birining yuqori bo'lishi me'yorga javob bermaslik hisoblanadi.»"
+  },
+  {
+   "q": "Turar joyda shovqin darajasini o'lchash uchun qanday asbob ishlatiladi?",
+   "c": "1 yoki 2 sinfdagi oktava filtrli shovqinmetr",
+   "w": [
+    "Nisbiy xatosi 10 foizgacha bo'lgan lyuksmetr",
+    "Nurlanishdan himoyalangan aspiratsion psixrometr",
+    "Sutkalik yoki haftalik yozib boruvchi termograf"
+   ],
+   "x": "«O'lchash uchun 1 yoki 2 sinfdagi oktava filtrli shovqinmetrlar ishlatiladi, zarurat bo'lganda darajani yozib boruvchi asbob, statistik taqsimot analizatori va kalibrlovchi etalon (pistonfon) qo'llanadi.»"
+  },
+  {
+   "q": "Pol yuzasi 96 m2, oyna maydoni 12 m2 bo'lgan xonada yorug'lik koeffitsiyenti nechaga teng?",
+   "c": "1:8 ga teng",
+   "w": [
+    "1:10 ga teng",
+    "1:12 ga teng",
+    "1:5 ga teng"
+   ],
+   "x": "«Masalan, pol yuzasi 96 m2 va oyna maydoni 12 m2 bo'lgan xonada koeffitsiyent 12/96 = 0,125, ya'ni 1:8 ga teng bo'ladi»"
+  },
+  {
+   "q": "Tabiiy yoritilganlik koeffitsiyentini o'lchash uchun qanday sharoit tanlanadi?",
+   "c": "Sidirg'a bulutli kun, sun'iy yoritish o'chirilgan",
+   "w": [
+    "Quyoshli kun, barcha yoritgichlar birgalikda ishlagan",
+    "Sidirg'a bulutli kun, sun'iy yoritish yoqib qo'yilgan",
+    "Quyoshli kun, insolyatsiya eng davomiy bo'lgan vaqt"
+   ],
+   "x": "«O'lchash uchun osmonni to'liq qoplagan sidirg'a bulutli kunlar tanlanadi, sun'iy yoritish o'chiriladi, oynalar toza va butun bo'lishi lozim.»"
+  },
+  {
+   "q": "Nazorat nuqtasida 240 lx, tashqarida 12 000 lx o'lchansa, tabiiy yoritilganlik koeffitsiyenti qancha bo'ladi?",
+   "c": "2 foizga teng",
+   "w": [
+    "0,5 foizga teng",
+    "5 foizga teng",
+    "20 foizga teng"
+   ],
+   "x": "«Agar nazorat nuqtasida 240 lx, tashqarida 12 000 lx o'lchansa, koeffitsiyent 2 foizga teng bo'ladi, har bir nuqta uchun natija alohida topiladi»"
+  },
+  {
+   "q": "Mikroiqlim, shovqin va yoritilish bayonnomasi qanday rasmiylashtirilib saqlanadi?",
+   "c": "Mas'ul shaxslar imzolaydi, nusxasi laboratoriya arxivida qoladi",
+   "w": [
+    "Mas'ul shaxslar imzolaydi, nusxasi xona rejasiga kiritiladi",
+    "Mas'ul shaxslar imzolaydi, asbob bilan metrologik nazoratda qoladi",
+    "O'lchovni bajargan shaxs imzolaydi, nusxasi jurnalda saqlanadi"
+   ],
+   "x": "«Bayonnoma o'lchovni bajargan va tekshiruvni o'tkazgan mas'ul shaxslar imzosi bilan rasmiylashtirilib, nusxasi laboratoriya arxivida saqlanadi.»"
+  }
+ ],
+ "087": [
+  {
+   "q": "Shifoxona xonasida yorug'lik koeffitsiyenti qaysi yuzalar nisbatini ifodalaydi?",
+   "c": "Oynalangan yuza maydonining pol maydoniga",
+   "w": [
+    "Deraza romi maydonining devor maydoniga",
+    "Oynalangan yuza maydonining xona hajmiga",
+    "Pol maydonining tashqi devor maydoniga"
+   ],
+   "x": "«Yorug'lik koeffitsiyenti xonadagi deraza oynalarining oynalangan yuzasi maydonining pol maydoniga nisbatidir.»"
+  },
+  {
+   "q": "Oynalangan yuza maydonini hisoblashda nima hisobga kiritilmaydi?",
+   "c": "Deraza romi va ustunchalar maydoni",
+   "w": [
+    "Deraza oynasining shaffof qismi",
+    "Barcha derazalarning jami oynasi",
+    "Ikkinchi va keyingi derazalar oynasi"
+   ],
+   "x": "«Oynalangan yuza faqat shaffof qism bo'yicha olinadi, deraza romi va ustunchalar maydoni hisobga kiritilmaydi.»"
+  },
+  {
+   "q": "Sil kasalliklari bo'limida deraza ramlari maydonining pol maydoniga eng kam nisbati qanday?",
+   "c": "1:5 nisbat",
+   "w": [
+    "1:8 nisbat",
+    "1:10 nisbat",
+    "1:12 nisbat"
+   ],
+   "x": "«Sil kasalliklari bo'limlarida xona deraza ramlarining maydoni pol maydonining 20 foizidan kam bo'lmasligi, ya'ni nisbat kamida 1:5 bo'lishi»"
+  },
+  {
+   "q": "Nima uchun yorug'lik koeffitsiyenti yakuniy xulosa uchun yetarli emas?",
+   "c": "U omillarning faqat maydonlar nisbatini hisobga oladi",
+   "w": [
+    "U faqat bulutli kunlardagi tashqi yoritilganlikka bog'liq",
+    "U fotoelement filtri koeffitsiyentiga qarab o'zgaradi",
+    "U sun'iy yoritgichlar o'rnatilgan balandlikni hisobga oladi"
+   ],
+   "x": "«Yorug'lik koeffitsiyenti shu omillarning faqat bir qismini, ya'ni maydonlar nisbatini hisobga oladi.»"
+  },
+  {
+   "q": "Nima sababdan ichki va tashqi yoritilganlik bir vaqtda o'lchanadi?",
+   "c": "Tashqi yoritilganlik kun davomida o'zgarib turadi",
+   "w": [
+    "Xona ichidagi pol yuzasi kun davomida o'zgaradi",
+    "Lyuksmetr filtri har o'lchovda almashtirilishi kerak",
+    "Deraza oynalangan yuzasi kun davomida o'zgaradi"
+   ],
+   "x": "«Xona ichidagi nuqtada va tashqarida yoritilganlik bir vaqtda o'lchanadi, chunki kun davomida tashqi yoritilganlik o'zgarib turadi.»"
+  },
+  {
+   "q": "Tabiiy yoritish bilan loyihalanadigan operatsiya xonalari qaysi tomonga qaratiladi?",
+   "c": "Shimoliy ufqlar tomoniga",
+   "w": [
+    "Koridor va zallar tomoniga",
+    "G'arbiy ufqlar tomoniga",
+    "Quyosh tushadigan tomonga"
+   ],
+   "x": "«Tabiiy yoritish bilan loyihalanadigan operatsiya xonalari shimoliy ufqlarga, ya'ni shimoliy-g'arb, shimol yoki shimoliy-sharqqa qaratilishi kerak.»"
+  },
+  {
+   "q": "Yon tomondan yoritilgan muolaja xonasi uchun tabiiy yoritilganlik koeffitsiyenti qancha belgilangan?",
+   "c": "1,5 foiz",
+   "w": [
+    "1,2 foiz",
+    "0,7 foiz",
+    "0,5 foiz"
+   ],
+   "x": "«muolaja xonasi 1,5 foiz, bog'lov xonasi 1,2 foiz»"
+  },
+  {
+   "q": "Kunduzgi palatalar uchun tabiiy yoritilganlik koeffitsiyenti qaysi qiymatda belgilangan?",
+   "c": "0,5 foiz qiymatida",
+   "w": [
+    "0,7 foiz qiymatida",
+    "1,0 foiz qiymatida",
+    "1,2 foiz qiymatida"
+   ],
+   "x": "«fizioterapiya va davolash vannalari xonalari uchun 0,7 foiz, kunduzgi palatalar uchun 0,5 foiz belgilangan.»"
+  },
+  {
+   "q": "Yorug'likni o'lchashda nazorat nuqtalari qanday balandlikdagi tekislikda joylashtiriladi?",
+   "c": "Poldan 0,8 m balandlikda",
+   "w": [
+    "Poldan 1,0 m balandlikda",
+    "Poldan 1,5 m balandlikda",
+    "Poldan 0,1 m balandlikda"
+   ],
+   "x": "«shartli ish yuzasi, ya'ni poldan 0,8 m balandlikdagi gorizontal tekislik kesishgan chiziqda joylashtiriladi»"
+  },
+  {
+   "q": "Lyuksmetrning fotoelementiga qo'yiladigan filtrlar qanday vazifa bajaradi?",
+   "c": "Yorug'likni belgilangan marta susaytiradi",
+   "w": [
+    "Yorug'likni elektr energiyasiga aylantiradi",
+    "Ko'rsatishni spektral xatolikdan butunlay ozod qiladi",
+    "Tashqi yoritilganlikni kun davomida barqaror qiladi"
+   ],
+   "x": "«Fotoelementga qo'yiladigan filtrlar yorug'likni 10, 100 va 1000 marta susaytiradi va ko'rsatish filtr koeffitsiyentiga ko'paytiriladi»"
+  },
+  {
+   "q": "Ichki o'lchashda lyuksmetr fotoelementiga nisbatan qaysi talab bajarilishi kerak?",
+   "c": "Ish yuzasi tekisligiga qo'yilib, soya tushmasligi",
+   "w": [
+    "Ish yuzasiga tik qo'yilib, derazaga qaratilishi",
+    "Pol yuzasiga qo'yilib, sun'iy yoritish yoqilishi",
+    "Tashqi devorga qo'yilib, soya bilan to'silishi"
+   ],
+   "x": "«Ichki o'lchashda fotoelement shartli ish yuzasi tekisligiga qo'yiladi va unga o'lchovchi yoki jihoz soyasi tushmasligi kerak»"
+  }
+ ],
+ "088": [
+  {
+   "q": "Palatada bir o'ringa to'g'ri keladigan maydon qanday topiladi?",
+   "c": "Foydali maydon haqiqiy o'rinlar soniga bo'linadi",
+   "w": [
+    "Umumiy bino maydoni rejadagi o'rinlar soniga bo'linadi",
+    "Foydali maydon kunlik tekshiruvlar soniga bo'linadi",
+    "Palata hajmi shlyuz va sanuzel maydoniga bo'linadi"
+   ],
+   "x": "«Bir o'ringa to'g'ri keladigan maydon palatadagi foydali maydonning (shlyuz, sanuzel va yordamchi xonalarsiz) haqiqiy o'rinlar soniga bo'linishi bilan topiladi.»"
+  },
+  {
+   "q": "Haqiqiy maydon ko'rsatkichi normadan past chiqsa, qanday chora ko'riladi?",
+   "c": "O'rinlar kamaytiriladi yoki xona qayta rejalashtiriladi",
+   "w": [
+    "Norma pasaytiriladi va natija jurnalga yozib qo'yiladi",
+    "Bemorlar yo'laklarda va moslashtirilgan xonalarda yotadi",
+    "Qo'shimcha koykalar deraza devoriga yaqin joylanadi"
+   ],
+   "x": "«haqiqiy ko'rsatkich normadan past bo'lsa, o'rinlar soni kamaytiriladi yoki xona qayta rejalashtiriladi.»"
+  },
+  {
+   "q": "Katta yoshdagilar uchun yuqumli bo'lmagan kasalliklar palatasida bir o'ringa kamida qancha maydon ajratiladi?",
+   "c": "Kamida 7 m2",
+   "w": [
+    "Kamida 5 m2",
+    "Kamida 9 m2",
+    "Kamida 14 m2"
+   ],
+   "x": "«Katta yoshdagi bemorlar va 7 yoshdan katta bolalar uchun yuqumli bo'lmagan kasalliklar palatasida bir o'ringa kamida 7 m2 maydon ajratiladi.»"
+  },
+  {
+   "q": "Intensiv terapiya palatasida birinchi o'ringa qancha maydon beriladi?",
+   "c": "14 m2 maydon beriladi",
+   "w": [
+    "12 m2 maydon beriladi",
+    "10 m2 maydon beriladi",
+    "17 m2 maydon beriladi"
+   ],
+   "x": "«Intensiv terapiya va operatsiyadan keyingi palatalarda birinchi o'ringa 14 m2, har bir qo'shimcha o'ringa 12 m2 maydon beriladi.»"
+  },
+  {
+   "q": "Boks qaysi belgisi bilan yarim boksdan ajralib turadi?",
+   "c": "Tashqi muhitga alohida chiqish yo'liga ega",
+   "w": [
+    "Koridor bilan shlyuz orqali bog'langan bo'ladi",
+    "Sanuzelida dush va hojatxona mavjud bo'ladi",
+    "O'rinlar soni ikkitadan ortiq bo'lishi mumkin"
+   ],
+   "x": "«Boks tashqi muhitga alohida chiqishga ega bo'lgan, shlyuz va sanuzel bilan jihozlangan, bemorni boshqalardan to'liq ajratib turadigan palata hisoblanadi.»"
+  },
+  {
+   "q": "Boks yoki yarim boksdagi o'rinlar soni nima uchun cheklanadi?",
+   "c": "O'rin ortishi ajratish samarasini pasaytiradi",
+   "w": [
+    "O'rin ortishi mikroiqlim ko'rsatkichini yaxshilaydi",
+    "O'rin ortishi yakka palata maydonini oshiradi",
+    "O'rin ortishi shlyuz orqali kirishni to'xtatadi"
+   ],
+   "x": "«Boks yoki yarim boksdagi o'rinlar soni ikkitadan oshmasligi kerak, chunki o'rinlar soni ortishi ajratish samarasini pasaytiradi.»"
+  },
+  {
+   "q": "Boks va yarim bokslardagi sanuzel tarkibiga nimalar kirishi shart?",
+   "c": "Hojatxona, dush va chig'anoq",
+   "w": [
+    "Hojatxona, tambur va shlyuz",
+    "Dush, shlyuz va koridor",
+    "Chig'anoq, tambur va shlyuz"
+   ],
+   "x": "«Bokslar va yarim bokslar tarkibida hojatxona, dush va chig'anoqdan iborat sanuzel bo'lishi shart.»"
+  },
+  {
+   "q": "Bir o'rinli yarim boksning umumiy maydoni qancha qilib belgilanadi?",
+   "c": "Umumiy maydoni 15 m2",
+   "w": [
+    "Umumiy maydoni 9 m2",
+    "Umumiy maydoni 20 m2",
+    "Umumiy maydoni 12 m2"
+   ],
+   "x": "«Yarim bokslarda umumiy maydon bir o'ringa 15 m2, ikki o'ringa 20 m2 qilib belgilanadi»"
+  },
+  {
+   "q": "Yuqumli kasalliklar shifoxonasida o'rinlar qanday taqsimlanadi?",
+   "c": "20% boks, 40% yarim boks, 40% palata",
+   "w": [
+    "40% boks, 20% yarim boks, 40% palata",
+    "5% boks, 3% yarim boks, 92% palata",
+    "20% boks, 20% yarim boks, 60% palata"
+   ],
+   "x": "«Yuqumli kasalliklar shifoxonalarida o'rinlarning 20 foizi bokslarda, 40 foizi yarim bokslarda, qolgan 40 foizi palatalarda joylashtiriladi.»"
+  },
+  {
+   "q": "Palatada koykadan deraza devorigacha masofa kamida qancha bo'lishi kerak?",
+   "c": "0,9 m masofa",
+   "w": [
+    "0,5 m masofa",
+    "1,6 m masofa",
+    "0,25 m masofa"
+   ],
+   "x": "«Koykadan deraza devorigacha masofa kamida 0,9 m»"
+  },
+  {
+   "q": "Epidemik mavsumda bemorlar yuklamasi ortsa, qaysi yo'l tanlanadi?",
+   "c": "Qo'shimcha bo'lim yoki bino ajratiladi",
+   "w": [
+    "Palatalarga norma ustidan koyka qo'yiladi",
+    "Bemorlar yo'laklarga vaqtincha joylanadi",
+    "Bir o'ringa mo'ljallangan maydon kichraytiriladi"
+   ],
+   "x": "«Epidemik mavsumda yuklama ortishi o'rinlarni ruxsat etilganidan ko'paytirish uchun asos bo'lmaydi, bunday holatda qo'shimcha bo'lim yoki bino ajratish yo'li tanlanadi»"
+  }
+ ],
+ "089": [
+  {
+   "q": "Birinchi qavatda joylashgan dorixonada eshiklar bo'yicha qanday talab qo'yiladi?",
+   "c": "Ko'chadan alohida kirish va hovliga xizmat eshigi",
+   "w": [
+    "Turar joy bilan umumiy kirish va bitta chiqish",
+    "Ko'chadan bitta eshik va aseptik blokka shlyuz",
+    "Hovliga qaragan xizmat eshigi va savdo zali"
+   ],
+   "x": "«Birinchi qavatda joylashgan dorixonada tashrif buyuruvchilar uchun ko'chadan alohida kirish eshigi hamda tovar qabul qilish va bo'sh idishlarni olib chiqish uchun hovliga qaragan xizmat eshigi bo'lishi zarur.»"
+  },
+  {
+   "q": "Isitish davrida dorixona savdo zalida havo harorati kamida qancha bo'lishi kerak?",
+   "c": "16 gradus Selsiy",
+   "w": [
+    "10 gradus Selsiy",
+    "20 gradus Selsiy",
+    "25 gradus Selsiy"
+   ],
+   "x": "«Isitish davrida savdo zalidagi havo harorati kamida 16 gradus Selsiy bo'lishi»"
+  },
+  {
+   "q": "Dorixona saqlash xonalarida gilam va pardaga nima uchun ruxsat etilmaydi?",
+   "c": "Chang to'plab, tozalash va dezinfeksiyani qiyinlashtiradi",
+   "w": [
+    "Havo almashinuvini kamaytirib, ventilyatsiyani buzadi",
+    "Havo haroratini oshirib, termometr ko'rsatkichini o'zgartiradi",
+    "Javonlar orasidagi masofani kamaytirib, joylashtirishni buzadi"
+   ],
+   "x": "«bunday buyumlar chang to'plab, nam usulda tozalash va dezinfeksiyani qiyinlashtiradi»"
+  },
+  {
+   "q": "Dorixonada tayyor dori saqlanadigan xonada termometr qayerga o'rnatiladi?",
+   "c": "Ichki devorga, poldan 1,5-1,7 m balandlikda",
+   "w": [
+    "Tashqi devorga, poldan 0,25 m balandlikda",
+    "Isitish moslamasi ustiga, shiftdan 0,5 m pastda",
+    "Eshik yoniga, poldan 1,8-2,0 m balandlikda"
+   ],
+   "x": "«u ichki devorga isitish moslamasidan uzoqda, poldan 1,5-1,7 m balandlikda va eshikdan 1 m masofada o'rnatilishi kerak»"
+  },
+  {
+   "q": "Termolabil dori vositalari dorixonada qayerda saqlanadi?",
+   "c": "Sovutkichda saqlanadi",
+   "w": [
+    "Temir shkafda saqlanadi",
+    "Ochiq stellajda saqlanadi",
+    "Aseptik blokda saqlanadi"
+   ],
+   "x": "«Termolabil dorilar sovutkichda turadi»"
+  },
+  {
+   "q": "Dorixona xonalarida dezinfeksiyalovchi vositalar bilan tozalash qanchalik tez-tez o'tkaziladi?",
+   "c": "Haftada bir marta",
+   "w": [
+    "Oyiga bir marta",
+    "Kuniga ikki marta",
+    "Ikki haftada bir marta"
+   ],
+   "x": "«Dorixona va filiallardagi barcha xonalar har kuni nam usulda, haftada bir marta dezinfeksiyalovchi vositalar bilan tozalanadi.»"
+  },
+  {
+   "q": "Aseptik blok dorixonaning qolgan xonalaridan nima bilan ajratiladi?",
+   "c": "Shlyuz orqali",
+   "w": [
+    "Parda orqali",
+    "Stellaj orqali",
+    "Framuga orqali"
+   ],
+   "x": "«dorixonaning qolgan xonalaridan shlyuz bilan ajratiladi.»"
+  },
+  {
+   "q": "Bakteritsid lampa o'chirilgandan keyin xonaga qachon kirishga ruxsat etiladi?",
+   "c": "15 daqiqadan so'ng",
+   "w": [
+    "1-2 soatdan so'ng",
+    "30 daqiqadan so'ng",
+    "24 soatdan so'ng"
+   ],
+   "x": "«Lampa o'chirilgandan keyin xonaga kirish faqat 15 daqiqadan so'ng ruxsat etiladi»"
+  },
+  {
+   "q": "Aseptik sharoitda olingan inyeksiya uchun suvdan qancha muddatda foydalaniladi?",
+   "c": "24 soatdan oshmagan muddatda",
+   "w": [
+    "3 kundan oshmagan muddatda",
+    "14 kundan oshmagan muddatda",
+    "48 soatdan oshmagan muddatda"
+   ],
+   "x": "«inyeksiya uchun suvdan esa 24 soatdan ko'p bo'lmagan muddatda foydalaniladi.»"
+  },
+  {
+   "q": "Distillashni boshlashda olingan suvning dastlabki qismi bilan nima qilinadi?",
+   "c": "15-20 daqiqalik qismi to'kiladi",
+   "w": [
+    "10-15 daqiqalik qismi saqlanadi",
+    "30 daqiqalik qismi sterillanadi",
+    "5 daqiqalik qismi yig'ib olinadi"
+   ],
+   "x": "«olingan suvning birinchi 15-20 daqiqalik qismi to'kiladi, so'ng yig'ish boshlanadi.»"
+  },
+  {
+   "q": "Aseptik sharoitda ishlaydigan xodim niqobni necha soatda almashtiradi?",
+   "c": "Har 4 soatda",
+   "w": [
+    "Har 2 soatda",
+    "Har 8 soatda",
+    "Har 24 soatda"
+   ],
+   "x": "«to'rt qavat dokali niqob, qalpoq va bahillani kiyadi, niqobni har 4 soatda almashtiradi»"
+  }
+ ],
+ "090": [
+  {
+   "q": "Sartaroshxona joylashtirish ruxsat etilmaydigan joy qaysi?",
+   "c": "Yerto'la qavatidagi xona",
+   "w": [
+    "Birinchi qavatdagi xona",
+    "Jamoat binosiga qo'shilgan xona",
+    "Alohida binodagi xona"
+   ],
+   "x": "«Yerto'la qavatlarida sartaroshxona joylashtirish ruxsat etilmaydi»"
+  },
+  {
+   "q": "Sartaroshxonada ish joylari (kreslolar) orasidagi masofa qancha bo'lishi belgilangan?",
+   "c": "1,8 m masofa",
+   "w": [
+    "0,7 m masofa",
+    "2,4 m masofa",
+    "4 m masofa"
+   ],
+   "x": "«Ish joylari (kreslo, tualet stoli) orasidagi masofa 1,8 m, chekkadagi kreslodan devorgacha 0,7 m bo'lishi»"
+  },
+  {
+   "q": "Manikyur va kosmetik xonalarda tabiiy yoritilganlik koeffitsiyenti kamida qancha bo'lishi kerak?",
+   "c": "1,5 foiz",
+   "w": [
+    "0,5 foiz",
+    "1 foiz",
+    "1,2 foiz"
+   ],
+   "x": "«Tabiiy yoritilganlik koeffitsiyenti manikyur, pedikyur va kosmetik xonalarda kamida 1,5 foiz»"
+  },
+  {
+   "q": "Sartaroshxonada elektr ustara pichoqlari qanday zararsizlantiriladi?",
+   "c": "70 darajali etil spirti bilan ikki marta artiladi",
+   "w": [
+    "0,5 foizli xloramin eritmasi bilan bir marta artiladi",
+    "Oqar suvda yuvilib, metall lotokda quritib qo'yiladi",
+    "Sovunli-ishqorli eritma bilan ikki marta yuviladi"
+   ],
+   "x": "«Elektr ustara pichoqlari 70 darajali etil spirti bilan ikki marta artiladi»"
+  },
+  {
+   "q": "Teri butunligini buzishi mumkin bo'lgan asboblar qaysi ketma-ketlikda ishlanadi?",
+   "c": "Dezinfeksiya, sterilizatsiyadan oldingi tozalash, sterilizatsiya",
+   "w": [
+    "Sterilizatsiya, dezinfeksiya, sterilizatsiyadan oldingi tozalash",
+    "Sterilizatsiyadan oldingi tozalash, sterilizatsiya, dezinfeksiya",
+    "Mexanik tozalash, oqar suvda yuvish, bakteritsid nurlatgich"
+   ],
+   "x": "«Teri butunligi buzilishi mumkin bo'lgan asboblar (manikyur, pedikyur, yuz tozalash) dezinfeksiya, sterilizatsiyadan oldingi tozalash va sterilizatsiyadan o'tkaziladi»"
+  },
+  {
+   "q": "Hammomda nam kimyoviy dezinfeksiya qanchalik tez-tez bajariladi?",
+   "c": "Oyiga bir marta",
+   "w": [
+    "Haftada bir marta",
+    "Har kuni yopilgach",
+    "Smenada bir marta"
+   ],
+   "x": "«nam kimyoviy dezinfeksiya esa oyiga bir marta bajariladi.»"
+  },
+  {
+   "q": "Hovuzda dushlar soni qanday hisob bo'yicha belgilanadi?",
+   "c": "Smenadagi har 3 kishiga bitta setka",
+   "w": [
+    "Smenadagi har 30 kishiga bitta setka",
+    "Smenadagi har 45 kishiga bitta setka",
+    "Smenadagi har 10 kishiga bitta setka"
+   ],
+   "x": "«Dush bir smenadagi har uch kishiga bitta setka hisobida»"
+  },
+  {
+   "q": "Hovuz suvini xlorlashda qoldiq erkin xlor qaysi oraliqda saqlanadi?",
+   "c": "Har uch kishiga bitta setka",
+   "w": [
+    "Har 30 kishiga bitta setka",
+    "Har 45 kishiga bitta setka",
+    "Har 10 kishiga bitta setka"
+   ],
+   "x": "«Dush bir smenadagi har uch kishiga bitta setka hisobida»"
+  },
+  {
+   "q": "Kichik hovuzda bolalar uchun suv qaysi muddatdan kechiktirmay almashtiriladi?",
+   "c": "8 soatdan kechiktirmay",
+   "w": [
+    "12 soatdan kechiktirmay",
+    "24 soatdan kechiktirmay",
+    "48 soatdan kechiktirmay"
+   ],
+   "x": "«Kichik hovuzlarda (100 m2 gacha) bolalar uchun suv 8 soatdan, boshqalar uchun 12 soatdan kechiktirmay almashtiriladi»"
+  },
+  {
+   "q": "Sartaroshxonalarda qaysi xavflilik sinfidagi dezinfeksiya vositalari tavsiya etiladi?",
+   "c": "O'rtacha va kam xavfli 3 va 4-sinf",
+   "w": [
+    "Yuqori xavfli va uchuvchan 1-sinf",
+    "Xavfli va changlanadigan 2-sinf",
+    "Yuqori xavfli 1 va 2-sinf"
+   ],
+   "x": "«Sartaroshxonalarda faqat o'rtacha xavfli va kam xavfli (3 va 4-sinf), uchmaydigan, changlanmaydigan vositalar tavsiya etiladi.»"
+  },
+  {
+   "q": "Hovuzdagi oyoq vannalarining suvi bo'yicha qanday talab qo'yiladi?",
+   "c": "Zararsizlantirilgan hovuz suvi berilib, har kuni almashtiriladi",
+   "w": [
+    "Vodoprovod suvi berilib, haftada bir marta almashtiriladi",
+    "Xloramin eritmasi quyilib, oyiga bir marta almashtiriladi",
+    "Rezirkulyatsiya suvi qo'yilib, 12 soatda bir almashtiriladi"
+   ],
+   "x": "«Oyoq vannalariga hovuz suvi tizimidan tozalangan va zararsizlantirilgan suv beriladi, vannadagi suv har kuni almashtiriladi.»"
+  }
+ ]
+}
