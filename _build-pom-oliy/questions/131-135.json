@@ -1,0 +1,562 @@
+{
+ "131": [
+  {
+   "q": "Nima sababdan CO2 gazi yashash binolari havosining antropogen ifloslanish ko'rsatkichi hisoblanadi?",
+   "c": "Odam nafas olganda uni ajratib chiqaradi",
+   "w": [
+    "Atmosfera havosida uning konsentratsiyasi 0,03 %",
+    "Kuchsiz ishqoriy eritma rangini o'zgartiradi",
+    "Uning miqdori tuynuk maydoni bilan o'lchanadi"
+   ],
+   "x": "«Karbonat angidrid (CO2) gazi yashash va jamoat binolari havosining antropogen ifloslanishini baholashda asosiy gigiyenik ko'rsatkich hisoblanadi, chunki odam nafas olganda uni ajratib chiqaradi va xonada odamlar soni ortgan sari uning miqdori oshadi.»"
+  },
+  {
+   "q": "Atmosfera havosida karbonat angidrid konsentratsiyasi qanchaga teng deb qabul qilinadi?",
+   "c": "0,03 % ga teng",
+   "w": [
+    "0,1 % ga teng",
+    "0,04 % ga teng",
+    "0,2 % ga teng"
+   ],
+   "x": "«Atmosfera havosida karbonat angidridning konsentratsiyasi 0,03 % ga teng deb qabul qilinadi.»"
+  },
+  {
+   "q": "Yashash va jamoat uylari hamda kasalxonalar havosida CO2 ning ruxsat etilgan konsentratsiyasi qancha?",
+   "c": "0,1 % gacha",
+   "w": [
+    "0,03 % gacha",
+    "0,2 % gacha",
+    "2 % gacha"
+   ],
+   "x": "«Yashash va jamoat uylari hamda kasalxonalar havosida karbonat angidrid konsentratsiyasining 0,1 % gacha bo'lishiga ruxsat etiladi.»"
+  },
+  {
+   "q": "Shprits usulida shpritsga qanday reaktiv va qancha miqdorda olinadi?",
+   "c": "1 yoki 2 ml rang berilgan kuchsiz ishqoriy eritma",
+   "w": [
+    "10 yoki 20 ml rang berilgan kuchsiz ishqoriy eritma",
+    "1 yoki 2 ml hajmli toza tashqi atmosfera havosi",
+    "10-15 ml aniq o'lchangan tashqi atmosfera havosi"
+   ],
+   "x": "«10,0 yoki 20,0 ml hajmli shpritsga 1 yoki 2 ml (aniq o'lchangan) rang berilgan kuchsiz ishqoriy eritma olinadi, so'ng shpritsning to'liq hajmigacha tekshiriluvchi havo tortiladi.»"
+  },
+  {
+   "q": "Shpritsga havo tortilgandan keyin u necha marta kuchli chayqatiladi?",
+   "c": "10-15 marta",
+   "w": [
+    "1-2 marta",
+    "20-25 marta",
+    "30-37 marta"
+   ],
+   "x": "«Shprits 10-15 marta kuchli chayqatiladi, chunki eritma havo tarkibidagi CO2 ni to'liq yutishi kerak.»"
+  },
+  {
+   "q": "Xona havosida CO2 miqdori yuqori bo'lganda rangsizlanish uchun havo namunalari soni qanday bo'ladi?",
+   "c": "Zarur havo namunalari soni kamroq bo'ladi",
+   "w": [
+    "Zarur havo namunalari soni ko'proq bo'ladi",
+    "Zarur havo namunalari tashqaridagiga teng bo'ladi",
+    "Eritma rangsizlanmay havo namunalari sanalmaydi"
+   ],
+   "x": "«Shpritsga tortilgan havo namunalari soni eritma to'liq rangsizlanguncha sanaladi, shu sababli havodagi CO2 qancha ko'p bo'lsa, rangsizlanish uchun zarur havo namunalari shuncha kam bo'ladi.»"
+  },
+  {
+   "q": "Shprits usulida B harfi bilan qaysi qiymat belgilanadi?",
+   "c": "Tashqi atmosfera havosi namunalari soni",
+   "w": [
+    "Xonadagi havo uchun namunalar soni",
+    "Xonadagi odamlar soni va hajmi",
+    "Tuynuk orqali kirayotgan havo tezligi"
+   ],
+   "x": "«Xonadagi havo uchun namunalar soni A harfi, tashqi atmosfera havosi uchun B harfi bilan belgilanadi.»"
+  },
+  {
+   "q": "Talab qilingan havo hajmini hisoblashda har bir odam uchun bir soatda kamida o'rtacha qancha havo kirishi lozim?",
+   "c": "37 m3 havo",
+   "w": [
+    "28,8 m3 havo",
+    "21 m3 havo",
+    "10 m3 havo"
+   ],
+   "x": "«Xona havosining tozaligini CO2 miqdoriga qarab baholashda har bir odam uchun bir soat davomida kamida o'rtacha 37 m3 havo kirib turishi lozim.»"
+  },
+  {
+   "q": "Tuynuk orqali bir soatda kiradigan havo hajmi qanday hisoblanadi?",
+   "c": "Maydon, tezlik va 3600 ko'paytiriladi",
+   "w": [
+    "Odamlar soni va 37 m3 ko'paytiriladi",
+    "Maydon va tezlik xona hajmiga bo'linadi",
+    "Xona hajmi va 3600 soniga bo'linadi"
+   ],
+   "x": "«Bir soatda kiradigan havo hajmi maydon, tezlik va 3600 ning ko'paytmasiga teng bo'ladi.»"
+  },
+  {
+   "q": "Amaldagi shamollatish karraligi qanday topiladi?",
+   "c": "Kirgan havo hajmi xona hajmiga bo'linadi",
+   "w": [
+    "Xona hajmi odamlar soniga bo'linadi",
+    "Tuynuk maydoni havo tezligiga bo'linadi",
+    "Namunalar soni atmosfera foniga bo'linadi"
+   ],
+   "x": "«Amaldagi shamollatish karraligi bir soatda kirgan havo hajmining xona hajmiga nisbati bilan topiladi.»"
+  },
+  {
+   "q": "Shprits usulining aniqligi qaysi omillarga bog'liq?",
+   "c": "Eritma konsentratsiyasi, germetiklik va chayqatishga",
+   "w": [
+    "Tuynuk maydoni, havo tezligi va xona hajmiga",
+    "Xonadagi odamlar soni, namlik va mikroblarga",
+    "Changlanish, oksidlanuvchanlik va mikroblar soniga"
+   ],
+   "x": "«Shprits usuli tezkor, taxminiy baholash usuli bo'lib, uning aniqligi eritma konsentratsiyasi, shpritsning germetikligi va chayqatish davomiyligiga bog'liq.»"
+  }
+ ],
+ "132": [
+  {
+   "q": "Sedimentatsiya usulida oziq muhitli Petri kosachasi qancha vaqt ochiq qoldiriladi?",
+   "c": "3 daqiqa davomida",
+   "w": [
+    "30 daqiqa davomida",
+    "45 daqiqa davomida",
+    "15 daqiqa davomida"
+   ],
+   "x": "«Sedimentatsiya usulida oziq muhitli Petri kosachasi tekshirilayotgan joyda 3 daqiqa ochiq holda qoldiriladi, so'ngra yopiladi, ag'dariladi va 24 soatga termostatga qo'yiladi.»"
+  },
+  {
+   "q": "Sedimentatsiya usulining asosiy cheklovi nimada?",
+   "c": "1 m3 havodagi mikroblar sonini aniqlab bo'lmaydi",
+   "w": [
+    "Suyuq muhitdan qattiq muhitga qayta ekish talab etiladi",
+    "Koloniyalar kosachada sanalmasdan baholanishi lozim",
+    "Krotov apparati va aylanuvchi stol talab etiladi"
+   ],
+   "x": "«Bu usul 1 m3 havodagi mikroblar sonini aniqlashga imkon bermaydi, shu sababli u xona havosidagi mikroblar o'zgarishini dinamikada, masalan bir kun davomida, taqqoslab baholash uchun qo'llanadi.»"
+  },
+  {
+   "q": "Filtrlash usulida tajriba muddati uzayib, aniqlik pasayishiga nima sabab bo'ladi?",
+   "c": "Suyuq muhitdan qattiq muhitga qayta ekish zarurligi",
+   "w": [
+    "Petri kosachasini 3 daqiqa ochiq qoldirish zarurligi",
+    "Havoning ponasimon tuynuk orqali so'rilishi zarurligi",
+    "Namunani ish zonasi balandligida olish zarurligi"
+   ],
+   "x": "«Filtrlash usuli havo tarkibidagi mikroblarni suyuq oziq muhitiga yig'ishni ko'zda tutadi, so'ngra suyuq muhitdan qattiq oziq muhitiga qayta ekish talab etiladi.»"
+  },
+  {
+   "q": "Krotov apparatida havodagi mikroblar oziq muhitiga qanday o'tkaziladi?",
+   "c": "Havo oqimi aylanuvchi stoldagi muhitga uriladi",
+   "w": [
+    "Havo suyuq muhitga yig'ilib keyin qayta ekiladi",
+    "Mikroblar ochiq kosachaga cho'ktirish yo'li bilan tushadi",
+    "Havo hajmi noma'lum holda kosacha ochiq qoldiriladi"
+   ],
+   "x": "«Havo asbob qopqog'idagi ponasimon tuynuk orqali so'riladi va aylanuvchi stoldagi steril oziq muhitiga uriladi.»"
+  },
+  {
+   "q": "Bakteriologik tekshirishda havo namunasi qaysi balandlikda olinadi?",
+   "c": "Poldan 1,5 m balandlikda",
+   "w": [
+    "Poldan 0,5 m balandlikda",
+    "Poldan 0,7 m balandlikda",
+    "Poldan 2,5 m balandlikda"
+   ],
+   "x": "«Namuna olish sathi ish zonasiga, ya'ni poldan 1,5 m balandlikka to'g'ri keladi va nam tozalashdan kamida 30 daqiqa o'tgach amalga oshiriladi.»"
+  },
+  {
+   "q": "Krotov asbobida oltin rang stafilokokkni aniqlash uchun qancha havo o'tkaziladi?",
+   "c": "250 l havo",
+   "w": [
+    "100 l havo",
+    "45 l havo",
+    "25 l havo"
+   ],
+   "x": "«Krotov asbobida tortish tezligi 25 l/daqiqa belgilanadi: umumiy bakteriyalar soni uchun 100 l, oltin rang stafilokokk uchun 250 l, mog'or va xamirturush zamburug'lari uchun 250 l havo o'tkaziladi.»"
+  },
+  {
+   "q": "Mog'or va xamirturush zamburug'larini aniqlashda qaysi oziq muhiti qo'llanadi?",
+   "c": "Saburo muhiti",
+   "w": [
+    "Garro muhiti",
+    "Sariqli-tuzli agar",
+    "2 % li oziq agari"
+   ],
+   "x": "«Oltin rang stafilokokkni aniqlash uchun sariqli-tuzli agar, mog'or va xamirturush zamburug'lari uchun Saburo muhiti qo'llanadi.»"
+  },
+  {
+   "q": "45 l havo so'rilib 90 ta koloniya o'sgan bo'lsa, 1 m3 havoda nechta mikrob bo'ladi?",
+   "c": "2000 ta mikrob",
+   "w": [
+    "500 ta mikrob",
+    "1000 ta mikrob",
+    "4000 ta mikrob"
+   ],
+   "x": "«Hisoblash tartibi: 15 l/daqiqa tezlikda 3 daqiqa davomida 45 l havo so'rilib, 90 ta koloniya o'sgan bo'lsa, 1 m3 havoda (90 x 1000) / 45 = 2000 ta mikrob bo'ladi.»"
+  },
+  {
+   "q": "Operatsiya xonasida operatsiyadan oldin 1 m3 havodagi mikroblar soni nechadan oshmasligi kerak?",
+   "c": "500 dan oshmasligi kerak",
+   "w": [
+    "1000 dan oshmasligi kerak",
+    "1500 dan oshmasligi kerak",
+    "2000 dan oshmasligi kerak"
+   ],
+   "x": "«Operatsiya xonalarida havo toza hisoblanadi, agar 1 m3 havoda mikroblar soni operatsiyadan oldin 500 dan, operatsiyadan keyin 1000 dan oshmasa.»"
+  },
+  {
+   "q": "Sterilizatsiya markazining toza (B) zonasi havosida qaysi mikroorganizmlar bo'lmasligi kerak?",
+   "c": "Oltin rang stafilokokk va mog'or",
+   "w": [
+    "Umumiy mikroorganizmlar va KOE",
+    "Streptokokklar va xamirturush",
+    "Stafilokokklar va streptokokklar"
+   ],
+   "x": "«Bu zonada oltin rang stafilokokk va mog'or bo'lmasligi kerak.»"
+  },
+  {
+   "q": "Sartaroshxona va kosmetologik xonalarda 1 m3 havoda umumiy koloniyalar soni nechadan oshmasligi kerak?",
+   "c": "1500 koloniyadan",
+   "w": [
+    "750 koloniyadan",
+    "2000 koloniyadan",
+    "4000 koloniyadan"
+   ],
+   "x": "«Sartaroshxona va kosmetologik xonalarda umumiy koloniyalar soni 1 m3 havoda 1500 dan, oltin rang stafilokokk 36 dan oshmasligi kerak.»"
+  }
+ ],
+ "133": [
+  {
+   "q": "Maktabgacha ta'lim tashkilotlarida bolalar ovqatlanishi qaysi hujjat talablari bilan tartibga solinadi?",
+   "c": "0016-21-son SanQvaN talablari",
+   "w": [
+    "0017-21-son SanQvaN talablari",
+    "0341-16-son SanQvaN talablari",
+    "0355-18-son SanQvaN talablari"
+   ],
+   "x": "«Maktabgacha ta'lim tashkilotlarida bolalar ovqatlanishi 0016-21-son SanQvaN talablari bilan, umumiy o'rta, o'rta maxsus va professional ta'lim muassasalarida esa 0017-21-son sanitariya qoidalari bilan tartibga solinadi.»"
+  },
+  {
+   "q": "Ta'lim muassasalarida namunaviy taomnoma kamida necha kunga mo'ljallab tuziladi?",
+   "c": "Kamida 10 kunga",
+   "w": [
+    "Kamida 2 kunga",
+    "Kamida 5 kunga",
+    "Kamida 20 kunga"
+   ],
+   "x": "«Ta'lim muassasalarida kamida 10 kunga mo'ljallangan namunaviy taomnoma mavsum, o'quvchilar yoshi, muassasada bo'lish vaqti va jismoniy yuklamasini hisobga olib tuziladi.»"
+  },
+  {
+   "q": "Kunlik ratsionda oqsil, yog' va uglevodlarning optimal nisbati qanday bo'lishi lozim?",
+   "c": "1:1:4 nisbatda",
+   "w": [
+    "1:2:4 nisbatda",
+    "1:1:5 nisbatda",
+    "1:4:1 nisbatda"
+   ],
+   "x": "«Kunlik ratsionda oqsil, yog' va uglevodlarning optimal nisbati 1:1:4 bo'lishi, kaloriyaning 10 dan 15 foizi oqsil, 30 dan 32 foizi yog', 55 dan 60 foizi uglevodlar hisobiga qoplanishi lozim.»"
+  },
+  {
+   "q": "Mahsulot sifatini tekshiruvchi brakeraj komissiyasi kamida necha kishidan iborat bo'ladi?",
+   "c": "Kamida uch kishidan",
+   "w": [
+    "Kamida ikki kishidan",
+    "Kamida 4 kishidan",
+    "Kamida 6 kishidan"
+   ],
+   "x": "«Mahsulot sifatini brakeraj komissiyasi tekshiradi, komissiya kamida uch kishidan iborat bo'lib, tibbiy xodim, oshxona xizmatchisi va muassasa vakilini o'z ichiga oladi.»"
+  },
+  {
+   "q": "Tez buziladigan mahsulotlar sovutgichlarda qanday haroratda saqlanadi?",
+   "c": "+2 dan +6 °C gacha",
+   "w": [
+    "+6 dan +10 °C gacha",
+    "+10 dan +15 °C gacha",
+    "+60 dan +65 °C gacha"
+   ],
+   "x": "«Tez buziladigan mahsulotlar sovutgichlarda +2 dan +6 °C gacha haroratda saqlanadi, haroratni nazorat qilish uchun termometrlar o'rnatiladi va simobli termometr ishlatilmaydi.»"
+  },
+  {
+   "q": "Issiq taomlar tarqatish paytida qanday haroratda bo'lishi kerak?",
+   "c": "+60 dan +65 °C gacha",
+   "w": [
+    "+40 dan +45 °C gacha",
+    "+75 dan +80 °C gacha",
+    "+15 dan +20 °C gacha"
+   ],
+   "x": "«Issiq taomlar tarqatish paytida +60 dan +65 °C gacha, salat va ichimliklar esa +15 °C dan past bo'lmagan haroratda beriladi.»"
+  },
+  {
+   "q": "Sutkalik namunaga birinchi taom, garnir va uchinchi taomdan kamida qancha miqdor ajratiladi?",
+   "c": "100 gramm",
+   "w": [
+    "20 gramm",
+    "60 gramm",
+    "200 gramm"
+   ],
+   "x": "«Maktabgacha ta'lim tashkilotida har kuni tayyorlangan taomlardan sutkalik namuna olinadi: porsiyali taomlar to'liq hajmda, birinchi taom, garnir va uchinchi taom esa kamida 100 gramm miqdorda ajratiladi.»"
+  },
+  {
+   "q": "Idish-tovoqni yuvishda chayish suvining harorati qanday bo'lishi kerak?",
+   "c": "65 °C dan past bo'lmagan oqar suv",
+   "w": [
+    "45 °C dan past bo'lmagan oqar suv",
+    "15 °C dan past bo'lmagan oqar suv",
+    "6 °C dan past bo'lmagan oqar suv"
+   ],
+   "x": "«Chayish harorati 65 °C dan past bo'lmagan oqar suvda amalga oshiriladi, shuning uchun dalolatnomada suv harorati ham tekshiriladi.»"
+  },
+  {
+   "q": "Oshxona xodimlarini kunlik ko'zdan kechirish natijasi qayerga yoziladi?",
+   "c": "Salomatlik jurnaliga yoziladi",
+   "w": [
+    "Brakeraj jurnaliga yoziladi",
+    "Davomat jurnaliga yoziladi",
+    "Tekshiruv varaqasiga yoziladi"
+   ],
+   "x": "«Natija Salomatlik jurnaliga yoziladi, kasal xodim esa davolanib, shifokor xulosasini olgunicha ishga qo'yilmaydi.»"
+  },
+  {
+   "q": "Dalolatnomaning xulosa qismida qaysi kamchiliklar birinchi navbatda va alohida bandda ko'rsatiladi?",
+   "c": "Bolalar salomatligiga bevosita xavf soluvchi holatlar",
+   "w": [
+    "Taomnomaga oid hisoblash natijalarini kiritish holatlari",
+    "Qo'l yuvish cho'michining o'rnatilish balandligi holatlari",
+    "Muassasa nomi, manzili va tekshiruv sanasiga oid holatlar"
+   ],
+   "x": "«Bolalar salomatligiga bevosita xavf soluvchi holatlar, masalan sovutgich haroratining buzilishi yoki kasal xodimning ishlashi, birinchi navbatda va alohida bandda ko'rsatiladi.»"
+  },
+  {
+   "q": "Kamchiliklarga qarab tuziladigan tadbirlar rejasida har bir band uchun nimalar belgilanadi?",
+   "c": "Bajariladigan ish, mas'ul shaxs va muddat",
+   "w": [
+    "Muassasa nomi, manzili va tekshiruv sanasi",
+    "Taom mazasi, hidi va tashqi ko'rinishi",
+    "Oqsil, yog' va uglevodlar miqdori"
+   ],
+   "x": "«Aniqlangan kamchiliklarga qarab tadbirlar rejasi tuziladi: har bir band uchun bajariladigan ish, mas'ul shaxs va muddat belgilanadi.»"
+  }
+ ],
+ "134": [
+  {
+   "q": "Maktabgacha va umumiy o'rta ta'lim muassasalarida tibbiy xizmatni tashkil etish qaysi hujjat asosida olib boriladi?",
+   "c": "26 va 40-son qo'shma qaror",
+   "w": [
+    "200-son xodimlar ko'rigi Nizomi",
+    "0341-16-son SanQvaN talablari",
+    "0355-18-son SanQvaN talablari"
+   ],
+   "x": "«Maktabgacha va umumiy o'rta ta'lim muassasalarida tibbiy xizmatni tashkil etish Sog'liqni saqlash va Xalq ta'limi vazirliklarining 2013-yil 2-oktabrdagi 26 va 40-son qo'shma qarori bilan tasdiqlangan Nizom asosida olib boriladi.»"
+  },
+  {
+   "q": "Umumiy o'rta ta'lim muassasalarida o'rta tibbiyot xodimi qaysi shtat hisobidan tayinlanadi?",
+   "c": "Hududiy poliklinika yoki qishloq vrachlik punkti",
+   "w": [
+    "Muassasaning o'z shtati va pedagogik kengashi",
+    "Hududiy sanitariya-epidemiologiya markazi",
+    "Xalq ta'limi vazirligining markaziy apparati"
+   ],
+   "x": "«O'rta tibbiyot xodimi maktabgacha ta'lim muassasalarida muassasa shtati hisobidan, umumiy o'rta ta'lim muassasalarida esa hududiy poliklinika yoki qishloq vrachlik punkti shtati hisobidan tayinlanadi.»"
+  },
+  {
+   "q": "Yangi quriladigan umumta'lim maktabida shifokor xonasining uzunligi kamida qancha bo'lishi kerak?",
+   "c": "Kamida 7,0 metr",
+   "w": [
+    "Kamida 4,0 metr",
+    "Kamida 5,0 metr",
+    "Kamida 21,0 metr"
+   ],
+   "x": "«Yangi quriladigan umumta'lim maktablarida shifokor xonasining uzunligi ko'rish va eshitish o'tkirligini aniqlash uchun kamida 7,0 metr, maydoni kamida 21,0 kvadrat metr bo'lishi talab etiladi.»"
+  },
+  {
+   "q": "Tibbiy maqsadli xonalar binoda qanday joylashtirilishi shart?",
+   "c": "Bitta blokda, binoning birinchi qavatida",
+   "w": [
+    "Alohida xonalarda, binoning sig'imidan kelib chiqib",
+    "Barcha xonalar koridordan alohida kirishsiz tarzda",
+    "Mavjud binolarda oshxona xonalari bilan birga"
+   ],
+   "x": "«Tibbiy maqsadli barcha xonalar bitta blokda, binoning birinchi qavatida joylashtirilishi shart.»"
+  },
+  {
+   "q": "4-5 yoshli tarbiyalanuvchilar muassasa shifokori ko'rigidan yilda necha marta o'tkaziladi?",
+   "c": "Yilda 2 marta",
+   "w": [
+    "Yilda 1 marta",
+    "Yilda 3 marta",
+    "Yilda 4 marta"
+   ],
+   "x": "«4-5 yoshli tarbiyalanuvchilar yilda 2 marta muassasa shifokori ko'rigidan o'tkaziladi, zarur bo'lsa tor mutaxassislarga yo'llanadi.»"
+  },
+  {
+   "q": "Umumiy o'rta ta'lim maktablarida chuqurlashtirilgan tibbiy ko'rik qaysi sinflarda o'tkaziladi?",
+   "c": "4, 6, 8 va 9-sinflarda",
+   "w": [
+    "2, 3, 5 va 7-sinflarda",
+    "1, 2, 3 va 4-sinflarda",
+    "5, 7, 9 va 11-sinflarda"
+   ],
+   "x": "«Umumiy o'rta ta'lim maktablarida chuqurlashtirilgan ko'rik 4, 6, 8 va 9-sinflarda, shifokor ko'rigi 2, 3, 5 va 7-sinflarda o'tkaziladi, 1 dan 4-sinfgacha yilda bir marta gijjaga najas tekshiriladi.»"
+  },
+  {
+   "q": "Maktabgacha muassasada har kuni ertalabki qabul filtrini kim o'tkazadi?",
+   "c": "Tarbiyachilar o'tkazadi",
+   "w": [
+    "Pediatr shifokor o'tkazadi",
+    "Poliklinika hamshirasi o'tkazadi",
+    "Muassasa rahbari o'tkazadi"
+   ],
+   "x": "«Har kuni ertalabki qabul filtrini tarbiyachilar o'tkazib, ota-onalardan bolaning sog'lig'i haqida so'rashadi, kasal yoki kasallikka shubhali bolalar muassasaga qabul qilinmaydi.»"
+  },
+  {
+   "q": "Pedikulyozni aniqlashda ko'rikdan keyin taroq qanday ishlanadi?",
+   "c": "Qaynoq suv yoki 70 darajali spirtda",
+   "w": [
+    "Qaynoq suv yoki 40 darajali spirtda",
+    "Toza suv yoki dezinfeksiya eritmasida",
+    "Dezinfeksiya yoki sterilizatsiya vositasida"
+   ],
+   "x": "«Har bir ko'rikdan keyin taroq qaynoq suv bilan ishlanadi yoki 70 darajali spirt bilan artiladi»"
+  },
+  {
+   "q": "Yuqumli kasallikka shubha bo'lganda maktabgacha muassasa tibbiyot xodimi qancha muddatda xabar berishi shart?",
+   "c": "2 soat ichida",
+   "w": [
+    "12 soat ichida",
+    "24 soat ichida",
+    "3 kun ichida"
+   ],
+   "x": "«Maktabgacha ta'lim muassasasi tibbiyot xodimlari yuqumli va parazitar kasalliklarga, ovqatdan zaharlanishga shubha bo'lganda 2 soat ichida hududiy sanitariya-epidemiologiya markazi va sog'liqni saqlash muassasasiga xabar berishi shart.»"
+  },
+  {
+   "q": "Kun davomida kasallangan bola ota-onasi kelguncha qanday holatda saqlanadi?",
+   "c": "Sog'lom bolalardan ajratib qo'yiladi",
+   "w": [
+    "Sog'lom bolalar bilan guruhda qoldiriladi",
+    "Ertalabki qabul filtriga qayta yuboriladi",
+    "Emlash ishlari bilan birga muassasada olib boriladi"
+   ],
+   "x": "«Kun davomida kasallangan bolalar ota-onasi yoki tez yordam mashinasi kelguncha sog'lom bolalardan ajratiladi.»"
+  },
+  {
+   "q": "Qarorning ijrosi to'g'risidagi ma'lumotnoma har yili qachongacha topshiriladi?",
+   "c": "25-dekabrgacha",
+   "w": [
+    "1-dekabrgacha",
+    "22-dekabrgacha",
+    "2-oktabrgacha"
+   ],
+   "x": "«Qarorning ijrosi to'g'risidagi ma'lumotnoma esa har yili 25-dekabrgacha Nizomning 4-ilovasi bo'yicha topshiriladi.»"
+  }
+ ],
+ "135": [
+  {
+   "q": "Xodimlarni tibbiy ko'rikdan o'tkazish tartibi qaysi hujjat bilan belgilangan?",
+   "c": "200-son raqamli Nizom",
+   "w": [
+    "26 va 40-son qo'shma Nizom",
+    "0341-16-son raqamli SanPiN",
+    "0017-21-son raqamli SanPiN"
+   ],
+   "x": "«Xodimlarni tibbiy ko'rikdan o'tkazish tartibi O'zbekiston Respublikasi Sog'liqni saqlash vazirining 2012-yil 10-iyuldagi 200-son buyrug'i bilan tasdiqlangan Nizom bilan belgilangan.»"
+  },
+  {
+   "q": "Tibbiy ko'rik davomida xodimning qaysi huquqlari saqlanadi?",
+   "c": "Ish joyi va o'rtacha ish haqi",
+   "w": [
+    "Ish staji va ish joyidagi lavozimi",
+    "Ambulator karta va yo'llanma nusxasi",
+    "Shaxsiy tibbiy daftarcha va xulosasi"
+   ],
+   "x": "«Dastlabki ko'rik mehnat shartnomasi tuzilayotganda, davriy ko'rik esa ish jarayonida amalga oshiriladi, shu vaqt davomida xodimning ish joyi va o'rtacha ish haqi saqlanadi.»"
+  },
+  {
+   "q": "Ko'rikdan o'tishi shart bo'lgan xodimlar kontingenti har yili qachongacha aniqlanadi?",
+   "c": "1-dekabrigacha",
+   "w": [
+    "25-dekabrigacha",
+    "22-dekabrigacha",
+    "29-avgustigacha"
+   ],
+   "x": "«Ish beruvchi hududiy davlat sanitariya-epidemiologiya nazorati markazi va kasaba uyushmasi qo'mitasi bilan birgalikda har kalendar yilning 1-dekabrigacha ko'rikdan o'tishi shart bo'lgan xodimlar kontingentini aniqlaydi va Nizomning 4-ilovasi shaklida dalolatnoma tuzadi.»"
+  },
+  {
+   "q": "Ko'riklarning kalendar rejasi Nizomning qaysi ilovasi shaklida tuziladi?",
+   "c": "5-ilova shaklida",
+   "w": [
+    "3-ilova shaklida",
+    "4-ilova shaklida",
+    "6-ilova shaklida"
+   ],
+   "x": "«Davolash-profilaktika muassasasi rahbari hududiy markaz bilan kelishib, 5-ilova shaklida ko'riklarning kalendar rejasini tuzadi.»"
+  },
+  {
+   "q": "Umumta'lim maktablari pedagoglari tibbiy ko'rikdan qanday davriylikda o'tadi?",
+   "c": "Yilda 1 marta",
+   "w": [
+    "Yilda 2 marta",
+    "Yilda 3 marta",
+    "Yilda 4 marta"
+   ],
+   "x": "«Umumta'lim maktablari pedagoglari yilda bir marta ko'rikdan o'tadi.»"
+  },
+  {
+   "q": "Maktab pedagoglarining laboratoriya va funksional tekshiruvlariga qaysi to'plam kiradi?",
+   "c": "Flyuorografiya, najas tahlili, gonokokk va RW",
+   "w": [
+    "Flyuorografiya, najas tahlili, ambulator karta",
+    "Qon tahlili, najas tahlili va psixiatr ko'rigi",
+    "Najas tahlili, gelmint va ichak infeksiyalari"
+   ],
+   "x": "«Ko'rik terapevt, dermatovenerolog va ginekolog ishtirokida o'tkaziladi, laboratoriya va funksional tekshiruvlarga flyuorografiya, gelmintlarni aniqlash uchun najas tahlili, gonokokklarga tekshirish va RW ga qon tekshirish kiradi.»"
+  },
+  {
+   "q": "Maktabgacha ta'lim muassasalari xodimlarining ko'rigida terapevtdan tashqari nima o'tkaziladi?",
+   "c": "Ichak infeksiyalariga najas tahlili",
+   "w": [
+    "Gonokokklarga tekshirish tahlili",
+    "Sifilisga qon va RW tahlili",
+    "Tuberkulyozga flyuorografiya"
+   ],
+   "x": "«Terapevt ko'rigidan tashqari ichak infeksiyalarini aniqlash uchun najas tahlili o'tkaziladi, shu tariqa bolalar jamoasida ichak infeksiyalari xavfi kamaytiriladi.»"
+  },
+  {
+   "q": "Oshxona xodimlari, ekspeditorlar va omborxona xodimlari yilda necha marta ko'rikdan o'tadi?",
+   "c": "Yilda 2 marta",
+   "w": [
+    "Yilda 1 marta",
+    "Yilda 3 marta",
+    "Yilda 4 marta"
+   ],
+   "x": "«Ta'lim muassasalari oshxonalari xodimlari, ekspeditorlar, oziq-ovqat tashuvchi haydovchilar va omborxona xodimlari yilda 2 marta ko'rikdan o'tadi, terapevt ko'rigi va ichak infeksiyalarini aniqlash uchun najas tahlili o'tkaziladi.»"
+  },
+  {
+   "q": "Xodim zararli omillar sharoitida yaroqsiz deb topilsa, xulosa nusxasi tashkilotga qancha muddatda yuboriladi?",
+   "c": "Uch kun ichida",
+   "w": [
+    "Bir kalendar yil ichida",
+    "Ko'rik o'tgan kun ichida",
+    "Ish joyi o'zgargan kun ichida"
+   ],
+   "x": "«Xodim zararli omillar sharoitida ishlashga yaroqsiz deb topilsa, tibbiy-maslahat komissiyasining xulosasi beriladi va uning nusxasi uch kun ichida tashkilotga yuboriladi.»"
+  },
+  {
+   "q": "Tekshiruvda xodimning shaxsiy tibbiy daftarchasida qaysi belgilar qayd etilganligi ko'riladi?",
+   "c": "Ko'riklar, tahlillar, kasalliklar va gigienik tayyorgarlik",
+   "w": [
+    "Ish joyi, lavozimi, ish staji va zararli omillar belgilari",
+    "Kalendar reja, komissiya tarkibi va yo'llanma nusxalari",
+    "Lavozimlar ro'yxati, ish haqi va mehnat shartnomasi"
+   ],
+   "x": "«Oshxona va ta'lim muassasasining har bir xodimida belgilangan namunadagi shaxsiy tibbiy daftarcha bo'lishi shart, unda tibbiy ko'riklar, laboratoriya tahlillari, yuqumli kasalliklar va kasbiy gigienik tayyorgarlik to'g'risidagi belgilar qayd etiladi.»"
+  },
+  {
+   "q": "Ko'rikda yuqumli kasallik aniqlangan xodim qachon ishga qaytariladi?",
+   "c": "Shifokor xulosasidan keyin",
+   "w": [
+    "Dalolatnoma tuzilgandan keyin",
+    "Kalendar reja tasdiqlangach",
+    "Rahbar muddat belgilagach"
+   ],
+   "x": "«Ko'rik natijasida kasallik aniqlansa, yuqumli kasallikning xodimlar orasida tarqalishiga yo'l qo'ymaslik uchun davolash va ishdan vaqtincha chetlatish choralari ko'rilib, xodim faqat shifokor xulosasidan keyin ishga qaytariladi.»"
+  }
+ ]
+}

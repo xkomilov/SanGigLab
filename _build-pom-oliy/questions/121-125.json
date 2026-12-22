@@ -1,0 +1,552 @@
+{
+ "121": [
+  {
+   "q": "Jismoniy rivojlanish tushunchasi qaysi ta'rif bilan to'g'ri ochib beriladi?",
+   "c": "Organizmning morfologik va funksional xususiyatlari majmuasi",
+   "w": [
+    "Organizmning tana tuzilishi va ko'krak qafasi xususiyatlari majmuasi",
+    "Bolaning harakat ehtiyoji va sog'lom turmush tarzi majmuasi",
+    "Aholining hududiy va yosh-jins me'yoriy ko'rsatkichlari majmuasi"
+   ],
+   "x": "«Jismoniy rivojlanish organizmning morfologik va funksional xususiyatlari majmuasi bo'lib, bolaning o'sishi, tana massasi va tuzilishi orqali ifodalanadi.»"
+  },
+  {
+   "q": "Baholashda me'yor vazifasini amaliyotda nima bajaradi?",
+   "c": "Yosh-jins guruhidagi aksariyat bolalarga xos ko'rsatkichlar oralig'i",
+   "w": [
+    "Yosh-jins guruhidagi eng baland bo'yli bolalarga xos ko'rsatkichlar oralig'i",
+    "Barcha yoshdagi bolalar uchun mutlaq deb olingan yagona qiymat",
+    "Tekshirilayotgan bolaning oldingi ko'rikdagi tana uzunligi va massasi"
+   ],
+   "x": "«Amaliyotda me'yor vazifasini muayyan yosh-jins guruhidagi bolalarning aksariyatiga xos ko'rsatkichlar oralig'i bajaradi.»"
+  },
+  {
+   "q": "Aholining mintaqaviy xususiyatlarini hisobga olishda qaysi me'yorlardan foydalanish maqsadga muvofiq?",
+   "c": "Mahalliy baholash jadvallaridan",
+   "w": [
+    "Hududlararo o'rtacha me'yorlardan",
+    "JSSTning xalqaro standartlaridan",
+    "Regressiya bo'yicha skrining jadvallaridan"
+   ],
+   "x": "«Uzunlik va massani baholashda hududlararo me'yorlardan, aholining mintaqaviy xususiyatlarini hisobga olishda esa mahalliy jadvallardan foydalanish maqsadga muvofiq bo'ladi.»"
+  },
+  {
+   "q": "Sigmal og'ishlar usulida bolaning ko'rsatkichlari nimaga taqqoslanadi?",
+   "c": "O'zi mansub yosh-jins guruhining o'rtacha qiymatiga",
+   "w": [
+    "Boshqa yosh-jins guruhining o'rtacha kvadratik qiymatiga",
+    "Toshkent shahridagi barcha bolalarning umumiy massasiga",
+    "Ota-onasining bolalik davridagi tana uzunligi qiymatiga"
+   ],
+   "x": "«Sigmal og'ishlar usulida tekshirilayotgan bolaning antropometrik ko'rsatkichlari o'zi mansub yosh-jins guruhining o'rtacha qiymati bilan solishtiriladi.»"
+  },
+  {
+   "q": "Regressiya usulida ishlab chiqilgan skrining jadvallarida baholash asosiga qaysi nisbat olinadi?",
+   "c": "Tana uzunligi va massasi o'rtasidagi nisbat",
+   "w": [
+    "Ko'krak aylanasi va yoshi o'rtasidagi nisbat",
+    "Tana massasi va jismoniy yuklama o'rtasidagi nisbat",
+    "O'sish sur'ati va yashash hududi o'rtasidagi nisbat"
+   ],
+   "x": "«Baholash asosiga tana uzunligi va massasi o'rtasidagi nisbat olinadi.»"
+  },
+  {
+   "q": "Jadvaldan foydalanishda yashash hududi, jins va yoshga mos jadval tanlangach, avval nima topiladi?",
+   "c": "Bolaning tana uzunligi qatori",
+   "w": [
+    "Bolaning tana massasi ulushi",
+    "Ko'krak aylanasining sigmasi",
+    "Uyg'unlikning tibbiy xulosasi"
+   ],
+   "x": "«Jadvaldan foydalanishda bolaning yashash hududi, jinsi va yoshiga mos jadval tanlanadi, so'ng uning tana uzunligi topiladi.»"
+  },
+  {
+   "q": "Qaysi holatda bolaning rivojlanishi uyg'un hisoblanadi?",
+   "c": "Belgilarning sigmal og'ishlari farqi bir sigmadan oshmaganda",
+   "w": [
+    "Belgilarning sigmal og'ishlari o'rtasida katta farq bo'lganda",
+    "Tana massasi o'rtacha qiymatdan yuqori guruhga kirganda",
+    "Bo'y va ko'krak aylanasi past guruhga ajratilganda"
+   ],
+   "x": "«Rivojlanish uyg'un hisoblanadi, agar baholanayotgan belgilarning sigmal og'ishlari o'rtasidagi farq bir sigmadan oshmasa.»"
+  },
+  {
+   "q": "Massa tanqisligi aniqlangan bola kimning nazoratiga olinadi?",
+   "c": "Oilaviy shifokor nazoratiga",
+   "w": [
+    "Endokrinolog maslahatiga",
+    "O'rta tibbiyot xodimi nazoratiga",
+    "Maktab gigiyenistiga"
+   ],
+   "x": "«Massa tanqisligi bo'lgan bolalar oilaviy shifokor nazoratiga olinadi, bu yetishmovchilik sabablarini aniqlash va uni tuzatish uchun zarur.»"
+  },
+  {
+   "q": "Nima uchun tana massasi ortiqcha bo'lgan bolalar endokrinologga maslahatga yuboriladi?",
+   "c": "Chunki ularning katta qismida semizlik uchraydi",
+   "w": [
+    "Chunki ularning katta qismida past bo'ylilik irsiy",
+    "Chunki ularda o'sish sur'ati keskin o'zgarib turadi",
+    "Chunki ularda ko'krak aylanasi bo'yicha farq yo'q"
+   ],
+   "x": "«Massasi ortiqcha bo'lgan bolalar endokrinologga maslahatga yuboriladi, chunki ularning katta qismida semizlik uchraydi.»"
+  },
+  {
+   "q": "O'g'il bolalarda belgilarning eng jadal o'sishi qaysi yosh oralig'ida kuzatiladi?",
+   "c": "13 yoshdan 16 yoshgacha",
+   "w": [
+    "11 yoshdan 14 yoshgacha",
+    "15 yoshdan 17 yoshgacha",
+    "7 yoshdan 11 yoshgacha"
+   ],
+   "x": "«Belgilarning eng tez o'sishi o'g'il bolalarda 13 yoshdan 16 yoshgacha, qiz bolalarda esa 11 yoshdan 14 yoshgacha kuzatiladi.»"
+  },
+  {
+   "q": "Toshkent shahri va viloyat shaharlari uchun alohida baholash jadvallari tuzilishiga nima sabab bo'lgan?",
+   "c": "Ko'pchilik guruhlarda Toshkent bolalari ko'rsatkichlari ishonchli yuqoriligi",
+   "w": [
+    "Ko'pchilik guruhlarda viloyat bolalari ko'krak aylanasi ishonchli yuqoriligi",
+    "Viloyat shaharlari orasida uzunlik va massa farqlari juda kattaligi",
+    "Ikkala hududda 15-17 yoshda yakuniy tana o'lchamlari keskin farqlanishi"
+   ],
+   "x": "«Tadqiqotlar Toshkent shahridagi bolalarning ko'rsatkichlari viloyat shaharlaridagi tengdoshlariga nisbatan ko'pchilik guruhlarda ishonchli yuqori ekanini ko'rsatgan.»"
+  }
+ ],
+ "122": [
+  {
+   "q": "3 yoshdan 7 yoshgacha bo'lgan bolalarning uzluksiz uyg'oq turish davomiyligi qancha belgilangan?",
+   "c": "5,5 soatdan 6 soatgacha",
+   "w": [
+    "2 soatdan 2,5 soatgacha",
+    "3 soatdan 4 soatgacha",
+    "12 soatdan 12,5 soatgacha"
+   ],
+   "x": "«3 yoshdan 7 yoshgacha bo'lgan bolalarning uzluksiz uyg'oq turish davomiyligi 5,5 soatdan 6 soatgacha bo'lishi belgilangan.»"
+  },
+  {
+   "q": "Me'yordan ortiq uyg'oqlik bolalarda qanday oqibatga olib keladi?",
+   "c": "Charchoq va qo'zg'aluvchanlik oshib, uyquga ketish qiyinlashadi",
+   "w": [
+    "Ish qobiliyati oshib, uyquga ketish jarayoni yengillashadi",
+    "Harakat yetishmaydi va ta'lim yuklamasi kamayadi",
+    "Asab tizimi charchoqdan saqlanib, rivojlanish jadallashadi"
+   ],
+   "x": "«Ushbu me'yordan ortiq uyg'oqlik bolalarda charchoq va qo'zg'aluvchanlikni oshiradi, uyquga ketish jarayonini qiyinlashtiradi.»"
+  },
+  {
+   "q": "Maktabgacha tarbiya muassasalarida ochiq havoda sayr kuniga qancha bo'lishi belgilangan?",
+   "c": "Kamida 3 soatdan 4 soatgacha",
+   "w": [
+    "Ko'pi bilan 1,5 soatdan 2 soatgacha",
+    "Kamida 1 soatdan 2 soatgacha",
+    "Kamida 5,5 soatdan 6 soatgacha"
+   ],
+   "x": "«Maktabgacha tarbiya muassasalarida bolalarning ochiq havoda sayr qilishi kuniga kamida 3 soatdan 4 soatgacha bo'lishi belgilangan.»"
+  },
+  {
+   "q": "Sayr davomida harakatli o'yinlar qachon o'tkaziladi?",
+   "c": "Xonaga qaytishdan oldin, sayrning oxirida",
+   "w": [
+    "Sayr boshlanishidan oldin, xonada",
+    "Kunduzgi uyqudan oldin, yotoqxona yaqinida",
+    "Ovqatlanishdan keyin, ta'lim faoliyati orasida"
+   ],
+   "x": "«Harakatli o'yinlar bolalar xonaga qaytishidan oldin, sayrning oxirida o'tkaziladi.»"
+  },
+  {
+   "q": "Maktabgacha yoshdagi bolalar uchun kunduzgi uyquni qayerda o'tkazish eng maqbul?",
+   "c": "Ochiq havoda, ya'ni verandada",
+   "w": [
+    "Shamollatilmagan yotoqxonada",
+    "O'quv-o'yin faoliyati xonasida",
+    "Ovqatlanishga ajratilgan xonada"
+   ],
+   "x": "«Kunduzgi uyquni ochiq havoda, ya'ni verandada o'tkazish eng maqbul hisoblanadi.»"
+  },
+  {
+   "q": "Uyquga qiyin ketadigan, yengil uyg'onadigan bolalarni yotqizish tartibi qanday?",
+   "c": "Birinchi yotqiziladi, oxirida turg'iziladi",
+   "w": [
+    "Oxirida yotqiziladi, birinchi turg'iziladi",
+    "Birinchi yotqiziladi, birinchi turg'iziladi",
+    "Oxirida yotqiziladi, oxirida turg'iziladi"
+   ],
+   "x": "«Uyquga qiyin ketadigan, yengil uyg'onadigan bolalar birinchi yotqiziladi, oxirida turg'iziladi.»"
+  },
+  {
+   "q": "Maktabgacha ta'limda tayyorlov guruhining haftalik ta'lim yuklamasi chegarasi qaysi?",
+   "c": "8 soat 30 daqiqadan oshmasligi kerak",
+   "w": [
+    "6 soat 15 daqiqadan oshmasligi kerak",
+    "2 soat 45 daqiqadan oshmasligi kerak",
+    "12 soat 30 daqiqadan oshmasligi kerak"
+   ],
+   "x": "«Haftalik ta'lim yuklamasi kichik guruhda 2 soat 45 daqiqa, o'rta guruhda 4 soat, katta guruhda 6 soat 15 daqiqa, tayyorlov guruhida 8 soat 30 daqiqadan oshmasligi kerak.»"
+  },
+  {
+   "q": "Uzaytirilgan kun guruhida darslardan keyin uy vazifasigacha dam olish qancha tashkil etiladi?",
+   "c": "Kamida 2 soat, asosiy qismi toza havoda",
+   "w": [
+    "Kamida 1 soat, asosiy qismi yotoqxonada",
+    "Ko'pi bilan 1 soat, asosiy qismi sinfda",
+    "Kamida 30 daqiqa, asosiy qismi zalda"
+   ],
+   "x": "«Darslar tugagach, uy vazifasini bajarishdan oldin ish qobiliyatini tiklash uchun kamida 2 soat dam olish tashkil etiladi, asosiy qismi toza havoda o'tadi.»"
+  },
+  {
+   "q": "Uzaytirilgan kun guruhida mustaqil tayyorgarlikni soat 15 dan 16 gacha boshlash nega tavsiya etiladi?",
+   "c": "Fiziologik ish qobiliyati ko'tarilishi kuzatiladi",
+   "w": [
+    "Ish qobiliyatining haftalik pasayishi kuzatiladi",
+    "Bolalarning uyquga ketish jarayoni boshlanadi",
+    "Jismoniy tarbiya darslari kun tartibida tugaydi"
+   ],
+   "x": "«Mustaqil tayyorgarlik soat 15 dan 16 gacha boshlanishi tavsiya etiladi, chunki shu vaqtda ish qobiliyatining fiziologik ko'tarilishi kuzatiladi.»"
+  },
+  {
+   "q": "Maktabda kunduzgi uyqu xonasida har bir o'quvchiga qancha maydon to'g'ri keladi?",
+   "c": "4,0 m² maydon",
+   "w": [
+    "2,5 m² maydon",
+    "6,0 m² maydon",
+    "1,5 m² maydon"
+   ],
+   "x": "«Uyqu uchun maxsus yoki universal xonalar ajratiladi, bunda har bir o'quvchiga 4,0 m² maydon to'g'ri keladi.»"
+  },
+  {
+   "q": "Kun tartibini tahlil qilishda har bir faoliyat turi bo'yicha nimalar ajratib ko'rsatiladi?",
+   "c": "Boshlanish va tugash vaqti hamda davomiyligi",
+   "w": [
+    "Murakkablik darajasi va haftalik o'rni",
+    "Tarbiyachi va yordamchisining vazifasi",
+    "Xona maydoni va karavotlar orasidagi masofa"
+   ],
+   "x": "«Kun tartibini tahlil qilishda tasdiqlangan jadval yoki kun tartibi sxemasi olinadi, har bir faoliyat turining boshlanish va tugash vaqti, davomiyligi ajratib ko'rsatiladi.»"
+  }
+ ],
+ "123": [
+  {
+   "q": "Aqliy ish qobiliyatining sutkalik eng yuqori darajasi qaysi vaqt oralig'iga to'g'ri keladi?",
+   "c": "Soat 10 dan 12 gacha",
+   "w": [
+    "Soat 8 dan 9 gacha",
+    "Soat 13 dan 14 gacha",
+    "Soat 17 dan 18 gacha"
+   ],
+   "x": "«Maktab yoshidagi bolalarda aqliy ish qobiliyatining biologik ritm bo'yicha eng yuqori darajasi soat 10 dan 12 gacha bo'lgan oraliqqa to'g'ri keladi.»"
+  },
+  {
+   "q": "Haftalik yuklamaning eng katta qismi qaysi kunlarga taqsimlanadi?",
+   "c": "Seshanba va (yoki) chorshanbaga",
+   "w": [
+    "Dushanba va (yoki) seshanbaga",
+    "Dushanba va (yoki) juma kunlariga",
+    "Payshanba va (yoki) juma kunlariga"
+   ],
+   "x": "«Shu sababli haftalik yuklamaning eng katta qismi seshanba va (yoki) chorshanba kunlariga taqsimlanadi.»"
+  },
+  {
+   "q": "Boshlang'ich sinflar jadvalida asosiy fanlar qaysi darslarga qo'yilishi lozim?",
+   "c": "2-3-darslarga",
+   "w": [
+    "1-2-darslarga",
+    "4-5-darslarga",
+    "5-6-darslarga"
+   ],
+   "x": "«Boshlang'ich sinflar jadvalida asosiy fanlar 2-3-darslarga, o'rta va yuqori sinflarda esa 2-, 3- va 4-darslarga qo'yilishi lozim.»"
+  },
+  {
+   "q": "Olti kunlik o'quv haftasida 5-sinf uchun maksimal haftalik yuklama necha akademik soat?",
+   "c": "32 akademik soat",
+   "w": [
+    "26 akademik soat",
+    "35 akademik soat",
+    "37 akademik soat"
+   ],
+   "x": "«Olti kunlik o'quv haftasida maksimal ruxsat etilgan haftalik o'quv yuklamasi akademik soatlarda quyidagicha belgilanadi: 1-sinfda 22, 2- va 3-sinflarda 24, 4-sinfda 26, 5-sinfda 32, 6-sinfda 34, 7-sinfda 35, 8-sinfda 36 va 9-sinfda 37 soat.»"
+  },
+  {
+   "q": "Asosiy fanlar bo'yicha darsda o'quv ishi zichligi qanday bo'lishi lozim?",
+   "c": "60 foizdan 80 foizgacha",
+   "w": [
+    "30 foizdan 50 foizgacha",
+    "40 foizdan 60 foizgacha",
+    "80 foizdan 95 foizgacha"
+   ],
+   "x": "«Asosiy fanlar bo'yicha darsda o'quvchilarning o'quv ishi zichligi 60 foizdan 80 foizgacha bo'lishi lozim.»"
+  },
+  {
+   "q": "1-sinfda sentabr va oktabr oylarida darslar qanday tartibda o'tkaziladi?",
+   "c": "Kuniga 3 dars, har biri 35 daqiqadan",
+   "w": [
+    "Kuniga 4 dars, har biri 35 daqiqadan",
+    "Kuniga 4 dars, har biri 45 daqiqadan",
+    "Kuniga 5 dars, har biri 40 daqiqadan"
+   ],
+   "x": "«1-sinfda yarim yil davomida pog'onali tartib qo'llanadi: sentabr va oktabrda kuniga 3 dars, noyabr va dekabrda 4 dars, har biri 35 daqiqa, yanvardan maygacha 4 dars 45 daqiqadan.»"
+  },
+  {
+   "q": "Noqulay epidemiologik vaziyatda smenalar orasidagi tanaffus qancha bo'ladi?",
+   "c": "60 daqiqa",
+   "w": [
+    "30 daqiqa",
+    "45 daqiqa",
+    "20 daqiqa"
+   ],
+   "x": "«Smenalar orasidagi tanaffus kamida 30 daqiqa, noqulay epidemiologik vaziyatda 60 daqiqa bo'ladi.»"
+  },
+  {
+   "q": "1-4-sinflar murakkablik shkalasida eng yuqori ball qaysi fanga berilgan?",
+   "c": "Matematika",
+   "w": [
+    "Informatika",
+    "Adabiyot",
+    "Ona tili"
+   ],
+   "x": "«1-4-sinflar uchun shkalada matematika 8 ball, ona tili va chet tili 7 ball, tabiatshunoslik va informatika 6 ball, adabiyot 5 ball, tarix 4 ball, tasviriy san'at va musiqa 3 ball, mehnat 2 ball, jismoniy tarbiya 1 ball bilan baholanadi»"
+  },
+  {
+   "q": "Jismoniy tarbiya darsi jadvalga qanday joylashtiriladi?",
+   "c": "Oxirgi darslar qatoriga rejalashtiriladi",
+   "w": [
+    "Birinchi darslar qatoriga rejalashtiriladi",
+    "Ikkinchi darslar qatoriga rejalashtiriladi",
+    "O'rtadagi darslar qatoriga rejalashtiriladi"
+   ],
+   "x": "«Jismoniy tarbiya darslari oxirgi darslar qatoriga rejalashtiriladi, undan keyin yozma ishli darslar va nazorat ishlari o'tkazilmaydi.»"
+  },
+  {
+   "q": "Yengillashtirilgan o'quv kuni qaysi kunlarda belgilanishi kerak?",
+   "c": "Payshanba yoki juma kunlari",
+   "w": [
+    "Seshanba yoki chorshanba kunlari",
+    "Dushanba yoki seshanba kunlari",
+    "Chorshanba yoki shanba kunlari"
+   ],
+   "x": "«Hafta davomida ish qobiliyatini saqlash va charchoqning oldini olish uchun o'quvchilarga payshanba yoki juma kunlari yengillashtirilgan o'quv kuni belgilanishi kerak.»"
+  }
+ ],
+ "124": [
+  {
+   "q": "Namuna olish dalolatnomasi qachon tuziladi?",
+   "c": "Tahlil natijasi olinishidan oldin",
+   "w": [
+    "Tahlil tugaganidan keyin",
+    "Takroriy tekshiruvdan keyin",
+    "Muvofiqlik xulosasi berilganidan keyin"
+   ],
+   "x": "«Namuna olish dalolatnomasi tahlil natijasidan oldin tuziladi, sinov hisoboti esa tahlil tugagach beriladi.»"
+  },
+  {
+   "q": "Namuna olish dalolatnomasida bo'sh qoldirilgan ustunlar qanday baholanadi?",
+   "c": "Tekshiruvda kamchilik deb hisoblanadi",
+   "w": [
+    "Buyurtmachi ma'lumoti deb hisoblanadi",
+    "Usuldan chetga chiqish deb hisoblanadi",
+    "Muvofiqlik haqida xulosa deb hisoblanadi"
+   ],
+   "x": "«Barcha ustunlar to'ldirilishi shart, bo'sh qoldirilgan ustunlar tekshiruvda kamchilik hisoblanadi»"
+  },
+  {
+   "q": "Nima uchun namuna olish vaqti va laboratoriyaga yetkazilgan vaqt qayd etiladi?",
+   "c": "Vaqt oralig'i natijaning ishonchliligiga ta'sir qiladi",
+   "w": [
+    "Vaqt oralig'i dalolatnoma nusxalari sonini belgilaydi",
+    "Vaqt oralig'i mansabdor shaxs vakolatini o'zgartiradi",
+    "Vaqt oralig'i me'yoriy hujjat shaklini belgilaydi"
+   ],
+   "x": "«Namuna olish vaqti va laboratoriyaga yetkazilgan vaqt ham qayd etiladi, chunki bu vaqt oralig'i natijaning ishonchliligiga ta'sir qiladi.»"
+  },
+  {
+   "q": "Buyurtmachi olib kelgan namuna bo'yicha hisobotda nima aks ettirilishi shart?",
+   "c": "Natijalar aynan taqdim etilgan namunaga taalluqli ekani",
+   "w": [
+    "Natijalar ob'ektning barcha nuqtalariga taalluqli ekani",
+    "Natijalar boshqa shunga o'xshash ob'ektlarga taalluqli ekani",
+    "Namuna olish sharoiti uchun laboratoriya javobgar ekani"
+   ],
+   "x": "«Namunani buyurtmachi olib kelgan bo'lsa, natijalar aynan taqdim etilgan namunaga taalluqli ekani hisobotda aks ettirilishi shart.»"
+  },
+  {
+   "q": "Muvofiqlik xulosasidagi qaror qabul qilish qoidasi nimani hisobga oladi?",
+   "c": "Noto'g'ri ijobiy yoki noto'g'ri salbiy qaror xavfini",
+   "w": [
+    "Ob'ektning tadbirkorlik faoliyatini cheklash muddatini",
+    "Buyurtmachi bilan aloqa ma'lumotlarining to'liqligini",
+    "Namuna olingan nuqtalarning ketma-ket raqamlanishini"
+   ],
+   "x": "«Qoida xato qaror xavfini, ya'ni noto'g'ri ijobiy yoki noto'g'ri salbiy qarorni hisobga oladi.»"
+  },
+  {
+   "q": "Natija me'yoriy hujjat bilan solishtirilganda o'lchov birliklariga qanday talab qo'yiladi?",
+   "c": "Ko'rsatkich shakli bilan birga hujjatdagidek bo'lishi",
+   "w": [
+    "Buyurtmachi xohlagan shaklga keltirilgan bo'lishi",
+    "Kuchini yo'qotgan hujjat shakliga mos bo'lishi",
+    "Dalolatnomada ko'rsatilmasdan jurnalda qolishi"
+   ],
+   "x": "«Ob'ekt turiga mos hujjat tanlanadi, o'lchov birliklari va ko'rsatkich shakli hujjat bilan bir xil bo'lishi kerak.»"
+  },
+  {
+   "q": "Epidemiya yoki boshqa real xavf holatida tadbirkorlik faoliyati ko'pi bilan qancha muddatga cheklanishi mumkin?",
+   "c": "O'n ish kunigacha",
+   "w": [
+    "Sinov hisoboti berilgunga qadar",
+    "Dalolatnoma imzolangunga qadar",
+    "Takroriy tekshiruv o'tkazilgunga qadar"
+   ],
+   "x": "«Favqulodda holatlar, epidemiyalar yoki sog'liqqa boshqa real xavfning oldini olish uchun tadbirkorlik faoliyati o'n ish kunigacha cheklanishi, to'xtatilishi yoki taqiqlanishi mumkin.»"
+  },
+  {
+   "q": "Chora-tadbirlar ro'yxatida har bir nomuvofiq ko'rsatkich uchun nimalar aniq belgilanadi?",
+   "c": "Tuzatish usuli, mas'ul shaxs va bajarish muddati",
+   "w": [
+    "Buyurtmachi nomi, aloqa ma'lumoti va manzili",
+    "Laboratoriya nomi, manzili va tugash belgisi",
+    "Hujjat tartib raqami, sanasi va nusxalari"
+   ],
+   "x": "«Chora-tadbirlar ro'yxatida har bir nomuvofiq ko'rsatkich uchun tuzatish usuli, mas'ul shaxs va bajarish muddati aniq belgilanadi.»"
+  },
+  {
+   "q": "Takroriy laboratoriya tekshiruvi natijasi me'yorga mos kelmasa, nima qilinadi?",
+   "c": "Qo'shimcha choralar ko'riladi",
+   "w": [
+    "Chora bajarilgan deb hisoblanadi",
+    "Asl sinov hisoboti bekor qilinadi",
+    "Dalolatnoma nusxalari ob'ektga beriladi"
+   ],
+   "x": "«Takroriy natija me'yorga mos kelsa, chora bajarilgan hisoblanadi, aks holda qo'shimcha choralar ko'riladi.»"
+  },
+  {
+   "q": "Ob'ekt vakili dalolatnomani imzolashdan bosh tortsa, qanday yo'l tutiladi?",
+   "c": "Bu holat hujjatga yoziladi",
+   "w": [
+    "Dalolatnoma tuzilmasdan qoldiriladi",
+    "Vakil o'rniga buyurtmachi imzolaydi",
+    "Namuna olingan nuqtalar raqamlanadi"
+   ],
+   "x": "«Ob'ekt vakili ishtirok etmasa yoki imzolashdan bosh tortsa, bu holat hujjatga yoziladi.»"
+  },
+  {
+   "q": "Sinov hisobotiga o'zgartirish kiritilganda qaysi tartib to'g'ri?",
+   "c": "Asl hisobot saqlanadi va o'zgartirish sababi ko'rsatiladi",
+   "w": [
+    "Asl hisobot olib qo'yiladi va sababi ko'rsatilmaydi",
+    "Asl hisobot o'rniga yangi namuna dalolatnomasi tuziladi",
+    "Asl hisobot buyurtmachiga beriladi va nusxasi saqlanmaydi"
+   ],
+   "x": "«Hisobotga kiritilgan o'zgartirishlar ham hujjatlashtiriladi, bunda asl hisobot saqlanadi va o'zgartirish sababi ko'rsatiladi.»"
+  }
+ ],
+ "125": [
+  {
+   "q": "Xronometraj usulining mohiyati nimadan iborat?",
+   "c": "Faoliyat elementlariga ketgan vaqtni soniyagacha qayd etish",
+   "w": [
+    "Kun tartibini o'quvchilardan so'rov varag'ida yig'ish",
+    "Fanlar murakkabligi bo'yicha ballarni jamlab hisoblash",
+    "Ish qobiliyatini subyektiv shikoyatlar bo'yicha aniqlash"
+   ],
+   "x": "«Xronometraj o'quv faoliyatining har bir elementiga sarflangan vaqtni soniyagacha aniqlikda qayd etib boruvchi gigienik kuzatuv usulidir.»"
+  },
+  {
+   "q": "Individual xronometraj qachon ommaviysiga nisbatan mos keladi?",
+   "c": "Bitta o'quvchining yuklamasi va tanaffuslarini o'rganishda",
+   "w": [
+    "Sinf miqyosidagi umumiy o'quv faolligini aniqlashda",
+    "Haftalik so'rov varaqlarini sinfga tarqatib yig'ishda",
+    "Fanlarni hafta kunlariga murakkabligiga ko'ra taqsimlashda"
+   ],
+   "x": "«Turni tanlash tadqiqot maqsadiga bog'liq bo'ladi: sinf miqyosidagi faollik uchun ommaviy, bitta o'quvchining yuklamasi va tanaffuslari uchun individual kuzatuv mos keladi.»"
+  },
+  {
+   "q": "Xronometraj o'tkazishda sekundomer qanday ishlatiladi?",
+   "c": "Qo'ng'iroq bilan ishga tushirilib, dars oxirigacha to'xtatilmaydi",
+   "w": [
+    "Har bir mikrotanaffusda to'xtatilib, so'ng qaytadan boshlanadi",
+    "O'qituvchi tushuntirishi tugagach, ishga tushiriladi",
+    "Har ikki daqiqada to'xtatilib, belgilar yozilgach yoqiladi"
+   ],
+   "x": "«Sekundomer dars qo'ng'irog'i bilan birga ishga tushiriladi va dars oxirigacha, ya'ni 45 daqiqa davomida to'xtatilmaydi.»"
+  },
+  {
+   "q": "Ommaviy xronometrajda tekshiruvchi necha o'quvchini va qaysi oraliqda kuzatadi?",
+   "c": "20 nafar o'quvchini, har 2 daqiqada",
+   "w": [
+    "1-2 nafar o'quvchini, har 5 daqiqada",
+    "10 nafar o'quvchini, har 1 daqiqada",
+    "40 nafar o'quvchini, har 10 daqiqada"
+   ],
+   "x": "«Ommaviy xronometrajda tekshiruvchi bir vaqtning o'zida 20 nafar o'quvchini kuzatadi va har 2 daqiqada ishlayotgan hamda ishlamayotganlarni xronokartaga belgilab boradi.»"
+  },
+  {
+   "q": "Ommaviy xronometraj xronokartasida (−) belgisi nimani bildiradi?",
+   "c": "O'quvchi chalg'imoqda",
+   "w": [
+    "O'quvchi ishlamoqda",
+    "O'quvchi javob bermoqda",
+    "O'quvchi sinfdan chiqdi"
+   ],
+   "x": "«Belgilar quyidagicha: ishlamoqda (+), chalg'imoqda (−), javob bermoqda (V), sinfdan tashqariga chiqdi (O).»"
+  },
+  {
+   "q": "Belgilarning umumiy soni 440 ta, ishlayotganlar belgisi 265 ta bo'lsa, faollik qancha?",
+   "c": "60,2 foizni tashkil etadi",
+   "w": [
+    "26,5 foizni tashkil etadi",
+    "44,0 foizni tashkil etadi",
+    "80,0 foizni tashkil etadi"
+   ],
+   "x": "«Umumiy belgilar soni 440 ta, ishlayotganlar 265 ta bo'lsa, faollik (265 x 100) : 440 = 60,2 foizni tashkil etadi.»"
+  },
+  {
+   "q": "Faollikning dars oxiriga qarab pasayishi nimani bildiradi?",
+   "c": "Charchash boshlangani va yuklama noto'g'ri taqsimlanganini",
+   "w": [
+    "Ish qobiliyati ortgani va yuklama to'g'ri taqsimlanganini",
+    "Tasodifiy tebranishlar kamayib, o'quv faolligi oshganini",
+    "Dars zichligi chegaradan past, dam olish yetarliligini"
+   ],
+   "x": "«Faollikning dars oxiriga qarab pasayishi charchash boshlanganini va yuklama noto'g'ri taqsimlanganini bildiradi, shu sababli jadval va tuzilma qayta ko'riladi.»"
+  },
+  {
+   "q": "Dars zichligi qanday aniqlanadi?",
+   "c": "O'quv ishiga band vaqtning butun darsga foizdagi nisbati",
+   "w": [
+    "Ishlayotganlar belgisining o'quvchilar soniga foizdagi nisbati",
+    "Dam olish pauzalarining uy vazifasi vaqtiga foizdagi nisbati",
+    "Haqiqiy dars davomiyligining haftalik yuklamaga foizdagi nisbati"
+   ],
+   "x": "«Dars zichligi o'quvchining o'quv ishi bilan band bo'lgan vaqtining butun dars uchun ketgan vaqtga nisbatining foizdagi ifodasidir.»"
+  },
+  {
+   "q": "Dars zichligining juda yuqori bo'lishi nimani bildirishi mumkin?",
+   "c": "Yuklama haddan oshganini",
+   "w": [
+    "Vaqt behuda sarflanganini",
+    "Tanaffuslar kamayib ketganini",
+    "Kuzatuv noto'g'ri o'tganini"
+   ],
+   "x": "«Zichlikning juda past bo'lishi vaqt behuda sarflanganini, juda yuqori bo'lishi esa yuklama haddan oshganini bildirishi mumkin»"
+  },
+  {
+   "q": "Xronometrajni to'ldiruvchi xulq-atvor kuzatuvida nimalar qayd etiladi?",
+   "c": "Diqqat, o'z-o'zidan olingan tanaffuslar soni va chalg'ish",
+   "w": [
+    "Sinfdagi mebel va o'quvchilarning bo'yiga mosligi",
+    "Uyqu, ovqatlanish va sayrning haftalik davomiyligi",
+    "Fanlar balli, haftalik yuklama va smenalar tanaffusi"
+   ],
+   "x": "«Xronometrajni xulq-atvor kuzatuvi to'ldiradi: bajarilayotgan ishga diqqat va e'tibor, ish qobiliyati pasayishining ob'ektiv belgilari, o'z-o'zidan olingan tanaffuslar soni va boshqa ish yoki suhbatga chalg'ish qayd etiladi.»"
+  },
+  {
+   "q": "Charchash dinamikasi aniq ko'rinishi uchun subyektiv shikoyatlar qachon qayd etiladi?",
+   "c": "Dars boshida, o'rtasida va oxirida alohida",
+   "w": [
+    "Dars tugagach, umumiy bir marta",
+    "Dars boshlanishidan oldin so'rov varag'ida",
+    "Haftaning oxirida o'qituvchi tushuntirishi bo'yicha"
+   ],
+   "x": "«Shikoyatlar dars boshida, o'rtasida va oxirida alohida qayd etilsa, charchash dinamikasi aniq ko'rinadi»"
+  }
+ ]
+}

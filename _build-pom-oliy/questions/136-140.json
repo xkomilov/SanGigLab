@@ -1,0 +1,562 @@
+{
+ "136": [
+  {
+   "q": "Maktabgacha ta'lim muassasasida markazlashtirilgan ta'minot bo'lmaganda toza ichimlik suvi har bir bolaga qancha hisobida tashib keltiriladi?",
+   "c": "75 litr hisobida",
+   "w": [
+    "150 litr hisobida",
+    "100 litr hisobida",
+    "10 litr hisobida"
+   ],
+   "x": "«Markazlashtirilgan ta'minot bo'lmaganda toza ichimlik suvi har bir bolaga 75 litr hisobida tashib keltiriladi va plastik idishlarda saqlanadi.»"
+  },
+  {
+   "q": "Amaldagi standartga ko'ra 1 sm3 ichimlik suvida umumiy mikroblar soni qanday bo'lishi belgilangan?",
+   "c": "ko'pi bilan 100",
+   "w": [
+    "ko'pi bilan 3",
+    "ko'pi bilan 20",
+    "ko'pi bilan 200"
+   ],
+   "x": "«Mikrobiologik ko'rsatkichlardan umumiy mikroblar soni 1 sm3 suvda ko'pi bilan 100, ichak tayoqchalari guruhi bakteriyalari soni (koli-indeks) 1 dm3 da ko'pi bilan 3 bo'lishi belgilangan.»"
+  },
+  {
+   "q": "Muassasadan suv namunasi olinadigan kran qanday holatda bo'lishi kerak?",
+   "c": "shlang, taqsimlash to'ri va nasadkasiz",
+   "w": [
+    "shlang va nasadka o'rnatilgan holda",
+    "taqsimlash to'ri bilan jihozlangan",
+    "alyuminiy folga bilan o'ralgan"
+   ],
+   "x": "«Namuna olinadigan kran shlang, taqsimlash to'ri va nasadkasiz bo'lishi kerak, chunki ular ikkilamchi ifloslanish manbai bo'lishi mumkin va natijani buzadi.»"
+  },
+  {
+   "q": "Bir nuqtada turli maqsadlarda suv namunasi olinganda birinchi bo'lib qaysi tahlil uchun namuna olinadi?",
+   "c": "bakteriologik tahlil namunasi",
+   "w": [
+    "parazitologik tahlil namunasi",
+    "virusologik tahlil namunasi",
+    "kimyoviy tahlil namunasi"
+   ],
+   "x": "«Bir nuqtada turli maqsadlarda namuna olinganda birinchi bo'lib bakteriologik tahlil uchun namuna olinadi.»"
+  },
+  {
+   "q": "Nima uchun mikrobiologik namuna olishdan oldin steril idishni chayish mumkin emas?",
+   "c": "chayish idishning steril holatini buzadi",
+   "w": [
+    "chayish idish bo'g'zidagi yorliqni o'chiradi",
+    "chayish qoldiq dezinfektantni neytrallaydi",
+    "chayish idishdagi suv haroratini oshiradi"
+   ],
+   "x": "«chunki chayish steril holatni buzadi va mikroblar sonini noto'g'ri ko'rsatishi mumkin.»"
+  },
+  {
+   "q": "Xlor bilan zararsizlantirilgan suvdan mikrobiologik namuna olish uchun 500 sm3 suvga mo'ljallab idishga nima solinadi?",
+   "c": "10 mg natriy tiosulfat",
+   "w": [
+    "100 mg natriy tiosulfat",
+    "50 mg natriy tiosulfat",
+    "500 mg natriy tiosulfat"
+   ],
+   "x": "«qoldiq dezinfektantni neytrallash uchun sterilizatsiyadan oldin idishga 500 sm3 suvga 10 mg natriy tiosulfat solinadi.»"
+  },
+  {
+   "q": "Sovitgichli konteynerda suv namunalari qaysi haroratda tashiladi?",
+   "c": "4 dan 10 °C gacha",
+   "w": [
+    "10 dan 20 °C gacha",
+    "18 dan 22 °C gacha",
+    "20 dan 24 °C gacha"
+   ],
+   "x": "«Namunalar sovitgichli konteynerlarda 4 dan 10 °C gacha haroratda tashiladi»"
+  },
+  {
+   "q": "Namunani sovitishning iloji bo'lmasa, tahlil olingan paytdan keyin qancha vaqt ichida o'tkaziladi?",
+   "c": "2 soat ichida",
+   "w": [
+    "6 soat ichida",
+    "12 soat ichida",
+    "24 soat ichida"
+   ],
+   "x": "«Namunani sovitishning iloji bo'lmasa, tahlil olingan paytdan keyin 2 soat ichida o'tkaziladi.»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri namuna olish dalolatnomasida ko'rsatiladigan ma'lumot hisoblanadi?",
+   "c": "suvga ishlov berish bosqichi",
+   "w": [
+    "xizmat ko'rsatiladigan aholi soni",
+    "har bir bolaga suv miqdori",
+    "tarmoqdan olinadigan oylik namuna soni"
+   ],
+   "x": "«Namuna olish dalolatnomasida namuna olish maqsadi, joyi va nomi, sanasi, boshlanish va tugash vaqti, havo va suv harorati hamda suvga ishlov berish bosqichi ko'rsatiladi.»"
+  },
+  {
+   "q": "Suvda kolifaglar topilsa, qaysi qo'zg'atuvchilar mavjudligi tekshiriladi?",
+   "c": "enteroviruslar mavjudligi",
+   "w": [
+    "patogen protozoy sistalari",
+    "gelmint tuxumlari mavjudligi",
+    "dizenteriya amyobasi mavjudligi"
+   ],
+   "x": "«kolifaglar topilsa esa enteroviruslar mavjudligi tekshiriladi.»"
+  },
+  {
+   "q": "Aholisi 10 ming kishigacha bo'lgan tarqatish tarmog'idan har oy kamida nechta namuna olinadi?",
+   "c": "2 ta namuna olinadi",
+   "w": [
+    "10 ta namuna olinadi",
+    "30 ta namuna olinadi",
+    "100 ta namuna olinadi"
+   ],
+   "x": "«Tarqatish tarmog'idan har oy olinadigan namunalarning minimal soni xizmat ko'rsatiladigan aholi soniga bog'liq: 10 ming kishigacha 2, 10 dan 20 minggacha 10»"
+  }
+ ],
+ "137": [
+  {
+   "q": "Maktabning to'ldirilganlik darajasi sanitariya tekshiruvida qanday baholanadi?",
+   "c": "o'quvchilar sonini loyihaviy sig'imga nisbatlash orqali",
+   "w": [
+    "o'quvchilar sonini umumiy yer maydoniga nisbatlash orqali",
+    "sinflar sonini xodimlarning umumiy soniga nisbatlash orqali",
+    "mebel to'plamlari sonini xonalar soniga nisbatlash orqali"
+   ],
+   "x": "«Maktabning to'ldirilganligi amaldagi o'quvchilar sonining loyihaviy sig'imga nisbati bilan baholanadi.»"
+  },
+  {
+   "q": "Sinf xonasida eng uzoq o'rindiqdan doskagacha masofa qanchadan oshmasligi kerak?",
+   "c": "masofa 860 sm",
+   "w": [
+    "masofa 460 sm",
+    "masofa 760 sm",
+    "masofa 260 sm"
+   ],
+   "x": "«Eng uzoq o'rindiqdan doskagacha 860 sm dan oshmaydi.»"
+  },
+  {
+   "q": "O'quv xonalari va kabinetlarda havo harorati qancha bo'lishi talab etiladi?",
+   "c": "havo harorati 18–20 °C",
+   "w": [
+    "havo harorati 20–24 °C",
+    "havo harorati 17–20 °C",
+    "havo harorati 15 °C"
+   ],
+   "x": "«O'quv xonalari, kabinetlar, kutubxona va oshxonada havo harorati 18–20 °C, sport zali va ustaxonalarda 17–20 °C bo'lishi talab etiladi.»"
+  },
+  {
+   "q": "Bir tomonlama yon yoritishda eng uzoq parta sathida tabiiy yoritilganlik koeffitsiyenti kamida qancha bo'lishi lozim?",
+   "c": "1,5 foiz",
+   "w": [
+    "0,5 foiz",
+    "5 foiz",
+    "10 foiz"
+   ],
+   "x": "«eng uzoq parta sathida tabiiy yoritilganlik koeffitsiyenti kamida 1,5 foiz»"
+  },
+  {
+   "q": "Umumiy ko'rsatkichlari 50–80 ball bo'lgan muassasa qaysi toifaga kiritiladi?",
+   "c": "shartli farovon toifasiga",
+   "w": [
+    "farovon muassasalar toifasiga",
+    "nofarovon muassasalar toifasiga",
+    "toifasiz muassasalar ro'yxatiga"
+   ],
+   "x": "«80–100 ball farovon, 50–80 ball shartli farovon, 20–50 ball nofarovon.»"
+  },
+  {
+   "q": "Enterobioz bo'yicha tekshiruv qanday tartibda o'tkaziladi?",
+   "c": "ikki-uch kun oralig'ida uch marta",
+   "w": [
+    "besh-yetti kun oralig'ida uch marta",
+    "ikki hafta oralig'ida ikki marta",
+    "bir oy oralig'ida bir marta"
+   ],
+   "x": "«Enterobioz bo'yicha tekshiruv ikki-uch kun oralig'ida uch marta»"
+  },
+  {
+   "q": "Tekshiruvga tayyorgarlik bosqichida qaysi asbob va anjomlar tayyorlanadi?",
+   "c": "lyuksmetr, termogigrometr va o'lchov lentasi",
+   "w": [
+    "termometr, jalyuzi va yupqa pardalar to'plami",
+    "maishiy termometr, sovun va suv jo'mraklari",
+    "stol, stul va rangli belgilar qo'yilgan mebel"
+   ],
+   "x": "«Tayyorgarlik bosqichida baholash kartasi, lyuksmetr, termogigrometr, o'lchov lentasi va namuna olish idishlari tayyorlanadi.»"
+  },
+  {
+   "q": "Dalolatnomada aniqlangan faktlarni ifodalashning to'g'ri usuli qaysi?",
+   "c": "o'lchangan son bilan ifodalash",
+   "w": [
+    "umumiy so'zlar bilan ifodalash",
+    "vakilning e'tirozi bilan ifodalash",
+    "toifa nomi bilan ifodalash"
+   ],
+   "x": "«umumiy so'zlar bilan emas, o'lchangan son bilan ifodalanadi.»"
+  },
+  {
+   "q": "Aniqlangan buzilishlar bo'yicha muassasa rahbariga qanday hujjat yuboriladi?",
+   "c": "profilaktik tavsiya xati",
+   "w": [
+    "instrumental o'lchovlar natijasi",
+    "156-shakldagi surtma dalolatnomasi",
+    "avvalgi tekshiruv dalolatnomasi"
+   ],
+   "x": "«Aniqlangan buzilishlar bo'yicha muassasa rahbariga profilaktik tavsiya xati yuboriladi.»"
+  },
+  {
+   "q": "Sog'lomlashtirish oromgohida tibbiy punkt yotoqxonalardan kamida qancha uzoqlikda bo'lishi shart?",
+   "c": "25 m uzoqlikda",
+   "w": [
+    "75 m uzoqlikda",
+    "10 m uzoqlikda",
+    "50 m uzoqlikda"
+   ],
+   "x": "«Oromgohda tibbiy punkt alohida binoda, yotoqxonalardan kamida 25 m uzoqlikda bo'lishi shart.»"
+  },
+  {
+   "q": "Maktab hududida chiqindi idishlari oshxona kirishidan qancha masofada saqlanadi?",
+   "c": "20 metrdan uzoqda",
+   "w": [
+    "5 metrdan uzoqda",
+    "10 metrdan uzoqda",
+    "75 metrdan uzoqda"
+   ],
+   "x": "«Chiqindi idishlari betonlangan maydonchada, oshxona kirishidan 20 metrdan uzoqda, qopqoq bilan saqlanadi»"
+  }
+ ],
+ "138": [
+  {
+   "q": "Maktab va maktabgacha tashkilot jihozlariga qo'yiladigan sanitariya-gigiyena talablari qaysi hujjat bilan belgilanadi?",
+   "c": "0057-23-son SanQvaN",
+   "w": [
+    "0341-16-son SanQvaN",
+    "0063-24-son SanQvaN",
+    "GOST 22046-2016 standarti"
+   ],
+   "x": "«Maktab va maktabgacha tashkilot jihozlariga qo'yiladigan sanitariya-gigiyena talablari 0057-23-son SanQvaN bilan»"
+  },
+  {
+   "q": "Poyabzalda o'lchanmagan, tibbiy kartada yozilgan o'quvchi bo'yiga poyabzal tagi hisobiga qancha qo'shiladi?",
+   "c": "2 sm qo'shiladi",
+   "w": [
+    "5 sm qo'shiladi",
+    "10 sm qo'shiladi",
+    "15 sm qo'shiladi"
+   ],
+   "x": "«tibbiy kartadagi bo'yga poyabzal tagi hisobiga 2 sm qo'shiladi.»"
+  },
+  {
+   "q": "Bo'yga mos rangli o'lchagichda 145–160 sm oralig'i qaysi rang bilan belgilanadi?",
+   "c": "qizil rang",
+   "w": [
+    "sariq rang",
+    "yashil rang",
+    "binafsha rang"
+   ],
+   "x": "«qizil 145–160, yashil 160–175»"
+  },
+  {
+   "q": "To'g'ri o'tirishda stol usti pastga tushirilgan qo'l tirsagiga nisbatan qanday joylashadi?",
+   "c": "tirsakdan 5–6 sm yuqorida",
+   "w": [
+    "o'rindiqdan 5–6 sm yuqorida",
+    "tirsak bilan bir xil balandlikda",
+    "tirsakdan 15 sm yuqorida"
+   ],
+   "x": "«Stol usti pastga tushirilgan qo'l tirsagidan 5–6 sm yuqorida turadi.»"
+  },
+  {
+   "q": "Doskani yorituvchi chiroq qayerga o'rnatiladi?",
+   "c": "doskadan 0,3 m yuqorida, sinf tomonga 0,6 m surilgan",
+   "w": [
+    "doskadan 0,6 m yuqorida, sinf tomonga 0,3 m surilgan",
+    "doskadan 0,3 m pastda, devor tomonga 0,6 m surilgan",
+    "doskadan 1,3 m yuqorida, deraza tomonga 0,6 m surilgan"
+   ],
+   "x": "«Doska yoritgichi doska chetidan 0,3 m yuqorida va sinf tomonga 0,6 m surilgan joyga o'rnatiladi»"
+  },
+  {
+   "q": "Kimyo xonasida havo ifloslanishini kamaytirish uchun xona va laborantxona nima bilan ta'minlanadi?",
+   "c": "tortuvchi shkaflar tizimi",
+   "w": [
+    "ko'rgazma stollari to'plami",
+    "himoya to'rlari to'plami",
+    "sozlanadigan dastgohlar to'plami"
+   ],
+   "x": "«Kimyo xonasi va laborantxona tortuvchi shkaflar bilan ta'minlanadi, bu havo ifloslanishini kamaytiradi.»"
+  },
+  {
+   "q": "Mehnat ta'limi ustaxonasida bitta ish o'rniga qancha maydon hisoblanadi?",
+   "c": "6,0 kv. m maydon",
+   "w": [
+    "2,0 kv. m maydon",
+    "3,5 kv. m maydon",
+    "10,0 kv. m maydon"
+   ],
+   "x": "«Mehnat ta'limi ustaxonalarida bitta ish o'rniga 6,0 kv. m maydon hisoblanadi.»"
+  },
+  {
+   "q": "Duradgorlik ustaxonasida dastgohlar derazaga nisbatan qanday burchakda o'rnatilishi mumkin?",
+   "c": "45° burchakda",
+   "w": [
+    "30° burchakda",
+    "60° burchakda",
+    "170° burchakda"
+   ],
+   "x": "«Duradgorlik ustaxonasida dastgohlar derazaga nisbatan 45° burchakda»"
+  },
+  {
+   "q": "Dastgoh balandligini sozlash imkoni bo'lmasa, o'quvchi bo'yiga moslash uchun nima qilinadi?",
+   "c": "farq maxsus taglik bilan to'ldiriladi",
+   "w": [
+    "dastgohlar shaxmat tartibida joylashtiriladi",
+    "dastgohga himoya to'ri va oyna o'rnatiladi",
+    "qatorlar orasidagi masofa kengaytiriladi"
+   ],
+   "x": "«Sozlash imkoni bo'lmasa, farq 5, 10 yoki 15 sm balandlikdagi maxsus taglik bilan to'ldiriladi.»"
+  },
+  {
+   "q": "Qishloq xo'jaligi amaliyotida 12–13 yoshli o'quvchilar uchun ish davomiyligi ko'pi bilan qancha?",
+   "c": "2 soatgacha",
+   "w": [
+    "3 soatgacha",
+    "4 soatgacha",
+    "6 soatgacha"
+   ],
+   "x": "«12–13 yoshlilar uchun ish 2 soatgacha, 14–15 yoshlilar uchun 3 soatgacha davom etadi»"
+  },
+  {
+   "q": "Mebelning o'quvchi bo'yiga mosligi qaysi holatda eng quyi ball bilan baholanadi?",
+   "c": "moslik 30 foizdan past bo'lganda",
+   "w": [
+    "moslik 91 foizga teng bo'lganda",
+    "moslik 70 foizdan yuqori bo'lganda",
+    "moslik 50 foizdan yuqori bo'lganda"
+   ],
+   "x": "«Mebel mosligi 30 foizdan past bo'lsa, eng quyi ball qo'yiladi»"
+  }
+ ],
+ "139": [
+  {
+   "q": "AKT o'quv xonalariga qo'yiladigan sanitariya talablari qaysi amaldagi qoida bilan tartibga solinadi?",
+   "c": "0063-24-son SanQvaN",
+   "w": [
+    "0303-12-son SanQvaN",
+    "0341-16-son SanQvaN",
+    "2.01.05-19-son QMQ"
+   ],
+   "x": "«Ta'lim tashkilotlari va bolalar sog'lomlashtirish oromgohlaridagi AKT o'quv xonalariga qo'yiladigan talablar 0063-24-son SanQvaN bilan tartibga solinadi.»"
+  },
+  {
+   "q": "AKT xonasida optimal havo harorati qancha bo'lishi kerak?",
+   "c": "havo harorati 18–20 °C",
+   "w": [
+    "havo harorati 20–24 °C",
+    "havo harorati 17–20 °C",
+    "havo harorati 15 °C"
+   ],
+   "x": "«AKT xonasida optimal havo harorati 18–20 °C, ruxsat etilgan harorat 18–22 °C»"
+  },
+  {
+   "q": "Mikroiqlimni o'lchashda o'lchovchi nima uchun asbob yaqinida uzoq turmasligi kerak?",
+   "c": "tana issiqligi asbob ko'rsatkichini buzadi",
+   "w": [
+    "soyasi ekrandagi oq maydonni yoritadi",
+    "tovushi xonadagi shovqin darajasini oshiradi",
+    "harakati konditsioner quvvatini kamaytiradi"
+   ],
+   "x": "«O'lchovchi asbob yaqinida uzoq turmaydi, chunki tana issiqligi ko'rsatkichni buzadi.»"
+  },
+  {
+   "q": "Kompyuter sinfidagi havo qachon almashtiriladi?",
+   "c": "mashg'ulot oldidan va har o'quv soatidan keyin",
+   "w": [
+    "yiliga ikki marta, derazalar tozalangandan keyin",
+    "harorat o'lchovidan oldin va natija yozilgandan keyin",
+    "o'lchov chiroqlar barqaror ishlayotgan paytda"
+   ],
+   "x": "«Xonadagi havo mashg'ulotlar boshlanishidan oldin va har bir o'quv soatidan keyin almashtiriladi.»"
+  },
+  {
+   "q": "Kompyuterda ishlashda klaviatura va stol gorizontal yuzasida qancha yoritilganlik talab etiladi?",
+   "c": "400 lyuks",
+   "w": [
+    "500 lyuks",
+    "300 lyuks",
+    "200 lyuks"
+   ],
+   "x": "«klaviatura va stolda gorizontal yuzada 400 lyuks»"
+  },
+  {
+   "q": "Ekranga tushayotgan tashqi yorug'likni aniqlashda lyuksmetr fotoelementi qanday joylashtiriladi?",
+   "c": "monitor markaziga vertikal holatda",
+   "w": [
+    "klaviatura sathiga gorizontal holatda",
+    "stol yuzasiga gorizontal holatda",
+    "doska yuzasiga vertikal holatda"
+   ],
+   "x": "«Ekranga tushayotgan tashqi yorug'likni aniqlash uchun fotoelement monitor markaziga vertikal joylashtiriladi.»"
+  },
+  {
+   "q": "Sun'iy yoritishda lyuminestsent lampalarning pulsatsiya koeffitsiyenti qanchadan oshmasligi kerak?",
+   "c": "10 foizdan",
+   "w": [
+    "20 foizdan",
+    "30 foizdan",
+    "40 foizdan"
+   ],
+   "x": "«pulsatsiya koeffitsiyenti 10 foizdan oshmaydi.»"
+  },
+  {
+   "q": "Kompyuterda ishlashda ish joyidagi shovqin darajasi qanchadan oshmasligi kerak?",
+   "c": "shovqin 50 dBA",
+   "w": [
+    "shovqin 60 dBA",
+    "shovqin 70 dBA",
+    "shovqin 25 dBA"
+   ],
+   "x": "«Kompyuterda ishlashda ish joyidagi shovqin 50 dBA dan oshmaydi»"
+  },
+  {
+   "q": "Kompyuter sinfida o'quvchining ko'zidan ekrangacha optimal masofa qancha?",
+   "c": "ekrangacha 0,6–0,7 m",
+   "w": [
+    "ekrangacha 0,5–1,0 m",
+    "ekrangacha 1,2 m",
+    "ekrangacha 2,8 m"
+   ],
+   "x": "«Ko'zdan ekrangacha optimal masofa 0,6–0,7 m»"
+  },
+  {
+   "q": "Yorug'lik o'lchash natijalari qaysi shakldagi bayonnomada rasmiylashtiriladi?",
+   "c": "342-shakldagi bayonnomada",
+   "w": [
+    "343-shakldagi bayonnomada",
+    "xona rejasi chizilgan varaqda",
+    "asbobning tekshiruv guvohnomasida"
+   ],
+   "x": "«yorug'lik o'lchash uchun 342-shakldagi bayonnoma»"
+  },
+  {
+   "q": "Tavsiya qilingan chora bajarilgach, uning samarasi qanday tasdiqlanadi?",
+   "c": "o'lchov o'sha nuqtalarda takrorlanadi",
+   "w": [
+    "o'lchov xona o'rtasida bir marta bajariladi",
+    "bayonnoma nusxasi besh yil saqlanadi",
+    "o'quvchilar soni ikkiga bo'linadi"
+   ],
+   "x": "«Choradan keyin o'lchov o'sha nuqtalarda takrorlanadi, shu bilan chora samarasi tasdiqlanadi»"
+  }
+ ],
+ "140": [
+  {
+   "q": "Oromgoh uchastkasida tuproqning sanitariya-gigiyenik holati qaysi qoida asosida baholanadi?",
+   "c": "0112-26-son SanQvaN asosida",
+   "w": [
+    "0026-22-son SanQvaN asosida",
+    "0285-10-son qoida asosida",
+    "0286-10-son qoida asosida"
+   ],
+   "x": "«Tuproqning sanitariya-gigiyenik holatini baholash esa 2026-yilda tasdiqlangan 0112-26-son SanQvaN asosida olib boriladi.»"
+  },
+  {
+   "q": "Oromgohda bir o'ringa sutkasiga qancha suv, shu jumladan qancha issiq suv hisoblanishi kerak?",
+   "c": "130 litr, shundan 40 litri issiq suv",
+   "w": [
+    "40 litr, shundan 20 litri issiq suv",
+    "75 litr, shundan 40 litri issiq suv",
+    "130 litr, shundan 75 litri issiq suv"
+   ],
+   "x": "«bir o'ringa sutkasiga 130 litr, shu jumladan 40 litr issiq suv hisoblanishi kerak.»"
+  },
+  {
+   "q": "Ochiq suv havzasi asosiy manba bo'lsa, suv yig'ish joyi hojatxona va chiqindixonadan kamida qancha uzoqda tanlanadi?",
+   "c": "50 metr uzoqda",
+   "w": [
+    "25 metr uzoqda",
+    "10 metr uzoqda",
+    "20 metr uzoqda"
+   ],
+   "x": "«omboridan kamida 50 metr uzoqda, baland joyda tanlanadi.»"
+  },
+  {
+   "q": "Kanalizatsiyasi yo'q oromgohda qanday hojatxona qurish taqiqlanadi?",
+   "c": "chiqindisi tuproqqa singib ketadigan o'rali",
+   "w": [
+    "devori va poli betonlangan o'rali",
+    "yashash joyidan alohida blokka joylashtirilgan",
+    "assenizatsiya mashinasi bilan tozalanadigan"
+   ],
+   "x": "«Chiqindisi tuproqqa singib ketadigan o'rali hojatxona qurish taqiqlanadi.»"
+  },
+  {
+   "q": "Oromgohda oshxonaga kirishdan oldin qo'l yuvgichlar qanday me'yorda o'rnatiladi?",
+   "c": "har 20 bolaga 1 ta",
+   "w": [
+    "har 40 bolaga 1 ta",
+    "har 75 bolaga 1 ta",
+    "har 100 bolaga 1 ta"
+   ],
+   "x": "«Oshxonaga kirishdan oldin har 20 bolaga 1 ta qo'l yuvgich o'rnatiladi.»"
+  },
+  {
+   "q": "Oromgoh yotoqxonasida bir o'ringa qancha maydon ajratiladi?",
+   "c": "bir o'ringa 4 kv. m",
+   "w": [
+    "bir o'ringa 0,9 kv. m",
+    "bir o'ringa 9 kv. m",
+    "bir o'ringa 20 kv. m"
+   ],
+   "x": "«Yotoqxonada bir o'ringa 4 kv. m»"
+  },
+  {
+   "q": "Tuproq namunasi olish uchastkasidagi 5×5 m maydondan nuqtaviy namunalar qaysi usulda olinadi?",
+   "c": "konvert yoki diagonal usulida",
+   "w": [
+    "faqat markaziy nuqtadan olish usulida",
+    "qum maydonchasini saralash usulida",
+    "suv surtmasini yig'ish usulida"
+   ],
+   "x": "«konvert yoki diagonal usulida 5–10 nuqtaviy namuna olinadi»"
+  },
+  {
+   "q": "Gelmint tekshiruvi uchun olingan tuproq namunasi qaysi haroratda saqlanadi?",
+   "c": "4–5 °C da saqlanadi",
+   "w": [
+    "18–20 °C da saqlanadi",
+    "20–24 °C da saqlanadi",
+    "50–75 °C da saqlanadi"
+   ],
+   "x": "«Gelmint tekshiruvi uchun namuna 4–5 °C da saqlanadi»"
+  },
+  {
+   "q": "Tuproqning parazitologik ifloslanishida ekstensivlik ko'rsatkichi nimani ifodalaydi?",
+   "c": "parazit topilgan namunalarning foizdagi ulushini",
+   "w": [
+    "100 g tuproqdagi tuxum va lichinkalar sonini",
+    "20×20 sm maydondagi pashsha g'umbaklari sonini",
+    "tuproqdagi ammoniy va nitrat azoti miqdorini"
+   ],
+   "x": "«Ekstensivlik parazit qo'zg'atuvchisi topilgan namunalar sonining tekshirilgan namunalar umumiy soniga nisbati bilan foizda ifodalanadi.»"
+  },
+  {
+   "q": "Bolalar maydonchasi tuprog'ida qaysi holat aniqlansa, entomologik holat qoniqarsiz deb baholanadi?",
+   "c": "pashsha lichinkalari va g'umbaklari topilsa",
+   "w": [
+    "xloridlar va sanitariya raqami aniqlansa",
+    "nitrat va ammoniy azoti aniqlansa",
+    "yuzada suv yig'ilishi va changlanish aniqlansa"
+   ],
+   "x": "«Entomologik holat 20×20 sm maydondagi sinantrop pashsha lichinkalari va g'umbaklari mavjudligi bilan tekshiriladi.»"
+  },
+  {
+   "q": "Qumdonlardagi qum qancha muddatda almashtiriladi?",
+   "c": "oyiga kamida bir marta",
+   "w": [
+    "yiliga kamida ikki marta",
+    "har smenada bir marta",
+    "mavsumda kamida bir marta"
+   ],
+   "x": "«Qumdonlardagi qum oyiga kamida bir marta almashtiriladi.»"
+  }
+ ]
+}
