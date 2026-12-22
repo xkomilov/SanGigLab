@@ -1,0 +1,562 @@
+{
+ "091": [
+  {
+   "q": "Atmosfera bosimi o'lchash joyi balandligi ortishi bilan qanday o'zgaradi va u nima bilan belgilanadi?",
+   "c": "Pasayadi, chunki u yuqoridagi havo ustunining og'irligiga bog'liq",
+   "w": [
+    "Ortadi, chunki u yuqoridagi havo ustunining og'irligiga bog'liq",
+    "Pasayadi, chunki u havodagi suv bug'ining miqdoriga bog'liq",
+    "O'zgarmaydi, chunki u asbobning kalibrlash muddatiga bog'liq"
+   ],
+   "x": "«Atmosfera bosimi o'lchash joyidan yuqoridagi havo ustunining og'irligi bilan belgilanadi va balandlik ortishi bilan pasayadi.»"
+  },
+  {
+   "q": "Millimetr simob ustunidagi bosim qiymati gektopaskalga qanday o'tkaziladi?",
+   "c": "Qiymat taxminan 1,33322 ga ko'paytiriladi",
+   "w": [
+    "Qiymat taxminan 1,33322 ga bo'linadi",
+    "Qiymat taxminan 1013,25 ga ko'paytiriladi",
+    "Qiymat taxminan 1000 ga ko'paytiriladi"
+   ],
+   "x": "«Millimetr simob ustunini gektopaskalga o'tkazishda qiymat taxminan 1,33322 ga ko'paytiriladi.»"
+  },
+  {
+   "q": "Aneroid barometrning ishlash tamoyili qaysi javobda to'g'ri bayon etilgan?",
+   "c": "Havosi siyraklashtirilgan elastik quticha siqilishi yoki kengayishi strelkaga uzatiladi",
+   "w": [
+    "Atmosfera bosimi suyuqlik ustunining gidrostatik bosimi bilan muvozanatlashadi va o'qiladi",
+    "Bosim sezgir membrana orqali elektr signaliga aylantirilib, raqamli ko'rinishda ko'rsatiladi",
+    "Odam sochi sezgir element sifatida uzayishi yoki qisqarishi strelkaga uzatiladi va o'qiladi"
+   ],
+   "x": "«aneroid barometrda esa havosi siyraklashtirilgan elastik quticha atmosfera bosimiga qarab siqiladi yoki kengayadi va siljish strelkaga uzatiladi.»"
+  },
+  {
+   "q": "Havo namunasi hajmini hisoblashda qaysi bosim qiymatidan foydalanish kerak?",
+   "c": "Namuna olingan joydagi mahalliy bosim",
+   "w": [
+    "Dengiz sathiga qayta hisoblangan bosim",
+    "Standart atmosferaga teng 1013,25 hPa bosim",
+    "Ob-havo ma'lumotida berilgan o'rtacha bosim"
+   ],
+   "x": "«Havo namunasi hajmini hisoblashda aynan namuna olingan joydagi mahalliy bosim ishlatiladi.»"
+  },
+  {
+   "q": "Barograf yozuvida uzilishlar aniqlansa, hisobotda ular qanday hisobga olinadi?",
+   "c": "Nol qiymat deb hisoblanmay, alohida ko'rsatiladi",
+   "w": [
+    "Nol qiymat sifatida hisoblanib, soatlik qiymatga yoziladi",
+    "Eng past bosim qiymati deb alohida yoziladi",
+    "Soatlik o'rtacha qiymat bilan almashtirib yoziladi"
+   ],
+   "x": "«Yozuvdagi uzilishlar nol qiymat sifatida hisoblanmaydi, ular hisobotda alohida ko'rsatiladi»"
+  },
+  {
+   "q": "Turar joy xonalarida sovuq davrda nisbiy namlik qaysi oraliqda bo'lishi belgilangan?",
+   "c": "30–45 foiz oralig'ida",
+   "w": [
+    "30–65 foiz oralig'ida",
+    "10 dan 90 foizgacha",
+    "45–65 foiz oralig'ida"
+   ],
+   "x": "«Turar joy obyektlari xonalarida nisbiy namlik iliq davrda 30–65 foiz, sovuq davrda 30–45 foiz oralig'ida bo'lishi belgilangan.»"
+  },
+  {
+   "q": "Aspiratsion psixrometrda namlangan termometr nima uchun quruq termometrdan past haroratni ko'rsatadi?",
+   "c": "Namlangan termometrdan suv bug'lanadi",
+   "w": [
+    "Namlangan termometrga aspiratsiya yetmaydi",
+    "Namlangan termometr ifloslangan bo'ladi",
+    "Namlangan termometrning xatoligi katta bo'ladi"
+   ],
+   "x": "«biri quruq, ikkinchisi suv bilan namlangan, bug'lanish tufayli namlangan termometr quruq termometrdan pastroq haroratni ko'rsatadi.»"
+  },
+  {
+   "q": "Gigrometr ko'rsatkichining siljishi qaysi asbob bilan solishtirish orqali aniqlanadi va tuzatiladi?",
+   "c": "Aspiratsion psixrometr natijasi",
+   "w": [
+    "Aneroid barometr ko'rsatkichi",
+    "Mexanik barograf yozuvi",
+    "Haftalik gigrograf tasmasi"
+   ],
+   "x": "«Gigrometr ko'rsatkichi vaqti-vaqti bilan aspiratsion psixrometr bilan solishtirilib, tuzatma kiritiladi»"
+  },
+  {
+   "q": "Maydoni 101–400 m2 bo'lgan ishlab chiqarish xonasida namlik kamida nechta nuqtada o'lchanadi?",
+   "c": "Kamida 8 ta nuqtada",
+   "w": [
+    "Kamida 4 ta nuqtada",
+    "Kamida 12 ta nuqtada",
+    "Kamida 2 ta nuqtada"
+   ],
+   "x": "«Maydoni 100 m2 gacha xonada kamida 4 ta, 101–400 m2 xonada kamida 8 ta nuqtada o'lchanadi»"
+  },
+  {
+   "q": "Nisbiy namlikni o'lchash asbobi uchun ruxsat etilgan xatolik qancha?",
+   "c": "Ruxsat etilgan xatolik ±5 foiz",
+   "w": [
+    "Ruxsat etilgan xatolik ±0,2 foiz",
+    "Ruxsat etilgan xatolik ±10 foiz",
+    "Ruxsat etilgan xatolik ±30 foiz"
+   ],
+   "x": "«Nisbiy namlikni o'lchash asbobi 10 dan 90 foizgacha diapazonda bo'lib, ruxsat etilgan xatolik ±5 foiz»"
+  },
+  {
+   "q": "Havodagi haqiqiy suv bug'i bosimi o'zgarmaganda harorat pasaysa, nisbiy namlik qanday o'zgaradi?",
+   "c": "Nisbiy namlik yuqori bo'ladi",
+   "w": [
+    "Nisbiy namlik past bo'ladi",
+    "Nisbiy namlik o'zgarmaydi",
+    "Nisbiy namlik nolga teng bo'ladi"
+   ],
+   "x": "«Haqiqiy bug' bosimi o'zgarmaganda ham harorat pasayishi nisbiy namlikni oshiradi.»"
+  }
+ ],
+ "092": [
+  {
+   "q": "Qisqartirilgan nazoratda suvda qaysi ko'rsatkichlar aniqlanadi?",
+   "c": "Umumiy mikroblar soni, koli-indeks, hid, ta'm va pH",
+   "w": [
+    "Alyuminiy, mishyak, qo'rg'oshin, marganes, mis va rux",
+    "Sulfatlar, xloridlar, ftor, temir va umumiy qattiqlik",
+    "Kislorod, boshqa erigan gazlar va qoldiq dezinfektant"
+   ],
+   "x": "«Qisqartirilgan nazoratda asosiy bakteriologik ko'rsatkichlar (umumiy mikroblar soni, koli-indeks), hid, ta'm, rangdorlik, loyqalik va pH kabi oddiy ko'rsatkichlar aniqlanadi.»"
+  },
+  {
+   "q": "Taqsimlash tarmog'idan suv sinamalari qaysi vaqtda olinadi?",
+   "c": "Suv sarfi eng yuqori bo'lgan davrlarda",
+   "w": [
+    "Suv sarfi eng past bo'lgan davrlarda",
+    "Yuqumli kasalliklar avj olmagan davrlarda",
+    "Tarmoqda turg'un suv yig'ilgan davrlarda"
+   ],
+   "x": "«Taqsimlash tarmog'idan sinamalar suv sarfi eng yuqori bo'lgan davrlarda olinadi.»"
+  },
+  {
+   "q": "Organik moddalarni aniqlash uchun suv sinamasi qanday idishga olinadi?",
+   "c": "Faqat shisha idishga olinadi",
+   "w": [
+    "Har qanday polimer idishga olinadi",
+    "Alyuminiy folga idishga olinadi",
+    "Konservant solingan plastik idishga olinadi"
+   ],
+   "x": "«Organik moddalarni aniqlash uchun sinama faqat shisha idishlarga solinadi.»"
+  },
+  {
+   "q": "Uy ichki tarmog'idagi krandan materiallarning suv sifatiga ta'sirini baholash uchun sinama olishda suv qanday oqiziladi?",
+   "c": "Oldindan suv oqizilmaydi",
+   "w": [
+    "Oldindan 2–3 daqiqa oqiziladi",
+    "Oldindan 10 daqiqa oqiziladi",
+    "Oldindan 30 daqiqa oqiziladi"
+   ],
+   "x": "«materiallarning suv sifatiga ta'sirini baholashda esa oldindan oqizilmaydi.»"
+  },
+  {
+   "q": "Bakteriologik sinama olishdan oldin metall kran qanday zararsizlantiriladi?",
+   "c": "96 foizli etil spirtiga namlangan tampon bilan kuydiriladi",
+   "w": [
+    "70 foizli spirt bilan namlangan tampon yordamida artiladi",
+    "Natriy tiosulfat eritmasiga namlangan tampon bilan artiladi",
+    "Formalin qo'shilgan suv bilan bir necha marta chayiladi"
+   ],
+   "x": "«metall kran 96 foizli etil spirtiga namlangan tampon bilan kuydirish orqali, plastmassa kran 70 foizli spirt bilan dezinfeksiya qilinadi.»"
+  },
+  {
+   "q": "Bakteriologik sinama uchun sterilizatsiyadan oldin idishga natriy tiosulfat nima maqsadda solinadi?",
+   "c": "Qoldiq dezinfektantni neytrallash",
+   "w": [
+    "Mikroorganizmlar sonini konsentrlash",
+    "Sinamani tashishda muzlashdan saqlash",
+    "Idish yuzasini sterilizatsiya qilish"
+   ],
+   "x": "«Suv xlor yoki boshqa kimyoviy modda bilan zararsizlantirilgan bo'lsa, qoldiq dezinfektantni neytrallash uchun idishga sterilizatsiyadan oldin natriy tiosulfat»"
+  },
+  {
+   "q": "Bakteriologik sinama olishda steril idish bilan qaysi amal taqiqlanadi?",
+   "c": "Steril idishni suv bilan chayish",
+   "w": [
+    "Steril idishni sovutgichda tashish",
+    "Steril idishga sanani yozib qo'yish",
+    "Steril idishni bir tekis oqim bilan to'ldirish"
+   ],
+   "x": "«idish bo'yni va tiqinga tegmaslik shart, steril idishni chayish ham taqiqlanadi.»"
+  },
+  {
+   "q": "Sovutishning iloji bo'lmasa, bakteriologik sinama qancha vaqt ichida tahlil qilinadi?",
+   "c": "Tahlil 2 soat ichida o'tkaziladi",
+   "w": [
+    "Tahlil 6 soat ichida o'tkaziladi",
+    "Tahlil 12 soat ichida o'tkaziladi",
+    "Tahlil 24 soat ichida o'tkaziladi"
+   ],
+   "x": "«sovutishning iloji bo'lmasa, tahlil 2 soat ichida o'tkaziladi.»"
+  },
+  {
+   "q": "Parazitologik tahlil uchun kamida qancha suv olinadi?",
+   "c": "Kamida 50 dm3 suv olinadi",
+   "w": [
+    "Kamida 500 sm3 suv olinadi",
+    "Kamida 5 dm3 suv olinadi",
+    "Kamida 100 dm3 suv olinadi"
+   ],
+   "x": "«Parazitologik tahlil uchun kamida 50 dm3 suv toza, imkon bo'lsa steril, zich yopiladigan idishlarga olinadi»"
+  },
+  {
+   "q": "Yuqumli kasalliklar avj olganda iste'molchi kranidan ifloslanish manbaini aniqlash uchun sinama qanday olinadi?",
+   "c": "Kran tashqi yuzasi va moslamalari bilan, dezinfeksiya va oqizishsiz",
+   "w": [
+    "Kran dezinfeksiya qilinib, moslamalar olingach va suv 10 daqiqa oqizilgach",
+    "Kran spirt bilan kuydirilib, moslamalar qoldirilib va suv oqizib bo'lgach",
+    "Kran moslamalari olib tashlanib, turg'un suv 30 daqiqa oqizib bo'lingach"
+   ],
+   "x": "«sinama kran tashqi yuzasi va uning barcha moslamalari bilan birga olinadi. Bunda kranni dezinfeksiya qilish, moslamalarni olib tashlash va oldindan suv oqizish mumkin emas.»"
+  },
+  {
+   "q": "Kislorod yoki boshqa erigan gazlarni aniqlash uchun sinama qanday to'ldiriladi?",
+   "c": "Idish tubigacha yetadigan shlang orqali suv sekin oqiziladi",
+   "w": [
+    "Idishga suv shlangsiz, kuchli oqim bilan yuqoridan quyiladi",
+    "Tiqin ostida havo qatlami qolishi uchun yuqori qatlam to'kiladi",
+    "Idishga tarqatgich to'r va nasadka orqali suv kuchli quyiladi"
+   ],
+   "x": "«idish tubigacha yetadigan shlangdan foydalaniladi, suv idishga sekin oqadi.»"
+  }
+ ],
+ "093": [
+  {
+   "q": "Toza suv rezervuaridan namuna olishdan oldin turib qolgan suv kamida qancha vaqt oqiziladi?",
+   "c": "Kamida 10 daqiqa oqiziladi",
+   "w": [
+    "Kamida 30 daqiqa oqiziladi",
+    "Kamida 2-3 daqiqa oqiziladi",
+    "Kamida 2-3 soniya oqiziladi"
+   ],
+   "x": "«olishdan oldin turib qolgan suv kamida 10 daqiqa oqiziladi.»"
+  },
+  {
+   "q": "Bir nuqtadan turli maqsadlar uchun namuna olinganda birinchi bo'lib qaysi tahlil uchun suv olinadi?",
+   "c": "Bakteriologik tahlil namunasi",
+   "w": [
+    "Organoleptik tahlil namunasi",
+    "Radiologik tahlil namunasi",
+    "Parazitologik tahlil namunasi"
+   ],
+   "x": "«Bir nuqtada turli maqsadlar uchun namuna olinganda birinchi bo'lib bakteriologik tahlil uchun suv olinadi.»"
+  },
+  {
+   "q": "Suv hidini aniqlashda og'zi zich yopiladigan kolba qanday to'ldiriladi va ishlanadi?",
+   "c": "Uchdan ikki qismi to'ldirilib chayqatiladi, so'ng qopqoq ochiladi",
+   "w": [
+    "Ustigacha to'ldirilib chayqatiladi, so'ng qopqoq ochib hidlanadi",
+    "Uchdan bir qismi to'ldirilib tindiriladi, so'ng qopqoq ochiladi",
+    "Ikki qismi to'ldirilib, kuchli chayqatilmasdan qopqoq ochiladi"
+   ],
+   "x": "«Og'zi zich yopiladigan kolbaning uchdan ikki qismi suv bilan to'ldiriladi, kuchli chayqatiladi, qopqoq ochilib hid olinadi.»"
+  },
+  {
+   "q": "Ichimlik suvi uchun hid va ta'm chegarasi necha ball?",
+   "c": "Chegara 2 ball",
+   "w": [
+    "Chegara 1 ball",
+    "Chegara 3 ball",
+    "Chegara 5 ball"
+   ],
+   "x": "«Ichimlik suvi uchun hid chegarasi 2 ball.»"
+  },
+  {
+   "q": "Suv rangdorligi laboratoriyada qanday usulda baholanadi?",
+   "c": "Probirkada distillangan suv bilan oq fonda yuqoridan solishtiriladi",
+   "w": [
+    "Snellen silindrida suv ustuni orqali shriftni yuqoridan o'qib baholanadi",
+    "Kolbada kuchli chayqatilib, qopqoq ochib ballarda baholanadi",
+    "Suvga ammiakli bufer qo'shib, trilon B bilan titrlab baholanadi"
+   ],
+   "x": "«Rangdorlik tekshiriladigan suvni toza probirkada distillangan suv bilan oq fonda yuqoridan pastga qarab solishtirish orqali graduslarda baholanadi.»"
+  },
+  {
+   "q": "Snellen silindrida suvning tiniqligi nima bilan ifodalanadi?",
+   "c": "O'qish mumkin bo'lgan suv ustuni balandligi",
+   "w": [
+    "Distillangan suv bilan solishtirilgan rang gradusi",
+    "Sezgiga asoslanib baholangan intensivlik ballari",
+    "Loyqalik o'lchovidagi mg/dm³ qiymati"
+   ],
+   "x": "«Shriftni o'qish mumkin bo'lgan suv ustunining balandligi chizg'ich bilan o'lchanadi va santimetrlarda yoziladi.»"
+  },
+  {
+   "q": "Suv harorati nima uchun namuna olish joyining o'zida o'lchanadi?",
+   "c": "Vaqt o'tishi bilan namuna harorati xona haroratiga yaqinlashadi",
+   "w": [
+    "Vaqt o'tishi bilan namunaning loyqaligi va rangdorligi yo'qoladi",
+    "Vaqt o'tishi bilan namuna bilan havo aloqasi butunlay to'xtaydi",
+    "Vaqt o'tishi bilan namunaning umumiy qattiqligi keskin oshadi"
+   ],
+   "x": "«Vaqt o'tishi bilan namuna harorati xona haroratiga yaqinlashadi»"
+  },
+  {
+   "q": "Ichimlik suvining vodorod ko'rsatkichi (pH) qaysi oraliqda bo'lishi kerak?",
+   "c": "pH 6-9 oralig'ida",
+   "w": [
+    "pH 4-6 oralig'ida",
+    "pH 7-10 oralig'ida",
+    "pH 2,5-4 oralig'ida"
+   ],
+   "x": "«Vodorod ko'rsatkichi pH ichimlik suvi uchun 6-9 oralig'ida bo'lishi kerak.»"
+  },
+  {
+   "q": "Suvning umumiy qattiqligi titrlash usulida qaysi reaktiv bilan aniqlanadi?",
+   "c": "Trilon B bilan titrlash",
+   "w": [
+    "Distillangan suv bilan titrlash",
+    "Etil spirti bilan titrlash",
+    "Ammiakli bufer bilan titrlash"
+   ],
+   "x": "«trilon B bilan qizil-vino rangidan ko'k rangga o'tguncha titrlash orqali bajariladi»"
+  },
+  {
+   "q": "Ichimlik suvida temir uchun ruxsat etilgan chegara qancha?",
+   "c": "Chegara 0,3 mg/dm³",
+   "w": [
+    "Chegara 1,5 mg/dm³",
+    "Chegara 2,0 mg/dm³",
+    "Chegara 250 mg/dm³"
+   ],
+   "x": "«Temir uchun chegara 0,3 mg/dm³»"
+  },
+  {
+   "q": "Suv loyqaligining oshishi nima uchun epidemik jihatdan xavfli hisoblanadi?",
+   "c": "Mikroorganizmlar zararsizlantirishdan osonroq himoyalanadi",
+   "w": [
+    "Quvurlar zanglashi kuchayib, suv sarg'ish tusga osonroq kiradi",
+    "Xloridlar ko'payib, suvda sho'r ta'm paydo bo'lishi osonlashadi",
+    "Kalsiy va magniy tuzlari ko'payib, suv qattiqligi osonroq oshadi"
+   ],
+   "x": "«Loyqalik oshsa, suvning tiniqligi pasayadi va mikroorganizmlar zararsizlantirishdan himoyalanishi osonlashadi»"
+  }
+ ],
+ "094": [
+  {
+   "q": "Turar joyni tekshirishda qo'llaniladigan sanitariya tavsiflash usuli nimaga imkon beradi?",
+   "c": "Omillarni tizimli ko'rib, o'lchovlarga zaruratni aniqlashga",
+   "w": [
+    "Laboratoriya o'lchovlarini ko'rik bilan butunlay almashtirishga",
+    "Yashovchilar so'rovisiz yuqumli kasallikni aniqlab berishga",
+    "Suv sinamasisiz ichimlik suvi sifatiga xulosa chiqarishga"
+   ],
+   "x": "«Usul yordamida bino va uning atrofidagi omillar tizimli ko'rib chiqiladi, instrumental va laboratoriya o'lchovlariga zarurat aniqlanadi»"
+  },
+  {
+   "q": "Kartaning umumiy ma'lumotlar qismida yashovchilar soni va tarkibi nima uchun yoziladi?",
+   "c": "Bir kishiga maydon va kubaturani hisoblash zarurati",
+   "w": [
+    "Yorug'lik tirqishining pol maydoniga nisbatini hisoblash",
+    "Ichki nurlanish dozasi va radon hajmini hisoblash",
+    "Radiator yuzasining o'rtacha haroratini hisoblash"
+   ],
+   "x": "«Bu ma'lumotlar bir kishiga to'g'ri keladigan maydon va havo kubaturasini hisoblash uchun zarur bo'lib»"
+  },
+  {
+   "q": "Bir kishi hisobiga turar joy maydoni kamida qancha bo'lishi kerak?",
+   "c": "Kamida 16 m²",
+   "w": [
+    "Kamida 23 m²",
+    "Kamida 8 m²",
+    "Kamida 6 m²"
+   ],
+   "x": "«Bir kishi hisobiga turar joy maydoni kamida 16 m² bo'lishi»"
+  },
+  {
+   "q": "Ikki xonali kvartirada insolyatsiya talabiga ko'ra xonalarning joylashuvi qanday bo'lishi kerak?",
+   "c": "Kamida bitta xona janub, janubi-sharq yoki sharqqa qaraydi",
+   "w": [
+    "Kamida bitta xona g'arbiy tomonga 200-290° oralig'ida qaraydi",
+    "Kamida ikkita xona yo'lak va zinapoya tomonga qarab turadi",
+    "Kamida bitta xona magistral yo'l va temir yo'l tomonga qaraydi"
+   ],
+   "x": "«Ikki xonali kvartirada kamida bitta xona, uch xonalida ikkita xona janub, janubi-sharq yoki sharq tomonga qaraydi»"
+  },
+  {
+   "q": "Bir tomondan yoritiladigan xonaning chuqurligi qancha bo'lishi mumkin?",
+   "c": "6 m dan oshmaydi",
+   "w": [
+    "10 m dan oshmaydi",
+    "15 m dan oshmaydi",
+    "20 m dan oshmaydi"
+   ],
+   "x": "«Bir tomondan yoritiladigan xonaning chuqurligi 6 m dan oshmaydi.»"
+  },
+  {
+   "q": "Sun'iy yoritilishda yashash xonalari va oshxonada o'rtacha yoritilganlik kamida qancha bo'lishi kerak?",
+   "c": "Kamida 100 lk",
+   "w": [
+    "Kamida 50 lk",
+    "Kamida 25 lk",
+    "Kamida 12 lk"
+   ],
+   "x": "«Sun'iy yoritilishda yashash xonalari va oshxonada o'rtacha yoritilganlik kamida 100 lk»"
+  },
+  {
+   "q": "Yashash xonasida sovuq davrda havo harorati qaysi oraliqda bo'lishi kerak?",
+   "c": "Harorat 20-23 °C",
+   "w": [
+    "Harorat 26-28 °C",
+    "Harorat 18 °C",
+    "Harorat 12 °C"
+   ],
+   "x": "«Yashash xonasida sovuq davrda havo harorati 20-23 °C»"
+  },
+  {
+   "q": "Turar joyda yashash xonalari, oshxona va hojatxonalarning ventilyatsiya tizimlariga qanday talab qo'yiladi?",
+   "c": "Ventilyatsiya tizimlari bir-biridan alohida bo'ladi",
+   "w": [
+    "Ventilyatsiya tizimlari yagona kanalga birlashtiriladi",
+    "Ventilyatsiya tizimlari xonalar bilan birga ulanadi",
+    "Ventilyatsiya tizimlari yarim yerto'lada tutashtiriladi"
+   ],
+   "x": "«yashash xonalari, oshxona va hojatxonalarning ventilyatsiya tizimlari bir-biridan alohida bo'ladi.»"
+  },
+  {
+   "q": "Turar joy ichida 50 Gts chastotali elektr maydon kuchlanganligining ruxsat etilgan chegarasi qancha?",
+   "c": "0,5 kV/m dan oshmaydi",
+   "w": [
+    "10 kV/m dan oshmaydi",
+    "5 kV/m dan oshmaydi",
+    "0,2 kV/m dan oshmaydi"
+   ],
+   "x": "«Turar joy ichida sanoat chastotasi 50 Gts bo'lgan elektr maydon kuchlanganligi 0,5 kV/m dan»"
+  },
+  {
+   "q": "Turar joy qurilish materiallariga qo'yiladigan talab qaysi javobda to'g'ri berilgan?",
+   "c": "Issiqlikni kam o'tkazib, havoni yaxshi o'tkazishi va namlikni shimmasligi",
+   "w": [
+    "Issiqlikni yaxshi o'tkazib, havoni kam o'tkazishi va namlikni shimishi",
+    "Namlikni yaxshi shimib, issiqlikni yaxshi o'tkazishi va asbest asosli bo'lishi",
+    "Havoni kam o'tkazib, elektrostatik maydon va uchuvchi modda hosil qilishi"
+   ],
+   "x": "«Qurilish materiallari past issiqlik o'tkazuvchanlikka, yaxshi havo o'tkazuvchanlikka ega bo'lishi, namlikni shimmasligi va zararli uchuvchi moddalar ajratmasligi kerak.»"
+  },
+  {
+   "q": "Tekshiruv kartasining xulosa qismidagi har bir xulosa nima bilan asoslanadi?",
+   "c": "O'lchangan qiymat va ruxsat etilgan chegara",
+   "w": [
+    "Yashovchilar soni va binoning qurilgan yili",
+    "Tekshiruvchi shifokorning ko'rik sxemasi",
+    "Devor materiali va qavatlar soni yozuvi"
+   ],
+   "x": "«Har bir xulosa o'lchangan qiymat va ruxsat etilgan chegara bilan asoslanadi»"
+  }
+ ],
+ "095": [
+  {
+   "q": "Sanitariya tekshiruvi tugagach tuziladigan tekshiruv bayonnomasida kamchiliklarni bartaraf etish takliflari qanday beriladi?",
+   "c": "Bajarilish muddatlari bilan birga",
+   "w": [
+    "Namuna idishining raqami bilan birga",
+    "Laboratoriya asbobining turi bilan birga",
+    "Yillik 18-shakl hisoboti bilan birga"
+   ],
+   "x": "«gigiyenik talablarga muvofiqlik xulosasi hamda kamchiliklarni bartaraf etish takliflari muddatlari bilan to'ldiriladi.»"
+  },
+  {
+   "q": "Namuna olish dalolatnomasi qanday tasdiqlanib kuchga kiradi?",
+   "c": "Namuna olgan shaxs va obyekt vakili imzosi",
+   "w": [
+    "Namuna olgan shaxs va laboratoriya xodimi imzosi",
+    "Viloyat markazi bosh shifokori va prokuratura imzosi",
+    "Ishchi komissiya a'zolari va obyekt vakili imzosi"
+   ],
+   "x": "«Dalolatnoma ikki tomon imzosi bilan kuchga kiradi: namuna olgan shaxsning lavozimi, ismi-sharifi va imzosi hamda namuna olishda ishtirok etgan obyekt vakilining»"
+  },
+  {
+   "q": "Namuna olish dalolatnomasi qachon va qayerda to'ldiriladi?",
+   "c": "Namuna olish joyida, jarayon tugagach darhol",
+   "w": [
+    "Laboratoriyada, tahlil natijasi tayyor bo'lgach",
+    "Muassasada, hisobot davri yakunlanganidan so'ng",
+    "Arxivda, hujjat ro'yxatga olinayotgan vaqtda"
+   ],
+   "x": "«Dalolatnoma namuna olish joyida, olish jarayoni tugagach darhol to'ldiriladi, bo'sh joy qoldirilmaydi.»"
+  },
+  {
+   "q": "Dalolatnomada noto'g'ri yozuv aniqlansa, u qanday tuzatiladi?",
+   "c": "Chiziladi va yoniga to'g'ri qiymat imzo bilan yoziladi",
+   "w": [
+    "O'chiriladi va o'rniga to'g'ri qiymat imzosiz yoziladi",
+    "Chiziladi va ustiga to'g'ri qiymat muhr bilan yoziladi",
+    "Qoldiriladi va to'g'ri qiymat hisobot oxirida yoziladi"
+   ],
+   "x": "«Xatolar o'chirilmaydi, noto'g'ri yozuv chiziladi va yoniga to'g'ri qiymat imzo bilan yoziladi.»"
+  },
+  {
+   "q": "Viloyat va shahar markazlarining bosh shifokorlari ovqatdan zaharlanish haqida Bosh davlat sanitariya shifokoriga qaysi muddatda xabar beradi?",
+   "c": "24 soat ichida xabar beradi",
+   "w": [
+    "2 soat ichida xabar beradi",
+    "6 soat ichida xabar beradi",
+    "30 kun ichida xabar beradi"
+   ],
+   "x": "«Viloyat va shahar markazlarining bosh shifokorlari 24 soat ichida Bosh davlat sanitariya shifokoriga xabar beradi»"
+  },
+  {
+   "q": "Ovqatdan zaharlanish bo'yicha yakuniy ma'lumotnoma qaysi muddatdan kechiktirilmay yuboriladi?",
+   "c": "30 kundan kechiktirmay",
+   "w": [
+    "10 kundan kechiktirmay",
+    "45 kundan kechiktirmay",
+    "60 kundan kechiktirmay"
+   ],
+   "x": "«yakuniy ma'lumotnoma esa 30 kundan kechiktirmay yuboriladi»"
+  },
+  {
+   "q": "Ovqatdan zaharlanishning har bir holati qanday jurnalda hisobga olinadi?",
+   "c": "Raqamlangan, tikilgan va muhrlangan maxsus jurnalda",
+   "w": [
+    "Raqamlanmagan, qoralama yozuvlar uchun ochiq jurnalda",
+    "O'lchash vositalarining qiyoslash muddatlari jurnalida",
+    "Namuna idishlarining sterilizatsiya sanasi jurnalida"
+   ],
+   "x": "«Har bir holat raqamlangan, tikilgan va muhrlangan maxsus jurnalda hisobga olinadi»"
+  },
+  {
+   "q": "Ishlab chiqarish obyektini qabul qilishda yoritilganlikni o'lchash bayonnomasi qaysi shaklda taqdim etiladi?",
+   "c": "335-U shakl",
+   "w": [
+    "334-U shakl",
+    "333-U shakl",
+    "336-U shakl"
+   ],
+   "x": "«yoritilganlikni o'lchash (335-U) bayonnomalari kiradi»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri muhitning biologik omillariga kiradi?",
+   "c": "Mikroorganizmlar",
+   "w": [
+    "Elektromagnit maydon",
+    "Ifloslantiruvchi moddalar",
+    "Shovqin va tebranish"
+   ],
+   "x": "«biologik omillarga mikroorganizmlar kiradi.»"
+  },
+  {
+   "q": "Nima uchun ekologik muhit omillari kompleks baholanadi?",
+   "c": "Organizmga ta'siri birgalikda namoyon bo'ladi",
+   "w": [
+    "Har bir omil alohida shaklsiz o'lchanadi",
+    "Atmosfera bosimi xonada boshqariladigan omildir",
+    "Fizik omillar kimyoviy omillar o'rnini bosadi"
+   ],
+   "x": "«Omillar kompleks baholanadi, chunki organizmga ta'siri alohida emas, birgalikda namoyon bo'ladi»"
+  },
+  {
+   "q": "Hududning sanitariya-topografik tavsifida qaysi obyektlar ifloslovchi sifatida alohida ko'rsatiladi?",
+   "c": "Fermalar, magistral yo'llar va sanoat korxonalari",
+   "w": [
+    "Yashil o'simliklar, relyef va tabiiy yoritilish",
+    "Yog'in suvlari, tuproq turi va dunyo tomonlari",
+    "Maxsus jurnal, dalolatnoma va hisobot jadvali"
+   ],
+   "x": "«fermalar, magistral yo'llar va sanoat korxonalari alohida ko'rsatiladi»"
+  }
+ ]
+}
