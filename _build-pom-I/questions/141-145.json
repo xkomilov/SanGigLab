@@ -1,0 +1,562 @@
+{
+ "141": [
+  {
+   "q": "Qaysi qadimgi olim havo, iqlim va suvni salomatlikka ta'sir etuvchi muhim omillar deb hisoblagan?",
+   "c": "Gippokrat",
+   "w": [
+    "Abu Ali ibn Sino",
+    "S.N. Bobojonov",
+    "Q.S. Zoirov"
+   ],
+   "x": "«Gippokrat havo, iqlim va suvni inson salomatligiga ta'sir etuvchi muhim omillar deb hisoblagan, ya'ni sanitariya talablari insoniyat tarixida erta shakllangan»"
+  },
+  {
+   "q": "Turkistonda mehnatni muhofaza qilish bo'yicha sanitariya-tibbiy inspeksiya qachon tashkil etildi?",
+   "c": "1922-yilda",
+   "w": [
+    "1926-yilda",
+    "1935-yilda",
+    "1939-yilda"
+   ],
+   "x": "«1922-yilda Turkistonda mehnatni muhofaza qilish bo'yicha sanitariya-tibbiy inspeksiya va sanitariya nazorati tashkil etildi»"
+  },
+  {
+   "q": "1926-yilda Toshkentda ochilgan dispanser qanday vazifaga mo'ljallangan edi?",
+   "c": "Kasb kasalliklarini aniqlashga",
+   "w": [
+    "Sanitariya fakultetini tashkil etishga",
+    "Suv inshootlarini tekshirishga",
+    "Maktab tartibini gigiyenik asoslashga"
+   ],
+   "x": "«1926-yilda Toshkentda kasb kasalliklarini aniqlash dispanseri ochildi»"
+  },
+  {
+   "q": "1935-yilda Toshkentda qaysi muassasa tashkil etildi?",
+   "c": "Sanitariya-gigiyena ilmiy-tekshirish instituti",
+   "w": [
+    "Respublika kasb kasalliklari markazi",
+    "Mehnat gigiyenasi va kasb kasalliklari instituti",
+    "Samarqanddagi kasb kasalliklari dispanseri"
+   ],
+   "x": "«1935-yilda Toshkentda O'zbekiston sanitariya-gigiyena ilmiy-tekshirish instituti»"
+  },
+  {
+   "q": "2005-yilda qaysi muassasa yaratildi?",
+   "c": "Respublika kasb kasalliklari markazi",
+   "w": [
+    "Kasb kasalliklarini aniqlash dispanseri",
+    "O'zbekiston sanitariya-gigiyena instituti",
+    "Toshkent shifokorlar malakasini oshirish instituti"
+   ],
+   "x": "«2005-yilda Respublika kasb kasalliklari markazi yaratildi»"
+  },
+  {
+   "q": "Suv ta'minoti, aholi punktlari havosi va tuproq holatini o'rgangan olimlar qaysi yo'nalishga mansub?",
+   "c": "Kommunal gigiyena yo'nalishiga",
+   "w": [
+    "Ovqatlanish gigiyenasi yo'nalishiga",
+    "Ijtimoiy gigiyena yo'nalishiga",
+    "Mehnat gigiyenasi yo'nalishiga"
+   ],
+   "x": "«Ularning ishlari suv ta'minoti, aholi punktlari havosi, tuproq va turar joylarning gigiyenik holatini o'rganishga bag'ishlangan, shu yo'nalish kommunal sanitariya nazoratining asosiy sohalarini qamrab oladi»"
+  },
+  {
+   "q": "Quyidagi olimlardan qaysilari ovqatlanish gigiyenasi sohasida ilmiy tadqiqot olib borgan?",
+   "c": "N.Q. Bobohxo'jayev va B.A. Do'schonov",
+   "w": [
+    "G.T. Iskandarova va A.U. Sodiqov",
+    "D.A. Asadov va N.M. Mahmudova hamda U. Karimov",
+    "M.N. Ismoilov va R.H. Xolmetov"
+   ],
+   "x": "«Ovqatlanish gigiyenasi sohasida N.Q. Bobohxo'jayev, B.A. Do'schonov, Sh.S. Bahriddinov va A.S. Xudoyberdiyev ilmiy tadqiqotlar olib borgan»"
+  },
+  {
+   "q": "Zaharli kimyoviy moddalar gigiyenasi va toksikologiyasi bo'yicha qaysi olimlar ishlagan?",
+   "c": "G.T. Iskandarova va A.U. Sodiqov",
+   "w": [
+    "T.I. Iskandarov va M.T. Tohirov",
+    "A.S. Bobojonov va T.U. Oripova",
+    "S.R. Dixtyar va N.I. Smetanin"
+   ],
+   "x": "«Zaharli kimyoviy moddalar gigiyenasi va toksikologiyasi bo'yicha G.T. Iskandarova va A.U. Sodiqov ishlagan»"
+  },
+  {
+   "q": "Kasb kasalliklari bo'yicha olimlar qaysi holatlarni keng ko'lamda o'rgangan?",
+   "c": "Vibratsiya kasalligi va pnevmokoniozlarni",
+   "w": [
+    "Maktabda o'quv va dam olish tartibini",
+    "Aholining ratsional ovqatlanish holatini",
+    "Tibbiy xizmatning tashkil etilishini"
+   ],
+   "x": "«vibratsiya kasalligi, pnevmokoniozlar, benzol, qo'rg'oshin, simob va pestitsidlardan zaharlanishlarni keng ko'lamda o'rgangan»"
+  },
+  {
+   "q": "Toshkent Davlat tibbiyot instituti mehnat gigiyenasi kafedrasi qoshida kasb kasalliklari klinikasi qaysi yilda ochilgan?",
+   "c": "1947-yilda",
+   "w": [
+    "1928-yilda",
+    "1934-yilda",
+    "1940-yilda"
+   ],
+   "x": "«1947-yilda esa kafedra qoshida kasb kasalliklari klinikasi ochildi»"
+  },
+  {
+   "q": "Radiatsion gigiyenaning paydo bo'lishiga nima sabab bo'lgan?",
+   "c": "Ionlashtiruvchi nurlanishdan keng foydalanilishi",
+   "w": [
+    "Sanoat korxonalarining ko'payib borishi",
+    "Ilmiy tadqiqot usullarining takomillashishi",
+    "Qishloq xo'jaligida zararli omillarning kengayishi"
+   ],
+   "x": "«Ionlashtiruvchi nurlanishdan ishlab chiqarishda va tibbiyotda keng foydalanilishi xodimlar va aholini radiatsiyadan muhofaza qilish masalasini yuzaga keltirdi, bu radiatsion gigiyenaning paydo bo'lishiga sabab bo'ldi»"
+  }
+ ],
+ "142": [
+  {
+   "q": "Sanitariya-muhofaza zonasining masofasini aniqlashda qanday tekshiruv natijalari inobatga olinadi?",
+   "c": "Laboratoriya-instrumental tekshiruvlar natijalari",
+   "w": [
+    "Xodimlarni tibbiy ko'rikdan o'tkazish natijalari",
+    "Ko'kalamzorlashtirish rejasini tekshirish natijalari",
+    "Elektr uzatish tarmoqlarini ta'mirlash natijalari"
+   ],
+   "x": "«hududdagi atmosfera havosining ifloslanish darajasi bo'yicha laboratoriya-instrumental tekshiruvlar natijalari inobatga olinadi»"
+  },
+  {
+   "q": "Bir nechta ifloslantiruvchi omil bir vaqtda mavjud bo'lsa, birgalikdagi ruxsat etilgan miqdor yig'indisining yuqori chegarasi qancha?",
+   "c": "0,8 miqdor yig'indisi",
+   "w": [
+    "0,5 miqdor yig'indisi",
+    "1,5 miqdor yig'indisi",
+    "1,2 miqdor yig'indisi"
+   ],
+   "x": "«ularning birgalikdagi ruxsat etilgan miqdor yig'indisi 0,8 dan oshmasligi kerak»"
+  },
+  {
+   "q": "1-xavflilik sinfidagi obyekt uchun sanitariya-muhofaza zonasi masofasi qancha?",
+   "c": "1000 m masofa",
+   "w": [
+    "500 m masofa",
+    "300 m masofa",
+    "100 m masofa"
+   ],
+   "x": "«Uning masofasi obyektning xavflilik sinfiga bog'liq: 1-sinf uchun 1000 m, 2-sinf uchun 500 m, 3-sinf uchun 300 m»"
+  },
+  {
+   "q": "3-xavflilik sinfidagi obyektning sanitariya-muhofaza zonasi necha metr?",
+   "c": "300 m masofa",
+   "w": [
+    "500 m masofa",
+    "100 m masofa",
+    "1000 m masofa"
+   ],
+   "x": "«Uning masofasi obyektning xavflilik sinfiga bog'liq: 1-sinf uchun 1000 m, 2-sinf uchun 500 m, 3-sinf uchun 300 m, 4-sinf uchun 100 m va 5-sinf uchun 50 m»"
+  },
+  {
+   "q": "1 va 2-sinf obyektlarida zonani qisqartirish uchun laboratoriya-instrumental tahlil kamida necha kun o'tkazilgan bo'lishi kerak?",
+   "c": "Ellik kun davomida",
+   "w": [
+    "O'ttiz kun davomida",
+    "Bir oy davomida",
+    "Bir yil davomida"
+   ],
+   "x": "«Laboratoriya-instrumental tahlil 1 va 2-sinf obyektlarida kamida ellik kun»"
+  },
+  {
+   "q": "Turar joylarni shamolga teskari tomonda joylashtirish imkoni bo'lmasa, zonani necha barobargacha kengaytirishga yo'l qo'yiladi?",
+   "c": "10 barobargacha",
+   "w": [
+    "2 barobargacha",
+    "3 barobargacha",
+    "5 barobargacha"
+   ],
+   "x": "«Zonani 10 barobargacha kengaytirishga turar joylarni shamol yo'nalishiga teskari tomonda joylashtirish imkoni bo'lmaganda yo'l qo'yiladi»"
+  },
+  {
+   "q": "Sanitariya-muhofaza zonasida quyidagilardan qaysi birini joylashtirishga ruxsat etiladi?",
+   "c": "Ilmiy-tadqiqot laboratoriyalari",
+   "w": [
+    "Ichimlik suvi inshootlari",
+    "Oziq-ovqat omborxonalari",
+    "Maktabgacha ta'lim tashkilotlari"
+   ],
+   "x": "«ishlab chiqarishga tegishli savdo va umumiy ovqatlanish shoxobchalari, poliklinika va ilmiy-tadqiqot laboratoriyalari ruxsat etiladi»"
+  },
+  {
+   "q": "2 va 3-sinf obyektlarida zonaning necha foizi ko'kalamzorlashtirilishi kerak?",
+   "c": "50 foizi",
+   "w": [
+    "40 foizi",
+    "60 foizi",
+    "30 foizi"
+   ],
+   "x": "«2 va 3-sinflarda 50 foizi»"
+  },
+  {
+   "q": "Kuchlanishi 110 kV gacha bo'lgan elektr tarmog'i uchun sanitariya-muhofaza zonasi qancha?",
+   "c": "20 m radiusli zona",
+   "w": [
+    "10 m radiusli zona",
+    "30 m radiusli zona",
+    "40 m radiusli zona"
+   ],
+   "x": "«tarmoq radiusi bo'ylab sanitariya-muhofaza zonasi belgilanadi: 1 kV gacha 2 m, 20 kV gacha 10 m, 35 kV gacha 15 m, 110 kV gacha 20 m»"
+  },
+  {
+   "q": "500 kV gacha tarmoqdan turar joy binolari ichida hosil bo'ladigan elektr maydonining ruxsat etilgan chegarasi qancha?",
+   "c": "0,5 kV/m maydon darajasi",
+   "w": [
+    "1 kV/m maydon darajasi",
+    "10 kV/m maydon darajasi",
+    "20 kV/m maydon darajasi"
+   ],
+   "x": "«elektr maydoni turar joy binolari ichida 0,5 kV/m, turar joy hududida 1 kV/m»"
+  },
+  {
+   "q": "Atmosfera havosini muhofaza qilishda asosiy mezon nima?",
+   "c": "Ruxsat etilgan miqdor",
+   "w": [
+    "Obyektning quvvati",
+    "Ko'kalamzorlashtirish ulushi",
+    "Shamolning yo'nalishi"
+   ],
+   "x": "«Atmosfera havosini muhofaza qilishda asosiy mezon ruxsat etilgan miqdordir»"
+  }
+ ],
+ "143": [
+  {
+   "q": "Radiochastotalar deganda qaysi chastotalar diapazoni tushuniladi?",
+   "c": "30 kHz dan 300 GHz gacha",
+   "w": [
+    "5 Gts dan 400 kGts gacha",
+    "30 kHz dan 3 MHz gacha",
+    "300 MHz dan 300 GHz gacha"
+   ],
+   "x": "«Radiochastotalar deganda 30 kHz dan 300 GHz gacha bo'lgan chastotalar diapazoni tushuniladi»"
+  },
+  {
+   "q": "300 MHz-300 GHz chastotalarda elektromagnit maydon qanday ko'rsatkich bilan baholanadi?",
+   "c": "Energiya oqimining zichligi",
+   "w": [
+    "Magnit komponent intensivligi",
+    "Elektrostatik maydon kuchlanishi",
+    "Elektr komponenti intensivligi"
+   ],
+   "x": "«300 MHz-300 GHz chastotalarda esa energiya oqimining zichligi bilan baholanadi»"
+  },
+  {
+   "q": "Ish kuni davomida 3-30 MHz chastotada elektr komponenti intensivligining ruxsat etilgan chegarasi qancha?",
+   "c": "30 V/m intensivlik",
+   "w": [
+    "50 V/m intensivlik",
+    "10 V/m intensivlik",
+    "25 V/m intensivlik"
+   ],
+   "x": "«elektr komponentining intensivligi 30 kHz-3 MHz uchun 50 V/m, 3-30 MHz uchun 30 V/m»"
+  },
+  {
+   "q": "Maydon faqat qo'llarga ta'sir qilganda energiya oqimi zichligining ruxsat etilgan chegarasi qancha?",
+   "c": "5000 mikrovatt/sm2 zichlik",
+   "w": [
+    "1000 mikrovatt/sm2 zichlik",
+    "200 mikrovatt/sm2 zichlik",
+    "500 mikrovatt/sm2 zichlik"
+   ],
+   "x": "«Maydon faqat qo'llarga ta'sir qilsa, energiya oqimining zichligi 5000 mikrovatt/sm2 dan oshmasligi lozim»"
+  },
+  {
+   "q": "Operator o'tirib ishlaganda maydon qaysi balandliklarda o'lchanadi?",
+   "c": "0,5 m, 1 m va 1,2 m balandliklarda",
+   "w": [
+    "0,5 m, 1 m va 1,7 m balandliklarda",
+    "3 m, 6 m va 9 m balandliklarda",
+    "0,5 m, 1,2 m va 2 m balandliklarda"
+   ],
+   "x": "«operator o'tirib ishlasa 0,5 m, 1 m va 1,2 m balandliklarda bajariladi»"
+  },
+  {
+   "q": "Har bir nazorat nuqtasidagi uchta o'lchashdan qaysi qiymat natija sifatida qabul qilinadi?",
+   "c": "Eng yuqori qiymat",
+   "w": [
+    "Eng past o'lchangan qiymat",
+    "O'rtacha hisoblangan qiymat",
+    "Birinchi o'lchangan qiymat"
+   ],
+   "x": "«Har bir nuqtada uchta mustaqil o'lchash olib boriladi va ularning eng yuqori qiymati natija sifatida qabul qilinadi»"
+  },
+  {
+   "q": "30 MHz-300 GHz diapazonida o'lchov nazoratidan ozod qilinadigan qurilmaning quvvat chegarasi qancha?",
+   "c": "0,2 W maksimal quvvat",
+   "w": [
+    "2,0 W maksimal quvvat",
+    "5,0 W maksimal quvvat",
+    "10 W maksimal quvvat"
+   ],
+   "x": "«Quvvat chegarasi 30 kHz-3 MHz chastotada 5,0 W, 3-30 MHz da 2,0 W va 30 MHz-300 GHz da 0,2 W ni tashkil etadi»"
+  },
+  {
+   "q": "Videomonitor ekrani ishlovchi ko'zidan qaysi optimal masofada turishi kerak?",
+   "c": "600-700 mm masofada",
+   "w": [
+    "300-400 mm masofada",
+    "200-300 mm masofada",
+    "400-500 mm masofada"
+   ],
+   "x": "«Videomonitor ekrani ishlovchi ko'zidan optimal masofada, ya'ni 600-700 mm da»"
+  },
+  {
+   "q": "Kompyuter texnikasida tanaffussiz uzluksiz ishlash necha soatdan oshmasligi kerak?",
+   "c": "2 soatdan",
+   "w": [
+    "4 soatdan",
+    "3 soatdan",
+    "6 soatdan"
+   ],
+   "x": "«Kompyuter texnikasida tanaffussiz uzluksiz ishlash 2 soatdan oshmasligi kerak»"
+  },
+  {
+   "q": "Kompyuter xonalarida sovuq davrda harorat qanday bo'lishi talab etiladi?",
+   "c": "21-24 °C harorat",
+   "w": [
+    "24-27 °C harorat",
+    "18-20 °C harorat",
+    "28-30 °C harorat"
+   ],
+   "x": "«Kompyuter xonalarida sovuq davrda harorat 21-24 °C»"
+  },
+  {
+   "q": "Elektr va elektrostatik maydonlarni kamaytiruvchi himoya ekran filtrlariga qanday talab qo'yiladi?",
+   "c": "Zich o'rnatilishi va ishonchli erga ulanishi",
+   "w": [
+    "Ekrandan 10 sm masofada joylashtirilishi",
+    "Yiliga kamida ikki marta yangisiga almashtirilishi",
+    "Issiq havo oqimi yonida joylashtirilishi"
+   ],
+   "x": "«ular displey ekraniga zich o'rnatilishi, ishonchli erga ulanishi va har kuni ekran kabi changdan tozalanishi lozim»"
+  }
+ ],
+ "144": [
+  {
+   "q": "Tibbiy profilaktikaga qanday ta'rif beriladi?",
+   "c": "Kasalliklarning oldini olishga qaratilgan chora-tadbirlar tizimi",
+   "w": [
+    "Kasallikning og'ir shaklini davolashga qaratilgan tibbiy yordam",
+    "Kasallangan bemorlarni ishga joylashtirishga qaratilgan tartib",
+    "Ishlab chiqarish muhitini nazorat qilishga qaratilgan choralar"
+   ],
+   "x": "«Tibbiy profilaktika kasalliklar paydo bo'lishi, rivojlanishi va tarqalishining oldini olishga qaratilgan tibbiy, sanitariya-gigiyena va tashkiliy chora-tadbirlar tizimidir»"
+  },
+  {
+   "q": "Birlamchi profilaktika qaysi bosqichda qo'llanadi?",
+   "c": "Klinikagacha bo'lgan bosqichda",
+   "w": [
+    "Og'ir shaklga o'tgan bosqichda",
+    "Asoratlar yuzaga kelgan bosqichda",
+    "Belgilari yengil klinik bosqichda"
+   ],
+   "x": "«Birlamchi profilaktika kasallik yuzaga kelishidan oldin, ya'ni klinikagacha bo'lgan bosqichda qo'llanadigan choralarni o'z ichiga oladi»"
+  },
+  {
+   "q": "Ikkilamchi profilaktikaning asosiy vazifasi nimadan iborat?",
+   "c": "Kasallikni erta tashxislash va rivojlanishini to'xtatish",
+   "w": [
+    "Xavf omillari ta'sirini gigiyenik me'yorlash orqali cheklash",
+    "Sog'lom turmush tarzini aholi orasida targ'ib qilish",
+    "Profilaktik emlashlar milliy taqvimini tasdiqlash"
+   ],
+   "x": "«kasallikni erta tashxislash va uning rivojlanishini to'xtatish hamda asoratlarning oldini olishdir»"
+  },
+  {
+   "q": "Profilaktik emlashlar milliy taqvimi kim tomonidan tasdiqlanadi?",
+   "c": "Bosh davlat sanitariya vrachi",
+   "w": [
+    "Mahalliy ijro etuvchi organlar",
+    "Korxona ma'muriyati",
+    "Boshlang'ich tibbiy-sanitariya xodimi"
+   ],
+   "x": "«Profilaktik emlashlar milliy taqvimi Bosh davlat sanitariya vrachi tomonidan tasdiqlanadi»"
+  },
+  {
+   "q": "Majburiy profilaktik emlash qanday holatda joriy etilishi mumkin?",
+   "c": "Karantin yoki xavfli yuqumli kasallik tarqalish xavfida",
+   "w": [
+    "Davriy tibbiy ko'rikdan keyin yakuniy dalolatnoma tuzilganda",
+    "Kasb kasalliklari rivojlanish xavfi bor shaxslar aniqlanganda",
+    "Ishga kirishdan oldingi dastlabki ko'rik o'tkazilayotganda"
+   ],
+   "x": "«Karantin yoki boshqa xavfli yuqumli kasallik tarqalish xavfi tug'ilganda Bosh davlat sanitariya vrachining qarori bilan majburiy profilaktik emlash joriy etilishi mumkin»"
+  },
+  {
+   "q": "Dastlabki tibbiy ko'rik ishchi uchun nimani ta'minlaydi?",
+   "c": "Ratsional ishga joylashtirish imkonini",
+   "w": [
+    "Jamoaviy immunitet shakllanishi imkonini",
+    "Sanitariya madaniyatini oshirish imkonini",
+    "Atrof muhitni muhofaza qilish imkonini"
+   ],
+   "x": "«Dastlabki ko'rik zararli omillar ta'siri bilan bog'liq kasblarga ruxsat berishning tibbiy reglamentini aniqlaydi va ishchini ratsional ishga joylashtirishga imkon beradi»"
+  },
+  {
+   "q": "Differensiallangan dispanser nazoratida D2 guruhiga kimlar kiradi?",
+   "c": "Kasb kasalliklari rivojlanish ehtimoli bor shaxslar",
+   "w": [
+    "Noxush ish sharoitlari ta'sir qilmagan shaxslar",
+    "Kasb kasalliklari bilan kasallangan bemorlar",
+    "Yuqumli kasallik o'chog'ida bo'lgan shaxslar"
+   ],
+   "x": "«D2, ya'ni kasb kasalliklari rivojlanish ehtimoli bor shaxslar»"
+  },
+  {
+   "q": "Differensiallangan dispanser nazoratida D3 guruhi kimlardan iborat?",
+   "c": "Kasb kasalliklari bilan kasallangan bemorlar",
+   "w": [
+    "Zararli omillar ta'sir qilmagan shaxslar",
+    "Kasb kasalliklari ehtimoli bor shaxslar",
+    "Dastlabki ko'rikdan o'tayotgan ishchilar"
+   ],
+   "x": "«D3, ya'ni kasb kasalliklari bilan kasallangan bemorlar»"
+  },
+  {
+   "q": "Mehnat sharoitida birlamchi profilaktika quyidagilardan qaysi birini o'z ichiga oladi?",
+   "c": "Zararli omillar manbalarini aniqlash va reglamentlash",
+   "w": [
+    "Kasallangan bemorlarni differensiallangan guruhlarga bo'lish",
+    "Kasallik asoratlarining oldini olish uchun davolash",
+    "Davriy ko'rik yakuniy dalolatnomasini rasmiylashtirish"
+   ],
+   "x": "«Mehnat sharoitida birlamchi profilaktika zararli omillar manbalarini aniqlash, ularni gigiyenik reglamentlash»"
+  },
+  {
+   "q": "Aholiga eng yaqin va birinchi murojaat joyi qaysi?",
+   "c": "Boshlang'ich tibbiy-sanitariya yordami",
+   "w": [
+    "Differensiallangan dispanser nazorati",
+    "Kasb kasalliklari klinikasi",
+    "Mahalliy ijro etuvchi organlar"
+   ],
+   "x": "«Boshlang'ich tibbiy-sanitariya yordami aholiga eng yaqin va birinchi murojaat joyi bo'lib»"
+  },
+  {
+   "q": "Sanitariya-maorif ishi tibbiy profilaktikaning qanday vositasi hisoblanadi?",
+   "c": "Samarali va arzon vosita",
+   "w": [
+    "Majburiy va yordamchi vosita",
+    "Ikkilamchi va davolovchi vosita",
+    "Klinik davolashga oid vosita"
+   ],
+   "x": "«sanitariya-maorif ishi tibbiy profilaktikaning samarali va arzon vositasi hisoblanadi»"
+  }
+ ],
+ "145": [
+  {
+   "q": "Sog'lomlashtirish tadbirlari qanday maqsadda ishlab chiqiladi?",
+   "c": "Aniqlangan salbiy omil darajasini me'yorgacha pasaytirish",
+   "w": [
+    "Tekshiruv qaydnomasini ikki nusxada rasmiylashtirish",
+    "Nazoratchi mutaxassislarning xizmat guvohnomasini tekshirish",
+    "Korxonalarni ishga tushirish muddatlarini belgilash"
+   ],
+   "x": "«Sog'lomlashtirish tadbirlari tekshiruv davomida aniqlangan salbiy omilning darajasini gigiyenik me'yorgacha pasaytirish uchun ishlab chiqiladi»"
+  },
+  {
+   "q": "Sog'lomlashtirish choralarini tanlashda birinchi ustuvorlik nimaga beriladi?",
+   "c": "Zararli omilni bartaraf etishga",
+   "w": [
+    "Omil tarqalish yo'llarini to'sishga",
+    "Yakka himoya vositalarini berishga",
+    "Dam olish tartibini belgilashga"
+   ],
+   "x": "«Sog'lomlashtirish choralarini tanlashda ustuvorlik manbada bartaraf etishga beriladi»"
+  },
+  {
+   "q": "Sog'lomlashtirish choralari tartibida yakka himoya vositalari qanday o'rinda turadi?",
+   "c": "Eng oxirgi, qo'shimcha to'siq sifatida",
+   "w": [
+    "Birinchi, asosiy chora sifatida",
+    "Ikkinchi, muhandislik chorasi sifatida",
+    "Omil tarqalishini to'sishdan oldingi o'rinda"
+   ],
+   "x": "«eng oxirida esa yakka himoya vositalari turadi. Bunday tartib omil ta'siri to'liq yo'qotilishini ta'minlaydi, himoya vositalari esa faqat qo'shimcha to'siq vazifasini bajaradi»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri texnik-texnologik tadbirlarga kiradi?",
+   "c": "Ishlab chiqarishni mexanizatsiyalash va avtomatlashtirish",
+   "w": [
+    "Xodimlarni davriy tibbiy ko'riklardan o'tkazish",
+    "Ventilyatsiya va kanalizatsiya tizimlarini moslashtirish",
+    "Ish va dam olish vaqtini tartibga solish"
+   ],
+   "x": "«Ishlab chiqarish jarayonlarini mexanizatsiyalash, avtomatlashtirish va robototexnikadan foydalanish»"
+  },
+  {
+   "q": "Ortiqcha issiqlik bilan kurashda qaysi usul yaxshi natija beradi?",
+   "c": "Tabiiy shamollatish, ya'ni aeratsiya",
+   "w": [
+    "Suv ta'minoti va kanalizatsiya",
+    "Yoritish tizimini moslashtirish",
+    "Davriy tibbiy ko'riklar o'tkazish"
+   ],
+   "x": "«ortiqcha issiqlik bilan kurashda tabiiy shamollatish, ya'ni aeratsiya yaxshi natija beradi»"
+  },
+  {
+   "q": "Ish joyidagi nurlanish darajasi qaysi qiymatdan oshganda havo dushlaridan qo'shimcha foydalaniladi?",
+   "c": "Ish joyidagi 350 Vt/m2 nurlanish darajasi",
+   "w": [
+    "Ish joyidagi 100 Vt/m2 nurlanish darajasi",
+    "Ish joyidagi 200 Vt/m2 nurlanish darajasi",
+    "Ish joyidagi 550 Vt/m2 nurlanish darajasi"
+   ],
+   "x": "«Ish joyidagi nurlanish darajasi 350 Vt/m2 dan oshgan hollarda ishlovchining issiqlik holatini yaxshilash uchun havo dushlaridan qo'shimcha foydalaniladi»"
+  },
+  {
+   "q": "Issiqlikdan shikastlanishning oldini olish uchun to'suvchi sirtlar haroratining yuqori chegarasi qancha?",
+   "c": "45 °C sirtlar harorati",
+   "w": [
+    "60 °C sirtlar harorati",
+    "55 °C sirtlar harorati",
+    "35 °C sirtlar harorati"
+   ],
+   "x": "«to'suvchi sirtlar harorati 45 °C dan oshmasligi kerak»"
+  },
+  {
+   "q": "Mukammal sanitariya tekshiruvi odatda yilning qaysi davrida o'tkaziladi?",
+   "c": "Uchinchi chorak oxiri va to'rtinchi chorak boshida",
+   "w": [
+    "Birinchi chorak oxiri va ikkinchi chorak boshida",
+    "Ikkinchi chorak oxiri va uchinchi chorak boshida",
+    "To'rtinchi chorak oxiri va birinchi chorak boshida"
+   ],
+   "x": "«Mukammal tekshiruv odatda yilning uchinchi choragi oxirida va to'rtinchi chorak boshida o'tkaziladi»"
+  },
+  {
+   "q": "Reja-topshiriq kim tomonidan tuziladi?",
+   "c": "Mehnat gigiyenasi shifokori",
+   "w": [
+    "Korxona ma'muriyati",
+    "Sanitariya nazoratchi mutaxassislar",
+    "Ishlab chiqarish korxonasi ishchilari"
+   ],
+   "x": "«mukammal sanitariya tekshiruvi natijalari bo'yicha mehnat gigiyenasi shifokori tomonidan tuziladi»"
+  },
+  {
+   "q": "Sog'lomlashtirish oromgohida jismoniy tarbiya inshootlari uchun har bir o'ringa kamida qancha maydon to'g'ri kelishi lozim?",
+   "c": "20 kv metr maydon",
+   "w": [
+    "10 kv metr maydon",
+    "15 kv metr maydon",
+    "25 kv metr maydon"
+   ],
+   "x": "«Oromgohda jismoniy tarbiya va sog'lomlashtirish inshootlari uchun maydon har bir o'ringa kamida 20 kv metrdan to'g'ri kelishi lozim»"
+  },
+  {
+   "q": "Joriy etilgan sog'lomlashtirish tadbirlarining samaradorligi qanday usulda baholanadi?",
+   "c": "Omillarni qayta o'lchash orqali",
+   "w": [
+    "Ish xonasi eskizini chizish orqali",
+    "Xizmat guvohnomasini ko'rsatish orqali",
+    "Mablag' hajmini hisoblash orqali"
+   ],
+   "x": "«Joriy etilgan sog'lomlashtirish tadbirlarining samaradorligi mehnat gigiyenasi shifokori tomonidan omillarni qayta o'lchash orqali baholanadi»"
+  }
+ ]
+}
