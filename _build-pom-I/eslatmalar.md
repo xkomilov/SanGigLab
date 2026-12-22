@@ -91,3 +91,10 @@
 - 120: Iliq davrda chiqindi yig'gich, zinapoya kabi barcha yordamchi xonalar uchun 26–28 °C deyilgani shubhali; savolga olinmadi.
 - 120: Nuqtalar soni (100 m2 gacha 4 ta, 101–400 m2 8 ta) ishlab chiqarish xonalari usuli, turar joyga qo'llanishi aniq emas; savolda shunday deb belgilandi.
 - 120: Tashqi havo kirishi 80 m3 va so'rilishi 80–100 m3 vaqt birligisiz berilgan; savolga olinmadi.
+- 121: "1 tugun 0,515 m/s" deyilgan; odatda 1 tugun taxminan 0,514 m/s (savolga olinmadi).
+- 121: tashqi havo kirishi 80 m3 va so'rilishi 80–100 m3 vaqt birligisiz berilgan (savolga olinmadi).
+- 121: "korxonalarga nisbatan shamolga teskari tomonda joylashgan hudud" iborasi noaniq (savolga olinmadi).
+- 123: "tiqin ostida havo qatlami qoladi" va 125-mavzudagi kimyoviy tahlil idishi "ustigacha to'ldiriladi" bir-biriga zid ko'rinadi (savolga olinmadi).
+- 123: Xulosada kimyoviy idishni ikki marta chayish shartsiz berilgan; asosiy matnda faqat konservantsiz va bir martalik bo'lmagan idish uchun.
+- 124: "Sopol idishlarda qo'rg'oshin to'planib borishi" iborasi noaniq (savolga olinmadi).
+- 125: nazorat turlari va organoleptik guruh tarkibi (pH, temir, qattiqlik va h.k.) 123-mavzudagi qisqartirilgan nazorat ro'yxatidan (rangdorlik ham bor) farq qiladi.

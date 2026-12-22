@@ -1,0 +1,562 @@
+{
+ "121": [
+  {
+   "q": "Shamol yo'nalishi qaysi boshlang'ich nuqtadan va qanday tartibda burchak bilan o'lchanadi?",
+   "c": "Geografik shimoldan soat mili bo'ylab",
+   "w": [
+    "Geografik janubdan soat mili bo'ylab",
+    "Geografik sharqdan soat mili bo'ylab",
+    "Geografik g'arbdan soat mili bo'ylab"
+   ],
+   "x": "«geografik shimoldan soat mili bo'ylab burchak bilan o'lchanadi»"
+  },
+  {
+   "q": "O'rtacha shamol tezligi qanday qiymatdan past bo'lganda shamol tinch deb qayd etiladi?",
+   "c": "Tezlik 1 tugundan kam bo'lganda",
+   "w": [
+    "Tezlik 2 tugundan kam bo'lganda",
+    "Tezlik 5 tugundan kam bo'lganda",
+    "Tezlik 10 tugundan kam bo'lganda"
+   ],
+   "x": "«O'rtacha tezlik 1 tugundan kam bo'lsa, shamol tinch deb qayd etiladi»"
+  },
+  {
+   "q": "Shamol tezligining o'rtacha qiymati odatda qanday davr uchun olinadi?",
+   "c": "10 daqiqalik davr bo'yicha olinadi",
+   "w": [
+    "1 daqiqalik davr bo'yicha olinadi",
+    "3 soniyalik davr bo'yicha olinadi",
+    "30 daqiqalik davr bo'yicha olinadi"
+   ],
+   "x": "«o'rtacha qiymat 10 daqiqalik davr uchun olinadi»"
+  },
+  {
+   "q": "Sekin javob beruvchi asbob shamol zarbalarini o'lchashda natijaga qanday ta'sir qiladi?",
+   "c": "Ekstremal qiymatlarni tekislab, past ko'rsatadi",
+   "w": [
+    "Ekstremal qiymatlarni kuchaytirib, yuqori ko'rsatadi",
+    "Shamol zarbalarini to'liqroq va aniqroq qayd etadi",
+    "Shamol yo'nalishini teskari tomonga qarab ko'rsatadi"
+   ],
+   "x": "«sekin javob beruvchi asbob ekstremal qiymatlarni tekislab, ularni past ko'rsatadi»"
+  },
+  {
+   "q": "Flyugerda susayish haddan ortiq bo'lsa, qanday holat kuzatiladi?",
+   "c": "Yo'nalish o'zgarishiga kech javob beradi",
+   "w": [
+    "Flyuger kuchsiz oqimda ham kuchli tebranib turadi",
+    "Azimut halqasi geografik shimolga mos kelmay qoladi",
+    "Flyugerning dum yuzasi va o'q ishqalanishi ortib ketadi"
+   ],
+   "x": "«haddan ortiq bo'lsa, yo'nalish o'zgarishiga kech javob beradi»"
+  },
+  {
+   "q": "Ultratovushli anemometr oqim tezligini qanday kattalik asosida hisoblaydi?",
+   "c": "Tovush impulsining ikki yo'nalishdagi o'tish vaqti farqidan",
+   "w": [
+    "Rotorning aylanish chastotasi tezlikka mutanosib bo'lishidan",
+    "Flyuger dum yuzasining oqim kuchi ostida burilish burchagidan",
+    "Sharsimon katatermometrning sovish vaqti va harorati farqidan"
+   ],
+   "x": "«tovush impulsining ikki yo'nalishdagi o'tish vaqti farqidan oqim tezligini hisoblaydi»"
+  },
+  {
+   "q": "Shamolni o'lchashda ochiq hudud deb qanday maydon hisoblanadi?",
+   "c": "Asbobdan to'siqqacha masofa to'siq balandligidan kamida 10 marta ortiq maydon",
+   "w": [
+    "Asbobdan to'siqqacha masofa to'siq balandligidan kamida 2 marta ortiq maydon",
+    "Asbobdan to'siqqacha masofa to'siq balandligiga teng yoki undan kam maydon",
+    "Asbob to'siq orqasida, ya'ni uning izida bino kengligicha masofada turgan maydon"
+   ],
+   "x": "«Ochiq hudud deb asbob bilan to'siq orasidagi masofa to'siq balandligidan kamida 10 marta ortiq bo'lgan maydon hisoblanadi»"
+  },
+  {
+   "q": "Turar joy xonalarida sovuq davrda havoning harakat tezligi qancha bo'lishi belgilangan?",
+   "c": "0,1–0,15 m/s bo'lishi belgilangan",
+   "w": [
+    "0,2–0,25 m/s bo'lishi belgilangan",
+    "0,3–0,5 m/s bo'lishi belgilangan",
+    "0,5–1,0 m/s bo'lishi belgilangan"
+   ],
+   "x": "«iliq davrda 0,2–0,25 m/s, sovuq davrda 0,1–0,15 m/s bo'lishi belgilangan»"
+  },
+  {
+   "q": "Xonada tezlik 0,3 m/s dan kam va oqimlar turli yo'nalishli bo'lsa, qaysi asboblar qo'llanadi?",
+   "c": "Elektroanemometr yoki katatermometr",
+   "w": [
+    "Kosachali anemometr yoki flyuger",
+    "Parrakli anemometr yoki barograf",
+    "Ultratovushli datchik yoki flyuger"
+   ],
+   "x": "«elektroanemometr yoki silindrsimon yoxud sharsimon katatermometr qo'llanadi»"
+  },
+  {
+   "q": "Tezlik 0,5 m/s dan yuqori bo'lganda o'lchash asbobining xatoligi qanchadan oshmasligi kerak?",
+   "c": "±0,1 m/s dan oshmasligi kerak",
+   "w": [
+    "±0,05 m/s dan oshmasligi kerak",
+    "±0,5 m/s dan oshmasligi kerak",
+    "±1,0 m/s dan oshmasligi kerak"
+   ],
+   "x": "«0,5 m/s dan yuqori tezlikda ±0,1 m/s dan oshmasligi kerak»"
+  },
+  {
+   "q": "Shamollar guli nimaning grafik ifodasi hisoblanadi?",
+   "c": "Rumblar bo'yicha shamol qaytalanishining",
+   "w": [
+    "Sutka davomida shamol zarbalarining",
+    "Balandlik bo'yicha shamol tezligining",
+    "Xonalar bo'yicha havo almashinuvining"
+   ],
+   "x": "«Shamollar guli muayyan hudud uchun rumblar bo'yicha shamol qaytalanishining grafik ifodasidir»"
+  }
+ ],
+ "122": [
+  {
+   "q": "Standart atmosfera bosimi qaysi qiymatga mos keladi?",
+   "c": "1013,25 hPa yoki taxminan 760 mm simob ustuni",
+   "w": [
+    "1000 hPa yoki taxminan 750 mm simob ustuniga",
+    "1080 hPa yoki taxminan 810 mm simob ustuniga",
+    "500 hPa yoki taxminan 375 mm simob ustuniga"
+   ],
+   "x": "«standart atmosfera 1013,25 hPa yoki taxminan 760 mm simob ustuniga mos keladi»"
+  },
+  {
+   "q": "Aneroid barometrda atmosfera bosimi ta'sirida qaysi qism siqiladi yoki kengayadi?",
+   "c": "Havosi siyraklashtirilgan elastik quticha",
+   "w": [
+    "Simobli suyuqlik ustunining yuqori qismi",
+    "Namlikka sezgir bo'lgan odam sochi tolasi",
+    "Suv bilan namlangan termometr rezervuari"
+   ],
+   "x": "«aneroid barometrda esa havosi siyraklashtirilgan elastik quticha atmosfera bosimiga qarab siqiladi yoki kengayadi»"
+  },
+  {
+   "q": "Havo namunasi hajmini hisoblashda qaysi bosim qiymati ishlatiladi?",
+   "c": "Namuna olingan joydagi mahalliy bosim",
+   "w": [
+    "Dengiz sathiga qayta hisoblangan bosim",
+    "Ob-havo ma'lumotida berilgan bosim",
+    "Standart atmosfera uchun olingan bosim"
+   ],
+   "x": "«Havo namunasi hajmini hisoblashda aynan namuna olingan joydagi mahalliy bosim ishlatiladi»"
+  },
+  {
+   "q": "Bosimning vaqt bo'yicha o'zgarishini uzluksiz yozib boruvchi asbob qanday ataladi?",
+   "c": "Barograf",
+   "w": [
+    "Gigrograf",
+    "Gigrometr",
+    "Termogigrograf"
+   ],
+   "x": "«Bosimning vaqt bo'yicha o'zgarishini uzluksiz yozib boruvchi asbob barograf deyiladi»"
+  },
+  {
+   "q": "Barograf yozuvidagi uzilishlar hisobotda qanday hisobga olinadi?",
+   "c": "Alohida ko'rsatiladi, nol qiymat hisoblanmaydi",
+   "w": [
+    "Nol qiymat sifatida o'rtachaga qo'shib hisoblanadi",
+    "Soatlik o'rtacha qiymat bilan to'ldirib yoziladi",
+    "Eng past bosim qiymati sifatida qayd qilib boriladi"
+   ],
+   "x": "«Yozuvdagi uzilishlar nol qiymat sifatida hisoblanmaydi, ular hisobotda alohida ko'rsatiladi»"
+  },
+  {
+   "q": "Haqiqiy bug' bosimi o'zgarmaganda harorat pasaysa, nisbiy namlik qanday o'zgaradi?",
+   "c": "Nisbiy namlik ko'rsatkichi ortadi",
+   "w": [
+    "Nisbiy namlik ko'rsatkichi pasayadi",
+    "Nisbiy namlik o'zgarmasdan qoladi",
+    "Nisbiy namlik harorat bilan pasayadi"
+   ],
+   "x": "«Haqiqiy bug' bosimi o'zgarmaganda ham harorat pasayishi nisbiy namlikni oshiradi»"
+  },
+  {
+   "q": "Turar joy xonalarida sovuq davrda nisbiy namlik qaysi oraliqda bo'lishi belgilangan?",
+   "c": "30–45 foiz oralig'ida",
+   "w": [
+    "30–65 foiz oralig'ida",
+    "10–90 foiz oralig'ida",
+    "45–65 foiz oralig'ida"
+   ],
+   "x": "«iliq davrda 30–65 foiz, sovuq davrda 30–45 foiz oralig'ida bo'lishi belgilangan»"
+  },
+  {
+   "q": "Psixrometrdagi termometrlar ko'rsatkichlari farqi qaysi holatda katta bo'ladi?",
+   "c": "Havoda namlik qanchalik kam bo'lsa",
+   "w": [
+    "Havoda namlik qanchalik ko'p bo'lsa",
+    "Atmosfera bosimi qanchalik past bo'lsa",
+    "Havo suv bug'iga to'yingan holda bo'lsa"
+   ],
+   "x": "«Termometrlar ko'rsatkichlari farqi namlik qanchalik kam bo'lsa, shunchalik katta bo'ladi»"
+  },
+  {
+   "q": "Keng tarqalgan gigrometr turida sezgir element sifatida nima ishlatiladi?",
+   "c": "Namlikda uzunligi o'zgaradigan odam sochi",
+   "w": [
+    "Havosi siyraklashtirilgan elastik quticha",
+    "Suv bilan namlangan termometr rezervuari",
+    "Bosimni signalga aylantiruvchi membrana"
+   ],
+   "x": "«keng tarqalgan turida odam sochi sezgir element sifatida ishlatiladi: namlik oshganda soch uzayadi, kamayganda qisqaradi»"
+  },
+  {
+   "q": "Gigrometr ko'rsatkichi vaqti-vaqti bilan qaysi asbob natijasiga solishtirilib tuzatiladi?",
+   "c": "Aspiratsion psixrometr natijasiga",
+   "w": [
+    "Aneroid barometr natijasiga",
+    "Mexanik termogigrograf natijasiga",
+    "Simobli barometr natijasiga"
+   ],
+   "x": "«Gigrometr ko'rsatkichi vaqti-vaqti bilan aspiratsion psixrometr bilan solishtirilib, tuzatma kiritiladi»"
+  },
+  {
+   "q": "Nisbiy namlikni o'lchash asbobi uchun ruxsat etilgan xatolik qancha?",
+   "c": "Ruxsat etilgan xatolik ±5 foiz",
+   "w": [
+    "Ruxsat etilgan xatolik ±1 foiz",
+    "Ruxsat etilgan xatolik ±10 foiz",
+    "Ruxsat etilgan xatolik ±15 foiz"
+   ],
+   "x": "«ruxsat etilgan xatolik ±5 foiz»"
+  }
+ ],
+ "123": [
+  {
+   "q": "Taqsimlash tarmog'idan suv sinamalari qaysi davrda olinadi?",
+   "c": "Suv sarfi eng yuqori bo'lgan davrlarda",
+   "w": [
+    "Suv sarfi eng past bo'lgan davrlarda",
+    "Tarmoqda suv turg'un bo'lgan davrlarda",
+    "Yuqumli kasalliklar kamaygan davrlarda"
+   ],
+   "x": "«Taqsimlash tarmog'idan sinamalar suv sarfi eng yuqori bo'lgan davrlarda olinadi»"
+  },
+  {
+   "q": "Organik moddalarni aniqlash uchun suv sinamasi qanday idishga olinadi?",
+   "c": "Faqat shisha materialidan idishga",
+   "w": [
+    "Ruxsat etilgan polimer idishga",
+    "Ichki yuzasi metall bo'lgan idishga",
+    "Konservant solingan plastik idishga"
+   ],
+   "x": "«Organik moddalarni aniqlash uchun sinama faqat shisha idishlarga solinadi»"
+  },
+  {
+   "q": "Kislorod va boshqa erigan gazlarni aniqlash uchun sinama qanday olinadi?",
+   "c": "Idish tubigacha yetadigan shlang orqali sekin oqizib",
+   "w": [
+    "Idishga suvni yuqoridan bir tekis oqim bilan quyib",
+    "Kranni to'liq ochib, idishni to'liq to'ldirib",
+    "Tiqin ostida havo qatlami qoladigan qilib to'ldirib"
+   ],
+   "x": "«idish tubigacha yetadigan shlangdan foydalaniladi, suv idishga sekin oqadi»"
+  },
+  {
+   "q": "Suv rezervuaridan sinama olishdan oldin turg'un suv qancha vaqt oqiziladi?",
+   "c": "Kamida 10 daqiqa davomida",
+   "w": [
+    "Kamida 5-10 soniya davomida",
+    "Kamida 30 soniya davomida",
+    "Kamida 2 daqiqa davomida"
+   ],
+   "x": "«Suv rezervuaridan sinama olishda turg'un suv kamida 10 daqiqa oqiziladi»"
+  },
+  {
+   "q": "Materiallarning suv sifatiga ta'sirini baholash uchun uy kranidan sinama qanday olinadi?",
+   "c": "Sinama oldindan oqizilmasdan olinadi",
+   "w": [
+    "Sinama 2–3 daqiqa oqizgach olinadi",
+    "Sinama 10 daqiqa oqizgach olinadi",
+    "Sinama kranni kuydirgach olinadi"
+   ],
+   "x": "«materiallarning suv sifatiga ta'sirini baholashda esa oldindan oqizilmaydi»"
+  },
+  {
+   "q": "Bakteriologik tahlil uchun steril idishning hajmi kamida qancha bo'lishi kerak?",
+   "c": "Kamida 500 sm3 hajmli idish",
+   "w": [
+    "Kamida 50 dm3 hajmli idish",
+    "Kamida 100 sm3 hajmli idish",
+    "Kamida 5000 sm3 hajmli idish"
+   ],
+   "x": "«Bakteriologik tahlil uchun hajmi kamida 500 sm3 bo'lgan»"
+  },
+  {
+   "q": "Bakteriologik sinama olishdan oldin metall kran qanday zararsizlantiriladi?",
+   "c": "96 foizli etil spirtli tampon bilan kuydirib",
+   "w": [
+    "70 foizli spirt bilan dezinfeksiya qilib",
+    "Natriy tiosulfat eritmasi bilan yuvib",
+    "Tekshiriladigan suv bilan ikki marta chayib"
+   ],
+   "x": "«metall kran 96 foizli etil spirtiga namlangan tampon bilan kuydirish orqali»"
+  },
+  {
+   "q": "Xlorlangan suvdan bakteriologik sinama olishda idishga sterilizatsiyadan oldin nima solinadi?",
+   "c": "Natriy tiosulfat kristallari yoki eritmasi",
+   "w": [
+    "Formalin eritmasi, 2 foizli konsentratsiyada",
+    "Etil spirti eritmasi, 70 foizli konsentratsiyada",
+    "Konservant, sinama hajmiga mos miqdorda"
+   ],
+   "x": "«idishga sterilizatsiyadan oldin natriy tiosulfat kristallari 500 sm3 suvga 10 mg hisobidan»"
+  },
+  {
+   "q": "Sovutishning iloji bo'lmaganda bakteriologik sinama tahlili qancha vaqt ichida o'tkaziladi?",
+   "c": "Tahlil 2 soat ichida o'tkaziladi",
+   "w": [
+    "Tahlil 6 soat ichida o'tkaziladi",
+    "Tahlil 24 soat ichida o'tkaziladi",
+    "Tahlil 2 sutka ichida o'tkaziladi"
+   ],
+   "x": "«sovutishning iloji bo'lmasa, tahlil 2 soat ichida o'tkaziladi»"
+  },
+  {
+   "q": "Parazitologik tahlil uchun kamida qancha hajmda suv olinadi?",
+   "c": "Kamida 50 dm3 hajmda suv",
+   "w": [
+    "Kamida 500 sm3 hajmda suv",
+    "Kamida 5 dm3 hajmda suv",
+    "Kamida 10 dm3 hajmda suv"
+   ],
+   "x": "«Parazitologik tahlil uchun kamida 50 dm3 suv toza, imkon bo'lsa steril, zich yopiladigan idishlarga olinadi»"
+  },
+  {
+   "q": "Yuqumli kasalliklar avj olganda iste'molchi kranidan ifloslanish manbai uchun sinama qanday olinadi?",
+   "c": "Dezinfeksiya qilinmagan va oqizilmagan holda",
+   "w": [
+    "Spirt bilan kuydirilib, 10 daqiqa oqizilgan holda",
+    "Moslamalari olinib, 2–3 daqiqa oqizilgan holda",
+    "Moslamalari olinib, dezinfeksiya qilingan holda"
+   ],
+   "x": "«Bunda kranni dezinfeksiya qilish, moslamalarni olib tashlash va oldindan suv oqizish mumkin emas»"
+  }
+ ],
+ "124": [
+  {
+   "q": "Mikrobsiz ovqatdan zaharlanishlarga qaysi ta'rif mos keladi?",
+   "c": "Tabiiy zaharli yoki kimyoviy moddalardan kelib chiqqan o'tkir kasallik",
+   "w": [
+    "Shartli patogen mikroblar keltirib chiqargan toksikoinfeksiya kasalligi",
+    "Stafilokokk va botulin toksinlari bilan bog'liq toksikoz kasalligi",
+    "Mikotoksinlar va aralash etiologiyali shakllar bilan bog'liq kasallik"
+   ],
+   "x": "«oziq-ovqat tarkibidagi tabiiy zaharli moddalar yoki unga tushgan kimyoviy aralashmalar ta'sirida yuzaga keladigan o'tkir kasalliklardir»"
+  },
+  {
+   "q": "Saqlash sharoiti o'zgarganda zaharli xususiyat kasb etadigan mahsulotga qaysi biri misol bo'ladi?",
+   "c": "Nish urib qolgan kartoshka",
+   "w": [
+    "Shartli iste'molga yaroqli zamburug'",
+    "Yaxshi qalaylanmagan idishdagi ovqat",
+    "Pestitsid bilan ishlangan xom ashyo"
+   ],
+   "x": "«O'simlik mahsulotlaridan zaharlanishga danakli mevalar danagi, nish urib qolgan kartoshka, pishmagan loviya va shunga o'xshash mahsulotlar sabab bo'ladi»"
+  },
+  {
+   "q": "Danakli mevalar danagidagi zaharlanishga sabab bo'luvchi modda qaysi?",
+   "c": "Sianogen glikozidlar",
+   "w": [
+    "Saksitoksin moddasi",
+    "Fitotoksin moddasi",
+    "Siguatera toksini"
+   ],
+   "x": "«Danakli mevalar tarkibidagi sianogen glikozidlar»"
+  },
+  {
+   "q": "Ruxlangan idishdan qaysi maqsadda foydalanish mumkin?",
+   "c": "Suvni qaynatish va saqlashda",
+   "w": [
+    "Ovqat tayyorlash va saqlashda",
+    "Ovqat kislotalari bilan aloqada",
+    "Tayyor ovqatni uzoq saqlashda"
+   ],
+   "x": "«Ruxlangan idish faqat suvni qaynatish va saqlash uchun yaroqli»"
+  },
+  {
+   "q": "Pestitsid bilan zaharlanish gumon qilinganda oziq-ovqat va bemor namunalari bo'yicha qanday tartib tutiladi?",
+   "c": "Bakteriologik tekshiruvga yuborilmaydi",
+   "w": [
+    "Bakteriologik tekshiruvga birinchi yuboriladi",
+    "Sud-tibbiy ekspertiza laboratoriyasiga yuboriladi",
+    "Mikrobiologik ko'rsatkichlar bo'yicha o'rganiladi"
+   ],
+   "x": "«Pestitsid gumon qilinganda oziq-ovqat va bemordan olingan namunalar bakteriologik tekshiruvga yuborilmaydi»"
+  },
+  {
+   "q": "Alimentar paroksizmal toksik mioglobinuriya qaysi guruhga kiritiladi?",
+   "c": "Etiologiyasi noma'lum zaharlanishlarga",
+   "w": [
+    "Kimyoviy qo'shimchalardan zaharlanishlarga",
+    "Mikroorganizm toksinlaridan toksikozlarga",
+    "Tabiiy o'simliklardan zaharlanishlarga"
+   ],
+   "x": "«u etiologiyasi noma'lum guruhga kiritiladi»"
+  },
+  {
+   "q": "Zaharlanishga gumon qilingan bemorga yordam ko'rsatgan shifokor hodisa haqida kimga zudlik bilan xabar berishi shart?",
+   "c": "Hududiy sanitariya-epidemiologiya markaziga",
+   "w": [
+    "Sud-tibbiy ekspertiza laboratoriyasiga",
+    "Attestatsiyadan o'tgan sinov laboratoriyasiga",
+    "Sababchi mahsulotni chiqargan korxonaga"
+   ],
+   "x": "«hodisa haqida hududiy sanitariya-epidemiologiya markaziga zudlik bilan xabar berishi shart»"
+  },
+  {
+   "q": "Alkaloidlarni aniqlash qaysi laboratoriyada o'tkazilishi maqsadga muvofiq?",
+   "c": "Sud-tibbiy ekspertiza laboratoriyasida",
+   "w": [
+    "Bakteriologik tahlil laboratoriyasida",
+    "Suv ta'minoti tashkiloti laboratoriyasida",
+    "Sanitariya-kimyoviy tekshiruv xonasida"
+   ],
+   "x": "«Alkaloidlarni aniqlash sud-tibbiy ekspertiza laboratoriyalarida o'tkazilishi maqsadga muvofiq»"
+  },
+  {
+   "q": "O'lim holatida jasaddan olingan patologoanatomik namunalar qaysi tekshiruvlarga yuboriladi?",
+   "c": "Bakteriologik va kimyoviy tekshiruvga",
+   "w": [
+    "Faqat mikrobiologik tekshiruvga",
+    "Pestitsid qoldiqlari tekshiruviga",
+    "Alkaloidlarni aniqlash tekshiruviga"
+   ],
+   "x": "«yurakdagi qon olinib, bakteriologik va kimyoviy tekshiruvga yuboriladi»"
+  },
+  {
+   "q": "Zaharlanish bo'yicha yakuniy ma'lumotnoma laboratoriya natijalaridan keyin qaysi muddatda yuboriladi?",
+   "c": "30 kundan kechiktirilmay yuboriladi",
+   "w": [
+    "10 kundan kechiktirilmay yuboriladi",
+    "60 kundan kechiktirilmay yuboriladi",
+    "90 kundan kechiktirilmay yuboriladi"
+   ],
+   "x": "«Yakuniy ma'lumotnoma laboratoriya natijalari olingach 30 kundan kechiktirilmay yuboriladi»"
+  },
+  {
+   "q": "Kimyoviy tekshiruv xulosasida mahsulotdagi mineral moddalarning qaysi ko'rsatkichi hisobga olinadi?",
+   "c": "Mahsulotdagi tabiiy miqdori",
+   "w": [
+    "Mahsulotdagi mikrobiologik ko'rsatkich",
+    "Mahsulotni saqlash va tashish muddati",
+    "Bemorning qonidagi zaharli moddalar"
+   ],
+   "x": "«mahsulotdagi mineral moddalarning (mishyak, mis, rux va boshqalar) tabiiy miqdori»"
+  }
+ ],
+ "125": [
+  {
+   "q": "Suv hidini aniqlash qaysi haroratlarda bajariladi?",
+   "c": "20 °C da, zarur bo'lsa 60 °C da baholanadi",
+   "w": [
+    "4 °C da, zarur bo'lsa 10 °C da baholanadi",
+    "37 °C da, zarur bo'lsa 100 °C da baholanadi",
+    "15 °C da, zarur bo'lsa 20 °C da baholanadi"
+   ],
+   "x": "«Suv hidi 20 °C da, zarur bo'lsa 60 °C da baholanadi»"
+  },
+  {
+   "q": "Suv ta'mini qaysi holatda og'izga olib baholash mumkin?",
+   "c": "Sifatiga shubha bo'lmagan hollarda",
+   "w": [
+    "Ifloslanish manbasi taxmin qilinganda",
+    "Kimyoviy modda hidi sezilib turganda",
+    "Mikroorganizmlar soni oshgan hollarda"
+   ],
+   "x": "«Suv ta'mi faqat sifatiga shubha bo'lmagan hollardagina og'izga olib baholanadi»"
+  },
+  {
+   "q": "Ichimlik suvida rangdorlikning asosiy chegarasi qancha?",
+   "c": "20 gradusdan oshmasligi kerak",
+   "w": [
+    "35 gradusdan oshmasligi kerak",
+    "50 gradusdan oshmasligi kerak",
+    "70 gradusdan oshmasligi kerak"
+   ],
+   "x": "«Ichimlik suvida rangdorlik 20 gradusdan, alohida sharoitlarda esa 25 gradusdan oshmasligi kerak»"
+  },
+  {
+   "q": "Ichimlik suvi loyqaligining asosiy chegarasi qancha?",
+   "c": "Asosiy chegara 1,5 mg/dm³",
+   "w": [
+    "Asosiy chegara 0,3 mg/dm³",
+    "Asosiy chegara 3,5 mg/dm³",
+    "Asosiy chegara 7,0 mg/dm³"
+   ],
+   "x": "«asosiy chegara 1,5 mg/dm³ bo'lib»"
+  },
+  {
+   "q": "Suv tiniqligini aniqlashda qaysi asbobdan foydalaniladi?",
+   "c": "Jo'mrakli Snellen silindri",
+   "w": [
+    "Zich yopiladigan shisha kolba",
+    "Distillangan suvli toza probirka",
+    "Trilon B bilan titrlash kolbasi"
+   ],
+   "x": "«Tiniqlik pastki qismida suv chiqarish jo'mragi bo'lgan Snellen silindrida o'lchanadi»"
+  },
+  {
+   "q": "Suv harorati nima uchun namuna olingan joyning o'zida o'lchanadi?",
+   "c": "Vaqt o'tib namuna harorati xona haroratiga yaqinlashadi",
+   "w": [
+    "Vaqt o'tib namunadagi hid intensivligi ballarda kamayadi",
+    "Vaqt o'tib suvning rang va loyqalik ko'rsatkichi oshadi",
+    "Vaqt o'tib erigan tuzlarning umumiy miqdori o'zgaradi"
+   ],
+   "x": "«Vaqt o'tishi bilan namuna harorati xona haroratiga yaqinlashadi»"
+  },
+  {
+   "q": "Ichimlik suvi uchun vodorod ko'rsatkichi pH qaysi oraliqda bo'lishi kerak?",
+   "c": "6-9 oralig'ida bo'lishi kerak",
+   "w": [
+    "2-5 oralig'ida bo'lishi kerak",
+    "4-6 oralig'ida bo'lishi kerak",
+    "9-12 oralig'ida bo'lishi kerak"
+   ],
+   "x": "«Vodorod ko'rsatkichi pH ichimlik suvi uchun 6-9 oralig'ida bo'lishi kerak»"
+  },
+  {
+   "q": "Umumiy qattiqlikni aniqlashda titrlash qaysi rang o'zgarishigacha bajariladi?",
+   "c": "Qizil-vino rangidan ko'k rangga",
+   "w": [
+    "Ko'k rangdan qizil-vino rangga",
+    "Sarg'ish tusdan qizil-vino rangga",
+    "Oq rangli fondan sarg'ish rangga"
+   ],
+   "x": "«trilon B bilan qizil-vino rangidan ko'k rangga o'tguncha titrlash orqali bajariladi»"
+  },
+  {
+   "q": "Ichimlik suvida temir uchun belgilangan chegara qancha?",
+   "c": "Temir uchun chegara 0,3 mg/dm³",
+   "w": [
+    "Temir uchun chegara 1,5 mg/dm³",
+    "Temir uchun chegara 3,0 mg/dm³",
+    "Temir uchun chegara 7,0 mg/dm³"
+   ],
+   "x": "«Temir uchun chegara 0,3 mg/dm³ ni tashkil etadi»"
+  },
+  {
+   "q": "Ichimlik suvida quruq qoldiqning asosiy ruxsat etilgan miqdori qancha?",
+   "c": "1000 mg/dm³ dan oshmasligi talab etiladi",
+   "w": [
+    "250 mg/dm³ dan oshmasligi talab etiladi",
+    "400 mg/dm³ dan oshmasligi talab etiladi",
+    "500 mg/dm³ dan oshmasligi talab etiladi"
+   ],
+   "x": "«quruq qoldiq ichimlik suvida 1000 mg/dm³ dan, alohida holatda 1500 mg/dm³ dan oshmasligi talab etiladi»"
+  },
+  {
+   "q": "Suvdagi sho'r ta'm nimaning ko'payganini bildirishi mumkin?",
+   "c": "Xloridlar ko'payganini",
+   "w": [
+    "Sulfatlar ko'payganini",
+    "Loyqalik oshganini",
+    "Quvurlar zanglaganini"
+   ],
+   "x": "«Sho'r ta'm xloridlar ko'payganini, temir ta'mi esa quvur korroziyasini bildirishi mumkin»"
+  }
+ ]
+}
