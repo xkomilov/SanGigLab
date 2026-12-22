@@ -1,0 +1,562 @@
+{
+ "001": [
+  {
+   "q": "Kasb kasalligida mehnatga layoqatsizlik varaqasini berish qanday hujjatlar majmuiga tayanadi?",
+   "c": "Tibbiy, huquqiy va gigiyenik hujjatlar",
+   "w": [
+    "Faqat tibbiy yozuvlar va laboratoriya natijalari",
+    "Moliyaviy, statistik va hisobga olish yozuvlari",
+    "Pasport va tug'ilganlik guvohnomasi nusxalari"
+   ],
+   "x": "«Kasb kasalligiga chalingan xodimga mehnatga layoqatsizlik varaqasi berish tibbiy, huquqiy va gigiyenik hujjatlar majmuiga tayanadi.»"
+  },
+  {
+   "q": "Voyaga yetmagan shaxsga varaqa rasmiylashtirishda qaysi hujjat talab qilinadi?",
+   "c": "Tug'ilganlik guvohnomasi",
+   "w": [
+    "Identifikatsiya ID-kartasi",
+    "Kasallik tarixidan ko'chirma nusxa",
+    "Ambulatoriya yozuvlari"
+   ],
+   "x": "«voyaga yetmagan shaxslar uchun esa tug'ilganlik guvohnomasi talab qilinadi.»"
+  },
+  {
+   "q": "Shaxsiy ma'lumotlarda texnik xatolik aniqlansa, tuzatish murojaat kelib tushgan kundan qancha muddatda kiritiladi?",
+   "c": "Bir ish kuni ichida",
+   "w": [
+    "Besh kalendar kuni ichida",
+    "O'n kalendar kuni ichida",
+    "Bir oy ichida"
+   ],
+   "x": "«Murojaat kelib tushgan kundan boshlab bir ish kuni ichida tibbiy axborot tizimi orqali tuzatish kiritiladi.»"
+  },
+  {
+   "q": "Kasallikning kasbga aloqadorligini aniqlashda qaysi hujjat hal qiluvchi ahamiyatga ega?",
+   "c": "Sanitariya-gigiyenik tavsifnoma",
+   "w": [
+    "Mehnatga layoqatsizlik ma'lumotnomasi",
+    "Tug'ilganlik to'g'risidagi guvohnoma",
+    "Varaqalarni ro'yxatga olish kitobi"
+   ],
+   "x": "«Sanitariya-gigiyenik tavsifnoma mehnat sharoitlarining noqulay omillarini, ularning ta'sir davomiyligini va xodim bajaradigan ishning xususiyatini aks ettiradi. Shu sababli bu hujjat kasallikning kasbga aloqadorligini aniqlashda hal qiluvchi ahamiyatga ega bo'lib, tibbiy xulosani asoslaydi.»"
+  },
+  {
+   "q": "Kasbiy bog'liqlikni aniqlash bo'yicha tekshiruv o'tkazilgan davr nima bilan tasdiqlanadi?",
+   "c": "Layoqatsizlik ma'lumotnomasi",
+   "w": [
+    "Layoqatsizlik varaqasi",
+    "Sanitariya-gigiyenik tavsifnoma",
+    "Vrachlik maslahat komissiyasi xulosasi"
+   ],
+   "x": "«Kasallikning kelib chiqishi kasb bilan bog'liqligini aniqlash yuzasidan tekshiruv o'tkazilgan davr mehnatga layoqatsizlik ma'lumotnomasi bilan tasdiqlanadi.»"
+  },
+  {
+   "q": "Varaqaning yakuniy tashxis satrida kasallik nomi va KXT-10 kodi qanday ko'rsatiladi?",
+   "c": "Sindrom va simptomlarsiz",
+   "w": [
+    "Sindrom va simptomlar bilan birga",
+    "Kasbiy anamnez bilan birga",
+    "Laboratoriya natijalari bilan birga"
+   ],
+   "x": "«Yakuniy tashxis satrida mehnatga vaqtincha layoqatsizlikka sabab bo'lgan kasallik nomi va KXT-10 kodi sindrom hamda simptomlarsiz ko'rsatiladi.»"
+  },
+  {
+   "q": "Kasb kasalligi bilan davolanish tartibini buzmasdan boshqa ishni bajara oladigan shaxsga komissiya qancha muddatga varaqa beradi?",
+   "c": "Ikki oydan ortiq bo'lmagan",
+   "w": [
+    "Bir oydan ortiq bo'lmagan",
+    "O'n kalendar kundan ortiq bo'lmagan",
+    "Besh kalendar kundan ortiq bo'lmagan"
+   ],
+   "x": "«vrachlik maslahat komissiyasi unga ikki oydan ortiq bo'lmagan muddatga varaqa beradi.»"
+  },
+  {
+   "q": "Ambulatoriya sharoitida davolovchi shifokor yakka o'zi necha kalendar kunigacha varaqa berishga haqli?",
+   "c": "Besh kalendar kunigacha",
+   "w": [
+    "O'n kalendar kunigacha",
+    "Bir oy davomida",
+    "Ikki oy davomida"
+   ],
+   "x": "«Ambulatoriya sharoitida davolovchi shifokor yakka o'zi besh kalendar kunigacha varaqa berishga haqli.»"
+  },
+  {
+   "q": "Rasmiylashtirilgan varaqani muassasaning vakolatli shaxsi qanday tasdiqlaydi?",
+   "c": "Elektron imzo qo'yish orqali",
+   "w": [
+    "Muassasa rahbarining yozma xulosasi orqali",
+    "Fuqaroning shaxsiy kabineti orqali",
+    "Vrachlik komissiyasi kitobiga yozish orqali"
+   ],
+   "x": "«uni elektron imzo bilan tasdiqlaydi.»"
+  },
+  {
+   "q": "Varaqaning rekvizitlari kasallik tarixidan tashqari yana qayerga kiritiladi?",
+   "c": "Varaqalarni ro'yxatga olish kitobiga",
+   "w": [
+    "Sanitariya-gigiyenik tavsifnomaga",
+    "Davriy tibbiy ko'rik xulosalariga",
+    "Kasbiy anamnez yozuvlariga"
+   ],
+   "x": "«Varaqaning rekvizitlari bemorning kasallik tarixiga hamda varaqalarni ro'yxatga olish va vrachlik maslahat komissiyasi xulosalarini yuritish kitobiga kiritiladi.»"
+  },
+  {
+   "q": "Quyidagilardan qaysi birining shifokorlari varaqa berishga haqli emas?",
+   "c": "Shifoxonalarning qabul bo'limlari",
+   "w": [
+    "Davolash-profilaktika muassasalari",
+    "Ambulatoriya sharoitidagi davolovchilar",
+    "Statsionarda davolovchi muassasalar"
+   ],
+   "x": "«Tez tibbiy yordam, shifoxonalarning qabul bo'limlari va sud-tibbiy ekspertiza muassasalari shifokorlari ham varaqa berishga haqli emas»"
+  }
+ ],
+ "002": [
+  {
+   "q": "Vrachlik mehnat ekspertizasi qanday ma'lumotlarni baholab xulosa chiqaradi?",
+   "c": "Tibbiy, ijtimoiy va kasbiy",
+   "w": [
+    "Tibbiy, huquqiy va statistik",
+    "Klinik, statistik va profilaktik",
+    "Psixologik, ijtimoiy va huquqiy"
+   ],
+   "x": "«Vrachlik mehnat ekspertizasi tibbiy, ijtimoiy va kasbiy ma'lumotlarni baholab»"
+  },
+  {
+   "q": "Ilgari VMEK amalga oshirgan faoliyat hozirgi qonunchilikda qanday yuritiladi?",
+   "c": "Tibbiy-ijtimoiy ekspertiza",
+   "w": [
+    "Vrachlik maslahat ekspertizasi",
+    "Sud-tibbiy kasbiy ekspertiza",
+    "Kasbiy-mehnat reabilitatsiyasi"
+   ],
+   "x": "«Ilgari vrachlik mehnat ekspertizasi komissiyalari (VMEK) tomonidan amalga oshirilgan faoliyat hozirgi qonunchilikda tibbiy-ijtimoiy ekspertiza deb yuritiladi.»"
+  },
+  {
+   "q": "Mehnatga vaqtincha layoqatsizlikni ekspertiza qilish natijasi nima bilan tasdiqlanadi?",
+   "c": "Mehnatga layoqatsizlik varaqasi",
+   "w": [
+    "Reabilitatsiyaning yakka tartibdagi dasturi",
+    "Nogironlik guruhi to'g'risidagi qaror",
+    "Kasbiy layoqatni yo'qotish xulosasi"
+   ],
+   "x": "«Ekspertiza natijasi mehnatga layoqatsizlik varaqasi bilan tasdiqlanadi»"
+  },
+  {
+   "q": "Travmatologik va shoshilinch yordam punktlari shifokorlari necha kalendar kunigacha varaqa bera oladi?",
+   "c": "Uch kalendar kunigacha",
+   "w": [
+    "Besh kalendar kunigacha",
+    "O'n kalendar kunigacha",
+    "Ikki kalendar kunigacha"
+   ],
+   "x": "«travmatologik va shoshilinch yordam punktlari shifokorlari esa uch kalendar kunigacha varaqa berishga haqli.»"
+  },
+  {
+   "q": "Kasb kasalligi sababli boshqa ishga o'tkazish kabi murakkab masalalar kimning vakolatiga kiradi?",
+   "c": "Vrachlik maslahat komissiyasi",
+   "w": [
+    "Davolovchi shifokorning yakka o'zi",
+    "Korxona rahbariyati va yuristi",
+    "Kasaba uyushmasi va sud"
+   ],
+   "x": "«Murakkab holatlar, jumladan kasb kasalligi sababli boshqa ishga o'tkazish masalalari vrachlik maslahat komissiyasi vakolatiga kiradi.»"
+  },
+  {
+   "q": "Tibbiy-ijtimoiy ekspertiza vazifalariga quyidagilarning qaysi biri kiradi?",
+   "c": "Nogironlik guruhi va sababini aniqlash",
+   "w": [
+    "Ish haqi miqdorini hisoblab belgilash",
+    "Zararli omil ta'sirini bartaraf etish",
+    "Korxonaning ish vaqti tartibini tasdiqlash"
+   ],
+   "x": "«Tibbiy-ijtimoiy ekspertiza shaxsning sog'lig'i yo'qolganlik darajasini, hayot faoliyati cheklanganligini, nogironlik guruhini, nogironlikning boshlanish sababini va vaqtini aniqlaydi.»"
+  },
+  {
+   "q": "Kasbiy mehnat layoqatining foizda yo'qotilishi haqidagi xulosa nima uchun asos bo'ladi?",
+   "c": "Sog'liqqa yetkazilgan zararni qoplash miqdori",
+   "w": [
+    "Mehnatga vaqtincha layoqatsizlik muddati",
+    "Sanatoriy-kurortda davolanishning tegishli turlari",
+    "Ambulatoriyada varaqani uzaytirish tartibi"
+   ],
+   "x": "«sog'liqqa yetkazilgan zararni qoplash miqdori uchun asos bo'ladi.»"
+  },
+  {
+   "q": "Nogironligi bo'lgan shaxsni reabilitatsiya qilishning yakka tartibdagi dasturi ekspertizadan keyin qancha muddatda tayyorlanadi?",
+   "c": "O'n kun ichida",
+   "w": [
+    "Uch kun ichida",
+    "Yigirma kun ichida",
+    "Ikki oy ichida"
+   ],
+   "x": "«Dastur ekspertiza o'tkazilganidan keyin o'n kun ichida tayyorlanadi.»"
+  },
+  {
+   "q": "Tibbiy-ijtimoiy ekspertiza tekshiruvi tibbiy hujjatlar qabul qilingan kundan necha kundan kechiktirmay o'tkaziladi?",
+   "c": "Yigirma kalendar kundan",
+   "w": [
+    "O'n kalendar kundan",
+    "Ikki oydan ortiq bo'lmagan muddatdan",
+    "Besh kalendar kundan"
+   ],
+   "x": "«Tekshiruv tibbiy hujjatlar qabul qilingan kundan boshlab yigirma kalendar kundan kechiktirmay o'tkaziladi»"
+  },
+  {
+   "q": "Ikkinchi guruh nogironlik kasb kasalliklarining qaysi holatida belgilanadi?",
+   "c": "Silikozning ikkinchi va uchinchi bosqichlarida",
+   "w": [
+    "Vibratsiya ta'sirining boshlang'ich belgilarida",
+    "Bronxial astmaning kam xuruj qiladigan turida",
+    "Silikozning birinchi bosqichi boshlanganida"
+   ],
+   "x": "«Ikkinchi guruh nogironlik, masalan, tez-tez xuruj qiladigan bronxial astmada, vibratsiya kasalligi va silikozning ikkinchi hamda uchinchi bosqichlarida belgilanadi.»"
+  },
+  {
+   "q": "Kasb kasalligi boshqa kasallikni keskin yomonlashtirsa, layoqatsizlik sababi qanday hisoblanadi?",
+   "c": "Kasbiy sabab",
+   "w": [
+    "Umumiy kasallik",
+    "Shikastlanish oqibati",
+    "Sil kasalligi oqibati"
+   ],
+   "x": "«Bir nechta kasallik mavjud bo'lib, kasb kasalligi boshqa kasallikning keskin yomonlashuviga olib kelsa, layoqatsizlik sababi kasbiy hisoblanadi.»"
+  }
+ ],
+ "003": [
+  {
+   "q": "Simobdan zaharlanishning og'ir turida klinik ko'rinish qanday holat sifatida tavsiflanadi?",
+   "c": "Toksik ensefalopatiya",
+   "w": [
+    "Simobli pnevmoniya",
+    "Gemorragik sindrom holati",
+    "Simobli stomatit"
+   ],
+   "x": "«klinik ko'rinishi toksik ensefalopatiya sifatida tavsiflanadi.»"
+  },
+  {
+   "q": "Toksik ensefalopatiya bosqichida qaysi belgilar majmuasi kuzatiladi?",
+   "c": "Patologik reflekslar, dizartriya, gallyutsinatsiyalar",
+   "w": [
+    "Isitma, ko'ngil aynishi, qusish va ich ketishi",
+    "Yo'tal, nafas qisishi va ko'krak qafasidagi og'riq",
+    "Ko'p terlash, ishtaha pasayishi, mayda titrash"
+   ],
+   "x": "«Bundan tashqari patologik reflekslar, dizartriya, yuz mimikasining susayishi, muskullar tonusining pasayishi va turli gallyutsinatsiyalar kuzatiladi.»"
+  },
+  {
+   "q": "Og'ir tur patogenezining asosida qaysi mexanizm yotadi?",
+   "c": "Sulfgidril guruhli fermentlarning bloklanishi",
+   "w": [
+    "Muskullar innervatsiyasining buzilishi",
+    "O'pka to'qimasining kimyoviy yallig'lanishi",
+    "Oshqozon shilliq qavatining o'yuvchi shikastlanishi"
+   ],
+   "x": "«Patogenezning asosida simobning to'qima oqsillaridagi sulfgidril guruhli fermentlarni bloklashi yotadi»"
+  },
+  {
+   "q": "Metall simob bug'i xonaning qaysi qismida to'planadi va nima sababdan?",
+   "c": "Pastki qatlamda, chunki havodan og'ir",
+   "w": [
+    "Yuqori qatlamda, chunki havodan yengil",
+    "Pastki qatlamda, chunki suvda eriydi",
+    "Yuqori qatlamda, chunki xona haroratida bug'lanadi"
+   ],
+   "x": "«bug'i havodan taxminan yetti marta og'ir bo'lgani uchun xonaning pastki qatlamlarida to'planadi.»"
+  },
+  {
+   "q": "Ish jarayonida simob organizmga asosan qaysi yo'l orqali kiradi?",
+   "c": "Nafas yo'llari orqali",
+   "w": [
+    "Ovqat hazm qilish yo'li orqali",
+    "Teri va shilliq qavatlar orqali",
+    "Ifloslangan baliq iste'moli orqali"
+   ],
+   "x": "«Ish jarayonida simob organizmga asosan nafas yo'llari orqali kiradi»"
+  },
+  {
+   "q": "Surunkali zaharlanishning kam belgili boshlang'ich davri qanday ataladi?",
+   "c": "Kompensatsiya fazasi",
+   "w": [
+    "Toksik ensefalopatiya davri",
+    "Simobli nevroz holati",
+    "Gemorragik sindrom davri"
+   ],
+   "x": "«Bunday kam belgili davr kompensatsiya fazasi deb ataladi»"
+  },
+  {
+   "q": "Simobli eretizm qanday namoyon bo'ladi?",
+   "c": "Uyatchanlik, hayajonlanish va ishonchsizlik",
+   "w": [
+    "Uvishish, sezgi buzilishi va yurishning zararlanishi",
+    "Milklar qizarishi, qonashi va so'lak ko'payishi",
+    "Siydikda oqsil izlari va siydik miqdorining kamayishi"
+   ],
+   "x": "«Simobli eretizm uyatchanlik, tez hayajonlanish, o'ziga ishonchsizlik va begonalar ishtirokida odatdagi ishni bajara olmaslik bilan namoyon bo'ladi.»"
+  },
+  {
+   "q": "Simobli titrash dastlab qayerda boshlanadi?",
+   "c": "Uzatilgan qo'l va barmoqlarda",
+   "w": [
+    "Oyoq va tana muskullarida",
+    "Yuz mimikasi muskullarida",
+    "Nafas yo'llari muskullarida"
+   ],
+   "x": "«Simobli titrash uzatilgan qo'l va barmoqlarda boshlanadi»"
+  },
+  {
+   "q": "Metilsimob ta'sirini baholashda qaysi biologik namunalar qo'llanadi?",
+   "c": "Qon va soch",
+   "w": [
+    "Siydik va najas",
+    "Siydik va so'lak",
+    "Najas va siydik"
+   ],
+   "x": "«Siydik metall bug'i va anorganik shakllar ta'sirini, qon va soch esa metilsimob ta'sirini baholashda qo'llanadi.»"
+  },
+  {
+   "q": "Davolashda 5 foizli unitiol eritmasi qanday miqdor va muddatda qo'llanadi?",
+   "c": "5 ml dan 6–7 kun",
+   "w": [
+    "10 ml dan 3–5 kun",
+    "5 ml dan 12 kun",
+    "0,5 ml dan 7 kun"
+   ],
+   "x": "«unitiol 5 foizli eritma holida 5 ml dan mushak orasiga yoki venaga 6–7 kun»"
+  },
+  {
+   "q": "Simob bilan bevosita ishlovchilar tibbiy ko'rikdan qanday davriylikda o'tishi maqsadga muvofiq?",
+   "c": "12 oyda bir marta",
+   "w": [
+    "3 oyda bir marta",
+    "6 oyda bir marta",
+    "5 oyda bir marta"
+   ],
+   "x": "«Simob bilan bevosita ishlovchilar 12 oyda bir marta terapevt va nevropatolog ishtirokida tibbiy ko'rikdan o'tishi»"
+  }
+ ],
+ "004": [
+  {
+   "q": "Ta'sir yo'llarini o'rganuvchi birinchi guruh gigienik usullarga qaysilar kiradi?",
+   "c": "Sanitar kuzatish, laboratoriya va asbobiy usullar",
+   "w": [
+    "Eksperimental va fiziologik kuzatuv usullari",
+    "Klinik kuzatuv va sanitar statistika usullari",
+    "Anketa-so'rov va klinik kuzatuv usullari"
+   ],
+   "x": "«Birinchi guruh tashqi muhitdagi omillarning ta'sir yo'llarini o'rganadi va sanitar kuzatish hamda tavsiflash, laboratoriya va asbobiy usullarni o'z ichiga oladi»"
+  },
+  {
+   "q": "Gigienik tekshirishlar ichida eng qadimgi usul qaysi?",
+   "c": "Sanitar tavsifiy usul",
+   "w": [
+    "Eksperimental usul",
+    "Sanitar statistika usuli",
+    "Klinik kuzatuv usuli"
+   ],
+   "x": "«Sanitar tavsifiy usul gigienik tekshirishlar ichida eng qadimgisi hisoblanadi»"
+  },
+  {
+   "q": "Obyektni sanitar tekshirishdan oldin vrach nimani tuzadi?",
+   "c": "Sanitar-tavsifiy sxemani",
+   "w": [
+    "Sanitar statistik hisobotni",
+    "Aralash tuproq namunasini",
+    "Bemorning kasbiy anamnezini"
+   ],
+   "x": "«Tekshirishdan oldin vrach obyektning sanitar-tavsifiy sxemasini tuzadi va tekshirishni shu sxema bo'yicha amalga oshiradi.»"
+  },
+  {
+   "q": "Tuproqdan namuna olishda har qancha maydonga kamida bitta uchastka tashkil etiladi?",
+   "c": "15 gektargacha",
+   "w": [
+    "5 gektargacha",
+    "20 gektargacha",
+    "100 gektargacha"
+   ],
+   "x": "«Har 15 gektargacha maydon uchun kamida bitta uchastka tashkil etiladi»"
+  },
+  {
+   "q": "Aholi punktlari va bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun tuproqning qaysi qatlami olinadi?",
+   "c": "0–10 sm qatlam",
+   "w": [
+    "10–20 sm qatlam",
+    "15–20 sm qatlam",
+    "20–100 sm qatlam"
+   ],
+   "x": "«Aholi punktlari va bolalar o'yin maydonchalarida yuzaki ta'sir uchun 0–10 sm qatlam olinadi.»"
+  },
+  {
+   "q": "Ish joylaridagi shovqin darajasi qanday asbob bilan o'lchanadi?",
+   "c": "1 yoki 2-sinf integrallovchi shovqin o'lchagich",
+   "w": [
+    "Magnitofon va statistik taqsimot analizatori",
+    "Audiometr va xronorefleksometr asboblari",
+    "Oktava filtrisiz ishlaydigan tovush analizatori"
+   ],
+   "x": "«Ish joylaridagi shovqin darajasi 1 yoki 2-sinf aniqlikdagi integrallovchi yoki integrallovchi-o'rtachalovchi shovqin o'lchagichlar bilan o'lchanadi»"
+  },
+  {
+   "q": "Shovqin ta'sirida eshitish analizatorining funksional holati qaysi usul bilan tekshiriladi?",
+   "c": "Audiometriya",
+   "w": [
+    "Xronorefleksometriya",
+    "Oscillografiya",
+    "Anketa so'rovi"
+   ],
+   "x": "«eshitish analizatorining funksional holati audiometriya bilan, markaziy asab tizimi o'zgarishlari xronorefleksometriya bilan tekshiriladi.»"
+  },
+  {
+   "q": "Atrof-muhitdagi noqulay omillar laboratoriya sharoitida sun'iy yaratiladigan usul qaysi?",
+   "c": "Eksperiment o'tkazish",
+   "w": [
+    "Fiziologik siljishlarni kuzatish",
+    "Sanitar tavsiflash o'tkazish",
+    "Klinikada bemorni kuzatish"
+   ],
+   "x": "«Eksperimental usulda laboratoriya sharoitida atrof-muhit obyektlarida uchraydigan noqulay omillar va sharoitlar sun'iy ravishda yaratiladi.»"
+  },
+  {
+   "q": "Fiziologik kuzatuv usulida nima aniqlanadi?",
+   "c": "Organizmdagi fiziologik siljishlar",
+   "w": [
+    "Obyektning tashqi belgilari",
+    "Jamoaviy kasallanish darajasi",
+    "Laboratoriya hayvonlariga ta'sir yo'llari"
+   ],
+   "x": "«Fiziologik kuzatuv usulida tashqi muhitdagi noqulay omillar va sharoitlar ta'sirida organizmda sodir bo'ladigan fiziologik siljishlar aniqlanadi.»"
+  },
+  {
+   "q": "Kasallanish darajasi va shikastlanish chastotasi kabi jamoaviy ma'lumotlar qaysi usul bilan o'rganiladi?",
+   "c": "Sanitar statistika",
+   "w": [
+    "Klinik kuzatish",
+    "Fiziologik tekshirish",
+    "Sanitar tavsiflash"
+   ],
+   "x": "«Sanitar statistika usuli tashqi muhit omillarining umumiy aholi yoki uning ayrim guruhlari, masalan bolalar yoki ma'lum bir sex ishchilari salomatligiga ta'sirini aniqlashga imkon beradi. Usul orqali kasallanish darajasi, jismoniy rivojlanish ko'rsatkichlari va shikastlanish chastotasi kabi jamoaviy ma'lumotlar o'rganiladi.»"
+  },
+  {
+   "q": "Mehnat sharoiti zararlilik va xavflilik darajasi bo'yicha qaysi sinflarga bo'linadi?",
+   "c": "Optimal, ruxsat etilgan, zararli, o'ta xavfli",
+   "w": [
+    "Fizik, kimyoviy, biologik va psixofiziologik",
+    "Optimal, ruxsat etilgan, fizik, kimyoviy",
+    "Fizik, kimyoviy, zararli, o'ta xavfli"
+   ],
+   "x": "«Mehnat sharoiti zararlilik va xavflilik darajasi bo'yicha to'rt sinfga bo'linadi: optimal, ruxsat etilgan, zararli va o'ta xavfli.»"
+  }
+ ],
+ "005": [
+  {
+   "q": "Ichimlik suvi sifatiga qo'yiladigan asosiy gigienik talablar qaysi?",
+   "c": "Epidemik va radiatsion xavfsizlik, zararsiz tarkib, yoqimli ta'm",
+   "w": [
+    "Mineral tarkibning yuqoriligi, qoldiq reagentning yo'qligi va iliqligi",
+    "Faqat bakteriologik ko'rsatkichlarning me'yorda bo'lishi va tiniqlik",
+    "Qattiqlik va quruq qoldiqning imkon qadar yuqori qiymatda bo'lishi"
+   ],
+   "x": "«Ichimlik suvi epidemik jihatdan xavfsiz, kimyoviy tarkibi bo'yicha zararsiz, yoqimli organoleptik xususiyatlarga ega va radiatsion jihatdan xavfsiz bo'lishi shart.»"
+  },
+  {
+   "q": "1 cm3 ichimlik suvida umumiy mikroblar soni ko'pi bilan qancha bo'lishi kerak?",
+   "c": "Ko'pi bilan 100 ta",
+   "w": [
+    "Ko'pi bilan 3 ta",
+    "Ko'pi bilan 200 ta",
+    "Ko'pi bilan 300 ta"
+   ],
+   "x": "«Umumiy mikroblar soni 1 cm3 suvda ko'pi bilan 100 ta»"
+  },
+  {
+   "q": "Koli-indeks 1 dm3 suvda ko'pi bilan nechaga teng bo'lishi kerak?",
+   "c": "Ko'pi bilan 3 ta",
+   "w": [
+    "Ko'pi bilan 20 ta",
+    "Ko'pi bilan 10 ta",
+    "Ko'pi bilan 100 ta"
+   ],
+   "x": "«ichak tayoqchalari guruhi bakteriyalari (koli-indeks) 1 dm3 da ko'pi bilan 3 ta bo'lishi kerak.»"
+  },
+  {
+   "q": "Lyambliya sistalari qancha hajmdagi suvda mavjud bo'lmasligi kerak?",
+   "c": "25 dm3",
+   "w": [
+    "1 dm3",
+    "10 dm3",
+    "50 dm3"
+   ],
+   "x": "«lyambliya sistalari, dizenteriya amyobalari va balantidiylarning sistalari 25 dm3 suvda mavjud bo'lmasligi kerak.»"
+  },
+  {
+   "q": "Ichimlik suvida nitratlarning chegaraviy qiymati qancha?",
+   "c": "45,0 mg/dm3",
+   "w": [
+    "3,0 mg/dm3",
+    "2,0 mg/dm3",
+    "1,5 mg/dm3"
+   ],
+   "x": "«Nitratlar uchun chegaraviy qiymat 45,0 mg/dm3»"
+  },
+  {
+   "q": "Ichimlik suvida ftor miqdori me'yordan oshganda qaysi holat rivojlanishi mumkin?",
+   "c": "Flyuoroz",
+   "w": [
+    "Tish kariyesi",
+    "Metgemoglobinemiya",
+    "Gemoglobinning bloklanishi"
+   ],
+   "x": "«Ftor tarkibi me'yordan past bo'lganda tish kariyesi ko'payadi, me'yordan oshganda esa flyuoroz rivojlanishi mumkin.»"
+  },
+  {
+   "q": "Ichimlik suvining umumiy qattiqligi uchun asosiy me'yor qancha?",
+   "c": "7 mg-ekv/dm3",
+   "w": [
+    "10 mg-ekv/dm3",
+    "5 mg-ekv/dm3",
+    "20 mg-ekv/dm3"
+   ],
+   "x": "«umumiy qattiqlik 7 mg-ekv/dm3 (10 gacha) bo'lishi kerak.»"
+  },
+  {
+   "q": "Umumiy alfa-radioaktivlik uchun qaysi chegara belgilangan?",
+   "c": "0,1 Bk/dm3",
+   "w": [
+    "1,0 Bk/dm3",
+    "0,5 Bk/dm3",
+    "0,01 Bk/dm3"
+   ],
+   "x": "«Alfa-radioaktivlik uchun chegara 0,1 Bk/dm3»"
+  },
+  {
+   "q": "Ozon bilan zararsizlantirishda suvning reagent bilan aloqa vaqti kamida qancha bo'lishi kerak?",
+   "c": "12 daqiqa",
+   "w": [
+    "30 daqiqa",
+    "60 daqiqa",
+    "5 daqiqa"
+   ],
+   "x": "«ozon uchun kamida 12 daqiqa bo'lishi talab qilinadi.»"
+  },
+  {
+   "q": "Toksikologik belgi bo'yicha me'yorlanadigan bir nechta modda aniqlanganda qanday shart bajarilishi kerak?",
+   "c": "ChYQK ga nisbatlar yig'indisi birdan oshmasligi",
+   "w": [
+    "Har bir modda konsentratsiyasi ChYQK ga teng bo'lishi",
+    "Konsentratsiyalar yig'indisi 100 dan oshmasligi",
+    "Toksiklik indeksi 50 foizdan yuqori bo'lishi"
+   ],
+   "x": "«ularning haqiqiy konsentratsiyalarining mos ChYQK ga nisbatlari yig'indisi birdan oshmasligi kerak.»"
+  },
+  {
+   "q": "Aholisi 10 ming kishigacha bo'lgan joyda taqsimlash tarmog'idan oyiga nechta namuna olinadi?",
+   "c": "Oyiga 2 ta namuna",
+   "w": [
+    "Oyiga 10 ta namuna",
+    "Oyiga 30 ta namuna",
+    "Oyiga 100 ta namuna"
+   ],
+   "x": "«10 mingga qadar aholi uchun oyiga 2»"
+  }
+ ]
+}

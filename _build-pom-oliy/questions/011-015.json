@@ -1,0 +1,522 @@
+{
+  "011": [
+    {
+      "q": "Pestitsidlarni zaharliligi va xavfliligiga ko'ra tasniflash amalda qaysi hujjat asosida yuritiladi?",
+      "c": "0067-24-son SanQvaN asosida",
+      "w": [
+        "0321-15-son SanQvaN asosida",
+        "0150-04-son SanQvaM asosida",
+        "0150-04-son sanitariya qoidalari asosida"
+      ],
+      "x": "«Amaldagi tasnif 0067-24-son SanQvaN asosida yuritiladi, avvalgi 0321-15-son hujjat esa o'z kuchini yo'qotgan»"
+    },
+    {
+      "q": "Fosfororganik birikmalarning organizmga ta'sir mexanizmi nimadan iborat?",
+      "c": "Xolinesteraza fermentini tanlab ingibirlashdan",
+      "w": [
+        "Atsetilxolin hosil bo'lishini to'xtatishdan",
+        "Asab impulsini o'tkazishni kuchaytirishdan",
+        "Xolinesteraza fermentini faollashtirishdan"
+      ],
+      "x": "«Fosfororganik birikmalar xolinesteraza fermentini tanlab ingibirlaydi va sinapslarda asab impulsini o'tkazishni buzadi»"
+    },
+    {
+      "q": "Quyidagi belgilar guruhidan qaysi biri muskarinsimon belgilarga kiradi?",
+      "c": "Bradikardiya va qon bosimining pasayishi",
+      "w": [
+        "Taxikardiya va qon bosimining ko'tarilishi",
+        "Mushaklarning fibrillyar tortishishi va titrash",
+        "Bosh aylanishi, xavotirlik va hushni yo'qotish"
+      ],
+      "x": "«ichak peristaltikasining oshishi, ko'ngil aynishi, qayt qilish, ich ketishi, bradikardiya va qon bosimining pasayishi bilan namoyon bo'ladi»"
+    },
+    {
+      "q": "Zararlangan joyda jabrlanuvchiga dastlabki yordam qanday ketma-ketlikda boshlanadi?",
+      "c": "Protivogaz kiygizib, xavfli zonadan olib chiqiladi",
+      "w": [
+        "Atropin tayinlab, ish joyida davolash o'tkaziladi",
+        "Ishqoriy suv ichirib, ish joyida yotqizib qo'yiladi",
+        "Kislorod berib, yurak glikozidlari tayinlanadi"
+      ],
+      "x": "«Zararlangan joyda himoya vositasi, ya'ni protivogaz kiyiladi va jabrlanuvchi xavfli zonadan tezda olib chiqiladi»"
+    },
+    {
+      "q": "Zaharli modda tushgan shilliq qavatlarni yuvish uchun qaysi eritma qo'llaniladi?",
+      "c": "2 foizli natriy gidrokarbonat eritmasi",
+      "w": [
+        "5 foizli glyukoza va natriy xlorid eritmasi",
+        "Izotonik natriy xlorid eritmasi",
+        "Magniy sulfatning tuzli eritmasi"
+      ],
+      "x": "«Shilliq qavatlar 2 foizli natriy gidrokarbonat yoki 2 foizli novokain eritmasi bilan yuviladi»"
+    },
+    {
+      "q": "Qayt qildirish va tuzli eritmalar kor qilmasa, zaharni chiqarish uchun qaysi usul qo'llaniladi?",
+      "c": "Jadal diurez usuli",
+      "w": [
+        "Qon chiqarish usuli",
+        "Ishqoriy suv ichirish usuli",
+        "Degazatsiya qilish usuli"
+      ],
+      "x": "«Choralar kor qilmasa, jadal diurez usuli qo'llaniladi»"
+    },
+    {
+      "q": "Bronxospastik inqirozni bronxial astmadan farqlashda qaysi laborator ko'rsatkich hisobga olinadi?",
+      "c": "Qondagi xolinesteraza faolligining pasayishi",
+      "w": [
+        "Balg'amdagi zaharli modda miqdori ko'pligi",
+        "Siydikda koproporfirin miqdorining oshishi",
+        "Qon bosimining qisqa vaqtda ko'tarilishi"
+      ],
+      "x": "«Bronxospastik inqirozni bronxial astmadan farqlash uchun anamnez, qondagi xolinesteraza faolligining pasayishi va balg'amdagi eozinofillar hisobga olinadi»"
+    },
+    {
+      "q": "Kam zaharli, III-IV sinf pestitsidlar bilan kun davomida necha soatgacha ishlashga ruxsat etiladi?",
+      "c": "6 soatgacha ishlashga",
+      "w": [
+        "4 soatgacha ishlashga",
+        "8 soatgacha ishlashga",
+        "2 soatgacha ishlashga"
+      ],
+      "x": "«zaharliligi kam, ya'ni III-IV sinf preparatlari bilan esa 6 soatgacha ruxsat etiladi»"
+    },
+    {
+      "q": "Quyidagilardan qaysi shaxslar pestitsidlar bilan ishlashga jalb etilmaydi?",
+      "c": "55 yoshdan oshgan erkaklar",
+      "w": [
+        "18 yoshga to'lgan sog'lom erkaklar",
+        "Tibbiy ko'rikdan o'tgan sog'lom ayollar",
+        "Sanitariya guvohnomasi bor sog'lom shaxslar"
+      ],
+      "x": "«Bu ishga 18 yoshga to'lmaganlar, emizikli yoki homilador ayollar, 55 yoshdan oshgan erkaklar va 50 yoshdan oshgan ayollar»"
+    },
+    {
+      "q": "Pestitsidli ish joyida kutilmagan holatlar uchun qaysi talab qo'yiladi?",
+      "c": "Ko'rgazmali ko'rsatmalar va tibbiy quti bo'lishi",
+      "w": [
+        "Siydik haydovchi vositalar zaxirasi bo'lishi",
+        "Ish joyida ovqatlanish va suv ichish joyi bo'lishi",
+        "Ish joyida atropin va reaktivatorlar bo'lishi"
+      ],
+      "x": "«kutilmagan holatlarda ko'rsatiladigan chora-tadbirlar bo'yicha ko'rgazmali qo'llanmalar bo'lishi va birinchi yordam uchun tibbiy qutini doimiy saqlash talab qilinadi»"
+    }
+  ],
+  "012": [
+    {
+      "q": "Karbokoniozlar qanday tarkibli changni uzoq vaqt nafas bilan yutishdan rivojlanadi?",
+      "c": "Tarkibida uglerod bo'lgan changni",
+      "w": [
+        "Tarkibida metall bo'lgan changni",
+        "Organik kelib chiqishli aralash changni",
+        "Silikatlardan iborat tabiiy changni"
+      ],
+      "x": "«Karbokoniozlar tarkibida uglerod bo'lgan changni uzoq vaqt nafas yo'llari orqali yutish natijasida rivojlanadigan pnevmokoniozlar guruhidir»"
+    },
+    {
+      "q": "Nima sababdan karbokonioz silikozga qaraganda yengil kechadi?",
+      "c": "Uglerodli changlarning fibrogenligi kuchsizligi",
+      "w": [
+        "Uglerodli zarralarning o'pkada umuman to'planmasligi",
+        "Ko'mir changida erkin kremniy dioksidining ko'pligi",
+        "Kasallikning faqat nafas yo'llari bilan cheklanishi"
+      ],
+      "x": "«Ko'mir, grafit, qurum va koks changlari kuchsiz fibrogen xususiyatga ega»"
+    },
+    {
+      "q": "O'pka parenximasida to'planadigan eng xavfli mayda dispersli changning diametri qanday?",
+      "c": "5 mkm dan kichik",
+      "w": [
+        "5-10 mikron guruhida",
+        "10 mkm dan yirik",
+        "5 mkm dan yirik zarralar"
+      ],
+      "x": "«Eng xavfli hisoblangan mayda dispersli chang, ya'ni diametri 5 mkm dan kichik zarralar bronxial daraxtning chuqur qismlariga o'tib, o'pka parenximasida to'planadi»"
+    },
+    {
+      "q": "Antrakoz ko'mir changi bilan ish boshlanganidan odatda qancha vaqt o'tib paydo bo'ladi?",
+      "c": "10-15 yil o'tib",
+      "w": [
+        "1-2 yil o'tib",
+        "3-5 yil o'tib",
+        "25-30 yil o'tib"
+      ],
+      "x": "«Antrakoz sekin rivojlanuvchi kasallik bo'lib, ko'mir yoki ko'mir jinsli chang bilan ish boshlanganidan 10-15 yil o'tib paydo bo'ladi»"
+    },
+    {
+      "q": "Karbokoniozning boshlang'ich davrida hansirash qachon paydo bo'ladi?",
+      "c": "Sezilarli jismoniy zo'riqishdan keyin",
+      "w": [
+        "Davriy tibbiy ko'rik paytida doimo",
+        "Ish boshlanganidan keyin uzoq vaqt davomida",
+        "Noqulay meteorologik omillar ta'sirida"
+      ],
+      "x": "«Hansirash faqat sezilarli jismoniy zo'riqishdan keyin paydo bo'ladi»"
+    },
+    {
+      "q": "Antrakozda rentgenogrammada asosan fibrozning qaysi shakli ko'rinadi?",
+      "c": "Interstitsial yoki mayda tugunchali shakli",
+      "w": [
+        "Yirik tugunli va yoyilgan o'smali shakli",
+        "Disseminatsiyalangan o'pka sili shakli",
+        "Yoyilgan fibrozli alveolit shakli"
+      ],
+      "x": "«Antrakozda rentgenogrammada asosan fibrozning interstitsial yoki mayda tugunchali shakli ko'rinadi»"
+    },
+    {
+      "q": "Hozirgi paytda pnevmokoniozlarning asosiy natijasi nima hisoblanadi?",
+      "c": "Surunkali o'pka-yurak",
+      "w": [
+        "O'pka sarkoidozi bilan asoratlanish",
+        "Surunkali changli bronxit",
+        "O'pka emfizemasi va sili"
+      ],
+      "x": "«Hozirgi paytda pnevmokoniozlarning asosiy natijasi surunkali o'pka-yurak hisoblanadi»"
+    },
+    {
+      "q": "Pnevmokoniozning sil bilan birga kechishi qanday ataladi?",
+      "c": "Koniotuberkulyoz deb",
+      "w": [
+        "Antrakosilikoz deb",
+        "Metallokonioz deb",
+        "Fibrozli alveolit deb"
+      ],
+      "x": "«Pnevmokoniozning sil bilan birga kechishi koniotuberkulyoz deb ataladi»"
+    },
+    {
+      "q": "Interstitsial antrosilikoz ko'pincha bronxit bilan asoratlanadi, bu ko'rsatkich qancha?",
+      "c": "25-40 foizni",
+      "w": [
+        "5-10 foizni",
+        "10-15 foizni",
+        "60-70 foizni"
+      ],
+      "x": "«Interstitsial antrosilikoz esa ko'pincha bronxit bilan asoratlanadi, bu ko'rsatkich 25-40 foizni tashkil etadi»"
+    },
+    {
+      "q": "Ish zonasi havosida koks changi uchun smenali o'rtacha ruxsat etilgan konsentratsiya qancha?",
+      "c": "6 mg/m3 etib",
+      "w": [
+        "10 mg/m3 etib",
+        "4 mg/m3 etib",
+        "2 mg/m3 etib"
+      ],
+      "x": "«Ish zonasi havosida uglerod changlari uchun smenali o'rtacha ruxsat etilgan konsentratsiya koks changi uchun 6 mg/m3, tarkibida erkin kremniy dioksidi 5 foizgacha bo'lgan antratsit changi uchun 6 mg/m3, boshqa qazilma ko'mir va ko'mir-jins changlari uchun 10 mg/m3 etib belgilangan»"
+    },
+    {
+      "q": "Antratsit va koksdan boshqa qazilma ko'mir va ko'mir-jins changlari uchun me'yor qancha?",
+      "c": "10 mg/m3 etib",
+      "w": [
+        "6 mg/m3 etib",
+        "5 mg/m3 etib",
+        "25 mg/m3 etib"
+      ],
+      "x": "«boshqa qazilma ko'mir va ko'mir-jins changlari uchun 10 mg/m3 etib belgilangan»"
+    }
+  ],
+  "013": [
+    {
+      "q": "Mehnatga layoqatlilikni aniqlash klinik tashxis qo'yishdan nimasi bilan farq qiladi?",
+      "c": "Funksiyalar, kasb va ish sharoiti birga baholanadi",
+      "w": [
+        "Kasallikning faqat klinik belgilari hisobga olinadi",
+        "Bemorning faqat yoshi va malakasi hisobga olinadi",
+        "Laborator tekshiruv natijalari alohida baholanadi"
+      ],
+      "x": "«unda kasallik tufayli buzilgan funksiyalar, bemorning kasbi, malakasi va ish sharoitlari birgalikda baholanadi»"
+    },
+    {
+      "q": "Layoqatlilikni baholashda birinchi o'rinda nima hisobga olinadi?",
+      "c": "Patologik jarayonning rivojlanganlik darajasi",
+      "w": [
+        "Bemorning ijtimoiy ta'minotga bo'lgan huquqi",
+        "Korxonaning ijtimoiy ta'minot xarajatlari",
+        "Bemorning avvalgi ish joyidagi lavozimi"
+      ],
+      "x": "«Layoqatlilikni baholashda birinchi o'rinda patologik jarayonning qanchalik rivojlanganligi hisobga olinadi»"
+    },
+    {
+      "q": "Silikozning birinchi bosqichida bemor qaysi shartda dinamik kuzatuv ostida o'z ishida qolishi mumkin?",
+      "c": "Yetishmovchilik yo'q va chang me'yordan kam bo'lsa",
+      "w": [
+        "Sil jarayoni qo'shilgan, lekin yosh ishchi bo'lsa",
+        "Surunkali bronxit rivojlangan, malaka yuqori bo'lsa",
+        "Bronxial astma rivojlangan, ammo malaka saqlangan bo'lsa"
+      ],
+      "x": "«Silikozning birinchi bosqichida nafas va yurak yetishmovchiligi belgilari bo'lmasa va ish joyida chang miqdori me'yordan kam bo'lsa, bemor dinamik kuzatuv ostida o'z ishida qolishi mumkin»"
+    },
+    {
+      "q": "Silikozning ikkinchi va uchinchi bosqichlarida ekspert qarori qanday bo'ladi?",
+      "c": "Kechishidan qat'i nazar boshqa ishga o'tkaziladi",
+      "w": [
+        "Dinamik kuzatuv ostida o'z ishida qoldiriladi",
+        "Faqat ikki oyga boshqa ishga vaqtincha ko'chiriladi",
+        "Funksiyalar buzilmasa avvalgi ishiga qaytariladi"
+      ],
+      "x": "«Ikkinchi va uchinchi bosqichlarda esa bemorlar kasallik kechishidan qat'i nazar boshqa ishga o'tkaziladi»"
+    },
+    {
+      "q": "Silikotuberkulyoz bilan og'rigan bemorga nisbatan qaysi qaror to'g'ri?",
+      "c": "Uni changli ishda qoldirish mumkin emas",
+      "w": [
+        "Uni dinamik kuzatuvda changli ishda qoldirish",
+        "Uni yengil changli ishda vaqtincha qoldirish",
+        "Uni tungi navbatchilik bilan ishda qoldirish"
+      ],
+      "x": "«Silikotuberkulyoz bilan og'rigan bemorlarni changli ishda qoldirish mumkin emas»"
+    },
+    {
+      "q": "Qo'shimcha haq to'lash varaqasi orqali zararsiz ishga vaqtincha o'tkazish muddati qancha?",
+      "c": "Ikki oydan oshmaydi",
+      "w": [
+        "Olti oydan oshmaydi",
+        "O'n ikki oydan oshmaydi",
+        "Bir oydan oshmaydi"
+      ],
+      "x": "«mehnatga layoqatsizlik bo'yicha qo'shimcha haq to'lash varaqasini berish shaklida amalga oshiriladi va bu muddat ikki oydan oshmaydi»"
+    },
+    {
+      "q": "Mehnatga layoqatsizlik bo'yicha qo'shimcha haq to'lash varaqasi qaysi holatda beriladi?",
+      "c": "Kasb kasalligi rasman ro'yxatga olinganda",
+      "w": [
+        "Bemor yangi kasbni egallashga yuborilganda",
+        "Davriy ko'rikda laborator o'zgarish topilganda",
+        "Ishchi zararli sharoitda uzoq ishlaganda"
+      ],
+      "x": "«Varaqa faqat rasman ro'yxatga olingan kasb kasalligi tashxisi bo'lganda beriladi»"
+    },
+    {
+      "q": "Ratsional ishga joylashtirish imkoni bo'lmasa va malaka pasaygan bo'lsa, bemor qayerga yuboriladi?",
+      "c": "Vrachlik mehnat ekspert komissiyasiga",
+      "w": [
+        "Vrachlik konsultativ komissiyasiga",
+        "Davolovchi shifokor kuzatuviga",
+        "Davriy tibbiy ko'rik hay'atiga"
+      ],
+      "x": "«bemor vrachlik mehnat ekspert komissiyasiga yuboriladi»"
+    },
+    {
+      "q": "O'zbekiston qonunlariga muvofiq nogironlik nechta guruhga ajratiladi?",
+      "c": "Uch guruhga ajratiladi",
+      "w": [
+        "Ikki guruhga ajratiladi",
+        "Ikki darajaga ajratiladi",
+        "Olti guruhga ajratiladi"
+      ],
+      "x": "«O'zbekiston qonunlariga muvofiq u uch guruhga ajratiladi»"
+    },
+    {
+      "q": "O'tkir zaharlanish yengil kechib, bemor butunlay tuzalsa va asorat bo'lmasa, ekspert qarori qanday bo'ladi?",
+      "c": "Dastlabki ish joyiga qaytishi mumkin",
+      "w": [
+        "Changli ishga o'tkazilishi mumkin",
+        "Muddatsiz nogiron deb topilishi mumkin",
+        "Yangi kasbga tayyorlanishi mumkin"
+      ],
+      "x": "«bemor butunlay tuzalsa va asoratlar bo'lmasa, xodim dastlabki ish joyiga qaytishi mumkin»"
+    }
+  ],
+  "014": [
+    {
+      "q": "Qo'rg'oshinli sanchiq qaysi holat bilan taqqoslanadi?",
+      "c": "Vegetativ kriz holati",
+      "w": [
+        "Qorin bo'shlig'idagi yallig'lanish",
+        "Oshqozonning xavfli o'smalari",
+        "Temir yetishmaslik kamqonligi"
+      ],
+      "x": "«sanchiq o'ziga xos tarzda vegetativ kriz bilan taqqoslanadi»"
+    },
+    {
+      "q": "Sanchiq davridagi klinik belgilarning yaqqolligi nimaga bog'liq?",
+      "c": "Vegetativ nerv tizimining buzilish darajasiga",
+      "w": [
+        "Bemorning mehnat faoliyati va malakasiga",
+        "Siydik orqali gematuriya chiqish darajasiga",
+        "Ovqat ratsionidagi oqsil va pektin miqdoriga"
+      ],
+      "x": "«Qo'rg'oshinli sanchiq davridagi klinik belgilarning yaqqolligi vegetativ nerv tizimining qaysi darajada buzilganiga bog'liq bo'ladi»"
+    },
+    {
+      "q": "Qo'rg'oshinli sanchiqda ich kelishi qanday o'zgaradi?",
+      "c": "Dori kor qilmaydigan turg'un qabziyat",
+      "w": [
+        "Ichak peristaltikasining oshishi va qabziyat",
+        "Yengil qabziyatga moyillik va kekirish",
+        "Yumshatuvchi dorilar bilan yengil o'tuvchi qabziyat"
+      ],
+      "x": "«Sanchiq qorinda kuchli og'riq, yumshatuvchi dorilar kor qilmaydigan turg'un qabziyat»"
+    },
+    {
+      "q": "Sanchiq paytida qorin paypaslanganda og'riq qanday o'zgaradi?",
+      "c": "Og'riq biroz kamayadi",
+      "w": [
+        "Og'riq sezilarli kuchayadi",
+        "Og'riq biroz kuchayadi",
+        "Og'riq barcha qismlarda kuchayadi"
+      ],
+      "x": "«ammo paypaslaganda og'riq biroz kamayadi»"
+    },
+    {
+      "q": "Sanchiq davrida siydik to'q-qizil tusga kirishining sababi nima?",
+      "c": "Koproporfirinning ko'p miqdorda bo'lishi",
+      "w": [
+        "Siydikda qon, ya'ni gematuriya paydo bo'lishi",
+        "Retikulotsitlarning siydikka ko'p o'tishi",
+        "Qon zardobidagi temirning siydikka o'tishi"
+      ],
+      "x": "«Siydikda koproporfirinning ko'p miqdorda bo'lishi tufayli siydik to'q-qizil tusga kiradi»"
+    },
+    {
+      "q": "Sanchiq davrida qonda qaysi o'zgarishlar aniqlanadi?",
+      "c": "Retikulotsitoz va bazofil donachali eritrotsitlar",
+      "w": [
+        "Gematuriya va qon zardobida temir ko'payishi",
+        "Gipoxrom anemiyasiz taloqning kattalashishi",
+        "Leykopeniya va trombotsitlar sonining kamayishi"
+      ],
+      "x": "«Sanchiq davrida qonda o'rtacha leykotsitoz, kamqonlik, retikulotsitoz va bazofil donachali eritrotsitlar aniqlanadi»"
+    },
+    {
+      "q": "Talassemiyani qo'rg'oshindan zaharlanishdan farqlashda qaysi belgi muhim?",
+      "c": "Oilaviy tavsif va taloqning kattalashishi",
+      "w": [
+        "Milklarda qo'rg'oshinli hoshiya bo'lishi",
+        "Siydikda koproporfirin miqdorining ko'pligi",
+        "Qon bosimining oshishi va turg'un qabziyat"
+      ],
+      "x": "«Talassemiyada esa bu ko'rsatkichlar me'yorda, kasallik oilaviy va taloq kattalashgan bo'ladi»"
+    },
+    {
+      "q": "Qo'rg'oshinni organizmdan chiqarish uchun qaysi preparatlar qo'llaniladi?",
+      "c": "Tetatsin kalsiy va pentatsin",
+      "w": [
+        "Atropin va platifillin",
+        "Temir preparatlari va pektin moddalari",
+        "No-shpa va magniy sulfat"
+      ],
+      "x": "«Tetatsin kalsiy va pentatsin qo'rg'oshin ioni bilan kam zaharli, tez eruvchan birikmalar hosil qiladi»"
+    },
+    {
+      "q": "Sanchiq xuruji davrida og'riqni yengillatish uchun qaysi muolaja tavsiya etiladi?",
+      "c": "Iliq vanna va qoringa iliq grelka",
+      "w": [
+        "Qorin pardasi ta'sirlanish belgisini tekshirish",
+        "Qorin paypaslash va bemorning holatini o'zgartirish",
+        "Qorinni paypaslash va holatni o'zgartirish"
+      ],
+      "x": "«iliq vanna va qoringa iliq grelka tavsiya etiladi»"
+    },
+    {
+      "q": "Ovqat ratsionida qaysi moddalarning ko'pligi qo'rg'oshin so'rilishini kamaytiradi?",
+      "c": "Oqsil, kalsiy, sharbat va pektin",
+      "w": [
+        "Temir, ferment va porfirinlar",
+        "Kompleksonlar, atropin va platifillin",
+        "Koproporfirin, kislota va qo'rg'oshin"
+      ],
+      "x": "«Ovqat ratsionida oqsil, kalsiy, sharbat va pektin moddalarining ko'pligi qo'rg'oshinning so'rilishini kamaytiradi»"
+    }
+  ],
+  "015": [
+    {
+      "q": "Fosfororganik birikmalar bilan zaharlanishda asosiy antidot sifatida qaysi xolinolitik qo'llaniladi?",
+      "c": "Atropin preparati",
+      "w": [
+        "Promedol preparati",
+        "Strofantin preparati",
+        "Novokain preparati"
+      ],
+      "x": "«Xolinolitiklar ichida atropin asosiy antidot sifatida qo'llaniladi»"
+    },
+    {
+      "q": "Quyidagilardan qaysilari xolinesteraza reaktivatorlari sifatida tavsiya etiladi?",
+      "c": "Diproksim, izonitrozin va toksigonin",
+      "w": [
+        "Atropin, promedol va strofantin",
+        "Natriy sulfat, magniy sulfat va novokain",
+        "Promedol, strofantin va magniy sulfat"
+      ],
+      "x": "«Reaktivatorlar sifatida diproksim, izonitrozin va toksigonin tavsiya etiladi»"
+    },
+    {
+      "q": "Chin xolinesteraza organizmda qayerda joylashadi?",
+      "c": "Asab tizimida va eritrotsitlarda",
+      "w": [
+        "Qon plazmasida va me'da osti bezida",
+        "Miyaning oq moddasida va plazmada",
+        "Me'da osti bezida va buyraklarda"
+      ],
+      "x": "«chin xolinesteraza asab tizimida va eritrotsitlarda»"
+    },
+    {
+      "q": "Yengil zaharlanishda ko'z qorachig'ida qanday o'zgarish kuzatiladi?",
+      "c": "Qorachiqning torayishi",
+      "w": [
+        "Qorachiqning ixtiyorsiz tortishishi",
+        "Qorachiqning o'zgarishsiz qolishi",
+        "Qorachiq reflekslarining kuchayishi"
+      ],
+      "x": "«ko'z qorachig'ining torayishi kuzatiladi»"
+    },
+    {
+      "q": "O'rtacha zaharlanishda qonda qanday o'zgarishlar aniqlanadi?",
+      "c": "Leykotsitoz va limfopeniya",
+      "w": [
+        "Leykopeniya va limfotsitoz",
+        "Xolinesteraza faolligining oshishi",
+        "Atsetilxolin faolligining susayishi"
+      ],
+      "x": "«Qonda leykotsitoz va limfopeniya aniqlanadi»"
+    },
+    {
+      "q": "Laboratoriya tekshiruvi qiyosiy tashxisda nimani aniqlash imkonini beradi?",
+      "c": "Xolinesteraza faolligining susayish darajasini",
+      "w": [
+        "Atsetilxolinning siydikdagi aniq miqdorini",
+        "Zaharli moddaning organizmga kirish yo'lini",
+        "Atropinning bemorga kerakli aniq dozasini"
+      ],
+      "x": "«u xolinesteraza faolligining susayish darajasini aniqlash imkonini beradi»"
+    },
+    {
+      "q": "O'rtacha zaharlanishda atropin qanday tartibda qo'llaniladi?",
+      "c": "Dastlab tomirga, keyin takroran mushak orasiga",
+      "w": [
+        "Dastlab mushak orasiga, keyin og'iz orqali",
+        "Dastlab teri ostiga, keyin tomirga",
+        "Faqat mushak orasiga takroriy ravishda beriladi"
+      ],
+      "x": "«o'rtacha zaharlanishda boshlang'ich yuklama dozasi tomirga, keyin takroriy ravishda mushak orasiga beriladi»"
+    },
+    {
+      "q": "Atropin zaharlanishda qaysi ta'sirni ko'rsata olmaydi?",
+      "c": "Ferment faolligini tiklay olmaydi",
+      "w": [
+        "So'lak ajralishini kamaytira olmaydi",
+        "Ter ajralishini kamaytira olmaydi",
+        "Ichak harakatini susaytira olmaydi"
+      ],
+      "x": "«Atropin muskarinsimon belgilarni, ya'ni so'lak va ter ajralishi, qusish va ichak harakatining kuchayishini kamaytiradi, lekin ferment faolligini tiklamaydi»"
+    },
+    {
+      "q": "Zaharlanishning o'tkir davrida atropin qaysi vositalar bilan birga qo'llanilishi asoslangan?",
+      "c": "Xolinesteraza reaktivatorlari",
+      "w": [
+        "Yurak glukozidlari va strofantin",
+        "Siydik haydovchi vositalar",
+        "Ichni yumshatuvchi tuz eritmalari"
+      ],
+      "x": "«u xolinesteraza reaktivatorlari bilan birga qo'llanilishi mantiqan asoslangan»"
+    },
+    {
+      "q": "Fosfororganik birikmalar qishloq xo'jaligida qaysi holatlarda ishlatiladi?",
+      "c": "Emulsiya, eritma va aerozol holida",
+      "w": [
+        "Qattiq holida va tuz eritmasida",
+        "Spirt bug'i va kislorod holida",
+        "Tuz eritmasi va sovunli suv holida"
+      ],
+      "x": "«Qishloq xo'jaligida ular emulsiya, eritma va aerozol holida ishlatiladi»"
+    }
+  ]
+}
