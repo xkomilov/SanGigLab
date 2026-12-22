@@ -1,0 +1,562 @@
+{
+ "106": [
+  {
+   "q": "Yuqumli kasalliklar shifoxonasida o'rinlar boks, yarim boks va palatalarga qanday taqsimlanadi?",
+   "c": "20 foizi boksda, 40 foizi yarim boksda, 40 foizi palatada",
+   "w": [
+    "40 foizi boksda, 20 foizi yarim boksda, 40 foizi palatada",
+    "40 foizi boksda, 40 foizi yarim boksda, 20 foizi palatada",
+    "20 foizi boksda, 60 foizi yarim boksda, 20 foizi palatada"
+   ],
+   "x": "«o'rinlarning 20 foizi boksda, 40 foizi yarim boksda, qolgan 40 foizi palatada bo'ladi»"
+  },
+  {
+   "q": "Yarim boksda palata va yo'lak o'rtasida nima ko'zda tutiladi?",
+   "c": "Shlyuz",
+   "w": [
+    "Tashqariga chiqadigan tambur",
+    "Alohida chiqarish xonasi",
+    "Alohida izolyator"
+   ],
+   "x": "«yarim boksda palata va yo'lak o'rtasida shlyuz, boksda esa tashqariga chiqadigan tamburlar bo'ladi»"
+  },
+  {
+   "q": "Shaharda yuqumli bemorni gospitalizatsiya qilish signal olingandan keyin qancha muddatdan kechiktirilmasligi kerak?",
+   "c": "3 soatdan",
+   "w": [
+    "6 soatdan",
+    "1 soatdan",
+    "24 soatdan"
+   ],
+   "x": "«shaharlarda gospitalizatsiya zarurligi haqidagi signal olingandan keyin 3 soatdan, qishloq joylarda 6 soatdan kechiktirilmasligi lozim»"
+  },
+  {
+   "q": "Bemor o'zi kelib tushsa, yakuniy dezinfeksiyaga buyurtmani kim va qachon beradi?",
+   "c": "Qabul bo'limi xodimi, bemor yotqizilgandan keyin bir soatdan kechiktirmay",
+   "w": [
+    "Bo'lim mudiri, bemor palataga joylashtirilgandan keyin bir sutkadan kechiktirmay",
+    "Shifokor-epidemiolog, laboratoriya namunalari olingandan keyin uch soatdan kechiktirmay",
+    "Davolovchi shifokor, bemorning tashxisi tasdiqlangandan keyin olti soatdan kechiktirmay"
+   ],
+   "x": "«Bemor o'z-o'zidan kelib tushsa, yakuniy dezinfeksiyaga buyurtmani qabul bo'limi xodimi bemor yotqizilgandan keyin bir soatdan kechiktirmay beradi.»"
+  },
+  {
+   "q": "Qabul bo'limining ko'rik xonalarida laboratoriya namunalari qachon olinadi?",
+   "c": "Davolashdan oldin",
+   "w": [
+    "Davolash tugagach",
+    "Sanitariya ishlovidan bir sutka keyin",
+    "Bemor chiqarilishidan oldin"
+   ],
+   "x": "«Ko'rik xonalarida laboratoriya namunalari davolashdan oldin olinadi»"
+  },
+  {
+   "q": "Nafas yo'llari infeksiyalarida xodimlar taqadigan to'rt qavatli niqob qanday muddatda almashtiriladi?",
+   "c": "Har 4 soatda",
+   "w": [
+    "Har 6 soatda",
+    "Har 12 soatda",
+    "Haftada ikki marta"
+   ],
+   "x": "«Nafas yo'llari infeksiyalarida to'rt qavatli niqob taqiladi va u har 4 soatda almashtiriladi»"
+  },
+  {
+   "q": "Yuqumli kasalliklar palatasida bir o'ringa va har bir qo'shimcha o'ringa qancha maydon ajratiladi?",
+   "c": "Bir o'ringa 9 m², qo'shimchasiga 7 m²",
+   "w": [
+    "Bir o'ringa 17 m², qo'shimchasiga 9 m²",
+    "Bir o'ringa 22 m², qo'shimchasiga 17 m²",
+    "Bir o'ringa 7 m², qo'shimchasiga 5 m²"
+   ],
+   "x": "«yuqumli kasalliklar palatasida bir o'ringa 9 m², har bir qo'shimcha o'ringa 7 m²»"
+  },
+  {
+   "q": "Bemor chiqarilgandan keyin namlik o'tkazmaydigan g'ilofli matraslar qanday ishlov oladi?",
+   "c": "Dezinfeksiyalovchi eritma bilan artiladi",
+   "w": [
+    "Sovun bilan yuvilib antiseptiklanadi",
+    "Kamera dezinfeksiyasidan o'tkaziladi",
+    "Kleyonka yoki paxta xaltalarda saqlanadi"
+   ],
+   "x": "«namlik o'tkazmaydigan g'ilofli matraslar esa eritma bilan artiladi»"
+  },
+  {
+   "q": "Bemorning ichki va yotoq kiyimlari qanday davriylikda almashtiriladi?",
+   "c": "Kamida 7 kunda bir marta va ifloslanganda",
+   "w": [
+    "Kamida 10 kunda bir marta va ifloslanganda",
+    "Kamida 14 kunda bir marta va chiqarilganda",
+    "Kamida 30 kunda bir marta va ifloslanganda"
+   ],
+   "x": "«ichki va yotoq kiyimlari ham kamida 7 kunda bir marta hamda ifloslanganda almashtiriladi»"
+  },
+  {
+   "q": "Katta yoshdagi bemorlar palatalarida qishda havo harorati qancha bo'lishi belgilangan?",
+   "c": "Harorat 20-22 °C",
+   "w": [
+    "Harorat 25-27 °C",
+    "Harorat 16-18 °C",
+    "Harorat 28-30 °C"
+   ],
+   "x": "«Katta yoshdagi bemorlar palatalarida havo harorati qishda 20-22 °C, yozda 25-27 °C»"
+  },
+  {
+   "q": "Yakuniy dezinfeksiya quyidagi holatlarning qaysi birida o'tkaziladi?",
+   "c": "Bo'lim ta'mirlashdan oldin yoki qayta profillashtirilganda",
+   "w": [
+    "Palataga yangi bemor uchun karavot tayyorlanayotganda",
+    "Bemorga uzatma dezinfeksiya qilinadigan idishda kelganda",
+    "Xodimlarning xalat va qalpoqchalari almashtirilayotganda"
+   ],
+   "x": "«bo'lim ta'mirlashdan oldin yoki qayta profillashtirilganda o'tkaziladi»"
+  }
+ ],
+ "107": [
+  {
+   "q": "Dorixona binoning birinchi qavatida joylashganda unda qanday kirishlar bo'lishi kerak?",
+   "c": "Ko'chadan alohida kirish va hovlidan xizmat eshigi",
+   "w": [
+    "Ko'chadan bitta umumiy kirish va zaldan xizmat eshigi",
+    "Ko'chadan umumiy kirish va tovar uchun alohida xona",
+    "Poliklinikadan ichki kirish va aseptik blokdan eshik"
+   ],
+   "x": "«tashrif buyuruvchilar uchun ko'chadan alohida kirish va tovar qabul qilish uchun hovlidan xizmat eshigi bo'lishi kerak»"
+  },
+  {
+   "q": "Tayyorlash huquqiga ega dorixonada xizmat ko'rsatish zali kamida qancha bo'ladi?",
+   "c": "Kamida 28 m² maydon",
+   "w": [
+    "Kamida 16 m² maydon",
+    "Jami 10 m² maydon",
+    "Jami 8 m² maydon"
+   ],
+   "x": "«Tayyorlash huquqiga ega dorixonalarda bu zal kamida 28 m² bo'ladi.»"
+  },
+  {
+   "q": "Isitish davrida dorixona savdo zalida havo harorati kamida qancha bo'lishi kerak?",
+   "c": "Harorat 16 °C",
+   "w": [
+    "Harorat 20 °C",
+    "Harorat 18 °C",
+    "Harorat 25 °C"
+   ],
+   "x": "«Isitish davrida savdo zalidagi havo harorati kamida 16 °C bo'lishi»"
+  },
+  {
+   "q": "Assistentlik va aseptik blok xonalarida talab qilinadigan sun'iy yoritilganlik qancha?",
+   "c": "Yoritilganlik 500 lk",
+   "w": [
+    "Yoritilganlik 300 lk",
+    "Yoritilganlik 150 lk",
+    "Yoritilganlik 50 lk"
+   ],
+   "x": "«assistentlik, aseptik blok, kimyo-analitik, qadoqlash xonalarida va defektarda 500 lk bo'lishi lozim»"
+  },
+  {
+   "q": "Dorixonada saqlash javonlari tashqi devordan qanday masofada joylashtiriladi?",
+   "c": "Devordan 0,6-0,7 m",
+   "w": [
+    "Devordan 0,75-1,0 m",
+    "Devordan 1,8-2,0 m",
+    "Devordan 0,1-0,2 m"
+   ],
+   "x": "«javonlar tashqi devordan 0,6-0,7 m, shiftdan kamida 0,5 m pastda joylashtiriladi»"
+  },
+  {
+   "q": "Aseptik blokda bakteritsid lampalar qachon va qanday holatda yoqiladi?",
+   "c": "Xodimlar yo'q paytda, ish boshlanishidan 1-2 soat oldin",
+   "w": [
+    "Xodimlar ishlayotgan paytda, ish davomida har 4 soatda",
+    "Xodimlar kirgan zahoti, ish boshlanishidan 15 daqiqa oldin",
+    "Xodimlar yuvinayotgan paytda, ish tugashidan 1 soat oldin"
+   ],
+   "x": "«xodimlar yo'q paytda ish boshlanishidan 1-2 soat oldin yoqiladi»"
+  },
+  {
+   "q": "Ishlatilgan idishlarni yuvish tozaligi nima bilan tekshiriladi?",
+   "c": "Sudan III va metilen ko'k bo'yoqli eritma",
+   "w": [
+    "Vodorod peroksid va spirt-efir aralashmasi",
+    "Dezinfeksiyalovchi vositaning ishchi eritmasi",
+    "Yuvish vositasining 50-60 °C li eritmasi"
+   ],
+   "x": "«Tozalik sudan III va metilen ko'k bo'yoqli eritma bilan tekshiriladi.»"
+  },
+  {
+   "q": "Inyeksiya uchun suv ko'pi bilan qancha vaqt saqlanadi?",
+   "c": "24 soatdan ortiq emas",
+   "w": [
+    "3 kundan ortiq emas",
+    "10 kundan ortiq emas",
+    "14 kundan ortiq emas"
+   ],
+   "x": "«inyeksiya uchun suv esa 24 soatdan ortiq saqlanmaydi»"
+  },
+  {
+   "q": "Akvadistillyatordan distillashning dastlabki 15-20 daqiqasida olingan suv nima qilinadi?",
+   "c": "To'kib tashlanadi",
+   "w": [
+    "Ko'z tomchilariga ishlatiladi",
+    "Yig'gichda uch kun saqlanadi",
+    "Idishlarni chayishga beriladi"
+   ],
+   "x": "«dastlabki 15-20 daqiqada olingan suv to'kib tashlanadi»"
+  },
+  {
+   "q": "Aseptik blokda ishlaydigan xodim niqobni qanday muddatda almashtiradi?",
+   "c": "Har 4 soatda",
+   "w": [
+    "Har smena boshida",
+    "Haftada ikki marta",
+    "Har 24 soatda"
+   ],
+   "x": "«to'rt qavatli niqob va qalpoq kiyilib, niqob har 4 soatda almashtiriladi»"
+  },
+  {
+   "q": "Sanitariya tekshiruvi dalolatnomasida har bir xulosa nimaga asoslanadi?",
+   "c": "Tegishli band va o'lchangan qiymatga",
+   "w": [
+    "Xodimlar soni va xizmat turiga",
+    "Oldingi yilgi tekshiruv xulosasiga",
+    "Dorixonaning joylashuvi va maydoniga"
+   ],
+   "x": "«Har bir xulosa tegishli band va o'lchangan qiymatga asoslanadi»"
+  }
+ ],
+ "108": [
+  {
+   "q": "Yangi qurilgan yoki ta'mirlangan hammomni ishga tushirish uchun nima talab qilinadi?",
+   "c": "Sanitariya-epidemiologiya xizmatining ruxsati",
+   "w": [
+    "Hammom rahbarining tibbiy jurnali",
+    "Kirxona xodimlarining tibbiy ko'rigi",
+    "Kimyoviy tozalash sexining sanitariya sertifikati"
+   ],
+   "x": "«Yangi qurilgan, ta'mirlangan yoki qayta jihozlangan hammom sanitariya-epidemiologiya xizmatining ruxsatisiz ishga tushirilmaydi.»"
+  },
+  {
+   "q": "Hammomda yechinish, yuvinish va bug' xonalari o'rinlarining umumiy qabul qilingan nisbati qanday?",
+   "c": "100:70:20",
+   "w": [
+    "100:85:20",
+    "100:50:30",
+    "70:100:20"
+   ],
+   "x": "«Yechinish, yuvinish va bug' xonalari o'rinlarining nisbati 100:70:20 deb qabul qilinadi»"
+  },
+  {
+   "q": "Hammom xonalarida umumiy tozalash qanday davriylikda o'tkaziladi?",
+   "c": "Haftasiga bir marta, sanitariya kunida",
+   "w": [
+    "Oyiga bir marta, ta'mirlash kunida",
+    "Chorakda bir marta, tekshiruv kunida",
+    "Har kuni, ish boshlanishidan oldin"
+   ],
+   "x": "«Umumiy tozalash haftasiga bir marta, ajratilgan sanitariya kunida o'tkaziladi.»"
+  },
+  {
+   "q": "Kirxonada ifloslangan va toza mahsulot oqimlariga qanday talab qo'yiladi?",
+   "c": "Oqimlar o'zaro kesishmasligi kerak",
+   "w": [
+    "Oqimlar qabul va topshirish joylarida qadoqlanishi kerak",
+    "Oqimlar umumiy eshikdan o'tishi kerak",
+    "Oqimlar ochiq nov orqali bog'lanishi kerak"
+   ],
+   "x": "«Kirxona va kimyoviy tozalash shaxobchalarida ifloslangan va toza mahsulot oqimlari kesishmasligi kerak»"
+  },
+  {
+   "q": "Kir yuvish xonasida necha ishchiga bitta dush to'ri ajratiladi?",
+   "c": "Har besh ishchiga",
+   "w": [
+    "Har yigirma ishchiga",
+    "Har uch ishchiga",
+    "Har o'n ishchiga"
+   ],
+   "x": "«har besh ishchiga bitta dush to'ri va har yigirma ishchiga bitta qo'l yuvish moslamasi ajratiladi»"
+  },
+  {
+   "q": "Dushdan hovuzga o'tish yo'lidagi oyoq vannasining uzunligi va chuqurligi qanday bo'ladi?",
+   "c": "Uzunligi kamida 1,8 m, chuqurligi 0,1-0,15 m",
+   "w": [
+    "Uzunligi kamida 0,9 m, chuqurligi 0,25-0,3 m",
+    "Uzunligi kamida 1,0 m, chuqurligi 0,5-1,0 m",
+    "Uzunligi kamida 2,8 m, chuqurligi 0,2-0,5 m"
+   ],
+   "x": "«uzunligi kamida 1,8 m, chuqurligi 0,1-0,15 m bo'lib»"
+  },
+  {
+   "q": "Yopiq hovuz zalida havo harorati suv haroratiga nisbatan qanday saqlanadi?",
+   "c": "Suv haroratidan 1-2 daraja yuqori",
+   "w": [
+    "Suv haroratidan 1-2 daraja past",
+    "Suv haroratidan 5-6 daraja yuqori",
+    "Suv harorati bilan bir xil"
+   ],
+   "x": "«Yopiq hovuz zalida havo harorati suv haroratidan 1-2 daraja yuqori»"
+  },
+  {
+   "q": "Hovuz suvining asosiy mikrobiologik ko'rsatkichlari qanday davriylikda tekshiriladi?",
+   "c": "Oyiga ikki marta",
+   "w": [
+    "Kuniga bir marta",
+    "Chorakda bir marta",
+    "Chorakda ikki marta"
+   ],
+   "x": "«asosiy mikrobiologik ko'rsatkichlar oyiga ikki marta, parazitologik ko'rsatkichlar chorakda bir marta tekshiriladi»"
+  },
+  {
+   "q": "Sartaroshxonani qayerda joylashtirish mumkin emas?",
+   "c": "Yerto'la qavatida",
+   "w": [
+    "Alohida binoda",
+    "4-5 qavatli binoda",
+    "Qizil chiziqdan 10 m uzoqlikda"
+   ],
+   "x": "«Sartaroshxonani yerto'la qavatiga joylashtirish mumkin emas»"
+  },
+  {
+   "q": "Sartaroshxonada mijozda bit topilganda kesilgan sochlar bilan nima qilinadi?",
+   "c": "Yoqib yuboriladi",
+   "w": [
+    "Yopiladigan idishda qoldiriladi",
+    "Germetik paketda saqlab qo'yiladi",
+    "Xlorli eritmada bir soat ivitiladi"
+   ],
+   "x": "«bit topilganda sochlar yoqib yuboriladi»"
+  },
+  {
+   "q": "Manikyur va pedikyur asboblari har bir mijozdan keyin qanday ketma-ketlikda ishlanadi?",
+   "c": "Dezinfeksiya, sterilizatsiyadan oldingi tozalash, sterilizatsiya",
+   "w": [
+    "Sterilizatsiya, dezinfeksiya, sterilizatsiyadan oldingi tozalash",
+    "Sterilizatsiyadan oldingi tozalash, sterilizatsiya, dezinfeksiya",
+    "Dezinfeksiya, sterilizatsiya, sterilizatsiyadan oldingi tozalash"
+   ],
+   "x": "«asboblar har bir mijozdan keyin dezinfeksiya, sterilizatsiyadan oldingi tozalash va sterilizatsiyadan o'tkaziladi»"
+  }
+ ],
+ "109": [
+  {
+   "q": "Sport hovuzida bir kishiga qancha suv yuzasi to'g'ri kelishi kerak?",
+   "c": "Suv yuzasi 8 m2",
+   "w": [
+    "Suv yuzasi 5 m2",
+    "Suv yuzasi 3 m2",
+    "Suv yuzasi 12 m2"
+   ],
+   "x": "«sport hovuzida bir kishiga 8 m2, sog'lomlashtirish hovuzida 5 m2, 7 yoshgacha bo'lgan bolalar hovuzida 3 m2 suv yuzasi to'g'ri keladi»"
+  },
+  {
+   "q": "Bolalar suzish guruhiga qabul qilinishidan oldin qanday tekshiruv ma'lumotnomasi talab etiladi?",
+   "c": "Enterobioz va lyamblioz bo'yicha parazitologik",
+   "w": [
+    "Gepatit A va dizenteriya bo'yicha serologik",
+    "Epidermofitiya va adenovirus bo'yicha virusologik",
+    "Kolifag va stafilokokk bo'yicha mikrobiologik"
+   ],
+   "x": "«enterobioz hamda lyamblioz bo'yicha parazitologik tekshiruv ma'lumotnomasi talab etiladi»"
+  },
+  {
+   "q": "Aylanma tizimda xlorlashda konsentrlangan eritma suvga qayerda qo'shiladi?",
+   "c": "Filtrlardan oldin yoki keyin",
+   "w": [
+    "Zararsizlantirishdan oldin vannada",
+    "Ozonlashdan keyin balans rezervuarida",
+    "Oyoq vannasining kirish joyida"
+   ],
+   "x": "«aylanma tizimda filtrlardan oldin yoki keyin qo'shiladi»"
+  },
+  {
+   "q": "Hovuz ikki soatdan ortiq ishlamay turganda vannadagi xlor miqdorini qanchagacha oshirish mumkin?",
+   "c": "1,5 mg/l gacha",
+   "w": [
+    "0,5 mg/l gacha",
+    "5 mg/l gacha",
+    "100 mg/l gacha"
+   ],
+   "x": "«Hovuz ikki soatdan ortiq ishlamay turganda vannadagi xlor miqdori 1,5 mg/l gacha»"
+  },
+  {
+   "q": "Suv namunasi yuza qatlamdan tashqari qanday chuqurlikdan olinadi?",
+   "c": "Yuzadan 25-30 sm chuqurlikdan",
+   "w": [
+    "Yuzadan 5-10 sm chuqurlikdan",
+    "Yuzadan 50-55 sm chuqurlikdan",
+    "Vanna tubidan 100 sm balandlikdan"
+   ],
+   "x": "«suv yuzasidagi 0,5-1,0 sm qatlamdan va yuzadan 25-30 sm chuqurlikdan»"
+  },
+  {
+   "q": "Vannani dezinfeksiya qilishda purkalgan xlorli eritma qachon iliq suv bilan yuviladi?",
+   "c": "Bir soatdan keyingina",
+   "w": [
+    "Bir chorakdan keyingina",
+    "Ikki marta purkash oralig'ida",
+    "Ikki soatdan keyingina"
+   ],
+   "x": "«Eritma bir soatdan keyingina iliq suv bilan yuviladi»"
+  },
+  {
+   "q": "Hovuz suvida kolifag aniqlansa, qanday qo'shimcha tekshiruv o'tkaziladi?",
+   "c": "Suv viruslarga ham tekshiriladi",
+   "w": [
+    "Suv formaldegidga ham tekshiriladi",
+    "Suv loyqalikka ham tekshiriladi",
+    "Suv rangiga ham tekshiriladi"
+   ],
+   "x": "«Kolifag aniqlansa, suv viruslarga ham tekshiriladi»"
+  },
+  {
+   "q": "Aylanma tizimli hovuz suvida ko'k yiring tayoqchasi topilsa, qanday chora ko'riladi?",
+   "c": "Suv to'liq almashtiriladi, vanna tozalanib dezinfeksiya qilinadi",
+   "w": [
+    "Suvga mis kuporosi qo'shiladi, devorlar o'tlashdan tozalanadi",
+    "Filtrlar yuviladi, toza suv hajmi ko'paytiriladi",
+    "Reagent dozasi oshiriladi, keyingi namuna bir chorakdan so'ng olinadi"
+   ],
+   "x": "«suv har qanday tizimda to'liq almashtiriladi va vanna tozalanib dezinfeksiya qilinadi»"
+  },
+  {
+   "q": "Yopiq hovuzda suv ustidagi havoda erkin xlor miqdori qanchadan oshmasligi kerak?",
+   "c": "Erkin xlor 0,1 mg/m3",
+   "w": [
+    "Erkin xlor 0,16 mg/m3",
+    "Erkin xlor 1,5 mg/m3",
+    "Erkin xlor 0,5 mg/m3"
+   ],
+   "x": "«Suv ustidagi havoda erkin xlor 0,1 mg/m3 dan, ozon 0,16 mg/m3 dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Sanitariya xizmati tekshiruvi dalolatnomalari qayerda qayd etiladi?",
+   "c": "Hovuz ma'muriyati yuritadigan asosiy jurnalda",
+   "w": [
+    "Xodimlarning shaxsiy tibbiy kitobchalarida",
+    "Tozalash va dezinfeksiya jadvalida",
+    "Shamollatish tizimi dalolatnomasida"
+   ],
+   "x": "«Hovuz ma'muriyati ikkita asosiy jurnalni yuritadi, birinchisida sanitariya xizmati tekshiruvi dalolatnomalari»"
+  },
+  {
+   "q": "Ishlab chiqarish nazorati rejasida nimalar ko'rsatiladi va u kim bilan kelishiladi?",
+   "c": "Namuna olish nuqtalari va davriyligi; sanitariya xizmati",
+   "w": [
+    "Tashrif buyuruvchilar soni va oqimi; hovuz murabbiylari",
+    "Xodimlarning ko'rik natijalari; tashqi laboratoriya",
+    "Filtrlar yuvilgan sana va vaqti; suzish instruktorlari"
+   ],
+   "x": "«Ishlab chiqarish nazorati rejasi namuna olish nuqtalari va davriyligini ko'rsatadi hamda sanitariya xizmati bilan kelishiladi.»"
+  }
+ ],
+ "110": [
+  {
+   "q": "Moddaning xavfliligi deganda nima tushuniladi?",
+   "c": "Moddaning organizmga tushish ehtimoli",
+   "w": [
+    "Moddaning rivojlantiradigan biologik samarasi",
+    "Moddaning to'qimalarda asta-sekin to'planishi",
+    "Moddaning tuproqda saqlanish davomiyligi"
+   ],
+   "x": "«xavflilik esa moddaning organizmga tushish ehtimolini bildiradi»"
+  },
+  {
+   "q": "Kumulyatsiya nima?",
+   "c": "Zaharning organ va to'qimalarda asta-sekin to'planishi",
+   "w": [
+    "Zaharning zararlanmagan teri orqali organizmga kirishi",
+    "Zaharning tuproqdan o'simlikka asta-sekin o'tib borishi",
+    "Zaharning nafas yo'llarida mahalliy ta'sir ko'rsatishi"
+   ],
+   "x": "«Kumulyatsiya zaharning organ va to'qimalarda asta-sekin to'planishidir.»"
+  },
+  {
+   "q": "Xavflilik bo'yicha birinchi guruhga kiruvchi moddalar ish havosida qanday davriylikda o'lchanadi?",
+   "c": "10 kunda bir marta",
+   "w": [
+    "Oyda bir marta",
+    "Chorakda bir marta",
+    "Oyda uch marta"
+   ],
+   "x": "«birinchi guruhda 10 kunda bir marta, ikkinchisida oyda bir marta»"
+  },
+  {
+   "q": "Quyidagi elementlardan qaysilari tuproqdagi birinchi xavflilik sinfiga kiradi?",
+   "c": "Mishyak, kadmiy va simob",
+   "w": [
+    "Kobalt, nikel va molibden",
+    "Bariy, vanadiy va volfram",
+    "Bor, surma va xrom"
+   ],
+   "x": "«Birinchi sinfga mishyak, kadmiy, simob, qo'rg'oshin, selen, rux, ftor va benz(a)piren kiradi.»"
+  },
+  {
+   "q": "Qattiq pestitsidlar uchun ichga qabul qilishda birinchi guruhning LD50 chegarasi qanday?",
+   "c": "10 mg/kg dan oshmaydi",
+   "w": [
+    "11-100 mg/kg oralig'ida",
+    "101-1000 mg/kg oralig'ida",
+    "1000 mg/kg dan yuqori"
+   ],
+   "x": "«Qattiq pestitsidlar uchun ichga qabul qilishdagi LD50 birinchi guruhda 10 mg/kg dan oshmaydi»"
+  },
+  {
+   "q": "Tuproqda 60 kundan ortiq saqlanadigan pestitsid barqarorligi bo'yicha qaysi guruhga kiradi?",
+   "c": "Birinchi guruhga",
+   "w": [
+    "Ikkinchi guruhga",
+    "Uchinchi guruhga",
+    "To'rtinchi guruhga"
+   ],
+   "x": "«pestitsid tuproqda 60 kundan ortiq saqlansa birinchi guruhga»"
+  },
+  {
+   "q": "Juda yuqori ifloslangan yerdan qishloq xo'jaligida qanday foydalanish mumkin?",
+   "c": "Faqat texnik ekinlarga",
+   "w": [
+    "Ruxsat etilgan yerdagidek cheklovsiz",
+    "Qishloq xo'jaligi ekinlariga",
+    "Aholi punkti va bolalar maydonchasiga"
+   ],
+   "x": "«juda yuqori ifloslangan yer esa faqat texnik ekinlar uchun yaroqli hisoblanadi»"
+  },
+  {
+   "q": "Tuproqda benz(a)pirenning ruxsat etilgan maksimal konsentratsiyasi qancha?",
+   "c": "REMK 0,02 mg/kg",
+   "w": [
+    "REMK 0,9 mg/kg",
+    "REMK 2,1 mg/kg",
+    "REMK 4,5 mg/kg"
+   ],
+   "x": "«Benz(a)piren uchun REMK 0,02 mg/kg.»"
+  },
+  {
+   "q": "Quyidagi moddalardan qaysi biri cheklovchi ko'rsatkich sifatida havo orqali tarqalish bo'yicha baholanadi?",
+   "c": "Benzol",
+   "w": [
+    "Mishyak",
+    "Surma",
+    "Toluol"
+   ],
+   "x": "«benzol va formaldegid esa havo orqali tarqalish bo'yicha baholanadi»"
+  },
+  {
+   "q": "Haydaladigan yerda tuproq namunasi qanday chuqurlikdan olinadi?",
+   "c": "Chuqurlik 0-25 sm",
+   "w": [
+    "Chuqurlik 0-10 sm",
+    "Chuqurlik 10-50 sm",
+    "Chuqurlik 50-100 sm"
+   ],
+   "x": "«Aholi punktlari va bolalar maydonchalarida chuqurlik 0-10 sm, haydaladigan yerda 0-25 sm bo'ladi.»"
+  },
+  {
+   "q": "Entomologik baholashda pashsha lichinkalari va g'umbaklari qanday maydonda hisoblanadi?",
+   "c": "20 x 20 sm maydonda",
+   "w": [
+    "5 x 5 m uchastkada",
+    "15 gektarlik uchastkada",
+    "100 g tuproq namunasida"
+   ],
+   "x": "«Entomologik baholashda 20 x 20 sm maydondagi pashsha lichinkalari yoki g'umbaklari hisoblanadi»"
+  }
+ ]
+}
