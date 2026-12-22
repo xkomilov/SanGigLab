@@ -1,0 +1,562 @@
+{
+ "116": [
+  {
+   "q": "Boshqarmaning bolalar va o'smirlar gigiyenasi bo'limi faoliyati qaysi ish rejalari asosida olib boriladi?",
+   "c": "boshqarma boshlig'i tasdiqlagan choraklik va yillik rejalar",
+   "w": [
+    "bo'lim mudiri tasdiqlagan oylik va choraklik ish rejalari",
+    "tuman bo'limi rahbari tasdiqlagan haftalik va oylik rejalar",
+    "yuqori turuvchi idora tasdiqlagan besh yillik ish rejalari"
+   ],
+   "x": "«Bo'lim faoliyati boshqarma boshlig'i tasdiqlagan choraklik va yillik ish rejalari asosida olib boriladi.»"
+  },
+  {
+   "q": "Ish rejasi jadvalida qaysi ustunlar to'ldiriladi?",
+   "c": "tartib raqami, tadbir nomi, ijro muddati, mas'ullar va ijro nazorati",
+   "w": [
+    "shakl nomi, shakl raqami, formati, jurnal turi va saqlash muddati",
+    "tartib raqami, reja ko'rsatkichi, amalda bajarilgan ish va foiz",
+    "tasdiqlovchi lavozimi, familiyasi, imzosi, sanasi va reja yili"
+   ],
+   "x": "«Ish rejasi jadval shaklida rasmiylashtiriladi: tartib raqami, tadbirlar nomi, ijro muddati, ijro uchun mas'ullar va ijro nazorati ustunlari to'ldiriladi.»"
+  },
+  {
+   "q": "Ish rejasi qaysi uchta bo'limga ajratiladi?",
+   "c": "tashkiliy masalalar, sanitariya-gigiyena tadbirlari va targ'ibot",
+   "w": [
+    "nazorat tadbirlari, laboratoriya tekshiruvlari va hisobotlar",
+    "tashkiliy-uslubiy ish, tahliliy ma'lumot va seminarlar o'tkazish",
+    "mikroiqlim o'rganish, mebel nazorati va yozgi oromgoh tadbirlari"
+   ],
+   "x": "«Reja uchta bo'limga ajratiladi: asosiy tashkiliy masalalar, sanitariya-gigiyena chora-tadbirlari va targ'ibot tadbirlari.»"
+  },
+  {
+   "q": "Maktabgacha va umumta'lim muassasalarida ovqatlanishni tashkil etish bo'yicha ma'lumotlar qaysi oylarda topshiriladi?",
+   "c": "yanvar, aprel, iyul va oktyabr oylarida",
+   "w": [
+    "may, iyun, iyul va avgust oylarida",
+    "yanvar, may, avgust va oktyabr oylarida",
+    "aprel, may, iyul va avgust oylarida"
+   ],
+   "x": "«Bolalar yo'nalishida maktabgacha va umumta'lim muassasalarida ovqatlanishni tashkil etish bo'yicha ma'lumotlar har chorakda, ya'ni yanvar, aprel, iyul va oktyabrda tayyorlanib boshqarmaga topshiriladi.»"
+  },
+  {
+   "q": "Sinflardagi mikroiqlim va yoritilganlikni laboratoriya bilan hamkorlikda o'rganish rejaning qaysi davriga kiritiladi?",
+   "c": "ikkinchi va uchinchi choraklarga",
+   "w": [
+    "yil davomidagi barcha choraklarga",
+    "may-avgust oylaridagi yozgi davrga",
+    "har chorakdagi yanvar va aprel oylariga"
+   ],
+   "x": "«Yozgi oromgohlar bo'yicha tadbirlar may-avgust oylarida, sinflardagi mikroiqlim, yoritilganlik va fizik omillarni laboratoriya bilan hamkorlikda o'rganish ikkinchi-uchinchi choraklarda rejalashtiriladi.»"
+  },
+  {
+   "q": "Sanitariya-gigiyena bo'linmasi xodimlarining faoliyati umumiy yig'ilishda qanchalik tez-tez muhokama qilinadi?",
+   "c": "oyiga ikki marta muhokama qilinadi",
+   "w": [
+    "har chorakda bir marta muhokama qilinadi",
+    "yil yakunida bir marta muhokama qilinadi",
+    "haftada bir marta muhokama qilinadi"
+   ],
+   "x": "«Sanitariya-gigiyena bo'linmasi xodimlarining faoliyati oyiga ikki marta umumiy yig'ilishda muhokama qilinadi va yo'l qo'yilgan kamchiliklar bartaraf etiladi.»"
+  },
+  {
+   "q": "Sanitariya-gigiyena bo'linmasining yillik hisoboti qaysi shakl bo'yicha tayyorlanadi?",
+   "c": "25-SSV shakllari bo'yicha belgilangan grafik asosida",
+   "w": [
+    "2021-yilgi ro'yxatdagi jurnal va blank shakllari asosida",
+    "mudir va sanitariya vrachini baholash mezonlari asosida",
+    "tuman bo'limining oylik va choraklik ish rejasi asosida"
+   ],
+   "x": "«Sanitariya-gigiyena bo'linmasining yillik hisobotlari 25-SSV shakllari bo'yicha belgilangan grafik asosida tayyorlanadi»"
+  },
+  {
+   "q": "Tibbiy hisob materiallari ro'yxatida har bir shakl uchun qaysi ma'lumotlar keltiriladi?",
+   "c": "nomi, raqami, A-4 formati, turi va saqlash muddati",
+   "w": [
+    "tadbir nomi, ijro muddati, mas'ul va nazorat qiluvchi",
+    "o'lchov birligi, yillik reja, amalda bajarilgan va foiz",
+    "namuna olingan sana, joy, ko'rsatkich va bayonnoma"
+   ],
+   "x": "«Ro'yxat har bir shaklning nomini, raqamini, formatini (A-4), turini (jurnal yoki blank) va saqlash muddatini o'z ichiga oladi»"
+  },
+  {
+   "q": "Hujjat turiga qarab tibbiy hisob hujjatlarining saqlash muddati necha yil bo'lishi mumkin?",
+   "c": "bir, uch, besh yoki o'n yil",
+   "w": [
+    "bir, besh, o'n yoki 100 yil",
+    "bir, uch oy yoki besh, o'n oy",
+    "uch oy, besh oy yoki bir yil"
+   ],
+   "x": "«Hujjat turiga qarab saqlash muddati bir, uch, besh yoki o'n yil bo'ladi, jurnallar tasdiqlangan shaklda yuritiladi»"
+  },
+  {
+   "q": "Bolalar muassasalarida olingan namunalar bo'yicha jurnalga qaysi ma'lumotlar kiritiladi?",
+   "c": "namuna olingan sana, joy va ko'rsatkichlar",
+   "w": [
+    "tasdiqlovchi rahbar lavozimi, imzosi va sanasi",
+    "ijro muddati, mas'ul xodim va nazorat",
+    "shakl nomi, formati va saqlash muddati"
+   ],
+   "x": "«Bolalar muassasalaridagi sanitariya-gigiyena va bakteriologik tekshiruvlar natijalari bo'yicha bayonnomalar maxsus blankda tuziladi, namuna olingan sana, joy va ko'rsatkichlar jurnalga kiritiladi.»"
+  },
+  {
+   "q": "Xodimlarni baholash jadvalida o'lchov birligi va yillik reja qanday belgilanadi?",
+   "c": "o'lchov birligi foiz, yillik reja 100 foiz",
+   "w": [
+    "o'lchov birligi ball, yillik reja 100 ball",
+    "o'lchov birligi soni, yillik reja 25 ta",
+    "o'lchov birligi foiz, yillik reja 80 foiz"
+   ],
+   "x": "«Baholash jadvalida o'lchov birligi foiz bo'lib, yillik reja 100 foiz qilib belgilanadi»"
+  }
+ ],
+ "117": [
+  {
+   "q": "Maktabgacha ta'lim tashkilotlarini tekshirishda qaysi sanitariya qoidasi amal qiladi?",
+   "c": "SanPiN № 0355-18 sanitariya qoidasi",
+   "w": [
+    "SanPiN № 0341-16 sanitariya qoidasi",
+    "SanPiN № 0355-16 sanitariya qoidasi",
+    "SanPiN № 0341-18 sanitariya qoidasi"
+   ],
+   "x": "«Maktabgacha ta'lim tashkilotlari uchun SanPiN № 0355-18, umumta'lim maktablari uchun SanPiN № 0341-16 amal qiladi»"
+  },
+  {
+   "q": "Maktabgacha ta'lim tashkiloti hududining ko'kalamzorlashtirilishiga qanday talab qo'yiladi?",
+   "c": "qurilmagan maydonning kamida 30 foizi",
+   "w": [
+    "qurilmagan maydonning kamida 50 foizi",
+    "umumiy maydonning ko'pi bilan 30 foizi",
+    "o'yin maydonchasining kamida 20 foizi"
+   ],
+   "x": "«ko'kalamzorlashtirish esa qurilmagan maydonning kamida 30 foizini egallashi kerak»"
+  },
+  {
+   "q": "Guruh va jismoniy tarbiya maydonchalarida insolyatsiyaga qanday me'yor belgilangan?",
+   "c": "maydonchaning 50 foizida kamida 3 soat",
+   "w": [
+    "maydonchaning 30 foizida kamida 2 soat",
+    "maydonchaning 70 foizida kamida 1 soat",
+    "maydonchaning 100 foizida kamida 2 soat"
+   ],
+   "x": "«Guruh va jismoniy tarbiya maydonchalarida insolyatsiya har bir maydonchaning 50 foizida kamida 3 soat davom etishi talab qilinadi.»"
+  },
+  {
+   "q": "Yangi qurilayotgan maktabda shifokor xonasining uzunligi va maydoni qancha bo'lishi lozim?",
+   "c": "uzunligi kamida 7,0 m, maydoni 21,0 m2",
+   "w": [
+    "uzunligi kamida 6,0 m, maydoni 16,0 m2",
+    "uzunligi kamida 5,0 m, maydoni 12,0 m2",
+    "uzunligi kamida 3,3 m, maydoni 10,5 m2"
+   ],
+   "x": "«Yangi qurilayotgan maktabda shifokor xonasining uzunligi ko'rish va eshitish o'tkirligini aniqlash uchun kamida 7,0 m, maydoni kamida 21,0 m2 bo'lishi»"
+  },
+  {
+   "q": "Maktabgacha ta'lim tashkilotida havo harorati bolalar nafas olish sathida qanday nazorat qilinadi?",
+   "c": "ichki devorga mahkamlangan termometrda",
+   "w": [
+    "isitish asbobi sirtidagi termometrda",
+    "bolalar yo'qligida osilgan termometrda",
+    "guruh xonasi derazasi yonidagi termometrda"
+   ],
+   "x": "«harorat esa bolalar nafas olish sathida osilgan termometr bilan nazorat qilinadi, asbob esa ichki devorga mahkamlangan bo'lishi kerak»"
+  },
+  {
+   "q": "Maktabgacha ta'lim xonalarini shamollatishda harorat pasayishiga qanday cheklov qo'yiladi?",
+   "c": "2-4 °C dan ortiq pasaymasligi kerak",
+   "w": [
+    "5-7 °C dan ortiq pasaymasligi kerak",
+    "8-10 °C dan ortiq pasaymasligi kerak",
+    "1 °C dan ortiq pasaymasligi kerak"
+   ],
+   "x": "«shamollatish davomida harorat 2-4 °C dan ortiq pasaymasligi lozim»"
+  },
+  {
+   "q": "Maktabning chizmachilik va rasm xonalarida yoritilganlik me'yori qancha?",
+   "c": "500 lyuks bo'lishi lozim",
+   "w": [
+    "200 lyuks bo'lishi lozim",
+    "150 lyuks bo'lishi lozim",
+    "10 lyuks bo'lishi lozim"
+   ],
+   "x": "«chizmachilik va rasm xonalarida 500 lyuks, sport zalida 200 lyuks, rekreatsiyada 150 lyuks bo'lishi lozim»"
+  },
+  {
+   "q": "Maktabgacha ta'lim tashkilotlarida stol va stullar bo'y guruhlari bo'yicha nechta o'lchamga bo'linadi?",
+   "c": "oltita o'lchamga bo'linadi",
+   "w": [
+    "beshta o'lchamga bo'linadi",
+    "to'rtta o'lchamga bo'linadi",
+    "uchta o'lchamga bo'linadi"
+   ],
+   "x": "«Maktabgacha ta'lim tashkilotlarida stol va stullar bo'y guruhlari bo'yicha oltita o'lchamga bo'linadi»"
+  },
+  {
+   "q": "Birinchi sinfda sentabr va oktabr oylarida o'quv yuklamasi qanday tashkil etiladi?",
+   "c": "35 daqiqalik uchta dars o'tiladi",
+   "w": [
+    "35 daqiqalik to'rtta dars o'tiladi",
+    "45 daqiqalik to'rtta dars o'tiladi",
+    "40 daqiqalik uchta dars o'tiladi"
+   ],
+   "x": "«sentabr va oktabrda 35 daqiqalik uchta dars, noyabr-dekabrda 35 daqiqalik to'rtta dars»"
+  },
+  {
+   "q": "Sanitariya-gigiyenik tekshirish kartasi bo'yicha obyektning holati qanday hisoblab aniqlanadi?",
+   "c": "ballar yig'indisi ko'rsatkichlar soniga bo'linadi",
+   "w": [
+    "ballar yig'indisi o'quvchilar soniga bo'linadi",
+    "ko'rsatkichlar soni ballar yig'indisiga bo'linadi",
+    "haqiqiy sig'im loyihaviy sig'imga bo'linadi"
+   ],
+   "x": "«Ballar yig'indisi ko'rsatkichlar soniga bo'linib, obyektning holati aniqlanadi»"
+  },
+  {
+   "q": "Antropometrik o'lchashlar nima sababdan kunning birinchi yarmida bajariladi?",
+   "c": "kun oxirida bo'y qisqarib, vazn ortib natija noaniq bo'ladi",
+   "w": [
+    "kun oxirida bo'y ortib, tana vazni deyarli qisqaradi",
+    "kun boshida mushak tonusi pasayib, natija noaniq bo'ladi",
+    "kun boshida tana vazni bir kilogrammgacha ortib qoladi"
+   ],
+   "x": "«kun oxirida bo'y qisqarib, tana vazni deyarli bir kilogrammgacha ortadi, mushak tonusi pasayadi va natijalar noaniq bo'lib qoladi»"
+  }
+ ],
+ "118": [
+  {
+   "q": "Muassasaning to'ldirilganligi dalolatnomada qanday hisoblanadi?",
+   "c": "haqiqiy sig'imning loyihaviy sig'imga nisbati sifatida",
+   "w": [
+    "loyihaviy sig'imning sinflar soniga nisbati sifatida",
+    "o'quv maydonining xodimlar soniga nisbati sifatida",
+    "ballar yig'indisining ko'rsatkichlar soniga nisbati"
+   ],
+   "x": "«To'ldirilganlik haqiqiy sig'imning loyihaviy sig'imga nisbati sifatida hisoblanadi.»"
+  },
+  {
+   "q": "Haqiqiy sig'im loyihaviy sig'imdan 30 foizdan ko'p oshsa, necha ball qo'yiladi?",
+   "c": "10-20 ball qo'yiladi",
+   "w": [
+    "30-40 ball qo'yiladi",
+    "50-60 ball qo'yiladi",
+    "70-80 ball qo'yiladi"
+   ],
+   "x": "«Sig'imning 30 foizdan ko'p oshishi 10-20 ball bilan baholanadi»"
+  },
+  {
+   "q": "Yer uchastkasi bo'yicha me'yorning 80-99 foizi bajarilsa, qanday baho qo'yiladi?",
+   "c": "70-80 ball bilan baholanadi",
+   "w": [
+    "90-100 ball bilan baholanadi",
+    "50-60 ball bilan baholanadi",
+    "30-40 ball bilan baholanadi"
+   ],
+   "x": "«Me'yorning to'liq bajarilishi 90-100 ball, 80-99 foizi 70-80 ball, 50-79 foizi 50-60 ball, 20-49 foizi 30-40 ball bilan baholanadi.»"
+  },
+  {
+   "q": "Qopqoqli axlat idishlari oshxona kirishidan qanday joylashtirilishi shart?",
+   "c": "20 m dan uzoqda, betonlangan maydonchada",
+   "w": [
+    "10 m dan yaqinda, betonlangan maydonchada",
+    "5 m dan uzoqda, ko'kalamzor maydonchada",
+    "1,6 m dan uzoqda, hudud to'sig'i yonida"
+   ],
+   "x": "«Idishlar oshxona kirishidan 20 m dan uzoqda, betonlangan maydonchada turishi shart.»"
+  },
+  {
+   "q": "Maktabgacha ta'lim tashkilotining guruh xonasida stollar qanday qo'yiladi?",
+   "c": "uchtadan ko'p bo'lmagan qatorga, qatorlar orasi 0,5 m",
+   "w": [
+    "to'rtta qatorga, qatorlar orasi kamida 1 m masofada",
+    "ikki qatorga, qatorlar orasi kamida 60 sm",
+    "uchta qatorga, qatorlar orasi kamida 240 sm"
+   ],
+   "x": "«Guruh xonasida stollar uchtadan ortiq bo'lmagan qatorga qo'yiladi, qatorlar orasi kamida 0,5 m»"
+  },
+  {
+   "q": "Maktab sport zalining balandligi kamida qancha bo'lishi baholanadi?",
+   "c": "balandligi kamida 6 m bo'ladi",
+   "w": [
+    "balandligi kamida 3,3 m bo'ladi",
+    "balandligi kamida 4 m bo'ladi",
+    "balandligi kamida 9 m bo'ladi"
+   ],
+   "x": "«Sport zali birinchi qavatda yoki qo'shimcha binoda joylashadi, balandligi kamida 6 m bo'ladi»"
+  },
+  {
+   "q": "Maktab sanitariya tugunlarida bitta unitaz necha qizga mo'ljallanadi?",
+   "c": "bir unitaz 20 qizga",
+   "w": [
+    "bir unitaz 30 qizga",
+    "bir unitaz 40 qizga",
+    "bir unitaz 50 qizga"
+   ],
+   "x": "«Har bir qavatda o'g'il va qizlar hojatxonasi alohida bo'lib, bir unitaz 20 qizga, bir umivalnik 30 qizga»"
+  },
+  {
+   "q": "Sinfda oxirgi o'rinning doskadan uzoqligi qancha bo'lishi mumkin?",
+   "c": "860 sm dan oshmasligi kerak",
+   "w": [
+    "240 sm dan oshmasligi kerak",
+    "1150 mm dan oshmasligi kerak",
+    "1750 mm dan oshmasligi kerak"
+   ],
+   "x": "«Parta qatorlari orasi kamida 60 sm, birinchi parta bilan doska orasi kamida 240 sm, oxirgi o'rinning doskadan uzoqligi esa 860 sm dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Havo harorati va namligi o'lchovlari dalolatnomaga qaysi ma'lumotlar bilan yoziladi?",
+   "c": "asbob turi va o'lchash joyi",
+   "w": [
+    "mebel raqami va bola bo'yi",
+    "sig'im va sinflar soni",
+    "sog'liq guruhi va ko'rik natijalari"
+   ],
+   "x": "«Havo harorati va namligi o'lchovlari dalolatnomaga asbob turi va o'lchash joyi bilan yoziladi.»"
+  },
+  {
+   "q": "Litsey va kollejlarni tekshirishda maktab ko'rsatkichlari dalolatnomaga qanday maqsadda olinganligi yoziladi?",
+   "c": "solishtirish maqsadida olinganligi",
+   "w": [
+    "yakuniy majburiy me'yor sifatida olinganligi",
+    "ma'muriy javobgarlik belgilashga olinganligi",
+    "loyihaviy sig'imni hisoblashga olinganligi"
+   ],
+   "x": "«Dalolatnomada ular uchun maktab ko'rsatkichlari faqat solishtirish maqsadida olinganligi yoziladi»"
+  },
+  {
+   "q": "Enterobiozga tekshirishda qanday natija bo'lsa barcha bolalar va xodimlar sog'lomlashtiriladi?",
+   "c": "bolalarning 20 foizi va undan ko'pida ostritsa topilsa",
+   "w": [
+    "bolalarning 5 foizi va undan ko'pida ostritsa topilsa",
+    "bolalarning 10 foizi va undan ko'pida ostritsa topilsa",
+    "bolalarning 30 foizi va undan ko'pida ostritsa topilsa"
+   ],
+   "x": "«bitta tekshirishda 20 foiz va undan ko'p bolada ostritsa topilsa, barcha bolalar va xodimlar sog'lomlashtiriladi»"
+  }
+ ],
+ "119": [
+  {
+   "q": "Maktabgacha ta'lim tashkilotiga birinchi marta kelayotgan bolani qabul qilish nimaga asoslanadi?",
+   "c": "davolash-profilaktika muassasasining tibbiy xulosasiga",
+   "w": [
+    "sinf jurnalida yuritiladigan salomatlik varag'iga",
+    "tarbiyachining ertalabki qabulda yozgan xulosasiga",
+    "sanitariya-epidemiologiya markazining xabarnomasiga"
+   ],
+   "x": "«Maktabgacha ta'lim tashkilotiga birinchi marta kelayotgan bolalarni qabul qilish hududiy davolash-profilaktika muassasasi bergan sog'liq holati to'g'risidagi tibbiy xulosa asosida amalga oshirilishi tavsiya etiladi.»"
+  },
+  {
+   "q": "Maktabgacha ta'lim tashkilotida ertalabki filtrni kim o'tkazadi?",
+   "c": "tarbiyachilar o'tkazadi",
+   "w": [
+    "okulist va ortoped o'tkazadi",
+    "muassasa rahbari o'tkazadi",
+    "tor mutaxassislar o'tkazadi"
+   ],
+   "x": "«Uni tarbiyachilar o'tkazib, ota-onalardan bolalarning sog'lig'i haqida so'raydilar.»"
+  },
+  {
+   "q": "Yuqumli kasallik yoki ovqatdan zaharlanish gumonida tibbiy xodim necha soat ichida xabar beradi?",
+   "c": "2 soat ichida xabar beradi",
+   "w": [
+    "6 soat ichida xabar beradi",
+    "12 soat ichida xabar beradi",
+    "24 soat ichida xabar beradi"
+   ],
+   "x": "«tibbiy xodim bu haqda Davlat sanitariya-epidemiologiya nazorati markaziga va sog'liqni saqlash muassasasiga 2 soat ichida xabar beradi»"
+  },
+  {
+   "q": "Umumta'lim maktabida dezinfeksiya eritmalarini tayyorlash va tozalash anjomlarini saqlash xonasi kamida qancha bo'ladi?",
+   "c": "kamida 4,0 m2 bo'ladi",
+   "w": [
+    "kamida 2,0 m2 bo'ladi",
+    "kamida 12,0 m2 bo'ladi",
+    "kamida 21,0 m2 bo'ladi"
+   ],
+   "x": "«Dezinfeksiya eritmalarini tayyorlash va tozalash anjomlarini saqlash uchun kamida 4,0 m2 xona hamda hojatxona ham ajratiladi»"
+  },
+  {
+   "q": "Chuqurlashtirilgan ko'rikda kasallik aniqlangan bolalar bilan qanday ish olib boriladi?",
+   "c": "dispanser kuzatuviga olinadi",
+   "w": [
+    "guruhdagi sog'lom bolalarga qo'shiladi",
+    "muassasaga qabul qilinmaydi",
+    "antropometrik ko'rikdan o'tkaziladi"
+   ],
+   "x": "«Natijalar bola individual kartasiga kiritiladi, kasallik aniqlangan bolalar dispanser kuzatuviga olinadi»"
+  },
+  {
+   "q": "Maktabgacha yoshdagi bolalar ko'rigi dasturida qaysi funksional sinamalar o'tkazilmaydi?",
+   "c": "o'pkaning tiriklik sig'imi va mushak kuchi sinamalari",
+   "w": [
+    "nutq va motorika rivojlanishini baholash sinamalari",
+    "ko'rish va eshitish o'tkirligini aniqlash sinamalari",
+    "tayanch-harakat tizimi holatini baholash sinamalari"
+   ],
+   "x": "«o'pkaning tiriklik sig'imi va mushak kuchi kabi ayrim funksional sinamalar o'tkazilmaydi»"
+  },
+  {
+   "q": "O'smirlarning chuqurlashtirilgan ko'rik dasturiga qo'shimcha ravishda nima kiritiladi?",
+   "c": "funksional sinamalar va jinsiy yetilish darajasi",
+   "w": [
+    "nutq va motorika rivojlanishini maxsus baholash",
+    "pedikulyoz va kontagioz gelmintozga tekshirish",
+    "emlash asboblari to'plami va dori vositalari"
+   ],
+   "x": "«O'smirlar dasturiga funksional sinamalar va jinsiy yetilish darajasini aniqlash qo'shiladi»"
+  },
+  {
+   "q": "Surunkali kasalligi kompensatsiya bosqichida bo'lgan bola qaysi salomatlik guruhiga kiradi?",
+   "c": "uchinchi salomatlik guruhiga",
+   "w": [
+    "ikkinchi salomatlik guruhiga",
+    "to'rtinchi salomatlik guruhiga",
+    "beshinchi salomatlik guruhiga"
+   ],
+   "x": "«Uchinchi guruh kompensatsiya bosqichidagi surunkali kasalliklar, to'rtinchi guruh subkompensatsiya»"
+  },
+  {
+   "q": "Maktabda pedikulyozni aniqlash ko'rigida zich taroq qanday ishlovdan o'tkaziladi?",
+   "c": "har safar qaynoq suv bilan yuviladi",
+   "w": [
+    "har chorakda dezinfeksiya eritmasida yuviladi",
+    "yilda 4 marta qaynoq suv bilan yuviladi",
+    "ko'rik kuni oxirida dezinfeksiya qilinadi"
+   ],
+   "x": "«taroq har safar qaynoq suv bilan yuviladi»"
+  },
+  {
+   "q": "Maktab sinf jurnalidagi salomatlik varag'ida antropometrik ma'lumotlar bilan birga nimalar yoziladi?",
+   "c": "sog'liq va jismoniy tarbiya guruhi, mebel o'lchami",
+   "w": [
+    "antropometrik, fiziometrik va somatoskopik sinamalar",
+    "shifokor xonasining uzunligi, maydoni va jihozlari",
+    "yuqumli bemorlar bilan aloqa va ovqatlanish tavsiyalari"
+   ],
+   "x": "«unda antropometrik ma'lumotlar, sog'liq guruhi, jismoniy tarbiya guruhi, sog'liq holati, mos mebel o'lchami va tibbiy maslahatlar yoziladi»"
+  },
+  {
+   "q": "Kasallanish tahlilida salomatlik indeksi qanday hisoblanadi?",
+   "c": "umuman kasallanmagan bolalar ulushi, foizda",
+   "w": [
+    "umuman kasallanmagan bolalarning umumiy soni",
+    "dispanser kuzatuvidagi bolalar ulushi, foizda",
+    "yil davomida kasallangan bolalar ulushi, foizda"
+   ],
+   "x": "«Kasallanish tahlilida salomatlik indeksi, ya'ni yil davomida umuman kasallanmagan bolalarning umumiy soniga nisbati foizda hisoblanadi»"
+  }
+ ],
+ "120": [
+  {
+   "q": "Antropometrik tekshirish dasturida somatometriya nimalarni o'lchaydi?",
+   "c": "tana uzunligi, diametrlari, aylanalari va vaznini",
+   "w": [
+    "o'pkaning tiriklik sig'imi va qo'l, bel mushak kuchini",
+    "qomat, tayanch-harakat apparati va jinsiy yetilishni",
+    "xona harorati, yorug'lik va asboblar aniqligini"
+   ],
+   "x": "«Somatometriya tana uzunligi, diametrlari, aylanalari va vaznini o'lchaydi»"
+  },
+  {
+   "q": "Kun oxirida bolaning bo'yi nima hisobiga qisqaradi?",
+   "c": "tovon va umurtqalararo tog'aylarning siqilishi",
+   "w": [
+    "yelka va ko'krak mushaklarining kengayishi",
+    "tana vaznining bir kilogrammga kamayishi",
+    "o'pka tiriklik sig'imining yoshga qarab o'sishi"
+   ],
+   "x": "«Kun oxirida tovon va umurtqalararo tog'aylarning siqilishi hisobiga bo'y bir-ikki santimetrga qisqaradi»"
+  },
+  {
+   "q": "O'tirgan holda bo'yni o'lchashda ochiladigan o'rindiq balandligi bolalar uchun qancha bo'ladi?",
+   "c": "bolalar uchun 25 sm bo'ladi",
+   "w": [
+    "bolalar uchun 35 sm bo'ladi",
+    "bolalar uchun 40 sm bo'ladi",
+    "bolalar uchun 17 sm bo'ladi"
+   ],
+   "x": "«uning balandligi bolalar uchun 25 sm, kattalar uchun 35-40 sm bo'lishi kerak»"
+  },
+  {
+   "q": "Tik turib bo'y o'lchanganda bosh qanday holatda ushlanadi?",
+   "c": "ko'z pastki va quloq tirqishi yuqori burchagi bir sathda",
+   "w": [
+    "ko'z yuqori va quloq tirqishi pastki burchagi bir tekislikda",
+    "qomat tik, yelkalar tekis va bosh vertikal taxtaga tegadi",
+    "tovon, dumba va bosh yelkadan yuqori tekislikda yotadi"
+   ],
+   "x": "«bosh esa ko'zning pastki burchagi va quloq tirqishining yuqori burchagi gorizontal tekislikda yotadigan holatda ushlanishi kerak»"
+  },
+  {
+   "q": "Ikki yoshgacha bo'lgan bolalarda tana uzunligi qanday o'lchanadi?",
+   "c": "maxsus bo'y o'lchagichda yotgan holda",
+   "w": [
+    "metall antropometrda o'tirgan holda",
+    "keng platformada tik turgan holda",
+    "santimetr lentasi bilan o'tirgan holda"
+   ],
+   "x": "«Ikki yoshgacha bo'lgan bolalarda tana uzunligi 100-120 sm li yog'och taxtali maxsus bo'y o'lchagichda yotgan holda, ikkita planshet yordamida o'lchanadi»"
+  },
+  {
+   "q": "Tibbiy tarozida tana vaznini o'lchash aniqligi qancha?",
+   "c": "50 g aniqlikda o'lchanadi",
+   "w": [
+    "100 g aniqlikda o'lchanadi",
+    "0,5 g aniqlikda o'lchanadi",
+    "1 kilogramm aniqlikda o'lchanadi"
+   ],
+   "x": "«O'lchash aniqligi 50 g ni tashkil etadi, yosh bolalar esa maxsus tarozida tortiladi»"
+  },
+  {
+   "q": "Ko'krak qafasi ekskursiyasi nimani bildiradi?",
+   "c": "chuqur nafas olish va chiqarishdagi aylana farqini",
+   "w": [
+    "mushak bo'shashgan va tarang holdagi aylana farqini",
+    "o'ng va chap qo'l dinamometri ko'rsatkichi farqini",
+    "tik turgan va o'tirgan holdagi tana uzunligi farqini"
+   ],
+   "x": "«avval tinch holatda, keyin chuqur nafas olganda va chuqur nafas chiqarganda aniqlanadi. Ularning farqi ko'krak qafasi ekskursiyasini bildiradi»"
+  },
+  {
+   "q": "Yelka aylanasini o'lchashda lenta qayerga qo'yiladi?",
+   "c": "o'ng qo'l ikki boshli mushagining eng keng joyiga",
+   "w": [
+    "chap qo'l mushagining eng ingichka joyiga",
+    "kurak burchaklari ostidan ko'krak o'rta nuqtasiga",
+    "boldirning eng yo'g'on joyiga"
+   ],
+   "x": "«Lenta o'ng qo'lning ikki boshli mushagi eng kengaygan joyiga qo'yiladi.»"
+  },
+  {
+   "q": "Spirometriyada o'lchash natijasi qanday hisobga olinadi?",
+   "c": "ikki-uch urinishdan eng kattasi olinadi",
+   "w": [
+    "ikki-uch urinishning o'rtacha natijasi olinadi",
+    "ikki-uch urinishdagi eng kichik natija olinadi",
+    "birinchi urinishdagi natija hisobga olinadi"
+   ],
+   "x": "«Tekshirish ikki-uch marta o'tkaziladi va eng katta natija hisobga olinadi, aniqlik 50-100 ml.»"
+  },
+  {
+   "q": "Bel mushak kuchini o'lchashda boshlang'ich holatda dinamometr tutqichi qaysi balandlikda bo'ladi?",
+   "c": "tizza balandligida bo'lishi kerak",
+   "w": [
+    "bel balandligida bo'lishi kerak",
+    "ko'krak balandligida bo'lishi kerak",
+    "yelka balandligida bo'lishi kerak"
+   ],
+   "x": "«boshlang'ich holatda tutqich tizza balandligida bo'lishi kerak»"
+  },
+  {
+   "q": "Somatoskopiya o'tkaziladigan xonaning harorati kamida qancha bo'lishi kerak?",
+   "c": "kamida 18-20 °C bo'lganda",
+   "w": [
+    "kamida 14-16 °C bo'lganda",
+    "kamida 22-25 °C bo'lganda",
+    "kamida 25-28 °C bo'lganda"
+   ],
+   "x": "«Somatoskopiya kunduzgi yorug'likda va xona harorati kamida 18-20 °C bo'lganda o'tkaziladi.»"
+  }
+ ]
+}
