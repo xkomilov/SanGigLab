@@ -1,0 +1,532 @@
+{
+ "046": [
+  {
+   "q": "Simob bug'i uzoq muddat va past konsentratsiyada organizmga tushganda qaysi kasallik yuzaga keladi?",
+   "c": "Merkurializm",
+   "w": [
+    "Toksik ensefalopatiya",
+    "Vistseronevroz",
+    "Minamata kasalligi"
+   ],
+   "x": "«Simob bug'ining organizmga uzoq muddat va past konsentratsiyada tushishi surunkali simob zaharlanishiga, ya'ni merkurializmga olib keladi»"
+  },
+  {
+   "q": "Metall simob bug'i xonaning qaysi qismida to'planishga moyil?",
+   "c": "Pastki qavatlarida, pol choklarida",
+   "w": [
+    "Ish zonasining yuqori qismida, havoda",
+    "Xodimning nafas olish zonasida",
+    "Sanoatdagi o'lchov jihozlarida"
+   ],
+   "x": "«Shu sababli bug' xonaning pastki qavatlarida to'planadi, devor suvoqlarida va pol choklarida uzoq saqlanadi»"
+  },
+  {
+   "q": "Surunkali kasbiy simob zaharlanishining yetakchi sababi qaysi ta'sir yo'li hisoblanadi?",
+   "c": "Nafas yo'llari orqali bug' tushishi",
+   "w": [
+    "Ovqat bilan metall simob tushishi",
+    "Teri orqali anorganik tuz so'rilishi",
+    "Ifloslangan baliq orqali tushishi"
+   ],
+   "x": "«Ishlab chiqarishda simob organizmga asosan nafas yo'llari orqali bug' holida kiradi»"
+  },
+  {
+   "q": "Simob zaharlanishi patogenezida qaysi guruhli fermentlar bloklanadi?",
+   "c": "Sulfgidril guruhli fermentlar",
+   "w": [
+    "Vegetativ markaz fermentlari",
+    "Me'da-ichak bezlari fermentlari",
+    "Teri bezlaridagi fermentlar"
+   ],
+   "x": "«Simob to'qima oqsillaridagi sulfgidril guruhli fermentlarni bloklaydigan tiol zaharlari guruhiga kiradi»"
+  },
+  {
+   "q": "Metall simob bug'idan surunkali zaharlanishning klassik uchligiga qaysi belgilar kiradi?",
+   "c": "Titrash, eretizm va gingivit",
+   "w": [
+    "Titrash, nistagm va dizartriya",
+    "Gingivit, ozish va taxikardiya",
+    "Eretizm, leykopeniya va terlash"
+   ],
+   "x": "«Titrash, eretizm va gingivit metall simob bug'idan surunkali zaharlanishning klassik uchligi hisoblanadi»"
+  },
+  {
+   "q": "Simobli titrash dastlab qanday namoyon bo'ladi?",
+   "c": "Cho'zilgan barmoqlarning mayda titrashi",
+   "w": [
+    "Oyoq mushaklarining katta amplitudali titrashi",
+    "Qo'l va oyoqlarda tarqalgan titrash",
+    "Ko'z olmasining ritmik harakatlanishi"
+   ],
+   "x": "«Simobli titrash cho'zilgan qo'l barmoqlarining mayda amplitudali titrashidan boshlanadi»"
+  },
+  {
+   "q": "Ish zonasi havosida simob bug'ining o'rtacha smenaviy ruxsat etilgan konsentratsiyasi qancha?",
+   "c": "0,005 mg/m3 konsentratsiya",
+   "w": [
+    "0,01 mg/m3 konsentratsiya",
+    "0,05 mg/m3 konsentratsiya",
+    "0,2 mg/m3 konsentratsiya"
+   ],
+   "x": "«Ish zonasi havosida simob bug'ining ruxsat etilgan konsentratsiyasi eng yuqori bir martalik 0,01 mg/m3, o'rtacha smenaviy 0,005 mg/m3 etib belgilangan»"
+  },
+  {
+   "q": "Metilsimob ta'sirini baholashda qaysi biologik namunalar tekshiriladi?",
+   "c": "Qon va soch namunalari",
+   "w": [
+    "Siydik va so'lak namunalari",
+    "So'lak va teri namunalari",
+    "Siydik namunalarining tahlili"
+   ],
+   "x": "«Metall bug'i va anorganik shakllar uchun siydik tahlili, metilsimob uchun qon va soch namunalari tekshiriladi»"
+  },
+  {
+   "q": "Siydikda simob aniqlanishi tashxis qo'yishda qanday ahamiyatga ega?",
+   "c": "Faqat shubha uyg'otadi, klinik belgilar zarur",
+   "w": [
+    "Yakka o'zi surunkali zaharlanish tashxisini tasdiqlaydi",
+    "Zaharlanish bosqichini aniq belgilab beradi",
+    "O'tmishdagi ichki yuklamani to'liq aks ettiradi"
+   ],
+   "x": "«Siydikda simobning aniqlanishi faqat shubha uyg'otadi, tashxis uchun klinik belgilar va laborator tekshirishlar zarur»"
+  },
+  {
+   "q": "Organizmni simobdan tozalash uchun qaysi antidotlar qo'llanadi?",
+   "c": "Unitiol va suksimer",
+   "w": [
+    "Metabolizm dorilari va vitaminlar",
+    "Miya qon aylanishi dorilari",
+    "Gemoglobin va vitaminlar"
+   ],
+   "x": "«Organizmni simobdan tozalash uchun antidotlar, jumladan unitiol va suksimer qo'llanadi»"
+  },
+  {
+   "q": "Simobli eretizm sindromi qanday belgilar bilan kechadi?",
+   "c": "Uyatchanlik va o'ziga ishonchsizlik",
+   "w": [
+    "Gallyutsinatsiya va patologik reflekslar",
+    "Dizartriya va mushak tonusi pasayishi",
+    "Ichak diskineziyasi va leykopeniya"
+   ],
+   "x": "«Simobli eretizm sindromi shu bosqichga xos bo'lib, uyatchanlik, o'ziga ishonchsizlik va begonalar oldida odatdagi ishni bajara olmaslik bilan kechadi»"
+  }
+ ],
+ "047": [
+  {
+   "q": "Material kumulyatsiya deb qaysi holatga aytiladi?",
+   "c": "Modda yoki metabolitlarining organizmda to'planishi",
+   "w": [
+    "Zaharning o'zi qolmay, ta'sir oqibatlarining yig'ilishi",
+    "Moddaning organizmdan siydik orqali chiqarilishi",
+    "Zaharning qonda aylanib, parchalanishi"
+   ],
+   "x": "«Material kumulyatsiya organizmda ta'sir etuvchi modda yoki uning metabolitlarining to'planishidir»"
+  },
+  {
+   "q": "Funksional kumulyatsiya ko'pchilik qaysi moddalarga xos?",
+   "c": "Organik erituvchilarga",
+   "w": [
+    "Og'ir metallarga",
+    "Xlororganik pestitsidlarga",
+    "Xromat va bixromatlarga"
+   ],
+   "x": "«Bunday xususiyat ko'pchilik organik erituvchilarga xos»"
+  },
+  {
+   "q": "Kumulyatsiya koeffitsientining qanday qiymati pestitsidni eng xavfli guruhga kiritadi?",
+   "c": "1 dan kam bo'lsa",
+   "w": [
+    "1 dan 3 gacha bo'lsa",
+    "3,1 dan 5 gacha bo'lsa",
+    "5 dan yuqori bo'lsa"
+   ],
+   "x": "«1 dan kam bo'lsa eng xavfli, 1 dan 3 gacha xavfli»"
+  },
+  {
+   "q": "Kumulyatsiya koeffitsientini aniqlash tajribasi qanday tartibda o'tkaziladi?",
+   "c": "2 oy davomida haftasiga besh marta yuborib",
+   "w": [
+    "2 oy davomida haftasiga bir marta yuborib",
+    "3 oy davomida haftasiga besh marta yuborib",
+    "Bir marta yuborib, 2 oy davomida kuzatib"
+   ],
+   "x": "«Tajriba 2 oy davomida haftasiga besh marta yuborish orqali o'tkaziladi»"
+  },
+  {
+   "q": "Qo'rg'oshinning asosiy qismi organizmda qayerda va qanday ko'rinishda to'planadi?",
+   "c": "Suyaklarda erimaydigan uch asosli fosfat holida",
+   "w": [
+    "Jigarda suvda eriydigan xromat birikmasi holida",
+    "Yog' to'qimalarida o'zgarmagan modda holida",
+    "Buyrakda uchuvchan organik birikma holida"
+   ],
+   "x": "«Uning asosiy qismi suyak trabekulalarida erimaydigan uch asosli fosfat ko'rinishida to'planadi»"
+  },
+  {
+   "q": "Qo'rg'oshindan zaharlanish darajasi nimaga bog'liq?",
+   "c": "Qondagi qo'rg'oshin miqdoriga",
+   "w": [
+    "Depoda to'plangan umumiy miqdorga",
+    "Suyakdagi fosfat birikmasi hajmiga",
+    "Taloq va limfa tugunlaridagi ulushga"
+   ],
+   "x": "«Zaharlanish darajasi to'plangan miqdorga emas, qondagi qo'rg'oshin miqdoriga bog'liq»"
+  },
+  {
+   "q": "Tetraetilqo'rg'oshin bilan ishlashda zaharlanish xavfi qaysi xodimlarda yuqori?",
+   "c": "Etillangan suyuqlik bilan ishlovchi, idish tozalovchi",
+   "w": [
+    "Xromat va bixromat bilan ishlovchi xodimlar",
+    "Marganes changidan nafas yo'llari zararlanganlar",
+    "Xlororganik pestitsid ishlatuvchi xodimlar"
+   ],
+   "x": "«Shu sababli etillangan suyuqlik bilan ishlaydigan va idishlarni tozalaydigan xodimlarda zaharlanish xavfi yuqori»"
+  },
+  {
+   "q": "Xlororganik pestitsidlar nima sababdan yog' to'qimalarida yig'iladi?",
+   "c": "Suvda yomon, yog'larda yaxshi erishi",
+   "w": [
+    "Suvda yaxshi, yog'larda yomon erishi",
+    "Uchuvchan bo'lib, qonda parchalanishi",
+    "Siydik orqali oson chiqarilishi"
+   ],
+   "x": "«Ular suvda yomon, yog'larda esa yaxshi eriydi, shu sababli yog' to'qimalarida o'zgarmagan holda yig'iladi»"
+  },
+  {
+   "q": "Yuqori kumulyativ moddalar uchun o'rtacha smenaviy konsentratsiya smenaning kamida qancha qismida olingan namunalar bo'yicha aniqlanadi?",
+   "c": "Kamida 75 foizi davomida",
+   "w": [
+    "Kamida 25 foizi davomida",
+    "Kamida 50 foizi davomida",
+    "Kamida 90 foizi davomida"
+   ],
+   "x": "«U ish smenasining kamida 75 foizi davomida olingan namunalar yoki vaqt bo'yicha o'rtacha qiymat sifatida aniqlanadi»"
+  },
+  {
+   "q": "Kumulyativ moddalar bilan ishda eng samarali profilaktika chorasi qaysi?",
+   "c": "Kam zararli moddalarga almashtirish",
+   "w": [
+    "Biologik muhitlarda zaharni nazorat qilish",
+    "Ish joyi havosini laborator nazorat qilish",
+    "Zaharlanganlarni ekskret bo'yicha saralash"
+   ],
+   "x": "«Kumulyativ moddalar bilan ishda eng samarali chora ularni kam zararli yoki kumulyativ xususiyati yo'q moddalar bilan almashtirishdir»"
+  }
+ ],
+ "048": [
+  {
+   "q": "Kasbiy zaharlanish va kasb kasalliklarini tekshirish natijasi qaysi hujjat bilan rasmiylashtiriladi?",
+   "c": "Tekshiruv dalolatnomasi",
+   "w": [
+    "Shoshilinch xabarnoma",
+    "Sanitariya-gigiyenik tavsifnoma",
+    "Ambulator bemorning tibbiy kartasi"
+   ],
+   "x": "«Kasbiy zaharlanish va kasb kasalliklari har bir holat bo'yicha maxsus tekshiriladi va tekshiruv natijasi tekshiruv dalolatnomasi (tekshiruv qaydnomasi) bilan rasmiylashtiriladi»"
+  },
+  {
+   "q": "Maxsus tekshiruv dalolatnomasi necha nusxada tuziladi?",
+   "c": "To'rt nusxada dalolatnoma tuziladi",
+   "w": [
+    "Ikki nusxada dalolatnoma tuziladi",
+    "Bitta nusxada dalolatnoma tuziladi",
+    "Uchta nusxada dalolatnoma tuziladi"
+   ],
+   "x": "«Maxsus tekshiruv natijalari bo'yicha belgilangan shaklda to'rt nusxada tekshiruv dalolatnomasi tuziladi»"
+  },
+  {
+   "q": "Tekshiruv dalolatnomasining birinchi nusxasi qayerda qoladi?",
+   "c": "Korxona ma'muriyatida",
+   "w": [
+    "Kasaba uyushmasida",
+    "Sanitariya nazorati muassasasida",
+    "Davolash-profilaktika muassasasida"
+   ],
+   "x": "«Birinchi nusxa korxona ma'muriyatida qoladi»"
+  },
+  {
+   "q": "O'tkir kasb kasalligiga shubha qilingan shifokor qaysi hujjatni to'ldirib, sanitariya nazorati muassasasiga yuboradi?",
+   "c": "Shoshilinch xabarnomani",
+   "w": [
+    "Tekshiruv dalolatnomasini",
+    "Sanitariya-gigiyenik tavsifnomani",
+    "Kasbdan kasallanish kartasini"
+   ],
+   "x": "«O'tkir kasb kasalligi yoki zaharlanish aniqlangan yoki shubha qilinganida shifokor shoshilinch xabarnoma to'ldiradi»"
+  },
+  {
+   "q": "Sanitariya-gigiyenik tavsifnoma ish joyi bo'yicha qaysi ma'lumotlarni o'z ichiga oladi?",
+   "c": "Zararli omillar, o'lchangan darajasi va ta'sir davomiyligi",
+   "w": [
+    "Javobgar shaxslar, ko'riladigan choralar va to'lovlar",
+    "Dastlabki tashxis, davolash natijasi va ko'rik sanasi",
+    "Komissiya tarkibi, nusxalar soni va topshirish tartibi"
+   ],
+   "x": "«Tavsifnoma ish joyidagi zararli omillar, ularning o'lchangan darajasi va ta'sir davomiyligini o'z ichiga oladi»"
+  },
+  {
+   "q": "Sanitariya-gigiyenik tavsifnoma kim tomonidan tuziladi?",
+   "c": "Sanitariya-epidemiologik nazorat muassasasi",
+   "w": [
+    "Kasb kasalliklari ilmiy-tadqiqot instituti",
+    "Korxonaning mehnatni muhofaza qilish bo'limi",
+    "Korxonaga xizmat ko'rsatuvchi davolash muassasasi"
+   ],
+   "x": "«Tavsifnoma sanitariya-epidemiologik nazorat muassasasi tomonidan tuziladi»"
+  },
+  {
+   "q": "Kasb kasalligiga shubha bilan yozilgan yo'llanmada nima deontologik qoidalarga zid?",
+   "c": "Kasbiy tashxisni oldindan qo'yish",
+   "w": [
+    "Kasbiy anamnezni asos qilib olish",
+    "Tibbiy ko'rik natijalarini ilova qilish",
+    "Ish joyi tavsifnomasini asos qilish"
+   ],
+   "x": "«Yo'llanmada kasb kasalligi tashxisini oldindan qo'yish deontologik qoidalarga zid hisoblanadi»"
+  },
+  {
+   "q": "Qaysi holatda shoshilinch xabarnomadan tashqari telefon orqali darhol xabar qilinadi?",
+   "c": "Ikki va undan ortiq kishi jabrlanganda",
+   "w": [
+    "Surunkali tashxis yakuniy qo'yilganda",
+    "Tibbiy kartaga natijalar kiritilganda",
+    "Davriy tibbiy ko'rik yakunlanganda"
+   ],
+   "x": "«Ikki va undan ortiq kishi jabrlansa, o'lim yuz bersa yoki ayrim yuqumli kasalliklar kasbiy faoliyat bilan bog'liq aniqlansa, qo'shimcha ravishda telefon orqali darhol xabar qilinadi»"
+  },
+  {
+   "q": "Maxsus tekshiruv komissiyasi tarkibiga sanitariya nazorati markazidan qaysi mutaxassis kiradi?",
+   "c": "Mehnat gigiyenasi vrachi",
+   "w": [
+    "Kasaba uyushmasi vakili",
+    "Kasb kasalliklari terapevti",
+    "Korxonaning sex terapevti"
+   ],
+   "x": "«Maxsus tekshiruv komissiyasi tarkibiga sanitariya-epidemiologik nazorat markazining mehnat gigiyenasi vrachi»"
+  },
+  {
+   "q": "Tekshiruvda zarur bo'lsa zararli ishlab chiqarish omillari qanday baholanadi?",
+   "c": "Laborator va asbob-uskunalar bilan o'lchanadi",
+   "w": [
+    "Tibbiy ko'rik natijalari asosida aniqlanadi",
+    "Ambulator tibbiy kartaga ko'ra belgilanadi",
+    "Kasaba uyushmasi xulosasiga asosan qayd etiladi"
+   ],
+   "x": "«Zarur bo'lsa zararli ishlab chiqarish omillari laborator va asbob-uskunalar yordamida o'lchanadi»"
+  }
+ ],
+ "049": [
+  {
+   "q": "Sarkoidoz kasalligi necha bosqichda kechadi?",
+   "c": "Uch bosqichda kechadigan kasallik",
+   "w": [
+    "Ikki bosqichda kechadigan kasallik",
+    "Bitta bosqichda kechadigan kasallik",
+    "Bosqichsiz kechadigan surunkali kasallik"
+   ],
+   "x": "«Sarkoidoz uch bosqichda kechadi, bosqichlar ko'krak ichi limfa tugunlari, o'pka to'qimasi va fibroz o'zgarishlarining mavjudligiga qarab farqlanadi»"
+  },
+  {
+   "q": "Sarkoidozning birinchi bosqichi nima bilan tavsiflanadi?",
+   "c": "Ko'krak ichi limfa tugunlari shikastlanishi",
+   "w": [
+    "O'pkada interstitsial mayda o'choqlar paydo bo'lishi",
+    "O'pkada yoyilgan fibroz to'qimasi rivojlanishi",
+    "O'pka ildizi oldida petrifikatlar paydo bo'lishi"
+   ],
+   "x": "«Birinchi bosqich ko'krak ichi limfa tugunlarining shikastlanishi bilan tavsiflanadi»"
+  },
+  {
+   "q": "Rentgenogrammada politsiklik konturli kattalashgan ichki ko'krak limfa tugunlari sarkoidozning qaysi ko'rinishini xarakterlaydi?",
+   "c": "Mediastinal turini",
+   "w": [
+    "Disseminatsiyalangan turini",
+    "Fibrozli kortikal turini",
+    "Teri va ko'z turini"
+   ],
+   "x": "«Rentgenologik tasvirda o'pka sarkoidozining mediastinal turi politsiklik konturga ega bo'lgan ichki ko'krak limfa tugunlarining kattalashishi bilan xarakterlanadi»"
+  },
+  {
+   "q": "Sarkoidozning ikkinchi bosqichiga xos rentgenologik belgi qaysi?",
+   "c": "To'rsimon interstitsial o'zgarishlar",
+   "w": [
+    "Aniq chetli doirasimon soyalar",
+    "Ulkan o'choq va yoyilgan fibroz",
+    "Ulkan plevraning qo'shilib o'sishi"
+   ],
+   "x": "«Rentgenologik tasvirda to'rsimon interstitsial o'zgarishlar va o'pka ildizi oldi sohasida joylashgan mayda o'choqli soyalar xarakterli»"
+  },
+  {
+   "q": "Uchinchi bosqichda sarkoidozni pnevmokoniozdan ajratishda o'choqli soyalar birikishining qaysi belgisi muhim?",
+   "c": "Ildiz oldi sohasida, chegaralari noaniq",
+   "w": [
+    "Kortikal bo'limda, chegaralari aniq",
+    "O'pkaning yuqori qismida, zichligi har xil",
+    "Pastki qismda, chetlari tekis va doirasimon"
+   ],
+   "x": "«Sarkoidozda esa birikish ildiz oldi sohasida bo'lib, chegaralari noaniq»"
+  },
+  {
+   "q": "Sarkoidozni o'pka silidan farqlashda tuberkulin sinamasi qanday natija ko'rsatadi?",
+   "c": "Sezuvchanlik kuzatilmaydi",
+   "w": [
+    "Sezuvchanlikning oshishi kuzatiladi",
+    "Natija kuchli musbat bo'ladi",
+    "Bakteriyalar sinamasi musbat bo'ladi"
+   ],
+   "x": "«Sarkoidozda qon tahlilida leykopeniya va monotsitoz aniqlanadi, tuberkulinga nisbatan sezuvchanlik esa kuzatilmaydi»"
+  },
+  {
+   "q": "Sarkoidozda qon tahlilida qaysi o'zgarishlar aniqlanadi?",
+   "c": "Leykopeniya va monotsitoz",
+   "w": [
+    "Eritrotsitlar cho'kish tezligi oshishi",
+    "Tuberkulinga sezuvchanlikning oshishi",
+    "O'pkada asimmetrik o'zgarishlar"
+   ],
+   "x": "«Sarkoidozda qon tahlilida leykopeniya va monotsitoz aniqlanadi»"
+  },
+  {
+   "q": "Sarkoidozda granulemalar mavjudligi qanday tasdiqlanadi?",
+   "c": "Biopsiya materialini gistologik tekshirib",
+   "w": [
+    "Qon tahlilida leykopeniyani tekshirib",
+    "Rentgen tasvirini vizual baholab",
+    "Tuberkulin sinamasini takror qo'yib"
+   ],
+   "x": "«Granulemalarning mavjudligi biopsiya materialini gistologik tekshirish orqali tasdiqlanadi»"
+  },
+  {
+   "q": "Qaysi belgi o'pka tuberkulyozi o'choqlariga xos?",
+   "c": "O'pkaning yuqori qismida joylashishi",
+   "w": [
+    "Ildiz oldi sohasida birikishi",
+    "Kortikal bo'limda tekis chetli bo'lishi",
+    "Ichki limfa tugunlarida politsiklik kontur"
+   ],
+   "x": "«Tuberkulyoz o'choqlari polimorfligi, chetlarining noaniqligi, har xil kattaligi va zichligi hamda o'pkaning yuqori qismida joylashishi bilan ajralib turadi»"
+  },
+  {
+   "q": "Sarkoidozning birinchi bosqichida dinamik kuzatuv nima sababdan tanlanishi mumkin?",
+   "c": "Kasallik o'z-o'zidan orqaga qaytishi mumkin",
+   "w": [
+    "Glyukokortikoidlar yaxshi natija bermaydi",
+    "Jarayon bu davrda qaytmas bo'lib qoladi",
+    "Biopsiya bu davrda granulema ko'rsatmaydi"
+   ],
+   "x": "«Birinchi bosqichda kasallik o'z-o'zidan orqaga qaytishi mumkinligi sababli dinamik kuzatuv ham tanlanishi mumkin»"
+  },
+  {
+   "q": "Qaysi belgi differensial tashxisda sarkoidoz foydasiga dalolat beradi?",
+   "c": "Teri, ko'z va jigarda o'zgarishlar",
+   "w": [
+    "O'pka ildizi oldida petrifikatlar",
+    "Ulkan plevraning qo'shilib o'sishi",
+    "Bakteriya sinamasining musbatligi"
+   ],
+   "x": "«Qorin limfa tugunlari, teri, tayanch-harakat apparati, ko'z, asab tizimi, jigar va me'da-ichak a'zolarida o'zgarishlar sarkoidoz foydasiga dalolat beradi»"
+  }
+ ],
+ "050": [
+  {
+   "q": "Ishlab chiqarish korxonasi faoliyatini to'xtatib turishning asosiy sababi qaysi?",
+   "c": "Sanitariya qoidalari va normativlarning buzilishi",
+   "w": [
+    "Korxonada davriy nazoratning rejalashtirilishi",
+    "Sanitariya organlari qaroridan shikoyat berilishi",
+    "Laboratoriya protokollarining qayta rasmiylashtirilishi"
+   ],
+   "x": "«Qaror chiqarishning asosiy sababi sanitariya qoidalari, normalari va gigiyena normativlarining buzilishi hisoblanadi»"
+  },
+  {
+   "q": "Faoliyatni to'xtatish haqida qaror chiqarishga kim vakolatli?",
+   "c": "Bosh davlat sanitariya shifokorlari va o'rinbosarlari",
+   "w": [
+    "Korxona rahbarlari va ularning o'rinbosarlari",
+    "Kasaba uyushmalarining texnik inspeksiyasi xodimlari",
+    "Sanitariya laboratoriyasining barcha xodimlari"
+   ],
+   "x": "«Faoliyatni to'xtatish haqida qaror chiqarish huquqi O'zbekiston Respublikasi bosh davlat sanitariya shifokori, Qoraqalpog'iston Respublikasi, viloyatlar, Toshkent shahri, tumanlar va shaharlarning bosh davlat sanitariya shifokorlari hamda ularning o'rinbosarlariga beriladi»"
+  },
+  {
+   "q": "Favqulodda holatlarda faoliyatni cheklash muddati ko'pi bilan qancha?",
+   "c": "O'n ish kunidan ko'p emas",
+   "w": [
+    "Har chorakdan ko'p emas",
+    "Har oydan ko'p emas",
+    "Buzilishlar bartaraf etilguncha"
+   ],
+   "x": "«Favqulodda cheklash muddati o'n ish kunidan ko'p bo'lmagan davrni tashkil etadi»"
+  },
+  {
+   "q": "Uskunalar xodimlar hayotiga xavf tug'dirganda uchastka faoliyatini vaqtincha to'xtatish huquqi mehnat muhofazasi sohasida yana kimga berilgan?",
+   "c": "Kasaba uyushmalarining texnik inspeksiyasiga",
+   "w": [
+    "Korxonaning mehnat gigiyenasi vrachiga",
+    "Korxonaning laboratoriya mutaxassisiga",
+    "Qurilish loyihasini tasdiqlovchi tashkilotga"
+   ],
+   "x": "«Mehnat muhofazasi sohasida bunday huquq kasaba uyushmalarining mehnat bo'yicha texnik inspeksiyasiga ham berilgan»"
+  },
+  {
+   "q": "Ish zonasidagi zararli omillar me'yordan oshganini nima tasdiqlovchi asos bo'ladi?",
+   "c": "Sanitariya laboratoriyasining o'lchash natijalari",
+   "w": [
+    "Xodimlarning mehnat sharoiti haqidagi arizalari",
+    "Korxona rahbariyatining profilaktik nazorati",
+    "Kasaba uyushmalari texnik inspeksiyasining huquqi"
+   ],
+   "x": "«Ish joyidagi zararli omillar normativlardan oshganda sanitariya laboratoriyasining o'lchash natijalari buzilishni tasdiqlovchi asos bo'ladi»"
+  },
+  {
+   "q": "Tasdiqlangan loyiha bo'yicha qurilishda sanitariya qoidalari buzilsa, davlat sanitariya shifokori nima qilishga haqli?",
+   "c": "Ayrim turdagi qurilish ishlarini to'xtatishga",
+   "w": [
+    "Korxonaning barcha faoliyatini tugatishga",
+    "Tasdiqlangan loyihani o'zgartirishga",
+    "Qurilish tashkiloti rahbarini ishdan olishga"
+   ],
+   "x": "«shahar, tuman yoki viloyatning davlat sanitariya shifokori tasdiqlangan loyiha bo'yicha olib borilayotgan ayrim turdagi qurilish ishlarini to'xtatib qo'yishga haqli»"
+  },
+  {
+   "q": "Qurilish foydalanishga topshirilishi oldidan sanitariya nazorati qanchalik tez-tez o'tkaziladi?",
+   "c": "Har oyda",
+   "w": [
+    "Har o'n ish kunida",
+    "Har chorakda",
+    "Har bir tekshiruv natijasida"
+   ],
+   "x": "«Qurilish ustidan sanitariya nazorati odatda har chorakda, foydalanishga topshirish oldidan esa har oyda o'tkaziladi»"
+  },
+  {
+   "q": "Sanitariya nazorati organi qarori ustidan qayerga shikoyat qilish mumkin?",
+   "c": "Yuqori turuvchi organga yoki sudga",
+   "w": [
+    "Korxonaning kasaba uyushmasiga",
+    "Sanitariya laboratoriyasining xodimiga",
+    "Korxona mehnat muhofazasi bo'limiga"
+   ],
+   "x": "«Yuridik shaxslar va tadbirkorlar sanitariya nazorati organlarining qarorlari, ularning mansabdor shaxslari harakatlari yoki harakatsizligi ustidan yuqori turuvchi organ yoki mansabdor shaxsga, shuningdek sudga shikoyat qilish huquqiga ega»"
+  },
+  {
+   "q": "To'xtatilgan korxona faoliyati qaysi shartda qayta boshlanishi mumkin?",
+   "c": "Buzilishlar bartaraf etilganidan keyin",
+   "w": [
+    "Favqulodda cheklov muddati belgilangandan keyin",
+    "Sudga shikoyat berilganidan keyin",
+    "Rahbariyat choralarni rejalashtirgandan keyin"
+   ],
+   "x": "«To'xtatilgan korxona faoliyati sanitariya qoidalari buzilishlari bartaraf etilgandan keyingina qayta boshlanishi mumkin»"
+  },
+  {
+   "q": "Sanitariya organlarining qonunga xilof qarori tufayli yetkazilgan mulkiy zarar qanday qoplanadi?",
+   "c": "Qonunda belgilangan tartibda to'liq",
+   "w": [
+    "Sanitariya organi xodimlari hisobidan",
+    "Qonunda belgilangan asosli qaror bo'yicha qisman",
+    "Korxona rahbariyati hisobidan"
+   ],
+   "x": "«Sanitariya organlarining qonunga xilof qarori natijasida yetkazilgan mulkiy zarar qonunda belgilangan tartibda to'liq qoplanadi»"
+  }
+ ]
+}
