@@ -1,0 +1,562 @@
+{
+ "051": [
+  {
+   "q": "Qo'mita raisi bir vaqtning o'zida qaysi maqomga ega bo'ladi?",
+   "c": "O'zbekiston Respublikasi Bosh davlat sanitariya vrachi",
+   "w": [
+    "Toshkent shahar bosh davlat sanitariya vrachi o'rinbosari",
+    "Tumanlar va shaharlar bosh davlat sanitariya vrachi",
+    "Laboratoriya xizmatining sifat nazorati bo'yicha mudiri"
+   ],
+   "x": "«Rais bir vaqtning o'zida O'zbekiston Respublikasi Bosh davlat sanitariya vrachi hisoblanadi.»"
+  },
+  {
+   "q": "Qo'mita raisini lavozimga kim tayinlaydi va lavozimidan ozod qiladi?",
+   "c": "O'zbekiston Respublikasi Prezidenti",
+   "w": [
+    "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi",
+    "Qoraqalpog'iston Respublikasi Bosh davlat vrachi",
+    "Hududiy bosh davlat sanitariya vrachlari"
+   ],
+   "x": "«Uni O'zbekiston Respublikasi Prezidenti lavozimga tayinlaydi va lavozimidan ozod qiladi»"
+  },
+  {
+   "q": "Tumanlar va shaharlar bosh davlat sanitariya vrachlari qanday tartibda tayinlanadi?",
+   "c": "Hududiy vrach respublika Bosh vrachi bilan kelishib tayinlaydi",
+   "w": [
+    "Respublika Prezidenti qo'mita raisi bilan kelishib tayinlaydi",
+    "Laboratoriya mudiri hududiy boshqarma bilan kelishib tayinlaydi",
+    "Qo'mita raisi o'rinbosarlari tuman mutaxassislaridan tayinlaydi"
+   ],
+   "x": "«Hududiy bosh davlat sanitariya vrachlari respublika Bosh davlat sanitariya vrachi bilan kelishgan holda tumanlar va shaharlar bosh davlat sanitariya vrachlarini tayinlaydi.»"
+  },
+  {
+   "q": "Ichimlik suvi bo'yicha muammo bir nechta tumanni qamrab olsa, axborot qanday muvofiqlashtiriladi?",
+   "c": "Hududiy boshqarma orqali",
+   "w": [
+    "Laboratoriya mudiri orqali",
+    "Tuman mutaxassislari orqali",
+    "Qo'mita raisining o'rinbosari"
+   ],
+   "x": "«Muammoning ko'lami bir nechta tumanni qamrab olsa, axborot hududiy boshqarma orqali muvofiqlashtiriladi.»"
+  },
+  {
+   "q": "Kasalliklar xabarlarida odatdagi darajadan farqli o'zgarish aniqlansa, avvalo nima tekshiriladi?",
+   "c": "Qaydlar to'liqligi va takrorlanishi",
+   "w": [
+    "Kasallik tarqalishini cheklash choralari",
+    "Ehtimoliy umumiy ta'sir va aloqalar",
+    "Umumiy suv manbai va oziq-ovqat"
+   ],
+   "x": "«Odatdagi darajadan farq qilgan o'zgarish aniqlansa, avvalo qaydlar to'liqligi va takrorlanishi tekshiriladi.»"
+  },
+  {
+   "q": "Laboratoriya bayonnomasini imzolash vakolatining huquqiy chegarasi qanday?",
+   "c": "Har qanday ma'muriy chorani qo'llash huquqini bermaydi",
+   "w": [
+    "Obyekt bo'yicha davlat sanitariya nazorati huquqini beradi",
+    "Tekshiruvni rasmiylashtirish talablarini bekor qiladi",
+    "Yakka tartibdagi tadbirkorlar obyektiga kirish huquqini beradi"
+   ],
+   "x": "«Laboratoriya bayonnomasini imzolash vakolati har qanday ma'muriy chorani qo'llash huquqini bermaydi»"
+  },
+  {
+   "q": "Davlat sanitariya nazoratini amalga oshiruvchi mansabdor shaxs vakolatlari qaysi qonunning qaysi moddasida belgilangan?",
+   "c": "O'RQ-393-son qonunning 12-moddasida",
+   "w": [
+    "O'RQ-393-son qonunning 17-moddasida",
+    "48-son qarorning 12-bandi bilan belgilangan",
+    "GOST ISO/IEC 17025-2019 standartining 12-bandida"
+   ],
+   "x": "«Davlat sanitariya nazoratini amalga oshiruvchi mansabdor shaxsning vakolatlari O'RQ-393-son qonunning 12-moddasida belgilangan.»"
+  },
+  {
+   "q": "Ichimlik suvini tekshirish natijalari qaysi shaklda qayd qilinadi?",
+   "c": "317-shakl",
+   "w": [
+    "319-shakl",
+    "393-shakl",
+    "399-shakl"
+   ],
+   "x": "«Sanitariya tekshiruvi uchun 319-shakl, ichimlik suvini tekshirish natijalarini qayd qilish uchun 317-shakl ajratilgan.»"
+  },
+  {
+   "q": "Sinov natijasi shubhali bo'lganda nimalar qayta ko'riladi?",
+   "c": "Asbob, hisoblash, namuna belgisi va tekshiruv sharoiti",
+   "w": [
+    "Tekshiruv asosi, qamrovi va ishtirokchilar vazifasi",
+    "Muammo joyi, ta'sirga uchragan guruh va ko'rsatkich",
+    "Xodimlar malakasi, sinov muddati va hududiy ehtiyoj"
+   ],
+   "x": "«Asbob, hisoblash, namuna belgisi va tekshiruv sharoiti qayta ko'riladi.»"
+  },
+  {
+   "q": "Suv ta'minoti tarmog'ining shikastlangan qismi ta'mirlangach, ijroni baholash uchun nima qilinadi?",
+   "c": "Tegishli nuqtalarda takroriy nazorat o'tkaziladi",
+   "w": [
+    "Rasmiy xat yuboriladi va takroriy nazorat o'tkazilmaydi",
+    "Tashkilot ichida texnik qisqartmalar izohlab beriladi",
+    "Avvalgi sinov bayonnomasidagi sonlar o'zgartiriladi"
+   ],
+   "x": "«Masalan, suv ta'minoti tarmog'ining shikastlangan qismi ta'mirlangach, tegishli nuqtalarda takroriy nazorat o'tkaziladi.»"
+  },
+  {
+   "q": "Aholiga axborot berishda hali isbotlanmagan gumonga qanday munosabatda bo'lish kerak?",
+   "c": "Aniq sabab sifatida e'lon qilinmasligi kerak",
+   "w": [
+    "Aniq sabab sifatida aholiga darhol e'lon qilinadi",
+    "Tahlilda kuzatilgan faktlar bilan qo'shib yoziladi",
+    "Tashkilot ichidagi texnik qisqartmalar bilan yetkaziladi"
+   ],
+   "x": "«Tasdiqlanmagan gumon aniq sabab sifatida e'lon qilinmasligi kerak»"
+  }
+ ],
+ "052": [
+  {
+   "q": "Mehnat gigiyenasida uslubiy hujjatlar ish tartibining qaysi yo'nalishlarini tushuntiradi?",
+   "c": "Sharoitni o'rganish, omilni aniqlash, o'lchash va profilaktika",
+   "w": [
+    "Xodimlarni o'qitish, hujjatni yangilash va nusxani arxivlash",
+    "Standartlarni tartibga solish, tasdiqlash va arxivda saqlash",
+    "Plakat osish, belgilar tayyorlash va burchaklarni yangilash"
+   ],
+   "x": "«Ular mehnat sharoitini o'rganish, zararli omilni aniqlash, ta'sirni o'lchash va profilaktik tadbirlarni tashkil etishda ish tartibini tushuntiradi.»"
+  },
+  {
+   "q": "Uslubiy tavsiyaning asosiy vazifasi nimadan iborat?",
+   "c": "Maqsadga erishishning maqbul yo'llarini tushuntirish",
+   "w": [
+    "Ishlab chiqarish omillarining ruxsat etilgan darajasini o'rnatish",
+    "Qurilmani boshqarish va imkoniyatlari haqida ma'lumot berish",
+    "Bir obyektda sonli natija qanday hisoblanishini belgilash"
+   ],
+   "x": "«Uslubiy tavsiya mavjud vaziyatda maqsadga erishishning maqbul yo'llarini tushuntiradi.»"
+  },
+  {
+   "q": "Uslubiy tavsiyadagi sonni majburiy gigiyenik chegara deb qabul qilishdan oldin nima qilinadi?",
+   "c": "Uning normativ asosi tekshiriladi",
+   "w": [
+    "Uning muqovasi yangisiga almashtiriladi",
+    "Uning arxivdagi nusxasi yo'q qilinadi",
+    "Uning misoli jadvalga ko'chiriladi"
+   ],
+   "x": "«Tavsiyadagi son yoki misolni majburiy gigiyenik chegara deb qabul qilishdan oldin uning normativ asosi tekshiriladi»"
+  },
+  {
+   "q": "Ishchi zona havosi uchun ishlab chiqilgan usulni atmosfera havosiga qo'llashda nima tekshiriladi?",
+   "c": "Kutiladigan konsentratsiyalar farqi",
+   "w": [
+    "Kimyoviy modda nomining mos kelishi",
+    "Qurilmani boshqarish imkoniyatlari",
+    "Xodimlarning kasbiga moslashtirilishi"
+   ],
+   "x": "«Masalan, ishchi zona havosida modda aniqlash uchun ishlab chiqilgan usulni atmosfera havosiga qo'llashda kutiladigan konsentratsiyalar farqi tekshiriladi.»"
+  },
+  {
+   "q": "SanQvaN 0324-16 mikroiqlim ko'rsatkichlarini qaysi omillarga qarab beradi?",
+   "c": "Ish toifasi hamda yil davriga qarab",
+   "w": [
+    "Xodim kasbi hamda tashkilot turiga qarab",
+    "Asbob raqami hamda detektor belgisiga qarab",
+    "Modda nomi hamda namuna turiga qarab"
+   ],
+   "x": "«optimal va ruxsat etilgan haroratni, nisbiy namlikni va havo harakati tezligini ish toifasi hamda yil davriga qarab beradi.»"
+  },
+  {
+   "q": "Mehnat xavfsizligi standartlari majmuasi (MXSM) nimadan iborat?",
+   "c": "O'zaro bog'liq standartlar to'plamidan",
+   "w": [
+    "Alohida kasblar bo'yicha eslatmalar to'plamidan",
+    "O'zaro bog'liqsiz sinov usullari to'plamidan",
+    "Xavfli zonalar uchun plakatlar majmuasidan"
+   ],
+   "x": "«Mehnat xavfsizligi standartlari majmuasi (MXSM) o'zaro bog'liq standartlar to'plamidan iborat»"
+  },
+  {
+   "q": "Asbob almashtiriladigan detektor bilan ishlasa, yozuvda qo'shimcha nima saqlanadi?",
+   "c": "Aynan ishlatilgan detektorning belgisi",
+   "w": [
+    "Avval almashtirilgan detektorlar ro'yxati",
+    "Qurilmani boshqarish haqidagi ma'lumot",
+    "Uslubiy hujjatning muqovasidagi nomi"
+   ],
+   "x": "«Asbob almashtiriladigan detektor bilan ishlasa, aynan ishlatilgan detektorning belgisi ham saqlanadi.»"
+  },
+  {
+   "q": "Avtomatik tarzda tuzatilgan ko'rsatkichga koeffitsiyentni qayta qo'llash qanday oqibatga olib kelishi mumkin?",
+   "c": "Natijani sun'iy o'zgartirishi",
+   "w": [
+    "Natijani mustaqil tasdiqlashi",
+    "Usul sezgirligini yetarli qilishi",
+    "O'lchash chegarasini aniqlashtirishi"
+   ],
+   "x": "«Avtomatik tarzda tuzatilgan ko'rsatkichga xodim shu koeffitsiyentni qayta qo'llashi natijani sun'iy o'zgartirishi mumkin»"
+  },
+  {
+   "q": "Eski sinov natijasini qayta ko'rish uchun hujjatning avvalgi nusxasi bilan qanday ish tutiladi?",
+   "c": "Arxivda saqlanadi, yangisi bilan chalkashtirilmaydi",
+   "w": [
+    "Yangisi kelgach elektron katalogdagi nusxa almashtiriladi",
+    "Kundalik ishda yangi nusxa bilan birga qo'llanadi",
+    "Muqovasi almashtirilib, ishchi nusxa qilib beriladi"
+   ],
+   "x": "«Shu sababli avvalgi nusxa arxivda saqlanishi, ammo kundalik ishda yangisi bilan chalkashmasligi kerak.»"
+  },
+  {
+   "q": "Uslubiy materiallarga qo'yiladigan talab qaysi javobda to'g'ri berilgan?",
+   "c": "Me'yorga mos, sodda tilda va xodim kasbiga moslashgan",
+   "w": [
+    "Me'yorga mos, sonli misolli va barcha kasblar uchun bir xil",
+    "Me'yorga mos, texnik qisqartmali va arxivda saqlanadigan",
+    "Korxona faoliyatiga mos, sonli va o'zgarishlarsiz saqlanadigan"
+   ],
+   "x": "«Materiallar amaldagi me'yoriy talablarga mos bo'lishi, sodda va tushunarli tilda yozilishi hamda xodimning kasbiga moslashtirilishi kerak»"
+  },
+  {
+   "q": "Yangi usul bilan tanishgan xodimga mashg'ulot yakunida qanday topshiriq beriladi?",
+   "c": "Haqiqiy vazifaga o'xshash topshiriq",
+   "w": [
+    "Plakat va xavf belgilarini osish topshirig'i",
+    "Hujjat muqovasini almashtirish topshirig'i",
+    "Eski nusxalarni arxivda saqlash topshirig'i"
+   ],
+   "x": "«Yangi usul bilan tanishgan xodimga haqiqiy vazifaga o'xshash topshiriq beriladi.»"
+  }
+ ],
+ "053": [
+  {
+   "q": "Sanitariya qoidalari, normalari va gigiyena normativlariga rioya etish qaysi shartda majburiy?",
+   "c": "Tasdiqlangan bo'lsa, amal qilish doirasida",
+   "w": [
+    "Korxona rahbari ichki tartibda ma'qullasa",
+    "Sinov laboratoriyasi buyurtmachi bilan kelishsa",
+    "Tekshiruv usuli buyurtma shartlariga mos kelsa"
+   ],
+   "x": "«belgilangan tartibda tasdiqlangan sanitariya qoidalari, normalari va gigiyena normativlariga ularning amal qilish doirasida rioya etish majburiydir.»"
+  },
+  {
+   "q": "Mehnat kodeksining qaysi moddasi ish beruvchining mehnatni muhofaza qilish sohasidagi huquq va majburiyatlarini belgilaydi?",
+   "c": "359-moddasi",
+   "w": [
+    "393-moddasi",
+    "12-moddasi",
+    "800-moddasi"
+   ],
+   "x": "«Mehnat kodeksining 359-moddasi ish beruvchining mehnatni muhofaza qilish sohasidagi huquq va majburiyatlarini belgilaydi.»"
+  },
+  {
+   "q": "Xodimning ish joyidagi zararli omillar bilan tanishganlik haqidagi imzosi nimani anglatmaydi?",
+   "c": "Xavf bartaraf etilganini",
+   "w": [
+    "Xavf xodimga ma'lum qilinganini",
+    "Ta'sirni o'lchash zarurligini",
+    "Himoya choralari tanlanishini"
+   ],
+   "x": "«Tanishganlik haqidagi imzo xavf bartaraf etilganini anglatmaydi.»"
+  },
+  {
+   "q": "Standartlashtirish to'g'risidagi qonun standartlarni qo'llashda qanday umumiy qoidani belgilaydi?",
+   "c": "Standartlar ixtiyoriy qo'llanadi",
+   "w": [
+    "Standartlar barcha obyektlarda majburiy bo'ladi",
+    "Standartlar faqat rahbar tasdig'i bilan ishlatiladi",
+    "Standartlar laboratoriyada arxivlanadi"
+   ],
+   "x": "«Standartlashtirish to'g'risidagi qonun standartlarni ixtiyoriy qo'llash umumiy qoidasini belgilaydi.»"
+  },
+  {
+   "q": "Standart talabi qaysi holatda majburiy kuchga ega bo'ladi?",
+   "c": "Normativ-huquqiy hujjatda unga majburiy havola berilsa",
+   "w": [
+    "Standart raqami baholash varag'ida yozib qo'yilsa",
+    "Sinov laboratoriyasi uni boshqa tashkilotga tavsiya qilsa",
+    "Korxona ichki nazorat chegarasini undan qat'iy qilsa"
+   ],
+   "x": "«Normativ-huquqiy hujjatda standart talabiga majburiy rioya qilishga havola berilgan bo'lsa, aynan shu talab majburiy kuchga ega bo'ladi.»"
+  },
+  {
+   "q": "Laboratoriya buyurtmachi bilan muayyan standart usulini kelishsa, bu usul bo'yicha ishlash qanday tus oladi?",
+   "c": "Shartnomaviy majburiyatga aylanadi",
+   "w": [
+    "Davlat sanitariya normativiga aylanadi",
+    "Barcha tashkilotlarga majburiy bo'ladi",
+    "Boshqa tashkilotlar uchun majburiyat bo'ladi"
+   ],
+   "x": "«Sinov laboratoriyasi buyurtmachi bilan muayyan standart usulini kelishgan bo'lsa, ishni o'sha usul bo'yicha bajarish uning shartnomaviy majburiyatiga aylanadi.»"
+  },
+  {
+   "q": "Ichki ogohlantirish chegarasini tashqi me'yordan qat'iyroq belgilash nimaga yordam beradi?",
+   "c": "Texnik xizmatni ertaroq chaqirishga",
+   "w": [
+    "Davlat normativini almashtirishga",
+    "Ta'sirni o'lchamasdan baholashga",
+    "Yuqori ta'sirga ruxsat berishga"
+   ],
+   "x": "«bu texnik xizmatni ertaroq chaqirishga yordam beradi.»"
+  },
+  {
+   "q": "Korxona ichki ogohlantirish chegarasining buzilishi nimani o'z-o'zidan isbotlamaydi?",
+   "c": "Davlat sanitariya normativi ham buzilganini",
+   "w": [
+    "Texnik xizmatni chaqirish zarur bo'lganini",
+    "Ichki boshqaruv ko'rsatkichi oshganini",
+    "Laboratoriya kattalikni o'lchaganini"
+   ],
+   "x": "«Ichki chegaraning buzilishi davlat sanitariya normativi ham buzilganini o'z-o'zidan isbotlamaydi»"
+  },
+  {
+   "q": "Korxona rahbarining majburiy gigiyena normatividan yuqori ta'sirga ruxsat berishi haqida qaysi fikr to'g'ri?",
+   "c": "Bunday yuqori ta'sirga ruxsat berib bo'lmaydi",
+   "w": [
+    "Ichki boshqaruv ustunida berilsa ruxsat etiladi",
+    "Tanishganlik haqidagi imzo bo'lsa ruxsat etiladi",
+    "Qiymat ogohlantirish chegarasidan past bo'lsa mumkin"
+   ],
+   "x": "«Aksincha, korxona rahbarining buyrug'i bilan majburiy gigiyena normatividan yuqori ta'sirga ruxsat berib bo'lmaydi.»"
+  },
+  {
+   "q": "Nazorat pulti yonidagi va yukni qo'lda ko'chirish ishlari uchun harorat mosligini aniqlashda nimalar alohida belgilanadi?",
+   "c": "Energiya sarfi, mavsum va ish joyi xususiyati",
+   "w": [
+    "Termometr raqami, tahriri va muqovasi",
+    "Hujjat nomi, raqami va foydalanish joyi",
+    "Tasdiqlanish asosi, sana va obyektning nomi"
+   ],
+   "x": "«Haroratning mosligini aniqlash uchun ikkala ishning energiya sarfi, mavsum va ish joyining xususiyati alohida belgilanadi»"
+  },
+  {
+   "q": "Butun mikroiqlimni baholashga qaysi holatda asos yetishmaydi?",
+   "c": "Namlik va havo tezligi ma'lumoti bo'lmasa",
+   "w": [
+    "Ikki joyda termometr bir xil ko'rsatsa",
+    "Baholash varag'iga kattalik birligi kiritilsa",
+    "Tanlangan jadval qatori aniq yozilsa"
+   ],
+   "x": "«Namlik va havo tezligi haqida ma'lumot bo'lmasa, butun mikroiqlimni baholashga asos yetishmaydi»"
+  }
+ ],
+ "054": [
+  {
+   "q": "Xodimlarga xavfsiz mehnat sharoitlarini yaratish majburiyati kimga yuklatiladi?",
+   "c": "Ish beruvchiga",
+   "w": [
+    "Xavfsizlik xizmatiga",
+    "Bo'linma boshlig'iga",
+    "Laboratoriya mutaxassisiga"
+   ],
+   "x": "«Xodimlarga xavfsiz mehnat sharoitlarini yaratish va mehnatni muhofaza qilishni ta'minlash majburiyati ish beruvchiga yuklatiladi.»"
+  },
+  {
+   "q": "Mehnatni muhofaza qilish bo'yicha mutaxassis tayinlanganda ish beruvchining qonuniy majburiyatlari qanday bo'ladi?",
+   "c": "Ish beruvchida saqlanib qoladi",
+   "w": [
+    "Mutaxassis zimmasiga to'liq yuklanadi",
+    "Bo'linma boshlig'i zimmasiga yuklanadi",
+    "Texnik xizmat zimmasiga yuklanadi"
+   ],
+   "x": "«Mehnatni muhofaza qilish bo'yicha mutaxassis tayinlanganidan keyin ham ish beruvchining qonunda belgilangan majburiyatlari saqlanadi.»"
+  },
+  {
+   "q": "Xavfsizlikni ta'minlashda birinchi navbatda qaysi chora ko'riladi?",
+   "c": "Xavf manbaini yo'q qilish yoki almashtirish",
+   "w": [
+    "Shaxsiy himoya vositalarini tarqatish",
+    "Tashkiliy tadbirlar jadvalini tuzish",
+    "Texnik himoya vositalarini ishga o'rnatish"
+   ],
+   "x": "«Xavfsizlikni ta'minlashda birinchi navbatda xavf manbaini yo'q qilishga yoki almashtirishga harakat qilinadi»"
+  },
+  {
+   "q": "Xavfni kamaytirish ketma-ketligida shaxsiy himoya vositalari qaysi bosqichda qo'llanadi?",
+   "c": "Oxirgi bosqichda",
+   "w": [
+    "Birinchi navbatda",
+    "Manbani almashtirishdan oldin",
+    "Texnik himoyadan avval"
+   ],
+   "x": "«so'ng texnik himoya vositalari, tashkiliy tadbirlar va oxirgi bosqichda shaxsiy himoya vositalari qo'llanadi.»"
+  },
+  {
+   "q": "Laboratoriyada texnik usullarga qaysi qator kiradi?",
+   "c": "Mo'rili shkaf, mahalliy so'rg'ich va yerga ulash",
+   "w": [
+    "Tibbiy ko'rik, o'qitish va iqtisodiy rag'bat",
+    "Xalat, rezina fartuk va qo'lqop bilan ta'minlash",
+    "Isitish, yoritish va sanitariya-maishiy xonalar"
+   ],
+   "x": "«Laboratoriyada texnik usullar mo'rili shkaflar, mahalliy so'rg'ichlar, elektr jihozlarini yerga ulash, issiq sirtlarni izolyatsiyalash va xavfli jihozlarga to'siq o'rnatishda namoyon bo'ladi.»"
+  },
+  {
+   "q": "Himoya vositalari yaroqsiz bo'lib qolsa, ish beruvchi nima qilishi shart?",
+   "c": "Ularni almashtirishi yoki tuzatishi",
+   "w": [
+    "Ularni muddat tugaguncha ishlatishi",
+    "Xodimdan o'zi ta'mirlashni talab qilishi",
+    "Ishni vositasiz davom ettirishi"
+   ],
+   "x": "«Himoya vositalari yaroqsiz bo'lib qolsa, ish beruvchi ularni almashtirishi yoki tuzatishi shart.»"
+  },
+  {
+   "q": "Ishga shoshilayotgan xodim ishlamayotgan himoya moslamasiga nisbatan nima qilmasligi kerak?",
+   "c": "Uni o'zboshimchalik bilan chetlab o'tmasligi",
+   "w": [
+    "U haqida bevosita rahbariga xabar bermasligi",
+    "Vakolatli xizmat ta'mirlashini kutmasligi",
+    "Xavfli ishni xavfsiz tartibda to'xtatmasligi"
+   ],
+   "x": "«Xodim ishga shoshilayotgan bo'lsa ham, ishlamayotgan himoya moslamasini o'zboshimchalik bilan chetlab o'tmasligi kerak.»"
+  },
+  {
+   "q": "Xodim xavf haqida xabar berayotganda nimalarni aniq aytadi?",
+   "c": "Nosozlik joyi, xavf ostidagilar va to'xtatilgan ish",
+   "w": [
+    "Ajratilgan mablag', xarid muddati va tasdiqlovchi",
+    "Imtiyozlar, kompensatsiyalar va himoya vositalari",
+    "O'lchash joyi, usul va tekshirilgan sharoit"
+   ],
+   "x": "«Xabar berishda nosozlik qayerda kuzatilgani, kimlarga xavf tug'ilgani va qanday ish vaqtincha to'xtatilgani aniq aytiladi»"
+  },
+  {
+   "q": "Mahalliy so'rg'ich nosozligi haqida xabar olgan bo'linma rahbari qanday chora ko'radi?",
+   "c": "Kirishni cheklaydi va texnik xizmatni chaqiradi",
+   "w": [
+    "Ventilyator ovozini eshitib, ishni davom ettiradi",
+    "Xodimga moslamani chetlab o'tishga ruxsat beradi",
+    "Butun korxona bo'yicha bitta o'lchovdan xulosa qiladi"
+   ],
+   "x": "«Rahbar ish joyiga kirishni cheklaydi, texnik xizmatni chaqiradi hamda xodimlarning vazifalarini vaqtincha qayta taqsimlaydi»"
+  },
+  {
+   "q": "Ventilyator ovozining eshitilishi haqida qaysi xulosa to'g'ri?",
+   "c": "Moddalar yetarli chiqarilayotganini tasdiqlamaydi",
+   "w": [
+    "Ta'mir bajarilgani va so'rg'ich samarasini tasdiqlaydi",
+    "Ishchi zona havosi nazoratiga zarurat yo'qligini bildiradi",
+    "Ishga ruxsat berish uchun yetarli asos bo'lib xizmat qiladi"
+   ],
+   "x": "«Ventilyator ovozi eshitilishi zararli moddalar yetarlicha chiqarilayotganini tasdiqlamaydi»"
+  },
+  {
+   "q": "Laboratoriya mutaxassisi jiddiy og'ishni aniqlasa nima qiladi?",
+   "c": "Mas'ul kishiga tezkor ma'lumot yetkazadi",
+   "w": [
+    "Bir nuqtadan butun korxonaga xulosa chiqaradi",
+    "Keyingi bayonnomadan o'lchov sharoitini chiqaradi",
+    "Jihozni almashtirishga xaridni o'zi tasdiqlaydi"
+   ],
+   "x": "«Natijada jiddiy og'ish aniqlansa, xabar berish tartibiga muvofiq mas'ul kishiga tezkor ma'lumot yetkaziladi.»"
+  }
+ ],
+ "055": [
+  {
+   "q": "An'anaviy o'quv tasnifida mukammal sanitariya tekshiruvi qanday davriylikda o'tkaziladi?",
+   "c": "To'rt yilda bir marta",
+   "w": [
+    "Har chorakda bir marta",
+    "Yilda ikki marta",
+    "Har smenada bir marta"
+   ],
+   "x": "«Mehnat gigiyenasi bo'yicha an'anaviy o'quv tasnifida mukammal sanitariya tekshiruvi to'rt yilda bir marta o'tkaziladi.»"
+  },
+  {
+   "q": "Klassik rejalash usulida mukammal tekshiruv uchun yilning qaysi vaqti ko'zda tutilgan?",
+   "c": "Uchinchi chorak oxiri va to'rtinchi chorak boshi",
+   "w": [
+    "Birinchi chorak oxiri va ikkinchi chorak boshi",
+    "Ikkinchi chorak oxiri va uchinchi chorak boshi",
+    "To'rtinchi chorak oxiri va birinchi chorak boshi"
+   ],
+   "x": "«Klassik rejalash usulida uchinchi chorak oxiri va to'rtinchi chorak boshi ko'zda tutilgan.»"
+  },
+  {
+   "q": "Birinchi mukammal tekshiruv 2020-yil kuziga qo'yilsa, to'rt yillik oraliqda navbatdagisi qachonga to'g'ri keladi?",
+   "c": "2024-yil tekshiruv kuziga",
+   "w": [
+    "2021-yil tekshiruv kuziga",
+    "2022-yil tekshiruv kuziga",
+    "2025-yil tekshiruv kuziga"
+   ],
+   "x": "«to'rt yillik oraliq bilan navbatdagi muddat 2024-yil kuziga to'g'ri keladi»"
+  },
+  {
+   "q": "Eski o'quv jadvalidagi muddat kelishi davlat nazorati organiga qanday huquq bermaydi?",
+   "c": "Korxonaga kirish uchun mustaqil huquq",
+   "w": [
+    "Huquqiy asosni hisobga olish huquqi",
+    "Xavfni tahlil qilish talablarini ko'rish",
+    "Rasmiylashtirish tartibiga amal qilish"
+   ],
+   "x": "«Eski o'quv jadvalidagi muddat kelgani davlat nazorati organiga korxonaga kirish uchun mustaqil huquq bermaydi»"
+  },
+  {
+   "q": "Mavzuviy tekshiruv mukammal tekshiruvdan nimasi bilan farq qiladi?",
+   "c": "Muayyan bir muammoga qaratiladi",
+   "w": [
+    "Obyektni har tomonlama qamrab oladi",
+    "To'rt yillik oraliq bilan o'tkaziladi",
+    "Faqat avvalgi dalolatnomani qayta yozadi"
+   ],
+   "x": "«Mavzuviy tekshiruv esa muayyan muammo, masalan, changning ish joylariga tarqalishi yoki yoritish holatiga qaratiladi»"
+  },
+  {
+   "q": "Shikoyat muayyan smenaga taalluqli bo'lsa, o'lchovni qayerda va qachon olish sharoitni aks ettirmaydi?",
+   "c": "Boshqa smenada ishlamagan uskuna yonida",
+   "w": [
+    "Shikoyat smenasida ishlayotgan uskuna yonida",
+    "Uskunalar ishga tushgan issiq sex ichida",
+    "Ish yuklamasi bayonnomaga yozilgan nuqtada"
+   ],
+   "x": "«boshqa smenada ishlamagan uskunaning yonida olingan natija ushbu sharoitni aks ettirmaydi.»"
+  },
+  {
+   "q": "Kuzda isitish tizimi ishlamagan paytda o'tkazilgan kuzatuv nimani tasdiqlamaydi?",
+   "c": "Qishdagi haroratni",
+   "w": [
+    "Kuzdagi haroratni",
+    "Tekshiruv sanasini",
+    "Uskuna joylashuvini"
+   ],
+   "x": "«Bunday kuzatuv qishdagi haroratni tasdiqlamaydi.»"
+  },
+  {
+   "q": "Issiq sexda o'lchovlar soni va vaqtini belgilashda nima e'tiborga olinadi?",
+   "c": "Ish sikli",
+   "w": [
+    "Choraklar almashishi",
+    "Mukammal tekshiruvlar oralig'i",
+    "Dalolatnoma shakli"
+   ],
+   "x": "«Shu sababli o'lchovlar soni va vaqtini belgilashda ish sikli e'tiborga olinadi.»"
+  },
+  {
+   "q": "Sanitariya tekshiruvi dalolatnomasi uchun qaysi shakl ajratilgan?",
+   "c": "319-shakl",
+   "w": [
+    "184-shakl",
+    "399-shakl",
+    "393-shakl"
+   ],
+   "x": "«Sanitariya tekshiruvi dalolatnomasi uchun 319-shakl ajratilgan.»"
+  },
+  {
+   "q": "Sentabrda aniqlangan nuqsonni oktabrda tuzatish talab etilgan bo'lsa, ijro qachon baholanadi?",
+   "c": "To'rt yil kutilmasdan, belgilangan muddatda",
+   "w": [
+    "Navbatdagi mukammal tekshiruv vaqtida",
+    "Keyingi yilning uchinchi choragi oxirida",
+    "Sovuq davr o'lchovlari tugagandan keyin"
+   ],
+   "x": "«topshiriq ijrosini baholash uchun yana to'rt yil kutilmaydi.»"
+  },
+  {
+   "q": "Faqat bitta nuqsonga qaratilgan oktabrdagi tekshiruvni butun obyekt qayta mukammal tekshirildi deb kiritish qanday baholanadi?",
+   "c": "Hisobot uchun xato hisoblanadi",
+   "w": [
+    "Hisobot uchun to'g'ri hisoblanadi",
+    "Mukammal tekshiruv muddatini boshlaydi",
+    "Ichki nazorat bilan davlat nazoratini birlashtiradi"
+   ],
+   "x": "«uni butun obyekt qaytadan mukammal tekshirildi deb hisobotga kiritish ham xato bo'ladi»"
+  }
+ ]
+}

@@ -3,6 +3,7 @@
 - 020: matnda himoya vositalarini tekshirish davriyligi ikki xil (80-band: kamida yiliga bir marta; 128-band: kamida ikki yilda bir marta); matn ularni alohida vazifa deb izohlaydi, asl hujjat bilan solishtirish tavsiya etiladi.
 - 034: "Ish joyi haqidagi ma'lumot" bo'limining birinchi abzasi 033 dan so'zma-so'z takrorlangan; undagi "O'quv mavzusi ... tanlanadi" jumlasi davriy tibbiy ko'rik mavzusiga mos emas (savolga olinmadi).
 - 037: "Texnik usullar" bo'limida shaxsiy himoya vositalari texnik usullar qatoriga kiritilgan, "Usullarning ketma-ketligi" bo'limida esa ular alohida oxirgi bosqich sifatida berilgan (ichki ziddiyat); savollarda bu tasnif to'g'ri javob qilinmadi.
+- 050: Matnda "Savoldagi KSN qisqartmasi matnda kengaytirib berilmagan" degan tahririy izoh qolgan; KSN ma'nosi aniqlanmagan, to'g'ri javob qilinmadi.
 - 052: Mavzu asosan "yo'riqnoma" haqida, lekin builder bu so'zni savol va variantlarda taqiqlaydi; yo'riqnoma ta'rifi bo'yicha savol berilmadi.
 - 052: SanPiN 0324-16 matnda "SanQvaN 0324-16", adabiyotlarda "SanPiN" deb yozilgan (053 da ham).
 - 055: "To'rt yilda bir marta" faqat an'anaviy o'quv tasnifi (matnning o'zi amaldagi huquqiy tartib alohida tekshirilishini aytadi); savol shu doirada berildi, amaldagi me'yor sifatida tekshirish kerak.
