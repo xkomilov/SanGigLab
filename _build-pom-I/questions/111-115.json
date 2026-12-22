@@ -1,0 +1,562 @@
+{
+ "111": [
+  {
+   "q": "Sanitariya qoidalari pestitsidlarni zaharliligi va xavfliligiga qarab qaysi guruhlarga ajratadi?",
+   "c": "o'ta zaharli, zaharli, o'rtacha va kam zaharli",
+   "w": [
+    "uzoq saqlanadigan, barqaror va kam barqaror",
+    "yengil, o'rtacha va og'ir darajada zaharli",
+    "teratogen, mutagen, embriotrop va allergik"
+   ],
+   "x": "«Sanitariya qoidalari pestitsidlarni zaharliligi va xavfliligiga qarab to'rt guruhga ajratadi: o'ta zaharli, zaharli, o'rtacha zaharli va kam zaharli.»"
+  },
+  {
+   "q": "Qattiq preparatlar ichga qabul qilinganda birinchi xavflilik guruhi uchun LD50 qiymati qancha?",
+   "c": "10 mg/kg gacha",
+   "w": [
+    "11-100 mg/kg",
+    "101-1000 mg/kg",
+    "1000 mg/kg dan yuqori"
+   ],
+   "x": "«Qattiq preparatlarda ichga qabul qilishdagi LD50 birinchi guruhda 10 mg/kg gacha, ikkinchisida 11-100, uchinchisida 101-1000 va to'rtinchisida 1000 mg/kg dan yuqori bo'ladi»"
+  },
+  {
+   "q": "Fosfororganik birikmalarning zaharli ta'sir mexanizmi nimadan iborat?",
+   "c": "xolinesterazani bloklab, asetilxolinni to'plash",
+   "w": [
+    "yog' to'qimasida to'planib, uzoq vaqt saqlanish",
+    "ko'z va shilliq qavatlarni bevosita qo'zg'atish",
+    "qon o'zgarishlari orqali kamqonlik rivojlantirish"
+   ],
+   "x": "«Fosfororganik birikmalar xolinesterazani bloklab, asetilxolinning to'planishiga olib keladi.»"
+  },
+  {
+   "q": "Fosfororganik birikmalardan zaharlanishda qaysi belgilar muskarinsimon hisoblanadi?",
+   "c": "qorachiq torayishi, bronxospazm va bradikardiya",
+   "w": [
+    "mushaklar tortishishi, taxikardiya va qon bosimi ko'tarilishi",
+    "nafas yo'llari qo'zg'alishi, dermatit va toksik ensefalit",
+    "gepatit, miokardiodistrofiya va surunkali kamqonlik"
+   ],
+   "x": "«Muskarinsimon belgilar ko'z qorachig'ining torayishi, bronxospazm, bradikardiya, shilimshiq ajralmasining ko'payishi va ich ketishi bilan namoyon bo'ladi.»"
+  },
+  {
+   "q": "Xlororganik birikmalar organizmda uzoq saqlanishining sababi nima?",
+   "c": "yog'da eruvchanligi va yog' to'qimasida to'planishi",
+   "w": [
+    "xolinesterazani bloklab, asetilxolinni to'plashi",
+    "suvli eritmalarining teri yuzasida to'planishi",
+    "tashqi muhitda bir oydan kam vaqt saqlanishi"
+   ],
+   "x": "«Xlororganik birikmalar (aldrin, geptaxlor, geksaxloran va boshqalar) yog'da eruvchan bo'lgani uchun yog' to'qimasida to'planadi va uzoq saqlanadi»"
+  },
+  {
+   "q": "Pestitsid bilan o'tkir zaharlangan shaxsga birinchi yordam ko'rsatishda dastlab nima qilinadi?",
+   "c": "zararlangan joydan olib chiqib, kiyimini yechish",
+   "w": [
+    "zararlangan joyda qoldirib, bir necha stakan suv berish",
+    "shaxsiy tibbiy kitobini ko'rib, tibbiy ko'rikka yuborish",
+    "ishlov berilgan maydon atrofiga belgilar o'rnatish"
+   ],
+   "x": "«Zaharlanganni zararlangan joydan darhol olib chiqiladi, ifloslangan kiyim va himoya vositalari yechiladi, teri sovun va oqar suv bilan yuviladi.»"
+  },
+  {
+   "q": "Zaharli pestitsidlar bilan ishlashga kuniga necha soatgacha ruxsat etiladi?",
+   "c": "4 soatgacha",
+   "w": [
+    "6 soatgacha",
+    "7 soatgacha",
+    "8 soatgacha"
+   ],
+   "x": "«Zaharli pestitsidlar bilan ish kuniga 4 soatgacha, kam zaharli (III-IV guruh) preparatlar bilan 6 soatgacha ishlashga ruxsat etiladi.»"
+  },
+  {
+   "q": "Aholi punktlaridan pestitsid purkaladigan joygacha kamida qancha sanitariya-himoya zonasi qoldiriladi?",
+   "c": "500 m",
+   "w": [
+    "200 m",
+    "300 m",
+    "100 m"
+   ],
+   "x": "«Aholi punktlari va fermalardan purkash joyigacha kamida 500 m sanitariya-himoya zonasi qoldiriladi»"
+  },
+  {
+   "q": "Ishlatilgan shaxsiy himoya vositalari qaysi eritma bilan zararsizlantiriladi?",
+   "c": "3-5 foizli soda eritmasi yoki ohak suti",
+   "w": [
+    "2 foizli soda yoki borat kislota eritmasi",
+    "sovun va oqar suvda tayyorlangan eritma",
+    "xo'jalik sovuni va distillangan suv eritmasi"
+   ],
+   "x": "«Ishlatilgan himoya vositalari 3-5 foizli soda eritmasi yoki ohak suti bilan zararsizlantiriladi»"
+  },
+  {
+   "q": "Pestitsid qoldig'ini tekshirish uchun tuproq namunasi aholi punktlarida qaysi chuqurlikdan olinadi?",
+   "c": "0-10 sm chuqurlikdan",
+   "w": [
+    "0-25 sm chuqurlikdan",
+    "10-25 sm chuqurlikdan",
+    "25-300 m chuqurlikdan"
+   ],
+   "x": "«Aholi punktlarida namuna chuqurligi 0-10 sm, haydaladigan yerda 0-25 sm bo'ladi»"
+  },
+  {
+   "q": "Surunkali aralash intoksikatsiyaning og'irlik darajasini baholashda nimadan foydalaniladi?",
+   "c": "Katsenovich jadvalidan",
+   "w": [
+    "ogohlantiruvchi belgilar ro'yxatidan",
+    "kumulyatsiya koeffitsientidan",
+    "barqarorlik guruhlaridan"
+   ],
+   "x": "«Aralash intoksikatsiyaning og'irlik darajasini baholash uchun Katsenovich jadvali ishlatiladi»"
+  }
+ ],
+ "112": [
+  {
+   "q": "Ayollarning energiya ehtiyoji erkaklarnikidan kam bo'lishining sababi nima?",
+   "c": "bazal almashinuvi pastroq bo'lishi",
+   "w": [
+    "tana harorati doimiy saqlanishi",
+    "oshqozon bo'shalishi uzoqroq davom etishi",
+    "surunkali kasalliklar sonining ko'payishi"
+   ],
+   "x": "«Ayollarning bazal almashinuvi erkaklarnikidan past bo'lgani uchun ularning energiya ehtiyoji ham kam.»"
+  },
+  {
+   "q": "4-6 yoshli bolalarga kuniga qancha sut qabul qilingan?",
+   "c": "500 g",
+   "w": [
+    "450 g",
+    "400 g",
+    "250 g"
+   ],
+   "x": "«Bir yoshgacha, 1-3 va 4-6 yoshli bolalar uchun kuniga 500 g sut qabul qilingan, 7-10 yoshda 450 g, 11-13 yoshda va o'smirlarda 400 g.»"
+  },
+  {
+   "q": "Maktabgacha muassasada 12 soat bo'ladigan bolalarga kuniga necha marta ovqat beriladi?",
+   "c": "besh marta",
+   "w": [
+    "to'rt marta",
+    "uch marta",
+    "yetti marta"
+   ],
+   "x": "«Muassasada 9-10,5 soat bo'ladigan bolalarga kuniga to'rt marta, 12 soat va sutka davomida bo'ladiganlarga besh marta ovqat beriladi.»"
+  },
+  {
+   "q": "Maktabgacha muassasa menyusida oqsilga boy mahsulotlar asosan qachon beriladi?",
+   "c": "kunning birinchi yarmida",
+   "w": [
+    "kechki ovqat vaqtida",
+    "kechki yengil taomda",
+    "ikkinchi tushlik vaqtida"
+   ],
+   "x": "«Oqsilga boy mahsulotlar kunning birinchi yarmida, sut va sabzavot taomlari kechki ovqatga beriladi.»"
+  },
+  {
+   "q": "Maktabgacha muassasada tayyor birinchi va ikkinchi taomlarni plitada saqlashga qanday talab qo'yiladi?",
+   "c": "2 soatdan ortiq saqlanmaydi va qayta isitilmaydi",
+   "w": [
+    "24 soat davomida saqlanib, qayta isitib beriladi",
+    "4 soatgacha saqlanib, bir marta qayta isitiladi",
+    "3,5 soatgacha saqlanib, qayta qaynatib beriladi"
+   ],
+   "x": "«Tayyor birinchi va ikkinchi taomlar plitada 2 soatdan ortiq saqlanmaydi va qayta isitilmaydi.»"
+  },
+  {
+   "q": "Maktab o'quvchilari ratsionida oqsil, yog' va uglevodlarning tavsiya etilgan nisbati qanday?",
+   "c": "1:1:4 nisbatda",
+   "w": [
+    "1:2:3 nisbatda",
+    "1:1:5 nisbatda",
+    "2:1:4 nisbatda"
+   ],
+   "x": "«Maktab o'quvchilari ratsionida oqsil, yog' va uglevodlar nisbati 1:1:4 bo'lishi kerak»"
+  },
+  {
+   "q": "Bir yoshdan uch yoshgacha bo'lgan bolalar taomi oshqozon-ichak traktini zo'riqtirmasligi uchun qanday tayyorlanadi?",
+   "c": "ezilgan, bug'da yoki qaynatilgan holda",
+   "w": [
+    "parhezga mos, sovuq va xom holda",
+    "yaxshi qaynatib, yirik bo'laklangan holda",
+    "bug'da pishirib, qayta isitilgan holda"
+   ],
+   "x": "«Taomlar ezilgan, bug'da yoki qaynatib tayyorlanib, oshqozon-ichak trakti zo'riqmasligi ta'minlanadi»"
+  },
+  {
+   "q": "Tibbiy-ijtimoiy muassasalarda keksalar uchun Pevzner bo'yicha nima tashkil etiladi?",
+   "c": "parhez stollari",
+   "w": [
+    "kasb guruhlari",
+    "ikkinchi tushlik",
+    "bolalar mahsulotlari"
+   ],
+   "x": "«Tibbiy-ijtimoiy muassasalarda keksalar uchun parhez stollari (Pevzner bo'yicha) tashkil etiladi.»"
+  },
+  {
+   "q": "Keksalar muassasasi parhez stollarida issiq taomlar qanday haroratda beriladi?",
+   "c": "60-65 daraja",
+   "w": [
+    "45-50 daraja",
+    "75-80 daraja",
+    "30-35 daraja"
+   ],
+   "x": "«issiq taomlar 60-65 daraja, sovuq taomlar kamida 15 daraja haroratda»"
+  },
+  {
+   "q": "Muassasada har bir taomdan olingan namuna qanday sharoitda saqlanadi?",
+   "c": "+2 dan +6 darajagacha, 24 soat",
+   "w": [
+    "+2 dan +6 darajagacha, 2 soat",
+    "+15 darajada, 24 soat davomida",
+    "+45 dan +65 darajagacha, 12 soat"
+   ],
+   "x": "«Har bir taomdan kamida 100 g namuna olinib, +2 dan +6 darajagacha haroratda 24 soat saqlanadi.»"
+  },
+  {
+   "q": "Seliakiyasi bor keksa kishiga qanday non beriladi?",
+   "c": "kleykovinasiz non",
+   "w": [
+    "javdar-bug'doy noni",
+    "bug'doy noni",
+    "yodlangan tuz"
+   ],
+   "x": "«Seliakiyada kleykovinasiz non beriladi»"
+  }
+ ],
+ "113": [
+  {
+   "q": "Ozodalik deganda qanday qoidalar majmuasi tushuniladi?",
+   "c": "teri, soch, og'iz va kiyimni toza tutish",
+   "w": [
+    "kun tartibi va ovqatlanishni belgilash",
+    "zararli odatlardan voz kechish qoidalari",
+    "suv, havo va quyoshda chiniqish qoidalari"
+   ],
+   "x": "«Ozodalik terini, sochni, qo'l va oyoqlarni, og'iz bo'shlig'ini hamda kiyimni toza tutishga qaratilgan kundalik qoidalar majmuasidir.»"
+  },
+  {
+   "q": "Tashqi qoplam sifatida terining himoya vazifasi qaysi ta'sirlarga qarshi birinchi to'siq bo'lishdan iborat?",
+   "c": "mexanik, kimyoviy va biologik ta'sirlarga",
+   "w": [
+    "zararli odatlar va ovqatlanish ta'sirlariga",
+    "harorat o'zgarishi va shamollash ta'sirlariga",
+    "yuqumli va parazitar kasalliklar ta'sirlariga"
+   ],
+   "x": "«Teri organizmning tashqi qoplami bo'lib, mexanik, kimyoviy va biologik ta'sirlarga qarshi birinchi to'siq vazifasini bajaradi.»"
+  },
+  {
+   "q": "Organizmdan issiqlik asosan qaysi uch yo'l bilan chiqariladi?",
+   "c": "nurlanish, bug'lanish va o'tkazuvchanlik",
+   "w": [
+    "so'rilish, ajratish va gaz almashinuvi",
+    "diffuziya, terlash va so'rilish",
+    "bug'lanish, ajratish va gaz almashinuvi"
+   ],
+   "x": "«Organizmdan issiqlik asosan uch yo'l bilan chiqariladi: nurlanish, teri yuzasidan bug'lanish yoki terlash va o'tkazuvchanlik.»"
+  },
+  {
+   "q": "Kasbiy zaharlanishlarning taxminan qancha qismi moddalarning teri orqali kirishi bilan bog'liq?",
+   "c": "taxminan uchdan bir qismi",
+   "w": [
+    "taxminan o'ndan bir qismi",
+    "taxminan ikkinchi qismi",
+    "taxminan beshdan bir qismi"
+   ],
+   "x": "«Ishlab chiqarishda kasbiy zaharlanishlarning taxminan uchdan bir qismi moddalarning teri orqali kirishi bilan bog'liq»"
+  },
+  {
+   "q": "Teri namlanganda kimyoviy moddalarning so'rilishi qanday o'zgaradi?",
+   "c": "diffuziya tezlashib, so'rilish keskin oshadi",
+   "w": [
+    "diffuziya sekinlashib, so'rilish kamayadi",
+    "shox qavat orqali so'rilish o'n marta sekinlashadi",
+    "ter bezlari yopilib, so'rilish o'zgarmaydi"
+   ],
+   "x": "«teri namlanganda esa diffuziya tezlashib, so'rilish keskin oshadi»"
+  },
+  {
+   "q": "Bolalar terisining gaz o'tkazuvchanligi kattalarnikiga nisbatan qanday?",
+   "c": "kattalarnikidan yuqori bo'ladi",
+   "w": [
+    "kattalarnikidan sezilarli past bo'ladi",
+    "kattalarnikidan o'n marta sekin bo'ladi",
+    "kattalar terisidan farq qilmaydi"
+   ],
+   "x": "«bolalarda terining gaz o'tkazuvchanligi kattalarnikidan yuqori bo'lib, havo vannalari qonga kislorod yetkazilishini oshiradi»"
+  },
+  {
+   "q": "Havo vannalarini ovqatlangandan qancha vaqt o'tgach o'tkazish tavsiya etiladi?",
+   "c": "30–40 daqiqa o'tgach",
+   "w": [
+    "5–10 daqiqa o'tgach",
+    "2–3 soat o'tgach",
+    "4 soat o'tgach"
+   ],
+   "x": "«ularni ovqatlangandan 30–40 daqiqa o'tgach, ertalab va kechqurun o'tkazish tavsiya etiladi»"
+  },
+  {
+   "q": "Chaqaloqda chiniqtirish muolajalari necha oylikdan boshlanadi?",
+   "c": "2–3 oylikdan",
+   "w": [
+    "6–7 oylikdan",
+    "9–10 oylikdan",
+    "12 oylikdan"
+   ],
+   "x": "«Chiniqtirish muolajalari chaqaloqda 2–3 oylikdan boshlanadi»"
+  },
+  {
+   "q": "Chaqaloqlarni chiniqtirishda muolajalar qaysi tartibda qo'llaniladi?",
+   "c": "avval havo vannasi, so'ng suv muolajasi",
+   "w": [
+    "avval suv muolajasi, so'ng havo vannasi",
+    "avval quyosh nuri, so'ng suv muolajasi",
+    "avval kuchli usullar, so'ng havo vannasi"
+   ],
+   "x": "«avval havo vannasi, so'ng suv muolajasi qo'llaniladi»"
+  },
+  {
+   "q": "Ich kiyimdagi bitlar orqali tarqaladigan qaysi infeksiya tozalikka rioya etilmagan joylarda ko'proq uchraydi?",
+   "c": "toshmali tif",
+   "w": [
+    "zamburug'li kasalliklar",
+    "gijja kasalliklari",
+    "yiringli teri kasalliklari"
+   ],
+   "x": "«Kiyim va ich kiyimdagi bitlar tarqatadigan toshmali tif kabi parazitar infeksiyalar tozalikka rioya etilmagan joylarda ko'proq uchraydi.»"
+  },
+  {
+   "q": "Kirni mikroblardan tozalash uchun qanday tartibda ishlov berish kerak?",
+   "c": "ifloslanishiga ko'ra ajratib yuvish, qaynatish va dazmollash",
+   "w": [
+    "yuvilgan toza kirni ifloslanmagan kir bilan aralashtirish",
+    "toza suvda yuvinish, so'ng ichki kiyim va choyshabni almashtirish",
+    "ifloslanish darajasiga qaramay sovun bilan birga yuvish"
+   ],
+   "x": "«Kirni ifloslanish darajasiga ko'ra ajratib yuvish, qaynatish va dazmollash mikroblarning yo'qolishini ta'minlaydi»"
+  }
+ ],
+ "114": [
+  {
+   "q": "Hammom qanday sanitariya nazorati ostidagi ob'ektlar qatoriga kiradi?",
+   "c": "kommunal sanitariya nazorati ostidagi",
+   "w": [
+    "mehnat gigiyenasi nazorati ostidagi",
+    "ovqatlanish gigiyenasi nazorati ostidagi",
+    "bolalar gigiyenasi nazorati ostidagi"
+   ],
+   "x": "«U kommunal sanitariya nazorati ostidagi umumiy foydalanish ob'ektlari qatoriga kiradi»"
+  },
+  {
+   "q": "Hammom xonalarining vazifaviy ketma-ketligi nimani ta'minlashga yordam beradi?",
+   "c": "toza va ifloslangan kiyim aralashishini kamaytirishni",
+   "w": [
+    "tashrifchilarning tibbiy kitobini tekshirmaslikni",
+    "havza suvidagi qoldiq xlor miqdorini oshirishni",
+    "xodimlarning haftalik ish vaqtini uzaytirishni"
+   ],
+   "x": "«Xonalarning bunday ketma-ketligi toza va ifloslangan kiyimning aralashib ketishini kamaytiradi»"
+  },
+  {
+   "q": "Kir yuvish korxonasi qanday sexlarga ajratiladi?",
+   "c": "yuviladigan va yuvilmaydigan kirlar sexlariga",
+   "w": [
+    "issiq va sovuq suvli yuvinish sexlariga",
+    "toza va ifloslangan garderob sexlariga",
+    "bug' xonasi va yechinish xonasi sexlariga"
+   ],
+   "x": "«Kir yuvish korxonasi yuviladigan va yuvilmaydigan kirlar sexlariga ajratiladi»"
+  },
+  {
+   "q": "Kir yuvish korxonasiga kirlar qaysi belgilar bo'yicha alohida qabul qilinadi?",
+   "c": "ifloslanish darajasi, turi va gazlama rangi",
+   "w": [
+    "ichki kiyim turi, qaynatish va dazmollash",
+    "sexlar joylashuvi va oqimlar yo'nalishi",
+    "ish davomiyligi, tanaffus va sex turi"
+   ],
+   "x": "«Ichki kiyim, choyshab va boshqa kirlar ifloslanish darajasi, turi va gazlama rangi bo'yicha alohida qabul qilinadi.»"
+  },
+  {
+   "q": "Hammom va kir yuvish korxonalarining oqova suvlarini zararsizlantirish nimaga xizmat qiladi?",
+   "c": "tashqi muhit ifloslanishining oldini olishga",
+   "w": [
+    "yuvinish xonasi haroratini doimiy saqlashga",
+    "ichki kiyimning issiqlik saqlashini oshirishga",
+    "xodimlarning ish vaqtini qisqartirishga"
+   ],
+   "x": "«Oqova suvlarni zararsizlantirish tashqi muhitning ifloslanishini oldini oladi va aholi punktlarining sanitariya holatini saqlaydi.»"
+  },
+  {
+   "q": "Hammom xodimlarining ish vaqti haftasiga necha soatdan oshmasligi kerak?",
+   "c": "40 soatdan",
+   "w": [
+    "36 soatdan",
+    "48 soatdan",
+    "50 soatdan"
+   ],
+   "x": "«Ish vaqti haftasiga 40 soatdan oshmasligi kerak»"
+  },
+  {
+   "q": "Hammom xodimlari qaysi shaxsiy himoya vositalari bilan ta'minlanadi?",
+   "c": "paxtali xalat, rezinali fartuk, etik va qo'lqop",
+   "w": [
+    "toza kombinezon, sovun va yuvish vositalari",
+    "paxtali choyshab, sochiq va sovun aralashmasi",
+    "ichki kiyim, choyshab va kiyim almashtirish"
+   ],
+   "x": "«bu vositalar qatoriga paxtali xalat, rezinali fartuk, rezina etik va qo'lqop kiradi»"
+  },
+  {
+   "q": "Hammom ishchisining tibbiy ko'rik natijalari qayerda qayd etiladi?",
+   "c": "shaxsiy tibbiy kitobida",
+   "w": [
+    "ichki mehnat qoidalarida",
+    "o'quv dasturi so'rovnomasida",
+    "buyruqqa tasdiqlangan ilovada"
+   ],
+   "x": "«uning natijalari xodimning shaxsiy tibbiy kitobida qayd etiladi»"
+  },
+  {
+   "q": "Hammom va kir yuvish korxonalari xodimlarini gigiyenik o'qitish dasturi necha soat va necha mashg'ulotdan iborat?",
+   "c": "10 soat, besh mashg'ulot",
+   "w": [
+    "40 soat, besh mashg'ulot",
+    "10 soat, to'rt mashg'ulot",
+    "besh soat, 10 mashg'ulot"
+   ],
+   "x": "«o'quv dasturi jami 10 soatdan iborat bo'lib, besh mashg'ulotni o'z ichiga oladi»"
+  },
+  {
+   "q": "Bitga qarshi kurashda ichki kiyim va choyshabga qanday ishlov beriladi?",
+   "c": "ajratib yuvish va haroratli ishlov",
+   "w": [
+    "aralashtirib yuvish va quritish",
+    "qaynatmasdan mexanik usulda yuvish",
+    "yuvilmaydigan sexda saqlash"
+   ],
+   "x": "«ifloslanish darajasiga qarab ajratib yuvish va haroratli ishlov berishdir»"
+  },
+  {
+   "q": "Havzaga kelgan bola suvga tushishdan oldin nima qilishi lozim?",
+   "c": "dushda sovun bilan yuvinishi",
+   "w": [
+    "bug' xonasida yuvinib olishi",
+    "maxsus kombinezon kiyib olishi",
+    "shaxsiy tibbiy kitobini ko'rsatishi"
+   ],
+   "x": "«havzaga kelgan har bir bola havzadagi dushda sovun bilan yuvinishi»"
+  }
+ ],
+ "115": [
+  {
+   "q": "Kiyimning asosiy gigiyenik vazifasi nima bilan belgilanadi?",
+   "c": "kiyim osti mikroiqlimini saqlab turish",
+   "w": [
+    "bo'yoqning kir yuvishga chidamliligi",
+    "tashqi bezaklarning teriga tegishi",
+    "mato tarkibida sintetik tola ko'pligi"
+   ],
+   "x": "«Eng muhim talab kiyim osti mikroiqlimini saqlab turishdan iborat, chunki kiyimning asosiy gigiyenik vazifasi aynan shu bilan belgilanadi.»"
+  },
+  {
+   "q": "Kiyim massasi tana massasining necha foizidan oshmasligi kerak?",
+   "c": "10 foizidan",
+   "w": [
+    "15 foizidan",
+    "20 foizidan",
+    "25 foizidan"
+   ],
+   "x": "«Kiyim massasi tana massasining 10 foizidan oshmasligi kerak»"
+  },
+  {
+   "q": "Teriga bevosita tegadigan ichki kiyim va yotoq choyshabi bolalar kiyimining qaysi qavatiga kiradi?",
+   "c": "birinchi qavatiga",
+   "w": [
+    "ikkinchi qavatiga",
+    "uchinchi qavatiga",
+    "uchinchi qavat astariga"
+   ],
+   "x": "«Birinchi qavatga teriga bevosita tegadigan ichki kiyim, yotoq choyshabi, yozgi bosh kiyim, paypoq mahsulotlari va ro'mollar kiradi»"
+  },
+  {
+   "q": "Matoning qalinligi oshishi uning issiqlik xususiyatiga qanday ta'sir qiladi?",
+   "c": "issiqlik o'tkazuvchanlik kamayib, mato issiqroq bo'ladi",
+   "w": [
+    "issiqlik o'tkazuvchanlik ortib, mato sovuqroq bo'ladi",
+    "havo qatlami kamayib, mato yengilroq bo'ladi",
+    "gigroskopiklik kamayib, mato yumshoqroq bo'ladi"
+   ],
+   "x": "«Qalinligi oshgan sari materialda havo qatlami ko'payadi, issiqlik o'tkazuvchanlik kamayadi va mato issiqroq bo'ladi.»"
+  },
+  {
+   "q": "1 yoshgacha bolalarning birinchi qavat kiyimi uchun gigroskopiklik kamida qancha bo'lishi shart?",
+   "c": "kamida 14 %",
+   "w": [
+    "kamida 9 %",
+    "kamida 6 %",
+    "kamida 4 %"
+   ],
+   "x": "«birinchi qavat uchun 1 yoshgacha kamida 14 %»"
+  },
+  {
+   "q": "Birinchi va ikkinchi qavat kiyimlarida elektrostatik maydon kuchlanganligi qancha qiymatdan oshmasligi kerak?",
+   "c": "15 kV/m qiymatdan",
+   "w": [
+    "25 kV/m qiymatdan",
+    "50 kV/m qiymatdan",
+    "70 kV/m qiymatdan"
+   ],
+   "x": "«Uning qiymati 15 kV/m dan oshmasligi kerak»"
+  },
+  {
+   "q": "Uchinchi qavat kiyim materiallaridagi zararli moddalar qaysi muhitda aniqlanadi?",
+   "c": "havo muhitida",
+   "w": [
+    "suv muhitida",
+    "soda eritmasi muhitida",
+    "suv va soda muhitida"
+   ],
+   "x": "«Birinchi va ikkinchi qavat kiyimlari materiallaridagi zararli moddalar suv muhitida, uchinchi qavat materiallaridagi moddalar esa havo muhitida aniqlanadi»"
+  },
+  {
+   "q": "Material suv muhitida sinalganda toksiklik indeksi qaysi oraliqda bo'lishi kerak?",
+   "c": "70 dan 120 % gacha",
+   "w": [
+    "80 dan 120 % gacha",
+    "50 dan 100 % gacha",
+    "100 dan 150 % gacha"
+   ],
+   "x": "«Toksiklik indeksi suv muhitida sinalganda 70 dan 120 % gacha»"
+  },
+  {
+   "q": "Go'daklar kiyimida choklar qayerda joylashtiriladi?",
+   "c": "kiyimning tashqi tomonida",
+   "w": [
+    "kiyimning ichki tomonida",
+    "teriga tegadigan astarida",
+    "ichki va sintepon qatlami orasida"
+   ],
+   "x": "«Choklar kiyimning tashqi tomonida joylashtiriladi, shunda tikuv bolaning nozik terisini ishqalamaydi va tirnash xavfi kamayadi.»"
+  },
+  {
+   "q": "Laboratoriya sinovidan oldin mato namunasiga qanday dastlabki ishlov beriladi?",
+   "c": "sovun-soda eritmasida qaynatib, chayib, quritiladi",
+   "w": [
+    "distillangan suvda chayib, nam holda o'lchanadi",
+    "kalsiylangan sodada chayib, qaynatmasdan o'lchanadi",
+    "xo'jalik sovuni bilan yuvib, nam holda o'lchanadi"
+   ],
+   "x": "«u xo'jalik sovuni va kalsiylangan soda eritmasida qaynatilib, distillangan suvda chayiladi va havoda quritiladi»"
+  },
+  {
+   "q": "Mikroskop ostida paxta tolasi qanday ko'rinadi?",
+   "c": "yassi lentasimon",
+   "w": [
+    "notekis tishli",
+    "dumaloq va tekis",
+    "g'ovak va momiq"
+   ],
+   "x": "«Paxta tolasi yassi lentasimon, jun notekis tishli, sintetik tola esa dumaloq va tekis ko'rinadi»"
+  }
+ ]
+}
