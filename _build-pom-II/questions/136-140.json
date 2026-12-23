@@ -1,0 +1,542 @@
+{
+ "136": [
+  {
+   "q": "Ovqatdan zaharlanishlar tasnifida qaysi uch guruh ajratiladi?",
+   "c": "Mikrobli, mikrobsiz va etiologiyasi noma'lum",
+   "w": [
+    "Mikrobli, kimyoviy va aralash etiologiyali",
+    "Mikrobsiz, toksikozlar va etiologiyasi noma'lum",
+    "Toksikoinfeksiyalar, toksikozlar va mikotoksinlar"
+   ],
+   "x": "«Ovqatdan zaharlanishlar mikrobli, mikrobsiz va etiologiyasi noma'lum guruhlarga bo'linadi.»"
+  },
+  {
+   "q": "Zaharlanishga gumon qilingan bemorga birinchi yordam ko'rsatgan shifokor hodisa haqida kimga zudlik bilan xabar beradi?",
+   "c": "Hududiy sanitariya-epidemiologiya markaziga",
+   "w": [
+    "Bemorni davolovchi shifoxona shifokoriga",
+    "Bosh davlat sanitariya vrachiga bevosita",
+    "Qoraqalpog'iston yoki viloyat veterinariya xizmatiga"
+   ],
+   "x": "«hodisa haqida hududiy sanitariya-epidemiologiya markaziga telefon, elektron pochta orqali yoki shaxsan zudlik bilan xabar berishi shart»"
+  },
+  {
+   "q": "Sanitariya vrachi tekshiruv boshida birinchi navbatda nima qiladi?",
+   "c": "Bemorni qabul qilgan shifoxona shifokori bilan bog'lanadi",
+   "w": [
+    "Korxona xodimlarining kasallik varaqalari bilan tanishadi",
+    "Korxonaning faoliyatini to'xtatib dezinfeksiya tadbirlarini boshlaydi",
+    "Dalolatnoma tuzib yuqori turuvchi markazga yuboradi"
+   ],
+   "x": "«Sanitariya vrachi birinchi navbatda bemorni qabul qilgan shifoxona shifokori bilan bog'lanib»"
+  },
+  {
+   "q": "Bemorni so'rab-surishtirishda qaysi davrda iste'mol qilingan ovqatlar aniqlanadi?",
+   "c": "Kasallik belgilari paydo bo'lguncha oxirgi ikki kun davomida",
+   "w": [
+    "Kasallik belgilari paydo bo'lguncha oxirgi bir hafta davomida",
+    "Kasallik belgilari paydo bo'lganidan keyingi ikki kun davomida",
+    "Xabar kelib tushganidan oldingi 30 kun davomida"
+   ],
+   "x": "«kasallik belgilari paydo bo'lguncha oxirgi ikki kun davomida iste'mol qilingan ovqatlar»"
+  },
+  {
+   "q": "Ovqatdan zaharlanishda inkubatsion davr qanday vaqt oralig'ini ifodalaydi?",
+   "c": "Mahsulot iste'molidan kasallik belgilari paydo bo'lguncha",
+   "w": [
+    "Kasallik belgilari paydo bo'lishidan xabar berilguncha",
+    "Xabar kelib tushishidan namuna laboratoriyaga topshirilguncha",
+    "Mahsulot tayyorlanishidan u iste'mol qilinguncha o'tgan vaqt"
+   ],
+   "x": "«Gumon qilingan mahsulot iste'mol qilingandan kasallik belgilari paydo bo'lgunga qadar o'tgan vaqt inkubatsion davrni ko'rsatadi.»"
+  },
+  {
+   "q": "Guruhli zaharlanishda sababchi taom qanday mezon bo'yicha ajratiladi?",
+   "c": "Kasallangan barcha shaxslar uchun umumiy bo'lgan taom",
+   "w": [
+    "Kasallanmaganlar ko'proq iste'mol qilgan taom",
+    "Menyu-rasklad'kada eng avval yozilgan taom",
+    "Sutkalik namunasi olib saqlab qo'yilgan barcha taomlar"
+   ],
+   "x": "«Kasallangan barcha shaxslar uchun umumiy bo'lgan taom sababchi mahsulot sifatida ko'rsatiladi»"
+  },
+  {
+   "q": "Zaharlanishga kimyoviy modda (pestitsid) sabab deb gumon qilinsa, namunalarga nisbatan qanday yo'l tutiladi?",
+   "c": "Ular bakteriologik tahlilga yuborilmaydi",
+   "w": [
+    "Ular sanitariya-kimyoviy tahlilga yuborilmaydi",
+    "Ular serologik tekshiruvga topshiriladi",
+    "Ular gemokulturaga ekish uchun topshiriladi"
+   ],
+   "x": "«Pestitsid yoki boshqa kimyoviy modda gumon qilinsa, oziq-ovqat va bemordan olingan namunalar bakteriologik tahlilga yuborilmaydi»"
+  },
+  {
+   "q": "Zaharlanish sababi qaysi ma'lumotlar asosida belgilanadi?",
+   "c": "Klinika, inkubatsiya, so'rov, sanitariya holati va laboratoriya tahlili",
+   "w": [
+    "Faqat bemorlarning so'rov natijalari va klinik ko'rinishi",
+    "Korxonadagi sanitariya holati va ish tabellari ma'lumotlari",
+    "Sutkalik namuna, menyu-rasklad'ka va mahsulot sertifikati tahlili"
+   ],
+   "x": "«Sabab klinik ko'rinish, inkubatsion davr, so'rov natijalari, korxonadagi sanitariya holati va laboratoriya xulosalarining birgalikdagi tahlili asosida belgilanadi.»"
+  },
+  {
+   "q": "Infeksiya manbai bo'lgan korxona xodimiga nisbatan qanday chora ko'riladi?",
+   "c": "Ishdan chetlatiladi yoki mahsulotga aloqasiz ishga o'tkaziladi",
+   "w": [
+    "Jinoyat ishi qo'zg'atish uchun hujjatlari prokuraturaga topshiriladi",
+    "Ishda qoldirilib, jihozlardan surtmalar olinadi",
+    "Davolovchi shifokor nazoratida mahsulotga ishlov berishni davom ettiradi"
+   ],
+   "x": "«Infeksiya manbai bo'lgan shaxslar zudlik bilan ishdan chetlatiladi yoki mahsulotga ishlov berish, saqlash va tashishga aloqasi bo'lmagan ishga o'tkaziladi»"
+  },
+  {
+   "q": "Yakuniy ma'lumotnoma yuqori turuvchi markazga qachongacha yuboriladi?",
+   "c": "Laboratoriya natijalari olingach 30 kundan kechiktirmay",
+   "w": [
+    "Hodisa sodir bo'lgach 24 soatdan kechiktirmay",
+    "Xabarnoma kelib tushgach 48 soatdan kechiktirmay",
+    "Yillik 18-shakl hisoboti tayyorlanadigan muddatgacha"
+   ],
+   "x": "«yakuniy ma'lumotnoma esa laboratoriya natijalari olingach 30 kundan kechiktirmay yuqori turuvchi markazga yuboriladi»"
+  }
+ ],
+ "137": [
+  {
+   "q": "Sutkalik namuna olish uchun qanday idish va asbobdan foydalaniladi?",
+   "c": "Sterillangan qoshiq va zich yopiladigan sterillangan idish",
+   "w": [
+    "Sterillangan qoshiq va belgilangan shisha idish",
+    "Quruq qoshiq va qog'oz bilan yopiladigan metall idish",
+    "Qaynatilgan qoshiq va bemor ismi yozilgan idish"
+   ],
+   "x": "«Tayyor taomdan olinadigan sutkalik namuna sterillangan yoki qaynatilgan qoshiq bilan, qopqog'i zich yopiladigan sterillangan shisha yoki metall qopqoqli idishga joylanadi.»"
+  },
+  {
+   "q": "Sutkalik namuna qanday sharoitda saqlanadi?",
+   "c": "Kamida 48 soat, +2 dan +6 °C gacha haroratda",
+   "w": [
+    "Kamida 24 soat, +2 dan +6 °C gacha haroratda",
+    "Kamida 48 soat, 18-20 °C xona haroratida",
+    "Kamida 30 kun, +2 dan +6 °C gacha haroratda"
+   ],
+   "x": "«kamida 48 soat +2 dan +6 °C gacha haroratda saqlanadi»"
+  },
+  {
+   "q": "Salatlar, birinchi va uchinchi taomlar hamda garnirlardan sutkalik namuna kamida qancha olinadi?",
+   "c": "Kamida 100 grammdan",
+   "w": [
+    "Kamida 50 grammdan",
+    "Kamida 25 grammdan",
+    "Kamida 10 grammdan"
+   ],
+   "x": "«Salatlar, birinchi va uchinchi taomlar hamda garnirlar kamida 100 grammdan olinadi»"
+  },
+  {
+   "q": "Jihoz va asbob-uskunalardan surtmalar qaysi holatda laboratoriya tekshiruviga olinadi?",
+   "c": "Sabab korxonadagi sanitariya holati bilan bog'liq bo'lsa",
+   "w": [
+    "Sabab pestitsid yoki boshqa kimyoviy modda bo'lsa",
+    "Mahsulot boshqa viloyatda tayyorlangani aniqlansa",
+    "Bemorlardan qon namunasi olish imkoniyati bo'lmasa"
+   ],
+   "x": "«Zaharlanishning sababi korxonadagi sanitariya holati bilan bog'liq bo'lsa, jihoz va asbob-uskunalardan surtmalar olinib, laboratoriya tekshiruviga yuboriladi.»"
+  },
+  {
+   "q": "Alkaloidlarni aniqlash qaysi laboratoriyalarda bajarilishi maqsadga muvofiq?",
+   "c": "Sud-tibbiy ekspertiza laboratoriyalarida",
+   "w": [
+    "Sanitariya-bakteriologiya laboratoriyalarida",
+    "Shifoxona klinik laboratoriyalarida",
+    "Korxonaning ishlab chiqarish laboratoriyalarida"
+   ],
+   "x": "«alkaloidlar esa sud-tibbiy ekspertiza laboratoriyalarida aniqlanishi maqsadga muvofiq»"
+  },
+  {
+   "q": "Botulizmga gumon qilinganda toksin turini aniqlash uchun qon qachon olinadi?",
+   "c": "Davolovchi zardob yuborilishidan oldin",
+   "w": [
+    "Davolovchi zardob yuborilganidan keyin",
+    "Kasallikning 15-18 kunlarida takroran",
+    "Konserva qoldiqlari tekshirib bo'lingach"
+   ],
+   "x": "«Qon namunasi davolovchi zardob yuborilishidan oldin olinishi lozim»"
+  },
+  {
+   "q": "Botulinga qarshi diagnostik zardob bilan qanday reaksiya o'tkaziladi?",
+   "c": "Neytrallanish reaksiyasi",
+   "w": [
+    "Gemokulturaga ekish",
+    "Sanitariya-kimyoviy tahlil",
+    "Jihozlardan surtma olish"
+   ],
+   "x": "«Bunda diagnostikada ishlatiladigan botulinga qarshi zardob bilan neytrallanish reaksiyasi o'tkaziladi.»"
+  },
+  {
+   "q": "Ovqatdan zaharlanishdan o'lim sodir bo'lganda murdadan qaysi materiallar olinadi?",
+   "c": "Parenximatoz a'zolar, oshqozon-ichak massasi va yurak qoni",
+   "w": [
+    "Qusuq massasi, siydik, najas va jihozlardan surtmalar",
+    "Oshqozon yuvindi suvi, gemokultura va konserva qoldiqlari",
+    "Konserva qoldiqlari, menyu-rasklad'kalar va kasallik varaqalari"
+   ],
+   "x": "«murdadan patologoanatomik namunalar olinadi: parenximatoz a'zolar, oshqozon va ichaklardagi massa hamda yurakdagi qon»"
+  },
+  {
+   "q": "Toksikoinfeksiyalarda bemor qon zardobi bilan serologik reaksiya necha marta va qaysi kunlarda o'tkaziladi?",
+   "c": "Ikki marta: 1-3 va 7-10 yoki 15-18 kunlarda",
+   "w": [
+    "Bir marta: kasallikning faqat 1-3 kunlarida",
+    "Ikki marta: kasallikning 1-2 va 3-5 kunlarida",
+    "Uch marta: kasallikning 7, 24 va 30 kunlarida"
+   ],
+   "x": "«serologik reaksiya ikki marta o'tkaziladi: kasallikning 1-3 kunlarida hamda 7-10 yoki 15-18 kunlarida»"
+  },
+  {
+   "q": "Zaharlanganlar soni ko'p bo'lsa, serologik reaksiya uchun kimlarning qoni olinadi?",
+   "c": "10-15 nafar og'ir kasallanganlarning",
+   "w": [
+    "Barcha bemorlar va xodimlarning",
+    "20-25 nafar kasallangan bemorlarning",
+    "10-15 nafar korxona xodimlarining"
+   ],
+   "x": "«Zaharlanganlar soni ko'p bo'lsa, ularning 10-15 nafar og'ir kasallanganlarining qoni serologik reaksiyaga topshiriladi»"
+  },
+  {
+   "q": "Ovqatdan zaharlanish hodisalari maxsus jurnallarga qaysi hujjatlar asosida yoziladi?",
+   "c": "Shoshilinch xabarnoma, dalolatnoma va laboratoriya xulosasi",
+   "w": [
+    "Menyu-rasklad'ka, ish tabeli va kasallik varaqalari",
+    "So'rov varaqasi, kasallik tarixi va qabul bo'limi jurnali",
+    "Yillik 18-shakl hisoboti va unga tushuntirish xati"
+   ],
+   "x": "«raqamlangan, tikilgan va muhrlangan maxsus jurnallarga shoshilinch xabarnoma, tekshiruv dalolatnomasi va laboratoriya xulosalari asosida yoziladi»"
+  }
+ ],
+ "138": [
+  {
+   "q": "Antropometrik o'lchashlarda «unifikatsiya» nimani anglatadi?",
+   "c": "O'lchash usullari va asboblarning birligi",
+   "w": [
+    "O'lchash natijalarining yoshga qarab o'zgarishi",
+    "Har bir bolaga alohida usul va asbob tanlanishi",
+    "O'lchash natijalarining jurnalga yozilishi"
+   ],
+   "x": "«usullar va asboblarning birligi, ya'ni unifikatsiya o'lchashlarning asosiy talabi hisoblanadi»"
+  },
+  {
+   "q": "Somatoskopiya o'tkaziladigan xonada havo harorati kamida necha daraja bo'lishi kerak?",
+   "c": "Kamida 18-20 °C harorat",
+   "w": [
+    "Kamida 12-14 °C harorat",
+    "Kamida 14-16 °C harorat",
+    "Kamida 24-26 °C harorat"
+   ],
+   "x": "«Somatoskopiya kunduzgi yorug'likda va xona harorati kamida 18-20 °C bo'lganda o'tkaziladi.»"
+  },
+  {
+   "q": "Nima uchun antropometrik o'lchashlar kunning birinchi yarmida o'tkaziladi?",
+   "c": "Kun oxirida bo'y qisqaradi va tana vazni ortadi",
+   "w": [
+    "Kun oxirida bo'y uzayadi va tana vazni kamayadi",
+    "Kun oxirida mushak tonusi ortib, bo'y uzayadi",
+    "Kun oxirida tarozi va bo'y o'lchagich sozligi buziladi"
+   ],
+   "x": "«Kun oxirida tovon va umurtqalararo tog'aylarning siqilishi hisobiga bo'y bir-ikki santimetrga qisqaradi, mushak tonusi pasayadi, tana vazni esa deyarli bir kilogrammgacha ortadi»"
+  },
+  {
+   "q": "O'tirgan holda bo'yni o'lchash uchun ochiladigan o'rindiq balandligi bolalar uchun qancha bo'lishi kerak?",
+   "c": "Balandligi 25 sm",
+   "w": [
+    "Balandligi 35 sm",
+    "Balandligi 40 sm",
+    "Balandligi 18 sm"
+   ],
+   "x": "«uning balandligi bolalar uchun 25 sm bo'lishi kerak»"
+  },
+  {
+   "q": "Tik turgan holda bo'y o'lchashda qaysi sohalar bo'y o'lchagichning vertikal taxtasiga tegib turishi kerak?",
+   "c": "Tovon, dumba va kuraklar orasi",
+   "w": [
+    "Tovon, boldir va yelka bo'g'imi",
+    "Qorin, ko'krak va bosh tepasi",
+    "Qorin, son va boldir sohasi"
+   ],
+   "x": "«Tovon, dumba va kuraklar orasi bo'y o'lchagichning vertikal taxtasiga tegib turishi»"
+  },
+  {
+   "q": "Ikki yoshgacha bo'lgan bolalarda tana uzunligi qanday o'lchanadi?",
+   "c": "Maxsus yog'och taxtali bo'y o'lchagichda yotgan holda",
+   "w": [
+    "Ikki metrli yog'och bo'y o'lchagichda tik turgan holda",
+    "Metall antropometrda ochiladigan o'rindiqda o'tirgan holda",
+    "Santimetr lentasi bilan bola yelkasi bilan tik turganda"
+   ],
+   "x": "«Ikki yoshgacha bo'lgan bolalarda tana uzunligi maxsus yog'och taxtali bo'y o'lchagichda yotgan holda, ikkita planshet yordamida o'lchanadi»"
+  },
+  {
+   "q": "Bolaning tana vaznini o'lchash aniqligi qanday?",
+   "c": "Aniqligi 50 g ni tashkil etadi",
+   "w": [
+    "Aniqligi 500 g ni tashkil etadi",
+    "Aniqligi 200 g ni tashkil etadi",
+    "Aniqligi 5 g ni tashkil etadi"
+   ],
+   "x": "«O'lchash aniqligi 50 g ni tashkil etadi»"
+  },
+  {
+   "q": "O'pkaning tiriklik sig'imi spirometrda o'lchanganda qaysi natija hisobga olinadi?",
+   "c": "Ikki-uch urinishdagi eng katta natija",
+   "w": [
+    "Ikki-uch urinishdagi o'rtacha natija",
+    "Birinchi urinishda olingan natija",
+    "Ikki-uch urinishdagi eng kichik natija"
+   ],
+   "x": "«Tekshirish ikki-uch marta o'tkaziladi, eng katta natija hisobga olinadi»"
+  },
+  {
+   "q": "Spirometr mundshtugi har bir tekshiriluvchidan keyin qanday ishlanadi?",
+   "c": "Qaynatib dezinfeksiya qilinadi",
+   "w": [
+    "Santimetr lentasi bilan o'lchanadi",
+    "Sozligi muntazam tekshirib turiladi",
+    "Nolga keltirilib, to'g'ri o'rnatiladi"
+   ],
+   "x": "«Mundshtuk har bir tekshiriluvchidan keyin qaynatib dezinfeksiya qilinadi»"
+  },
+  {
+   "q": "Sigma og'ishlar usulida bolaning ko'rsatkichlari uchun solishtirish asosi nima?",
+   "c": "Yosh va jins guruhining o'rtacha qiymati hamda og'ishi",
+   "w": [
+    "Bolaning tana tuzilishi turi va konstitutsiyasi ko'rsatkichi",
+    "Kattalarning bo'yi, tana vazni va ko'krak aylanasi",
+    "Maktabdagi mebel raqamlari va bo'y guruhlari oralig'i"
+   ],
+   "x": "«muayyan yosh va jins guruhining o'rtacha arifmetik qiymati hamda o'rtacha kvadratik og'ishi bilan solishtiriladi»"
+  },
+  {
+   "q": "Fiziometriya qaysi ko'rsatkichlarni aniqlaydi?",
+   "c": "O'pkaning tiriklik sig'imi va mushak kuchini",
+   "w": [
+    "Tana uzunligi, diametrlari va aylanalarini",
+    "Qomat va jinsiy yetilish darajasini",
+    "Yog' bosish va suyak tizimining rivojlanishini"
+   ],
+   "x": "«fiziometriya o'pkaning tiriklik sig'imi va mushak kuchini aniqlaydi»"
+  }
+ ],
+ "139": [
+  {
+   "q": "Sanoat zaharlari ishlab chiqarishda organizmga asosan qaysi yo'l bilan kiradi?",
+   "c": "Nafas yo'llari orqali",
+   "w": [
+    "Shikastlanmagan teri orqali",
+    "Me'da-ichak yo'li orqali",
+    "Suyak va taloq orqali"
+   ],
+   "x": "«Sanoat zaharlari organizmga asosan nafas yo'llari orqali aerozol yoki bug' holida kiradi»"
+  },
+  {
+   "q": "Quyidagi kasb egalarining qaysi guruhi qo'rg'oshindan zaharlanish xavfi ostida?",
+   "c": "Akkumulator va kabel ishlab chiqaruvchilar, harf teruvchilar",
+   "w": [
+    "Sun'iy tola va kauchuk olishda ishlovchilar, lak erituvchilar",
+    "Bog', tokzor va paxta dalalarida ishlovchilar, mexanizatorlar",
+    "Simob olinadigan kon va zavod ishchilari, laboratoriya xodimlari"
+   ],
+   "x": "«akkumulator va kabel ishlab chiqarishda ishlatiladi. Bu sohalardagi ishchilar, shuningdek tipografiyada harf teruvchilar»"
+  },
+  {
+   "q": "Kumulyativ ta'sirli qo'rg'oshinning salmoqli qismi organizmda qayerda to'planadi?",
+   "c": "Suyaklarning trabekulalarida",
+   "w": [
+    "Teri va me'da-ichak yo'lida",
+    "Jigar, buyrak, taloq va miyada",
+    "Xonaning devor suvoqlarida"
+   ],
+   "x": "«uning salmoqli qismi suyaklarning trabekulalarida to'planadi»"
+  },
+  {
+   "q": "Ish zonasi havosida qo'rg'oshin aerozolining o'rtacha smenaviy ruxsat etilgan konsentratsiyasi qancha?",
+   "c": "Konsentratsiyasi 0,05 mg/m3",
+   "w": [
+    "Konsentratsiyasi 0,005 mg/m3",
+    "Konsentratsiyasi 0,01 mg/m3",
+    "Konsentratsiyasi 0,2 mg/m3"
+   ],
+   "x": "«qo'rg'oshin va uning noorganik birikmalari aerozolining o'rtacha smenaviy ruxsat etilgan konsentratsiyasi 0,05 mg/m3 etib belgilangan»"
+  },
+  {
+   "q": "Simob bug'i xonada asosan qayerda to'planadi va nima uchun?",
+   "c": "Pastki qavatlarda, chunki havodan og'ir",
+   "w": [
+    "Pastki qavatlarda, chunki nol haroratda bug'lanmaydi",
+    "Devor suvoqlarida, chunki nol haroratda bug'lanadi",
+    "Havoda bir tekis, chunki nol haroratda bug'lanmaydi"
+   ],
+   "x": "«bug'lari havodan 7 marta og'ir bo'lgani uchun xonaning pastki qavatlarida to'planadi»"
+  },
+  {
+   "q": "Ish zonasi havosida simob bug'ining o'rtacha smenaviy ruxsat etilgan konsentratsiyasi qancha?",
+   "c": "Smenaviy me'yor 0,005 mg/m3",
+   "w": [
+    "Smenaviy me'yor 0,05 mg/m3",
+    "Smenaviy me'yor 0,2 mg/m3",
+    "Smenaviy me'yor 1 mg/m3"
+   ],
+   "x": "«o'rtacha smenaviy konsentratsiyasi esa 0,005 mg/m3 ni tashkil etadi»"
+  },
+  {
+   "q": "Marganesdan kasbiy zaharlanish qaysi ish jarayonida kelib chiqishi mumkin?",
+   "c": "Elektropayvandlash va marganes rudasini qazib olishda",
+   "w": [
+    "Harf terish va qo'rg'oshinli bo'yoq ishlab chiqarishda",
+    "Simobli nasoslar va o'lchov jihozlarini sozlashda",
+    "G'o'za bargini to'kishda va bog'larga ishlov berishda"
+   ],
+   "x": "«marganes rudasini qazib olish, po'lat quyish, ishlab chiqarish jarayonlarida qayta ishlash, marganesli elektrod va elementlar ishlab chiqarish hamda elektropayvandlash jarayonlarida kasbiy zaharlanish kelib chiqishi mumkin»"
+  },
+  {
+   "q": "Benzoldan o'tkir zaharlanish qaysi holatda sodir bo'ladi?",
+   "c": "Favqulodda to'kilganda yoki berk xonada ishlanganda",
+   "w": [
+    "Uzoq muddat oz-oz bug' nafas olinganda",
+    "Teriga muttasil oz miqdorda tushib turganda",
+    "Ovqatlanish ratsionida kalsiy va temir yetishmaganda"
+   ],
+   "x": "«O'tkir zaharlanish benzol favqulodda to'kilganda yoki u bilan berk xonada ishlanganda»"
+  },
+  {
+   "q": "O'smirlarning sanoat zaharlariga sezgirligi kattalarnikiga nisbatan qanday?",
+   "c": "2-3 marta, ba'zan 10 marta yuqori",
+   "w": [
+    "2-3 marta, ba'zan 10 marta past",
+    "2-3 marta, ba'zan 10 marta kuchsiz",
+    "7 marta, ba'zan 20 marta yuqori"
+   ],
+   "x": "«o'smirlarning sanoat zaharlariga sezgirligi kattalarnikidan 2-3 marta, ba'zan 10 marta yuqori»"
+  },
+  {
+   "q": "Zaharli moddalar bilan ishlovchilarda o'zgarishlarni erta bosqichda aniqlashga qaysi tadbir imkon beradi?",
+   "c": "Dastlabki va davriy tibbiy ko'riklar",
+   "w": [
+    "Ratsionda temir miqdorini kamaytirish",
+    "Texnologik jarayonni zichlash",
+    "Hodisadan keyin hujjatlarni saqlash"
+   ],
+   "x": "«ishlovchilar uchun esa davriy tibbiy ko'riklar sifatli o'tkazilishi kasbiy zaharlanish profilaktikasida muhim ahamiyatga ega. Bu tadbir o'zgarishlarni erta bosqichda aniqlashga»"
+  }
+ ],
+ "140": [
+  {
+   "q": "Mineral changlar ta'sirida kasbiy kasalliklar tarkibida qaysi chang yetakchi o'rin tutadi?",
+   "c": "Erkin kristall kremniy dioksidli kvars changi",
+   "w": [
+    "Tolali tuzilishga ega asbest changi",
+    "Metallurgiyada hosil bo'ladigan temir changi",
+    "Qurilishda uchraydigan sement changi"
+   ],
+   "x": "«yetakchi o'rin tutadigan chang tarkibida erkin kristall kremniy dioksidi bo'lgan kvars changidir»"
+  },
+  {
+   "q": "Quyidagi changlarning qaysi biri noorganik mineral changga kiradi?",
+   "c": "Korund changi",
+   "w": [
+    "Rux metall changi",
+    "Xrom metall changi",
+    "Mis metall changi"
+   ],
+   "x": "«Noorganik chang mineral, ya'ni kvars, korund, asbest va sement changlariga»"
+  },
+  {
+   "q": "Mineral changlarning fibrogen ta'sir kuchi asosan nimaga bog'liq ravishda ortadi?",
+   "c": "Ozod kremniy dioksidi miqdori ko'payishiga",
+   "w": [
+    "Kalsiy va magniy bilan bog'liqligi ortishiga",
+    "Temir va boshqa metall miqdori ko'payishiga",
+    "Zarrachalar diametri 5 mkm dan kattalashishiga"
+   ],
+   "x": "«Eng yuqori fibrogenlik xususiyati aynan tarkibida ozod kremniy qo'sh oksidi bor changga xos bo'lib, uning miqdori qancha ko'p bo'lsa, fibrogenlik va xavfli ta'sir shuncha kuchli bo'ladi»"
+  },
+  {
+   "q": "Erkin kremniy dioksidi 70 foizdan ortiq bo'lgan changning o'rtacha smenaviy ruxsat etilgan konsentratsiyasi qancha?",
+   "c": "Smenaviy me'yor 1 mg/m3",
+   "w": [
+    "Smenaviy me'yor 2 mg/m3",
+    "Smenaviy me'yor 4 mg/m3",
+    "Smenaviy me'yor 6 mg/m3"
+   ],
+   "x": "«70 foizdan ortiq bo'lgan changning o'rtacha smenaviy ruxsat etilgan konsentratsiyasi 1 mg/m3»"
+  },
+  {
+   "q": "Erkin kremniy dioksidi 2 dan 10 foizgacha bo'lgan chang uchun o'rtacha smenaviy me'yor qancha?",
+   "c": "Smenaviy me'yor 4 mg/m3",
+   "w": [
+    "Smenaviy me'yor 1 mg/m3",
+    "Smenaviy me'yor 2 mg/m3",
+    "Smenaviy me'yor 10 mg/m3"
+   ],
+   "x": "«Ish zonasi havosida erkin kremniy dioksidining miqdori 70 foizdan ortiq bo'lgan changning o'rtacha smenaviy ruxsat etilgan konsentratsiyasi 1 mg/m3, 10 dan 70 foizgacha bo'lganda 2 mg/m3, 2 dan 10 foizgacha bo'lganda 4 mg/m3 ni tashkil etadi.»"
+  },
+  {
+   "q": "Qaysi o'lchamdagi chang zarrachalari o'pka alveolalarigacha yetib boradi?",
+   "c": "Diametri 5 mkm va undan kichik",
+   "w": [
+    "Diametri 10 mkm dan katta",
+    "Diametri 15-20 mkm atrofida",
+    "Diametri 30 mkm va undan katta"
+   ],
+   "x": "«diametri 5 mkm va undan kichik zarrachalar esa o'pka alveolalarigacha yetib boradi»"
+  },
+  {
+   "q": "Silikoz rivojlanish mexanizmida alveolalarda to'plangan chang atrofida dastlab nima hosil bo'ladi?",
+   "c": "Fagotsitlar yig'indisi, birlamchi granulema",
+   "w": [
+    "Birikkan silikotik tugunchalardan iborat o'smasimon hosila",
+    "Asbest tolalaridan iborat tolali tuzilishli zich tugun",
+    "Metall zarrachalaridan iborat metallokonioz o'chog'i"
+   ],
+   "x": "«Alveolalarda to'plangan chang atrofida fagotsitlar yig'indisi, ya'ni birlamchi granulema hosil bo'lib»"
+  },
+  {
+   "q": "Noqulay mehnat sharoitlarida silikoz rivojlanish muddati qanchagacha qisqarishi mumkin?",
+   "c": "5-8 yilgacha",
+   "w": [
+    "1-2 yilgacha",
+    "10-15 yilgacha",
+    "15-20 yilgacha"
+   ],
+   "x": "«noqulay mehnat sharoitlarida esa bu muddat 5-8 yilgacha qisqarishi mumkin»"
+  },
+  {
+   "q": "Quyidagi kasalliklarning qaysi biri silikatozlar qatoriga kiradi?",
+   "c": "Talkoz",
+   "w": [
+    "Sideroz",
+    "Baritoz",
+    "Alyuminoz"
+   ],
+   "x": "«kaolinoz, asbestoz, talkoz, sementoz va slyuda pnevmokoniozlari shular qatoriga kiradi»"
+  },
+  {
+   "q": "Kasbiy zararlanish belgilari aniqlangan xodimga nisbatan qanday chora ko'riladi?",
+   "c": "Changdan xoli ishga o'tkaziladi",
+   "w": [
+    "Changli ish joyida ishlashda davom etadi",
+    "Quyish sexidagi ishga o'tkaziladi",
+    "Qumni maydalash ishiga o'tkaziladi"
+   ],
+   "x": "«Kasbiy zararlanish belgilari aniqlangan xodim changdan xoli ishga o'tkaziladi»"
+  },
+  {
+   "q": "Fibrogen ta'sirli changli ish joylarida mehnat sharoiti sinfi qanday baholanadi?",
+   "c": "Bir pog'ona yuqori baholanadi",
+   "w": [
+    "Bir pog'ona past baholanadi",
+    "Kremniy miqdorisiz baholanadi",
+    "Smena davomiyligisiz baholanadi"
+   ],
+   "x": "«Fibrogen ta'sirga ega changli ish joylarida mehnat sharoiti sinfi bir pog'ona yuqori baholanadi»"
+  }
+ ]
+}

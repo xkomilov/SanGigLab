@@ -154,3 +154,7 @@
 - 134: "Hojatdan oldin va keyin qo'l ikki marta yuviladi" noaniq (har safar ikki marta yoki oldin va keyin); savolga olinmadi.
 - 134: 131 dagi kabi "50-60 °C suv bilan 30 soniya zararsizlantirish" shubhali; savolga olinmadi.
 - 135: so'rovda "oxirgi ikki kun ichida" va sxemada "oxirgi kun mobaynida" — ziddiyat; savolda "ikki kun" bandi olindi.
+- 136: shigellyoz inkubatsion davri matnda "3-5 kun" deb berilgan; odatda 1-7 kun (ko'pincha 1-3 kun). Savolga olinmadi.
+- 136: salmonellyoz inkubatsion davri "6-24 soat" deb berilgan; adabiyotlarda 6-72 soatgacha. Savolga olinmadi.
+- 140: yirik silikotik hosilalar sarkoidozdan ajratuvchi belgi deyilgan jumla shubhali. Savolga olinmadi.
+- 140: pnevmokoniozning "sekin (10-15 yil)" va silikozning "15-20 yil" rivojlanish muddatlari o'zaro mos emas. Sekin kechish muddati savolga olinmadi.
