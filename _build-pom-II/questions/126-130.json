@@ -1,0 +1,552 @@
+{
+ "126": [
+  {
+   "q": "Ishlovchilar kasallanishini o'rganishda qaysi uchta manbadan foydalaniladi?",
+   "c": "Murojaat sabablari, tibbiy ko'riklar natijalari va o'lim sabablari",
+   "w": [
+    "Murojaat sabablari, hisobot shakli va kasallik varaqasi",
+    "Tibbiy ko'riklar natijalari, aholi soni va diagrammalar qiymatlari",
+    "O'lim sabablari, Notkin shkalasi va Styudent jadvali ma'lumotlari"
+   ],
+   "x": "«Ishlovchilar kasallanishini o'rganish uchun uchta manbadan foydalaniladi: tibbiy yordamga murojaat sabablari, tibbiy ko'riklar natijalari va o'lim sabablari.»"
+  },
+  {
+   "q": "16-VN shakli bo'yicha hisobot korxona kesimida qanday ma'lumot beradi?",
+   "c": "Kasallik guruhlari bo'yicha holatlar va yo'qotilgan kunlar sonini",
+   "w": [
+    "Har bir ishchining mehnat staji, yoshi va kasallik nomini",
+    "Sex va kasblar bo'yicha kasallik sababini aniqlovchi kartalarni",
+    "Tibbiy ko'riklarda topilgan kasb kasalliklari va zaharlanishlarni"
+   ],
+   "x": "«korxona bo'yicha kasallik guruhlari kesimida holatlar va yo'qotilgan kunlar sonini beradi»"
+  },
+  {
+   "q": "Aholisi 50000 bo'lgan tumanda bir yilda 350 o'lim qayd etilsa, o'lim ko'rsatkichi nimaga teng bo'ladi?",
+   "c": "Har 1000 aholiga 7 promillega teng",
+   "w": [
+    "Har 1000 aholiga 70 promillega teng",
+    "Har 100 ishchiga 7 holatga teng bo'ladi",
+    "Har 10000 aholiga 7 promillega teng"
+   ],
+   "x": "«350 ni 1000 ga ko'paytirib, 50000 ga bo'lish orqali ko'rsatkich topiladi va u 7 promillega teng bo'ladi.»"
+  },
+  {
+   "q": "Ekstensiv ko'rsatkich nimani ifodalaydi?",
+   "c": "Butunning qismlarga taqsimlanishi, ya'ni tuzilmasi",
+   "w": [
+    "Hodisaning o'z muhitida tarqalish darajasi va tezligi",
+    "Ikki ko'rsatkich orasidagi farqning haqiqiylik darajasi",
+    "Hodisaning davrlar bo'yicha o'sishi yoki pasayishi"
+   ],
+   "x": "«Ekstensiv ko'rsatkich qismning butunga nisbatini, ya'ni butunning qismlarga taqsimlanishini ko'rsatadi va foizlarda ifodalanadi.»"
+  },
+  {
+   "q": "Bitta kasallik holatining o'rtacha davomiyligi qanday hisoblanadi?",
+   "c": "Kunlar sonini holatlar soniga bo'lish orqali",
+   "w": [
+    "Holatlar sonini ishchilar soniga bo'lish orqali",
+    "Kunlar sonini kasallangan shaxslar foiziga ko'paytirib",
+    "Holatlar sonini kunlar soniga ko'paytirish orqali"
+   ],
+   "x": "«Kunlar sonini holatlar soniga bo'lish bitta holatning o'rtacha davomiyligini beradi»"
+  },
+  {
+   "q": "Notkin shkalasi kasallanish darajasini necha bosqichga ajratadi?",
+   "c": "Juda pastdan juda yuqorigacha yetti bosqichga",
+   "w": [
+    "Juda pastdan juda yuqorigacha to'rt bosqichga",
+    "Juda pastdan juda yuqorigacha besh bosqichga",
+    "Juda pastdan juda yuqorigacha uch bosqichga"
+   ],
+   "x": "«darajani juda pastdan juda yuqorigacha yetti bosqichga ajratadi»"
+  },
+  {
+   "q": "Nisbiy ko'rsatkich promillada berilganda o'rtacha xato formulasidagi q qanday topiladi?",
+   "c": "Promillada q = 1000 − P bo'ladi",
+   "w": [
+    "Promillada q = 100 − P bo'ladi",
+    "Promillada q = n − P bo'ladi",
+    "Promillada q = P / n bo'ladi"
+   ],
+   "x": "«ko'rsatkich foizda berilsa q = 100 − P, promillada berilsa q = 1000 − P bo'ladi»"
+  },
+  {
+   "q": "Ikki ko'rsatkich orasidagi farq qaysi shartda haqiqiy hisoblanadi?",
+   "c": "Farq o'z xatosidan kamida ikki baravar ortiq bo'lsa",
+   "w": [
+    "Farq o'z xatosidan kichik yoki unga teng bo'lib qolsa",
+    "Farqning xatosi ko'rsatkichlarning o'zidan katta bo'lsa",
+    "Kuzatuvlar soni 30 dan kam bo'lib, farq kuzatilsa"
+   ],
+   "x": "«Natija ikkidan katta bo'lsa, ya'ni farq o'z xatosidan kamida ikki baravar ortiq bo'lsa»"
+  },
+  {
+   "q": "12 ta kuzatuvda Styudent jadvali bo'yicha erkinlik darajasi nechaga teng?",
+   "c": "11 ga, ya'ni kuzatuvlardan bir birlik kam",
+   "w": [
+    "12 ga, ya'ni kuzatuvlar soniga teng",
+    "13 ga, ya'ni kuzatuvlardan bir birlik ko'p",
+    "10 ga, ya'ni kuzatuvlardan ikki birlik kam"
+   ],
+   "x": "«erkinlik darajasi olinadi, u kuzatuvlar sonidan bir birlik kam bo'ladi; masalan, 12 ta kuzatuvda erkinlik darajasi 11 ga teng»"
+  },
+  {
+   "q": "Chiziqli diagrammada abssissa va ordinata o'qlarida nima belgilanadi?",
+   "c": "Abssissada davrlar, ordinatada ko'rsatkich qiymatlari",
+   "w": [
+    "Abssissada ko'rsatkich qiymatlari, ordinatada davrlar",
+    "Abssissada kasallik guruhlari, ordinatada ularning ulushi",
+    "Abssissada kuzatuvlar soni, ordinatada xato qiymatlari"
+   ],
+   "x": "«abssissa o'qida davrlar, ordinata o'qida ko'rsatkich qiymatlari belgilanadi»"
+  },
+  {
+   "q": "Kasalliklar tuzilmasini ko'rsatishda ko'pincha qaysi diagramma ishlatiladi?",
+   "c": "Doira yoki lenta shaklidagi sektorli diagramma",
+   "w": [
+    "Vaqt dinamikasini beruvchi chiziqli diagramma",
+    "Sexlarni taqqoslovchi ustunli diagramma",
+    "Hududlar xaritasi asosidagi kartogramma"
+   ],
+   "x": "«Sektorli diagramma doira yoki lenta shaklida bo'lib, ko'pincha ekstensiv ko'rsatkichlarni, ya'ni kasalliklar tuzilmasini ko'rsatishda ishlatiladi.»"
+  }
+ ],
+ "127": [
+  {
+   "q": "Mehnat sharoitlari zararlilik va xavflilik darajasiga ko'ra qanday to'rt sinfga bo'linadi?",
+   "c": "Maqbul, ruxsat etilgan, zararli va o'ta xavfli",
+   "w": [
+    "Maqbul, qoniqarli, og'ir va tig'iz sharoitlar",
+    "Xavfsiz, ruxsat etilgan, keskin va barqaror",
+    "Yengil, o'rtacha, og'ir va o'ta og'ir sharoitlar"
+   ],
+   "x": "«birinchi sinf maqbul, ikkinchi sinf ruxsat etilgan, uchinchi sinf zararli va to'rtinchi sinf o'ta xavfli sharoitlarni ifodalaydi»"
+  },
+  {
+   "q": "Ruxsat etilgan mehnat sharoitlarida organizmdagi o'zgarishlar qachon tiklanadi?",
+   "c": "Dam olishdan keyin yoki keyingi smena boshlanguncha",
+   "w": [
+    "Zararli omil bilan aloqa uzilgach uzoq vaqt o'tib",
+    "15 yildan ortiq davom etgan mehnat faoliyatidan so'ng",
+    "Sog'lomlashtirish tadbirlari to'liq yakunlangandan keyin"
+   ],
+   "x": "«organizmdagi o'zgarishlar esa dam olishdan keyin yoki keyingi smena boshlanguncha tiklanadi»"
+  },
+  {
+   "q": "Kasallanish tahlilida nazorat guruhi uchun qaysi ish o'rinlari asos bo'ladi?",
+   "c": "Birinchi va ikkinchi sinfdagi xavfsiz ish o'rinlari",
+   "w": [
+    "Uchinchi sinfning 3.1 darajasidagi ish o'rinlari",
+    "Uchinchi sinfning 3.3 darajasidagi ish o'rinlari",
+    "To'rtinchi sinfdagi o'ta xavfli ish o'rinlari"
+   ],
+   "x": "«Birinchi va ikkinchi sinflar xavfsiz mehnat sharoitlariga mos keladi, shuning uchun bunday ish o'rinlari kasallanish tahlilida nazorat guruhi uchun asos bo'ladi»"
+  },
+  {
+   "q": "15 yildan ortiq davom etganda kasb kasalliklarining dastlabki belgilari paydo bo'ladigan sharoit qaysi daraja?",
+   "c": "Ikkinchi darajada (3.2)",
+   "w": [
+    "Birinchi darajada (3.1)",
+    "To'rtinchi darajada (3.4)",
+    "Uchinchi darajada (3.3)"
+   ],
+   "x": "«Ikkinchi darajada (3.2) vaqtincha mehnat qobiliyatini yo'qotish bilan bog'liq kasalliklar ko'payadi, umumiy kasallar soni ortadi va 15 yildan ortiq davom etgan sharoitdan so'ng kasb kasalliklarining dastlabki belgilari paydo bo'ladi.»"
+  },
+  {
+   "q": "Kasallanishga ta'sir qiluvchi biologik omillarga qaysilar kiradi?",
+   "c": "Jins, yosh va irsiyat",
+   "w": [
+    "Staj, kasb va sex",
+    "Lavozim, sex va sana",
+    "Kasb, staj va smena"
+   ],
+   "x": "«biologik omillar (jins, yosh, irsiyat)»"
+  },
+  {
+   "q": "Tahlilga faqat yil bo'yi uzluksiz ishlagan shaxslarni kiritishdan maqsad nima?",
+   "c": "Ishchilarning kelib-ketishi ta'sirini bartaraf etish",
+   "w": [
+    "Tibbiy komissiya tarkibidagi mutaxassislar sonini kamaytirish",
+    "Rasmiy hisobot shaklidagi tahlilni to'liq bekor qilish",
+    "Yosh va jins bo'yicha alohida tahlildan voz kechish"
+   ],
+   "x": "«Bunday tanlov ishchilarning kelib-ketishi ta'sirini bartaraf etadi»"
+  },
+  {
+   "q": "Kasbiy sharoitlar ta'sirini to'liq aniqlash uchun necha yillik davr kasallanishini tahlil qilish ma'qul?",
+   "c": "Uch yildan besh yilgacha bo'lgan davr",
+   "w": [
+    "Bir yildan ikki yilgacha bo'lgan davr",
+    "Bir yildan uch yilgacha bo'lgan davr",
+    "O'n yildan o'n besh yilgacha bo'lgan davr"
+   ],
+   "x": "«Kasbiy sharoitlar ta'sirini to'liq aniqlash uchun uch yildan besh yilgacha bo'lgan davr kasallanishini tahlil qilish ma'qul.»"
+  },
+  {
+   "q": "Mehnat sharoiti yaxshilangan davrdan keyin kasallanish ko'rsatkichlarining o'zgarmasligi nimaga ishora qiladi?",
+   "c": "Qo'shimcha omillar mavjudligiga",
+   "w": [
+    "O'tkazilgan tadbirlarning samarasiga",
+    "Kuzatuvlar aniqlik darajasi yuqoriligiga",
+    "Nazorat guruhida omil yo'qligiga"
+   ],
+   "x": "«o'zgarmasligi esa qo'shimcha omillar mavjudligiga ishora qiladi»"
+  },
+  {
+   "q": "Kasb kasalligining surunkali shakli nimadan kelib chiqadi?",
+   "c": "Omilning uzoq va ko'p marta ta'sir etishidan",
+   "w": [
+    "Omilning bir marta ta'sir etishidan",
+    "Ishga qadar salomatlik va irsiyat ta'siridan",
+    "Smena davomida o'limga sabab bo'luvchi omildan"
+   ],
+   "x": "«surunkali shakl esa uzoq va ko'p marta ta'sir etishdan kelib chiqadi»"
+  },
+  {
+   "q": "Muayyan omilning kasallanishdagi ulushini miqdoriy aniqlash uchun qanday usullar qo'llanadi?",
+   "c": "Xi-kvadrat va dispersion tahlil usullari",
+   "w": [
+    "Standartlashtirilgan ko'rsatkich va Styudent mezoni",
+    "Kasallangan shaxslar va holatlar chastotasi",
+    "Kasallik holatlari va kunlarining nisbiy ulushi"
+   ],
+   "x": "«Muayyan omil ulushini miqdoriy aniqlash uchun xi-kvadrat va dispersion tahlil kabi murakkabroq usullar qo'llanadi.»"
+  }
+ ],
+ "128": [
+  {
+   "q": "Ishlab chiqarishdagi shikastlanish deganda nima tushuniladi?",
+   "c": "Tashqi omilning bexosdan bir zumda ta'siridan yuz bergan buzilish",
+   "w": [
+    "Zararli omilning doimiy ta'siridan kelib chiqqan kasallik",
+    "Ishlab chiqarishda charchash va xotira pasayishi holati",
+    "Xodimning mehnat qobiliyatini yo'qotmaydigan funksional o'zgarishi"
+   ],
+   "x": "«Ishlab chiqarishdagi shikastlanish deganda tashqi omillarning ishlab chiqarish sharoitida bexosdan bir zumda ta'siri natijasida a'zo va to'qimalar butunligi yoki fiziologik faoliyatining buzilishi tushuniladi.»"
+  },
+  {
+   "q": "Elektr payvandlash ishlarida shikastlanishga kiradigan qaysi holat kuzatiladi?",
+   "c": "Elektrooftalmiya",
+   "w": [
+    "Elektrotravma",
+    "Nog'ora parda yorilishi",
+    "Bog'lamlar uzilishi"
+   ],
+   "x": "«Elektr payvandlash ishlarida elektrooftalmiya, kuchli tovush ta'sirida nog'ora pardaning yorilishi ham shikastlanishga kiradi»"
+  },
+  {
+   "q": "Shikastlanishning chastota koeffitsienti nimani bildiradi?",
+   "c": "Ming ishchiga to'g'ri keladigan baxtsiz hodisalar sonini",
+   "w": [
+    "Ming ishchiga to'g'ri keladigan layoqatsizlik kunlarini",
+    "Bitta hodisaga to'g'ri keladigan o'rtacha davomiylikni",
+    "Yuz ishchiga to'g'ri keladigan kasallangan shaxslarni"
+   ],
+   "x": "«chastota koeffitsienti ming ishchiga to'g'ri keladigan baxtsiz hodisalar sonini»"
+  },
+  {
+   "q": "Baxtsiz hodisalarni tahlil qilishning monografik usuli qanday kamchilikka ega?",
+   "c": "Ko'p vaqt va mutaxassis talab qiladi",
+   "w": [
+    "Yashirin xavfli omillarni aniqlay olmaydi",
+    "Ish joyi va himoya vositalarini qamramaydi",
+    "Faqat korxona rejasidagi nuqtalarni ko'rsatadi"
+   ],
+   "x": "«yashirin xavfli omillarni aniqlaydi, lekin ko'p vaqt va mutaxassis talab qiladi»"
+  },
+  {
+   "q": "Topografik usul baxtsiz hodisalarni qanday guruhlaydi?",
+   "c": "Korxona rejasida xavfli nuqtalarni aniqlash orqali",
+   "w": [
+    "Vaqt, ish turi va jabrlanuvchi yoshi orqali",
+    "Texnologik jarayon va himoya vositalarini tahlil qilish orqali",
+    "Alohida kasbdagi hodisalar xususiyatini bashorat qilish orqali"
+   ],
+   "x": "«topografik usul esa korxona rejasida xavfli nuqtalarni aniqlash orqali guruhlaydi»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri shikastlanishning texnik sababiga kiradi?",
+   "c": "Harakatlanuvchi qismlarning to'silmaganligi",
+   "w": [
+    "Transport harakati qoidalarining buzilishi",
+    "Ish joyining tayyor mahsulot bilan to'ldirilishi",
+    "Korxona hududining qoniqarsiz holatda bo'lishi"
+   ],
+   "x": "«Texnik jihatdan qurilmalarning konstruktiv kamchiliklari, ya'ni harakatlanuvchi qismlarning to'silmaganligi»"
+  },
+  {
+   "q": "Kimyoviy kuyishning oldini olish uchun kislotali ballonlar qanday tashiladi?",
+   "c": "Maxsus savatlarda",
+   "w": [
+    "Ushlab turuvchi kran zanjirlarida",
+    "Mexanizatsiyalashgan aravachalarda",
+    "Tok o'tkazuvchi qo'l asboblarida"
+   ],
+   "x": "«kimyoviy kuyishning oldini olish uchun kislotali ballonlar maxsus savatlarda tashiladi»"
+  },
+  {
+   "q": "Himoya darajasi bo'yicha shaxsiy himoya vositalari nechanchi o'rinda turadi?",
+   "c": "Texnologik, texnik va sanitariya-texnik choralardan keyin to'rtinchi",
+   "w": [
+    "Texnologik va texnik choralardan oldin turadigan birinchi o'rinda",
+    "Jamoaviy himoya usullaridan ustun bo'lgan ikkinchi o'rinda",
+    "Instruktaj va tibbiy ko'riklardan keyin turadigan uchinchi o'rinda"
+   ],
+   "x": "«Himoya darajasi bo'yicha ular texnologik, texnik va sanitariya-texnik choralardan keyin to'rtinchi o'rinda turadi»"
+  },
+  {
+   "q": "Qaysi holatda xodimlar bilan rejadan tashqari instruktaj o'tkaziladi?",
+   "c": "Texnologik jarayon o'zgarganda yoki baxtsiz hodisa yuz berganda",
+   "w": [
+    "Ishga yangi qabul qilingan xodim birinchi kelganda",
+    "Davriy tibbiy ko'rik ish davomida vaqti-vaqti bilan o'tkazilganda",
+    "Ko'rik vaqtida xodimning o'rtacha ish haqi saqlanganda"
+   ],
+   "x": "«Texnologik jarayon o'zgarganda yoki baxtsiz hodisa yuz berganda rejadan tashqari instruktaj o'tkaziladi.»"
+  },
+  {
+   "q": "Korxonada xavfsizlik texnikasini targ'ib qiluvchi o'quv-uslubiy markaz sifatida nima tashkil etiladi?",
+   "c": "Mehnat muhofazasi xonalari va burchaklari",
+   "w": [
+    "Tibbiy punktlar va sanitariya qismlari",
+    "Texnik inspeksiya va nazorat organlari",
+    "Kasaba uyushmasining tibbiy komissiyalari"
+   ],
+   "x": "«o'quv-uslubiy markaz sifatida mehnat muhofazasi xonalari va burchaklari tashkil etiladi»"
+  },
+  {
+   "q": "Xodimlarga xavfsiz ishlashni o'rgatishning to'liqligi va o'z vaqtidaligi uchun kim javobgar?",
+   "c": "Korxona rahbari",
+   "w": [
+    "Uchastka ustalari",
+    "Jabrlanuvchi xodim",
+    "Texnik nazorat inspektorlari"
+   ],
+   "x": "«Xodimlarga xavfsiz ishlashni o'rgatishning to'liqligi va o'z vaqtidaligi uchun korxona rahbari javobgar hisoblanadi.»"
+  }
+ ],
+ "129": [
+  {
+   "q": "Dehqon bozorlarining sanitariya-gigiyenik holatiga qo'yiladigan talablar qaysi hujjat bilan belgilangan?",
+   "c": "0035-22-son SanQvaN hujjati",
+   "w": [
+    "0068-24-son SanQvaN hujjati",
+    "0054-23-son SanQvaN hujjati",
+    "0079-24-son SanQvaN hujjati"
+   ],
+   "x": "«Dehqon bozorlarining sanitariya-gigiyenik holati, ulardagi mahsulotlarni saqlash, tashish va sotishga qo'yiladigan talablar 0035-22-son SanQvaN bilan belgilangan.»"
+  },
+  {
+   "q": "Bozorda chiqindi konteynerlari maydoni savdo hududidan kamida qancha uzoqda bo'lishi kerak?",
+   "c": "Kamida 25 metr uzoqda",
+   "w": [
+    "Kamida 15 metr uzoqda",
+    "Kamida 45 metr uzoqda",
+    "Kamida 50 metr uzoqda"
+   ],
+   "x": "«ularning maydoni savdo hududidan kamida 25 metr uzoqda bo'lishi»"
+  },
+  {
+   "q": "Savdo korxonasida mahsulot saqlanadigan javonlar poldan kamida qancha balandlikda bo'lishi lozim?",
+   "c": "Poldan kamida 45 santimetr",
+   "w": [
+    "Poldan kamida 15 santimetr",
+    "Poldan kamida 25 santimetr",
+    "Poldan kamida 100 santimetr"
+   ],
+   "x": "«Javonlar, shkaflar va mahsulot saqlanadigan ishchi yuzalar poldan kamida 45 santimetr balandlikda bo'lishi lozim»"
+  },
+  {
+   "q": "Mahsulot saqlanadigan xonalardagi yoritgichlarga plafon yoki metall to'rli himoya nima uchun o'rnatiladi?",
+   "c": "Shisha parchalari mahsulotga tushishining oldini olish",
+   "w": [
+    "Zararkunandalarning xonaga kirib kelishiga yo'l qo'ymaslik",
+    "Xonadagi haroratning saqlash oralig'idan oshishining oldini olish",
+    "Devor va shiftlarda mog'or paydo bo'lishiga yo'l qo'ymaslik"
+   ],
+   "x": "«mahsulot saqlanadigan xonalarda shisha parchalari mahsulotga tushishining oldini oluvchi plafonlar yoki metall to'rli himoya o'rnatilishi kerak»"
+  },
+  {
+   "q": "Savdo korxonasida deratizatsiya va dezinseksiya kamida qanday davriylikda o'tkaziladi?",
+   "c": "Oyiga kamida bir marta",
+   "w": [
+    "Haftada kamida bir marta",
+    "Kuniga kamida ikki marta",
+    "Yiliga kamida ikki marta"
+   ],
+   "x": "«Zararkunandalarga qarshi deratizatsiya va dezinseksiya oyiga kamida bir marta o'tkaziladi»"
+  },
+  {
+   "q": "Bozor hojatxonalarini dezinfeksiyalash uchun qanday faollikdagi xlor eritmasi ishlatiladi?",
+   "c": "Faolligi 500 mg/l bo'lgan eritma",
+   "w": [
+    "Faolligi 250 mg/l bo'lgan eritma",
+    "Faolligi 100 mg/l bo'lgan eritma",
+    "Faolligi 50 mg/l bo'lgan eritma"
+   ],
+   "x": "«Hojatxonalarni dezinfeksiyalash uchun faolligi 500 mg/l bo'lgan xlor eritmasi ishlatiladi»"
+  },
+  {
+   "q": "Xom va qayta ishlanmagan mahsulotlar joylashgan joylar kuniga necha marta tozalanib, zararsizlantiriladi?",
+   "c": "Kuniga kamida uch marta",
+   "w": [
+    "Kuniga kamida bir marta",
+    "Haftada kamida bir marta",
+    "Oyiga kamida bir marta"
+   ],
+   "x": "«ular joylashgan joylar kuniga kamida uch marta tozalanib, zararsizlantiriladi»"
+  },
+  {
+   "q": "Sovutilgan go'sht dehqon bozorida qanday sharoit va muddatda saqlanadi?",
+   "c": "Ilgakka osilgan holda 0–4 °C da 72 soatgacha",
+   "w": [
+    "Taglikka taxlangan holda 0–4 °C da 48 soatgacha",
+    "Devorga tegizib osilgan holda –2 °C da 72 soatgacha",
+    "Qadoqlangan holda +3 dan +12 °C da 72 soatgacha"
+   ],
+   "x": "«Sovutilgan go'sht (tana, yarimtana) ilgakka osilgan, bir-biriga, pol va devorga tegmagan holda 0–4 °C haroratda 72 soatgacha saqlanadi»"
+  },
+  {
+   "q": "Issiq faslda tez buziladigan mahsulot va sut sovutgichli yuk mashinasida qancha muddatdan oshirmay yetkaziladi?",
+   "c": "6 soatdan ko'p bo'lmagan muddatda",
+   "w": [
+    "12 soatdan ko'p bo'lmagan muddatda",
+    "24 soatdan ko'p bo'lmagan muddatda",
+    "48 soatdan ko'p bo'lmagan muddatda"
+   ],
+   "x": "«Issiq faslda tez buziladigan mahsulot va sut sovutgichli yuk mashinasida 6 soatdan ko'p bo'lmagan muddatda yetkaziladi.»"
+  },
+  {
+   "q": "Savdoda qadoqlanmagan mahsulot xaridorga qanday beriladi?",
+   "c": "Toza qisqich yoki bir martalik qo'lqopda",
+   "w": [
+    "Qog'oz pulni ushlagan xodim qo'lida",
+    "Suyuq sovun bilan yuvilgan qo'lda",
+    "Yuvilgan ishlov taxtasi va pichoq ustida"
+   ],
+   "x": "«Qadoqlanmagan mahsulot toza qisqich yoki bir martalik qo'lqop bilan beriladi»"
+  },
+  {
+   "q": "Dehqon bozorida veterinariya-sanitariya ekspertiza laboratoriyasi qayerda joylashtiriladi?",
+   "c": "Go'sht va sut sotiladigan usti yopiq inshootlarga yaqin",
+   "w": [
+    "Yashash uylari va transport turar joyiga yondosh hududda",
+    "Chiqindi konteynerlari o'rnatilgan maydonchaga yaqin joyda",
+    "Kuchli ta'sir etuvchi moddalar omborxonasi bor hududda"
+   ],
+   "x": "«Dehqon bozorlarida veterinariya-sanitariya ekspertiza laboratoriyasi go'sht va sut mahsulotlari sotiladigan usti yopiq inshootlarga yaqin»"
+  }
+ ],
+ "130": [
+  {
+   "q": "Oziq-ovqat mahsulotining yaroqlilik muddati qaysi paytdan boshlab hisoblanadi?",
+   "c": "Mahsulot ishlab chiqarilgan sanadan boshlab",
+   "w": [
+    "Mahsulot savdo korxonasiga yetkazilgandan boshlab",
+    "Mahsulot sovutgichli vitrinaga qo'yilgandan boshlab",
+    "Mahsulot qadog'i birinchi marta ochilgandan boshlab"
+   ],
+   "x": "«Muddat ishlab chiqarilgan sanadan boshlanadi, uni o'zgartirishga yo'l qo'yilmaydi»"
+  },
+  {
+   "q": "Savdo va umumiy ovqatlanish shoxobchalarida qiyma qancha muddat saqlanadi?",
+   "c": "12 soat davomida",
+   "w": [
+    "24 soat davomida",
+    "36 soat davomida",
+    "72 soat davomida"
+   ],
+   "x": "«Masalan, savdo va umumiy ovqatlanish shoxobchalaridagi qiyma 12 soat, pasterizatsiyalangan sut 36 soat»"
+  },
+  {
+   "q": "Saqlash xonalarida qaysi mahsulotlarning yonma-yon saqlanishi taqiqlanadi?",
+   "c": "Xom va tayyor, allergen va noallergen mahsulotlar",
+   "w": [
+    "Sabzavot va mevalar, muzlatilgan va sovutilgan go'sht",
+    "Sut va nordon sut mahsulotlari, gazaklar va ichimliklar",
+    "Kremli va yarim tayyor mahsulotlar, tuxum va konservalar"
+   ],
+   "x": "«saqlash xonalarida xom va tayyor, allergen va noallergen mahsulotlarning yonma-yon saqlanishi taqiqlanishi kerak»"
+  },
+  {
+   "q": "Tayyor sho'rvalar va issiq taomlar marmitda tayyorlangan paytdan boshlab qancha tura oladi?",
+   "c": "3 soatdan ko'p bo'lmagan muddat",
+   "w": [
+    "6 soatdan ko'p bo'lmagan muddat",
+    "12 soatdan ko'p bo'lmagan muddat",
+    "18 soatdan ko'p bo'lmagan muddat"
+   ],
+   "x": "«Tayyor sho'rvalar va issiq taomlar tayyorlangan paytdan boshlab 3 soatdan ko'p bo'lmagan muddatda marmit yoki issiq plitada turishi mumkin.»"
+  },
+  {
+   "q": "Sutkalik namuna uchun salatlar, birinchi va uchinchi taomlar hamda garnirlar qancha miqdorda olinadi?",
+   "c": "Har biridan kamida 100 gramm",
+   "w": [
+    "Har biridan kamida 50 gramm",
+    "Har biridan kamida 25 gramm",
+    "Har biridan to'liq hajmda"
+   ],
+   "x": "«salatlar, birinchi va uchinchi taomlar hamda garnirlar kamida 100 grammdan olinadi»"
+  },
+  {
+   "q": "Tayyor ovqatning sutkalik namunalari qanday sharoitda saqlanadi?",
+   "c": "+2 dan +6 °C da kamida 48 soat",
+   "w": [
+    "0 dan –2 °C da kamida 24 soat",
+    "+3 dan +12 °C da kamida 36 soat",
+    "–2 °C da kamida 48 soat"
+   ],
+   "x": "«Namunalar kamida 48 soat davomida maxsus sovutgichda +2 dan +6 °C gacha haroratda saqlanadi»"
+  },
+  {
+   "q": "Suyuq, donali va kukunli oziq-ovqat mahsulotlari qanday idishlarda tashiladi?",
+   "c": "Mo'ljallangan, aniq tamg'alangan idishlarda",
+   "w": [
+    "Turli nooziq-ovqat mahsulotlariga ham ishlatiladigan idishlarda",
+    "Zich joylashtirilgan va havo aylanishi bor idishlarda",
+    "Kislorod bilan to'yintiriladigan termoizolyatsiyali sisternada"
+   ],
+   "x": "«Suyuq, donali va kukunli mahsulot faqat shu maqsadga mo'ljallangan, aniq tamg'alangan idishlarda tashiladi.»"
+  },
+  {
+   "q": "Tirik baliq tashiladigan sisternadagi suv harorati qanday chegarada bo'lishi lozim?",
+   "c": "Qishda +2 °C dan past, yozda +14 °C dan yuqori emas",
+   "w": [
+    "Qishda 0 °C dan past, yozda +6 °C dan yuqori emas",
+    "Qishda +4 °C dan past, yozda +18 °C dan yuqori emas",
+    "Qishda –2 °C dan past, yozda +12 °C dan yuqori emas"
+   ],
+   "x": "«suv harorati qishda +2 °C dan past, yozda +14 °C dan yuqori bo'lmasligi lozim»"
+  },
+  {
+   "q": "Bozorlarda oziq-ovqat tashiydigan transport qanday davriylikda dezinfeksiyalanadi?",
+   "c": "O'n kunda bir marta",
+   "w": [
+    "Har kuni ikki marta",
+    "Haftada bir marta",
+    "Oyiga bir marta"
+   ],
+   "x": "«har kuni sanitariya tozalashdan o'tadi va o'n kunda bir marta dezinfeksiyalanadi»"
+  },
+  {
+   "q": "Plastik idishdagi ichimliklarni savdoda saqlashda nimaga yo'l qo'yilmaydi?",
+   "c": "To'g'ridan-to'g'ri quyosh nuri ostida saqlashga",
+   "w": [
+    "Yopiq sovutgich-vitrinada sotishga qo'yishga",
+    "Poldan kamida 45 santimetr balandda saqlashga",
+    "Yorliqdagi yaroqlilik muddatini tekshirishga"
+   ],
+   "x": "«Plastik idishdagi ichimliklar to'g'ridan-to'g'ri quyosh nuri ostida saqlanmaydi»"
+  },
+  {
+   "q": "Talabdan chetlashish aniqlanganda mahsulotga nisbatan nima qilinadi?",
+   "c": "Tegishli tartibda muomaladan chiqariladi",
+   "w": [
+    "Yaroqlilik muddati qayta belgilanib sotiladi",
+    "Vakuum plyonkaga qayta vakuumlab qo'yiladi",
+    "Sifatli mahsulotlar bilan birga saqlanadi"
+   ],
+   "x": "«bartaraf etish choralari ko'riladi, mahsulot esa tegishli tartibda muomaladan chiqariladi»"
+  }
+ ]
+}
