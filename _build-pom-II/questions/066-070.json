@@ -1,0 +1,562 @@
+{
+ "066": [
+  {
+   "q": "Sanitariya tekshiruv varaqasi qanday hujjat hisoblanadi?",
+   "c": "Obyektning gigiyenik holatini qayd etuvchi birlamchi hujjat",
+   "w": [
+    "Muassasa rahbariga yuboriladigan profilaktik tavsiya xati",
+    "Namuna olingan nuqtalarning raqamli ro'yxatidan iborat hujjat",
+    "Tekshiruv natijasida yuritiladigan o'lchash bayonnomasi"
+   ],
+   "x": "«Sanitariya tekshiruv varaqasi obyektning gigiyenik holatini bir izchil sxema bo'yicha qayd etuvchi birlamchi hujjat bo'lib, ko'rik, o'lchash va so'rov natijalarini bir joyga jamlaydi.»"
+  },
+  {
+   "q": "O'lchash asboblari bo'yicha tekshiruvdan oldin nima qilinadi?",
+   "c": "Davlat tekshiruvidan o'tganligi oldindan tekshiriladi",
+   "w": [
+    "Arxivda belgilangan muddat turishi ta'minlanadi",
+    "Obyekt vakilining imzosi bilan tasdiqlanadi",
+    "Varaqa asl nusxasiga imzo bilan to'g'ri qilib yozib qo'yiladi"
+   ],
+   "x": "«O'lchash asboblarining davlat tekshiruvidan o'tganligi oldindan tekshiriladi, chunki tekshiruvdan o'tmagan vosita bilan olingan natija e'tiborga olinmaydi.»"
+  },
+  {
+   "q": "Bolalar muassasasida to'ldirilganlik qanday hisoblanadi?",
+   "c": "Haqiqiy sig'imning loyihaviy sig'imga nisbati sifatida",
+   "w": [
+    "Ballar yig'indisining ko'rsatkichlar soniga nisbati sifatida",
+    "Loyihaviy sig'imning qavatlar soniga nisbati sifatida",
+    "Bir o'quvchiga to'g'ri keladigan maydonning foizi sifatida"
+   ],
+   "x": "«To'ldirilganlik haqiqiy sig'imning loyihaviy sig'imga nisbati sifatida hisoblanadi: haqiqiy sig'im loyihaviydan oshmasa, 90-100 ball»"
+  },
+  {
+   "q": "Haqiqiy sig'im loyihaviydan 20 foizgacha oshsa, necha ball qo'yiladi?",
+   "c": "50-60 ball",
+   "w": [
+    "70-80 ball",
+    "30-40 ball",
+    "90-100 ball"
+   ],
+   "x": "«20 foizgacha oshsa 50-60 ball, 30 foizgacha oshsa 30-40 ball qo'yiladi»"
+  },
+  {
+   "q": "Turar joyda bir kishiga kamida qancha maydon to'g'ri kelishi tekshiriladi?",
+   "c": "16 m² maydon",
+   "w": [
+    "6 m² maydon",
+    "4 m² maydon",
+    "20 m² maydon"
+   ],
+   "x": "«bir kishi hisobiga kamida 16 m² maydon to'g'ri kelishi, oshxona kamida 6 m², dahliz kamida 4 m² bo'lishi tekshiriladi»"
+  },
+  {
+   "q": "Yopiq xona havosi uchun qaysi shakldagi bayonnoma yuritiladi?",
+   "c": "330-U shakl",
+   "w": [
+    "334-U shakl",
+    "333-U shakl",
+    "336-U shakl"
+   ],
+   "x": "«Ishlab chiqarish obyektlarida shovqin va tebranish uchun 334-U, yopiq xona havosi uchun 330-U»"
+  },
+  {
+   "q": "Turar joyda yashash xonasining o'rtacha yoritilganligi kamida qancha bo'lishi kerak?",
+   "c": "Kamida 100 lk yoritilganlik",
+   "w": [
+    "Kamida 50 lk yoritilganlik",
+    "Kamida 80 lk yoritilganlik",
+    "Kamida 20 lk yoritilganlik"
+   ],
+   "x": "«o'rtacha yoritilganlik kamida 100 lk bo'lishi kerak»"
+  },
+  {
+   "q": "Kontagioz gelmintozlarni aniqlash tekshiruvi qanchalik tez-tez o'tkaziladi?",
+   "c": "Yiliga bir marta",
+   "w": [
+    "Har chorakda bir marta",
+    "Ikki yilda bir marta",
+    "Har oyda bir marta"
+   ],
+   "x": "«boshlang'ich sinf o'quvchilari va xodimlar yiliga bir marta tekshiriladi»"
+  },
+  {
+   "q": "Varaqadagi noto'g'ri yozuv qanday tuzatiladi?",
+   "c": "Chizilib, yoniga to'g'ri qiymat imzo bilan yoziladi",
+   "w": [
+    "O'chirilib, o'rniga to'g'ri qiymat qayta yoziladi",
+    "Bo'sh joy qoldirilib, keyingi tekshiruvda to'ldiriladi",
+    "Alohida jadvalga o'lchash vositasi bilan ko'chiriladi"
+   ],
+   "x": "«Xatolar o'chirilmaydi, noto'g'ri yozuv chiziladi va yoniga to'g'ri qiymat imzo bilan yoziladi.»"
+  },
+  {
+   "q": "Varaqadagi muvofiqlik xulosasi nimaga asoslanadi?",
+   "c": "Faqat o'lchangan qiymatlarga",
+   "w": [
+    "Obyekt vakilining so'rovda bergan ma'lumotiga",
+    "Oldingi tekshiruvning taxminiy ma'lumotlariga",
+    "Muassasaning loyihaviy sig'imiga"
+   ],
+   "x": "«Muvofiqlik xulosasi faqat o'lchangan qiymatlarga asoslanadi, taxminiy ma'lumot kiritilmaydi»"
+  },
+  {
+   "q": "Profilaktik tavsiya xatidagi har bir bandga qanday talab qo'yiladi?",
+   "c": "Bitta aniq tadbirni ifodalab, muddati ko'rsatilishi",
+   "w": [
+    "Bir nechta buzilishni umumiy gap bilan jamlashi",
+    "Namuna olingan nuqtalar ro'yxatini takrorlashi",
+    "Ko'rsatkichlar bo'yicha ball yig'indisini bildirishi"
+   ],
+   "x": "«Har bir band bitta aniq tadbirni ifodalaydi va muddati ko'rsatiladi»"
+  }
+ ],
+ "067": [
+  {
+   "q": "Zararli odatlar deganda qanday xatti-harakatlar tushuniladi?",
+   "c": "Salomatlikka zarar yetkazib, ehtiyojga aylanishi mumkin bo'lganlari",
+   "w": [
+    "Bo'sh vaqt tashkil etilganda ehtimoli kamayadigan bo'lganlari",
+    "Ta'lim muassasasida nazorat qilinib, taqiq bilan to'xtatiladiganlari",
+    "O'quvchining o'z tanlovini ongli qilishiga yordam beradiganlari"
+   ],
+   "x": "«Zararli odatlar deganda salomatlikka zarar yetkazadigan, takrorlanib borib, kishi irodasidan mustaqil ehtiyojga aylanishi mumkin bo'lgan xatti-harakatlar tushuniladi.»"
+  },
+  {
+   "q": "Nikotinning bolalar va o'smirlarga ayniqsa xavfli bo'lishining sababi nima?",
+   "c": "Ularning miyasi hali rivojlanishda bo'lganligi",
+   "w": [
+    "Ularning bo'sh vaqti hali tashkil etilmaganligi",
+    "Ularning oilasida moliyaviy ahvol yomonlashganligi",
+    "Ularning bilim darajasi so'rovnomada past chiqishi"
+   ],
+   "x": "«Nikotin kuchli qaramlik hosil qiladi va bolalar, o'smirlar hamda yosh kattalar uchun ayniqsa xavfli, chunki ularning miyasi hali rivojlanishda.»"
+  },
+  {
+   "q": "Elektron sigaretalar qanday ta'sir mexanizmiga ega?",
+   "c": "Suyuqlikni qizdirib, inhalyatsiya qilinadigan aerozol hosil qiladi",
+   "w": [
+    "Tamakini yoqib, tutunni atrofdagilarga yetkazmaydigan qiladi",
+    "Xaltachadagi nikotinni og'iz orqali qaramliksiz yetkazadi",
+    "Qizdiriladigan tamaki chiqindisini zararsiz bug'ga aylantiradi"
+   ],
+   "x": "«Elektron sigaretalar suyuqlikni qizdirib, inhalyatsiya qilinadigan aerozol hosil qiladi.»"
+  },
+  {
+   "q": "Passiv chekishning xavfsiz darajasi haqida qaysi fikr to'g'ri?",
+   "c": "Uning xavfsiz darajasi mavjud emas",
+   "w": [
+    "Bolalar va o'smirlar uchun alohida xavfsiz daraja bor",
+    "Uyda chekilganda bolalar uchun xavfsiz hisoblanadi",
+    "Qizdiriladigan mahsulot bilan xavfsiz bo'ladi"
+   ],
+   "x": "«Passiv chekishning xavfsiz darajasi mavjud emas, shuning uchun bolalarni chekuvchi kattalar muhitidan himoya qilish alohida ahamiyatga ega»"
+  },
+  {
+   "q": "Alkogol ta'siridan nomutanosib darajada ko'p zarar ko'radigan yosh guruhi qaysi?",
+   "c": "20-39 yoshdagilar",
+   "w": [
+    "40-59 yoshdagilar",
+    "60-69 yoshdagilar",
+    "10-14 yoshdagilar"
+   ],
+   "x": "«Yosh kattalar, ya'ni 20-39 yoshdagilar alkogol ta'siridan nomutanosib darajada ko'p zarar ko'radi»"
+  },
+  {
+   "q": "Maktabda profilaktik ish qaysi uch yo'nalishda olib boriladi?",
+   "c": "O'quvchilar, pedagoglar va ota-onalar o'rtasida",
+   "w": [
+    "Sport seksiyalari, sog'lomlashtirish markazlari va jamoa o'rtasida",
+    "Tibbiyot xodimlari, psixologlar va jamoat tashkilotlari o'rtasida",
+    "Boshlang'ich sinflar, kollejlar va litseylar o'rtasida"
+   ],
+   "x": "«maktabda esa bu ish uch yo'nalishda, ya'ni o'quvchilar, pedagoglar va ota-onalar o'rtasida olib boriladi»"
+  },
+  {
+   "q": "Maktabda eng asosiy tarbiyalash usullaridan biri sifatida qaysi biri ajratiladi?",
+   "c": "Sanbyulleten orqali tarbiyalash",
+   "w": [
+    "Taqiq va ko'rsatma berish orqali",
+    "Video orqali reyd o'tkazish",
+    "So'rovnoma to'ldirtirish"
+   ],
+   "x": "«Sanbyulleten orqali tarbiyalash maktabda eng asosiy usullardan biri hisoblanadi»"
+  },
+  {
+   "q": "Ota-onalarga uyda qanday choralar tushuntiriladi?",
+   "c": "Uyda chekmaslik va mahsulotlarni bola yetadigan joyda saqlamaslik",
+   "w": [
+    "Uyda chekishni bola ko'z o'ngida odatiga ko'ra cheklab borish",
+    "Bolaning bo'sh vaqtini tashkil etishni maktabga to'liq topshirish",
+    "Alkogol zararini bola yoshi katta bo'lgunicha muhokama qilmaslik"
+   ],
+   "x": "«Ota-onalarga uyda chekmaslik, bolaning bo'sh vaqtini sport va ijodiy mashg'ulotlar bilan to'ldirish, alkogol va nikotin mahsulotlarini bolalar qo'li yetadigan joyda saqlamaslik kerakligi tushuntiriladi.»"
+  },
+  {
+   "q": "Tamakiga qarshi xalqaro tavsiya etilgan choralar to'plami nechta yo'nalishni qamrab oladi?",
+   "c": "Oltita yo'nalishni qamrab oladi",
+   "w": [
+    "Uchta yo'nalishni qamrab oladi",
+    "Ikkita yo'nalishni qamrab oladi",
+    "To'qqizta yo'nalishni qamrab oladi"
+   ],
+   "x": "«Tamaki iste'moliga qarshi kurashning xalqaro tavsiya etilgan to'plami oltita yo'nalishni qamrab oladi»"
+  },
+  {
+   "q": "Individual ishda zararli odatga moyil o'quvchilarni kimlar aniqlaydi?",
+   "c": "Tibbiyot xodimi va psixolog",
+   "w": [
+    "Sog'lomlashtirish markazi va sanitariya xizmati",
+    "Sport seksiyasi va jamoat tashkiloti xodimlari",
+    "Ta'lim muassasasi pedagoglari va ota-onalar"
+   ],
+   "x": "«Individual ishda tibbiyot xodimi va psixolog zararli odatga moyil o'quvchilarni aniqlaydi»"
+  },
+  {
+   "q": "Profilaktika ishi samaradorligi qanday baholanadi?",
+   "c": "Tadbirlardan oldin va keyingi so'rovnomalarni taqqoslab",
+   "w": [
+    "O'tkazilgan darslar va salomatlik reydlarini sanab",
+    "Tarqatilgan bosma materiallar va sanbyulletenlarni sanab",
+    "Pedagogik kengash yig'ilishida ko'rilgan masalalarni sanab"
+   ],
+   "x": "«Natijalar tadbirlar o'tkazilgunga qadar va undan keyin taqqoslanadi, o'zgarish darajasi aniqlanadi»"
+  }
+ ],
+ "068": [
+  {
+   "q": "Sanitariya-maorif ishining asosiy og'zaki usuli qaysi?",
+   "c": "Ma'ruza",
+   "w": [
+    "Sanbyulleten",
+    "Plakat",
+    "Kinofilm"
+   ],
+   "x": "«Ma'ruza bu ishning asosiy og'zaki usuli bo'lib, uni tayyorlash mavzu tanlash, auditoriyani o'rganish va mazmunni izchil qurishni talab qiladi»"
+  },
+  {
+   "q": "Ma'ruzaning mavzusi nimalardan kelib chiqib tanlanadi?",
+   "c": "Epidemiologik holat, kasbiy xavflar va auditoriya ehtiyojidan",
+   "w": [
+    "Ko'rgazmali vositalar, bosma materiallar va plakatlar turidan",
+    "Video lavhalar mavjudligi, zal kattaligi va ish grafigidan",
+    "Pedagogik kengash rejasi, sinov natijalari va kitobchalardan"
+   ],
+   "x": "«Sanitariya-maorif mavzusi mahalliy epidemiologik holat, kasbiy xavflar va auditoriya ehtiyojidan kelib chiqib tanlanadi.»"
+  },
+  {
+   "q": "Bitta ma'ruzada mavzu qamrovi qanday bo'lishi kerak?",
+   "c": "Bitta asosiy g'oya va unga bog'liq bir necha qoida",
+   "w": [
+    "Ko'p masalani bir vaqtda berish orqali to'liq bilim",
+    "Ko'p masala va kasalliklar bo'yicha raqamli ko'rsatkichlar",
+    "Barcha auditoriya uchun bir xil shakldagi material"
+   ],
+   "x": "«Mavzu tor va aniq bo'lishi kerak: bir ma'ruzada bitta asosiy g'oya va unga bog'liq bir necha amaliy qoida yoritiladi.»"
+  },
+  {
+   "q": "Ma'ruzaning xulosa qismida nima qilinadi?",
+   "c": "Tinglovchi bajarishi kerak bo'lgan harakatlar jamlanadi",
+   "w": [
+    "Mavzuning dolzarbligi va ma'ruza rejasi aytib beriladi",
+    "Fikrlar mantiqiy ketma-ketlikda batafsil bayon etiladi",
+    "Murakkab atamalar birinchi marta izohlab chiqiladi"
+   ],
+   "x": "«xulosada esa tinglovchi bajarishi kerak bo'lgan amaliy harakatlar qisqa jamlanadi»"
+  },
+  {
+   "q": "Ma'ruzadagi raqamli ko'rsatkichlar qayerdan olinadi?",
+   "c": "Faqat amaldagi sanitariya hujjatlaridan",
+   "w": [
+    "Tinglovchilardan o'tkazilgan so'rov javoblaridan",
+    "Ilgari chiqarilgan plakat va bukletlardan",
+    "Mutaxassisning shaxsiy kasbiy tajribasidan"
+   ],
+   "x": "«Raqamli ko'rsatkichlar faqat amaldagi sanitariya hujjatlaridan olinadi, taxmin yoki eskirgan ma'lumot ishlatilmaydi»"
+  },
+  {
+   "q": "Suhbat ma'ruzadan qaysi xususiyati bilan farq qiladi?",
+   "c": "Kichik guruhda savol-javob va muhokamaga imkon beradi",
+   "w": [
+    "Katta auditoriyaga tizimli bilimni bir yo'la yetkazadi",
+    "Murakkab jarayonlar tartibini ekranda ko'rsatib beradi",
+    "Mavzuni ko'rib, ushlab ko'rib o'zlashtirish imkonini beradi"
+   ],
+   "x": "«Suhbat kichik guruhda savol-javob va muhokamaga imkon beradi, ma'ruza esa katta auditoriyaga tizimli bilim yetkazadi.»"
+  },
+  {
+   "q": "Qo'l yuvish tartibini ko'rsatishda qaysi vosita samarali?",
+   "c": "Video va kinofilmlarni namoyish etish",
+   "w": [
+    "Sanitariya byulletenlari va plakatlar ishlab chiqarish",
+    "Sanitariya byulleteni va plakatlarni ishlab chiqarish",
+    "Qisqa so'rov varaqalarini tarqatish"
+   ],
+   "x": "«Video va kinofilmlarni namoyish etish murakkab jarayonlarni, masalan qo'l yuvish yoki shaxsiy himoya vositalarini kiyish tartibini ko'rsatishda samarali.»"
+  },
+  {
+   "q": "Tinglovchi bilan ko'z aloqasini saqlash uchun ma'ruza qanday o'qiladi?",
+   "c": "Qog'ozdan o'qilmay, reja asosida bayon etiladi",
+   "w": [
+    "Matn qog'ozdan o'qiladi va atamalar izohlanmaydi",
+    "Murakkab atamalar izohsiz qayta-qayta takrorlanadi",
+    "Uzun jumlalar bilan savollarsiz bayon qilinadi"
+   ],
+   "x": "«Matn qog'ozdan o'qilmaydi, balki reja asosida bayon etiladi, bu tinglovchi bilan ko'z aloqasini saqlashga imkon beradi.»"
+  },
+  {
+   "q": "Sanoat korxonasida ma'ruza matnini kasbiy xavflar bo'yicha kim tayyorlaydi?",
+   "c": "Korxonaning sex vrachi",
+   "w": [
+    "Ta'lim muassasasining pedagogi",
+    "Ovqatlanish bo'limining xodimi",
+    "Sanitariya-maorif bo'yicha mutaxassis jamoa"
+   ],
+   "x": "«Sanoat korxonasida sex vrachi ma'ruza matnini kasbiy xavflar, sog'lom turmush tarzi va shaxsiy himoya vositalaridan foydalanish masalalari bo'yicha tayyorlaydi»"
+  },
+  {
+   "q": "Oziq-ovqat bilan aloqadagi xodimlar gigienik tayyorgarlikni qachon takrorlaydi?",
+   "c": "Ikki yilda bir marta sinov topshirib",
+   "w": [
+    "Ishga yangi qabul qilinganda bir marta",
+    "Malakasini oshirish paytida sinovsiz",
+    "Tibbiy ko'rikdan o'tish paytida sinovsiz"
+   ],
+   "x": "«Oziq-ovqat bilan bevosita aloqada bo'ladigan xodimlar gigienik tayyorgarlikni ikki yilda bir marta sinov bilan takrorlaydi»"
+  },
+  {
+   "q": "Ma'ruzaning samaradorligi qaysi ko'rsatkich asosida baholanadi?",
+   "c": "Bilimning oshishi va xulq-atvorning o'zgarishi",
+   "w": [
+    "Tarqatilgan axborot va ko'rgazmalarning soni",
+    "Ma'ruzaning tili va ko'rgazmali vositalari",
+    "Pedagoglar bilan kelishilgan ma'ruzalar rejasi"
+   ],
+   "x": "«Ma'ruzaning samaradorligi tinglovchilar bilimining oshishi va xulq-atvor o'zgarishi bilan baholanadi.»"
+  }
+ ],
+ "069": [
+  {
+   "q": "Yillik ish rejasi qanday shaklda yuritiladi?",
+   "c": "To'rt ustundan iborat jadval shaklida",
+   "w": [
+    "Yozma hisobot matni shaklida",
+    "Uch bo'limli dalolatnoma shaklida",
+    "Raqamlangan murojaatlar jurnali shaklida"
+   ],
+   "x": "«Yillik ish rejasi jadval shaklida yuritiladi va to'rt ustundan iborat bo'ladi»"
+  },
+  {
+   "q": "Ish rejasi jadvalining to'rt ustuniga qaysilar kiradi?",
+   "c": "Tadbir nomi, ijro muddati, mas'ullar, ijro nazorati",
+   "w": [
+    "Obyekt nomi, namuna soni, natija, laboratoriya xulosasi",
+    "Murojaat tahlili, takroriy sabablar, shikoyatlar, choralar",
+    "Xodim ismi, lavozimi, malakasi, tibbiy ko'rik sanasi"
+   ],
+   "x": "«tadbir nomi, ijro muddati, ijro uchun mas'ullar hamda ijro nazorati»"
+  },
+  {
+   "q": "Kommunal gigiyena bo'limi to'g'ridan-to'g'ri kimga bo'ysunadi?",
+   "c": "Boshqarma boshlig'i va uning sanitariya bo'yicha o'rinbosariga",
+   "w": [
+    "Laboratoriya mudiri va uning o'lchovlar bo'yicha yordamchisiga",
+    "Tuman hokimi va mahalliy davlat organlari rahbarlariga",
+    "Vazirlar Mahkamasi va Prezident hujjatlari bo'yicha mas'ullarga"
+   ],
+   "x": "«to'g'ridan-to'g'ri boshqarma boshlig'i hamda sanitariya masalalari bo'yicha uning o'rinbosariga bo'ysunadi»"
+  },
+  {
+   "q": "Sanitariya vrachi lavozimiga kimlar tayinlanadi?",
+   "c": "Tibbiy profilaktika fakultetini tamomlagan vrachlar",
+   "w": [
+    "Tibbiyot institutini tamomlagan davolovchi vrachlar",
+    "Sanitariya vrachlariga amaliy yordam beruvchi yordamchilar",
+    "Vrach yordamchisi lavozimida ishlagan mutaxassislar"
+   ],
+   "x": "«Sanitariya vrachi lavozimiga tibbiyot institutining tibbiy profilaktika fakultetini tamomlagan vrachlar tayinlanadi.»"
+  },
+  {
+   "q": "Ogohlantiruvchi sanitariya nazorati qaysi bosqichlarda o'tkaziladi?",
+   "c": "Yer ajratish, loyihalash, qurilish va rekonstruksiyada",
+   "w": [
+    "Faoliyatdagi obyektlarda rejali va mavzuli tekshiruvda",
+    "Aholi murojaatlari kelib tushgandan keyingi tahlilda",
+    "Yil yakunida reja natijalarini umumlashtirishda"
+   ],
+   "x": "«Ogohlantiruvchi nazorat obyekt qurilishi uchun yer tanlash va ajratishda, loyihalash, qurilish va rekonstruksiya bosqichlarida o'tkaziladi.»"
+  },
+  {
+   "q": "Joriy sanitariya nazorati qaysi usullar bilan olib boriladi?",
+   "c": "Maqsadli, mavzuli va rejali tekshirish hamda monitoring orqali",
+   "w": [
+    "Loyiha hujjatlarini ko'rib chiqish va yer ajratishda qatnashish orqali",
+    "Ommaviy axborot vositalarida chiqish va uyma-uy suhbat orqali",
+    "Har chorakda seminar o'tkazish va mashg'ulotlarni yozib borish"
+   ],
+   "x": "«obyektlarni maqsadli, mavzuli va rejali tekshirish hamda monitoring yo'li bilan olib boriladi»"
+  },
+  {
+   "q": "Atrof-muhit ifloslanishining laboratoriya nazorati qanchalik tez-tez olib boriladi?",
+   "c": "Sanitariya-gigiyena laboratoriyasi bilan har oy",
+   "w": [
+    "Sanitariya-gigiyena laboratoriyasi bilan yilda bir marta",
+    "Murojaat tushgandan keyin bo'lim tomonidan",
+    "Obyekt qabul qilinayotganda bir martalik"
+   ],
+   "x": "«Atrof-muhit ifloslanishining laboratoriya nazorati sanitariya-gigiyena laboratoriyasi bilan hamkorlikda har oy olib boriladi»"
+  },
+  {
+   "q": "Laboratoriya sinov va o'lchovlarni nima asosida bajaradi?",
+   "c": "Qo'mita tasdiqlagan tahlillar nomenklaturasi asosida",
+   "w": [
+    "Bo'lim boshlig'ining og'zaki topshirig'i asosida",
+    "Obyekt rahbarining yozma buyurtmasi asosida",
+    "Aholidan kelib tushgan murojaatlar ro'yxati asosida"
+   ],
+   "x": "«Laboratoriya sinov va o'lchovlarni qo'mita tasdiqlagan tahlillar nomenklaturasi asosida bajaradi.»"
+  },
+  {
+   "q": "Yangi sanitariya qoidalari bo'yicha seminarlar qanchalik tez-tez o'tkaziladi?",
+   "c": "Har chorakda o'tkaziladi",
+   "w": [
+    "Har oy o'tkaziladi",
+    "Yil yakunida o'tkaziladi",
+    "Yanvar oyida o'tkaziladi"
+   ],
+   "x": "«yangi sanitariya qoidalari, buyruqlar va qo'llanmalar bo'yicha har chorakda seminarlar o'tkaziladi»"
+  },
+  {
+   "q": "Bo'lim xodimlarining lavozim hujjatlari va nizomi qaysi vaqtda qayta ko'rib chiqiladi?",
+   "c": "Yanvar oyida",
+   "w": [
+    "Har chorak yakunida",
+    "Yil yakuni bo'yicha",
+    "Har oy davomida"
+   ],
+   "x": "«Lavozim yo'riqnomalari va bo'lim nizomi yanvar oyida qayta ko'rib chiqilib, rahbar tomonidan tasdiqlanadi.»"
+  },
+  {
+   "q": "Kechikkan tadbirlar bo'yicha rejada qanday ish tutiladi?",
+   "c": "Sababi yozma aniqlanib, keyingi chorak rejasiga kiritiladi",
+   "w": [
+    "Band reja jadvalidan chiqarilib, hisobotga kiritilmaydi",
+    "Muddat yil davomida deb o'zgartirilib, ijro nazorati olib tashlanadi",
+    "Masala yil yakunigacha ko'rilmay, arxivga topshiriladi"
+   ],
+   "x": "«kechikish sabablari esa yozma ravishda aniqlanib, keyingi chorak rejasiga tuzatish sifatida kiritiladi»"
+  }
+ ],
+ "070": [
+  {
+   "q": "Namuna olish dalolatnomasi qachon kuchga kiradi?",
+   "c": "Namuna olgan shaxs va obyekt vakili imzolaganda",
+   "w": [
+    "Namuna idishi bilan laboratoriyaga topshirilganda",
+    "Tahlil natijasi laboratoriya bayonnomasiga yozilganda",
+    "Hujjat tartib raqami va sanasi qo'yilganda"
+   ],
+   "x": "«Dalolatnoma ikki tomon imzosi bilan kuchga kiradi: namuna olgan shaxsning lavozimi, ismi-sharifi va imzosi hamda namuna olishda ishtirok etgan obyekt vakilining lavozimi, ismi-sharifi va imzosi.»"
+  },
+  {
+   "q": "Bir xil shakldagi hujjat guruhida dalolatnoma turi nimaga qarab tanlanadi?",
+   "c": "Namuna obyektiga qarab",
+   "w": [
+    "Tekshiruvchining lavozimiga qarab",
+    "Hisobot davriyligiga qarab",
+    "Arxivda saqlash muddatiga qarab"
+   ],
+   "x": "«Bir xil shakldagi hujjat guruhida namuna obyektiga qarab uch xil dalolatnoma ishlatiladi»"
+  },
+  {
+   "q": "Dalolatnomada namuna olingan va yetkazilgan vaqt nega alohida ko'rsatiladi?",
+   "c": "Oradagi vaqt natija ishonchliligiga ta'sir qilishi sababli",
+   "w": [
+    "Obyekt vakili imzosi vaqtga qarab qo'yilishi sababli",
+    "Hujjat saqlash muddati vaqtga qarab belgilanishi sababli",
+    "O'lchash vositasi tekshiruvi vaqtga bog'liqligi sababli"
+   ],
+   "x": "«Namuna olingan va laboratoriyaga yetkazilgan vaqt alohida ko'rsatiladi, chunki oradagi vaqt mikrobiologik va kimyoviy natijaning ishonchliligiga ta'sir qiladi.»"
+  },
+  {
+   "q": "Zaharlanish bo'yicha viloyat va shahar markazlari bosh shifokorlari Bosh davlat sanitariya shifokoriga necha soat ichida xabar beradi?",
+   "c": "24 soat ichida",
+   "w": [
+    "2 soat ichida",
+    "48 soat ichida",
+    "72 soat ichida"
+   ],
+   "x": "«Viloyat va shahar markazlarining bosh shifokorlari 24 soat ichida Bosh davlat sanitariya shifokoriga xabar beradi»"
+  },
+  {
+   "q": "Zaharlanish bo'yicha yakuniy ma'lumotnoma qaysi muddatda yuboriladi?",
+   "c": "30 kundan kechiktirmay",
+   "w": [
+    "10 kundan kechiktirmay",
+    "60 kundan kechiktirmay",
+    "90 kundan kechiktirmay"
+   ],
+   "x": "«yakuniy ma'lumotnoma esa 30 kundan kechiktirmay yuboriladi»"
+  },
+  {
+   "q": "Yopiq xona havosini tekshirish qaysi shakldagi bayonnomaga yoziladi?",
+   "c": "330-U shakl",
+   "w": [
+    "334-U shakl",
+    "335-U shakl",
+    "336-U shakl"
+   ],
+   "x": "«shovqin va tebranishni o'lchash (334-U shakl), yopiq xona havosini tekshirish (330-U)»"
+  },
+  {
+   "q": "O'lchash vositasi tekshiruvdan o'tmagan bo'lsa, natija qanday baholanadi?",
+   "c": "Natija e'tiborga olinmaydi",
+   "w": [
+    "Natija taxminiy sifatida qabul qilinadi",
+    "Natija jadvalga imzosiz kiritiladi",
+    "Natija keyingi davr bilan solishtiriladi"
+   ],
+   "x": "«bunda o'lchash vositasining tekshiruvdan o'tganligi ham yozib qo'yiladi, aks holda natija e'tiborga olinmaydi»"
+  },
+  {
+   "q": "Yopiq xonaning mikroiqlimini qaysi omillar yig'indisi tavsiflaydi?",
+   "c": "Harorat, namlik va havo harakati tezligi",
+   "w": [
+    "Shovqin, tebranish va yoritilganlik darajasi",
+    "Atmosfera bosimi, relyef va shamol yo'nalishi",
+    "Mikroorganizmlar, moddalar va elektromagnit maydon"
+   ],
+   "x": "«Yopiq xonada harorat, namlik va havo harakati tezligi boshqariladigan omillar bo'lib, ularning yig'indisi xonaning mikroiqlimini tavsiflaydi.»"
+  },
+  {
+   "q": "Ekologik muhit omillari nima uchun kompleks baholanadi?",
+   "c": "Organizmga ta'siri birgalikda namoyon bo'lishi sababli",
+   "w": [
+    "Atmosfera bosimi boshqariladigan omil bo'lishi sababli",
+    "Har bir omil bitta umumiy shaklda yozilishi sababli",
+    "Biologik omillarni alohida o'lchab bo'lmasligi sababli"
+   ],
+   "x": "«Omillar kompleks baholanadi, chunki organizmga ta'siri alohida emas, birgalikda namoyon bo'ladi va yig'indi ta'sir hisobga olinadi»"
+  },
+  {
+   "q": "Turar joyda 50 Gts chastotali elektr maydon kuchlanganligi qancha qiymatdan oshmasligi kerak?",
+   "c": "Kuchlanganlik 0,5 kV/m",
+   "w": [
+    "Kuchlanganlik 5 kV/m",
+    "Kuchlanganlik 10 kV/m",
+    "Kuchlanganlik 1,5 kV/m"
+   ],
+   "x": "«elektr maydon kuchlanganligi 0,5 kV/m dan, magnit maydon induksiyasi 10 mkT dan oshmasligi kerak»"
+  },
+  {
+   "q": "O'lchangan qiymat chegaradan chetga chiqqanda xulosada nima ko'rsatiladi?",
+   "c": "Sababi va bartaraf etish muddati",
+   "w": [
+    "Tekshiruvchining lavozimi va ish staji",
+    "Namuna raqami va olingan joyi",
+    "Obyekt nomi va devor materiali"
+   ],
+   "x": "«Chegaradan chetga chiqish aniqlansa, sabab va bartaraf etish muddati ko'rsatiladi»"
+  }
+ ]
+}

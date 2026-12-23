@@ -82,8 +82,16 @@
 - 070: yengil musbat ionlar optimal 1500-5000 ion/sm³ oralig'i shubhali; savolga olinmadi.
 - 070: radonning yillik o'rtacha miqdori 370 Bk/m³ yangi binolar uchun shubhali yuqori va "hajmi" so'zi noto'g'ri; nurlanish dozasi jumlasi ham buzuq; savolga olinmadi.
 - 070: "konsentratsiyalar yig'indisi birdan oshmaydi" jumlasida REKM ga nisbatlar yig'indisi ekani tushib qolgan; savolga olinmadi.
+- 071: o'lchash vaqti "smena boshida va o'rtasida" deyilgan, 073 da esa "boshida, o'rtasida va oxirida"; bu band savolga olinmadi.
+- 071: "7-8 daqiqadan keyin" (Assman) 073 dagi "3-4 daqiqa" bilan farq qiladi; savolga olinmadi.
+- 073: Assman psixrometri uchun o'qish muddati bir joyda 3–4 daqiqa, boshqa joyda 7–8 daqiqa; savolga olinmadi.
+- 074: sarlavhada "Simobli aneroid-barometrlar" deyilgan, aslida simobli va aneroid barometrlar alohida asboblar.
+- 075: "B toifasi esa aholining cheklangan qismi" va B toifasi personali (rudnik xodimlari) ta'rifi chalkash; savolga olinmadi.
 - 081: Fotariylardagi qisqa muddatli nurlantirish intensivligi "30 mVt/m2" va doza "600 mer soat/m2" uzoq muddatli moslama qiymatlari (7,5 Vt/m2, 60 mer soat/m2) bilan nomutanosib, o'lchov birliklari shubhali (savolga olinmadi).
 - 082: O'smirlar uchun "faqat doimiy ishga bog'liq bo'lishi shart" iborasi mantiqan shubhali (savolga olinmadi).
 - 083: Kirishda "Shuningdek, ish stajini qayd etish tartibi yoritiladi" gapi ikki marta takrorlangan.
 - 084: Shovqin bo'yicha ko'rik muddatida 99 va 100 dB oralig'idagi qiymatlar hamda aynan 80-81 dB holati aniq belgilanmagan.
 - 085: "Klinik belgilar o'ziga xos emas" deyilgan jumladan keyin "Bu belgilar tashxisni tasdiqlashda hal qiluvchi ahamiyatga ega" deyilgan, ziddiyat (savolga olinmadi).
+- 086: Rentgenografiya davriyligi noaniq ("keyin 3 yildan so'ng takrorlanadi, 3-10 yillik stajda har 2 yilda, 10 yildan keyin har yili"), savolga olinmadi.
+- 089: "umumiy tebranishda 24 dB (8 baravar)" ziddiyatli: tezlanish bo'yicha 24 dB taxminan 16 baravarga teng (12 dB = 4 baravar); umumiy tebranish qiymati savolga olinmadi.
+- 089: Issiq iqlimda "uchinchi daraja kuzatilmaydi" degan qat'iy da'vo shubhali, savolga olinmadi.
