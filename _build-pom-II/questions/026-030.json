@@ -1,0 +1,562 @@
+{
+ "026": [
+  {
+   "q": "Xronometraj qanday gigienik kuzatuv usuli hisoblanadi?",
+   "c": "Faoliyat elementlari vaqtini soniyagacha aniq qayd etish",
+   "w": [
+    "Faoliyat bo'yicha shikoyatlarni maxsus varaqlarga yozish",
+    "Kun tartibi savollarini o'quvchilarga tarqatib to'ldirish",
+    "Faoliyat pasayishini ish qobiliyati sinamalari bilan aniqlash"
+   ],
+   "x": "«Xronometraj o'quv faoliyatining har bir elementiga sarflangan vaqtni soniyagacha aniqlikda qayd etib boruvchi gigienik kuzatuv usulidir.»"
+  },
+  {
+   "q": "Ommaviy xronometrajda tekshiruvchi bir vaqtda necha o'quvchini kuzatib, qanday oraliqda belgi qo'yadi?",
+   "c": "20 nafarni, har 2 daqiqada",
+   "w": [
+    "20 nafarni, har 10 daqiqada",
+    "40 nafarni, har 2 daqiqada",
+    "1-2 nafarni, har 2 daqiqada"
+   ],
+   "x": "«Ommaviy xronometrajda tekshiruvchi bir vaqtning o'zida 20 nafar o'quvchini kuzatadi va har 2 daqiqada ishlayotgan hamda ishlamayotganlarni xronokartaga belgilab boradi.»"
+  },
+  {
+   "q": "Ommaviy xronometraj xronokartasida (−) belgisi nimani bildiradi?",
+   "c": "O'quvchi chalg'imoqda",
+   "w": [
+    "O'quvchi ishlamoqda",
+    "O'quvchi javob bermoqda",
+    "O'quvchi sinfdan chiqdi"
+   ],
+   "x": "«Belgilar quyidagicha: ishlamoqda (+), chalg'imoqda (−), javob bermoqda (V), sinfdan tashqariga chiqdi (O).»"
+  },
+  {
+   "q": "Xronometraj o'tkazishda sekundomer qachon ishga tushiriladi va qancha ishlaydi?",
+   "c": "Dars qo'ng'irog'i bilan, dars oxirigacha to'xtatilmaydi",
+   "w": [
+    "Tushuntirish boshlanganda, topshiriq tugaguncha ishlaydi",
+    "Salomlashishdan keyin, har tanaffusda to'xtatib turiladi",
+    "Birinchi topshiriqda, har 2 daqiqada qayta ishga tushadi"
+   ],
+   "x": "«Sekundomer dars qo'ng'irog'i bilan birga ishga tushiriladi va dars oxirigacha, ya'ni 45 daqiqa davomida to'xtatilmaydi.»"
+  },
+  {
+   "q": "Belgilarning umumiy soni 440 ta, ishlayotganlar belgisi 265 ta bo'lsa, o'quv faolligi necha foiz bo'ladi?",
+   "c": "Faollik 60,2 foizni tashkil etadi",
+   "w": [
+    "Faollik 66,0 foizni tashkil etadi",
+    "Faollik 39,8 foizni tashkil etadi",
+    "Faollik 80,0 foizni tashkil etadi"
+   ],
+   "x": "«Umumiy belgilar soni 440 ta, ishlayotganlar 265 ta bo'lsa, faollik (265 x 100) : 440 = 60,2 foizni tashkil etadi.»"
+  },
+  {
+   "q": "Dars zichligi deganda nima tushuniladi?",
+   "c": "O'quv ishi bilan band vaqtning butun dars vaqtiga foiz nisbati",
+   "w": [
+    "Ishlayotganlar belgisining ishlamayotganlar belgisiga foiz nisbati",
+    "Tanaffus uchun ketgan vaqtning butun o'quv kuniga foiz nisbati",
+    "Uy vazifasiga ketgan vaqtning butun dars vaqtiga foiz nisbati"
+   ],
+   "x": "«Dars zichligi o'quvchining o'quv ishi bilan band bo'lgan vaqtining butun dars uchun ketgan vaqtga nisbatining foizdagi ifodasidir.»"
+  },
+  {
+   "q": "Asosiy fanlar darslarida o'quv ishi zichligi qanday oraliqda bo'lishi lozim?",
+   "c": "60-80 foizni tashkil etishi",
+   "w": [
+    "40-60 foizni tashkil etishi",
+    "70-90 foizni tashkil etishi",
+    "80-100 foizni tashkil etishi"
+   ],
+   "x": "«Asosiy fanlar bo'yicha darslarda o'quv ishi zichligi 60-80 foizni tashkil etishi lozim, dars davomiyligi esa 45 daqiqadan oshmaydi.»"
+  },
+  {
+   "q": "Birinchi sinfda sentabr-oktabr oylarida pog'onali tartib bo'yicha darslar qanday tashkil etiladi?",
+   "c": "Kuniga 35 daqiqalik uchta dars",
+   "w": [
+    "Kuniga 45 daqiqalik uchta dars",
+    "Kuniga 35 daqiqalik to'rtta dars",
+    "Kuniga 40 daqiqalik to'rtta dars"
+   ],
+   "x": "«Birinchi sinfda pog'onali tartib qo'llaniladi: sentabr-oktabrda kuniga 35 daqiqalik uchta dars»"
+  },
+  {
+   "q": "Dars davomida faollikning dars oxiriga qarab pasayishi nimani bildiradi?",
+   "c": "Charchash boshlanganini va yuklama noto'g'ri taqsimlanganini",
+   "w": [
+    "Vaqt behuda sarflanmay, yuklama to'g'ri taqsimlanganini",
+    "Kuzatuvchi dars jarayoniga aralashib, natijani buzganini",
+    "Ish qobiliyati ortib, dars sifati ancha yaxshilanganini"
+   ],
+   "x": "«Faollikning dars oxiriga qarab pasayishi charchash boshlanganini va yuklama noto'g'ri taqsimlanganini bildiradi»"
+  },
+  {
+   "q": "Individual xronometrajda ommaviy turdan farqli ravishda nima amalga oshiriladi?",
+   "c": "1-2 o'quvchining har bir harakati va dam olish vaqti yoziladi",
+   "w": [
+    "20 nafar o'quvchining belgilari har 2 daqiqada qo'yib boriladi",
+    "Sinfning umumiy faolligi belgilar soni bo'yicha hisoblanadi",
+    "Haftalik kartalarda uyqu va sayr davomiyligi so'rab yoziladi"
+   ],
+   "x": "«Individual xronometrajda tekshiruvchi qo'lida sekundomer bilan 1-2 nafar o'quvchini kuzatadi, ularning har bir harakatiga ketgan vaqtni va dam olish vaqtlarini belgilab boradi.»"
+  },
+  {
+   "q": "Bolalarda aqliy ish qobiliyatining bioritmik optimumi kunning qaysi soatlariga to'g'ri keladi?",
+   "c": "Soat 10-12 oralig'iga",
+   "w": [
+    "Soat 8-9 oralig'iga",
+    "Soat 12-14 oralig'iga",
+    "Soat 15-17 oralig'iga"
+   ],
+   "x": "«Bolalarda aqliy ish qobiliyatining bioritmik optimumi soat 10-12 ga to'g'ri keladi»"
+  }
+ ],
+ "027": [
+  {
+   "q": "Qaysi material uch yoshgacha bo'lgan bolalar o'yinchoqlarida ishlatilmaydi?",
+   "c": "Tabiiy mo'yna va teri",
+   "w": [
+    "Poliolefin va polistirol",
+    "Poliuretan va poliamid",
+    "Silikon va polikarbonat"
+   ],
+   "x": "«Uch yoshgacha bo'lgan bolalar o'yinchoqlarida tabiiy mo'yna, tabiiy teri, shisha, chinni, savalangan rezina, karton va qog'oz ishlatilmaydi.»"
+  },
+  {
+   "q": "Ichki g'ilofsiz ishlatib bo'lmaydigan to'ldiruvchi granulalarning o'lchami qanday?",
+   "c": "3 mm va undan kichik",
+   "w": [
+    "5 mm va undan kichik",
+    "8 mm va undan kichik",
+    "10 mm va undan kichik"
+   ],
+   "x": "«O'lchami 3 mm va undan kichik to'ldiruvchi granulalar ichki g'ilofsiz qo'llanmaydi»"
+  },
+  {
+   "q": "O'yinchoq ishlab chiqarishda ikkilamchi xom ashyoga nisbatan qanday tartib belgilangan?",
+   "c": "Faqat korxonaning o'z ishlab chiqarish chiqindisiga ruxsat bor",
+   "w": [
+    "Qayta ishlashdan olingan har qanday xom ashyoga ruxsat bor",
+    "Og'ir metallari tozalangan ikkilamchi xom ashyoga ruxsat bor",
+    "Kelib chiqishi noma'lum chiqindini qayta ishlatishga ruxsat bor"
+   ],
+   "x": "«Shu bilan birga korxonaning o'z ishlab chiqarish chiqindilarini qayta ishlatishga ruxsat beriladi, chunki ularning tarkibi va kelib chiqishi aniq.»"
+  },
+  {
+   "q": "O'yinchoqlarning himoya-dekorativ qoplamasi nimalarga chidamli bo'lishi lozim?",
+   "c": "Ho'l ishlovga, so'lak va terga",
+   "w": [
+    "Formaldegid va stirol ajralishiga",
+    "Mog'or zamburug'lari va bakteriyalarga",
+    "Infeksiyalanish va ifloslanishga"
+   ],
+   "x": "«O'yinchoqlarning himoya-dekorativ qoplamasi ho'l ishlovga, so'lak va terga chidamli bo'lishi lozim.»"
+  },
+  {
+   "q": "Uch yoshgacha bolalar o'yinchoqlarida qaysi xavf sinfiga kiruvchi kimyoviy moddalar migratsiyasiga yo'l qo'yilmaydi?",
+   "c": "1-xavf sinfiga",
+   "w": [
+    "2-xavf sinfiga",
+    "3-xavf sinfiga",
+    "4-xavf sinfiga"
+   ],
+   "x": "«Shu yoshdagi bolalar o'yinchoqlaridan 1-xavf sinfiga kiruvchi kimyoviy moddalar migratsiyasiga yo'l qo'yilmaydi»"
+  },
+  {
+   "q": "Shakllanuvchi massalar va barmoq bilan surtiladigan bo'yoqlardan boshqa materiallarda qo'rg'oshin va kadmiy migratsiyasi chegarasi qanday (1 kg da)?",
+   "c": "Qo'rg'oshin 90 mg, kadmiy 75 mg",
+   "w": [
+    "Qo'rg'oshin 90 mg, kadmiy 50 mg",
+    "Qo'rg'oshin 60 mg, kadmiy 75 mg",
+    "Qo'rg'oshin 25 mg, kadmiy 60 mg"
+   ],
+   "x": "«Har qanday o'yinchoq materialining 1 kg ida xlorid kislotali modelli muhitga ajraladigan miqdor bariy 1000 mg, kadmiy 75 mg, mishyak 25 mg, simob 60 mg, qo'rg'oshin 90 mg va xrom 60 mg dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Sanitariya-kimyoviy tadqiqotlarda qaysi modelli muhit majburiy hisoblanadi?",
+   "c": "Distillangan suv",
+   "w": [
+    "Xlorid kislotali muhit",
+    "Sun'iy so'lak",
+    "Havo muhiti"
+   ],
+   "x": "«Sanitariya-kimyoviy tadqiqotlarda majburiy modelli muhit sifatida distillangan suv qo'llaniladi.»"
+  },
+  {
+   "q": "Polivinilxloriddan tayyorlangan o'yinchoqlarda qaysi moddaning ajralishiga yo'l qo'yilmaydi?",
+   "c": "Dibutilftalat",
+   "w": [
+    "Formaldegid",
+    "Stirol",
+    "Akrilonitril"
+   ],
+   "x": "«Polivinilxloriddan tayyorlangan o'yinchoqlarda dibutilftalat yo'l qo'yilmaydi»"
+  },
+  {
+   "q": "Bir yoshgacha bolalar o'yinchoqlarida hid kuchi necha balldan oshmasligi kerak?",
+   "c": "1 balldan",
+   "w": [
+    "2 balldan",
+    "3 balldan",
+    "4 balldan"
+   ],
+   "x": "«O'yinchoq hidining tabiiy sharoitdagi va suvli ajratmadagi kuchi bir yoshgacha bolalar uchun 1 balldan, bir yoshdan katta bolalar uchun 2 balldan oshmasligi kerak.»"
+  },
+  {
+   "q": "O'yinchoqlar uchun suvli muhitda toksiklik indeksi qanday chegarada bo'lishi kerak?",
+   "c": "Indeks 70 dan 120 foizgacha",
+   "w": [
+    "Indeks 80 dan 120 foizgacha",
+    "Indeks 60 dan 80 foizgacha",
+    "Indeks 70 dan 100 foizgacha"
+   ],
+   "x": "«Toksiklik indeksi suvli muhitda 70 dan 120 foizgacha, havo muhitida 80 dan 120 foizgacha chegaralarni kiritgan holda bo'lishi kerak.»"
+  },
+  {
+   "q": "Tabiiy materiallardan tayyorlangan o'yin to'plamlarida tabiiy radionuklidlarning solishtirma samarali faolligi qancha bo'lishi lozim?",
+   "c": "370 Bk/kg dan oshmasligi",
+   "w": [
+    "1000 Bk/kg dan oshmasligi",
+    "250 Bk/kg dan oshmasligi",
+    "90 Bk/kg dan oshmasligi"
+   ],
+   "x": "«Tabiiy materiallardan tayyorlangan o'yin va bolalar ijodi to'plamlarida tabiiy radionuklidlarning solishtirma samarali faolligi 370 Bk/kg dan oshmasligi lozim.»"
+  }
+ ],
+ "028": [
+  {
+   "q": "Yumshoq to'ldirilgan o'yinchoqning tuzilishiga qanday talab qo'yiladi?",
+   "c": "Choklar mustahkam, to'ldiruvchida qattiq begona jism bo'lmasligi",
+   "w": [
+    "Choklar oson ochiladigan, to'ldiruvchi almashtiriladigan bo'lishi",
+    "Sirti germetik, suyuq to'ldiruvchi oson oqib chiqadigan bo'lishi",
+    "Sirtida shamollatish teshigi va tormoz qurilmasi mavjud bo'lishi"
+   ],
+   "x": "«Yumshoq to'ldirilgan o'yinchoqning choklari mustahkam bo'lishi va to'ldiruvchida qattiq yoki o'tkir begona jismlar bo'lmasligi kerak.»"
+  },
+  {
+   "q": "Uch yoshgacha bolalar o'yinchog'ining olinadigan qismlari qanday o'lchamda bo'lishi kerak?",
+   "c": "Yuqori nafas yo'llariga tushib qolmaydigan",
+   "w": [
+    "Bola qo'li yetmaydigan mexanizmga sig'adigan",
+    "Qadoq tashqarisida alohida ajralib turadigan",
+    "Og'ziga olganda o'z-o'zidan ajralib chiqadigan"
+   ],
+   "x": "«Uch yoshgacha bolalar uchun o'yinchoq va uning olinadigan qismlari yuqori nafas yo'llariga tushib qolmaydigan o'lchamda bo'lishi kerak.»"
+  },
+  {
+   "q": "Ichiga bola sig'adigan va yopiq bo'shliq hosil qiladigan o'yinchoqda nima bo'lishi shart?",
+   "c": "Ichkaridan oson ochiladigan chiqish teshigi",
+   "w": [
+    "Tashqaridan qulflanadigan mustahkam qopqoq",
+    "Havo o'tkazmaydigan germetik yopiq sirt",
+    "Qizdiruvchi element va elektr yuritmasi"
+   ],
+   "x": "«Ichiga bola sig'adigan va bola uchun yopiq bo'shliq hosil qiladigan o'yinchoqda ichkaridan oson ochiladigan chiqish teshigi bo'lishi shart.»"
+  },
+  {
+   "q": "Qizdiruvchi elementli o'yinchoqlarda infraqizil nurlanish integral oqimining intensivligi qanchadan oshmasligi lozim?",
+   "c": "Intensivlik 100 Vt/m2",
+   "w": [
+    "Intensivlik 10 Vt/m2",
+    "Intensivlik 25 Vt/m2",
+    "Intensivlik 60 Vt/m2"
+   ],
+   "x": "«Infraqizil nurlanish integral oqimining intensivligi 100 Vt/m2 dan oshmasligi lozim»"
+  },
+  {
+   "q": "Elektr o'yinchoqda va uning tarkibiy qismlarida nominal kuchlanish qanchadan oshmasligi kerak?",
+   "c": "Nominal kuchlanish 24 V",
+   "w": [
+    "Nominal kuchlanish 50 V",
+    "Nominal kuchlanish 60 V",
+    "Nominal kuchlanish 15 V"
+   ],
+   "x": "«Elektr o'yinchoqda va uning birorta tarkibiy qismida nominal kuchlanish 24 V dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Uchib yuruvchi o'yinchoqlarning shnurlari qanday materialdan bo'lishi kerak?",
+   "c": "Nometall materialdan",
+   "w": [
+    "O'tkazuvchanligi yuqori materialdan",
+    "Yonuvchan materialdan",
+    "Havo o'tkazmaydigan materialdan"
+   ],
+   "x": "«Uchib yuruvchi o'yinchoqlarning shnurlari nometall materialdan bo'lishi kerak.»"
+  },
+  {
+   "q": "Ovozli o'yinchoqlarda uch yoshgacha bolalar uchun tovushning ekvivalent darajasi qanchadan oshmasligi kerak?",
+   "c": "Ekvivalent daraja 60 dBA",
+   "w": [
+    "Ekvivalent daraja 65 dBA",
+    "Ekvivalent daraja 70 dBA",
+    "Ekvivalent daraja 75 dBA"
+   ],
+   "x": "«Ovozli o'yinchoqlarda tovushning ekvivalent darajasi uch yoshgacha bolalar uchun 60 dBA»"
+  },
+  {
+   "q": "O'yinchoqlarda lokal tebranishning tuzatilgan darajasi qanday qiymatdan oshmasligi kerak?",
+   "c": "Tuzatilgan daraja 66 dB",
+   "w": [
+    "Tuzatilgan daraja 85 dB",
+    "Tuzatilgan daraja 99 dB",
+    "Tuzatilgan daraja 90 dB"
+   ],
+   "x": "«Lokal tebranishning tuzatilgan darajasi 66 dB dan oshmasligi»"
+  },
+  {
+   "q": "Zanjirli uzatmali o'yinchoqlarda qanday tuzilish elementlari bo'lishi talab etiladi?",
+   "c": "Himoya qalqonlari va sirpanishga qarshi elementlar",
+   "w": [
+    "Havo aylanishi uchun shamollatish teshiklari",
+    "Qizdiruvchi elementlar va lehimlangan detallar",
+    "Germetik qopqoq va suv yuzasida ushlab turish"
+   ],
+   "x": "«Zanjirli uzatmali o'yinchoqlarda himoya qalqonlari, tayanch sirtlarda sirpanishni oldini oluvchi elementlar bo'lishi talab etiladi»"
+  },
+  {
+   "q": "Kimyoviy moddali o'yin to'plamlarida qanday reaktivlar bo'lmasligi kerak?",
+   "c": "Aralashtirilganda alangalanadigan yoki zararli gaz chiqaradigan",
+   "w": [
+    "Kuyish keltiradigan haroratda bug' chiqarmaydigan",
+    "Bola massasini ko'tarib, mexanik yuklamaga bardosh beradigan",
+    "Infraqizil nurlanishdan bolalar terisini himoya qiladigan"
+   ],
+   "x": "«Kimyoviy moddali o'yin to'plamlarida aralashtirilganda alangalanadigan, zararli bug' yoki gaz hosil qiladigan, havo bilan portlovchi aralashma beradigan modda va reaktivlar bo'lmasligi kerak.»"
+  },
+  {
+   "q": "Gigienik xavfsizlikni tasdiqlashda birorta ko'rsatkich bo'yicha nomuvofiqlik topilsa, qanday yo'l tutiladi?",
+   "c": "O'yinchoq mos emas deb topilib, keyingi tadqiqotlar to'xtatiladi",
+   "w": [
+    "Qolgan barcha ko'rsatkichlar bo'yicha tekshiruv davom etadi",
+    "Mos kelmagan ko'rsatkich chiqarib tashlanib, sinov davom etadi",
+    "O'yinchoq katta yoshdagi bolalar uchun mos deb topiladi"
+   ],
+   "x": "«Gigienik xavfsizlikni tasdiqlashda birorta ko'rsatkich bo'yicha nomuvofiqlik topilsa, o'yinchoq mos kelmaydigan deb topiladi va keyingi tadqiqotlar to'xtatiladi.»"
+  }
+ ],
+ "029": [
+  {
+   "q": "Qaysi o'yinchoqlarning sirtini bo'yash va ularga rasm solish taqiqlanadi?",
+   "c": "Shaqildoq va og'izga tegadigan o'yinchoqlar",
+   "w": [
+    "Stol-bosma o'yinlar va rangli kartonli to'plamlar",
+    "Konstruktor to'plamlari va keramika quymalari",
+    "Uch yoshdan katta bolalarning gips to'plamlari"
+   ],
+   "x": "«Shaqildoq va bola og'ziga tegadigan o'yinchoqlarning sirtini bo'yash hamda rasm solish taqiqlanadi.»"
+  },
+  {
+   "q": "Qog'oz va kartondagi bo'yoqqa qanday asosiy talab qo'yiladi?",
+   "c": "Nam yoki quruq ishqalanganda boshqa sirtga o'tmasligi",
+   "w": [
+    "Nam yoki quruq ishqalanganda boshqa sirtga o'tishi",
+    "So'lak va ter ta'sirida bolaga o'tadigan bo'lishi",
+    "So'lak ta'sirida yemirilib, ajralib chiqadigan bo'lishi"
+   ],
+   "x": "«Qog'oz va kartondagi bo'yoqning ko'chishi yo'l qo'yilmaydi, ya'ni bo'yoq nam yoki quruq ishqalanganda boshqa sirtga o'tmasligi kerak.»"
+  },
+  {
+   "q": "Stol-bosma o'yinchoqlarda matn va rasmlar qanday bo'lishi lozim?",
+   "c": "Aniq va asosiy fonga nisbatan kontrastli",
+   "w": [
+    "Xira va asosiy fonga nisbatan past kontrastli",
+    "Rangli va ko'zni zo'riqtiradigan xira bosma",
+    "Bo'yoqsiz va material rangiga tayanadigan"
+   ],
+   "x": "«Stol-bosma o'yinchoqlarda matn va rasmlar aniq hamda asosiy fonga nisbatan kontrastli bo'lishi lozim.»"
+  },
+  {
+   "q": "Barmoq bilan suriladigan bo'yoqlarda 1 kg ga bariy migratsiyasi qanchadan oshmasligi kerak?",
+   "c": "Bariy 250 mg",
+   "w": [
+    "Bariy 1000 mg",
+    "Bariy 50 mg",
+    "Bariy 75 mg"
+   ],
+   "x": "«Barmoq bilan suriladigan bo'yoqlar va shakllanuvchi massalarning 1 kg ida xlorid kislotali modelli muhitga ajraladigan miqdor bariy 250 mg»"
+  },
+  {
+   "q": "Barmoq bilan suriladigan bo'yoqlar uchun qaysi metallar juftligining chegarasi boshqa materiallarga nisbatan qattiqroq?",
+   "c": "Kadmiy va xrom",
+   "w": [
+    "Mishyak va qo'rg'oshin",
+    "Qo'rg'oshin va formaldegid",
+    "Mishyak va formaldegid"
+   ],
+   "x": "«Boshqa materiallarda bu qiymatlar bariy 1000 mg, kadmiy 75 mg, simob 60 mg va xrom 60 mg, mishyak va qo'rg'oshin uchun esa 25 va 90 mg tashkil etadi.»"
+  },
+  {
+   "q": "Qalam va flomasterlarda formaldegid migratsiyasi suvli muhitda qaysi darajada belgilangan?",
+   "c": "0,1 mg/dm3",
+   "w": [
+    "0,01 mg/dm3",
+    "1,0 mg/dm3",
+    "2,0 mg/dm3"
+   ],
+   "x": "«formaldegid migratsiyasi esa suvli muhitda 0,1 mg/dm3 va havo muhitida 0,003 mg/m3 darajada belgilangan»"
+  },
+  {
+   "q": "Bo'yoqlarni sanitariya-kimyoviy tekshirishda qaysi ajratmalar ko'rsatkichlari alohida aniqlanadi?",
+   "c": "Suvli va xlorid kislotali ajratmalar",
+   "w": [
+    "Havo muhiti va erituvchi ajratmalari",
+    "So'lak va ter ta'siridagi ajratmalar",
+    "Suvli muhit va havo muhiti namunalari"
+   ],
+   "x": "«Bo'yoqlarni tekshirishda suvli ajratma va xlorid kislotali ajratma ko'rsatkichlari alohida aniqlanadi.»"
+  },
+  {
+   "q": "Uch yoshdan katta bolalar uchun bo'yoq hidi necha balldan oshmasligi kerak?",
+   "c": "2 balldan",
+   "w": [
+    "1 balldan",
+    "3 balldan",
+    "4 balldan"
+   ],
+   "x": "«Bo'yoq hidi suvli ajratmada va tabiiy sharoitda 3 yoshdan katta bolalar uchun 2 balldan oshmasligi»"
+  },
+  {
+   "q": "Barmoq bilan suriladigan bo'yoqlarda mezofil aerob va fakultativ anaerob mikroorganizmlar soni 1 g da qanchadan oshmasligi kerak?",
+   "c": "1·10² KOE",
+   "w": [
+    "1·10³ KOE",
+    "1·10⁴ KOE",
+    "1·10⁵ KOE"
+   ],
+   "x": "«Ularning 1 g (sm2, sm3) miqdorida mezofil aerob va fakultativ anaerob mikroorganizmlar soni 1·10² KOE dan oshmasligi kerak»"
+  },
+  {
+   "q": "Barmoq bilan suriladigan bo'yoqlarda qaysi mikroorganizm topilmasligi shart?",
+   "c": "Pseudomonas aeruginosa",
+   "w": [
+    "Mezofil aerob bakteriyalar",
+    "Fakultativ anaerob bakteriyalar",
+    "Aerob mikroorganizmlar"
+   ],
+   "x": "«Xamirturushsimon va mog'or zamburug'lari, Enterobacteriaceae oilasi bakteriyalari, patogen stafilokokklar va Pseudomonas aeruginosa mavjud bo'lmasligi shart.»"
+  },
+  {
+   "q": "Bo'yoq bo'yicha nazorat tartibining boshida qaysi tez bajariladigan ko'rsatkichlar turadi?",
+   "c": "Hid, ta'm va bo'yoqning ko'chishi",
+   "w": [
+    "Bariy, simob va xrom migratsiyasi",
+    "Toksiklik indeksi va shilliq ta'siri",
+    "Zamburug' va bakteriyalar soni"
+   ],
+   "x": "«Shu sababli bo'yoq bo'yicha dastlabki, tez bajariladigan ko'rsatkichlar, ya'ni hid, ta'm va ko'chish nazorat tartibining boshida turadi.»"
+  }
+ ],
+ "030": [
+  {
+   "q": "Qaysi o'yinchoq optik o'yinchoq deb ataladi?",
+   "c": "Ishlashi geometrik optika tamoyillariga asoslangan o'yinchoq",
+   "w": [
+    "Ishlashi radio orqali boshqarish tizimiga asoslangan o'yinchoq",
+    "Ishlashi qizdiruvchi element issiqligiga asoslangan o'yinchoq",
+    "Ishlashi tovush va tebranish hosil qilishga asoslangan o'yinchoq"
+   ],
+   "x": "«Optik o'yinchoq deb ishlash prinsipi geometrik optika tamoyillaridan foydalanishga asoslangan o'yinchoqqa aytiladi.»"
+  },
+  {
+   "q": "O'yinchoqlarda lazer nurlanish tizimlaridan foydalanishga nisbatan qanday talab qo'yilgan?",
+   "c": "Barcha turdagi lazer tizimlari quvvat sinfidan qat'i nazar taqiqlanadi",
+   "w": [
+    "Quvvat sinfi past bo'lgan lazer tizimlariga ishlatishga ruxsat beriladi",
+    "Ishora qiluvchi o'yinchoqlarda lazer tizimiga alohida ruxsat beriladi",
+    "Lazer tizimi uch yoshdan katta bolalar o'yinchog'iga ruxsat etiladi"
+   ],
+   "x": "«O'yinchoqlarda barcha turdagi lazer nurlanish tizimlaridan foydalanish taqiqlanadi.»"
+  },
+  {
+   "q": "Yorug'lik diodli o'yinchoqlarda nurlanish xarakteristikalari nima sababdan alohida baholanadi?",
+   "c": "Yorug'lik manbai ko'pincha bola yuziga juda yaqin joylashadi",
+   "w": [
+    "Yorug'lik manbai bola tanasini kuyish darajasigacha qizdiradi",
+    "Yorug'lik manbai elektromagnit maydon me'yorini bekor qiladi",
+    "Yorug'lik manbai nominal kuchlanishni 24 V dan oshirib yuboradi"
+   ],
+   "x": "«Bunday o'yinchoqlarda yorug'lik manbai ko'pincha bola yuzidan juda yaqin masofada joylashgani sababli, nurlanish xarakteristikalari alohida baholanadi.»"
+  },
+  {
+   "q": "O'yinchoqdan chiqadigan infraqizil nurlanish intensivligi chegaradan oshsa, o'yinchoq qanday baholanadi?",
+   "c": "Mos kelmaydigan deb topilib, muomalaga chiqarilmaydi",
+   "w": [
+    "Mos deb topilib, bolalarga sotishga chiqariladi",
+    "Katta yoshdagi bolalar uchun mos deb rasmiylashtiriladi",
+    "Organoleptik sinovdan so'ng muomalaga chiqariladi"
+   ],
+   "x": "«Nurlanish intensivligi o'lchanadi va chegaradan oshgan o'yinchoq mos kelmaydigan deb topilib, bolalarga mo'ljallangan mahsulot sifatida muomalaga chiqarilmaydi»"
+  },
+  {
+   "q": "Elektron optik o'yinchoq sirtida elektrostatik maydon kuchlanganligi qanchadan oshmasligi kerak?",
+   "c": "Kuchlanganlik 15 kV/m",
+   "w": [
+    "Kuchlanganlik 0,5 kV/m",
+    "Kuchlanganlik 25 kV/m",
+    "Kuchlanganlik 50 kV/m"
+   ],
+   "x": "«elektrostatik maydon kuchlanganligi o'yinchoq sirtida 15 kV/m dan»"
+  },
+  {
+   "q": "Sanoat chastotasidagi (50 Gts) elektr maydon kuchlanganligi qaysi qiymat bilan cheklanadi?",
+   "c": "Kuchlanganlik chegarasi 0,5 kV/m",
+   "w": [
+    "Kuchlanganlik chegarasi 5 kV/m",
+    "Kuchlanganlik chegarasi 15 kV/m",
+    "Kuchlanganlik chegarasi 10 kV/m"
+   ],
+   "x": "«sanoat chastotasidagi (50 Gts) elektr maydon kuchlanganligi esa 0,5 kV/m dan oshmasligi kerak»"
+  },
+  {
+   "q": "Uch yoshgacha bolalarga mo'ljallangan optik o'yinchoqlarda linza va oynalarga qanday cheklov bor?",
+   "c": "Shisha linza va oynalar ishlatilmaydi",
+   "w": [
+    "Plastmassa linza va oynalar taqiqlanadi",
+    "Optik oyna sirti bo'yaladi",
+    "Linza olinadigan qilib mahkamlanadi"
+   ],
+   "x": "«Uch yoshgacha bolalar uchun mo'ljallangan o'yinchoqlarda shisha ishlatilmaydi, shuning uchun bu yoshdagi bolalarga mo'ljallangan optik o'yinchoqlarda shisha linza va oynalar qo'llanmaydi.»"
+  },
+  {
+   "q": "Kichik bolalar optik o'yinchoqlaridagi olinadigan kichik detallar qanday xavf tug'diradi?",
+   "c": "Bo'g'ilish xavfi",
+   "w": [
+    "Kuyish xavfi",
+    "Tok urishi xavfi",
+    "Nurlanish xavfi"
+   ],
+   "x": "«Kichik bolalar uchun olinadigan kichik optik detallar bo'g'ilish xavfini tug'diradi»"
+  },
+  {
+   "q": "Optik o'yinchoqlarga qo'yiladigan talablar quyidagi buyumlarning qaysi biriga tegishli emas?",
+   "c": "Quyosh ko'zoynaklariga",
+   "w": [
+    "Linzali o'yinchoqlarga",
+    "Prizmali o'yinchoqlarga",
+    "Diodli o'yinchoqlarga"
+   ],
+   "x": "«Talablar maxsus himoya vositalariga, ya'ni suzish ko'zoynaklari, quyosh ko'zoynaklari va boshqa ko'z himoyasi vositalariga, shuningdek bolalar uchun mo'ljallangan svetilniklarga qo'llanmaydi.»"
+  },
+  {
+   "q": "Xira yoki past kontrastli bosma tasvir bolaning ko'rish a'zosiga qanday ta'sir qiladi?",
+   "c": "Ko'zning zo'riqishiga olib keladi",
+   "w": [
+    "Ko'z pardasining kuyishiga olib keladi",
+    "Ko'zning lazerdan shikastlanishiga",
+    "Ko'zning dam olishiga imkon beradi"
+   ],
+   "x": "«xira yoki past kontrastli tasvir esa ko'zning zo'riqishiga olib keladi»"
+  },
+  {
+   "q": "Linzalarning optik kuchi va kattalashtirish ko'rsatkichi belgilanmagani sababli optik xususiyatlar qanday baholanadi?",
+   "c": "Umumiy xavfsizlik tamoyili asosida, ko'zga zarar yetkazmaslik bo'yicha",
+   "w": [
+    "Lazer quvvat sinfi asosida, tizimning nurlanish oqimi bo'yicha",
+    "Toksiklik indeksi asosida, material migratsiyasi me'yorlari bo'yicha",
+    "O'quv vositasi sifatida, kattalar nazorati ostidagi ishlatilishi bo'yicha"
+   ],
+   "x": "«Optik xususiyatlar esa umumiy xavfsizlik tamoyili asosida, ko'rish a'zosiga zarar yetkazmaslik nuqtai nazaridan baholanadi.»"
+  }
+ ]
+}

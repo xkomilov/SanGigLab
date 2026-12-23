@@ -1,3 +1,12 @@
+- 001: O'quv jihozlari og'irligi me'yorida faqat 1-2, 3-4 va 9-sinflar keltirilgan (9-sinf uchun 4 kg); 5-8 va 10-11-sinflar yo'q, manba bilan solishtirish kerak.
+- 002: Arterial bosim, puls va teri osti yog' qatlami fiziometrik ko'rsatkichlarga kiritilgan, bu tasnif bahsli; savolga to'g'ri javob qilinmadi.
+- 002: Teri osti yog' qatlami kaliperda "santimetrda" o'lchanadi deyilgan (odatda mm); savolga olinmadi.
+- 002: Orqa mushaklari kuchi "oyoq dinamometri" bilan aniqlanadi deyilgan (ehtimol stanovoy dinamometr); savolga olinmadi.
+- 002: Bo'y o'lchashda bosh "biroz oldinga egilgan" deyilgan, bu odatdagi qoidaga zid ko'rinadi; savolga olinmadi.
+- 003: Kirishda "mutlaq moneliklar" sifatida vaqtinchalik holatlar (ona kasalligi, gerpes, sitotoksik davolash) va fenilketonuriya ham sanalgan; mutlaq/vaqtinchalik farqi aniqlashtirilishi kerak.
+- 004: Go'daklar kiyimining 3-qavati "astarsiz, havo o'tkazuvchanligi 10 dm3/m2s dan past materialdan" deyilgan, shubhali; savolga olinmadi.
+- 004: Poyabzal egiluvchanligida "gussar poyabzali" atamasi tushunarsiz; savolga olinmadi.
+- 004: Charm poyabzalda erkin formaldegid "20 mkg/g bo'lib" deyilgan ("dan oshmasligi" bo'lishi kerakdir); savolga olinmadi.
 - 006: "portfelning bola orqasiga tegadigan tomoni umurtqa pog'onasi shakliga barqaror bo'lishi lozim" jumlasi ma'nosiz (ehtimol "mos, shakli barqaror"); savolga olinmadi.
 - 007: "ko'kalamzor ko'rilmagan maydonning kamida 30 foizini egallaydi" jumlasi buzilgan (ehtimol "qurilmagan"); savolga olinmadi.
 - 008: "Monitor ekraniga tabiiy yoritilganlik koeffitsiyenti ... kamida 3 foiz" ifodasi shubhali (TYoK ekranga emas, xona/ish yuzasiga nisbatan); savolga olinmadi.
