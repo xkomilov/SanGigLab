@@ -1,0 +1,512 @@
+{
+ "076": [
+  {
+   "q": "Havoning umumiy radioaktivligini aniqlash uchun namunalar qaysi ikki usulda olinadi?",
+   "c": "sedimentatsion va aspiratsion usullarda",
+   "w": [
+    "sedimentatsion va stsintillyatsion usullarda",
+    "radiometrik va spektrometrik usullarda",
+    "aspiratsion va spektrometrik usullarda"
+   ],
+   "x": "«Havoning umumiy radioaktivligini aniqlash maqsadida namunalarni tanlash uchun ikki usul qo'llanadi: sedimentatsion va aspiratsion.»"
+  },
+  {
+   "q": "Sedimentatsion usul nimani nazorat qilish uchun qo'llanadi?",
+   "c": "yer birlik yuzasiga radioaktiv tushishlarni",
+   "w": [
+    "havo aerozollarining hajmiy radioaktivligini",
+    "radon konsentratsiyasini yopiq xona havosida",
+    "filtrdan aerozollarning chopib o'tgan qismini"
+   ],
+   "x": "«Sedimentatsion usul yer birlik yuzasiga radioaktiv tushishlarni nazorat qilish uchun, aspiratsion usul esa qisqa va uzoq yashovchi radioaktiv izotoplar bo'yicha havo aerozollari radioaktivligini aniqlash uchun ishlatiladi.»"
+  },
+  {
+   "q": "Atmosferadan tushuvchi moddalarni yig'ishda kyuvetalar sirtiga oldindan nima surtiladi?",
+   "c": "glitserinning yupqa qatlami",
+   "w": [
+    "ammiak bilan namlangan doka",
+    "stsintillyatorning yupqa qatlami",
+    "atsetilsellyulozaning yupqa qatlami"
+   ],
+   "x": "«Atmosferadan tushuvchi moddalarni yig'ish uchun oldindan glitserinning yupqa qatlami surtilgan kyuvetalar yoki idishlar ishlatiladi.»"
+  },
+  {
+   "q": "Sedimentatsion usulda kyuvetalar qancha muddatga qoldiriladi?",
+   "c": "24 soatdan 30 kungacha muddatga",
+   "w": [
+    "24 soatdan to'rt sutkagacha muddatga",
+    "bir sutkadan to'rt sutkagacha muddatga",
+    "30 sutkadan bir yilgacha muddatga"
+   ],
+   "x": "«Ular gorizontal sirtga 3 dan 3,5 metrgacha balandlikda o'rnatiladi va 24 soatdan 30 kungacha muddatga qoldiriladi.»"
+  },
+  {
+   "q": "Kyuveta sirtini artishda ishlatilgan doka tamponlar muffel pechida qanday haroratda kulga aylantiriladi?",
+   "c": "400 dan 500 darajagacha haroratda",
+   "w": [
+    "40 dan 50 darajagacha haroratda",
+    "20 dan 30 darajagacha haroratda",
+    "99 dan 100 darajagacha haroratda"
+   ],
+   "x": "«Tamponlar kuydirilib, 400 dan 500 darajagacha haroratda muffel pechida kulga aylantiriladi, so'ng quruq qoldiq bilan aralashtirilib radiometrik va spektrometrik tekshiriladi»"
+  },
+  {
+   "q": "Fon aktivligini aniqlash uchun namuna olishdan oldin nima qilinadi?",
+   "c": "toza filtrdan sanash tezligi o'lchanadi",
+   "w": [
+    "allonjga ikki filtr ketma-ket o'rnatiladi",
+    "filtr to'rt sutka davomida ushlab turiladi",
+    "radiy preparati bilan effektivlik aniqlanadi"
+   ],
+   "x": "«Fon aktivligini aniqlash uchun namuna olishdan oldin toza filtrdan sanash tezligi o'lchanadi.»"
+  },
+  {
+   "q": "Filtrdagi uzoq yashovchi alfa va beta izotoplar qachon tekshiriladi?",
+   "c": "to'rt sutkadan keyin o'lchash qaytarilganda",
+   "w": [
+    "havo haydalishi tugashi bilan darhol o'lchanganda",
+    "namuna olingandan keyin to'rt daqiqagacha oraliqda",
+    "havo namunasi 30 daqiqa davomida olinayotganda"
+   ],
+   "x": "«Xuddi shu o'lchash to'rt sutkadan keyin qaytariladi, bunda uzoq yashovchi alfa va beta izotoplar tekshiriladi.»"
+  },
+  {
+   "q": "Filtrning aerozollarni ushlab qolish effektivligi qanday topiladi?",
+   "c": "birdan chopib o'tish koeffitsiyentini ayirib",
+   "w": [
+    "birga chopib o'tish koeffitsiyentini qo'shib",
+    "ikkala filtrdagi sanash tezliklarini qo'shib",
+    "fon sanash tezligini havo hajmiga bo'lib"
+   ],
+   "x": "«Hisoblash formulalariga chopib o'tish koeffitsiyenti emas, balki aerozollarni ushlab qolish effektivligi kiritiladi, u birdan chopib o'tish koeffitsiyentini ayirganga teng.»"
+  },
+  {
+   "q": "Radonning qisqa yashovchi mahsulotlarini aniqlashda havo filtr orqali qanday tartibda haydaladi?",
+   "c": "5 daqiqa davomida, daqiqasiga 10–15 litr",
+   "w": [
+    "30 daqiqa davomida, daqiqasiga 10–15 litr",
+    "5 daqiqa davomida, daqiqasiga 20–30 litr",
+    "10 daqiqa davomida, daqiqasiga 5–7 litr"
+   ],
+   "x": "«Radon parchalanishining qisqa yashovchi mahsulotlarini aniqlash uchun tekshiriladigan havo aspirator yordamida filtr orqali 5 daqiqa davomida daqiqasiga 10 dan 15 litrgacha tezlikda haydaladi.»"
+  },
+  {
+   "q": "Stsintillyatsion usulda radon va uning mahsulotlari muvozanatga kelishi uchun kamera qancha ushlab turiladi?",
+   "c": "3 soat",
+   "w": [
+    "30 daqiqa",
+    "24 soat",
+    "to'rt sutka"
+   ],
+   "x": "«namuna olish nuqtasida kamera krani ochiladi va radon bilan uning mahsulotlari muvozanatga kelishi uchun kamera 3 soat ushlab turiladi.»"
+  }
+ ],
+ "077": [
+  {
+   "q": "Ionlantiruvchi nurlanish bilan ishlovchilar tibbiy ko'rigida birinchi navbatda qaysi a'zolar tekshiriladi?",
+   "c": "qon tizimi, ko'z gavhari va teri",
+   "w": [
+    "qo'l va oyoq panjalari, o'pka va yurak",
+    "yurak-qon tomir tizimi, o'pka va panjalar",
+    "o'pka, yurak va ko'rish funksiyasi"
+   ],
+   "x": "«Bunday ko'rikda birinchi navbatda qon tizimi, ko'z gavhari va teri tekshiriladi, chunki nurlanish ta'sirining dastlabki o'zgarishlari aynan shu a'zolarda paydo bo'ladi»"
+  },
+  {
+   "q": "Davriy tibbiy ko'rik qaysi toifadagi shaxslar uchun majburiy hisoblanadi?",
+   "c": "A toifadagi xodimlar",
+   "w": [
+    "B toifadagi xodimlar",
+    "V toifadagi shaxslar",
+    "B va V toifadagi shaxslar"
+   ],
+   "x": "«Davriy tibbiy ko'rik aynan A toifa xodimlari uchun majburiy hisoblanadi, chunki ular nurlanish manbalari bilan doimiy ishlaydi»"
+  },
+  {
+   "q": "A toifa uchun ko'z gavharining yillik ekvivalent doza chegarasi qancha?",
+   "c": "150 mZv",
+   "w": [
+    "500 mZv",
+    "125 mZv",
+    "38 mZv"
+   ],
+   "x": "«A toifada ko'z gavhari uchun 150 mZv, teri uchun 500 mZv, qo'l va oyoq panjalari uchun ham 500 mZv»"
+  },
+  {
+   "q": "Ko'rikda qon tizimini baholash uchun qaysi ko'rsatkichlar aniqlanadi?",
+   "c": "gemoglobin, leykotsitlar va eritrotsitlar cho'kishi",
+   "w": [
+    "gemoglobin miqdori, teri va ko'z gavhari holati",
+    "leykotsitlar soni va ko'rish funksiyasi holati",
+    "yurak-qon tomir tizimi va teri qoplami holati"
+   ],
+   "x": "«Shu sababli ko'rikda gemoglobin miqdori, leykotsitlar soni va eritrotsitlarning cho'kish tezligi aniqlanadi»"
+  },
+  {
+   "q": "Uzoq muddatli nurlanishda ko'z gavharida qanday asorat rivojlanishi mumkin?",
+   "c": "xiralashish va katarakta",
+   "w": [
+    "leykoz va qon o'zgarishlari",
+    "mahalliy zararlanish va o'sma",
+    "o'tkir va surunkali nur kasalligi"
+   ],
+   "x": "«Ko'z gavhari ionlantiruvchi nurlanishning kechki oqibatlariga moyil a'zo bo'lib, uzoq muddatli nurlanishda xiralashib, katarakta rivojlanishi mumkin.»"
+  },
+  {
+   "q": "Teri va qo'llar nima sababdan mahalliy zararlanishga ko'proq uchraydi?",
+   "c": "ularning nurlanish manbasiga eng yaqin joylashgani",
+   "w": [
+    "ularning nurlanishning kechki oqibatlariga moyilligi",
+    "ularning dozasi umumiy tana dozasidan past bo'lishi",
+    "radioaktiv moddalarning organizmga tushishi mumkinligi"
+   ],
+   "x": "«Teri va qo'llar nurlanish manbasiga eng yaqin joylashgani sababli mahalliy zararlanishga ko'proq uchraydi.»"
+  },
+  {
+   "q": "Bir yil ichida qanday samarali dozadan ortiq nurlanish potensial xavfli deb hisoblanadi?",
+   "c": "200 mZv dan ortiq",
+   "w": [
+    "20 mZv dan ortiq",
+    "50 mZv dan ortiq",
+    "150 mZv dan ortiq"
+   ],
+   "x": "«Bir yil ichida 200 mZv dan ortiq samarali dozada nurlanish potensial xavfli deb hisoblanadi.»"
+  },
+  {
+   "q": "Ayollar qaysi davrlarda rentgen uskunalari bilan bevosita ishlashdan to'liq ozod qilinadi?",
+   "c": "homiladorlik va bolani emizish davrida",
+   "w": [
+    "o'quv kurslarida tayyorgarlik davrida",
+    "davriy tibbiy ko'rikdan o'tish davrida",
+    "nurlanish zonasidan tashqari ishlash davrida"
+   ],
+   "x": "«Ayollar homiladorlik va bolani emizish davrida rentgen uskunalari bilan bevosita ishlashdan to'liq ozod qilinadi.»"
+  },
+  {
+   "q": "Xodim ishdan bo'shaganidan keyin yakka dozalar hisob kartochkasi necha yil saqlanadi?",
+   "c": "50 yil",
+   "w": [
+    "5 yil",
+    "18 yil",
+    "10 yil"
+   ],
+   "x": "«Yillik yakka dozalar hisob kartochkasiga yoziladi va xodim ishdan bo'shaganidan keyin 50 yil davomida saqlanadi.»"
+  },
+  {
+   "q": "Rentgen xonalarida xodimlarga xavfsizlik bo'yicha takroriy instruktaj qanday davriylikda o'tkaziladi?",
+   "c": "yiliga kamida ikki marta",
+   "w": [
+    "yiliga kamida bir marta",
+    "chorakda kamida bir marta",
+    "besh yilda bir marta"
+   ],
+   "x": "«Rentgen xonalarida xodimlar ishni boshlashdan oldin xavfsizlik bo'yicha yo'riqnoma oladi, takroriy yo'riqnoma esa yiliga kamida ikki marta o'tkaziladi.»"
+  }
+ ],
+ "078": [
+  {
+   "q": "Rentgen xonalarining potensial xavf bo'yicha to'rtinchi toifaga kiritilishi nimani bildiradi?",
+   "c": "xavf nisbatan past, ammo muntazam nazorat zarur",
+   "w": [
+    "xavf nisbatan yuqori va doimiy nazorat zarur",
+    "xavf amalda yo'q va radiatsion nazorat talab etilmaydi",
+    "xavf faqat avariya holatlarida yuzaga kelib, nazorat qilinadi"
+   ],
+   "x": "«Bunday toifa nurlanish manbalaridan kelib chiqadigan xavf nisbatan past ekanini, ammo muntazam sanitariya va radiatsion nazorat zarurligini bildiradi.»"
+  },
+  {
+   "q": "Rentgen tekshiruvlarida radiatsion xavfsizlik qaysi uch tamoyilga tayanadi?",
+   "c": "me'yorlash, asoslash va optimallashtirish",
+   "w": [
+    "me'yorlash, o'lchash va rasmiylashtirish",
+    "asoslash, tasniflash va hisobga olish",
+    "optimallashtirish, pasportlashtirish va nazorat"
+   ],
+   "x": "«Rentgen tekshiruvlarida radiatsion xavfsizlik uch asosiy tamoyilga tayanadi: me'yorlash, asoslash va optimallashtirish.»"
+  },
+  {
+   "q": "Asoslash tamoyili nimani talab qiladi?",
+   "c": "tekshiruv foydasi xavfdan ustun bo'lishini",
+   "w": [
+    "yakka dozalar chegaradan oshmasligini",
+    "nurlanadigan shaxslar soni past bo'lishini",
+    "uskuna parametrlari muntazam tekshirilishini"
+   ],
+   "x": "«asoslash tamoyili esa tekshiruv bemorga keltiradigan foyda xavfdan ustun bo'lishini talab qiladi»"
+  },
+  {
+   "q": "Dozimetrik o'lchashlarda qanday fantom qo'llanadi?",
+   "c": "to'qimaga ekvivalent suvli fantom",
+   "w": [
+    "qo'rg'oshin ekvivalentli himoya fantomi",
+    "to'qimaga ekvivalent qo'rg'oshinli fantom",
+    "qo'rg'oshin ekvivalentli suvli fantom"
+   ],
+   "x": "«Dozimetrik o'lchashlar to'qimaga ekvivalent suvli fantomlar bilan bajariladi»"
+  },
+  {
+   "q": "A toifadagi xodimlar doimiy bo'ladigan protsedura xonasi uchun ruxsat etilgan doza quvvati qancha?",
+   "c": "13 mkGr/soat",
+   "w": [
+    "2,5 mkGr/soat",
+    "10 mkGr/soat",
+    "1,3 mkGr/soat"
+   ],
+   "x": "«A toifadagi xodimlar doimiy bo'ladigan xonalar uchun bu qiymat 13 mkGr/soat»"
+  },
+  {
+   "q": "Protsedura xonasiga tutash statsionar palatalari uchun doza quvvati chegarasi qancha?",
+   "c": "1,3 mkGr/soat",
+   "w": [
+    "0,3 mkGr/soat",
+    "2,5 mkGr/soat",
+    "13 mkGr/soat"
+   ],
+   "x": "«Statsionar bo'limining palatalari protsedura xonasiga tutash bo'lsa, bu chegara 1,3 mkGr/soat»"
+  },
+  {
+   "q": "Ko'chma va yakka himoya vositalarining samaradorligi qanday davriylikda tekshiriladi?",
+   "c": "kamida ikki yilda bir marta",
+   "w": [
+    "kamida yiliga ikki marta",
+    "kamida besh yilda bir marta",
+    "kamida chorakda bir marta"
+   ],
+   "x": "«Himoya ekranlari, fartuklar, yoqalar va qo'lqoplar kabi ko'chma va yakka himoya vositalarining texnik holati hamda himoya samaradorligi kamida ikki yilda bir marta tekshiriladi.»"
+  },
+  {
+   "q": "Himoya vositalarining himoya samaradorligi qaysi kattalik orqali ifodalanadi?",
+   "c": "qo'rg'oshin ekvivalenti",
+   "w": [
+    "yakka samarali doza",
+    "doza quvvati qiymati",
+    "anod kuchlanishi qiymati"
+   ],
+   "x": "«Himoya samaradorligi qo'rg'oshin ekvivalenti bilan ifodalanadi va talab etiladigan eng kam qiymatdan past bo'lmasligi kerak»"
+  },
+  {
+   "q": "Ishlatish muddati 10 yildan oshgan rentgen uskunalarining texnik attestatsiyasi qachon o'tkaziladi?",
+   "c": "har yili bir marta",
+   "w": [
+    "ikki yilda bir marta",
+    "besh yilda bir marta",
+    "chorakda bir marta"
+   ],
+   "x": "«Ishlatish muddati 10 yildan oshgan uskunalarning texnik attestatsiyasi uskunani yanada ishlatish imkoniyatini aniqlash maqsadida har yili o'tkaziladi.»"
+  },
+  {
+   "q": "Radiatsion nazorat natijalari bayonnomasining ikki nusxasi qayerda saqlanadi?",
+   "c": "nazorat o'tkazgan tashkilotda va rentgen xonasida",
+   "w": [
+    "hududiy sanitariya markazida va bemor tibbiy kartasida",
+    "muassasa ma'muriyatida va xodimning yangi ish joyida",
+    "davlat nazorat organida va ma'lumotlar bazasida"
+   ],
+   "x": "«bir nusxa nazoratni o'tkazgan tashkilotda, ikkinchisi esa rentgen xonasida saqlanadi.»"
+  }
+ ],
+ "079": [
+  {
+   "q": "Organizmga tabiiy tushadigan radionuklidlar yer kelib chiqishiga ko'ra qaysi qatorlarga kiradi?",
+   "c": "uran-238, uran-235 va toriy-232 qatorlariga",
+   "w": [
+    "tritiy-3, berilliy-7 va natriy-22 qatorlariga",
+    "radiy-226, radon-222 va stronsiy-90 qatorlariga",
+    "kaliy-40, rubidiy-87 va uglerod-14 qatorlariga"
+   ],
+   "x": "«Tabiiy radionuklidlar yer kelib chiqishiga ko'ra uran-238, uran-235 va toriy-232 qatorlariga kiradi»"
+  },
+  {
+   "q": "Kosmik nurlar ta'sirida hosil bo'ladigan va odam nurlanishiga ma'lum hissa qo'shadigan radionuklidlar qaysi javobda berilgan?",
+   "c": "tritiy-3, berilliy-7, uglerod-14 va natriy-22",
+   "w": [
+    "radiy-226, toriy-232, kaliy-40 va radon-222",
+    "uran-238, uran-235, rubidiy-87 va kaliy-40",
+    "stronsiy-90, poloniy-210, qo'rg'oshin-210 va uran"
+   ],
+   "x": "«ularning ichida faqat tritiy-3, berilliy-7, uglerod-14 va natriy-22 odam nurlanishiga ma'lum hissa qo'shadi.»"
+  },
+  {
+   "q": "Ichimlik suvida umumiy alfa-radioaktivlik qaysi qiymatdan oshmasligi kerak?",
+   "c": "0,1 Bk/dm3",
+   "w": [
+    "1,0 Bk/dm3",
+    "60 Bk/dm3",
+    "100 Bk/dm3"
+   ],
+   "x": "«Umumiy alfa-radioaktivlik 0,1 Bk/dm3 dan, umumiy beta-radioaktivlik esa 1,0 Bk/dm3 dan oshmasligi belgilangan»"
+  },
+  {
+   "q": "Radon nurlanishining asosiy xavfi nima bilan bog'liq?",
+   "c": "qisqa yashovchi hosilalarining o'pkada to'planishi",
+   "w": [
+    "radonning tuproqdan binolar havosiga o'tishi",
+    "uzoq yashovchi izotoplarning hujayrada to'planishi",
+    "radonning ovqat hazm qilish yo'li orqali tushishi"
+   ],
+   "x": "«Nurlanishning asosiy xavfi radonning o'zi emas, balki uning qisqa yashovchi hosilalarining o'pkada to'planishi bilan bog'liq hisoblanadi»"
+  },
+  {
+   "q": "Foydalanilayotgan binolarda radon va toron hosilalarining o'rtacha yillik ekvivalent muvozanat faolligi qancha?",
+   "c": "200 Bk/m3 dan oshmasligi kerak",
+   "w": [
+    "100 Bk/m3 dan oshmasligi kerak",
+    "370 Bk/m3 dan oshmasligi kerak",
+    "60 Bk/m3 dan oshmasligi kerak"
+   ],
+   "x": "«Yangi qurilayotgan turar va jamoat binolari havosida radon va toron hosilalarining o'rtacha yillik ekvivalent muvozanat hajmiy faolligi 100 Bk/m3 dan, foydalanilayotgan binolarda esa 200 Bk/m3 dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Nima sababdan kaliy-40 dan ichki nurlanish radiatsion xavfsizlik me'yorlari cheklovidan chiqarilgan?",
+   "c": "unga amalda ta'sir ko'rsatish imkonining yo'qligi",
+   "w": [
+    "uning fizik yarim yemirilish davrining qisqa bo'lishi",
+    "organizmga faqat nafas olish orqali tushishi",
+    "tabiiy kaliy tarkibida juda kam uchrashi"
+   ],
+   "x": "«Ichki nurlanishning bunday turiga amalda ta'sir ko'rsatish imkoni yo'qligi uchun radiatsion xavfsizlik me'yorlari uni cheklash talablaridan chiqarib qo'yadi.»"
+  },
+  {
+   "q": "Yangi turar va jamoat binolari uchun qurilish materiallarining samarali solishtirma faolligi qaysi qiymatdan oshmasligi kerak?",
+   "c": "370 Bk/kg",
+   "w": [
+    "1200 Bk/kg",
+    "200 Bk/kg",
+    "10000 Bk/kg"
+   ],
+   "x": "«Yangi turar va jamoat binolarida ishlatiladigan materiallar uchun samarali solishtirma faollik 370 Bk/kg dan oshmasligi kerak»"
+  },
+  {
+   "q": "Qurilish materiallarining samarali faolligini hisoblashda toriy va kaliy qanday koeffitsiyent bilan kiradi?",
+   "c": "toriy 1,3 va kaliy 0,09",
+   "w": [
+    "toriy 0,09 va kaliy 1,3",
+    "toriy 0,99 va kaliy 0,1",
+    "toriy 1,0 va kaliy 0,2"
+   ],
+   "x": "«bunda toriy 1,3, kaliy esa 0,09 koeffitsiyent bilan kiradi.»"
+  },
+  {
+   "q": "Ishlab chiqarishda tabiiy manbalardan xodimlar oladigan samarali doza yiliga qanchadan oshmasligi kerak?",
+   "c": "5 mZv",
+   "w": [
+    "2 mZv",
+    "1 mZv",
+    "20 mZv"
+   ],
+   "x": "«Ishlab chiqarish sharoitida tabiiy manbalardan olinadigan samarali doza barcha xodimlar uchun yiliga 5 mZv dan oshmasligi kerak»"
+  },
+  {
+   "q": "Radon oqimining zichligi qaysi qiymatdan yuqori maydonda bino loyihasida radonga qarshi himoya ko'zda tutiladi?",
+   "c": "80 mBk/(m2 s)",
+   "w": [
+    "60 mBk/(m2 s)",
+    "100 mBk/(m2 s)",
+    "200 mBk/(m2 s)"
+   ],
+   "x": "«Radon oqimining zichligi 80 mBk/(m2 s) dan yuqori maydonda bino qurilishi rejalashtirilsa, uning loyihasida radonga qarshi himoya ko'zda tutilishi shart»"
+  }
+ ],
+ "080": [
+  {
+   "q": "Dinamometriya qanday tekshiruv usuli hisoblanadi?",
+   "c": "mushak kuchi va chidamliligini o'lchaydigan funksional usul",
+   "w": [
+    "o'pkaning tirik sig'imi va puls holatini o'lchaydigan usul",
+    "mushaklarning elektr faolligini qayd etadigan funksional usul",
+    "tebranish sezuvchanligi chegarasini aniqlaydigan asbobli usul"
+   ],
+   "x": "«Dinamometriya mushaklarning kuchi va kuchlanishga bardoshliligini maxsus asbob yordamida o'lchaydigan funksional tekshiruv usuli hisoblanadi.»"
+  },
+  {
+   "q": "Orqa va bel mushaklari kuchi qaysi asbob yordamida o'lchanadi?",
+   "c": "stanovoy dinamometr yordamida",
+   "w": [
+    "qo'l dinamometri yordamida",
+    "simobli gidrodinamometr yordamida",
+    "prujinali Rozenbal yordamida"
+   ],
+   "x": "«Qo'l mushaklari kuchi qo'l dinamometri, orqa va bel mushaklari kuchi esa oyoq yoki bel, ya'ni stanovoy dinamometr yordamida o'lchanadi.»"
+  },
+  {
+   "q": "Qo'l kuchini o'lchashda tekshiriluvchining holati qanday bo'lishi kerak?",
+   "c": "tik turib, qo'lini yon tomonga to'liq cho'zadi",
+   "w": [
+    "tik turib, qo'lini tizza balandligida tutib turadi",
+    "tik turib, tutqichni tortgan holda qo'lini bukadi",
+    "platformada turib, qo'lini tizza tomon cho'zadi"
+   ],
+   "x": "«Tekshiriluvchi tik turib, qo'lini yon tomonga to'liq cho'zadi va dinamometrni kaft bilan o'zining butun kuchi bilan siqadi»"
+  },
+  {
+   "q": "Qo'l kuchi ikki-uch marta o'lchanganda qaysi qiymat yakuniy natija sifatida olinadi?",
+   "c": "eng yuqori o'lchangan ko'rsatkich",
+   "w": [
+    "ikki-uch o'lchashning o'rtacha qiymati",
+    "boshlang'ich holatda o'lchangan qiymat",
+    "eng past o'lchangan ko'rsatkich"
+   ],
+   "x": "«O'lchash ikki-uch marta takrorlanadi va eng yuqori ko'rsatkich yakuniy natija sifatida kilogrammda qayd etiladi.»"
+  },
+  {
+   "q": "Bel kuchini o'lchashda boshlang'ich holatda tutqich qaysi balandlikda joylashadi?",
+   "c": "tizza balandligida turadi",
+   "w": [
+    "bel balandligida",
+    "yelka bilan teng balandlikda",
+    "platforma bilan teng balandlikda"
+   ],
+   "x": "«Tekshiriluvchi dinamometr platformasida turib, tutqichni tortgan holda tik turishga harakat qiladi, boshlang'ich holatda tutqich tizza balandligida joylashgan bo'lishi kerak.»"
+  },
+  {
+   "q": "Statik chidamlilikni aniqlashda tekshiriluvchi nokni qanday kuch bilan siqib turadi?",
+   "c": "maksimal kuchining yarmiga teng kuchda",
+   "w": [
+    "maksimal kuchiga to'liq teng kuchda",
+    "maksimal kuchidan ikki marta katta kuchda",
+    "maksimal kuchining uch ballga teng kuchida"
+   ],
+   "x": "«Buning uchun tekshiriluvchi nokni o'zining maksimal kuchining yarmiga teng kuch bilan siqib turadi»"
+  },
+  {
+   "q": "Kattalarda qo'l mushaklari kuchining me'yori qaysi javobda to'g'ri berilgan?",
+   "c": "erkaklarda 35-55 kg, ayollarda 25-40 kg",
+   "w": [
+    "erkaklarda 25-40 kg, ayollarda 35-55 kg",
+    "erkaklarda 55-80 kg, ayollarda 40-55 kg",
+    "erkaklarda 20-35 kg, ayollarda 10-25 kg"
+   ],
+   "x": "«Kattalarda qo'l mushaklarining kuchi erkaklarda 35-55 kg, ayollarda esa 25-40 kg oralig'ida bo'lishi me'yor hisoblanadi.»"
+  },
+  {
+   "q": "Ko'chma Rozenbalt dinamometrida mushak kuchlanishini nima ko'rsatadi?",
+   "c": "simobning naycha bo'ylab ko'tarilishi",
+   "w": [
+    "porshenning membrana ostida aylanishi",
+    "rezina nokning vint ostida cho'zilishi",
+    "suv bilan to'ldirilgan nokning cho'zilishi"
+   ],
+   "x": "«Rezina nok siqilganda suv porshenni bosadi, bosim simobga uzatiladi va simob naycha bo'ylab ko'tarilib, mushak kuchlanishini ko'rsatadi.»"
+  },
+  {
+   "q": "Tebranish kasalligining ikkinchi darajasida dinamometriya ko'rsatkichlari qanday o'zgaradi?",
+   "c": "bardoshlilik va mushak kuchi ham pasayadi",
+   "w": [
+    "bardoshlilik pasayib, mushak kuchi saqlanadi",
+    "mushak kuchi va bardoshlilik saqlanadi",
+    "mushak kuchi pasayib, bardoshlilik saqlanadi"
+   ],
+   "x": "«Tebranish kasalligining boshlang'ich darajasida mushaklarning kuchlanishga bardoshliligi kamayishi mumkin, kasallikning ikkinchi darajasida esa kuchlanish bardoshliligi bilan birga mushak kuchi ham pasayadi.»"
+  },
+  {
+   "q": "Tikuv mashinalarida ishlovchi tikuvchilarning davriy tibbiy ko'rigi qanday davriylikda o'tkaziladi?",
+   "c": "24 oyda bir marta",
+   "w": [
+    "12 oyda bir marta",
+    "ikki-uch oyda bir marta",
+    "yiliga ikki marta"
+   ],
+   "x": "«Ularning ko'rigi 24 oyda bir marta o'tkaziladi va bu tekshiruv ish sharoiti, ishchining kasbi hamda zararli omillar turiga qarab alohida belgilanadi»"
+  }
+ ]
+}
