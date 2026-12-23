@@ -111,3 +111,6 @@
 - 092: "Tashrif buyuruvchilarga sovun, mochalka va supurgi berish qat'iyan taqiqlanadi" - shubhali (ehtimol qayta ishlatiladigan vositalar nazarda tutilgan); savolga olinmadi.
 - 093: Doimiy bo'lmagan shovqin ta'rifi "5 dB(A) dan ortiq bo'lmagan holda o'zgarib turadi" - doimiy shovqin ta'rifiga zid (5 dB(A) dan ortiq bo'lishi kerak); savolga olinmadi.
 - 095: "LD va LDT lampalardan foydalanishga yo'l qo'yilmaydi" (o'quv muassasalari qoidasi) kunduzgi yorug'lik lampalari afzalligi bilan to'qnash ko'rinadi; savolga olinmadi.
+- 101: matnda t = 3 ishonchliligi 99,0 foiz deyilgan, statistikada odatda 99,7 foiz; savolga olinmadi.
+- 102: "bir nuqtada kamida uchta namuna" va "fibrogen aerozollarda bitta namuna ham yetarli" bandlari o'zaro zid ko'rinadi; savolga olinmadi.
+- 103: muzqaymoq sinamasini minus 2 darajadan yuqori bo'lmagan haroratda saqlash shubhali (odatda ancha past); savolga olinmadi.

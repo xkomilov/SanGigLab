@@ -1,0 +1,512 @@
+{
+ "091": [
+  {
+   "q": "Turar joyni sanitariya tavsifiy usul bilan baholash nimaga asoslanadi?",
+   "c": "Ob'ektning tashqi belgilariga qarashga",
+   "w": [
+    "Ob'ektda o'lchangan mikroiqlim qiymatlariga",
+    "Aholining umumiy kasallanish darajasiga",
+    "Instrumental o'lchash natijalariga"
+   ],
+   "x": "«Usul ob'ektning tashqi belgilariga qarab uning sanitariya holatini baholashga asoslanadi.»"
+  },
+  {
+   "q": "Sanitariya tekshiruviga kirishishdan oldin tekshiruvchi shifokor nima qiladi?",
+   "c": "Ko'rik sxemasini tuzadi",
+   "w": [
+    "Jarima to'g'risida qaror chiqaradi",
+    "Instrumental o'lchashlarni takrorlaydi",
+    "Takroriy tekshiruvni o'tkazadi"
+   ],
+   "x": "«Tekshiruvchi shifokor tekshiruvdan oldin ko'rik sxemasini tuzadi va ishni shu sxema bo'yicha bajaradi.»"
+  },
+  {
+   "q": "Tekshiruv kartasining birinchi qismidagi yashovchilar soni haqidagi ma'lumotlar nimani hisoblash uchun zarur?",
+   "c": "Bir kishiga maydon va havo kubaturasini",
+   "w": [
+    "Xonadagi nisbiy namlik va harorat farqini",
+    "Yorug'lik tirqishlarining pol maydoniga nisbatini",
+    "Uchastkaning nishabligi va shamollatilishini"
+   ],
+   "x": "«Bu ma'lumotlar bir kishiga to'g'ri keladigan maydon va havo kubaturasini hisoblash uchun zarur.»"
+  },
+  {
+   "q": "Yer osti suvlari sathining baland bo'lishi bino uchun qanday xavf tug'diradi?",
+   "c": "Poydevor va yerto'lalarda namlikni oshiradi",
+   "w": [
+    "Xonalarda shovqin darajasini oshiradi",
+    "Derazalarda ortiqcha issiqlikni oshiradi",
+    "Xonalarda havo almashinuvini pasaytiradi"
+   ],
+   "x": "«Yer osti suvlari sathining baland bo'lishi bino poydevori va yerto'lalarda namlikni oshiradi»"
+  },
+  {
+   "q": "Turar joyda bir kishiga to'g'ri keladigan maydon kamida qancha bo'lishi kerak?",
+   "c": "Bir kishiga 16 m² maydon",
+   "w": [
+    "Bir kishiga 23 m² maydon",
+    "Bir kishiga 10 m² maydon",
+    "Bir kishiga 6 m² maydon"
+   ],
+   "x": "«Turar joy obyektlarini loyihalashda maydon bir kishi hisobiga 16 m² dan»"
+  },
+  {
+   "q": "Sovuq davrda yashash xonasida havo harorati qaysi oraliqda bo'lishi kerak?",
+   "c": "20–23 °C harorat",
+   "w": [
+    "26–28 °C harorat",
+    "21–25 °C harorat",
+    "16–18 °C harorat"
+   ],
+   "x": "«Yashash xonasida havo harorati sovuq davrda 20–23 °C, iliq davrda 26–28 °C bo'lishi kerak.»"
+  },
+  {
+   "q": "Turar joy xonasida havo harakati tezligi qaysi asbob yordamida aniqlanadi?",
+   "c": "Anemometr yordamida",
+   "w": [
+    "Psixrometr yordamida",
+    "Lyuksmetr yordamida",
+    "Termometr yordamida"
+   ],
+   "x": "«Namlik psixrometr yoki gigrometr bilan, harorat termometr bilan, havo harakati esa anemometr bilan aniqlanadi.»"
+  },
+  {
+   "q": "Xonada zamburug' va namlik izlari paydo bo'lishining ko'pincha uchraydigan sababi nima?",
+   "c": "Yetarli bo'lmagan shamollatish",
+   "w": [
+    "Ortiqcha quyosh nurining tushishi",
+    "Yorug'lik tirqishlarining kattaligi",
+    "Yoritilganlikning yetarli bo'lmasligi"
+   ],
+   "x": "«Hid, namlik izlari va zamburug' mavjudligi kartaga alohida qayd etiladi, sababi ko'pincha yetarli bo'lmagan shamollatishdir.»"
+  },
+  {
+   "q": "Tekshiruv hujjatidagi har bir xulosa nimaga asoslanishi kerak?",
+   "c": "O'lchangan qiymat va ruxsat etilgan chegara",
+   "w": [
+    "Yashovchilarning shikoyatlari va subyektiv ma'lumotlari",
+    "Kartadagi qisqa «ha» yoki «yo'q» javoblari",
+    "Uylarning qurilish turi va qavatlari soni"
+   ],
+   "x": "«Har bir xulosa o'lchangan qiymat va ruxsat etilgan chegara bilan asoslanadi.»"
+  },
+  {
+   "q": "Aholini ommaviy tekshirishda yashovchilar ma'lumotlarini yig'ish uchun qaysi usul qo'llanadi?",
+   "c": "Anketa-so'rov usuli",
+   "w": [
+    "Instrumental o'lchash usuli",
+    "Laboratoriya tekshiruv usuli",
+    "Tashqi ko'rik sxemasi"
+   ],
+   "x": "«Aholini ommaviy tekshirishda anketa-so'rov usuli qo'llanadi va ma'lumotlar karta bilan birga saqlanadi.»"
+  }
+ ],
+ "092": [
+  {
+   "q": "Sartaroshxona yoki hammomlarda rejadan tashqari tekshiruv qaysi holatda tayinlanadi?",
+   "c": "Qonun buzilishi haqida murojaat bo'lganda",
+   "w": [
+    "Oldingi takliflar bajarilishini aniqlashda",
+    "Tasdiqlangan reja-jadval muddati kelganda",
+    "Obyektga toifa belgisi berilgan vaqtda"
+   ],
+   "x": "«Rejadan tashqari tekshiruv sanitariya qonunchiligi buzilishi haqidagi murojaatlar, ommaviy axborot vositalaridagi xabarlar yoki odam hayoti va salomatligi uchun xavfli omillar paydo bo'lganda»"
+  },
+  {
+   "q": "Nazorat tekshiruvi qaysi maqsadda o'tkaziladi?",
+   "c": "Oldingi takliflar bajarilishini aniqlash",
+   "w": [
+    "Yangi qurilgan hammomni loyihalash",
+    "Xodimlarning sanitariya minimumini o'qitish",
+    "Obyektning faoliyat turini ro'yxatga olish"
+   ],
+   "x": "«Nazorat tekshiruvi oldingi dalolatnomada ko'rsatilgan takliflar bajarilishini aniqlash uchun»"
+  },
+  {
+   "q": "Hammomning gigiyenik xonalarida kiyinish, yuvinish va bug'lanish o'rinlari qanday nisbatda bo'ladi?",
+   "c": "100:70:20",
+   "w": [
+    "100:85:20",
+    "100:70:10",
+    "100:50:20"
+   ],
+   "x": "«Gigiyenik xonalarda kiyinish, yuvinish va bug'lanish xonalari o'rinlarining nisbati 100:70:20 bo'ladi»"
+  },
+  {
+   "q": "Hammomning yuvinish va bug' xonalari to'siqlarida qaysi material ishlatilmaydi?",
+   "c": "Silikat va g'ovak g'isht",
+   "w": [
+    "Seramik plitka qoplamasi",
+    "Suvga chidamli material",
+    "Nam o'tkazmaydigan material"
+   ],
+   "x": "«silikat va g'ovak g'isht ishlatilmaydi»"
+  },
+  {
+   "q": "Sartaroshxonani binoning qaysi qismida joylashtirishga yo'l qo'yilmaydi?",
+   "c": "Yer osti qavatida",
+   "w": [
+    "Birinchi qavatida",
+    "Alohida xonalarda",
+    "Balandligi 2,8 m xonada"
+   ],
+   "x": "«Sartaroshxona yer osti qavatida joylashtirilmaydi»"
+  },
+  {
+   "q": "Sartaroshxonada terini jarohatlashi mumkin bo'lgan asboblar har mijozdan keyin qanday ishlovdan o'tkaziladi?",
+   "c": "Dezinfeksiya, tozalash va sterilizatsiya",
+   "w": [
+    "Yuvish, quritish va zich yopiladigan idishga yig'ish",
+    "Spirtda artish va bir martalik paketda saqlash",
+    "Nam tozalash va ultrabinafsha nurlatish"
+   ],
+   "x": "«Terini jarohatlashi mumkin bo'lgan asboblar har mijozdan keyin dezinfeksiya, sterilizatsiyadan oldingi tozalash va sterilizatsiya qilinadi»"
+  },
+  {
+   "q": "Yoritilganlikni baholashda lyuksmetr bilan xonaning kamida nechta nuqtasida o'lchash o'tkaziladi?",
+   "c": "3-5 nuqtasida",
+   "w": [
+    "1-2 nuqtasida",
+    "8-10 nuqtasida",
+    "15-20 nuqtasida"
+   ],
+   "x": "«lyuksmetr bilan xonaning kamida 3-5 nuqtasida o'lchash o'tkaziladi»"
+  },
+  {
+   "q": "Sanitariya-epidemiologik tekshiruv dalolatnomasi qaysi shaklda va necha nusxada tuziladi?",
+   "c": "224-x/sh shaklda, kamida ikki nusxada",
+   "w": [
+    "224-x/sh shaklda, obyektga bir nusxada",
+    "200-x/sh shaklda, kamida ikki nusxada",
+    "393-x/sh shaklda, jurnalda bir nusxada"
+   ],
+   "x": "«Sanitariya-epidemiologik tekshiruv o'tkazilganligi haqidagi dalolatnoma 224-x/sh raqamli shaklda kamida ikki nusxada tuziladi.»"
+  },
+  {
+   "q": "Obyekt rahbari dalolatnomani imzolashdan bosh tortsa, nima qilinadi?",
+   "c": "Yozuv kiritilib, nusxa bir ish kunida yuboriladi",
+   "w": [
+    "Dalolatnoma bekor qilinib, qaytadan tuziladi",
+    "Obyekt faoliyati vaqtincha to'xtatib turiladi",
+    "Hujjatlar darhol sudga topshirib yuboriladi"
+   ],
+   "x": "«imzodan bosh tortilsa dalolatnomaga yozuv kiritiladi va nusxa bir ish kuni ichida pochta yoki elektron shaklda yuboriladi»"
+  },
+  {
+   "q": "110 va undan yuqori ball olgan obyekt qaysi toifaga kiritiladi?",
+   "c": "Yashil toifaga",
+   "w": [
+    "Sariq toifaga",
+    "Qizil toifaga",
+    "Alohida nazorat toifasiga"
+   ],
+   "x": "«110 va undan yuqori ball olgan obyekt yashil»"
+  }
+ ],
+ "093": [
+  {
+   "q": "Mehnat gigiyenasi yo'nalishida davlat sanitariya nazoratining asosiy maqsadi nima?",
+   "c": "Xodimlarni zararli omillardan himoya qilish",
+   "w": [
+    "Huquqbuzarlarni imkon qadar ko'p jazolash",
+    "Korxonalarning soliq ro'yxatini yuritish",
+    "Mahsulot tannarxi va hajmini nazorat qilish"
+   ],
+   "x": "«nazoratning asosiy maqsadi ishchi-xodimlarni zararli va xavfli ishlab chiqarish omillarining ta'siridan himoya qilish»"
+  },
+  {
+   "q": "Obyektlarni loyihalashtirish, qurish va qayta jihozlash bosqichida qaysi nazorat o'tkaziladi?",
+   "c": "Ogohlantiruvchi sanitariya nazorati",
+   "w": [
+    "Joriy rejali sanitariya nazorati",
+    "Rejadan tashqari sanitariya nazorati",
+    "Takroriy nazorat tekshiruvi"
+   ],
+   "x": "«Ogohlantiruvchi nazorat obyektlarni loyihalashtirish, qurish va qayta jihozlash bosqichida o'tkaziladi.»"
+  },
+  {
+   "q": "Buyurtmachi obyektni qabul qilish boshlanishidan qancha oldin nazorat markazini xabardor qilishi shart?",
+   "c": "Kamida besh kun oldin",
+   "w": [
+    "Kamida bir ish kuni oldin",
+    "Kamida 15 kun oldin",
+    "Kamida bir yil oldin"
+   ],
+   "x": "«Buyurtmachi sanitariya-epidemiologik nazorat markazini qabul boshlanishidan kamida besh kun oldin xabardor qilishi shart.»"
+  },
+  {
+   "q": "Loyihaga mos kelmagan va talablarga javob bermagan obyektga nisbatan qanday qaror qilinadi?",
+   "c": "Ishga tushirishga tavsiya etilmaydi",
+   "w": [
+    "Yashil toifa belgisi bilan qabul qilinadi",
+    "Kamchiliklar bilan vaqtincha qabul qilinadi",
+    "Bir yil muddatga ro'yxatga olib qo'yiladi"
+   ],
+   "x": "«Loyihaga mos kelmagan va talablarga javob bermagan obyekt ishga tushirishga tavsiya etilmaydi.»"
+  },
+  {
+   "q": "Mehnat sharoitlarining gigienik tasnifida 3-sinf qanday sharoitni bildiradi?",
+   "c": "Zararli",
+   "w": [
+    "Maqbul",
+    "Ruxsat etilgan",
+    "O'ta xavfli"
+   ],
+   "x": "«1-sinf maqbul, 2-sinf ruxsat etilgan, 3-sinf zararli, 4-sinf o'ta xavfli»"
+  },
+  {
+   "q": "Havoda bir xil ta'sirli bir necha modda bo'lsa, konsentratsiyalarning ruxsat etilganiga nisbatlari yig'indisi qanday bo'lishi kerak?",
+   "c": "Birdan oshmasligi kerak",
+   "w": [
+    "3.1 dan oshmasligi kerak",
+    "3.4 dan oshmasligi kerak",
+    "To'rtdan oshmasligi kerak"
+   ],
+   "x": "«amaldagi konsentratsiyalarning ruxsat etilgan konsentratsiyalarga nisbatlari yig'indisi birdan oshmasligi kerak»"
+  },
+  {
+   "q": "Ish joylarida vaznlangan tovush bosimining eng yuqori darajasi qaysi qiymatdan oshmasligi kerak?",
+   "c": "137 dBS darajasi",
+   "w": [
+    "110 dBS darajasi",
+    "125 dBS darajasi",
+    "85 dBS darajasi"
+   ],
+   "x": "«vaznlangan tovush bosimining eng yuqori darajasi 137 dBS dan oshmasligi kerak»"
+  },
+  {
+   "q": "Ish beruvchi ko'rikdan o'tishi shart xodimlar kontingentini kimlar bilan aniqlaydi?",
+   "c": "Sanitariya markazi va kasaba uyushmasi",
+   "w": [
+    "Davolash muassasasi va obyekt xodimlari",
+    "Hududiy davlat organlari va sudlar",
+    "Qabul komissiyasi va buyurtmachi tashkilot"
+   ],
+   "x": "«Ish beruvchi har kalendar yilning 1-dekabrigacha hududiy sanitariya-epidemiologiya markazi va kasaba uyushmasi bilan ko'rikdan o'tishi shart xodimlar kontingentini aniqlab, dalolatnoma tuzadi.»"
+  },
+  {
+   "q": "Me'yoriy hujjat bilan ishlashda mutaxassis avvalo nimani aniqlaydi?",
+   "c": "Hujjatning kuchdagi tahriri va muddatlarini",
+   "w": [
+    "Obyektning soliq raqami va faoliyat turini",
+    "Xodimlarning o'rtacha ish haqi va sonini",
+    "Korxonadagi uskunalarning loyihaga mosligini"
+   ],
+   "x": "«Mutaxassis avvalo hujjatning kuchdagi tahririni, qabul qilingan sanasi, kuchga kirish muddati va bekor qilingan hujjatlar bilan bog'liqligini aniqlaydi.»"
+  },
+  {
+   "q": "Ruxsat etilgan konsentratsiya va shovqin darajasi kabi raqamli ko'rsatkichlar qayerdan olinadi?",
+   "c": "Amaldagi sanitariya normatividan",
+   "w": [
+    "Avvalgi tekshiruv dalolatnomasidan",
+    "Korxonaning statistik hisobotidan",
+    "Tibbiy ko'rik natijalari tahlilidan"
+   ],
+   "x": "«qiymatlari faqat amaldagi sanitariya normatividan olinadi»"
+  }
+ ],
+ "094": [
+  {
+   "q": "Kasbiy-yuqumli kasalliklar mehnat faoliyatida nima natijasida rivojlanadi?",
+   "c": "Patogen mikroorganizmlar bilan aloqa",
+   "w": [
+    "Ishlab chiqarish aerozollari bilan aloqa",
+    "Kimyoviy moddalar bug'lari bilan aloqa",
+    "Jismoniy zo'riqishlarning uzoq ta'siri"
+   ],
+   "x": "«kasbiy-yuqumli kasalliklar esa mehnat faoliyatida patogen mikroorganizmlar bilan aloqa natijasida rivojlanadi»"
+  },
+  {
+   "q": "Nima uchun kasb kasalliklarining etiologik tasnifi tizimlar bo'yicha tasnifdan afzal hisoblanadi?",
+   "c": "Omillarning ko'p tomonlama ta'sirini hisobga oladi",
+   "w": [
+    "Kasalliklarni organizmga kirish yo'llariga ajratadi",
+    "Faqat yuqumli va parazitar kasalliklarni qamraydi",
+    "Havodagi mikrob hujayralari sonini hisobga oladi"
+   ],
+   "x": "«Etiologik tasnif omillarning ko'p tomonlama ta'sirini hisobga olgani uchun tizimlar bo'yicha tasnifdan afzal hisoblanadi»"
+  },
+  {
+   "q": "Produtsent-mikroorganizmlarning ish joyi havosidagi ruxsat etilgan maksimal konsentratsiyasi qaysi qiymatdan oshmasligi kerak?",
+   "c": "50 000 hujayra/m3",
+   "w": [
+    "5000 hujayra/m3",
+    "25 000 hujayra/m3",
+    "75 000 hujayra/m3"
+   ],
+   "x": "«Bu konsentratsiya 50 000 hujayra/m3 dan oshmasligi kerak»"
+  },
+  {
+   "q": "Produtsent-mikroorganizmlar konsentratsiyasi 5000 hujayra/m3 gacha bo'lsa, qaysi xavflilik sinfiga kiritiladi?",
+   "c": "3-xavflilik sinfiga",
+   "w": [
+    "4-xavflilik sinfiga",
+    "2-xavflilik sinfiga",
+    "1-xavflilik sinfiga"
+   ],
+   "x": "«konsentratsiyasi 5000 hujayra/m3 gacha bo'lsa, 3-xavflilik sinfiga kiritiladi»"
+  },
+  {
+   "q": "Biologik omil ta'sirini kamaytirishda eng samarali profilaktika yo'nalishi qaysi?",
+   "c": "Jarayon va uskunalarni takomillashtirish",
+   "w": [
+    "Xodimlarga maxsus oziq-ovqat va sut berish",
+    "Xodimlar bilan suhbat va ma'ruzalar o'tkazish",
+    "Ko'rik vaqtida o'rtacha ish haqini saqlash"
+   ],
+   "x": "«Eng samarali profilaktika texnologik jarayonlar va uskunalarni takomillashtirishdan iborat»"
+  },
+  {
+   "q": "Biologik omil bilan ishlovchining ish kiyimi qanday saqlanishi va yuvilishi kerak?",
+   "c": "Shaxsiy kiyimdan alohida",
+   "w": [
+    "Ovqatlanish xonasida birga",
+    "Shaxsiy kiyim bilan birgalikda",
+    "Uyga olib ketib yuvilgan holda"
+   ],
+   "x": "«Ish kiyimi shaxsiy kiyimdan alohida saqlanadi va alohida yuviladi»"
+  },
+  {
+   "q": "Mehnat gigiyenasi vrachi ish zonasi havosidan mikroblar tarkibini tekshirish uchun namunani qaysi usulda oladi?",
+   "c": "Aspiratsion usulda",
+   "w": [
+    "Aerozol usulda",
+    "Instrumental usulda",
+    "Laboratoriya usulda"
+   ],
+   "x": "«havo namunalarini aspiratsion usulda olib mikroblar tarkibini tekshiradi»"
+  },
+  {
+   "q": "Biologik omil bilan ishlanadigan xonalar havosini tozalashda nima qo'llanadi?",
+   "c": "Bakteritsid nurlatgichlar",
+   "w": [
+    "Mahalliy so'ruvchi ventilyatsiya",
+    "Changdan himoya ko'zoynaklari",
+    "Yuqori samarali tozalash inshootlari"
+   ],
+   "x": "«xlor saqlovchi dezinfeksiyalovchi vositalar hamda havoni bakteritsid nurlatgichlar bilan tozalash qo'llanadi»"
+  },
+  {
+   "q": "Qonga tegishi mumkin bo'lgan muolajalarni bajarishda xodim nimadan foydalanishi shart?",
+   "c": "Rezina qo'lqopdan",
+   "w": [
+    "Changdan himoya respiratoridan",
+    "Himoya ko'zoynagidan",
+    "Maxsus ish kiyimidan"
+   ],
+   "x": "«qonga bevosita tegishi mumkin bo'lgan barcha muolajalar rezina qo'lqopda bajarilishi»"
+  },
+  {
+   "q": "Uskunalardan chiqayotgan mikroblarni ushlash uchun qanday ventilyatsiya o'rnatiladi?",
+   "c": "Mahalliy so'ruvchi va umumiy kirituvchi",
+   "w": [
+    "Umumiy so'ruvchi va mahalliy kirituvchi",
+    "Bakteritsid nurlatgichli havo tizimi",
+    "Umumiy havo tozalash inshootlari"
+   ],
+   "x": "«Uskunalarga mahalliy so'ruvchi ventilyatsiya va umumiy havo kirituvchi tizim o'rnatiladi»"
+  }
+ ],
+ "095": [
+  {
+   "q": "Xonalar havosining bakterial tozaligini ta'minlaydigan ultrabinafsha nurlar qaysi yorug'lik tarkibida bo'ladi?",
+   "c": "Quyoshning to'g'ri nurlari tarkibida",
+   "w": [
+    "Cho'g'lanma lampalar oqimi tarkibida",
+    "Devordan qaytgan nurlar tarkibida",
+    "Mahalliy yoritgich oqimi tarkibida"
+   ],
+   "x": "«chunki bakteritsid ta'sirli ultrabinafsha nurlar faqat quyosh radiatsiyasining to'g'ri nurlari tarkibida bo'ladi»"
+  },
+  {
+   "q": "Tabiiy va sun'iy yorug'lik birga qo'llaniladigan tizim nima deb ataladi?",
+   "c": "Aralash yoritish",
+   "w": [
+    "Umumiy yoritish",
+    "Mahalliy yoritish",
+    "Avariya yoritishi"
+   ],
+   "x": "«Tabiiy va sun'iy yorug'lik birga qo'llanilsa, bunday tizim aralash yoritish deb ataladi»"
+  },
+  {
+   "q": "Kombinatsiyalangan yoritish tizimi qaysi usullarni birlashtiradi?",
+   "c": "Umumiy va mahalliy yoritishni",
+   "w": [
+    "Yon va yuqori tabiiy yoritishni",
+    "Avariya va evakuatsiya yoritishini",
+    "Tabiiy va tarqoq quyosh nurini"
+   ],
+   "x": "«Umumiy yoritishda yoritgichlar xona shiftiga, ba'zan devorlarga o'rnatiladi, mahalliy yoritishda esa yorug'lik oqimi ish joyiga yo'naltiriladi. Kombinatsiyalangan tizim bu ikkala usulni birlashtiradi.»"
+  },
+  {
+   "q": "Yorug'lik koeffitsienti qaysi nisbat orqali aniqlanadi?",
+   "c": "Oynalangan deraza maydonining pol maydoniga",
+   "w": [
+    "Ichki yoritilganlikning tashqi yoritilganlikka",
+    "Shift balandligining xona chuqurligiga",
+    "Lampalar quvvatining devor yuzasiga"
+   ],
+   "x": "«Yorug'lik koeffitsienti oynalangan deraza maydonining pol maydoniga nisbatiga teng bo'lib»"
+  },
+  {
+   "q": "Tabiiy yoritilganlik koeffitsienti qanday hisoblanadi?",
+   "c": "Ichki yoritilganlik / tashqi yoritilganlik x 100",
+   "w": [
+    "Tashqi yoritilganlik / ichki yoritilganlik x 100",
+    "Deraza maydoni / pol maydoni x 100",
+    "Lampalar quvvati / pol maydoni x 100"
+   ],
+   "x": "«(ichki yoritilganlik / tashqi yoritilganlik) x 100 formulasi bilan hisoblanadi»"
+  },
+  {
+   "q": "Lyuksmetrning yorug'lik energiyasini elektr signaliga aylantiradigan qabul qiluvchi qismi nima?",
+   "c": "Selenli fotoelement",
+   "w": [
+    "Susaytiruvchi maxsus filtr",
+    "Elektr signalini qayd etuvchi qism",
+    "Lyuminestsent lampa"
+   ],
+   "x": "«Asbobning qabul qiluvchi qismi selenli fotoelement bo'lib»"
+  },
+  {
+   "q": "Yuqori darajali yoritilganlikni filtr bilan o'lchaganda haqiqiy qiymat qanday aniqlanadi?",
+   "c": "Ko'rsatkich filtr koeffitsientiga ko'paytiriladi",
+   "w": [
+    "Ko'rsatkich filtr koeffitsientiga bo'linadi",
+    "Ko'rsatkich pol maydoni nisbatiga ko'paytiriladi",
+    "Ko'rsatkich nuqtalar o'rtasidagi farqqa bo'linadi"
+   ],
+   "x": "«Asbob ko'rsatkichi tanlangan filtr koeffitsientiga ko'paytirilib, haqiqiy qiymat aniqlanadi»"
+  },
+  {
+   "q": "Sartaroshxonaning soch zallarida sun'iy yoritilganlik qancha qabul qilinadi?",
+   "c": "400 lk yoritilganlik",
+   "w": [
+    "500 lk yoritilganlik",
+    "200 lk yoritilganlik",
+    "35 lk yoritilganlik"
+   ],
+   "x": "«soch zallari va bosh yuvish xonalarida 400 lk»"
+  },
+  {
+   "q": "Yorug'lik oqimining pulsatsiya koeffitsienti qaysi qiymatdan oshmasligi kerak?",
+   "c": "10 foizdan",
+   "w": [
+    "15 foizdan",
+    "20 foizdan",
+    "3 foizdan"
+   ],
+   "x": "«Yorug'lik oqimining pulsatsiya koeffitsienti 10 foizdan oshmasligi»"
+  },
+  {
+   "q": "Yoritilganlikni saqlash uchun oyna va yoritgichlar yiliga kamida necha marta tozalanadi?",
+   "c": "Ikki marta tozalanadi",
+   "w": [
+    "Bir marta tozalanadi",
+    "Uch marta tozalanadi",
+    "40 marta tozalanadi"
+   ],
+   "x": "«oyna va yoritgichlar yiliga kamida ikki marta tozalanadi»"
+  }
+ ]
+}
