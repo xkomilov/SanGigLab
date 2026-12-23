@@ -1,0 +1,185 @@
+# Hisobot: test-SanGigLab-pom-II
+
+Manba: mavzu-SanGigLab-pom-II.zip (146 mavzu). Rol: sanitariya-gigiyena laboratoriyasi bo'yicha oliygoh o'qituvchisi.
+
+1. Fayllar: 146 ta .xlsx, savollar: 1563 ta (103 faylda 11 tadan, 43 faylda 10 tadan).
+2. To'g'ri javoblar taqsimoti: A=387, B=388, C=393, D=395.
+3. To'g'ri javobi eng uzun xato variantdan 10% dan ortiq uzun savollar: 2 ta (0,1%).
+4. Turli fayllarda matni bir xil savollar (4 juft; fayl:savol): 020:10/055:11, 050:11/058:10, 051:3/059:3, 063:6/073:1.
+
+Yakuniy avtomatik tekshiruv (146 fayl): Comment javobi, iqtibosning mavzu matnida borligi, fayl va sarlavha, takroriy variant — xato 0.
+Savollarning mazmuni to'liq qo'lda ko'rib chiqilmagan.
+
+Eng avval: 055.xlsx da "to'rt yilda bir marta" javobi an'anaviy o'quv tasnifiga tayanadi, amaldagi me'yor sifatida tekshirilsin. 049 va 050 mavzu matnlari faqat birinchi qatori (sarlavhasi) bilan farq qiladi — manba tekshirilsin.
+
+## Mutaxassis tekshiradigan joylar (manba matnlaridagi ziddiyat va shubhalar; tashqi manba bilan tekshirilmagan)
+
+- 001: O'quv jihozlari og'irligi me'yorida faqat 1-2, 3-4 va 9-sinflar keltirilgan (9-sinf uchun 4 kg); 5-8 va 10-11-sinflar yo'q, manba bilan solishtirish kerak.
+- 002: Arterial bosim, puls va teri osti yog' qatlami fiziometrik ko'rsatkichlarga kiritilgan, bu tasnif bahsli; savolga to'g'ri javob qilinmadi.
+- 002: Teri osti yog' qatlami kaliperda "santimetrda" o'lchanadi deyilgan (odatda mm); savolga olinmadi.
+- 002: Orqa mushaklari kuchi "oyoq dinamometri" bilan aniqlanadi deyilgan (ehtimol stanovoy dinamometr); savolga olinmadi.
+- 002: Bo'y o'lchashda bosh "biroz oldinga egilgan" deyilgan, bu odatdagi qoidaga zid ko'rinadi; savolga olinmadi.
+- 003: Kirishda "mutlaq moneliklar" sifatida vaqtinchalik holatlar (ona kasalligi, gerpes, sitotoksik davolash) va fenilketonuriya ham sanalgan; mutlaq/vaqtinchalik farqi aniqlashtirilishi kerak.
+- 004: Go'daklar kiyimining 3-qavati "astarsiz, havo o'tkazuvchanligi 10 dm3/m2s dan past materialdan" deyilgan, shubhali; savolga olinmadi.
+- 004: Poyabzal egiluvchanligida "gussar poyabzali" atamasi tushunarsiz; savolga olinmadi.
+- 004: Charm poyabzalda erkin formaldegid "20 mkg/g bo'lib" deyilgan ("dan oshmasligi" bo'lishi kerakdir); savolga olinmadi.
+- 006: "portfelning bola orqasiga tegadigan tomoni umurtqa pog'onasi shakliga barqaror bo'lishi lozim" jumlasi ma'nosiz (ehtimol "mos, shakli barqaror"); savolga olinmadi.
+- 007: "ko'kalamzor ko'rilmagan maydonning kamida 30 foizini egallaydi" jumlasi buzilgan (ehtimol "qurilmagan"); savolga olinmadi.
+- 008: "Monitor ekraniga tabiiy yoritilganlik koeffitsiyenti ... kamida 3 foiz" ifodasi shubhali (TYoK ekranga emas, xona/ish yuzasiga nisbatan); savolga olinmadi.
+- 008: yoritilganlikni o'lchash "ish o'rinlari to'liq band holatda" bajarilishi shubhali (soya fotoelementni to'sishi mumkin); savolga olinmadi.
+- 009: vanna, lavabo va unitazlarga zararsizlantiruvchi ishlov haftada bir marta deyilgan, tuvak va cho'tkalar esa har kuni ishlanadi; epidemiologik jihatdan shubhali, savolga olinmadi.
+- 010: tayyor taom namunasi 24 soat saqlanadi deyilgan; amaldagi ayrim talablarda 48 soat, tekshirish kerak; muddat savolga olinmadi.
+- 011: II guruh "uchta kichik guruhga" bo'linadi deyilgan, lekin faqat II-A va II-B ta'riflangan; keyingi abzatsda "II-V guruh" yozilgan.
+- 011: Ta'sir etuvchi omillar uch guruh deb sanalgan, ulushlar esa to'rt guruh (ijtimoiy 50, biologik 20, antropogen 20, tibbiy 10) bo'yicha berilgan.
+- 011: Jismoniy rivojlanish yiliga ikki marta baholanadi deyilgan; 012 da O'TS tekshiruvi yiliga bir marta o'tkaziladi.
+- 012: Provokatsion ingalatsion sinama O'TS 10-15 foizga pasaysa musbat deyilgan; shubhali me'yor, savolga olinmadi.
+- 014: "Tungi uyqudan keyin umurtqa pog'onasi 0,5-1 sm ga qisqaradi" noto'g'ri ko'rinadi (uyqudan keyin uzayadi); savolga olinmadi.
+- 014: "vertel diametrlari" atamasi noaniq (imlo xatosi bo'lishi mumkin).
+- 015: Plantografiyada "tovon bo'yinchasi" nisbati (50/60 foiz) shubhali (odatda kaft o'rta qismi); savolga olinmadi.
+- 016: salat va ichimliklar tarqatish harorati "+15 °C dan past bo'lmagan" deb berilgan — sovuq taomlar uchun shubhali me'yor, savolga olinmadi.
+- 016: idish yuvish harorati 45/65 °C, 020 da 40/65 °C (0017-21 va 0027-22 hujjatlari) — tekshirish tavsiya etiladi.
+- 018: bo'y o'lchashda "bosh biroz oldinga egilgan" deyilgan, 017 da esa ko'z-quloq chizig'i gorizontal — ziddiyat, savolga olinmadi.
+- 019: davriy ko'rikda dermatovenerolog "faqat terapevt ko'rsatmasi bo'lganda" deyilgan, pedagoglar esa yilda bir marta dermatovenerolog ko'rigidan o'tadi — ziddiyat, savolga olinmadi.
+- 021: mahalliy materiallarda yetilish yoshi farq qilsa jadval ko'rsatkichlarini "bir yilga siljitish" qoidasi noaniq (qaysi yo'nalishda, qaysi asosda) — savolga olinmadi.
+- 022: umumiy 3-darajada "sut bezlari sal ko'tariladi", sut bezi bosqichlari bo'yicha 3-bosqichda esa "yana sezilarli ko'tariladi" (2-bosqichda ham sezilarli) — darajalar tavsifi mos emas.
+- 022: "bir yilga siljitilib qo'llanadi" qoidasida siljitish yo'nalishi ko'rsatilmagan — tekshirish kerak.
+- 023: ichimlik suvida ftor 0,7 mg/dm3 me'yori GOST 4386 (aniqlash usuli standarti) va O'zMSt 133:2024 bilan asl hujjatdan tekshirilsin; matnda usul "fotometrik" deb ham berilgan.
+- 024: 13-17 yoshli qizlar poyabzali poshnasi "kamida 40 mm" shubhali (odatda yuqori chegara bo'lishi kerak) — savolga olinmadi.
+- 024: "15 yoshgacha ... ichki qismi matosi ..., 15 yoshdan 18 yoshgacha esa boshqa talablar bo'yicha" jumlasi mazmunan to'liq emas.
+- 025: parhez tamoyili bo'yicha usullar qatorida "qovurish" sanalgan — bolalar ovqatlanishi uchun shubhali, savolga olinmadi.
+- 026: Xronometraj matnida [1] sifatida jismoniy tarbiya inventariga oid SanPiN № 0275-09 keltirilgan; mavzuga mosligi shubhali.
+- 027: Bo'yash taqiqi haqidagi abzatsda "Bu bo'yoq mustahkamligini tekshirishning oddiy, lekin ishonchli usuli" gapi taqiqqa mantiqan bog'lanmaydi.
+- 028: Tormoz qurilmasi mexanik yoki elektr yuritmali o'yinchoqlarda shart deyilgan, keyingi abzatsda elektr yuritma ishlatilsa tormozsiz tayyorlashga ruxsat berilgan (ziddiyat); savolga olinmadi.
+- 029: "Terini bezovta qiluvchi mahalliy ta'sir yo'qligi yoki toksiklik indeksi..." jumlasidagi "yoki" shubhali (027 da ikkalasi ham talab); savolga olinmadi.
+- 031: Modellashtirish rejimlari (37 °C, 3 soat, 1:10; shisha kamera) [2] SanPiN 0287-10 ga tayanadi, u 0354-18 bilan birga keltirilgan; amaldagi ekanini tekshirish kerak.
+- 031: Toksiklik talabida "teri-bezovta qiluvchi ta'sirga ega bo'lmasligi yoki toksiklik indeksi ..." — "yoki" mantiqan shubhali ("va" bo'lishi mumkin).
+- 032: Impulsli o'yinchoqlarga "yanada qat'iy maksimal chegara" deyilgan, lekin 90 dBA ochiq havodagi 85 dBA dan yuqori — ziddiyat.
+- 033: Toifa ballarida aniq 75 ball hech bir toifaga kirmaydi (76-109 sariq, "75 balldan kam" qizil).
+- 034: [2] SanPiN 0235-07 o'z kuchini yo'qotgan, lekin mavzuda ilmiy asos sifatida ishlatilgan (havo o'tkazuvchanlik, konstruksiya qoidalari).
+- 035: "Suvli eritmada ta'm bo'lmasligi" talabi kiyim uchun shubhali ifoda; savolga olinmadi.
+- 037: matnda barmoqli qo'lqop va bosh kiyimlarda gigroskopiklik va havo o'tkazuvchanlik tekshirilmaydi deyilgan, holbuki yozgi bosh kiyim birinchi qavatga (036) kiritilgan va me'yorlar belgilangan; savolga olinmadi.
+- 040: umumiy tebranish uchun "24 dB (8 baravar)" noto'g'ri nisbat (24 dB taxminan 16 baravarga teng); savolga olinmadi.
+- 040: "eng xavfli diapazon 125-250 Hz" jumlasi "63 Hz dan yuqori chastota so'nib uzoqqa tarqalmaydi" izohi bilan birga shubhali; savolga olinmadi.
+- 041: DP-5A harbiy/avariya rentgenmetri, o'lchash chegarasi (0,05 mR/soat dan) ichimlik suvidagi 0,1 va 1,0 Bk/dm3 me'yorlarini baholashga yaramaydi; matnda DP-5A bilan tozalash va oqova suv samarasini baholash aytilgan (savolga olinmadi).
+- 044: "kuniga bir quti sigaret poloniyni yuz martagacha oshiradi" da'vosi shubhali (savolga olinmadi).
+- 044: "ichki doza tashqi dozadan taxminan 2,5 marta katta" nisbati UNSCEAR o'rtacha qiymatlaridan (taxminan 2 marta) farq qiladi (savolga olinmadi).
+- 045: "teri eng kam radiosezgir a'zolar qatorida" da'vosi shubhali, terining bazal qavati nurga ancha sezgir (savolga olinmadi).
+- 045: ko'z gavhari uchun xodimlarga yillik 150 mSv chegarasi (NRB-99/2009) eskirgan; ICRP 2011 tavsiyasi 5 yil o'rtachasida 20 mSv/yil (savolga olinmadi).
+- 046: "qora nonda esa 20 marta ko'p" kaliy-40 (dukkaklilar haqidagi gapda, soyadan ham yuqori) matndagi 44-270 Bk/kg diapazoni bilan mos kelmaydigandek; savolga olinmadi.
+- 047: densitometr shkalasi "yutilgan yoki ekvivalent doza birligida" deyilgan (densitometr odatda optik zichlikni o'lchaydi); savolga olinmadi.
+- 048: o'quvchilar uchun "darslar orasidagi tanaffus 10-20 daqiqa" va "har akademik soatdan keyin kamida 15 daqiqa" bir-biriga zid; savolga olinmadi.
+- 049: matni 050 matni bilan bir xil (faqat sarlavha farq qiladi); savollar turli jihatlardan tuzildi.
+- 049: atmosfera CO2 foni 0,03 % deb berilgan (hozirgi o'lchovlar taxminan 0,04 %); tekshirish tavsiya etiladi.
+- 050: CO2 foizini A va B orqali hisoblashning aniq formulasi matnda berilmagan.
+- 051: Krotov asbobida tortish tezligi 25 l/daqiqa deb berilgan, hisoblash misolida esa 15 l/daqiqa (45 l; umumiy bakteriyalar uchun tavsiya etilgan 100 l dan kam). Misol faqat arifmetika uchun ishlatildi.
+- 052: Matnda SHNQ 2.01.04-18 keltirilgan, adabiyotlar ro'yxatida esa SHNQ 2.08.05-23; SHNQ raqami savol qilinmadi.
+- 053: "past arterial bosimning ko'tarilishi" iborasi tushunarsiz va ziddiyatli; savolga olinmadi.
+- 055: Kunlik namunada 100 g miqdor salat, birinchi, uchinchi taom va garnirlar uchun aytilgan, ikkinchi taom tilga olinmagan; miqdor savol qilinmadi.
+- 056: 3-kategoriya tavsifida "chegara holati belgilari paydo bo'ladi" va "organizm mehnatga to'liq moslashgan holda qoladi" o'zaro zid.
+- 056: 1-2-kategoriya "namuna bo'ladi" deyilgan gapning davomida "funksional buzilishigacha yetishi mumkin" deyilgan; zid (4-6-kategoriyaga tegishli bo'lsa kerak).
+- 057: "Gazning o'zi cheklangan darajada zararsiz bo'lsa ham" iborasi g'aliz va noaniq.
+- 059: "Bunday talablar tashqi havo sifatidan ham bog'liq, ... hisobga olinadi" gapi buzilgan va takroriy.
+- 060: "Haftalik yuklama o'quv haftasi davomida tekis taqsimlanadi" gapi eng katta yuklama seshanba-chorshanbaga qo'yilishi qoidasiga zid ko'rinadi.
+- 060: "1-sinfda darslar faqat birinchi smenada va olti kunlik haftada o'tkaziladi" - 1-sinf uchun olti kunlik hafta shubhali, asl SanQvaN bilan tekshirish kerak.
+- 060: "o'rtacha va past ballli fanlar boshqa kunlarga nisbatan ko'proq qo'yiladi" gapi buzilgan, ma'nosi qoidaga zid.
+- 061: Shift harorati chegarasida balandlik oraliqlari ustma-ust (2,5–2,8 m uchun 28 °C, 1,8–3,0 m uchun 30 °C); savolga olinmadi.
+- 061: "jadvaldagi qiymatdan 2 °C yuqori" deyilgan, lekin matnda jadval yo'q; 80 m3 havo almashinuvida vaqt/kishi birligi ko'rsatilmagan.
+- 062: "1 tugun 0,515 m/s" shubhali (odatda 0,514 m/s); savolga olinmadi.
+- 062: "shamolga teskari tomonda joylashgan hudud ifloslanishga ko'proq uchraydi" jumlasi noaniq/shubhali; savolga olinmadi.
+- 064: Idish "ustigacha to'ldiriladi" va saqlanadigan namunada "havo qatlami qoldiriladi" jumlasi ziddiyatli ko'rinadi; savolga olinmadi.
+- 064: Ichki tarmoq jo'mragi uchun oqizish 2-3 daqiqa, mikrobiologik namuna uchun kamida 10 daqiqa (maqsadga qarab farq aniq izohlanmagan).
+- 065: Yorug'lik tirqishi/pol nisbati "1:10 gacha" shubhali; savolga olinmadi.
+- 065: Quduq masofalari (binodan 5-15 m, hojatxonadan 10-20 m) shubhali darajada kichik; savolga olinmadi.
+- 065: "konsentratsiyalar yig'indisi birdan oshmasligi" (REChK nisbatlari ko'rsatilmagan) va "yengil musbat ionlar 1500-5000" shubhali; savolga olinmadi.
+- 065: Xulosadagi "asептik" so'zida kirill harflari aralashgan.
+- 066: turar joyda iliq davrda havo harorati 26-28 °C deb berilgan; optimal me'yor sifatida shubhali (odatda pastroq), manba bilan tekshirish kerak; savolga olinmadi.
+- 066: obyekt toifasi ball oraliqlari (80-100, 50-80, 20-50) chegaralarda ustma-ust tushadi (50 va 80); savolga olinmadi.
+- 070: "axlat ташlash joylari" so'zida kirill harflari aralashgan (imlo xatosi).
+- 070: yengil musbat ionlar optimal 1500-5000 ion/sm³ oralig'i shubhali; savolga olinmadi.
+- 070: radonning yillik o'rtacha miqdori 370 Bk/m³ yangi binolar uchun shubhali yuqori va "hajmi" so'zi noto'g'ri; nurlanish dozasi jumlasi ham buzuq; savolga olinmadi.
+- 070: "konsentratsiyalar yig'indisi birdan oshmaydi" jumlasida REKM ga nisbatlar yig'indisi ekani tushib qolgan; savolga olinmadi.
+- 071: o'lchash vaqti "smena boshida va o'rtasida" deyilgan, 073 da esa "boshida, o'rtasida va oxirida"; bu band savolga olinmadi.
+- 071: "7-8 daqiqadan keyin" (Assman) 073 dagi "3-4 daqiqa" bilan farq qiladi; savolga olinmadi.
+- 073: Assman psixrometri uchun o'qish muddati bir joyda 3–4 daqiqa, boshqa joyda 7–8 daqiqa; savolga olinmadi.
+- 074: sarlavhada "Simobli aneroid-barometrlar" deyilgan, aslida simobli va aneroid barometrlar alohida asboblar.
+- 075: "B toifasi esa aholining cheklangan qismi" va B toifasi personali (rudnik xodimlari) ta'rifi chalkash; savolga olinmadi.
+- 076: "tushishlar ... suv va changdan himoyalanadi" — atmosfera tushishlarini yig'ishda bu shart mantiqan shubhali; savolga olinmadi.
+- 076: chopib o'tish koeffitsiyenti "sanash tezliklari farqi bo'yicha" hisoblanadi deyilgan (odatda nisbat orqali); savolga olinmadi.
+- 078: nazorat paragrafida to'rt yo'nalish sanalib, "shu uch yo'nalish" deyilgan.
+- 078: "himoya vositasiz o'lchash esa ruxsat etilmaydi" jumlasi noaniq; savolga olinmadi.
+- 079: "1 g radiy-226 sutkasiga 1 kub mm radon ajratadi" shubhali (hisob bo'yicha taxminan 0,1 kub mm); savolga olinmadi.
+- 079: toron manbasi sifatida toriy-234 va toriy-230 ham sanalgan (ular uran qatoriga mansub); savolga olinmadi.
+- 080: asbob nomi "Rozenbal" va "Rozenbalt" shaklida ikki xil yozilgan.
+- 080: kuchlanishga bardoshlilik me'yori "80 sekunddan kam emas" manbada tekshirilishi kerak; savolga olinmadi.
+- 081: Fotariylardagi qisqa muddatli nurlantirish intensivligi "30 mVt/m2" va doza "600 mer soat/m2" uzoq muddatli moslama qiymatlari (7,5 Vt/m2, 60 mer soat/m2) bilan nomutanosib, o'lchov birliklari shubhali (savolga olinmadi).
+- 082: O'smirlar uchun "faqat doimiy ishga bog'liq bo'lishi shart" iborasi mantiqan shubhali (savolga olinmadi).
+- 083: Kirishda "Shuningdek, ish stajini qayd etish tartibi yoritiladi" gapi ikki marta takrorlangan.
+- 084: Shovqin bo'yicha ko'rik muddatida 99 va 100 dB oralig'idagi qiymatlar hamda aynan 80-81 dB holati aniq belgilanmagan.
+- 085: "Klinik belgilar o'ziga xos emas" deyilgan jumladan keyin "Bu belgilar tashxisni tasdiqlashda hal qiluvchi ahamiyatga ega" deyilgan, ziddiyat (savolga olinmadi).
+- 086: Rentgenografiya davriyligi noaniq ("keyin 3 yildan so'ng takrorlanadi, 3-10 yillik stajda har 2 yilda, 10 yildan keyin har yili"), savolga olinmadi.
+- 089: "umumiy tebranishda 24 dB (8 baravar)" ziddiyatli: tezlanish bo'yicha 24 dB taxminan 16 baravarga teng (12 dB = 4 baravar); umumiy tebranish qiymati savolga olinmadi.
+- 089: Issiq iqlimda "uchinchi daraja kuzatilmaydi" degan qat'iy da'vo shubhali, savolga olinmadi.
+- 091: "Jarima qarori chiqqandan so'ng to'lov 15 kundan kech bo'lmagan muddatda" - eski (2009) manbaga tayangan, amaldagi muddat bilan solishtirish kerak; savolga olinmadi.
+- 091: Bosh shifokor choralari qatorida "jinoiy javobgarlikka tortish" ko'rsatilgan - sanitariya xizmati vakolati sifatida shubhali; savolga olinmadi.
+- 091: Yorug'lik tirqishlari/pol maydoni "1:10 gacha" va yer osti suvlari sathi "yer sathidan 1,5 m dan yuqori bo'lmasligi" ifodalari noaniq; savolga olinmadi.
+- 092: Toifa ballari 110+, 76-109, "75 balldan kam" - aynan 75 ball hech bir toifaga kirmaydi.
+- 092: "Yashil toifadagi obyektning faoliyati qayta tekshirilmaydi" va sariq toifada "tekshiruv davriyligi ikki barobar uzaytiriladi" - mantiqan shubhali; savolga olinmadi.
+- 092: "Tashrif buyuruvchilarga sovun, mochalka va supurgi berish qat'iyan taqiqlanadi" - shubhali (ehtimol qayta ishlatiladigan vositalar nazarda tutilgan); savolga olinmadi.
+- 093: Doimiy bo'lmagan shovqin ta'rifi "5 dB(A) dan ortiq bo'lmagan holda o'zgarib turadi" - doimiy shovqin ta'rifiga zid (5 dB(A) dan ortiq bo'lishi kerak); savolga olinmadi.
+- 095: "LD va LDT lampalardan foydalanishga yo'l qo'yilmaydi" (o'quv muassasalari qoidasi) kunduzgi yorug'lik lampalari afzalligi bilan to'qnash ko'rinadi; savolga olinmadi.
+- 096: "hojatxonalar ish kiyimida va qo'l yuvish uskunalari bilan jihozlangan holda foydalaniladi" jumlasi buzilgan (mazmuni noaniq); savolga olinmadi.
+- 096: ishdan chetlashtirish belgilari ro'yxatida "bezgak" bor (ehtimol "isitma" ning noto'g'ri tarjimasi); javob sifatida olinmadi.
+- 098: doimiy bo'lmagan shovqin ta'rifida "5 dB(A) dan ortiq bo'lmagan holda o'zgaradi" deyilgan, doimiy shovqin ta'rifiga zid ("ortiq o'zgaradigan" bo'lishi kerak); savolga olinmadi.
+- 098: "fondan 10 dB(A) yoki undan ortiq yuqori bo'lsa, ta'sir vaqti bo'yicha tuzatma qo'llanadi" sharti shubhali (fon tuzatmasi bilan aralashgan bo'lishi mumkin); savolga olinmadi.
+- 100: "Shovqin ruxsat etilgan darajadan 80 dB dan yuqori bo'lsa" jumlasi noaniq tuzilgan; savolga olinmadi.
+- 101: matnda t = 3 ishonchliligi 99,0 foiz deyilgan, statistikada odatda 99,7 foiz; savolga olinmadi.
+- 102: "bir nuqtada kamida uchta namuna" va "fibrogen aerozollarda bitta namuna ham yetarli" bandlari o'zaro zid ko'rinadi; savolga olinmadi.
+- 103: muzqaymoq sinamasini minus 2 darajadan yuqori bo'lmagan haroratda saqlash shubhali (odatda ancha past); savolga olinmadi.
+- 107: aflatoksin chegaralari makkajo'xori va guruch uchun "iste'moldan oldin saralanmagan holatda 5,0 va 10,0 mkg/kg" deb noaniq ifodalangan; savolga olinmadi.
+- 108: "Vaqt bo'yicha tuzatma ish joyidagi daraja fondan 10 dB(A) yoki undan yuqori bo'lganda qo'llanadi" — fon tuzatmasi bilan vaqt tuzatmasi aralashgan ko'rinadi; savolga olinmadi.
+- 110: mahalliy tebranish tezlik bo'yicha "118 dB" shubhali (ilgari amaldagi normalarda 112 dB); savolga olinmadi.
+- 110: "umumiy tebranish 24 dB (8 baravar)" noto'g'ri: 24 dB amplituda bo'yicha taxminan 16 baravar; savolga olinmadi.
+- 110: "toifa qanchalik past bo'lsa, chegara ham shunchalik past" jumlasi raqamlarga zid (1-toifa 115 dB, 3a 100 dB); savolga olinmadi.
+- 111: Infratovush va shovqin farqi bo'yicha 10/20/30 dB chegaralari noaniq bayon etilgan (30 dB dan "kam" bo'lsa yaqqol sezilarli); savolga olinmadi.
+- 114: "AFA filtri, silikagel va faollashtirilgan ko'mir moddani sirtida mexanik ushlab qoladi" — silikagel va faol ko'mir adsorbsiya qiladi; mexanizm shubhali, savolga olinmadi.
+- 115: Xavf sinflari nomlanishi GOST 12.1.007 bilan mos emas: matnda 3-sinf "xavfli", 4-sinf "o'rtacha xavfli" (odatda 3-sinf o'rtacha xavfli, 4-sinf kam xavfli); savolga olinmadi.
+- 116: mikroiqlim o'lchash balandligi (1,0 / 1,5 m) 117-mavzudagi 0,1; 1,0; 1,7 m bilan farq qiladi; savolga olinmadi.
+- 117: o'lchash balandliklari (0,1; 1,0; 1,7 m) 116-mavzuga zid; yuza harorati haqidagi gap ikki marta takrorlangan.
+- 118: "Tezkor usullar aniqlash sezgirligi yetarli bo'lmagani sababli ... qo'llanadi" jumlasi mantiqan teskari; savolga olinmadi.
+- 119: bir nechta modda va fizik omil uchun nisbiy miqdorlar yig'indisi "0,8 dan oshmasligi" shubhali (odatda 1); savolga olinmadi.
+- 119: "chunki bunday obyektlar ifloslanishga eng sezgir" izohi noto'g'ri joyga (ruxsat etilgan yordamchi inshootlar gapiga) tushgan.
+- 121: Titrimetrik aniqlash chegarasi 0,5 mg/dm3 deyilgan, o'lchash diapazoni esa 1,00 mg/dm3 dan boshlanadi.
+- 122: Tiosulfat uchun "10 mg kristall yoki 18 mg/dm3 konsentratsiyali eritma" birligi shubhali, savolga olinmadi.
+- 123: G'ovaklilik yuqori bo'lsa filtrlash pasayadi va tuproq nosog'lom degan gap 60-65 foizda o'z-o'zini tozalash yaxshi degan gapga zid.
+- 123: Qo'rg'oshin 250 va mis 1500 mg/kg haqidagi jumla "atmosfera havosida" konsentratsiya bilan chalkash, savolga olinmadi.
+- 123: Namlik 100 darajada quritib aniqlanadi (amalda odatda 105 daraja), tekshirish tavsiya etiladi.
+- 124: "g'ovaklilik qancha kichik bo'lsa, suv ushlash shunchalik katta" umumiy g'ovaklilik nuqtayi nazaridan shubhali, savolga olinmadi.
+- 124: Misolda 50 g / 300 g = 16,7 foiz, matnda 16,6.
+- 125: 24 dB "8 baravar" deyilgan, 24 dB amplituda bo'yicha taxminan 16 baravar; 12 dB = 4 baravar to'g'ri.
+- 125: Smena 8 soatdan qisqa bo'lganda haftasiga 40 soat deb olish qoidasi chalkash, savolga olinmadi.
+- 126: "t = 3 bo'lsa 99,0 foiz" deyilgan; statistikada t = 3 taxminan 99,7 foizga mos (savolga olinmadi).
+- 126: misolda holatlar 1,5 dan 1,1 ga, xatolar 0,09 va 0,1 — hisob t ≈ 3,0 beradi, matnda 3,1 (savolga olinmadi).
+- 128: "Ularni bartaraf etish ish joyini xavfsiz tashkil etishdan boshlanadi" jumlasi ikki marta takrorlangan.
+- 128: "jarohatning og'irligi bo'yicha" deb sanalgan ro'yxat (yara, sinish, kuyish, yot moddalar) aslida og'irlik darajasi emas, jarohat turlari (savolga olinmadi).
+- 129: "50–60 °C qaynoq suv" — bu harorat qaynoq suvga mos emas; 130-mavzuda ham takrorlangan (savolga olinmadi).
+- 129: "harorat –18 va +4 °C dan oshmasligi kerak" ifodasi noaniq; 130-mavzuda ham bor (savolga olinmadi).
+- 129: "Kamida 50 ta savdo o'rni bor bozorda bitta qo'l yuvish rakovinasi" me'yori noaniq ifodalangan, tekshirish kerak (savolga olinmadi).
+- 130: tashish harorati savdo korxonasi uchun 2–4 °C, dehqon bozori uchun +6 °C gacha; obyekt turiga ko'ra farqni rasmiy hujjat bo'yicha tekshirish kerak.
+- 131: uskunalarni zararsizlantirish "50-60 °C haroratli qaynoq suv bilan 30 soniya" deyilgan; 50-60 °C qaynoq suv emas va zararsizlantirish uchun past ko'rinadi (to'g'ri javob qilinmadi).
+- 131: javonlar balandligi "kamida 45 sm" — me'yorni asl SanQvaN bilan solishtirish tavsiya etiladi.
+- 134: "Hojatdan oldin va keyin qo'l ikki marta yuviladi" noaniq (har safar ikki marta yoki oldin va keyin); savolga olinmadi.
+- 134: 131 dagi kabi "50-60 °C suv bilan 30 soniya zararsizlantirish" shubhali; savolga olinmadi.
+- 135: so'rovda "oxirgi ikki kun ichida" va sxemada "oxirgi kun mobaynida" — ziddiyat; savolda "ikki kun" bandi olindi.
+- 136: shigellyoz inkubatsion davri matnda "3-5 kun" deb berilgan; odatda 1-7 kun (ko'pincha 1-3 kun). Savolga olinmadi.
+- 136: salmonellyoz inkubatsion davri "6-24 soat" deb berilgan; adabiyotlarda 6-72 soatgacha. Savolga olinmadi.
+- 140: yirik silikotik hosilalar sarkoidozdan ajratuvchi belgi deyilgan jumla shubhali. Savolga olinmadi.
+- 140: pnevmokoniozning "sekin (10-15 yil)" va silikozning "15-20 yil" rivojlanish muddatlari o'zaro mos emas. Sekin kechish muddati savolga olinmadi.
+- 141: Postneonatal o'lim 13,6 promille misoli Ratts usulidagi 35,0 ga asoslangan (oddiy 36,5 bilan hisoblansa 15,1 chiqadi), matnda bu aytilmagan.
+- 142: II guruh nogironligiga misol sifatida vibratsiya kasalligi va silikozning II va III bosqichlari keltirilgan; II bosqich uchun guruh bu tarzda avtomatik belgilanishi shubhali.
+- 142: Layoqatsizlik foizini aniqlash va zararni korxona to'lashi tartibi 2011-yilgi manbaga tayanadi, amaldagi qonunchilik bilan tekshirilishi lozim.
+- 143: "SO konstruktiv yong'in xavfi sinfi" S0 bo'lishi kerak (harf xatosi).
+- 144: Tibbiy punkt maydonida 150-200 nafar xodim oralig'i ko'rsatilmagan.
+- 145: "grip" yozuvi (gripp); xabar berish tartibi va 058-u shakli 1994-yilgi manbadan, amaldagi tartib bilan tekshirilishi lozim.
+- 146: Qattiq preparat uchun III (101-1000 mg/kg) va IV (1000 mg/kg va undan ko'p) guruhlar 1000 da ustma-ust tushadi.
+- 146: Niqob old qismini "kaliy permanganat yoki spirtning 0,5 foizli eritmasi" bilan dezinfeksiya qilish me'yori shubhali (spirt konsentratsiyasi juda past).
+- 146: Ko'zga pestitsid tushganda 2 foizli soda yoki bor kislotasi bilan yuvish va me'daga tushganda faqat iliq suv berish tavsiyasi shubhali/to'liqsiz; savolga olinmadi.
