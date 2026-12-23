@@ -1,0 +1,552 @@
+{
+ "046": [
+  {
+   "q": "Chernobil AES halokatiga o'xshash holatlarda radionuklidlar bilan avvalo qaysi mahsulotlar ifloslanadi?",
+   "c": "Sut, oshxona ko'katlari, go'sht va baliq",
+   "w": [
+    "Choy, qora non, loviya va soya mahsulotlari",
+    "Sariyog', piyoz, no'xat va quyultirilgan sut",
+    "Kartoshka, sabzi, lavlagi va sholg'om"
+   ],
+   "x": "«Chernobil AES halokatiga o'xshash holatlarda radionuklidlar bilan avvalo sut, oshxona ko'katlari, go'sht va baliq ifloslanadi.»"
+  },
+  {
+   "q": "Halokatning dastlabki kunlari va haftalarida aholi uchun asosiy doza hosil qiluvchi omil nima bo'lgan?",
+   "c": "Radioaktiv yod",
+   "w": [
+    "Osteotrop stronsiy-90",
+    "Choydagi poloniy-210",
+    "Tabiiy kaliy-40"
+   ],
+   "x": "«Halokatning dastlabki kunlari va haftalarida aholi uchun asosiy doza hosil qiluvchi omil radioaktiv yod bo'lgan, uning sutdagi konsentratsiyasi yuqori qiymatlarga yetgani qayd etilgan.»"
+  },
+  {
+   "q": "Radiometrik tekshiruv uchun sutdan namuna olishda qanday tartibga rioya qilinadi?",
+   "c": "Albatta aralashtirilib, 1 litr olinadi",
+   "w": [
+    "Aralashtirilmasdan, 0,5 kg olinadi",
+    "Aralashtirilmasdan, idishga solib, 0,3 kg olinadi",
+    "Avval quyultirilib, 1000 g olinadi"
+   ],
+   "x": "«sut namuna olishdan oldin albatta aralashtiriladi, suyuq sut mahsulotlari esa standart idishlarda o'lchanadi. Sut uchun 1 litr»"
+  },
+  {
+   "q": "Ko'katlar va o't mahsulotlari radiometriyadan qanday holatda o'tkaziladi?",
+   "c": "Yuvilib, zichlanib, gamma-shup bilan o'ralgan holda",
+   "w": [
+    "Yuvilmasdan, maydalanib, muhrlangan idishga solingan holda",
+    "Quritilib, maydalanib, idishga joylangan holda",
+    "Yuvilib, pichoq bilan maydalanib, idishga sochilgan holda"
+   ],
+   "x": "«Ko'katlar va o't mahsulotlari tekshirishdan oldin yaxshilab yuvilib, zichlangan holda gamma-shup bilan o'ralib, radiometriyadan o'tkaziladi.»"
+  },
+  {
+   "q": "Baliqdan namuna tayyorlashda unga qaysi qismlar kiritiladi?",
+   "c": "Mushaklar, umurtqa pog'onasi, jabralar va ichak-chavoqlar",
+   "w": [
+    "Mushaklar, suyak va jigar, shuningdek buyrak va taloq",
+    "Yog'siz joylar, o'pka, jigar va tananing to'rtdan bir qismi",
+    "Mushaklar, jigar, taloq va iste'mol qilinmaydigan yuza qismi"
+   ],
+   "x": "«baliq namunasiga esa mushaklar, umurtqa pog'onasi, jabralar va ichak-chavoqlar kiritiladi.»"
+  },
+  {
+   "q": "Oziq-ovqatlarning tabiiy radioaktivligi asosan qaysi radionuklid bilan belgilanadi?",
+   "c": "Kaliy-40 radionuklidi",
+   "w": [
+    "Uglerod-14 radionuklidi",
+    "Ruteniy-106 radionuklidi",
+    "Seziy-137 radionuklidi"
+   ],
+   "x": "«Oziq-ovqatlarning tabiiy radioaktivligi asosan kaliy-40 bilan, juda kam darajada esa uran, radiy va uglerod-14 bilan belgilanadi.»"
+  },
+  {
+   "q": "Radiy va stronsiy-90 ning mahsulotlarni baholashda alohida e'tibor talab qilishiga qaysi xususiyati sabab bo'ladi?",
+   "c": "Osteotrop bo'lib, suyaklarda to'planishi",
+   "w": [
+    "Sutda notekis taqsimlanib, o'lchanishi qiyinligi",
+    "O'simlik yuzasida yuvilmaydigan qatlam hosil qilishi",
+    "Barg mahsulotlarida 30 Bk/kg gacha yig'ilishi"
+   ],
+   "x": "«Radiy va stronsiy-90 osteotrop xususiyatga ega bo'lib, suyaklarda to'planadi.»"
+  },
+  {
+   "q": "Halokatdan keyingi birinchi yilda yod-131 uchun oziq-ovqatni cheklashning A va B darajalari qancha?",
+   "c": "A – 1 kBk/kg, B – 10 kBk/kg",
+   "w": [
+    "A – 0,1 kBk/kg, B – 1,0 kBk/kg",
+    "A – 0,01 kBk/kg, B – 0,1 kBk/kg",
+    "A – 5 kBk/kg, B – 50 kBk/kg"
+   ],
+   "x": "«Yod-131 hamda seziy-134 va seziy-137 uchun A darajasi 1 kBk/kg, B darajasi 10 kBk/kg»"
+  },
+  {
+   "q": "Oldi olinadigan doza A va B darajalari oralig'ida bo'lsa, himoya choralari haqidagi qaror qanday qabul qilinadi?",
+   "c": "Asoslash va optimallashtirish tamoyillari bo'yicha",
+   "w": [
+    "Himoya choralarini talab qilmaydigan tartib bo'yicha",
+    "Aholi hayotiga ta'siridan qat'i nazar albatta qo'llash bo'yicha",
+    "Mahsulotning kaliy-40 miqdoriga tuzatish kiritish bo'yicha"
+   ],
+   "x": "«A va B darajalari oralig'ida qaror asoslash va optimallashtirish tamoyillari bo'yicha qabul qilinadi.»"
+  },
+  {
+   "q": "Radiatsion tekshiruvga olinadigan oziq-ovqat namunasining umumiy og'irligi qancha bo'lishi kerak?",
+   "c": "Namunaning umumiy og'irligi 1000 g bo'lishi",
+   "w": [
+    "Namunaning umumiy og'irligi 300 g bo'lishi",
+    "Namunaning umumiy og'irligi 500 g bo'lishi",
+    "Namunaning umumiy og'irligi 100 g bo'lishi"
+   ],
+   "x": "«Namunaning umumiy og'irligi taxminan 1000 g bo'lishi kerak»"
+  },
+  {
+   "q": "Mahsulotdagi radioaktiv moddalar faolligi 1,85·10² Bk/kg dan kam bo'lsa, qanday tekshiruv o'tkaziladi?",
+   "c": "Konsentrlab radiometriya va spektrometriya",
+   "w": [
+    "Qalin qatlamli preparatda summar beta-faollik o'lchovi",
+    "Sirt ifloslanishini surtma usuli bilan alohida baholash",
+    "Gamma-shup bilan o'rab, odatdagi sanitar-kimyoviy tahlil"
+   ],
+   "x": "«Faollik kamroq bo'lsa, radionuklidlarni konsentrlab radiometriya va spektrometriya o'tkaziladi»"
+  }
+ ],
+ "047": [
+  {
+   "q": "Ionlashtiruvchi nurlanishni o'lchashda nima uchun maxsus asboblar zarur?",
+   "c": "Uni his qilib bo'lmaydi, faqat asbob aniqlaydi",
+   "w": [
+    "Havoning ionlashishiga umuman ta'sir ko'rsatmaydi",
+    "Sirt va kiyimda qizil yorug'lik hosil qilib turadi",
+    "Kamera zanjirida elektr toki faqat smena oxirida paydo bo'ladi"
+   ],
+   "x": "«ionlashtiruvchi nurlanishni his qilib bo'lmaydi va uning mavjudligi faqat maxsus asboblar bilan aniqlanadi.»"
+  },
+  {
+   "q": "Ish joyida radioaktiv ifloslanishni baholashga qaratilgan nazorat qanday nomlanadi?",
+   "c": "Radiometrik nazorat",
+   "w": [
+    "Umumiy dozimetrik nazorat",
+    "Shaxsiy dozimetrik nazorat",
+    "Metrologik sifat nazorati"
+   ],
+   "x": "«Birinchisi umumiy dozimetrik nazorat, ikkinchisi shaxsiy nazorat, uchinchisi esa radiometrik nazorat deb ataladi.»"
+  },
+  {
+   "q": "Rentgenmetr yoki dozimetrning qabul qiluvchi qismi ko'pincha nimadan iborat bo'ladi?",
+   "c": "Ionlashtirish kamerasidan",
+   "w": [
+    "Litiy ftorid kristallidan",
+    "Fotoplyonkali kassetadan",
+    "Stsintillyatsion densitometrdan"
+   ],
+   "x": "«Ularning qabul qiluvchi qismi ko'pincha ionlashtirish kamerasidan iborat bo'ladi.»"
+  },
+  {
+   "q": "Radioizotop asboblari ishlatiladigan ish joylarida doza quvvati poldan qaysi balandliklarda o'lchanadi?",
+   "c": "0,5, 1,0 va 1,5 m balandlikda",
+   "w": [
+    "0,1, 0,2 va 0,3 m balandlikda",
+    "0,3, 0,6 va 0,9 m balandlikda",
+    "1,0, 2,0 va 2,5 m balandlikda"
+   ],
+   "x": "«poldan 0,5, 1,0 va 1,5 m balandlikda o'lchanadi.»"
+  },
+  {
+   "q": "Xodimning shaxsiy dozalar hisob kartochkasi nusxasi ishdan bo'shaganidan keyin muassasada necha yil saqlanadi?",
+   "c": "50 yil davomida",
+   "w": [
+    "5 yil davomida",
+    "10 yil davomida",
+    "20 yil davomida"
+   ],
+   "x": "«Kartochka nusxasi xodim ishdan bo'shaganidan keyin 50 yil davomida muassasada turishi kerak.»"
+  },
+  {
+   "q": "Termolyuminessent dozimetrda to'plangan doza qanday jarayon orqali o'qiladi?",
+   "c": "Qizdirilganda ajraladigan yorug'lik jadalligi bo'yicha",
+   "w": [
+    "Ishlov berilgan plyonkaning qorayish darajasi bo'yicha",
+    "Hisoblagich zaryadsizlanganda chiqadigan impuls bo'yicha",
+    "Ionlashtirish kamerasida hosil bo'ladigan tok qiymati bo'yicha"
+   ],
+   "x": "«Dozimetr qizdirilganda to'plangan energiya yorug'lik fotonlari ko'rinishida ajralib chiqadi.»"
+  },
+  {
+   "q": "Fotodozimetr kassetasidagi alyuminiy va qo'rg'oshin ekranlari qanday vazifani bajaradi?",
+   "c": "Nurlanishlarni filtrlab, turlarini ajratish",
+   "w": [
+    "Plyonkadagi qorayish darajasini o'lchab berish",
+    "To'plangan energiyani qizdirib chiqarib yuborish",
+    "Signalizatorni ruxsat etilgan darajaga moslashtirish"
+   ],
+   "x": "«Kassetadagi alyuminiy va qo'rg'oshin ekranlari turli nurlanishlarni filtrlaydi, natijada plyonkaning alohida bo'laklari turlicha qorayadi va nurlanish turlari ajratiladi.»"
+  },
+  {
+   "q": "Radiometr bilan ifloslanishni o'lchashdan oldin albatta nima bajariladi?",
+   "c": "Fon alohida aniqlanib, yozib qo'yiladi",
+   "w": [
+    "Dozimetr qizdirilib, o'qishga tayyorlanadi",
+    "Shpritsdagi aktivlik kyuri bilan belgilanadi",
+    "Kartochka nusxasi ma'lumotlar bazasiga kiritiladi"
+   ],
+   "x": "«o'lchashdan oldin fon alohida aniqlanadi va yozib qo'yiladi»"
+  },
+  {
+   "q": "Radiofarmpreparat bemorga yuborilishidan oldin shpritsdagi aktivlik qaysi asbobda aniqlanadi?",
+   "c": "Dozkalibrator, ya'ni maxsus radiometrda",
+   "w": [
+    "Ionlashtirish kamerali rentgenmetrda",
+    "Litiy ftoridli shaxsiy dozimetrda",
+    "Stasionar radiometr-signalizatorda"
+   ],
+   "x": "«aktivlik maxsus radiometr, ya'ni dozkalibrator yordamida aniqlanadi.»"
+  },
+  {
+   "q": "Radiatsion nazoratdagi o'lchash vositasining natijasi rasmiy xulosaga asos bo'lishi uchun u qanday talabga javob berishi kerak?",
+   "c": "Davlat reyestrida bo'lib, amaldagi tekshiruv guvohnomasiga ega bo'lishi",
+   "w": [
+    "Tashkilot hisob kartochkasida xodim nomiga biriktirilgan bo'lishi",
+    "Ultrabinafsha va elektromagnit nurlanishni ham o'lchay olishi",
+    "Ruxsat etilgan darajada ovozli signal beradigan qurilma bo'lishi"
+   ],
+   "x": "«Ular o'lchash vositalarining davlat reyestriga kiritilgan va amaldagi davlat tekshiruvi guvohnomasiga ega bo'lishi shart.»"
+  },
+  {
+   "q": "Ekspozitsion dozaning tizimdan tashqari birligi qaysi?",
+   "c": "Rentgen birligi",
+   "w": [
+    "Grey birligi",
+    "Zivert birligi",
+    "Megabekkerel birligi"
+   ],
+   "x": "«Ekspozitsion doza havoning ionlashish samarasini tavsiflaydi va kulon/kg bilan o'lchanadi, tizimdan tashqari birligi esa rentgendir.»"
+  }
+ ],
+ "048": [
+  {
+   "q": "Kompyuterda ishlovchi professional foydalanuvchiga reglamentlangan tanaffus qachon va qancha muddatga beriladi?",
+   "c": "Har 2 soatdan so'ng 15 daqiqaga",
+   "w": [
+    "Har 1 soatdan so'ng 10 daqiqaga",
+    "Har 4 soatdan so'ng 60 daqiqaga",
+    "Har 3 soatdan so'ng 20 daqiqaga"
+   ],
+   "x": "«Reglamentlangan tanaffuslar ish boshlanganidan keyin har 2 soatdan so'ng belgilanadi va 15 daqiqa davom etadi.»"
+  },
+  {
+   "q": "Kompyuter texnikasida ishlashning ish kuni davomidagi umumiy davomiyligi necha soatdan oshmasligi lozim?",
+   "c": "4 soatdan oshmasligi",
+   "w": [
+    "2 soatdan oshmasligi",
+    "6 soatdan oshmasligi",
+    "7 soatdan oshmasligi"
+   ],
+   "x": "«Kompyuter texnikasida ishlashning umumiy davomiyligi ish kuni davomida 4 soatdan oshmasligi lozim.»"
+  },
+  {
+   "q": "Tushlik tanaffusidan keyin reglamentlangan tanaffuslar qanday tartibda beriladi?",
+   "c": "Har bir ish soatidan so'ng",
+   "w": [
+    "Har ikki ish soatidan so'ng",
+    "Har yarim ish soatidan so'ng",
+    "Smena oxiridagi ish soatidan so'ng"
+   ],
+   "x": "«Tushlik tanaffusidan keyin tanaffuslar har bir ish soatidan so'ng beriladi.»"
+  },
+  {
+   "q": "Tungi smenada reglamentlangan tanaffuslarning umumiy davomiyligi qanday o'zgartiriladi?",
+   "c": "60 daqiqaga oshiriladi",
+   "w": [
+    "15 daqiqaga oshiriladi",
+    "30 daqiqaga qisqartiriladi",
+    "Kunduzgi tartibda qoldiriladi"
+   ],
+   "x": "«Tungi smenada ishlaganda reglamentlangan tanaffuslarning umumiy davomiyligi 60 daqiqaga oshiriladi.»"
+  },
+  {
+   "q": "Tanaffuslardagi mashqlarni tanlash va bajarish vaqti nimaga qarab individual belgilanadi?",
+   "c": "Kishining charchoq sezgisiga qarab",
+   "w": [
+    "Tashkilotning ichki tartib qoidasiga qarab",
+    "Monitorning ko'zdan turgan masofasiga qarab",
+    "Xonadagi havoning nisbiy namligiga qarab"
+   ],
+   "x": "«Mashqlarni tanlash va ularni bajarish vaqti kishining charchoq sezgisiga qarab individual belgilanadi.»"
+  },
+  {
+   "q": "Juda zo'riqishli yoki ikki smenali ishda charchoqni kamaytirish uchun maxsus jihozlangan xonada nima tavsiya qilinadi?",
+   "c": "Psixofiziologik tushish seansini o'tkazish",
+   "w": [
+    "Bahor va kech kuzda polivitaminlar berish",
+    "Terapevt va nevrolog davriy ko'rigini o'tkazish",
+    "Ekran qarshisida qisqa pauzasiz ish rejimi"
+   ],
+   "x": "«Juda zo'riqishli ish yoki ikki smenali mehnat sharoitida maxsus jihozlangan xonada, ya'ni psixologik yuklamani yengillashtirish xonasida psixofiziologik tushish o'tkazish tavsiya qilinadi»"
+  },
+  {
+   "q": "Monitor ekranining ko'zdan masofasi uchun eng kichik me'yor qancha?",
+   "c": "Ekran ko'zdan kamida 500 mm masofada",
+   "w": [
+    "Ekran ko'zdan kamida 300 mm masofada",
+    "Ekran ko'zdan kamida 250 mm masofada",
+    "Ekran ko'zdan kamida 900 mm masofada"
+   ],
+   "x": "«Monitor ekrani ko'zdan kamida 500 mm masofada, ma'qul masofa esa 600–700 mm bo'lishi kerak.»"
+  },
+  {
+   "q": "Sovuq davrda kompyuter ishlatiladigan ishlab chiqarish xonasida havo harorati qancha bo'lishi kerak?",
+   "c": "Harorat 21–24 °C bo'lishi",
+   "w": [
+    "Harorat 24–27 °C bo'lishi",
+    "Harorat 15–18 °C bo'lishi",
+    "Harorat 27–30 °C bo'lishi"
+   ],
+   "x": "«Sovuq davrda ishlab chiqarish xonasida harorat 21–24 °C, nisbiy namlik 40–60 %»"
+  },
+  {
+   "q": "Kompyuter texnikasida ishlovchilar davriy tibbiy ko'rikdan qanchalik tez-tez va qaysi mutaxassislar ishtirokida o'tadi?",
+   "c": "Yilda bir marta; terapevt, nevrolog, oftalmolog",
+   "w": [
+    "Yilda ikki marta; terapevt, nevrolog, oftalmolog",
+    "Yilda bir marta; oftalmolog va sport shifokori",
+    "Yilda ikki marta; nevrolog va laboratoriya shifokori"
+   ],
+   "x": "«Davriy tibbiy ko'riklar yilda bir marta terapevt, nevrolog va oftalmolog ishtirokida»"
+  },
+  {
+   "q": "V–IX sinf o'quvchilari uchun kompyuterdan uzluksiz foydalanish davomiyligi qancha belgilangan?",
+   "c": "15 daqiqa",
+   "w": [
+    "10 daqiqa",
+    "20 daqiqa",
+    "35 daqiqa"
+   ],
+   "x": "«V–IX sinflar uchun 15 daqiqa»"
+  },
+  {
+   "q": "Charchoqni kamaytirishga qaratilgan ko'z mashqlarida ko'zni kuchli yumib sanalgandan so'ng nima qilinadi?",
+   "c": "Mushaklar bo'shashtirilib, uzoqqa qaraladi",
+   "w": [
+    "Boshni asta orqaga va oldinga egish bajariladi",
+    "Tanani burish va prujinasimon harakatlar bajariladi",
+    "Avtogen mashq elementlari va ko'tarinki musiqa boshlanadi"
+   ],
+   "x": "«so'ng ko'z mushaklarini bo'shashtirib, 1 dan 6 gacha uzoqqa qaraladi va bu mashq 4–5 marta takrorlanadi.»"
+  }
+ ],
+ "049": [
+  {
+   "q": "Nima uchun CO2 gazi xona havosining antropogen ifloslanish ko'rsatkichi hisoblanadi?",
+   "c": "Odam uni nafas orqali chiqaradi va odamlar ko'paysa miqdori oshadi",
+   "w": [
+    "Gaz tashqi atmosferada bo'lmaydi va faqat xonada hosil bo'ladi",
+    "U xona hajmi ortgan sari havoda ko'proq miqdorda to'planadi",
+    "Mikroorganizmlar uni faqat 24 soatlik inkubatsiyada ajratadi"
+   ],
+   "x": "«chunki odam nafas olganda uni ajratib chiqaradi va xonada odamlar soni ortgan sari uning miqdori oshadi.»"
+  },
+  {
+   "q": "Atmosfera havosidagi karbonat angidrid konsentratsiyasi necha foizga teng deb qabul qilinadi?",
+   "c": "0,03 % ga teng",
+   "w": [
+    "0,1 % ga teng",
+    "0,3 % ga teng",
+    "0,6 % ga teng"
+   ],
+   "x": "«Atmosfera havosida karbonat angidridning konsentratsiyasi 0,03 % ga teng deb qabul qilinadi.»"
+  },
+  {
+   "q": "Yashash va jamoat uylari hamda kasalxonalar havosida CO2 ning ruxsat etilgan chegarasi qancha?",
+   "c": "0,1 % gacha",
+   "w": [
+    "0,03 % gacha",
+    "0,5 % gacha",
+    "1,0 % gacha"
+   ],
+   "x": "«Yashash va jamoat uylari hamda kasalxonalar havosida karbonat angidrid konsentratsiyasining 0,1 % gacha bo'lishiga ruxsat etiladi.»"
+  },
+  {
+   "q": "CO2 miqdorining ruxsat etilgan chegaradan yuqori bo'lishi nimadan dalolat beradi?",
+   "c": "Xona yaxshi shamollatilmayotganidan",
+   "w": [
+    "Namuna olingan shprits germetik emasligidan",
+    "Reaktivning boshlang'ich holati o'zgarganidan",
+    "Xona havosida chang miqdori kamayganidan"
+   ],
+   "x": "«Bu qiymatdan ortishi xona havosi yaxshi shamollatilmayotganidan dalolat beradi.»"
+  },
+  {
+   "q": "Xona havosining haqiqiy holatini baholash uchun CO2 namunasi qanday xonadan olinadi?",
+   "c": "Odamlar bo'lgan, odatdagi ish rejimidagi xonadan",
+   "w": [
+    "Havo ifloslanishi yo'q, shamollatilgan xonadan",
+    "Odamlar soni eng kam bo'lgan, shamollatilgan xonadan",
+    "Tashqaridagi toza atmosfera havosi kiradigan xonadan"
+   ],
+   "x": "«namuna odamlar bo'lgan, odatdagi ish rejimidagi xonadan olinadi.»"
+  },
+  {
+   "q": "Xona havosi tozaligini CO2 bo'yicha baholaganda har bir odam uchun bir soatda o'rtacha kamida qancha havo kirib turishi kerak?",
+   "c": "37 m3 havo",
+   "w": [
+    "17 m3 havo",
+    "28,8 m3 havo",
+    "57 m3 havo"
+   ],
+   "x": "«har bir odam uchun bir soat davomida kamida o'rtacha 37 m3 havo kirib turishi lozim.»"
+  },
+  {
+   "q": "Talab qilinadigan havo almashinuvi karraligi qanday topiladi?",
+   "c": "Talab qilingan havo hajmini xona hajmiga bo'lish orqali",
+   "w": [
+    "Xona hajmini xonadagi odamlar soniga ko'paytirish orqali",
+    "Tuynuk maydonini kirayotgan havo tezligiga bo'lish orqali",
+    "Xona havosi namunalari sonini 3600 ga ko'paytirish orqali"
+   ],
+   "x": "«Talab qilingan havo almashinuvi karraligi shu hajmning xona hajmiga nisbatiga teng.»"
+  },
+  {
+   "q": "Tuynuk orqali bir soatda xonaga kiradigan havo hajmi qanday hisoblanadi?",
+   "c": "Tuynuk maydoni, havo tezligi va 3600 ko'paytiriladi",
+   "w": [
+    "Tuynuk maydoni, odamlar soni va 37 ko'paytiriladi",
+    "Xona hajmi, havo tezligi va 0,03 ko'paytiriladi",
+    "Xona hajmi, odamlar soni va 3600 ko'paytiriladi"
+   ],
+   "x": "«Bir soatda kiradigan havo hajmi maydon, tezlik va 3600 ning ko'paytmasiga teng bo'ladi.»"
+  },
+  {
+   "q": "Amaldagi shamollatish karraligi talab qilinganidan past bo'lsa, qanday chora ko'riladi?",
+   "c": "Shamollatish kuchaytirilishi lozim",
+   "w": [
+    "O'lchov vaqti qisqartirilishi lozim",
+    "Reaktiv hajmi oshirilishi lozim",
+    "Odamlar soni ko'paytirilishi lozim"
+   ],
+   "x": "«Agar amaldagi karralik talab qilinganidan past bo'lsa, shamollatish kuchaytirilishi lozim.»"
+  },
+  {
+   "q": "CO2 miqdori bo'yicha yakuniy xulosa chiqarishda qaysi ma'lumotlar birga baholanadi?",
+   "c": "Odamlar soni, xona hajmi, karralik va o'lchov vaqti",
+   "w": [
+    "Havo namligi, chang miqdori va mikroorganizmlar soni",
+    "Bitta o'lchov natijasi va shprits germetikligi",
+    "Tashqi havo tezligi va tuynukning o'lchami"
+   ],
+   "x": "«xonadagi odamlar soni, xona hajmi, shamollatish karraligi va o'lchov vaqti birga baholanadi.»"
+  }
+ ],
+ "050": [
+  {
+   "q": "Shprits usulida reaktiv sifatida qanday eritma ishlatiladi?",
+   "c": "Rang berilgan kuchsiz ishqoriy eritma",
+   "w": [
+    "Rang berilgan kuchli kislotali eritma",
+    "Rangsiz kuchsiz kislotali eritma",
+    "Rang berilgan kuchli ishqoriy eritma"
+   ],
+   "x": "«rang berilgan kuchsiz ishqoriy eritma olinadi»"
+  },
+  {
+   "q": "Shprits usulida shpritsga qancha reaktiv eritma olinadi?",
+   "c": "1 yoki 2 ml, aniq o'lchab",
+   "w": [
+    "10 yoki 15 ml, taxminan",
+    "5 yoki 6 ml, aniq o'lchab",
+    "20 yoki 37 ml, taxminan"
+   ],
+   "x": "«shpritsga 1 yoki 2 ml (aniq o'lchangan) rang berilgan kuchsiz ishqoriy eritma olinadi»"
+  },
+  {
+   "q": "Eritma olingandan keyin tekshiriladigan havo shpritsga qaysi darajagacha tortiladi?",
+   "c": "Shpritsning to'liq hajmigacha",
+   "w": [
+    "10,0 ml belgisigacha",
+    "Eritma hajmining ikki baravarigacha",
+    "Eritma rangi o'zgargan belgigacha"
+   ],
+   "x": "«so'ng shpritsning to'liq hajmigacha tekshiriluvchi havo tortiladi.»"
+  },
+  {
+   "q": "Havo namunasi tortilgan shprits eritma CO2 ni to'liq yutishi uchun necha marta kuchli chayqatiladi?",
+   "c": "10-15 marta chayqatiladi",
+   "w": [
+    "2-3 marta chayqatiladi",
+    "4-5 marta chayqatiladi",
+    "20-25 marta chayqatiladi"
+   ],
+   "x": "«Shprits 10-15 marta kuchli chayqatiladi, chunki eritma havo tarkibidagi CO2 ni to'liq yutishi kerak.»"
+  },
+  {
+   "q": "Chayqatilgandan keyin eritma rangsizlanmasa, qanday harakat qilinadi?",
+   "c": "Havo asta chiqarilib, yangi havo namunasi olinadi",
+   "w": [
+    "Eritma to'kilib, shpritsga yangi reaktiv quyib olinadi",
+    "Shprits germetik yopilib, 24 soat davomida saqlanadi",
+    "Yana reaktiv olinadi va tajriba tashqi havoda o'tkaziladi"
+   ],
+   "x": "«Agar eritma rangsizlanmasa, shpritsdagi havo asta chiqarib yuboriladi, o'rniga yangi havo namunasi olinadi va yana chayqatiladi.»"
+  },
+  {
+   "q": "Shpritsdagi eritma rangining yo'qolishi nimani ko'rsatadi?",
+   "c": "Ishqor CO2 bilan to'liq bog'langanini",
+   "w": [
+    "Shprits germetikligi to'liq ta'minlanganini",
+    "Xona havosi yetarli shamollatilganini",
+    "Havo tarkibida CO2 qolmaganini"
+   ],
+   "x": "«Rangning yo'qolishi eritmadagi ishqor CO2 bilan to'liq bog'langanini ko'rsatadi.»"
+  },
+  {
+   "q": "Hisoblashda A va B harflari bilan nima belgilanadi?",
+   "c": "Xona va atmosfera havosi namunalari soni",
+   "w": [
+    "Shprits va reaktiv eritmaning olingan hajmi",
+    "Tuynuk maydoni va kirayotgan havo tezligi",
+    "Amaldagi va talab qilingan havo karraligi"
+   ],
+   "x": "«Xonadagi havo uchun namunalar soni A harfi, tashqi atmosfera havosi uchun B harfi bilan belgilanadi.»"
+  },
+  {
+   "q": "Xona havosida karbonat angidrid ko'p bo'lsa, eritmani rangsizlantirish uchun namunalar soni qanday bo'ladi?",
+   "c": "Tashqi havoga qaraganda kamroq bo'ladi",
+   "w": [
+    "Tashqi havoga qaraganda ko'proq bo'ladi",
+    "Tashqi havo bilan aynan teng bo'ladi",
+    "Shprits hajmiga teng bo'lib qoladi"
+   ],
+   "x": "«Xonadagi havoning namunalari soni tashqi havoga qaraganda qancha kam bo'lsa, konsentratsiya shuncha yuqori bo'ladi.»"
+  },
+  {
+   "q": "Shprits germetikligi qanday sababdan tekshiriladi?",
+   "c": "Sizib kirgan havo natijani buzishi",
+   "w": [
+    "Eritmaning CO2 ni yutishi susayishi",
+    "Chayqatish davomiyligi har namunada o'zgarishi",
+    "Tashqi atmosfera fonining o'zgarishi"
+   ],
+   "x": "«Shprits germetikligi tekshiriladi, aks holda havo sizib kirib natijani buzadi.»"
+  },
+  {
+   "q": "Xona va tashqi havoni tekshirishda natijalar solishtirishga yaroqli bo'lishi uchun nimalar bir xil saqlanadi?",
+   "c": "Shprits, reaktiv hajmi va chayqatish tartibi",
+   "w": [
+    "Odamlar soni, xona hajmi va tuynuk maydoni",
+    "Havo namligi, mikroblar soni va chang miqdori",
+    "Namunalar soni, eritma rangi va havo tezligi"
+   ],
+   "x": "«ikkala o'lchovda ham bir xil shprits, reaktiv hajmi va chayqatish tartibi saqlanadi.»"
+  },
+  {
+   "q": "Shprits usulining aniqligi qaysi omillarga bog'liq?",
+   "c": "Eritma konsentratsiyasi, germetiklik va chayqatishga",
+   "w": [
+    "Xonaning vazifasi, hajmi va tuynuk maydoniga",
+    "Mikroorganizmlar soni va xona havosining namligiga",
+    "Xonadagi odamlar soni va havo almashinuviga"
+   ],
+   "x": "«uning aniqligi eritma konsentratsiyasi, shpritsning germetikligi va chayqatish davomiyligiga bog'liq.»"
+  }
+ ]
+}
