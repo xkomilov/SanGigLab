@@ -119,6 +119,11 @@
 - 101: matnda t = 3 ishonchliligi 99,0 foiz deyilgan, statistikada odatda 99,7 foiz; savolga olinmadi.
 - 102: "bir nuqtada kamida uchta namuna" va "fibrogen aerozollarda bitta namuna ham yetarli" bandlari o'zaro zid ko'rinadi; savolga olinmadi.
 - 103: muzqaymoq sinamasini minus 2 darajadan yuqori bo'lmagan haroratda saqlash shubhali (odatda ancha past); savolga olinmadi.
+- 107: aflatoksin chegaralari makkajo'xori va guruch uchun "iste'moldan oldin saralanmagan holatda 5,0 va 10,0 mkg/kg" deb noaniq ifodalangan; savolga olinmadi.
+- 108: "Vaqt bo'yicha tuzatma ish joyidagi daraja fondan 10 dB(A) yoki undan yuqori bo'lganda qo'llanadi" — fon tuzatmasi bilan vaqt tuzatmasi aralashgan ko'rinadi; savolga olinmadi.
+- 110: mahalliy tebranish tezlik bo'yicha "118 dB" shubhali (ilgari amaldagi normalarda 112 dB); savolga olinmadi.
+- 110: "umumiy tebranish 24 dB (8 baravar)" noto'g'ri: 24 dB amplituda bo'yicha taxminan 16 baravar; savolga olinmadi.
+- 110: "toifa qanchalik past bo'lsa, chegara ham shunchalik past" jumlasi raqamlarga zid (1-toifa 115 dB, 3a 100 dB); savolga olinmadi.
 - 116: mikroiqlim o'lchash balandligi (1,0 / 1,5 m) 117-mavzudagi 0,1; 1,0; 1,7 m bilan farq qiladi; savolga olinmadi.
 - 117: o'lchash balandliklari (0,1; 1,0; 1,7 m) 116-mavzuga zid; yuza harorati haqidagi gap ikki marta takrorlangan.
 - 118: "Tezkor usullar aniqlash sezgirligi yetarli bo'lmagani sababli ... qo'llanadi" jumlasi mantiqan teskari; savolga olinmadi.

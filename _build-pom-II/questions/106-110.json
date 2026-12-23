@@ -1,0 +1,562 @@
+{
+ "106": [
+  {
+   "q": "Massasi 0,5 kg dan oshiq nondan sinama tayyorlash qanday boshlanadi?",
+   "c": "Non eniga ikkiga kesilib, yarmidan 70 g li bo'lak olinadi",
+   "w": [
+    "Non bo'yiga to'rtga kesilib, yarmidan 20 g li bo'lak olinadi",
+    "Non ko'ndalang kesilib, undan 25 g li qobiq bo'lagi olinadi",
+    "Non butunligicha quritilib, hovonchada maydalab tortib olinadi"
+   ],
+   "x": "«Massasi 0,5 kg dan oshiq non eniga ikkiga kesilib, bir yarmidan taxminan 70 g li bo'lak olinadi»"
+  },
+  {
+   "q": "Nonda kartoshka kasalligini qaysi mikroorganizm qo'zg'atadi?",
+   "c": "Sporali Bacillus subtilis bakteriyasi",
+   "w": [
+    "Pigment hosil qiluvchi B. prodigiosus",
+    "Mikotoksin hosil qiluvchi mog'or",
+    "Ichak infeksiyalari qo'zg'atuvchilari"
+   ],
+   "x": "«Non kasalliklari orasida kartoshka kasalligi eng ko'p uchraydi, uni sporali Bacillus subtilis qo'zg'atadi.»"
+  },
+  {
+   "q": "Kartoshka kasalligi qaysi sharoitda rivojlanadi?",
+   "c": "Namlik yuqori, kislotalilik past, shamollatish yo'q bo'lganda",
+   "w": [
+    "Namlik past, kislotalilik yuqori, shamollatish kuchli bo'lganda",
+    "Non sovitilib, namlik past va shamollatiladigan joyda turganda",
+    "Kislotalilik yuqori, non harorati past va namlik past bo'lganda"
+   ],
+   "x": "«kasallik non harorati 35-40 darajada, namlik yuqori va kislotalilik past bo'lganda, shamollatilmaydigan javonlar yoki polietilen xaltalarda saqlanganda rivojlanadi»"
+  },
+  {
+   "q": "Nonning namligini aniqlashda sinama qanday rejimda quritiladi?",
+   "c": "130 darajada 45 daqiqa quritiladi",
+   "w": [
+    "60 darajada 20 daqiqa quritiladi",
+    "100 darajada 45 daqiqa quritiladi",
+    "130 darajada 20 daqiqa quritiladi"
+   ],
+   "x": "«Namlik 130 darajada 45 daqiqa quritiladi»"
+  },
+  {
+   "q": "Quritilgan idishlar eksikatorda qancha vaqt sovitiladi?",
+   "c": "Kamida 20 daqiqa, lekin 2 soatdan oshmaydi",
+   "w": [
+    "Kamida 10 daqiqa, lekin 1 soatdan oshmaydi",
+    "Kamida 45 daqiqa, lekin 2 soatdan oshmaydi",
+    "Kamida 8 daqiqa, lekin 20 daqiqadan oshmaydi"
+   ],
+   "x": "«eksikatorda kamida 20 daqiqa, lekin 2 soatdan oshmaydigan vaqt sovitiladi va qayta tortiladi»"
+  },
+  {
+   "q": "Namlikni parallel aniqlashlar orasidagi tafovut qanchadan oshmasligi kerak?",
+   "c": "1 foizdan",
+   "w": [
+    "0,25 foizdan",
+    "0,75 foizdan",
+    "2 foizdan"
+   ],
+   "x": "«Parallel aniqlashlar orasidagi tafovut bir laboratoriyada ham, turli laboratoriyalarda ham 1 foizdan oshmasligi kerak.»"
+  },
+  {
+   "q": "Non kislotaliligi gradusi nimani ifodalaydi?",
+   "c": "100 g mahsulot kislotalarini neytrallovchi ishqor hajmi",
+   "w": [
+    "100 g mahsulot xloridlarini cho'ktiruvchi kumush nitrat hajmi",
+    "25 g mahsulotni ezish uchun sarflangan distillangan suv hajmi",
+    "1000 g mahsulotdagi ajratilgan metall zarrachalari massasi"
+   ],
+   "x": "«bu 100 g mahsulotdagi kislotalarni neytrallash uchun sarflangan 1 mol/dm3 natriy yoki kaliy gidroksid eritmasi hajmi (sm3)»"
+  },
+  {
+   "q": "Kislotalilikni titrlashda oxirgi nuqta qanday belgi bo'yicha aniqlanadi?",
+   "c": "Kuchsiz pushti rang bir daqiqa saqlanib turishi",
+   "w": [
+    "Yorqin qizil rang ikki daqiqa saqlanib turishi",
+    "Kuchsiz pushti rang darhol yo'qolib ketishi",
+    "Qoramtir rang bir daqiqa saqlanib turishi"
+   ],
+   "x": "«kuchsiz pushti rang paydo bo'lib, bir daqiqa saqlanguncha titrlanadi»"
+  },
+  {
+   "q": "Non mahsulotlarida osh tuzi asosan qaysi usulda aniqlanadi?",
+   "c": "Xloridlarni kumush nitrat bilan titrlash usulida",
+   "w": [
+    "Kislotalarni natriy gidroksid bilan titrlash usulida",
+    "Ammiakni bug' bilan haydab titrlash usulida",
+    "Sinamani quritib, massa kamayishini hisoblash usulida"
+   ],
+   "x": "«xloridlarni kaliy xromat indikatori ishtirokida kumush nitrat eritmasi bilan titrlash orqali»"
+  },
+  {
+   "q": "Bulka va xala kabi mahsulotlarda tuzni aniqlash uchun qaysi qism tahlil qilinadi?",
+   "c": "Faqat mag'iz qismi",
+   "w": [
+    "Qobiq va mag'iz birga",
+    "Qobiq osti qatlami",
+    "Yuzadagi bezak qismi"
+   ],
+   "x": "«Mag'iz qobiqdan oson ajraladigan mahsulotlarda (bulka, xala va sdoba) faqat mag'iz tahlil qilinadi»"
+  },
+  {
+   "q": "Undagi metallomagnit aralashmani qo'lda ajratishda sinama qanday yoyiladi?",
+   "c": "Qalinligi 0,5 sm dan oshmaydigan qatlam qilib",
+   "w": [
+    "Qalinligi 1-3 sm li bo'lak holida jips qilib",
+    "Qalinligi 1 sm dan kam bo'lmagan qatlam qilib",
+    "Qalinligi 5 sm dan oshmaydigan uyum qilib"
+   ],
+   "x": "«1000 g sinama taxtaga yupqa, qalinligi 0,5 sm dan oshmaydigan qatlam qilib yoyiladi»"
+  }
+ ],
+ "107": [
+  {
+   "q": "Partiyadagi alohida qadoqlardan olingan bo'lakchalar yig'indisi nima deb ataladi?",
+   "c": "O'rtacha namuna",
+   "w": [
+    "Laboratoriya namunasi",
+    "Sutkalik namuna",
+    "Bir jinsli partiya"
+   ],
+   "x": "«Partiyadagi alohida qadoqlardan olingan bo'lakchalar yig'indisi o'rtacha namunani, uning tahlil uchun ajratilgan qismi esa laboratoriya namunasini hosil qiladi.»"
+  },
+  {
+   "q": "Ommaviy tadbirlarda olingan sutkalik namuna qanday sharoitda saqlanadi?",
+   "c": "Kamida 48 soat +2 dan +6 °C gacha haroratda",
+   "w": [
+    "Kamida 12 soat +2 dan +6 °C gacha haroratda",
+    "Ko'pi bilan 3 soat 65 °C dan past haroratda",
+    "Kamida 48 soat 7 dan 14 °C gacha haroratda"
+   ],
+   "x": "«Namuna kamida 48 soat +2 dan +6 °C gacha haroratda saqlanadi.»"
+  },
+  {
+   "q": "Organoleptik baholashda biror ko'rsatkich 2 yoki 1 ball olsa, qanday qaror qabul qilinadi?",
+   "c": "Taom qoniqarsiz deb topilib, sotuvdan olinadi",
+   "w": [
+    "Taom qoniqarli deb topilib, sotuvga chiqariladi",
+    "Taom yaxshi deb topilib, qayta isitib tarqatiladi",
+    "Taom bahosi boshqa ko'rsatkichlardan chiqariladi"
+   ],
+   "x": "«Biror ko'rsatkich 2 yoki 1 ball olsa, taom jami 0 ball bilan qoniqarsiz deb topiladi, sotuvdan olinadi va dalolatnoma tuziladi.»"
+  },
+  {
+   "q": "Tarqatishda ikkinchi taomlarning harorati qancha bo'lishi kerak?",
+   "c": "Tarqatishda 65 °C",
+   "w": [
+    "Tarqatishda 75 °C",
+    "Tarqatishda 14 °C",
+    "Tarqatishda 7 °C"
+   ],
+   "x": "«Tarqatishda issiq sho'rva va ichimliklar 75 °C, ikkinchi taomlar 65 °C»"
+  },
+  {
+   "q": "Taomning o'rtacha massasi qanday aniqlanadi?",
+   "c": "Uch porsiya alohida tortilib, yig'indi 3 ga bo'linadi",
+   "w": [
+    "Bitta porsiya uch marta tortilib, eng kattasi olinadi",
+    "Besh porsiya birga tortilib, yig'indi 2 ga bo'linadi",
+    "Ikki porsiya alohida tortilib, eng kichigi qabul qilinadi"
+   ],
+   "x": "«Taom massasi uch porsiyani alohida tortib, yig'indini 3 ga bo'lish yo'li bilan topiladi»"
+  },
+  {
+   "q": "Sutli bo'tqalarda sut miqdori qaysi ko'rsatkich bo'yicha aniqlanadi?",
+   "c": "Laktoza bo'yicha",
+   "w": [
+    "Kislotalilik bo'yicha",
+    "Quruq modda bo'yicha",
+    "Oqsil miqdori bo'yicha"
+   ],
+   "x": "«sutli bo'tqalarda qo'shimcha ravishda sut miqdori laktoza bo'yicha, yangiligi esa kislotalilik bilan tekshiriladi»"
+  },
+  {
+   "q": "Quruq moddani aniqlashda hakamlik usuli qaysi?",
+   "c": "Quritish shkafida doimiy massagacha quritish",
+   "w": [
+    "Chijova asbobida bir marta tezda quritish",
+    "Kyeldal kolbasida kislota bilan parchalash",
+    "Gerber usulida ajratib hajmini o'lchash"
+   ],
+   "x": "«Quritish shkafida doimiy massagacha quritish hakamlik usuli hisoblanadi.»"
+  },
+  {
+   "q": "Quritish shkafida isitish bir tekisligi tekshirilganda termometrlar farqi qancha bo'lishi mumkin?",
+   "c": "±2 °C dan oshmasligi kerak",
+   "w": [
+    "±6 °C dan oshmasligi kerak",
+    "±10 °C dan oshmasligi kerak",
+    "±14 °C dan oshmasligi kerak"
+   ],
+   "x": "«ular ko'rsatkichlari orasidagi farq ±2 °C dan oshmasligi kerak»"
+  },
+  {
+   "q": "Don va yormada qopdan namuna qanday olinadi?",
+   "c": "Qop zondi bilan uch qulay nuqtadan olinadi",
+   "w": [
+    "Qop og'zidan qop zondi bilan bitta nuqtadan olinadi",
+    "Qop ustki qismidan qop zondi bilan ikki nuqtadan olinadi",
+    "Har bir qopdan butun mahsulot ajratib olinadi"
+   ],
+   "x": "«qopdan namuna qop zondi bilan uch qulay nuqtadan olinadi»"
+  },
+  {
+   "q": "Don va uni qayta ishlash mahsulotlarida oqsil qaysi ko'rsatkich orqali aniqlanadi?",
+   "c": "Azot miqdori bo'yicha",
+   "w": [
+    "Laktoza miqdori bo'yicha",
+    "Namlik miqdori bo'yicha",
+    "Yog' miqdori bo'yicha"
+   ],
+   "x": "«Don va uni qayta ishlash mahsulotlarida oqsil azot miqdori bo'yicha aniqlanadi.»"
+  },
+  {
+   "q": "Tayyor sho'rva va issiq taomlar marmitda yoki issiq plitada ko'pi bilan qancha turishi mumkin?",
+   "c": "3 soat",
+   "w": [
+    "6 soat",
+    "12 soat",
+    "48 soat"
+   ],
+   "x": "«Tayyor sho'rvalar va issiq taomlar tayyorlangandan keyin marmitda yoki issiq plitada ko'pi bilan 3 soat turishi mumkin.»"
+  }
+ ],
+ "108": [
+  {
+   "q": "Qanday shovqin doimiy shovqin hisoblanadi?",
+   "c": "Smenada darajasi 5 dB(A) dan ortiq o'zgarmaydigan shovqin",
+   "w": [
+    "Smenada darajasi 10 dB(A) dan ortiq o'zgarib turadigan shovqin",
+    "Smena davomida daraja uzluksiz o'zgarib turadigan shovqin",
+    "Smenada uzilib turadigan va impulsli xarakterga ega shovqin"
+   ],
+   "x": "«Doimiy shovqin sakkiz soatlik ish kuni davomida tovush darajasi 5 dB(A) dan ortiq o'zgarmaydigan shovqin hisoblanadi.»"
+  },
+  {
+   "q": "Korxonaning doimiy ish joylarida ekvivalent tovush darajasining umumiy chegarasi qancha?",
+   "c": "Daraja 80 dB(A)",
+   "w": [
+    "Daraja 75 dB(A)",
+    "Daraja 110 dB(A)",
+    "Daraja 125 dB(A)"
+   ],
+   "x": "«tovush yoki ekvivalent tovush darajasi 80 dB(A) dan oshmasligi kerak»"
+  },
+  {
+   "q": "Diqqatni jamlashni talab qiladigan laboratoriya tahlil ishlari uchun qaysi chegara belgilangan?",
+   "c": "Ishlar uchun 60 dB(A)",
+   "w": [
+    "Ishlar uchun 50 dB(A)",
+    "Ishlar uchun 65 dB(A)",
+    "Ishlar uchun 75 dB(A)"
+   ],
+   "x": "«diqqatni jamlashni talab qiladigan laboratoriya tahlil ishlari uchun 60 dB(A), akustik signal asosidagi operator va dispetcher ishi uchun 65 dB(A) belgilangan. Faoliyat tavsifi va o'lchov joyi bayonnomada birgalikda ko'rsatiladi»"
+  },
+  {
+   "q": "Mehnat zo'riqishi ortishi bilan shovqin me'yori qanday o'zgaradi?",
+   "c": "Ruxsat etilgan me'yor pasayadi",
+   "w": [
+    "Ruxsat etilgan me'yor ortadi",
+    "Ruxsat etilgan me'yor o'zgarmaydi",
+    "Ruxsat etilgan me'yor spektrga o'tadi"
+   ],
+   "x": "«juda yuqori zo'riqishli ishda esa 50 dB(A) qabul qilinadi, ya'ni zo'riqish ortgan sari me'yor pasayadi»"
+  },
+  {
+   "q": "Tonal yoki impulsli shovqin uchun jadvaldagi ekvivalent daraja chegarasi qanday tuzatiladi?",
+   "c": "Jadvaldagi qiymatdan 5 dB past olinadi",
+   "w": [
+    "Jadvaldagi qiymatdan 5 dB yuqori olinadi",
+    "Jadvaldagi qiymatdan 12 dB yuqori olinadi",
+    "Jadvaldagi qiymat o'zgarishsiz olinadi"
+   ],
+   "x": "«Tonal yoki impulsli shovqin uchun jadvaldagi tovush bosimi, tovush va ekvivalent tovush darajalaridan 5 dB past qiymat olinadi.»"
+  },
+  {
+   "q": "Shovqin o'lchagichda oktava filtrlari bo'lishi nima uchun zarur?",
+   "c": "Me'yor umumiy daraja va spektr bo'yicha beriladi",
+   "w": [
+    "Me'yor faqat maksimal daraja bo'yicha beriladi",
+    "Fon shovqini darajasi alohida o'lchab beriladi",
+    "Shaxsiy himoya vositasi samaradorligini ko'rsatadi"
+   ],
+   "x": "«Asbob oktava va uchdan bir oktava filtrlari bilan jihozlangan bo'lishi kerak, chunki me'yor ham umumiy daraja, ham spektr bo'yicha beriladi.»"
+  },
+  {
+   "q": "Shovqin o'lchashda mikrofon qanday o'rnatiladi?",
+   "c": "Poldan 1,5 m balandlikda, mashinadan 0,5-1 m masofada",
+   "w": [
+    "Poldan 0,5 m balandlikda, mashinadan 1,5 m masofada",
+    "Poldan 1,5 m balandlikda, mashinadan 1,5 m masofada",
+    "Poldan 0,5 m balandlikda, mashinadan 0,5-1 m masofada"
+   ],
+   "x": "«Mikrofon pol sathidan 1,5 m balandlikda, mashinadan 0,5 dan 1 m gacha masofada»"
+  },
+  {
+   "q": "Ko'chib ishlaydigan xodimlar uchun qaysi asbob qo'shimcha ma'lumot beradi?",
+   "c": "Shaxsiy shovqin dozimetri",
+   "w": [
+    "Shaxsiy himoya vositasi",
+    "Oktava tasmasi filtri",
+    "Akustik signal asbobi"
+   ],
+   "x": "«Ko'chib ishlaydigan xodimlar uchun shaxsiy shovqin dozimetri qo'shimcha ma'lumot beradi.»"
+  },
+  {
+   "q": "Nima uchun turli davrlardagi detsibel ko'rsatkichlarining arifmetik o'rtachasi olinmaydi?",
+   "c": "Detsibel logarifmik kattalik hisoblanadi",
+   "w": [
+    "Detsibel chiziqli kattalik hisoblanadi",
+    "Davrlar davomiyligi doimo teng hisoblanadi",
+    "Fon shovqini alohida manba hisoblanadi"
+   ],
+   "x": "«Detsibel logarifmik kattalik bo'lgani uchun turli davrlardagi ko'rsatkichlarning arifmetik o'rtachasi haqiqiy yuklamani bermaydi.»"
+  },
+  {
+   "q": "Smenaning yarmida 70 dB(A), yarmida 80 dB(A) qayd etilsa, ekvivalent daraja taxminan qancha bo'ladi?",
+   "c": "Taxminan 77,4 dB(A)",
+   "w": [
+    "Taxminan 75,0 dB(A)",
+    "Taxminan 80,0 dB(A)",
+    "Taxminan 85,0 dB(A)"
+   ],
+   "x": "«energiya bo'yicha o'rtacha daraja taxminan 77,4 dB(A) chiqadi»"
+  },
+  {
+   "q": "Qaysi darajadan yuqori shovqinda ishlovchi xodimlar davriy tibbiy ko'rikdan o'tkaziladi?",
+   "c": "80 dB dan yuqori",
+   "w": [
+    "50 dB dan yuqori",
+    "60 dB dan yuqori",
+    "65 dB dan yuqori"
+   ],
+   "x": "«80 dB dan yuqori shovqin ta'sirida ishlovchi xodimlar eshitish sezgirligi yo'qolishining dastlabki belgilarini o'z vaqtida aniqlash uchun davriy tibbiy ko'rikdan o'tkaziladi.»"
+  }
+ ],
+ "109": [
+  {
+   "q": "Dalolatnomada o'lchash natijalari nimalarga bog'lab yoziladi?",
+   "c": "Kasbga, o'lchash joyiga va ta'sir vaqtiga",
+   "w": [
+    "Korxona nomiga, tekshiruv sanasiga va asbobga",
+    "Sex nomiga, fon darajasiga va choralarga",
+    "Sinfiga, himoya vositasiga va ko'rikka"
+   ],
+   "x": "«O'lchash natijalari kasbga, o'lchash joyiga va ta'sir vaqtiga bog'lab yoziladi»"
+  },
+  {
+   "q": "Sanitariya xulosasida nomuvofiqlik topilsa, nima aniq ko'rsatilishi kerak?",
+   "c": "Qaysi ko'rsatkich va qanchaga oshgani",
+   "w": [
+    "Qaysi asbob va uning aniqlik sinfi",
+    "Qaysi kasb va o'lchash joyining tavsifi",
+    "Qaysi sex va tekshiruv o'tkazilgan sana"
+   ],
+   "x": "«Nomuvofiqlik topilsa, qaysi ko'rsatkich va qanchaga oshgani aniq ifodalanadi»"
+  },
+  {
+   "q": "Shovqin yuklamasining oshib ketish ko'rsatkichi qanday topiladi?",
+   "c": "Ekvivalent va ruxsat etilgan daraja farqi sifatida",
+   "w": [
+    "Maksimal va cho'qqi darajalar yig'indisi sifatida",
+    "Davr darajalarining arifmetik o'rtachasi sifatida",
+    "Fon va oktava tasmasi darajalari nisbati sifatida"
+   ],
+   "x": "«Shovqin yuklamasining oshib ketish ko'rsatkichi ekvivalent daraja bilan haqiqiy ruxsat etilgan daraja orasidagi farq sifatida topiladi.»"
+  },
+  {
+   "q": "Oshib ketish ko'rsatkichi nol yoki manfiy chiqsa, ish joyi qanday baholanadi?",
+   "c": "Shovqin bo'yicha me'yorga mos deb",
+   "w": [
+    "Shovqin bo'yicha me'yordan yuqori deb",
+    "Shovqin bo'yicha qayta o'lchanadigan deb",
+    "Shovqin bo'yicha mos emas deb"
+   ],
+   "x": "«nol yoki manfiy bo'lsa, ish joyi shovqin bo'yicha me'yorga mos deb baholanadi»"
+  },
+  {
+   "q": "Mashinist mashina zalida 92 dB(A) da 120 minut, operatorlik xonasida 75 dB(A) da 360 minut ishlasa, ekvivalent daraja qancha?",
+   "c": "Taxminan 86,2 dB(A)",
+   "w": [
+    "Taxminan 79,3 dB(A)",
+    "Taxminan 83,5 dB(A)",
+    "Taxminan 92 dB(A)"
+   ],
+   "x": "«energetik hisob smena uchun taxminan 86,2 dB(A) beradi»"
+  },
+  {
+   "q": "Ta'sir vaqti 30 minutgacha bo'lganda ruxsat etilgan darajaga qanday tuzatma kiritiladi?",
+   "c": "Tuzatma +12 dB",
+   "w": [
+    "Tuzatma +5 dB",
+    "Tuzatma 0 dB",
+    "Tuzatma -1 dB"
+   ],
+   "x": "«Tuzatma 30 minutgacha bo'lgan ta'sir uchun +12 dB, 120 dan 180 minutgacha +5 dB»"
+  },
+  {
+   "q": "Ekvivalent daraja me'yorga mos bo'lsa, maksimal darajalarga nisbatan qanday yo'l tutiladi?",
+   "c": "Maksimal darajalar alohida tekshiriladi",
+   "w": [
+    "Ular ekvivalent daraja bilan almashtiriladi",
+    "Ular ekvivalent darajaga qo'shib yoziladi",
+    "Ulardan jadval bo'yicha 5 dB past olinadi"
+   ],
+   "x": "«Ekvivalent daraja me'yorga mos bo'lsa ham, maksimal darajalar alohida tekshiriladi.»"
+  },
+  {
+   "q": "Vaznlangan cho'qqi tovush bosimi qaysi qiymatdan oshmasligi kerak?",
+   "c": "137 dB(C)",
+   "w": [
+    "135 dB(C)",
+    "125 dB(C)",
+    "110 dB(C)"
+   ],
+   "x": "«vaznlangan cho'qqi tovush bosimi esa 137 dB(C) dan oshmasligi kerak»"
+  },
+  {
+   "q": "Biror oktava tasmasida tovush bosimi 135 dB va undan yuqori bo'lsa, qanday chora tavsiya etiladi?",
+   "c": "Kirishni taqiqlash va ogohlantiruvchi belgilar o'rnatish",
+   "w": [
+    "Qistirma berib, ish joyida ishlashni davom ettirish",
+    "Ta'sir vaqtiga +12 dB tuzatma kiritib ishlatish",
+    "Takroriy o'lchash o'tkazib, belgilarni olib tashlash"
+   ],
+   "x": "«xodimlarning shu joyga kirishini taqiqlash va zonani ogohlantiruvchi belgilar bilan belgilash tavsiya etiladi»"
+  },
+  {
+   "q": "Himoya vositasi ishlatilganda o'lchangan shovqin darajasi dalolatnomada qanday yoziladi?",
+   "c": "O'zgartirilmaydi, kamaytirilgan baho alohida beriladi",
+   "w": [
+    "Vosita samaradorligi ayirilib, bitta qiymat beriladi",
+    "Kamaytirilgan qiymat asosiy ko'rsatkich qilib beriladi",
+    "O'lchangan qiymat o'rniga me'yoriy chegara beriladi"
+   ],
+   "x": "«ish joyidagi o'lchangan daraja shundayligicha yoziladi, kamaytirilgan baho esa alohida ko'rsatiladi»"
+  },
+  {
+   "q": "Profilaktik choralar amalga oshirilgach, takroriy o'lchash qanday sharoitda o'tkaziladi?",
+   "c": "Avvalgi ish rejimida",
+   "w": [
+    "Jadval qiymatlari rejimida",
+    "Yangi ish rejimida",
+    "Takroriy hisob rejimida"
+   ],
+   "x": "«Choralar amalga oshirilgach, avvalgi ish rejimida takroriy o'lchash o'tkaziladi va natijalar oldingisi bilan solishtiriladi.»"
+  }
+ ],
+ "110": [
+  {
+   "q": "Umumiy tebranish mahalliy tebranishdan qaysi uzatilish yo'li jihatidan farqlanadi?",
+   "c": "Tayanch yuzalar orqali uzatiladi",
+   "w": [
+    "Qo'l va oyoqqa to'g'ridan-to'g'ri o'tadi",
+    "Havo orqali tovush to'lqini bo'lib tarqaladi",
+    "Ultratovush suyuqliklari orqali o'tadi"
+   ],
+   "x": "«tayanch yuzalar orqali uzatiladigan umumiy tebranish va qo'l hamda oyoqqa to'g'ridan-to'g'ri o'tadigan mahalliy tebranish»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri tebranish xavfining konstruktiv belgisiga kiradi?",
+   "c": "Operator kabinalari va transport osma qismlari",
+   "w": [
+    "Past aylanishda ishlaydigan quvvatli jihozlar",
+    "Gaz va suyuqlik oqimlarining tebranishi",
+    "Past chastotada samarasiz izolyatsiya materiallari"
+   ],
+   "x": "«Konstruktiv belgilarga yirik dvigatellar, dinamik ta'sirga ega yopiq joylar, ya'ni operator kabinalari va transport mashinalarining osma qismlari kiradi.»"
+  },
+  {
+   "q": "Loyihada kutilayotgan shovqinning hisobiy darajasi ruxsat etilganidan ortiq bo'lsa, nima qilinadi?",
+   "c": "Qurilish-akustik tadbirlar tanlanadi",
+   "w": [
+    "Davriy tibbiy ko'rikdan o'tkazish tanlanadi",
+    "Tebranishning mos toifasi aniqlab olinadi",
+    "Xonadagi hisobiy nuqtalar soni kamaytiriladi"
+   ],
+   "x": "«hisobiy daraja ruxsat etilganidan ortiq bo'lsa, qurilish-akustik tadbirlar tanlanadi»"
+  },
+  {
+   "q": "Shovqin hisobida ish joylaridagi hisobiy nuqtalar qanday balandlikda tanlanadi?",
+   "c": "Pol sathidan 1,5 m balandlikda",
+   "w": [
+    "Pol sathidan 0,5 m balandlikda",
+    "Pol sathidan 1 m balandlikda",
+    "Pol sathidan 2 m balandlikda"
+   ],
+   "x": "«Hisobiy nuqtalar ish joylarida va odamlar doimiy bo'ladigan zonalarda pol sathidan 1,5 m balandlikda tanlanadi.»"
+  },
+  {
+   "q": "Texnologik va muhandislik jihozlarining shovqin tavsiflari qayerda aks etishi lozim?",
+   "c": "Jihozga berilgan texnik hujjatlarda",
+   "w": [
+    "Xodimning tibbiy ko'rik xulosasida",
+    "Korxona hududining bosh rejasida",
+    "Tebranish kasalligi bayonnomasida"
+   ],
+   "x": "«Texnologik va muhandislik jihozlarining shovqin tavsiflari ularga berilgan texnik hujjatlarda aks etishi lozim.»"
+  },
+  {
+   "q": "Texnologik tebranishlar umumiy tebranishning qaysi toifasiga kiradi?",
+   "c": "Uchinchi toifaga",
+   "w": [
+    "Birinchi toifaga",
+    "Ikkinchi toifaga",
+    "Mahalliy tebranishga"
+   ],
+   "x": "«texnologik tebranishlarni o'z ichiga oladigan uchinchi toifa»"
+  },
+  {
+   "q": "Ko'prikli kran harakatlanganda tebranishning qaysi toifasi qo'llanadi?",
+   "c": "Ikkinchi toifa",
+   "w": [
+    "Birinchi toifa",
+    "Uchinchi toifaning a turi",
+    "Uchinchi toifaning b turi"
+   ],
+   "x": "«ko'prikli kran harakatlanganda ikkinchi toifa, turgan kranning mexanizmlari ishlaganda uchinchi toifaning a turi qo'llanadi»"
+  },
+  {
+   "q": "Umumiy tebranishning birinchi toifasida tik o'q bo'yicha ruxsat etilgan daraja qancha?",
+   "c": "115 dB",
+   "w": [
+    "109 dB",
+    "100 dB",
+    "126 dB"
+   ],
+   "x": "«Umumiy tebranishda esa birinchi toifada tik o'q bo'yicha 115 dB, ikkinchi toifada 109 dB belgilangan.»"
+  },
+  {
+   "q": "Mahalliy tebranish uzoq vaqt ta'sir qilganda boshlang'ich bosqichda qaysi belgilar kuzatiladi?",
+   "c": "Qo'lning angiodistoniyasi va polinevropatiya sindromlari",
+   "w": [
+    "Eshitish a'zosining koxlear nevrit shaklida shikastlanishi",
+    "Tayanch-harakat apparati va eshitish a'zosi shikastlanishi",
+    "Asab va qon tomir tizimida eshitishning pasayishi"
+   ],
+   "x": "«uning boshlang'ich bosqichida qo'lning periferik angiodistoniyasi va vegetosensor polinevropatiya sindromlari kuzatiladi»"
+  },
+  {
+   "q": "Tebranish kasalligida Reyno sindromi nima bilan namoyon bo'ladi?",
+   "c": "Barmoqlarning oqarishi yuz beradi",
+   "w": [
+    "Barmoqlarning qizarishi yuz beradi",
+    "Eshitish a'zosining shikastlanishi yuz beradi",
+    "Tayanch yuzalarning tebranishi yuz beradi"
+   ],
+   "x": "«Reyno sindromi, ya'ni barmoqlarning oqarishi kasallikning xarakterli belgisi sifatida sovuq faslda yuz beradi.»"
+  },
+  {
+   "q": "Infratovush qaysi chastotali tovush to'lqinlari hisoblanadi?",
+   "c": "20 Hz dan past",
+   "w": [
+    "20 Hz dan yuqori",
+    "20 kHz dan yuqori",
+    "63 Hz dan yuqori"
+   ],
+   "x": "«Infratovush chastotasi 20 Hz dan past tovush to'lqinlari bo'lib»"
+  }
+ ]
+}
