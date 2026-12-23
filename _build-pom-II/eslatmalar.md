@@ -149,3 +149,8 @@
 - 129: "harorat –18 va +4 °C dan oshmasligi kerak" ifodasi noaniq; 130-mavzuda ham bor (savolga olinmadi).
 - 129: "Kamida 50 ta savdo o'rni bor bozorda bitta qo'l yuvish rakovinasi" me'yori noaniq ifodalangan, tekshirish kerak (savolga olinmadi).
 - 130: tashish harorati savdo korxonasi uchun 2–4 °C, dehqon bozori uchun +6 °C gacha; obyekt turiga ko'ra farqni rasmiy hujjat bo'yicha tekshirish kerak.
+- 131: uskunalarni zararsizlantirish "50-60 °C haroratli qaynoq suv bilan 30 soniya" deyilgan; 50-60 °C qaynoq suv emas va zararsizlantirish uchun past ko'rinadi (to'g'ri javob qilinmadi).
+- 131: javonlar balandligi "kamida 45 sm" — me'yorni asl SanQvaN bilan solishtirish tavsiya etiladi.
+- 134: "Hojatdan oldin va keyin qo'l ikki marta yuviladi" noaniq (har safar ikki marta yoki oldin va keyin); savolga olinmadi.
+- 134: 131 dagi kabi "50-60 °C suv bilan 30 soniya zararsizlantirish" shubhali; savolga olinmadi.
+- 135: so'rovda "oxirgi ikki kun ichida" va sxemada "oxirgi kun mobaynida" — ziddiyat; savolda "ikki kun" bandi olindi.

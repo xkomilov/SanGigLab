@@ -1,0 +1,562 @@
+{
+ "131": [
+  {
+   "q": "Savdo korxonasidagi xavf omillarining biologik guruhiga nimalar kiradi?",
+   "c": "mikroorganizmlar, kemiruvchilar va hasharotlar",
+   "w": [
+    "tozalash vositalari, yoqilg'i va moylash materiallari",
+    "shisha parchalari, harorat ko'rsatkichi va ish joyidagi chang",
+    "yorilgan idishlar, zanglagan jihozlar va sinib ketgan qadoqlar"
+   ],
+   "x": "«Uning omillari biologik (mikroorganizmlar, kemiruvchilar, hasharotlar), kimyoviy (tozalash vositalari, yoqilg'i, moylash materiallari) va fizik (shisha parchalari, harorat, chang) guruhlarga bo'linadi.»"
+  },
+  {
+   "q": "Mahsulot saqlanadigan javonlar va ishchi yuzalar poldan kamida qancha balandlikda joylashtiriladi?",
+   "c": "poldan kamida 45 sm balandlikda",
+   "w": [
+    "poldan kamida 15 sm balandlikda",
+    "poldan kamida 25 sm balandlikda",
+    "poldan kamida 35 sm balandlikda"
+   ],
+   "x": "«Javonlar, shkaflar va mahsulot saqlanadigan ishchi yuzalar poldan kamida 45 sm balandlikda joylashtiriladi.»"
+  },
+  {
+   "q": "Savdo korxonasida chiqindi qutilari qanday tartibda bo'shatiladi?",
+   "c": "kuniga kamida ikki marta bo'shatiladi",
+   "w": [
+    "kuniga kamida bir marta bo'shatiladi",
+    "kuniga kamida uch marta bo'shatiladi",
+    "oyiga kamida bir marta bo'shatiladi"
+   ],
+   "x": "«Chiqindi qutilari kuniga kamida ikki marta bo'shatilishi, hudud chiqindilaridan kuniga kamida bir marta tozalanishi va chiqindi maydoni kuniga bir marta zararkunandalarga tekshirilishi kerak.»"
+  },
+  {
+   "q": "Xom ashyo va tayyor mahsulot xonalaridagi yoritgichlar qaysi davriylikda tozalanadi?",
+   "c": "har chorakda kamida bir marta tozalanadi",
+   "w": [
+    "har oyda kamida bir marta tozalanadi",
+    "har kuni kamida ikki marta tozalanadi",
+    "har 12 oyda kamida bir marta tozalanadi"
+   ],
+   "x": "«Yoritgichlar har chorakda kamida bir marta tozalanadi, chunki chang va shisha jismoniy ifloslanish manbaiga aylanishi mumkin.»"
+  },
+  {
+   "q": "Deratizatsiya va dezinseksiya choralari qaysi davriylikda o'tkaziladi?",
+   "c": "oyiga kamida bir marta o'tkaziladi",
+   "w": [
+    "kuniga kamida ikki marta o'tkaziladi",
+    "har chorakda kamida bir marta o'tkaziladi",
+    "kuniga kamida uch marta o'tkaziladi"
+   ],
+   "x": "«Deratizatsiya va dezinseksiya choralari oyiga kamida bir marta o'tkaziladi, bunda ishlatiladigan kimyoviy, fizik yoki biologik vositalar mahsulot xavfsizligi va sifatiga zarar yetkazmasligi kerak.»"
+  },
+  {
+   "q": "Xom mahsulot saqlanadigan joylar kuniga necha marta tozalanib zararsizlantiriladi?",
+   "c": "kuniga kamida uch marta",
+   "w": [
+    "kuniga kamida bir marta",
+    "kuniga kamida ikki marta",
+    "oyiga kamida bir marta"
+   ],
+   "x": "«Xom, qayta ishlanmagan mahsulotlar tayyor mahsulotlardan alohida saqlanadi va sotiladi, ular saqlanadigan joylar kuniga kamida uch marta tozalanib zararsizlantiriladi.»"
+  },
+  {
+   "q": "Sovutgich va muzlatgichlarda haroratning yuqori chegarasi qanday belgilangan?",
+   "c": "sovutgichda 4 °C, muzlatgichda -18 °C",
+   "w": [
+    "sovutgichda 2 °C, muzlatgichda -18 °C",
+    "sovutgichda 6 °C, muzlatgichda -12 °C",
+    "sovutgichda 4 °C, muzlatgichda -12 °C"
+   ],
+   "x": "«Sovutgichlarda harorat 4 °C dan, muzlatgichlarda -18 °C dan oshmasligi kerak, mahsulotlar kameralarda zich joylashtirilmaydi.»"
+  },
+  {
+   "q": "Savdo rastalaridagi termometr kamida qancha muddatda qiyoslanishi shart?",
+   "c": "kamida 12 oyda bir marta",
+   "w": [
+    "kamida har oyda bir marta",
+    "kamida har chorakda bir marta",
+    "kamida 24 oyda bir marta"
+   ],
+   "x": "«Savdo rastalaridagi termometr iste'molchiga ko'rinadigan joyda turishi va kamida 12 oyda bir marta qiyoslanishi shart, aks holda haroratning buzilishi ko'pincha sezilmay qoladi.»"
+  },
+  {
+   "q": "Issiq faslda tez buziladigan mahsulotlarni tashish harorati qaysi oraliqda bo'lishi zarur?",
+   "c": "2 dan 4 °C gacha",
+   "w": [
+    "4 dan 6 °C gacha",
+    "6 dan 8 °C gacha",
+    "8 dan 10 °C gacha"
+   ],
+   "x": "«Ularni tashish harorati 2 dan 4 °C gacha bo'lishi zarur, shu sababli yetkazish muddati va harorat birgalikda nazorat qilinadi.»"
+  },
+  {
+   "q": "Qadoqlanmagan mahsulot va tayyor taomlar xaridorga qaysi vosita yordamida beriladi?",
+   "c": "toza qisqich, qoshiq yoki bir martalik qo'lqop",
+   "w": [
+    "qog'oz pulni ushlagan sotuvchining yalang qo'li",
+    "og'iz bilan puflab ochiladigan mahsulot paketlari",
+    "maxsus kiyim ustidan kiyiladigan ustki kiyim"
+   ],
+   "x": "«Qadoqlanmagan mahsulot va tayyor taomlar toza qisqich, qoshiq yoki sanchqi bilan yoki bir martalik qo'lqop kiyilgan holda beriladi, paketlarni og'iz bilan puflab ochish taqiqlanadi.»"
+  },
+  {
+   "q": "Xavf omillarini aniqlashda qaysi hujjatlar asosiy ob'ektiv dalil hisoblanadi?",
+   "c": "dezinfeksiya jurnallari, qiyoslash yozuvlari, tibbiy daftarchalar",
+   "w": [
+    "mahsulot yorliqlari, idish qadoqlari va yaroqlilik muddati yozuvlari",
+    "korxona joylashuvi, yo'llar qoplamasi va hudud holati ko'rsatkichlari",
+    "xaridorlar oqimi, savdo rastalari va transport vositalari ro'yxati"
+   ],
+   "x": "«Tozalash va dezinfeksiya jurnallari, termometrlarni qiyoslash yozuvlari va xodimlarning tibbiy daftarchalari tekshiruv uchun asosiy ob'ektiv dalillar hisoblanadi.»"
+  }
+ ],
+ "132": [
+  {
+   "q": "Veterinariya-sanitariya ekspertiza laboratoriyasi qaysi vazifani bajaradi?",
+   "c": "hayvon va parranda mahsulotlarining sotuvga yaroqliligini aniqlaydi",
+   "w": [
+    "standart va ishchi eritmalarni tayyorlab, yillik tahlil hisobotlarini tuzadi",
+    "hududdagi sanitariya holatini nooziq-ovqat namunalari bo'yicha baholaydi",
+    "zaharlanish sababini qusuq massasi va najas tahlili orqali topib beradi"
+   ],
+   "x": "«Veterinariya-sanitariya ekspertiza laboratoriyasi dehqon bozorining tarkibiy qismi sifatida ishlaydi va bozorga sotish uchun olib kelingan hayvon va parranda mahsulotlarining sotuvga yaroqliligini aniqlaydi.»"
+  },
+  {
+   "q": "Sanitariya-gigiyena laboratoriyasi qaysi tizim tarkibida faoliyat yuritadi?",
+   "c": "sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati tizimida",
+   "w": [
+    "dehqon bozorining ma'muriyati va savdoni tashkil etish tizimida",
+    "davlat veterinariya xizmati va bozor ekspertiza laboratoriyasi tizimida",
+    "fuqarolarning savdo va oziq-ovqat mahsulotlari bozori tizimida"
+   ],
+   "x": "«Sanitariya-gigiyena laboratoriyasi sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati tizimida ishlaydi va oziq-ovqat hamda nooziq-ovqat namunalarini qonunchilikka muvofiq qabul qilib, tahlil qiladi.»"
+  },
+  {
+   "q": "Bozor laboratoriyasi go'sht va sut mahsulotlari savdosiga nisbatan qayerda joylashtiriladi?",
+   "c": "mahsulot sotiladigan usti yopiq inshootlarga yaqin joyda",
+   "w": [
+    "yashash uy-joylari va omborxonalar joylashgan hududning ichida",
+    "bozor hududidan tashqaridagi hududiy boshqarma binosi tarkibida",
+    "kuchli ta'sir etuvchi moddalar saqlanadigan omborxona yonida"
+   ],
+   "x": "«Laboratoriya go'sht va sut mahsulotlari sotiladigan usti yopiq inshootlarga yaqin joylashtiriladi.»"
+  },
+  {
+   "q": "Bozor laboratoriyasida asosan qaysi mahsulotlar ko'rikdan o'tkaziladi?",
+   "c": "go'sht, baliq, sut mahsulotlari va parranda tuxumi",
+   "w": [
+    "qusuq massasi, najas va jihozlardan olingan surtmalar",
+    "nooziq-ovqat namunalari va ovqat qoldiqlari",
+    "standart va ishchi eritmalar, tahlil reagentlari"
+   ],
+   "x": "«Bozor laboratoriyasi asosan go'sht, go'sht mahsulotlari, baliq, sut va sut mahsulotlari hamda parranda tuxumini ko'rikdan o'tkazadi.»"
+  },
+  {
+   "q": "Sanitariya-gigiyena laboratoriyasida namunalarni tahlil qilishning qaysi usullari qo'llanadi?",
+   "c": "mikrobiologik va sanitariya-kimyoviy usullar",
+   "w": [
+    "go'sht stoli atrofida tashkil etiladigan kundalik ko'rik",
+    "sotuvga yaroqlilikni bozorda ko'rikdan o'tkazib baholash",
+    "savdo joyida ma'lumotnoma asosida hujjatlarni tekshirish"
+   ],
+   "x": "«Namunalar mikrobiologik va sanitariya-kimyoviy usullar bilan alohida tahlil qilinadi.»"
+  },
+  {
+   "q": "Shartli yaroqli go'sht yaroqlilik masalasi hal bo'lguncha qayerda saqlanadi?",
+   "c": "sovutish kamerasi-izolyatorda vaqtincha saqlanadi",
+   "w": [
+    "usti yopiq savdo inshootidagi go'sht rastasida saqlanadi",
+    "dezinfeksiya vositalari saqlanadigan xonada saqlanadi",
+    "laboratoriya mudiri xonasidagi stol ustida saqlanadi"
+   ],
+   "x": "«Shartli yaroqli go'sht ustida yaroqlilik masalasi hal bo'lgunga qadar uni vaqtincha saqlash uchun sovutish kamerasi-izolyator talab qilinishi shu vazifaning natijasidir.»"
+  },
+  {
+   "q": "Bozor ekspertiza xonasidagi stol qanday material bilan qoplanadi?",
+   "c": "kafel yoki oziq-ovqatga mo'ljallangan alyuminiy tunuka",
+   "w": [
+    "zanglamaydigan temirdan tayyorlangan go'sht ilish ilmoqlari",
+    "go'sht chopish to'nkalari va ishlov taxtalari yuzasi",
+    "mikroorganizmlar to'planishining oldini oladigan silliq yuza"
+   ],
+   "x": "«Ekspertiza xonasidagi stol kafel yoki oziq-ovqatga mo'ljallangan alyuminiy tunuka bilan qoplanadi.»"
+  },
+  {
+   "q": "Bozor laboratoriyasi tuxum savdosi uchun qanday hujjat beradi?",
+   "c": "savdoga yaroqlilik haqida ma'lumotnoma",
+   "w": [
+    "mutaxassis imzosi bilan tahlil bayonnomasi",
+    "sanitariya vrachining dalolatnomasi va xulosasi",
+    "yuqori markazga yuboriladigan yillik hisobot"
+   ],
+   "x": "«Bozor laboratoriyasi tuxum uchun savdoga chiqarishga yaroqlilik haqida ma'lumotnoma beradi, sut va sut mahsulotlari esa sotuvga chiqarilishidan oldin laboratoriya nazoratidan o'tkaziladi.»"
+  },
+  {
+   "q": "Sanitariya-gigiyena laboratoriyasi tahlil natijalarini qaysi shaklda rasmiylashtiradi?",
+   "c": "mutaxassis imzosi bilan tasdiqlangan bayonnoma shaklida",
+   "w": [
+    "tuxum uchun beriladigan savdo ruxsati ma'lumotnomasi shaklida",
+    "bozorda axborot stendlarida alohida beriladigan e'lon shaklida",
+    "sotuvchi va xaridor uchun savdoga chiqarish ma'lumotnomasi shaklida"
+   ],
+   "x": "«Sanitariya-gigiyena laboratoriyasi tahlil natijalarini bayonnoma ko'rinishida rasmiylashtiradi, mutaxassis imzosi bilan tasdiqlaydi va ovqatdan zaharlanish holatlarida sanitariya vrachining dalolatnomasi va xulosasi uchun asos qiladi.»"
+  },
+  {
+   "q": "Ovqatdan zaharlanish holatlarida namunalar qanday laboratoriyalarga jo'natiladi?",
+   "c": "akkreditatsiyadan o'tgan sanitariya-bakteriologiya laboratoriyalariga",
+   "w": [
+    "dehqon bozorining veterinariya-sanitariya ekspertiza laboratoriyalariga",
+    "bozor hududidagi usti yopiq inshootga yaqin kundalik ko'rik xonalariga",
+    "hujjatlarni rasmiylashtiruvchi bozor ma'muriyatining maxsus xonalariga"
+   ],
+   "x": "«Ovqatdan zaharlanish holatlarida namunalar yo'nalish bo'yicha ixtisoslashgan, attestatsiya va akkreditatsiyadan o'tgan sanitariya-bakteriologiya laboratoriyalariga jo'natiladi.»"
+  },
+  {
+   "q": "Ikki laboratoriya farqiga ko'ra zaharlanish sabablari qayerda aniqlanadi?",
+   "c": "sanitariya-gigiyena laboratoriyasida aniqlanadi",
+   "w": [
+    "bozor veterinariya-sanitariya laboratoriyasida aniqlanadi",
+    "bozor ma'muriyatining axborot stendida aniqlanadi",
+    "go'sht ekspertiza xonasining kafel stolida aniqlanadi"
+   ],
+   "x": "«sotuvdagi mahsulotning yaroqliligi bozor laboratoriyasida, xavfsizlik ko'rsatkichlari va zaharlanish sabablari esa sanitariya-gigiyena laboratoriyasida aniqlanadi.»"
+  }
+ ],
+ "133": [
+  {
+   "q": "Sog'lomlashtirish tadbirlari qaysi uch yo'nalishda olib boriladi?",
+   "c": "texnik-texnologik, sanitariya-texnik va tibbiy-profilaktik",
+   "w": [
+    "laboratoriya, asbobiy o'lchov va gigiyenik baholash",
+    "yoritish, ventilyatsiya va suv ta'minotini tartibga solish",
+    "tekshiruv, ijro nazorati va ob'ektni qayta baholash"
+   ],
+   "x": "«Sog'lomlashtirish chora-tadbirlari tekshiruv davomida aniqlangan salbiy omillarni bartaraf etish uchun ishlab chiqiladi va uch yo'nalishda olib boriladi: texnik-texnologik, sanitariya-texnik hamda tibbiy-profilaktik.»"
+  },
+  {
+   "q": "Mukammal sanitariya tekshiruvini odatda kim o'tkazadi?",
+   "c": "mehnat gigiyenasi shifokori va uning yordamchisi",
+   "w": [
+    "korxona rahbari va uning vakolatli shaxsi",
+    "sanitariya-gigiyena laboratoriyasi mutaxassisi va ma'muriyat",
+    "korxona ma'muriyati va tegishli tashkilotlar xodimlari"
+   ],
+   "x": "«Bu tekshiruv ob'ektning sanitariya holatini tahlil qilish maqsadida mehnat gigiyenasi shifokori va uning yordamchisi tomonidan o'tkaziladi»"
+  },
+  {
+   "q": "Mukammal sanitariya tekshiruvi yilning qaysi davrida o'tkaziladi?",
+   "c": "uchinchi chorak oxirida va to'rtinchi chorak boshida",
+   "w": [
+    "birinchi chorak boshida va ikkinchi chorak oxirida",
+    "ikkinchi chorak oxirida va uchinchi chorak boshida",
+    "to'rtinchi chorak oxirida va birinchi chorak boshida"
+   ],
+   "x": "«Bu tekshiruv odatda yilning uchinchi choragi oxirida va to'rtinchi chorak boshida o'tkaziladi»"
+  },
+  {
+   "q": "Tekshiruvning birinchi bosqichida nimalar o'rganiladi?",
+   "c": "texnologik jarayon, xom ashyo va ishni tashkil etish",
+   "w": [
+    "omillar darajasining laboratoriya va asbobiy o'lchovlari",
+    "olingan natijalarni sanitariya me'yorlari bilan solishtirish",
+    "takliflarning bajarilishi va ijro samaradorligini baholash"
+   ],
+   "x": "«Tekshiruvning birinchi bosqichida texnologik jarayon, xom ashyo, texnik moslamalar, bajariladigan ish va ishni tashkil etish o'rganiladi, ta'sir etuvchi omillar belgilanadi.»"
+  },
+  {
+   "q": "Tekshiruvning ikkinchi bosqichida ta'sir etuvchi omillarning qaysi jihati aniqlanadi?",
+   "c": "omillarning miqdori, ya'ni darajasi o'lchab aniqlanadi",
+   "w": [
+    "ish xonasining eskizi chizilib, o'lchov nuqtalari belgilanadi",
+    "korxona hududi va texnik moslamalar tavsifi o'rganiladi",
+    "takliflarni bajarish uchun javobgar shaxslar aniqlanadi"
+   ],
+   "x": "«Ikkinchi bosqichda ta'sir etuvchi omillarning miqdori (darajasi) laboratoriya va o'lchov asboblari yordamida aniqlanadi.»"
+  },
+  {
+   "q": "Sanitariya qonunchiligi buzilgani aniqlanganda baholash natijasida qanday hujjat rasmiylashtiriladi?",
+   "c": "buzilish haqida protokol rasmiylashtiriladi",
+   "w": [
+    "sanitariya pasporti ikki nusxada rasmiylashtiriladi",
+    "ish xonasining eskizi va o'lchov nuqtalari rasmiylashtiriladi",
+    "sog'lomlashtirish tadbirlarining reja-topshirig'i rasmiylashtiriladi"
+   ],
+   "x": "«Baho asosida xulosa va takliflar tuziladi, sanitariya qonunchiligi buzilgan bo'lsa, buzilish haqida protokol rasmiylashtiriladi.»"
+  },
+  {
+   "q": "Reja-topshiriqda asosan nima belgilanadi?",
+   "c": "sog'lomlashtirish choralari va ularni bajarish muddatlari",
+   "w": [
+    "elektromagnit maydon darajasining haqiqiy o'lchov natijalari",
+    "ob'ektning pochta manzili va ishga tushirilgan yili",
+    "ob'ektning turi, quvvati va faoliyat yo'nalishi"
+   ],
+   "x": "«U sog'lomlashtirish choralari ro'yxati va ularni bajarish muddatlarini belgilaydi.»"
+  },
+  {
+   "q": "Chora-tadbirlarni bajarish muddatlari kim bilan kelishiladi?",
+   "c": "korxona ma'muriyati bilan kelishiladi",
+   "w": [
+    "jamoatchi sanitariya inspektori bilan kelishiladi",
+    "laboratoriya ximik laboranti bilan kelishiladi",
+    "sanitariya-gigiyena laboratoriyasi bilan kelishiladi"
+   ],
+   "x": "«Chora-tadbirlarni bajarish muddatlari korxona ma'muriyati bilan reja-topshiriq tuzish orqali kelishiladi.»"
+  },
+  {
+   "q": "Pasportizatsiya deganda qanday jarayon tushuniladi?",
+   "c": "ob'ekt ma'lumotlarini yagona hujjatda to'plash va yangilab borish",
+   "w": [
+    "ob'ektdagi omillarni ko'z bilan baholab, og'zaki xulosa berish",
+    "xodimlarni tibbiy ko'rikdan o'tkazib, salomatligini kuzatish",
+    "uskunani yangilash va ishlab chiqarish jarayonini o'zgartirish"
+   ],
+   "x": "«Pasportizatsiya ob'ektning sanitariya-gigiyenik holati to'g'risidagi asosiy ma'lumotlarni yagona hujjatda to'plash va yangilab borish jarayonidir.»"
+  },
+  {
+   "q": "Radiotexnik ob'ektning sanitariya pasporti nusxalari qayerda saqlanadi?",
+   "c": "ob'ektda va sanitariya-epidemiologiya markazining maxsus bo'limida",
+   "w": [
+    "korxona rahbarida va korxona ma'muriyatining vakolatli shaxsida",
+    "sanitariya-gigiyena laboratoriyasida va korxona ma'muriyatida",
+    "mehnat gigiyenasi shifokorida va uning yordamchisining ish xonasida"
+   ],
+   "x": "«Bunday pasport ikki nusxada tayyorlanadi: biri ob'ektda, ikkinchisi sanitariya-epidemiologiya markazining maxsus bo'limida saqlanadi.»"
+  },
+  {
+   "q": "Sinovli tekshiruvlarning asosiy maqsadi nima?",
+   "c": "takliflar bajarilishi va ularning samaradorligini belgilash",
+   "w": [
+    "texnologik jarayon va xom ashyoni birinchi marta o'rganish",
+    "sanitariya pasportining tarkibini ob'ekt turiga qarab belgilash",
+    "xodimlarning dastlabki tibbiy ko'rigini tashkil etib berish"
+   ],
+   "x": "«Sinovli tekshiruvlarning asosiy maqsadi dalolatnomada ko'rsatilgan takliflar qachon va qanday bajarilganini hamda ularning samaradorligini belgilashdir.»"
+  }
+ ],
+ "134": [
+  {
+   "q": "Qonun tibbiy ko'rikdan o'z vaqtida o'tmagan xodimlarga nisbatan qanday huquq beradi?",
+   "c": "vaqtincha ishdan chetlashtirishni taklif qilish huquqini",
+   "w": [
+    "korxona faoliyatini to'xtatishni taklif qilish huquqini",
+    "mahsulot sotishni taqiqlashni taklif qilish huquqini",
+    "jamoatchilik vakillarini jalb etishni taklif qilish huquqini"
+   ],
+   "x": "«Qonun tibbiy ko'rikdan o'z vaqtida o'tmagan shaxslarni vaqtincha ishdan chetlashtirishni taklif qilish huquqini beradi.»"
+  },
+  {
+   "q": "Umumiy ovqatlanish korxonasi xodimlari tibbiy ko'rik bilan bir qatorda yana qayerda o'qitilishi tavsiya etiladi?",
+   "c": "sanitariya minimumi kurslarida",
+   "w": [
+    "jamoatchi inspektor mashg'ulotlarida",
+    "davlat sanitariya nazorati tekshiruvlarida",
+    "sanitariya-ma'rifiy ishlar tadbirlarida"
+   ],
+   "x": "«Umumiy ovqatlanish korxonalarida ishlovchi xodimlar uchun tibbiy ko'rik bilan bir qatorda sanitariya minimumi kurslarida o'qitilishi ta'minlanishi tavsiya etiladi.»"
+  },
+  {
+   "q": "Qaysi holatda xodim qo'lini suyuq sovun bilan yuvib, dezinfeksiya qilishi shart?",
+   "c": "har bir tanaffusdan keyin qo'lni yuvishi shart",
+   "w": [
+    "har oyda bir marta o'tkaziladigan mashg'ulotdan keyin",
+    "faqat korxona hududidan chiqib, maxsus kiyim yechilgandan keyin",
+    "sovutgichdagi harorat ko'rsatkichi jurnalga yozilgandan keyin"
+   ],
+   "x": "«Xodimlar qo'llarni suyuq sovun bilan yuvishi va dezinfeksiya qilishi shart: ish boshlashdan oldin, har bir tanaffusdan keyin»"
+  },
+  {
+   "q": "Ochiq yara yoki kesilgan joyi bor xodimning jarohati qanday himoyalanadi?",
+   "c": "jarohat plastir bilan berkitiladi",
+   "w": [
+    "jarohat ochiq holda qoldiriladi",
+    "jarohat qog'oz sochiq bilan artiladi",
+    "jarohat ustki kiyim bilan yopiladi"
+   ],
+   "x": "«Ochiq yara, tirnalgan yoki kesilgan joy bo'lganda jarohat plastir bilan berkitiladi.»"
+  },
+  {
+   "q": "Maxsus kiyimga oid qaysi talab to'g'ri?",
+   "c": "maxsus kiyim ustidan ustki kiyim kiyish taqiqlanadi",
+   "w": [
+    "maxsus kiyim ustidan ustki kiyim kiyish tavsiya etiladi",
+    "korxona hududidan chiqishda maxsus kiyim yechilmaydi",
+    "maxsus kiyim oziq-ovqatga aloqador bo'lmagan xonada kiyiladi"
+   ],
+   "x": "«Xodimlar maxsus himoya kiyimi, bosh kiyim va poyabzal kiyishi shart, maxsus kiyim ustidan har qanday ustki kiyim kiyish taqiqlanadi.»"
+  },
+  {
+   "q": "Savdo korxonasi hojatxonasida qo'l quritish uchun nima bo'lishi talab qilinadi?",
+   "c": "elektr moslama yoki bir martalik sochiq",
+   "w": [
+    "ish kiyimi va bosh kiyimning toza tomoni",
+    "maxsus himoya kiyimi va ustki kiyim",
+    "toza qisqich yoki bir martalik qo'lqop"
+   ],
+   "x": "«Savdo korxonasi hojatxonalarida qo'l yuvish rakovinasi, qo'l quritish uchun elektr moslama yoki bir martalik sochiq bo'lishi talab qilinadi.»"
+  },
+  {
+   "q": "Sovutgichga mahsulotlarni zich joylashtirish nima uchun mumkin emas?",
+   "c": "sovuq havo aylanishi buziladi",
+   "w": [
+    "mahsulotlarning yaroqlilik muddati buziladi",
+    "savdo rastasidagi termometr ko'rsatkichi buziladi",
+    "xom mahsulot tayyor mahsulotdan ajratib saqlanadi"
+   ],
+   "x": "«Sovutgichda mahsulotlar zich joylashtirilmaydi, aks holda sovuq havo aylanishi buziladi.»"
+  },
+  {
+   "q": "Infeksiya tarqatuvchi xodimlarga nisbatan qanday chora ko'riladi?",
+   "c": "zudlik bilan ishdan chetlashtiriladi yoki aloqasiz ishga o'tkaziladi",
+   "w": [
+    "davriy tibbiy ko'rikkacha mahsulot bilan ishlashga ruxsat beriladi",
+    "bir martalik qo'lqop bilan mahsulot sotishda davom ettiriladi",
+    "sanitariya minimumi kurslarida o'qitilib, savdo ishida qoldiriladi"
+   ],
+   "x": "«Infeksiya tarqatuvchi shaxslar zudlik bilan ishdan chetlashtiriladi yoki mahsulot bilan aloqasiz ishga o'tkaziladi.»"
+  },
+  {
+   "q": "Xodim o'zida ichak buzilishi yoki yiringli jarohat paydo bo'lganda nima qilishi kerak?",
+   "c": "ishni to'xtatib, ma'muriyatga ma'lum qilishi kerak",
+   "w": [
+    "jarohatni ochiq qoldirib, mahsulot sotishi kerak",
+    "bir martalik qo'lqop bilan mahsulot sotishi kerak",
+    "davriy tibbiy ko'rikkacha ishlashda davom etishi kerak"
+   ],
+   "x": "«Shu sababli xodimlarga o'zida ichak buzilishi yoki yiringli jarohat paydo bo'lganda ishni to'xtatib, ma'muriyatga ma'lum qilish qoidasi o'rgatiladi.»"
+  },
+  {
+   "q": "Jamoatchi sanitariya inspektori qanday vakil sifatida faoliyat yuritadi?",
+   "c": "nazoratga ko'maklashuvchi, xabar beruvchi va ma'rifiy ish olib boruvchi vakil",
+   "w": [
+    "korxona faoliyatini to'xtatib, jarima qo'llaydigan davlat sanitariya vrachi",
+    "mahsulot namunalarini mikrobiologik tahlil qiladigan laboratoriya mutaxassisi",
+    "xodimlarni ishdan chetlashtirib, yangi sotuvchi qabul qiluvchi ma'muriyat vakili"
+   ],
+   "x": "«Shu bois jamoatchi sanitariya inspektori nazorat ishlariga ko'maklashuvchi, xabar beruvchi va ma'rifiy ishlarni olib boruvchi jamoatchilik vakili sifatida faoliyat yuritadi.»"
+  },
+  {
+   "q": "Jamoatchi inspektorni tayyorlashda ko'nikmalar qaysi shakllar orqali mustahkamlanadi?",
+   "c": "amaliy mashg'ulot, kuzatuv va vrach bilan birgalikdagi tekshiruv",
+   "w": [
+    "o'qitish yozuvlari va tibbiy daftarchani nazoratga olish",
+    "qonundagi umumiy normalar bilan tanishtirish va ko'rik",
+    "o'z-o'zini nazorat qilish va bir martalik kirish mashg'uloti"
+   ],
+   "x": "«Bunday tayyorgarlik amaliy mashg'ulotlar, korxonada kuzatuv va sanitariya vrachi bilan birgalikdagi tekshiruv orqali mustahkamlanadi.»"
+  }
+ ],
+ "135": [
+  {
+   "q": "Zaharlanganlar bilan suhbat qanday tartibda o'tkaziladi?",
+   "c": "har bir bemor bilan alohida suhbat o'tkaziladi",
+   "w": [
+    "barcha bemorlar bilan bir xonada umumiy suhbat o'tkaziladi",
+    "bitta og'ir bemor bilan suhbat qilib, javobi umumlashtiriladi",
+    "bemorlar oila a'zolari bilan telefon orqali suhbat o'tkaziladi"
+   ],
+   "x": "«Iste'mol qilingan oziq-ovqat mahsuloti va kasallik belgilarini aniqlash maqsadida barcha zaharlanganlarning har biri bilan alohida suhbat o'tkaziladi.»"
+  },
+  {
+   "q": "So'rab chiqishdan oldin sanitariya vrachi dastlab kim bilan bog'lanib ma'lumot oladi?",
+   "c": "birinchi yordam ko'rsatgan shifoxona shifokori",
+   "w": [
+    "zaharlanish sodir bo'lgan korxonaning ma'muriyati",
+    "veterinariya xizmati va laboratoriya xodimlari",
+    "yuqori turuvchi markazning Bosh sanitariya vrachi"
+   ],
+   "x": "«So'rab chiqishdan oldin sanitariya vrachi birinchi tibbiy yordam ko'rsatgan shifoxona shifokori bilan bog'lanib, zaharlanganlar sonini, vaqtini, hodisa sharoitini, klinik belgilarini va olingan namunalarni aniqlaydi.»"
+  },
+  {
+   "q": "So'rov davomida belgilar paydo bo'lgunga qadar qaysi davrdagi ovqatlar aniqlanadi?",
+   "c": "oxirgi ikki kun ichida iste'mol qilingan ovqatlar",
+   "w": [
+    "oxirgi bir hafta ichida iste'mol qilingan ovqatlar",
+    "oxirgi o'n kun ichida iste'mol qilingan ovqatlar",
+    "oxirgi bir oy ichida iste'mol qilingan ovqatlar"
+   ],
+   "x": "«So'rov davomida kasallik belgilari paydo bo'lgunga qadar oxirgi ikki kun ichida qanday ovqatlar iste'mol qilingani aniqlanadi.»"
+  },
+  {
+   "q": "Sxemada kasallik belgilari boshlangan vaqt qanday aniqlikda qayd etiladi?",
+   "c": "yil, oy, kun, soat va daqiqagacha",
+   "w": [
+    "yil, oy va kun aniqligigacha qayd",
+    "kun va soat aniqligigacha qayd",
+    "yil va oy aniqligigacha qayd"
+   ],
+   "x": "«Sxemaga kasallik belgilari boshlangan vaqt (yil, oy, kun, soat, daqiqa), gumon qilinayotgan mahsulot, klinik simptomlar, mahsulotni iste'mol qilgan vaqt va joy hamda inkubatsion davr kiritiladi.»"
+  },
+  {
+   "q": "Guruhli zaharlanishda qaysi mahsulot sababchi sifatida gumon qilinadi?",
+   "c": "bemorlarning hammasi iste'mol qilgan mahsulot",
+   "w": [
+    "bitta bemor boshqalardan ko'p iste'mol qilgan mahsulot",
+    "bemorlarning oila a'zolari iste'mol qilmagan mahsulot",
+    "ikki-uch kun avval tayyorlangan har qanday taom"
+   ],
+   "x": "«Bemorlarning hammasi iste'mol qilgan mahsulot sababchi sifatida gumon qilinadi, so'ngra bu taxmin laboratoriya natijalari bilan tekshiriladi.»"
+  },
+  {
+   "q": "Klinik belgilar jadvalida qayd etiladigan nerv tizimi belgisi qaysi?",
+   "c": "qorachiqning kengayishi va yutishning buzilishi",
+   "w": [
+    "ko'ngil aynishi va qayt qilish",
+    "ich ketishi va qorin og'rig'i",
+    "tana haroratining ko'tarilishi va holsizlanish"
+   ],
+   "x": "«Jadvalda nerv tizimi belgilari ham qayd etiladi: ko'rishning buzilishi, qovoqning osilib qolishi, qorachiqning kengayishi, ovozning o'zgarishi va yutishning buzilishi.»"
+  },
+  {
+   "q": "Yashirin davr qaysi vaqt oralig'i orqali aniqlanadi?",
+   "c": "mahsulot iste'moli va belgilar paydo bo'lishi orasidagi vaqt",
+   "w": [
+    "belgilar paydo bo'lishi va shifoxonaga yotish orasidagi vaqt",
+    "xabar kelishi va tekshiruv boshlanishi orasidagi vaqt",
+    "namuna olinishi va laboratoriya javobi orasidagi vaqt"
+   ],
+   "x": "«Mahsulotni iste'mol qilish va kasallik belgilari paydo bo'lishi orasidagi vaqt yashirin davrni ko'rsatadi»"
+  },
+  {
+   "q": "Mikrob sababi gumon qilinganda namuna qaysi tekshiruvga yuborilmaydi?",
+   "c": "sanitariya-kimyoviy tekshiruvga yuborilmaydi",
+   "w": [
+    "bakteriologik ekish tekshiruviga yuborilmaydi",
+    "serologik reaksiya tekshiruviga yuborilmaydi",
+    "gemokulturaga ekish tekshiruviga yuborilmaydi"
+   ],
+   "x": "«Mikrob sababi gumon qilinganda namuna sanitariya-kimyoviy tekshiruvga yuborilmaydi, kimyoviy modda gumon qilinganda esa bakteriologik tekshiruvga yuborilmaydi»"
+  },
+  {
+   "q": "Botulizm gumon qilinganda qon namunasi qachon olinadi?",
+   "c": "antitoksik zardob berishdan oldin olinadi",
+   "w": [
+    "antitoksik zardob berilgandan keyin olinadi",
+    "kasallikning 15-18 kunlari ikkinchi marta olinadi",
+    "yakuniy ma'lumotnoma yuborilgandan keyin olinadi"
+   ],
+   "x": "«botulizm gumon qilinganda esa antitoksik zardob berishdan oldin qon olinib, neytralizatsiya reaksiyasi o'tkaziladi.»"
+  },
+  {
+   "q": "Zaharlanganlar ko'p bo'lsa, serologik reaksiyaga qancha bemor qoni yuboriladi?",
+   "c": "og'ir kasallangan 10-15 bemor qoni",
+   "w": [
+    "og'ir kasallangan 1-3 bemor qoni",
+    "yengil kasallangan 7-10 bemor qoni",
+    "barcha bemorlar va xodimlar qoni"
+   ],
+   "x": "«Zaharlanganlar ko'p bo'lsa, og'ir kasallangan 10-15 bemor qoni serologik reaksiyaga yuboriladi, kam bo'lsa barcha bemorlar tekshiriladi.»"
+  },
+  {
+   "q": "Bosh vrach zaharlanish haqida Bosh davlat sanitariya vrachiga qancha muddatda ma'lum qiladi?",
+   "c": "24 soat ichida ma'lum qiladi",
+   "w": [
+    "72 soat ichida ma'lum qiladi",
+    "30 kun ichida ma'lum qiladi",
+    "ikki-uch kun ichida ma'lum qiladi"
+   ],
+   "x": "«bosh vrach esa 24 soat ichida Bosh davlat sanitariya vrachiga ma'lum qiladi.»"
+  }
+ ]
+}
