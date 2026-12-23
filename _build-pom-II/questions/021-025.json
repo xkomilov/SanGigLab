@@ -1,0 +1,562 @@
+{
+ "021": [
+  {
+   "q": "O'g'il bolaning biologik rivojlanishi qaysi ko'rsatkichlar majmuasi bo'yicha baholanadi?",
+   "c": "Tana uzunligi, yillik qo'shimcha, doimiy tishlar va jinsiy belgilar",
+   "w": [
+    "Tana vazni, ko'krak aylanasi, o'pka sig'imi va qo'l mushak kuchi",
+    "Tana uzunligi, tana vazni, doimiy tishlar va o'pkaning tirik sig'imi",
+    "Yillik qo'shimcha, ko'krak aylanasi, mushak kuchi va jinsiy belgilar"
+   ],
+   "x": "«O'g'il bolaning biologik rivojlanishi tana uzunligi, tana uzunligining yillik qo'shimchasi, doimiy tishlar soni va ikkilamchi jinsiy belgilarning shakllanish darajasi bo'yicha baholanadi.»"
+  },
+  {
+   "q": "Jismoniy rivojlanishni kompleks baholash sxemasining birinchi bosqichida nima aniqlanadi?",
+   "c": "Bolaning biologik yetilish darajasi",
+   "w": [
+    "Organizmning morfofunksional holati",
+    "Bo'yga mos vazn va ko'krak aylanasi",
+    "Bolaning jismoniy tarbiya guruhi"
+   ],
+   "x": "«Birinchi bosqichda bolaning rivojlanishi yoshiga mos, yoshidan o'zib ketgan yoki ortda qolgan deb aniqlanadi. Shu sababli bo'y, vazn va ko'krak qafasi aylanasi kabi ko'rsatkichlarni to'g'ri talqin qilish uchun avval biologik yetilish darajasi bilan tanishish zarur.»"
+  },
+  {
+   "q": "O'g'il bolalarda eng intensiv o'sish qaysi yoshda kuzatiladi?",
+   "c": "13-16 yoshda",
+   "w": [
+    "11-14 yoshda",
+    "7-11 yoshda",
+    "15-18 yoshda"
+   ],
+   "x": "«O'g'il bolalarda eng intensiv o'sish 13-16 yoshda kuzatiladi, shu sababli bu yoshda yillik qo'shimchani aniqlash alohida ahamiyatga ega.»"
+  },
+  {
+   "q": "Kichik maktab yoshida biologik rivojlanganlikning asosiy ko'rsatkichlari qaysilar?",
+   "c": "Tana uzunligi va doimiy tishlar soni",
+   "w": [
+    "Yillik o'sish va ikkilamchi jinsiy belgilar",
+    "Soqol-mo'ylov o'sishi va ovoz o'zgarishi",
+    "Tana vazni va ko'krak qafasi aylanasi"
+   ],
+   "x": "«Kichik maktab yoshida biologik rivojlanganlikning asosiy ko'rsatkichlari tana uzunligi va doimiy tishlar sonidir.»"
+  },
+  {
+   "q": "Nima uchun katta yoshlarga o'tgan sari doimiy tishlar sonining baholashdagi ahamiyati kamayadi?",
+   "c": "Tishlar soni 28 tagacha yetib, yillik o'sish va jinsiy belgilar yetakchi bo'ladi",
+   "w": [
+    "Sut tishlari qayta o'sib, doimiy tishlar sonini aniq sanab bo'lmay qoladi",
+    "Tishlar soni taqvimiy yoshdan farq qilmay, bo'y ko'rsatkichi o'rnini egallaydi",
+    "Doimiy tishlar soni har yili kamayib, vazn va ko'krak aylanasi yetakchi bo'ladi"
+   ],
+   "x": "«Katta yoshlarga o'tgan sari tishlar soni 28 tagacha yetadi va ko'rsatkichning ahamiyati kamayib, uning o'rniga yillik o'sish va jinsiy belgilar yetakchi bo'ladi.»"
+  },
+  {
+   "q": "Qov sohasidagi jun rivojlanishining uchinchi bosqichi qanday belgi bilan tavsiflanadi?",
+   "c": "Qalin va uzun jun butun qov uchburchagini egallaydi",
+   "w": [
+    "Sal qalinroq va uzunroq jun son sohasiga tarqaladi",
+    "Kalta va siyrak jun qov uchburchagini qoplaydi",
+    "Qalin va uzun jun son va qorin sohasiga o'tadi"
+   ],
+   "x": "«uchinchisida qalin va uzun bo'lib butun qov uchburchagini egallaydi»"
+  },
+  {
+   "q": "Jinsiy rivojlanish formulasida soqol va mo'ylov o'sishi qaysi harf bilan yoziladi?",
+   "c": "F harfi yoziladi",
+   "w": [
+    "P harfi yoziladi",
+    "A harfi yoziladi",
+    "V harfi yoziladi"
+   ],
+   "x": "«Belgi F harfi bilan yoziladi va jinsiy yetilishning keyingi bosqichlarini ko'rsatadi.»"
+  },
+  {
+   "q": "Ovoz mutatsiyasining bosqichlari qanday ketma-ketlikda kechadi?",
+   "c": "Ovoz avval dag'allashib sinadi, keyin erkaklarga xos ovozga o'tadi",
+   "w": [
+    "Ovoz avval erkaklarga xos bo'ladi, keyin dag'allashib sinib qoladi",
+    "Hiqildoq avval ko'rinadigan bo'ladi, keyin ovoz bir bosqichda pasayadi",
+    "Ovoz avval pasayadi, keyin hiqildoq faqat paypaslanganda bilinadi"
+   ],
+   "x": "«Ovoz mutatsiyasi ikki bosqichli: avval ovoz dag'allashib sinadi, keyin erkaklarga xos ovozga o'tadi.»"
+  },
+  {
+   "q": "Qanday holatda o'g'il bolaning jismoniy rivojlanishi yoshidan o'zib ketgan yoki ortda qolgan deb xulosa qilinadi?",
+   "c": "Ikki va undan ko'p ko'rsatkich me'yordan farq qilganda",
+   "w": [
+    "Bitta ko'rsatkich o'rtacha qiymatdan farq qilganda",
+    "Faqat tana uzunligi yosh me'yoridan farq qilganda",
+    "Doimiy tishlar soni taqvimiy yoshga mos kelganda"
+   ],
+   "x": "«Ko'rsatkichlarning ikkitasi yoki undan ko'pi me'yordan farq qilsa, bolaning jismoniy rivojlanishi yoshidan o'zib ketgan yoki ortda qolgan deb xulosa qilinadi.»"
+  },
+  {
+   "q": "Morfofunksional holatni baholashda haqiqiy qiymat bilan bo'yga mos qiymat farqi qaysi birlikda hisoblanadi?",
+   "c": "Sigmal og'ish birligida",
+   "w": [
+    "Yillik qo'shimcha birligida",
+    "Jinsiy yetilish darajasida",
+    "O'rtacha qiymat ko'rsatkichida"
+   ],
+   "x": "«haqiqiy qiymat bilan farqi sigmal og'ish birligida hisoblanadi»"
+  },
+  {
+   "q": "Tana uzunligi qaysi tartibda o'lchanadi?",
+   "c": "Ertalabki soatlarda bo'y o'lchagichda",
+   "w": [
+    "Tushdan keyin tashqi ko'zdan kechirishda",
+    "Jismoniy yuklamadan keyin bo'y o'lchagichda",
+    "Yillar bo'yicha ko'zdan kechirish orqali"
+   ],
+   "x": "«Tana uzunligi o'sish jarayonlarining asosiy ko'rsatkichi bo'lib, bo'y o'lchagichda ertalabki soatlarda aniqlanadi.»"
+  }
+ ],
+ "022": [
+  {
+   "q": "Qiz bolaning biologik rivojlanishini baholashda o'g'il bolalardagi kabi ko'rsatkichlarga qo'shimcha ravishda qaysi muddat hisobga olinadi?",
+   "c": "Hayz boshlangan muddat",
+   "w": [
+    "Sut tishlari almashgan muddat",
+    "Qov juni qalinlashgan muddat",
+    "Sut bezlari ko'tarilgan muddat"
+   ],
+   "x": "«Qiz bolaning biologik rivojlanishi tana uzunligi, tana uzunligining yillik qo'shimchasi, doimiy tishlar soni, ikkilamchi jinsiy belgilarning shakllanishi va hayz boshlangan muddat bo'yicha baholanadi.»"
+  },
+  {
+   "q": "Tibbiy ko'rikda hayz ko'rish muddati qaysi usul bilan aniqlanadi?",
+   "c": "So'rab aniqlash orqali",
+   "w": [
+    "Tashqi ko'zdan kechirishda",
+    "Bo'y o'lchagichda o'lchab",
+    "Regressiya shkalasi yordamida"
+   ],
+   "x": "«jinsiy belgilar tashqi ko'zdan kechirish orqali, hayz ko'rish muddati esa so'rab aniqlanadi»"
+  },
+  {
+   "q": "Qiz bolalarda eng intensiv o'sish qaysi yosh oralig'ida kuzatiladi?",
+   "c": "11-14 yoshda",
+   "w": [
+    "13-16 yoshda",
+    "7-10 yoshda",
+    "15-18 yoshda"
+   ],
+   "x": "«Qiz bolalarda eng intensiv o'sish 11-14 yoshda kuzatiladi, bu davr o'g'il bolalarnikidan ertaroq boshlanadi.»"
+  },
+  {
+   "q": "Jinsiy rivojlanish formulasida sut bezi qaysi harflar bilan belgilanadi?",
+   "c": "Ma harflari",
+   "w": [
+    "Me harflari",
+    "A harfi",
+    "P harfi"
+   ],
+   "x": "«To'rtinchi bosqichda so'rg'ich so'rg'ich oldi aylanasigacha ko'tarilib, ko'krak bezi shakllangan bo'ladi, belgi Ma harflari bilan yoziladi.»"
+  },
+  {
+   "q": "Sut bezlari rivojlanishining birinchi bosqichi uchun qaysi belgi xos?",
+   "c": "So'rg'ich aylanasidan sal ko'tarilgan, sut bezi bilinmaydi",
+   "w": [
+    "So'rg'ich va aylanasi konussimon, sut bezi sezilarli ko'tarilgan",
+    "So'rg'ich aylanasigacha ko'tarilib, ko'krak bezi shakllangan",
+    "So'rg'ich konussimon ko'rinishda, sut bezlari yana ko'tarilgan"
+   ],
+   "x": "«Birinchi bosqichda so'rg'ich so'rg'ich oldi aylanasidan sal ko'tarilgan, ammo sut bezi bilinmaydi»"
+  },
+  {
+   "q": "Qo'ltiq ostidagi junning rivojlanishi necha bosqichda baholanadi?",
+   "c": "Uch bosqichda",
+   "w": [
+    "To'rt bosqichda",
+    "Ikki bosqichda",
+    "Bir bosqichda"
+   ],
+   "x": "«Qo'ltiq ostidagi jun uch bosqichda baholanadi: birinchisida siyrak, ikkinchisida qo'ltiq o'rtasida sal qalinroq, uchinchisida qalin va uzun jun bilan qoplangan bo'ladi.»"
+  },
+  {
+   "q": "Menarxe deganda nima tushuniladi?",
+   "c": "Hayz birinchi bor ko'rilgan yosh",
+   "w": [
+    "Hayz doimiylashgan davr yoshi",
+    "Sut bezi shakllana boshlagan yosh",
+    "Qov juni paydo bo'lgan davr yoshi"
+   ],
+   "x": "«U hayz birinchi bor ko'rilgan yosh, ya'ni menarxe, bilan belgilanadi»"
+  },
+  {
+   "q": "Qiz bolada jinsiy yetilganlikdan qaysi belgilar dalolat beradi?",
+   "c": "Junning qalin o'sishi va hayz ko'rishning doimiyligi",
+   "w": [
+    "Junning siyrak paydo bo'lishi va sut tishi almashinuvi",
+    "So'rg'ich aylanasining sal ko'tarilishi va kalta jun",
+    "Qo'ltiq ostida kalta jun va bo'yning yillik qo'shimchasi"
+   ],
+   "x": "«Qov va qo'ltiq ostida junning paydo bo'lishi jinsiy rivojlanishning boshlanishidan, junning qalin o'sishi va hayz ko'rishning doimiyligi esa jinsiy yetilganlikdan dalolat beradi.»"
+  },
+  {
+   "q": "Jinsiy yetilishning uchinchi darajasida hayz ko'rish bo'yicha qanday holat kuzatiladi?",
+   "c": "Hayz ko'rish boshlanadi",
+   "w": [
+    "Hayz doimiy bo'lib qoladi",
+    "Hayz hali nol bilan yoziladi",
+    "Hayz yakka-yakka ko'rinadi"
+   ],
+   "x": "«Uchinchi darajada qov va qo'ltiq osti qalin va uzun jun bilan qoplanadi, sut bezlari sal ko'tariladi, hayz ko'rish boshlanadi.»"
+  },
+  {
+   "q": "Mahalliy materiallarda hayz ko'rishning o'rtacha yoshi jadvaldagidan farq qilsa, nima qilinadi?",
+   "c": "Jadvaldagi barcha ko'rsatkichlar bir yilga siljitib qo'llanadi",
+   "w": [
+    "Faqat hayz ko'rish muddati umumiy baholashdan chiqarib tashlanadi",
+    "Jadvaldagi bo'y ko'rsatkichi sigmal og'ish bilan almashtiriladi",
+    "Qizlar o'g'il bolalar uchun tuzilgan jadval bo'yicha baholanadi"
+   ],
+   "x": "«Mahalliy materiallarda hayz ko'rishning o'rtacha yoshi jadvaldagidan farq qilsa, jadvaldagi barcha ko'rsatkichlar bir yilga siljitilib qo'llanadi.»"
+  },
+  {
+   "q": "Jinsiy belgi rivojlanmagan bo'lsa, formulada u qanday belgilanadi?",
+   "c": "Nol bilan belgilanadi",
+   "w": [
+    "Yillik qo'shimcha bilan yoziladi",
+    "Me harflari yoziladi",
+    "Sigmal birlikda belgilanadi"
+   ],
+   "x": "«Belgi rivojlanmagan bo'lsa, u nol bilan belgilanadi, natijada qizning jinsiy rivojlanish formulasi tuziladi.»"
+  }
+ ],
+ "023": [
+  {
+   "q": "Flyuroz patogenezida yetakchi omil qaysi almashinuvning buzilishi bilan ifodalanadi?",
+   "c": "Kalsiy bilan bog'liq mineral almashinuvining",
+   "w": [
+    "Kollagen bilan bog'liq oqsil almashinuvining",
+    "Kislorodning faol shakllari almashinuvining",
+    "Amelogenin bilan bog'liq emal almashinuvining"
+   ],
+   "x": "«Flyuroz patogenezida yetakchi omil mineral almashinuvining, birinchi navbatda kalsiy bilan bog'liq almashinuv va suyak hamda tish to'qimalarida mineralizatsiya jarayonining buzilishidir.»"
+  },
+  {
+   "q": "Flyurozda o'zgaradigan kalsiy almashinuvi qaysi gormon bilan boshqariladi?",
+   "c": "Paratgormon",
+   "w": [
+    "Kalsitonin",
+    "Sklerostin",
+    "Amelogenin"
+   ],
+   "x": "«Paratgormon bilan boshqariladigan kalsiy almashinuvi o'zgarib, suyak to'qimasining qayta qurilishi tezlashadi.»"
+  },
+  {
+   "q": "Ichimlik suvida ftor miqdori qaysi me'yordan oshmasligi kerak?",
+   "c": "0,7 mg/dm3",
+   "w": [
+    "1,2 mg/dm3",
+    "0,3 mg/dm3",
+    "2,0 mg/dm3"
+   ],
+   "x": "«Ichimlik suvida ftor miqdori 0,7 mg/dm3 dan oshmasligi kerak, u GOST 4386 usuli bilan aniqlanadi.»"
+  },
+  {
+   "q": "Laboratoriyada ichimlik suvidagi ftor miqdorini aniqlash uchun qaysi usul qo'llanadi?",
+   "c": "Fotometrik usul",
+   "w": [
+    "Organoleptik usul",
+    "Mikrobiologik usul",
+    "Ko'zdan kechirish usuli"
+   ],
+   "x": "«Ichimlik suvidagi ftor miqdori fotometrik usul bilan aniqlanib, 0,7 mg/dm3 me'yori bilan solishtiriladi.»"
+  },
+  {
+   "q": "Ftor ameloblastlarga ta'sir qilganda emalning yetarli mineralizatsiyalanmasligiga nima sabab bo'ladi?",
+   "c": "Amelogenin gidrolizi va chiqarilishining kechikishi",
+   "w": [
+    "Birinchi tur kollagen tuzilishining buzilishi",
+    "Osteoklastlar faoliyatining ikki fazali o'zgarishi",
+    "Sklerostin va RANKL ifodasining o'zgarib qolishi"
+   ],
+   "x": "«Ftor ameloblastlarning oqsil ishlab chiqarishini buzadi, amelogeninning gidrolizi va chiqarilishini kechiktiradi, natijada emal yetarli mineralizatsiyalanmaydi.»"
+  },
+  {
+   "q": "Flyurozda suyak ultratuzilishining o'zgarishi va yetilmagan to'qima hosil bo'lishiga nima sabab bo'ladi?",
+   "c": "Birinchi tur kollagen tuzilishining buzilishi",
+   "w": [
+    "Ameloblastlarda amelogenin chiqarilishining kechikishi",
+    "Kalsitonin retseptori genining polimorfizmi",
+    "Suvda ftor miqdorining yetarli emasligi"
+   ],
+   "x": "«Ftor birinchi tur kollagenning tuzilishini buzadi, shu tufayli suyak ultratuzilishi o'zgaradi va yetilmagan to'qima hosil bo'ladi.»"
+  },
+  {
+   "q": "Tish flyurozining eng erta o'ziga xos belgisi qaysi?",
+   "c": "Emalda dog'lar va tishlar rangining o'zgarishi",
+   "w": [
+    "Dentin va sementning ham jarayonga qo'shilishi",
+    "Suyak atrofidagi yumshoq to'qimalar suyaklanishi",
+    "Tog'ay va bo'g'imlarda degenerativ o'zgarishlar"
+   ],
+   "x": "«Tish flyuroziga emalda dog'lar va tishlarning rangi o'zgarishi xos bo'lib, bu kasallikning eng erta o'ziga xos belgisidir.»"
+  },
+  {
+   "q": "Endemik flyuroz asosan qanday suv iste'mol qilinadigan hududlarda uchraydi?",
+   "c": "Ftor miqdori 1,2 mg/l dan yuqori bo'lgan",
+   "w": [
+    "Ftor miqdori 0,3 mg/l dan kam bo'lgan",
+    "Ftor miqdori 0,5-0,6 mg/l atrofida bo'lgan",
+    "Ftor miqdori 0,7 mg/l dan past bo'lgan"
+   ],
+   "x": "«Ftor miqdori 1,2 mg/l dan yuqori bo'lgan suv iste'mol qilinadigan hududlarda endemik flyuroz uchraydi»"
+  },
+  {
+   "q": "Qaysi sharoitda ichimlik suvini ftorlash tavsiya etiladi?",
+   "c": "Suvdagi ftor 0,3 mg/l dan kam bo'lganda",
+   "w": [
+    "Bolalar orasida emal dog'lanishi aniqlanganda",
+    "Ratsionda ftor kuniga 2 mg dan oshganda",
+    "Atrof-muhit ftor chiqindilari bilan ifloslanganda"
+   ],
+   "x": "«Ichimlik suvini ftorlash karies profilaktikasi uchun qo'llanadi, ammo ftor suvda 0,3 mg/l dan kam bo'lganda tavsiya etiladi»"
+  },
+  {
+   "q": "Suvni ftorlovchi stansiyalarda ftorlashning eng mas'uliyatli bosqichi qaysi?",
+   "c": "Dozalash to'g'riligini ta'minlash",
+   "w": [
+    "Suvdan ortiqcha ftorni chiqarish",
+    "Karies darajasini o'rganib chiqish",
+    "Emal dog'lanishini aniqlab borish"
+   ],
+   "x": "«Dozalash to'g'riligi ftorlashning eng mas'uliyatli bosqichi hisoblanadi va suvdagi ftor miqdorining maqbul darajada qolishini ta'minlaydi.»"
+  },
+  {
+   "q": "Flyurozda ftorning qo'shimcha manbalari qatoriga qaysi biri kiradi?",
+   "c": "G'isht choy va bitumli ko'mir tutuni",
+   "w": [
+    "Suyakdagi kollagen va matriks",
+    "Suvni ftorlovchi stansiya reagentlari",
+    "Tish emali va suyak to'qimasi oqsillari"
+   ],
+   "x": "«Qo'shimcha manbalar qatoriga qora choy, ayniqsa g'isht choy, hamda ftori ko'p bitumli ko'mirni yoqib ovqat pishirish va mahsulotlarni quritish kiradi.»"
+  }
+ ],
+ "024": [
+  {
+   "q": "Gigiyenada bolalik davri nima uchun yosh guruhlariga bo'linadi?",
+   "c": "Bolalar mahsulotlariga talablar yoshga qarab farqlanadi",
+   "w": [
+    "Bolalar mahsulotlariga bitta umumiy me'yor qo'llanadi",
+    "O'yinchoqlar bir xil yosh chegarasi bilan baholanmaydi",
+    "Kiyim va poyabzal me'yorlari mahsulot turiga bog'lanmaydi"
+   ],
+   "x": "«Gigiyenada bu davr yosh guruhlariga bo'linadi, chunki kiyim, poyabzal, o'yinchoq va boshqa bolalar mahsulotlariga qo'yiladigan talablar yoshga qarab farqlanadi.»"
+  },
+  {
+   "q": "Sanitariya me'yorlariga ko'ra kichik yoshdagi bolalar deb qaysi yoshdagilar tushuniladi?",
+   "c": "Bir yoshdan uch yoshgacha",
+   "w": [
+    "Tug'ilgandan bir yoshgacha",
+    "Uch yoshdan yetti yoshgacha",
+    "Yetti yoshdan o'n to'rt yoshgacha"
+   ],
+   "x": "«Kichik yoshdagi bolalar deb bir yoshdan uch yoshgacha bo'lgan bolalar tushuniladi.»"
+  },
+  {
+   "q": "Go'daklarning birinchi qavat kiyimlarida gigroskopiklik kamida qancha bo'lishi lozim?",
+   "c": "14 foiz",
+   "w": [
+    "9 foiz",
+    "6 foiz",
+    "12 foiz"
+   ],
+   "x": "«birinchi qavat kiyimlarida gigroskopiklik kamida 14 foiz, havo o'tkazuvchanlik kamida 150 dm3/m2s bo'lishi lozim»"
+  },
+  {
+   "q": "O'smirlar (14-18 yosh) kiyimining gigroskopikligi uchun qaysi eng past qiymat belgilangan?",
+   "c": "Kamida 6 foiz",
+   "w": [
+    "Kamida 9 foiz",
+    "Kamida 14 foiz",
+    "Kamida 3 foiz"
+   ],
+   "x": "«Bu yoshda kiyimning gigroskopikligi kamida 6 foiz, havo o'tkazuvchanligi kamida 100 dm3/m2s bo'lishi kerak»"
+  },
+  {
+   "q": "Uch yoshgacha bolalar o'yinchoqlarida qaysi materiallardan foydalanilmaydi?",
+   "c": "Tabiiy mo'yna, teri, shisha va chinni",
+   "w": [
+    "Yumshoq va elastik ichki qism matosi",
+    "To'ldiruvchili o'yinchoq tayyorlash materiali",
+    "Konstruktor va modellarning katta qismlari"
+   ],
+   "x": "«uch yoshgacha bolalar o'yinchoqlarida tabiiy mo'yna, teri, shisha, chinni, karton va qog'oz ishlatilmaydi»"
+  },
+  {
+   "q": "Uch yoshgacha bolalar uchun ovozli o'yinchoqlarda tovushning ekvivalent darajasi qancha bo'lishi mumkin?",
+   "c": "60 dBA dan oshmaydi",
+   "w": [
+    "65 dBA dan oshmaydi",
+    "70 dBA dan oshmaydi",
+    "80 dBA dan oshmaydi"
+   ],
+   "x": "«Ovozli o'yinchoqlarda tovushning ekvivalent darajasi uch yoshgacha bolalar uchun 60 dBA, maksimal daraja esa 70 dBA dan oshmaydi.»"
+  },
+  {
+   "q": "Maktabgacha yoshdagi bolalar poyabzali poshnasining balandligi qancha bo'lishi belgilangan?",
+   "c": "Balandligi 5-10 mm",
+   "w": [
+    "Balandligi 15-20 mm",
+    "Balandligi 25-30 mm",
+    "Balandligi 35-40 mm"
+   ],
+   "x": "«poyabzal poshnasining balandligi esa 5-10 mm bo'lishi belgilangan»"
+  },
+  {
+   "q": "Konstruktor va modellarda lehimlash qaysi yoshgacha bolalar uchun mumkin emas?",
+   "c": "10 yoshgacha",
+   "w": [
+    "6 yoshgacha",
+    "8 yoshgacha",
+    "3 yoshgacha"
+   ],
+   "x": "«Konstruktor va modellarda lehimlash 10 yoshgacha bolalar uchun mumkin emas.»"
+  },
+  {
+   "q": "Tish cho'tkasining qattiqligi yoshga qarab qanday tanlanadi?",
+   "c": "12 yoshgacha yumshoq, kattalarga o'rtacha qattiqlikda",
+   "w": [
+    "12 yoshgacha o'rtacha, kattalarga yumshoq qattiqlikda",
+    "3 yoshgacha o'rtacha, 3 yoshdan kattalarga yumshoq",
+    "8 yoshgacha yumshoq, 8 yoshdan yumshoq va elastik"
+   ],
+   "x": "«12 yoshgacha bolalar uchun tish cho'tkalari yumshoq, 12 yoshdan kattalar uchun esa o'rtacha qattiqlikda tanlanishi talab etiladi»"
+  },
+  {
+   "q": "Yosh bosqichlari bo'yicha me'yorlarning farqlanishi nima bilan izohlanadi?",
+   "c": "O'sish sur'ati va tashqi omillarga sezgirlik bir xil emasligi",
+   "w": [
+    "Mahsulotni ishlab chiqaruvchi va sotuvchi talablari bir xil emasligi",
+    "O'yinchoq namunasini tanlash va saqlash usuli bir xil emasligi",
+    "Laboratoriya xulosasini rasmiylashtirish shakli bir xil emasligi"
+   ],
+   "x": "«Yosh bosqichlari bo'yicha me'yorlarning farqi bolaning o'sish sur'ati, tayanch-harakat tizimi shakllanishi va tashqi muhit omillariga sezgirligi bir xil emasligi bilan izohlanadi.»"
+  },
+  {
+   "q": "Kiyim va o'yinchoq tovushi me'yorlarida maktabgacha yosh guruhi qanday farqlanadi?",
+   "c": "Kiyimda 3-7 yosh, o'yinchoq tovushida 3-6 yosh",
+   "w": [
+    "Kiyimda 3-6 yosh, o'yinchoq tovushida 3-7 yosh",
+    "Kiyimda 1-3 yosh, o'yinchoq tovushida 3-6 yosh",
+    "Kiyimda 7-14 yosh, o'yinchoq tovushida 6-8 yosh"
+   ],
+   "x": "«kiyim ko'rsatkichlarida 3-7 yosh, o'yinchoq tovushi bo'yicha esa 3-6 yosh guruhi qo'llanadi»"
+  }
+ ],
+ "025": [
+  {
+   "q": "Maktab yoshidagi bolalar uchun namunaviy taomnoma kamida necha kunga ishlab chiqiladi?",
+   "c": "10 kunga",
+   "w": [
+    "7 kunga",
+    "5 kunga",
+    "30 kunga"
+   ],
+   "x": "«Maktab yoshidagi bolalar uchun namunaviy taomnoma kamida 10 kunga ishlab chiqiladi»"
+  },
+  {
+   "q": "Kunlik ratsionda oqsil, yog' va uglevodlarning optimal nisbati qanday?",
+   "c": "Oqsil, yog', uglevod 1:1:4",
+   "w": [
+    "Oqsil, yog', uglevod 1:2:4",
+    "Oqsil, yog', uglevod 1:1:2",
+    "Oqsil, yog', uglevod 4:1:1"
+   ],
+   "x": "«Kunlik ovqatlanish ratsionida oqsil, yog' va uglevodlarning optimal nisbati 1:1:4 bo'ladi»"
+  },
+  {
+   "q": "7-11 yoshdagi o'quvchilarning kunlik energiyaga ehtiyoji qancha?",
+   "c": "2350 kkal",
+   "w": [
+    "2713 kkal",
+    "2600 kkal",
+    "3000 kkal"
+   ],
+   "x": "«7-11 yoshdagi o'quvchilar uchun kunlik ehtiyoj 77 g oqsil, 79 g yog', 335 g uglevod va 2350 kkal energiyani»"
+  },
+  {
+   "q": "Maktabda tushlik kunlik energiya ehtiyojining qancha qismini qoplaydi?",
+   "c": "Tushlik 30-35 %",
+   "w": [
+    "Tushlik 20-25 %",
+    "Tushlik 10-15 %",
+    "Tushlik 55-60 %"
+   ],
+   "x": "«Maktabda nonushta kunlik energiya va ozuqa ehtiyojining 20-25 %, tushlik 30-35 %, ikkinchi tushlik 10-15 % ni qoplaydi»"
+  },
+  {
+   "q": "Nima uchun go'sht va baliq taomlari kunning birinchi yarmida beriladi?",
+   "c": "Oshqozonda uzoq saqlanib, ko'proq hazm shirasini talab qiladi",
+   "w": [
+    "Oshqozonda oson hazm bo'lib, kamroq hazm shirasini talab qiladi",
+    "Kechki ovqatga sutli va o'simlik mahsulotlari yaroqsiz hisoblanadi",
+    "Tushlikda kaloriya miqdori normadan ko'proq chetlanishi mumkin"
+   ],
+   "x": "«Oqsilga boy mahsulotlar yog' bilan berilganda oshqozonda uzoq saqlanib, ko'proq hazm shirasini talab qiladi.»"
+  },
+  {
+   "q": "Har bir ovqat uchun kaloriya miqdori belgilangan normadan qanchaga chetlanishi mumkin?",
+   "c": "Normadan ±5 %",
+   "w": [
+    "Normadan ±10 %",
+    "Normadan ±15 %",
+    "Normadan ±20 %"
+   ],
+   "x": "«Har bir ovqat uchun kaloriya miqdori belgilangan normadan ±5 % chetlanishi mumkin.»"
+  },
+  {
+   "q": "Namunaviy taomnomada taomlarning takrorlanishi bo'yicha qanday talab bor?",
+   "c": "Bir taom ketma-ket ikki kun kiritilmaydi",
+   "w": [
+    "Bir taom haftada bir martadan berilmaydi",
+    "Bir taom har ikki kunda takrorlab beriladi",
+    "Bir taom faqat tushlikda takror beriladi"
+   ],
+   "x": "«Namunaviy taomnomaga bir taom yoki pishiriq mahsulotlari bir kunning o'zida takroran hamda ketma-ket ikki kun kiritilmaydi.»"
+  },
+  {
+   "q": "Maktabgacha ta'lim tashkilotida baliq va tvorog har kuni berilmasa, belgilangan miqdor qanday ta'minlanadi?",
+   "c": "10 kun davomida miqdor to'liq beriladi",
+   "w": [
+    "Har hafta oxirida ikki baravar beriladi",
+    "30 kun davomida qisman qoplab beriladi",
+    "Har kuni saryog' miqdori oshirib beriladi"
+   ],
+   "x": "«belgilangan miqdor dekada, ya'ni 10 kun davomida to'liq beriladi»"
+  },
+  {
+   "q": "Texnologik xaritada quyidagilardan qaysilari ko'rsatiladi?",
+   "c": "Retseptura, tayyorlash texnologiyasi va energetik qiymat",
+   "w": [
+    "Ovqatlanish zali, taom nomi va tasdiqlangan miqdori",
+    "Harorat jurnali, sutkalik namuna va taom vazni",
+    "Mavsum, o'quvchilar yoshi va jismoniy yuklama"
+   ],
+   "x": "«unda taom retsepturasi, tayyorlash texnologiyasi, tarkibiy qismlari, energetik qiymati, oqsil, yog' va uglevod miqdori ko'rsatiladi»"
+  },
+  {
+   "q": "Tez buziladigan mahsulotlarning saqlanishi qanday nazorat qilinadi?",
+   "c": "Simobsiz termometr bilan, natija jurnalga yoziladi",
+   "w": [
+    "Simobli termometr bilan, natija jurnalga yoziladi",
+    "Organoleptik baholash bilan, natija xaritaga yoziladi",
+    "Sutkalik namuna olish bilan, natija menyuga yoziladi"
+   ],
+   "x": "«Tez buziladigan mahsulotlarning saqlanishi termometr yordamida nazorat qilinadi, simobli termometr taqiqlanadi. Natijalar harorat o'lchash jurnaliga yoziladi»"
+  },
+  {
+   "q": "O'rtacha sutkalik ovqatlanish me'yorlari qachon hisoblanib qiyoslanadi?",
+   "c": "Har hafta yoki 10 kunlik oxirida",
+   "w": [
+    "Har kuni ertasi kun uchun taqsimot tuzilganda",
+    "Har mavsum boshlanishida bir marta",
+    "Har oy oxirida ikki marta"
+   ],
+   "x": "«Har hafta yoki 10 kunlik oxirida bir martadan o'rtacha sutkalik ovqatlanish me'yorlarini hisoblash va qiyoslash o'tkaziladi.»"
+  }
+ ]
+}
