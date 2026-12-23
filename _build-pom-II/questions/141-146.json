@@ -1,0 +1,614 @@
+{
+ "141": [
+  {
+   "q": "Demografik hodisaning intensivligini baholash uchun uning mutlaq soni nimaga nisbatan solishtiriladi?",
+   "c": "Hodisa kelib chiqqan muhit, ya'ni aholi soniga",
+   "w": [
+    "Ro'yxatga olingan tirik tug'ilishlar soniga",
+    "Hisobot tayyorlagan statistika boshqarmalari soniga",
+    "Davolash ishlarida qatnashgan shifokorlar soniga"
+   ],
+   "x": "«Shu sababli hodisaning intensivligini baholash uchun uni kelib chiqqan muhitga, ya'ni aholi soniga nisbatan solishtirish talab etiladi.»"
+  },
+  {
+   "q": "Statsionarda o'lim ko'rsatkichi qaysi asosga nisbatan topiladi?",
+   "c": "Har 100 davolangan bemorga",
+   "w": [
+    "Har 1000 nafar aholiga",
+    "Har 10000 nafar ishchiga",
+    "Har 100000 tirik tug'ilganga"
+   ],
+   "x": "«Vaqtincha mehnat qobiliyatini yo'qotish har 100 ishchiga, statsionarda o'lim esa har 100 davolangan bemorga nisbatan topiladi»"
+  },
+  {
+   "q": "O'rtacha yillik aholi soni odatda qanday hisoblanadi?",
+   "c": "1 yanvar va 31 dekabr sonlari yig'indisining yarmi olinadi",
+   "w": [
+    "1 yanvar va 31 dekabr sonlarining ayirmasi olinadi",
+    "Yil davomida tug'ilgan va o'lganlar sonining yarmi olinadi",
+    "Yil boshidagi aholi soni 1000 ga ko'paytirib olinadi"
+   ],
+   "x": "«O'rtacha yillik aholi soni sifatida odatda yil boshidagi, ya'ni 1 yanvardagi va yil oxiridagi, ya'ni 31 dekabrdagi sonlar yig'indisining yarmi olinadi.»"
+  },
+  {
+   "q": "Chaqaloqni tug'ilganlik bo'yicha qayd etish uchun qaysi hujjat asos bo'lib xizmat qiladi?",
+   "c": "Tug'ruqxonada beriladigan tug'ruq to'g'risidagi tibbiy guvohnoma",
+   "w": [
+    "Poliklinika shifokori to'ldiradigan o'lim haqidagi tibbiy guvohnoma",
+    "Viloyat statistika boshqarmasi tayyorlaydigan yillik hisobot",
+    "Aholini ro'yxatga olish natijalari asosidagi o'lim jadvali"
+   ],
+   "x": "«asos sifatida esa tug'ruqxonada beriladigan tug'ruq to'g'risidagi tibbiy guvohnoma xizmat qiladi»"
+  },
+  {
+   "q": "Aholining tabiiy o'sish ko'rsatkichi qanday topiladi?",
+   "c": "Umumiy tug'ilish ko'rsatkichidan umumiy o'lim ko'rsatkichi ayiriladi",
+   "w": [
+    "Umumiy o'lim ko'rsatkichidan migratsiya ko'rsatkichi ayiriladi",
+    "Umumiy tug'ilish ko'rsatkichiga umumiy o'lim ko'rsatkichi qo'shiladi",
+    "Tirik tug'ilganlar soni umumiy o'lganlar soniga ko'paytiriladi"
+   ],
+   "x": "«Aholining tabiiy o'sish ko'rsatkichi umumiy tug'ilish ko'rsatkichidan umumiy o'lim ko'rsatkichini ayirish yo'li bilan topiladi.»"
+  },
+  {
+   "q": "Qaysi yosh tarkibida 0-14 yoshdagilar 20 foizni, 50 yosh va undan kattalar 30 foizni tashkil etadi?",
+   "c": "Regressiv tarkibda, aholi soni kamayadi",
+   "w": [
+    "Progressiv tarkibda, aholi soni o'sadi",
+    "Statsionar tarkibda, aholi soni turg'un qoladi",
+    "Mexanik tarkibda, aholi soni ko'chishga bog'liq"
+   ],
+   "x": "«regressiv tarkibda esa 20, 50 va 30 foiz bo'lib, aholi soni kamayadi»"
+  },
+  {
+   "q": "Bir yoshgacha o'limni Ratts usuli bilan hisoblashda maxrajga nima olinadi?",
+   "c": "Joriy yilda tug'ilganlarning 2/3 qismi va o'tgan yilda tug'ilganlarning 1/3 qismi",
+   "w": [
+    "Joriy yilda tug'ilganlarning 1/3 qismi va o'tgan yilda tug'ilganlarning 2/3 qismi",
+    "Joriy yilda o'lgan bolalarning 2/3 qismi va o'tgan yilda o'lganlarning 1/3 qismi",
+    "Joriy yil va o'tgan yilda tirik tug'ilganlar soni yig'indisining yarmi"
+   ],
+   "x": "«maxrajga joriy yilda tug'ilganlarning 2/3 qismi va o'tgan yilda tug'ilganlarning 1/3 qismi qo'shiladi»"
+  },
+  {
+   "q": "Neonatal o'lim qaysi davrdagi o'limni bildiradi?",
+   "c": "Birinchi 28 kunlik, ya'ni 0-27 kunlik davrdagi",
+   "w": [
+    "Birinchi 7 kunlik, ya'ni 0-6 kunlik davrdagi",
+    "Bir oylikdan bir yoshgacha bo'lgan davrdagi",
+    "Ikki yoki to'rt haftalik kech bosqich davrdagi"
+   ],
+   "x": "«Neonatal o'lim birinchi 28 kunlik davrdagi, ya'ni 0-27 kunlik o'limni bildiradi»"
+  },
+  {
+   "q": "To'liq o'lim (hayot) jadvali qanday yosh oraliqlarida tuziladi?",
+   "c": "0 dan 100 yoshgacha bir yillik oraliqda",
+   "w": [
+    "0 dan 100 yoshgacha besh yillik oraliqda",
+    "15 dan 49 yoshgacha bir yillik oraliqda",
+    "0 dan 14 yoshgacha o'n yillik oraliqda"
+   ],
+   "x": "«to'liq jadval 0 dan 100 yoshgacha bir yillik oraliqda, qisqartirilgan jadval esa 5 yoki 10 yillik yosh guruhlarida beriladi»"
+  },
+  {
+   "q": "Bir yoshgacha o'lim kamayganligi haqida ishonchli xulosa chiqarish uchun nima talab etiladi?",
+   "c": "Kamida uch yil davomida bir xil pasayish kuzatilishi",
+   "w": [
+    "Bir yil ichida ko'rsatkichning keskin kamayishi kuzatilishi",
+    "Ikki yil davomida tug'ilganlar soni deyarli bir xil bo'lishi",
+    "Aholisi kamida 100000 bo'lgan hududda jadval tuzilishi"
+   ],
+   "x": "«Bir yoshgacha o'lim bo'yicha ishonchli xulosa uchun kamida uch yil davomida bir xil pasayish kuzatilishi kerak»"
+  }
+ ],
+ "142": [
+  {
+   "q": "Ambulatoriya sharoitida davolovchi shifokor mehnatga yaroqsizlik varaqasini yakka o'zi necha kungacha berishga haqli?",
+   "c": "Besh kalendar kunigacha",
+   "w": [
+    "O'n kalendar kunigacha",
+    "Ikki kalendar kunigacha",
+    "O'n besh kalendar kunigacha"
+   ],
+   "x": "«Ambulatoriya sharoitida davolovchi shifokor varaqani yakka o'zi besh kalendar kunigacha berishga haqli.»"
+  },
+  {
+   "q": "Statsionarda davolangan bemorga mehnatga yaroqsizlik varaqasi qanday tartibda beriladi?",
+   "c": "Davolanishning butun davri uchun chiqarilish paytida bir yo'la",
+   "w": [
+    "Har besh kalendar kunida davolovchi shifokor tomonidan",
+    "Har o'n kalendar kunida vrachlik maslahat komissiyasi tomonidan",
+    "Murojaat qilingan kundan boshlab ikki oydan ortiq bo'lmagan muddatga"
+   ],
+   "x": "«Statsionarda davolangan bemorga varaqa davolanishning butun davri uchun chiqarilish paytida bir yo'la beriladi.»"
+  },
+  {
+   "q": "Varaqaning yakuniy tashxis satrida kasallik qanday ko'rsatiladi?",
+   "c": "Nomi va KXT-10 kodi, sindrom hamda simptomlarsiz",
+   "w": [
+    "Nomi va KXT-10 kodi, sindrom hamda simptomlarni ko'rsatgan holda",
+    "Bemorning shikoyatlari va sindrom nomi, kodni ko'rsatmagan holda",
+    "Laboratoriya natijalari va kasbiy anamnez xulosasini yozgan holda"
+   ],
+   "x": "«Varaqaning yakuniy tashxis satrida mehnatga vaqtincha layoqatsizlikka sabab bo'lgan kasallik nomi va KXT-10 kodi sindrom hamda simptomlarsiz ko'rsatiladi.»"
+  },
+  {
+   "q": "Bitta yaroqsizlik holatining o'rtacha davomiyligi qanday hisoblanadi?",
+   "c": "Yaroqsizlik kunlari soni holatlar soniga bo'linadi",
+   "w": [
+    "Yaroqsizlik holatlari soni ishchilar soniga bo'linadi",
+    "Yaroqsizlik kunlari soni 100 ga ko'paytirib ishchilar soniga bo'linadi",
+    "Bemor shaxslar soni o'rtacha ishchilar soniga bo'linadi"
+   ],
+   "x": "«uchinchisi kunlarni holatlarga bo'lish yo'li bilan topiladi»"
+  },
+  {
+   "q": "Kontingent bo'yicha salomatlik indeksi nimani ifodalaydi?",
+   "c": "Yil davomida kasal bo'lmagan ishchilarning o'rtacha ishchilar soniga foizdagi nisbatini",
+   "w": [
+    "Joriy yilda mehnat qobiliyatini yo'qotgan ishchilarning o'rtacha ishchilar soniga nisbatini",
+    "Har 100 ishchiga to'g'ri keladigan yaroqsizlik kunlarining o'rtacha sonini",
+    "Besh marta va undan ko'p kasallangan ishchilarning holatlar soniga nisbatini"
+   ],
+   "x": "«Kontingent bo'yicha salomatlik indeksi yil davomida kasal bo'lmagan ishchilar sonini o'rtacha ishchilar soniga nisbatan foizda ifodalaydi.»"
+  },
+  {
+   "q": "Nogironlik holati vaqtincha mehnatga layoqatsizlikdan qaysi xususiyatlari bilan farqlanadi?",
+   "c": "Davomiyligi va barqarorligi",
+   "w": [
+    "Nafaqa to'lash muddati",
+    "Kasallikning KXT-10 kodi",
+    "Varaqani beruvchi shifokor"
+   ],
+   "x": "«Bu holat vaqtincha mehnatga layoqatsizlikdan davomiyligi va barqarorligi bilan farq qiladi.»"
+  },
+  {
+   "q": "Ekspertizaga yo'llangan fuqaroning mehnatga yaroqsizlik varaqasi qachondan to'xtatiladi?",
+   "c": "Komissiyaga yo'llangan kundan",
+   "w": [
+    "Nogironlik guruhi belgilangan kundan",
+    "Mehnat qobiliyati tiklangan kundan",
+    "Davolovchi shifokor uzaytirgan kundan"
+   ],
+   "x": "«fuqaro komissiyaga yo'llanadi va varaqa muddati yo'llangan kundan to'xtatiladi»"
+  },
+  {
+   "q": "Nogironlikning kasbiy bog'liqligini isbotlash uchun qaysi hujjatlar to'planadi?",
+   "c": "Kasbiy anamnez, sanitariya-gigiyenik tavsifnoma, tibbiy ko'rik xulosalari va ambulatoriya yozuvlari",
+   "w": [
+    "Nafaqa to'lash hujjatlari, ichki mehnat tartibi, sud qarori va kasaba uyushmasi talabnomasi",
+    "Varaqa rekvizitlari, KXT-10 kodi, statsionarda davolanish davri va ishga chiqmaslik sababi",
+    "Korxona statistik hisoboti, salomatlik indeksi, holatlar soni va kunlar soni"
+   ],
+   "x": "«Kasbiy bog'liqlikni isbotlash uchun kasbiy anamnez, ish joyining sanitariya-gigiyenik tavsifnomasi, davriy tibbiy ko'rik xulosalari va ambulatoriya yozuvlari to'planadi.»"
+  },
+  {
+   "q": "Kasb kasalliklarida I nogironlik guruhi qaysi bemorlarga tayinlanadi?",
+   "c": "O'z-o'ziga xizmat qila olmaydigan va doimiy parvarishga muhtoj bemorlarga",
+   "w": [
+    "Oddiy ishlab chiqarish sharoitida ishlay olmaydigan, mehnat layoqatini yo'qotgan bemorlarga",
+    "Ish hajmini muayyan muddatga qisman cheklash zarur bo'lgan bemorlarga",
+    "Zararli omil ta'sirini bartaraf etib, boshqa kasbni o'rganadigan bemorlarga"
+   ],
+   "x": "«I guruh o'z-o'ziga xizmat qila olmaydigan va doimiy parvarishga muhtoj bemorlarga tayinlanadi»"
+  },
+  {
+   "q": "Kasb kasalliklarining yaqqol ifodalangan shakllarida bemorlarga qanday davolanish tavsiya etiladi?",
+   "c": "Har yili kasb kasalliklari klinikasida davolanish",
+   "w": [
+    "Ikki oydan ortiq bo'lmagan muddatda ambulatoriyada davolanish",
+    "Zarurat bo'lganda sud qaroriga binoan davolanish",
+    "Poliklinikada ambulatoriya sharoitida besh kalendar kungacha davolanish"
+   ],
+   "x": "«Yaqqol ifodalangan shakllarda ular har yili kasb kasalliklari klinikasida davolanishi tavsiya etiladi.»"
+  }
+ ],
+ "143": [
+  {
+   "q": "Mustaqil tez tibbiy yordam stansiyasi qanday aholi punktida tashkil etiladi?",
+   "c": "Aholisi 50 ming kishidan ortiq bo'lgan punktda",
+   "w": [
+    "Aholisi 100000 kishidan ortiq bo'lgan punktda",
+    "Aholisi 10 ming kishidan ortiq bo'lgan punktda",
+    "Aholisi 50 ming kishigacha bo'lgan punktda"
+   ],
+   "x": "«Tez tibbiy yordam stansiyasi aholisi 50 ming kishidan ortiq bo'lgan aholi punktida tashkil etiladi.»"
+  },
+  {
+   "q": "Tez tibbiy yordam stansiyasida chaqiruvlar qayd etilib, brigadalarga uzatiladigan markaziy bo'g'in qaysi?",
+   "c": "Operativ bo'lim",
+   "w": [
+    "Davolash bo'limi",
+    "Aloqa bo'limi",
+    "Tibbiy statistika bo'linmasi"
+   ],
+   "x": "«Operativ bo'lim stansiyaning markaziy bo'g'ini hisoblanadi va barcha chaqiruvlar shu yerda qayd etilib, brigadalarga uzatiladi»"
+  },
+  {
+   "q": "Dispetcher xonasining maydoni qanday me'yorlanadi?",
+   "c": "Bitta ish joyi uchun 6 kv. metr, umumiy maydon kamida 12 kv. metr",
+   "w": [
+    "Bitta ish joyi uchun 4 kv. metr, umumiy maydon kamida 12 kv. metr",
+    "Bitta ish joyi uchun 6 kv. metr, umumiy maydon kamida 10 kv. metr",
+    "Bitta ish joyi uchun 10 kv. metr, umumiy maydon kamida 15 kv. metr"
+   ],
+   "x": "«Dispetcher xonasida bitta ish joyi uchun 6 kvadrat metr ajratiladi, biroq xonaning umumiy maydoni 12 kvadrat metrdan kam bo'lmasligi lozim»"
+  },
+  {
+   "q": "Tez tibbiy yordam avtotransporti uchun usti yopiq bokslar qanday hisobda loyihalanadi?",
+   "c": "Har bir avtotransportga 15 kvadrat metr",
+   "w": [
+    "Har bir avtotransportga 12 kvadrat metr",
+    "Har bir avtotransportga 10 kvadrat metr",
+    "Har bir avtotransportga 24 kvadrat metr"
+   ],
+   "x": "«Avtotransport uchun usti yopiq turargohlar, ya'ni bokslar har bir avtotransportga 15 kvadrat metr hisobida loyihalanadi»"
+  },
+  {
+   "q": "Dispanserlar ma'lumotlari asosida viloyatlar bo'yicha kasallanish ko'rsatkichi qaysi asosga hisoblanadi?",
+   "c": "Har 100000 aholiga",
+   "w": [
+    "Har 50 ming aholiga",
+    "Har 100000 bemorga",
+    "Har 100000 ishchiga"
+   ],
+   "x": "«Hisobot shakllaridagi ma'lumotlar asosida viloyatlar bo'yicha kasallanish ko'rsatkichi har 100000 aholiga hisoblanadi.»"
+  },
+  {
+   "q": "Davriy tibbiy ko'rikdan keyin D2 dispanser guruhiga kimlar kiritiladi?",
+   "c": "Kasb kasalliklari rivojlanish ehtimoli bor shaxslar",
+   "w": [
+    "Zararli omillar va noxush ish sharoitlari ta'siri bo'lmagan shaxslar",
+    "Kasb kasalliklari bilan kasallangan bemorlar",
+    "Yuqumli tanosil va zamburug'li kasalliklari bor shaxslar"
+   ],
+   "x": "«D2 guruhiga kasb kasalliklari rivojlanish ehtimoli bor shaxslar kiritiladi»"
+  },
+  {
+   "q": "Davolash va ambulatoriya-poliklinika muassasalari hamda dispanser binolari kamida qaysi olovbardoshlik darajasi bilan loyihalanadi?",
+   "c": "II daraja olovbardoshlilik",
+   "w": [
+    "III daraja olovbardoshlilik",
+    "IV daraja olovbardoshlilik",
+    "I daraja olovbardoshlilik"
+   ],
+   "x": "«dispanserlar va shifoxona-statsionarlar binolari kamida II daraja olovbardoshlilik»"
+  },
+  {
+   "q": "Xirurgik va terapevtik stomatologiya xonalarida bitta kreslo uchun necha kvadrat metr ajratiladi?",
+   "c": "12 kvadrat metr",
+   "w": [
+    "10 kvadrat metr",
+    "6 kvadrat metr",
+    "15 kvadrat metr"
+   ],
+   "x": "«Xirurgik stomatologiya xonasida bitta kreslo uchun 12 kvadrat metr ajratilib»"
+  },
+  {
+   "q": "Stomatologiya xonalari devorlarini pardozlashda qaysi materialdan foydalanishga yo'l qo'yiladi?",
+   "c": "Yuqori bosim ostida tayyorlangan laminat panellar (HPL)",
+   "w": [
+    "Yong'inga qarshi to'suvchi konstruksiyalar va panellar",
+    "Gaz ta'minoti tizimlariga mos metall konstruksiyalar",
+    "Olovbardoshlik darajasi III bo'lgan qurilish panellari"
+   ],
+   "x": "«devorlarini ichki pardozlashda yuqori bosim ostida tayyorlangan laminat panellardan (HPL) foydalanishga yo'l qo'yiladi»"
+  },
+  {
+   "q": "Stomatologiya poliklinikalarida markazlashtirilgan texnologik gaz ta'minotiga qayerda yo'l qo'yilmaydi?",
+   "c": "Asosiy binoda yoki unga taqab qurilgan qismida joylashganlarida",
+   "w": [
+    "Qishloq aholi punktlaridagi alohida binolarda joylashganlarida",
+    "Binolar orasidagi o'tish joylari bilan bog'langanlarida",
+    "Qo'shimcha kreslolar soni bilan maydoni oshirilganlarida"
+   ],
+   "x": "«Texnologik maqsadlar uchun markazlashtirilgan gaz ta'minoti asosiy binoda yoki unga taqab qurilgan qismida joylashgan stomatologiya poliklinikalarida yo'l qo'yilmaydi.»"
+  }
+ ],
+ "144": [
+  {
+   "q": "Ro'yxatdagi xodimlar soni 30 nafardan 100 nafargacha bo'lgan korxonada tibbiy punkt maydoni qancha bo'ladi?",
+   "c": "12-14 kvadrat metr",
+   "w": [
+    "8-10 kvadrat metr",
+    "18-24 kvadrat metr",
+    "20-28 kvadrat metr"
+   ],
+   "x": "«maydoni 12-14 kvadrat metr bo'lgan tibbiy punkt ko'zda tutiladi»"
+  },
+  {
+   "q": "Sanoat korxonasi tibbiy punktida qanday suv ta'minotli jihoz bo'lishi shart?",
+   "c": "Sovuq va issiq suv bilan ta'minlangan qo'l yuvish moslamasi",
+   "w": [
+    "Sovuq suv bilan ta'minlangan dush va kiyinish xonasi",
+    "Kiyinish xonasi bilan alohida loyihalanadigan dush xonasi",
+    "Qo'l yuvgich bilan jihozlangan tamburli alohida hojatxona"
+   ],
+   "x": "«Tibbiy punktda sovuq va issiq suv bilan ta'minlangan qo'l yuvish moslamasi bo'lishi shart.»"
+  },
+  {
+   "q": "Kimyo sanoatida bitta feldsherlik punkti ko'pi bilan nechta xodimga xizmat ko'rsatadi?",
+   "c": "1200 nafardan oshmagan",
+   "w": [
+    "500 nafardan oshmagan",
+    "1700 nafardan oshmagan",
+    "300 nafardan oshmagan"
+   ],
+   "x": "«kimyo, tog'-kon, ko'mir va neftni qayta ishlash sanoatida 1200 nafardan»"
+  },
+  {
+   "q": "Feldsherlik punktida muolaja xonalari uchun qancha joy ajratiladi?",
+   "c": "Ikki xona, jami 24 kvadrat metr",
+   "w": [
+    "Bir xona, jami 18 kvadrat metr",
+    "Ikki xona, jami 12 kvadrat metr",
+    "Uch xona, jami 36 kvadrat metr"
+   ],
+   "x": "«Muolaja xonalari uchun ikki xona, jami 24 kvadrat metr»"
+  },
+  {
+   "q": "I toifali vrachlik sog'liqni saqlash punktida kutish xonasi registratura va garderob bilan necha kvadrat metr bo'ladi?",
+   "c": "24 kvadrat metr",
+   "w": [
+    "18 kvadrat metr",
+    "15 kvadrat metr",
+    "12 kvadrat metr"
+   ],
+   "x": "«I toifali punktda kutish xonasi registratura va garderob bilan 24, II toifali punktda 18, mobil binoda 15 kvadrat metrni tashkil etadi»"
+  },
+  {
+   "q": "Feldsherlik yoki vrachlik sog'liqni saqlash punktlari binoning qayerida joylashtiriladi?",
+   "c": "Ma'muriy-maishiy yoki ishlab chiqarish binolarining birinchi qavatida",
+   "w": [
+    "Ma'muriy-maishiy binolarning yuqori qavatidagi alohida xonalarida",
+    "Ishlab chiqarish binolaridan uzoqdagi sanatoriy-profilaktoriy hududida",
+    "Jismoniy tarbiya zali va inhalatoriy joylashgan mobil binoda"
+   ],
+   "x": "«Feldsherlik yoki vrachlik sog'liqni saqlash punktlarini ma'muriy-maishiy yoki ishlab chiqarish binolarining birinchi qavatida joylashtirish kerak.»"
+  },
+  {
+   "q": "Ishlovchilarning dastlabki tibbiy ko'rigi qaysi maqsadda o'tkaziladi?",
+   "c": "Kasbga nisbatan tibbiy reglamentni aniqlash",
+   "w": [
+    "Mehnat davomida salomatlik o'zgarishlarini kuzatish",
+    "Kasb kasalligidan keyin kompensatsiya miqdorini belgilash",
+    "Ish joyi muhitidagi suv va havo sifatini nazorat qilish"
+   ],
+   "x": "«Dastlabki ko'rik kasbga nisbatan tibbiy reglamentni aniqlash maqsadida o'tkaziladi»"
+  },
+  {
+   "q": "Zararli ishda band yosh ishchilar necha yoshga to'lgunga qadar har yili tibbiy ko'rikdan o'tadi?",
+   "c": "21 yoshga to'lgunga qadar",
+   "w": [
+    "18 yoshga to'lgunga qadar",
+    "25 yoshga to'lgunga qadar",
+    "30 yoshga to'lgunga qadar"
+   ],
+   "x": "«zararli ishda band yosh ishchilar esa 21 yoshga to'lgunga qadar har yili tibbiy ko'rikdan o'tadi»"
+  },
+  {
+   "q": "Ikkinchi guruh tibbiy ko'riklari qaysi maqsadda o'tkaziladi?",
+   "c": "Aholi salomatligini muhofaza qilish va yuqumli kasalliklar tarqalishining oldini olish",
+   "w": [
+    "Ishlovchilarning kasbga yaroqliligini tekshirish va kasb kasalliklarining oldini olish",
+    "Jabrlangan ishchilarni kompensatsiya qilish, reabilitatsiya qilish va ishga qaytarish",
+    "Avariyalar va jihozlarning shikastlanishini ro'yxatga olish va hisobot tayyorlash"
+   ],
+   "x": "«Ikkinchi guruh aholi salomatligini muhofaza qilish va yuqumli kasalliklar tarqalishining oldini olish maqsadida o'tkaziladi.»"
+  },
+  {
+   "q": "Mehnatni muhofaza qilish bo'yicha inspektorlar xavfsizlik qoidalariga rioya etilishini qanday usulda aniqlaydi?",
+   "c": "Ish joylarini tekshirish va so'rovlar orqali",
+   "w": [
+    "Dispanser guruhlari va dalolatnomalar orqali",
+    "Kompensatsiya va reabilitatsiya choralari orqali",
+    "Loyihalash topshirig'i va maydon jadvallari orqali"
+   ],
+   "x": "«Ular xavfsizlik qoidalariga rioya etilishini ish joylarini tekshirish va so'rovlar orqali aniqlaydi»"
+  }
+ ],
+ "145": [
+  {
+   "q": "Ishlab chiqarishda kasb kasalliklarining birlamchi profilaktikasi choralaridan biri qaysi?",
+   "c": "Sog'lom mehnat sharoitlariga talab ko'nikmasini shakllantirish",
+   "w": [
+    "Mehnat muhofazasi qoidalari bo'yicha javobgarlikni belgilash",
+    "Yuqumli kasalliklar bo'yicha haftalik ko'rsatkichlarni hisoblash",
+    "Jismoniy omillar bo'yicha sanitariya-gigiyenik xulosa berish"
+   ],
+   "x": "«sog'lom turmush tarziga yangicha qarash va sog'lom mehnat sharoitlariga talab ko'nikmasini shakllantirish kasb kasalliklarining birlamchi profilaktikasi choralaridan biri hisoblanadi»"
+  },
+  {
+   "q": "Sanitariya-gigiyena laboratoriyasi sanitar vrachi kimga bo'ysunadi?",
+   "c": "Laboratoriya mudiriga",
+   "w": [
+    "Korxona rahbariga",
+    "Epidemiolog yordamchisiga",
+    "Hududiy boshqarmalarga"
+   ],
+   "x": "«U korxona rahbari tomonidan ishga qabul qilinadi va laboratoriya mudiriga bo'ysunadi.»"
+  },
+  {
+   "q": "Sanitar vrach lavozimiga tayinlanadigan mutaxassis aholi salomatligiga ta'sir qiluvchi qaysi sohada tajribaga ega bo'lishi kerak?",
+   "c": "Jismoniy omillarni o'rganish bo'yicha",
+   "w": [
+    "Organik suyuqlik va to'qima namunalari bo'yicha",
+    "Yuqumli kasalliklar o'choqlarini tekshirish bo'yicha",
+    "Mehnat muhofazasining xalqaro kelishuvlari bo'yicha"
+   ],
+   "x": "«aholi salomatligiga ta'sir qiluvchi jismoniy omillarni o'rganish bo'yicha tajribaga ega mutaxassis tayinlanadi»"
+  },
+  {
+   "q": "Sanitar vrach ogohlantiruvchi sanitariya nazoratining qaysi bosqichlarida ishtirok etadi?",
+   "c": "Yer ajratish, loyihalash, qurilish va ob'ektlarni foydalanishga topshirish",
+   "w": [
+    "Namuna olish, identifikatsiya qilish, natija kiritish va jihozlarni tozalash",
+    "Xabar yuborish, daftarga qayd etish, karta to'ldirish va hisobot berish",
+    "Dastlabki ko'rik, davriy ko'rik, dispanser guruhlari va reabilitatsiya"
+   ],
+   "x": "«Ogohlantiruvchi sanitariya nazoratining barcha bosqichlarida, ya'ni yer ajratish, loyihalash, qurilish va ob'ektlarni foydalanishga topshirishda ishtirok etadi.»"
+  },
+  {
+   "q": "Sanitar vrach hududiy boshqarmalar taqdim etgan qaysi davriylikdagi hisobotlarni tahlil qiladi?",
+   "c": "Oylik, choraklik va yillik",
+   "w": [
+    "Haftalik, o'n kunlik va oylik",
+    "Haftalik, o'n kunlik va yarim yillik",
+    "O'n kunlik, haftalik va choraklik"
+   ],
+   "x": "«hududiy boshqarmalar taqdim etgan oylik, choraklik va yillik hisobotlar tahlil qilinadi»"
+  },
+  {
+   "q": "Mashg'ulotlar milliy klassifikatorida epidemiolog-shifokor yordamchisi qaysi guruhga kiritilgan?",
+   "c": "Klinik-diagnostika va patologiya laboratoriyalarining laboratoriya-feldsherlari",
+   "w": [
+    "Aholiga birinchi tibbiy yordamni o'rgatuvchi yordamchi xodimlar",
+    "Mehnat muhofazasi va atrof-muhitning tibbiy jihatlari bo'yicha mutaxassislar va inspektorlar",
+    "Sanitariya-gigiyena laboratoriyalarining sanitar vrachlari va mudirlari"
+   ],
+   "x": "«klinik-diagnostika va patologiya laboratoriyalarining laboratoriya-feldsherlari guruhiga kiritilgan»"
+  },
+  {
+   "q": "Yuqumli kasallikni birinchi bo'lib aniqlagan tibbiyot xodimi shoshilinch xabarni qayerga yuboradi?",
+   "c": "Sanitariya-epidemiologiya stansiyasiga",
+   "w": [
+    "Sanitariya-gigiyena laboratoriyasiga",
+    "Sog'liqni saqlash vazirligiga",
+    "Davolash-profilaktika muassasasiga"
+   ],
+   "x": "«sanitariya-epidemiologiya stansiyasiga shoshilinch xabar yuborishi shart»"
+  },
+  {
+   "q": "Yuqumli kasallik haqidagi shoshilinch xabar qaysi shaklga muvofiq beriladi?",
+   "c": "058-u shakli",
+   "w": [
+    "Maxsus daftar shakli",
+    "Oylik hisobot shakli",
+    "Epidemiologik tekshirish kartasi"
+   ],
+   "x": "«Bunday xabar 058-u shakliga muvofiq beriladi»"
+  },
+  {
+   "q": "Kasallik o'chog'ida tekshiruv natijasida epidemiolog qaysi hujjatni to'ldiradi?",
+   "c": "O'choqni epidemiologik tekshirish kartasi",
+   "w": [
+    "Jismoniy omillarni o'lchash dalolatnomasi",
+    "Davriy tibbiy ko'rikning yakuniy dalolatnomasi",
+    "Yuqumli kasalliklar harakati bo'yicha oylik hisobot"
+   ],
+   "x": "«epidemiolog tomonidan o'choqni epidemiologik tekshirish kartasi to'ldiriladi»"
+  },
+  {
+   "q": "Davolash-profilaktika muassasalari qaysi infeksiyalar haqida alohida shakl bo'yicha hisobot beradi?",
+   "c": "Gripp va yuqori nafas yo'llari infeksiyalari",
+   "w": [
+    "Yuqumli kasalliklar va kasb kasalliklari",
+    "Kasb kasalliklari va baxtsiz hodisalar",
+    "Kasalliklar o'chog'i va epidemik vaziyat"
+   ],
+   "x": "«Davolash-profilaktika muassasalari esa grip va yuqori nafas yo'llari infeksiyalari haqida alohida shakl bo'yicha hisobot beradi.»"
+  }
+ ],
+ "146": [
+  {
+   "q": "Ro'yxatdan o'tmagan pestitsid preparatlari alohida hollarda kimning ruxsati bilan ishlatiladi?",
+   "c": "Bosh davlat sanitariya vrachining",
+   "w": [
+    "Xo'jalik bosh agronomining",
+    "Ombor mudiri va bosh hisobchining",
+    "O'simliklarni himoya qilish boshqarmasining"
+   ],
+   "x": "«davlat sinov-tajribalari uchun Bosh davlat sanitariya vrachining ruxsati bilan ishlatiladi»"
+  },
+  {
+   "q": "Qattiq shakldagi II guruh pestitsidining me'daga yuboriladigan o'rtacha o'lim dozasi qaysi oraliqda?",
+   "c": "11-100 mg/kg",
+   "w": [
+    "10 mg/kg va undan kam",
+    "101-1000 mg/kg",
+    "31-300 mg/kg"
+   ],
+   "x": "«Me'daga yuboriladigan o'rtacha o'lim dozasi qattiq shakldagi preparat uchun I guruhda 10 mg/kg va undan kam, II guruhda 11-100, III guruhda 101-1000 mg/kg»"
+  },
+  {
+   "q": "Zaharliligi kam (III-IV sinf) pestitsidlar bilan ish kuni necha soatgacha bo'lishi mumkin?",
+   "c": "6 soatgacha",
+   "w": [
+    "4 soatgacha",
+    "8 soatgacha",
+    "2 soatgacha"
+   ],
+   "x": "«zaharliligi kam preparatlar bilan (III-IV sinf) 6 soatgacha bo'lishi mumkin»"
+  },
+  {
+   "q": "Pestitsid idishlaridagi rangli yo'llarda insektitsidlar qaysi rang bilan belgilanadi?",
+   "c": "Qora rangda",
+   "w": [
+    "Qizil rangda",
+    "Yashil rangda",
+    "Sariq rangda"
+   ],
+   "x": "«Gerbitsidlar qizil, defoliantlar oq, insektitsidlar qora, fungitsidlar yashil, ekishdan oldin ishlov beruvchi preparatlar ko'k, zoosidlar sariq rangda belgilanadi.»"
+  },
+  {
+   "q": "Purkagichlar ishlaydigan maydon aholi punktlari va fermalardan kamida qancha uzoqda bo'lishi kerak?",
+   "c": "500 metr uzoqda",
+   "w": [
+    "200 metr uzoqda",
+    "2000 metr uzoqda",
+    "100 metr uzoqda"
+   ],
+   "x": "«Purkagichlar ishlaydigan maydon aholi punktlari va fermalardan kamida 500 metr uzoqda bo'lib»"
+  },
+  {
+   "q": "Ishlov beriladigan maydon atrofida ogohlantiruvchi belgilar ishdan qancha oldin qo'yiladi?",
+   "c": "48 soat avval",
+   "w": [
+    "12 soat avval",
+    "24 soat avval",
+    "30 kun avval"
+   ],
+   "x": "«48 soat avval sanitariya himoya maydoni bo'ylab kamida 200 metr masofada ogohlantiruvchi belgilar qo'yiladi»"
+  },
+  {
+   "q": "Rezina qo'lqoplar ish smenasi oxirida qanday tartibda zararsizlantiriladi?",
+   "c": "Yechilmasdan neytrallovchi eritmada yuviladi, so'ng toza suvda chayiladi",
+   "w": [
+    "Yechib olingach sovun eritmasida yuviladi, so'ng quyoshda quritiladi",
+    "Kombinezon bilan birga yechilib, omborda alohida shkafga qo'yiladi",
+    "Yechilmasdan spirtga namlangan paxta bilan artilib, quritib olinadi"
+   ],
+   "x": "«Rezina qo'lqoplar yechilmasdan neytrallovchi eritmada, ya'ni 3-5 foizli soda eritmasi yoki ohak sutida yuviladi, so'ngra toza suvda chayilib»"
+  },
+  {
+   "q": "Urug'lik dorilash bo'yicha qaysi ish taqiqlanadi?",
+   "c": "Urug'ni qo'l bilan aralashtirish",
+   "w": [
+    "Urug'ni ixtisoslashgan sexda dorilash",
+    "Dorilangan urug'ni qizil rangga bo'yash",
+    "Dorilangan urug'ni maxsus qopda saqlash"
+   ],
+   "x": "«urug'ni qo'l bilan aralashtirish esa taqiqlanadi»"
+  },
+  {
+   "q": "Havodan pestitsid qo'llash zarurati tug'ilib, maxsus rozilik olinganda qanday sanitariya himoya maydoni ta'minlanadi?",
+   "c": "Kamida 2000 metrli maydon",
+   "w": [
+    "Kamida 500 metrli maydon",
+    "Kamida 200 metrli maydon",
+    "Kamida 1000 metrli maydon"
+   ],
+   "x": "«bunda kamida 2000 metrli sanitariya himoya maydoni ta'minlanadi»"
+  },
+  {
+   "q": "Pestitsid tashiladigan transportni haydovchidan tashqari kim kuzatib borishi shart?",
+   "c": "Xavfsizlik qoidalari bilan tanishtirilgan va tibbiy ko'rikdan o'tgan kishi",
+   "w": [
+    "Sanitariya pasportini tasdiqlagan hududiy sanitariya nazorati xodimi",
+    "Inventarizatsiya hujjatini imzolagan rahbar yoki bosh hisobchi",
+    "Ishlov rejasini sanitariya nazorati bilan kelishgan bosh agronom"
+   ],
+   "x": "«uni haydovchidan tashqari xavfsizlik qoidalari bilan tanishtirilgan va tibbiy ko'rikdan o'tgan yana bir kishi kuzatib borishi shart»"
+  }
+ ]
+}

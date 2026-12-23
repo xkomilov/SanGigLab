@@ -158,3 +158,12 @@
 - 136: salmonellyoz inkubatsion davri "6-24 soat" deb berilgan; adabiyotlarda 6-72 soatgacha. Savolga olinmadi.
 - 140: yirik silikotik hosilalar sarkoidozdan ajratuvchi belgi deyilgan jumla shubhali. Savolga olinmadi.
 - 140: pnevmokoniozning "sekin (10-15 yil)" va silikozning "15-20 yil" rivojlanish muddatlari o'zaro mos emas. Sekin kechish muddati savolga olinmadi.
+- 141: Postneonatal o'lim 13,6 promille misoli Ratts usulidagi 35,0 ga asoslangan (oddiy 36,5 bilan hisoblansa 15,1 chiqadi), matnda bu aytilmagan.
+- 142: II guruh nogironligiga misol sifatida vibratsiya kasalligi va silikozning II va III bosqichlari keltirilgan; II bosqich uchun guruh bu tarzda avtomatik belgilanishi shubhali.
+- 142: Layoqatsizlik foizini aniqlash va zararni korxona to'lashi tartibi 2011-yilgi manbaga tayanadi, amaldagi qonunchilik bilan tekshirilishi lozim.
+- 143: "SO konstruktiv yong'in xavfi sinfi" S0 bo'lishi kerak (harf xatosi).
+- 144: Tibbiy punkt maydonida 150-200 nafar xodim oralig'i ko'rsatilmagan.
+- 145: "grip" yozuvi (gripp); xabar berish tartibi va 058-u shakli 1994-yilgi manbadan, amaldagi tartib bilan tekshirilishi lozim.
+- 146: Qattiq preparat uchun III (101-1000 mg/kg) va IV (1000 mg/kg va undan ko'p) guruhlar 1000 da ustma-ust tushadi.
+- 146: Niqob old qismini "kaliy permanganat yoki spirtning 0,5 foizli eritmasi" bilan dezinfeksiya qilish me'yori shubhali (spirt konsentratsiyasi juda past).
+- 146: Ko'zga pestitsid tushganda 2 foizli soda yoki bor kislotasi bilan yuvish va me'daga tushganda faqat iliq suv berish tavsiyasi shubhali/to'liqsiz; savolga olinmadi.
