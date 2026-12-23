@@ -1,0 +1,562 @@
+{
+ "116": [
+  {
+   "q": "Ventilyatsiya sistemasi ustidan ogohlantiruvchi sanitariya nazorati nimani o'z ichiga oladi?",
+   "c": "Loyihaning sanitariya talablariga muvofiqligini baholashni",
+   "w": [
+    "Kasbiy zaharlanish sababini aniqlash tekshiruvini",
+    "Ta'mirlangan ventilyatsiya samaradorligini baholashni",
+    "Xodimlar arizalari bo'yicha ish joyini tekshirishni"
+   ],
+   "x": "«Ogohlantiruvchi nazorat loyihaning sanitariya talablariga muvofiqligini, ventilyatsiyaning tasdiqlangan loyiha bo'yicha o'z vaqtida qurilganini va foydalanishga topshirilayotgan korxonada mehnat sharoitlarini baholashni o'z ichiga oladi»"
+  },
+  {
+   "q": "Xonaga kiradigan havodagi zararli moddalar ish zonasi chegaraviy qiymatining qancha qismidan oshmasligi kerak?",
+   "c": "30 foizidan",
+   "w": [
+    "50 foizidan",
+    "40 foizidan",
+    "60 foizidan"
+   ],
+   "x": "«havodagi zararli moddalar ish zonasi uchun belgilangan chegaraviy qiymatning o'ttiz foizidan oshmasligi talab qilinadi»"
+  },
+  {
+   "q": "Yoqimsiz hid ajraladigan ishlab chiqarish xonasida qanday havo balansi ko'zda tutiladi?",
+   "c": "Chiqariladigan havo kiritiladigandan ko'p bo'lishi",
+   "w": [
+    "Kiritiladigan havo chiqariladigandan ko'p bo'lishi",
+    "Kiritiladigan va chiqariladigan havo teng bo'lishi",
+    "Xonada musbat disbalans va ortiqcha bosim saqlanishi"
+   ],
+   "x": "«Zararli moddalar yoki yoqimsiz hid ajraladigan ishlab chiqarish xonalarida manfiy disbalans ko'zda tutiladi, ya'ni chiqariladigan havo kiritiladigan havodan ko'p bo'ladi»"
+  },
+  {
+   "q": "Tambur-shlyuzsiz xonada eshiklar yopiq holda havo sarfi kamida qancha bosim farqini hosil qilishi kerak?",
+   "c": "10 Pa bosim farqini",
+   "w": [
+    "30 Pa bosim farqini",
+    "100 Pa bosim farqini",
+    "50 Pa bosim farqini"
+   ],
+   "x": "«eshiklar yopiq holda kamida 10 Pa bosim farqini hosil qiladigan hajmda»"
+  },
+  {
+   "q": "Qaysi holatda havoni rekirkulyatsiya qilish taqiqlanadi?",
+   "c": "Mahalliy so'rish tizimlaridan olingan havoni",
+   "w": [
+    "Bir xil moddalar ajraladigan xonalar havosini",
+    "Toza xonalardagi ortiqcha bosimli havoni",
+    "Zararli gaz va hid bo'lmagan xonalar havosini"
+   ],
+   "x": "«shuningdek mahalliy so'rish tizimlaridan havoni qayta ishlatish taqiqlanadi»"
+  },
+  {
+   "q": "Birinchi va ikkinchi xavflilik sinfidagi moddalarni so'ruvchi tizimga zaxira ventilyator nima sababdan nazarda tutiladi?",
+   "c": "To'xtash paytida konsentratsiya chegaradan oshishi mumkin",
+   "w": [
+    "Ishlaganda shovqin va tebranish darajasi oshishi mumkin",
+    "Kiruvchi havo ifloslanishi kam zonalarga o'tishi mumkin",
+    "Havo quvurlari ichi chang bilan to'lib qolishi mumkin"
+   ],
+   "x": "«chunki to'xtash paytida konsentratsiya ish smenasi davomida chegaraviy qiymatdan oshishi mumkin»"
+  },
+  {
+   "q": "Havo quvurida o'lchanadigan dinamik bosim qaysi asboblar yordamida aniqlanadi?",
+   "c": "Pnevmometrik naycha va mikromanometr",
+   "w": [
+    "Aspiratsion psixrometr va kataterometr",
+    "Qanotli anemometr va sekundomer",
+    "Elektroanemometr va psixrometr"
+   ],
+   "x": "«dinamik bosim pnevmometrik naycha va mikromanometr yordamida aniqlanadi»"
+  },
+  {
+   "q": "O'lchangan unumdorlik hujjatdagi qiymatdan kam chiqishiga qaysi holat sabab bo'lishi mumkin?",
+   "c": "Havo quvurlari butunligining buzilishi",
+   "w": [
+    "Zaxira ventilyatorning nazarda tutilishi",
+    "Havo quvurlarining muntazam tozalanishi",
+    "Texnik qavatda uskunaning joylashtirilishi"
+   ],
+   "x": "«Havo quvurlari butunligining buzilishi, ichining to'lib qolishi va loyihada ko'rsatilganidan kam quvvatli motor o'rnatilishi shunday sabablar qatoriga kiradi.»"
+  },
+  {
+   "q": "Bir necha ventilyatordan iborat umumiy almashinuv ventilyatsiyasida har bir ventilyator qancha almashinuvni ta'minlashi kerak?",
+   "c": "Talab qilingan almashinuvning yarmini",
+   "w": [
+    "Talab qilingan almashinuvning choragini",
+    "Talab qilingan almashinuvning uchdan birini",
+    "Talab qilingan almashinuvning to'liq hajmini"
+   ],
+   "x": "«har biri talab qilingan almashinuvning yarmini ta'minlaydi»"
+  },
+  {
+   "q": "Bir yo'nalishli ta'sirga ega moddalarning konsentratsiyalari chegaraviy qiymatlarga nisbati yig'indisi qanday bo'lishi kerak?",
+   "c": "Qiymati birdan oshmasligi kerak",
+   "w": [
+    "O'ttiz foizdan oshmasligi kerak",
+    "0,8 qismidan oshmasligi kerak",
+    "45 darajadan oshmasligi kerak"
+   ],
+   "x": "«ularning haqiqiy konsentratsiyasini chegaraviy qiymatga nisbati yig'indisi birdan oshmasligi kerak»"
+  },
+  {
+   "q": "Yuzasi 101 dan 400 kvadrat metrgacha bo'lgan xonada mikroiqlimni o'lchash uchun nechta uchastka tanlanadi?",
+   "c": "Sakkizta o'lchash uchastkasi",
+   "w": [
+    "To'rtta o'lchash uchastkasi",
+    "O'n o'lchash uchastkasi",
+    "Bir nechta o'lchash uchastkasi"
+   ],
+   "x": "«101 dan 400 kvadrat metrgacha sakkizta o'lchash uchastkasi tanlanadi»"
+  }
+ ],
+ "117": [
+  {
+   "q": "Uchastkada bir nechta zararli modda mavjud bo'lsa, nazoratni qaysi moddalar bo'yicha olib borishga ruxsat etiladi?",
+   "c": "Eng xavfli va eng xarakterli moddalar bo'yicha",
+   "w": [
+    "Eng yengil va eng kam zaharli moddalar bo'yicha",
+    "Uchastkada saqlanadigan xom ashyolar bo'yicha",
+    "Havodan og'ir bug' va gaz moddalari bo'yicha"
+   ],
+   "x": "«Bir nechta zararli modda mavjud bo'lsa, nazoratni eng xavfli va eng xarakterli moddalar bo'yicha olib borishga ruxsat etiladi»"
+  },
+  {
+   "q": "Ortiqcha issiqlik ajraladigan uchastkada imkon bo'lganda qaysi ventilyatsiya turi yaxshi samara beradi?",
+   "c": "Tabiiy ventilyatsiya, ya'ni aeratsiya",
+   "w": [
+    "Mexanik umumiy almashinuv ventilyatsiyasi",
+    "Yon tomondan so'ruvchi mahalliy qurilma",
+    "Mahalliy havo dushi beruvchi qurilma"
+   ],
+   "x": "«Ortiqcha issiqlik ajralib chiqsa, imkon bo'lganda tabiiy ventilyatsiya, ya'ni aeratsiya yaxshi samara beradi.»"
+  },
+  {
+   "q": "Metallarni issiqlik bilan ishlash uchastkasida konvektiv issiqlik bilan birga qaysi gaz ajraladi?",
+   "c": "Uglerod oksidi",
+   "w": [
+    "Zararli chang",
+    "Allergen moddalar",
+    "Kanserogen bug'lar"
+   ],
+   "x": "«Metallarni issiqlik bilan ishlash uchastkalarida konvektiv issiqlik va uglerod oksidi ajraladi»"
+  },
+  {
+   "q": "Havodan og'ir bug'lar ajralganda umumiy so'rish teshiklari qanday joylashtiriladi?",
+   "c": "Pastroq balandlikda",
+   "w": [
+    "Yuqoriroq balandlikda",
+    "Xona shiftiga yaqin joyda",
+    "Kiruvchi tizimlar o'rnida"
+   ],
+   "x": "«havodan og'ir bug'lar ajralganda esa pastroq joylashtiriladi»"
+  },
+  {
+   "q": "Mahalliy so'rish tizimining ishi nima bilan bog'lanishi kerak?",
+   "c": "Texnologik uskunani ishga tushirish mexanizmiga",
+   "w": [
+    "Kiruvchi havoni isitish qurilmalarining ishiga",
+    "Havoni tozalash filtrlarining holatiga",
+    "Xodimlarning ish va dam olish rejimiga"
+   ],
+   "x": "«Mahalliy so'rish tizimining ishi texnologik uskunani ishga tushirish mexanizmi bilan bog'lanishi kerak»"
+  },
+  {
+   "q": "Doimiy ish joylarini tashqi havo bilan dushlash issiqlik nurlanishi zichligi qancha bo'lganda ko'zda tutiladi?",
+   "c": "140 Vt/m2 dan oshganda",
+   "w": [
+    "45 Vt/m2 dan oshganda",
+    "10 Vt/m2 dan oshganda",
+    "30 Vt/m2 dan oshganda"
+   ],
+   "x": "«Doimiy ish joylarini tashqi havo bilan dushlash issiqlik nurlanishi zichligi 140 Vt/m2 dan oshganda»"
+  },
+  {
+   "q": "Sovuq davrda balandligi 6 m gacha xonada asoslangan manfiy disbalans qaysi qiymatdan oshmasligi kerak?",
+   "c": "Bir martalik almashinuvdan",
+   "w": [
+    "Uch martalik almashinuvdan",
+    "O'n martalik almashinuvdan",
+    "Besh martalik almashinuvdan"
+   ],
+   "x": "«manfiy disbalans balandligi 6 m gacha xonalarda bir martalik almashinuvdan»"
+  },
+  {
+   "q": "Dam olish zonalarida ventilyatsiya chiqindilaridan tushadigan moddalar uchun chegaraviy qiymat qaysi qismigacha cheklanadi?",
+   "c": "0,8 qismigacha",
+   "w": [
+    "0,3 qismigacha",
+    "0,5 qismigacha",
+    "0,1 qismigacha"
+   ],
+   "x": "«Dam olish zonalarida bu talab qat'iyroq bo'lib, qiymat 0,8 qismigacha cheklanadi»"
+  },
+  {
+   "q": "Ish joyi havosidan zaharli moddalar uchun namuna olishda yig'ish vaqti qancha?",
+   "c": "15 daqiqa",
+   "w": [
+    "30 daqiqa",
+    "10 daqiqa",
+    "45 daqiqa"
+   ],
+   "x": "«Bir joyda uch martadan kam bo'lmagan ketma-ket namuna olinadi, zaharli moddalar uchun yig'ish vaqti o'n besh daqiqani tashkil etadi.»"
+  },
+  {
+   "q": "Ish joyi havosi chegaraviy konsentratsiyaga mos kelmasa, sababi avvalo qayerdan qidiriladi?",
+   "c": "Ventilyatsiya unumdorligi va mahalliy so'rish holatidan",
+   "w": [
+    "Xodimlarning ish va dam olish rejimi tartibidan",
+    "Uchastkadagi maxsus kiyim va himoya vositalaridan",
+    "Ventilyatsiya uskunalari joylashgan xona shovqinidan"
+   ],
+   "x": "«sababi ventilyatsiya tizimining unumdorligi, havo taqsimoti va mahalliy so'rish holatidan qidiriladi»"
+  },
+  {
+   "q": "Issiqlikdan shikastlanishning oldini olish uchun to'sib turuvchi yuzalar harorati necha darajadan oshmasligi kerak?",
+   "c": "45 darajadan",
+   "w": [
+    "60 darajadan",
+    "70 darajadan",
+    "55 darajadan"
+   ],
+   "x": "«To'sib turuvchi yuzalarning harorati issiqlikdan shikastlanishning oldini olish uchun 45 darajadan oshmasligi kerak»"
+  }
+ ],
+ "118": [
+  {
+   "q": "Havodan sinama olish tizimida havo sarfini qaysi qism ko'rsatadi?",
+   "c": "Reometr",
+   "w": [
+    "Allonj",
+    "Sorbent",
+    "Probirka"
+   ],
+   "x": "«havo sarfini ko'rsatuvchi reometrdan»"
+  },
+  {
+   "q": "Suvli aspiratorda havoni yutuvchi idish orqali nima tortadi?",
+   "c": "Suv oqib o'tganda hosil bo'ladigan siyraklanish",
+   "w": [
+    "Elektr yuritkichli nasos hosil qiladigan bosim",
+    "Reometr tiqini bilan sozlanadigan havo tezligi",
+    "Yutuvchi muhitdagi eritmaning bug'lanish kuchi"
+   ],
+   "x": "«unda suv bir idishdan ikkinchisiga oqib o'tganda hosil bo'ladigan siyraklanish havoni yutuvchi idish orqali tortadi»"
+  },
+  {
+   "q": "Suvli aspiratorda yutuvchi muhit orqali o'tgan havo hajmi qanday qabul qilinadi?",
+   "c": "Idishdan oqib chiqqan suv hajmiga teng",
+   "w": [
+    "Yutuvchi idishdagi eritma hajmiga teng",
+    "Ikkala idishning umumiy sig'imiga teng",
+    "Reometr ko'rsatgan sarf qiymatiga teng"
+   ],
+   "x": "«o'tgan havo hajmi idishdan oqib chiqqan suv hajmiga teng deb qabul qilinadi»"
+  },
+  {
+   "q": "Portlash xavfi bo'lgan ishlab chiqarish xonasida suvli aspirator nega qo'llanadi?",
+   "c": "Uchqun hosil qiluvchi elektr qismlari yo'q",
+   "w": [
+    "Katta hajmli uzoq namunalar olishga qulay",
+    "Filtrdagi massa farqini aniq o'lchab beradi",
+    "Harorat va bosimga tuzatish talab qilmaydi"
+   ],
+   "x": "«chunki unda uchqun hosil qiluvchi elektr qismlari yo'q va yong'in xavfi kamayadi»"
+  },
+  {
+   "q": "Changli havodan namuna olishda filtr yoki yutuvchi muhitli allonj qayerga o'rnatiladi?",
+   "c": "Ishchining nafas olish zonasiga",
+   "w": [
+    "Aspirator va reometr o'rtasiga",
+    "Yutuvchi idishdagi eritma sathiga",
+    "Tekshirish nuqtasidagi aspirator yoniga"
+   ],
+   "x": "«filtr yoki yutuvchi muhitli allonj tekshirish nuqtasiga, ishchining nafas olish zonasiga o'rnatiladi»"
+  },
+  {
+   "q": "Gravimetrik usulda chang namunasi olishda havo aspiratsiyasi kamida qancha bo'lishi tavsiya etiladi?",
+   "c": "Daqiqasiga kamida yigirma litr",
+   "w": [
+    "Daqiqasiga kamida ikki litr",
+    "Daqiqasiga kamida besh litr",
+    "Daqiqasiga kamida o'n ikki litr"
+   ],
+   "x": "«havo aspiratsiyasi esa daqiqasiga kamida yigirma litr bo'lishi tavsiya etiladi»"
+  },
+  {
+   "q": "Filtr massalari farqi bo'yicha chang konsentratsiyasi qanday topiladi?",
+   "c": "Massalar farqi o'tgan havo hajmiga bo'linadi",
+   "w": [
+    "Massalar farqi o'tgan havo hajmiga ko'paytiriladi",
+    "Massalar farqi namuna olish vaqtiga qo'shiladi",
+    "Massalar farqi havo haroratiga bo'linib olinadi"
+   ],
+   "x": "«massalar farqi o'tgan havo hajmiga bo'linib, chang konsentratsiyasi mg/m3 hisobida topiladi»"
+  },
+  {
+   "q": "Anilin bug'idan namuna olishda qaysi yutgich qo'llanadi?",
+   "c": "Kislotali eritmali Polejayev yutgichi",
+   "w": [
+    "Oldindan tortilgan AFA-V aerozol filtri",
+    "Indikator naychali UG-1 asbobi",
+    "Quruq qattiq sorbentli allonj"
+   ],
+   "x": "«anilin bug'i kislotali eritmali Polejayev yutgichi orqali aspirator yordamida o'tkazilib»"
+  },
+  {
+   "q": "Indikator naycha bilan ishlashda modda miqdori qanday aniqlanadi?",
+   "c": "Rangi o'zgargan qism uzunligi shkalaga solishtiriladi",
+   "w": [
+    "Naychaning massasi analitik tarozida tortib ko'riladi",
+    "Naychadagi eritma probirkaga solinib tahlil qilinadi",
+    "Naychadan oqib chiqqan suv hajmi silindrda o'lchanadi"
+   ],
+   "x": "«Rangi o'zgargan qismning uzunligi naychalar qutisidagi shkalaga solishtirilib, modda miqdori aniqlanadi»"
+  },
+  {
+   "q": "Havo namunasi natijasining umumiy xatosi necha foizdan oshmasligi kerak?",
+   "c": "± 25 foizdan",
+   "w": [
+    "± 50 foizdan",
+    "± 70 foizdan",
+    "± 40 foizdan"
+   ],
+   "x": "«Natijaning umumiy xatosi ± 25 foizdan oshmasligi kerakligi sababli»"
+  },
+  {
+   "q": "Kimyoviy moddalarning havodagi ruxsat etilgan miqdori qaysi sharoit uchun belgilangan?",
+   "c": "Harorat 20 daraja va bosim 760 mm simob ustuni",
+   "w": [
+    "Harorat 0 daraja va bosim 760 mm simob ustuni",
+    "Harorat 25 daraja va bosim 700 mm simob ustuni",
+    "Harorat 37 daraja va bosim 750 mm simob ustuni"
+   ],
+   "x": "«harorat yigirma daraja va bosim 760 mm simob ustuni bo'lgan sharoit uchun belgilangan»"
+  }
+ ],
+ "119": [
+  {
+   "q": "Quyidagilardan qaysi biri maxsus jihozlanmagan, bevosita chiqadigan ifloslanish manbasi hisoblanadi?",
+   "c": "Deraza va tuynuklar",
+   "w": [
+    "Maxsus jihozlangan quvurlar",
+    "Gaz yo'naltiruvchi",
+    "Ventilyatsiya shaxtasi"
+   ],
+   "x": "«hamda bevosita chiqadigan manbalar, ya'ni deraza va tuynuklar»"
+  },
+  {
+   "q": "Deraza va tuynuklar orqali bevosita chiqadigan chiqindi hajmi nimaga qarab baholanadi?",
+   "c": "Xona havosining almashinuviga",
+   "w": [
+    "Obyektning xavflilik sinfiga",
+    "Zonaning ko'kalamzorlashtirilgan foiziga",
+    "Sinamani tashish va olish sharoitiga"
+   ],
+   "x": "«bevosita chiqadigan manbada esa hajm xona havosining almashinuvi bilan baholanadi»"
+  },
+  {
+   "q": "Tumanli ob-havo kuzatiladigan hududda qaysi obyektlarni joylashtirishga yo'l qo'yilmaydi?",
+   "c": "Birinchi va ikkinchi sinf obyektlarini",
+   "w": [
+    "Uchinchi va to'rtinchi sinf obyektlarini",
+    "To'rtinchi va beshinchi sinf obyektlarini",
+    "Obyekt tarkibidagi yordamchi inshootlarni"
+   ],
+   "x": "«birinchi va ikkinchi xavflilik sinfiga kiruvchi obyektlarni joylashtirishga yo'l qo'yilmaydi»"
+  },
+  {
+   "q": "Uchinchi xavflilik sinfidagi obyekt uchun sanitariya-muhofaza zonasi masofasi qancha?",
+   "c": "300 m",
+   "w": [
+    "500 m",
+    "100 m",
+    "1000 m"
+   ],
+   "x": "«uchinchi sinf uchun 300 m»"
+  },
+  {
+   "q": "Birinchi va ikkinchi sinf obyektlarida zonani qisqartirish uchun laboratoriya-instrumental tahlil kamida necha kun o'tkaziladi?",
+   "c": "Kamida ellik kun",
+   "w": [
+    "Kamida o'ttiz kun",
+    "Kamida o'n kun",
+    "Kamida o'n besh kun"
+   ],
+   "x": "«birinchi va ikkinchi sinf obyektlarida kamida ellik kun»"
+  },
+  {
+   "q": "Quyidagi holatlarning qaysi birida sanitariya-muhofaza zonasini kengaytirishga yo'l qo'yiladi?",
+   "c": "Tozalash usullari samarasiz bo'lganda",
+   "w": [
+    "Shovqin darajasi me'yordan oshmaganda",
+    "Ruxsat etilgan miqdorlar oshmaganda",
+    "Texnologik jarayon takomillashtirilganda"
+   ],
+   "x": "«tumanli ob-havo mavjud bo'lganda hamda tozalash usullari samarasiz bo'lganda yo'l qo'yiladi»"
+  },
+  {
+   "q": "Birinchi sinf obyektlarida sanitariya-muhofaza zonasining qancha qismi ko'kalamzorlashtirilishi kerak?",
+   "c": "Zonaning 40 foizi",
+   "w": [
+    "Zonaning 60 foizi",
+    "Zonaning 50 foizi",
+    "Zonaning 30 foizi"
+   ],
+   "x": "«birinchi sinf obyektlarida zonaning 40 foizi»"
+  },
+  {
+   "q": "Aholi punkti atmosfera havosi uchun bir martalik miqdor nimani bildiradi?",
+   "c": "20-30 daqiqalik tahlildagi eng yuqori qiymatni",
+   "w": [
+    "Kun davomidagi qiymatlarning o'rtacha arifmetigini",
+    "Oy davomidagi sutkalik qiymatlar o'rtachasini",
+    "Yil davomidagi oylik qiymatlar o'rtachasini"
+   ],
+   "x": "«Bir martalik miqdor 20-30 daqiqalik tahlilda aniqlangan eng yuqori qiymatni bildiradi»"
+  },
+  {
+   "q": "Ish zonasi pol yoki ish maydoni sathidan qancha balandlikkacha bo'lgan bo'shliqni qamraydi?",
+   "c": "Ikki metr balandlikkacha",
+   "w": [
+    "Bir metr balandlikkacha",
+    "O'n besh metr balandlikkacha",
+    "O'n metr balandlikkacha"
+   ],
+   "x": "«Ish zonasi deb pol yoki ish maydoni sathidan ikki metr balandlikkacha bo'lgan»"
+  },
+  {
+   "q": "Birinchi xavflilik sinfidagi modda bo'yicha ish zonasi havosi qanday davriylikda nazorat qilinadi?",
+   "c": "O'n kunda kamida bir marta",
+   "w": [
+    "Oyda kamida bir marta",
+    "Chorakda kamida bir marta",
+    "Yilda kamida bir marta"
+   ],
+   "x": "«birinchi sinf moddalar uchun o'n kunda kamida bir marta»"
+  },
+  {
+   "q": "Sinama olish dalolatnomasiga kiritilgan tuzatishlar qanday rasmiylashtiriladi?",
+   "c": "Alohida belgilanib, sana va imzo bilan tasdiqlanadi",
+   "w": [
+    "Qiymatlar alohida hisobga olinib, qayta yoziladi",
+    "Laboratoriya natijalariga ilova qilinib yuboriladi",
+    "Arxivda saqlanib, keyingi nazoratda to'ldiriladi"
+   ],
+   "x": "«Tuzatishlar alohida belgilanib, sana va imzo bilan tasdiqlanadi»"
+  }
+ ],
+ "120": [
+  {
+   "q": "Taqsimlash tarmog'idan sinama qaysi davrda olinadi?",
+   "c": "Suv sarfi eng katta bo'lgan davrlarda",
+   "w": [
+    "Suv sarfi eng kam bo'lgan davrlarda",
+    "Tarmoqda ta'mirlash ketayotgan paytda",
+    "Tarmoq holati tekshirilayotgan paytda"
+   ],
+   "x": "«Taqsimlash tarmog'idan sinama suv sarfi eng katta bo'lgan davrlarda olinadi.»"
+  },
+  {
+   "q": "Bir nuqtada turli maqsadlar uchun sinama olinganda birinchi navbatda qaysi tahlil uchun suv olinadi?",
+   "c": "Bakteriologik tahlil",
+   "w": [
+    "Kimyoviy tahlil",
+    "Radiologik tahlil",
+    "Parazitologik tahlil"
+   ],
+   "x": "«Bir nuqtada turli maqsadlar uchun sinama olinganda birinchi navbatda bakteriologik tahlil uchun suv olinadi.»"
+  },
+  {
+   "q": "Mikrobiologik sinama olishdan oldin plastmassa kran qanday ishlanadi?",
+   "c": "70 foizli etil spirti bilan dezinfeksiya qilinadi",
+   "w": [
+    "Yonayotgan spirtli tampon bilan kuydirib sterillanadi",
+    "Tekshiriladigan suv bilan ikki marta chayib olinadi",
+    "Natriy tiosulfat bilan zararsizlantirib olinadi"
+   ],
+   "x": "«plastmassa kran 70 foizli etil spirti bilan dezinfeksiya qilinadi»"
+  },
+  {
+   "q": "Organik moddalarni aniqlash uchun sinama qanday idishga olinadi?",
+   "c": "Faqat shisha idishga",
+   "w": [
+    "Polimer plastik idishga",
+    "Alyuminiy folgali idishga",
+    "Qog'oz qopqoqli polimer idishga"
+   ],
+   "x": "«Organik moddalar uchun faqat shisha idish qo'llaniladi»"
+  },
+  {
+   "q": "Bakteriologik tahlil uchun sinama idishining hajmi kamida qancha bo'lishi kerak?",
+   "c": "Kamida 500 sm3",
+   "w": [
+    "Kamida 100 sm3",
+    "Kamida 10 sm3",
+    "Kamida 50 sm3"
+   ],
+   "x": "«Bakteriologik tahlil uchun hajmi kamida 500 sm3 bo'lgan»"
+  },
+  {
+   "q": "Kimyoviy moddalar bilan zararsizlantirilgan suvdan bakteriologik sinama olinadigan idishga sterillashdan oldin nima kiritiladi?",
+   "c": "Natriy tiosulfat",
+   "w": [
+    "Etil spirti",
+    "Qoldiq xlor",
+    "Sterillangan suv"
+   ],
+   "x": "«idishga sterillashdan oldin 500 sm3 suvga 10 mg natriy tiosulfat kiritiladi»"
+  },
+  {
+   "q": "Parazitologik nazorat uchun kamida qancha suv olinadi?",
+   "c": "50 dm3 suv",
+   "w": [
+    "5 dm3 suv",
+    "10 dm3 suv",
+    "2 dm3 suv"
+   ],
+   "x": "«Parazitologik nazorat zarur bo'lganda kamida 50 dm3 suv olinadi.»"
+  },
+  {
+   "q": "Bakteriologik sinamalar sovutgichli konteynerlarda qanday haroratda tashiladi?",
+   "c": "4–10 darajada",
+   "w": [
+    "20–25 darajada",
+    "15–20 darajada",
+    "25–45 darajada"
+   ],
+   "x": "«Bakteriologik sinamalar sovutgichli konteynerlarda 4–10 darajada tashiladi»"
+  },
+  {
+   "q": "Ichimlik suvida ta'm va hidning ruxsat etilgan darajasi qancha?",
+   "c": "2 balldan oshmasligi",
+   "w": [
+    "3 balldan oshmasligi",
+    "5 balldan oshmasligi",
+    "4 balldan oshmasligi"
+   ],
+   "x": "«Ichimlik suvida ta'm va hid 2 balldan oshmasligi kerak.»"
+  },
+  {
+   "q": "Ichimlik suvi rangdorligining me'yori qancha, yuqori rangli suvlardan tashqari?",
+   "c": "20 darajadan oshmaydi",
+   "w": [
+    "35 darajadan oshmaydi",
+    "45 darajadan oshmaydi",
+    "30 darajadan oshmaydi"
+   ],
+   "x": "«rangdorlik esa 20 darajadan oshmaydi»"
+  },
+  {
+   "q": "Organoleptik me'yorlardan vaqtincha chetlanishga qaysi holatda yo'l qo'yiladi?",
+   "c": "Tabiiy sharoit yoki avariyada, salomatlikka zararsiz bo'lsa",
+   "w": [
+    "Iste'molchilar soni ko'paygan va tarmoq murakkab bo'lsa",
+    "Sinama olish davriyligi va soni kamaytirilgan bo'lsa",
+    "Laboratoriyaga sinama olti soatdan kech yetkazilsa"
+   ],
+   "x": "«Organoleptik me'yorlardan vaqtincha chetlanishga faqat ob'ektiv tabiiy sharoit yoki avariya holatida, aholi salomatligiga zarar yetkazmagan taqdirda yo'l qo'yiladi»"
+  }
+ ]
+}

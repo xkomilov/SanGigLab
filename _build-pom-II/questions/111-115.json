@@ -1,0 +1,542 @@
+{
+ "111": [
+  {
+   "q": "Shovqinga qarshi tavsiya berishda choralar qaysi tartibda qo'llanadi?",
+   "c": "manbani kamaytirish, yo'lda to'sish, vaqtni qisqartirish, shaxsiy himoya",
+   "w": [
+    "shaxsiy himoya, vaqtni qisqartirish, yo'lda to'sish, manbani kamaytirish",
+    "yo'lda to'sish, shaxsiy himoya, manbani kamaytirish, vaqtni qisqartirish",
+    "vaqtni qisqartirish, manbani kamaytirish, shaxsiy himoya, yo'lda to'sish"
+   ],
+   "x": "«Tavsiya berishda avval manbani kamaytirish, so'ng tarqalish yo'lida to'sish, undan keyin xodimning ta'sir vaqtini qisqartirish va faqat zarur bo'lganda shaxsiy himoyadan foydalanish tartibi saqlanadi.»"
+  },
+  {
+   "q": "Shovqinli jarayonni manbaning o'zida kamaytirishga qaysi almashtirish misol bo'ladi?",
+   "c": "parchinlashni payvandlash bilan almashtirish",
+   "w": [
+    "presslashni shtamplash bilan almashtirish",
+    "payvandlashni parchinlash bilan almashtirish",
+    "presslarni pnevmatik silkitgichlar bilan almashtirish"
+   ],
+   "x": "«Ko'p shovqin chiqaradigan jarayon yoki operatsiyani kam shovqinli yoki shovqinsiz jihoz bilan almashtirish, masalan, parchinlashni payvandlash, shtamplashni presslash bilan almashtirish tavsiya etiladi.»"
+  },
+  {
+   "q": "Har qanday oktava tasmasida tovush bosimi qaysi darajadan boshlab bo'lgan joyda qisqa muddat bo'lishga ham yo'l qo'yilmaydi?",
+   "c": "135 dB va undan yuqori",
+   "w": [
+    "80 dB va undan yuqori",
+    "110 dB va undan yuqori",
+    "105 dB va undan yuqori"
+   ],
+   "x": "«Har qanday oktava tasmasida tovush bosimi 135 dB va undan yuqori bo'lgan joyda ishlashga yoki qisqa muddat bo'lishga yo'l qo'yilmaydi.»"
+  },
+  {
+   "q": "80 dB dan yuqori shovqin ta'sirida ishlovchilar nima maqsadda davriy tibbiy ko'rikdan o'tkaziladi?",
+   "c": "eshitish sezgirligi yo'qolishining dastlabki belgilarini aniqlash",
+   "w": [
+    "tebranish kasalligining dastlabki belgilarini o'z vaqtida aniqlash",
+    "shaxsiy himoya vositasining o'lchami va qulayligini aniqlash",
+    "ish joyidagi tovush bosimining oktava tasmalarini aniqlash"
+   ],
+   "x": "«80 dB dan yuqori shovqin ta'sirida ishlovchi xodimlar eshitish sezgirligi yo'qolishining dastlabki belgilarini o'z vaqtida aniqlash maqsadida davriy tibbiy ko'rikdan o'tkaziladi.»"
+  },
+  {
+   "q": "Eshitish a'zosining dastlabki bosqichdagi qaysi holati moslashuv deb baholanadi?",
+   "c": "bo'sag'a 15 dB dan oshmay, 3 daqiqagacha tiklanishi",
+   "w": [
+    "bo'sag'a 20 dB dan oshib, 10 daqiqagacha tiklanishi",
+    "bo'sag'a 30 dB dan oshib, 20 daqiqagacha tiklanishi",
+    "bo'sag'a 80 dB dan oshib, 30 daqiqagacha tiklanishi"
+   ],
+   "x": "«Dastlabki bosqichda eshitish bo'sag'asining 15 dB dan oshmasligi va shovqin to'xtagach 3 daqiqagacha tiklanishi moslashuv deb baholanadi.»"
+  },
+  {
+   "q": "Tebranishli asbob bilan ishlovchiga smena davomida har soatda qancha dam olish lozim?",
+   "c": "10 daqiqa dam olish",
+   "w": [
+    "20 daqiqa dam olish",
+    "30 daqiqa dam olish",
+    "40 daqiqa dam olish"
+   ],
+   "x": "«Tebranishli asboblarda belgilangan vaqtdan ortiq ishlamaslik zarur, ish vaqtida har soatda 10 daqiqa dam olish lozim.»"
+  },
+  {
+   "q": "Tebranishli ish tugagach qo'llar uchun qanday muolaja tavsiya etiladi?",
+   "c": "37-38 °C li iliq vannalar qabul qilish",
+   "w": [
+    "5-10 °C li iliq vannalar qabul qilish",
+    "20-30 °C li iliq vannalar qabul qilish",
+    "80-90 °C li iliq vannalar qabul qilish"
+   ],
+   "x": "«Ish tugagach umurtqa sohasiga dush, qo'llar uchun 37-38 °C li iliq vannalar va 5-10 daqiqalik o'z-o'zini uqalash tavsiya etiladi.»"
+  },
+  {
+   "q": "Havo ultratovushi uchun 20 kHz chastotada ruxsat etilgan tovush bosimi darajasi qancha?",
+   "c": "100 dB darajasida",
+   "w": [
+    "80 dB darajasida",
+    "90 dB darajasida",
+    "110 dB darajasida"
+   ],
+   "x": "«Havo ultratovushi uchun uchdan bir oktavali chastotalarda ruxsat etilgan tovush bosimi darajalari belgilangan: 12,5 kHz da 80 dB, 16 kHz da 90 dB, 20 kHz da 100 dB, 25 kHz da 105 dB, 31,5 dan 100 kHz gacha 110 dB.»"
+  },
+  {
+   "q": "Mahsulotni yuklash, tushirish yoki kontakt moy surtish paytida ultratovush manbasi bilan nima qilinadi?",
+   "c": "manba avtomatik o'chiriladi",
+   "w": [
+    "manba quloqchinlar bilan to'siladi",
+    "manba chastotasi 100 kHz ga oshiriladi",
+    "manba ishlayotganda o'lchanadi"
+   ],
+   "x": "«Mahsulotni yuklash, tushirish yoki kontakt moy surtish paytida manba avtomatik o'chiriladi.»"
+  },
+  {
+   "q": "Havo ultratovushi tik turgan xodim uchun o'lchanganda mikrofon qayerga o'rnatiladi?",
+   "c": "1,5 m balandlikda, quloqdan 5 sm masofada",
+   "w": [
+    "2 m balandlikda, quloqdan 50 sm masofada",
+    "0,5 m balandlikda, quloqdan 15 sm masofada",
+    "1 m balandlikda, o'lchovchidan 5 sm masofada"
+   ],
+   "x": "«Havo ultratovushi tik turgan xodimning 1,5 m balandligida, mikrofon quloqdan 5 sm masofada va o'lchovchidan kamida 50 sm uzoqlikda o'rnatilib o'lchanadi.»"
+  },
+  {
+   "q": "Himoya choralari amalga oshirilgach, ularning samaradorligi qanday tekshiriladi?",
+   "c": "avvalgi ish rejimida yangi o'lchash o'tkazib, qiymatlarni solishtirib",
+   "w": [
+    "yangi ish rejimida o'lchash o'tkazmay, texnik hujjatni solishtirib",
+    "xodimlarning shaxsiy himoya vositasini to'g'ri taqishini kuzatib",
+    "eng kam shovqinli jihozning texnik hujjatdagi qiymatini o'qib"
+   ],
+   "x": "«Choralar amalga oshirilgach, avvalgi ish rejimida yangi o'lchash o'tkaziladi va natijalar oldingi qiymatlar bilan solishtiriladi.»"
+  }
+ ],
+ "112": [
+  {
+   "q": "Ekspress usul qanday hollarda ishlatiladi?",
+   "c": "modda miqdori haqida taxminiy ma'lumot zarur bo'lganda",
+   "w": [
+    "modda miqdori bo'yicha aniq laboratoriya tahlili zarur bo'lganda",
+    "modda uchun gigiyenik normativ jadvali tuzish zarur bo'lganda",
+    "asbobning metrologik ko'rsatkichlarini tasdiqlash zarur bo'lganda"
+   ],
+   "x": "«Tezkor usullarning sezgirligi yetarli darajada yuqori emas, shu sababli ular tezlik va modda miqdori haqida taxminiy ma'lumot kerak bo'lgan hollarda ishlatiladi.»"
+  },
+  {
+   "q": "Indikator naychalarda qaysi ko'rsatkichlar tahliliy belgi hisoblanadi?",
+   "c": "bo'yalgan qatlam uzunligi yoki rang intensivligi",
+   "w": [
+    "asbobning quvvat holati yoki nol ko'rsatkichi",
+    "elektrod yuzasidagi signal yoki datchik turi",
+    "nasosning zichligi yoki naychaning butunligi"
+   ],
+   "x": "«Ayrim naychalarda bo'yalgan qatlam uzunligi, boshqalarida rang intensivligi tahliliy belgi hisoblanadi.»"
+  },
+  {
+   "q": "Eritma rangiga asoslangan ekspress usulda hosil bo'lgan rang nima bilan taqqoslanadi?",
+   "c": "standart eritmalar qatori bilan taqqoslanadi",
+   "w": [
+    "reaktiv qog'ozdagi rangli dog' bilan taqqoslanadi",
+    "indikator naychasidagi qatlam bilan taqqoslanadi",
+    "nazorat gaziga datchik javobi bilan taqqoslanadi"
+   ],
+   "x": "«Havo yutuvchi eritmadan o'tkazilib, modda eritmada ushlanadi, so'ngra paydo bo'lgan rang standart eritmalar qatori bilan taqqoslanadi.»"
+  },
+  {
+   "q": "Indikator naycha uchun tavsiya qilinmagan boshqa nasos ishlatilsa, qanday xavf yuzaga keladi?",
+   "c": "hajm farqi sababli konsentratsiyada muntazam xato paydo bo'ladi",
+   "w": [
+    "naycha reagenti boshqa barcha gazlarni alohida aniqlab beradi",
+    "datchikda kondensat hosil bo'lib, nol ko'rsatkichi o'zgarmaydi",
+    "ruxsat etilgan chegara qiymati moddaning xavf sinfiga bog'lanmaydi"
+   ],
+   "x": "«Boshqa nasos bir yurishda turlicha hajm o'tkazishi mumkin, shu sababli tashqi ko'rinishi o'xshash jihozni mosligi tekshirilmasdan almashtirish konsentratsiya hisobida muntazam xatoga olib keladi.»"
+  },
+  {
+   "q": "Elektrokimyoviy datchikda bir necha chiqindi aralashgan joyda nima o'rganilishi kerak?",
+   "c": "ishlab chiqaruvchining o'zaro sezgirlik jadvali",
+   "w": [
+    "standart eritmalarning rang zichligi shkalasi",
+    "reaktiv qog'ozdagi rangli dog'ning o'lchami",
+    "indikator partiyasining yaroqlilik muddati"
+   ],
+   "x": "«Shu sababli bir necha chiqindi aralashgan joyda ishlab chiqaruvchi ko'rsatgan o'zaro sezgirlik jadvali o'rganiladi.»"
+  },
+  {
+   "q": "Naychada rang chegarasi aniq ko'rinmasa, qanday yo'l tutiladi?",
+   "c": "o'lchash takrorlanadi",
+   "w": [
+    "ko'rsatkich yakuniy natija deb yoziladi",
+    "shkalaning eng yuqori qiymati olinadi",
+    "naychaning faqat bir uchi ochiladi"
+   ],
+   "x": "«Rang chegarasi aniq ko'rinmasa, o'lchash takrorlanadi.»"
+  },
+  {
+   "q": "Birinchi xavf sinfidagi modda uchun nazorat davriyligi qanday?",
+   "c": "kamida o'n kunda bir marta",
+   "w": [
+    "yilda kamida bir marta",
+    "choraklikda kamida bir marta",
+    "oyda kamida bir marta"
+   ],
+   "x": "«Nazorat davriyligi xavf sinfiga bog'liq: birinchi sinf uchun kamida o'n kunda bir marta, ikkinchi sinf uchun oyda bir marta, uchinchi va to'rtinchi sinflar uchun choraklikda bir marta.»"
+  },
+  {
+   "q": "O'lchov natijalari qaysi harorat va bosimga keltiriladi?",
+   "c": "293 K va 101,3 kPa harorat va bosim",
+   "w": [
+    "101,3 K va 293 kPa harorat va bosim",
+    "293 K va 0,25 kPa harorat va bosim",
+    "0,25 K va 101,3 kPa harorat va bosim"
+   ],
+   "x": "«Natijalar 293 K harorat va 101,3 kPa bosimga keltiriladi, shu sababli o'lchash paytidagi sharoit ham yoziladi.»"
+  },
+  {
+   "q": "Havo ulanish joyidan sizib kirsa, indikator naychadagi natijaga qanday ta'sir qiladi?",
+   "c": "haqiqiy hajm kamayib, natija kamaytirib ko'rsatiladi",
+   "w": [
+    "haqiqiy hajm kamayadi va natija o'zgartirilmaydi",
+    "haqiqiy hajm o'zgaradi va natija tasdiqlanadi",
+    "haqiqiy hajm saqlanib, natija o'zgarmay qoladi"
+   ],
+   "x": "«Havo ulanish joyidan sizib kirsa, naychadan o'tgan haqiqiy hajm kamayadi va natija kamaytirib ko'rsatiladi.»"
+  },
+  {
+   "q": "Sovuq joydan issiq va nam xonaga olib kirilgan asbob ko'rsatkichi qachon rasmiylashtirilmaydi?",
+   "c": "qurilma barqaror ish holatiga kelmaguncha",
+   "w": [
+    "nazorat gaziga javob sinalgandan keyin",
+    "asbob pasportidagi ishchi oralig'i o'qilgandan keyin",
+    "ish sharoiti haqiqiy sharoit bilan solishtirilgandan keyin"
+   ],
+   "x": "«Sovuq joydan issiq va nam xonaga olib kirilgan asbob yuzasida kondensat paydo bo'lishi mumkin, shuning uchun qurilma barqaror ish holatiga kelmaguncha olingan ko'rsatkich yakuniy natija sifatida rasmiylashtirilmaydi.»"
+  },
+  {
+   "q": "Ekspress natija me'yordan oshsa yoki shubhali bo'lsa, qanday tasdiqlanadi?",
+   "c": "alohida namuna olib, laboratoriyada aniq usul bilan tekshirib",
+   "w": [
+    "naychaning rangini reaktiv qog'oz shkalasi bilan qayta solishtirib",
+    "bir necha soniyadagi yuqori ko'rsatkichni o'rtacha deb qabul qilib",
+    "asbobning quvvat holati va nol ko'rsatkichini jurnalga kiritib"
+   ],
+   "x": "«Ekspress usul natijasi me'yordan oshsa yoki shubhali bo'lsa, tasdiqlash uchun alohida namuna aspirator orqali yutuvchi eritma yoki filtrga olinib, laboratoriyada aniq usul bilan tekshiriladi.»"
+  }
+ ],
+ "113": [
+  {
+   "q": "Cho'yan va po'latni eritishda qanday aerozol hosil bo'ladi?",
+   "c": "kondensatsiya aerozoli",
+   "w": [
+    "dezintegratsiya aerozoli",
+    "silliqlash aerozoli",
+    "maydalash aerozoli"
+   ],
+   "x": "«Qattiq materialni maydalash, silliqlash va ko'chirishda dezintegratsiya aerozoli, cho'yan va po'latni eritishda esa kondensatsiya aerozoli vujudga keladi.»"
+  },
+  {
+   "q": "Nefelometriya nimani o'lchashga asoslanadi?",
+   "c": "zarrachalar sochgan nur intensivligini",
+   "w": [
+    "eritma orqali o'tgan rang zichligini",
+    "filtrda ushlangan zarrachalar massasini",
+    "yoritilgan muhitdagi eritma haroratini"
+   ],
+   "x": "«Nefelometriya yoritilgan muhitdagi zarrachalar sochgan nur intensivligini o'lchashga asoslanadi.»"
+  },
+  {
+   "q": "Nefelometrda detektor qanday joylashtiriladi?",
+   "c": "tushayotgan nurga nisbatan burchak ostida",
+   "w": [
+    "tushayotgan nur o'qida, o'tgan nur yo'lida",
+    "manba yonida, tushayotgan nur o'qida",
+    "suspenziya ichida, cho'kma yig'iladigan joyda"
+   ],
+   "x": "«Nefelometrda detektor tushayotgan nur o'qida emas, unga nisbatan burchak ostida joylashadi, shu sababli o'tgan nur qayd etilmaydi.»"
+  },
+  {
+   "q": "Nefelometriya uchun zarrachalarning eng qulay o'lchami taxminan qancha?",
+   "c": "0,1 mkm dan 1 mkm gacha",
+   "w": [
+    "10 mkm dan 30 mkm gacha",
+    "30 mkm dan 70 mkm gacha",
+    "70 mkm dan 90 mkm gacha"
+   ],
+   "x": "«Nefelometriya uchun zarrachalarning eng qulay o'lchami taxminan 0,1 mkm dan 1 mkm gacha.»"
+  },
+  {
+   "q": "Aspiratsion usulda olingan havo hajmi nima uchun normal sharoitga keltiriladi?",
+   "c": "natijalarni o'zaro solishtirish mumkin bo'lishi",
+   "w": [
+    "suspenziyadagi zarracha o'lchamining o'zgarmasligi",
+    "filtrni allonjga ehtiyotkorlik bilan joylash",
+    "detektor burchagini zarrachaga mos tanlash"
+   ],
+   "x": "«Olingan havo hajmi keyin normal sharoitga keltiriladi, shundagina natijalarni o'zaro solishtirish mumkin bo'ladi.»"
+  },
+  {
+   "q": "Asosan fibrogen ta'sirli aerozol uchun bitta nuqtadagi namuna qancha davomida olinadi?",
+   "c": "30 daqiqa davomida",
+   "w": [
+    "15 daqiqa davomida",
+    "5 daqiqa davomida",
+    "75 daqiqa davomida"
+   ],
+   "x": "«Bitta nuqtadagi konsentratsiya zaharli moddalar uchun jami 15 daqiqa, asosan fibrogen ta'sirli aerozollar uchun 30 daqiqa davomida olingan namuna bilan tavsiflanadi.»"
+  },
+  {
+   "q": "Nefelometrik tahlilda nol namuna sifatida nima olinadi?",
+   "c": "reagentlar bilan tayyorlangan, metall qo'shilmagan eritma",
+   "w": [
+    "formazin bilan tayyorlangan, metall qo'shilgan suspenziya",
+    "eng yuqori konsentratsiyali standart qatordagi eritma",
+    "chiziqli qismdan tashqarida qolgan suyultirilgan namuna"
+   ],
+   "x": "«Nol namuna sifatida reagentlar bilan tayyorlangan, metall qo'shilmagan eritma olinadi va uning signali ayriladi.»"
+  },
+  {
+   "q": "Grafikning chiziqli qismidan tashqarida qolgan namuna bilan nima qilinadi?",
+   "c": "suyultirilib, qayta o'lchanadi",
+   "w": [
+    "nol namuna signali qo'shiladi",
+    "grafikdan taxminan o'qib olinadi",
+    "standart eritma bilan almashtiriladi"
+   ],
+   "x": "«Grafikning chiziqli qismidan tashqarida qolgan namunalar suyultirilib, qayta o'lchanadi»"
+  },
+  {
+   "q": "Metall aerozolni aniqlash usulining sezgirligi qanday bo'lishi shart?",
+   "c": "PDK ning kamida yarmini aniqlay oladigan",
+   "w": [
+    "PDK ning faqat ikki barobarini aniqlay oladigan",
+    "PDK ning kamida o'n barobarini aniqlay oladigan",
+    "PDK ning kamida 75 foizidan yuqorisini aniqlay oladigan"
+   ],
+   "x": "«Aniqlash usuli aynan shu moddani aniqlashga yaroqli bo'lishi va PDK ning kamida yarmini aniqlay oladigan sezgirlikka ega bo'lishi shart.»"
+  },
+  {
+   "q": "Bir yo'nalishda ta'sir etuvchi bir necha metall bo'lsa, me'yorga muvofiqlik qanday baholanadi?",
+   "c": "konsentratsiyalarning PDK ga nisbatlari yig'indisi birdan oshmasligi",
+   "w": [
+    "konsentratsiyalarning o'zaro yig'indisi eng yuqori PDK dan oshmasligi",
+    "har bir konsentratsiyaning PDK ga nisbati ikkidan kam bo'lishi",
+    "konsentratsiyalarning o'rtacha qiymati bitta PDK ga teng bo'lishi"
+   ],
+   "x": "«Bir yo'nalishda ta'sir etuvchi bir nechta modda bo'lsa, ularning haqiqiy konsentratsiyalari PDK ga nisbatan olinadi va nisbatlar yig'indisi birdan oshmasligi talab etiladi.»"
+  }
+ ],
+ "114": [
+  {
+   "q": "Ish zonasi deb qaysi bo'shliqqa aytiladi?",
+   "c": "poldan ikki metrgacha balandlikdagi, xodim turadigan bo'shliq",
+   "w": [
+    "poldan to'rt metrgacha balandlikdagi, uskuna turadigan bo'shliq",
+    "poldan bir metrgacha balandlikdagi, xom ashyo turadigan bo'shliq",
+    "poldan ikki metr balandlikkacha, uskuna turadigan xona"
+   ],
+   "x": "«Ish zonasi deb pol yoki maydonchadan ikki metr balandlikkacha bo'lgan, xodim doimiy yoki vaqtincha turadigan bo'shliqqa aytiladi.»"
+  },
+  {
+   "q": "Havo sinamasiga albatta qaysi havo qatlami tushishi lozim?",
+   "c": "xodim yuzi atrofidagi nafas olish zonasi havosi",
+   "w": [
+    "pol sathidagi chang to'planadigan qatlam havosi",
+    "chang manbaiga yaqin qatlam havosi",
+    "xona markazidagi uskuna yuzasi havosi"
+   ],
+   "x": "«Xodimning nafas olish zonasi, ya'ni uning yuzi atrofidagi havo qatlami namunaga tushishi lozim, chunki kimyoviy moddaning organizmga ta'siri shu havo orqali belgilanadi.»"
+  },
+  {
+   "q": "Bir xil uskunalar o'rnatilgan xonada namuna qaysi ish joylaridan olinadi?",
+   "c": "xona markazi va chetidagi ish joylaridan",
+   "w": [
+    "faqat xona markazidagi bitta ish joyidan",
+    "eng shovqinli va eng issiq ikki nuqtadan",
+    "ishlamayotgan uskunalar turgan joylardan"
+   ],
+   "x": "«Bunda namuna xonaning markazida va chetida joylashgan ish joylaridan olinadi, shunda havo almashinuvining notekisligi hisobga olinadi.»"
+  },
+  {
+   "q": "O'rtacha smenalik konsentratsiyani aniqlashda o'lchashlar smenaning kamida qancha qismini qamrab olishi kerak?",
+   "c": "yetmish besh foizini",
+   "w": [
+    "yigirma besh foizini",
+    "yigirma foizini",
+    "o'n besh foizini"
+   ],
+   "x": "«O'rtacha smenalik konsentratsiya esa smena davomiyligining kamida yetmish besh foizini qamrab oladigan o'lchashlar asosida aniqlanadi va kamida uch smena davomida takrorlanadi, shunda natijalarning ishonchliligi oshadi»"
+  },
+  {
+   "q": "Modda konsentratsiyasi past bo'lganda qaysi namuna olish usuli afzal?",
+   "c": "yutuvchi muhitda to'playdigan aspiratsion usul",
+   "w": [
+    "idishni bir yo'la to'ldiradigan bir martalik usul",
+    "filtrsiz idishni laboratoriyaga yuboradigan usul",
+    "xona eskizida nuqtalarni belgilab chiqish usuli"
+   ],
+   "x": "«Past konsentratsiyalarda esa aspiratsion usul afzal, chunki yutuvchi muhit moddani to'plab, uni tahlil usulining aniqlash chegarasigacha yetkazadi.»"
+  },
+  {
+   "q": "Quyidagilardan qaysi qatorda suyuq yutuvchi muhit quyiladigan idishlar keltirilgan?",
+   "c": "Petri, Polejayev, Drexsel, Zaytsev idishlari",
+   "w": [
+    "AFA filtri, silikagel, faollashtirilgan ko'mir",
+    "allonj, ushlagich, reometr va elektroaspirator",
+    "AFA-V filtri, tarozi, aspirator va reometr"
+   ],
+   "x": "«Suyuq muhitlar Petri, Polejayev, Drexsel, Zaytsev kabi yutish idishlariga quyiladi.»"
+  },
+  {
+   "q": "Changni gravimetrik aniqlashda elektroaspiratordagi havo oqimi kamida qancha bo'lishi tavsiya etiladi?",
+   "c": "daqiqasiga yigirma litr",
+   "w": [
+    "daqiqasiga besh litr",
+    "daqiqasiga bir litr",
+    "daqiqasiga o'n besh litr"
+   ],
+   "x": "«Namuna olish vaqti kamida o'n daqiqa, havo oqimi esa daqiqasiga kamida yigirma litr bo'lishi tavsiya etiladi, shunda filtrda tortish uchun yetarli massa to'planadi va u tarozida aniq o'lchanadi»"
+  },
+  {
+   "q": "Gravimetrik usulda chang konsentratsiyasi qanday hisoblanadi?",
+   "c": "filtr massalari farqini o'tgan havo hajmiga bo'lib",
+   "w": [
+    "o'tgan havo hajmini filtrning dastlabki massasiga bo'lib",
+    "filtr massalari yig'indisini namuna olish vaqtiga bo'lib",
+    "aspirator sarfini filtrning keyingi massasiga ko'paytirib"
+   ],
+   "x": "«Filtrning namuna olishdan oldingi va keyingi massalari farqi o'tgan havo hajmiga bo'linib, chang konsentratsiyasi mg/m3 hisobida topiladi.»"
+  },
+  {
+   "q": "Havo hajmini normal holatga keltirish uchun namuna olish vaqtida nimalar qayd etiladi?",
+   "c": "harorat va atmosfera bosimi",
+   "w": [
+    "yoritilganlik va shovqin darajasi",
+    "xom ashyo va mahsulot nomi",
+    "filtr turi va idish hajmi"
+   ],
+   "x": "«Tuzatish uchun harorat va atmosfera bosimi namuna olish vaqtida qayd etiladi.»"
+  },
+  {
+   "q": "Uchinchi va to'rtinchi sinf moddalari doimiy ravishda chegaraviy qiymatga mos kelsa, nazorat qanchalik o'tkazilishi mumkin?",
+   "c": "yilda kamida bir marta",
+   "w": [
+    "uch yilda kamida bir marta",
+    "besh yilda kamida bir marta",
+    "ikki yilda kamida bir marta"
+   ],
+   "x": "«Uchinchi va to'rtinchi sinf moddalari doimiy ravishda chegaraviy qiymatga mos kelsa, nazorat yilda kamida bir marta o'tkazilishi mumkin»"
+  }
+ ],
+ "115": [
+  {
+   "q": "Kuchli ta'sir qiluvchi moddalar qanday birikmalar hisoblanadi?",
+   "c": "kichik miqdorda ham og'ir zaharlanish keltirishi mumkin bo'lgan",
+   "w": [
+    "katta miqdorda ham organizmda o'zgarish keltirib chiqarmaydigan",
+    "saqlash muddati o'tib, moddasi aniqlanmagan holatga kelgan",
+    "havoga faqat chang holida tushib, teriga ta'sir qilmaydigan"
+   ],
+   "x": "«Kuchli ta'sir qiluvchi moddalar kichik miqdorda ham organizmda og'ir zaharlanish yoki salomatlikning izchil buzilishini keltirib chiqarishi mumkin bo'lgan birikmalardir.»"
+  },
+  {
+   "q": "Ishlab chiqarish xonalarida kuchli ta'sir qiluvchi moddalarni qancha miqdorda saqlashga ruxsat etiladi?",
+   "c": "bir ish smenasining ehtiyojidan oshmaydigan",
+   "w": [
+    "o'n to'rt kunlik ehtiyojdan oshmaydigan",
+    "uch oylik ehtiyojdan oshmaydigan",
+    "keyingi yil uchun ehtiyojdan oshmaydigan"
+   ],
+   "x": "«Ishlab chiqarish xonalarida kuchli ta'sir qiluvchi va zaharli moddalarni bir ish smenasining ehtiyojidan ortiq miqdorda saqlash taqiqlanadi.»"
+  },
+  {
+   "q": "Miqdoriy-buyum hisobi hujjatlari qanday rasmiylashtiriladi?",
+   "c": "tikiladi, raqamlanadi va har shaklga alohida sahifa ochiladi",
+   "w": [
+    "tikilmaydi, raqamlanmaydi va barcha shakllar bitta sahifada yoziladi",
+    "ochiq javonda saqlanadi va yozuvlari keyinchalik o'zgartiriladi",
+    "har smenada almashtiriladi va raqamlanmagan varaqlarda yuritiladi"
+   ],
+   "x": "«Hisob tikilgan va raqamlangan kitoblarda yuritiladi, har bir shakl uchun alohida sahifa ochiladi.»"
+  },
+  {
+   "q": "Miqdoriy-buyum hisobi yozuvlari qayerda saqlanadi?",
+   "c": "qulflanadigan temir javonda",
+   "w": [
+    "ish joyidagi metall shkafda",
+    "markaziy ombordagi ochiq javonda",
+    "qadoqlanmagan xom ashyo xonasida"
+   ],
+   "x": "«Hisobga olish kitobi qulflanadigan temir javonda saqlanadi, uning kaliti mas'ul shaxsda bo'ladi»"
+  },
+  {
+   "q": "Belgilangan bo'limlardagi zaxira qancha ehtiyojdan oshmasligi kerak?",
+   "c": "o'n to'rt kunlik ehtiyojdan",
+   "w": [
+    "uch oylik ehtiyojdan",
+    "bir ish smenasi ehtiyojidan",
+    "bir yillik ehtiyojdan"
+   ],
+   "x": "«Dorixonadagi zaxira uch oylik ehtiyojdan, belgilangan bo'limlardagi zaxira esa o'n to'rt kunlik ehtiyojdan oshmasligi kerak.»"
+  },
+  {
+   "q": "Hisobdagi va haqiqiy qoldiqda nomuvofiqlik aniqlansa, mas'ul shaxs birinchi navbatda nima qiladi?",
+   "c": "rahbarni darhol xabardor qiladi",
+   "w": [
+    "hisobdagi qoldiqni haqiqiy qoldiqqa moslaydi",
+    "choraklik hisobot topshirish sanasigacha kutadi",
+    "moddalarni komissiyasiz yo'q qilib yuboradi"
+   ],
+   "x": "«Nomuvofiqlik aniqlansa, mas'ul shaxs rahbarni darhol xabardor qiladi»"
+  },
+  {
+   "q": "Muassasalar keyingi yil uchun ehtiyoj hisobini vakolatli organga qaysi muddatgacha taqdim etadi?",
+   "c": "har yili birinchi iyungacha",
+   "w": [
+    "har yili yigirma beshinchi yanvargacha",
+    "har oyning uchinchi sanasigacha",
+    "chorakdan keyingi oyning yigirma beshigacha"
+   ],
+   "x": "«Muassasalar keyingi yil uchun ehtiyojni hisoblab, uni har yili birinchi iyungacha vakolatli organga taqdim etadi.»"
+  },
+  {
+   "q": "Mahalliy so'rish ventilyatsiyasi o'chiq holda ish boshlanmasligi uchun qanday yechim qo'llanadi?",
+   "c": "uning ishlashi uskunani ishga tushirish mexanizmi bilan bog'lanadi",
+   "w": [
+    "uning havosi tozalanib, ish xonasiga qayta ishlatish uchun qaytariladi",
+    "uning tugmalari uskunadan mustaqil holda alohida xonaga joylanadi",
+    "uning ishlashi chegaraviy qiymatlar jadvalidagi belgi bilan bog'lanadi"
+   ],
+   "x": "«Mahalliy so'rishning ishlashi texnologik uskunani ishga tushirish mexanizmi bilan bog'lanadi, shunda ventilyatsiya o'chiq holda ish boshlanmaydi»"
+  },
+  {
+   "q": "Mahalliy so'rish tizimlaridan olingan havoni qayta ishlatish nima uchun ruxsat etilmaydi?",
+   "c": "zararli modda xonaga qaytib tushadi",
+   "w": [
+    "zaxira ventilyator ishdan chiqib qoladi",
+    "uskunani ishga tushirish mexanizmi uziladi",
+    "zaxira ventilyator nosozlik signaliga chiqadi"
+   ],
+   "x": "«Mahalliy so'rish tizimlaridan havoni qayta ishlatish ruxsat etilmaydi, chunki zararli modda xonaga qaytib tushadi»"
+  },
+  {
+   "q": "Chang va gaz ajraladigan xonalarda ishlovchilarning maxsus kiyimi kamida qancha vaqtda yuviladi?",
+   "c": "oyda bir marta",
+   "w": [
+    "smenada bir marta",
+    "chorakda bir marta",
+    "o'n kunda bir marta"
+   ],
+   "x": "«Maxsus kiyim kamida oyda bir marta yuviladi va ta'mirlanadi»"
+  },
+  {
+   "q": "Muddati o'tgan moddalarni yo'q qilishni qaysi tashkilot amalga oshiradi?",
+   "c": "yo'q qilish huquqiga ega litsenziyali tashkilot",
+   "w": [
+    "moddani saqlayotgan bo'limning navbatchi xodimlari",
+    "dorixonadagi zaxirani hisoblovchi mas'ul shaxs",
+    "ruxsat etilgan darajani o'lchovchi laboratoriya"
+   ],
+   "x": "«Yo'q qilishni narkotik va psixotrop moddalarni yo'q qilish huquqiga ega litsenziyali tashkilot amalga oshiradi»"
+  }
+ ]
+}

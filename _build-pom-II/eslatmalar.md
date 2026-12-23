@@ -124,6 +124,9 @@
 - 110: mahalliy tebranish tezlik bo'yicha "118 dB" shubhali (ilgari amaldagi normalarda 112 dB); savolga olinmadi.
 - 110: "umumiy tebranish 24 dB (8 baravar)" noto'g'ri: 24 dB amplituda bo'yicha taxminan 16 baravar; savolga olinmadi.
 - 110: "toifa qanchalik past bo'lsa, chegara ham shunchalik past" jumlasi raqamlarga zid (1-toifa 115 dB, 3a 100 dB); savolga olinmadi.
+- 111: Infratovush va shovqin farqi bo'yicha 10/20/30 dB chegaralari noaniq bayon etilgan (30 dB dan "kam" bo'lsa yaqqol sezilarli); savolga olinmadi.
+- 114: "AFA filtri, silikagel va faollashtirilgan ko'mir moddani sirtida mexanik ushlab qoladi" — silikagel va faol ko'mir adsorbsiya qiladi; mexanizm shubhali, savolga olinmadi.
+- 115: Xavf sinflari nomlanishi GOST 12.1.007 bilan mos emas: matnda 3-sinf "xavfli", 4-sinf "o'rtacha xavfli" (odatda 3-sinf o'rtacha xavfli, 4-sinf kam xavfli); savolga olinmadi.
 - 116: mikroiqlim o'lchash balandligi (1,0 / 1,5 m) 117-mavzudagi 0,1; 1,0; 1,7 m bilan farq qiladi; savolga olinmadi.
 - 117: o'lchash balandliklari (0,1; 1,0; 1,7 m) 116-mavzuga zid; yuza harorati haqidagi gap ikki marta takrorlangan.
 - 118: "Tezkor usullar aniqlash sezgirligi yetarli bo'lmagani sababli ... qo'llanadi" jumlasi mantiqan teskari; savolga olinmadi.
