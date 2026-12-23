@@ -1,0 +1,512 @@
+{
+ "071": [
+  {
+   "q": "Havo haroratining vaqt davomidagi o'zgarishini yozib borish uchun qaysi asbob qo'llanadi?",
+   "c": "Yozib boruvchi termograf",
+   "w": [
+    "Sharsimon katatermometr",
+    "Aspiratsion psixrometr",
+    "Parrakli anemometr"
+   ],
+   "x": "«vaqt davomidagi o'zgarishni aniqlash uchun esa yozib boruvchi asbob termograf qo'llanadi»"
+  },
+  {
+   "q": "Vertikal harorat farqini aniqlash uchun o'lchash poldan qaysi balandliklarda o'tkaziladi?",
+   "c": "0,1, 1,0 va 1,7 m balandliklarda",
+   "w": [
+    "0,5, 1,0 va 1,5 m balandliklarda",
+    "0,1, 1,5 va 2,5 m balandliklarda",
+    "1,0, 1,5 va 1,7 m balandliklarda"
+   ],
+   "x": "«Vertikal bo'yicha harorat farqini aniqlash uchun o'lchash poldan 0,1, 1,0 va 1,7 m balandliklarda o'tkaziladi.»"
+  },
+  {
+   "q": "Assman aspiratsion psixrometrining ishlash printsipi nimaga asoslangan?",
+   "c": "Quruq va ho'llangan termometr ko'rsatishlari farqiga",
+   "w": [
+    "Sanagichning ikki ko'rsatkichi orasidagi farqiga",
+    "Spirtning shkaladagi belgidan tushishiga ketgan vaqtga",
+    "Tashqi havo va xonadagi barometrik bosim farqiga"
+   ],
+   "x": "«Uning ishlash printsipi quruq va ho'llangan termometr ko'rsatishlari farqiga asoslangan bo'lib»"
+  },
+  {
+   "q": "Nisbiy namlikni hisoblashda mutlaq namlik A qaysi qiymatga bo'linadi?",
+   "c": "Quruq termometr bo'yicha maksimal taranglikka",
+   "w": [
+    "Ho'l termometr bo'yicha maksimal taranglikka",
+    "O'lchash paytida yozilgan barometrik bosimga",
+    "Quruq va ho'l termometr ko'rsatishlari farqiga"
+   ],
+   "x": "«Nisbiy namlik R = (A : M(quruq)) · 100 foiz formulasi bilan topiladi, bu yerda M(quruq) quruq termometr harorati bo'yicha jadvaldan olinadigan maksimal tarangligi.»"
+  },
+  {
+   "q": "Parrakli anemometr bilan o'lchashda sanagich va sekundomer qachon birga ishga tushiriladi?",
+   "c": "Parrak to'liq aylana boshlagandan keyin",
+   "w": [
+    "Asbob o'lchash joyiga o'rnatilishidan oldin",
+    "O'lchash vaqti 3-5 daqiqadan oshgandan keyin",
+    "Grafik bo'yicha tezlik aniqlangandan keyin"
+   ],
+   "x": "«parrak to'liq aylana boshlagach sanagich va sekundomer birga ishga tushiriladi»"
+  },
+  {
+   "q": "Havoning 0,3 m/s dan kichik tezligini o'lchash uchun qaysi asbob mos keladi?",
+   "c": "Sharsimon yoki silindrsimon katatermometr",
+   "w": [
+    "Kosachali yoki parrakli mexanik anemometr",
+    "Assman aspiratsion psixrometri yoki gigrometr",
+    "Sutkalik va haftalik termograf hamda gigrograf"
+   ],
+   "x": "«elektr anemometrlar yoki sharsimon va silindrsimon katatermometrlar bilan o'lchanadi»"
+  },
+  {
+   "q": "Katatermometr bilan o'lchashda H = F : a formulasi qaysi kattalikni topishga xizmat qiladi?",
+   "c": "Havoning sovitish qobiliyati",
+   "w": [
+    "Havoning mutlaq namligi",
+    "Havoning harakat tezligi",
+    "Havoning vertikal gradienti"
+   ],
+   "x": "«so'ng havoning sovitish qobiliyati H = F : a formulasi bilan topiladi»"
+  },
+  {
+   "q": "Nima uchun atmosfera bosimi mikroiqlimning boshqariladigan omillari qatoriga kirmaydi?",
+   "c": "Germetik bo'lmagan xonada bosim tashqaridagiga teng",
+   "w": [
+    "Bosim qiymati namlik hisobida umuman ishlatilmaydi",
+    "Bosim faqat ob-havoga sezgir shaxslarga ta'sir qiladi",
+    "Bosimni barometr yordamida aniq o'lchab bo'lmaydi"
+   ],
+   "x": "«Germetik yopilmaydigan xonalarda bosim tashqaridagi bosim bilan bir xil bo'ladi va uni boshqarib bo'lmaydi»"
+  },
+  {
+   "q": "Maydoni 101-400 m² bo'lgan ishlab chiqarish xonasida kamida nechta o'lchash maydonchasi tanlanadi?",
+   "c": "Kamida 8 ta o'lchash maydonchasi",
+   "w": [
+    "Kamida 4 ta o'lchash maydonchasi",
+    "Kamida 6 ta o'lchash maydonchasi",
+    "Kamida 10 ta o'lchash maydonchasi"
+   ],
+   "x": "«101-400 m² da kamida 8 ta o'lchash maydonchasi tanlanadi»"
+  },
+  {
+   "q": "Turar joyning yashash xonasida sovuq davrda havo harorati qanday oraliqda bo'lishi kerak?",
+   "c": "Kamida 8 ta o'lchash maydonchasi",
+   "w": [
+    "Kamida 4 ta o'lchash maydonchasi",
+    "Kamida 6 ta o'lchash maydonchasi",
+    "Kamida 10 ta o'lchash maydonchasi"
+   ],
+   "x": "«101-400 m² da kamida 8 ta o'lchash maydonchasi tanlanadi»"
+  }
+ ],
+ "072": [
+  {
+   "q": "Termojuftning ishlash tamoyili qanday hodisaga asoslangan?",
+   "c": "Ikki metall tutashmasidagi elektr yurituvchi kuchga",
+   "w": [
+    "Bimetall plastinkaning harorat ta'sirida egilishiga",
+    "O'tkazgich qarshiligining harorat bilan o'zgarishiga",
+    "Toza suyuqlikning shisha idishda farqli kengayishiga"
+   ],
+   "x": "«Termojuft ikki xil metall tutashmasidagi elektr yurituvchi kuchni o'lchaydi»"
+  },
+  {
+   "q": "Spirtli termometrning sovuq sharoitda ishlay olishi nima bilan izohlanadi?",
+   "c": "Etil spirti muzlash nuqtasining juda pastligi",
+   "w": [
+    "Spirtning shishaga yopishish xususiyati",
+    "Organik suyuqlikning vaqt o'tishi bilan o'zgarishi",
+    "Naychaning yuqori qismida tomchilar hosil bo'lishi"
+   ],
+   "x": "«Spirtli termometrda ishchi suyuqlik sifatida etil spirti qo'llanadi, uning kengayish koeffitsiyenti simobnikidan ancha katta va muzlash nuqtasi juda past.»"
+  },
+  {
+   "q": "Maksimal termometrda eng yuqori qiymat qanday saqlanib qoladi?",
+   "c": "Naychadagi toraytirma simob ustunini qaytarmaydi",
+   "w": [
+    "Spirt menisk ko'rsatkichni o'zi bilan tortib boradi",
+    "Bimetall plastinka tasmaga qalam bilan yozib boradi",
+    "Qora shisha ko'rsatkich spirt ichida joyida qoladi"
+   ],
+   "x": "«rezervuar bilan shkala boshlanishi orasidagi naychada toraytirma bor: u harorat pasayganda simob ustunining orqaga qaytishiga yo'l qo'ymaydi»"
+  },
+  {
+   "q": "Minimal termometr sutka davomida qanday holatda mahkamlanadi?",
+   "c": "Deyarli gorizontal holatda",
+   "w": [
+    "Tik holatda",
+    "Rezervuari yuqoriga qaratilgan holatda",
+    "Rezervuari qaynoq suvga tushirilgan holatda"
+   ],
+   "x": "«Asbob ham deyarli gorizontal holatda mahkamlanadi»"
+  },
+  {
+   "q": "Issiqlik nurlanishi bor joyda nima uchun Assman psixrometri afzal?",
+   "c": "Termometr uchlari maxsus qoplama bilan himoyalangan",
+   "w": [
+    "Termometrlari bimetall plastinka bilan jihozlangan",
+    "Ko'rsatkichi aylanuvchi tasmaga qalam bilan yoziladi",
+    "Termometr qora sharsimon moslama ichiga o'rnatilgan"
+   ],
+   "x": "«chunki uning termometr uchlari maxsus qoplama bilan himoyalangan»"
+  },
+  {
+   "q": "Eng ko'p ishlatiladigan mexanik termograflarda sezgir element sifatida nima qo'llanadi?",
+   "c": "Bimetall plastinka yoki Burdon naychasi",
+   "w": [
+    "Toza platina yoki yarimo'tkazgichli termistor",
+    "Simobli yoki spirtli shisha rezervuar",
+    "Ikki xil metall tutashmasidagi termojuft"
+   ],
+   "x": "«Eng ko'p ishlatiladigan mexanik termograflarda sezgir element sifatida bimetall plastinka yoki Burdon naychasi qo'llanadi.»"
+  },
+  {
+   "q": "Issiq sexlarda konvektsion va nurlanish issiqligining birgalikdagi ta'sirini qaysi asbob ko'rsatadi?",
+   "c": "Qora shar yoki globus termometri",
+   "w": [
+    "Suyuqlikli maksimal termometr",
+    "Sutkalik mexanik termograf",
+    "Platina qarshilik sezgir termometri"
+   ],
+   "x": "«Qora shar yoki globus termometri ichi bo'sh qora sharsimon moslama bo'lib, uning ichiga termometr o'rnatiladi. Asbob konvektsion va nurlanish issiqligining birgalikdagi ta'sirini ko'rsatadi»"
+  },
+  {
+   "q": "Devor va jihozlarning sirt harorati qaysi asboblar yordamida o'lchanadi?",
+   "c": "Termoelektrik samaraga asoslangan asboblar",
+   "w": [
+    "Psixrometrik tamoyilga asoslangan asboblar",
+    "Havoning sovitish qobiliyatini aniqlovchi asboblar",
+    "Aylanuvchi diagramma tasmali yozuvchi asboblar"
+   ],
+   "x": "«issiqlik nurlanishi termoelektrik samaraga asoslangan asboblar bilan o'lchanadi»"
+  },
+  {
+   "q": "Quruq termometr bilan havo haroratini o'lchashda ruxsat etilgan xatolik qancha?",
+   "c": "±0,2 daraja Selsiy",
+   "w": [
+    "±0,5 daraja Selsiy",
+    "±1,0 daraja Selsiy",
+    "±2,0 daraja Selsiy"
+   ],
+   "x": "«Quruq termometr bilan havo haroratini o'lchash oralig'i minus 30 dan 50 darajagacha, ruxsat etilgan xatolik esa ±0,2 daraja Selsiy.»"
+  },
+  {
+   "q": "Termometrning muz nuqtasini tekshirishdan oldin asbob qanday saqlanadi?",
+   "c": "Kamida bir sutka xona haroratida tik holatda",
+   "w": [
+    "Kamida bir sutka maydalangan muzda tik holatda",
+    "Ikki daraja qiyalikda o'rnatilgan holatda",
+    "Kamida bir sutka qaynoq suvda osilgan holatda"
+   ],
+   "x": "«tekshirishdan oldin esa asbob kamida bir sutka xona haroratida tik holatda saqlanadi»"
+  }
+ ],
+ "073": [
+  {
+   "q": "Nisbiy namlik qanday ta'riflanadi?",
+   "c": "Absolyut namlikning maksimal namlikka foizdagi nisbati",
+   "w": [
+    "Maksimal namlikning absolyut namlikka foizdagi nisbati",
+    "Bir kub metr havodagi suv bug'larining umumiy miqdori",
+    "Quruq va nam termometr haroratlari orasidagi farq"
+   ],
+   "x": "«Nisbiy namlik absolyut namlikning maksimal namlikka nisbati bo'lib, foizda ifodalanadi.»"
+  },
+  {
+   "q": "Psixrometrda nam termometr nima sababdan quruq termometrdan pastroq harorat ko'rsatadi?",
+   "c": "Suvning bug'lanishi hisobiga",
+   "w": [
+    "Infraqizil nurlanish ta'siri hisobiga",
+    "Matoda tuz qatlami hosil bo'lishi hisobiga",
+    "O'lchovchining nafasi ta'siri hisobiga"
+   ],
+   "x": "«suvning bug'lanishi hisobiga quruq termometrga nisbatan pastroq harorat ko'rsatadi»"
+  },
+  {
+   "q": "Assman psixrometrining Avgust psixrometridan asosiy tuzilish farqi nimada?",
+   "c": "Ventilyator havoni termometrlarga majburiy so'radi",
+   "w": [
+    "Havo harakati termometrlar atrofida tabiiy kechadi",
+    "Ko'rsatishlar diagramma lentasiga uzluksiz yoziladi",
+    "Nam va quruq termometrlar o'rniga gigrograf qo'yiladi"
+   ],
+   "x": "«Assman psixrometrida termometrlar himoya qobig'iga joylashtirilgan va ventilyator yordamida havo majburiy so'riladi.»"
+  },
+  {
+   "q": "Psixrometr matosini ho'llashda distillangan suv ishlatilishi nimaning oldini oladi?",
+   "c": "Mato yuzasida tuz qatlami hosil bo'lishi",
+   "w": [
+    "Termometr uchiga infraqizil nurlanish tushishi",
+    "Ventilyator tezligining vaqt o'tishi bilan pasayishi",
+    "Termometrlarga o'lchovchi nafasining ta'sir qilishi"
+   ],
+   "x": "«Distillangan suv ishlatilishi mato yuzasida tuz qatlami hosil bo'lishining oldini oladi»"
+  },
+  {
+   "q": "Avgust psixrometrida ko'rsatishlar qancha vaqtdan so'ng o'qiladi?",
+   "c": "15–20 daqiqadan so'ng",
+   "w": [
+    "1–2 daqiqadan so'ng",
+    "5–6 daqiqadan so'ng",
+    "40–60 daqiqadan so'ng"
+   ],
+   "x": "«Avgust psixrometrida o'qish 15–20 daqiqadan so'ng»"
+  },
+  {
+   "q": "Psixrometrik jadvalda qator va ustun qaysi ko'rsatkichlar bo'yicha tanlanadi?",
+   "c": "Quruq termometr harorati va haroratlar farqi bo'yicha",
+   "w": [
+    "Nam termometr harorati va havo harakati tezligi bo'yicha",
+    "Ish toifasi va yil davriga mos me'yoriy chegara bo'yicha",
+    "O'lchash balandligi va o'lchash nuqtalari soni bo'yicha"
+   ],
+   "x": "«psixrometrik jadvalda quruq termometr harorati bo'yicha qator, ikki termometr orasidagi farq bo'yicha ustun tanlanadi»"
+  },
+  {
+   "q": "Jadvaldagi oraliq qiymatlar uchun nisbiy namlik qanday aniqlanadi?",
+   "c": "Qo'shni kataklar orasida chiziqli interpolyatsiya",
+   "w": [
+    "Eng yaqin katakdagi qiymatni o'zgarishsiz olish",
+    "Barcha nuqtalar bo'yicha eng katta qiymatni olish",
+    "Gigrograf diagramma lentasidagi qiymatni olish"
+   ],
+   "x": "«Oraliq qiymatlar uchun qo'shni kataklar orasida chiziqli interpolyatsiya qo'llanadi»"
+  },
+  {
+   "q": "Psixrometrik koeffitsientning aniq qiymati qayerdan olinadi?",
+   "c": "Asbobning pasportidan",
+   "w": [
+    "O'lchash bayonnomasidan",
+    "Xona sxemasidan",
+    "Gigrograf lentasidan"
+   ],
+   "x": "«shu sababli u asbob pasportidan olinadi»"
+  },
+  {
+   "q": "Ishlab chiqarish xonalari ish zonasida nisbiy namlikning optimal qiymati qancha?",
+   "c": "40–60 % oralig'ida",
+   "w": [
+    "15–30 % oralig'ida",
+    "60–75 % oralig'ida",
+    "75–90 % oralig'ida"
+   ],
+   "x": "«Ishlab chiqarish xonalari ish zonasida nisbiy namlikning optimal qiymati 40–60 % oralig'ida bo'ladi»"
+  },
+  {
+   "q": "Gigrograf ko'rsatishlari psixrometr natijasidan katta farq qilsa, qanday yo'l tutiladi?",
+   "c": "Asbob sozlanadi yoki o'lchash psixrometr bilan takrorlanadi",
+   "w": [
+    "Gigrograf qiymati asosiy natija sifatida bayonnomaga yoziladi",
+    "Ikkala asbob qiymatining o'rtachasi me'yor bilan solishtiriladi",
+    "Jadvaldan olingan natija lenta qiymatiga qarab o'zgartiriladi"
+   ],
+   "x": "«Farq katta bo'lsa, asbob sozlanadi, aks holda diagramma lentasidagi qiymatlar me'yor bilan solishtirish uchun yaroqsiz hisoblanadi va o'lchash psixrometr bilan takrorlanadi»"
+  }
+ ],
+ "074": [
+  {
+   "q": "Simobli barometrning asosiy ishlash tamoyili qaysi?",
+   "c": "Atmosfera bosimi simob ustuni og'irligi bilan muvozanatlanadi",
+   "w": [
+    "Atmosfera bosimi quticha prujinasi kuchi bilan muvozanatlanadi",
+    "Atmosfera bosimi qalam bilan qog'oz ishqalanishi bilan o'lchanadi",
+    "Atmosfera bosimi bimetall bog'lanish egilishi bilan aniqlanadi"
+   ],
+   "x": "«atmosfera bosimi simob ustunining og'irligi bilan muvozanatlanadi»"
+  },
+  {
+   "q": "Fortin barometrida ko'rsatkich olishdan oldin idishdagi simob sathi qanday holatga keltiriladi?",
+   "c": "Fil suyagi uchiga tutashtiriladi",
+   "w": [
+    "Nonius pastki chetiga tutashtiriladi",
+    "Yozuvchi qalam uchiga tutashtiriladi",
+    "Simob menisqining yuqori nuqtasiga tutashtiriladi"
+   ],
+   "x": "«Fortin barometrida idishdagi simob sathi shkala nolida joylashgan fil suyagi uchi bilan tutashtiriladi»"
+  },
+  {
+   "q": "Simobli barometrda nonius qanday to'g'ri o'rnatiladi?",
+   "c": "Pastki cheti menisqqa tegib turganday ko'rinadi",
+   "w": [
+    "Pastki cheti menisqni kesib o'tadigan qilib qo'yiladi",
+    "Yuqori cheti idishdagi simob yuzasiga tekislanadi",
+    "Old cheti shkala nolidagi suyak uchiga tutashtiriladi"
+   ],
+   "x": "«Nonius pastki cheti menisqqa tegib turganday ko'rinishi kerak, uni menisqni kesib o'tadigan qilib qo'yish mumkin emas.»"
+  },
+  {
+   "q": "Barometr o'qishlarini standart sharoitga keltirishda standart harorat qanday qabul qilingan?",
+   "c": "0 daraja Selsiy",
+   "w": [
+    "15 daraja Selsiy",
+    "20 daraja Selsiy",
+    "25 daraja Selsiy"
+   ],
+   "x": "«Standart harorat 0 daraja Selsiy»"
+  },
+  {
+   "q": "Aneroid barometrning asosiy qismi nimadan iborat?",
+   "c": "Havosi so'rib olingan metall quticha va prujina",
+   "w": [
+    "Simob ustuni va idishdagi simobning ochiq yuzasi",
+    "Soat mexanizmli baraban va yozuvchi qalam",
+    "O'zgarmas idish va qisqartirilgan shkala"
+   ],
+   "x": "«Aneroid barometrning asosiy qismi to'liq yoki qisman havosi so'rib olingan metall quticha va uning ezilishiga yo'l qo'ymaydigan kuchli prujinadir.»"
+  },
+  {
+   "q": "Aneroid barometrda harorat ortishi ko'rsatkichga qanday ta'sir qiladi?",
+   "c": "Prujina bo'shashib, ko'rsatkichni oshirib yuboradi",
+   "w": [
+    "Prujina kuchi ortib, ko'rsatkich past bo'lib qoladi",
+    "Quticha metalli o'zgarib, ko'rsatkich nolga keladi",
+    "Qalam bilan qog'oz orasidagi ishqalanish ortib ketadi"
+   ],
+   "x": "«Aneroid barometrda harorat ortishi prujinani bo'shashtiradi va ko'rsatkichni oshirib yuboradi.»"
+  },
+  {
+   "q": "Aneroid barometrning yillik surilishini qanday aniqlash mumkin?",
+   "c": "Standart barometr bilan muntazam solishtirish orqali",
+   "w": [
+    "Quticha ichida ma'lum miqdor gaz qoldirish orqali",
+    "O'qishdan oldin asbobni yengil taqillatish orqali",
+    "Harorat tuzatmasini har bir o'qishga kiritish orqali"
+   ],
+   "x": "«uni faqat standart barometr bilan muntazam, masalan yiliga bir marta solishtirish orqali aniqlash mumkin»"
+  },
+  {
+   "q": "Barografning aneroid barometrdan asosiy farqi nimada?",
+   "c": "Strelka o'rniga yozuvchi qalam ishlatiladi",
+   "w": [
+    "Metall quticha o'rniga simob ustuni ishlatiladi",
+    "Prujina o'rniga nonius shkalasi ishlatiladi",
+    "Qalam o'rniga raqamli ko'rsatkich ishlatiladi"
+   ],
+   "x": "«faqat strelka o'rniga yozuvchi qalam ishlatiladi»"
+  },
+  {
+   "q": "Barografni o'rnatishda tebranishni kamaytirish uchun nima qo'llanadi?",
+   "c": "Shimgichli rezina ostlik",
+   "w": [
+    "Eshikchali metall quticha",
+    "Qisqartirilgan shkala",
+    "Kattaroq soat mexanizmi"
+   ],
+   "x": "«tebranishni kamaytirish uchun esa shimgichli rezina ostlik qo'llanadi»"
+  },
+  {
+   "q": "Havo namunasi hajmini boshqa sharoitga keltirishda qaysi bosim qiymati ishlatiladi?",
+   "c": "Namuna olingan joydagi mahalliy bosim",
+   "w": [
+    "Dengiz sathiga qayta hisoblangan bosim",
+    "Standart atmosfera bosimi 1013,25 gektopaskal",
+    "Bir kunlik yozuvdagi eng yuqori bosim"
+   ],
+   "x": "«Havo namunasi hajmini boshqa sharoitga keltirishda aynan namuna olingan joydagi mahalliy bosim ishlatiladi»"
+  }
+ ],
+ "075": [
+  {
+   "q": "Ionlantiruvchi nurlanish manbalari bilan personal sifatida ishlashga qaysi yoshdagilar qo'yilmaydi?",
+   "c": "18 yoshga to'lmagan shaxslar",
+   "w": [
+    "21 yoshga to'lmagan shaxslar",
+    "25 yoshga to'lmagan shaxslar",
+    "45 yoshdan oshgan shaxslar"
+   ],
+   "x": "«18 yoshga to'lmagan shaxslar nurlanish manbalari bilan personal sifatida ishlashga qo'yilmaydi»"
+  },
+  {
+   "q": "A toifasi personaliga qanday xodimlar kiritiladi?",
+   "c": "Asosiy texnologik jarayonlarda nurlanish ta'sirida ishlovchilar",
+   "w": [
+    "Asosiy texnologik jarayonlar bilan bog'liq bo'lmagan xodimlar",
+    "Profilaktik tibbiy rentgenologik tekshiruvdan o'tuvchi shaxslar",
+    "Uran qazib olishga aloqasi yo'q rudnik xodimlari va talabalar"
+   ],
+   "x": "«Asosiy texnologik jarayonlarda nurlanish omili ta'sirida bo'lgan shaxslar A toifasi personaliga kiritiladi»"
+  },
+  {
+   "q": "Rentgen apparatida ishlaydigan xodimlar tayyorgarligi qanday davriylikda takrorlanadi?",
+   "c": "Besh yilda bir marta",
+   "w": [
+    "Har yili bir marta",
+    "Ikki yilda bir marta",
+    "O'n yilda bir marta"
+   ],
+   "x": "«radiatsion xavfsizlik bo'limini o'z ichiga olgan dasturlar bo'yicha o'tkaziladi va besh yilda bir marta takrorlanadi»"
+  },
+  {
+   "q": "Stomatologik rentgen apparatida ishlovchi shaxsni A toifasi personaliga kim kiritadi?",
+   "c": "Muassasa ma'muriyati",
+   "w": [
+    "Davlat sanitariya nazorati",
+    "Tibbiy o'quv yurtlari",
+    "Bilimni tekshiruvchi komissiya"
+   ],
+   "x": "«Muassasa ma'muriyati xodimlarni A toifasiga buyruq bilan kiritadi»"
+  },
+  {
+   "q": "Tibbiy profildagi o'quv yurtlari talabalari uchun nurlanishning yillik dozasi qaysi qiymatlardan oshmasligi kerak?",
+   "c": "B toifasi uchun belgilangan qiymatlardan",
+   "w": [
+    "A toifasi uchun belgilangan qiymatlardan",
+    "Ayol xodimlar uchun belgilangan qiymatlardan",
+    "Rudnik xodimlari uchun belgilangan qiymatlardan"
+   ],
+   "x": "«Ular uchun yillik dozalar B toifasi uchun belgilangan qiymatlardan oshmasligi kerak»"
+  },
+  {
+   "q": "Ishni davom ettirishga to'sqinlik qiladigan sog'liq o'zgarishi aniqlansa, xodim bilan qanday yo'l tutiladi?",
+   "c": "Nurlanish bilan aloqasi bo'lmagan ishga o'tkaziladi",
+   "w": [
+    "Individual dozimetrik nazorat ostida ishga qo'yiladi",
+    "Nurlanish manbalari bilan ishlashni davom ettiradi",
+    "Yillik dozasi 20 mZv dan oshmasa ishda qoldiriladi"
+   ],
+   "x": "«xodim nurlanish bilan aloqasi bo'lmagan ishga vaqtincha yoki doimiy o'tkaziladi»"
+  },
+  {
+   "q": "45 yoshgacha bo'lgan ayol rentgen xodimlarida qorin pastki qismi sathidagi doza chegarasi qancha?",
+   "c": "Bir oyda 1 mZv dan oshmasligi",
+   "w": [
+    "Bir oyda 20 mZv dan oshmasligi",
+    "Bir yilda 50 mZv dan oshmasligi",
+    "Bir yilda 20 mZv dan oshmasligi"
+   ],
+   "x": "«45 yoshgacha bo'lgan ayollarda qorin pastki qismi sathidagi ekvivalent doza bir oyda 1 mZv dan oshmasligi kerak»"
+  },
+  {
+   "q": "Xodimlar uchun o'rtacha yillik samarali doza chegarasi qancha?",
+   "c": "O'rtacha yillik doza 20 mZv",
+   "w": [
+    "O'rtacha yillik doza 1 mZv",
+    "O'rtacha yillik doza 100 mZv",
+    "O'rtacha yillik doza 1000 mZv"
+   ],
+   "x": "«Xodimlar uchun o'rtacha yillik samarali doza 20 mZv»"
+  },
+  {
+   "q": "Quyidagi a'zolarning qaysilarida radiosezgirlik eng yuqori kuzatiladi?",
+   "c": "Qizil suyak ko'migi, jinsiy a'zolar va taloqda",
+   "w": [
+    "Jinsiy a'zolar va qizil ko'mik sohasidan boshqa a'zolarda",
+    "Qorin pastki qismi sathidagi barcha to'qimalarda bir xil",
+    "Barcha a'zolarda nurlanish ta'siriga bir xil darajada"
+   ],
+   "x": "«eng yuqori radiosezgirlik hujayralari doimiy yangilanadigan qizil suyak ko'migi, jinsiy a'zolar va taloqda kuzatiladi»"
+  },
+  {
+   "q": "Surunkali nurlanishda har qanday dozada ham qaysi ta'sir xavfi mavjud deb qabul qilingan?",
+   "c": "Stoxastik ta'sir, ya'ni o'smalar xavfi",
+   "w": [
+    "Stoxastik bo'lmagan ta'sir, ya'ni nur kasalligi xavfi",
+    "Homila va jinsiy a'zolarga mahalliy ta'sir xavfi",
+    "Sog'liqda vaqtincha o'zgarishlar paydo bo'lishi xavfi"
+   ],
+   "x": "«Surunkali nurlanishda har qanday miqdorda ham stoxastik ta'sir, ya'ni o'smalar xavfi mavjud deb qabul qilingan»"
+  }
+ ]
+}
