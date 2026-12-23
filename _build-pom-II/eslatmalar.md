@@ -132,3 +132,20 @@
 - 118: "Tezkor usullar aniqlash sezgirligi yetarli bo'lmagani sababli ... qo'llanadi" jumlasi mantiqan teskari; savolga olinmadi.
 - 119: bir nechta modda va fizik omil uchun nisbiy miqdorlar yig'indisi "0,8 dan oshmasligi" shubhali (odatda 1); savolga olinmadi.
 - 119: "chunki bunday obyektlar ifloslanishga eng sezgir" izohi noto'g'ri joyga (ruxsat etilgan yordamchi inshootlar gapiga) tushgan.
+- 121: Titrimetrik aniqlash chegarasi 0,5 mg/dm3 deyilgan, o'lchash diapazoni esa 1,00 mg/dm3 dan boshlanadi.
+- 122: Tiosulfat uchun "10 mg kristall yoki 18 mg/dm3 konsentratsiyali eritma" birligi shubhali, savolga olinmadi.
+- 123: G'ovaklilik yuqori bo'lsa filtrlash pasayadi va tuproq nosog'lom degan gap 60-65 foizda o'z-o'zini tozalash yaxshi degan gapga zid.
+- 123: Qo'rg'oshin 250 va mis 1500 mg/kg haqidagi jumla "atmosfera havosida" konsentratsiya bilan chalkash, savolga olinmadi.
+- 123: Namlik 100 darajada quritib aniqlanadi (amalda odatda 105 daraja), tekshirish tavsiya etiladi.
+- 124: "g'ovaklilik qancha kichik bo'lsa, suv ushlash shunchalik katta" umumiy g'ovaklilik nuqtayi nazaridan shubhali, savolga olinmadi.
+- 124: Misolda 50 g / 300 g = 16,7 foiz, matnda 16,6.
+- 125: 24 dB "8 baravar" deyilgan, 24 dB amplituda bo'yicha taxminan 16 baravar; 12 dB = 4 baravar to'g'ri.
+- 125: Smena 8 soatdan qisqa bo'lganda haftasiga 40 soat deb olish qoidasi chalkash, savolga olinmadi.
+- 126: "t = 3 bo'lsa 99,0 foiz" deyilgan; statistikada t = 3 taxminan 99,7 foizga mos (savolga olinmadi).
+- 126: misolda holatlar 1,5 dan 1,1 ga, xatolar 0,09 va 0,1 — hisob t ≈ 3,0 beradi, matnda 3,1 (savolga olinmadi).
+- 128: "Ularni bartaraf etish ish joyini xavfsiz tashkil etishdan boshlanadi" jumlasi ikki marta takrorlangan.
+- 128: "jarohatning og'irligi bo'yicha" deb sanalgan ro'yxat (yara, sinish, kuyish, yot moddalar) aslida og'irlik darajasi emas, jarohat turlari (savolga olinmadi).
+- 129: "50–60 °C qaynoq suv" — bu harorat qaynoq suvga mos emas; 130-mavzuda ham takrorlangan (savolga olinmadi).
+- 129: "harorat –18 va +4 °C dan oshmasligi kerak" ifodasi noaniq; 130-mavzuda ham bor (savolga olinmadi).
+- 129: "Kamida 50 ta savdo o'rni bor bozorda bitta qo'l yuvish rakovinasi" me'yori noaniq ifodalangan, tekshirish kerak (savolga olinmadi).
+- 130: tashish harorati savdo korxonasi uchun 2–4 °C, dehqon bozori uchun +6 °C gacha; obyekt turiga ko'ra farqni rasmiy hujjat bo'yicha tekshirish kerak.

@@ -1,0 +1,562 @@
+{
+ "121": [
+  {
+   "q": "BPK ko'rsatkichi nimani ifodalaydi?",
+   "c": "Organik moddalarning mikroorganizmlar ta'sirida oksidlanishiga ketadigan kislorod miqdorini",
+   "w": [
+    "Organik moddalarning kimyoviy reaktivlar yordamida oksidlanishiga ketadigan kislorod miqdorini",
+    "Suv o'tlarining fotosintezi natijasida suv obyektida ajralib chiqadigan kislorod miqdorini",
+    "Inkubatsiyadan keyin suv namunasida sarflanmasdan qoladigan erigan kislorod miqdorini"
+   ],
+   "x": "«Biokimyoviy kislorod sarfi, ya'ni BPK suvdagi organik moddalarning mikroorganizmlar ta'sirida oksidlanishi uchun sarflanadigan kislorod miqdorini ifodalaydi»"
+  },
+  {
+   "q": "BPK5 aniqlashda suv namunasi qanday sharoitda inkubatsiya qilinadi?",
+   "c": "20 darajada besh sutka, qorong'ida va havo kirishisiz",
+   "w": [
+    "37 darajada ikki sutka, qorong'ida va havo kirishisiz",
+    "20 darajada besh sutka, yorug'likda va aerlangan holda",
+    "4 darajada yetti sutka, qorong'ida va aerlangan holda"
+   ],
+   "x": "«Besh sutkalik BPK, ya'ni BPK5 suv namunasining 20 plus-minus 1 daraja haroratda besh sutka davomida qorong'ida va havo kirishisiz inkubatsiya qilinishi paytida sarflangan kislorod miqdoriga teng.»"
+  },
+  {
+   "q": "Inkubatsiya davrida namunani qorong'ida saqlashning sababi nima?",
+   "c": "Suv o'tlari fotosintezida kislorod ajralib, natijani buzmasligini ta'minlash",
+   "w": [
+    "Azotli birikmalar nitrifikatsiyaga uchrab, kislorod sarflamasligini ta'minlash",
+    "Namuna harorati o'zgarib, kislorodning eruvchanligi ortmasligini ta'minlash",
+    "Mikroorganizmlar faolligi to'xtab, organik moddalar saqlanishini ta'minlash"
+   ],
+   "x": "«Qorong'ida saqlash suvdagi suv o'tlari fotosinteziga yo'l qo'ymaydi va natijani kislorod ajralishi buzmaydi»"
+  },
+  {
+   "q": "Qaysi holatda suv namunasi aerlangan suyultirish suvi bilan suyultiriladi?",
+   "c": "BPK5 qiymati taxminan 5-6 mg/dm3 dan yuqori kutilganda",
+   "w": [
+    "BPK5 qiymati taxminan 1,00 mg/dm3 dan past kutilganda",
+    "Erigan kislorod miqdori 6 mg/dm3 dan yuqori kutilganda",
+    "Toza suv obyektida BPK5 qiymati juda past kutilganda"
+   ],
+   "x": "«BPK5 qiymati taxminan 5-6 mg/dm3 dan yuqori bo'lishi kutilsa, namuna aerlangan suyultirish suvi bilan suyultiriladi.»"
+  },
+  {
+   "q": "Suyultirish suvi tarkibiga qaysi moddalar qo'shiladi?",
+   "c": "Fosfat buferi, magniy sulfat, kalsiy xlorid va temir xlorid",
+   "w": [
+    "Marganets tuzi, ishqoriy yodid, natriy tiosulfat va yod",
+    "Ammoniy tuzlari, nitritlar, nitratlar va fosfat buferi",
+    "Magniy sulfat, marganets tuzi, natriy tiosulfat va yodid"
+   ],
+   "x": "«Suyultirish suvi tarkibida fosfat buferi, magniy sulfat, kalsiy xlorid va temir xlorid bo'ladi»"
+  },
+  {
+   "q": "Vinkler usulida erigan kislorodni bog'lashda qaysi reaktivlar ishlatiladi?",
+   "c": "Marganets tuzi va ishqoriy yodid",
+   "w": [
+    "Magniy sulfat va kalsiy xlorid",
+    "Temir xlorid va fosfat buferi",
+    "Natriy tiosulfat va temir xlorid"
+   ],
+   "x": "«erigan kislorod marganets tuzi va ishqoriy yodid yordamida bog'lanadi»"
+  },
+  {
+   "q": "BPK5 natijasi to'g'ri hisoblanishi uchun besh sutkadan keyin suvda qancha kislorod qolishi kerak?",
+   "c": "Kamida 3 mg/dm3 erigan kislorod",
+   "w": [
+    "Kamida 1 mg/dm3 erigan kislorod",
+    "Kamida 6 mg/dm3 erigan kislorod",
+    "Ko'pi bilan 2 mg/dm3 erigan kislorod"
+   ],
+   "x": "«Natija to'g'ri deb hisoblanishi uchun besh sutkadan keyin suvda kamida 3 mg/dm3 kislorod qolishi kerak»"
+  },
+  {
+   "q": "Inkubatsiya davomida kislorod sarfi 2 mg/dm3 dan kam bo'lsa, qanday yo'l tutiladi?",
+   "c": "Suyultirish darajasi o'zgartirilib, tahlil qaytadan bajariladi",
+   "w": [
+    "Inkubatsiya muddati qisqartirilib, natija qayta hisoblanadi",
+    "Natija suyultirish koeffitsientisiz hisobotga kiritib qo'yiladi",
+    "Inkubatsiya harorati pasaytirilib, namuna qayta o'lchanadi"
+   ],
+   "x": "«inkubatsiya davomida kislorod sarfi kamida 2 mg/dm3 bo'lishi talab etiladi, aks holda suyultirish darajasi o'zgartirilib, tahlil qaytariladi»"
+  },
+  {
+   "q": "Birinchi kategoriyali suv obyekti uchun 20 darajadan oshmagan haroratda BPK ning ruxsat etilgan qiymati qancha?",
+   "c": "3 mgO2/dm3 dan oshmaydi",
+   "w": [
+    "6 mgO2/dm3 dan oshmaydi",
+    "15 mgO2/dm3 dan oshmaydi",
+    "30 mgO2/dm3 dan oshmaydi"
+   ],
+   "x": "«suvdan foydalanishning birinchi kategoriyasi uchun 3 mgO2/dm3, ikkinchi kategoriyasi uchun 6 mgO2/dm3 dan oshmasligi kerak»"
+  },
+  {
+   "q": "Oqova suv mexanik tozalanganda BPK taxminan qancha kamayadi?",
+   "c": "Taxminan 20 foizga kamayadi",
+   "w": [
+    "Taxminan 40 foizga kamayadi",
+    "Taxminan 60 foizga kamayadi",
+    "Taxminan 80 foizga kamayadi"
+   ],
+   "x": "«Mexanik tozalash natijasida oqova suvdagi erimagan ifloslantiruvchilar taxminan 60 foizga, BPK esa 20 foizga kamayadi»"
+  },
+  {
+   "q": "Amperometrik usulning titrimetrik usulga nisbatan afzalligi nimada?",
+   "c": "Titrlash reagentlarisiz ko'p namunani ketma-ket tahlil qiladi",
+   "w": [
+    "Elektrodni kalibrlamasdan ko'p namunani o'lchash imkonini beradi",
+    "Inkubatsiyasiz bitta o'lchashda BPK qiymatini topib beradi",
+    "Namuna haroratini hisobga olmasdan kislorodni o'lchab beradi"
+   ],
+   "x": "«Bu usul tez bajariladi, ko'p miqdordagi namunalarni ketma-ket tahlil qilish imkonini beradi va titrlash reagentlarini talab etmaydi»"
+  }
+ ],
+ "122": [
+  {
+   "q": "Koli-indeks qanday ta'riflanadi?",
+   "c": "Bir litr suvdagi ichak tayoqchasi guruhi bakteriyalari soni",
+   "w": [
+    "Bitta ichak tayoqchasi to'g'ri keladigan eng kam suv hajmi",
+    "Bir millilitr suvdagi umumiy mikroblarning jami soni",
+    "300 sm3 suvdagi esherixiyalar va kolifaglarning soni"
+   ],
+   "x": "«Koli-indeks bir litr suvdagi ichak tayoqchasi guruhi bakteriyalarining soni bilan ifodalanadi.»"
+  },
+  {
+   "q": "Koli-titr koli-indeks orqali qanday topiladi?",
+   "c": "1000 sonini koli-indeksga bo'lish orqali",
+   "w": [
+    "Koli-indeksni 1000 soniga bo'lish orqali",
+    "Koli-indeksni 1000 soniga ko'paytirish orqali",
+    "100 sonini koli-indeksga ko'paytirish orqali"
+   ],
+   "x": "«koli-titr 1000 ni koli-indeksga bo'lish bilan topiladi»"
+  },
+  {
+   "q": "Ichimlik suvi uchun koli-indeksning ruxsat etilgan eng yuqori qiymati qancha?",
+   "c": "Ko'pi bilan 3 ta bakteriya",
+   "w": [
+    "Ko'pi bilan 10 ta bakteriya",
+    "Ko'pi bilan 20 ta bakteriya",
+    "Ko'pi bilan 100 ta bakteriya"
+   ],
+   "x": "«1 dm3 dagi ichak tayoqchasi guruhi bakteriyalari soni (koli-indeks) esa ko'pi bilan 3 bo'lishi belgilangan»"
+  },
+  {
+   "q": "Xlorlangan suvdan namuna olishda idishga natriy tiosulfat nima maqsadda solinadi?",
+   "c": "Qoldiq dezinfektantni neytrallash maqsadida",
+   "w": [
+    "Bakteriyalarni filtr yuzasida to'plash maqsadida",
+    "Namunadagi mikroblarni ko'paytirish maqsadida",
+    "Idishdagi suvni sterilizatsiya qilish maqsadida"
+   ],
+   "x": "«xlor bilan zararsizlantirilgan suvda qoldiq dezinfektantni neytrallash maqsadida sterilizatsiyadan oldin natriy tiosulfat solinadi»"
+  },
+  {
+   "q": "Namunani sovitish imkoni bo'lmasa, tahlil qancha muddatda o'tkazilishi kerak?",
+   "c": "Namuna olingandan keyin 2 soat ichida",
+   "w": [
+    "Namuna olingandan keyin 6 soat ichida",
+    "Namuna olingandan keyin 24 soat ichida",
+    "Namuna olingandan keyin 48 soat ichida"
+   ],
+   "x": "«sovitish imkoni bo'lmasa, tahlil namuna olingandan keyin 2 soat ichida o'tkaziladi»"
+  },
+  {
+   "q": "Membrana filtri usulida bakteriyalar qaysi muhit va haroratda o'stiriladi?",
+   "c": "Endo muhitida, 37 ± 0,5 °C haroratda",
+   "w": [
+    "Glyukozapepton muhitida, 4-10 °C haroratda",
+    "Laktozapepton muhitida, 20 ± 0,5 °C haroratda",
+    "Suyuq to'plovchi muhitda, 44 ± 0,5 °C haroratda"
+   ],
+   "x": "«bakteriyalar filtrda to'planadi va Endo muhitida 37 ± 0,5 °C da o'stiriladi»"
+  },
+  {
+   "q": "Tarmoqqa beriladigan ichimlik suvi membrana usulida tekshirilganda qanday hajm va filtr soni olinadi?",
+   "c": "Kamida 333 sm3 hajm, kamida ikkita filtr orqali",
+   "w": [
+    "Kamida 100 sm3 hajm, kamida bitta filtr orqali",
+    "Kamida 200 sm3 hajm, kamida uchta filtr orqali",
+    "Kamida 500 sm3 hajm, kamida bitta filtr orqali"
+   ],
+   "x": "«Tarmoqqa beriladigan ichimlik suvi tahlilida kamida 333 sm3 hajm olinadi va u kamida ikkita filtrdan o'tkaziladi.»"
+  },
+  {
+   "q": "Filtrdagi koloniyalar qaysi usullar bilan tasdiqlanadi?",
+   "c": "Mikroskopiya va oksidaza sinovi yordamida",
+   "w": [
+    "Endo muhiti va inkubatsiya harorati yordamida",
+    "Vakuumda filtrlash va sterillash yordamida",
+    "Loyqalanish va sovitish yordamida"
+   ],
+   "x": "«qizil, metall yaltiroqli va yaltiroqsiz koloniyalar tanlanib, mikroskopiya hamda oksidaza sinovi yordamida tasdiqlanadi»"
+  },
+  {
+   "q": "Membrana filtri usulida 300 sm3 suvda o'sish bo'lmasa, natija qanday qayd etiladi?",
+   "c": "Koli-indeks 3 dan kam deb",
+   "w": [
+    "Koli-indeks 3 ga teng deb",
+    "Koli-indeks 10 ga teng deb",
+    "Koli-indeks 20 dan kam deb"
+   ],
+   "x": "«Agar 300 sm3 suvda o'sish bo'lmasa, koli-indeks 3 dan kam deb qayd etiladi»"
+  },
+  {
+   "q": "Ketma-ket ikki namunada koli-indeks 20 dan oshsa, suv nimaga tekshiriladi?",
+   "c": "Patogen enterobakteriyalar mavjudligiga",
+   "w": [
+    "Gepatit A virusining antigeni borligiga",
+    "Qoldiq dezinfektant konsentratsiyasiga",
+    "Umumiy mikroblarning organoleptik ta'siriga"
+   ],
+   "x": "«Ketma-ket ikki namunada koli-indeks 20 dan oshsa, patogen enterobakteriyalar mavjudligiga tekshiriladi»"
+  },
+  {
+   "q": "Koli-titri aniqlanadigan ichak tayoqchasi guruhi bakteriyalariga qaysi belgilar xos?",
+   "c": "Grammanfiy, spora hosil qilmaydi va oksidazasi manfiy",
+   "w": [
+    "Grammusbat, spora hosil qiladi va oksidazasi manfiy",
+    "Grammanfiy, spora hosil qiladi va oksidazasi musbat",
+    "Grammusbat, spora hosil qilmaydi va oksidazasi musbat"
+   ],
+   "x": "«Ichak tayoqchasi guruhiga grammanfiy, spora hosil qilmaydigan, laktozani 37 °C da 24-48 soat ichida kislota va gaz hosil qilib bijg'itadigan yoki glyukozani 24 soatda bijg'itadigan, oksidaza faolligiga ega bo'lmagan tayoqchalar kiradi.»"
+  }
+ ],
+ "123": [
+  {
+   "q": "Sinama olish uchun maydonchalar ifloslanish manbasiga nisbatan qanday joylashtiriladi?",
+   "c": "Biri manbaga yaqin, ikkinchisi undan uzoqda",
+   "w": [
+    "Ikkalasi ham manbaga imkon qadar yaqin joyda",
+    "Ikkalasi ham manbadan uzoq joylarda",
+    "Har biri manbadan 100 m masofadagi joyda"
+   ],
+   "x": "«Maydonchalardan biri atrof-muhitni ifloslantiruvchi manbaga yaqin, ikkinchisi undan uzoqda joylashtiriladi»"
+  },
+  {
+   "q": "Har bir sinama olish uchastkasi qancha maydonga mo'ljallab tashkil etiladi?",
+   "c": "Har 15 gektargacha maydonga kamida bitta",
+   "w": [
+    "Har 50 gektargacha maydonga kamida bitta",
+    "Har 5 gektargacha maydonga ko'pi bilan bitta",
+    "Har 100 gektargacha maydonga kamida bitta"
+   ],
+   "x": "«Tekshiriladigan hududda har 15 gektargacha maydon uchun kamida bitta sinama olish uchastkasi tashkil etiladi.»"
+  },
+  {
+   "q": "Kimyoviy tahlil uchun aralash namunaning massasi kamida qancha bo'lishi talab etiladi?",
+   "c": "Kamida 1 kg massada",
+   "w": [
+    "Kamida 100 g massada",
+    "Kamida 300 g massada",
+    "Kamida 5 kg massada"
+   ],
+   "x": "«aralash namunaning massasi kimyoviy tahlil uchun kamida 1 kg bo'lishi talab etiladi»"
+  },
+  {
+   "q": "Bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun qaysi qatlamdan namuna olinadi?",
+   "c": "0-10 cm chuqurlikdagi qatlamdan",
+   "w": [
+    "0-25 cm chuqurlikdagi qatlamdan",
+    "5-20 cm chuqurlikdagi qatlamdan",
+    "Butun chuqurlikdagi gorizontlardan"
+   ],
+   "x": "«Aholi punktlari hududlarida va bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun 0-10 cm qatlamdan»"
+  },
+  {
+   "q": "Og'ir metallarni aniqlashga mo'ljallangan namuna olishda qanday asbob ishlatiladi?",
+   "c": "Metall bo'lmagan asbob, masalan plastmassa pichoq",
+   "w": [
+    "Metall pichoq yoki metall shpatel va metall burg'i",
+    "Yuzasi tozalanmagan metall tuproq burg'isi",
+    "Metall pichoq bilan tozalangan metall burg'i"
+   ],
+   "x": "«Og'ir metallarni aniqlash uchun metall bo'lmagan asbob ishlatiladi, chuqurcha devori va burg'i yuzasi polietilen yoki plastmassa pichoq bilan tozalanadi»"
+  },
+  {
+   "q": "Uchuvchan moddalar aniqlanadigan namunalar qanday idishga joylanadi?",
+   "c": "Germetik yopiladigan maxsus idishga",
+   "w": [
+    "Saqlash uchun mo'ljallangan karton qutiga",
+    "Havo o'tkazadigan mato xaltachaga",
+    "Qog'oz yoyilgan ochiq quritish yuzasiga"
+   ],
+   "x": "«Uchuvchan moddalar uchun mo'ljallangan namunalar germetik yopiladigan maxsus idishga joylanadi»"
+  },
+  {
+   "q": "Uchuvchan moddalarni aniqlash uchun tuproq namunasi qanday tayyorlanadi?",
+   "c": "Quritish va ezishsiz bevosita tortib olinadi",
+   "w": [
+    "Havo-quruq holatgacha quritib, tortib olinadi",
+    "Hovonchada kukun holigacha ezib, tortib olinadi",
+    "1 mm li elakdan o'tkazib, quritib tortib olinadi"
+   ],
+   "x": "«Uchuvchan moddalar uchun tuproq bo'laklari oldindan quritish va ezish amallarisiz bevosita tortib olinadi»"
+  },
+  {
+   "q": "Kimyoviy aniqlash uchun ezilgan tuproq qanday teshikli elakdan o'tkaziladi?",
+   "c": "Diametri 1 mm bo'lgan teshikli elakdan",
+   "w": [
+    "Diametri 3 mm bo'lgan teshikli elakdan",
+    "Diametri 5 mm bo'lgan teshikli elakdan",
+    "Diametri 10 mm bo'lgan teshikli elakdan"
+   ],
+   "x": "«So'ng tuproq hovonchada ezilib, teshiklarining diametri 1 mm bo'lgan elakdan o'tkaziladi»"
+  },
+  {
+   "q": "Tuproq namligini aniqlashda 10 g namuna qanday quritiladi?",
+   "c": "Quritish shkafida 100 darajada 5 soat",
+   "w": [
+    "Quritish shkafida 37 darajada 24 soat",
+    "Quritish shkafida 20 darajada 5 sutka",
+    "Quritish shkafida 200 darajada 1 soat"
+   ],
+   "x": "«Tuproq namligini aniqlash uchun 10 g namuna byuksga solinib tortiladi va quritish shkafida 100 darajada 5 soat quritiladi»"
+  },
+  {
+   "q": "Zaharli moddalar bo'yicha davriy tuproq tekshiruvi qachon va necha marta o'tkaziladi?",
+   "c": "Yiliga ikki marta, bahor va kuz fasllarida",
+   "w": [
+    "Yiliga bir marta, bahor yoki kuz faslida",
+    "Yiliga ikki marta, davriy kuzatuvsiz fasllarda",
+    "Yiliga bir marta, faqat kuz faslida"
+   ],
+   "x": "«Tekshirish yiliga ikki marta, bahor va kuz fasllarida bajariladi»"
+  },
+  {
+   "q": "Tabiiy fon miqdoridan ortiq tushgan moddalar qanday ataladi?",
+   "c": "Ekzogen zararli modda deb",
+   "w": [
+    "Uchuvchan organik modda deb",
+    "Yangi hosila qo'shilmalar deb",
+    "Tabiiy chirindi moddalar deb"
+   ],
+   "x": "«Tabiiy fon miqdoridan ortiq tushgan moddalar ekzogen zararli modda hisoblanadi»"
+  }
+ ],
+ "124": [
+  {
+   "q": "Tuproqning donadorligi deganda nima tushuniladi?",
+   "c": "Zarrachalarning o'lchamlari bo'yicha taqsimlanishi",
+   "w": [
+    "G'ovaklar hajmining umumiy hajmga nisbati",
+    "Suv miqdorining quritilgan massaga nisbati",
+    "Organik chirindi moddalarning yuzada to'planishi"
+   ],
+   "x": "«Tuproqning donadorligi deb undagi zarrachalarning o'lchamlari bo'yicha taqsimlanishi tushuniladi.»"
+  },
+  {
+   "q": "Diametri 1 mm dan 3 mm gacha bo'lgan zarrachalar qaysi fraksiyaga kiradi?",
+   "c": "Qum fraksiyasiga",
+   "w": [
+    "Loy va chang fraksiyasiga",
+    "Tosh va shag'al fraksiyasiga",
+    "Mayda qum fraksiyasiga"
+   ],
+   "x": "«1 mm dan 3 mm gacha bo'lganlari qumni, 1 mm dan kichiklari esa mayda qum, loy va changni tashkil etadi»"
+  },
+  {
+   "q": "Yirik zarrachali tuproqning sanitariya jihatidan asosiy xavfi nimada?",
+   "c": "Ifloslantiruvchilar chuqur qatlamlarga va yer osti suviga o'tishi",
+   "w": [
+    "Ifloslantiruvchilar yuzada uzoq saqlanib, suvga sekin o'tishi",
+    "Tuproq zichlashib, havo kirishi qiyinlashib, loyqalanib qolishi",
+    "Namlik yuqori bo'lib, binolar poydevorini doimiy zax bosishi"
+   ],
+   "x": "«yirik g'ovaklar va yoriqlar orqali kimyoviy va biologik moddalar chuqur qatlamlarga tez o'tadi hamda yer osti suvlarini ifloslantirishi mumkin»"
+  },
+  {
+   "q": "Mayda zarrachali tuproqda o'z-o'zini tozalash jarayonining sust kechishiga nima sabab bo'ladi?",
+   "c": "Havo kirishining qiyinlashishi",
+   "w": [
+    "Suv va havo o'tkazuvchanligining yuqoriligi",
+    "Yirik g'ovak va yoriqlarning ko'pligi",
+    "Tuproqning yaxshi shamollashi"
+   ],
+   "x": "«undagi o'z-o'zini tozalash jarayoni sust kechadi, chunki havo kirishi qiyinlashadi»"
+  },
+  {
+   "q": "Donadorlikni aniqlashda qanday teshikli elaklar to'plami ishlatiladi?",
+   "c": "Teshiklari 0,25 mm dan 10 mm gacha",
+   "w": [
+    "Teshiklari 0,1 mm dan 1 mm gacha",
+    "Teshiklari 1 mm dan 30 mm gacha",
+    "Teshiklari 5 mm dan 50 mm gacha"
+   ],
+   "x": "«Zarrachalar o'lchamini aniqlash uchun teshiklari 0,25 mm dan 10 mm gacha bo'lgan elaklar to'plamidan foydalaniladi.»"
+  },
+  {
+   "q": "Elak tahlili uchun namunadan qancha olinib, qanday tartibda ishlanadi?",
+   "c": "300 g olinib, quritilib, eng yuqori elakka solinadi",
+   "w": [
+    "100 g olinib, quritilib, eng yuqori elakka solinadi",
+    "1 kg olinib, quritilib, eng yuqori elakka solinadi",
+    "10 g olinib, quritilib, eng yuqori elakka solinadi"
+   ],
+   "x": "«Tekshirilayotgan namunadan 300 g olinib, yaxshilab quritiladi, elaklar to'plamining eng yuqorisiga solinadi va asta-sekin elanadi»"
+  },
+  {
+   "q": "Fraksiyalar foizlarining yig'indisi 100 ga yaqin chiqmasa, bu nimani bildiradi?",
+   "c": "Tortish yoki elashda xato yuz berganini",
+   "w": [
+    "Tuproq yirik zarrachali turga mansubligini",
+    "Namunada chirindi moddalar ko'pligini",
+    "Tuproqda g'ovaklar juda yirik ekanligini"
+   ],
+   "x": "«Fraksiyalar foizlarining yig'indisi 100 ga yaqin bo'lishi kerak, aks holda tortish yoki elashda xato yuz bergan bo'ladi.»"
+  },
+  {
+   "q": "Tuproqning fizik-mexanik xususiyatlarini tekshirish uchun namuna qanday maydonchalardan olinadi?",
+   "c": "Ikkita 25 kvadrat metrli maydonchadan",
+   "w": [
+    "Bitta 100 kvadrat metrli maydonchadan",
+    "Beshta 1 kvadrat metrli maydonchadan",
+    "Uchta 25 kvadrat metrli maydonchadan"
+   ],
+   "x": "«namuna ikkita 25 kvadrat metrli maydonchadan olinadi»"
+  },
+  {
+   "q": "Bakteriologik tekshiruv uchun olingan tuproq namunasi qanday sharoitda saqlanadi?",
+   "c": "1-2 darajada, ko'pi bilan 24 soat",
+   "w": [
+    "18-20 darajada, ko'pi bilan 48 soat",
+    "37 darajada, ko'pi bilan 6 soat",
+    "4-10 darajada, ko'pi bilan 72 soat"
+   ],
+   "x": "«1-2 darajada ko'pi bilan 24 soat saqlanadi»"
+  },
+  {
+   "q": "Qaysi turdagi tuproqda eng mayda g'ovaklar uchraydi?",
+   "c": "Loy tuproqlarda",
+   "w": [
+    "Toshloq tuproqlarda",
+    "Qum tuproqlarda",
+    "Shag'alli tuproqlarda"
+   ],
+   "x": "«eng yirik g'ovaklar toshloq tuproqlarda, eng mayda g'ovaklar loy tuproqlarda uchraydi»"
+  },
+  {
+   "q": "Laboratoriyada tajriba uchun tuproqni tabiiy sharoitda quritish nima sababdan afzal?",
+   "c": "Qizdirib quritish ba'zi ko'rsatkichlarni buzishi mumkin",
+   "w": [
+    "Qizdirib quritish zarrachalarni elakdan o'tkazmaydi",
+    "Tabiiy quritish ildiz va hasharotlarni yo'q qiladi",
+    "Tabiiy quritish namunani steril holatga keltiradi"
+   ],
+   "x": "«tabiiy quritish namunaning tarkibini o'zgartirmaydi, qizdirib quritish esa ba'zi ko'rsatkichlarni buzishi mumkin»"
+  }
+ ],
+ "125": [
+  {
+   "q": "Vibratsiya (tebranish) qanday harakat hisoblanadi?",
+   "c": "Muvozanat holati atrofida davriy takrorlanadigan mexanik harakat",
+   "w": [
+    "Muhitda tovush to'lqinlarining bir yo'nalishda tarqalish harakati",
+    "Jismning bir yo'nalishda o'zgarmas tezlik bilan siljish harakati",
+    "Mushaklar zo'riqishida qo'l barmoqlarining beixtiyor harakati"
+   ],
+   "x": "«Vibratsiya, ya'ni tebranish jismlarning muvozanat holati atrofida muayyan davriylik bilan takrorlanadigan mexanik harakati»"
+  },
+  {
+   "q": "Qaysi holat mahalliy tebranishga misol bo'ladi?",
+   "c": "Qo'l asboblari bilan ishlaganda o'tadigan tebranish",
+   "w": [
+    "Transportda o'tirganda tayanch orqali o'tadigan tebranish",
+    "Texnologik uskuna polidan butun tanaga o'tadigan tebranish",
+    "O'ziyurar mashinada o'rindiqdan tanaga o'tadigan tebranish"
+   ],
+   "x": "«Mahalliy tebranish asosan qo'l asboblari bilan ishlaganda»"
+  },
+  {
+   "q": "Tebranish ta'sirida angiospazm xurujlarini qaysi omil tezlashtiradi?",
+   "c": "Ish muhitidagi sovuq ta'siri",
+   "w": [
+    "Issiq havoning antispastik ta'siri",
+    "Ish davomidagi muntazam tanaffuslar",
+    "Iliq qo'l vannalarini qabul qilish"
+   ],
+   "x": "«Sovuq ta'sirida angiospazm xurujlari tezlashadi»"
+  },
+  {
+   "q": "Mahalliy tebranish ta'sirida o'zgarishlar avval qaysi tizimda rivojlanadi?",
+   "c": "Periferik asab va qon tomir tizimida",
+   "w": [
+    "Tayanch-harakat apparati va bo'g'imlarda",
+    "Oshqozon-ichak va yurak faoliyatida",
+    "Vestibulyar apparat va boshqa a'zolarda"
+   ],
+   "x": "«Mahalliy tebranish ta'sirida avval periferik asab va qon tomir tizimida, so'ngra tayanch-harakat apparati va boshqa a'zolarda o'zgarishlar rivojlanadi.»"
+  },
+  {
+   "q": "Past chastotali umumiy tebranish qaysi apparatning funksional holatini o'zgartiradi?",
+   "c": "Vestibulyar apparatning holatini",
+   "w": [
+    "Qo'llarning retseptor apparatini",
+    "Tayanch-harakat apparati holatini",
+    "Barmoqlardagi mayda qon tomirlarni"
+   ],
+   "x": "«Past chastotali tebranish vestibulyar apparatning funksional holatini o'zgartirib»"
+  },
+  {
+   "q": "Sakkiz soatlik ish kuni uchun mahalliy tebranishning ruxsat etilgan ekvivalent tebranma tezlanishi qancha?",
+   "c": "2,0 m/s kvadrat, ya'ni 126 dB",
+   "w": [
+    "0,56 m/s kvadrat, ya'ni 115 dB",
+    "0,28 m/s kvadrat, ya'ni 109 dB",
+    "0,1 m/s kvadrat, ya'ni 100 dB"
+   ],
+   "x": "«Sakkiz soatlik ish kuni uchun mahalliy tebranishning ruxsat etilgan ekvivalent tebranma tezlanishi 2,0 m/s kvadrat, ya'ni 126 dB hisoblanadi.»"
+  },
+  {
+   "q": "Transport tebranishida vertikal yo'nalish uchun ruxsat etilgan qiymat qancha?",
+   "c": "0,56 m/s kvadrat (115 dB)",
+   "w": [
+    "0,40 m/s kvadrat (112 dB)",
+    "0,28 m/s kvadrat (109 dB)",
+    "0,2 m/s kvadrat (106 dB)"
+   ],
+   "x": "«birinchi toifa, ya'ni transport tebranishida vertikal yo'nalishda 0,56 m/s kvadrat (115 dB)»"
+  },
+  {
+   "q": "Mahalliy tebranish darajasi ruxsat etilganidan qancha oshganda ishlashga yo'l qo'yilmaydi?",
+   "c": "12 dB, ya'ni 4 baravar oshganda",
+   "w": [
+    "3 dB, ya'ni 1,4 baravar oshganda",
+    "6 dB, ya'ni 2 baravar oshganda",
+    "24 dB, ya'ni 16 baravar oshganda"
+   ],
+   "x": "«Mahalliy tebranish ta'siri mavjud ish sharoitlarida tebranish darajasi ruxsat etilgan darajadan 12 dB, ya'ni 4 baravar»"
+  },
+  {
+   "q": "Umumiy tebranishning o'rta chastotali diapazoni qaysi oktava polosalarida aniqlanadi?",
+   "c": "8 va 16 Hz oktava polosalarida",
+   "w": [
+    "2 va 4 Hz oktava polosalarida",
+    "31,5 va 63 Hz oktava polosalarida",
+    "125 va 250 Hz oktava polosalarida"
+   ],
+   "x": "«o'rta chastotali uchun 8 va 16 Hz, yuqori chastotali uchun 31,5 va 63 Hz oktava polosalarida»"
+  },
+  {
+   "q": "Periferik angiodistoniya sindromining klinik belgisi bo'lgan Reyno sindromi nima bilan namoyon bo'ladi?",
+   "c": "Qo'l barmoqlarining oqarishi",
+   "w": [
+    "Qo'l barmoqlarining degenerativ o'zgarishi",
+    "Bo'yin-yelka sohasining pleksopatiyasi",
+    "Vestibulyar apparatning chayqalish holati"
+   ],
+   "x": "«Periferik angiodistoniya sindromining klinik belgisi barmoqlarning oqarishi, ya'ni Reyno sindromi»"
+  },
+  {
+   "q": "Tebranish ta'sirini kamaytirishning texnik choralariga qaysi biri kiradi?",
+   "c": "Pnevmatik silkitgichlar o'rniga presslar qo'llash",
+   "w": [
+    "Ish davomida o'z-o'zini uqalashni tashkil qilish",
+    "Ish davomida iliq qo'l vannalari va fizioterapiya",
+    "Dastlabki va davriy tibbiy ko'riklardan o'tkazish"
+   ],
+   "x": "«Pnevmatik silkitgichlar o'rniga presslar qo'llash»"
+  }
+ ]
+}
