@@ -1,0 +1,552 @@
+{
+ "041": [
+  {
+   "q": "Radiometrik o'lchashdan oldin DP-5A asbobining ishga yaroqliligi qanday tekshiriladi?",
+   "c": "qopqoqdagi nazorat manbai ustiga zond keltirilib, strelka kuzatiladi",
+   "w": [
+    "suv to'ldirilgan chelak ustiga zond keltirilib, gamma fon yozib olinadi",
+    "toza shisha idish ustiga zond keltirilib, doza quvvati ko'paytiriladi",
+    "namuna olinadigan nuqtaga zond keltirilib, tashqi belgilar kuzatiladi"
+   ],
+   "x": "«asbob tekshiriladi: u tok manbaiga va telefonga ulanadi, ish diapazoni burag'ichi rejim holatiga qo'yiladi, qopqoqdagi nazorat manbai ochilib, uning ustiga zond keltiriladi»"
+  },
+  {
+   "q": "Suv manbai oldidagi joyda radiometrik tekshiruv nimadan boshlanadi?",
+   "c": "joyni va suv manbaini diqqat bilan ko'zdan kechirishdan",
+   "w": [
+    "suv namunasini batometr bilan shisha idishga solishdan",
+    "namunalarni maxsus laboratoriyalarga jo'natishdan oldin",
+    "ekspertiza xulosasini ikki nusxada tuzib tasdiqlashdan"
+   ],
+   "x": "«Tekshiruv joyni va suv manbaini diqqat bilan ko'zdan kechirishdan boshlanadi.»"
+  },
+  {
+   "q": "Gamma fon qayerda va qanday sharoitda o'lchanadi?",
+   "c": "suv manbai oldidagi o'sha nuqtada, namunani keltirmasdan",
+   "w": [
+    "maxsus laboratoriyada, namuna idishining yonida o'lchab",
+    "suv manbaidan uzoqdagi toza joyda, filtrlash tugagach",
+    "chelakdagi suv ustida, zond yordamida namuna bilan birga"
+   ],
+   "x": "«Fonni o'lchash suv manbai oldidagi aynan o'sha nuqtada, namunani keltirmasdan bajariladi»"
+  },
+  {
+   "q": "Suv manbaidan radiometrik tekshiruv uchun namuna qanday olinadi?",
+   "c": "sathidan va tubidan batometr yordamida 2 litr miqdorida",
+   "w": [
+    "sathidan polietilen qopcha yordamida 0,5-1 kg miqdorida",
+    "tubidan shisha idish yordamida 0,5-2 litr miqdorida olinadi",
+    "sathidan chelak yordamida 5 litr miqdorida aralashtirilib"
+   ],
+   "x": "«Suv namunasi suv sathidan va suv manbaining tubidan batometr yordamida 2 litr miqdorida olinadi va shisha idishga solinadi.»"
+  },
+  {
+   "q": "Namunani o'lchashda zondning yopiq holatdagi oynasi suvdan qancha balandlikda ushlanadi?",
+   "c": "0,5-2 sm yuqorida",
+   "w": [
+    "5-10 sm yuqorida",
+    "10-20 sm yuqorida",
+    "20-50 sm yuqorida"
+   ],
+   "x": "«Namuna keltirilgach, zondning yopiq holatdagi oynasi tekshiriladigan suvdan 0,5-2 sm yuqorida ushlanadi.»"
+  },
+  {
+   "q": "Namuna o'lchanganda shkala ko'rsatkichidan doza quvvati qanday topiladi?",
+   "c": "ko'rsatkich diapazon burag'ichi turgan songa ko'paytiriladi",
+   "w": [
+    "ko'rsatkich diapazon burag'ichi turgan songa bo'linib olinadi",
+    "ko'rsatkichga zond va namuna orasidagi masofa qo'shiladi",
+    "ko'rsatkich olingan suv namunasining litr miqdoriga bo'linadi"
+   ],
+   "x": "«shkala ko'rsatkichi yozib olinadi va burag'ich turgan diapazon soniga ko'paytiriladi, natijada doza quvvati topiladi.»"
+  },
+  {
+   "q": "Suvning haqiqiy ifloslanish darajasi qanday aniqlanadi?",
+   "c": "olingan qiymatdan gamma fon qiymati ayirib tashlanadi",
+   "w": [
+    "olingan qiymatga gamma fon qiymati qo'shib hisoblanadi",
+    "olingan qiymat gamma fon qiymatiga ko'paytirib olinadi",
+    "olingan qiymat nazorat manbai ko'rsatkichiga bo'linadi"
+   ],
+   "x": "«Haqiqiy ifloslanish darajasini aniqlash uchun olingan qiymatdan gamma fon qiymati ayirib tashlanadi.»"
+  },
+  {
+   "q": "Ichimlik suvida umumiy alfa va beta radioaktivlik mos ravishda qaysi qiymatlardan oshmasligi kerak?",
+   "c": "0,1 va 1,0 Bk/dm3",
+   "w": [
+    "1,0 va 0,1 Bk/dm3",
+    "0,5 va 2,0 Bk/dm3",
+    "0,05 va 5,0 Bk/dm3"
+   ],
+   "x": "«Ichimlik suvida umumiy alfa-radioaktivlik 0,1 Bk/dm3 dan, umumiy beta-radioaktivlik esa 1,0 Bk/dm3 dan oshmasligi kerak»"
+  },
+  {
+   "q": "Umumiy alfa yoki beta radioaktivlik o'rnatilgan qiymatdan oshsa, qanday chora ko'riladi?",
+   "c": "ifloslanishning radionuklid tarkibi qo'shimcha nazorat qilinadi",
+   "w": [
+    "ifloslangan suvning gamma foni dala sharoitida qayta yoziladi",
+    "asbobning nazorat manbai bilan yaroqliligi qayta tekshiriladi",
+    "suv manbaining tashqi belgilari qayta ko'zdan kechirib chiqiladi"
+   ],
+   "x": "«Umumiy alfa yoki beta radioaktivlik uchun o'rnatilgan qiymatdan oshib ketganda amaldagi sanitariya qoidalariga muvofiq ifloslanishning radionuklid tarkibi qo'shimcha nazorat qilinadi.»"
+  },
+  {
+   "q": "Suv manbaida maxsus radiatsion nazorat kamida qanday davriylikda o'tkaziladi?",
+   "c": "yilda bir marta",
+   "w": [
+    "har oyda bir marta",
+    "uch yilda bir marta",
+    "besh yilda bir marta"
+   ],
+   "x": "«sanitariya normalari bo'yicha belgilanadi, lekin yilda kamida bir marta o'tkaziladi.»"
+  },
+  {
+   "q": "Dala sharoitida radioaktiv moddalardan suvni tozalashda kationitlar nima sababdan qo'llanadi?",
+   "c": "ifloslantiruvchilar asosan kationlardan iborat bo'ladi",
+   "w": [
+    "ifloslantiruvchilar asosan muallaq moddalar holida bo'ladi",
+    "ifloslantiruvchilar asosan koagulyatsiya va tindirish bilan ajraladi",
+    "ifloslantiruvchilar asosan gamma nurlanish fonidan iborat bo'ladi"
+   ],
+   "x": "«Dala sharoitida kationitlar, jumladan sulfokumir, qo'llanadi, chunki ifloslantiruvchilar asosan kationlardan iborat bo'ladi.»"
+  }
+ ],
+ "042": [
+  {
+   "q": "Radiatsion gigiyenada joriy sanitariya nazorati tekshiruvining asosiy vazifasi nima?",
+   "c": "xodimlar va aholi uchun radiatsion xavf darajasini aniqlash",
+   "w": [
+    "loyiha hujjatlarining to'liq to'plamli ekanligini tasdiqlash",
+    "yangi radiologik obyektlarni loyihalash va jihozlashni kelishish",
+    "xodimlarning davriy tibbiy ko'riklari hajmini belgilab berish"
+   ],
+   "x": "«Sanitariya tekshiruvining asosiy vazifasi korxonada ishlayotgan xodimlar va atrofdagi aholi uchun radiatsion xavf darajasini»"
+  },
+  {
+   "q": "Ogohlantiruvchi sanitariya nazorati qaysi bosqichda o'tkaziladi?",
+   "c": "obyektlarni loyihalash, qurish va jihozlash bosqichida",
+   "w": [
+    "nurlanish manbasi amalda qo'llanilayotgan davrda",
+    "obyekt ishga tushirilgandan keyingi kundalik ish jarayonida",
+    "halokatda radionuklidlarning miqdorini aniqlash davrida"
+   ],
+   "x": "«Ogohlantiruvchi sanitariya nazorati radiologik obyektlarni loyihalash, qurish va jihozlash bosqichida o'tkaziladi»"
+  },
+  {
+   "q": "Sanitariya tekshiruvi dasturi nimalarni hisobga olib tuziladi?",
+   "c": "korxona sinfi va nurlanish manbasining xarakterini",
+   "w": [
+    "xodimlarning soni va ularning tibbiy ko'riklari hajmini",
+    "qo'shni xonalardagi va yaqin binolardagi odamlar sonini",
+    "aktdagi kamchiliklarni bartaraf etish muddatlarini"
+   ],
+   "x": "«Sanitariya tekshiruvlari korxona sinfi va qo'llanilayotgan ionlovchi nurlanish manbasining xarakterini hisobga olgan holda tuzilgan maxsus dastur bo'yicha olib boriladi.»"
+  },
+  {
+   "q": "Yopiq manbali obyektlarni tekshirishda asosiy e'tibor nimaga qaratiladi?",
+   "c": "himoya to'siqlari, masofa va ekranlarning yetarliligiga",
+   "w": [
+    "oqava suvlar, havo va kiyimning ifloslanish darajasiga",
+    "radioaktiv chiqindilarni ajratib yig'ish va saqlashga",
+    "qo'llarning ifloslanishi va shaxsiy gigiyena tartibiga"
+   ],
+   "x": "«Nurlanish tashqi bo'lgani uchun asosiy e'tibor himoya to'siqlari, masofa va ekranlarning yetarliligiga qaratiladi»"
+  },
+  {
+   "q": "Ochiq manbali radiologik laboratoriyada tekshiruv nima sababdan kengroq o'tkaziladi?",
+   "c": "xodimlarning ichki nurlanish olish ehtimoli borligi sababli",
+   "w": [
+    "nurlanishning faqat tashqi ta'sir ko'rsatishi ehtimoli sababli",
+    "loyihaning to'liq to'plamli qabul qilinishi talabi sababli",
+    "nurlanish generatorlari sifatida rentgen apparatlari sababli"
+   ],
+   "x": "«Xodimlar ifloslangan havodan nafas olishi yoki ifloslangan qo'l orqali ichki nurlanish olishi mumkinligi sababli tekshiruv kengroq o'tkaziladi.»"
+  },
+  {
+   "q": "Havoga radioaktiv modda tushishi mumkin bo'lgan ishlar qayerda bajarilishi talab etiladi?",
+   "c": "boks, kamera yoki so'rib oluvchi shkafda",
+   "w": [
+    "rentgen xonasi yoki unga tutash xonalarda",
+    "radiometrik nazorat punkti yoki yo'lakda",
+    "ochiq ish yuzasi yoki chiqindi yig'ish joyida"
+   ],
+   "x": "«Bunday laboratoriyada havoga radioaktiv modda tushishi mumkin bo'lgan ishlar boks, kamera yoki so'rib oluvchi shkafda bajarilishi»"
+  },
+  {
+   "q": "Tekshiruv usuli va asbobi qaysi jihatlarga qarab tanlanadi?",
+   "c": "tekshiruv vazifasi, asbobning tayinlanishi va sezgirligiga",
+   "w": [
+    "korxona rahbarining talabi va asbobning og'irligiga",
+    "xodimlarning soni va ularning tibbiy ko'riklari davriga",
+    "bartaraf etish muddatlari va takliflarning tartibiga"
+   ],
+   "x": "«Tekshiruv usuli va asbob tekshiruv vazifasiga, asbobning tayinlanishiga hamda uning muayyan tekshiruv uchun sezgirligiga qarab tanlanadi.»"
+  },
+  {
+   "q": "Operativ nazorat uchun nazorat darajalari qaysi parametrlarga belgilanadi?",
+   "c": "barcha nazorat parametrlariga",
+   "w": [
+    "faqat tashqi nurlanish dozasiga",
+    "suv va oziq-ovqat faolligiga",
+    "ish yuzalari ifloslanishiga"
+   ],
+   "x": "«Operativ nazorat uchun barcha nazorat parametrlariga nazorat darajalari belgilanadi.»"
+  },
+  {
+   "q": "Nazorat darajasidan oshganlik aniqlansa, bu holat nimaga asos bo'ladi?",
+   "c": "sababini aniqlash va bartaraf etish choralarini ishlab chiqishga",
+   "w": [
+    "nazorat natijalarini faqat qayd etish bilan cheklanishga",
+    "asosiy doza chegaralarini qayta belgilab, himoyani baholashga",
+    "loyihani sanitariya nazorati organlari bilan qayta kelishishga"
+   ],
+   "x": "«Nazorat darajasidan oshganlik aniqlansa, bu holat uning sababini aniqlash va bartaraf etish choralarini ishlab chiqish uchun asos bo'ladi.»"
+  },
+  {
+   "q": "Radiologik obyektning sanitariya tekshiruvi qaysi hujjat bilan yakunlanadi?",
+   "c": "kamchiliklar, muddatlar va takliflarni o'z ichiga olgan akt",
+   "w": [
+    "loyihaning sanitariya ekspertizasiga asoslangan xulosa",
+    "xodimlarning tibbiy ko'riklari va nurlanish miqdori hisobi",
+    "asboblarning sezgirligi va o'lchash shartlari bayoni"
+   ],
+   "x": "«Har qanday radiologik obyektning sanitariya tekshiruvi aniqlangan kamchiliklar, ularni bartaraf etish muddatlari va takliflar ko'rsatilgan akt tuzish bilan yakunlanadi.»"
+  },
+  {
+   "q": "Tekshiruv kimning ishtirokida o'tkazilib, dalolatnoma kim tomonidan imzolanadi?",
+   "c": "radiatsion xavfsizlik uchun mas'ul xodim",
+   "w": [
+    "loyihalash tashkilotining soha vrachi",
+    "radiologik laboratoriyaning tekshiruvchisi",
+    "qo'shni xonalarda ishlovchi xodimlar"
+   ],
+   "x": "«Tekshiruv obyektdagi radiatsion xavfsizlik uchun mas'ul xodim ishtirokida o'tkaziladi va u to'ldirilgan dalolatnomani imzolaydi.»"
+  }
+ ],
+ "043": [
+  {
+   "q": "Normal ekspluatatsiyada radiatsion xavfsizlik qaysi uchta tamoyilga tayanadi?",
+   "c": "me'yorlash, asoslash va optimallashtirish",
+   "w": [
+    "miqdor, vaqt va masofa bilan himoyalanish",
+    "nazorat, dozimetriya va dezaktivatsiya",
+    "germetiklash, ventilyatsiya va ekranlash"
+   ],
+   "x": "«Normal ekspluatatsiyada radiatsion xavfsizlik uchta asosiy tamoyilga tayanadi: me'yorlash, asoslash va optimallashtirish.»"
+  },
+  {
+   "q": "Optimallashtirish tamoyili nimani talab qiladi?",
+   "c": "dozalar va nurlanuvchilar sonini mumkin qadar past ushlashni",
+   "w": [
+    "barcha manbalardan olingan dozani yuqori chegaraga tenglashtirishni",
+    "foydasi zarardan ortiq bo'lmagan faoliyatlarni ham davom ettirishni",
+    "iqtisodiy omillardan qat'i nazar eng qalin ekranni qo'llashni"
+   ],
+   "x": "«individual dozalarni va nurlanuvchilar sonini mumkin qadar past hamda erishish mumkin bo'lgan darajada ushlab turishni talab qiladi.»"
+  },
+  {
+   "q": "Tashqi nurlanish dozasi manbadan ishchigacha bo'lgan masofaga qanday bog'liq?",
+   "c": "masofaning kvadratiga teskari proporsional",
+   "w": [
+    "masofaning kvadratiga to'g'ri proporsional",
+    "masofaning o'ziga to'g'ri proporsional bo'ladi",
+    "masofa o'zgarishiga bog'liq bo'lmaydi"
+   ],
+   "x": "«Shu bilan birga u manbadan ishchigacha bo'lgan masofaning kvadratiga va ekranning susaytirish karraligiga teskari proporsional hisoblanadi.»"
+  },
+  {
+   "q": "Manbadan ishchigacha bo'lgan masofa ikki marta oshirilsa, nurlanish dozasi qanday o'zgaradi?",
+   "c": "to'rt marta kamayadi",
+   "w": [
+    "ikki marta kamayadi",
+    "ikki marta oshiriladi",
+    "to'rt marta oshiriladi"
+   ],
+   "x": "«Manbadan ishchigacha masofa ikki marta oshirilsa, nurlanish dozasi to'rt marta kamayadi»"
+  },
+  {
+   "q": "Miqdor bilan himoyalanish usuli nimani bildiradi?",
+   "c": "ishni eng kam faollikka ega manba bilan olib borishni",
+   "w": [
+    "ishni bir nechta xodim o'rtasida navbat bilan bajarishni",
+    "ishni manipulyator yordamida masofadan boshqarishni",
+    "ishni qo'rg'oshin to'siq ortida qisqa vaqtda bajarishni"
+   ],
+   "x": "«Miqdor bilan himoyalanish ishni ish joyida eng kam faollikka ega manba bilan olib borishni bildiradi.»"
+  },
+  {
+   "q": "Vaqt bilan himoyalanish amalda qanday amalga oshiriladi?",
+   "c": "operatsiyalarni rejalashtirish, mashq qilish va yukni taqsimlash",
+   "w": [
+    "boshqaruv pultini alohida xonaga chiqarish va eshikni bloklash",
+    "manba atrofiga konteyner, devor va fartukdan to'siq o'rnatish",
+    "ish yuzalarida bir marta ishlatiladigan materiallarni qo'llash"
+   ],
+   "x": "«Amalda bu usul ish operatsiyalarini oldindan rejalashtirish, ishni mashq qilish va xodimlar o'rtasida nurlanish yukini taqsimlash orqali amalga oshiriladi.»"
+  },
+  {
+   "q": "Rentgen va gamma nurlaridan himoyalanishda qaysi materiallar qo'llanadi?",
+   "c": "qo'rg'oshin, temir, g'isht va beton",
+   "w": [
+    "alyuminiy, plastmassa va organik shisha",
+    "parafin, bor, kadmiy va organik shisha",
+    "plastmassa, parafin va maxsus kiyim"
+   ],
+   "x": "«Rentgen va gamma nurlaridan himoyalanish uchun qo'rg'oshin, qo'rg'oshinli shisha yoki rezina, temir, g'isht, beton va suv ishlatiladi»"
+  },
+  {
+   "q": "Neytronlardan ko'p qavatli himoyada sekin neytronlarni yutuvchi ikkinchi qavat uchun nima qo'llanadi?",
+   "c": "bor va kadmiy",
+   "w": [
+    "parafin va suv",
+    "temir va g'isht",
+    "alyuminiy va shisha"
+   ],
+   "x": "«Birinchi qavat uchun parafin va suv, ikkinchisi uchun bor va kadmiy qo'llanadi.»"
+  },
+  {
+   "q": "Beta nurlaridan himoyalanish uchun qaysi materiallar ishlatiladi?",
+   "c": "alyuminiy, plastmassa va organik shisha",
+   "w": [
+    "qo'rg'oshin, temir va qo'rg'oshinli rezina",
+    "beton, g'isht va qo'rg'oshinli shisha",
+    "kadmiy, bor va qo'rg'oshin to'siqlar"
+   ],
+   "x": "«Beta nurlaridan himoyalanish uchun yengil materiallar, ya'ni alyuminiy, plastmassa va organik shisha ishlatiladi.»"
+  },
+  {
+   "q": "Yopiq manbali obyektlarda himoya usullari birlashtirilganda qaysilari ustun bo'ladi?",
+   "c": "masofa va ekran",
+   "w": [
+    "germetik uskunalar",
+    "ventilyatsiya tizimi",
+    "shaxsiy vositalar"
+   ],
+   "x": "«Birlashtirish tartibi obyekt turiga bog'liq: yopiq manbalarda masofa va ekran ustun bo'ladi»"
+  },
+  {
+   "q": "Radiatsion halokatning dastlabki sutkalarida qaysi himoya tadbirlari o'tkaziladi?",
+   "c": "yashirinish, nafas a'zolarini himoyalash va yodli profilaktika",
+   "w": [
+    "ish operatsiyalarini mashq qilish va nurlanish yukini taqsimlash",
+    "ekran qalinligini yarim kuchsizlantirish qavati bilan hisoblash",
+    "manbani konteynerga joylash va boshqaruv pultini ko'chirish"
+   ],
+   "x": "«Halokatning dastlabki sutkalarida binolarga yashirinish, nafas olish a'zolarini himoyalash va yodli profilaktika kabi tadbirlar o'tkaziladi»"
+  }
+ ],
+ "044": [
+  {
+   "q": "Radioaktiv moddalarning odam organizmiga tushishi qanday ataladi?",
+   "c": "inkorporatsiya",
+   "w": [
+    "ingalyatsiya",
+    "dezaktivatsiya",
+    "yemirilish"
+   ],
+   "x": "«Radioaktiv moddalarning odam organizmiga tushishi inkorporatsiya deyiladi»"
+  },
+  {
+   "q": "Radioaktiv moddalar organizmga qaysi uch asosiy yo'l bilan kiradi?",
+   "c": "nafas olish, ovqat hazm qilish va ifloslangan teri orqali",
+   "w": [
+    "nafas olish, ovqat hazm qilish va tabiiy radiatsion fon orqali",
+    "ovqat hazm qilish, asab tizimi va suyak to'qimasi orqali",
+    "ifloslangan teri, qon tizimi va jinsiy a'zolar orqali"
+   ],
+   "x": "«Radioaktiv moddalar organizmga uch asosiy yo'l bilan kiradi: nafas olish a'zolari orqali, ovqat hazm qilish yo'li orqali va ifloslangan teri orqali.»"
+  },
+  {
+   "q": "Aholi uchun nafas yo'li orqali tushishda qaysi tabiiy manba muhim hisoblanadi?",
+   "c": "radon va uning parchalanish mahsulotlari",
+   "w": [
+    "kaliy-40 va uglerod-14 radionuklidlari",
+    "seziy-137 va stronsiy-90 radionuklidlari",
+    "ruteniy, sirkoniy va niobiy izotoplari"
+   ],
+   "x": "«Aholi uchun muhim nafas yo'li tabiiy manba radon va uning qisqa yashovchi parchalanish mahsulotlaridir.»"
+  },
+  {
+   "q": "Ovqat hazm qilish yo'li orqali tushishda ichimlik suvi qachon ahamiyat kasb etadi?",
+   "c": "faolligi sezilarli kattalikka yetganda",
+   "w": [
+    "halokatning dastlabki kunlari kelganda",
+    "havosida radon ko'p to'planib qolganda",
+    "ish yuzalari va qo'llar ifloslanganda"
+   ],
+   "x": "«suv esa faqat faolligi sezilarli kattalikka yetganda ahamiyat kasb etadi.»"
+  },
+  {
+   "q": "Qo'l ifloslanishining chegaraviy darajalari nima sababdan yuzalarnikidan past bo'lishi kerak?",
+   "c": "qo'l orqali organizm ichiga tushish ehtimoli katta bo'ladi",
+   "w": [
+    "qo'l va kiyim ifloslanishi doimiy nazoratdan o'tadi",
+    "qo'l ifloslanishini stasionar radiometrlar bilan o'lchab bo'lmaydi",
+    "qo'l orqali tushgan moddalar organizmdan chiqarilmay qoladi"
+   ],
+   "x": "«Qo'l va tananing boshqa qismlari uchun chegaraviy darajalar yuzalarnikidan past bo'lishi kerak, chunki ular orqali moddalarning organizm ichiga tushish ehtimoli»"
+  },
+  {
+   "q": "Ish tugagandan keyin qo'l ifloslanishini nazorat qilishda nimadan foydalaniladi?",
+   "c": "stasionar radiometrlardan",
+   "w": [
+    "ventilyatsiya tizimlaridan",
+    "so'rib oluvchi shkaflardan",
+    "germetik uskunalardan"
+   ],
+   "x": "«Qo'l ifloslanishini nazorat qilish uchun ish tugaganidan keyin stasionar radiometrlar qo'llanadi»"
+  },
+  {
+   "q": "Organizmga tushganda beta nurlovchilarga nisbatan qaysi moddalar kattaroq xavf soladi?",
+   "c": "alfa nurlovchi moddalar",
+   "w": [
+    "beta nurlovchi moddalar",
+    "tabiiy fon moddalari",
+    "sun'iy faol moddalar"
+   ],
+   "x": "«alfa nurlovchi moddalar organizmga tushganda beta nurlovchilarga nisbatan kattaroq xavf soladi.»"
+  },
+  {
+   "q": "Radiy va stronsiy-90 osteotrop xususiyati tufayli asosan qayerda to'planadi?",
+   "c": "suyaklarda",
+   "w": [
+    "o'pkada",
+    "nafas olish a'zolarida",
+    "ovqat hazm qilish yo'lida"
+   ],
+   "x": "«Radiy va stronsiy-90 osteotrop xususiyatga ega bo'lib, suyaklarda to'planadi»"
+  },
+  {
+   "q": "Ochiq manbali xonalarda ichki nurlanish xavfini kamaytirish uchun nimalar taqiqlanadi?",
+   "c": "ovqatlanish, chekish va kosmetika ishlatish",
+   "w": [
+    "maxsus kiyim, xalat va qo'lqopdan foydalanish",
+    "ish tugagach qo'llar ifloslanishini tekshirish",
+    "so'rib oluvchi shkafda radioaktiv modda bilan ishlash"
+   ],
+   "x": "«uy kiyimlari va ovqat mahsulotlarini saqlash, ovqatlanish, chekish va kosmetika ishlatish taqiqlanadi.»"
+  },
+  {
+   "q": "Radiatsion halokatning dastlabki kunlarida asosiy doza hosil qiluvchi omil nima bo'lgan?",
+   "c": "suv va oziq-ovqat bilan tushgan yod-131",
+   "w": [
+    "ovqat bilan tushgan seziy-134 va seziy-137",
+    "nafas bilan tushgan radon parchalanish mahsulotlari",
+    "o'simliklar orqali tushgan kaliy-40 va uglerod-14"
+   ],
+   "x": "«Halokatning dastlabki kunlarida suv va oziq-ovqat bilan tushgan yod-131 asosiy doza hosil qiluvchi omil bo'lgan.»"
+  }
+ ],
+ "045": [
+  {
+   "q": "O'tkir nurlanish sindromi rivojlanishi uchun tananing katta qismiga doza odatda taxminan qaysi qiymatdan oshishi kerak?",
+   "c": "taxminan 0,7 Gy",
+   "w": [
+    "taxminan 0,3 Gy",
+    "taxminan 6 Gy",
+    "taxminan 20 Gy"
+   ],
+   "x": "«Odatda doza taxminan 0,7 Gy dan oshishi, nurlanish asosan tashqi va kirib boruvchi bo'lishi»"
+  },
+  {
+   "q": "O'tkir nurlanish sindromining to'rt bosqichi qaysi tartibda kechadi?",
+   "c": "prodromal, yashirin, yaqqol namoyon bo'lish, tuzalish yoki o'lim",
+   "w": [
+    "yashirin, prodromal, yaqqol namoyon bo'lish, tuzalish yoki o'lim",
+    "prodromal, yaqqol namoyon bo'lish, yashirin, tuzalish yoki o'lim",
+    "yaqqol namoyon bo'lish, prodromal, yashirin, tuzalish yoki o'lim"
+   ],
+   "x": "«O'tkir nurlanish sindromi to'rt bosqichda kechadi: prodromal davr, yashirin davr, kasallikning yaqqol namoyon bo'lish davri va tuzalish yoki o'lim.»"
+  },
+  {
+   "q": "Prodromal davrning asosiy simptomlari qaysi javobda to'g'ri berilgan?",
+   "c": "ko'ngil aynishi, qusish va ishtahaning yo'qolishi",
+   "w": [
+    "sochning to'kilishi, pufakchalar va yara hosil bo'lishi",
+    "ongning chalkashishi, talvasa va koma holati",
+    "qon ketishlar va infeksiyaga moyillikning oshishi"
+   ],
+   "x": "«Prodromal davrning asosiy simptomlari ko'ngil aynishi, qusish, ishtahaning yo'qolishi va dozaga qarab ich ketishidir.»"
+  },
+  {
+   "q": "Yashirin davr davomiyligi olingan dozaga qanday bog'liq?",
+   "c": "doza qancha yuqori bo'lsa, davr shuncha qisqa bo'ladi",
+   "w": [
+    "doza qancha yuqori bo'lsa, davr shuncha uzoq davom etadi",
+    "doza qancha past bo'lsa, davr shuncha qisqa bo'lib qoladi",
+    "doza o'zgarsa ham davr davomiyligi bir xil bo'lib qoladi"
+   ],
+   "x": "«qancha yuqori doza olingan bo'lsa, shuncha qisqa bo'ladi.»"
+  },
+  {
+   "q": "Suyak ko'migi sindromida o'lim odatda nimadan sodir bo'ladi?",
+   "c": "infeksiya yoki qon ketishdan",
+   "w": [
+    "suvsizlanish va ich ketishdan",
+    "talvasa va koma holatidan",
+    "nurlanish kasalligi va kuyishdan"
+   ],
+   "x": "«Bu sindromda o'lim odatda infeksiya yoki qon ketishdan bir necha oy ichida sodir bo'ladi»"
+  },
+  {
+   "q": "Oshqozon-ichak sindromining asosiy simptomlari qaysilar?",
+   "c": "og'ir ich ketishi, isitma, suvsizlanish va elektrolitlar buzilishi",
+   "w": [
+    "ongning chalkashishi, talvasa, koma va suvsimon ich ketishi",
+    "isitma, holsizlik va qon hujayralari sonining pasayishi",
+    "sochning to'kilishi, qizarish, pufakchalar va yara hosil bo'lishi"
+   ],
+   "x": "«Og'ir ich ketishi, isitma, suvsizlanish va elektrolitlar muvozanatining buzilishi bu sindromning asosiy simptomlaridir.»"
+  },
+  {
+   "q": "Yurak-qon tomir va markaziy asab tizimi sindromi qaysi dozalarda to'liq rivojlanadi?",
+   "c": "taxminan 50 Gy va undan yuqori",
+   "w": [
+    "taxminan 0,7 dan 10 Gy gacha bo'lgan",
+    "taxminan 10 Gy va undan yuqori",
+    "taxminan 6 Gy va undan yuqori"
+   ],
+   "x": "«Yurak-qon tomir va markaziy asab tizimi sindromi taxminan 50 Gy va undan yuqori dozalarda to'liq rivojlanadi»"
+  },
+  {
+   "q": "Ionlovchi nurlarning muntazam ta'siridan ko'z gavharida qaysi kasallik rivojlanadi?",
+   "c": "katarakta, ya'ni gavharning xiralashuvi",
+   "w": [
+    "leykoz, ya'ni qon tizimining kasalligi",
+    "kuyish, ya'ni terining qizarib yaralanishi",
+    "nur kasalligi, ya'ni o'tkir nurlanish sindromi"
+   ],
+   "x": "«Rentgen, gamma, neytron va proton nurlarining muntazam ta'siri natijasida ko'z gavharining xiralashuvi, ya'ni katarakta rivojlanadi»"
+  },
+  {
+   "q": "Gumon qilingan nurlanishdan keyin takroriy umumiy qon tahlilida nimaga alohida e'tibor qaratiladi?",
+   "c": "limfotsitlar soniga",
+   "w": [
+    "trombotsitlar soniga",
+    "granulotsitlar soniga",
+    "o'zak hujayralar soniga"
+   ],
+   "x": "«Gumon qilingan nurlanishdan keyin limfotsitlar soniga e'tibor qaratgan holda umumiy qon tahlili takroran o'tkaziladi.»"
+  },
+  {
+   "q": "O'tkir nurlanish sindromiga tashxis qo'yish nimaga asoslanadi?",
+   "c": "nurlanish vaziyati, klinik manzara va laboratoriyani birga baholashga",
+   "w": [
+    "kasallikka xos yagona maxsus belgining aniqlanishiga asoslanib",
+    "bemorning dastlabki holatiga qarab og'irlikni baholab qo'yishga",
+    "teridagi vaqtinchalik qizarish bo'yicha og'irlikni baholashga"
+   ],
+   "x": "«tashxis nurlanish vaziyati, klinik manzara va laboratoriya ko'rsatkichlarini birgalikda baholashga asoslanadi.»"
+  },
+  {
+   "q": "Xodimlar uchun ketma-ket besh yildagi o'rtacha yillik samarali doza chegarasi qancha?",
+   "c": "20 mSv",
+   "w": [
+    "1 mSv",
+    "50 mSv",
+    "150 mSv"
+   ],
+   "x": "«Kasbiy nurlanishda xodimlar uchun samarali doza ketma-ket besh yilda o'rtacha yiliga 20 mSv»"
+  }
+ ]
+}

@@ -44,6 +44,11 @@
 - 037: matnda barmoqli qo'lqop va bosh kiyimlarda gigroskopiklik va havo o'tkazuvchanlik tekshirilmaydi deyilgan, holbuki yozgi bosh kiyim birinchi qavatga (036) kiritilgan va me'yorlar belgilangan; savolga olinmadi.
 - 040: umumiy tebranish uchun "24 dB (8 baravar)" noto'g'ri nisbat (24 dB taxminan 16 baravarga teng); savolga olinmadi.
 - 040: "eng xavfli diapazon 125-250 Hz" jumlasi "63 Hz dan yuqori chastota so'nib uzoqqa tarqalmaydi" izohi bilan birga shubhali; savolga olinmadi.
+- 041: DP-5A harbiy/avariya rentgenmetri, o'lchash chegarasi (0,05 mR/soat dan) ichimlik suvidagi 0,1 va 1,0 Bk/dm3 me'yorlarini baholashga yaramaydi; matnda DP-5A bilan tozalash va oqova suv samarasini baholash aytilgan (savolga olinmadi).
+- 044: "kuniga bir quti sigaret poloniyni yuz martagacha oshiradi" da'vosi shubhali (savolga olinmadi).
+- 044: "ichki doza tashqi dozadan taxminan 2,5 marta katta" nisbati UNSCEAR o'rtacha qiymatlaridan (taxminan 2 marta) farq qiladi (savolga olinmadi).
+- 045: "teri eng kam radiosezgir a'zolar qatorida" da'vosi shubhali, terining bazal qavati nurga ancha sezgir (savolga olinmadi).
+- 045: ko'z gavhari uchun xodimlarga yillik 150 mSv chegarasi (NRB-99/2009) eskirgan; ICRP 2011 tavsiyasi 5 yil o'rtachasida 20 mSv/yil (savolga olinmadi).
 - 046: "qora nonda esa 20 marta ko'p" kaliy-40 (dukkaklilar haqidagi gapda, soyadan ham yuqori) matndagi 44-270 Bk/kg diapazoni bilan mos kelmaydigandek; savolga olinmadi.
 - 047: densitometr shkalasi "yutilgan yoki ekvivalent doza birligida" deyilgan (densitometr odatda optik zichlikni o'lchaydi); savolga olinmadi.
 - 048: o'quvchilar uchun "darslar orasidagi tanaffus 10-20 daqiqa" va "har akademik soatdan keyin kamida 15 daqiqa" bir-biriga zid; savolga olinmadi.
