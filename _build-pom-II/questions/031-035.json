@@ -1,0 +1,512 @@
+{
+ "031": [
+  {
+   "q": "Sinov uchun tipik namuna qaysi o'yinchoqlar guruhidan tanlanadi?",
+   "c": "Bir yosh guruhiga mo'ljallangan, bir xil materiallardan tayyorlanganlardan",
+   "w": [
+    "Bir ishlab chiqaruvchining turli materiallardan tayyorlanganlaridan",
+    "Turli yosh guruhiga mo'ljallangan, bir xil sanada tushganlardan",
+    "Bir xil massali, lekin turli texnologik jarayonda tayyorlanganlardan"
+   ],
+   "x": "«Sinov uchun tipik namuna olinadi: bir yosh guruhiga (3 yoshgacha yoki 3 yosh va undan katta) mo'ljallangan, bitta texnik hujjat, texnologik jarayon va bir xil materiallardan tayyorlangan bir turdagi o'yinchoqlar guruhidan tanlangan o'yinchoq tipik namuna hisoblanadi.»"
+  },
+  {
+   "q": "1 yoshgacha bolalar o'yinchoqlarida hidning ruxsat etilgan chegarasi qancha?",
+   "c": "1 balldan oshmasligi kerak",
+   "w": [
+    "2 balldan oshmasligi kerak",
+    "3 balldan oshmasligi kerak",
+    "4 balldan oshmasligi kerak"
+   ],
+   "x": "«Organoleptik tekshiruvda o'yinchoq hidi tabiiy sharoitda va suvli ajratmada ballar bilan baholanadi: 1 yoshgacha bolalar uchun 1 balldan, 1 yoshdan katta bolalar uchun 2 balldan oshmasligi kerak.»"
+  },
+  {
+   "q": "Sanitariya-kimyoviy tekshiruvda qaysi modelli muhit majburiy hisoblanadi?",
+   "c": "Distillangan suv muhiti",
+   "w": [
+    "Xlorid kislotasi muhiti",
+    "Atmosfera havosi muhiti",
+    "Sintetik yuvish vositasi muhiti"
+   ],
+   "x": "«Majburiy modelli muhit distillangan suv hisoblanadi.»"
+  },
+  {
+   "q": "Suvli muhitga moddalar o'tishini aniqlashda namuna qanday rejimda ushlanadi?",
+   "c": "Distillangan suvda 37 °C haroratda 3 soat davomida",
+   "w": [
+    "Distillangan suvda 20 °C haroratda 3 soat davomida",
+    "Distillangan suvda 37 °C haroratda 24 soat davomida",
+    "Distillangan suvda 20 °C haroratda 48 soat davomida"
+   ],
+   "x": "«Suvli muhitga o'tishni aniqlashda namuna distillangan suvda 37 °C haroratda 3 soat ushlanadi, o'yinchoq massasi va suv hajmi nisbati 1:10 qabul qilinadi.»"
+  },
+  {
+   "q": "Shisha kamerada uchuvchan moddalar ajralishini aniqlashda havo almashinuvi va to'ldirish zichligi qanday bo'ladi?",
+   "c": "Havo almashinuvi 1 hajm/soat, zichlik 100 g/m3",
+   "w": [
+    "Havo almashinuvi 2 hajm/soat, zichlik 100 g/m3",
+    "Havo almashinuvi 1 hajm/soat, zichlik 370 g/m3",
+    "Havo almashinuvi 3 hajm/soat, zichlik 250 g/m3"
+   ],
+   "x": "«Havo muhitiga uchuvchan moddalar ajralishi 20 °C va 37 °C haroratda, havo almashinuvi 1 hajm/soat va o'yinchoqlar bilan to'ldirish zichligi 100 g/m3 bo'lgan shisha kamerada aniqlanadi.»"
+  },
+  {
+   "q": "Zararli elementlar migratsiyasi qaysi modelli muhitda aniqlanadi?",
+   "c": "Xlorid kislotasi muhitida, 1 kg material hisobida",
+   "w": [
+    "Distillangan suv muhitida, 1 kg material hisobida",
+    "Shisha kamera havosida, 1 kg material hisobida",
+    "Sintetik yuvish vositasida, 1 kg material hisobida"
+   ],
+   "x": "«Zararli elementlar (qo'rg'oshin, simob, kadmiy, xrom, mishyak, bariy) ajralishi xlorid kislotasi modelli muhitida 1 kg material hisobida aniqlanadi.»"
+  },
+  {
+   "q": "Barmoq bilan surtiladigan bo'yoqlarda bariy va kadmiy migratsiyasi chegarasi qanday?",
+   "c": "Bariy 250 mg va kadmiy 50 mg",
+   "w": [
+    "Bariy 1000 mg va kadmiy 75 mg",
+    "Bariy 90 mg va kadmiy 25 mg",
+    "Bariy 250 mg va kadmiy 75 mg"
+   ],
+   "x": "«Shakllantiriladigan massalar va barmoq bilan surtiladigan bo'yoqlarda bariy 250 mg, kadmiy 50 mg, simob 25 mg, xrom 25 mg»"
+  },
+  {
+   "q": "Qoplamaning nam ishlovga chidamliligi qanday tekshiriladi?",
+   "c": "37 ± 2 °C suvda neytral sovun bilan mexanik ta'sirsiz 3 daqiqa yuvib",
+   "w": [
+    "37 ± 2 °C suvda neytral sovun bilan mexanik ishqalab 15 daqiqa yuvib",
+    "20 °C distillangan suvda sovunsiz 3 soat ushlab, kamerada quritib",
+    "Xlorid kislotasi muhitida 3 daqiqa ushlab, so'ng havoda quritib"
+   ],
+   "x": "«Nam ishlovga chidamlilik o'yinchoqni 37 ± 2 °C issiq suvda neytral sovun yoki sintetik yuvish vositasi bilan 3 daqiqa mexanik ta'sirsiz yuvish, distillangan suvda chayish va xona haroratida quritish orqali tekshiriladi.»"
+  },
+  {
+   "q": "Suvli muhitda o'yinchoqning toksiklik indeksi qaysi oraliqda bo'lishi talab qilinadi?",
+   "c": "70 dan 120 % gacha",
+   "w": [
+    "80 dan 120 % gacha",
+    "63 dan 99 % gacha",
+    "60 dan 100 % gacha"
+   ],
+   "x": "«O'yinchoq mahalliy teri-bezovta qiluvchi ta'sirga ega bo'lmasligi yoki toksiklik indeksi suvli muhitda 70 dan 120 % gacha, havoli muhitda 80 dan 120 % gacha bo'lishi talab qilinadi»"
+  },
+  {
+   "q": "1 yoshgacha bolalarning to'ldirgichli o'yinchoqlarida MAFAnM miqdori qancha bilan cheklanadi?",
+   "c": "1×10² KOE dan oshmasligi kerak",
+   "w": [
+    "1×10³ KOE dan oshmasligi kerak",
+    "1×10⁴ KOE dan oshmasligi kerak",
+    "1×10⁵ KOE dan oshmasligi kerak"
+   ],
+   "x": "«1 yoshgacha bolalar uchun to'ldirgichli o'yinchoqlarda, shakllantiriladigan massalarda va barmoq bilan surtiladigan bo'yoqlarda MAFAnM miqdori 1×10² KOE dan oshmasligi kerak.»"
+  }
+ ],
+ "032": [
+  {
+   "q": "3 yoshgacha bolalar ovozli o'yinchoqlarining ekvivalent ovoz darajasi nechadan oshmasligi kerak?",
+   "c": "60 dBA",
+   "w": [
+    "65 dBA",
+    "70 dBA",
+    "75 dBA"
+   ],
+   "x": "«Ovozli o'yinchoqlarning ekvivalent ovoz darajasi 3 yoshgacha bolalar uchun 60 dBA dan, 3 yoshdan 6 yoshgacha bolalar uchun 65 dBA dan, 6 yoshdan katta bolalar uchun 70 dBA dan oshmasligi kerak.»"
+  },
+  {
+   "q": "6 yoshdan katta bolalar o'yinchoqlari uchun maksimal ovoz darajasining chegarasi qancha?",
+   "c": "80 dBA dan oshmasligi kerak",
+   "w": [
+    "75 dBA dan oshmasligi kerak",
+    "85 dBA dan oshmasligi kerak",
+    "90 dBA dan oshmasligi kerak"
+   ],
+   "x": "«Maksimal ovoz darajasi 3 yoshgacha bolalar o'yinchoqlari uchun 70 dBA dan, 3 yoshdan 6 yoshgacha bolalar uchun 75 dBA dan, 6 yoshdan katta bolalar uchun 80 dBA dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Ochiq havoda o'ynaladigan, impulsli bo'lmagan o'yinchoqlar uchun ekvivalent va maksimal chegaralar qanday?",
+   "c": "Ekvivalent 75 dBA, maksimal 85 dBA",
+   "w": [
+    "Ekvivalent 70 dBA, maksimal 80 dBA",
+    "Ekvivalent 65 dBA, maksimal 75 dBA",
+    "Ekvivalent 85 dBA, maksimal 90 dBA"
+   ],
+   "x": "«Ochiq havoda o'ynaladigan o'yinchoqlarning, impulsli tovush chiqaradigan o'yinchoqlardan tashqari, ekvivalent ovoz darajasi 75 dBA dan, maksimal darajasi esa 85 dBA dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Impulsli shovqinning har bir tovush signali qanday davomiylikka ega bo'ladi?",
+   "c": "1 soniyadan qisqa",
+   "w": [
+    "3 soniyadan qisqa",
+    "5 soniyadan qisqa",
+    "7 soniyadan qisqa"
+   ],
+   "x": "«Impulsli shovqin bir yoki bir necha tovush signalidan iborat bo'lib, har birining davomiyligi 1 soniyadan qisqa bo'ladi.»"
+  },
+  {
+   "q": "Doimiy bo'lmagan shovqinning ekvivalent darajasi qaysi kattalik tengligiga asoslanadi?",
+   "c": "O'rtacha kvadratik ovoz bosimining tengligiga",
+   "w": [
+    "Eng baland ovoz cho'qqisi qiymatining tengligiga",
+    "Tovush signallari davomiyligining tengligiga",
+    "Oktava filtrlari chastotalarining tengligiga"
+   ],
+   "x": "«Uning ekvivalent darajasi doimiy shovqinning shunday darajasiki, u aniq vaqt oralig'ida berilgan doimiy bo'lmagan shovqinning o'rtacha kvadratik ovoz bosimiga teng ovoz bosimiga ega bo'ladi.»"
+  },
+  {
+   "q": "O'yinchoq shovqinini o'lchashda qanday asbob qo'llanadi?",
+   "c": "1- yoki 2-sinf integrallovchi shovqin o'lchagich",
+   "w": [
+    "3- yoki 4-sinf oddiy ko'rsatuvchi shovqin o'lchagich",
+    "Kalibrlangan ovoz etaloni vazifasidagi pistonfon",
+    "Filtrlar bilan jihozlanmagan yozuvchi osillograf"
+   ],
+   "x": "«Shovqin darajasi 1- yoki 2-sinf aniqlikdagi integrallovchi yoki integrallovchi-o'rtalashtiruvchi shovqin o'lchagichlar bilan o'lchanadi, ular oktava va uchinchi oktava filtrlari bilan jihozlangan bo'lishi kerak.»"
+  },
+  {
+   "q": "Shovqin o'lchagichlarni sozlashda nima ishlatiladi?",
+   "c": "Kalibrlangan ovoz etaloni (pistonfon)",
+   "w": [
+    "Statistik taqsimot analizatori",
+    "Ovoz darajasini yozuvchi asbob",
+    "Uchinchi oktava filtri va osillograf"
+   ],
+   "x": "«Shovqin o'lchagichlarni sozlash uchun kalibrlangan ovoz etaloni (pistonfon) qo'llanadi.»"
+  },
+  {
+   "q": "O'yinchoq ovozi nima sababdan A tavsifida (dBA) o'lchanadi?",
+   "c": "U inson qulog'ining chastotaga sezgirligini hisobga oladi",
+   "w": [
+    "U impulsli tovushning davomiyligini alohida hisobga oladi",
+    "U o'yinchoqdan mikrofongacha masofani hisobga oladi",
+    "U o'lchash vaqtidagi fon shovqini farqini hisobga oladi"
+   ],
+   "x": "«O'yinchoq ovozi dBA birligida, A bo'yicha vaznlangan tavsifda o'lchanadi, bu tavsif inson qulog'ining chastotaga sezgirligini hisobga oladi.»"
+  },
+  {
+   "q": "Impulsli tovush chiqaradigan o'yinchoqlarning maksimal ovoz darajasi qaysi chegaradan oshmasligi kerak?",
+   "c": "90 dBA dan oshmasligi kerak",
+   "w": [
+    "70 dBA dan oshmasligi kerak",
+    "65 dBA dan oshmasligi kerak",
+    "60 dBA dan oshmasligi kerak"
+   ],
+   "x": "«Impulsli ovoz chiqaradigan o'yinchoqlarning (masalan, o'q otish tovushini taqlid qiluvchi) maksimal ovoz darajasi 90 dBA dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Ovoz balandligi sozlanadigan o'yinchoq laboratoriyada qaysi rejimda sinaladi?",
+   "c": "Eng yuqori ovoz rejimida",
+   "w": [
+    "Eng past ovoz rejimida",
+    "O'rtacha ovoz rejimida",
+    "Ovozli funksiyalari sozlanmagan rejimda"
+   ],
+   "x": "«Laboratoriya bunday o'yinchoqni eng yuqori ovoz rejimida sinaydi va natijani sinov hisobotiga yozadi»"
+  }
+ ],
+ "033": [
+  {
+   "q": "O'yinchoqlar ustidan joriy sanitariya nazorati nimadan iborat?",
+   "c": "Gigiyenik talablarga moslik va sanitariya holatini muntazam kuzatishdan",
+   "w": [
+    "Yiliga bir marta toifa belgisini berish uchun ball hisoblashdan",
+    "Sanitariya buzilishi haqidagi murojaatlar bo'yicha tekshiruv o'tkazishdan",
+    "Yangi o'yinchoqlarni guruhga kiritishdan oldin sovun bilan yuvishdan"
+   ],
+   "x": "«Joriy sanitariya nazorati o'yinchoqlarning gigiyenik talablarga mosligini va ularning sanitariya holatini muntazam kuzatib borishdir.»"
+  },
+  {
+   "q": "3 yoshgacha bolalar o'yinchoqlarida qaysi materialdan foydalanish man etiladi?",
+   "c": "Tabiiy mo'yna va tuklangan rezina",
+   "w": [
+    "Penalateks va plastizol materiallari",
+    "Rezina va penapoliuretan materiallari",
+    "Yumshoq to'ldirgich va gazlama materiallari"
+   ],
+   "x": "«3 yoshgacha bolalar uchun o'yinchoqlarda tabiiy mo'yna, tabiiy teri, shisha, chinni, tuklangan rezina, karton va qog'oz, ichki g'ilofsiz 3 mm va undan kichik to'ldiruvchi granulalar ishlatilmaydi.»"
+  },
+  {
+   "q": "Elektr o'yinchoqning nominal kuchlanishi qancha bilan cheklanadi?",
+   "c": "24 V dan oshmaydi",
+   "w": [
+    "36 V dan oshmaydi",
+    "42 V dan oshmaydi",
+    "110 V dan oshmaydi"
+   ],
+   "x": "«Elektr o'yinchoqning nominal kuchlanishi 24 V dan oshmaydi, tok o'tkazuvchi qismlar izolyatsiyalangan va mexanik himoyalangan bo'ladi.»"
+  },
+  {
+   "q": "Sotib olingan yangi o'yinchoqlar (yumshoqlaridan tashqari) guruhga kiritishdan oldin qanday ishlanadi?",
+   "c": "37 °C oqar suvda 15 daqiqa sovun bilan yuvilib, havoda quritiladi",
+   "w": [
+    "37 °C oqar suvda 3 daqiqa sovunsiz chayilib, dazmollab quritiladi",
+    "2 % li soda eritmasida 3 soat ivitilib, kvars ostida quritiladi",
+    "Sovun bilan 15 daqiqa yuvilib, dazmollab quritiladi"
+   ],
+   "x": "«BMga sotib olingan o'yinchoqlar, yumshoq to'ldirilganlardan tashqari, guruhlarga kiritishdan oldin 15 daqiqa davomida 37 °C haroratli oqar suvda sovun bilan yuviladi va havoda quritiladi.»"
+  },
+  {
+   "q": "Yasli guruhida o'yinchoqlar kundalik ishlovda qanday yuviladi?",
+   "c": "2 % li sovun-soda eritmasi bilan kuniga ikki marta",
+   "w": [
+    "2 % li sovun-soda eritmasi bilan haftada bir marta",
+    "5 % li sovun-soda eritmasi bilan har oyda bir marta",
+    "1 % li sovun-soda eritmasi bilan kuniga bir marta"
+   ],
+   "x": "«BMda o'yinchoqlar 2 % li sovun-soda eritmasi bilan yuviladi: yasli guruhida kuniga ikki marta.»"
+  },
+  {
+   "q": "O'yin maydonchalaridagi qum qanday tartibda almashtiriladi?",
+   "c": "Har yili bahorda to'liq almashtiriladi",
+   "w": [
+    "Har oyda bir marta yuviladi va kvarslanadi",
+    "Har yili bir marta qisman almashtiriladi",
+    "Qum ifloslanishiga qarab almashtiriladi"
+   ],
+   "x": "«Maydonchalar qumi har yili bahorda to'liq almashtiriladi»"
+  },
+  {
+   "q": "Guruh va jismoniy tarbiya maydonchalarida insolyatsiyaga qanday talab qo'yiladi?",
+   "c": "Maydon yuzasining 50 % ida kamida 3 soat",
+   "w": [
+    "Maydon yuzasining 25 % ida kamida 2 soat",
+    "Maydon yuzasining 75 % ida kamida 1 soat",
+    "Maydon yuzasining 100 % ida kamida 5 soat"
+   ],
+   "x": "«Guruh va jismoniy tarbiya maydonchalarida insolyatsiya har bir maydon yuzasining 50 % ida kamida 3 soat bo'lishi»"
+  },
+  {
+   "q": "Tekshiruv natijalari qanday hujjat bilan rasmiylashtiriladi?",
+   "c": "Kamida ikki nusxada tuziladigan dalolatnoma",
+   "w": [
+    "Bir nusxada tuziladigan tibbiy xodim xulosasi",
+    "Muassasa rahbari tuzadigan yillik reja-jadval",
+    "Choraklik asosda tuziladigan laboratoriya hisoboti"
+   ],
+   "x": "«Tekshiruv natijalari kamida ikki nusxada tuziladigan dalolatnoma bilan rasmiylashtiriladi, unga laboratoriya-instrumental tahlillar natijalari ilova qilinadi.»"
+  },
+  {
+   "q": "Rejadan tashqari tekshiruv qaysi holatda o'tkaziladi?",
+   "c": "Sanitariya qonunchiligi buzilishi haqida murojaat tushganda",
+   "w": [
+    "Yillik va choraklik reja-jadval muddati kelganda",
+    "Muassasaga toifa belgisi bir yil muddatga berilishi rejalashtirilganda",
+    "Maydonchalar qumi bahorda to'liq almashtirilganda"
+   ],
+   "x": "«Rejadan tashqari tekshiruvlar sanitariya qonunchiligi buzilishi haqidagi murojaatlar, ommaviy axborot vositalaridagi ma'lumotlar yoki inson hayoti va sog'lig'i uchun xavfli omillar paydo bo'lganda o'tkaziladi.»"
+  },
+  {
+   "q": "Yuqumli kasallik shubhasi haqida sanitariya nazorati markaziga qaysi muddatda xabar beriladi?",
+   "c": "2 soat ichida xabar beriladi",
+   "w": [
+    "6 soat ichida xabar beriladi",
+    "12 soat ichida xabar beriladi",
+    "24 soat ichida xabar beriladi"
+   ],
+   "x": "«Yuqumli kasallik shubhasi yoki ovqatdan zaharlanish haqida Davlat sanitariya-epidemiologiya nazorati markaziga 2 soat ichida xabar beriladi.»"
+  }
+ ],
+ "034": [
+  {
+   "q": "Kiyimning organizm uchun asosiy ahamiyati nimada?",
+   "c": "Terini himoya qiladi va atrofida qulay mikroiqlim hosil qiladi",
+   "w": [
+    "Terini siqib turadi va qon hamda limfa aylanishini kuchaytiradi",
+    "Teri chiqaradigan ter va karbonat angidridni ostida saqlaydi",
+    "Atmosferadagi suv bug'ini yutib, organizm atrofida namlik hosil qiladi"
+   ],
+   "x": "«Kiyim inson salomatligi va ish qobiliyatini saqlashda muhim rol o'ynaydi: u terini ifloslanish va mexanik shikastlanishdan himoya qiladi hamda organizm atrofida qulay mikroiqlim hosil qiladi.»"
+  },
+  {
+   "q": "Bolalarda kiyim tanlash xatolari nega kattalarga nisbatan tezroq oqibat beradi?",
+   "c": "Ularning issiqlik boshqaruvi kattalarnikidan farq qiladi",
+   "w": [
+    "Ularning kiyimi kattalarnikidan ko'proq qavatlarga bo'linadi",
+    "Ularning terisi kiyim bilan kattalarnikidan kam aloqada",
+    "Ularning sirtqi kiyimi havoni kattalarnikidan kam o'tkazadi"
+   ],
+   "x": "«Bolalarda bu ahamiyat yanada yuqori, chunki ularning issiqlik boshqaruvi kattalarnikidan farq qiladi va kiyim tanlash xatolari tezroq oqibat beradi»"
+  },
+  {
+   "q": "Sirtqi kiyimda yuqori havo o'tkazuvchanlik nima sababdan nomaqbul?",
+   "c": "Kuchsiz shamolda ham issiqlik himoyasini keskin pasaytiradi",
+   "w": [
+    "Ter va karbonat angidridning kiyim ostidan chiqishini to'xtatadi",
+    "Teri yuzasida elektrostatik maydon kuchlanganligini oshiradi",
+    "Kiyim bo'yog'ining ishqalanishga chidamliligini yomonlashtiradi"
+   ],
+   "x": "«Sirtqi kiyimda yuqori havo o'tkazuvchanlik nomaqbul, chunki u kuchsiz shamolda ham issiqlik himoyasini keskin pasaytiradi.»"
+  },
+  {
+   "q": "Qishki kiyim uchun qanday konstruksiya mos keladi?",
+   "c": "Ostki qatlamlarga zich yopishuvchi yopiq konstruksiya",
+   "w": [
+    "Havo erkin kirib chiqadigan ochiq va keng tuzilish",
+    "Bo'sh to'qilgan ajurli matodan tikilgan yengil tuzilish",
+    "Tor manjet va rezinkalar bilan tanani siquvchi konstruksiya"
+   ],
+   "x": "«Qishki kiyim ostki qatlamlarga zich yopishuvchi, sovuq havo kirishiga to'sqinlik qiladigan yopiq konstruksiyaga, yozgi kiyim esa erkin va ochiq tuzilishga ega bo'ladi»"
+  },
+  {
+   "q": "Funksional vazifasiga ko'ra quyidagilardan qaysi biri 3-qavat kiyimiga kiradi?",
+   "c": "Yomg'irpo'sh va astarli kostyum",
+   "w": [
+    "Sviter va astarsiz kostyum",
+    "Ro'molcha va paypoq mahsulotlari",
+    "Bluzka va to'qilgan qo'lqop"
+   ],
+   "x": "«3-qavatga palto, kalta palto, kurtka, yomg'irpo'sh, astarli kostyum va go'daklar uchun kiyimlar to'plami (konvertlar) kiradi.»"
+  },
+  {
+   "q": "Ko'krak qafasining kiyim bilan siqilishi qanday oqibatga olib keladi?",
+   "c": "Tashqi nafas funksiyasi pasayadi",
+   "w": [
+    "Ovqat hazm qilish faoliyati pasayadi",
+    "Teri chiqaradigan moddalar ko'payadi",
+    "Issiqlik himoyasi keskin pasayadi"
+   ],
+   "x": "«Ko'krak qafasining siqilishi tashqi nafas funksiyasini, qorin bo'shlig'ining siqilishi esa ovqat hazm qilish a'zolari faoliyatini pasaytiradi.»"
+  },
+  {
+   "q": "Kurtka va shamolpanada bolalar hayoti uchun xavfli konstruktiv element qaysi?",
+   "c": "Kapyushonni tortuvchi bog'ichlar",
+   "w": [
+    "Tashqi tomonda joylashgan choklar",
+    "Havo almashinuvini beruvchi burmalar",
+    "Astar ustidagi jimjimador applikatsiyalar"
+   ],
+   "x": "«Kurtka, shamolpana va shunga o'xshash kiyimlardagi kapyushonni tortuvchi bog'ichlar esa bolalar hayoti uchun xavfli hisoblanadi»"
+  },
+  {
+   "q": "Bir yoshgacha bolalarning 1-qavat kiyimida gigroskopiklik kamida qancha bo'lishi kerak?",
+   "c": "Kamida 14 %",
+   "w": [
+    "Kamida 10 %",
+    "Kamida 9 %",
+    "Kamida 8 %"
+   ],
+   "x": "«Bir yoshgacha bolalarning 1-qavat kiyimlarida gigroskopiklik kamida 14 %, havo o'tkazuvchanlik kamida 150 dm3/m2s bo'lishi kerak.»"
+  },
+  {
+   "q": "Bolalar kiyimining 1- va 2-qavat materiallaridan ajraladigan zararli moddalar qaysi muhitda aniqlanadi?",
+   "c": "Suv muhitida",
+   "w": [
+    "Havo muhitida",
+    "Suv va havo muhitida",
+    "Kimyoviy tarkib muhitida"
+   ],
+   "x": "«Bolalar kiyimining 1- va 2-qavatlaridagi materiallardan ajraladigan zararli moddalar suv muhitida, 3-qavat materiallaridan ajralganlari esa havo muhitida aniqlanadi.»"
+  },
+  {
+   "q": "5-7 yoshli bolalarda ochiq havodagi jismoniy mashg'ulotga qaysi shartda yo'l qo'yiladi?",
+   "c": "Tibbiy qarshi ko'rsatma bo'lmasa va ob-havoga mos sport kiyimi bo'lsa",
+   "w": [
+    "Tibbiy qarshi ko'rsatma bo'lsa va sintetik ichki kiyim mavjud bo'lsa",
+    "Salqin suv bilan yuvinib, qishki yopiq konstruksiyali kiyim kiysa",
+    "Xona ichida sayr qilib, yengil uy kiyimida mashq bajargan bo'lsa"
+   ],
+   "x": "«5 yoshdan 7 yoshgacha bolalar uchun haftada bir marta jismoniy rivojlanish mashg'uloti yil bo'yi ochiq havoda o'tkaziladi, bunga faqat tibbiy qarshi ko'rsatmalar bo'lmaganda va bolalarda ob-havoga mos sport kiyimi mavjud bo'lganda yo'l qo'yiladi.»"
+  }
+ ],
+ "035": [
+  {
+   "q": "Bolalar kiyimiga amaldagi sanitariya-gigiyena talablari qaysi hujjatda jamlangan?",
+   "c": "0087-24-son SanQvaN",
+   "w": [
+    "0235-07-son sanitariya qoidalari",
+    "0237-07-son sanitariya qoidalari",
+    "0238-07-son sanitariya qoidalari"
+   ],
+   "x": "«Bolalar kiyimiga qo'yiladigan sanitariya-gigiyena talablari 0087-24-son SanQvaN ning 3-bobi va 7-11-ilovalarida jamlangan.»"
+  },
+  {
+   "q": "Qoidalarda «go'dak» tushunchasi qaysi yoshni bildiradi?",
+   "c": "Bir yoshgacha bo'lgan bola",
+   "w": [
+    "Uch yoshgacha bo'lgan bola",
+    "Bir yoshdan uch yoshgacha bo'lgan bola",
+    "18 yoshga to'lgunga qadar bo'lgan bola"
+   ],
+   "x": "«Bolalar deganda 18 yoshga to'lgunga qadar bo'lgan shaxslar, go'dak deganda bir yoshgacha bo'lgan bola, kichik yoshdagi bolalar deganda bir yoshdan uch yoshgacha bolalar tushuniladi»"
+  },
+  {
+   "q": "14 yoshdan 18 yoshgacha o'smirlarning 2-qavat kiyimida gigroskopiklik kamida qancha bo'lishi kerak?",
+   "c": "Kamida 4 %",
+   "w": [
+    "Kamida 7 %",
+    "Kamida 10 %",
+    "Kamida 14 %"
+   ],
+   "x": "«Katta yoshda talab pasayadi: 7 yoshdan 14 yoshgacha bolalar 2-qavat kiyimida gigroskopiklik kamida 7 %, 14 yoshdan 18 yoshgacha o'smirlarda esa 4 %, havo o'tkazuvchanlik ikkala guruhda 100 dm3/m2s.»"
+  },
+  {
+   "q": "3-qavat kiyimlari astarining quruq ishqalanishga chidamliligi kamida necha ball bo'lishi lozim?",
+   "c": "Kamida 4 ball",
+   "w": [
+    "Kamida 3 ball",
+    "Kamida 2 ball",
+    "Kamida 1 ball"
+   ],
+   "x": "«3-qavat kiyimlari astarining rang chidamliligi, terlashga va quruq ishqalanishga chidamliligi kamida 4 ball bo'lishi lozim.»"
+  },
+  {
+   "q": "Cho'milish kiyimlari bo'yog'ida qaysi qo'shimcha chidamlilik ham baholanadi?",
+   "c": "Dengiz suviga chidamlilik",
+   "w": [
+    "Kir yuvish vositasiga chidamlilik",
+    "Elektrostatik maydonga chidamlilik",
+    "Metil spirtiga chidamlilik"
+   ],
+   "x": "«Cho'milish kiyimlarida dengiz suviga chidamlilik ham baholanadi, indigo bilan bo'yalgan jinsi matolar uchun esa bitta ballga kamaytirishga yo'l qo'yiladi.»"
+  },
+  {
+   "q": "Kiyim yuzasidagi elektrostatik maydon kuchlanganligining ruxsat etilgan chegarasi qancha?",
+   "c": "15 kV/m dan oshmaydi",
+   "w": [
+    "20 kV/m dan oshmaydi",
+    "25 kV/m dan oshmaydi",
+    "50 kV/m dan oshmaydi"
+   ],
+   "x": "«Kiyim yuzasidagi elektrostatik maydon kuchlanganligi toza jun, jun, yarim jun, sintetik va aralash materiallardan tayyorlangan 1- va 2-qavat kiyimlarida aniqlanadi va 15 kV/m dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Appretlardan ajraladigan stirolning suvli muhitdagi chegarasi qancha?",
+   "c": "0,02 mg/dm3",
+   "w": [
+    "0,05 mg/dm3",
+    "0,25 mg/dm3",
+    "0,5 mg/dm3"
+   ],
+   "x": "«Suvli muhitda ksilollar 0,05, metilakrilat 0,02, metilmetakrilat 0,25, stirol 0,02, metil spirti 0,2 va butil spirti 0,5 mg/dm3 dan oshmasligi kerak»"
+  },
+  {
+   "q": "Go'daklar kiyimida erkin formaldegid massa ulushi qanchadan ko'p bo'lmasligi lozim?",
+   "c": "Massa ulushi 20 mkg/g dan ko'p emas",
+   "w": [
+    "Massa ulushi 75 mkg/g dan ko'p emas",
+    "Massa ulushi 3,0 mg/kg dan ko'p emas",
+    "Massa ulushi 15 mkg/g dan ko'p emas"
+   ],
+   "x": "«Erkin formaldegid massa ulushi go'daklar kiyimida 20 mkg/g dan, kichik yoshdagi bolalar kiyimida 75 mkg/g dan ko'p bo'lmasligi lozim.»"
+  },
+  {
+   "q": "Go'daklar 3-qavat kiyimining tuzilishiga qanday talab qo'yiladi?",
+   "c": "Astarsiz bo'lib, choklari havo almashinuvini ta'minlashi kerak",
+   "w": [
+    "Astarli bo'lib, choklari teriga bevosita tegib turishi kerak",
+    "Sintetik astarli bo'lib, havo kirishiga to'sqinlik qilishi kerak",
+    "Ajurli astarli bo'lib, ustidan applikatsiyalar tikilishi kerak"
+   ],
+   "x": "«Go'daklar 3-qavat kiyimi astarsiz bo'lishi, choklari va burmalari kabi konstruktiv elementlari esa havo almashinuvini ta'minlashi kerak.»"
+  },
+  {
+   "q": "Charm kiyim uchun ishlatiladigan charmda quruq va nam ishqalanishga chidamlilik kamida qancha bo'lishi kerak?",
+   "c": "Quruq ishqalanishga 4 ball, nam ishqalanishga 3 ball",
+   "w": [
+    "Quruq ishqalanishga 3 ball, nam ishqalanishga 4 ball",
+    "Quruq ishqalanishga 2 ball, nam ishqalanishga 1 ball",
+    "Quruq ishqalanishga 5 ball, nam ishqalanishga 2 ball"
+   ],
+   "x": "«Charm kiyim, bosh kiyim va charm-galantereya buyumlari uchun ishlatiladigan charmda quruq ishqalanishga chidamlilik kamida 4 ball, nam ishqalanishga esa kamida 3 ball bo'ladi»"
+  }
+ ]
+}

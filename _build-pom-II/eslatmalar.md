@@ -35,3 +35,18 @@
 - 027: Bo'yash taqiqi haqidagi abzatsda "Bu bo'yoq mustahkamligini tekshirishning oddiy, lekin ishonchli usuli" gapi taqiqqa mantiqan bog'lanmaydi.
 - 028: Tormoz qurilmasi mexanik yoki elektr yuritmali o'yinchoqlarda shart deyilgan, keyingi abzatsda elektr yuritma ishlatilsa tormozsiz tayyorlashga ruxsat berilgan (ziddiyat); savolga olinmadi.
 - 029: "Terini bezovta qiluvchi mahalliy ta'sir yo'qligi yoki toksiklik indeksi..." jumlasidagi "yoki" shubhali (027 da ikkalasi ham talab); savolga olinmadi.
+- 031: Modellashtirish rejimlari (37 °C, 3 soat, 1:10; shisha kamera) [2] SanPiN 0287-10 ga tayanadi, u 0354-18 bilan birga keltirilgan; amaldagi ekanini tekshirish kerak.
+- 031: Toksiklik talabida "teri-bezovta qiluvchi ta'sirga ega bo'lmasligi yoki toksiklik indeksi ..." — "yoki" mantiqan shubhali ("va" bo'lishi mumkin).
+- 032: Impulsli o'yinchoqlarga "yanada qat'iy maksimal chegara" deyilgan, lekin 90 dBA ochiq havodagi 85 dBA dan yuqori — ziddiyat.
+- 033: Toifa ballarida aniq 75 ball hech bir toifaga kirmaydi (76-109 sariq, "75 balldan kam" qizil).
+- 034: [2] SanPiN 0235-07 o'z kuchini yo'qotgan, lekin mavzuda ilmiy asos sifatida ishlatilgan (havo o'tkazuvchanlik, konstruksiya qoidalari).
+- 035: "Suvli eritmada ta'm bo'lmasligi" talabi kiyim uchun shubhali ifoda; savolga olinmadi.
+- 037: matnda barmoqli qo'lqop va bosh kiyimlarda gigroskopiklik va havo o'tkazuvchanlik tekshirilmaydi deyilgan, holbuki yozgi bosh kiyim birinchi qavatga (036) kiritilgan va me'yorlar belgilangan; savolga olinmadi.
+- 040: umumiy tebranish uchun "24 dB (8 baravar)" noto'g'ri nisbat (24 dB taxminan 16 baravarga teng); savolga olinmadi.
+- 040: "eng xavfli diapazon 125-250 Hz" jumlasi "63 Hz dan yuqori chastota so'nib uzoqqa tarqalmaydi" izohi bilan birga shubhali; savolga olinmadi.
+- 046: "qora nonda esa 20 marta ko'p" kaliy-40 (dukkaklilar haqidagi gapda, soyadan ham yuqori) matndagi 44-270 Bk/kg diapazoni bilan mos kelmaydigandek; savolga olinmadi.
+- 047: densitometr shkalasi "yutilgan yoki ekvivalent doza birligida" deyilgan (densitometr odatda optik zichlikni o'lchaydi); savolga olinmadi.
+- 048: o'quvchilar uchun "darslar orasidagi tanaffus 10-20 daqiqa" va "har akademik soatdan keyin kamida 15 daqiqa" bir-biriga zid; savolga olinmadi.
+- 049: matni 050 matni bilan bir xil (faqat sarlavha farq qiladi); savollar turli jihatlardan tuzildi.
+- 049: atmosfera CO2 foni 0,03 % deb berilgan (hozirgi o'lchovlar taxminan 0,04 %); tekshirish tavsiya etiladi.
+- 050: CO2 foizini A va B orqali hisoblashning aniq formulasi matnda berilmagan.
