@@ -1,0 +1,562 @@
+{
+ "011": [
+  {
+   "q": "Salomatlik indeksi hisoblanganda suratga qaysi son qo'yiladi?",
+   "c": "Yil davomida mutlaqo kasal bo'lmagan bolalar soni",
+   "w": [
+    "Yil davomida to'rt va undan ortiq kasallangan bolalar soni",
+    "Kasallik tufayli tibbiy yordamga qilingan murojaatlar soni",
+    "Kompensatsiya davridagi surunkali kasalligi bor bolalar soni"
+   ],
+   "x": "«SI = yil davomida mutlaqo kasal bo'lmagan bolalar soni / tekshirilgan bolalarning umumiy soni × 100 foiz»"
+  },
+  {
+   "q": "Salomatlik indeksi formulasining surat va maxraji uchun qanday talab qo'yiladi?",
+   "c": "Ikkalasi bir xil kuzatuv guruhidan olinadi",
+   "w": [
+    "Ikkalasi turli yillardagi kuzatuvlardan olinadi",
+    "Surat guruhdan, maxraj butun muassasadan olinadi",
+    "Ikkalasi faqat kasallangan bolalardan olinadi"
+   ],
+   "x": "«bunda surat va maxraj bir xil kuzatuv guruhidan olinadi»"
+  },
+  {
+   "q": "Salomatlik indeksini hisoblash uchun birlamchi ma'lumot qaysi manbalardan ko'chirib olinadi?",
+   "c": "Poliklinika kartalari va tibbiy ma'lumotnomalardan",
+   "w": [
+    "Sinf jurnali va antropometrik ma'lumotlardan",
+    "Muassasa rejalari va yillik hisobotlardan",
+    "Jismoniy rivojlanish va salomatlik guruhlaridan"
+   ],
+   "x": "«Salomatlik indeksini hisoblash uchun poliklinika kartalari (112-shakl) va bolalarga kasallik tufayli berilgan tibbiy ma'lumotnomalardan ko'chirmalar olinadi.»"
+  },
+  {
+   "q": "Qaysi bola tez-tez kasallanuvchi bolalar guruhiga kiritiladi?",
+   "c": "Bir yilda to'rt va undan ortiq marta kasallangan",
+   "w": [
+    "Bir yilda ikki va undan ortiq marta kasallangan",
+    "Bir yilda bir marta tibbiy yordamga murojaat qilgan",
+    "Bir yil davomida bir marta ham kasallanmagan"
+   ],
+   "x": "«Bir yil davomida to'rt va undan ortiq marta kasallangan bolalar tez-tez kasallanuvchi bolalar guruhiga kiritiladi.»"
+  },
+  {
+   "q": "Patologik jarohatlanish ko'rsatkichi nimani bildiradi?",
+   "c": "Surunkali kasallik va funksional siljishlar tarqalganligini",
+   "w": [
+    "Kasallik tufayli tibbiy yordamga murojaatlar yig'indisini",
+    "Bir yil davomida kasallanmagan bolalarning umumiy ulushini",
+    "Jismoniy rivojlanish darajasi va uning uyg'unlik holatini"
+   ],
+   "x": "«Patologik jarohatlanish surunkali kasalliklar va funksional siljishlarning tarqalganligini bildiradi va tibbiy ko'riklar natijasida aniqlanadi.»"
+  },
+  {
+   "q": "Nima sababdan salomatlik indeksi yakka bola salomatligini guruhlashga yetarli emas?",
+   "c": "U to'rt mezondan faqat bittasi bilan bog'liq",
+   "w": [
+    "U faqat jismoniy rivojlanish darajasini o'lchaydi",
+    "U muassasadagi surunkali kasalliklarnigina hisoblaydi",
+    "U yil davomida emas, bir kunlik ko'rikda aniqlanadi"
+   ],
+   "x": "«Salomatlik indeksi bu mezonlardan faqat bittasi, ya'ni kasallanishga qarshilik ko'rsatish bilan bog'liq bo'lgani uchun, yakka bola salomatligini guruhlashga yetarli emas.»"
+  },
+  {
+   "q": "Subkompensatsiya davridagi surunkali kasalligi bor bola qaysi salomatlik guruhiga kiradi?",
+   "c": "To'rtinchi salomatlik guruhiga",
+   "w": [
+    "Uchinchi salomatlik guruhiga",
+    "Beshinchi salomatlik guruhiga",
+    "Ikkinchi salomatlik guruhiga"
+   ],
+   "x": "«to'rtinchi guruhga subkompensatsiya davridagi surunkali kasalligi bor bolalar kiradi»"
+  },
+  {
+   "q": "U.A. Karimov taklif qilgan II-A kichik guruhga qaysi bolalar kiritiladi?",
+   "c": "Faoliyatga xalaqit bermaydigan morfologik nuqsonlilar",
+   "w": [
+    "Salbiy ijtimoiy-gigiyenik omillar ta'siridagi bolalar",
+    "Kompensatsiya davridagi surunkali kasalligi borlar",
+    "Yoshiga mos uyg'un rivojlangan amalda sog'lom bolalar"
+   ],
+   "x": "«II-A guruhda organizm faoliyatiga xalaqit bermaydigan morfologik nuqsonlari bor bolalar»"
+  },
+  {
+   "q": "Maktabgacha ta'lim tashkilotida salomatlik indeksini hisoblashning asosiy manbai nima?",
+   "c": "Yil davomidagi kasallanish ma'lumotlari",
+   "w": [
+    "Kuz va bahordagi tana vazni natijalari",
+    "Xodimlarning davriy tibbiy ko'rik yozuvlari",
+    "Kundalik sanitariya nazorati dalolatnomasi"
+   ],
+   "x": "«Yil davomidagi kasallanish ma'lumotlari salomatlik indeksini hisoblash uchun asosiy manba bo'ladi»"
+  },
+  {
+   "q": "Jamoada salomatlik indeksining pasayishi nimani talab qiladi?",
+   "c": "Muammolarni tekshirib, sanitariya nazoratini kuchaytirishni",
+   "w": [
+    "Indeksni hisoblash usulini har yili boshqacha tanlashni",
+    "Jamoani faqat yakka bolalar tashxisiga qarab baholashni",
+    "Tibbiy ko'riklarni rejali tarzda takrorlashni to'xtatishni"
+   ],
+   "x": "«Indeksning pasayishi jamoada yuqumli kasalliklar, noqulay muhit yoki ovqatlanishdagi muammolarni tekshirish zarurligini bildiradi va sanitariya nazoratini kuchaytirishni talab qiladi.»"
+  },
+  {
+   "q": "Sog'lomlashtirish tadbirlarining samaradorligi salomatlik indeksi yordamida qanday baholanadi?",
+   "c": "Indeksning yillar bo'yicha o'zgarishini solishtirib",
+   "w": [
+    "Bir martalik ko'rik natijasini alohida tahlil qilib",
+    "Turli guruhlarni turlicha usulda hisoblab, baholab",
+    "Yakka bolaning tashxisini indeks bilan solishtirib"
+   ],
+   "x": "«Salomatlik indeksining yillar bo'yicha o'zgarishi o'tkazilgan sog'lomlashtirish tadbirlari samaradorligini baholashda foydalaniladi.»"
+  }
+ ],
+ "012": [
+  {
+   "q": "O'pkaning tiriklik sig'imi qanday hajmni ifodalaydi?",
+   "c": "Maksimal olingan nafasdan keyin chiqariladigan eng katta hajm",
+   "w": [
+    "Tinch nafas olishdan keyin trubkaga chiqariladigan o'rtacha hajm",
+    "Chuqur nafas chiqarishning bir sekundida o'tadigan havo hajmi",
+    "Nafas qisqa ushlab turilganda o'pkada saqlanib qoladigan hajm"
+   ],
+   "x": "«O'pkaning tiriklik sig'imi (O'TS) maksimal nafas olishdan keyin chiqarilishi mumkin bo'lgan havoning eng katta hajmi bo'lib»"
+  },
+  {
+   "q": "O'TS aniqlash qaysi ko'rsatkichlar guruhiga kiradi?",
+   "c": "Fiziometrik ko'rsatkichlar guruhiga",
+   "w": [
+    "Somatometrik ko'rsatkichlar guruhiga",
+    "Somatoskopik ko'rsatkichlar guruhiga",
+    "Antropometrik o'lchamlar guruhiga"
+   ],
+   "x": "«O'pkaning tiriklik sig'imi fiziometrik ko'rsatkichlar qatoriga kiradi»"
+  },
+  {
+   "q": "Suvli spirometr qanday tuzilgan?",
+   "c": "Bir-biriga kiritilgan ikki silindrdan",
+   "w": [
+    "Bir-biriga ulangan ikki rezina trubkadan",
+    "Suv to'ldirilgan bitta tashqi silindrdan",
+    "Ikki mundshtuk va bitta trubkadan"
+   ],
+   "x": "«Suvli spirometr bir-biriga kiritilgan ikki silindrdan tashkil topgan.»"
+  },
+  {
+   "q": "Suvli spirometrda chiqarilgan havo hajmi qanday aniqlanadi?",
+   "c": "Ichki silindr ko'tarilib, bo'linmalardan o'qiladi",
+   "w": [
+    "Tashqi silindrdagi suv belgisi pasayishidan o'qiladi",
+    "Mundshtukdagi bosim o'zgarishi bo'yicha hisoblanadi",
+    "Rezina trubkaning cho'zilish uzunligidan aniqlanadi"
+   ],
+   "x": "«Chiqarilgan havo ichki silindrni ko'taradi va hajm millilitrlarda belgilangan bo'linmalardan o'qiladi»"
+  },
+  {
+   "q": "O'lchashda bola nafasni qanday chiqarishi kerak?",
+   "c": "Butun havoni trubkaga sekin va to'liq",
+   "w": [
+    "Butun havoni silindrga bir sekundda",
+    "Havoning yarmini trubkaga ikki marta",
+    "Havoni mundshtuk atrofiga erkin holda"
+   ],
+   "x": "«Nafas chiqarish sekin va to'liq bo'lishi kerak, chunki faqat shunda butun havo hajmi trubka orqali silindrga o'tadi.»"
+  },
+  {
+   "q": "O'TS bir necha marta o'lchanganda qaysi natija hisobga olinadi?",
+   "c": "Urinishlarning eng katta natijasi",
+   "w": [
+    "Ikki-uch urinish natijalarining qiymati",
+    "Birinchi urinishda olingan natija",
+    "Past natijali urinishning qiymati"
+   ],
+   "x": "«Tekshirish ikki-uch marta takrorlanadi va eng katta natija hisobga olinadi.»"
+  },
+  {
+   "q": "Spirometriya aniqligi qancha?",
+   "c": "50-100 millilitr aniqlik",
+   "w": [
+    "1-2 millilitr aniqlik",
+    "10-15 millilitr aniqlik",
+    "8-16 millilitr aniqlik"
+   ],
+   "x": "«Spirometriya aniqligi 50-100 millilitrni tashkil etadi»"
+  },
+  {
+   "q": "Mundshtuk har bir tekshiriluvchidan keyin qanday zararsizlantiriladi?",
+   "c": "Qaynatib zararsizlantiriladi",
+   "w": [
+    "Havo chiqarilgach silindrda qoldiriladi",
+    "Silindr tushirilib, keyin yoziladi",
+    "Yorug' va issiq xonada o'tkaziladi"
+   ],
+   "x": "«Mundshtuk har bir tekshiriluvchidan keyin qaynatib zararsizlantiriladi.»"
+  },
+  {
+   "q": "Nima uchun tekshirishlar kunning birinchi yarmida o'tkaziladi?",
+   "c": "Kun oxirida bo'y qisqarib, mushak tonusi pasayadi",
+   "w": [
+    "Kun oxirida bo'y uzayib, mushak tonusi ortadi",
+    "Kun oxirida tana vazni bir kilogrammga kamayadi",
+    "Kun oxirida spirometr aniqligi keskin pasayadi"
+   ],
+   "x": "«Tekshirishlar kunning birinchi yarmida o'tkazilishi shart, chunki kun oxirida tana uzunligi bir-ikki santimetrga qisqaradi, mushak tonusi pasayadi»"
+  },
+  {
+   "q": "Bolaning O'TS natijasi nimaga solishtiriladi?",
+   "c": "O'z jinsi va yoshiga mos standart jadvalga",
+   "w": [
+    "Boshqa yashash joyi bolalarining aralash jadvaliga",
+    "Kasbiy o'pka kasalliklari ko'rsatkichlari jadvaliga",
+    "Guruhdagi eng yuqori natija olgan bolaning soniga"
+   ],
+   "x": "«har bir bolaning natijasi o'z jinsi va yoshi jadvali bilan solishtiriladi»"
+  },
+  {
+   "q": "Pnevmokoniozda jarayon zo'rayib borganda O'TS qanday o'zgaradi?",
+   "c": "Jarayon zo'raygan sari pasayadi",
+   "w": [
+    "Jarayon zo'raygan sari ortadi",
+    "Jarayon davomida me'yorda bo'ladi",
+    "Faqat mehnat jarayonida kamayadi"
+   ],
+   "x": "«pnevmokoniozda jarayon zo'rayib borgan sari O'TS pasayadi»"
+  }
+ ],
+ "013": [
+  {
+   "q": "Bolalar va o'smirlar gigiyenasi shifokorining asosiy vazifasi qaysi?",
+   "c": "Salomatlikni tahlil qilish, rivojlanishni nazorat etish va sog'lomlashtirish",
+   "w": [
+    "Surunkali kasalliklarni davolash, dispanser kuzatuvi va tashxisni tasdiqlash",
+    "Maktab binolarini loyihalash, qurish va qayta ta'mirlash ishlarini bajarish",
+    "Oshxonada taom tayyorlash, taomnoma tuzish va xom ashyoni saqlash"
+   ],
+   "x": "«Shifokorning asosiy vazifasi bolalar va o'smirlarning sog'lig'i hamda kasallanishini tahlil qilish, jismoniy rivojlanish ustidan sanitariya nazoratini yuritish va bolalarni sog'lomlashtiruvchi kompleks tadbirlarni amalga oshirishdan iborat.»"
+  },
+  {
+   "q": "Bolalar va o'smirlar gigiyenasi shifokori qaysi bo'limda ishlaydi?",
+   "c": "Sanitariya-epidemiologiya markazining bolalar va o'smirlar bo'limida",
+   "w": [
+    "Davolash-profilaktika muassasasining hisobot bo'limida",
+    "Tibbiyot instituti kafedrasining ilmiy-tadqiqot bo'limida",
+    "Maktabgacha ta'lim tashkilotining ovqatlanishni tashkil etish bo'limida"
+   ],
+   "x": "«Shifokor Davlat sanitariya-epidemiologiya nazorati markazining bolalar va o'smirlar bo'limida ishlaydi.»"
+  },
+  {
+   "q": "Bolalar salomatligi nima orqali belgilanadi?",
+   "c": "Yoshga mos uyg'un rivojlanish va ko'rsatkichlar me'yori",
+   "w": [
+    "Kasallikning bor yoki yo'qligi haqidagi yakuniy xulosa",
+    "Jismoniy yuklama, dars jadvali va xonalar yoritilishi",
+    "Bir yilda tibbiy yordamga qilingan murojaatlar soni"
+   ],
+   "x": "«Bolalar salomatligi kasallikning bor yoki yo'qligi bilan emas, balki yoshga mos uyg'un rivojlanish va organizmning asosiy ko'rsatkichlari me'yoriy darajasi bilan belgilanadi.»"
+  },
+  {
+   "q": "Jismoniy rivojlanishni baholashda qaysi me'yoriy jadvallar qo'llaniladi?",
+   "c": "O'zbekiston hududlarida 7-17 yoshlilar uchun tuzilgan",
+   "w": [
+    "Maktabgacha yoshdagi barcha bolalar uchun tuzilgan",
+    "Kattalarning kasbiy ko'rik natijalari asosida tuzilgan",
+    "Muassasaning bir yillik kasallanishi asosida tuzilgan"
+   ],
+   "x": "«Baholashda 7-17 yoshli bolalar uchun O'zbekiston hududlarida tuzilgan me'yoriy jadvallar qo'llaniladi.»"
+  },
+  {
+   "q": "Ta'lim-tarbiya jarayoni gigiyenasining kundalik nazoratida qanday usullardan foydalaniladi?",
+   "c": "Instrumental va laborator tekshirish usullaridan",
+   "w": [
+    "Sanitariya-maorif materiallari va suhbat usullaridan",
+    "Loyiha materiallarini ko'rib chiqish usullaridan",
+    "Somatoskopik kuzatuv va ball qo'yish usullaridan"
+   ],
+   "x": "«joriy sanitariya tekshiruvida instrumental va laborator usullardan foydalanishni nazarda tutadi»"
+  },
+  {
+   "q": "Maktab mebeli bolaning qaysi ko'rsatkichiga qarab tanlanadi?",
+   "c": "Bo'yiga qarab, oltita raqam bo'yicha",
+   "w": [
+    "Vazniga qarab, besh guruh bo'yicha",
+    "Yoshiga qarab, besh guruh bo'yicha",
+    "Sog'liq guruhiga qarab, besh guruh bo'yicha"
+   ],
+   "x": "«Maktab mebeli bolaning bo'yiga qarab oltita raqam bo'yicha tanlanadi»"
+  },
+  {
+   "q": "Ogohlantiruvchi sanitariya nazorati qaysi bosqichlarda yuritiladi?",
+   "c": "Loyihalash, qurish va qayta ta'mirlash bosqichlarida",
+   "w": [
+    "Bino foydalanishga topshirilgandan keyingi bosqichlarda",
+    "Kasallanish qayd etilib, tahlil qilinadigan bosqichlarda",
+    "Taom tayyorlash va sutkalik namuna olish bosqichlarida"
+   ],
+   "x": "«Bolalar muassasalarini loyihalashtirish, qurish va qayta ta'mirlashning barcha bosqichlarida shifokor ogohlantiruvchi sanitariya nazoratini yuritadi.»"
+  },
+  {
+   "q": "Maktabgacha ta'lim tashkilotlarida ovqatlanish qaysi hujjatda tartibga solinadi?",
+   "c": "0016-21-son sanitariya qoidalarida",
+   "w": [
+    "0017-21-son sanitariya qoidalarida",
+    "012-3/0300-son uslubiy tavsiyalarida",
+    "641:2025-son milliy standartida"
+   ],
+   "x": "«Maktabgacha ta'lim tashkilotlarida ovqatlanish 0016-21-son, umumiy o'rta, o'rta maxsus va professional ta'lim muassasalarida esa 0017-21-son sanitariya qoidalari bilan tartibga solinadi»"
+  },
+  {
+   "q": "Ovqatlanish nazoratida aniqlangan kamchiliklar qanday rasmiylashtiriladi?",
+   "c": "Dalolatnoma tuzilib, tadbirlar rejasiga kiritiladi",
+   "w": [
+    "Qayta tekshiruvsiz hisobotga yakun sifatida qo'shiladi",
+    "Bolaning individual kartasiga tashxis sifatida yoziladi",
+    "Ma'lumot varaqasi tuzilib, ota-onalarga tarqatiladi"
+   ],
+   "x": "«Aniqlangan kamchiliklar dalolatnoma bilan rasmiylashtirilib, tadbirlar rejasiga kiritiladi»"
+  },
+  {
+   "q": "Jamoada vazn tanqisligi keng tarqalgani aniqlansa, nima qayta ko'rib chiqiladi?",
+   "c": "Ovqatlanish va kun tartibi",
+   "w": [
+    "O'quv mebelining rang belgisi",
+    "Sanitariya-maorif materiallari",
+    "Loyiha materiallari va reja"
+   ],
+   "x": "«Jamoaviy siljishlar, masalan keng tarqalgan vazn tanqisligi aniqlansa, ovqatlanish va kun tartibi qayta ko'rib chiqiladi.»"
+  },
+  {
+   "q": "Ko'rsatkichlar o'rtasida nomuvofiqlik topilsa, uning sababi qanday aniqlanadi?",
+   "c": "O'qitish va tarbiyalash sharoitlari bilan taqqoslab",
+   "w": [
+    "Boshqa muassasaning reja-topshiriqlari bilan almashtirib",
+    "Tekshiruvga jalb etilganlik darajasini hisobga olmasdan",
+    "Bitta yilgi ko'rsatkichni alohida holda talqin qilib"
+   ],
+   "x": "«Ko'rsatkichlar o'rtasida nomuvofiqlik topilsa, uning sababi bolalarni o'qitish va tarbiyalash sharoitlari bilan taqqoslab aniqlanadi»"
+  }
+ ],
+ "014": [
+  {
+   "q": "Bolalar va o'smirlar gigiyenasida antropometrik tekshirishning maqsadi nima?",
+   "c": "Jihoz, mehnat quroli, kiyim va poyabzalni talablarga mos ishlab chiqish",
+   "w": [
+    "Tana tuzilishi turi va konstitutsiyasini aniqlashning usullarini ishlab chiqish",
+    "Jinsiy yetilish darajasini belgilab, sog'lomlashtirish rejasini tuzish",
+    "Bolaning funksional qobiliyatiga qarab, jismoniy tarbiya darslarini tashkil etish"
+   ],
+   "x": "«antropometrik tekshirishning maqsadi maktabgacha ta'lim tashkilotlari va maktablar uchun o'quv jihozlari, mehnat qurollari, kiyim va poyabzalni gigiyenik talablarga mos ishlab chiqishdir»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri fiziometrik ko'rsatkichlarga kiradi?",
+   "c": "O'pkaning tiriklik sig'imi va mushak kuchi",
+   "w": [
+    "Tana uzunligi, vazni, diametrlari va aylanalari",
+    "Tayanch-harakat apparati va jinsiy yetilish",
+    "Qomat turi va ko'krak qafasining tashqi shakli"
+   ],
+   "x": "«fiziometrik ko'rsatkichlarga o'pkaning tiriklik sig'imi va mushak kuchi»"
+  },
+  {
+   "q": "Ikki yoshgacha bo'lgan bolalarning tana uzunligi qanday o'lchanadi?",
+   "c": "Yotgan holda maxsus taxtada",
+   "w": [
+    "Tik turgan holda bo'y o'lchagichda",
+    "O'tirgan holda bo'y o'lchagichda",
+    "Tik turgan holda metall antropometrda"
+   ],
+   "x": "«Ikki yoshgacha bolalar uzunligi yotgan holda 100-120 sm li maxsus taxtada o'lchanadi»"
+  },
+  {
+   "q": "Bo'y o'lchagichda bolaning boshi qanday holatda ushlanadi?",
+   "c": "Ko'z pastki va quloq yuqori burchagi chizig'i gorizontal",
+   "w": [
+    "Ko'z va quloq burchaklaridan o'tgan chiziq vertikal",
+    "Tovon va dumba nuqtalaridan o'tgan chiziq gorizontal",
+    "Kuraklar oralig'i va boshdan o'tgan chiziq gorizontal"
+   ],
+   "x": "«bosh ko'zning pastki burchagi va quloqning yuqori burchagidan o'tgan chiziq gorizontal bo'ladigan holatda ushlanadi»"
+  },
+  {
+   "q": "Metall antropometrning o'lchash aniqligi qancha?",
+   "c": "1 mm aniqlik",
+   "w": [
+    "5 mm aniqlik",
+    "1 sm aniqlik",
+    "2 sm aniqlik"
+   ],
+   "x": "«o'lchash aniqligi 1 mm ni tashkil etadi»"
+  },
+  {
+   "q": "Tana vazni qaysi asbobda o'lchanadi?",
+   "c": "Ferbenks turidagi tibbiy tarozida",
+   "w": [
+    "Ikki metrli yog'och bo'y o'lchagichda",
+    "Kafti bilan siqiladigan dinamometrda",
+    "Millimetrli shkalali antropometrda"
+   ],
+   "x": "«tibbiy tarozining Ferbenks turida o'lchanadi»"
+  },
+  {
+   "q": "Bosh, ko'krak va yelka diametrlari qaysi asbob bilan o'lchanadi?",
+   "c": "Yo'g'on sirkul yordamida",
+   "w": [
+    "Temir ruletka yordamida",
+    "Santimetr lentasi yordamida",
+    "Metall antropometr yordamida"
+   ],
+   "x": "«Bosh, ko'krak, yelka va vertel diametrlari yo'g'on sirkul yordamida o'lchanadi.»"
+  },
+  {
+   "q": "Ko'krak qafasi ekskursiyasi qanday aniqlanadi?",
+   "c": "Chuqur nafas olish va chiqarishdagi aylanalar farqi",
+   "w": [
+    "Tinch nafasdagi aylana va tana uzunligining nisbati",
+    "Old-orqa va ko'ndalang diametr o'lchovlari yig'indisi",
+    "O'tirgan va tik holatdagi tana uzunliklarining farqi"
+   ],
+   "x": "«Chuqur nafas olish va chiqarishdagi aylanalar farqi ko'krak qafasi ekskursiyasini bildiradi»"
+  },
+  {
+   "q": "Somatoskopiya o'tkaziladigan xonada harorat kamida necha daraja bo'lishi kerak?",
+   "c": "18-20 daraja",
+   "w": [
+    "12-14 daraja",
+    "24-26 daraja",
+    "28-30 daraja"
+   ],
+   "x": "«Somatoskopiya kunduzgi yorug'likda, xona harorati kamida 18-20 darajada o'tkaziladi.»"
+  },
+  {
+   "q": "Jismoniy rivojlanishning uyg'unligi nimaga qarab aniqlanadi?",
+   "c": "Sigmal og'ishlar farqining bir sigmadan oshmasligi",
+   "w": [
+    "Sigmal og'ishlar farqining uch sigmadan oshishi",
+    "Tana vaznining me'yoriy jadvaldan yuqori bo'lishi",
+    "Mushak rivojlanishiga uch balli umumiy baho berilishi"
+   ],
+   "x": "«uyg'unlik esa belgilar sigmal og'ishlari orasidagi farqning bir sigmadan oshmasligi bilan aniqlanadi»"
+  },
+  {
+   "q": "Maktab mebelining uchinchi raqami qaysi bo'y oralig'iga mo'ljallangan?",
+   "c": "1300-1450 mm bo'ylarga",
+   "w": [
+    "1000-1150 mm bo'ylarga",
+    "1150-1300 mm bo'ylarga",
+    "1600-1750 mm bo'ylarga"
+   ],
+   "x": "«uchinchisi 1300-1450 mm»"
+  }
+ ],
+ "015": [
+  {
+   "q": "Somatometriya qanday o'lchashlardan iborat?",
+   "c": "Uzunlik, diametr, aylana va og'irlikni o'lchash",
+   "w": [
+    "Qomat, mushak va yog' qatlamini ko'z bilan kuzatish",
+    "Mushak kuchi va nafas tizimi imkoniyatini aniqlash",
+    "Ikkilamchi jinsiy belgilarni bosqichlab belgilash"
+   ],
+   "x": "«Somatometriya tana uzunliklari, diametrlari, aylanalari va tana og'irligini o'lchashdan iborat.»"
+  },
+  {
+   "q": "Somatoskopiya qanday usul hisoblanadi?",
+   "c": "Tana tuzilishini ko'z bilan kuzatib baholash usuli",
+   "w": [
+    "Tana o'lchamlarini antropometr bilan aniqlash usuli",
+    "Tana vaznini tibbiy tarozida aniqlash usuli",
+    "Mushak kuchini dinamometriya bilan baholash usuli"
+   ],
+   "x": "«Somatoskopiya bolaning tana tuzilishini ko'z bilan, maxsus asbobsiz yoki yordamchi asboblar bilan kuzatib baholash usulidir.»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri somatoskopik ko'rsatkichlarga kiradi?",
+   "c": "Qomat va mushaklar rivojlanganligi",
+   "w": [
+    "Ko'krak qafasi aylanasi kattaligi",
+    "Tana vazni va o'tirgan holdagi bo'y",
+    "Yelka va boldir aylanalari o'lchami"
+   ],
+   "x": "«ko'krak qafasi, oyoq shakli, qomat va mushaklar rivojlanganligi hamda jinsiy yetilish darajasi kiradi»"
+  },
+  {
+   "q": "Yelka aylanasi mushaklarning qanday holatlarida o'lchanadi?",
+   "c": "Bo'shashgan va maksimal tarang holatda",
+   "w": [
+    "Tinch nafas va chuqur nafas olish holatida",
+    "O'tirgan va tik turgan gavda holatida",
+    "Tovonlar birlashgan va ajralgan holatda"
+   ],
+   "x": "«Yelka aylanasi mushaklar bo'shashgan va maksimal tarang holatda aniqlanadi»"
+  },
+  {
+   "q": "Chaqaloqda bo'lmagan bel egriligi qaysi yoshda paydo bo'ladi?",
+   "c": "Uch-to'rt yoshda",
+   "w": [
+    "Boshini ushlay boshlaganda",
+    "Ikki yoshgacha bo'lgan davrda",
+    "Jinsiy yetilish boshlanganda"
+   ],
+   "x": "«bel egriligi uch-to'rt yoshda paydo bo'ladi»"
+  },
+  {
+   "q": "Umurtqa pog'onasining yon tomonga qiyshayishi nima deb ataladi?",
+   "c": "Skolioz",
+   "w": [
+    "Kifotik qomat",
+    "Lordotik qomat",
+    "Yassioyoqlik"
+   ],
+   "x": "«Yon tomonga qiyshayish skolioz deyiladi»"
+  },
+  {
+   "q": "Skoliozni aniqlash uchun qaysi asbob qo'llaniladi?",
+   "c": "Billi-Kirxgofer skoliozometri",
+   "w": [
+    "Ferbenks turidagi tarozi",
+    "Yo'g'on antropometrik sirkul",
+    "Santimetr bo'lakli lenta"
+   ],
+   "x": "«uni aniqlash uchun Billi-Kirxgofer skoliozometri yoki 1,5-2 metrli metall yoki yog'och planka qo'llaniladi»"
+  },
+  {
+   "q": "Oyoq shakli me'yorda bo'lsa, tovonlar birlashtirilganda nima kuzatiladi?",
+   "c": "Tizza bo'g'imlari bir-biriga tegadi",
+   "w": [
+    "Tizza bo'g'imlari bir-biriga tegmaydi",
+    "Oyoq kaftlari yassilashgan bo'ladi",
+    "Kuraklar qanotsimon ko'rinadi"
+   ],
+   "x": "«me'yorda tizza bo'g'imlari bir-biriga tegadi»"
+  },
+  {
+   "q": "Qaysi belgilar mushaklarning sust rivojlanganini ko'rsatadi?",
+   "c": "Relef noaniq, kuraklar qanotsimon, qorin osilgan",
+   "w": [
+    "Relef aniq, kuraklar tekis, qorin tortilgan",
+    "Bola dumboq bo'lib, suyaklar relefi sezilmaydi",
+    "Bo'yin va bel egriliklari bir-biriga yaqin"
+   ],
+   "x": "«Mushaklar sust rivojlangan bo'lsa, relef yaqqol emas, kuraklar qanotsimon, qorin osilgan bo'ladi»"
+  },
+  {
+   "q": "Qaysi belgi jinsiy yetilganlik yuzaga kelganini bildiradi?",
+   "c": "Hayzning doimiyligi",
+   "w": [
+    "Qovda yung paydo bo'lishi",
+    "Qo'ltiq ostida yung o'sishi",
+    "Hiqildoq va ovoz o'zgarishi"
+   ],
+   "x": "«hayzning doimiyligi esa yetilganlikni bildiradi»"
+  },
+  {
+   "q": "Maktabda somatometrik va somatoskopik natijalar sinf jurnalining qayeriga yoziladi?",
+   "c": "Sinf jurnalidagi salomatlik varag'iga",
+   "w": [
+    "Sinf jurnalidagi antropometrik jadvallar ilovasiga",
+    "Doimiy tishlar sonini hisobga olish varag'iga",
+    "O'tirish tartibini belgilovchi mebel ro'yxatiga"
+   ],
+   "x": "«Natijalar bolaning individual kartasiga, maktabda esa sinf jurnalidagi salomatlik varag'iga yoziladi.»"
+  }
+ ]
+}
