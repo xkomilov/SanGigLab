@@ -103,3 +103,11 @@
 - 086: Rentgenografiya davriyligi noaniq ("keyin 3 yildan so'ng takrorlanadi, 3-10 yillik stajda har 2 yilda, 10 yildan keyin har yili"), savolga olinmadi.
 - 089: "umumiy tebranishda 24 dB (8 baravar)" ziddiyatli: tezlanish bo'yicha 24 dB taxminan 16 baravarga teng (12 dB = 4 baravar); umumiy tebranish qiymati savolga olinmadi.
 - 089: Issiq iqlimda "uchinchi daraja kuzatilmaydi" degan qat'iy da'vo shubhali, savolga olinmadi.
+- 091: "Jarima qarori chiqqandan so'ng to'lov 15 kundan kech bo'lmagan muddatda" - eski (2009) manbaga tayangan, amaldagi muddat bilan solishtirish kerak; savolga olinmadi.
+- 091: Bosh shifokor choralari qatorida "jinoiy javobgarlikka tortish" ko'rsatilgan - sanitariya xizmati vakolati sifatida shubhali; savolga olinmadi.
+- 091: Yorug'lik tirqishlari/pol maydoni "1:10 gacha" va yer osti suvlari sathi "yer sathidan 1,5 m dan yuqori bo'lmasligi" ifodalari noaniq; savolga olinmadi.
+- 092: Toifa ballari 110+, 76-109, "75 balldan kam" - aynan 75 ball hech bir toifaga kirmaydi.
+- 092: "Yashil toifadagi obyektning faoliyati qayta tekshirilmaydi" va sariq toifada "tekshiruv davriyligi ikki barobar uzaytiriladi" - mantiqan shubhali; savolga olinmadi.
+- 092: "Tashrif buyuruvchilarga sovun, mochalka va supurgi berish qat'iyan taqiqlanadi" - shubhali (ehtimol qayta ishlatiladigan vositalar nazarda tutilgan); savolga olinmadi.
+- 093: Doimiy bo'lmagan shovqin ta'rifi "5 dB(A) dan ortiq bo'lmagan holda o'zgarib turadi" - doimiy shovqin ta'rifiga zid (5 dB(A) dan ortiq bo'lishi kerak); savolga olinmadi.
+- 095: "LD va LDT lampalardan foydalanishga yo'l qo'yilmaydi" (o'quv muassasalari qoidasi) kunduzgi yorug'lik lampalari afzalligi bilan to'qnash ko'rinadi; savolga olinmadi.

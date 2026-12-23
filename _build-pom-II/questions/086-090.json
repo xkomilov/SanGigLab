@@ -1,0 +1,562 @@
+{
+ "086": [
+  {
+   "q": "Ishlab chiqarish changi avvalo nafas tizimining qaysi qismiga ta'sir qiladi?",
+   "c": "Yuqori nafas yo'llariga",
+   "w": [
+    "Pastki nafas yo'llariga",
+    "Teri va shilliq qavatlarga",
+    "O'pka-bronx apparatiga"
+   ],
+   "x": "«Chang eng avval yuqori nafas yo'llariga ta'sir qiladi va changning katta qismi shu yerda tutilib qoladi.»"
+  },
+  {
+   "q": "Yuqori nafas yo'llarida changga dastlabki reaksiya qanday jarayon bilan kechadi?",
+   "c": "Shilliq qavat qalinlashadigan gipertrofik jarayon",
+   "w": [
+    "Shilliq qavat yupqalashadigan atrofik jarayon",
+    "O'pkada diffuz tarqalgan fibroz jarayon",
+    "Tugunchalar hosil bo'ladigan sklerotik jarayon"
+   ],
+   "x": "«Dastlabki reaksiya shilliq qavatning qalinlashishi va ko'p miqdorda shilliq ajralishi bilan kechadigan gipertrofik jarayondir»"
+  },
+  {
+   "q": "Pnevmokonioz o'pkada qanday o'zgarishlar bilan ifodalanadi?",
+   "c": "Diffuz aseptik yallig'lanish va pnevmofibroz",
+   "w": [
+    "Bronx shilliq qavatining o'tkir yallig'lanishi",
+    "Bronxobronxiolit va immunopatologik alveolit",
+    "Burun va xalqum shilliq qavatlarining atrofiyasi"
+   ],
+   "x": "«o'pkada diffuz tarqalgan surunkali aseptik yallig'lanish va pnevmofibroz bilan ifodalanadi»"
+  },
+  {
+   "q": "Quyidagilardan qaysi biri metallokoniozlar guruhiga kiradi?",
+   "c": "Sideroz va alyuminoz",
+   "w": [
+    "Asbestoz va talkoz",
+    "Antrakoz va grafitoz",
+    "Silikoz va sementoz"
+   ],
+   "x": "«Asbestoz, talkoz, sementoz silikatozlarga, sideroz va alyuminoz metallokoniozlarga, antrakoz va grafitoz esa karbokoniozlarga kiradi.»"
+  },
+  {
+   "q": "Sekin kechadigan pnevmokonioz qancha muddatda shakllanadi?",
+   "c": "10-15 yil ichida",
+   "w": [
+    "3-5 yil ichida",
+    "Bir smena davomida",
+    "Bir necha oy ichida"
+   ],
+   "x": "«Sekin kechadigan shaklda kasallik 10-15 yil ichida shakllanadi»"
+  },
+  {
+   "q": "Pnevmokoniozning tugunchali shakli asosan qanday chang ta'sirida rivojlanadi?",
+   "c": "Kremniy dioksidi 10 foizdan yuqori chang",
+   "w": [
+    "Kremniy dioksidi 10 foizdan kam chang",
+    "Paxta, len va kanopning organik changi",
+    "Toksik-allergik va metall-allergen aerozol"
+   ],
+   "x": "«Pnevmokoniozning tugunchali shakli asosan kremniy dioksidi miqdori 10 foizdan yuqori bo'lgan chang ta'sirida rivojlanadi.»"
+  },
+  {
+   "q": "Kasallikning dastlabki davrida bemorlarning tekshiruvida nima kuzatiladi?",
+   "c": "O'pkada va nafas funksiyasida o'zgarish topilmaydi",
+   "w": [
+    "O'pkaning tiriklik sig'imi va ventilyatsiyasi kamayadi",
+    "O'pkada qoldiq havo hajmi sezilarli darajada ortadi",
+    "Nafas yetishmovchiligi va yurak zo'riqishi yaqqol bo'ladi"
+   ],
+   "x": "«o'pkada odatda o'zgarish topilmaydi va tashqi nafas funksiyasi ko'rsatkichlari ham o'zgarmaydi»"
+  },
+  {
+   "q": "Jarayon zo'raygan sari qaysi ko'rsatkich ortadi?",
+   "c": "O'pkadagi qoldiq havo hajmi",
+   "w": [
+    "O'pkaning tiriklik sig'imi",
+    "O'pkaning maksimal ventilyatsiyasi",
+    "Tashqi nafas funksiyasi ko'rsatkichi"
+   ],
+   "x": "«o'pkaning tiriklik sig'imi va maksimal ventilyatsiyasi kamayadi, qoldiq havo hajmi ortadi»"
+  },
+  {
+   "q": "Ta'sir etuvchi modda fibrogen bo'lsa, mehnat sharoiti sinfi qanday belgilanadi?",
+   "c": "Bir pog'ona yuqori sinfga o'tkaziladi",
+   "w": [
+    "Bir pog'ona past sinfga o'tkaziladi",
+    "Konsentratsiya sinfida o'zgarishsiz qoladi",
+    "Eng yuqori 3.4 sinfiga o'tkaziladi"
+   ],
+   "x": "«Agar modda fibrogen ta'sirga ega bo'lsa, mehnat sharoiti bir pog'ona yuqori sinfga o'tkaziladi»"
+  },
+  {
+   "q": "Kristall kremniy dioksidli chang bilan ishlovchi yiliga bir marta qaysi mutaxassislar ko'rigidan o'tadi?",
+   "c": "Terapevt va otolaringolog",
+   "w": [
+    "Dermatovenerolog va terapevt",
+    "Otolaringolog va dermatovenerolog",
+    "Faqat dermatovenerolog ko'rigidan o'tadi"
+   ],
+   "x": "«Kristall kremniy dioksidi saqlovchi changlar bilan ishlovchilar yiliga bir marta terapevt va otolaringolog ko'rigidan o'tadi»"
+  },
+  {
+   "q": "Chang bilan bog'liq kasbiy zararlanish belgilari topilgan xodimga nisbatan qanday chora ko'riladi?",
+   "c": "Changdan xoli ishga o'tkaziladi",
+   "w": [
+    "Changli ishda ish muddati uzaytiriladi",
+    "Davriy tibbiy ko'rikdan ozod etiladi",
+    "Yuqori konsentratsiyali changli ishga o'tkaziladi"
+   ],
+   "x": "«Kasbiy zararlanish belgilari topilgan xodim changdan xoli ishga o'tkaziladi»"
+  }
+ ],
+ "087": [
+  {
+   "q": "Mutlaq namlik deb nimaga aytiladi?",
+   "c": "Bir kub metr havodagi suv bug'lari miqdori",
+   "w": [
+    "Havoni to'yintirishga zarur bug'ning chegarasi",
+    "Mavjud bug'ning maksimal namlikka nisbati",
+    "Havoning bug' bilan to'yinish darajasi foizda"
+   ],
+   "x": "«Mutlaq namlik tekshiruv o'tkazilayotgan sharoitda bir kub metr havoda mavjud bo'lgan suv bug'lari miqdoridir.»"
+  },
+  {
+   "q": "Maksimal namlik qiymati asosan qaysi omilga bog'liq?",
+   "c": "Havoning haroratiga",
+   "w": [
+    "Havo harakati tezligiga",
+    "Barometrik bosimga",
+    "Bemorlar nafasining miqdoriga"
+   ],
+   "x": "«Bu qiymat havo haroratiga bog'liq: harorat ko'tarilgan sari havo ko'proq bug' sig'dira oladi.»"
+  },
+  {
+   "q": "Nisbiy namlik qanday aniqlanadi?",
+   "c": "Mutlaq namlikning maksimal namlikka nisbati",
+   "w": [
+    "Maksimal namlikning mutlaq namlikka nisbati",
+    "Maksimal va mutlaq namlik o'rtasidagi farq",
+    "Quruq va nam termometr ko'rsatkichlari yig'indisi"
+   ],
+   "x": "«Nisbiy namlik mutlaq namlikning maksimal namlikka nisbati bo'lib, foizda ifodalanadi.»"
+  },
+  {
+   "q": "Mutlaq namlik formulasida psixrometrik koeffitsiyent nechaga teng qabul qilinadi?",
+   "c": "0,5 qiymatiga teng",
+   "w": [
+    "755 qiymatiga teng",
+    "100 qiymatiga teng",
+    "1,5 qiymatiga teng"
+   ],
+   "x": "«Psixrometrik koeffitsiyent 0,5 ga teng qabul qilinadi»"
+  },
+  {
+   "q": "Bir xil mutlaq namlikda havo harorati pasaysa, nisbiy namlik qanday o'zgaradi?",
+   "c": "Nisbiy namlik ortadi",
+   "w": [
+    "Nisbiy namlik kamayadi",
+    "Nisbiy namlik o'zgarmaydi",
+    "Nisbiy namlik mutlaq namlikka tenglashadi"
+   ],
+   "x": "«Bir xil mutlaq namlikda harorat pasayganda nisbiy namlik ortadi, ko'tarilganda esa kamayadi.»"
+  },
+  {
+   "q": "Palata havosida yuqori namlik organizmga qanday ta'sir ko'rsatadi?",
+   "c": "Issiqlik berishni qiyinlashtiradi",
+   "w": [
+    "Shilliq pardalarni qurishga olib keladi",
+    "Havoni bug' to'yinishidan uzoqlashtiradi",
+    "Issiqlik berishni jadallashtiradi"
+   ],
+   "x": "«Yuqori namlik issiqlik berishni qiyinlashtirsa, past namlik shilliq pardalarning qurishiga sharoit yaratadi»"
+  },
+  {
+   "q": "Sovuq davrda katta yoshli bemorlar palatasida havo harorati qancha bo'lishi belgilangan?",
+   "c": "Havo harorati 20–22 °C",
+   "w": [
+    "Havo harorati 25–27 °C",
+    "Havo harorati 30–45 °C",
+    "Havo harorati 15–20 °C"
+   ],
+   "x": "«Katta yoshdagi bemorlar palatalari uchun havo harorati sovuq davrda 20–22 °C, iliq davrda 25–27 °C qilib belgilangan.»"
+  },
+  {
+   "q": "Palatalar nisbiy namligi bo'yicha amaldagi sanitariya qoidalarida qanday holat mavjud?",
+   "c": "Alohida son me'yori belgilanmagan",
+   "w": [
+    "Turar joy me'yori to'liq qo'llanadi",
+    "Iliq davr uchun 30–65 foiz belgilangan",
+    "Sovuq davr uchun 30–45 foiz belgilangan"
+   ],
+   "x": "«palatalar havosining nisbiy namligi bo'yicha alohida son qiymati ko'rsatilmagan»"
+  },
+  {
+   "q": "Psixrometrdagi termometrlardan birining boshqasidan farqi nimada?",
+   "c": "Mato bilan o'ralib namlanadi",
+   "w": [
+    "Namlikni uzluksiz yozib boradi",
+    "Namlikni foizda to'g'ridan-to'g'ri ko'rsatadi",
+    "Havo oqimidan uzoqda o'rnatiladi"
+   ],
+   "x": "«ulardan biri mato bilan o'ralib namlanadi»"
+  },
+  {
+   "q": "Gigrometr va gigrograf ishiga qanday omillar ta'sir qiladi?",
+   "c": "Havo harakati va nurlanish",
+   "w": [
+    "Barometrik bosim va shovqin",
+    "Bemorlar soni va ularning nafasi",
+    "Xona maydoni va devor balandligi"
+   ],
+   "x": "«biroq ularning ishiga havo harakati va nurlanish ta'sir qiladi»"
+  },
+  {
+   "q": "Tik turib ishlash holatida namlik poldan qanday balandlikda o'lchanadi?",
+   "c": "Polidan 1,5 m balandlikda",
+   "w": [
+    "Polidan 1,0 m balandlikda",
+    "Polidan 0,5 m balandlikda",
+    "Polidan 2,0 m balandlikda"
+   ],
+   "x": "«Namlik o'tirib ishlash holatida polidan 1,0 m, tik turgan holatda 1,5 m balandlikda o'lchanadi»"
+  }
+ ],
+ "088": [
+  {
+   "q": "Havo namligining qaysi turi gigiyenik baholashda asosiy ko'rsatkich hisoblanadi?",
+   "c": "Nisbiy namlik",
+   "w": [
+    "Mutlaq namlik",
+    "Maksimal namlik",
+    "Maksimal bug' tarangligi"
+   ],
+   "x": "«Shu sababli amaliy ishda nisbiy namlik asosiy baholash ko'rsatkichi hisoblanadi»"
+  },
+  {
+   "q": "Maksimal namlik jadvaldan qaysi ko'rsatkich bo'yicha topiladi?",
+   "c": "Quruq termometr ko'rsatkichi",
+   "w": [
+    "Nam termometr ko'rsatkichi",
+    "Gigrograf diagrammasi",
+    "Havo harakati tezligi"
+   ],
+   "x": "«U havo haroratiga bog'liq bo'lib, quruq termometr ko'rsatkichi bo'yicha jadvaldan topiladi.»"
+  },
+  {
+   "q": "Nam termometr quruq termometrga nisbatan nima uchun pastroq haroratni ko'rsatadi?",
+   "c": "Nam termometrdan suv bug'lanadi",
+   "w": [
+    "Unga infraqizil nurlanish ta'sir qiladi",
+    "Unga issiqlik nurlanishi kam ta'sir qiladi",
+    "U to'g'ridan-to'g'ri havo oqimida turadi"
+   ],
+   "x": "«Nam termometrdan suv bug'lanadi va u quruq termometrga qaraganda pastroq haroratni ko'rsatadi.»"
+  },
+  {
+   "q": "Havo qanchalik quruq bo'lsa, psixrometr ko'rsatkichlarida nima kuzatiladi?",
+   "c": "Ikki termometr orasidagi farq kattalashadi",
+   "w": [
+    "Ikki termometr orasidagi farq kichiklashadi",
+    "Ikki termometr bir xil haroratni ko'rsatadi",
+    "Nam termometr qurug'idan yuqori ko'rsatadi"
+   ],
+   "x": "«Havo qancha quruq bo'lsa, ikki termometr orasidagi farq shuncha katta bo'ladi»"
+  },
+  {
+   "q": "Avgust psixrometrida ko'rsatkichlar qancha vaqtdan so'ng yozib olinadi?",
+   "c": "15–20 daqiqadan so'ng",
+   "w": [
+    "3–4 daqiqadan so'ng",
+    "Sutka davomida uzluksiz",
+    "Haftada bir marta"
+   ],
+   "x": "«Asbob havo harakati tez bo'lmagan sharoitda qo'llanadi va ko'rsatkichlar 15–20 daqiqadan so'ng yoziladi.»"
+  },
+  {
+   "q": "Assman psixrometrining issiqlik nurlanishi ta'sirini kamaytiradigan tuzilishi qanday?",
+   "c": "Himoyalangan sharchalar va ventilyator",
+   "w": [
+    "Mato bilan o'ralgan ikkala termometr",
+    "Sutkalik yozuv lentasi va termograf",
+    "Ikki oddiy termometr va nam mato"
+   ],
+   "x": "«Assman psixrometrida termometrlar sharchasi himoya qoplamasiga joylashtirilgan va ularni ventilyator havo oqimi bilan majburan shamollatadi.»"
+  },
+  {
+   "q": "Assman psixrometrining nam termometri nima bilan namlanadi?",
+   "c": "Distillangan suv",
+   "w": [
+    "Oddiy sovuq toza suv",
+    "Iliq toza suv",
+    "Barqaror haroratli suv"
+   ],
+   "x": "«nam termometr sharchasi esa distillangan suv bilan namlanadi»"
+  },
+  {
+   "q": "Namlikni vaqt bo'yicha uzluksiz yozib boradigan asbob qaysi?",
+   "c": "Gigrograf",
+   "w": [
+    "Gigrometr",
+    "Termograf",
+    "Avgust psixrometri"
+   ],
+   "x": "«vaqt bo'yicha uzluksiz yozib boruvchi asbob esa gigrograf hisoblanadi»"
+  },
+  {
+   "q": "Gigrograf ko'rsatkichining to'g'riligi qaysi asbob bilan solishtirib turiladi?",
+   "c": "Aspiratsion psixrometr",
+   "w": [
+    "Sutkalik termograf",
+    "Kunlik gigrometr",
+    "Oddiy quruq termometr"
+   ],
+   "x": "«gigrograf ko'rsatkichi esa psixrometr bilan solishtirilib turiladi»"
+  },
+  {
+   "q": "Turar joy xonalarida iliq davrda nisbiy namlik qaysi oraliqda bo'lishi kerak?",
+   "c": "30–65 foiz",
+   "w": [
+    "30–45 foiz",
+    "50–60 foiz",
+    "70–80 foiz"
+   ],
+   "x": "«Turar joy xonalarida nisbiy namlik iliq davrda 30–65 foiz, sovuq davrda 30–45 foiz bo'lishi kerak»"
+  },
+  {
+   "q": "Psixrometrda katta xato yuzaga kelishiga nima sabab bo'ladi?",
+   "c": "Aspiratsiyaning yetarli bo'lmasligi",
+   "w": [
+    "Matoning har bir o'lchovdan oldin namlanishi",
+    "Asbobning issiq sirtlardan uzoqda turishi",
+    "Ventilyatordan so'ng barqarorlikni kutish"
+   ],
+   "x": "«Aspiratsiya yetarli bo'lmaganda yoki termometr sharchasi ifloslanganda psixrometrda katta xato yuzaga keladi.»"
+  }
+ ],
+ "089": [
+  {
+   "q": "Mahalliy tebranishning yuqori chastotali guruhiga qaysi chastotalar kiradi?",
+   "c": "Mahalliy 125–1000 Hz tebranish",
+   "w": [
+    "Mahalliy 31,5 va 63 Hz tebranish",
+    "Mahalliy 8 va 16 Hz tebranish",
+    "Umumiy 31,5 va 63 Hz tebranish"
+   ],
+   "x": "«Yuqori chastotali, ya'ni mahalliy 125–1000 Hz tebranish qo'l qon tomirlarining reflektor torayishi»"
+  },
+  {
+   "q": "Yuqori chastotali tebranish ta'siriga qaysi tuzilmalar eng sezgir hisoblanadi?",
+   "c": "Periferik tomirlar va vegetativ asab tizimi",
+   "w": [
+    "Periferik nervlar va tayanch-harakat apparati",
+    "Bosh miya po'stlog'i va orqa miya",
+    "Tananing chuqur to'qimalari va bosh miya"
+   ],
+   "x": "«Uning ta'siriga periferik qon tomirlar va vegetativ asab tizimi eng sezgir bo'lib»"
+  },
+  {
+   "q": "Tebranish ta'sirida qon tomirlarning reflektor torayishi nimaga olib keladi?",
+   "c": "Somatik nervlar sezuvchi tolalari ishemiyasiga",
+   "w": [
+    "Barmoqlarda qon aylanishining jadallashuviga",
+    "Barmoqlarda qon aylanishining yaxshilanishiga",
+    "Barmoqlar nurlanishining kuchayib ketishiga"
+   ],
+   "x": "«Tebranish ta'sirida qon tomirlarning reflektor torayishi yuzaga keladi va u somatik nervlarning sezuvchi tolalari ishemiyasiga olib keladi.»"
+  },
+  {
+   "q": "Tebranish qon tomir devorining qaysi qavatiga bevosita shikastlantiruvchi ta'sir ko'rsatishi mumkin?",
+   "c": "Ichki qavatiga, ya'ni intimaga",
+   "w": [
+    "Tomirlarning perivaskulyar chigallariga",
+    "Tomirlarning retseptor apparatiga",
+    "Sezuvchi nervlarning tolalariga"
+   ],
+   "x": "«Tebranishning qon tomirlarning ichki qavatiga, ya'ni intimaga to'g'ridan-to'g'ri shikastlantiruvchi ta'sirini inkor etib bo'lmaydi.»"
+  },
+  {
+   "q": "Periferik angiodistoniyaning Reyno sindromi deb ataladigan belgisi qanday namoyon bo'ladi?",
+   "c": "Barmoqlarning xurujsimon oqarishi kuzatiladi",
+   "w": [
+    "Barmoqlar doimiy ko'karib turadi",
+    "Kaftda harorat doimiy ko'tariladi",
+    "Qo'lda uvishish va og'riq butunlay yo'qoladi"
+   ],
+   "x": "«Periferik angiodistoniyaning klinik belgisi barmoqlarning xurujsimon oqarishi, ya'ni Reyno sindromidir.»"
+  },
+  {
+   "q": "«Oq barmoqlar» xurujlari ko'pincha qaysi holatdan keyin yuzaga keladi?",
+   "c": "Umumiy yoki mahalliy sovuqqotishdan",
+   "w": [
+    "Issiq iqlimda uzoq vaqt bo'lishdan",
+    "Issiqlik va suv muolajalaridan",
+    "Qo'l-oyoq massajini olishdan"
+   ],
+   "x": "«Xurujlar ko'pincha avvalgi umumiy yoki mahalliy sovuqqotishdan keyin yuzaga keladi»"
+  },
+  {
+   "q": "Issiq iqlim tebranish kasalligining kechishiga qanday ta'sir qiladi?",
+   "c": "Kasallik muddatini uzaytirib, og'ir shakllarni kamaytiradi",
+   "w": [
+    "Tomirlar spazmini kuchaytirib, muddatni qisqartiradi",
+    "Sovuq iqlimga nisbatan og'ir shakllar sonini ko'paytiradi",
+    "Tomirlar torayishini kuchaytirib, darajani oshiradi"
+   ],
+   "x": "«Issiq iqlim kasallik kelib chiqish muddatini uzaytiradi va og'ir shakllar paydo bo'lishini kamaytiradi»"
+  },
+  {
+   "q": "Tebranishli kasbda ish boshlash uchun qaysi yosh xavfni oshiradigan kritik yosh hisoblanadi?",
+   "c": "18 yoshdan kam va 45 yoshdan keyin",
+   "w": [
+    "25 yoshdan kam va 35 yoshdan keyin",
+    "18 yoshdan keyin va 45 yoshdan kam",
+    "25 yoshdan keyin va 45 yoshdan kam"
+   ],
+   "x": "«ya'ni 18 yoshdan kam va 45 yoshdan keyin ish boshlash xavfni oshiradi»"
+  },
+  {
+   "q": "«Oq barmoqlar» sindromini aniqlashda qaysi usul ayniqsa muhim hisoblanadi?",
+   "c": "Sovuq ta'sirini sinab ko'rish",
+   "w": [
+    "Reovazografiyada indeksni o'lchash",
+    "Termografiyada nurlanishni o'lchash",
+    "Kapillyaroskopiya bilan holatni aniqlash"
+   ],
+   "x": "«sindromini aniqlashda sovuq ta'sirini sinab ko'rish ayniqsa ahamiyatlidir, bu usul angiospazm mavjudligini aniqlash imkonini beradi»"
+  },
+  {
+   "q": "Termografiyada kaft hipotermiyasi qanday harorat bilan qayd etiladi?",
+   "c": "Harorat 25 °C dan past",
+   "w": [
+    "Harorat 50 °C dan past",
+    "Harorat 70 °C dan past",
+    "Harorat 25 °C dan yuqori"
+   ],
+   "x": "«Termografiyada barmoqlar nurlanishining kamayishi va kaft hipotermiyasi, ya'ni 25 °C dan past harorat qayd etiladi.»"
+  },
+  {
+   "q": "Mahalliy tebranish me'yordan qancha oshgan sharoitda ishlashga yo'l qo'yilmaydi?",
+   "c": "12 dB (4 baravar)",
+   "w": [
+    "3 dB ga oshganda",
+    "6 dB ga oshganda",
+    "8 dB ga oshganda"
+   ],
+   "x": "«Me'yordan mahalliy tebranishda 12 dB (4 baravar), umumiy tebranishda 24 dB (8 baravar) oshgan sharoitda ishlashga yo'l qo'yilmaydi.»"
+  }
+ ],
+ "090": [
+  {
+   "q": "Sanitariya statistikasi usuli nimani aniqlaydi?",
+   "c": "Muhit omillarining aholi guruhlariga ta'sirini",
+   "w": [
+    "Xonadagi harorat va mikroblar miqdorini",
+    "Ob'ektning tuzilishini tavsifiy ko'rikdan o'tkazib",
+    "Bir xodimning tor mutaxassis xulosasini"
+   ],
+   "x": "«Sanitariya statistikasi usuli tashqi muhit omillarining umumiy aholi yoki uning ayrim guruhlari, masalan bolalar va muayyan sex ishchilari organizmiga ta'sirini aniqlaydi.»"
+  },
+  {
+   "q": "Dinamik kuzatish usuli nimaga asoslanadi?",
+   "c": "Uzoq muddatli muntazam takroriy tekshiruvga",
+   "w": [
+    "Ob'ektni bir martalik kesimda tekshirishga",
+    "Instrumental usulda bir martalik o'lchovga",
+    "Aholining bir galgi anketa javoblariga"
+   ],
+   "x": "«Dinamik kuzatish bir guruh odamlar salomatligini yoki muhit ko'rsatkichini muntazam va uzoq muddat davomida takroran tekshirishga asoslanadi.»"
+  },
+  {
+   "q": "Gigiyena usullarining ikkinchi guruhiga quyidagilardan qaysi biri kiradi?",
+   "c": "Fiziologik va klinik kuzatuv",
+   "w": [
+    "Sanitariya kuzatuvi va tavsifi",
+    "Laboratoriya va instrumental usul",
+    "Ob'ektni tekshirib sanitariya tavsifi"
+   ],
+   "x": "«Ikkinchi guruh omillarning organizmga ta'sirini baholaydi: eksperimental, fiziologik kuzatuv, klinik kuzatuv va sanitariya statistikasi usullari.»"
+  },
+  {
+   "q": "Kasallanishni sex, kasb va yosh bo'yicha taqsimlashdan maqsad nima?",
+   "c": "Yashirin xavf guruhlarini aniqlash",
+   "w": [
+    "Umumkorxona ko'rsatkichini hisoblash",
+    "Jarima qarorini rasmiylashtirish",
+    "O'lim sabablari hujjatini almashtirish"
+   ],
+   "x": "«chunki umumkorxona ko'rsatkichlari xavf guruhlarini yashirishi mumkin»"
+  },
+  {
+   "q": "Zararli omillar ta'siridagi xodimlarning D2 guruhiga kimlar kiradi?",
+   "c": "Kasb kasalligi xavfi yuqori bo'lganlar",
+   "w": [
+    "Zararli omil belgilari bo'lmaganlar",
+    "Kasb kasalligi aniqlangan bemorlar",
+    "Umumiy kasalligi bo'lmagan yangi xodimlar"
+   ],
+   "x": "«D2 kasb kasalligi rivojlanish xavfi yuqori bo'lganlar»"
+  },
+  {
+   "q": "Dinamik kuzatishda xodimlar guruhlari nimaning asosida belgilanadi?",
+   "c": "Davriy tibbiy ko'rik natijalari",
+   "w": [
+    "Korxonaning yillik o'lim hisoboti",
+    "Ishchining anketadagi shikoyatlari",
+    "Sexdagi harorat va mikrob o'lchovi"
+   ],
+   "x": "«Guruhlar davriy tibbiy ko'rik natijalari asosida belgilanadi.»"
+  },
+  {
+   "q": "Bolalar va o'smirlarning jismoniy rivojlanishi qaysi usul bilan baholanadi?",
+   "c": "Variatsion-statistik usul",
+   "w": [
+    "Eksperimental usul",
+    "Sanitariya tavsifi usuli",
+    "Laboratoriya-instrumental usul"
+   ],
+   "x": "«Bolalar va o'smirlarning jismoniy rivojlanishi variatsion-statistik usul bilan baholanadi»"
+  },
+  {
+   "q": "Ob'ektni sanitariya jihatdan tekshirishning birinchi qismi qaysi usul hisoblanadi?",
+   "c": "Sanitariya tavsifi",
+   "w": [
+    "Instrumental tekshiruv",
+    "Sanitariya statistikasi",
+    "Dinamik kuzatish"
+   ],
+   "x": "«Sanitariya tavsifi gigiyena fanida eng qadimiy usul bo'lib, hozir ham ob'ektni tekshirishning birinchi qismi hisoblanadi»"
+  },
+  {
+   "q": "Aholini yoki ishchilar jamoasini ommaviy tekshirishda qaysi usul qo'llanadi?",
+   "c": "Anketa-so'rov usuli",
+   "w": [
+    "Laboratoriya-instrumental o'lchov",
+    "Eksperimental tekshiruv usuli",
+    "Tor mutaxassis shifokor xulosasi"
+   ],
+   "x": "«Aholini yoki ishchilar jamoasini ommaviy tekshirishda anketa-so'rov usuli qo'llanadi»"
+  },
+  {
+   "q": "Takroriy tekshiruvlar har xil usulda o'tkazilsa, olingan farq nimani aks ettiradi?",
+   "c": "O'lchov xatosini",
+   "w": [
+    "Muhit omillarining o'zgarishini",
+    "Tadbirlarning yuqori samarasini",
+    "Kasallanish darajasining pasayishini"
+   ],
+   "x": "«aks holda farq muhit o'zgarishini emas, o'lchov xatosini aks ettiradi»"
+  },
+  {
+   "q": "Kichik korxonada o'lim sabablari to'g'risidagi manba nima uchun ko'pincha yetarli bo'lmaydi?",
+   "c": "O'lim sabablari soni oz bo'ladi",
+   "w": [
+    "Hisobot sex va kasb tafsilotini bermaydi",
+    "Ko'rik natijalari mutlaq ko'rsatkichda keladi",
+    "Ma'lumotlar har xil usulda yig'iladi"
+   ],
+   "x": "«kichik korxonada o'lim sabablari soni oz bo'lgani uchun bu manba ko'pincha yetarli bo'lmaydi»"
+  }
+ ]
+}
