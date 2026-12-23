@@ -15,6 +15,13 @@
 - 016: idish yuvish harorati 45/65 °C, 020 da 40/65 °C (0017-21 va 0027-22 hujjatlari) — tekshirish tavsiya etiladi.
 - 018: bo'y o'lchashda "bosh biroz oldinga egilgan" deyilgan, 017 da esa ko'z-quloq chizig'i gorizontal — ziddiyat, savolga olinmadi.
 - 019: davriy ko'rikda dermatovenerolog "faqat terapevt ko'rsatmasi bo'lganda" deyilgan, pedagoglar esa yilda bir marta dermatovenerolog ko'rigidan o'tadi — ziddiyat, savolga olinmadi.
+- 021: mahalliy materiallarda yetilish yoshi farq qilsa jadval ko'rsatkichlarini "bir yilga siljitish" qoidasi noaniq (qaysi yo'nalishda, qaysi asosda) — savolga olinmadi.
+- 022: umumiy 3-darajada "sut bezlari sal ko'tariladi", sut bezi bosqichlari bo'yicha 3-bosqichda esa "yana sezilarli ko'tariladi" (2-bosqichda ham sezilarli) — darajalar tavsifi mos emas.
+- 022: "bir yilga siljitilib qo'llanadi" qoidasida siljitish yo'nalishi ko'rsatilmagan — tekshirish kerak.
+- 023: ichimlik suvida ftor 0,7 mg/dm3 me'yori GOST 4386 (aniqlash usuli standarti) va O'zMSt 133:2024 bilan asl hujjatdan tekshirilsin; matnda usul "fotometrik" deb ham berilgan.
+- 024: 13-17 yoshli qizlar poyabzali poshnasi "kamida 40 mm" shubhali (odatda yuqori chegara bo'lishi kerak) — savolga olinmadi.
+- 024: "15 yoshgacha ... ichki qismi matosi ..., 15 yoshdan 18 yoshgacha esa boshqa talablar bo'yicha" jumlasi mazmunan to'liq emas.
+- 025: parhez tamoyili bo'yicha usullar qatorida "qovurish" sanalgan — bolalar ovqatlanishi uchun shubhali, savolga olinmadi.
 - 026: Xronometraj matnida [1] sifatida jismoniy tarbiya inventariga oid SanPiN № 0275-09 keltirilgan; mavzuga mosligi shubhali.
 - 027: Bo'yash taqiqi haqidagi abzatsda "Bu bo'yoq mustahkamligini tekshirishning oddiy, lekin ishonchli usuli" gapi taqiqqa mantiqan bog'lanmaydi.
 - 028: Tormoz qurilmasi mexanik yoki elektr yuritmali o'yinchoqlarda shart deyilgan, keyingi abzatsda elektr yuritma ishlatilsa tormozsiz tayyorlashga ruxsat berilgan (ziddiyat); savolga olinmadi.
