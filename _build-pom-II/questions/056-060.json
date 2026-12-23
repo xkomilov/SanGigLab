@@ -1,0 +1,562 @@
+{
+ "056": [
+  {
+   "q": "Psixofiziologik ishlab chiqarish zararlari kimyoviy va fizik omillardan qaysi jihati bilan farq qiladi?",
+   "c": "Ish faoliyatining o'zidan kelib chiqadi",
+   "w": [
+    "Ish muhitining haroratidan kelib chiqadi",
+    "Kimyoviy zaharlanishdan kelib chiqadi",
+    "Ish joyini yoritish holatidan kelib chiqadi"
+   ],
+   "x": "«Ular kimyoviy yoki fizik omillardan farqli ravishda ish muhitining emas, ish faoliyatining o'zidan kelib chiqadi, shuning uchun ularni baholash alohida yondashuvni talab qiladi»"
+  },
+  {
+   "q": "Zararli va xavfli omillar tasnifida ruhiy-fiziologik sinfga qaysilar kiritiladi?",
+   "c": "Jismoniy va asab-ruhiy zo'riqish hamda ish monotonligi",
+   "w": [
+    "Kimyoviy va biologik omillar hamda ish joyini yoritish",
+    "Jismoniy va kimyoviy omillar hamda havo harakati",
+    "Biologik omillar va kasbiy zaharlanish hamda shamollatish"
+   ],
+   "x": "«Ruhiy-fiziologik sinfga jismoniy va asab-ruhiy zo'riqish hamda ish monotonligi kiritiladi.»"
+  },
+  {
+   "q": "Mehnatning tig'izligi qaysi tizimlarga tushadigan yuklamani bildiradi?",
+   "c": "Asab tizimi, sezgi organlari va diqqatga",
+   "w": [
+    "Mushak va tayanch-harakat tizimiga",
+    "Qon aylanish va modda almashinuvi organlariga",
+    "Endokrin tizim va nafas yo'llariga"
+   ],
+   "x": "«og'irlik tananing mushak va tayanch-harakat tizimiga tushadigan yuklamani, tig'izlik esa asab tizimi, sezgi organlari va diqqatga tushadigan yuklamani bildiradi»"
+  },
+  {
+   "q": "Jismoniy zo'riqishni baholashda tananing qanday egilishi alohida hisobga olinadi?",
+   "c": "30 darajadan ortiq egilishi",
+   "w": [
+    "15 darajadan ortiq egilishi",
+    "60 darajadan ortiq egilishi",
+    "45 darajadan ortiq egilishi"
+   ],
+   "x": "«Tananing 30 darajadan ortiq egilishi alohida hisobga olinadi»"
+  },
+  {
+   "q": "Ish qaysi holatda monotonli deb hisoblanadi?",
+   "c": "Xronometrajning kamida 60 foizini bir xil omil tashkil etsa",
+   "w": [
+    "Xronometrajning kamida 20 foizini bir xil omil tashkil etsa",
+    "Xronometrajning kamida 40 foizini statik yuklama tashkil etsa",
+    "Xronometrajning kamida 80 foizini tanaffuslar tashkil etsa"
+   ],
+   "x": "«Ish kuni xronometrajining kamida 60 foizini bir xil omil tashkil etsa, bunday ish monotonli deb hisoblanadi.»"
+  },
+  {
+   "q": "Pultdagi boshqaruv elementlari zichligi bir vaqtning o'zida nechta ob'ektdan oshmasligi kerak?",
+   "c": "Uchta ob'ektdan",
+   "w": [
+    "Ikki ob'ektdan",
+    "Olti ob'ektdan",
+    "12 ob'ektdan"
+   ],
+   "x": "«Pultdagi boshqaruv elementlari zichligi bir vaqtning o'zida uchta ob'ektdan oshmasligi kerak»"
+  },
+  {
+   "q": "Charchashning ta'rifiga mos javob qaysi?",
+   "c": "Ish qobiliyatini pasaytiradigan qaytar o'zgarishlar majmuasi",
+   "w": [
+    "Ish qobiliyatini oshiradigan dinamik stereotip majmuasi",
+    "Organizm patologiyasining rivojlanishi bilan bog'liq majmua",
+    "Kasb kasalliklarining kam ifodalangan klinik shakli"
+   ],
+   "x": "«Charchash davomli, jadal, statik yoki notekis ish bajarilganda paydo bo'ladigan va ish qobiliyatini pasaytiradigan organizmdagi qaytar o'zgarishlar majmuasidir.»"
+  },
+  {
+   "q": "Ish kunining ikkinchi yarmida qanday o'zgarish kuzatiladi?",
+   "c": "Ko'rish-motor reaksiyasining yashirin davri uzayadi",
+   "w": [
+    "Ko'rish-motor reaksiyasining yashirin davri qisqaradi",
+    "Reflektor reaksiyalar tezligi sezilarli ortadi",
+    "Puls sekinlashib, qo'l titrashi kamayadi"
+   ],
+   "x": "«Ish kunining ikkinchi yarmida puls tezlashib, ko'rish-motor reaksiyasining yashirin davri uzayadi, ishchi faoliyati susayadi.»"
+  },
+  {
+   "q": "Boshqaruv pulti oldida ikki soat uzluksiz ishlagandan so'ng qanday tanaffus beriladi?",
+   "c": "Kamida 15 daqiqalik",
+   "w": [
+    "Kamida 5 daqiqalik",
+    "Kamida 10 daqiqalik",
+    "Kamida 60 daqiqalik"
+   ],
+   "x": "«Boshqaruv pulti oldida ikki soat uzluksiz ishlagandan so'ng kamida 15 daqiqalik tanaffus beriladi»"
+  },
+  {
+   "q": "Tanaffuslardagi psixofiziologik tushirish seansi tarkibiga nimalar kiradi?",
+   "c": "Yumshoq musiqa, rangli yorug'lik va tinchlantiruvchi iboralar",
+   "w": [
+    "Jadal statik yuklama, og'ir qo'l mehnati va trenirovka",
+    "Bir xil ritmdagi operatsiyalar va stereotipli harakatlar",
+    "Topshiriqning murakkabligi va ko'rish organlariga yuk"
+   ],
+   "x": "«Bunday seans tarkibiga yumshoq musiqa, rangli yorug'lik va tinchlantiruvchi iboralar kiradi»"
+  },
+  {
+   "q": "Kompyuter texnikasida ishlashda tushlikdan keyin tanaffus qanday tartibda beriladi?",
+   "c": "Har bir soatda",
+   "w": [
+    "Har ikki soatda",
+    "Smena oxirida",
+    "Har olti soatda"
+   ],
+   "x": "«tanaffuslar ish boshlanganidan ikki soat o'tgach 15 daqiqa, tushlikdan keyin har bir soatda beriladi»"
+  }
+ ],
+ "057": [
+  {
+   "q": "Gigiyenada karbonat angidrid asosan qanday ko'rsatkich sifatida ahamiyatga ega?",
+   "c": "Havo tozaligi va shamollatishning bilvosita belgisi",
+   "w": [
+    "Kichik konsentratsiyada o'tkir zaharlanish belgisi",
+    "Havodagi mikroblar uchun asosiy yuqish manbai",
+    "Havo haroratini belgilovchi asosiy ko'rsatkich"
+   ],
+   "x": "«uning ahamiyati toksik ta'siridan ko'ra, havoning umumiy tozaligini va shamollatish samaradorligini ko'rsatuvchi bilvosita belgi sifatidagi o'rni bilan belgilanadi»"
+  },
+  {
+   "q": "Toza atmosfera havosida karbonat angidrid konsentratsiyasi qancha deb qabul qilinadi?",
+   "c": "0,03 foiz",
+   "w": [
+    "0,1 foiz",
+    "0,05 foiz",
+    "0,5 foiz"
+   ],
+   "x": "«Atmosfera fonidan (0,03 foiz) farq, turar joy va jamoat binolarida 0,1 foiz chegara hamda ish zonasidagi alohida me'yorlar nazoratning asosini tashkil etadi»"
+  },
+  {
+   "q": "Yashash va jamoat binolari hamda kasalxonalar havosida CO2 ning ruxsat etilgan chegarasi qancha?",
+   "c": "0,1 foizgacha",
+   "w": [
+    "0,03 foizgacha",
+    "0,5 foizgacha",
+    "1,5 foizgacha"
+   ],
+   "x": "«Yashash va jamoat binolari hamda kasalxonalar havosida karbonat angidrid konsentratsiyasining 0,1 foizgacha bo'lishiga ruxsat etiladi.»"
+  },
+  {
+   "q": "CO2 konsentratsiyasi oshishi bilan bir vaqtda xona havosida yana nimalar ortib boradi?",
+   "c": "Namlik, antropogen ifloslanishlar va mikroorganizmlar soni",
+   "w": [
+    "Kislorod, havo tezligi va shamollatish karraligi ko'rsatkichlari",
+    "Tashqi havo ta'minoti va havo almashinuvi darajasi",
+    "Atmosfera fon qiymati va tashqi havo tozaligi"
+   ],
+   "x": "«Karbonat angidrid konsentratsiyasining oshishi bilan bir vaqtda havo namligi, boshqa antropogen kimyoviy ifloslanishlar va mikroorganizmlar soni ham ortib boradi.»"
+  },
+  {
+   "q": "Antropogen ifloslangan havoning uzoq muddatli ta'siri nimani yuzaga keltiradi?",
+   "c": "Bosh og'rig'i, toliqish, madorsizlik va uyqu buzilishi",
+   "w": [
+    "O'tkir zaharlanish va nafas olish tizimining buzilishi",
+    "O'qish va mehnat faolligining sezilarli oshishi",
+    "Kichik konsentratsiyada o'tkir zaharlanish holati va belgilari"
+   ],
+   "x": "«uzoq muddatli ta'sirda bosh og'rig'i, toliqish hissi, madorsizlik va uyqu buzilishi kabi nospetsifik shikoyatlarni yuzaga keltiradi»"
+  },
+  {
+   "q": "Ish zonasi havosida CO2 uchun o'rtacha smenali ruxsat etilgan konsentratsiya qancha?",
+   "c": "9 000 mg/m3",
+   "w": [
+    "27 000 mg/m3",
+    "1500 mg/m3",
+    "3600 mg/m3"
+   ],
+   "x": "«bir martalik qiymat sifatida 27 000 mg/m3, o'rtacha smenali qiymat sifatida 9 000 mg/m3 etib belgilangan»"
+  },
+  {
+   "q": "Ish zonasi havosi me'yorlarida karbonat angidrid qaysi xavflilik sinfiga kiritilgan?",
+   "c": "4-sinfga",
+   "w": [
+    "1-sinfga",
+    "2-sinfga",
+    "5-sinfga"
+   ],
+   "x": "«modda xavflilik jihatidan 4-sinfga kiritilgan»"
+  },
+  {
+   "q": "Temir yo'l vagonlarida ventilyatsiya tizimi yozda har bir joyga soatiga qancha tashqi havo berishi lozim?",
+   "c": "Kamida 20 m3",
+   "w": [
+    "Kamida 10 m3",
+    "Kamida 37 m3",
+    "Kamida 15 m3"
+   ],
+   "x": "«Ventilyatsiya tizimi yozda har bir joy uchun soatiga kamida 20 m3, qishda esa kamida 10 m3 tashqi havo yetkazib berishi lozim»"
+  },
+  {
+   "q": "CO2 bo'yicha baholashda har bir odamga bir soatda o'rtacha qancha havo kirib turishi lozim?",
+   "c": "Kamida 37 m3",
+   "w": [
+    "Kamida 10 m3",
+    "Kamida 20 m3",
+    "Kamida 60 m3"
+   ],
+   "x": "«har bir odam uchun bir soat davomida kamida o'rtacha 37 m3 havo kirib turishi lozim»"
+  },
+  {
+   "q": "Oltin qazib olish korxonalari karerlaridagi ish joylari havosiga qanday talab qo'yiladi?",
+   "c": "Kislorod kamida 20 foiz, CO2 ko'pi bilan 0,5 foiz",
+   "w": [
+    "Kislorod kamida 10 foiz, CO2 ko'pi bilan 0,5 foiz",
+    "Kislorod kamida 20 foiz, CO2 ko'pi bilan 1,5 foiz",
+    "Kislorod kamida 30 foiz, CO2 ko'pi bilan 0,1 foiz"
+   ],
+   "x": "«ish joylari havosida kislorod kamida 20 foiz, karbonat angidrid esa hajm bo'yicha 0,5 foizdan oshmasligi talab qilinadi»"
+  },
+  {
+   "q": "Shprits usulida CO2 konsentratsiyasi haqida qanday xulosa chiqariladi?",
+   "c": "Namunalar qancha kam bo'lsa, konsentratsiya shuncha yuqori",
+   "w": [
+    "Namunalar qancha ko'p bo'lsa, konsentratsiya shuncha yuqori",
+    "Eritma hajmi qancha kam bo'lsa, konsentratsiya shuncha past",
+    "Namunalar soni konsentratsiya qiymatiga ta'sir ko'rsatmaydi"
+   ],
+   "x": "«Namunalar qancha kam bo'lsa, konsentratsiya shuncha yuqori hisoblanadi»"
+  }
+ ],
+ "058": [
+  {
+   "q": "Shprits usulida shpritsga dastlab qanday eritma olinadi?",
+   "c": "Rang berilgan kuchsiz ishqoriy eritma",
+   "w": [
+    "Rang berilgan kuchli ishqoriy eritma",
+    "Reaktiv kukun va rang beruvchi aralashma",
+    "Rangsiz kuchsiz ishqoriy reaktiv eritma"
+   ],
+   "x": "«shpritsga 1 yoki 2 ml aniq o'lchangan rang berilgan kuchsiz ishqoriy eritma olinadi»"
+  },
+  {
+   "q": "Havo tortilgandan so'ng shprits qanday chayqatiladi?",
+   "c": "10–15 marta kuchli",
+   "w": [
+    "1–2 marta asta",
+    "bir marta asta",
+    "ikki marta kuchli"
+   ],
+   "x": "«Shpritsga tekshiriluvchi havo tortilgandan so'ng u 10–15 marta kuchli chayqatiladi»"
+  },
+  {
+   "q": "Chayqatilgandan so'ng eritma rangsizlanmasa, nima qilinadi?",
+   "c": "Havo asta chiqarilib, yangi namuna olinib chayqatiladi",
+   "w": [
+    "Eritma to'kilib, shpritsga kuchli kislota qo'shib chayqatiladi",
+    "Havo shpritsda qoldirilib, natija daftarga yozib qo'yiladi",
+    "Eritma konsentratsiyasi oshirilib, tashqi havo o'lchanadi"
+   ],
+   "x": "«shpritsdagi havo asta chiqarib yuboriladi, o'rniga yangi havo namunasi olinadi va yana chayqatiladi»"
+  },
+  {
+   "q": "O'quv auditoriyasidan namuna olishda xona shamollatilishi bo'yicha qanday shart qo'yiladi?",
+   "c": "Mashg'ulotning birinchi yarmida shamollatilmaydi",
+   "w": [
+    "Mashg'ulot davomida uzluksiz shamollatiladi",
+    "Namuna olishdan oldin yaxshilab shamollatiladi",
+    "Odamlar chiqib ketgach to'liq shamollatiladi"
+   ],
+   "x": "«O'quv auditoriyasida havo ifloslanishi yaqqol bilinishi uchun mashg'ulotning birinchi yarmida xona shamollatilmaydi»"
+  },
+  {
+   "q": "Shprits usulida B harfi bilan qaysi ko'rsatkich belgilanadi?",
+   "c": "Tashqi atmosfera havosi namunalari soni",
+   "w": [
+    "Xonadagi havo namunalari soni",
+    "Xonadagi odamlar soni va xona hajmi",
+    "Shamollatish tuynugi maydoni qiymati"
+   ],
+   "x": "«xonadagi havo uchun namunalar soni A harfi, tashqi atmosfera havosi uchun esa B harfi bilan belgilanadi»"
+  },
+  {
+   "q": "Ish zonasida o'lchash natijalari qanday harorat va bosimga keltiriladi?",
+   "c": "293 K va 101,3 kPa",
+   "w": [
+    "Xona havosi harorati va namligi",
+    "Tashqi havo harorati va shamol tezligi",
+    "Nafas olish zonasi harorati va namligi"
+   ],
+   "x": "«o'lchash natijalari esa 293 K harorat va 101,3 kPa bosimga keltiriladi»"
+  },
+  {
+   "q": "Indikator naychali usulda gaz konsentratsiyasi qanday aniqlanadi?",
+   "c": "Rangli ustun balandligi shkala bo'yicha o'qiladi",
+   "w": [
+    "Rangsizlanguncha olingan namunalar soni sanaladi",
+    "Eritma rangsizlanishi uchun olingan havo sanaladi",
+    "Shamollatish tuynugi havo tezligi o'lchanadi"
+   ],
+   "x": "«naychada hosil bo'lgan rangli ustunning balandligi gaz konsentratsiyasiga proporsional bo'ladi va shkala bo'yicha o'qiladi»"
+  },
+  {
+   "q": "Zararli moddaning 3 va 4-xavflilik sinflari uchun ish zonasi havosi qanday davriylikda nazorat qilinadi?",
+   "c": "Chorakda kamida bir marta",
+   "w": [
+    "Smenada kamida bir marta",
+    "Yilda kamida bir marta",
+    "Mashg'ulotda kamida bir marta"
+   ],
+   "x": "«uchinchi va to'rtinchi sinflar uchun chorakda kamida bir marta»"
+  },
+  {
+   "q": "CO2 bo'yicha amaldagi havo almashinuvini topishda bir soatda kirgan havo hajmi qanday hisoblanadi?",
+   "c": "Tuynuk maydoni, havo tezligi va 3600 ko'paytiriladi",
+   "w": [
+    "Xona hajmi, odamlar soni va 37 ko'paytiriladi",
+    "Tuynuk maydoni xona hajmiga va 3600 ga bo'linadi",
+    "Havo tezligi odamlar soniga va 0,03 ga bo'linadi"
+   ],
+   "x": "«bir soatda kirgan havo hajmi maydon, tezlik va 3600 ko'paytmasiga teng bo'ladi»"
+  },
+  {
+   "q": "Shprits usulining aniqligi qaysi omillarga bog'liq?",
+   "c": "Eritma konsentratsiyasi, germetiklik va chayqatish davomiyligi",
+   "w": [
+    "O'lchash diapazoni, naycha rangi, shkalasi va gazoanalizator turi",
+    "Xona hajmi, odamlar soni va shamollatish holati",
+    "Xavflilik sinfi, ish smenasi va nazorat davriyligi"
+   ],
+   "x": "«uning aniqligi eritma konsentratsiyasi, shpritsning germetikligi va chayqatish davomiyligiga bog'liq»"
+  },
+  {
+   "q": "Asbobli o'lchashlar natijasi qaysi holatda rasmiy xulosa uchun asos bo'lmaydi?",
+   "c": "Metrologik tekshiruvsiz olinganda",
+   "w": [
+    "Tashqi havo bilan taqqoslanganda",
+    "Jurnalga o'lchash sanasi yozilganda",
+    "Takroriy o'lchov bilan tekshirilganda"
+   ],
+   "x": "«Metrologik tekshiruvsiz olingan natija rasmiy xulosa uchun asos bo'lmaydi»"
+  }
+ ],
+ "059": [
+  {
+   "q": "Atmosfera havosining epidemiologik ahamiyati uning qanday vazifalari orqali belgilanadi?",
+   "c": "Yuqish omili va ifloslantiruvchi moddalar tashuvchisi",
+   "w": [
+    "Ichki muhitda karbonat angidrid manbai va yutuvchisi",
+    "Shamol yo'nalishi va gidrometeorologiya ma'lumoti manbai",
+    "Chiqindilarni tozalash va chang tutish vositasi"
+   ],
+   "x": "«Epidemiologik ahamiyat havoning ham yuqish omili, ham ifloslantiruvchi moddalar tashuvchisi sifatidagi vazifasi bilan belgilanadi»"
+  },
+  {
+   "q": "Havodagi mikroblarning asosiy manbai kimlar hisoblanadi?",
+   "c": "Bemorlar, xodimlar va ayrim hollarda bemorga kelganlar",
+   "w": [
+    "Bolalar muassasalari va ommaviy dam olish joylari",
+    "Sanoat korxonalari, avtotransport va aviatsiya",
+    "Chorvachilik majmualari va chiqindini qayta ishlash"
+   ],
+   "x": "«ularning asosiy manbai bemorlar, xodimlar va ayrim hollarda bemorga kelgan odamlardir»"
+  },
+  {
+   "q": "Sedimentatsiya usulining asosiy cheklovi nimada?",
+   "c": "1 m3 havodagi mikroblar sonini bermaydi",
+   "w": [
+    "Mikroblar o'zgarishini dinamikada ko'rsatmaydi",
+    "Mikroblar o'zgarishini taqqoslashga yaramaydi",
+    "So'rilgan havo hajmini aniq o'lchashni talab qiladi"
+   ],
+   "x": "«Sedimentatsiya usuli bir kubometr havodagi mikroblar sonini bermaydi»"
+  },
+  {
+   "q": "Havo oqimining urilishiga asoslangan usulda o'sgan koloniyalar qachon sanaladi?",
+   "c": "24 soatdan keyin",
+   "w": [
+    "2 soatdan keyin",
+    "12 soatdan keyin",
+    "72 soatdan keyin"
+   ],
+   "x": "«24 soatdan keyin o'sgan koloniyalar sanalib, so'rilgan havo hajmiga nisbatan 1 m3 ga hisoblanadi»"
+  },
+  {
+   "q": "Ommaviy dam olish joylarida ruxsat etilgan chegaraviy konsentratsiyaning qanday qismi saqlanishi talab etiladi?",
+   "c": "0,8 qismi",
+   "w": [
+    "0,1 qismi",
+    "0,5 qismi",
+    "0,3 qismi"
+   ],
+   "x": "«Turar-joy hududlarida ruxsat etilgan chegaraviy konsentratsiyalar, ommaviy dam olish joylarida esa uning 0,8 qismi saqlanishi talab etiladi»"
+  },
+  {
+   "q": "Biologik ta'siri jamlanadigan moddalar uchun konsentratsiyalarning ruxsat etilgan qiymatga nisbatlari yig'indisi qanday bo'lishi kerak?",
+   "c": "Birdan oshmasligi",
+   "w": [
+    "0,8 dan oshmasligi",
+    "0,5 dan oshmasligi",
+    "0,1 dan oshmasligi"
+   ],
+   "x": "«Biologik ta'sirlari jamlanadigan moddalar uchun konsentratsiyalarning ruxsat etilgan qiymatga nisbatlari yig'indisi birdan oshmasligi»"
+  },
+  {
+   "q": "Epidemiologik tahlilda bir martalik oshish qaysi ko'rsatkich bilan solishtiriladi?",
+   "c": "O'tkir kasallanish",
+   "w": [
+    "Surunkali kasalliklar",
+    "Kasalxona ichi infeksiyalari",
+    "O'pka saratoni holatlari"
+   ],
+   "x": "«Epidemiologik tahlilda bir martalik oshish o'tkir kasallanish bilan, uzoq davom etuvchi yuqori daraja esa surunkali kasalliklar bilan solishtiriladi»"
+  },
+  {
+   "q": "Ifloslanish darajasi ruxsat etilgan chegaradan yuqori hududlarda qanday cheklov amal qiladi?",
+   "c": "Yangi ifloslantiruvchi ob'ektlarni joylashtirish taqiqlanadi",
+   "w": [
+    "Sanitariya-himoya zonasini tashkil etish taqiqlanadi",
+    "Tozalash va chang tutish qurilmalarini ishlatish taqiqlanadi",
+    "Atmosfera havosi holatini muntazam kuzatish taqiqlanadi"
+   ],
+   "x": "«yangi ifloslantiruvchi ob'ektlarni joylashtirish, loyihalash va ishga tushirish taqiqlanadi»"
+  },
+  {
+   "q": "Shamollar guli nimani ko'rsatadi?",
+   "c": "Hukmron shamol yo'nalishining takrorlanishini",
+   "w": [
+    "Atmosfera havosidagi chang miqdorining o'sishini",
+    "Ifloslantiruvchi zarrachalar o'lchamlarining nisbatini",
+    "Havodagi patogen mikroblar turlarining tarkibini"
+   ],
+   "x": "«Shamollar guli ma'lum vaqt davomida hukmron shamol yo'nalishining dunyo tomonlariga nisbatan takrorlanishini ko'rsatadi»"
+  },
+  {
+   "q": "2019 yilda tashqi havo ifloslanishidan yuz bergan o'limlarning eng katta ulushi qaysi kasalliklar bilan bog'liq?",
+   "c": "Yurak ishemik kasalligi va insult",
+   "w": [
+    "Surunkali obstruktiv o'pka kasalligi",
+    "Pastki nafas yo'llarining o'tkir infeksiyalari",
+    "O'pka saratoni va kasalxona ichi infeksiyalari"
+   ],
+   "x": "«Bu o'limlarning 68 foizi yurak ishemik kasalligi va insult»"
+  },
+  {
+   "q": "Loyihalash bosqichida atrof-muhitga ta'sirni baholash qanday profilaktika vositasi hisoblanadi?",
+   "c": "Birlamchi profilaktika",
+   "w": [
+    "Profilaktik monitoring",
+    "Davlat nazorati",
+    "Sanitariya monitoringi"
+   ],
+   "x": "«Bu usul epidemiologik xavfning oldini oluvchi birlamchi profilaktika vositasi hisoblanadi»"
+  }
+ ],
+ "060": [
+  {
+   "q": "Maktab yoshidagi bolalarda aqliy ish qobiliyatining eng yuqori darajasi qaysi soatlarga to'g'ri keladi?",
+   "c": "Soat 10 dan 12 gacha",
+   "w": [
+    "Soat 8 dan 9 gacha",
+    "Soat 13 dan 15 gacha",
+    "Soat 16 dan 18 gacha"
+   ],
+   "x": "«aqliy ish qobiliyatining biologik ritm bo'yicha eng yuqori darajasi soat 10 dan 12 gacha bo'lgan oraliqqa to'g'ri keladi»"
+  },
+  {
+   "q": "Haftalik yuklamaning eng katta qismi qaysi kunlarga taqsimlanadi?",
+   "c": "Seshanba va (yoki) chorshanba",
+   "w": [
+    "Dushanba va (yoki) seshanba",
+    "Payshanba va (yoki) juma",
+    "Dushanba va (yoki) juma"
+   ],
+   "x": "«haftalik yuklamaning eng katta qismi seshanba va (yoki) chorshanba kunlariga taqsimlanadi»"
+  },
+  {
+   "q": "Olti kunlik o'quv haftasida 5-sinf uchun haftalik o'quv yuklamasining maksimal miqdori qancha?",
+   "c": "32 soat",
+   "w": [
+    "26 soat",
+    "34 soat",
+    "37 soat"
+   ],
+   "x": "«1-sinfda 22, 2- va 3-sinflarda 24, 4-sinfda 26, 5-sinfda 32, 6-sinfda 34, 7-sinfda 35, 8-sinfda 36 va 9-sinfda 37 soat»"
+  },
+  {
+   "q": "7-9-sinflarda kunlik yuklama necha darsdan iborat qilib belgilangan?",
+   "c": "7 dars",
+   "w": [
+    "4 dars",
+    "5 dars",
+    "8 dars"
+   ],
+   "x": "«5-6-sinflarda ko'pi bilan 6 dars, 7-9-sinflarda esa 7 dars belgilangan»"
+  },
+  {
+   "q": "Kompensatsiyalovchi sinflarda dars davomiyligi qancha belgilangan?",
+   "c": "40 daqiqa",
+   "w": [
+    "30 daqiqa",
+    "35 daqiqa",
+    "45 daqiqa"
+   ],
+   "x": "«kompensatsiyalovchi sinflarda esa 40 daqiqa belgilangan»"
+  },
+  {
+   "q": "1-sinfda sentabr va oktabr oylarida pog'onali tartib bo'yicha qanday yuklama qo'llanadi?",
+   "c": "Kuniga 3 dars, har biri 35 daqiqa",
+   "w": [
+    "Kuniga 4 dars, har biri 35 daqiqa",
+    "Kuniga 4 dars, har biri 45 daqiqa",
+    "Kuniga 5 dars, har biri 40 daqiqa"
+   ],
+   "x": "«sentabr va oktabrda kuniga 3 dars, noyabr va dekabrda 4 dars, har biri 35 daqiqa»"
+  },
+  {
+   "q": "Smenalar orasidagi tanaffus noqulay epidemiologik vaziyatda qancha bo'ladi?",
+   "c": "60 daqiqa",
+   "w": [
+    "20 daqiqa",
+    "30 daqiqa",
+    "45 daqiqa"
+   ],
+   "x": "«Smenalar orasidagi tanaffus kamida 30 daqiqa, noqulay epidemiologik vaziyatda 60 daqiqa bo'ladi.»"
+  },
+  {
+   "q": "1-4-sinflar uchun fanlar murakkabligi shkalasida matematika necha ball bilan baholanadi?",
+   "c": "8 ball",
+   "w": [
+    "7 ball",
+    "6 ball",
+    "5 ball"
+   ],
+   "x": "«1-4-sinflar uchun shkalada matematika 8 ball, ona tili va chet tili 7 ball»"
+  },
+  {
+   "q": "Boshlang'ich sinflarda nazorat ishi jadvalning qaysi darslariga qo'yiladi?",
+   "c": "2-4-darslarga",
+   "w": [
+    "1-2-darslarga",
+    "5-6-darslarga",
+    "4-6-darslarga"
+   ],
+   "x": "«kunda bittadan ortiq nazorat ishi o'tkazilmaydi va u 2-4-darslarga qo'yiladi»"
+  },
+  {
+   "q": "Yengillashtirilgan o'quv kuni qaysi kunlarga belgilanishi kerak?",
+   "c": "Payshanba yoki juma kunlariga",
+   "w": [
+    "Dushanba yoki seshanba kunlariga",
+    "Seshanba yoki chorshanba kunlariga",
+    "Dushanba yoki chorshanba kunlariga"
+   ],
+   "x": "«o'quvchilarga payshanba yoki juma kunlari yengillashtirilgan o'quv kuni belgilanishi kerak»"
+  },
+  {
+   "q": "Fakultativ mashg'ulot boshlanishi bilan oxirgi dars orasida qancha tanaffus bo'lishi tavsiya etiladi?",
+   "c": "Kamida 45 daqiqa",
+   "w": [
+    "Kamida 10 daqiqa",
+    "Kamida 20 daqiqa",
+    "Kamida 30 daqiqa"
+   ],
+   "x": "«Fakultativ mashg'ulot boshlanishi bilan oxirgi dars orasida kamida 45 daqiqalik tanaffus bo'lishi tavsiya etiladi.»"
+  }
+ ]
+}
