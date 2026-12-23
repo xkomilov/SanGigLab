@@ -1,0 +1,562 @@
+{
+ "036": [
+  {
+   "q": "Matn bo'yicha kiyimning asosiy gigiyenik vazifasini belgilaydigan eng muhim talab nima?",
+   "c": "Kiyim osti mikroiqlimini saqlab turish",
+   "w": [
+    "Kiyimning kam ifloslanib oson tozalanishi",
+    "Matoning bo'yoq barqarorligini saqlab turish",
+    "Kiyim massasining og'irligini chegaralash"
+   ],
+   "x": "«Eng muhim talab kiyim osti mikroiqlimini saqlab turishdan iborat, chunki kiyimning asosiy gigiyenik vazifasi aynan shu bilan belgilanadi.»"
+  },
+  {
+   "q": "Bolalar kiyimining birinchi qavatiga qaysi buyumlar kiradi?",
+   "c": "Ichki kiyim, yotoq choyshabi va paypoq mahsulotlari",
+   "w": [
+    "Palto, kurtka va go'daklar uchun konvert mahsulotlari",
+    "Ko'ylak, shim va teri bilan aloqasi cheklangan sviter",
+    "Yomg'irpo'sh, kalta palto va astarli kostyum buyumlari"
+   ],
+   "x": "«Birinchi qavatga teriga bevosita tegadigan ichki kiyim, yotoq choyshabi, yozgi bosh kiyim, paypoq mahsulotlari va ro'mollar kiradi»"
+  },
+  {
+   "q": "1 yoshgacha bolalar uchun birinchi qavat kiyimining gigroskopikligi kamida qancha bo'lishi shart?",
+   "c": "Kamida 14 % bo'lishi",
+   "w": [
+    "Kamida 9 % bo'lishi",
+    "Kamida 6 % bo'lishi",
+    "Kamida 4 % bo'lishi"
+   ],
+   "x": "«gigroskopikligi birinchi qavat uchun 1 yoshgacha kamida 14 %, 1 yoshdan 14 yoshgacha kamida 9 %, o'smirlar uchun kamida 6 % bo'lishi shart»"
+  },
+  {
+   "q": "Birinchi qavat kiyimida 3 yoshgacha bolalar uchun havo o'tkazuvchanlik kamida qancha bo'lishi kerak?",
+   "c": "Kamida 150 dm3/m2s",
+   "w": [
+    "Kamida 100 dm3/m2s",
+    "Kamida 70 dm3/m2s",
+    "Kamida 120 dm3/m2s"
+   ],
+   "x": "«Havo o'tkazuvchanligi birinchi qavatda 3 yoshgacha kamida 150 dm3/m2s»"
+  },
+  {
+   "q": "Birinchi va ikkinchi qavat kiyimlarida elektrostatik maydon kuchlanganligining yo'l qo'yiladigan chegarasi qaysi?",
+   "c": "15 kV/m dan oshmasligi kerak",
+   "w": [
+    "70 kV/m dan oshmasligi kerak",
+    "100 kV/m dan oshmasligi kerak",
+    "150 kV/m dan oshmasligi kerak"
+   ],
+   "x": "«Uning qiymati 15 kV/m dan oshmasligi kerak, chunki yuqori kuchlanganlik kiyimning gigiyenik jihatdan noqulay hisoblanishiga sabab bo'ladi.»"
+  },
+  {
+   "q": "Uchinchi qavat kiyimlari materiallaridagi zararli moddalar qaysi muhitda aniqlanadi?",
+   "c": "Havo muhitida aniqlanadi",
+   "w": [
+    "Suv muhitida aniqlanadi",
+    "Teri sirtida aniqlanadi",
+    "Kiyim sirtida aniqlanadi"
+   ],
+   "x": "«uchinchi qavat materiallaridagi moddalar esa havo muhitida aniqlanadi»"
+  },
+  {
+   "q": "Suv muhitida sinalganda materialning toksiklik indeksi qaysi oraliqda bo'lishi kerak?",
+   "c": "70 dan 120 % gacha",
+   "w": [
+    "80 dan 120 % gacha",
+    "70 dan 150 % gacha",
+    "100 dan 150 % gacha"
+   ],
+   "x": "«Toksiklik indeksi suv muhitida sinalganda 70 dan 120 % gacha»"
+  },
+  {
+   "q": "Go'daklar kiyimi va birinchi qavat kiyimlarida bo'yoqning kir yuvishga chidamliligi kamida necha ball bo'lishi kerak?",
+   "c": "Kamida 4 ball bo'lishi",
+   "w": [
+    "Kamida 3 ball bo'lishi",
+    "Kamida 2 ball bo'lishi",
+    "Kamida 6 ball bo'lishi"
+   ],
+   "x": "«bo'yoqning kir yuvishga, terlashga va quruq ishqalanishga chidamliligi kamida 4 ball bo'lishi kerak»"
+  },
+  {
+   "q": "Go'daklar kiyimida choklar qayerda joylashtiriladi va buning sababi nima?",
+   "c": "Tashqi tomonda, tikuv nozik terini ishqalamasligi sababli",
+   "w": [
+    "Ichki tomonda, teri orqali nafas olishni kamaytirish maqsadida",
+    "Ichki tomonda, kiyimning issiqlik saqlashini oshirish maqsadida",
+    "Tashqi tomonda, kiyimning havo o'tkazishini kamaytirish maqsadida"
+   ],
+   "x": "«Choklar kiyimning tashqi tomonida joylashtiriladi, shunda tikuv bolaning nozik terisini ishqalamaydi va tirnash xavfi kamayadi.»"
+  },
+  {
+   "q": "Mato sinovdan oldin qanday maxsus ishlovdan o'tkaziladi?",
+   "c": "Sovun va soda eritmasida qaynatilib, chayilib quritiladi",
+   "w": [
+    "Sovun va soda eritmasida chayilib, namligicha sinovga olinadi",
+    "Distillangan suvda qaynatilib, sovun eritmasida chayiladi",
+    "Distillangan suvda chayilib, ip yo'nalishi bo'yicha yondiriladi"
+   ],
+   "x": "«u xo'jalik sovuni va kalsiylangan soda eritmasida qaynatilib, distillangan suvda chayiladi va havoda quritiladi»"
+  },
+  {
+   "q": "Mikroskop ostida paxta tolasi qanday ko'rinadi?",
+   "c": "Yassi lentasimon ko'rinishda",
+   "w": [
+    "Notekis tishli ko'rinishda",
+    "Dumaloq va tekis ko'rinishda",
+    "Dumaloq va notekis ko'rinishda"
+   ],
+   "x": "«Paxta tolasi yassi lentasimon, jun notekis tishli, sintetik tola esa dumaloq va tekis ko'rinadi»"
+  }
+ ],
+ "037": [
+  {
+   "q": "Matoning gigroskopikligi deganda qaysi qobiliyat tushuniladi?",
+   "c": "Havodagi suv bug'larini yutib ushlab turish",
+   "w": [
+    "G'ovaklardagi suvni yuvishdan keyin ushlab turish",
+    "O'zi orqali suv bug'larini tashqariga o'tkazish",
+    "Suv bilan bevosita namlanishda massa to'plash"
+   ],
+   "x": "«Gigroskopiklik matoning havo tarkibidagi suv bug'larini o'ziga yutish va ushlab turish qobiliyati bo'lib»"
+  },
+  {
+   "q": "Gigroskopiklik qaysi ikki sharoitda aniqlanadi?",
+   "c": "Tabiiy mikroiqlim va 100 % nisbiy namlik sharoitida",
+   "w": [
+    "Tabiiy mikroiqlim va distillangan suv ichida",
+    "Quritish shkafi va nam bug'idan tozalangan sharoitda",
+    "Nisbiy namlik 45 % va quruq havo sharoitida"
+   ],
+   "x": "«Gigroskopiklik ikki sharoitda aniqlanadi: tabiiy mikroiqlim sharoitida va havo suv bug'i bilan to'liq to'yingan, ya'ni nisbiy namligi 100 % bo'lgan sharoitda.»"
+  },
+  {
+   "q": "Kapron tolasining gigroskopikligi taxminan qancha?",
+   "c": "Kapron uchun 5-7 %",
+   "w": [
+    "Kapron uchun 11-14 %",
+    "Kapron uchun 17-20 %",
+    "Kapron uchun 0,5 %"
+   ],
+   "x": "«sintetik tolalar esa suvni kam yutadi: kapron uchun 5-7 %»"
+  },
+  {
+   "q": "Nisbiy namlik 100 % bo'lganda 100 % paxta matoning gigroskopikligi qancha bo'ladi?",
+   "c": "25,0 % ni tashkil etadi",
+   "w": [
+    "5,03 % ni tashkil etadi",
+    "10,7 % ni tashkil etadi",
+    "44,7 % ni tashkil etadi"
+   ],
+   "x": "«namlik 100 % bo'lganda 25,0 % ni tashkil etadi»"
+  },
+  {
+   "q": "Kuzgi va qishki kiyimning yuza qatlamida gigroskopiklik nima uchun past bo'lishi kerak?",
+   "c": "Namlik o'tib, issiqlik saqlash xususiyati pasaymasligi maqsadida",
+   "w": [
+    "Teri yuzasidagi ter va nam bug'larni tezroq yutish maqsadida",
+    "Teri bilan kiyim orasida quruq muhit saqlash maqsadida",
+    "Kiyim bilan teri orasida quruq muhit saqlash maqsadida"
+   ],
+   "x": "«Aks holda yog'ingarchilik va havo namligi kiyimga o'tib, uning issiqlik saqlash xususiyatini pasaytiradi»"
+  },
+  {
+   "q": "Ikkinchi qavat kiyimlarida o'smirlar uchun gigroskopiklikning eng kam qiymati qaysi?",
+   "c": "Kamida 4 % bo'lishi",
+   "w": [
+    "Kamida 7 % bo'lishi",
+    "Kamida 8 % bo'lishi",
+    "Kamida 10 % bo'lishi"
+   ],
+   "x": "«7 yoshdan 14 yoshgacha kamida 7 %, o'smirlar uchun kamida 4 % bo'lishi kerak»"
+  },
+  {
+   "q": "Bolalar konverti astari uchun gigroskopiklik kamida qancha talab qilinadi?",
+   "c": "Astar uchun kamida 10 %",
+   "w": [
+    "Astar uchun kamida 4 %",
+    "Astar uchun kamida 6 %",
+    "Astar uchun kamida 14 %"
+   ],
+   "x": "«Bolalar adyoli astari uchun 4 %, bolalar konverti astari uchun 10 % talab qilinadi»"
+  },
+  {
+   "q": "Maksimal gigroskopiklikni aniqlashda namunalar dastlab qanday tayyorlanadi?",
+   "c": "Quritish shkafida doimiy massagacha quritiladi",
+   "w": [
+    "Distillangan suvda 2 soat davomida ushlanadi",
+    "Eksikator havo muhitida 24 soat ushlanadi",
+    "Filtr qog'ozi bilan yengil quritilib tortiladi"
+   ],
+   "x": "«Maksimal gigroskopiklikni aniqlashda ular quritish shkafida doimiy massa holatigacha quritilib, nam bug'idan tozalanadi.»"
+  },
+  {
+   "q": "Eksikatorga joylangan namunalar qachon qayta tortiladi?",
+   "c": "1 hamda 24 soatdan keyin",
+   "w": [
+    "2 hamda 12 soatdan keyin",
+    "3 hamda 5 soatdan keyin",
+    "10 hamda 12 soatdan keyin"
+   ],
+   "x": "«1 hamda 24 soatdan keyin yana tortilib, o'rtacha massa qaytadan hisoblanadi»"
+  },
+  {
+   "q": "Maksimal gigroskopiklik qaysi tartibda hisoblanadi?",
+   "c": "Massalar farqi quruq massaga bo'linib, 100 ga ko'paytiriladi",
+   "w": [
+    "Massalar farqi ho'l massaga bo'linib, 100 ga ko'paytiriladi",
+    "Ho'l massa quruq massaga bo'linib, 100 ga ko'paytiriladi",
+    "Massalar yig'indisi quruq massaga bo'linib, 100 ga ko'paytiriladi"
+   ],
+   "x": "«Maksimal gigroskopiklik namlangan va quruq namuna massalarining farqini quruq namuna massasiga bo'lib, 100 ga ko'paytirish orqali foizda topiladi.»"
+  },
+  {
+   "q": "Suv tutish xossasining qiymati nimaga bog'liq bo'ladi?",
+   "c": "G'ovaklik hajmiga bog'liq",
+   "w": [
+    "Havo namligi darajasiga bog'liq",
+    "Havodagi bug' adsorbsiyasiga bog'liq",
+    "Tola kimyoviy tabiatiga bog'liq"
+   ],
+   "x": "«Suv tutish xossasi matoning g'ovaklaridagi suvni ushlab turishini bildiradi va uning qiymati g'ovaklik hajmiga bog'liq bo'ladi.»"
+  }
+ ],
+ "038": [
+  {
+   "q": "Matoning bug' o'tkazuvchanligi qaysi birlikda ifodalanadi?",
+   "c": "g/m2 soat birligida",
+   "w": [
+    "dm3/m2s birligida",
+    "g/m3 soat birligida",
+    "dm3/m2 soat birligida"
+   ],
+   "x": "«Birlik g/m2 soat ko'rinishida yoziladi va qiymat qanchalik katta bo'lsa, mato namlikni shunchalik yaxshi o'tkazadi.»"
+  },
+  {
+   "q": "Kiyim bug'ning chiqishiga to'sqinlik qilganda organizmda qanday holat yuzaga keladi?",
+   "c": "Bug'lanish sekinlashib, qizib ketish ehtimoli ortadi",
+   "w": [
+    "Bug'lanish kuchayib, organizm sovib ketish ehtimoli ortadi",
+    "Terlash buzilib, teri qulay holatga kelish ehtimoli ortadi",
+    "Havo almashinuvi yaxshilanib, issiqlik chiqarish ortadi"
+   ],
+   "x": "«Kiyim bug'ning chiqishiga to'sqinlik qilsa, bug'lanish sekinlashadi, organizm issiqlikni yetarlicha chiqara olmaydi va qizib ketish ehtimoli ortadi.»"
+  },
+  {
+   "q": "Kiyim osti mikroiqlimi qaysi ko'rsatkichlardan tashkil topadi?",
+   "c": "Harorat, namlik va havo harakatidan",
+   "w": [
+    "Massa, qalinlik va mato zichligidan",
+    "G'ovaklik, qalinlik va massadan",
+    "Gazlar, bug'lar va yog'lardan"
+   ],
+   "x": "«Bu mikroiqlim harorat, namlik va havo harakatidan tashkil topadi»"
+  },
+  {
+   "q": "Paxtali madapolamning bug' o'tkazuvchanligi soatiga qancha?",
+   "c": "Soatiga 16,2 g/m2",
+   "w": [
+    "Soatiga 4,62 g/m2",
+    "Soatiga 1,09 g/m2",
+    "Soatiga 15 g/m2"
+   ],
+   "x": "«Paxtali madapolamda u soatiga 16,2 g/m2»"
+  },
+  {
+   "q": "Kapron matosi madapolamga nisbatan bug'ni taqriban necha baravar kam o'tkazadi?",
+   "c": "Taxminan 15 baravar",
+   "w": [
+    "Taxminan 4 baravar",
+    "Taxminan 8 baravar",
+    "Taxminan 2 baravar"
+   ],
+   "x": "«kapron madapolamga nisbatan taxminan 15 baravar kam bug' o'tkazadi»"
+  },
+  {
+   "q": "Yozgi kiyimda bug' o'tkazuvchanlikning birinchi darajali ahamiyatga ega bo'lish sababi nima?",
+   "c": "Organizm issiqlikni asosan bug'lanish orqali yo'qotadi",
+   "w": [
+    "Organizm namlikni asosan mato yutishi orqali saqlaydi",
+    "Kiyim sovuq havoni asosan tashqi qatlamda to'xtatadi",
+    "Mato issiqlikni asosan qalinlik ortishi orqali saqlaydi"
+   ],
+   "x": "«Issiq mavsumda organizm issiqlikni asosan bug'lanish orqali yo'qotadi, shuning uchun bug' o'tkazuvchanlik birinchi darajali ahamiyat kasb etadi.»"
+  },
+  {
+   "q": "Ustki kiyimning tashqi qatlami qanday xossaga ega bo'lishi lozim?",
+   "c": "Gigroskopikligi past va gidrofob bo'lishi",
+   "w": [
+    "Gigroskopikligi yuqori va gidrofil bo'lishi",
+    "Havo o'tkazuvchanligi yuqori va ajurli bo'lishi",
+    "Bug' o'tkazuvchanligi past va sintetik bo'lishi"
+   ],
+   "x": "«Tashqi qatlam esa atmosfera namligini yutmasligi uchun gigroskopikligi past va gidrofob xossali bo'lishi lozim»"
+  },
+  {
+   "q": "Mato qalinligi oshganda qanday o'zgarish kuzatiladi?",
+   "c": "Havo qatlami ko'payib, bug'ning o'tish yo'li uzayadi",
+   "w": [
+    "Havo qatlami kamayib, bug'ning o'tish yo'li uzayadi",
+    "Havo qatlami kamayib, issiqlik o'tkazuvchanlik ortadi",
+    "Havo qatlami ko'payib, issiqlik o'tkazuvchanlik ortadi"
+   ],
+   "x": "«Mato qalinligi oshgan sari unda havo qatlami ko'payadi va issiqlik o'tkazuvchanlik kamayadi, shuningdek bug'ning o'tish yo'li uzayadi.»"
+  },
+  {
+   "q": "Bug' o'tkazuvchanlik bo'yicha sonli me'yor bo'lmaganda kiyim qanday baholanadi?",
+   "c": "Tabiiy mato ko'rsatkichlari bilan taqqoslab",
+   "w": [
+    "Havo o'tkazuvchanlikning sonli normasiga qarab",
+    "Sintetik mato ko'rsatkichlari bilan taqqoslab",
+    "Taxminiy raqamli chegara qiymatiga solishtirib"
+   ],
+   "x": "«kiyim ushbu talab jihatidan sifat bo'yicha, ya'ni tabiiy mato ko'rsatkichlari bilan taqqoslab baholanadi»"
+  },
+  {
+   "q": "Yangi tug'ilgan chaqaloqlar va 3 yoshgacha bolalar uchun ichki kiyim qanday matodan tikiladi?",
+   "c": "Toza tabiiy matolardan tikiladi",
+   "w": [
+    "Sintetik tolali matolardan tikiladi",
+    "Kimyoviy tola qo'shilgan matolardan",
+    "Gidrofob xossali matolardan tikiladi"
+   ],
+   "x": "«Yangi tug'ilgan chaqaloqlar va 3 yoshgacha bolalar uchun ichki kiyim toza tabiiy matolardan tikiladi.»"
+  },
+  {
+   "q": "Bug' o'tkazuvchanlik sinovidan oldin ip yo'nalishi bo'yicha qanday namunalar kesiladi?",
+   "c": "10x10 sm o'lchamli 10-12 ta",
+   "w": [
+    "10x10 sm o'lchamli 3-5 ta",
+    "1 m2 o'lchamli 10-12 ta",
+    "1 m2 o'lchamli 3-5 ta"
+   ],
+   "x": "«So'ng ip yo'nalishi bo'yicha 10x10 sm o'lchamli 10-12 ta namuna kesib olinadi»"
+  }
+ ],
+ "039": [
+  {
+   "q": "Bir mahsulotdan bir necha maqsadda namuna olinganda qaysi tahlil namunasi birinchi olinadi?",
+   "c": "Mikrobiologik tahlil namunasi",
+   "w": [
+    "Fizik-kimyoviy tahlil namunasi",
+    "Organoleptik baholash namunasi",
+    "Kaloriyani aniqlash namunasi"
+   ],
+   "x": "«mikrobiologik tahlil uchun namuna fizik-kimyoviy va organoleptik tahlil namunalaridan oldin olinadi»"
+  },
+  {
+   "q": "Idish va asboblar avtoklavda bug' bilan qaysi rejimda sterillanadi?",
+   "c": "121 darajada 30 daqiqa",
+   "w": [
+    "121 darajada 60 daqiqa",
+    "130 darajada 60 daqiqa",
+    "175 darajada 30 daqiqa"
+   ],
+   "x": "«Idish va asboblar bug' bilan avtoklavda 121 darajada 30 daqiqa»"
+  },
+  {
+   "q": "Me'yoriy hujjatda miqdor belgilanmagan bo'lsa, transport qadog'idagi mahsulotdan mikrobiologik tahlilga qancha namuna olinadi?",
+   "c": "1000 g yoki 1000 sm3 gacha",
+   "w": [
+    "100 g yoki 100 sm3 gacha",
+    "5 g yoki 20 sm3 gacha",
+    "bitta donadan 100 g gacha"
+   ],
+   "x": "«transport qadog'idagi mahsulotdan esa 1000 g yoki 1000 sm3 gacha olinadi»"
+  },
+  {
+   "q": "Bir litrdan ortiq suyuq mahsulot idishidan namuna qanday olinadi?",
+   "c": "Kamida uch qatlamdan olinadi",
+   "w": [
+    "Idishning yuqori qatlamidan olinadi",
+    "Qozon devoridan 3 sm masofadan",
+    "Tarelkadagi bitta porsiyadan olinadi"
+   ],
+   "x": "«Bir litrdan ortiq suyuq mahsulot idishidan namuna kamida uch qatlamdan olinadi»"
+  },
+  {
+   "q": "Ta'lim muassasalarida sutkalik namunalar qaysi haroratda saqlanadi?",
+   "c": "+2 dan +6 darajagacha",
+   "w": [
+    "4±2 dan +10 darajagacha",
+    "minus 15 dan 0 darajagacha",
+    "45–50 darajagacha"
+   ],
+   "x": "«maxsus muzlatkichda yoki muzlatkichning ajratilgan joyida +2 dan +6 darajagacha haroratda saqlanadi»"
+  },
+  {
+   "q": "Kaloriya tahlili uchun suyuq taom qanday tayyorlanadi?",
+   "c": "Quyuqlashguncha bug'latilib, sovitib qayta o'lchanadi",
+   "w": [
+    "Go'sht va smetana qo'shib, darhol gomogenlanadi",
+    "Gorelka alangasida kuydirilib, so'ng qadoqlanadi",
+    "Izotermik idishda muzlatilib, keyin eritib o'lchanadi"
+   ],
+   "x": "«suyuq taom quyuqlashguncha bug'latiladi va sovitilib massasi qayta o'lchanadi»"
+  },
+  {
+   "q": "Kaloriya tahlilida yog' va oqsil mos ravishda qaysi usullarda aniqlanadi?",
+   "c": "Yog' Gerber, oqsil kyeldal usulida",
+   "w": [
+    "Yog' kyeldal, oqsil Gerber usulida",
+    "Yog' quritish, oqsil bug'latish usulida",
+    "Yog' Gerber, oqsil quritish usulida"
+   ],
+   "x": "«yog' Gerber usuli bilan, oqsil esa kyeldal usuli bilan aniqlanadi»"
+  },
+  {
+   "q": "Ovqatlanish muassasasida taomlarni mikrobiologik tekshirish qancha davriylikda o'tkaziladi?",
+   "c": "Kamida chorakda bir marta",
+   "w": [
+    "Kamida yiliga bir marta",
+    "Kamida yiliga ikki marta",
+    "Kamida 24 soatda bir marta"
+   ],
+   "x": "«Mikrobiologik tekshirish kamida chorakda bir marta o'tkaziladi.»"
+  },
+  {
+   "q": "Ratsionni premiks bilan vitaminlashtirishda qaysi qoidaga amal qilinadi?",
+   "c": "Vitaminlashtirilgan taom qayta isitilmaydi",
+   "w": [
+    "Vitaminlashtirilgan taom qayta isitiladi",
+    "Premiks birinchi taomga qo'shib isitiladi",
+    "Premiks miqdori porsiyalarga tortilmaydi"
+   ],
+   "x": "«Vitaminlashtirish tibbiyot xodimi nazorati ostida o'tkaziladi, vitaminlashtirilgan taomni qayta isitish mumkin emas»"
+  },
+  {
+   "q": "Muzlatilgan mahsulot namunalari laboratoriyaga qanday sharoitda tashiladi?",
+   "c": "Minus 15 darajadan yuqori bo'lmagan haroratda",
+   "w": [
+    "5 darajada olti soatdan oshmaydigan muddatda",
+    "+2 dan +6 darajagacha muzlatkich haroratida",
+    "4±2 darajada eritilgan holatdagi haroratda"
+   ],
+   "x": "«Muzlatilgan mahsulot namunalari izotermik idishda yoki quruq muz bilan, minus 15 darajadan yuqori bo'lmagan haroratda»"
+  },
+  {
+   "q": "Sabab aniq bo'lmagan tashqi o'zgarishlari bor mahsulot qanday tasniflanadi?",
+   "c": "Shubhali mahsulot deb",
+   "w": [
+    "Normal mahsulot deb",
+    "Buzilgan mahsulot deb",
+    "Bombajli mahsulot deb"
+   ],
+   "x": "«Mikroorganizmlar ko'payishidan kelib chiqqan o'zgarishlari bo'lmagan mahsulot normal, sabab aniq bo'lmagan o'zgarishlari borlari shubhali»"
+  }
+ ],
+ "040": [
+  {
+   "q": "Tebranish kasalligining asosiy sababi nima?",
+   "c": "Ishlab chiqarish tebranishining uzoq muddatli ta'siri",
+   "w": [
+    "Ish joyidagi sovuq va shamolning qisqa muddatli ta'siri",
+    "Davriy tibbiy ko'riklardan o'tkazmaslikning ta'siri",
+    "Ishchining yoshi va periferik retseptor o'zgarishlari"
+   ],
+   "x": "«Kasallikning asosiy sababi ishlab chiqarish muhitidagi tebranishning ishchi organizmiga uzoq vaqt davomida ta'sir qilishidir.»"
+  },
+  {
+   "q": "Mahalliy tebranish organizmga qaysi yo'l bilan uzatiladi?",
+   "c": "Qo'l orqali uzatiladi",
+   "w": [
+    "Tayanch yuzalar orqali",
+    "Ichki a'zolar orqali",
+    "Havo harakati orqali"
+   ],
+   "x": "«mahalliy tebranish qo'l orqali, umumiy tebranish esa tayanch yuzalar orqali butun tanaga uzatiladi»"
+  },
+  {
+   "q": "Umumiy tebranishning transport-texnologik toifasiga qaysi mashinalar kiradi?",
+   "c": "Ekskavator va kran",
+   "w": [
+    "Traktor va kombayn",
+    "Stasionar mashinalar",
+    "Buldozer va yuk avtomobili"
+   ],
+   "x": "«Birinchi toifaga traktor, kombayn, og'ir yuk avtomobili va buldozer, ikkinchisiga ekskavator va kran, uchinchisiga esa stasionar mashinalar kiradi»"
+  },
+  {
+   "q": "Mahalliy tebranishning o'rta chastotali diapazoni qaysi oktava polosalari bilan aniqlanadi?",
+   "c": "31,5 va 63 Hz polosalari",
+   "w": [
+    "8 va 16 Hz polosalari",
+    "125 va 250 Hz polosalari",
+    "500 va 1000 Hz polosalari"
+   ],
+   "x": "«o'rta chastotali 31,5 va 63 Hz, yuqori chastotali 125, 250, 500 va 1000 Hz oktava polosalari bilan aniqlanadi»"
+  },
+  {
+   "q": "Ish joyida tebranishning normalanadigan ko'rsatkichi sifatida nima olinadi?",
+   "c": "Ekvivalent tuzatilgan tezlanishning 8 soatlik qiymati",
+   "w": [
+    "Tebranish amplitudasining bir daqiqalik eng katta qiymati",
+    "Tebranuvchi asbobni ushlash kuchining kunlik qiymati",
+    "Tebranish chastotasining 24 soatlik o'rtacha qiymati"
+   ],
+   "x": "«Ish joylarida tebranishning normalanadigan ko'rsatkichi sifatida ish kuni uchun ekvivalent tuzatilgan tebranma tezlanishning 8 soatlik qiymati olinadi.»"
+  },
+  {
+   "q": "Mahalliy tebranish darajasi normadan qancha ortganda ishlashga yo'l qo'yilmaydi?",
+   "c": "12 dB, ya'ni 4 baravar",
+   "w": [
+    "6 dB, ya'ni 2 baravar",
+    "3 dB, ya'ni 1,5 baravar",
+    "8 dB, ya'ni 3 baravar"
+   ],
+   "x": "«Mahalliy tebranish darajasi sanitariya qoidalaridagi normadan 12 dB (4 baravar)»"
+  },
+  {
+   "q": "Sovuq sharoit tebranish ta'sirini qanday kuchaytiradi?",
+   "c": "Tomirlar torayishini oshirib, qon aylanishini buzadi",
+   "w": [
+    "Tomirlar torayishini kamaytirib, kasallik muddatini uzaytiradi",
+    "Tebranish chastotasini oshirib, amplitudani kuchaytiradi",
+    "Periferik retseptorlarga ta'sir qilib, mushaklar zo'riqishini kamaytiradi"
+   ],
+   "x": "«Sovuq tomirlarning torayishini oshiradi, tebranish esa bu jarayonni chuqurlashtirib, qon aylanishining buzilishiga olib keladi»"
+  },
+  {
+   "q": "Tebranish bilan bog'liq kasbda ish boshlash uchun qaysi yosh kritik hisoblanadi?",
+   "c": "18 yoshdan oldin yoki 45 yoshdan keyin",
+   "w": [
+    "14 yoshdan oldin yoki 35 yoshdan keyin",
+    "21 yoshdan oldin yoki 30 yoshdan keyin",
+    "25 yoshdan oldin yoki 40 yoshdan keyin"
+   ],
+   "x": "«kritik yoshda, ya'ni 18 yoshdan oldin yoki 45 yoshdan keyin ish boshlash xavfni oshiradi»"
+  },
+  {
+   "q": "Issiq iqlim sharoitida kasallikning dastlabki belgilari ko'pincha necha yillik mehnat faoliyatidan keyin paydo bo'ladi?",
+   "c": "10-14 yillik faoliyatdan keyin",
+   "w": [
+    "1-3 yillik faoliyatdan keyin",
+    "3-5 yillik faoliyatdan keyin",
+    "20-25 yillik faoliyatdan keyin"
+   ],
+   "x": "«kasallikning dastlabki belgilari ko'pincha 10-14 yillik mehnat faoliyatidan keyin paydo bo'ladi»"
+  },
+  {
+   "q": "Tebranish ta'sirida qon tomirlarining reflektor torayishi nimaga olib keladi?",
+   "c": "Somatik nervlar tolalarining ishemiyasiga",
+   "w": [
+    "Somatik nervlar tolalarining rivojlanishiga",
+    "Qon tomirlar devorining o'tkazuvchanligi kamayishiga",
+    "Qo'l to'qimalarida kislorodning ko'payishiga"
+   ],
+   "x": "«Tebranish ta'sirida qon tomirlarining reflektor torayishi somatik nervlar tolalarining ishemiyasiga olib keladi.»"
+  },
+  {
+   "q": "Kasallikning erta aniqlanishi uchun xodimlarga nisbatan qanday chora zarur?",
+   "c": "Dastlabki va davriy majburiy tibbiy ko'rik",
+   "w": [
+    "Mashinalarni ishga tushirishdan keyingi ta'mirlash",
+    "Tanaffussiz uzluksiz ishlash rejimini joriy etish",
+    "Ish joyida havo harakati tezligini kuchaytirish"
+   ],
+   "x": "«Xodimlarni dastlabki va davriy majburiy tibbiy ko'riklardan o'tkazmaslik, fizioterapiya, qo'l-oyoq massaji va issiqlik muolajalarining yo'qligi kasallikning erta aniqlanmasligiga va rivojlanishiga olib keladi.»"
+  }
+ ]
+}

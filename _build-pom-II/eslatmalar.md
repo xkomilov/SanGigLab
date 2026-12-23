@@ -50,3 +50,14 @@
 - 049: matni 050 matni bilan bir xil (faqat sarlavha farq qiladi); savollar turli jihatlardan tuzildi.
 - 049: atmosfera CO2 foni 0,03 % deb berilgan (hozirgi o'lchovlar taxminan 0,04 %); tekshirish tavsiya etiladi.
 - 050: CO2 foizini A va B orqali hisoblashning aniq formulasi matnda berilmagan.
+- 051: Krotov asbobida tortish tezligi 25 l/daqiqa deb berilgan, hisoblash misolida esa 15 l/daqiqa (45 l; umumiy bakteriyalar uchun tavsiya etilgan 100 l dan kam). Misol faqat arifmetika uchun ishlatildi.
+- 052: Matnda SHNQ 2.01.04-18 keltirilgan, adabiyotlar ro'yxatida esa SHNQ 2.08.05-23; SHNQ raqami savol qilinmadi.
+- 053: "past arterial bosimning ko'tarilishi" iborasi tushunarsiz va ziddiyatli; savolga olinmadi.
+- 055: Kunlik namunada 100 g miqdor salat, birinchi, uchinchi taom va garnirlar uchun aytilgan, ikkinchi taom tilga olinmagan; miqdor savol qilinmadi.
+- 056: 3-kategoriya tavsifida "chegara holati belgilari paydo bo'ladi" va "organizm mehnatga to'liq moslashgan holda qoladi" o'zaro zid.
+- 056: 1-2-kategoriya "namuna bo'ladi" deyilgan gapning davomida "funksional buzilishigacha yetishi mumkin" deyilgan; zid (4-6-kategoriyaga tegishli bo'lsa kerak).
+- 057: "Gazning o'zi cheklangan darajada zararsiz bo'lsa ham" iborasi g'aliz va noaniq.
+- 059: "Bunday talablar tashqi havo sifatidan ham bog'liq, ... hisobga olinadi" gapi buzilgan va takroriy.
+- 060: "Haftalik yuklama o'quv haftasi davomida tekis taqsimlanadi" gapi eng katta yuklama seshanba-chorshanbaga qo'yilishi qoidasiga zid ko'rinadi.
+- 060: "1-sinfda darslar faqat birinchi smenada va olti kunlik haftada o'tkaziladi" - 1-sinf uchun olti kunlik hafta shubhali, asl SanQvaN bilan tekshirish kerak.
+- 060: "o'rtacha va past ballli fanlar boshqa kunlarga nisbatan ko'proq qo'yiladi" gapi buzilgan, ma'nosi qoidaga zid.
