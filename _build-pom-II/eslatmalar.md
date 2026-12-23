@@ -119,3 +119,8 @@
 - 101: matnda t = 3 ishonchliligi 99,0 foiz deyilgan, statistikada odatda 99,7 foiz; savolga olinmadi.
 - 102: "bir nuqtada kamida uchta namuna" va "fibrogen aerozollarda bitta namuna ham yetarli" bandlari o'zaro zid ko'rinadi; savolga olinmadi.
 - 103: muzqaymoq sinamasini minus 2 darajadan yuqori bo'lmagan haroratda saqlash shubhali (odatda ancha past); savolga olinmadi.
+- 116: mikroiqlim o'lchash balandligi (1,0 / 1,5 m) 117-mavzudagi 0,1; 1,0; 1,7 m bilan farq qiladi; savolga olinmadi.
+- 117: o'lchash balandliklari (0,1; 1,0; 1,7 m) 116-mavzuga zid; yuza harorati haqidagi gap ikki marta takrorlangan.
+- 118: "Tezkor usullar aniqlash sezgirligi yetarli bo'lmagani sababli ... qo'llanadi" jumlasi mantiqan teskari; savolga olinmadi.
+- 119: bir nechta modda va fizik omil uchun nisbiy miqdorlar yig'indisi "0,8 dan oshmasligi" shubhali (odatda 1); savolga olinmadi.
+- 119: "chunki bunday obyektlar ifloslanishga eng sezgir" izohi noto'g'ri joyga (ruxsat etilgan yordamchi inshootlar gapiga) tushgan.

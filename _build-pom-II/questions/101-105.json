@@ -1,0 +1,562 @@
+{
+ "101": [
+  {
+   "q": "Murojaatlar bo'yicha o'rganish usuli nima sababdan ko'proq qo'llanadi?",
+   "c": "Qisqa vaqtda dinamikani o'rganishga imkon beradi",
+   "w": [
+    "Kasb kasalligiga shubha qilinganlarni aniq ajratib beradi",
+    "Har bir omilning ta'sir ulushini miqdoriy aniqlab beradi",
+    "Hududlar bo'yicha o'zgarishni sxematik xaritada ko'rsatadi"
+   ],
+   "x": "«Murojaatlar bo'yicha usul qisqa vaqtda dinamikani o'rganishga imkon bergani uchun ko'proq qo'llanadi»"
+  },
+  {
+   "q": "Intensiv ko'rsatkich nimani ifodalaydi?",
+   "c": "Hodisaning muhitda tarqalish darajasini",
+   "w": [
+    "Qismning butunga nisbatan ulushini foizda",
+    "Muhitning yordam bilan ta'minlanganligini",
+    "Guruhlar farqining tasodifiy emasligini"
+   ],
+   "x": "«Intensiv ko'rsatkich hodisaning muhitda tarqalish darajasini ko'rsatadi.»"
+  },
+  {
+   "q": "50 000 aholida bir yilda 350 o'lim qayd bo'lsa, umumiy o'lim ko'rsatkichi qancha bo'ladi?",
+   "c": "7 promille",
+   "w": [
+    "7 foiz",
+    "70 promille",
+    "0,7 promille"
+   ],
+   "x": "«Masalan, 50 000 aholida bir yilda 350 o'lim bo'lsa, ko'rsatkich 350 × 1000 / 50 000 = 7 promilleni tashkil etadi.»"
+  },
+  {
+   "q": "Vaqtincha mehnatga layoqatsizlik ko'rsatkichi qaysi asosga hisoblanadi?",
+   "c": "Har 100 ishchiga",
+   "w": [
+    "Har 1000 aholiga",
+    "Har 10 000 aholiga",
+    "Har 100 000 aholiga"
+   ],
+   "x": "«vaqtincha mehnatga layoqatsizlik esa har 100 ishchiga hisoblanadi»"
+  },
+  {
+   "q": "Ekstensiv ko'rsatkich hisobining to'g'riligini nima ko'rsatadi?",
+   "c": "Ulushlar yig'indisining 100 foizga teng bo'lishi",
+   "w": [
+    "Har bir ulushning o'rtacha xatodan kichik bo'lishi",
+    "Kuzatuvlar sonining har bir guruhda teng bo'lishi",
+    "Ulushlarning oldingi davr qiymatiga mos kelishi"
+   ],
+   "x": "«Ulushlar yig'indisi 100 foizga teng bo'lishi hisobning to'g'riligini ko'rsatadi»"
+  },
+  {
+   "q": "Nisbiy ko'rsatkichning o'rtacha xatosi qaysi formula bilan topiladi?",
+   "c": "Formula m = √(P·q / n)",
+   "w": [
+    "Formula m = √(P·n / q)",
+    "Formula m = √(q·n / P)",
+    "Formula m = P·q / √n"
+   ],
+   "x": "«Nisbiy ko'rsatkichning o'rtacha xatosi m = √(P·q / n) formulasi bilan topiladi»"
+  },
+  {
+   "q": "Tibbiy va biologik tadqiqotlarda 95 foizli aniqlik uchun ishonchlilik mezoni nechaga teng olinadi?",
+   "c": "t = 2 mezonida baholanadi",
+   "w": [
+    "t = 1 mezonida baholanadi",
+    "t = 3 mezonida baholanadi",
+    "t = 30 mezonida baholanadi"
+   ],
+   "x": "«ishonchliligi esa o'rtacha xato va t = 2 mezonida 95 foizli chegara bilan baholanadi»"
+  },
+  {
+   "q": "520 bolaning 26 tasida surunkali tonzillit topilib, m ≈ 0,95 bo'lsa, 95 foizli ishonchlilik chegarasi qanday bo'ladi?",
+   "c": "3,1 dan 6,9 foizgacha",
+   "w": [
+    "4,05 dan 5,95 foizgacha",
+    "2,15 dan 7,85 foizgacha",
+    "5,0 dan 6,9 foizgacha"
+   ],
+   "x": "«chegara 5 ± 2 × 0,95, ya'ni 3,1 dan 6,9 foizgacha bo'ladi»"
+  },
+  {
+   "q": "Omilning kasallanishga ta'sir ulushini miqdoriy aniqlash uchun qaysi usullar qo'llanadi?",
+   "c": "Xi-kvadrat va dispersion tahlil",
+   "w": [
+    "Proporsiya va ekstensiv hisoblash",
+    "Sektorli va radial diagrammalar",
+    "Kartogramma va kartodiagramma"
+   ],
+   "x": "«xususan xi-kvadrat va dispersion tahlil qo'llanadi»"
+  },
+  {
+   "q": "Kasallanishning yil mavsumi bo'yicha o'zgarishini tasvirlash uchun qaysi diagramma mos keladi?",
+   "c": "Radial diagramma",
+   "w": [
+    "Ustunli diagramma",
+    "Sektorli diagramma",
+    "Figurali diagramma"
+   ],
+   "x": "«Radial diagramma kasallanish ko'rsatkichining yil mavsumi bo'yicha o'zgarishini tasvirlaydi.»"
+  },
+  {
+   "q": "Chiziqli diagrammada absissa o'qiga nima qo'yiladi?",
+   "c": "Vaqt, ya'ni yillar yoki oylar",
+   "w": [
+    "Kasallanish ko'rsatkichi qiymati",
+    "Kasalliklar tarkibining ulushi",
+    "Ko'rsatkichning o'rtacha xatosi"
+   ],
+   "x": "«Absissa o'qida yillar yoki oylar, ordinata o'qida kasallanish ko'rsatkichi belgilanadi»"
+  }
+ ],
+ "102": [
+  {
+   "q": "Changni miqdoriy aniqlashning asosiy usuli qaysi?",
+   "c": "Tortish (gravimetrik) usuli",
+   "w": [
+    "Zarrachalarni sanash usuli",
+    "Aseton bug'ida eritish usuli",
+    "Okulyar o'lchagich usuli"
+   ],
+   "x": "«Asosiy usul tortish (gravimetrik) usuli bo'lib»"
+  },
+  {
+   "q": "Zarrachalarni sanash usuli amalda nima uchun juda kam qo'llanadi?",
+   "c": "Natijani baholash uchun tasdiqlangan me'yor yo'q",
+   "w": [
+    "Filtr qaynayotgan aseton bug'ida erimay qoladi",
+    "Aspirator tezligini reometr bilan belgilab bo'lmaydi",
+    "Namuna olish uchun uch smena vaqt talab qilinadi"
+   ],
+   "x": "«Natijani baholash uchun tasdiqlangan me'yor mavjud emasligi sababli bu usul amalda juda kam qo'llanadi»"
+  },
+  {
+   "q": "Chang namunasini olishda keng qo'llanadigan filtr qaysi?",
+   "c": "Zaryadlangan matodan tayyorlangan AFA filtri",
+   "w": [
+    "Oddiy filtr qog'ozidan yasalgan allonj",
+    "Aseton bug'ida ishlangan predmet oynasi",
+    "Rezina nayga o'rnatilgan reometr kamerasi"
+   ],
+   "x": "«elektr zaryadlangan matodan tayyorlangan AFA filtrlari keng qo'llanadi»"
+  },
+  {
+   "q": "Aspiratsiya tizimida reometr qanday vazifani bajaradi?",
+   "c": "O'tayotgan havo hajmini ko'rsatadi",
+   "w": [
+    "Filtrdagi chang massasini o'lchaydi",
+    "Zarrachalarning o'lchamini aniqlaydi",
+    "Filtrni nazorat nuqtasida ushlab turadi"
+   ],
+   "x": "«o'tayotgan havo hajmini ko'rsatuvchi reometr va analitik tarozi zarur bo'ladi»"
+  },
+  {
+   "q": "Fibrogen aerozollar uchun bir nuqtada namuna olishning jami vaqti qancha?",
+   "c": "30 daqiqa",
+   "w": [
+    "10 daqiqa",
+    "15 daqiqa",
+    "60 daqiqa"
+   ],
+   "x": "«Fibrogen ta'sirli aerozollar uchun bir nuqtadagi namuna olishning jami vaqti 30 daqiqani tashkil etadi.»"
+  },
+  {
+   "q": "Chang namunasini olishda filtr orqali havo qanday tezlikda o'tkazilishi tavsiya etiladi?",
+   "c": "Kamida 10 l/min",
+   "w": [
+    "Ko'pi bilan 10 l/min",
+    "Kamida 1 l/min",
+    "Ko'pi bilan 5 l/min"
+   ],
+   "x": "«Chang uchun filtr orqali o'tayotgan havo tezligi 10 l/min dan kam bo'lmasligi tavsiya etiladi.»"
+  },
+  {
+   "q": "Changlanganlik (mg/m3) qaysi formula bilan hisoblanadi?",
+   "c": "X = (m2 - m1) x 1000 / V20",
+   "w": [
+    "X = (m1 - m2) x V20 / 1000",
+    "X = (m2 + m1) x 1000 / V20",
+    "X = (m2 - m1) x V20 / 1000"
+   ],
+   "x": "«Changlanganlik X = (m2 - m1) x 1000 / V20 formulasi bilan mg/m3 da hisoblanadi.»"
+  },
+  {
+   "q": "Tarkibida 70 foizdan ortiq SiO2 bo'lgan changning smenalik o'rtacha ruxsat etilgan konsentratsiyasi qancha?",
+   "c": "Smenalik o'rtacha 1 mg/m3",
+   "w": [
+    "Smenalik o'rtacha 2 mg/m3",
+    "Smenalik o'rtacha 4 mg/m3",
+    "Smenalik o'rtacha 6 mg/m3"
+   ],
+   "x": "«70 foizdan ortiq SiO2 bo'lsa, eng yuqori bir martalik konsentratsiya 3, smenalik o'rtacha 1 mg/m3 ni tashkil etadi»"
+  },
+  {
+   "q": "I xavflilik sinfidagi moddalar uchun havo nazorati qanday davriylikda o'tkaziladi?",
+   "c": "10 kunda kamida bir marta",
+   "w": [
+    "Har oyda kamida bir marta",
+    "Har chorakda kamida bir marta",
+    "Yilda kamida bir marta"
+   ],
+   "x": "«I sinf uchun 10 kunda kamida bir marta»"
+  },
+  {
+   "q": "Dispersligini aniqlash uchun preparat tayyorlashda filtr qanday ishlanadi?",
+   "c": "Filtr qaynayotgan aseton bug'iga tutiladi",
+   "w": [
+    "Filtr aspirator yordamida havo bilan tortiladi",
+    "Filtr analitik tarozida qayta tortiladi",
+    "Filtr allonj moslamasida ushlab turiladi"
+   ],
+   "x": "«filtrning chang o'tirgan tomoni predmet oynasiga qo'yilib, qaynayotgan aseton bug'iga tutiladi»"
+  },
+  {
+   "q": "Dispers tahlilda chang zarrachalari qaysi o'lcham guruhlariga bo'linadi?",
+   "c": "5 mikrongacha, 5-10 va 10 mikrondan yirik",
+   "w": [
+    "2 mikrongacha, 2-5 va 5 mikrondan yirik",
+    "10 mikrongacha, 10-70 va 70 mikrondan yirik",
+    "1 mikrongacha, 1-10 va 10 mikrondan yirik"
+   ],
+   "x": "«Zarrachalar 5 mikrongacha, 5-10 mikron va 10 mikrondan yirik uch guruhga bo'linib»"
+  }
+ ],
+ "103": [
+  {
+   "q": "Quyidagilardan qaysi biri mahsulot partiyasining ta'rifiga mos keladi?",
+   "c": "Bir sanada bir jarayonda chiqqan, bitta hujjatli mahsulot",
+   "w": [
+    "Turli sanada kelib, bitta idishga solingan har xil mahsulot",
+    "Bir necha nuqtali sinamadan tuzilgan o'rtacha massadagi qism",
+    "Laboratoriyaga tahlil uchun ajratib yuborilgan mahsulot miqdori"
+   ],
+   "x": "«partiya deb bir korxonada, bir texnologik jarayonda, bir sanada ishlab chiqarilgan va bitta hamroh hujjat bilan rasmiylashtirilgan bir nomdagi mahsulotlar majmuasi hisoblanadi»"
+  },
+  {
+   "q": "Birlashtirilgan sinama qanday hosil qilinadi?",
+   "c": "Bir necha nuqtali sinamani bitta idishga qo'shib",
+   "w": [
+    "Mahsulotning ma'lum joyidan bir vaqtda olib",
+    "Partiyadagi bitta o'ramni butunligicha ajratib",
+    "Tahlil uchun kerakli miqdorni ayirib qo'yib"
+   ],
+   "x": "«birlashtirilgan sinama esa bir necha nuqtali sinamani bitta idishga qo'shish orqali hosil qilinadi»"
+  },
+  {
+   "q": "Mikrobiologik tahlil uchun sinama nega boshqa tekshiruvlardan oldin olinadi?",
+   "c": "Boshqa sinashlar uchun ochilgan o'ram mahsulotni ifloslantirishi mumkin",
+   "w": [
+    "Organoleptik baholash natijasi laboratoriyaga kechikib yetib borishi mumkin",
+    "Konservant qo'shilgan sinama tarkibi saqlash davrida o'zgarishi mumkin",
+    "Dalolatnomaga mahsulot harorati va sinama olingan soat yozilishi mumkin"
+   ],
+   "x": "«chunki fizik-kimyoviy va organoleptik sinash uchun ochilgan o'ram mahsulotni ifloslantirishi mumkin»"
+  },
+  {
+   "q": "Asbob va idishlar to'yingan bug' bilan qaysi rejimda sterillanadi?",
+   "c": "121 darajada 30 daqiqa",
+   "w": [
+    "8 darajada 30 daqiqa",
+    "121 darajada 10 daqiqa",
+    "63 darajada 30 daqiqa"
+   ],
+   "x": "«asbob va idishlar to'yingan bug' bilan 121 darajada 30 daqiqa yoki issiq havo bilan sterillanadi»"
+  },
+  {
+   "q": "Go'sht sinamasi tushaning qaysi joylaridan olinadi?",
+   "c": "Bo'yin so'yilgan joyi, kurak va son mushaklari",
+   "w": [
+    "Muzlatilgan blok, tana a'zolari va to'qima bo'lagi",
+    "Tana a'zolari, pergament va qog'oz xalta bo'lagi",
+    "Bo'yin umurtqalari, muzlatilgan blok va yorliq"
+   ],
+   "x": "«bo'yin umurtqalarining to'rtinchi va beshinchisi qarshisidagi so'yilgan joy, kurak sohasi va son sohasining qalin mushaklari»"
+  },
+  {
+   "q": "Tekshiriladigan tushadan olinadigan go'sht sinamasining massasi kamida qancha bo'lishi kerak?",
+   "c": "Kamida 200 g massada",
+   "w": [
+    "Kamida 500 g massada",
+    "Kamida 1000 g massada",
+    "Kamida 1,2 kg massada"
+   ],
+   "x": "«massasi kamida 200 g qilib olinadi»"
+  },
+  {
+   "q": "Sutdan birlashtirilgan sinama olishda uning hajmi kamida qancha bo'ladi?",
+   "c": "1,0 dm3",
+   "w": [
+    "0,5 dm3",
+    "0,25 dm3",
+    "0,10 dm3"
+   ],
+   "x": "«birlashtirilgan sinama hajmi kamida 1,0 dm3»"
+  },
+  {
+   "q": "Sinama olish dalolatnomasi necha nusxada tuziladi?",
+   "c": "Ikki nusxada",
+   "w": [
+    "Bir nusxada",
+    "Uch nusxada",
+    "Beshta nusxada"
+   ],
+   "x": "«dalolatnoma ikki nusxada tuzilib, ishtirokchilar imzolaydi»"
+  },
+  {
+   "q": "Sinama tahlilga qadar qanday haroratda saqlanadi?",
+   "c": "2 dan 8 darajagacha",
+   "w": [
+    "8 dan 20 darajagacha",
+    "32 dan 40 darajagacha",
+    "20 dan 32 darajagacha"
+   ],
+   "x": "«tahlilga qadar 2 dan 8 darajagacha haroratda saqlanadi»"
+  },
+  {
+   "q": "Qaysi sinamalarni konservalashga yo'l qo'yilmaydi?",
+   "c": "Mikrobiologik va organoleptik tekshiruvga mo'ljallanganlarni",
+   "w": [
+    "Konservant turi dalolatnoma va yorliqda yozib qo'yilganlarni",
+    "Konservantning sifatga ta'sir qilmasligi isbotlanganlarni",
+    "Ko'rsatma ishlab chiqilgan boshqa tahlilga mo'ljallanganlarni"
+   ],
+   "x": "«Mikrobiologik va organoleptik tekshiruv uchun mo'ljallangan sinamalarni konservalash mumkin emas.»"
+  },
+  {
+   "q": "Mikrob sababli zaharlanish gumon qilinganda sinama bo'yicha qaysi qoidaga amal qilinadi?",
+   "c": "Sinama kimyoviy tahlilga yuborilmaydi",
+   "w": [
+    "Sinama konservant qo'shib saqlanadi",
+    "Tuz va shakar bakteriologik tahlil qilinadi",
+    "Gumonli mahsulot iste'molda qoldiriladi"
+   ],
+   "x": "«Mikrob sababli zaharlanish gumon qilinsa, sinama kimyoviy tahlilga yuborilmaydi»"
+  }
+ ],
+ "104": [
+  {
+   "q": "Organoleptik ko'rsatkichlardan bittasi bo'yicha go'sht yangiligi shubhali deb topilsa, nima qilinadi?",
+   "c": "Kimyoviy va mikroskopik tekshiruvga yuboriladi",
+   "w": [
+    "Yangi go'sht sifatida iste'molga chiqariladi",
+    "Iste'molga yaroqsiz deb darhol yo'q qilinadi",
+    "Osh tuzi va nitrit miqdori bo'yicha baholanadi"
+   ],
+   "x": "«Organoleptik ko'rsatkichlarning biror bittasi bo'yicha ham yangilik shubhali deb topilgan go'sht kimyoviy va mikroskopik tekshiruvga yuboriladi.»"
+  },
+  {
+   "q": "Yangi go'sht kesimida barmoq bilan bosib hosil qilingan chuqurcha qanday holatda bo'ladi?",
+   "c": "Tezda tekislanadi",
+   "w": [
+    "Bir daqiqa ichida tekislanadi",
+    "Umuman tekislanmay qoladi",
+    "Suyuqlik bilan to'lib qoladi"
+   ],
+   "x": "«Yangi go'shtda kesim zich va elastik bo'lib, chuqurcha tezda tekislanadi»"
+  },
+  {
+   "q": "Go'shtning chuqur qatlamida hid aniqlashda qaysi qismga ayniqsa e'tibor beriladi?",
+   "c": "Suyakka tegib turgan mushak to'qimasiga",
+   "w": [
+    "Tushaning tashqi quruq qobiq qatlamiga",
+    "Paylarga tegib turgan yog' to'qimasiga",
+    "Muzdan eritilgan go'shtning mushak suyuqligiga"
+   ],
+   "x": "«Bunda ayniqsa suyakka tegib turgan mushak to'qimasining hidiga e'tibor beriladi, chunki buzilish aynan shu joydan boshlanadi»"
+  },
+  {
+   "q": "Yangi mol yog'i uchun qaysi belgilar xos?",
+   "c": "Oq yoki sarg'ish, qattiq, ezilganda uvalanadi",
+   "w": [
+    "Och pushti, yumshoq, ezilganda elastik qoladi",
+    "Kulrang-xira, sassiq, barmoqqa yopishib qoladi",
+    "Yumshoq va bo'shashgan, shilimshiq bilan qoplangan"
+   ],
+   "x": "«Mol yog'i oq, sarg'ish yoki sariq, qattiq bo'lib, ezilganda uvalanadi»"
+  },
+  {
+   "q": "Bulyon tayyorlash uchun sinama qaysi nisbatda olinadi?",
+   "c": "20 g qiymaga 60 sm3 distillangan suv",
+   "w": [
+    "5 g qiymaga 20 sm3 distillangan suv",
+    "5 g qiymaga 100 sm3 distillangan suv",
+    "10 g qiymaga 25 sm3 distillangan suv"
+   ],
+   "x": "«20 g qiyma konussimon kolbaga solinib, 60 sm3 distillangan suv quyiladi»"
+  },
+  {
+   "q": "Bulyonning hidi qachon aniqlanadi?",
+   "c": "80-85 darajagacha qizdirish paytida chiqqan bug'dan",
+   "w": [
+    "20 darajagacha sovitilgandan keyin probirkadan",
+    "20 darajagacha sovitilgandan so'ng probirkadagi so'rimdan",
+    "Qiyma suvda 15 daqiqa saqlanib filtrlangach"
+   ],
+   "x": "«Bulyonning hidi 80-85 darajagacha qizdirish paytida kolbadan chiqayotgan bug'dan aniqlanadi.»"
+  },
+  {
+   "q": "Parranda go'shtida ammiak va ammoniy tuzlari qaysi reaktiv bilan aniqlanadi?",
+   "c": "Nessler reaktivi",
+   "w": [
+    "Benzidin eritmasi",
+    "Gris reaktivi",
+    "Kumush nitrat eritmasi"
+   ],
+   "x": "«Parranda go'shtining kimyoviy tahlilida ammiak va ammoniy tuzlari Nessler reaktivi bilan aniqlanadi»"
+  },
+  {
+   "q": "Yangi parranda go'shtida benzidin bilan peroksidaza sinamasi qanday natija beradi?",
+   "c": "Ko'k-yashil rang 1-2 daqiqada to'q jigarrangga o'tadi",
+   "w": [
+    "Sariq-qo'ng'ir rang hosil bo'lib, ko'p cho'kma tushadi",
+    "Ko'k-yashil rang umuman paydo bo'lmay, tiniq qoladi",
+    "Qo'shilgan zahoti darhol jigarrang tus hosil bo'ladi"
+   ],
+   "x": "«yangi go'shtda ko'k-yashil rang 1-2 daqiqada to'q jigarrangga o'tadi»"
+  },
+  {
+   "q": "Kolbasada osh tuzini aniqlashda munozarali holatlarda qaysi usul qo'llanadi?",
+   "c": "Folgard usuli",
+   "w": [
+    "Mor usuli",
+    "Gris reaksiyasi",
+    "Benzidin sinamasi"
+   ],
+   "x": "«Munozarali holatlarda Folgard usuli qo'llanadi»"
+  },
+  {
+   "q": "Mor usulida filtrat qaysi indikator va titrant bilan titrlanadi?",
+   "c": "Kaliy xromat va kumush nitrat",
+   "w": [
+    "Kaliy yodid va simob xlorid",
+    "Sulfanilamid va natriy nitrit",
+    "Benzidin va vodorod peroksid"
+   ],
+   "x": "«filtrat esa kaliy xromat ishtirokida kumush nitrat eritmasi bilan to'q sariq rang paydo bo'lguncha titrlanadi»"
+  },
+  {
+   "q": "Quruq nitritdan foydalanishda qaysi qoidaga amal qilinadi?",
+   "c": "Qulflab saqlanib, laboratoriyada eritma tayyorlanadi",
+   "w": [
+    "Sexda saqlanib, qiymaga to'g'ridan-to'g'ri qo'shiladi",
+    "Shisha idishda saqlanib, tuzlama eritmasiga solinadi",
+    "Sovuq joyda shisha bankada qiyma bilan saqlanadi"
+   ],
+   "x": "«u qulflangan holda alohida saqlanadi va laboratoriyada eritma tayyorlanadi»"
+  }
+ ],
+ "105": [
+  {
+   "q": "Sut va sut mahsulotlarini tekshirishda qaysi sinama birinchi bo'lib olinadi?",
+   "c": "Mikrobiologik tahlil sinamasi",
+   "w": [
+    "Organoleptik baholash sinamasi",
+    "Fizik-kimyoviy tahlil sinamasi",
+    "Zichlikni tekshirish sinamasi"
+   ],
+   "x": "«mikrobiologik sinama birinchi bo'lib olinadi»"
+  },
+  {
+   "q": "Sutda yog' ajralib qolgan bo'lsa, sinama suv hammomida qaysi haroratgacha isitiladi?",
+   "c": "(32±2) darajagacha",
+   "w": [
+    "(20±2) darajagacha",
+    "(63±2) darajagacha",
+    "(80±2) darajagacha"
+   ],
+   "x": "«Yog' ajralib qolgan bo'lsa, mahsulot suv hammomida (32±2) darajagacha isitiladi»"
+  },
+  {
+   "q": "Me'yoridan past zichlik nimani bildirishi mumkin?",
+   "c": "Sut suv bilan suyultirilganini",
+   "w": [
+    "Sutda sut kislotasi ko'payganini",
+    "Sut yetarli pasterizatsiya qilinmaganini",
+    "Sutda ivish va ko'pirish boshlanganini"
+   ],
+   "x": "«me'yoridan past zichlik sut suv bilan suyultirilganini yoki kasal hayvondan olinganini bildirishi mumkin»"
+  },
+  {
+   "q": "Terner darajasi nimani ifodalaydi?",
+   "c": "100 sm3 mahsulotni neytrallashga ketgan ishqor hajmini",
+   "w": [
+    "10 sm3 mahsulotni suyultirishga ketgan suv hajmini",
+    "100 g mahsulotdagi sut shakarining massa ulushini",
+    "1 sm3 mahsulotdagi bakteriyalarning umumiy sonini"
+   ],
+   "x": "«Kislotalilik Terner darajasi, ya'ni 100 sm3 mahsulotni neytrallash uchun ketgan 0,1 mol/dm3 ishqor hajmi bilan ifodalanadi.»"
+  },
+  {
+   "q": "Fenolftalein usulida sut kislotaliligini aniqlashda kolbaga nimalar solinadi?",
+   "c": "10 sm3 sut, 20 sm3 suv va uch tomchi indikator",
+   "w": [
+    "20 sm3 sut, 10 sm3 suv va besh tomchi indikator",
+    "5 sm3 sut, 30 sm3 suv va ikki tomchi indikator",
+    "10 sm3 sut, 60 sm3 suv va o'n tomchi indikator"
+   ],
+   "x": "«Konussimon kolbaga 10 sm3 sut, 20 sm3 distillangan suv va uch tomchi fenolftalein solinib»"
+  },
+  {
+   "q": "Potensiometrik usulda mahsulot qaysi pH qiymatigacha titrlanadi?",
+   "c": "pH 8,9 qiymatigacha",
+   "w": [
+    "pH 4,0 qiymatigacha",
+    "pH 7,0 qiymatigacha",
+    "pH 6,8 qiymatigacha"
+   ],
+   "x": "«mahsulotdagi kislotalarni natriy gidroksid bilan pH 8,9 qiymatigacha avtomatik titrlashga asoslanadi»"
+  },
+  {
+   "q": "Sut kislotaliligini ikki parallel aniqlash o'rtasidagi tafovut qancha darajadan oshmasligi kerak?",
+   "c": "1,2 darajadan",
+   "w": [
+    "0,8 darajadan",
+    "2,0 darajadan",
+    "3,0 darajadan"
+   ],
+   "x": "«ikki parallel aniqlash o'rtasidagi tafovut esa 1,2 darajadan oshmasligi kerak»"
+  },
+  {
+   "q": "Sutda peroksidaza reaksiyasida to'q ko'k rang paydo bo'lishi nimani bildiradi?",
+   "c": "Mahsulot pasterizatsiya qilinmagan",
+   "w": [
+    "Mahsulot yuqori haroratda ishlangan",
+    "Mahsulot kislotaliligi me'yordan yuqori",
+    "Mahsulot suv bilan suyultirilgan"
+   ],
+   "x": "«sut va qaymoqda to'q ko'k rang paydo bo'lsa, mahsulot pasterizatsiya qilinmagan»"
+  },
+  {
+   "q": "Fosfataza usuli qaysi pasterizatsiya rejimini nazorat qilishga xizmat qiladi?",
+   "c": "Kamida 63 darajada 30 daqiqalik",
+   "w": [
+    "Kamida 80 darajada 20-30 soniyalik",
+    "Kamida 85 darajada 10-15 daqiqalik",
+    "Kamida 90 darajada 3-5 daqiqalik"
+   ],
+   "x": "«Fosfataza fermenti past haroratli pasterizatsiya, ya'ni kamida 63 darajada 30 daqiqa ushlash bilan inaktivlanadi.»"
+  },
+  {
+   "q": "Har bir pasterizatorda pasterizatsiya samaradorligi mikrobiologik usulda qanday davriylikda tekshiriladi?",
+   "c": "Kamida o'n kunda bir marta",
+   "w": [
+    "Har 3-4 soatda bir marta",
+    "Har chorakda bir marta",
+    "Yilda kamida bir marta"
+   ],
+   "x": "«Pasterizatsiya samaradorligi har bir pasterizatorda mahsulot sifatidan qat'i nazar kamida o'n kunda bir marta mikrobiologik usul bilan tekshiriladi»"
+  },
+  {
+   "q": "Organoleptik yoki fizik-kimyoviy ko'rsatkich bo'yicha qoniqarsiz natija olinsa, qayta tahlil qanday o'tkaziladi?",
+   "c": "Ikki barobar hajmdagi birlashtirilgan sinamada",
+   "w": [
+    "Bitta iste'mol idishidagi mahsulot sinamasida",
+    "Konservant qo'shib uzoq saqlangan sinamada",
+    "Ikki barobar kam miqdordagi laboratoriya sinamasida"
+   ],
+   "x": "«shu ko'rsatkich bo'yicha birlashtirilgan sinama ikki barobar hajmda yoki tanlama bo'yicha qayta tahlil qilinadi»"
+  }
+ ]
+}
