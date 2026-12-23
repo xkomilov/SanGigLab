@@ -111,6 +111,11 @@
 - 092: "Tashrif buyuruvchilarga sovun, mochalka va supurgi berish qat'iyan taqiqlanadi" - shubhali (ehtimol qayta ishlatiladigan vositalar nazarda tutilgan); savolga olinmadi.
 - 093: Doimiy bo'lmagan shovqin ta'rifi "5 dB(A) dan ortiq bo'lmagan holda o'zgarib turadi" - doimiy shovqin ta'rifiga zid (5 dB(A) dan ortiq bo'lishi kerak); savolga olinmadi.
 - 095: "LD va LDT lampalardan foydalanishga yo'l qo'yilmaydi" (o'quv muassasalari qoidasi) kunduzgi yorug'lik lampalari afzalligi bilan to'qnash ko'rinadi; savolga olinmadi.
+- 096: "hojatxonalar ish kiyimida va qo'l yuvish uskunalari bilan jihozlangan holda foydalaniladi" jumlasi buzilgan (mazmuni noaniq); savolga olinmadi.
+- 096: ishdan chetlashtirish belgilari ro'yxatida "bezgak" bor (ehtimol "isitma" ning noto'g'ri tarjimasi); javob sifatida olinmadi.
+- 098: doimiy bo'lmagan shovqin ta'rifida "5 dB(A) dan ortiq bo'lmagan holda o'zgaradi" deyilgan, doimiy shovqin ta'rifiga zid ("ortiq o'zgaradigan" bo'lishi kerak); savolga olinmadi.
+- 098: "fondan 10 dB(A) yoki undan ortiq yuqori bo'lsa, ta'sir vaqti bo'yicha tuzatma qo'llanadi" sharti shubhali (fon tuzatmasi bilan aralashgan bo'lishi mumkin); savolga olinmadi.
+- 100: "Shovqin ruxsat etilgan darajadan 80 dB dan yuqori bo'lsa" jumlasi noaniq tuzilgan; savolga olinmadi.
 - 101: matnda t = 3 ishonchliligi 99,0 foiz deyilgan, statistikada odatda 99,7 foiz; savolga olinmadi.
 - 102: "bir nuqtada kamida uchta namuna" va "fibrogen aerozollarda bitta namuna ham yetarli" bandlari o'zaro zid ko'rinadi; savolga olinmadi.
 - 103: muzqaymoq sinamasini minus 2 darajadan yuqori bo'lmagan haroratda saqlash shubhali (odatda ancha past); savolga olinmadi.

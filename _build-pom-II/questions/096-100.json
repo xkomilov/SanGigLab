@@ -1,0 +1,532 @@
+{
+ "100": [
+  {
+   "q": "Muntazam tibbiy ko'rikdan o'tishi lozim bo'lgan ishchilar qanday tartibda belgilanadi?",
+   "c": "Lavozimlar bo'yicha kontingent aniqlash orqali",
+   "w": [
+    "Xodimlarning sog'lig'i haqidagi murojaati orqali",
+    "Shifokorlarning ko'rik paytidagi xulosasi orqali",
+    "Har bir sexdagi ishlab chiqarish xavfi orqali"
+   ],
+   "x": "«Muntazam tibbiy ko'rikdan o'tishi lozim bo'lgan ishchilar tashkilotdagi lavozimlar bo'yicha kontingent aniqlash orqali belgilanadi.»"
+  },
+  {
+   "q": "Xodimlarning lavozim bo'yicha kontingenti har yili qachongacha aniqlanadi?",
+   "c": "Kalendar yilning 1-dekabrigacha",
+   "w": [
+    "Kalendar yilning har bir ko'rik sanasigacha",
+    "Kalendar yil boshida ro'yxat yangilangunicha",
+    "Kalendar yil davomida ish shartnomasi tuzilgunicha"
+   ],
+   "x": "«har kalendar yilning 1-dekabrigacha tibbiy ko'rikdan o'tishi shart bo'lgan xodimlarning lavozim bo'yicha kontingentini aniqlaydi»"
+  },
+  {
+   "q": "Kontingentni aniqlash dalolatnomasini tuzadigan komissiyaga kimlar kiradi?",
+   "c": "Ish beruvchi, hududiy markaz xodimi va kasaba uyushmasi vakili",
+   "w": [
+    "Terapevt, nevropatolog va kasb kasalliklari bo'yicha shifokor",
+    "Muassasa rahbari, psixiatr va akusher-ginekolog mutaxassisi",
+    "Ish beruvchi, otolaringolog va davolash muassasasi rahbari"
+   ],
+   "x": "«Dalolatnoma uchun ish beruvchi, hududiy markaz xodimi va kasaba uyushmasi vakilidan iborat komissiya tuziladi»"
+  },
+  {
+   "q": "Simob va qo'rg'oshin birikmalari bilan ishlovchilar qancha muddatda ko'rikdan o'tkaziladi?",
+   "c": "Yilda bir marta",
+   "w": [
+    "Ikki yilda bir marta",
+    "Yilda ikki marta",
+    "Uch yilda bir marta"
+   ],
+   "x": "«aldegidlar, berilliy, simob va qo'rg'oshin birikmalari bilan ishlaganda yilda bir marta ko'rik o'tkaziladi»"
+  },
+  {
+   "q": "Shovqin ta'sirida ishlovchilar mutaxassislar ko'rigidan tashqari qaysi tekshiruvdan o'tadi?",
+   "c": "Audiometriya tekshiruvi",
+   "w": [
+    "Vestibulyar apparat tekshiruvi",
+    "Siydikda simob miqdori tekshiruvi",
+    "Qon ko'rsatkichlari tekshiruvi"
+   ],
+   "x": "«Shovqin ta'sirida ishlovchilar otolaringolog, terapevt va nevropatolog ko'rigidan hamda audiometriyadan o'tadi.»"
+  },
+  {
+   "q": "Yer yuzasidan qanday balandlikdagi ishlar noqulay mehnat sharoiti toifasiga kiradi?",
+   "c": "1,5 metr va undan baland",
+   "w": [
+    "1 metr va undan baland",
+    "2,5 metr va undan baland",
+    "3 metr va undan baland"
+   ],
+   "x": "«Yer yoki ishchi to'shama yuzasidan 1,5 metr va undan balandlikdagi ishlar»"
+  },
+  {
+   "q": "Umumiy ovqatlanish va savdo xodimlari qanday davriylikda ko'rikdan o'tadi?",
+   "c": "Yilda ikki marta",
+   "w": [
+    "Yilda bir marta",
+    "Ikki yilda bir marta",
+    "Uch yilda bir marta"
+   ],
+   "x": "«Oziq-ovqat sanoati, qushxona, qandolat, umumiy ovqatlanish va savdo xodimlari yilda ikki marta»"
+  },
+  {
+   "q": "Tibbiy komissiya raisi qanday shifokor bo'lishi kerak?",
+   "c": "Kasb kasalliklari bo'yicha tayyorgarlikdan o'tgan shifokor",
+   "w": [
+    "Yuqumli kasalliklar bo'yicha jalb etiladigan infeksionist",
+    "Xodimning yashash joyidagi muassasada ishlovchi psixiatr",
+    "Hududiy sanitariya-epidemiologiya markazining xodimi"
+   ],
+   "x": "«raisi esa kasb kasalliklari bo'yicha tayyorgarlikdan o'tgan shifokor bo'ladi»"
+  },
+  {
+   "q": "Xodim zararli omillar ostida ishlashga yaroqsiz deb topilsa, xulosa tashkilotga qancha muddatda yuboriladi?",
+   "c": "Uch kun ichida yuboriladi",
+   "w": [
+    "Bir kun ichida yuboriladi",
+    "Kalendar yil ichida yuboriladi",
+    "Bir oy ichida yuboriladi"
+   ],
+   "x": "«tibbiy-maslahat komissiyasining xulosasi uch kun ichida tashkilotga yuboriladi»"
+  },
+  {
+   "q": "Vaqti-vaqti bilan o'tkazilgan ko'rik dalolatnomasi necha nusxada tuziladi?",
+   "c": "To'rt nusxada tuziladi",
+   "w": [
+    "Ikki nusxada tuziladi",
+    "Uch nusxada tuziladi",
+    "Bir nusxada tuziladi"
+   ],
+   "x": "«Dalolatnoma to'rt nusxada tuzilib, hududiy markaz, tashkilot va kasaba uyushmasi qo'mitasiga yuboriladi.»"
+  },
+  {
+   "q": "Ko'rikdan yoki komissiya tavsiyalarini bajarishdan bosh tortgan xodimga nisbatan ish beruvchi qanday huquqqa ega?",
+   "c": "Uni ishga qo'ymaslikka haqli",
+   "w": [
+    "Uni karta bilan boshqa muassasaga yuborishga haqli",
+    "Uni dispanser nazoratiga olishga haqli",
+    "Uni ko'rik kalendaridan chiqarishga haqli"
+   ],
+   "x": "«Ko'rikdan yoki komissiya tavsiyalarini bajarishdan bosh tortgan xodimni ish beruvchi ishga qo'ymaslikka haqli.»"
+  }
+ ],
+ "096": [
+  {
+   "q": "Xodim tana, qo'l, kiyim va poyabzal tozaligini saqlashga qaratilgan shaxsiy gigiyenaning mohiyati nimadan iborat?",
+   "c": "Tozalikni muntazam saqlashga qaratilgan gigienik muolajalar majmui",
+   "w": [
+    "Kasallikni o'z vaqtida aniqlashga qaratilgan tibbiy ko'riklar majmui",
+    "Ishlab chiqarish xonalarini dezinfeksiya qilishga oid choralar majmui",
+    "Xodimlar bilimini davriy tekshirishga oid ma'rifiy ishlar majmui"
+   ],
+   "x": "«Shaxsiy gigiyena xodimning tana, qo'l, kiyim va poyabzal tozaligini muntazam saqlashga qaratilgan gigienik muolajalar majmuidir.»"
+  },
+  {
+   "q": "Qo'lni sovunlab yuvish nima uchun eng muhim gigienik tadbir hisoblanadi?",
+   "c": "Qo'l mikrob va gijja tuxumlari bilan ifloslanishning asosiy yo'li",
+   "w": [
+    "Qo'l teri yiringli va zamburug'li kasalliklarining yagona manbai",
+    "Qo'l aerozol yo'li bilan infeksiya tarqalishining asosiy sababchisi",
+    "Qo'l kimyoviy bug'lar nafas yo'llariga kirishining asosiy yo'li"
+   ],
+   "x": "«Qo'l mikroblar va gijja tuxumlari bilan ifloslanishning asosiy yo'li bo'lgani uchun uni sovunlab yuvish eng muhim gigienik tadbirdir.»"
+  },
+  {
+   "q": "Xodim qo'lini yuvishning to'g'ri usuli qaysi?",
+   "c": "Sovunni ko'pirtirib, barmoqlar oralig'ini ishqalab, oqar suvda chayish",
+   "w": [
+    "Antiseptikni surtib, barmoqlar oralig'ini quritib, sovunsiz qoldirish",
+    "Qo'lni oqar suvda chayib, qog'oz sochiqda artib, antiseptik sepish",
+    "Sovunni ko'pirtirib, qo'lni idishdagi suvda chayib, sochiqda artish"
+   ],
+   "x": "«Yuvish usuli sovunni ko'pirtirib, barcha barmoqlar oralig'ini ishqalash va oqar suvda chayishni o'z ichiga oladi»"
+  },
+  {
+   "q": "Ish jarayonida antiseptiklardan foydalanishning o'rni qanday?",
+   "c": "Qo'shimcha vosita bo'lib, sovunning o'rnini bosa olmaydi",
+   "w": [
+    "Asosiy vosita bo'lib, sovun bilan yuvishni bekor qiladi",
+    "Sun'iy tirnoq taqilganda qo'lni yuvish o'rnida ishlatiladi",
+    "Ish kiyimi ifloslanganda uni almashtirish o'rnida qo'llanadi"
+   ],
+   "x": "«antiseptiklar esa faqat qo'shimcha vosita bo'lib, sovunning o'rnini bosa olmaydi»"
+  },
+  {
+   "q": "Ish kiyimi nima sababdan shaxsiy kiyimdan ajratib saqlanadi va alohida yuviladi?",
+   "c": "Uy kiyimlari bakteriya va viruslar bilan ifloslangan bo'lishi mumkin",
+   "w": [
+    "Kimyoviy bug'lar uy kiyimlariga singib, terini shikastlashi mumkin",
+    "Ter bezlari faolligi oshganda kiyimda zamburug'lar ko'payishi mumkin",
+    "Sartaroshxonada kiyim soch bo'yoqlaridan ishdan oldin yaroqsiz bo'lishi mumkin"
+   ],
+   "x": "«chunki uy kiyimlari bakteriyalar va viruslar bilan ifloslangan bo'lishi mumkin»"
+  },
+  {
+   "q": "Qo'lida mayda jarohati bor xodim qanday chora ko'rishi kerak?",
+   "c": "Jarohatni suv o'tkazmaydigan bog'lam yoki qo'lqop bilan yopish",
+   "w": [
+    "Jarohatni antiseptik bilan artib, ochiq holda ishni davom ettirish",
+    "Jarohatni qo'lni parvarish qiluvchi krem bilan to'liq himoyalash",
+    "Jarohatni tibbiy xulosa olgandan keyingina toza sochiq bilan yopish"
+   ],
+   "x": "«Qo'ldagi mayda jarohatlar suv o'tkazmaydigan yopishqoq bog'lam yoki qo'lqop bilan yopilishi kerak.»"
+  },
+  {
+   "q": "Diareya yoki qusish kuzatilgan xodim bilan qanday tartibda ish tutiladi?",
+   "c": "Kasallik tugaguncha ishdan chetlashtiriladi",
+   "w": [
+    "Qo'lqop va niqob kiyib ishni davom ettiradi",
+    "Dam olish xonasida vaqtincha ishlab turadi",
+    "Qayta o'qitilib, nazorat ostida ishlaydi"
+   ],
+   "x": "«teridagi ochiq yara va quloq, ko'z yoki burundan ajralma kuzatilgan xodimlar kasallik tugaguncha ishdan chetlashtiriladi»"
+  },
+  {
+   "q": "Tibbiy ko'rikdan o'tish davrida xodimning ish o'rni va ish haqi borasida qanday tartib amal qiladi?",
+   "c": "Ish o'rni va ish haqi saqlanadi",
+   "w": [
+    "Ish haqi to'xtatilib, o'rni qoladi",
+    "Ish o'rni boshqa xodimga beriladi",
+    "Ish haqi ko'rik xulosasiga bog'lanadi"
+   ],
+   "x": "«bu davrda xodimning ish o'rni va ish haqi saqlanadi»"
+  },
+  {
+   "q": "Ish joyida ovqat yoki ichimlik saqlash nima maqsadda man etiladi?",
+   "c": "Mahsulot ifloslanishining oldini olish maqsadida",
+   "w": [
+    "Kimyoviy bug'lar tarqalishining oldini olish maqsadida",
+    "Ish kiyimini yuvishni kamaytirish maqsadida",
+    "Tibbiy daftarcha yuritishni soddalashtirish maqsadida"
+   ],
+   "x": "«ish joyida esa ovqat yoki ichimlik saqlash mahsulot ifloslanishining oldini olish maqsadida man etiladi»"
+  },
+  {
+   "q": "Shaxsiy gigiyena qoidalariga rioya etilishini tashqi nazorat tartibida kim tekshiradi?",
+   "c": "Sanitariya-epidemiologik osoyishtalik xizmati",
+   "w": [
+    "Obyekt rahbari tayinlagan mas'ul xodim",
+    "Davriy ko'rik o'tkazadigan tibbiy muassasa",
+    "Sanitariya minimumini o'tkazuvchi ish beruvchi"
+   ],
+   "x": "«tashqi nazorat tartibida esa sanitariya-epidemiologik osoyishtalik xizmati tekshiradi»"
+  }
+ ],
+ "097": [
+  {
+   "q": "Yorug'lik koeffitsiyenti qanday kattaliklarning nisbati hisoblanadi?",
+   "c": "Oynalangan yuza maydonining pol maydoniga nisbati",
+   "w": [
+    "Deraza romi maydonining devor maydoniga nisbati",
+    "Ichki yoritilganlikning tashqi yoritilganlikka nisbati",
+    "Pol maydonining shift va devor maydoniga nisbati"
+   ],
+   "x": "«Yorug'lik koeffitsiyenti xonadagi deraza oynalarining oynalangan yuzasi maydonining pol maydoniga nisbatidir.»"
+  },
+  {
+   "q": "Pol yuzasi 96 m² va oynalangan yuzasi 12 m² bo'lgan xonada yorug'lik koeffitsiyenti qancha?",
+   "c": "Koeffitsiyent 1:8 ga teng",
+   "w": [
+    "Koeffitsiyent 1:6 ga teng",
+    "Koeffitsiyent 1:12 ga teng",
+    "Koeffitsiyent 1:5 ga teng"
+   ],
+   "x": "«Har birida 2 m² oyna bor oltita deraza jami 12 m² beradi, shuning uchun koeffitsiyent 12/96 = 0,125 yoki 1:8 ga teng chiqadi.»"
+  },
+  {
+   "q": "Derazaning oynalangan yuzasini o'lchashda nimalar hisobga kiritilmaydi?",
+   "c": "Deraza romi va ustunchalar maydoni",
+   "w": [
+    "Bir xil derazalarning oyna maydoni",
+    "Deraza oynasining shaffof qism maydoni",
+    "Oyna eni va balandligi ko'paytmasi"
+   ],
+   "x": "«Oynalangan yuza faqat shaffof qism bo'yicha olinadi, ya'ni deraza romi va ustunchalar maydoni hisobga kiritilmaydi.»"
+  },
+  {
+   "q": "Umumta'lim maktabi o'quv xonalarida yorug'lik koeffitsiyenti uchun eng kam chegara qanday belgilangan?",
+   "c": "Kamida 1:6",
+   "w": [
+    "Kamida 1:8",
+    "Kamida 1:10",
+    "Kamida 1:12"
+   ],
+   "x": "«Umumta'lim maktablarining o'quv xonalari va laboratoriyalarida yorug'lik koeffitsiyenti, ya'ni oynalangan yuzaning pol yuzasiga nisbati, kamida 1:6 bo'lishi belgilangan.»"
+  },
+  {
+   "q": "Yorug'lik koeffitsiyenti nima uchun yakuniy gigiyenik xulosaga asos bo'lmaydi?",
+   "c": "Nisbat yorug'likning haqiqiy miqdorini bermaydi",
+   "w": [
+    "Nisbat surat va maxrajni turli birlikda oladi",
+    "Nisbat oyna maydonini hisobga kiritmay qoldiradi",
+    "Nisbat pol yuzasini xona o'lchamidan hisoblamaydi"
+   ],
+   "x": "«nisbat yorug'likning haqiqiy miqdorini bermaydi»"
+  },
+  {
+   "q": "Tabiiy yoritilganlik koeffitsiyenti nazorat nuqtalari uchun shartli ish yuzasi poldan qanday balandlikda olinadi?",
+   "c": "0,8 m balandlikdagi gorizontal tekislik",
+   "w": [
+    "1,0 m balandlikdagi gorizontal tekislik",
+    "1,5 m balandlikdagi vertikal tekislik",
+    "0,5 m balandlikdagi vertikal tekislik"
+   ],
+   "x": "«Shartli ish yuzasi poldan 0,8 m balandlikdagi gorizontal tekislikdir.»"
+  },
+  {
+   "q": "Nazorat nuqtalarining eng kam soni va ularga qo'yiladigan shart qaysi?",
+   "c": "Kamida beshta, ichida me'yorlanadigan nuqta ham bo'ladi",
+   "w": [
+    "Kamida uchta, barchasi deraza yonida joylashgan bo'ladi",
+    "Kamida ikkita, ichki va tashqi yoritilganlik nuqtasi bo'ladi",
+    "Kamida to'qqizta, har biri devordan 1 m masofada bo'ladi"
+   ],
+   "x": "«Nazorat nuqtalari soni kamida beshta bo'lishi, ular orasida yoritilganlik me'yorlanadigan nuqta ham bo'lishi shart.»"
+  },
+  {
+   "q": "Tabiiy yoritilganlikni o'lchash uchun qanday ob-havo sharoiti tanlanadi?",
+   "c": "Osmonning hammasini qoplagan sidirg'a bulutli kunlar",
+   "w": [
+    "Derazalar oldida soya soluvchi jismlar bo'lgan kunlar",
+    "Tashqi yoritilganlik kun davomida o'zgarib turadigan vaqt",
+    "Sun'iy yoritish o'chirilmagan, ish olib boriladigan vaqt"
+   ],
+   "x": "«O'lchash uchun osmonning hammasini qoplagan sidirg'a bulutli kunlar tanlanadi.»"
+  },
+  {
+   "q": "Lyuksmetrning nisbiy xatolik chegarasi spektral tuzatishni hisobga olganda qanchadan oshmasligi kerak?",
+   "c": "10 foizdan",
+   "w": [
+    "15 foizdan",
+    "5 foizdan",
+    "20 foizdan"
+   ],
+   "x": "«Lyuksmetrning nisbiy xatolik chegarasi spektral tuzatishni hisobga olganda 10 foizdan oshmasligi»"
+  },
+  {
+   "q": "Ichki va tashqi yoritilganlik nima uchun bir vaqtda o'lchanadi?",
+   "c": "Tashqi yoritilganlik kun davomida o'zgarib turadi",
+   "w": [
+    "Fotoelement xona ichida barqarorlashib turolmaydi",
+    "Sun'iy yoritish tashqi o'lchovni kuchaytirib yuboradi",
+    "Susaytirgich faqat bir nuqtada ishlatilishi mumkin"
+   ],
+   "x": "«chunki kun davomida tashqi yoritilganlik o'zgarib turadi»"
+  },
+  {
+   "q": "Nazorat nuqtasida 240 lx, tashqarida 12 000 lx o'lchansa, tabiiy yoritilganlik koeffitsiyenti qancha bo'ladi?",
+   "c": "Koeffitsiyent 2 foizga teng",
+   "w": [
+    "Koeffitsiyent 1,5 foizga teng",
+    "Koeffitsiyent 0,5 foizga teng",
+    "Koeffitsiyent 5 foizga teng"
+   ],
+   "x": "«Agar nazorat nuqtasida 240 lx, tashqarida 12 000 lx o'lchansa, koeffitsiyent 2 foizga teng bo'ladi.»"
+  }
+ ],
+ "098": [
+  {
+   "q": "Smena davomidagi shovqinni aniqlash qanday ishlardan iborat?",
+   "c": "Tovush bosimini o'lchash, o'rtachalash va normativ bilan solishtirish",
+   "w": [
+    "Tovush manbasini to'xtatish, xodimni ko'chirish va jihozni almashtirish",
+    "Mikrofonni kalibrlash, xodimni ko'rikdan o'tkazish va himoya tarqatish",
+    "Fon darajasini o'lchash, cho'qqi bosimni yozish va xavfli zonani to'sish"
+   ],
+   "x": "«Shovqin darajasini aniqlash ish joyidagi tovush bosimini o'lchash, uni vaqt bo'yicha o'rtachalash va natijani sanitariya normativlari bilan solishtirishdan iborat.»"
+  },
+  {
+   "q": "Shovqin darajasi 81 dan 99 dB gacha bo'lgan joyda ishlovchilar qancha muddatda tibbiy ko'rikdan o'tadi?",
+   "c": "Ikki yilda bir marta",
+   "w": [
+    "Yilda bir marta",
+    "Yilda ikki marta",
+    "Uch yilda bir marta"
+   ],
+   "x": "«81 dan 99 dB gacha ikki yilda bir marta, 100 dB va undan yuqorida yilda bir marta»"
+  },
+  {
+   "q": "Shovqinni o'lchashda qaysi asbob qo'llanadi?",
+   "c": "Birinchi yoki ikkinchi sinf integrallovchi shovqin o'lchagich",
+   "w": [
+    "Susaytirgich filtrli, qiyoslanadigan lyuksmetr asbobi",
+    "Kalibratorsiz ishlaydigan mikrofonli tovush signali bergichi",
+    "Uchinchi aniqlik sinfidagi spektrsiz shovqin o'lchagich"
+   ],
+   "x": "«Shovqin darajasi birinchi yoki ikkinchi aniqlik sinfidagi integrallovchi yoki integrallovchi-o'rtachalovchi shovqin o'lchagichlar bilan o'lchanadi.»"
+  },
+  {
+   "q": "O'lchashdan oldin va ish tugagach akustik kalibrator bilan tekshirish nimani tasdiqlaydi?",
+   "c": "Kuzatuv davomida tizim sezgirligi o'zgarmaganligini",
+   "w": [
+    "Ish joyidagi fon shovqini yo'q bo'lib qolganligini",
+    "Xodimning eshitish sezgirligi pasaymaganligini",
+    "Oktava tasmalaridagi bosim me'yordan oshmaganligini"
+   ],
+   "x": "«shu orqali kuzatuv davomida tizim sezgirligi o'zgarmaganligi tasdiqlanadi»"
+  },
+  {
+   "q": "Ochiq joyda yoki ventilyator oqimida o'lchashda nima uchun shamol himoyasi qo'llanadi?",
+   "c": "Oqim membranada qo'shimcha signal hosil qilib, natijani buzadi",
+   "w": [
+    "Oqim mikrofon sezgirligini kuchaytirib, kalibratorni almashtiradi",
+    "Oqim fon darajasini pasaytirib, tuzatmani keraksiz qilib qo'yadi",
+    "Oqim tovush spektridagi tonal xususiyatni yashirib yuboradi"
+   ],
+   "x": "«chunki oqim membranada qo'shimcha signal hosil qiladi va natijani buzadi»"
+  },
+  {
+   "q": "Turli davrlardagi shovqin darajalarining oddiy arifmetik o'rtachasi nima uchun yaroqsiz?",
+   "c": "Detsibel logarifmik kattalik bo'lib, energiya bo'yicha o'rtachalanadi",
+   "w": [
+    "Detsibel chiziqli kattalik bo'lib, vaqt ulushi hisobga olinmaydi",
+    "Ekvivalent daraja faqat eng shovqinli operatsiya bo'yicha olinadi",
+    "Arifmetik o'rtacha har doim energiya o'rtachasidan yuqori chiqadi"
+   ],
+   "x": "«Detsibel logarifmik kattalik bo'lgani uchun turli davrlardagi darajalarning oddiy arifmetik o'rtachasi haqiqiy yuklamani bermaydi.»"
+  },
+  {
+   "q": "Maxsus toifalarga kirmaydigan ishlab chiqarish doimiy ish joylari uchun ekvivalent tovush darajasi qanday chegaralanadi?",
+   "c": "Daraja 80 dB(A) bilan chegaralanadi",
+   "w": [
+    "Daraja 75 dB(A) bilan chegaralanadi",
+    "Daraja 85 dB(A) bilan chegaralanadi",
+    "Daraja 65 dB(A) bilan chegaralanadi"
+   ],
+   "x": "«maxsus toifalarga kirmaydigan ishlarda, tovush yoki ekvivalent tovush darajasi 80 dB(A) bilan chegaralanadi»"
+  },
+  {
+   "q": "Diqqatni jamlashni talab qiladigan laboratoriya tahlillari uchun qanday chegara belgilangan?",
+   "c": "Tahlil uchun 60 dB(A) belgilangan",
+   "w": [
+    "Tahlil uchun 50 dB(A) belgilangan",
+    "Tahlil uchun 75 dB(A) belgilangan",
+    "Tahlil uchun 65 dB(A) belgilangan"
+   ],
+   "x": "«diqqatni jamlashni talab qiladigan laboratoriya tahlillari uchun 60 dB(A) belgilangan»"
+  },
+  {
+   "q": "Tonal yoki impulsli shovqin uchun jadvaldagi tovush va ekvivalent tovush darajalariga qanday tuzatma kiritiladi?",
+   "c": "Jadval qiymatidan 5 dB past qiymat olinadi",
+   "w": [
+    "Jadval qiymatidan 10 dB yuqori qiymat olinadi",
+    "Jadval qiymatiga 12 dB qo'shib qiymat olinadi",
+    "Jadval qiymatidan 1 dB past qiymat olinadi"
+   ],
+   "x": "«Tonal va impulsli shovqin uchun jadvaldagi tovush bosimi, tovush va ekvivalent tovush darajalaridan 5 dB past qiymat olinadi.»"
+  },
+  {
+   "q": "Har qanday oktava tasmasida tovush bosimi 135 dB va undan yuqori bo'lgan ish joyida qanday tartib amal qiladi?",
+   "c": "Ishlash ham, qisqa muddat bo'lish ham man etiladi",
+   "w": [
+    "Qistirma taqib, to'liq smena ishlashga ruxsat beriladi",
+    "Qisqa muddat bo'lishga ruxsat, doimiy ishlash man etiladi",
+    "Ta'sir vaqti 30 minutgacha bo'lsa ishlashga ruxsat beriladi"
+   ],
+   "x": "«Har qanday oktava tasmasida tovush bosimi darajasi 135 dB yoki undan yuqori bo'lgan ish joyida ishlashga ham, qisqa muddat bo'lishga ham yo'l qo'yilmaydi.»"
+  }
+ ],
+ "099": [
+  {
+   "q": "Sanitariya-oqartuv ishi kasbiy zaharlanishning oldini olishda qanday vazifani bajaradi?",
+   "c": "Texnik, gigiyenik va davolash-profilaktika choralarini to'ldiradi",
+   "w": [
+    "Texnik va sanitariya choralarining o'rnini to'liq bosib o'tadi",
+    "Tibbiy ko'rik va himoya vositalariga bo'lgan ehtiyojni yo'qotadi",
+    "Zaharli moddani kam zararli moddaga almashtirishni ta'minlaydi"
+   ],
+   "x": "«Kasbiy zaharlanishning oldini olishda u texnik, sanitariya-gigiyena va davolash-profilaktika choralarini to'ldiradi»"
+  },
+  {
+   "q": "O'quv kursi tinglovchisi test sinovidan o'tgan hisoblanishi uchun kamida qancha ball olishi kerak?",
+   "c": "56 foiz",
+   "w": [
+    "71 foiz",
+    "60 foiz",
+    "86 foiz"
+   ],
+   "x": "«test uchun 15 daqiqa beriladi, 56 foiz va undan yuqori ball olgan tinglovchi sinovdan o'tgan hisoblanadi»"
+  },
+  {
+   "q": "Sinovdan o'tgan tinglovchiga beriladigan ma'lumotnoma qancha muddat amal qiladi?",
+   "c": "Rasmiylashtirilgan kundan boshlab bir yil",
+   "w": [
+    "Rasmiylashtirilgan kundan boshlab uch yil",
+    "Kurs boshlangan kundan boshlab ikki yil",
+    "Test topshirilgan kundan boshlab olti oy"
+   ],
+   "x": "«Unga ma'lumotnoma beriladi va u rasmiylashtirilgan kundan boshlab bir yil amal qiladi.»"
+  },
+  {
+   "q": "Qo'rg'oshin bilan ishlovchilarga qo'llarni nimada yuvish tartibining ahamiyati tushuntiriladi?",
+   "c": "Sirka kislotasining sust eritmasida",
+   "w": [
+    "Pektin saqlovchi olma sharbatida",
+    "C vitamini saqlovchi sharbatda",
+    "Simob bug'lari ushlanadigan eritmada"
+   ],
+   "x": "«Xodimlarga respirator, maxsus kiyim va qo'llarni sirka kislotasining sust eritmasida yuvish tartibining ahamiyati tushuntiriladi»"
+  },
+  {
+   "q": "Simob bug'larining xonadagi tarqalishi haqida ishlovchilarga qanday xususiyat tushuntiriladi?",
+   "c": "Havodan og'ir bo'lib, pastki qavatlarda to'planadi",
+   "w": [
+    "Havodan yengil bo'lib, xonada to'planadi",
+    "Havo bilan teng og'ir bo'lib, devorlarda ko'p ushlanadi",
+    "Xona haroratida bug'lanmaydi va pastda qoladi"
+   ],
+   "x": "«Simob bug'lari havodan 7 marta og'ir bo'lgani uchun xonaning pastki qavatlarida to'planadi»"
+  },
+  {
+   "q": "Simob bilan ishlovchilar tibbiy ko'rikdan qanday tartibda o'tkaziladi?",
+   "c": "Yilda bir marta, siydikda simob miqdori aniqlanadi",
+   "w": [
+    "Ikki yilda bir marta, vestibulyar apparat tekshiriladi",
+    "Yilda ikki marta, qon ko'rsatkichlari tekshiriladi",
+    "Yilda bir marta, audiometriya tekshiruvi o'tkaziladi"
+   ],
+   "x": "«Simob bilan ishlovchilar tibbiy ko'rikdan yilda bir marta o'tkaziladi, ko'rikda terapevt va nevropatolog qatnashadi, siydikda simob miqdori aniqlanadi.»"
+  },
+  {
+   "q": "Pestitsidlar bilan ishlashga kimlar jalb etilmaydi?",
+   "c": "18 yoshga to'lmaganlar va emizikli yoki homilador ayollar",
+   "w": [
+    "Oldindan tibbiy ko'rikdan o'tgan sog'lom kishilar",
+    "Uzoq muddatli va mavsumiy ishlovchi sog'lom erkaklar",
+    "Maxsus xavfsizlik qoidalari bilan tanish bo'lgan kishilar"
+   ],
+   "x": "«Bu ishga 18 yoshga to'lmagan shaxslar, emizikli yoki homilador ayollar, 55 yoshdan yuqori erkaklar va 50 yoshdan yuqori ayollar hamda tibbiy ko'rikda nosog'lom deb topilganlar jalb etilmaydi.»"
+  },
+  {
+   "q": "Suhbat ma'ruzadan qaysi jihati bilan farqlanadi?",
+   "c": "Kichik guruhda savol-javobga imkon beradi",
+   "w": [
+    "Katta auditoriyaga tizimli bilim yetkazadi",
+    "Ish joyida ko'rinadigan joyga osib qo'yiladi",
+    "Test sinovi va ma'lumotnoma bilan yakunlanadi"
+   ],
+   "x": "«Suhbat kichik guruhda savol-javobga imkon beradi, ma'ruza esa katta auditoriyaga tizimli bilim yetkazadi.»"
+  },
+  {
+   "q": "Vaqti-vaqti bilan o'tkaziladigan ko'rikdan so'ng D2 guruhiga qaysi xodimlar kiritiladi?",
+   "c": "Kasb kasalligi xavfi yuqori bo'lgan xodimlar",
+   "w": [
+    "Zararli omil ta'siri belgilarisiz xodimlar",
+    "Kasb kasalligi aniqlangan xodimlar",
+    "Dastlabki tibbiy ko'rikdan o'tmagan xodimlar"
+   ],
+   "x": "«zararli omil ta'siri belgilarisiz D1, kasb kasalligi xavfi yuqori D2 va kasb kasalligi aniqlangan D3»"
+  },
+  {
+   "q": "Xodim sog'lig'i mehnat sharoiti bilan bog'liq holda yomonlashgan deb hisoblasa, qanday huquqqa ega?",
+   "c": "Navbatdan tashqari tibbiy ko'rik talab qilish",
+   "w": [
+    "Davriy tibbiy ko'rikdan bosh tortish",
+    "Ko'rik natijalarisiz ishga o'tish",
+    "Sanitariya tekshiruvi bayonnomasini o'zgartirish"
+   ],
+   "x": "«Xodim sog'lig'i mehnat sharoiti bilan bog'liq holda yomonlashgan deb hisoblasa, navbatdan tashqari tibbiy ko'rik talab qilish huquqiga ega.»"
+  }
+ ]
+}
