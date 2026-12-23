@@ -1,0 +1,21 @@
+- 006: "portfelning bola orqasiga tegadigan tomoni umurtqa pog'onasi shakliga barqaror bo'lishi lozim" jumlasi ma'nosiz (ehtimol "mos, shakli barqaror"); savolga olinmadi.
+- 007: "ko'kalamzor ko'rilmagan maydonning kamida 30 foizini egallaydi" jumlasi buzilgan (ehtimol "qurilmagan"); savolga olinmadi.
+- 008: "Monitor ekraniga tabiiy yoritilganlik koeffitsiyenti ... kamida 3 foiz" ifodasi shubhali (TYoK ekranga emas, xona/ish yuzasiga nisbatan); savolga olinmadi.
+- 008: yoritilganlikni o'lchash "ish o'rinlari to'liq band holatda" bajarilishi shubhali (soya fotoelementni to'sishi mumkin); savolga olinmadi.
+- 009: vanna, lavabo va unitazlarga zararsizlantiruvchi ishlov haftada bir marta deyilgan, tuvak va cho'tkalar esa har kuni ishlanadi; epidemiologik jihatdan shubhali, savolga olinmadi.
+- 010: tayyor taom namunasi 24 soat saqlanadi deyilgan; amaldagi ayrim talablarda 48 soat, tekshirish kerak; muddat savolga olinmadi.
+- 011: II guruh "uchta kichik guruhga" bo'linadi deyilgan, lekin faqat II-A va II-B ta'riflangan; keyingi abzatsda "II-V guruh" yozilgan.
+- 011: Ta'sir etuvchi omillar uch guruh deb sanalgan, ulushlar esa to'rt guruh (ijtimoiy 50, biologik 20, antropogen 20, tibbiy 10) bo'yicha berilgan.
+- 011: Jismoniy rivojlanish yiliga ikki marta baholanadi deyilgan; 012 da O'TS tekshiruvi yiliga bir marta o'tkaziladi.
+- 012: Provokatsion ingalatsion sinama O'TS 10-15 foizga pasaysa musbat deyilgan; shubhali me'yor, savolga olinmadi.
+- 014: "Tungi uyqudan keyin umurtqa pog'onasi 0,5-1 sm ga qisqaradi" noto'g'ri ko'rinadi (uyqudan keyin uzayadi); savolga olinmadi.
+- 014: "vertel diametrlari" atamasi noaniq (imlo xatosi bo'lishi mumkin).
+- 015: Plantografiyada "tovon bo'yinchasi" nisbati (50/60 foiz) shubhali (odatda kaft o'rta qismi); savolga olinmadi.
+- 016: salat va ichimliklar tarqatish harorati "+15 °C dan past bo'lmagan" deb berilgan — sovuq taomlar uchun shubhali me'yor, savolga olinmadi.
+- 016: idish yuvish harorati 45/65 °C, 020 da 40/65 °C (0017-21 va 0027-22 hujjatlari) — tekshirish tavsiya etiladi.
+- 018: bo'y o'lchashda "bosh biroz oldinga egilgan" deyilgan, 017 da esa ko'z-quloq chizig'i gorizontal — ziddiyat, savolga olinmadi.
+- 019: davriy ko'rikda dermatovenerolog "faqat terapevt ko'rsatmasi bo'lganda" deyilgan, pedagoglar esa yilda bir marta dermatovenerolog ko'rigidan o'tadi — ziddiyat, savolga olinmadi.
+- 026: Xronometraj matnida [1] sifatida jismoniy tarbiya inventariga oid SanPiN № 0275-09 keltirilgan; mavzuga mosligi shubhali.
+- 027: Bo'yash taqiqi haqidagi abzatsda "Bu bo'yoq mustahkamligini tekshirishning oddiy, lekin ishonchli usuli" gapi taqiqqa mantiqan bog'lanmaydi.
+- 028: Tormoz qurilmasi mexanik yoki elektr yuritmali o'yinchoqlarda shart deyilgan, keyingi abzatsda elektr yuritma ishlatilsa tormozsiz tayyorlashga ruxsat berilgan (ziddiyat); savolga olinmadi.
+- 029: "Terini bezovta qiluvchi mahalliy ta'sir yo'qligi yoki toksiklik indeksi..." jumlasidagi "yoki" shubhali (027 da ikkalasi ham talab); savolga olinmadi.

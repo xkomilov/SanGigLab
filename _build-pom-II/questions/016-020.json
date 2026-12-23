@@ -1,0 +1,552 @@
+{
+ "016": [
+  {
+   "q": "Maktabgacha ta'lim tashkilotlarida bolalar ovqatlanishi qaysi hujjat talablari bilan tartibga solinadi?",
+   "c": "0016-21-son SanQvaN talablari",
+   "w": [
+    "0017-21-son sanitariya qoidalari",
+    "200-son bilan tasdiqlangan Nizom hujjati",
+    "26 va 40-son qo'shma qarori"
+   ],
+   "x": "«Maktabgacha ta'lim tashkilotlarida bolalar ovqatlanishi 0016-21-son SanQvaN talablari bilan, umumiy o'rta, o'rta maxsus va professional ta'lim muassasalarida esa 0017-21-son sanitariya qoidalari bilan tartibga solinadi.»"
+  },
+  {
+   "q": "Ta'lim muassasalarida namunaviy taomnoma kamida necha kunga mo'ljallab tuziladi?",
+   "c": "kamida 10 kunga mo'ljallab",
+   "w": [
+    "kamida 7 kunga mo'ljallab",
+    "kamida 14 kunga mo'ljallab",
+    "kamida 30 kunga mo'ljallab"
+   ],
+   "x": "«Ta'lim muassasalarida kamida 10 kunga mo'ljallangan namunaviy taomnoma mavsum, o'quvchilar yoshi, muassasada bo'lish vaqti va jismoniy yuklamasini hisobga olib tuziladi.»"
+  },
+  {
+   "q": "Kunlik ratsionda oqsil, yog' va uglevodlarning optimal nisbati qanday bo'lishi lozim?",
+   "c": "nisbati 1:1:4 bo'lishi",
+   "w": [
+    "nisbati 1:2:3 bo'lishi",
+    "nisbati 1:1:5 bo'lishi",
+    "nisbati 2:1:4 bo'lishi"
+   ],
+   "x": "«Kunlik ratsionda oqsil, yog' va uglevodlarning optimal nisbati 1:1:4 bo'lishi, kaloriyaning 10 dan 15 foizi oqsil, 30 dan 32 foizi yog', 55 dan 60 foizi uglevodlar hisobiga qoplanishi lozim.»"
+  },
+  {
+   "q": "Muassasaga keltirilgan mahsulot sifatini tekshiruvchi brakeraj komissiyasi tarkibiga kimlar kiritiladi?",
+   "c": "tibbiy xodim, oshxona xizmatchisi va muassasa vakili",
+   "w": [
+    "xodim, oshxona xizmatchisi va tekshiruvchilar tarkibi",
+    "tibbiy xodim, tarbiyachilar va hududiy xizmat vakili",
+    "muassasa rahbari, hamshira va kasal xodim"
+   ],
+   "x": "«Mahsulot sifatini brakeraj komissiyasi tekshiradi, komissiya kamida uch kishidan iborat bo'lib, tibbiy xodim, oshxona xizmatchisi va muassasa vakilini o'z ichiga oladi.»"
+  },
+  {
+   "q": "Tez buziladigan mahsulotlar sovutgichlarda qanday haroratda saqlanishi kerak?",
+   "c": "+2 dan +6 °C gacha",
+   "w": [
+    "+8 dan +12 °C gacha",
+    "+10 dan +15 °C gacha",
+    "+60 dan +65 °C gacha"
+   ],
+   "x": "«Tez buziladigan mahsulotlar sovutgichlarda +2 dan +6 °C gacha haroratda saqlanadi, haroratni nazorat qilish uchun termometrlar o'rnatiladi va simobli termometr ishlatilmaydi.»"
+  },
+  {
+   "q": "Issiq taomlar tarqatish paytida qanday haroratda berilishi kerak?",
+   "c": "+60 dan +65 °C gacha haroratda",
+   "w": [
+    "+45 dan +50 °C gacha haroratda",
+    "+75 dan +80 °C gacha haroratda",
+    "+15 dan +20 °C gacha haroratda"
+   ],
+   "x": "«Issiq taomlar tarqatish paytida +60 dan +65 °C gacha, salat va ichimliklar esa +15 °C dan past bo'lmagan haroratda beriladi.»"
+  },
+  {
+   "q": "Maktabgacha ta'lim tashkilotida birinchi taom, garnir va uchinchi taomdan sutkalik namuna qancha miqdorda ajratiladi?",
+   "c": "kamida 100 gramm miqdorda",
+   "w": [
+    "kamida 50 gramm miqdorda",
+    "to'liq hajmda porsiyalab",
+    "kamida 20 gramm miqdorda"
+   ],
+   "x": "«Maktabgacha ta'lim tashkilotida har kuni tayyorlangan taomlardan sutkalik namuna olinadi: porsiyali taomlar to'liq hajmda, birinchi taom, garnir va uchinchi taom esa kamida 100 gramm miqdorda ajratiladi.»"
+  },
+  {
+   "q": "Tekshiruvda idishlarni ikki bo'limli vannada chayish suvi haroratiga qanday talab qo'yiladi?",
+   "c": "65 °C dan past bo'lmagan oqar suv",
+   "w": [
+    "45 °C dan past bo'lmagan turg'un suv",
+    "30 °C dan past bo'lmagan iliq suv",
+    "15 °C dan past bo'lmagan oqar suv"
+   ],
+   "x": "«Chayish harorati 65 °C dan past bo'lmagan oqar suvda amalga oshiriladi, shuning uchun dalolatnomada suv harorati ham tekshiriladi.»"
+  },
+  {
+   "q": "Ovqatlanish zaliga kirishda qo'l yuvish cho'michlari qanday hisobda o'rnatiladi?",
+   "c": "har 20 o'rin uchun bitta",
+   "w": [
+    "har 10 o'rin uchun bitta",
+    "har 50 o'rin uchun bitta",
+    "har 100 o'rin uchun bitta"
+   ],
+   "x": "«Ovqatlanish zaliga kirishda har 20 o'rin uchun bitta qo'l yuvish cho'michi o'rnatiladi»"
+  },
+  {
+   "q": "Dalolatnomaning xulosa qismida qaysi holatlar birinchi navbatda va alohida bandda ko'rsatiladi?",
+   "c": "bolalar salomatligiga bevosita xavf soluvchi holatlar",
+   "w": [
+    "hisoblash natijalarini tekshiruv varaqasiga kiritish holatlari",
+    "bajarilishi jurnallar bo'yicha tasdiqlangan holatlar",
+    "taomnomaning xilma-xilligiga oid tavsiya holatlari"
+   ],
+   "x": "«Bolalar salomatligiga bevosita xavf soluvchi holatlar, masalan sovutgich haroratining buzilishi yoki kasal xodimning ishlashi, birinchi navbatda va alohida bandda ko'rsatiladi.»"
+  },
+  {
+   "q": "Aniqlangan kamchiliklar bo'yicha tadbirlar rejasida har bir band uchun nimalar belgilanadi?",
+   "c": "bajariladigan ish, mas'ul shaxs va muddat",
+   "w": [
+    "tekshiruv sanasi, bolalar soni va manzil",
+    "taomnoma, xom ashyo va porsiya vazni",
+    "xavf darajasi, namuna hajmi va harorat"
+   ],
+   "x": "«Aniqlangan kamchiliklarga qarab tadbirlar rejasi tuziladi: har bir band uchun bajariladigan ish, mas'ul shaxs va muddat belgilanadi.»"
+  }
+ ],
+ "017": [
+  {
+   "q": "Antropometrik tekshiruv nima sababdan kunning birinchi yarmida o'tkaziladi?",
+   "c": "kun oxirida bo'y qisqarib, tana vazni ortadi",
+   "w": [
+    "kun oxirida bo'y uzayib, tana vazni kamayadi",
+    "kun oxirida mushak tonusi va mushak kuchi ortadi",
+    "kun oxirida umurtqa uzunligi va bo'y ortib boradi"
+   ],
+   "x": "«Tekshiruv kunning birinchi yarmida o'tkaziladi, chunki kun oxirida tovon va umurtqalararo tog'aylar siqilishi hisobiga bo'y bir-ikki santimetrga qisqaradi, mushak tonusi pasayadi va tana vazni deyarli bir kilogrammgacha ortadi.»"
+  },
+  {
+   "q": "Bo'y o'lchagichdagi o'tirgich balandligi bolalar uchun necha santimetr bo'ladi?",
+   "c": "25 sm balandlikda bo'ladi",
+   "w": [
+    "35 sm balandlikda bo'ladi",
+    "40 sm balandlikda bo'ladi",
+    "50 sm balandlikda bo'ladi"
+   ],
+   "x": "«Bo'y o'lchagichda o'tirgich balandligi bolalar uchun 25 sm, kattalar uchun 35-40 sm bo'ladi»"
+  },
+  {
+   "q": "Ikki yoshgacha bo'lgan bolalarning tana uzunligi qanday holatda o'lchanadi?",
+   "c": "maxsus taxtada yotgan holda, ikki planshet yordamida",
+   "w": [
+    "bo'y o'lchagich platformasida tik turgan holda",
+    "o'tirgichda tizzalarni to'g'ri burchakda bukib",
+    "antropometr shtangasi yonida yechingan holda turib"
+   ],
+   "x": "«Ikki yoshgacha bolalar tana uzunligi 100-120 sm li maxsus taxtada yotgan holda, ikkita planshet yordamida o'lchanadi»"
+  },
+  {
+   "q": "Tibbiy tarozida tana vaznini o'lchash aniqligi qancha?",
+   "c": "50 g aniqlikni tashkil etadi",
+   "w": [
+    "500 g aniqlikni tashkil etadi",
+    "200 g aniqlikni tashkil etadi",
+    "5 g aniqlikni tashkil etadi"
+   ],
+   "x": "«O'lchash aniqligi 50 g ni tashkil etadi»"
+  },
+  {
+   "q": "Ko'krak qafasi aylanasini o'lchashda lenta orqada qaysi nuqtadan o'tkaziladi?",
+   "c": "kurakning pastki burchagidan",
+   "w": [
+    "yelkaning yuqori nuqtasidan",
+    "kuraklararo soha va dumg'aza",
+    "yettinchi bo'yin umurtqasidan"
+   ],
+   "x": "«Ko'krak qafasi aylanasi lenta orqada kurak pastki burchagidan, oldinda ko'krakning o'rta nuqtasidan o'tkazilib»"
+  },
+  {
+   "q": "Bolaning o'pka tiriklik sig'imi qaysi asbob bilan o'lchanadi?",
+   "c": "suvli yoki havoli spirometr",
+   "w": [
+    "qo'l va bel dinamometri",
+    "yo'g'on sirkul va lenta",
+    "Billi-Kirxgofer skoliozometri"
+   ],
+   "x": "«O'pkaning tiriklik sig'imi suvli yoki havoli spirometr bilan o'lchanadi»"
+  },
+  {
+   "q": "O'pkaning tiriklik sig'imi bir necha marta o'lchanganda qaysi natija hisobga olinadi?",
+   "c": "eng katta natija hisobga olinadi",
+   "w": [
+    "eng kichik natija hisobga olinadi",
+    "birinchi natija hisobga olinadi",
+    "oxirgi natija hisobga olinadi"
+   ],
+   "x": "«Tekshirish ikki-uch marta o'tkaziladi va eng katta natija hisobga olinadi, aniqlik 50-100 ml.»"
+  },
+  {
+   "q": "Bel mushak kuchini o'lchashda boshlang'ich holatda dinamometr tutqichi qaysi balandlikda bo'lishi kerak?",
+   "c": "tizza balandligida bo'lishi",
+   "w": [
+    "bel balandligida bo'lishi",
+    "ko'krak balandligida bo'lishi",
+    "yelka balandligida bo'lishi"
+   ],
+   "x": "«Boshlang'ich holatda tutqich tizza balandligida bo'lishi kerak»"
+  },
+  {
+   "q": "Somatoskopik tekshiruv o'tkaziladigan xonada harorat kamida necha daraja bo'lishi kerak?",
+   "c": "kamida 18-20 daraja",
+   "w": [
+    "kamida 10-12 daraja",
+    "kamida 14-16 daraja",
+    "kamida 25-28 daraja"
+   ],
+   "x": "«Somatoskopiya kunduzgi yorug'likda, xona harorati kamida 18-20 darajada o'tkaziladi.»"
+  },
+  {
+   "q": "Antropometrik ko'rsatkichlar uyg'unligi qaysi mezon bo'yicha belgilanadi?",
+   "c": "sigmal og'ishlar farqi bir sigmadan oshmasligi",
+   "w": [
+    "sigmal og'ishlar farqi bir sigmadan ortiq bo'lishi",
+    "tana vazni kun davomida bir kilogrammga ortishi",
+    "bo'y va vazn skrining jadvallari bilan baholanmasligi"
+   ],
+   "x": "«Uyg'unlik belgilar sigmal og'ishlari orasidagi farqning bir sigmadan oshmasligi bilan belgilanadi.»"
+  },
+  {
+   "q": "Massa tanqisligi aniqlangan bolalar kimning nazoratiga olinadi?",
+   "c": "oilaviy shifokor nazoratiga olinadi",
+   "w": [
+    "endokrinolog nazoratiga yo'naltiriladi",
+    "maktab ma'muriyati nazoratiga beriladi",
+    "jismoniy tarbiya guruhi nazoratiga beriladi"
+   ],
+   "x": "«Massa ortiqcha yoki past bo'yli bolalar endokrinologga yo'naltiriladi, massa tanqisligi bor bolalar esa oilaviy shifokor nazoratiga olinadi»"
+  }
+ ],
+ "018": [
+  {
+   "q": "Antropometrik tekshirish kunning qaysi qismida o'tkazilishi maqsadga muvofiq?",
+   "c": "kunning birinchi yarmi, ertalabki soatlarda",
+   "w": [
+    "kunning ikkinchi yarmi, tushlikdan keyin",
+    "kun oxirida, jismoniy faollikdan so'ng",
+    "kechki soatlarda, ovqatlanishdan keyin"
+   ],
+   "x": "«Antropometrik tekshirish uchun maqbul vaqt kunning birinchi yarmi, ya'ni ertalabki soatlar hisoblanadi»"
+  },
+  {
+   "q": "Kun oxiriga borib tana uzunligi kamayishining sababi nima?",
+   "c": "tovon yostiqchalari va umurtqalararo tog'aylar siqilishi",
+   "w": [
+    "mushak tonusi va kun davomida tana vaznining pasayishi",
+    "ovqatlanish va suyuqlik tufayli tana vaznining kamayishi",
+    "tungi dam olishdan keyin umurtqa uzunligining ortishi"
+   ],
+   "x": "«Sababi tovon yostiqchalari va umurtqalararo tog'aylarning kun davomida bosim ostida siqilishidir»"
+  },
+  {
+   "q": "Kun davomida tana vazni va mushak tonusi qanday o'zgaradi?",
+   "c": "vazn ortadi, mushak tonusi esa pasayadi",
+   "w": [
+    "vazn kamayadi, mushak tonusi esa ortadi",
+    "vazn ham, mushak tonusi ham ortib boradi",
+    "vazn o'zgarmaydi, mushak tonusi esa oshadi"
+   ],
+   "x": "«Kun davomida tana vazni deyarli bir kilogrammgacha ortadi, mushaklar tonusi esa pasayadi.»"
+  },
+  {
+   "q": "Bolaning vaznini tarozida o'lchashda natijaga qaysi tuzatishlar kiritiladi?",
+   "c": "ovqat va kiyim vazni uchun tuzatish",
+   "w": [
+    "bo'y va ko'krak aylanasi uchun tuzatish",
+    "xona harorati va yorug'lik uchun tuzatish",
+    "mushak kuchi va o'pka sig'imi uchun tuzatish"
+   ],
+   "x": "«Vazn tibbiy tarozida o'lchanadi, natijaga bola ovqati va kiyimining vazni uchun tuzatish kiritiladi»"
+  },
+  {
+   "q": "Tik turgan bolaning bo'yini o'lchashda aniqlik necha santimetrni tashkil etadi?",
+   "c": "0,5 santimetrni tashkil etadi",
+   "w": [
+    "2 santimetrni tashkil etadi",
+    "5 santimetrni tashkil etadi",
+    "0,01 santimetrni tashkil etadi"
+   ],
+   "x": "«o'lchash aniqligi esa 0,5 santimetrni tashkil etadi»"
+  },
+  {
+   "q": "O'g'il bolalarda ko'krak qafasi aylanasini o'lchashda tasma old tomonda qaysi sathdan o'tkaziladi?",
+   "c": "to'rtinchi qovurg'a sathidan",
+   "w": [
+    "ko'krak bezining yuqori qismidan",
+    "kurak burchaklari sathidan",
+    "yettinchi bo'yin umurtqasi sathidan"
+   ],
+   "x": "«Tasma orqada kurak burchaklari sohasidan, old tomonda o'g'il bolalarda to'rtinchi qovurg'a sathidan»"
+  },
+  {
+   "q": "Bolalarning jismoniy rivojlanishi qanday davriylikda tekshiriladi?",
+   "c": "yilda bir marta tekshiriladi",
+   "w": [
+    "yilda to'rt marta tekshiriladi",
+    "oyda bir marta tekshiriladi",
+    "besh yilda bir tekshiriladi"
+   ],
+   "x": "«Bolalarning jismoniy rivojlanishi yilda bir marta tekshiriladi va natijalar har bir bolaning shaxsiy rivojlanish kartasiga yoziladi.»"
+  },
+  {
+   "q": "Antropometrik ko'rsatkichlar qaysi standartlar bilan taqqoslanadi?",
+   "c": "jins, yosh va yashash joyiga mos standartlar",
+   "w": [
+    "bo'y, vazn va sog'liq guruhiga mos standartlar",
+    "mebel o'lchami va jismoniy tarbiya guruhiga mos standartlar",
+    "o'lchash asbobi va xona yoritilishiga mos standartlar"
+   ],
+   "x": "«Antropometrik ko'rsatkichlar jins, yosh va yashash joyiga mos mintaqaviy standartlar bilan taqqoslanadi.»"
+  },
+  {
+   "q": "Xalqaro qiyoslashda qaysi yoshdagi bolalar uchun JSST o'sish ma'lumotnomasi qo'llanadi?",
+   "c": "5-19 yoshdagi bolalar",
+   "w": [
+    "7-17 yoshdagi bolalar",
+    "2-7 yoshdagi bolalar",
+    "1-5 yoshdagi bolalar"
+   ],
+   "x": "«Xalqaro qiyoslash uchun 5-19 yoshdagi bolalarda bo'y va tana massasi indeksini baholovchi JSST o'sish ma'lumotnomasi qo'llanadi.»"
+  },
+  {
+   "q": "Katta guruhni bir kunda ertalabki soatlarda tekshirib ulgurilmasa, qanday yo'l tutiladi?",
+   "c": "bir necha kunga bo'linib, bir xil vaqtda o'lchanadi",
+   "w": [
+    "qolgan bolalar kechki o'lchash natijasi bilan baholanadi",
+    "qolgan bolalar boshqa usul va asboblar bilan o'lchanadi",
+    "guruhdan asosiy bolalar tanlanib, qolganlari o'lchanmaydi"
+   ],
+   "x": "«Katta guruhlarni tekshirishda barcha bolalar bir kunda ertalabki soatlarda ulgurilmasa, tekshiruv bir necha kunga bo'linadi, ammo har kuni o'lchash bir xil vaqt oralig'ida o'tkaziladi.»"
+  }
+ ],
+ "019": [
+  {
+   "q": "Ko'rikdan o'tishi shart bo'lgan xodimlar kontingenti har kalendar yilning qaysi sanasigacha aniqlanadi?",
+   "c": "1-dekabrigacha aniqlanadi",
+   "w": [
+    "15-dekabrigacha aniqlanadi",
+    "ishga qabul qilish sanasigacha",
+    "29-avgustigacha aniqlanadi"
+   ],
+   "x": "«Ish beruvchi hududiy davlat sanitariya-epidemiologiya nazorati markazi va kasaba uyushmasi qo'mitasi bilan birgalikda har kalendar yilning 1-dekabrigacha ko'rikdan o'tishi shart bo'lgan xodimlar kontingentini aniqlaydi»"
+  },
+  {
+   "q": "Umumta'lim maktablari pedagoglari qanday davriylikda tibbiy ko'rikdan o'tadi?",
+   "c": "yilda bir marta ko'rikdan",
+   "w": [
+    "yilda 2 marta ko'rikdan",
+    "yilda 4 marta ko'rikdan",
+    "har oyda bir ko'rikdan"
+   ],
+   "x": "«Umumta'lim maktablari pedagoglari yilda bir marta terapevt, dermatovenerolog va ginekolog ko'rigidan o'tadi.»"
+  },
+  {
+   "q": "Maktabgacha ta'lim muassasalari xodimlari yilda necha marta ko'rikdan o'tadi?",
+   "c": "yilda 2 marta o'tadi",
+   "w": [
+    "yilda 1 marta o'tadi",
+    "yilda 3 marta o'tadi",
+    "yilda 6 marta o'tadi"
+   ],
+   "x": "«Maktabgacha ta'lim muassasalari, bolalar uylari, maktab-internatlar va bolalar sanatoriylari xodimlari yilda 2 marta ko'rikdan o'tadi.»"
+  },
+  {
+   "q": "Oshxona xodimlarida ichak infeksiyalarini aniqlash uchun qaysi laboratoriya tekshiruvi o'tkaziladi?",
+   "c": "ichak infeksiyalariga najas tahlili",
+   "w": [
+    "RW ga qon tekshirish tahlili",
+    "gonokokklarga tekshirish tahlili",
+    "flyuorografiya va funksional tekshiruvlar"
+   ],
+   "x": "«terapevt ko'rigi va ichak infeksiyalarini aniqlash uchun najas tahlili o'tkaziladi»"
+  },
+  {
+   "q": "Dastlabki ko'rikka yuboriladigan xodimning yo'llanmasida nimalar ko'rsatiladi?",
+   "c": "ish joyi, lavozimi va zararli omillari",
+   "w": [
+    "o'rtacha ish haqi, stoji va yashash joyi",
+    "tahlillar sanasi, natijasi va daftarcha raqami",
+    "komissiya tarkibi, raisi va ko'rik muddati"
+   ],
+   "x": "«Yo'llanmada xodimning ish joyi, lavozimi va zararli omillari ko'rsatiladi»"
+  },
+  {
+   "q": "Xodim zararli omillar sharoitida ishlashga yaroqsiz deb topilsa, xulosa nusxasi tashkilotga qancha muddatda yuboriladi?",
+   "c": "uch kun ichida yuboriladi",
+   "w": [
+    "o'n kun ichida yuboriladi",
+    "bir oy ichida yuboriladi",
+    "yil davomida yuboriladi"
+   ],
+   "x": "«Xodim zararli omillar sharoitida ishlashga yaroqsiz deb topilsa, tibbiy-maslahat komissiyasining xulosasi beriladi va uning nusxasi uch kun ichida tashkilotga yuboriladi.»"
+  },
+  {
+   "q": "Tibbiy komissiya raisi qaysi sohada tayyorgarlikdan o'tgan vrach bo'lishi lozim?",
+   "c": "kasb kasalliklari yoki profpatologiya bo'yicha",
+   "w": [
+    "ichki kasalliklar yoki terapiya bo'yicha",
+    "yuqumli kasalliklar yoki infeksiya bo'yicha",
+    "ruhiy kasalliklar yoki psixiatriya bo'yicha"
+   ],
+   "x": "«Komissiya raisi kasb kasalliklari yoki profpatologiya bo'yicha tayyorgarlikdan o'tgan vrach bo'lishi lozim»"
+  },
+  {
+   "q": "Tekshiruvda shaxsiy tibbiy daftarchaga oid qaysi holat kamchilik sifatida qayd etiladi?",
+   "c": "yozuvlari to'liq bo'lmagan yoki muddati o'tgan daftarcha",
+   "w": [
+    "mutaxassislar xulosasi va ko'rik sanasi yozilgan daftarcha",
+    "kasbiy gigienik tayyorgarlik belgisi kiritilgan daftarcha",
+    "yaroqlilik haqidagi yozuvi ro'yxat bilan solishtirilgan daftarcha"
+   ],
+   "x": "«Yozuvlari to'liq bo'lmagan yoki muddati o'tgan daftarcha dalolatnomada kamchilik sifatida qayd etiladi.»"
+  },
+  {
+   "q": "Oshxona xodimlarining har kungi ko'rigini kim o'tkazadi?",
+   "c": "hamshira har kuni o'tkazadi",
+   "w": [
+    "ish beruvchi har kuni o'tkazadi",
+    "dermatovenerolog har kuni o'tkazadi",
+    "tibbiy komissiya har kuni o'tkazadi"
+   ],
+   "x": "«Oshxona xodimlari har kuni hamshira tomonidan ko'rikdan o'tkaziladi»"
+  },
+  {
+   "q": "Maktabgacha ta'lim tashkiloti xodimi hojatxonaga kirishdan oldin qanday gigienik talabni bajarishi kerak?",
+   "c": "hojatxonaga kirishdan oldin xalatni yechish",
+   "w": [
+    "hojatxonaga kirishdan oldin uzukni taqish",
+    "xalatni to'g'nog'ich bilan qistirib olish",
+    "ustki kiyim va shaxsiy buyumlarni olib kirish"
+   ],
+   "x": "«Ish boshlashdan oldin qo'llar tozalab yuviladi, toza xalat kiyiladi, sochlar yig'ib qo'yiladi, hojatxonaga kirishdan oldin xalat yechiladi.»"
+  },
+  {
+   "q": "Ichak infeksiyasi yoki terisi yiringlagan xodimga qachon qayta ishlashga ruxsat beriladi?",
+   "c": "tuzalgach, tibbiy ko'rik va shifokor xulosasiga qarab",
+   "w": [
+    "rahbar ruxsati bilan, maxsus kiyim kiygan holda",
+    "hamshira jurnalga yozgach, bir martalik ko'rikdan so'ng",
+    "davriy ko'rik muddati kelgach, daftarcha yangilanganda"
+   ],
+   "x": "«Faqat tuzalgandan keyin tibbiy ko'rik va shifokor xulosasiga qarab ishlashga ruxsat beriladi»"
+  }
+ ],
+ "020": [
+  {
+   "q": "Umumiy ovqatlanish korxonalari faoliyati qaysi hujjat bilan tartibga solinadi?",
+   "c": "0027-22-son SanQvaN talablari",
+   "w": [
+    "0310-14-son avvalgi hujjat",
+    "0017-21-son SanPiN talablari",
+    "2387-raqamli nizom talablari"
+   ],
+   "x": "«Umumiy ovqatlanish korxonalari faoliyati 0027-22-son SanQvaN bilan tartibga solinadi»"
+  },
+  {
+   "q": "Ta'lim muassasalari oshxonasiga qaysi shaxslar ishga qabul qilinadi?",
+   "c": "sog'lig'i bo'yicha ruxsati bor, attestatsiyadan o'tganlar",
+   "w": [
+    "tibbiy kitobchasi yo'q, muntazam ko'rikdan o'tmaganlar",
+    "yuqumli kasallik alomati bor, qo'lqop bilan ishlaydiganlar",
+    "maxsus ish kiyimi bor, tibbiy xulosasi olinmaganlar"
+   ],
+   "x": "«Ishga faqat sog'lig'i bo'yicha ruxsati bor, gigiyenik tayyorgarlik va attestatsiyadan o'tgan shaxslar qabul qilinadi.»"
+  },
+  {
+   "q": "Ta'lim muassasalari oshxonalarida har kuni ish boshlanishidan oldin ishchilarni kim tekshiradi?",
+   "c": "tibbiyot xodimi tekshiradi",
+   "w": [
+    "korxona rahbariyati tekshiradi",
+    "brakeraj komissiyasi tekshiradi",
+    "sanitariya xizmati tekshiradi"
+   ],
+   "x": "«Ta'lim muassasalari oshxonalarida har kuni ish boshlanishidan oldin tibbiyot xodimi ishchilarda yiringli yara, qo'l terisi va tananing ochiq joylari kasalliklari, shuningdek angina va nafas yo'llarining kataral holatlari yo'qligini tekshiradi.»"
+  },
+  {
+   "q": "Sanitariya kiyimi qachon almashtiriladi?",
+   "c": "har smenada va ifloslanganda",
+   "w": [
+    "har tanaffus va yuvishdan keyin",
+    "har oyda va ko'rikdan o'tgan kuni",
+    "har chorakda va tahlildan keyin"
+   ],
+   "x": "«sanitariya kiyimi har smenada va ifloslanishi bilan almashtiriladi»"
+  },
+  {
+   "q": "Ta'lim muassasasi oshxonasida har bir ishchiga kamida necha komplekt maxsus ish kiyimi beriladi?",
+   "c": "uch komplektdan kam bo'lmagan",
+   "w": [
+    "bir komplektdan kam bo'lmagan",
+    "besh komplektdan kam bo'lmagan",
+    "o'n komplektdan kam bo'lmagan"
+   ],
+   "x": "«Ta'lim muassasalari oshxonasida har bir ishchiga muntazam almashtirish uchun uch komplektdan kam bo'lmagan maxsus ish kiyimi beriladi»"
+  },
+  {
+   "q": "Termik ishlov berilmaydigan taomlarni tayyorlash va porsiyalash nima bilan amalga oshiriladi?",
+   "c": "bir martalik qo'lqop yordamida",
+   "w": [
+    "toza salfetka va sochiq yordamida",
+    "steril yoki qaynatilgan qoshiq yordamida",
+    "dezinfeksiyalangan qo'l va sochiq yordamida"
+   ],
+   "x": "«Termik ishlov berilmaydigan taomlarni tayyorlash, bezatish, porsiyalash va tarqatish bir martalik qo'lqop bilan amalga oshiriladi.»"
+  },
+  {
+   "q": "Umumiy ovqatlanish korxonasida idish qo'lda yuvilganda ikkinchi bo'limda chayish suvi qanday bo'lishi kerak?",
+   "c": "kamida +65 °C issiq suvda chayiladi",
+   "w": [
+    "kamida +40 °C issiq suvda chayiladi",
+    "kamida +30 °C iliq suvda chayiladi",
+    "kamida +15 °C sovuq suvda chayiladi"
+   ],
+   "x": "«ikkinchi bo'limda kamida +65 °C issiq suvda chayiladi»"
+  },
+  {
+   "q": "Toza idish-tovoq va inventarlar poldan kamida qancha balandlikdagi tokchalarda saqlanadi?",
+   "c": "poldan kamida 0,2 m",
+   "w": [
+    "poldan kamida 0,05 m",
+    "poldan kamida 0,8 m",
+    "poldan kamida 1,5 m"
+   ],
+   "x": "«Toza idish-tovoq va inventarlar poldan kamida 0,2 m balandlikdagi tokchalarda saqlanadi»"
+  },
+  {
+   "q": "Ishchilar qo'li va kiyimidan BGKP ko'rsatkichi uchun surtmalar qanday davriylik va sonda olinadi?",
+   "c": "yiliga bir marta 10 ta surtma",
+   "w": [
+    "har chorakda bir marta 3 ta surtma",
+    "har oyda bir marta 5 ta surtma",
+    "yiliga ikki marta 100 ta surtma"
+   ],
+   "x": "«sanitariya mikroflora (BGKP) ko'rsatkichini aniqlash uchun yiliga bir marta 10 ta surtma namunasi olinib»"
+  },
+  {
+   "q": "Tayyor taomlarning mikrobiologik tahlili qanday davriylikda o'tkaziladi?",
+   "c": "har chorakda bir marta",
+   "w": [
+    "yiliga bir marta o'tkaziladi",
+    "har smenada bir marta",
+    "har haftada ikki marta"
+   ],
+   "x": "«Tayyor taomlarning mikrobiologik tahlili har chorakda bir marta, o'rganilayotgan ovqatdan 2-3 ta taom bo'yicha o'tkaziladi.»"
+  },
+  {
+   "q": "Sabzavotga ishlov beriladigan sex jihozlaridan olinadigan surtmalar qaysi qo'zg'atuvchini aniqlashga qaratilgan?",
+   "c": "iersiniozlar qo'zg'atuvchisini",
+   "w": [
+    "ichak infeksiyalari qo'zg'atuvchisini",
+    "yuqumli kasalliklar qo'zg'atuvchisini",
+    "nafas yo'llari kasalliklari qo'zg'atuvchisini"
+   ],
+   "x": "«Sabzavot ishlov beriladigan sex jihozlaridan iersiniozlar qo'zg'atuvchisi uchun yiliga bir marta 5-10 ta surtma olinadi»"
+  }
+ ]
+}
