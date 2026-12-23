@@ -66,3 +66,24 @@
 - 060: "Haftalik yuklama o'quv haftasi davomida tekis taqsimlanadi" gapi eng katta yuklama seshanba-chorshanbaga qo'yilishi qoidasiga zid ko'rinadi.
 - 060: "1-sinfda darslar faqat birinchi smenada va olti kunlik haftada o'tkaziladi" - 1-sinf uchun olti kunlik hafta shubhali, asl SanQvaN bilan tekshirish kerak.
 - 060: "o'rtacha va past ballli fanlar boshqa kunlarga nisbatan ko'proq qo'yiladi" gapi buzilgan, ma'nosi qoidaga zid.
+- 061: Shift harorati chegarasida balandlik oraliqlari ustma-ust (2,5–2,8 m uchun 28 °C, 1,8–3,0 m uchun 30 °C); savolga olinmadi.
+- 061: "jadvaldagi qiymatdan 2 °C yuqori" deyilgan, lekin matnda jadval yo'q; 80 m3 havo almashinuvida vaqt/kishi birligi ko'rsatilmagan.
+- 062: "1 tugun 0,515 m/s" shubhali (odatda 0,514 m/s); savolga olinmadi.
+- 062: "shamolga teskari tomonda joylashgan hudud ifloslanishga ko'proq uchraydi" jumlasi noaniq/shubhali; savolga olinmadi.
+- 064: Idish "ustigacha to'ldiriladi" va saqlanadigan namunada "havo qatlami qoldiriladi" jumlasi ziddiyatli ko'rinadi; savolga olinmadi.
+- 064: Ichki tarmoq jo'mragi uchun oqizish 2-3 daqiqa, mikrobiologik namuna uchun kamida 10 daqiqa (maqsadga qarab farq aniq izohlanmagan).
+- 065: Yorug'lik tirqishi/pol nisbati "1:10 gacha" shubhali; savolga olinmadi.
+- 065: Quduq masofalari (binodan 5-15 m, hojatxonadan 10-20 m) shubhali darajada kichik; savolga olinmadi.
+- 065: "konsentratsiyalar yig'indisi birdan oshmasligi" (REChK nisbatlari ko'rsatilmagan) va "yengil musbat ionlar 1500-5000" shubhali; savolga olinmadi.
+- 065: Xulosadagi "asептik" so'zida kirill harflari aralashgan.
+- 066: turar joyda iliq davrda havo harorati 26-28 °C deb berilgan; optimal me'yor sifatida shubhali (odatda pastroq), manba bilan tekshirish kerak; savolga olinmadi.
+- 066: obyekt toifasi ball oraliqlari (80-100, 50-80, 20-50) chegaralarda ustma-ust tushadi (50 va 80); savolga olinmadi.
+- 070: "axlat ташlash joylari" so'zida kirill harflari aralashgan (imlo xatosi).
+- 070: yengil musbat ionlar optimal 1500-5000 ion/sm³ oralig'i shubhali; savolga olinmadi.
+- 070: radonning yillik o'rtacha miqdori 370 Bk/m³ yangi binolar uchun shubhali yuqori va "hajmi" so'zi noto'g'ri; nurlanish dozasi jumlasi ham buzuq; savolga olinmadi.
+- 070: "konsentratsiyalar yig'indisi birdan oshmaydi" jumlasida REKM ga nisbatlar yig'indisi ekani tushib qolgan; savolga olinmadi.
+- 081: Fotariylardagi qisqa muddatli nurlantirish intensivligi "30 mVt/m2" va doza "600 mer soat/m2" uzoq muddatli moslama qiymatlari (7,5 Vt/m2, 60 mer soat/m2) bilan nomutanosib, o'lchov birliklari shubhali (savolga olinmadi).
+- 082: O'smirlar uchun "faqat doimiy ishga bog'liq bo'lishi shart" iborasi mantiqan shubhali (savolga olinmadi).
+- 083: Kirishda "Shuningdek, ish stajini qayd etish tartibi yoritiladi" gapi ikki marta takrorlangan.
+- 084: Shovqin bo'yicha ko'rik muddatida 99 va 100 dB oralig'idagi qiymatlar hamda aynan 80-81 dB holati aniq belgilanmagan.
+- 085: "Klinik belgilar o'ziga xos emas" deyilgan jumladan keyin "Bu belgilar tashxisni tasdiqlashda hal qiluvchi ahamiyatga ega" deyilgan, ziddiyat (savolga olinmadi).

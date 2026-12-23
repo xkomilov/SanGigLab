@@ -1,0 +1,562 @@
+{
+ "061": [
+  {
+   "q": "Yashash xonasida sovuq davrda havo harorati qaysi oraliqda bo'lishi talab etiladi?",
+   "c": "20–23 °C oralig'ida",
+   "w": [
+    "26–28 °C oralig'ida",
+    "15–18 °C oralig'ida",
+    "24–25 °C oralig'ida"
+   ],
+   "x": "«Yashash xonasida sovuq davrda havo harorati 20–23 °C, iliq davrda 26–28 °C oralig'ida bo'lishi talab etiladi.»"
+  },
+  {
+   "q": "Sovuq davrda vanna va aralash sanitariya uzeli uchun qaysi havo harorati qiymati qabul qilingan?",
+   "c": "25 °C qabul qilingan",
+   "w": [
+    "18 °C qabul qilingan",
+    "15 °C qabul qilingan",
+    "12 °C qabul qilingan"
+   ],
+   "x": "«hojatxonada 18 °C, vanna va aralash sanitariya uzelida 25 °C, kir yuvish xonasida 15 °C, zinapoya maydonchasida 12 °C, chiqindi yig'gichda 5 °C qabul qilingan.»"
+  },
+  {
+   "q": "Sovuq mavsumda burchak xonalarga qanday talab qo'yiladi?",
+   "c": "Harorat 2 °C yuqori, tashqi devorda qo'shimcha isitish",
+   "w": [
+    "Harorat 3 °C yuqori, ichki devorda qo'shimcha isitish",
+    "Harorat 2 °C past, derazalarda qo'shimcha shamollatish",
+    "Harorat bir xil, polda qo'shimcha isitish elementlari"
+   ],
+   "x": "«Turar joy obyektining burchak xonalarida sovuq mavsumda havo harorati jadvaldagi qiymatdan 2 °C yuqori bo'lishi, shuningdek tashqi devorga qo'shimcha isitish moslamasi o'rnatilishi zarur.»"
+  },
+  {
+   "q": "Doimiy odam turadigan xonalarda isitish elementi o'rnatilgan polning o'rtacha yuza harorati qaysi chegaradan oshmasligi kerak?",
+   "c": "24 °C dan oshmasligi",
+   "w": [
+    "28 °C dan oshmasligi",
+    "30 °C dan oshmasligi",
+    "35 °C dan oshmasligi"
+   ],
+   "x": "«yuzasining o'rtacha harorati doimiy odam turadigan xonalar poli uchun 24 °C dan»"
+  },
+  {
+   "q": "Davriy yoqiladigan xonalarda havo haroratining sutka davomidagi o'zgarishi qancha bilan cheklanadi?",
+   "c": "±3 °C dan oshmasligi",
+   "w": [
+    "±2 °C dan oshmasligi",
+    "±5 °C dan oshmasligi",
+    "±0,5 °C dan oshmasligi"
+   ],
+   "x": "«Davriy yoqiladigan xonalarda havo haroratining sutka davomidagi o'zgarishi ±3 °C dan oshishi mumkin emas.»"
+  },
+  {
+   "q": "Termograflar bilan yozib borilgan harorat ko'rsatkichi qaysi asbob natijasi bilan solishtiriladi?",
+   "c": "Aspiratsion psixrometr",
+   "w": [
+    "Sutkalik termograflar",
+    "Haftalik termograflar",
+    "Suvli isitish jihozi"
+   ],
+   "x": "«ularning ko'rsatkichi aspiratsion psixrometr natijasi bilan solishtiriladi»"
+  },
+  {
+   "q": "Tik turib bajariladigan holatlar uchun mikroiqlim harorati polidan qaysi balandlikda o'lchanadi?",
+   "c": "1,5 m balandlikda",
+   "w": [
+    "1,0 m balandlikda",
+    "0,1 m balandlikda",
+    "2,5 m balandlikda"
+   ],
+   "x": "«tik turib bajariladigan holatlar uchun 1,5 m balandlikda olinadi»"
+  },
+  {
+   "q": "Maydoni 101–400 m2 bo'lgan xonada harorat kamida nechta nuqtada o'lchanadi?",
+   "c": "Kamida 8 ta nuqtada",
+   "w": [
+    "Kamida 4 ta nuqtada",
+    "Kamida 6 ta nuqtada",
+    "Kamida 3 ta nuqtada"
+   ],
+   "x": "«101–400 m2 xonada kamida 8 ta nuqtada o'lchanadi»"
+  },
+  {
+   "q": "Quruq termometr uchun ruxsat etilgan o'lchash xatoligi qancha?",
+   "c": "±0,2 °C xatolik",
+   "w": [
+    "±0,5 °C xatolik",
+    "±1,0 °C xatolik",
+    "±2,0 °C xatolik"
+   ],
+   "x": "«Quruq termometr uchun o'lchash diapazoni –30 dan 50 °C gacha, ruxsat etilgan xatolik ±0,2 °C»"
+  },
+  {
+   "q": "Chegaraviy qiymatlarga yaqin natija olinganda harorat bo'yicha xulosa qanday shakllantiriladi?",
+   "c": "Asbob xatoligi inobatga olingan holda",
+   "w": [
+    "Eng yuqori qiymat tanlab olingan holda",
+    "Sirt harorati o'rniga qo'yilgan holda",
+    "Bitta nuqtadagi ko'rsatkich bo'yicha"
+   ],
+   "x": "«chegaraviy qiymatlar yaqinida esa xulosa asbob xatoligi inobatga olingan holda shakllantiriladi»"
+  },
+  {
+   "q": "Havo haroratining vertikal va gorizontal taqsimotini o'lchashdan qanday maqsad ko'zlanadi?",
+   "c": "Isitish tizimi havoni bir tekis isitayotganini aniqlash",
+   "w": [
+    "Termograflar ko'rsatkichini psixrometr bilan tekshirish",
+    "Devor va derazalarning quyosh nurlanishini hisoblash",
+    "Suvli isitish jihozi yuzasining silliqligini baholash"
+   ],
+   "x": "«olingan qiymatlar orasidagi farq tahlil etiladi va isitish hamda shamollatish tizimining xona havosini qanchalik bir tekis isitayotgani aniqlanadi»"
+  }
+ ],
+ "062": [
+  {
+   "q": "Shamol yo'nalishi qanday o'lchanadi?",
+   "c": "Geografik shimoldan soat mili bo'ylab burchakda",
+   "w": [
+    "Geografik janubdan soat miliga teskari burchakda",
+    "Geografik sharqdan soat mili bo'ylab masofada",
+    "Geografik shimoldan soat miliga teskari tezlikda"
+   ],
+   "x": "«geografik shimoldan soat mili bo'ylab burchak bilan o'lchanadi»"
+  },
+  {
+   "q": "Sharqdan esayotgan shamol qaysi burchak qiymatiga mos keladi?",
+   "c": "90° ga mos keladi",
+   "w": [
+    "180° ga mos keladi",
+    "360° ga mos keladi",
+    "00° ga mos keladi"
+   ],
+   "x": "«shimoldan esayotgan shamol 0° yoki 360° ga, sharqdan esayotgani 90° ga, janubdan esayotgani 180° ga mos keladi»"
+  },
+  {
+   "q": "Shamol qaysi holatda tinch deb qayd etiladi va yo'nalishi 00 kodi bilan yoziladi?",
+   "c": "O'rtacha tezlik 1 tugundan kam bo'lganda",
+   "w": [
+    "O'rtacha tezlik 2 tugundan kam bo'lganda",
+    "Shamol zarbasi 3 soniyadan qisqa bo'lganda",
+    "Flyuger bir daqiqa davomida tebranmaganda"
+   ],
+   "x": "«O'rtacha tezlik 1 tugundan kam bo'lsa, shamol tinch deb qayd etiladi va yo'nalish 00 kodi bilan yoziladi.»"
+  },
+  {
+   "q": "Shamolning o'rtacha qiymati odatda qancha davr uchun olinadi?",
+   "c": "10 daqiqalik davr",
+   "w": [
+    "1 daqiqalik davr",
+    "3 soniyalik davr",
+    "30 daqiqalik davr"
+   ],
+   "x": "«o'rtacha qiymat 10 daqiqalik davr uchun olinadi»"
+  },
+  {
+   "q": "Sekin javob beruvchi asbob shamol zarbalarini qanday qayd etadi?",
+   "c": "Ekstremal qiymatlarni tekislab, past ko'rsatadi",
+   "w": [
+    "Ekstremal qiymatlarni kuchaytirib, baland ko'rsatadi",
+    "Zarbalar yo'nalishini teskari tomonga burib ko'rsatadi",
+    "Zarbalarni to'liqroq va aniq vaqti bilan qayd etadi"
+   ],
+   "x": "«sekin javob beruvchi asbob ekstremal qiymatlarni tekislab, ularni past ko'rsatadi»"
+  },
+  {
+   "q": "Flyugerda susayish yetarli bo'lmasa, qanday holat kuzatiladi?",
+   "c": "Vane tebranishi",
+   "w": [
+    "Yo'nalishga kech javob",
+    "Halqaning shimolga moslanishi",
+    "Flyugerning harakatsizligi"
+   ],
+   "x": "«Susayish yetarli bo'lmasa, vane tebranadi»"
+  },
+  {
+   "q": "Ultratovushli anemometr oqim tezligini nimaga asoslanib hisoblaydi?",
+   "c": "Tovush impulsining ikki yo'nalishdagi o'tish vaqti farqi",
+   "w": [
+    "Rotorning aylanish chastotasi va darajalash tavsifi farqi",
+    "Asbob va to'siq orasidagi masofaning to'siqqa nisbati",
+    "Dum yuzasiga tushayotgan oqim kuchining burchakka nisbati"
+   ],
+   "x": "«tovush impulsining ikki yo'nalishdagi o'tish vaqti farqidan oqim tezligini hisoblaydi»"
+  },
+  {
+   "q": "Shamolning standart o'lchash balandligi qancha deb qabul qilingan?",
+   "c": "Ochiq tekis yer sathidan 10 m",
+   "w": [
+    "Ochiq tekis yer sathidan 1,5 m",
+    "Ochiq tekis yer sathidan 25 m",
+    "Ochiq tekis yer sathidan 100 m"
+   ],
+   "x": "«Shamolning standart o'lchash balandligi ochiq tekis yer sathidan 10 m deb qabul qilingan.»"
+  },
+  {
+   "q": "Turar joy xonalarida sovuq davrda havo harakati tezligi qancha bo'lishi belgilangan?",
+   "c": "0,1–0,15 m/s bo'lishi",
+   "w": [
+    "0,2–0,25 m/s bo'lishi",
+    "0,3–0,35 m/s bo'lishi",
+    "0,4–0,5 m/s bo'lishi"
+   ],
+   "x": "«iliq davrda 0,2–0,25 m/s, sovuq davrda 0,1–0,15 m/s bo'lishi belgilangan»"
+  },
+  {
+   "q": "Xonada tezlik 0,3 m/s dan kam bo'lib, turli yo'nalishli oqimlar mavjud bo'lsa, qaysi asbob qo'llanadi?",
+   "c": "Elektroanemometr yoki katatermometr",
+   "w": [
+    "Kosachali anemometr yoki flyuger",
+    "Parrakli anemometr yoki azimut halqasi",
+    "Ultratovushli anemometr yoki flyuger"
+   ],
+   "x": "«elektroanemometr yoki silindrsimon yoxud sharsimon katatermometr qo'llanadi»"
+  },
+  {
+   "q": "Shamollar guli nimani ifodalaydi?",
+   "c": "Rumblar bo'yicha shamol qaytalanishining grafik tasviri",
+   "w": [
+    "Balandlik bo'yicha shamol tezligining grafik ifodasi",
+    "Davr bo'yicha shamol zarbasi tezligining grafik ifodasi",
+    "Turbulentlik bo'yicha asbob sezgirligining grafik ifodasi"
+   ],
+   "x": "«Shamollar guli muayyan hudud uchun rumblar bo'yicha shamol qaytalanishining grafik ifodasidir.»"
+  }
+ ],
+ "063": [
+  {
+   "q": "Atmosfera bosimi balandlik ortishi bilan qanday o'zgaradi?",
+   "c": "Balandlik ortishi bilan pasayadi",
+   "w": [
+    "Balandlik ortishi bilan ko'tariladi",
+    "Balandlik ortishi bilan o'zgarmaydi",
+    "Balandlik ortishi bilan tebranib turadi"
+   ],
+   "x": "«Atmosfera bosimi o'lchash joyidan yuqoridagi havo ustunining og'irligi bilan belgilanadi va balandlik ortishi bilan pasayadi.»"
+  },
+  {
+   "q": "Standart atmosfera bosimi qaysi qiymatga mos keladi?",
+   "c": "1013,25 hPa yoki taxminan 760 mm simob ustuni",
+   "w": [
+    "1080,00 hPa yoki taxminan 810 mm simob ustuni",
+    "500,00 hPa yoki taxminan 375 mm simob ustuni",
+    "1000,00 hPa yoki taxminan 700 mm simob ustuni"
+   ],
+   "x": "«standart atmosfera 1013,25 hPa yoki taxminan 760 mm simob ustuniga mos keladi»"
+  },
+  {
+   "q": "Aneroid barometrda atmosfera bosimiga qarab qaysi qism siqiladi yoki kengayadi?",
+   "c": "Havosi siyraklashtirilgan elastik quticha",
+   "w": [
+    "Gidrostatik bosimli simob suyuqlik ustuni",
+    "Namlikka sezgir odam sochidan qilingan element",
+    "Soat mexanizmi bilan yuradigan diagramma tasmasi"
+   ],
+   "x": "«aneroid barometrda esa havosi siyraklashtirilgan elastik quticha atmosfera bosimiga qarab siqiladi yoki kengayadi»"
+  },
+  {
+   "q": "Havo namunasi hajmini hisoblashda qaysi bosim qiymati ishlatiladi?",
+   "c": "Namuna olingan joydagi mahalliy bosim",
+   "w": [
+    "Dengiz sathiga qayta hisoblangan bosim",
+    "Ob-havo ma'lumotidagi o'rtacha bosim",
+    "Standart atmosferaning hisobiy bosimi"
+   ],
+   "x": "«Havo namunasi hajmini hisoblashda aynan namuna olingan joydagi mahalliy bosim ishlatiladi.»"
+  },
+  {
+   "q": "Bosimning vaqt bo'yicha o'zgarishini uzluksiz yozib boruvchi asbob qanday nomlanadi?",
+   "c": "Barograf asbobi",
+   "w": [
+    "Barometr asbobi",
+    "Gigrograf asbobi",
+    "Termograf asbobi"
+   ],
+   "x": "«Bosimning vaqt bo'yicha o'zgarishini uzluksiz yozib boruvchi asbob barograf deyiladi.»"
+  },
+  {
+   "q": "Nisbiy namlik qanday ta'riflanadi?",
+   "c": "Haqiqiy bug' bosimining to'yingan bug' bosimiga nisbati",
+   "w": [
+    "To'yingan bug' bosimining atmosfera bosimiga nisbati",
+    "Quruq termometr haroratining namlangan termometrga nisbati",
+    "Havo ustuni og'irligining suv bug'i hajmiga bo'lgan nisbati"
+   ],
+   "x": "«Nisbiy namlik suv bug'ining haqiqiy bosimining shu haroratdagi to'yingan bug' bosimiga nisbati bo'lib»"
+  },
+  {
+   "q": "Haqiqiy bug' bosimi o'zgarmaganda harorat pasayishi nisbiy namlikka qanday ta'sir qiladi?",
+   "c": "Nisbiy namlikni oshiradi",
+   "w": [
+    "Nisbiy namlikni kamaytiradi",
+    "Nisbiy namlikni o'zgartirmaydi",
+    "Nisbiy namlikni nol qiladi"
+   ],
+   "x": "«Haqiqiy bug' bosimi o'zgarmaganda ham harorat pasayishi nisbiy namlikni oshiradi.»"
+  },
+  {
+   "q": "Turar joy xonalarida sovuq davrda nisbiy namlik qaysi oraliqda bo'lishi belgilangan?",
+   "c": "30–45 foiz oralig'ida",
+   "w": [
+    "30–65 foiz oralig'ida",
+    "45–80 foiz oralig'ida",
+    "10–90 foiz oralig'ida"
+   ],
+   "x": "«iliq davrda 30–65 foiz, sovuq davrda 30–45 foiz oralig'ida bo'lishi belgilangan»"
+  },
+  {
+   "q": "Psixrometrda namlangan termometr nima sababdan quruq termometrdan pastroq harorat ko'rsatadi?",
+   "c": "Suv bug'lanishi tufayli",
+   "w": [
+    "Issiqlik nurlanishi tufayli",
+    "Atmosfera bosimi tufayli",
+    "Termometr ifloslanishi tufayli"
+   ],
+   "x": "«biri quruq, ikkinchisi suv bilan namlangan, bug'lanish tufayli namlangan termometr quruq termometrdan pastroq haroratni ko'rsatadi»"
+  },
+  {
+   "q": "Sochli gigrometrda namlik oshganda sezgir element bilan nima sodir bo'ladi?",
+   "c": "Soch uzayadi",
+   "w": [
+    "Soch qisqaradi",
+    "Quticha siqiladi",
+    "Quticha kengayadi"
+   ],
+   "x": "«namlik oshganda soch uzayadi, kamayganda qisqaradi»"
+  },
+  {
+   "q": "Barometrlar uchun qiyoslashlararo muddat qancha?",
+   "c": "12 oy muddat",
+   "w": [
+    "3 oy muddat",
+    "6 oy muddat",
+    "24 oy muddat"
+   ],
+   "x": "«Barometrlar uchun qiyoslashlararo muddat 12 oy bo'lib»"
+  }
+ ],
+ "064": [
+  {
+   "q": "Taqsimlash tarmog'idan suv namunasi qaysi davrda olinadi?",
+   "c": "Eng ko'p suv sarflanadigan davrlarda",
+   "w": [
+    "Eng kam suv sarflanadigan davrlarda",
+    "Nasos stansiyasi ishlamaydigan davrlarda",
+    "Tarmoq zararsizlantiriladigan davrlarda"
+   ],
+   "x": "«Taqsimlash tarmog'idan namuna eng ko'p suv sarflanadigan davrlarda olinadi.»"
+  },
+  {
+   "q": "Toza suv rezervuari jo'mragidan namuna olishdan oldin turib qolgan suv kamida qancha oqiziladi?",
+   "c": "Kamida 10 daqiqa",
+   "w": [
+    "Kamida 2 daqiqa",
+    "Kamida 30 soniya",
+    "Kamida 60 daqiqa"
+   ],
+   "x": "«olishdan oldin turib qolgan suv kamida 10 daqiqa oqiziladi»"
+  },
+  {
+   "q": "Bakteriologik tahlil uchun namuna olishda metall jo'mrak qanday zararsizlantiriladi?",
+   "c": "96 foizli spirtli tampon bilan kuydiriladi",
+   "w": [
+    "70 foizli spirt bilan zararsizlantiriladi",
+    "Natriy tiosulfat bilan zararsizlantiriladi",
+    "Distillangan suv bilan ikki marta chayiladi"
+   ],
+   "x": "«Metall jo'mrak 96 foizli etil spirtiga ho'llangan tampon bilan kuydiriladi»"
+  },
+  {
+   "q": "Yuqumli kasallik tarqalganda iste'molchi jo'mragidan namuna qanday olinadi?",
+   "c": "Jo'mrak zararsizlantirilmaydi va suv oqizilmaydi",
+   "w": [
+    "Jo'mrak spirt bilan kuydiriladi va suv oqiziladi",
+    "Suv 30 daqiqa oqizilib, steril shlang ulanadi",
+    "Jo'mrakka nasadka kiydirilib, suv sekin quyiladi"
+   ],
+   "x": "«jo'mrak va unga ulangan moslamalar zararsizlantirilmaydi va suv oldindan oqizilmaydi»"
+  },
+  {
+   "q": "Xlorlangan suvdan bakteriologik sinama olishda idishga sterilizatsiyadan oldin nima solinadi?",
+   "c": "Natriy tiosulfat solinadi",
+   "w": [
+    "Ammiakli bufer solinadi",
+    "Qora erioxrom solinadi",
+    "Etil spirti solinadi"
+   ],
+   "x": "«idishga sterilizatsiyadan oldin natriy tiosulfat solinadi»"
+  },
+  {
+   "q": "Bakteriologik sinama olingandan tahlil boshlanguncha sovuq holda tashilganda muddat qancha bo'lishi kerak?",
+   "c": "6 soatdan oshmasligi",
+   "w": [
+    "2 soatdan oshmasligi",
+    "12 soatdan oshmasligi",
+    "24 soatdan oshmasligi"
+   ],
+   "x": "«Bakteriologik sinama 4-10 °C da tashiladi, olingandan tahlil boshlanguncha 6 soatdan oshmasligi kerak»"
+  },
+  {
+   "q": "Ichimlik suvi uchun hid va ta'm intensivligining chegarasi necha ball?",
+   "c": "2 ball chegarasi",
+   "w": [
+    "1 ball chegarasi",
+    "3 ball chegarasi",
+    "5 ball chegarasi"
+   ],
+   "x": "«Ichimlik suvining ta'mi uchun ham 2 ball chegarasi belgilanadi.»"
+  },
+  {
+   "q": "Suvning rangdorligi qanday aniqlanadi?",
+   "c": "Distillangan suv bilan oq fonda solishtirib",
+   "w": [
+    "Snellen silindrida shriftni yuqoridan o'qib",
+    "Kolbada kuchli chayqatib, qopqog'ini ochib",
+    "Trilon B bilan rang o'zgarguncha titrlab"
+   ],
+   "x": "«Rangdorlik tekshiriladigan suvni toza probirkada distillangan suv bilan oq fonda yuqoridan pastga qarab solishtirish orqali graduslarda baholanadi.»"
+  },
+  {
+   "q": "Ichimlik suvining vodorod ko'rsatkichi pH qaysi oraliqda bo'lishi kerak?",
+   "c": "6-9 oralig'ida",
+   "w": [
+    "4-6 oralig'ida",
+    "9-11 oralig'ida",
+    "2-4 oralig'ida"
+   ],
+   "x": "«Vodorod ko'rsatkichi pH ichimlik suvi uchun 6-9 oralig'ida bo'lishi kerak.»"
+  },
+  {
+   "q": "Suvning umumiy qattiqligi qaysi usulda aniqlanadi?",
+   "c": "Trilon B bilan rang o'zgarguncha titrlash",
+   "w": [
+    "Snellen silindrida suv ustunini o'lchash",
+    "Distillangan suv bilan rangni solishtirish",
+    "Zich kolbada chayqatib, ballarda baholash"
+   ],
+   "x": "«trilon B bilan qizil-vino rangidan ko'k rangga o'tguncha titrlash orqali bajariladi»"
+  },
+  {
+   "q": "Ichimlik suvida temir uchun ruxsat etilgan chegara qancha?",
+   "c": "0,3 mg/dm³ chegarasi",
+   "w": [
+    "1,5 mg/dm³ chegarasi",
+    "2,0 mg/dm³ chegarasi",
+    "250 mg/dm³ chegarasi"
+   ],
+   "x": "«Temir uchun chegara 0,3 mg/dm³»"
+  }
+ ],
+ "065": [
+  {
+   "q": "Turar joyda bir kishi hisobiga maydon kamida qancha bo'lishi kerak?",
+   "c": "Kamida 16 m²",
+   "w": [
+    "Kamida 6 m²",
+    "Kamida 8 m²",
+    "Kamida 12 m²"
+   ],
+   "x": "«Bir kishi hisobiga turar joy maydoni kamida 16 m² bo'lishi»"
+  },
+  {
+   "q": "Tekshiruv jadvalida yashovchilar soni va bolalar miqdori haqidagi ma'lumot qaysi maqsadda zarur?",
+   "c": "Gavjumlikni hisoblashda",
+   "w": [
+    "Yoritilganlikni o'lchashda",
+    "Havo harakatini baholashda",
+    "Insolyatsiyani aniqlashda"
+   ],
+   "x": "«chunki bu ma'lumotlar gavjumlikni hisoblash uchun zarur»"
+  },
+  {
+   "q": "Sun'iy yoritilishda yashash xonalari va oshxonada o'rtacha yoritilganlik kamida qancha bo'lishi kerak?",
+   "c": "Kamida 100 lk",
+   "w": [
+    "Kamida 50 lk",
+    "Kamida 25 lk",
+    "Kamida 10 lk"
+   ],
+   "x": "«yashash xonalari va oshxonada o'rtacha yoritilganlik kamida 100 lk»"
+  },
+  {
+   "q": "Mikrobiologik tahlil sinamasi boshqa tahlil sinamalariga nisbatan qachon olinadi?",
+   "c": "Fizik-kimyoviy va organoleptik sinamalardan oldin",
+   "w": [
+    "Fizik-kimyoviy va organoleptik sinamalardan keyin",
+    "Organoleptik ko'rik natijasi dalolatnomaga yozilgach",
+    "Mahsulot muzlatilib, laboratoriyaga yetkazilgandan keyin"
+   ],
+   "x": "«mikrobiologik tahlil uchun sinama fizik-kimyoviy va organoleptik tahlil sinamalaridan oldin olinadi»"
+  },
+  {
+   "q": "Sinama idishi va asboblari avtoklavda qaysi rejimda sterilizatsiya qilinadi?",
+   "c": "121 °C da 30 daqiqa",
+   "w": [
+    "170-175 °C da 60 daqiqa",
+    "100 °C da 10 daqiqa",
+    "70 °C da 30 daqiqa"
+   ],
+   "x": "«Idish va asboblar to'yingan bug' bilan 121 °C da 30 daqiqa avtoklavda»"
+  },
+  {
+   "q": "Qaysi belgi buzilgan mahsulot nuqsoniga kiradi?",
+   "c": "Bombaj va ko'pik hosil bo'lishi",
+   "w": [
+    "Yorliq yopishtirib muhrlanishi",
+    "Partiya raqami va sana yozilishi",
+    "Izotermik idishga joylanishi"
+   ],
+   "x": "«Buzilgan mahsulotda bombaj, ko'pik hosil bo'lishi, bijg'ish, mog'orlash, chirish, shilimshiqlanish va nordonlashish kabi aniq nuqsonlar kuzatiladi.»"
+  },
+  {
+   "q": "Hajmi 1000 sm³ dan katta suyuq mahsulotdan sinama qanday olinadi?",
+   "c": "Kamida uch qatlamdan olinadi",
+   "w": [
+    "Faqat sirt qatlamidan olinadi",
+    "Bitta chuqur qatlamdan olinadi",
+    "Idishning tubidan olib qo'yiladi"
+   ],
+   "x": "«1000 sm³ dan katta suyuq mahsulotdan kamida uch qatlamdan sinama olinadi.»"
+  },
+  {
+   "q": "Tez buziladigan mahsulot sinamalari qaysi sharoitda tashiladi?",
+   "c": "5 °C da 6 soatdan ortiq emas",
+   "w": [
+    "25 °C da 12 soatdan ortiq emas",
+    "10 °C da 24 soatdan ortiq emas",
+    "18 °C da 30 soatdan ortiq emas"
+   ],
+   "x": "«Tez buziladigan mahsulot sinamalari 5 °C haroratda 6 soatdan ortiq tashilmaydi.»"
+  },
+  {
+   "q": "Muzlatilgan mahsulot sinamalari qanday haroratda tashiladi?",
+   "c": "Minus 15 °C dan yuqori bo'lmagan",
+   "w": [
+    "Minus 5 °C dan yuqori bo'lmagan",
+    "Plyus 5 °C dan yuqori bo'lmagan",
+    "Plyus 15 °C dan yuqori bo'lmagan"
+   ],
+   "x": "«minus 15 °C dan yuqori bo'lmagan haroratda tashiladi»"
+  },
+  {
+   "q": "Oziq-ovqatdan zaharlanish gumon qilinganda shifokor zudlik bilan nima qiladi?",
+   "c": "Sanitariya-epidemiologiya markaziga xabar beradi",
+   "w": [
+    "Mahsulot qoldig'ini iste'mol qilishga ruxsat beradi",
+    "Yakuniy ma'lumotnomani korxonaga jo'natadi",
+    "Gumon qilingan mahsulot sinamasini muzlatadi"
+   ],
+   "x": "«shifokor hududiy sanitariya-epidemiologiya markaziga zudlik bilan xabar beradi»"
+  },
+  {
+   "q": "Zaharlanish tekshiruvi bo'yicha yakuniy ma'lumotnoma yuqori turuvchi markazga qaysi muddatda jo'natiladi?",
+   "c": "30 kundan kechiktirilmay",
+   "w": [
+    "3 kundan kechiktirilmay",
+    "10 kundan kechiktirilmay",
+    "60 kundan kechiktirilmay"
+   ],
+   "x": "«yakuniy ma'lumotnoma esa 30 kundan kechiktirilmay yuqori turuvchi markazga jo'natiladi»"
+  }
+ ]
+}
