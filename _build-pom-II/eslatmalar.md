@@ -87,6 +87,14 @@
 - 073: Assman psixrometri uchun o'qish muddati bir joyda 3–4 daqiqa, boshqa joyda 7–8 daqiqa; savolga olinmadi.
 - 074: sarlavhada "Simobli aneroid-barometrlar" deyilgan, aslida simobli va aneroid barometrlar alohida asboblar.
 - 075: "B toifasi esa aholining cheklangan qismi" va B toifasi personali (rudnik xodimlari) ta'rifi chalkash; savolga olinmadi.
+- 076: "tushishlar ... suv va changdan himoyalanadi" — atmosfera tushishlarini yig'ishda bu shart mantiqan shubhali; savolga olinmadi.
+- 076: chopib o'tish koeffitsiyenti "sanash tezliklari farqi bo'yicha" hisoblanadi deyilgan (odatda nisbat orqali); savolga olinmadi.
+- 078: nazorat paragrafida to'rt yo'nalish sanalib, "shu uch yo'nalish" deyilgan.
+- 078: "himoya vositasiz o'lchash esa ruxsat etilmaydi" jumlasi noaniq; savolga olinmadi.
+- 079: "1 g radiy-226 sutkasiga 1 kub mm radon ajratadi" shubhali (hisob bo'yicha taxminan 0,1 kub mm); savolga olinmadi.
+- 079: toron manbasi sifatida toriy-234 va toriy-230 ham sanalgan (ular uran qatoriga mansub); savolga olinmadi.
+- 080: asbob nomi "Rozenbal" va "Rozenbalt" shaklida ikki xil yozilgan.
+- 080: kuchlanishga bardoshlilik me'yori "80 sekunddan kam emas" manbada tekshirilishi kerak; savolga olinmadi.
 - 081: Fotariylardagi qisqa muddatli nurlantirish intensivligi "30 mVt/m2" va doza "600 mer soat/m2" uzoq muddatli moslama qiymatlari (7,5 Vt/m2, 60 mer soat/m2) bilan nomutanosib, o'lchov birliklari shubhali (savolga olinmadi).
 - 082: O'smirlar uchun "faqat doimiy ishga bog'liq bo'lishi shart" iborasi mantiqan shubhali (savolga olinmadi).
 - 083: Kirishda "Shuningdek, ish stajini qayd etish tartibi yoritiladi" gapi ikki marta takrorlangan.

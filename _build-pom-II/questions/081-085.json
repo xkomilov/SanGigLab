@@ -1,0 +1,512 @@
+{
+ "081": [
+  {
+   "q": "UB-B o'rta to'lqinli nurlarining to'lqin uzunligi qaysi oraliqda?",
+   "c": "To'lqin uzunligi 280-315 nm",
+   "w": [
+    "To'lqin uzunligi 315-400 nm",
+    "To'lqin uzunligi 200-280 nm",
+    "To'lqin uzunligi 200-400 nm"
+   ],
+   "x": "«UB-B o'rta to'lqinli nurlar bo'lib, 280-315 nm»"
+  },
+  {
+   "q": "Ultrabinafsha nurlari ta'sirida ko'zda rivojlanadigan elektrooftalmiya qanday kasallik?",
+   "c": "O'tkir keratokonyunktivit",
+   "w": [
+    "Ko'z gavharining xiralashishi",
+    "Teri zararlanishi va o'smalar",
+    "Gipovitaminoz holati"
+   ],
+   "x": "«Ultrabinafsha nurlari ta'sirida ko'zda o'tkir keratokonyunktivit, ya'ni elektrooftalmiya rivojlanadi.»"
+  },
+  {
+   "q": "Ishlab chiqarish sharoitida ultrabinafsha nurlanish birinchi navbatda qaysi jarayonda hosil bo'ladi?",
+   "c": "Elektr va gazli payvandlashda",
+   "w": [
+    "Fotariylarda qisqa muddatli nurlantirishda",
+    "Ish joylarini ekranlash jarayonida",
+    "Tabiiy yorug'lik yetarli bo'lmagan binolarda"
+   ],
+   "x": "«Ishlab chiqarish sharoitida ultrabinafsha nurlanish, birinchi navbatda, elektr va gazli payvandlash jarayonida hosil bo'ladi.»"
+  },
+  {
+   "q": "Ultrabinafsha nurlar ta'sirida inson terisida qaysi vitamin sintezlanadi?",
+   "c": "D vitamini sintezlanadi",
+   "w": [
+    "A vitamini sintezlanadi",
+    "C vitamini sintezlanadi",
+    "E vitamini sintezlanadi"
+   ],
+   "x": "«D vitamini inson terisida ultrabinafsha nurlar ta'sirida sintezlanadi.»"
+  },
+  {
+   "q": "Tabiiy yorug'lik yetarli bo'lmagan binolarda ishlovchilar uchun qanday qurilmalar o'rnatilishi ko'zda tutilgan?",
+   "c": "Ultrabinafsha nurlantiruvchi fotariylar",
+   "w": [
+    "Ko'chma raqamli radiometr va dozimetrlar",
+    "Nur qaytaruvchi himoya ekranlari",
+    "Infraqizil nur chiqaruvchi qurilmalar"
+   ],
+   "x": "«ultrabinafsha nurlantiruvchi qurilmalar, ya'ni fotariylar o'rnatilishi ko'zda tutilgan»"
+  },
+  {
+   "q": "Smenada 5 daqiqadan ortiq nurlantirishda UB-C sohasi uchun qanday talab belgilangan?",
+   "c": "Nurlanishga yo'l qo'yilmaydi",
+   "w": [
+    "Intensivlik 10 Vt/m2 dan oshmaydi",
+    "Intensivlik 50 Vt/m2 dan oshmaydi",
+    "Ta'sir to'rt soatgacha ruxsat etiladi"
+   ],
+   "x": "«UB-C sohasida esa nurlanishga yo'l qo'yilmaydi»"
+  },
+  {
+   "q": "Ko'zni himoya qiluvchi nur qaytaruvchi vositalarning himoya burchagi kamida qancha bo'lishi kerak?",
+   "c": "Kamida 25 daraja",
+   "w": [
+    "Kamida 10 daraja",
+    "Kamida 50 daraja",
+    "Kamida 60 daraja"
+   ],
+   "x": "«kamida 25 daraja himoya burchagiga ega nur qaytaruvchi vositalar yordamida amalga oshiriladi»"
+  },
+  {
+   "q": "Ultrabinafsha nurlanishni o'lchash ish joyining yer sathidan qaysi balandliklarda bajariladi?",
+   "c": "0,5, 1,0 va 1,5 metr balandligida",
+   "w": [
+    "0,2, 0,4 va 0,6 metr balandligida",
+    "2,0, 2,5 va 3,0 metr balandligida",
+    "1,0, 3,0 va 5,0 metr balandligida"
+   ],
+   "x": "«Ultrabinafsha o'lchash ish joyining yer sathidan 0,5, 1,0 va 1,5 metr balandligida»"
+  },
+  {
+   "q": "Doimiy ish joylarida ultrabinafsha nurlanish intensivligi kamida qanday davriylikda nazorat qilinadi?",
+   "c": "Yilda kamida bir marta",
+   "w": [
+    "Har oyda kamida bir marta",
+    "Ikki yilda kamida bir marta",
+    "Har smenada kamida bir marta"
+   ],
+   "x": "«nurlanish intensivligi yilda kamida bir marta»"
+  },
+  {
+   "q": "Uzoq muddatli va muntazam ultrabinafsha ta'siri teri uchun qanday xavf tug'diradi?",
+   "c": "Xavfli o'smalar rivojlanishi",
+   "w": [
+    "Gipovitaminoz holati yuzaga kelishi",
+    "Ko'z gavharining xiralashishi",
+    "Ko'rish qobiliyatining asta-sekin pasayishi"
+   ],
+   "x": "«uzoq muddatli va muntazam ta'sir terida xavfli o'smalar rivojlanishiga olib kelishi mumkin»"
+  }
+ ],
+ "082": [
+  {
+   "q": "Gigiyenik me'yorlashda ish kategoriyalarini ajratishda nima asos qilib olinadi?",
+   "c": "Umumiy energiya sarfi",
+   "w": [
+    "Kasbning nomi",
+    "Nisbiy namlik miqdori",
+    "Havo harakati tezligi"
+   ],
+   "x": "«Ish kategoriyalari umumiy energiya sarfiga asoslanadi»"
+  },
+  {
+   "q": "Ish og'irligi bo'yicha hosil bo'ladigan besh kategoriya qaysi javobda to'liq keltirilgan?",
+   "c": "Ia, Ib, IIa, IIb va III",
+   "w": [
+    "Ia, I, IIa, II va III",
+    "I, Ib, IIa, IIb va III",
+    "Ia, Ib, IIb, II va III"
+   ],
+   "x": "«shunda jami besh kategoriya hosil bo'ladi: Ia, Ib, IIa, IIb va III»"
+  },
+  {
+   "q": "Ia kategoriyasiga energiya sarfi qancha bo'lgan yengil ishlar kiradi?",
+   "c": "Soatiga 120 kilokaloriyagacha",
+   "w": [
+    "Soatiga 150 kilokaloriyagacha",
+    "Soatiga 200 kilokaloriyagacha",
+    "Soatiga 250 kilokaloriyadan yuqori"
+   ],
+   "x": "«Ia kategoriyasiga energiya sarfi soatiga 120 kilokaloriyagacha bo'lgan yengil ishlar kiradi.»"
+  },
+  {
+   "q": "IIb kategoriyasidagi ishda energiya sarfi qaysi oraliqda bo'ladi?",
+   "c": "200-250 kilokaloriya/soat",
+   "w": [
+    "120-150 kilokaloriya/soat",
+    "150-200 kilokaloriya/soat",
+    "250-300 kilokaloriya/soat"
+   ],
+   "x": "«IIb da energiya sarfi soatiga 200 dan 250 kilokaloriyagacha bo'ladi.»"
+  },
+  {
+   "q": "III kategoriya ishlariga qanday yuk bilan ishlash xos?",
+   "c": "10 kilogrammdan ortiq yuk ko'chirish",
+   "w": [
+    "1 kilogrammgacha mayda buyum ko'chirish",
+    "10 kilogrammgacha bo'lgan yuk ko'tarish",
+    "O'tirgan holda boshqaruv paneli nazorati"
+   ],
+   "x": "«10 kilogrammdan ortiq yuklarni ko'chirish va ko'tarish bilan bog'liq»"
+  },
+  {
+   "q": "Ishlab chiqarish xonasining ish kategoriyasi qaysi qoida bo'yicha belgilanadi?",
+   "c": "Ishchilarning 50 foizdan ortig'i bajaradigan ish bo'yicha",
+   "w": [
+    "Xonadagi eng og'ir ishni bajaradigan bitta xodim bo'yicha",
+    "Xonadagi eng ko'p ish stajiga ega xodimning kasbi bo'yicha",
+    "Ishchilarning 10 foizdan kami bajaradigan ish bo'yicha"
+   ],
+   "x": "«Xonaning kategoriyasi o'sha xonadagi ishchilarning 50 foizdan ortig'i bajaradigan ish kategoriyasiga teng deb olinadi.»"
+  },
+  {
+   "q": "Kislorod sarfi bo'yicha baholashda qaysi ko'rsatkich og'ir ishga mos keladi?",
+   "c": "Minutiga 1 litr va undan ortiq",
+   "w": [
+    "Minutiga 0,5 litrgacha bo'lsa",
+    "Minutiga 0,5 dan 1 litrgacha",
+    "Minutiga 0,1 litrdan kam bo'lsa"
+   ],
+   "x": "«1 litr va undan ortiq bo'lsa og'ir ish hisoblanadi»"
+  },
+  {
+   "q": "Dinamik og'ir ishda charchoq rivojlanishining fiziologik asosi nima?",
+   "c": "Talab ta'minotdan oshib, kislorod qarzi ortadi",
+   "w": [
+    "Talab asosan qondirilib, tiklanish qisqa bo'ladi",
+    "Energiya sarfi kam bo'lib, yuklama minimal qoladi",
+    "Harorat chegarasi bir daraja pasayib, namlik ortadi"
+   ],
+   "x": "«Dinamik og'ir ishda esa talab ta'minotdan oshib ketadi, kislorod qarzi ortadi va tiklanish uzoq davom etadi.»"
+  },
+  {
+   "q": "Sovuq davrda III kategoriya ishlari uchun optimal harorat qancha?",
+   "c": "16-18 daraja",
+   "w": [
+    "22-24 daraja",
+    "21-23 daraja",
+    "18-20 daraja"
+   ],
+   "x": "«III kategoriyada optimal harorat sovuq davrda 16-18 daraja»"
+  },
+  {
+   "q": "Ayollarda smena davomida doimiy ko'chiriladigan yukning massasi qanchadan oshmasligi kerak?",
+   "c": "6 kilogrammdan",
+   "w": [
+    "9 kilogrammdan",
+    "13 kilogrammdan",
+    "15 kilogrammdan"
+   ],
+   "x": "«smena davomida doimiy ko'chiriladigan yuk esa 6 kilogrammdan oshmasligi kerak»"
+  }
+ ],
+ "083": [
+  {
+   "q": "Kasbiy anamnez qaysi hujjatlar asosida tuziladi?",
+   "c": "Tibbiy va sanitariya hujjatlari majmui asosida",
+   "w": [
+    "Xodimning o'zi bergan ma'lumotlar asosida",
+    "Ambulator tibbiy karta ma'lumotlari asosida",
+    "Kasallik tarixidan ko'chirma nusxa asosida"
+   ],
+   "x": "«Kasbiy anamnez bir hujjatga emas, tibbiy va sanitariya hujjatlari majmuiga tayanib tuziladi»"
+  },
+  {
+   "q": "025-u shakli qaysi hujjatga tegishli?",
+   "c": "Ambulator tibbiy karta",
+   "w": [
+    "Tibbiy ko'rikka yo'llanma",
+    "Sanitariya-gigiyenik tavsifnoma",
+    "Xodimlar ro'yxati va dalolatnoma"
+   ],
+   "x": "«Tibbiy ko'rikdan o'tkazilgan har bir xodimga ambulator tibbiy karta (025-u shakli) yuritiladi.»"
+  },
+  {
+   "q": "Tibbiy ko'rikdan o'tishi shart bo'lgan xodimlar ro'yxati kim tomonidan tuziladi?",
+   "c": "Ish beruvchi tomonidan",
+   "w": [
+    "Komissiya raisi tomonidan",
+    "Davolovchi shifokor tomonidan",
+    "Kasaba uyushmasi tomonidan"
+   ],
+   "x": "«Ro'yxat ish beruvchi tomonidan tuziladi va tibbiy muassasaga taqdim etiladi.»"
+  },
+  {
+   "q": "Ish joyining sanitariya-gigiyenik tavsifnomasida nimalar keltiriladi?",
+   "c": "Omillar, ularning darajasi va me'yordan oshishi",
+   "w": [
+    "Tashkilot nomi, xodimning kasbi va sex nomi",
+    "Sanatoriy yo'llanmalari va dam olish muddatlari",
+    "Komissiya a'zolarining kasbiy tayyorgarlik ma'lumoti"
+   ],
+   "x": "«Unda ish joyidagi omillar, ularning miqdoriy darajasi va me'yordan oshish ko'rsatkichlari keltiriladi.»"
+  },
+  {
+   "q": "Zararli kasbda ishlovchilarning ish stajlari qanday tartibda keltiriladi?",
+   "c": "Kalendar sanalar bo'yicha",
+   "w": [
+    "Kasallik og'irligi bo'yicha",
+    "Omillarning miqdoriy darajasi bo'yicha",
+    "Omillarning xavflilik sinfi bo'yicha"
+   ],
+   "x": "«Zararli kasbda ishlovchilarning ish stajlari kalendar sanalar bo'yicha keltiriladi.»"
+  },
+  {
+   "q": "Kasbiy zararli omillar ta'sirini kasbiy anamnez va tavsifnoma bilan birga yana nima tasdiqlaydi?",
+   "c": "Kasallikning mehnat jarayonida rivojlanishi",
+   "w": [
+    "Tibbiy ko'rikka yo'llanmaning mavjudligi",
+    "Ayollarning akusher-ginekolog ko'rigidan o'tishi",
+    "Qonning klinik tahlili natijalari"
+   ],
+   "x": "«ish joyining sanitariya-gigiyenik tavsifnomasi va kasallikning mehnat jarayonida rivojlanishi tasdiqlaydi»"
+  },
+  {
+   "q": "Nega kasbiy anamnezda barcha avvalgi ish joylari ko'rsatilishi talab etiladi?",
+   "c": "Patologiya oldingi ish joyida boshlangan bo'lishi mumkin",
+   "w": [
+    "Kasallik har doim faqat oxirgi kasbda boshlanishi mumkin",
+    "Avvalgi ish joylari xodimning ish haqini belgilashi mumkin",
+    "Yo'llanma faqat birinchi ish joyida berilishi mumkin"
+   ],
+   "x": "«Ko'rik davomida aniqlangan patologiya xodimning oxirgi kasbida emas, balki oldingi ish joyida boshlangan bo'lishi mumkin.»"
+  },
+  {
+   "q": "Dastlabki ko'rikka yo'llanmada qaysi ma'lumot ko'rsatiladi?",
+   "c": "Ish joyidagi xavfli va zararli omillar",
+   "w": [
+    "Sanatoriy-kurortda davolanish muddati",
+    "Komissiya a'zolarining ish staji",
+    "Kasb kasalligining yakuniy tashxisi"
+   ],
+   "x": "«Yo'llanmada xodimning ish joyidagi xavfli va zararli omillar ko'rsatiladi»"
+  },
+  {
+   "q": "Tibbiy komissiya raisi qaysi yo'nalishda kasbiy tayyorgarlikdan o'tgan vrach bo'lishi kerak?",
+   "c": "Profpatologiya yoki kasb kasalliklari",
+   "w": [
+    "Akusherlik va ginekologiya yo'nalishi",
+    "Umumiy va radiatsion gigiyena",
+    "Sanitariya nazorati va gigiyenik tasnif"
+   ],
+   "x": "«Komissiya raisi profpatologiya yoki kasb kasalliklari bo'yicha kasbiy tayyorgarlikdan o'tgan vrach bo'lishi kerak.»"
+  },
+  {
+   "q": "Kasb kasalligining turi qaysi ro'yxatga muvofiq belgilanadi?",
+   "c": "Vazirlar Mahkamasi tasdiqlagan ro'yxatga",
+   "w": [
+    "Ish beruvchi tuzgan xodimlar ro'yxatiga",
+    "Komissiya yuritadigan ko'rik dalolatnomasiga",
+    "Kasaba uyushmasi tayyorlagan omillar ro'yxatiga"
+   ],
+   "x": "«Kasb kasalligining turi esa Vazirlar Mahkamasi tasdiqlagan kasb kasalliklari ro'yxatiga muvofiq belgilanadi.»"
+  }
+ ],
+ "084": [
+  {
+   "q": "Davriy tibbiy ko'riklarning asosiy maqsadi nima?",
+   "c": "Kasalliklarning oldini olish",
+   "w": [
+    "Xodimlarning ish haqini belgilash",
+    "Ish joyidagi texnologiyani tanlash",
+    "Yangi xodimlarni ro'yxatga olish"
+   ],
+   "x": "«Ko'riklarning asosiy maqsadi kasalliklarning oldini olishdir.»"
+  },
+  {
+   "q": "Davriy tibbiy ko'rik vaqtida xodim uchun nima saqlanadi?",
+   "c": "Ish joyi va o'rtacha ish haqi",
+   "w": [
+    "Dam olish uyiga yo'llanma",
+    "Yengilroq ishga o'tkazish imkoni",
+    "Dispanser nazorati huquqi"
+   ],
+   "x": "«tekshiruv vaqtida xodimning ish joyi hamda o'rtacha ish haqi saqlanadi»"
+  },
+  {
+   "q": "Davriy ko'rikning birinchi vazifasi nimadan iborat?",
+   "c": "Kasb kasalliklarining dastlabki belgilarini aniqlash",
+   "w": [
+    "Kasbga bog'liq bo'lmagan kasalliklarni davolash",
+    "Kasb kasalligiga chalinganlarni dispanser nazoratiga olish",
+    "Texnologik jarayonning iqtisodiy samarasini baholash"
+   ],
+   "x": "«Davriy ko'rikning birinchi vazifasi kasb kasalliklari yoki kasbiy zaharlanishlarning dastlabki belgilarini aniqlashdir.»"
+  },
+  {
+   "q": "Dinamik kuzatishda D2 guruhiga qaysi xodimlar kiritiladi?",
+   "c": "Kasb kasalligi rivojlanish xavfi yuqori bo'lganlar",
+   "w": [
+    "Zararli omil ta'siri belgilari bo'lmagan xodimlar",
+    "Kasb kasalliklari aniqlangan bemor xodimlar",
+    "Ko'rikdan o'tishdan bosh tortgan xodimlar"
+   ],
+   "x": "«D2 guruhi kasb kasalliklarining rivojlanish xavfi yuqori bo'lganlardan»"
+  },
+  {
+   "q": "Kristall kremniy dioksidi bilan ishlovchilar qanday muddatda tibbiy ko'rikdan o'tadi?",
+   "c": "Yiliga bir marta",
+   "w": [
+    "Har oyda bir marta",
+    "Uch yilda bir marta",
+    "Besh yilda bir marta"
+   ],
+   "x": "«Kristall kremniy dioksidi bilan ishlovchilar yiliga bir marta ko'rikdan o'tadi»"
+  },
+  {
+   "q": "Ishlab chiqarish shovqini 81-99 dB bo'lganda davriy ko'rik qanday muddatda o'tkaziladi?",
+   "c": "2 yilda bir marta",
+   "w": [
+    "Yiliga bir marta",
+    "Yarim yilda bir marta",
+    "5 yilda bir marta"
+   ],
+   "x": "«81 dan 99 dB gacha bo'lsa, ko'rik 2 yilda bir marta»"
+  },
+  {
+   "q": "Bitta sexda bir nechta ishchida kasb kasalligi belgilari paydo bo'lishi nimadan dalolat beradi?",
+   "c": "Mehnat sharoiti nomuvofiqligi yoki jarayon buzilganidan",
+   "w": [
+    "Xodimlarning ko'rikdan o'tishdan bosh tortayotganidan",
+    "Tibbiy komissiya tarkibining haddan tashqari kengligidan",
+    "Kasaba uyushmasi qo'mitasiga hujjat yuborilmaganidan"
+   ],
+   "x": "«bu mehnat sharoitining nomuvofiqligi yoki texnologik jarayon buzilganidan dalolat beradi»"
+  },
+  {
+   "q": "Davriy ko'rik natijalari bo'yicha dalolatnoma necha nusxada rasmiylashtiriladi?",
+   "c": "To'rt nusxada",
+   "w": [
+    "Bitta nusxada",
+    "Uch nusxada",
+    "2 nusxada"
+   ],
+   "x": "«U to'rt nusxada rasmiylashtirilib»"
+  },
+  {
+   "q": "Xodim sog'lig'i mehnat sharoiti tufayli yomonlashgan deb hisoblasa, qanday huquqqa ega?",
+   "c": "Navbatdan tashqari tibbiy ko'rikni talab qilish",
+   "w": [
+    "Majburiy tibbiy ko'rikdan bosh tortish",
+    "Tibbiy komissiya tarkibini o'zi uchun belgilash",
+    "Dalolatnomaning barcha nusxalarini saqlash"
+   ],
+   "x": "«navbatdan tashqari tibbiy ko'rikdan o'tkazishni talab qilish huquqiga ega»"
+  },
+  {
+   "q": "Ko'rikdan bosh tortgan xodimlarga nisbatan ish beruvchi nima qilishga haqli?",
+   "c": "Ularni ishga qo'ymaslikka",
+   "w": [
+    "Ularni zararli ishga o'tkazishga",
+    "Ularni dispanser nazoratisiz qoldirishga",
+    "Ularning o'rtacha ish haqini oshirishga"
+   ],
+   "x": "«ish beruvchi esa bunday xodimlarni ishga qo'ymaslikka haqlidir»"
+  }
+ ],
+ "085": [
+  {
+   "q": "Eshitishni tekshirish nimani o'rganishdan boshlanadi?",
+   "c": "Xodimning kasbiy anamnezini",
+   "w": [
+    "Xodimning audiogrammasini",
+    "Serebral gemodinamika holatini",
+    "Vestibulyar apparat faoliyatini"
+   ],
+   "x": "«Eshitishni tekshirish xodimning kasbiy anamnezini o'rganishdan boshlanadi.»"
+  },
+  {
+   "q": "Otoskopiya yordamida quloqning qaysi tuzilmalari holati ko'riladi?",
+   "c": "Quloq suprasi, tashqi yo'l va nog'ora parda",
+   "w": [
+    "Eshitish analizatorining qon tomirlari va nervlari",
+    "Ichki quloqning tovush qabul qiluvchi apparati",
+    "Vestibulyar apparatning muvozanat tuzilmalari"
+   ],
+   "x": "«Otoskopiya quloq suprasi, tashqi eshitish yo'li va nog'ora parda holatini ko'rish imkonini beradigan birinchi klinik tekshiruvdir.»"
+  },
+  {
+   "q": "Eshitish trubasi o'tkazuvchanligini tekshirish nimani aniqlaydi?",
+   "c": "O'rta quloqda bosim muvozanati saqlanishini",
+   "w": [
+    "Nutq chastotalarida eshitish bo'sag'asini",
+    "Shivirlab gapirgan so'zni eshitish masofasini",
+    "Eshitish analizatorining qon bilan ta'minlanishini"
+   ],
+   "x": "«Eshitish trubasining o'tkazuvchanligini tekshirish o'rta quloq bo'shlig'ida bosim muvozanati saqlanishini aniqlaydi.»"
+  },
+  {
+   "q": "Shivirlab va so'zlash orqali tekshirish natijasi qaysi birlikda ifodalanadi?",
+   "c": "Metrlarda ifodalanadi",
+   "w": [
+    "Decibelda ifodalanadi",
+    "Audiogramma ko'rinishida ifodalanadi",
+    "Yosh bilan bog'liq ko'rsatkichda ifodalanadi"
+   ],
+   "x": "«Tekshiruvchi shivirlab gapirgan so'zni xodim qanday masofadan eshitishi aniqlanadi va natija metrlarda ifodalanadi.»"
+  },
+  {
+   "q": "Kamertonal sinamalar qanday farqlashga imkon beradi?",
+   "c": "Tovush o'tkazish va qabul qilish buzilishlarini",
+   "w": [
+    "Kasbiy koxlear nevritning yengil va og'ir darajasini",
+    "Yuqori chastotalar va nutq chastotalari bo'sag'asini",
+    "Serebral gemodinamika va mikrotsirkulyatsiyani"
+   ],
+   "x": "«Kamertonal sinamalar tovush o'tkazuvchanligi va tovush qabul qilish buzilishlarini farqlash imkonini beradi.»"
+  },
+  {
+   "q": "Tonal audiometriyada turli chastotadagi tovushlarga nisbatan nima aniqlanadi?",
+   "c": "Eshitish bo'sag'asi",
+   "w": [
+    "Eshitish trubasi",
+    "Nog'ora parda",
+    "Serebral gemodinamika"
+   ],
+   "x": "«Tonal audiometriyada turli chastotadagi tovushlarga nisbatan eshitish bo'sag'asi decibelda aniqlanadi.»"
+  },
+  {
+   "q": "Shovqin ta'sirida eshitish odatda avval qaysi chastotalarda pasayadi?",
+   "c": "4000 Hz va undan yuqori chastotalarda",
+   "w": [
+    "Nutq chastotalarida",
+    "Shivirlab gapirgan so'z chastotalarida",
+    "Suyak o'tkazuvchanligi chastotalarida"
+   ],
+   "x": "«Shovqin ta'sirida eshitish odatda yuqori chastotalarda, ya'ni 4000 Hz va undan yuqorida avval pasayadi»"
+  },
+  {
+   "q": "Shivir bilan eshitish masofasi va eshitish pasayishi darajasi o'rtasida qanday bog'liqlik bor?",
+   "c": "Teskari bog'liqlik",
+   "w": [
+    "To'g'ri bog'liqlik",
+    "O'zgarmas nisbat",
+    "Bog'liqlik yo'qligi"
+   ],
+   "x": "«Shivir bilan eshitish masofasi eshitish pasayishi darajasi bilan teskari bog'liq»"
+  },
+  {
+   "q": "Shovqin sharoitida ishlashga qaysi holat tibbiy monelik hisoblanadi?",
+   "c": "Eshitishning turg'un pasayishi",
+   "w": [
+    "Oltingugurt tiqinining mavjudligi",
+    "Shivirlab gapirishni yaxshi eshitish",
+    "Dastlabki audiogramma mavjudligi"
+   ],
+   "x": "«bir quloqda bo'lsa ham eshitishning turg'un pasayishi, otoskleroz va quloqning boshqa surunkali kasalliklari»"
+  },
+  {
+   "q": "Kasbiy koxlear nevritni davolash qaysi holatda samarali bo'ladi?",
+   "c": "Etiologik omil ta'siri yo'qotilganda",
+   "w": [
+    "Audiometriya takroran o'tkazilganda",
+    "Shovqin bilan aloqa davom ettirilganda",
+    "Kamertonal sinama bekor qilinganda"
+   ],
+   "x": "«Kasbiy koxlear nevritni davolash etiologik omilning ta'siri yo'qotilgandagina samarali bo'ladi»"
+  }
+ ]
+}
